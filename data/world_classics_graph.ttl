@@ -1,0 +1,2059 @@
+@prefix wco: <http://w3id.org/world-classics/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wco:CL_001 a wco:ClassicWork ;
+    rdfs:label "小妇人" ;
+    wco:charCount 339076 ;
+    wco:wordCount 187262 ;
+    wco:category "综合名篇大系" .
+wco:CL_001 wco:manifestsTheme "女性觉醒与成长追寻" .
+
+wco:CL_001 wco:hasCharacter wco:char_jo .
+
+wco:CL_001 wco:hasCharacter wco:char_meg .
+
+wco:CL_001 wco:hasCharacter wco:char_beth .
+
+wco:CL_001 wco:hasCharacter wco:char_amy .
+
+wco:CL_001 wco:hasCharacter wco:char_laurie .
+
+wco:CL_002 a wco:ClassicWork ;
+    rdfs:label "月亮与六便士" ;
+    wco:charCount 155702 ;
+    wco:wordCount 70935 ;
+    wco:category "综合名篇大系" .
+wco:CL_002 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_002 wco:hasCharacter wco:char_strickland .
+
+wco:CL_002 wco:hasCharacter wco:char_narrator .
+
+wco:CL_002 wco:hasCharacter wco:char_stroeve .
+
+wco:CL_002 wco:hasCharacter wco:char_blanche .
+
+wco:CL_002 wco:hasCharacter wco:char_ata .
+
+wco:CL_003 a wco:ClassicWork ;
+    rdfs:label "面纱" ;
+    wco:charCount 139775 ;
+    wco:wordCount 72738 ;
+    wco:category "综合名篇大系" .
+wco:CL_003 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_004 a wco:ClassicWork ;
+    rdfs:label "美丽新世界" ;
+    wco:charCount 135768 ;
+    wco:wordCount 63749 ;
+    wco:category "综合名篇大系" .
+wco:CL_005 a wco:ClassicWork ;
+    rdfs:label "没有女人的男人们：海明威短篇小说选" ;
+    wco:charCount 86906 ;
+    wco:wordCount 37202 ;
+    wco:category "综合名篇大系" .
+wco:CL_005 wco:belongsToMovement "现代主义" .
+
+wco:CL_006 a wco:ClassicWork ;
+    rdfs:label "流动的盛宴" ;
+    wco:charCount 97031 ;
+    wco:wordCount 45993 ;
+    wco:category "综合名篇大系" .
+wco:CL_007 a wco:ClassicWork ;
+    rdfs:label "股票大作手回忆录" ;
+    wco:charCount 177739 ;
+    wco:wordCount 99241 ;
+    wco:category "综合名篇大系" .
+wco:CL_008 a wco:ClassicWork ;
+    rdfs:label "心是孤独的猎手" ;
+    wco:charCount 210789 ;
+    wco:wordCount 114243 ;
+    wco:category "综合名篇大系" .
+wco:CL_009 a wco:ClassicWork ;
+    rdfs:label "非洲的百万富翁" ;
+    wco:charCount 135288 ;
+    wco:wordCount 60651 ;
+    wco:category "综合名篇大系" .
+wco:CL_010 a wco:ClassicWork ;
+    rdfs:label "钟形罩" ;
+    wco:charCount 122042 ;
+    wco:wordCount 69723 ;
+    wco:category "综合名篇大系" .
+wco:CL_011 a wco:ClassicWork ;
+    rdfs:label "一个陌生女人的来信：茨威格中短篇小说选" ;
+    wco:charCount 186978 ;
+    wco:wordCount 95103 ;
+    wco:category "综合名篇大系" .
+wco:CL_012 a wco:ClassicWork ;
+    rdfs:label "从地球到月球" ;
+    wco:charCount 79645 ;
+    wco:wordCount 37959 ;
+    wco:category "综合名篇大系" .
+wco:CL_013 a wco:ClassicWork ;
+    rdfs:label "曼斯菲尔德庄园" ;
+    wco:charCount 293106 ;
+    wco:wordCount 159347 ;
+    wco:category "综合名篇大系" .
+wco:CL_014 a wco:ClassicWork ;
+    rdfs:label "炉边蟋蟀" ;
+    wco:charCount 64782 ;
+    wco:wordCount 29384 ;
+    wco:category "综合名篇大系" .
+wco:CL_015 a wco:ClassicWork ;
+    rdfs:label "夜色温柔" ;
+    wco:charCount 240755 ;
+    wco:wordCount 107831 ;
+    wco:category "综合名篇大系" .
+wco:CL_016 a wco:ClassicWork ;
+    rdfs:label "魔法师的外甥" ;
+    wco:charCount 74397 ;
+    wco:wordCount 41345 ;
+    wco:category "综合名篇大系" .
+wco:CL_017 a wco:ClassicWork ;
+    rdfs:label "狮子、女巫与魔衣柜" ;
+    wco:charCount 69245 ;
+    wco:wordCount 34806 ;
+    wco:category "综合名篇大系" .
+wco:CL_018 a wco:ClassicWork ;
+    rdfs:label "能言马与男孩" ;
+    wco:charCount 91289 ;
+    wco:wordCount 48456 ;
+    wco:category "综合名篇大系" .
+wco:CL_019 a wco:ClassicWork ;
+    rdfs:label "凯斯宾王子" ;
+    wco:charCount 81504 ;
+    wco:wordCount 45094 ;
+    wco:category "综合名篇大系" .
+wco:CL_020 a wco:ClassicWork ;
+    rdfs:label "黎明踏浪号" ;
+    wco:charCount 93414 ;
+    wco:wordCount 52356 ;
+    wco:category "综合名篇大系" .
+wco:CL_021 a wco:ClassicWork ;
+    rdfs:label "银椅" ;
+    wco:charCount 98473 ;
+    wco:wordCount 51479 ;
+    wco:category "综合名篇大系" .
+wco:CL_022 a wco:ClassicWork ;
+    rdfs:label "最后一战" ;
+    wco:charCount 79341 ;
+    wco:wordCount 43389 ;
+    wco:category "综合名篇大系" .
+wco:CL_023 a wco:ClassicWork ;
+    rdfs:label "书屋环游记" ;
+    wco:charCount 98425 ;
+    wco:wordCount 41184 ;
+    wco:category "综合名篇大系" .
+wco:CL_024 a wco:ClassicWork ;
+    rdfs:label "返老还童：菲茨杰拉德短篇小说选" ;
+    wco:charCount 230499 ;
+    wco:wordCount 109748 ;
+    wco:category "综合名篇大系" .
+wco:CL_024 wco:belongsToMovement "现代主义" .
+
+wco:CL_025 a wco:ClassicWork ;
+    rdfs:label "摸彩：雪莉·杰克逊短篇小说选" ;
+    wco:charCount 232919 ;
+    wco:wordCount 107022 ;
+    wco:category "综合名篇大系" .
+wco:CL_026 a wco:ClassicWork ;
+    rdfs:label "林肯传" ;
+    wco:charCount 159068 ;
+    wco:wordCount 83278 ;
+    wco:category "综合名篇大系" .
+wco:CL_027 a wco:ClassicWork ;
+    rdfs:label "聪明的消遣：毛姆谈英国文学" ;
+    wco:charCount 126559 ;
+    wco:wordCount 66193 ;
+    wco:category "综合名篇大系" .
+wco:CL_027 wco:belongsToMovement "现代主义" .
+
+wco:CL_028 a wco:ClassicWork ;
+    rdfs:label "特斯拉自传" ;
+    wco:charCount 49732 ;
+    wco:wordCount 24993 ;
+    wco:category "综合名篇大系" .
+wco:CL_029 a wco:ClassicWork ;
+    rdfs:label "剧院风情" ;
+    wco:charCount 152304 ;
+    wco:wordCount 85503 ;
+    wco:category "综合名篇大系" .
+wco:CL_030 a wco:ClassicWork ;
+    rdfs:label "一个想象力丰富的女人：哈代短篇小说选" ;
+    wco:charCount 160871 ;
+    wco:wordCount 84848 ;
+    wco:category "综合名篇大系" .
+wco:CL_031 a wco:ClassicWork ;
+    rdfs:label "邦斯舅舅" ;
+    wco:charCount 193186 ;
+    wco:wordCount 112078 ;
+    wco:category "综合名篇大系" .
+wco:CL_032 a wco:ClassicWork ;
+    rdfs:label "王子与贫儿" ;
+    wco:charCount 138273 ;
+    wco:wordCount 62928 ;
+    wco:category "综合名篇大系" .
+wco:CL_033 a wco:ClassicWork ;
+    rdfs:label "老实人" ;
+    wco:charCount 59721 ;
+    wco:wordCount 34405 ;
+    wco:category "综合名篇大系" .
+wco:CL_034 a wco:ClassicWork ;
+    rdfs:label "长腿叔叔" ;
+    wco:charCount 67814 ;
+    wco:wordCount 37061 ;
+    wco:category "综合名篇大系" .
+wco:CL_035 a wco:ClassicWork ;
+    rdfs:label "欧也妮·葛朗台" ;
+    wco:charCount 112620 ;
+    wco:wordCount 65300 ;
+    wco:category "综合名篇大系" .
+wco:CL_036 a wco:ClassicWork ;
+    rdfs:label "永不凋谢的紫罗兰——英美爱情诗歌选" ;
+    wco:charCount 61201 ;
+    wco:wordCount 19032 ;
+    wco:category "综合名篇大系" .
+wco:CL_037 a wco:ClassicWork ;
+    rdfs:label "豪夫童话" ;
+    wco:charCount 228379 ;
+    wco:wordCount 130616 ;
+    wco:category "综合名篇大系" .
+wco:CL_038 a wco:ClassicWork ;
+    rdfs:label "伤心咖啡馆之歌" ;
+    wco:charCount 90207 ;
+    wco:wordCount 43343 ;
+    wco:category "综合名篇大系" .
+wco:CL_039 a wco:ClassicWork ;
+    rdfs:label "青鸟" ;
+    wco:charCount 60700 ;
+    wco:wordCount 32392 ;
+    wco:category "综合名篇大系" .
+wco:CL_040 a wco:ClassicWork ;
+    rdfs:label "坎特维尔的幽灵——奥斯卡·王尔德短篇小说选" ;
+    wco:charCount 77309 ;
+    wco:wordCount 39337 ;
+    wco:category "综合名篇大系" .
+wco:CL_041 a wco:ClassicWork ;
+    rdfs:label "彼得兔的故事" ;
+    wco:charCount 81772 ;
+    wco:wordCount 41923 ;
+    wco:category "综合名篇大系" .
+wco:CL_042 a wco:ClassicWork ;
+    rdfs:label "热爱生命：杰克·伦敦短篇小说选" ;
+    wco:charCount 111108 ;
+    wco:wordCount 48858 ;
+    wco:category "综合名篇大系" .
+wco:CL_042 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_043 a wco:ClassicWork ;
+    rdfs:label "老屋子" ;
+    wco:charCount 77266 ;
+    wco:wordCount 42724 ;
+    wco:category "综合名篇大系" .
+wco:CL_044 a wco:ClassicWork ;
+    rdfs:label "莎士比亚十四行诗集" ;
+    wco:charCount 36033 ;
+    wco:wordCount 17522 ;
+    wco:category "综合名篇大系" .
+wco:CL_045 a wco:ClassicWork ;
+    rdfs:label "生活的真相：毛姆短篇小说选" ;
+    wco:charCount 153091 ;
+    wco:wordCount 84023 ;
+    wco:category "综合名篇大系" .
+wco:CL_045 wco:belongsToMovement "现代主义" .
+
+wco:CL_046 a wco:ClassicWork ;
+    rdfs:label "高老头" ;
+    wco:charCount 159277 ;
+    wco:wordCount 103068 ;
+    wco:category "综合名篇大系" .
+wco:CL_046 wco:manifestsTheme "阶级跃迁与道德撕裂" .
+
+wco:CL_047 a wco:ClassicWork ;
+    rdfs:label "波兰吹号手" ;
+    wco:charCount 104929 ;
+    wco:wordCount 59865 ;
+    wco:category "综合名篇大系" .
+wco:CL_048 a wco:ClassicWork ;
+    rdfs:label "居里夫人的故事" ;
+    wco:charCount 73759 ;
+    wco:wordCount 42188 ;
+    wco:category "综合名篇大系" .
+wco:CL_049 a wco:ClassicWork ;
+    rdfs:label "格林童话" ;
+    wco:charCount 120392 ;
+    wco:wordCount 79124 ;
+    wco:category "综合名篇大系" .
+wco:CL_050 a wco:ClassicWork ;
+    rdfs:label "死魂灵" ;
+    wco:charCount 243164 ;
+    wco:wordCount 117418 ;
+    wco:category "综合名篇大系" .
+wco:CL_051 a wco:ClassicWork ;
+    rdfs:label "睡谷的传说：欧文奇幻短篇小说选" ;
+    wco:charCount 84882 ;
+    wco:wordCount 44417 ;
+    wco:category "综合名篇大系" .
+wco:CL_052 a wco:ClassicWork ;
+    rdfs:label "彩虹鸽" ;
+    wco:charCount 67526 ;
+    wco:wordCount 38017 ;
+    wco:category "综合名篇大系" .
+wco:CL_053 a wco:ClassicWork ;
+    rdfs:label "伊索寓言" ;
+    wco:charCount 67075 ;
+    wco:wordCount 38157 ;
+    wco:category "综合名篇大系" .
+wco:CL_054 a wco:ClassicWork ;
+    rdfs:label "涡堤孩" ;
+    wco:charCount 46687 ;
+    wco:wordCount 27952 ;
+    wco:category "综合名篇大系" .
+wco:CL_055 a wco:ClassicWork ;
+    rdfs:label "西尔维娅·普拉斯诗集" ;
+    wco:charCount 50746 ;
+    wco:wordCount 12887 ;
+    wco:category "综合名篇大系" .
+wco:CL_056 a wco:ClassicWork ;
+    rdfs:label "刀锋" ;
+    wco:charCount 230279 ;
+    wco:wordCount 117368 ;
+    wco:category "综合名篇大系" .
+wco:CL_057 a wco:ClassicWork ;
+    rdfs:label "黑暗的心" ;
+    wco:charCount 73119 ;
+    wco:wordCount 35090 ;
+    wco:category "综合名篇大系" .
+wco:CL_058 a wco:ClassicWork ;
+    rdfs:label "马丁·伊登" ;
+    wco:charCount 263417 ;
+    wco:wordCount 138396 ;
+    wco:category "综合名篇大系" .
+wco:CL_059 a wco:ClassicWork ;
+    rdfs:label "如何享受人生，享受工作" ;
+    wco:charCount 88928 ;
+    wco:wordCount 51691 ;
+    wco:category "综合名篇大系" .
+wco:CL_060 a wco:ClassicWork ;
+    rdfs:label "列那狐" ;
+    wco:charCount 45838 ;
+    wco:wordCount 46551 ;
+    wco:category "综合名篇大系" .
+wco:CL_061 a wco:ClassicWork ;
+    rdfs:label "牧师的黑面纱：霍桑短篇小说集" ;
+    wco:charCount 127051 ;
+    wco:wordCount 64531 ;
+    wco:category "综合名篇大系" .
+wco:CL_061 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_062 a wco:ClassicWork ;
+    rdfs:label "小约翰" ;
+    wco:charCount 88096 ;
+    wco:wordCount 35785 ;
+    wco:category "综合名篇大系" .
+wco:CL_063 a wco:ClassicWork ;
+    rdfs:label "阴谋与爱情" ;
+    wco:charCount 71643 ;
+    wco:wordCount 34597 ;
+    wco:category "综合名篇大系" .
+wco:CL_064 a wco:ClassicWork ;
+    rdfs:label "弗兰肯斯坦" ;
+    wco:charCount 143038 ;
+    wco:wordCount 66959 ;
+    wco:category "综合名篇大系" .
+wco:CL_065 a wco:ClassicWork ;
+    rdfs:label "乞力马扎罗的雪：海明威短篇小说选" ;
+    wco:charCount 204864 ;
+    wco:wordCount 96767 ;
+    wco:category "综合名篇大系" .
+wco:CL_065 wco:belongsToMovement "现代主义" .
+
+wco:CL_066 a wco:ClassicWork ;
+    rdfs:label "物种起源" ;
+    wco:charCount 247393 ;
+    wco:wordCount 149983 ;
+    wco:category "综合名篇大系" .
+wco:CL_067 a wco:ClassicWork ;
+    rdfs:label "园丁集" ;
+    wco:charCount 27644 ;
+    wco:wordCount 13221 ;
+    wco:category "综合名篇大系" .
+wco:CL_068 a wco:ClassicWork ;
+    rdfs:label "吉檀迦利" ;
+    wco:charCount 24691 ;
+    wco:wordCount 12268 ;
+    wco:category "综合名篇大系" .
+wco:CL_069 a wco:ClassicWork ;
+    rdfs:label "小勋爵" ;
+    wco:charCount 114577 ;
+    wco:wordCount 58394 ;
+    wco:category "综合名篇大系" .
+wco:CL_070 a wco:ClassicWork ;
+    rdfs:label "木偶奇遇记" ;
+    wco:charCount 70910 ;
+    wco:wordCount 35236 ;
+    wco:category "综合名篇大系" .
+wco:CL_071 a wco:ClassicWork ;
+    rdfs:label "丛林故事" ;
+    wco:charCount 236098 ;
+    wco:wordCount 124311 ;
+    wco:category "综合名篇大系" .
+wco:CL_072 a wco:ClassicWork ;
+    rdfs:label "一个青年艺术家的画像" ;
+    wco:charCount 185878 ;
+    wco:wordCount 84896 ;
+    wco:category "综合名篇大系" .
+wco:CL_073 a wco:ClassicWork ;
+    rdfs:label "像爱丽丝的小镇" ;
+    wco:charCount 217678 ;
+    wco:wordCount 117072 ;
+    wco:category "综合名篇大系" .
+wco:CL_074 a wco:ClassicWork ;
+    rdfs:label "少年维特的烦恼" ;
+    wco:charCount 86563 ;
+    wco:wordCount 42299 ;
+    wco:category "综合名篇大系" .
+wco:CL_075 a wco:ClassicWork ;
+    rdfs:label "泪与笑" ;
+    wco:charCount 90970 ;
+    wco:wordCount 44734 ;
+    wco:category "综合名篇大系" .
+wco:CL_076 a wco:ClassicWork ;
+    rdfs:label "伍尔夫读书笔记" ;
+    wco:charCount 121947 ;
+    wco:wordCount 48786 ;
+    wco:category "综合名篇大系" .
+wco:CL_076 wco:belongsToMovement "现代主义" .
+
+wco:CL_077 a wco:ClassicWork ;
+    rdfs:label "鹅妈妈的故事" ;
+    wco:charCount 26779 ;
+    wco:wordCount 15703 ;
+    wco:category "综合名篇大系" .
+wco:CL_078 a wco:ClassicWork ;
+    rdfs:label "论人类不平等的起源和基础" ;
+    wco:charCount 72992 ;
+    wco:wordCount 35571 ;
+    wco:category "综合名篇大系" .
+wco:CL_079 a wco:ClassicWork ;
+    rdfs:label "失落的世界" ;
+    wco:charCount 144430 ;
+    wco:wordCount 75444 ;
+    wco:category "综合名篇大系" .
+wco:CL_080 a wco:ClassicWork ;
+    rdfs:label "金手指" ;
+    wco:charCount 172159 ;
+    wco:wordCount 84512 ;
+    wco:category "综合名篇大系" .
+wco:CL_081 a wco:ClassicWork ;
+    rdfs:label "曼殊斐尔小说集" ;
+    wco:charCount 55974 ;
+    wco:wordCount 22464 ;
+    wco:category "综合名篇大系" .
+wco:CL_082 a wco:ClassicWork ;
+    rdfs:label "诺桑觉寺" ;
+    wco:charCount 139696 ;
+    wco:wordCount 80499 ;
+    wco:category "综合名篇大系" .
+wco:CL_083 a wco:ClassicWork ;
+    rdfs:label "小公主" ;
+    wco:charCount 125340 ;
+    wco:wordCount 72314 ;
+    wco:category "综合名篇大系" .
+wco:CL_084 a wco:ClassicWork ;
+    rdfs:label "柳林风声" ;
+    wco:charCount 115150 ;
+    wco:wordCount 58360 ;
+    wco:category "综合名篇大系" .
+wco:CL_085 a wco:ClassicWork ;
+    rdfs:label "奥兹国历险记" ;
+    wco:charCount 63706 ;
+    wco:wordCount 38804 ;
+    wco:category "综合名篇大系" .
+wco:CL_086 a wco:ClassicWork ;
+    rdfs:label "莎乐美" ;
+    wco:charCount 21302 ;
+    wco:wordCount 10236 ;
+    wco:category "综合名篇大系" .
+wco:CL_087 a wco:ClassicWork ;
+    rdfs:label "怪医杜立德" ;
+    wco:charCount 42759 ;
+    wco:wordCount 22393 ;
+    wco:category "综合名篇大系" .
+wco:CL_088 a wco:ClassicWork ;
+    rdfs:label "黑骏马" ;
+    wco:charCount 98771 ;
+    wco:wordCount 59066 ;
+    wco:category "综合名篇大系" .
+wco:CL_089 a wco:ClassicWork ;
+    rdfs:label "猎人笔记" ;
+    wco:charCount 263489 ;
+    wco:wordCount 137005 ;
+    wco:category "综合名篇大系" .
+wco:CL_090 a wco:ClassicWork ;
+    rdfs:label "哈克贝利·费恩历险记" ;
+    wco:charCount 241753 ;
+    wco:wordCount 110155 ;
+    wco:category "综合名篇大系" .
+wco:CL_091 a wco:ClassicWork ;
+    rdfs:label "小鹿斑比" ;
+    wco:charCount 81341 ;
+    wco:wordCount 40752 ;
+    wco:category "综合名篇大系" .
+wco:CL_092 a wco:ClassicWork ;
+    rdfs:label "汤姆·索亚历险记" ;
+    wco:charCount 134730 ;
+    wco:wordCount 60619 ;
+    wco:category "综合名篇大系" .
+wco:CL_093 a wco:ClassicWork ;
+    rdfs:label "仲夏夜之梦" ;
+    wco:charCount 39076 ;
+    wco:wordCount 16462 ;
+    wco:category "综合名篇大系" .
+wco:CL_094 a wco:ClassicWork ;
+    rdfs:label "威尼斯商人" ;
+    wco:charCount 49497 ;
+    wco:wordCount 21297 ;
+    wco:category "综合名篇大系" .
+wco:CL_095 a wco:ClassicWork ;
+    rdfs:label "哈姆雷特" ;
+    wco:charCount 69027 ;
+    wco:wordCount 31633 ;
+    wco:category "综合名篇大系" .
+wco:CL_095 wco:manifestsTheme "权力欲望与悲剧宿命" .
+
+wco:CL_096 a wco:ClassicWork ;
+    rdfs:label "简爱" ;
+    wco:charCount 348044 ;
+    wco:wordCount 185062 ;
+    wco:category "综合名篇大系" .
+wco:CL_096 wco:manifestsTheme "女性觉醒与成长追寻" .
+
+wco:CL_097 a wco:ClassicWork ;
+    rdfs:label "了不起的盖茨比" ;
+    wco:charCount 109478 ;
+    wco:wordCount 46073 ;
+    wco:category "综合名篇大系" .
+wco:CL_097 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_098 a wco:ClassicWork ;
+    rdfs:label "小王子" ;
+    wco:charCount 34057 ;
+    wco:wordCount 15819 ;
+    wco:category "综合名篇大系" .
+wco:CL_099 a wco:ClassicWork ;
+    rdfs:label "野性的呼唤" ;
+    wco:charCount 62526 ;
+    wco:wordCount 27800 ;
+    wco:category "综合名篇大系" .
+wco:CL_099 wco:manifestsTheme "生存意志与荒原抗争" .
+
+wco:CL_100 a wco:ClassicWork ;
+    rdfs:label "傲慢与偏见" ;
+    wco:charCount 230729 ;
+    wco:wordCount 121783 ;
+    wco:category "综合名篇大系" .
+wco:CL_100 wco:manifestsTheme "女性觉醒与成长追寻" .
+
+wco:CL_100 wco:hasCharacter wco:char_elizabeth .
+
+wco:CL_100 wco:hasCharacter wco:char_darcy .
+
+wco:CL_100 wco:hasCharacter wco:char_jane .
+
+wco:CL_100 wco:hasCharacter wco:char_bingley .
+
+wco:CL_101 a wco:ClassicWork ;
+    rdfs:label "假如给我三天光明" ;
+    wco:charCount 121644 ;
+    wco:wordCount 41247 ;
+    wco:category "综合名篇大系" .
+wco:CL_102 a wco:ClassicWork ;
+    rdfs:label "动物庄园" ;
+    wco:charCount 57775 ;
+    wco:wordCount 30091 ;
+    wco:category "综合名篇大系" .
+wco:CL_103 a wco:ClassicWork ;
+    rdfs:label "一九八四" ;
+    wco:charCount 185198 ;
+    wco:wordCount 106100 ;
+    wco:category "综合名篇大系" .
+wco:CL_104 a wco:ClassicWork ;
+    rdfs:label "墙上的斑点——伍尔夫短篇小说选" ;
+    wco:charCount 162547 ;
+    wco:wordCount 78167 ;
+    wco:category "综合名篇大系" .
+wco:CL_104 wco:belongsToMovement "现代主义" .
+
+wco:CL_105 a wco:ClassicWork ;
+    rdfs:label "摩尔·弗兰德斯" ;
+    wco:charCount 210504 ;
+    wco:wordCount 131914 ;
+    wco:category "综合名篇大系" .
+wco:CL_106 a wco:ClassicWork ;
+    rdfs:label "波莉安娜" ;
+    wco:charCount 113061 ;
+    wco:wordCount 55502 ;
+    wco:category "综合名篇大系" .
+wco:CL_107 a wco:ClassicWork ;
+    rdfs:label "公主的月亮：詹姆斯·瑟伯童话集" ;
+    wco:charCount 112644 ;
+    wco:wordCount 47673 ;
+    wco:category "综合名篇大系" .
+wco:CL_108 a wco:ClassicWork ;
+    rdfs:label "走出非洲" ;
+    wco:charCount 221151 ;
+    wco:wordCount 108113 ;
+    wco:category "综合名篇大系" .
+wco:CL_社会文化_001 a wco:ClassicWork ;
+    rdfs:label "巴巴拉少校" ;
+    wco:charCount 65486 ;
+    wco:wordCount 32618 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_001 wco:hasAuthor wco:Author_乔治·萧伯纳 .
+
+wco:CL_社会文化_002 a wco:ClassicWork ;
+    rdfs:label "悲观论集：英汉对照" ;
+    wco:charCount 58909 ;
+    wco:wordCount 30152 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_002 wco:manifestsTheme "形而上哲学与存在焦虑" .
+
+wco:CL_社会文化_003 a wco:ClassicWork ;
+    rdfs:label "本杰明·富兰克林自传" ;
+    wco:charCount 114108 ;
+    wco:wordCount 64893 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_003 wco:belongsToMovement "古典主义与启蒙哲学" .
+
+wco:CL_社会文化_004 a wco:ClassicWork ;
+    rdfs:label "博兹札记：场景" ;
+    wco:charCount 110017 ;
+    wco:wordCount 62062 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_004 wco:hasAuthor wco:Author_查尔斯·狄更斯 .
+
+wco:CL_社会文化_004 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_005 a wco:ClassicWork ;
+    rdfs:label "博兹札记：我们的教区" ;
+    wco:charCount 30850 ;
+    wco:wordCount 17754 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_005 wco:hasAuthor wco:Author_查尔斯·狄更斯 .
+
+wco:CL_社会文化_005 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_006 a wco:ClassicWork ;
+    rdfs:label "第一哲学沉思录" ;
+    wco:charCount 53057 ;
+    wco:wordCount 71 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_006 wco:manifestsTheme "形而上哲学与存在焦虑" .
+
+wco:CL_社会文化_007 a wco:ClassicWork ;
+    rdfs:label "都柏林人" ;
+    wco:charCount 128348 ;
+    wco:wordCount 67596 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_007 wco:hasAuthor wco:Author_詹姆斯·乔伊斯 .
+
+wco:CL_社会文化_007 wco:belongsToMovement "现代主义" .
+
+wco:CL_社会文化_008 a wco:ClassicWork ;
+    rdfs:label "法律之路" ;
+    wco:charCount 16622 ;
+    wco:wordCount 71 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_009 a wco:ClassicWork ;
+    rdfs:label "妇女再研究" ;
+    wco:charCount 27408 ;
+    wco:wordCount 14759 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_009 wco:hasAuthor wco:Author_巴尔扎克 .
+
+wco:CL_社会文化_009 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_010 a wco:ClassicWork ;
+    rdfs:label "高尔吉亚篇" ;
+    wco:charCount 64409 ;
+    wco:wordCount 35765 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_011 a wco:ClassicWork ;
+    rdfs:label "高老头" ;
+    wco:charCount 183896 ;
+    wco:wordCount 103062 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_011 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_011 wco:manifestsTheme "阶级跃迁与道德撕裂" .
+
+wco:CL_社会文化_012 a wco:ClassicWork ;
+    rdfs:label "给这最后来的" ;
+    wco:charCount 58478 ;
+    wco:wordCount 30387 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_013 a wco:ClassicWork ;
+    rdfs:label "公墓里的妓女及其他" ;
+    wco:charCount 29881 ;
+    wco:wordCount 17370 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_014 a wco:ClassicWork ;
+    rdfs:label "公务员" ;
+    wco:charCount 143426 ;
+    wco:wordCount 75066 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_014 wco:hasAuthor wco:Author_巴尔扎克 .
+
+wco:CL_社会文化_014 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_015 a wco:ClassicWork ;
+    rdfs:label "公主" ;
+    wco:charCount 29389 ;
+    wco:wordCount 15741 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_015 wco:hasAuthor wco:Author_D. H. 劳伦斯 .
+
+wco:CL_社会文化_016 a wco:ClassicWork ;
+    rdfs:label "古物陈列室" ;
+    wco:charCount 95960 ;
+    wco:wordCount 54969 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_016 wco:hasAuthor wco:Author_巴尔扎克（法) .
+
+wco:CL_社会文化_016 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_017 a wco:ClassicWork ;
+    rdfs:label "关于财富的形成与分配的思考" ;
+    wco:charCount 45108 ;
+    wco:wordCount 23250 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_018 a wco:ClassicWork ;
+    rdfs:label "会饮篇" ;
+    wco:charCount 41627 ;
+    wco:wordCount 72 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_019 a wco:ClassicWork ;
+    rdfs:label "局外人" ;
+    wco:charCount 55078 ;
+    wco:wordCount 35646 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_019 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_019 wco:manifestsTheme "形而上哲学与存在焦虑" .
+
+wco:CL_社会文化_020 a wco:ClassicWork ;
+    rdfs:label "觉醒" ;
+    wco:charCount 88527 ;
+    wco:wordCount 49717 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_020 wco:hasAuthor wco:Author_凯特·肖邦 .
+
+wco:CL_社会文化_021 a wco:ClassicWork ;
+    rdfs:label "卡门" ;
+    wco:charCount 39866 ;
+    wco:wordCount 23964 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_021 wco:hasAuthor wco:Author_普罗斯珀·梅里美 .
+
+wco:CL_社会文化_022 a wco:ClassicWork ;
+    rdfs:label "凯尔特的薄暮" ;
+    wco:charCount 66127 ;
+    wco:wordCount 39391 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_022 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_023 a wco:ClassicWork ;
+    rdfs:label "懒人闲思录" ;
+    wco:charCount 82414 ;
+    wco:wordCount 41568 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_023 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_024 a wco:ClassicWork ;
+    rdfs:label "猎人笔记" ;
+    wco:charCount 251359 ;
+    wco:wordCount 136605 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_024 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_025 a wco:ClassicWork ;
+    rdfs:label "流动的盛宴" ;
+    wco:charCount 84318 ;
+    wco:wordCount 46118 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_025 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_026 a wco:ClassicWork ;
+    rdfs:label "论灵魂" ;
+    wco:charCount 66078 ;
+    wco:wordCount 32341 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_027 a wco:ClassicWork ;
+    rdfs:label "论人类不平等的起源和基础" ;
+    wco:charCount 50284 ;
+    wco:wordCount 26307 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_028 a wco:ClassicWork ;
+    rdfs:label "论生成与消亡" ;
+    wco:charCount 50759 ;
+    wco:wordCount 26244 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_029 a wco:ClassicWork ;
+    rdfs:label "漫游东西世界" ;
+    wco:charCount 70465 ;
+    wco:wordCount 36467 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_029 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_030 a wco:ClassicWork ;
+    rdfs:label "某某人的行李" ;
+    wco:charCount 35354 ;
+    wco:wordCount 19289 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_030 wco:hasAuthor wco:Author_查尔斯·狄更斯 .
+
+wco:CL_社会文化_030 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_031 a wco:ClassicWork ;
+    rdfs:label "农民" ;
+    wco:charCount 21636 ;
+    wco:wordCount 12941 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_031 wco:hasAuthor wco:Author_安东·契诃夫 .
+
+wco:CL_社会文化_032 a wco:ClassicWork ;
+    rdfs:label "漂亮朋友" ;
+    wco:charCount 97608 ;
+    wco:wordCount 51370 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_033 a wco:ClassicWork ;
+    rdfs:label "普通法" ;
+    wco:charCount 198956 ;
+    wco:wordCount 72 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_034 a wco:ClassicWork ;
+    rdfs:label "塞文山驴伴之旅" ;
+    wco:charCount 65045 ;
+    wco:wordCount 34079 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_034 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_035 a wco:ClassicWork ;
+    rdfs:label "商业性质概论" ;
+    wco:charCount 95266 ;
+    wco:wordCount 53322 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_036 a wco:ClassicWork ;
+    rdfs:label "神秘的杰作" ;
+    wco:charCount 18365 ;
+    wco:wordCount 10200 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_036 wco:hasAuthor wco:Author_巴尔扎克 .
+
+wco:CL_社会文化_036 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_037 a wco:ClassicWork ;
+    rdfs:label "实用主义" ;
+    wco:charCount 107567 ;
+    wco:wordCount 51985 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_038 a wco:ClassicWork ;
+    rdfs:label "式样哲学" ;
+    wco:charCount 22851 ;
+    wco:wordCount 72 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_039 a wco:ClassicWork ;
+    rdfs:label "势利者集" ;
+    wco:charCount 123111 ;
+    wco:wordCount 62565 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_039 wco:hasAuthor wco:Author_威廉·梅克庇斯·萨克雷 .
+
+wco:CL_社会文化_040 a wco:ClassicWork ;
+    rdfs:label "四季随笔" ;
+    wco:charCount 112221 ;
+    wco:wordCount 61587 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_040 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_041 a wco:ClassicWork ;
+    rdfs:label "琐事集" ;
+    wco:charCount 77378 ;
+    wco:wordCount 39825 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_041 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_042 a wco:ClassicWork ;
+    rdfs:label "谈谈方法" ;
+    wco:charCount 38147 ;
+    wco:wordCount 22945 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_043 a wco:ClassicWork ;
+    rdfs:label "童年" ;
+    wco:charCount 63059 ;
+    wco:wordCount 38771 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_043 wco:hasAuthor wco:Author_列夫·托尔斯泰 .
+
+wco:CL_社会文化_043 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_044 a wco:ClassicWork ;
+    rdfs:label "外遇" ;
+    wco:charCount 15703 ;
+    wco:wordCount 8770 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_045 a wco:ClassicWork ;
+    rdfs:label "文艺复兴" ;
+    wco:charCount 95374 ;
+    wco:wordCount 52342 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_045 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_046 a wco:ClassicWork ;
+    rdfs:label "我的童年" ;
+    wco:charCount 137639 ;
+    wco:wordCount 81145 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_046 wco:hasAuthor wco:Author_马克西姆·高尔基 .
+
+wco:CL_社会文化_046 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_047 a wco:ClassicWork ;
+    rdfs:label "我的知识之路" ;
+    wco:charCount 129100 ;
+    wco:wordCount 75142 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_047 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_048 a wco:ClassicWork ;
+    rdfs:label "雾都孤儿" ;
+    wco:charCount 293381 ;
+    wco:wordCount 158106 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_048 wco:hasAuthor wco:Author_查尔斯•狄更斯 .
+
+wco:CL_社会文化_048 wco:belongsToMovement "现实主义" .
+
+wco:CL_社会文化_049 a wco:ClassicWork ;
+    rdfs:label "小城畸人" ;
+    wco:charCount 113934 ;
+    wco:wordCount 69762 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_049 wco:hasAuthor wco:Author_舍伍德·安德森 .
+
+wco:CL_社会文化_050 a wco:ClassicWork ;
+    rdfs:label "修辞学：英汉对照" ;
+    wco:charCount 138971 ;
+    wco:wordCount 65028 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_051 a wco:ClassicWork ;
+    rdfs:label "寻找精神家园" ;
+    wco:charCount 87178 ;
+    wco:wordCount 43352 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_051 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_052 a wco:ClassicWork ;
+    rdfs:label "一个自己的房间" ;
+    wco:charCount 68721 ;
+    wco:wordCount 37758 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_052 wco:hasAuthor wco:Author_弗吉尼亚•伍尔夫 .
+
+wco:CL_社会文化_052 wco:belongsToMovement "现代主义" .
+
+wco:CL_社会文化_053 a wco:ClassicWork ;
+    rdfs:label "伊利亚随笔集（一）" ;
+    wco:charCount 27386 ;
+    wco:wordCount 14961 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_054 a wco:ClassicWork ;
+    rdfs:label "伊利亚随笔集（二）" ;
+    wco:charCount 28871 ;
+    wco:wordCount 15908 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_055 a wco:ClassicWork ;
+    rdfs:label "悠游度过一天的24小时" ;
+    wco:charCount 19393 ;
+    wco:wordCount 11356 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_055 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_056 a wco:ClassicWork ;
+    rdfs:label "远大前程" ;
+    wco:charCount 338846 ;
+    wco:wordCount 184387 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_056 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_056 wco:manifestsTheme "阶级跃迁与道德撕裂" .
+
+wco:CL_社会文化_057 a wco:ClassicWork ;
+    rdfs:label "真理的意义" ;
+    wco:charCount 106710 ;
+    wco:wordCount 85 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_058 a wco:ClassicWork ;
+    rdfs:label "政府论．上卷" ;
+    wco:charCount 88013 ;
+    wco:wordCount 678 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_059 a wco:ClassicWork ;
+    rdfs:label "政府论．下卷" ;
+    wco:charCount 93737 ;
+    wco:wordCount 678 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_060 a wco:ClassicWork ;
+    rdfs:label "芝麻与百合" ;
+    wco:charCount 166251 ;
+    wco:wordCount 92260 ;
+    wco:category "社会文化经典" .
+wco:CL_社会文化_060 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_社会文化_061 a wco:ClassicWork ;
+    rdfs:label "自然的概念" ;
+    wco:charCount 104658 ;
+    wco:wordCount 77 ;
+    wco:category "社会文化经典" .
+wco:CL_悬疑冒险_001 a wco:ClassicWork ;
+    rdfs:label "80天环游世界" ;
+    wco:charCount 113312 ;
+    wco:wordCount 63078 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_001 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_悬疑冒险_002 a wco:ClassicWork ;
+    rdfs:label "艾丽丝漫游奇境记" ;
+    wco:charCount 47553 ;
+    wco:wordCount 26475 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_002 wco:hasAuthor wco:Author_刘易斯·卡罗尔 &nbsp; .
+
+wco:CL_悬疑冒险_002 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_003 a wco:ClassicWork ;
+    rdfs:label "艾伦·特罗" ;
+    wco:charCount 18576 ;
+    wco:wordCount 12106 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_003 wco:hasAuthor wco:Author_安东尼·特罗洛普 &nbsp; .
+
+wco:CL_悬疑冒险_004 a wco:ClassicWork ;
+    rdfs:label "爱的力量" ;
+    wco:charCount 24873 ;
+    wco:wordCount 13541 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_004 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_004 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_005 a wco:ClassicWork ;
+    rdfs:label "悲情人生" ;
+    wco:charCount 38619 ;
+    wco:wordCount 20588 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_005 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_005 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_006 a wco:ClassicWork ;
+    rdfs:label "彼得·潘" ;
+    wco:charCount 87778 ;
+    wco:wordCount 47334 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_006 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_007 a wco:ClassicWork ;
+    rdfs:label "变形记" ;
+    wco:charCount 35170 ;
+    wco:wordCount 21944 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_007 wco:hasAuthor wco:Author_卡夫卡 &nbsp; .
+
+wco:CL_悬疑冒险_007 wco:belongsToMovement "现代主义" .
+
+wco:CL_悬疑冒险_007 wco:manifestsTheme "形而上哲学与存在焦虑" .
+
+wco:CL_悬疑冒险_008 a wco:ClassicWork ;
+    rdfs:label "船员轶事" ;
+    wco:charCount 13226 ;
+    wco:wordCount 7066 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_008 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_008 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_009 a wco:ClassicWork ;
+    rdfs:label "从地球到月球" ;
+    wco:charCount 71190 ;
+    wco:wordCount 40318 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_009 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_010 a wco:ClassicWork ;
+    rdfs:label "地下城" ;
+    wco:charCount 76278 ;
+    wco:wordCount 43726 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_010 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_011 a wco:ClassicWork ;
+    rdfs:label "弗兰克斯坦" ;
+    wco:charCount 126377 ;
+    wco:wordCount 74994 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_011 wco:hasAuthor wco:Author_玛丽·沃斯通克拉夫特·雪莱 &nbsp; .
+
+wco:CL_悬疑冒险_011 wco:belongsToMovement "浪漫主义" .
+
+wco:CL_悬疑冒险_012 a wco:ClassicWork ;
+    rdfs:label "扶乩" ;
+    wco:charCount 30154 ;
+    wco:wordCount 15766 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_012 wco:hasAuthor wco:Author_杰克·伦敦&nbsp; .
+
+wco:CL_悬疑冒险_012 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_013 a wco:ClassicWork ;
+    rdfs:label "福尔摩斯归来" ;
+    wco:charCount 188939 ;
+    wco:wordCount 112180 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_013 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_013 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_014 a wco:ClassicWork ;
+    rdfs:label "福尔摩斯回忆录" ;
+    wco:charCount 152196 ;
+    wco:wordCount 88048 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_014 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_014 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_015 a wco:ClassicWork ;
+    rdfs:label "福尔摩斯历险记" ;
+    wco:charCount 182353 ;
+    wco:wordCount 104729 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_015 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_015 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_016 a wco:ClassicWork ;
+    rdfs:label "歌利亚" ;
+    wco:charCount 16460 ;
+    wco:wordCount 9418 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_016 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_016 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_017 a wco:ClassicWork ;
+    rdfs:label "格列佛游记" ;
+    wco:charCount 166714 ;
+    wco:wordCount 102362 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_017 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_018 a wco:ClassicWork ;
+    rdfs:label "黑人渔夫萨姆历险记" ;
+    wco:charCount 19968 ;
+    wco:wordCount 11590 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_018 wco:hasAuthor wco:Author_华盛顿·欧文 .
+
+wco:CL_悬疑冒险_019 a wco:ClassicWork ;
+    rdfs:label "红房子旅馆" ;
+    wco:charCount 22827 ;
+    wco:wordCount 13006 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_020 a wco:ClassicWork ;
+    rdfs:label "黄泉歧路" ;
+    wco:charCount 19749 ;
+    wco:wordCount 11514 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_020 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_020 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_021 a wco:ClassicWork ;
+    rdfs:label "金银岛" ;
+    wco:charCount 115442 ;
+    wco:wordCount 68466 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_021 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_022 a wco:ClassicWork ;
+    rdfs:label "掘金者" ;
+    wco:charCount 27669 ;
+    wco:wordCount 15977 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_022 wco:hasAuthor wco:Author_华盛顿·欧文&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_023 a wco:ClassicWork ;
+    rdfs:label "坎特维尔的幽灵" ;
+    wco:charCount 19536 ;
+    wco:wordCount 11324 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_023 wco:hasAuthor wco:Author_奥斯卡·王尔德 &nbsp; .
+
+wco:CL_悬疑冒险_024 a wco:ClassicWork ;
+    rdfs:label "老人与海" ;
+    wco:charCount 44450 ;
+    wco:wordCount 26615 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_024 wco:hasAuthor wco:Author_欧内斯特·海明威 &nbsp; .
+
+wco:CL_悬疑冒险_024 wco:belongsToMovement "现代主义" .
+
+wco:CL_悬疑冒险_024 wco:manifestsTheme "生存意志与荒原抗争" .
+
+wco:CL_悬疑冒险_025 a wco:ClassicWork ;
+    rdfs:label "利欲熏心" ;
+    wco:charCount 42560 ;
+    wco:wordCount 23486 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_025 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_025 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_026 a wco:ClassicWork ;
+    rdfs:label "鲁滨孙漂流记" ;
+    wco:charCount 195453 ;
+    wco:wordCount 121050 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_026 wco:hasAuthor wco:Author_丹尼尔·笛福 .
+
+wco:CL_悬疑冒险_026 wco:belongsToMovement "古典主义与启蒙哲学" .
+
+wco:CL_悬疑冒险_027 a wco:ClassicWork ;
+    rdfs:label "绿野仙踪" ;
+    wco:charCount 66013 ;
+    wco:wordCount 39533 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_027 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_028 a wco:ClassicWork ;
+    rdfs:label "螺丝在拧紧" ;
+    wco:charCount 69381 ;
+    wco:wordCount 39510 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_028 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_悬疑冒险_029 a wco:ClassicWork ;
+    rdfs:label "马丁·伊登" ;
+    wco:charCount 113213 ;
+    wco:wordCount 61018 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_029 wco:hasAuthor wco:Author_陀思妥耶夫斯基 &nbsp; .
+
+wco:CL_悬疑冒险_029 wco:belongsToMovement "现实主义" .
+
+wco:CL_悬疑冒险_030 a wco:ClassicWork ;
+    rdfs:label "毛猿" ;
+    wco:charCount 34419 ;
+    wco:wordCount 15456 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_030 wco:hasAuthor wco:Author_尤金·奥尼尔 .
+
+wco:CL_悬疑冒险_031 a wco:ClassicWork ;
+    rdfs:label "没有被斗败的人" ;
+    wco:charCount 19382 ;
+    wco:wordCount 10461 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_031 wco:hasAuthor wco:Author_欧内斯特•海明威 &nbsp; .
+
+wco:CL_悬疑冒险_031 wco:belongsToMovement "现代主义" .
+
+wco:CL_悬疑冒险_032 a wco:ClassicWork ;
+    rdfs:label "玫瑰对柏树做了什么" ;
+    wco:charCount 21486 ;
+    wco:wordCount 13550 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_032 wco:hasAuthor wco:Author_安德鲁·朗格&nbsp; .
+
+wco:CL_悬疑冒险_033 a wco:ClassicWork ;
+    rdfs:label "墨西哥人" ;
+    wco:charCount 18749 ;
+    wco:wordCount 9358 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_033 wco:hasAuthor wco:Author_杰克·伦敦&nbsp; .
+
+wco:CL_悬疑冒险_033 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_034 a wco:ClassicWork ;
+    rdfs:label "内河航行记" ;
+    wco:charCount 67338 ;
+    wco:wordCount 36106 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_034 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_035 a wco:ClassicWork ;
+    rdfs:label "男人和酒" ;
+    wco:charCount 12853 ;
+    wco:wordCount 6672 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_035 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_035 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_036 a wco:ClassicWork ;
+    rdfs:label "讴歌生命" ;
+    wco:charCount 43116 ;
+    wco:wordCount 24345 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_036 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_036 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_037 a wco:ClassicWork ;
+    rdfs:label "叛逃者" ;
+    wco:charCount 35525 ;
+    wco:wordCount 19932 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_037 wco:hasAuthor wco:Author_杰克·伦敦&nbsp; .
+
+wco:CL_悬疑冒险_037 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_038 a wco:ClassicWork ;
+    rdfs:label "匹诺曹历险记" ;
+    wco:charCount 70425 ;
+    wco:wordCount 40769 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_038 wco:hasAuthor wco:Author_卡洛•克洛迪 &nbsp; .
+
+wco:CL_悬疑冒险_039 a wco:ClassicWork ;
+    rdfs:label "普鲁士军官" ;
+    wco:charCount 16131 ;
+    wco:wordCount 9037 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_039 wco:hasAuthor wco:Author_Ｄ. Ｈ. 劳伦斯&nbsp; .
+
+wco:CL_悬疑冒险_040 a wco:ClassicWork ;
+    rdfs:label "人心险恶" ;
+    wco:charCount 8173 ;
+    wco:wordCount 4155 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_040 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_040 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_041 a wco:ClassicWork ;
+    rdfs:label "人与自然" ;
+    wco:charCount 12882 ;
+    wco:wordCount 7195 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_041 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_041 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_042 a wco:ClassicWork ;
+    rdfs:label "入侵" ;
+    wco:charCount 21526 ;
+    wco:wordCount 12615 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_042 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_042 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_043 a wco:ClassicWork ;
+    rdfs:label "三个火枪手" ;
+    wco:charCount 278350 ;
+    wco:wordCount 153985 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_043 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_悬疑冒险_044 a wco:ClassicWork ;
+    rdfs:label "蛇蝎美人" ;
+    wco:charCount 14013 ;
+    wco:wordCount 7732 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_044 wco:hasAuthor wco:Author_杰克·伦敦 &nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_044 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_045 a wco:ClassicWork ;
+    rdfs:label "石榴屋童话集" ;
+    wco:charCount 54309 ;
+    wco:wordCount 33095 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_045 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_046 a wco:ClassicWork ;
+    rdfs:label "弑亲及其他" ;
+    wco:charCount 22780 ;
+    wco:wordCount 12727 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_046 wco:hasAuthor wco:Author_莫泊桑&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_046 wco:belongsToMovement "现实主义" .
+
+wco:CL_悬疑冒险_047 a wco:ClassicWork ;
+    rdfs:label "兽亦有情" ;
+    wco:charCount 13864 ;
+    wco:wordCount 7669 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_047 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_047 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_048 a wco:ClassicWork ;
+    rdfs:label "双面人心" ;
+    wco:charCount 53844 ;
+    wco:wordCount 30533 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_048 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_悬疑冒险_049 a wco:ClassicWork ;
+    rdfs:label "双重人格" ;
+    wco:charCount 113213 ;
+    wco:wordCount 61018 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_049 wco:hasAuthor wco:Author_陀思妥耶夫斯基 &nbsp; .
+
+wco:CL_悬疑冒险_049 wco:belongsToMovement "现实主义" .
+
+wco:CL_悬疑冒险_050 a wco:ClassicWork ;
+    rdfs:label "汤姆·索亚历险记" ;
+    wco:charCount 126732 ;
+    wco:wordCount 71633 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_050 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_051 a wco:ClassicWork ;
+    rdfs:label "汤姆·索耶在国外" ;
+    wco:charCount 56345 ;
+    wco:wordCount 33794 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_051 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_052 a wco:ClassicWork ;
+    rdfs:label "铁蹄" ;
+    wco:charCount 155603 ;
+    wco:wordCount 86587 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_052 wco:hasAuthor wco:Author_杰克·伦敦 .
+
+wco:CL_悬疑冒险_052 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_053 a wco:ClassicWork ;
+    rdfs:label "王子与贫儿" ;
+    wco:charCount 113690 ;
+    wco:wordCount 65865 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_053 wco:hasAuthor wco:Author_马克·吐温 &nbsp; .
+
+wco:CL_悬疑冒险_054 a wco:ClassicWork ;
+    rdfs:label "小王子" ;
+    wco:charCount 29234 ;
+    wco:wordCount 17264 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_055 a wco:ClassicWork ;
+    rdfs:label "新型加速剂" ;
+    wco:charCount 10293 ;
+    wco:wordCount 5429 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_055 wco:hasAuthor wco:Author_赫伯特·乔治·威尔斯 &nbsp; .
+
+wco:CL_悬疑冒险_056 a wco:ClassicWork ;
+    rdfs:label "血字的研究·四签名" ;
+    wco:charCount 150807 ;
+    wco:wordCount 86612 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_056 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_悬疑冒险_057 a wco:ClassicWork ;
+    rdfs:label "野性的呼唤" ;
+    wco:charCount 58815 ;
+    wco:wordCount 31846 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_057 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_悬疑冒险_057 wco:manifestsTheme "生存意志与荒原抗争" .
+
+wco:CL_悬疑冒险_058 a wco:ClassicWork ;
+    rdfs:label "一位神经质先生所说的奇异故事" ;
+    wco:charCount 23408 ;
+    wco:wordCount 13655 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_058 wco:hasAuthor wco:Author_华盛顿·欧文&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_059 a wco:ClassicWork ;
+    rdfs:label "伊凡·伊里奇之死" ;
+    wco:charCount 39470 ;
+    wco:wordCount 22329 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_059 wco:hasAuthor wco:Author_列夫·托尔斯泰 &nbsp; .
+
+wco:CL_悬疑冒险_059 wco:belongsToMovement "现实主义" .
+
+wco:CL_悬疑冒险_060 a wco:ClassicWork ;
+    rdfs:label "意大利强盗" ;
+    wco:charCount 47183 ;
+    wco:wordCount 28189 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_060 wco:hasAuthor wco:Author_华盛顿·欧文&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_061 a wco:ClassicWork ;
+    rdfs:label "因为爱情" ;
+    wco:charCount 37856 ;
+    wco:wordCount 20576 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_061 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_061 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_062 a wco:ClassicWork ;
+    rdfs:label "战乱那些事儿" ;
+    wco:charCount 22382 ;
+    wco:wordCount 12007 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_062 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_悬疑冒险_063 a wco:ClassicWork ;
+    rdfs:label "战争岁月" ;
+    wco:charCount 31350 ;
+    wco:wordCount 17627 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_063 wco:hasAuthor wco:Author_莫泊桑&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_063 wco:belongsToMovement "现实主义" .
+
+wco:CL_悬疑冒险_064 a wco:ClassicWork ;
+    rdfs:label "志士英雄" ;
+    wco:charCount 14793 ;
+    wco:wordCount 7963 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_064 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_064 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_065 a wco:ClassicWork ;
+    rdfs:label "致命黄金" ;
+    wco:charCount 20905 ;
+    wco:wordCount 12192 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_065 wco:hasAuthor wco:Author_杰克·伦敦&nbsp;&nbsp; .
+
+wco:CL_悬疑冒险_065 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_悬疑冒险_066 a wco:ClassicWork ;
+    rdfs:label "走投无路" ;
+    wco:charCount 94295 ;
+    wco:wordCount 54294 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_066 wco:hasAuthor wco:Author_外研社译组 译 .
+
+wco:CL_悬疑冒险_067 a wco:ClassicWork ;
+    rdfs:label "最后一块净土" ;
+    wco:charCount 35123 ;
+    wco:wordCount 18680 ;
+    wco:category "悬疑冒险经典" .
+wco:CL_悬疑冒险_067 wco:hasAuthor wco:Author_欧内斯特·海明威 &nbsp; .
+
+wco:CL_悬疑冒险_067 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_001 a wco:ClassicWork ;
+    rdfs:label "阿斯本文稿" ;
+    wco:charCount 66111 ;
+    wco:wordCount 38800 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_001 wco:hasAuthor wco:Author_亨利·詹姆斯&nbsp;&nbsp; .
+
+wco:CL_情感故事_002 a wco:ClassicWork ;
+    rdfs:label "爱" ;
+    wco:charCount 33049 ;
+    wco:wordCount 19366 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_002 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_003 a wco:ClassicWork ;
+    rdfs:label "爱的教育" ;
+    wco:charCount 152050 ;
+    wco:wordCount 96518 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_003 wco:hasAuthor wco:Author_艾德蒙多·德亚米契斯&nbsp; .
+
+wco:CL_情感故事_004 a wco:ClassicWork ;
+    rdfs:label "巴彻斯特养老院" ;
+    wco:charCount 123637 ;
+    wco:wordCount 71858 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_004 wco:hasAuthor wco:Author_安东尼·特罗洛普&nbsp; .
+
+wco:CL_情感故事_005 a wco:ClassicWork ;
+    rdfs:label "白猿" ;
+    wco:charCount 184127 ;
+    wco:wordCount 87281 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_005 wco:hasAuthor wco:Author_约翰·高尔斯华绥&nbsp; .
+
+wco:CL_情感故事_006 a wco:ClassicWork ;
+    rdfs:label "被遗弃的女人" ;
+    wco:charCount 29522 ;
+    wco:wordCount 16889 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_006 wco:hasAuthor wco:Author_巴尔扎克&nbsp; .
+
+wco:CL_情感故事_006 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_007 a wco:ClassicWork ;
+    rdfs:label "不过是插曲罢了" ;
+    wco:charCount 20491 ;
+    wco:wordCount 12426 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_007 wco:hasAuthor wco:Author_托马斯•哈代 .
+
+wco:CL_情感故事_008 a wco:ClassicWork ;
+    rdfs:label "查泰莱夫人的情人" ;
+    wco:charCount 224973 ;
+    wco:wordCount 116940 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_008 wco:hasAuthor wco:Author_D. H. 劳伦斯&nbsp;&nbsp; .
+
+wco:CL_情感故事_009 a wco:ClassicWork ;
+    rdfs:label "茶花女" ;
+    wco:charCount 122014 ;
+    wco:wordCount 70594 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_009 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_情感故事_010 a wco:ClassicWork ;
+    rdfs:label "初恋" ;
+    wco:charCount 42530 ;
+    wco:wordCount 24054 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_010 wco:hasAuthor wco:Author_屠格涅夫 &nbsp; .
+
+wco:CL_情感故事_011 a wco:ClassicWork ;
+    rdfs:label "春潮" ;
+    wco:charCount 88304 ;
+    wco:wordCount 48756 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_011 wco:hasAuthor wco:Author_屠格涅夫 &nbsp; .
+
+wco:CL_情感故事_012 a wco:ClassicWork ;
+    rdfs:label "达洛维夫人" ;
+    wco:charCount 120452 ;
+    wco:wordCount 63386 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_012 wco:hasAuthor wco:Author_弗吉尼亚•伍尔夫 &nbsp; .
+
+wco:CL_情感故事_012 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_013 a wco:ClassicWork ;
+    rdfs:label "戴西·米勒" ;
+    wco:charCount 38840 ;
+    wco:wordCount 21647 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_014 a wco:ClassicWork ;
+    rdfs:label "德卡迪央王妃的秘密" ;
+    wco:charCount 39087 ;
+    wco:wordCount 20419 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_014 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_015 a wco:ClassicWork ;
+    rdfs:label "发明家的苦难（《幻灭第三部》）" ;
+    wco:charCount 122329 ;
+    wco:wordCount 71853 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_015 wco:hasAuthor wco:Author_巴尔扎克 &nbsp; .
+
+wco:CL_情感故事_015 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_016 a wco:ClassicWork ;
+    rdfs:label "菲朵镇轶事" ;
+    wco:charCount 29438 ;
+    wco:wordCount 15969 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_016 wco:hasAuthor wco:Author_布雷特·哈特&nbsp; .
+
+wco:CL_情感故事_017 a wco:ClassicWork ;
+    rdfs:label "弗朗西斯·麦康伯短暂的幸福生活" ;
+    wco:charCount 22664 ;
+    wco:wordCount 11669 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_017 wco:hasAuthor wco:Author_欧内斯特•海明威 &#160; .
+
+wco:CL_情感故事_017 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_018 a wco:ClassicWork ;
+    rdfs:label "父母亲" ;
+    wco:charCount 12451 ;
+    wco:wordCount 7449 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_018 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_019 a wco:ClassicWork ;
+    rdfs:label "孤单" ;
+    wco:charCount 19510 ;
+    wco:wordCount 11964 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_019 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_020 a wco:ClassicWork ;
+    rdfs:label "贵族之家" ;
+    wco:charCount 117959 ;
+    wco:wordCount 61781 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_020 wco:hasAuthor wco:Author_屠格列夫 &nbsp; .
+
+wco:CL_情感故事_021 a wco:ClassicWork ;
+    rdfs:label "果树园小夜曲" ;
+    wco:charCount 70417 ;
+    wco:wordCount 40083 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_021 wco:hasAuthor wco:Author_露西·莫德·蒙哥马利&nbsp; .
+
+wco:CL_情感故事_022 a wco:ClassicWork ;
+    rdfs:label "海浪" ;
+    wco:charCount 148804 ;
+    wco:wordCount 77038 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_022 wco:hasAuthor wco:Author_弗吉尼亚•伍尔夫 &nbsp; .
+
+wco:CL_情感故事_022 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_023 a wco:ClassicWork ;
+    rdfs:label "黑郁金香" ;
+    wco:charCount 125253 ;
+    wco:wordCount 73588 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_023 wco:hasAuthor wco:Author_大仲马 &nbsp; .
+
+wco:CL_情感故事_023 wco:belongsToMovement "浪漫主义" .
+
+wco:CL_情感故事_024 a wco:ClassicWork ;
+    rdfs:label "红字" ;
+    wco:charCount 115438 ;
+    wco:wordCount 69754 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_024 wco:hasAuthor wco:Author_外研社译组&nbsp;译 .
+
+wco:CL_情感故事_025 a wco:ClassicWork ;
+    rdfs:label "狐狸" ;
+    wco:charCount 52332 ;
+    wco:wordCount 27090 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_025 wco:hasAuthor wco:Author_D. H. 劳伦斯 &nbsp; .
+
+wco:CL_情感故事_026 a wco:ClassicWork ;
+    rdfs:label "婚约" ;
+    wco:charCount 90191 ;
+    wco:wordCount 49236 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_026 wco:hasAuthor wco:Author_巴尔扎克 &nbsp; .
+
+wco:CL_情感故事_026 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_027 a wco:ClassicWork ;
+    rdfs:label "简·爱" ;
+    wco:charCount 320847 ;
+    wco:wordCount 184797 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_027 wco:hasAuthor wco:Author_夏洛蒂·勃朗特 &nbsp; .
+
+wco:CL_情感故事_027 wco:belongsToMovement "浪漫主义" .
+
+wco:CL_情感故事_028 a wco:ClassicWork ;
+    rdfs:label "教师" ;
+    wco:charCount 158553 ;
+    wco:wordCount 87626 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_028 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_029 a wco:ClassicWork ;
+    rdfs:label "老福赛特的印第安之夏" ;
+    wco:charCount 33423 ;
+    wco:wordCount 18597 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_029 wco:hasAuthor wco:Author_约翰•高尔斯华绥 .
+
+wco:CL_情感故事_030 a wco:ClassicWork ;
+    rdfs:label "老姑娘" ;
+    wco:charCount 88114 ;
+    wco:wordCount 48182 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_030 wco:hasAuthor wco:Author_巴尔扎克 &nbsp; .
+
+wco:CL_情感故事_030 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_031 a wco:ClassicWork ;
+    rdfs:label "莉齐•利" ;
+    wco:charCount 23144 ;
+    wco:wordCount 12752 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_031 wco:hasAuthor wco:Author_伊丽莎白•盖斯凯尔&nbsp; .
+
+wco:CL_情感故事_032 a wco:ClassicWork ;
+    rdfs:label "Pierre and Jean 两兄弟" ;
+    wco:charCount 79664 ;
+    wco:wordCount 45727 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_032 wco:hasAuthor wco:Author_莫泊桑 .
+
+wco:CL_情感故事_032 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_033 a wco:ClassicWork ;
+    rdfs:label "了不起的盖茨比" ;
+    wco:charCount 96173 ;
+    wco:wordCount 48254 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_033 wco:hasAuthor wco:Author_F. 斯科特·菲茨杰拉德 &nbsp; .
+
+wco:CL_情感故事_033 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_033 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_情感故事_034 a wco:ClassicWork ;
+    rdfs:label "吝啬鬼" ;
+    wco:charCount 38934 ;
+    wco:wordCount 22494 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_034 wco:hasAuthor wco:Author_莫里哀 &nbsp; .
+
+wco:CL_情感故事_035 a wco:ClassicWork ;
+    rdfs:label "罗亭" ;
+    wco:charCount 86099 ;
+    wco:wordCount 45417 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_035 wco:hasAuthor wco:Author_屠格涅夫 &nbsp; .
+
+wco:CL_情感故事_036 a wco:ClassicWork ;
+    rdfs:label "秘密花园" ;
+    wco:charCount 134390 ;
+    wco:wordCount 80754 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_036 wco:hasAuthor wco:Author_弗朗西斯·霍奇森·伯内特 .
+
+wco:CL_情感故事_037 a wco:ClassicWork ;
+    rdfs:label "魔沼" ;
+    wco:charCount 44475 ;
+    wco:wordCount 27819 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_037 wco:hasAuthor wco:Author_乔治·桑 &nbsp; .
+
+wco:CL_情感故事_038 a wco:ClassicWork ;
+    rdfs:label "木木" ;
+    wco:charCount 20279 ;
+    wco:wordCount 11499 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_038 wco:hasAuthor wco:Author_屠格涅夫 &nbsp; .
+
+wco:CL_情感故事_039 a wco:ClassicWork ;
+    rdfs:label "欧仁妮·葛朗台" ;
+    wco:charCount 117206 ;
+    wco:wordCount 65496 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_039 wco:hasAuthor wco:Author_巴尔扎克 &nbsp; .
+
+wco:CL_情感故事_039 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_040 a wco:ClassicWork ;
+    rdfs:label "平凡人和他的妻子" ;
+    wco:charCount 29716 ;
+    wco:wordCount 17557 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_040 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_041 a wco:ClassicWork ;
+    rdfs:label "苹果树" ;
+    wco:charCount 37959 ;
+    wco:wordCount 19700 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_041 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_042 a wco:ClassicWork ;
+    rdfs:label "骑马而去的女子" ;
+    wco:charCount 24540 ;
+    wco:wordCount 14522 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_042 wco:hasAuthor wco:Author_D.H.劳伦斯 &nbsp; .
+
+wco:CL_情感故事_043 a wco:ClassicWork ;
+    rdfs:label "前夜" ;
+    wco:charCount 111653 ;
+    wco:wordCount 56390 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_043 wco:hasAuthor wco:Author_屠格涅夫&nbsp; .
+
+wco:CL_情感故事_044 a wco:ClassicWork ;
+    rdfs:label "情为何物" ;
+    wco:charCount 27311 ;
+    wco:wordCount 15664 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_044 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_045 a wco:ClassicWork ;
+    rdfs:label "屈身求爱" ;
+    wco:charCount 46366 ;
+    wco:wordCount 22193 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_045 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_046 a wco:ClassicWork ;
+    rdfs:label "拳赛" ;
+    wco:charCount 28111 ;
+    wco:wordCount 15240 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_046 wco:hasAuthor wco:Author_杰克·伦敦&nbsp; .
+
+wco:CL_情感故事_046 wco:belongsToMovement "侦探与悬疑冒险文学" .
+
+wco:CL_情感故事_047 a wco:ClassicWork ;
+    rdfs:label "Persuasion" ;
+    wco:charCount 148080 ;
+    wco:wordCount 83223 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_047 wco:hasAuthor wco:Author_烟台大学译组 &nbsp;译 .
+
+wco:CL_情感故事_048 a wco:ClassicWork ;
+    rdfs:label "三人同舟" ;
+    wco:charCount 112438 ;
+    wco:wordCount 66224 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_048 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_049 a wco:ClassicWork ;
+    rdfs:label "莎乐美" ;
+    wco:charCount 19995 ;
+    wco:wordCount 11725 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_049 wco:hasAuthor wco:Author_外研社译组 &nbsp;译 .
+
+wco:CL_情感故事_050 a wco:ClassicWork ;
+    rdfs:label "上帝的儿女都有翅膀" ;
+    wco:charCount 26442 ;
+    wco:wordCount 12301 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_050 wco:hasAuthor wco:Author_福建农林大学译组 &nbsp;译 .
+
+wco:CL_情感故事_051 a wco:ClassicWork ;
+    rdfs:label "少年维特之烦恼" ;
+    wco:charCount 71176 ;
+    wco:wordCount 42333 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_051 wco:hasAuthor wco:Author_歌德&nbsp;&nbsp; .
+
+wco:CL_情感故事_051 wco:belongsToMovement "浪漫主义" .
+
+wco:CL_情感故事_052 a wco:ClassicWork ;
+    rdfs:label "Mrs. Skaggs' Husbands" ;
+    wco:charCount 22752 ;
+    wco:wordCount 11627 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_052 wco:hasAuthor wco:Author_弗朗西斯·布雷特·哈特 .
+
+wco:CL_情感故事_053 a wco:ClassicWork ;
+    rdfs:label "泰利耶公馆及其他" ;
+    wco:charCount 32312 ;
+    wco:wordCount 18897 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_053 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_054 a wco:ClassicWork ;
+    rdfs:label "萎缩的胳臂" ;
+    wco:charCount 19402 ;
+    wco:wordCount 10601 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_054 wco:hasAuthor wco:Author_托马斯·哈代 &nbsp; .
+
+wco:CL_情感故事_055 a wco:ClassicWork ;
+    rdfs:label "掀起的面纱" ;
+    wco:charCount 30641 ;
+    wco:wordCount 17578 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_055 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_055 wco:manifestsTheme "理想主义与世俗异化" .
+
+wco:CL_情感故事_056 a wco:ClassicWork ;
+    rdfs:label "乡村医生" ;
+    wco:charCount 162381 ;
+    wco:wordCount 99877 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_056 wco:hasAuthor wco:Author_巴尔扎克 &nbsp; .
+
+wco:CL_情感故事_056 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_057 a wco:ClassicWork ;
+    rdfs:label "项链及其他" ;
+    wco:charCount 35597 ;
+    wco:wordCount 20831 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_057 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_058 a wco:ClassicWork ;
+    rdfs:label "The Diary of a Nobody" ;
+    wco:charCount 73409 ;
+    wco:wordCount 41952 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_058 wco:hasAuthor wco:Author_外研社译组  译 .
+
+wco:CL_情感故事_059 a wco:ClassicWork ;
+    rdfs:label "雅各布的房间" ;
+    wco:charCount 108066 ;
+    wco:wordCount 54594 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_059 wco:hasAuthor wco:Author_弗吉尼亚·伍尔夫 &nbsp; .
+
+wco:CL_情感故事_059 wco:belongsToMovement "现代主义" .
+
+wco:CL_情感故事_060 a wco:ClassicWork ;
+    rdfs:label "烟" ;
+    wco:charCount 114879 ;
+    wco:wordCount 63708 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_060 wco:hasAuthor wco:Author_屠格涅夫&nbsp; .
+
+wco:CL_情感故事_061 a wco:ClassicWork ;
+    rdfs:label "一个陌生女人的来信" ;
+    wco:charCount 25244 ;
+    wco:wordCount 14390 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_061 wco:hasAuthor wco:Author_斯蒂芬•茨威格 &nbsp; .
+
+wco:CL_情感故事_062 a wco:ClassicWork ;
+    rdfs:label "一生" ;
+    wco:charCount 98799 ;
+    wco:wordCount 57407 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_062 wco:hasAuthor wco:Author_莫泊桑&nbsp;&nbsp; .
+
+wco:CL_情感故事_062 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_063 a wco:ClassicWork ;
+    rdfs:label "一声叹息" ;
+    wco:charCount 10151 ;
+    wco:wordCount 5613 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_063 wco:hasAuthor wco:Author_外研社译组&nbsp;&nbsp;译 .
+
+wco:CL_情感故事_064 a wco:ClassicWork ;
+    rdfs:label "意外" ;
+    wco:charCount 46738 ;
+    wco:wordCount 26691 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_064 wco:hasAuthor wco:Author_莫泊桑&nbsp;&nbsp; .
+
+wco:CL_情感故事_064 wco:belongsToMovement "现实主义" .
+
+wco:CL_情感故事_065 a wco:ClassicWork ;
+    rdfs:label "英格兰，我的英格兰" ;
+    wco:charCount 24025 ;
+    wco:wordCount 12907 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_065 wco:hasAuthor wco:Author_D. H. 劳伦斯 &nbsp; .
+
+wco:CL_情感故事_066 a wco:ClassicWork ;
+    rdfs:label "追求至美的艺术家" ;
+    wco:charCount 16785 ;
+    wco:wordCount 9472 ;
+    wco:category "情感故事经典" .
+wco:CL_情感故事_066 wco:hasAuthor wco:Author_约翰•高尔斯华绥&nbsp; .

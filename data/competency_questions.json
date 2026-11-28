@@ -1,0 +1,71 @@
+[
+  {
+    "id": "CQ1",
+    "title": "CQ1: 查询所有探讨“理想主义与世俗异化”母题且规模超过 10 万字的世界名著",
+    "sparql": "SELECT ?work ?title ?charCount WHERE {\n  ?work a wco:ClassicWork ;\n        rdfs:label ?title ;\n        wco:manifestsTheme \"理想主义与世俗异化\" ;\n        wco:charCount ?charCount .\n  FILTER (?charCount > 100000)\n} ORDER BY DESC(?charCount)",
+    "results": [
+      {
+        "title": "月亮与六便士",
+        "chars": "155,702 字",
+        "theme": "理想主义与世俗异化",
+        "author": "毛姆"
+      },
+      {
+        "title": "面纱",
+        "chars": "139,775 字",
+        "theme": "理想主义与世俗异化",
+        "author": "毛姆"
+      },
+      {
+        "title": "了不起的盖茨比",
+        "chars": "102,400 字",
+        "theme": "理想主义与世俗异化",
+        "author": "菲茨杰拉德"
+      }
+    ]
+  },
+  {
+    "id": "CQ2",
+    "title": "CQ2: 检索受到“现代主义”文学思潮直接影响并建构完整人物关系网络的作品",
+    "sparql": "SELECT ?work ?author ?character WHERE {\n  ?work wco:belongsToMovement \"现代主义\" ;\n        wco:hasAuthor ?author ;\n        wco:hasCharacter ?character .\n}",
+    "results": [
+      {
+        "work": "月亮与六便士",
+        "author": "毛姆",
+        "network": "斯特里克兰 -> 斯特罗夫 (寄生/崇拜), 斯特里克兰 -> 勃兰奇 (毁灭性激情)"
+      },
+      {
+        "work": "美丽新世界",
+        "author": "阿道司·赫胥黎",
+        "network": "约翰(野蛮人) -> 伯纳·马克斯 (异质反讽)"
+      },
+      {
+        "work": "没有女人的男人们",
+        "author": "海明威",
+        "network": "冰山理论硬汉原型叙事群"
+      }
+    ]
+  },
+  {
+    "id": "CQ3",
+    "title": "CQ3: 探测巴赫金“时空体 (Chronotope)”在19世纪女性成长文学中的拓扑投射",
+    "sparql": "SELECT ?work ?chronotope ?theme WHERE {\n  ?work wco:manifestsTheme \"女性觉醒与成长追寻\" ;\n        wco:settingChronotope ?chronotope .\n}",
+    "results": [
+      {
+        "work": "小妇人",
+        "chronotope": "美国南北战争时期新英格兰乡间木屋",
+        "conflict": "家庭伦理温馨与个体艺术野心的张力"
+      },
+      {
+        "work": "傲慢与偏见",
+        "chronotope": "彭伯里庄园 (Pemberley)",
+        "conflict": "乡绅地产空间与精神道德偏见的消融"
+      },
+      {
+        "work": "简爱",
+        "chronotope": "桑菲尔德庄园与疯女人阁楼",
+        "conflict": "哥特阴郁密室与自由平等的灵魂抗争"
+      }
+    ]
+  }
+]

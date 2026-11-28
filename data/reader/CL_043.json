@@ -4,7 +4,7 @@
   "title_en": "老屋子",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "total_chapters": 5,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_idx": 1,
@@ -124,14 +124,6 @@
       "title_zh": "第一章",
       "title_en": "Chapter 1",
       "pairs": [
-        {
-          "zh": "# 第一章",
-          "en": "# Chapter 1"
-        },
-        {
-          "zh": "第一章",
-          "en": "Chapter 1"
-        },
         {
           "zh": "从那屋子看出去便是广场，那广场如此巨大华丽以至于压根没人在那儿做生意。",
           "en": "The room looks out upon the square, which is so big and so fashionable that there is no business done in it."
@@ -262,8 +254,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第一章",
-        "第一章",
         "从那屋子看出去便是广场，那广场如此巨大华丽以至于压根没人在那儿做生意。",
         "白天的时候，在屋子里可以听到马车的声音，但这声响非常遥远，因为这屋子所在的房子远离街道，而且它的墙壁像城堡那样厚。傍晚，广场上闪耀起千盏灯光，夜里，你能听到喷泉的潺潺流水声，不知何时开始，也不知何时结束；还有哭声，没有人知道是谁在哭；更有孤独的脚步，来回交替。",
         "屋子的位置比广场高出不少。它的窗户是一扇门，通向满是红色花朵的阳台。当风吹过，花朵的花瓣正好飞进广场的喷泉，在池水里起舞。",
@@ -298,8 +288,6 @@
         "现在，这房子的主人名叫科特，他的妻子是阿德尔海德。"
       ],
       "en_paragraphs": [
-        "# Chapter 1",
-        "Chapter 1",
         "The room looks out upon the square, which is so big and so fashionable that there is no business done in it.",
         "By day there is a sound of carriages, but at a distance; for the house that contains the room is thrust a long way back and its walls are as thick as the walls of a castle. In the evening, the square shines with a thousand lights; at night, you can hear the rippling of the fountain, which never begins and never stops, cries, no one knowing what they are, and solitary steps that approach and retreat again.",
         "The room is built high over the square. Its window is a door and leads to a balcony flled with red fowers. When the wind lashes them, their petals fly right over into the basin of the fountain and rock upon the water.",
@@ -339,14 +327,6 @@
       "title_zh": "第二章",
       "title_en": "Chapter 2",
       "pairs": [
-        {
-          "zh": "# 第二章",
-          "en": "# Chapter 2"
-        },
-        {
-          "zh": "第二章",
-          "en": "Chapter 2"
-        },
         {
           "zh": "科特坐在靠近壁炉的扶手椅上看书。",
           "en": "Cordt sat in one of the arm-chairs by the chimney, reading."
@@ -566,83 +546,9 @@
         {
           "zh": "“好吧，你心情很不错！”",
           "en": "“Have I?”"
-        },
-        {
-          "zh": "“听话，阿德尔海德。你是我唯一的放纵，你知道你是，那数百个欢乐的日子足以证明这一点。如果今晚你跟我想的一样，我们就来证明这点。我们会为彼此美好，我们的眼睛会为彼此闪光。”",
-          "en": "“Of course you have. It was for you I made myself look so nice…it was with you I wanted to go out.”"
-        },
-        {
-          "zh": "阿德尔海德并没有看科特，但她摇了摇头。",
-          "en": "“Was it?”"
-        },
-        {
-          "zh": "“我会待在家里，如果你希望这样。”她说。",
-          "en": "He took her hand and drew her to the fre:"
-        },
-        {
-          "zh": "他们静静地坐着。壁炉台上的蜡烛在过堂风中摇曳不定。",
-          "en": "“Sit down, Adelheid…there…only for a minute. Shall we stay at home to-night…get some wine…have a party of our own…?”"
-        },
-        {
-          "zh": "“好奇怪，”他说，“你记得在伦敦的那个夜晚吗，阿德尔海德？那晚我们要去参加那个盛大的舞会。那时我求你待在家里，你答应了，而且很开心。”",
-          "en": "“Yes…you're in such a festive mood!”"
-        },
-        {
-          "zh": "阿德尔海德深深地陷入她的椅子里，手臂搭在脖子后面。",
-          "en": "“Now be good, Adelheid. You are my only dissipation…You know you are…there have been hundreds of delightful days to prove it. If you are of my mind to-night, we will do this. And you will be beautiful for me and I for you and our eyes will sparkle together.”"
-        },
-        {
-          "zh": "“那晚我并不开心。”她说道。",
-          "en": "She did not look at him, but shook her head:"
-        },
-        {
-          "zh": "他抬起头，听她要说什么。",
-          "en": "“I will stay at home, if you wish it,”she said."
-        },
-        {
-          "zh": "“我屈服了，科特，但我并不乐意那样做。我在假装高兴，为了你。”",
-          "en": "They sat silent. The candles on the mantelpiece flickered and guttered in the draught."
-        },
-        {
-          "zh": "他们看向彼此。阿德尔海德的眼神安静、哀伤，她注视着科特说道：",
-          "en": "“It is strange,”he said.“Do you remember the evening in London, Adelheid, when we were to go to that great ball? Then I begged you to stay at home and you did and you were glad.”"
-        },
-        {
-          "zh": "“我那时很邪恶，科特。我心里恨你，对你撒了谎。当我坐在你身边，握着你的手，开心地笑的时候，我内心想的都是在舞会上跳舞，一小时接着一小时地跳舞。”",
-          "en": "She lay far back in her chair, with her arms behind her neck:"
-        },
-        {
-          "zh": "阿德尔海德从扶手椅上滑了下来，依偎着科特，双手抱着科特的膝盖，眼神谦卑地注视着他的脸说：",
-          "en": "“I was not glad that evening,”she said."
-        },
-        {
-          "zh": "“不要用那么陌生的眼光看我，科特。那是我本来的样子。我爱你。但是我生活里不能没有其他人，我需要他们看到，看到我的快乐。我想要漂亮，想要他们都爱上我，而我属于你。只有我在被爱的时候我才想要美丽。哦，不要有那样的表情，科特。”",
-          "en": "He raised his head and listened."
-        },
-        {
-          "zh": "她紧紧地贴着科特，眼神里充满了乞求。",
-          "en": "“I submitted, Cordt, but I was not glad to. I was acting a part, for your sake.”"
-        },
-        {
-          "zh": "“我并不邪恶，科特，对吗？当我们的小宝贝生病的时候，我也日日夜夜都陪伴着他，难道不是吗，科特？”",
-          "en": "She met his eyes. Hers were still and sad and she did not remove them while she spoke:"
-        },
-        {
-          "zh": "“是的。”他说。",
-          "en": "“I was wicked, Cordt. I hated you. I told you a lie. I was dancing at the ball, hour after hour, while I sat and held your hand and laughed so gaily.”"
-        },
-        {
-          "zh": "“没错，我的确在他身边。但我不能总是保持安静。”",
-          "en": "She slipped from her chair and crouched before him, with her hands folded round his knee and her eyes fxed humbly on his face:"
-        },
-        {
-          "zh": "科特将阿德尔海德从椅子上扶起来，手揽着她的腰穿过屋子，走到阳台。此时，一辆马车正迅速地穿过广场，不久，许多马车出现在广场上。这些马车从街道的各个方向涌来，但都朝着一个方向奔去，消失在街道的拐角处。马蹄踏在路面上发出咔嗒咔嗒的声响，路灯照着马车闪闪发光，车夫和男仆笔直地坐在他们的车厢上。",
-          "en": "“Do not look at me so strangely, Cordt. That is how I am. I love you. But I cannot live without the others…without having them to see it, to see my happiness. I want to be pretty and I want them to fall in love with me and I want to belong to you. I only care to be pretty if I am loved. Don't look like that, Cordt.”"
         }
       ],
       "zh_paragraphs": [
-        "# 第二章",
-        "第二章",
         "科特坐在靠近壁炉的扶手椅上看书。",
         "他穿着晚礼服，将礼帽和手套摆在膝盖上，快速地翻动书页，不停地从额头向后捋着浓密的头发，并不时看看背着手走来走去的阿德尔海德。",
         "阿德尔海德身材非常高挑，脸蛋儿如同她的白色礼裙一般白皙。她的嘴巴非常红艳，眼睛看上去大而奇异。她在头发上和腰间别了鲜花。",
@@ -697,29 +603,9 @@
         "“是吗？”",
         "“当然。为了你，我才打扮得如此漂亮，我是希望跟你一起出去。”",
         "他握住她的手，将她拉向壁炉，“坐下，阿德尔海德，好啦，就一分钟。我们今晚能不能待在家里，喝点儿酒，自己欢乐一番？”",
-        "“好吧，你心情很不错！”",
-        "“听话，阿德尔海德。你是我唯一的放纵，你知道你是，那数百个欢乐的日子足以证明这一点。如果今晚你跟我想的一样，我们就来证明这点。我们会为彼此美好，我们的眼睛会为彼此闪光。”",
-        "阿德尔海德并没有看科特，但她摇了摇头。",
-        "“我会待在家里，如果你希望这样。”她说。",
-        "他们静静地坐着。壁炉台上的蜡烛在过堂风中摇曳不定。",
-        "“好奇怪，”他说，“你记得在伦敦的那个夜晚吗，阿德尔海德？那晚我们要去参加那个盛大的舞会。那时我求你待在家里，你答应了，而且很开心。”",
-        "阿德尔海德深深地陷入她的椅子里，手臂搭在脖子后面。",
-        "“那晚我并不开心。”她说道。",
-        "他抬起头，听她要说什么。",
-        "“我屈服了，科特，但我并不乐意那样做。我在假装高兴，为了你。”",
-        "他们看向彼此。阿德尔海德的眼神安静、哀伤，她注视着科特说道：",
-        "“我那时很邪恶，科特。我心里恨你，对你撒了谎。当我坐在你身边，握着你的手，开心地笑的时候，我内心想的都是在舞会上跳舞，一小时接着一小时地跳舞。”",
-        "阿德尔海德从扶手椅上滑了下来，依偎着科特，双手抱着科特的膝盖，眼神谦卑地注视着他的脸说：",
-        "“不要用那么陌生的眼光看我，科特。那是我本来的样子。我爱你。但是我生活里不能没有其他人，我需要他们看到，看到我的快乐。我想要漂亮，想要他们都爱上我，而我属于你。只有我在被爱的时候我才想要美丽。哦，不要有那样的表情，科特。”",
-        "她紧紧地贴着科特，眼神里充满了乞求。",
-        "“我并不邪恶，科特，对吗？当我们的小宝贝生病的时候，我也日日夜夜都陪伴着他，难道不是吗，科特？”",
-        "“是的。”他说。",
-        "“没错，我的确在他身边。但我不能总是保持安静。”",
-        "科特将阿德尔海德从椅子上扶起来，手揽着她的腰穿过屋子，走到阳台。此时，一辆马车正迅速地穿过广场，不久，许多马车出现在广场上。这些马车从街道的各个方向涌来，但都朝着一个方向奔去，消失在街道的拐角处。马蹄踏在路面上发出咔嗒咔嗒的声响，路灯照着马车闪闪发光，车夫和男仆笔直地坐在他们的车厢上。"
+        "“好吧，你心情很不错！”"
       ],
       "en_paragraphs": [
-        "# Chapter 2",
-        "Chapter 2",
         "Cordt sat in one of the arm-chairs by the chimney, reading.",
         "He was in evening clothes and held his crush-hat and his gloves on his knees. He turned the pages quickly. Every moment, he swept his thick hair from his forehead; every moment, he looked at Fru Adelheid, who was walking up and down the foor with her hands behind her back.",
         "She was very tall and slender. Her face was as white as her white gown. Her mouth was very red, her eyes looked large and strange. She wore fowers in her hair and at her waist.",
@@ -774,25 +660,7 @@
         "“Are you ill?”",
         "“Yes…perhaps.…No, not that.”",
         "“Well, for all that I care, we can stay at home. You have spoilt my pleasure.”",
-        "“Have I?”",
-        "“Of course you have. It was for you I made myself look so nice…it was with you I wanted to go out.”",
-        "“Was it?”",
-        "He took her hand and drew her to the fre:",
-        "“Sit down, Adelheid…there…only for a minute. Shall we stay at home to-night…get some wine…have a party of our own…?”",
-        "“Yes…you're in such a festive mood!”",
-        "“Now be good, Adelheid. You are my only dissipation…You know you are…there have been hundreds of delightful days to prove it. If you are of my mind to-night, we will do this. And you will be beautiful for me and I for you and our eyes will sparkle together.”",
-        "She did not look at him, but shook her head:",
-        "“I will stay at home, if you wish it,”she said.",
-        "They sat silent. The candles on the mantelpiece flickered and guttered in the draught.",
-        "“It is strange,”he said.“Do you remember the evening in London, Adelheid, when we were to go to that great ball? Then I begged you to stay at home and you did and you were glad.”",
-        "She lay far back in her chair, with her arms behind her neck:",
-        "“I was not glad that evening,”she said.",
-        "He raised his head and listened.",
-        "“I submitted, Cordt, but I was not glad to. I was acting a part, for your sake.”",
-        "She met his eyes. Hers were still and sad and she did not remove them while she spoke:",
-        "“I was wicked, Cordt. I hated you. I told you a lie. I was dancing at the ball, hour after hour, while I sat and held your hand and laughed so gaily.”",
-        "She slipped from her chair and crouched before him, with her hands folded round his knee and her eyes fxed humbly on his face:",
-        "“Do not look at me so strangely, Cordt. That is how I am. I love you. But I cannot live without the others…without having them to see it, to see my happiness. I want to be pretty and I want them to fall in love with me and I want to belong to you. I only care to be pretty if I am loved. Don't look like that, Cordt.”"
+        "“Have I?”"
       ]
     },
     {
@@ -800,14 +668,6 @@
       "title_zh": "第三章",
       "title_en": "Chapter 3",
       "pairs": [
-        {
-          "zh": "# 第三章",
-          "en": "# Chapter 3"
-        },
-        {
-          "zh": "第三章",
-          "en": "Chapter 3"
-        },
         {
           "zh": "阿德尔海德站在阳台上。她摘下红色的花朵，然后扔向下面的广场。她穿着长长的白色礼服，手套和白色的围巾搁在地上。刚刚从剧院回来的她，感到非常无聊。",
           "en": "Fru Adelheid stood on the balcony. She plucked the red fowers and threw them into the square below. She wore a long, white gown; her gloves and her white boa lay on the ground. She had just come from the theatre and had been bored."
@@ -1027,83 +887,9 @@
         {
           "zh": "“你嫉妒了吗？”她问。",
           "en": "She looked at him with a strangely inquisitive fash in her angry eyes:"
-        },
-        {
-          "zh": "科特摇了摇头，比了一个否定的手势。阿德尔海德从椅子里突然起来，站到科特面前，怒目圆睁，骄傲地说：",
-          "en": "“Are you jealous?”she asked."
-        },
-        {
-          "zh": "“你应该嫉妒，科特，你应该嫉妒。我是你的，而且我爱你。你曾赢得了我；但请你确保你知道如何一直拥有我。为我而战，科特。我还年轻，我很漂亮，这个世界上的男人多得是。”",
-          "en": "He shook his head and made a gesture of denial with his hand. But she sprang from her chair and stood before him with great, proud eyes:"
-        },
-        {
-          "zh": "科特不紧不慢地站了起来，一直看着阿德尔海德，阿德尔海德一度认为科特会伸手打她。",
-          "en": "“You ought to be, Cordt,”she said.“You ought to be. I am yours and I love you. You won me once: see to it that you know how to keep me. Fight for me, Cordt. I am young, I am pretty and the world is full of men.”"
-        },
-        {
-          "zh": "“下个月你就二十六岁了，”他说，“而且，我们家族的人不会为了保住自己的老婆而战斗。”",
-          "en": "He rose deliberately and looked at her till she thought for a moment that he would strike her."
-        },
-        {
-          "zh": "“科特！”",
-          "en": "“You will be twenty-six next month,”he said.“And, besides, we in our family don't fght to keep our wives.”"
-        },
-        {
-          "zh": "阿德尔海德坐了下来，脑袋一片空白。科特望着她，她也望着科特。她禁不住想科特好高啊，科特非常轻易地就能穿上他的衣服，还有就是科特的一个肩膀比另外一个低一些。",
-          "en": "“Cordt.”"
-        },
-        {
-          "zh": "科特穿过房间，他走得太快差点儿被地毯绊倒。然后他费力地摆弄着老纺车，把它拉了过来。这期间，阿德尔海德一直注视着他。",
-          "en": "She sat down without knowing what she was doing. He looked at her and she looked back at him. She could not help thinking how tall he was; and how easily he wore his clothes; and that one of his shoulders was a little lower than the other."
-        },
-        {
-          "zh": "“你会使用我曾奶奶的纺纱车吗，阿德尔海德？”科特问道。",
-          "en": "Then he crossed the room, so quickly that he nearly tripped over the carpet. He struggled with the old spinning-wheel and pulled it over the foor. She followed him with her eyes."
-        },
-        {
-          "zh": "阿德尔海德两只胳膊交叉在胸前，望着科特。",
-          "en": "“Can you spin on my great-grandmother's wheel, Adelheid?”he asked."
-        },
-        {
-          "zh": "“难道你不会，阿德尔海德？那你不能学一学吗？如果我求你，你都不肯吗？”",
-          "en": "She crossed her arms on her breast and looked at him."
-        },
-        {
-          "zh": "科特把纺车径直拉到阿德尔海德面前摆放好，就如同阿德尔海德要立刻使用这纺车一样。做完这些后，科特又坐回到他的椅子里。",
-          "en": "“Can't you, Adelheid? Couldn't you learn? Not if I begged you to?”"
-        },
-        {
-          "zh": "“你不觉得你能行吗，阿德尔海德？”",
-          "en": "He pulled the spinning-wheel right in front of her and placed it as if she were to use it then and there. Then he sat down in his chair again."
-        },
-        {
-          "zh": "他们狠狠地直视对方。但不久，两人都有点儿尴尬，低下了头。",
-          "en": "“Don't you think you could, Adelheid?”"
-        },
-        {
-          "zh": "他们都想伸出手，但又不肯先做出这样的举动。两人渴望投入对方的怀抱，但却都坐得如同雕塑般一动不动。他们的嘴巴颤抖，但他们拒绝抬头看看对方，因此也并不知道对方心里想着什么。",
-          "en": "They looked hard at each other. Then they became timid and shy and dropped their eyes."
-        },
-        {
-          "zh": "“我在想，在这些大椅子里我们看起来这么渺小。”科特最终说。",
-          "en": "They both thought of holding out their hands, but neither could see the other's. They longed to throw themselves into each other's arms, but they sat as stiff as statues. Their lips trembled; but they did not look at each other and neither knew anything of the other's thought."
-        },
-        {
-          "zh": "他的声音非常冷静，阿德尔海德也立刻冷静下来。结束了，他们的灵魂重新平静。这不能算作和解，因为他们根本不记得任何争吵。他们信任地看着彼此。没有任何芥蒂，他们又重归于好了。",
-          "en": "“I am thinking how very small we look in these big chairs,”he said, at last."
-        },
-        {
-          "zh": "“我在想，我们是不是比不上我们之前曾坐在这里的人，”阿德尔海德说，“不同，是的。但是会比不上吗？”",
-          "en": "His voice was calm and she grew quite calm at once. It was all over; there was peace in their souls. It was not a reconciliation, for they remembered no quarrel. Their glances rested confdently upon each other."
-        },
-        {
-          "zh": "两人都站了起来。",
-          "en": "There was nothing between them and they were friends."
         }
       ],
       "zh_paragraphs": [
-        "# 第三章",
-        "第三章",
         "阿德尔海德站在阳台上。她摘下红色的花朵，然后扔向下面的广场。她穿着长长的白色礼服，手套和白色的围巾搁在地上。刚刚从剧院回来的她，感到非常无聊。",
         "阿德尔海德转向屋子。",
         "科特缩成一团坐在壁炉前，眼睛盯着前方。阿德尔海德想看看科特的脸，于是喊了他的名字。科特向后推了推他的椅子，抬头看了看。",
@@ -1158,29 +944,9 @@
         "他们静静地坐着，陷入沉思。然后，科特捋了捋他额头的头发，平静地说：",
         "“请你试着理解我，阿德尔海德。当一个女人出嫁，成为一个母亲，她通常会变得沉静。我是说，沉静一点儿。我的意思是，这世界上有女人无法赢得的胜利和无法获取的成就。一个已是母亲的女人不会为此烦恼。她不会想要试图征服这些，阿德尔海德，因为她已经升华了自己的生命，因为她已经属于一个男人，任何接触其他男人的想法都让她感到厌恶。这样她就会变得沉静……更加沉静。而这种沉静并不是空虚，它比其他任何感情都要丰富。”",
         "阿德尔海德看着科特，她那愤怒的眼睛中闪烁着陌生而好奇的光芒。",
-        "“你嫉妒了吗？”她问。",
-        "科特摇了摇头，比了一个否定的手势。阿德尔海德从椅子里突然起来，站到科特面前，怒目圆睁，骄傲地说：",
-        "“你应该嫉妒，科特，你应该嫉妒。我是你的，而且我爱你。你曾赢得了我；但请你确保你知道如何一直拥有我。为我而战，科特。我还年轻，我很漂亮，这个世界上的男人多得是。”",
-        "科特不紧不慢地站了起来，一直看着阿德尔海德，阿德尔海德一度认为科特会伸手打她。",
-        "“下个月你就二十六岁了，”他说，“而且，我们家族的人不会为了保住自己的老婆而战斗。”",
-        "“科特！”",
-        "阿德尔海德坐了下来，脑袋一片空白。科特望着她，她也望着科特。她禁不住想科特好高啊，科特非常轻易地就能穿上他的衣服，还有就是科特的一个肩膀比另外一个低一些。",
-        "科特穿过房间，他走得太快差点儿被地毯绊倒。然后他费力地摆弄着老纺车，把它拉了过来。这期间，阿德尔海德一直注视着他。",
-        "“你会使用我曾奶奶的纺纱车吗，阿德尔海德？”科特问道。",
-        "阿德尔海德两只胳膊交叉在胸前，望着科特。",
-        "“难道你不会，阿德尔海德？那你不能学一学吗？如果我求你，你都不肯吗？”",
-        "科特把纺车径直拉到阿德尔海德面前摆放好，就如同阿德尔海德要立刻使用这纺车一样。做完这些后，科特又坐回到他的椅子里。",
-        "“你不觉得你能行吗，阿德尔海德？”",
-        "他们狠狠地直视对方。但不久，两人都有点儿尴尬，低下了头。",
-        "他们都想伸出手，但又不肯先做出这样的举动。两人渴望投入对方的怀抱，但却都坐得如同雕塑般一动不动。他们的嘴巴颤抖，但他们拒绝抬头看看对方，因此也并不知道对方心里想着什么。",
-        "“我在想，在这些大椅子里我们看起来这么渺小。”科特最终说。",
-        "他的声音非常冷静，阿德尔海德也立刻冷静下来。结束了，他们的灵魂重新平静。这不能算作和解，因为他们根本不记得任何争吵。他们信任地看着彼此。没有任何芥蒂，他们又重归于好了。",
-        "“我在想，我们是不是比不上我们之前曾坐在这里的人，”阿德尔海德说，“不同，是的。但是会比不上吗？”",
-        "两人都站了起来。"
+        "“你嫉妒了吗？”她问。"
       ],
       "en_paragraphs": [
-        "# Chapter 3",
-        "Chapter 3",
         "Fru Adelheid stood on the balcony. She plucked the red fowers and threw them into the square below. She wore a long, white gown; her gloves and her white boa lay on the ground. She had just come from the theatre and had been bored.",
         "Now she turned towards the room.",
         "Cordt sat huddled together before the fireplace and stared in front of him. She wanted to see his face and called to him. He pushed back his chair and looked up:",
@@ -1235,25 +1001,7 @@
         "“No,”he said,“more's the pity. There is not.”",
         "They sat silent, both steeped in thought. Then he pushed his hair from his forehead and said, calmly:",
         "“Try if you can understand me, Adelheid. When a woman marries and becomes a mother, she usually becomes quiet…quieter, I mean. I mean that there are victories which she cannot win, triumphs which she cannot achieve…which she does not trouble about. She does not trouble about them, Adelheid, because she has deepened her life…because she has come so near to one man that the approach of other men is distasteful to her. Then she becomes quiet…quieter. And this quietness is not empty, but just richer than all the rest.”",
-        "She looked at him with a strangely inquisitive fash in her angry eyes:",
-        "“Are you jealous?”she asked.",
-        "He shook his head and made a gesture of denial with his hand. But she sprang from her chair and stood before him with great, proud eyes:",
-        "“You ought to be, Cordt,”she said.“You ought to be. I am yours and I love you. You won me once: see to it that you know how to keep me. Fight for me, Cordt. I am young, I am pretty and the world is full of men.”",
-        "He rose deliberately and looked at her till she thought for a moment that he would strike her.",
-        "“You will be twenty-six next month,”he said.“And, besides, we in our family don't fght to keep our wives.”",
-        "“Cordt.”",
-        "She sat down without knowing what she was doing. He looked at her and she looked back at him. She could not help thinking how tall he was; and how easily he wore his clothes; and that one of his shoulders was a little lower than the other.",
-        "Then he crossed the room, so quickly that he nearly tripped over the carpet. He struggled with the old spinning-wheel and pulled it over the foor. She followed him with her eyes.",
-        "“Can you spin on my great-grandmother's wheel, Adelheid?”he asked.",
-        "She crossed her arms on her breast and looked at him.",
-        "“Can't you, Adelheid? Couldn't you learn? Not if I begged you to?”",
-        "He pulled the spinning-wheel right in front of her and placed it as if she were to use it then and there. Then he sat down in his chair again.",
-        "“Don't you think you could, Adelheid?”",
-        "They looked hard at each other. Then they became timid and shy and dropped their eyes.",
-        "They both thought of holding out their hands, but neither could see the other's. They longed to throw themselves into each other's arms, but they sat as stiff as statues. Their lips trembled; but they did not look at each other and neither knew anything of the other's thought.",
-        "“I am thinking how very small we look in these big chairs,”he said, at last.",
-        "His voice was calm and she grew quite calm at once. It was all over; there was peace in their souls. It was not a reconciliation, for they remembered no quarrel. Their glances rested confdently upon each other.",
-        "There was nothing between them and they were friends."
+        "She looked at him with a strangely inquisitive fash in her angry eyes:"
       ]
     },
     {
@@ -1261,14 +1009,6 @@
       "title_zh": "第四章",
       "title_en": "Chapter 4",
       "pairs": [
-        {
-          "zh": "# 第四章",
-          "en": "# Chapter 4"
-        },
-        {
-          "zh": "第四章",
-          "en": "Chapter 4"
-        },
         {
           "zh": "入冬以来的第一场雪降临了，静静地染白了阳台，麻雀在积雪上面绣着图案。",
           "en": "The frst snow had fallen and lay fne and white on the balcony, embroidered by the feet of the sparrows."
@@ -1287,284 +1027,210 @@
         },
         {
           "zh": "天色渐暗。这是一个潮湿而雾蒙蒙的夜晚，一束单薄微红的灯光在透着寒气湿漉漉的屋顶后闪烁。广场上的雪已融化成雪泥。喷泉悄无声息，掩埋在一堆木板和废松木下。",
-          "en": "It was growing dusk. A damp and misty evening, with a thin, reddish light behind the mist and cold feet and dripping roofs. The snow on the square had melted into slush. The fountain was silent, covered with boards and pine-faggots."
-        },
-        {
-          "zh": "科特再一次坐下开始阅读。不久他又站起来，看了看手表，走向窗户那里，然后开始在房间里不断徘徊，最终再次坐了下来。他点了支雪茄，又把它掐灭了。然后他离开了，一个小时后又回来，重复做着这些事情。",
           "en": "He sat down again and read. He stood up, looked at his watch, went to the window, walked up and down the floor and sat down again. He lit a cigar and let it go out. He went away and came back in an hour and began all over again."
         },
         {
-          "zh": "快到午夜的时候，有马车穿过了大门，五分钟后，阿德尔海德站在屋里，高挑而白皙，大大的眼睛扑闪着。",
+          "zh": "科特再一次坐下开始阅读。不久他又站起来，看了看手表，走向窗户那里，然后开始在房间里不断徘徊，最终再次坐了下来。他点了支雪茄，又把它掐灭了。然后他离开了，一个小时后又回来，重复做着这些事情。",
           "en": "A little before midnight, the carriage drove in through the gateway and, fve minutes later, Fru Adelheid stood in the room, tall and white, with large eyes."
         },
         {
-          "zh": "“你玩得开心吗，阿德尔海德？”",
+          "zh": "快到午夜的时候，有马车穿过了大门，五分钟后，阿德尔海德站在屋里，高挑而白皙，大大的眼睛扑闪着。",
           "en": "“Have you enjoyed yourself, Adelheid?”"
         },
         {
-          "zh": "阿德尔海德知道，科特并不在乎这问题的答案，因此她也就没有直接回答。",
+          "zh": "“你玩得开心吗，阿德尔海德？”",
           "en": "She could hear that he did not care to know and she did not answer:"
         },
         {
-          "zh": "“我快冻死了。”她说。",
+          "zh": "阿德尔海德知道，科特并不在乎这问题的答案，因此她也就没有直接回答。",
           "en": "“I am freezing,”she said."
         },
         {
-          "zh": "阿德尔海德把自己的那把椅子使劲拖向壁炉旁，然后把自己蜷缩在椅子里，把脚搭在了壁炉的围栏上。",
+          "zh": "“我快冻死了。”她说。",
           "en": "She drew her chair close up to the fre, nestled into it and put her feet on the fender."
         },
         {
-          "zh": "“他们都在询问你的近况，科特。”",
+          "zh": "阿德尔海德把自己的那把椅子使劲拖向壁炉旁，然后把自己蜷缩在椅子里，把脚搭在了壁炉的围栏上。",
           "en": "“They asked after you, Cordt.”"
         },
         {
-          "zh": "“当然。”",
+          "zh": "“他们都在询问你的近况，科特。”",
           "en": "“I daresay.”"
         },
         {
-          "zh": "科特翻了翻书页，然后合上了书，把自己的椅子拉向阿德尔海德。他坐下来，手托着脸，看起来很疲倦。",
+          "zh": "“当然。”",
           "en": "He turned over the leaves of his book a little, then closed it and drew his chair beside hers. He sat resting his cheek in his hand and looked tired."
         },
         {
-          "zh": "“科特，你打算成天都坐在这间屋子里吗？”",
+          "zh": "科特翻了翻书页，然后合上了书，把自己的椅子拉向阿德尔海德。他坐下来，手托着脸，看起来很疲倦。",
           "en": "“Do you intend to sit in this room all day, Cordt?”"
         },
         {
-          "zh": "“不，只在晚上，当我没什么事可做的时候，我就爱待在这间屋子里。”",
+          "zh": "“科特，你打算成天都坐在这间屋子里吗？”",
           "en": "“No, only in the evening. When I have nothing else to do, I love this room.”"
         },
         {
-          "zh": "阿德尔海德双手紧握，闭上了眼睛。",
+          "zh": "“不，只在晚上，当我没什么事可做的时候，我就爱待在这间屋子里。”",
           "en": "She pressed her hands hard together and closed her eyes."
         },
         {
-          "zh": "“我讨厌这屋子，”她说，“我们之间所有的不愉快都来自这里。”",
+          "zh": "阿德尔海德双手紧握，闭上了眼睛。",
           "en": "“I hate it,”she said.“All the unkindness that has come between you and me comes from here.”"
         },
         {
-          "zh": "科特没有回应，他走到桌子那里拿雪茄。当科特重重地盖上雪茄盒时，阿德尔海德突然感觉到了什么，整个人不舒服起来。",
+          "zh": "“我讨厌这屋子，”她说，“我们之间所有的不愉快都来自这里。”",
           "en": "He said nothing to this, but rose and went to the table for a cigar. Something went through her as he slammed the lid of the box."
         },
         {
-          "zh": "“科特，你打算跟我们的熟人都断绝联系吗？”",
+          "zh": "科特没有回应，他走到桌子那里拿雪茄。当科特重重地盖上雪茄盒时，阿德尔海德突然感觉到了什么，整个人不舒服起来。",
           "en": "“Are you going with me to-morrow?”"
         },
         {
-          "zh": "“没有，”科特说道，“我不会的。但刚才我不想出去。”",
+          "zh": "“科特，你打算跟我们的熟人都断绝联系吗？”",
           "en": "He shook his head."
         },
         {
-          "zh": "“你觉得我们的朋友会怎么说啊？”",
+          "zh": "“没有，”科特说道，“我不会的。但刚才我不想出去。”",
           "en": "“Do you want to cut off all our acquaintance, Cordt?”"
         },
         {
-          "zh": "“他们想怎么说就怎么说吧。”",
+          "zh": "“你觉得我们的朋友会怎么说啊？”",
           "en": "“No,”he said.“I do not. But I don't care to go out just now.”"
         },
         {
-          "zh": "“难道你就不想想，这一切让我很不愉快吗？”",
+          "zh": "“他们想怎么说就怎么说吧。”",
           "en": "“What do you think our friends will say?”"
         },
         {
-          "zh": "“当然。但是我目前不愿意出去。”",
+          "zh": "“难道你就不想想，这一切让我很不愉快吗？”",
           "en": "“Let them say what they like.”"
         },
         {
-          "zh": "科特用壁炉架上点着的蜡烛点燃了雪茄，之后他坐了下来，静静地抽着雪茄，望着火炉。阿德尔海德看着科特，叹了口气。",
+          "zh": "“当然。但是我目前不愿意出去。”",
           "en": "“Don't you consider how unpleasant it is for me?”"
         },
         {
-          "zh": "不知怎么的，阿德尔海德突然感到心被触动了，她的眼睛湿润了，“你不快乐吗，科特？”",
+          "zh": "科特用壁炉架上点着的蜡烛点燃了雪茄，之后他坐了下来，静静地抽着雪茄，望着火炉。阿德尔海德看着科特，叹了口气。",
           "en": "“Oh, yes. But I don't care to go out at present.”"
         },
         {
-          "zh": "科特抬起头，注视着她，“是的。”",
+          "zh": "不知怎么的，阿德尔海德突然感到心被触动了，她的眼睛湿润了，“你不快乐吗，科特？”",
           "en": "He lit his cigar at the candle on the mantel-shelf. Then he sat down again and smoked quietly and looked into the fre. She looked at him and sighed."
         },
         {
-          "zh": "“这是我的错吗？因为你的妻子是一个愚蠢的女人，整天就想着出去交际？”",
+          "zh": "科特抬起头，注视着她，“是的。”",
           "en": "And, without knowing how it happened and without intendingit, she suddenly felt her heart touched and her eyes grew moist:"
         },
         {
-          "zh": "“你不是那样的，阿德尔海德。”",
+          "zh": "“这是我的错吗？因为你的妻子是一个愚蠢的女人，整天就想着出去交际？”",
           "en": "“Are you not happy, Cordt?”"
         },
         {
-          "zh": "“因为我是一个轻浮不安分的现代产物吗？”",
+          "zh": "“你不是那样的，阿德尔海德。”",
           "en": "He looked up and gazed at her:"
         },
         {
-          "zh": "“你不是那样的。”",
+          "zh": "“因为我是一个轻浮不安分的现代产物吗？”",
           "en": "“No.”"
         },
         {
-          "zh": "“那我是哪样的，科特？”",
+          "zh": "“你不是那样的。”",
           "en": "“And it is my fault? Because your wife is a silly woman, who wants to go out every day?”"
         },
         {
-          "zh": "他牵起了她的手，吻了吻，然后朝她笑了笑，“你是我的妻子，阿德尔海德。我们还有个孩子，将来我们可能还会再生一个。”",
+          "zh": "“那我是哪样的，科特？”",
           "en": "“You are not that, Adelheid.”"
         },
         {
-          "zh": "“不，”阿德尔海德抽回了自己的手，“不，科特。我不会再要了。”",
+          "zh": "他牵起了她的手，吻了吻，然后朝她笑了笑，“你是我的妻子，阿德尔海德。我们还有个孩子，将来我们可能还会再生一个。”",
           "en": "“Because I am an empty, restless, modern creature?”"
         },
         {
-          "zh": "科特什么都没有说。他的手无力地垂了下来，他的脸色从未像现在这样苍白。阿德尔海德注意到科特的反应，她担心科特是生病了，于是弯下腰来，轻轻地呼唤着他的名字。",
+          "zh": "“不，”阿德尔海德抽回了自己的手，“不，科特。我不会再要了。”",
           "en": "“You are not that.”"
         },
         {
-          "zh": "但科特没有看她，也没有听她的呼唤。",
+          "zh": "科特什么都没有说。他的手无力地垂了下来，他的脸色从未像现在这样苍白。阿德尔海德注意到科特的反应，她担心科特是生病了，于是弯下腰来，轻轻地呼唤着他的名字。",
           "en": "“What am I then, Cordt?”"
         },
         {
-          "zh": "阿德尔海德无法将视线从科特身上挪开。她心里想到，就是他们的孩子死掉，科特的反应也不过如此了。阿德尔海德为自己在这件事情上感到开心而觉得极其羞耻。她害怕极了，唯恐科特会看她。",
+          "zh": "但科特没有看她，也没有听她的呼唤。",
           "en": "He took her hand and kissed it and smiled to her:"
         },
         {
-          "zh": "就在这时，科特望向阿德尔海德，并捕捉到了她心里的想法。",
+          "zh": "阿德尔海德无法将视线从科特身上挪开。她心里想到，就是他们的孩子死掉，科特的反应也不过如此了。阿德尔海德为自己在这件事情上感到开心而觉得极其羞耻。她害怕极了，唯恐科特会看她。",
           "en": "“You are my wife, Adelheid. And we have a little baby, we two, and perhaps will have another.”"
         },
         {
-          "zh": "阿德尔海德看到科特越来越沮丧，她内心的开心就越发不可收拾。她不能理解自己这样的情绪反应，并深深地为此感到困扰。",
+          "zh": "就在这时，科特望向阿德尔海德，并捕捉到了她心里的想法。",
           "en": "“No,”she said and drew her hand away.“No, Cordt. That was only my nonsense.”"
         },
         {
-          "zh": "科特的眼睛里，并没有一丝愤怒，阿德尔海德在脑海中搜寻着，想要想出一个词能让科特说点儿什么或是动一动。",
+          "zh": "阿德尔海德看到科特越来越沮丧，她内心的开心就越发不可收拾。她不能理解自己这样的情绪反应，并深深地为此感到困扰。",
           "en": "He said nothing. His hand fell down slackly and he turned paler than she could remember ever having seen him. She was afraid that he was ill and stooped over him and called to him."
         },
         {
-          "zh": "但是科特就一直静静地坐在那里，慢慢地扭转了头，不再看阿德尔海德。而阿德尔海德也不知道要说些什么。",
+          "zh": "科特的眼睛里，并没有一丝愤怒，阿德尔海德在脑海中搜寻着，想要想出一个词能让科特说点儿什么或是动一动。",
           "en": "He did not see her, did not hear her."
         },
         {
-          "zh": "她站了起来，走到窗户那里，在那里站了一会儿。之后她又走回来，坐到了一把椅子里，“你在想什么，科特？”",
+          "zh": "但是科特就一直静静地坐在那里，慢慢地扭转了头，不再看阿德尔海德。而阿德尔海德也不知道要说些什么。",
           "en": "She could not take her eyes from him. She thought he could not look more distressed if their boy were dead. She felt it as an appalling shame, that she herself was glad of it; and she dreaded lest he should look at her."
         },
         {
-          "zh": "“想你。”",
+          "zh": "她站了起来，走到窗户那里，在那里站了一会儿。之后她又走回来，坐到了一把椅子里，“你在想什么，科特？”",
           "en": "Then he did and read her thoughts."
         },
         {
-          "zh": "屋子里的两人再次陷入沉默。",
+          "zh": "“想你。”",
           "en": "And she grew worse and worse the more she saw him grieve. She did not understand it, felt troubled by it."
         },
         {
-          "zh": "“阿德尔海德。”",
+          "zh": "屋子里的两人再次陷入沉默。",
           "en": "And, as there was no anger in his eyes, it grew worse for her still. She cast about for a word that could make him move and saysomething, no matter what."
         },
         {
-          "zh": "他温柔平静地喊着她的名字，但是她却被吓到了。",
+          "zh": "“阿德尔海德。”",
           "en": "But he sat still and silent and slowly turned his face away from her. And she could fnd nothing to say."
         },
         {
-          "zh": "“我会为你而战，阿德尔海德，我是说我会去争夺你，原本我们未来的孩子应该能帮我，但现在我只能孤身奋斗了。”",
+          "zh": "他温柔平静地喊着她的名字，但是她却被吓到了。",
           "en": "She rose and went to the window and stood there for a while. Then she came back and sat down in a chair:"
         },
         {
-          "zh": "阿德尔海德隐约记得这句话似乎在什么时候被说过，但那时她并没有理解科特的意思。",
+          "zh": "“我会为你而战，阿德尔海德，我是说我会去争夺你，原本我们未来的孩子应该能帮我，但现在我只能孤身奋斗了。”",
           "en": "“What are you thinking of, Cordt?”"
         },
         {
-          "zh": "“我会以生命和快乐作赌注去为你而战，”他说，“我会跟你聊天，一直纠缠你并征服你。我会把你抱在怀中，把你的后路阻断，然后去追逐你，原谅你。”",
+          "zh": "阿德尔海德隐约记得这句话似乎在什么时候被说过，但那时她并没有理解科特的意思。",
           "en": "“Of you.”"
         },
         {
-          "zh": "“那如果你没有赢得我呢？”",
+          "zh": "“我会以生命和快乐作赌注去为你而战，”他说，“我会跟你聊天，一直纠缠你并征服你。我会把你抱在怀中，把你的后路阻断，然后去追逐你，原谅你。”",
           "en": "Again they sat silent."
         },
         {
-          "zh": "“我会赢得你的。”",
+          "zh": "“那如果你没有赢得我呢？”",
           "en": "“Adelheid.”"
         },
         {
-          "zh": "“但如果没有呢？”",
+          "zh": "“我会赢得你的。”",
           "en": "He spoke her name quite calmly and gently, but she was frightened."
         },
         {
-          "zh": "她看着科特的嘴巴，等待他的答案。这答案来得异常平静，科特甚至都没看阿德尔海德，自顾自地说道：",
+          "zh": "“但如果没有呢？”",
           "en": "“I will fght for you, Adelheid; I mean to fght for you; and the new little baby would have helped me. Now I shall have to fight alone.”"
         },
         {
-          "zh": "“如果没有，那我就抛弃你。”",
+          "zh": "她看着科特的嘴巴，等待他的答案。这答案来得异常平静，科特甚至都没看阿德尔海德，自顾自地说道：",
           "en": "She remembered vaguely that this phrase had once been uttered between them, but she did not understand him."
         },
         {
-          "zh": "阿德尔海德紧紧地闭上眼，又大大地睁开，“最好能立刻抛弃我，科特。如果你能做到的话。”",
+          "zh": "“如果没有，那我就抛弃你。”",
           "en": "“I will stake life and happiness to win you,”he said.“I will talk to you and importune you and conquer you. I will take you in my arms and close my door against you and run after you and forgive you.”"
-        },
-        {
-          "zh": "“我做不到。我们有个孩子，而且我们还喜欢着对方。”",
-          "en": "“And, if you don't win me?”"
-        },
-        {
-          "zh": "“我不确定。”阿德尔海德说。",
-          "en": "“I shall win you.”"
-        },
-        {
-          "zh": "“你不确定什么？”",
-          "en": "“But if?”"
-        },
-        {
-          "zh": "阿德尔海德没有再回答，只是摇了摇头。",
-          "en": "She looked at his mouth, while she listened for the answer. It came quite calmly; he did not even look at her:"
-        },
-        {
-          "zh": "“你将得到你想要的自由，”科特说，“你可以尽情地去外面玩，尽情开心，邀请客人都来家里做客。随你的性子去开心去忧伤。你现在就可以去了，如果你想的话。”",
-          "en": "“Then I shall cast you off.”"
-        },
-        {
-          "zh": "“那你再也不会跟我一起了吗？”",
-          "en": "Fru Adelheid closed her eyes tightly and then opened them wide:"
-        },
-        {
-          "zh": "“不可能了。我不会在那种地方追你了。我曾在那里得到了你，而且我也不担心你……那方面。无论怎样，我不会再费力在那样的场合去追你了。”",
-          "en": "“Better cast me off at once, Cordt. If you can.”"
-        },
-        {
-          "zh": "“那之后呢？”",
-          "en": "“I can't. We have the baby. And we are fond of each other.”"
-        },
-        {
-          "zh": "“你知道你可以在任何夜晚在这间屋子里找到我。这里是我将长久生活的地方。”",
-          "en": "“I don't know,”she said."
-        },
-        {
-          "zh": "科特站起来，慢慢地穿过屋子。阿德尔海德从椅子上滑到了地板上，脸靠着壁炉围栏，眼睛死死地盯着前方。她看着科特走了过来，站在她身边，然后又走了回去。",
-          "en": "“What don't you know ?”"
-        },
-        {
-          "zh": "“科特，”阿德尔海德说，“我永远都不会再来这里。”",
-          "en": "She did not answer, only shook her head."
-        },
-        {
-          "zh": "“你随意。”",
-          "en": "“You shall have your liberty,”he said.“Go out as much as you please, amuse yourself, fll the house with guests. Be gay and melancholy the whole day long, as your fate decides. Go away, if you feel inclined.”"
-        },
-        {
-          "zh": "科特坐了下来，双手托着头，说道：",
-          "en": "“And will you never go with me?”"
-        },
-        {
-          "zh": "“我的祖先，在他富丽堂皇的新房子里建造了这间神圣的婚姻密室时，他很清楚地知道他当时在做什么。这屋子高高在上，远离日间和夜晚的工作生活。他看得非常深远。”",
-          "en": "“As little as possible. I will not fght for you out there. I won you there once and I am not afraid for you…that way. There, in any case, I need not trouble to win you again.”"
-        },
-        {
-          "zh": "“这屋子是一个折磨人的地方，”阿德尔海德说，“我敢肯定，很多女人都曾在这里痛苦地流泪。”",
-          "en": "“And then?”"
-        },
-        {
-          "zh": "科特欠身，手放在了前额。",
-          "en": "“Then you will know that you can find me here any evening. Here is where I shall live.”"
-        },
-        {
-          "zh": "“我害怕极了，科特。你想虐待我。我没办法照你希望的去做。我们去别的地方聊天，去你的房间吧，科特？”",
-          "en": "He rose and walked slowly through the room. Fru Adelheid let herself slip to the foor and lay there with her cheek on the fender and stared before her. She saw him return and stand beside her and go and come back again."
         }
       ],
       "zh_paragraphs": [
-        "# 第四章",
-        "第四章",
         "入冬以来的第一场雪降临了，静静地染白了阳台，麻雀在积雪上面绣着图案。",
         "红色的鲜花摆在温暖的房内，看上去很是可怜。一张大桌子被放在房间靠里的位置，桌上摆了一盏台灯和一堆书。",
         "科特很早就来了。",
@@ -1619,34 +1285,13 @@
         "“我会赢得你的。”",
         "“但如果没有呢？”",
         "她看着科特的嘴巴，等待他的答案。这答案来得异常平静，科特甚至都没看阿德尔海德，自顾自地说道：",
-        "“如果没有，那我就抛弃你。”",
-        "阿德尔海德紧紧地闭上眼，又大大地睁开，“最好能立刻抛弃我，科特。如果你能做到的话。”",
-        "“我做不到。我们有个孩子，而且我们还喜欢着对方。”",
-        "“我不确定。”阿德尔海德说。",
-        "“你不确定什么？”",
-        "阿德尔海德没有再回答，只是摇了摇头。",
-        "“你将得到你想要的自由，”科特说，“你可以尽情地去外面玩，尽情开心，邀请客人都来家里做客。随你的性子去开心去忧伤。你现在就可以去了，如果你想的话。”",
-        "“那你再也不会跟我一起了吗？”",
-        "“不可能了。我不会在那种地方追你了。我曾在那里得到了你，而且我也不担心你……那方面。无论怎样，我不会再费力在那样的场合去追你了。”",
-        "“那之后呢？”",
-        "“你知道你可以在任何夜晚在这间屋子里找到我。这里是我将长久生活的地方。”",
-        "科特站起来，慢慢地穿过屋子。阿德尔海德从椅子上滑到了地板上，脸靠着壁炉围栏，眼睛死死地盯着前方。她看着科特走了过来，站在她身边，然后又走了回去。",
-        "“科特，”阿德尔海德说，“我永远都不会再来这里。”",
-        "“你随意。”",
-        "科特坐了下来，双手托着头，说道：",
-        "“我的祖先，在他富丽堂皇的新房子里建造了这间神圣的婚姻密室时，他很清楚地知道他当时在做什么。这屋子高高在上，远离日间和夜晚的工作生活。他看得非常深远。”",
-        "“这屋子是一个折磨人的地方，”阿德尔海德说，“我敢肯定，很多女人都曾在这里痛苦地流泪。”",
-        "科特欠身，手放在了前额。",
-        "“我害怕极了，科特。你想虐待我。我没办法照你希望的去做。我们去别的地方聊天，去你的房间吧，科特？”"
+        "“如果没有，那我就抛弃你。”"
       ],
       "en_paragraphs": [
-        "# Chapter 4",
-        "Chapter 4",
         "The frst snow had fallen and lay fne and white on the balcony, embroidered by the feet of the sparrows.",
         "The red flowers stood indoors, in the warmth, and looked pitiful. And a big table had been placed at the back of the room, with a lamp upon it and a pile of books.",
         "Cordt came early.",
         "He went straight up to the table, sat down and opened a book. Soon after, he stood at the window and looked out.",
-        "It was growing dusk. A damp and misty evening, with a thin, reddish light behind the mist and cold feet and dripping roofs. The snow on the square had melted into slush. The fountain was silent, covered with boards and pine-faggots.",
         "He sat down again and read. He stood up, looked at his watch, went to the window, walked up and down the floor and sat down again. He lit a cigar and let it go out. He went away and came back in an hour and began all over again.",
         "A little before midnight, the carriage drove in through the gateway and, fve minutes later, Fru Adelheid stood in the room, tall and white, with large eyes.",
         "“Have you enjoyed yourself, Adelheid?”",
@@ -1697,24 +1342,1970 @@
         "He spoke her name quite calmly and gently, but she was frightened.",
         "“I will fght for you, Adelheid; I mean to fght for you; and the new little baby would have helped me. Now I shall have to fight alone.”",
         "She remembered vaguely that this phrase had once been uttered between them, but she did not understand him.",
-        "“I will stake life and happiness to win you,”he said.“I will talk to you and importune you and conquer you. I will take you in my arms and close my door against you and run after you and forgive you.”",
-        "“And, if you don't win me?”",
-        "“I shall win you.”",
-        "“But if?”",
-        "She looked at his mouth, while she listened for the answer. It came quite calmly; he did not even look at her:",
-        "“Then I shall cast you off.”",
-        "Fru Adelheid closed her eyes tightly and then opened them wide:",
-        "“Better cast me off at once, Cordt. If you can.”",
-        "“I can't. We have the baby. And we are fond of each other.”",
-        "“I don't know,”she said.",
-        "“What don't you know ?”",
-        "She did not answer, only shook her head.",
-        "“You shall have your liberty,”he said.“Go out as much as you please, amuse yourself, fll the house with guests. Be gay and melancholy the whole day long, as your fate decides. Go away, if you feel inclined.”",
-        "“And will you never go with me?”",
-        "“As little as possible. I will not fght for you out there. I won you there once and I am not afraid for you…that way. There, in any case, I need not trouble to win you again.”",
-        "“And then?”",
-        "“Then you will know that you can find me here any evening. Here is where I shall live.”",
-        "He rose and walked slowly through the room. Fru Adelheid let herself slip to the foor and lay there with her cheek on the fender and stared before her. She saw him return and stand beside her and go and come back again."
+        "“I will stake life and happiness to win you,”he said.“I will talk to you and importune you and conquer you. I will take you in my arms and close my door against you and run after you and forgive you.”"
+      ]
+    },
+    {
+      "chapter_idx": 6,
+      "title_zh": "第五章",
+      "title_en": "Chapter 5",
+      "pairs": [
+        {
+          "zh": "阿德尔海德浑身冰冷地坐在靠近壁炉的地方。",
+          "en": "Fru Adelheid was icy cold and had drawn her chair as near the chimney as she could."
+        },
+        {
+          "zh": "壁炉里，火苗旺盛。红色的火焰炙烤着她的脸庞和她白色的礼服。但她依旧继续往壁炉里添木头，总也暖和不过来。",
+          "en": "It blazed and fared in there; the red glow scorched her face and her white gown. But she kept on adding logs to the fre and could not get warm."
+        },
+        {
+          "zh": "科特坐在另外一把椅子里读书，但他的书却放在膝盖上，手托着头。书很大，书页泛黄，字体老旧。",
+          "en": "Cordt sat in the other chair reading, with his book on his knees and his head leaning on his hands. The book was a large one, with yellow pages and old-fashioned characters."
+        },
+        {
+          "zh": "阿德尔海德沮丧地看了看科特。她非常后悔自己来到这间屋子，如果她有力气的话，她肯定早就离开了。她叹了口气，眼神疲惫地望着炉火。",
+          "en": "Fru Adelheid looked at him despondently. She regretted that she had come up to the room and would have gone away, had she had the strength to. She sighed and looked into the fre with tired eyes."
+        },
+        {
+          "zh": "“阿德尔海德，听着。”",
+          "en": "“Adelheid…listen.”"
+        },
+        {
+          "zh": "科特双手捋了把头发，读道：",
+          "en": "He pushed his hair with both hands from his forehead and read:"
+        },
+        {
+          "zh": "但，当泰王后知道奥拉夫已经死去的消息后，她陷入了昏迷，在那里躺了很久。当她醒过来的时候，她的悲伤如此沉重，以至于屋子中的人都为她感到难过。当白昼过去，她来到一个住在附近的德高望重的修士的家里。她问这位修士，自杀是否违背上帝的意志。因为她的主人、她的丈夫已死去，她对人生无可眷恋。但这位修士告诉她：",
+          "en": "But, when the tidings came to Queen Thyre that Olav Trygvasson was dead, she fell into a swoon and lay thus for long. And, when, at the last, she came to herself again, she was so sorrowful that it was pity for those of her house to behold. When the day was over, she went to a monk who dwelled near by and was known in all that land for a holy man. Him she asked if folk who died by their own hands sinned against God's law; since her lord and husband was dead and she had no more liking for life. But the monk answered and said:"
+        },
+        {
+          "zh": "“自杀确实是一种罪过。因为上帝给予我们生命，并且会在他认为合适的时候收回。”",
+          "en": "“Indeed it is a sin. For God has given us life and will take it back again when He thinks right.”"
+        },
+        {
+          "zh": "之后，这位王后流下眼泪，因为她即将犯下深重的罪孽。但第二日清晨，她又来到修士这里，问道，一个人能吃多么少而不会惹上帝生气？这次，修士怜悯她，说：",
+          "en": "Then the queen wept, because she must sin so grievously. But, early the next morning, she came again and asked the holy man how little one was allowed to eat without angering God. And the monk took pity on her and said:"
+        },
+        {
+          "zh": "“如果你一天吃一个苹果，这就足够了。”",
+          "en": "“If you eat an apple every day, that will be enough.”"
+        },
+        {
+          "zh": "之后，泰王后在她的躺椅上躺了下来，命令所有的侍女退下，这样她便可以和她的悲伤独处，并命令她最信任的一个侍女每日早晨用金色的杯子为她送上一枚苹果。这样过了八天，第九天早晨，当侍女来到王后身边，发现王后已经随她的丈夫去了天堂。",
+          "en": "Then Queen Thyre lay down on her couch and bade all her handmaidens leave her, so that she might be alone with her dule and sorrow, bidding them that one of her maidens, whom she best loved, was to bring her each morning an apple in the golden cup from which she was wont to take her morning draught. And so it fell that, when the maiden came on the morning of the ninth day with the apple in the golden cup, the queen was in Heaven with her husband."
+        },
+        {
+          "zh": "科特合上书。他的嘴唇动了动，就好像他在对自己重复刚才说过的话。阿德尔海德若有所思地看着炉火，然后说：",
+          "en": "He closed the book; his lips moved as though he were repeating the words to himself. Fru Adelheid looked thoughtfully into the fre. Then she said:"
+        },
+        {
+          "zh": "“那些去世的老一辈人真幸运。他们都有一位圣人，每当他们感到沮丧，就可以向他倾诉。”",
+          "en": "“It was all very well for those old, dead people. They always had a holy man to whom they could go in their distress.”"
+        },
+        {
+          "zh": "科特听到这话，摇了摇头。",
+          "en": "But Cordt shook his head."
+        },
+        {
+          "zh": "“你扭曲了事实，阿德尔海德，”他说，“并不全是那样。王后想要死去，她就死去了。她去修士那里只是想要洗清罪过，虔诚地遵从他的命令。”",
+          "en": "“You distort the chronicle, Adelheid,”he said.“It was not at all like that. The queen wanted to die and she died. She went to themonk to be released from sin and piously subjected herself to his command.”"
+        },
+        {
+          "zh": "“那时候他们还相信上帝。”阿德尔海德说。",
+          "en": "“They had God, in those days,”said Fru Adelheid."
+        },
+        {
+          "zh": "“是的，他们相信。古老而强大的上帝掌握着他们的命运。”",
+          "en": "“Yes, they had. The old, strong God held them in His hands.”"
+        },
+        {
+          "zh": "此时，科特很快地起身站到壁炉旁。",
+          "en": "He rose quickly and stood by the chimney."
+        },
+        {
+          "zh": "“你信上帝吗，科特？”",
+          "en": "“Do you believe in God, Cordt?”"
+        },
+        {
+          "zh": "“不，”科特说道，“我不信。但我相信上帝曾经是存在的。而且我觉得，如果他此刻在的话，绝对是件好事。”",
+          "en": "“No,”he answered.“I do not. But I believe that He once existed. And I think that it would be a good thing if He were here now.”"
+        },
+        {
+          "zh": "“我也觉得是。”",
+          "en": "“I think so too.”"
+        },
+        {
+          "zh": "科特抱着自己的膝盖，脚踩在壁炉围栏上，说道：",
+          "en": "He put his foot on the fender and folded his hands over his knee:"
+        },
+        {
+          "zh": "“上帝仍然存在于某些地方。我并不畏惧上帝。如果我有机会直视他的脸，我敢说我一生荣耀高贵，坦坦荡荡。”",
+          "en": "“God is somewhere still. And I do not fear His mighty face. If ever I come to look upon it, then I daresay I shall see all that was high and glorious for me in my days, all that made my blood red and my back straight.”"
+        },
+        {
+          "zh": "阿德尔海德笑笑，“你说的是那个古老而强大的上帝吗？”",
+          "en": "Fru Adelheid smiled:"
+        },
+        {
+          "zh": "科特瞥了一眼阿德尔海德，但却没有生气。他走到阿德尔海德身边，说道：",
+          "en": "“Is that the old, strong God, I wonder?”"
+        },
+        {
+          "zh": "“就是那个古老而强大的上帝。没有他，我自己可以过得很好。但我需要他在我家里。”",
+          "en": "He glanced at her face, but there was nothing there to rouse his anger. Then he crossed the room and stood beside her again with the same expression in his eyes:"
+        },
+        {
+          "zh": "阿德尔海德把头靠向了椅子，大笑道：",
+          "en": "“The old, strong God,”he said.“I myself can do well enough without Him. But I need Him in my house.”"
+        },
+        {
+          "zh": "“确实如此，科特。你确实需要他在你的家里。”",
+          "en": "She laid her head back in her chair and laughed:"
+        },
+        {
+          "zh": "她继续大笑，然后说道：",
+          "en": "“Yes, indeed, Cordt. That you certainly do.”"
+        },
+        {
+          "zh": "“如果他在的话，我敢肯定楼下那个，叫什么来着，再也不敢在账房抢你的钱了。你是这么想的吗，科特？还有，你的妻子每个早晨都会亲吻你的手，然后卑微地询问她那严厉的主人的命令。”",
+          "en": "And she kept on laughing and said again:"
+        },
+        {
+          "zh": "科特在屋里踱着步，没有说话。",
+          "en": "“Then I daresay that wouldn't have happened with…what was his name, who robbed you down below, in the counting-house? Doyou think so, Cordt? And then your wife would kiss your hand every morning and ask to know her stern lord's commands.”"
+        },
+        {
+          "zh": "阿德尔海德以为科特并没有在听她的调侃，因为她的话语不值得科特思考，她开始对自己不满，而且还生科特的气，“但是，要说到故事，当然还有哈格巴斯和西涅，更不用提罗密欧和朱丽叶，还有玛利亚·韦克则拉和埃尔韦拉·马迪根。”",
+          "en": "He walked up and down and did not answer."
+        },
+        {
+          "zh": "科特自顾自地走着。",
+          "en": "Fru Adelheid understood that he paid no attention to her sally, because her words were too small for his thoughts and she was displeased with herself and angry with him:"
+        },
+        {
+          "zh": "“我并没有说任何反对这故事的话。这是个美好的故事，说不定还是件真实的事情。不管怎样，应该给年轻人树立个正确的榜样。但就泰王后来讲，她对丈夫的爱肯定多多少少取决于他们结婚的时间。”",
+          "en": "“But, to come back to the story, surely there are also Hagbarth and Signe,”she said.“Not to speak of Romeo and Juliet. And Maria Veczera…and Elvira Madigan.”"
+        },
+        {
+          "zh": "科特没怎么看阿德尔海德。阿德尔海德觉得自己被当成了孩子一样对待——无须费心去回答，这激起了她的斗志，她在努力寻找正确的词语，以伤到科特。",
+          "en": "Cordt continued his walk."
+        },
+        {
+          "zh": "“每一段爱情都会消逝，”阿德尔海德说，“我们都知道这点儿。那些在爱情消逝前就死掉的人是很幸运的。他们美好地出现在历史里，但这并不能证明他们就要好过我们。”",
+          "en": "“I don't say anything against it. It is a beautiful story. And perhaps it is true besides. In any case, it is right to place a good example before the young. But, as for as Queen Thyre, it surely depends a little upon how long she had been Fru Trygvasson.”"
+        },
+        {
+          "zh": "科特仍旧不停地走来走去，然后他站在窗前向外看了看，继而又开始走。",
+          "en": "He did not so much as look at her. She felt that she was being treated as a child whom one does not trouble to answer and she worked herself up into a steadily increasing passion and sought for words to wound him:"
+        },
+        {
+          "zh": "“科特。”",
+          "en": "“Every love passes,”she said.“That we know. It is all very well for those who die frst. They show up prettily in history; but there is nothing to prove that they were better than the rest of us.”"
+        },
+        {
+          "zh": "科特在她的椅子前停下并看着她。",
+          "en": "Cordt was still walking. Now he stood over by the window and looked out. Then he began to walk again."
+        },
+        {
+          "zh": "“你知道奥拉夫国王和泰王后结婚多久了吗？”",
+          "en": "“Cordt.”"
+        },
+        {
+          "zh": "“问这个有什么意义呢，阿德尔海德？”",
+          "en": "He stopped before her chair and looked at her."
+        },
+        {
+          "zh": "阿德尔海德向后推了推自己的椅子，站了起来。她一时没有组织好语言，无法表达自己想要说的意思，只是向科特跨了一步，又坐回了椅子里，她感到无力。",
+          "en": "“Do you know how long King Olav and Queen Thyre were married?”"
+        },
+        {
+          "zh": "此时，科特眼神中的某种东西帮助了她，然后她站了起来，坚定地看着科特：“这意味着，你整天坐在这里，在你的旧书、旧物件和无聊的故事里生锈发霉，而真正的生活却绕过你在你的身边进行。用不了多久，你的胡子就会长到这桌子，这期间你根本不会说话，即便偶尔说那么一词半句，也过于深奥，没有人能够理解。”",
+          "en": "“What is the point of all this, Adelheid?”"
+        },
+        {
+          "zh": "“阿德尔海德，不会发生你说的那种情况的。”科特说。",
+          "en": "She pushed back her chair and stood up. She was not able to say at once what she wished, but took a step towards him and sat down again and felt quite powerless."
+        },
+        {
+          "zh": "“但是我不希望成为泰王后，也不希望成为西涅或者他们中的任何一个，”阿德尔海德的声音如此生硬，科特内心一阵酸楚，“我想成为现在的我，那个你爱上并拥入怀中的女人。我不生活在书里。不会有女学生在她们的书本里读到我的故事。我没有时间浪费在无聊的老式恋爱上，我无法理解这种爱情，所以也不相信这样的爱情。我想要疯狂的、激情的爱情。”",
+          "en": "Then there was something in his glance that helped her. And she drew herself up and looked him frmly in the face:"
+        },
+        {
+          "zh": "当她说话时，科特的视线已从她身上离开，这会儿又重新望着她，说道：",
+          "en": "“It means that you are sitting here and growing musty in old books and old stuff and nonsense, while life is taking its course around you. In time, your beard will grow fast to the table and you will never speak a word, except once every ten years, and then it will be so wise and deep that no one will understand it.”"
+        },
+        {
+          "zh": "“难道你还没得到它吗，阿德尔海德？”",
+          "en": "“There is no danger of that, Adelheid,”he said."
+        },
+        {
+          "zh": "阿德尔海德重新坐到椅子上，用很陌生的眼神望着科特。科特从未看过这样的双眼。像是层层纱幕遮住她的双眼，阿德尔海德的眼睛非常暗，突然，她的眼睛里有一丝光闪现，但转瞬即逝，纱幕再次落下。“我不知道。”她回答。",
+          "en": "“But I don't want to be Queen Thyre or Signe or any of them,”she said; and her voice was so hard that something gave a wrench inside him.“I want to be the woman I am, the woman you fell in love with and took in your arms. I am not in a book. They will never read about me in the girls' schools. I have no time to spare for this endless old drab affection beyond the grave. I don't understand it, I don't believe in it. I want the wild, red love…”"
+        },
+        {
+          "zh": "她的声音那么轻，科特差点儿没听到。科特停了一会儿，看她是否还有别的要说。",
+          "en": "Cordt had turned his face from her, while she was speaking. Now he looked at her again:"
+        },
+        {
+          "zh": "然后，科特低下头，他那浓密的头发落到前额，然后他又把头发向后耙了一下，脸色惨白，“难怪。”",
+          "en": "“Haven't you got it, Adelheid?”"
+        },
+        {
+          "zh": "科特慢慢地穿过屋子，走向窗台，额头抵着窗户栅栏。阿德尔海德先是慢慢地转向科特，又转了回来，面向壁炉。",
+          "en": "She lay back in her chair and gave him a strange look. He had never seen those eyes before. Veil after veil fell over them, till they were quite dark, and then there suddenly lighted in them a gleam that was gone at the same moment and the veils fell again."
+        },
+        {
+          "zh": "阿德尔海德似乎说了什么，然后，她就听到了科特压抑的回答，看到了科特惨白而严肃的脸。她知道那并不是她想要说的，同时，她所说的也都是真实的。看着她爱着的男人受伤，她有一些懊悔，因无法去做任何弥补而感到内心泛起一阵绝望。",
+          "en": "“I do not know,”she said."
+        },
+        {
+          "zh": "这些情愫酝酿成了阿德尔海德对科特的愤怒，是科特激得她说了那样的话。最终，愤怒消散，留下的是阿德尔海德对自己深深的怜悯。",
+          "en": "She said it so softly that he could only just hear. He listened a moment whether she would say any more."
+        },
+        {
+          "zh": "阿德尔海德从未像现在这样看透自己的灵魂，她变得茫然，被一阵疯狂而奇特的渴望笼罩。随即她感到俯身在井口，自己快速地跌落，她紧紧地抓住椅子的扶手，关节处都已发白。",
+          "en": "Then he bowed his head, so that his thick hair fell over his forehead, and threw it back again and turned very pale:"
+        },
+        {
+          "zh": "在这恐惧之外，远处有只小鸟在金色和绿色的草地上歌唱，阿德尔海德从未在自己的梦中见过这样的景象……",
+          "en": "“Indeed?”he said."
+        }
+      ],
+      "zh_paragraphs": [
+        "阿德尔海德浑身冰冷地坐在靠近壁炉的地方。",
+        "壁炉里，火苗旺盛。红色的火焰炙烤着她的脸庞和她白色的礼服。但她依旧继续往壁炉里添木头，总也暖和不过来。",
+        "科特坐在另外一把椅子里读书，但他的书却放在膝盖上，手托着头。书很大，书页泛黄，字体老旧。",
+        "阿德尔海德沮丧地看了看科特。她非常后悔自己来到这间屋子，如果她有力气的话，她肯定早就离开了。她叹了口气，眼神疲惫地望着炉火。",
+        "“阿德尔海德，听着。”",
+        "科特双手捋了把头发，读道：",
+        "但，当泰王后知道奥拉夫已经死去的消息后，她陷入了昏迷，在那里躺了很久。当她醒过来的时候，她的悲伤如此沉重，以至于屋子中的人都为她感到难过。当白昼过去，她来到一个住在附近的德高望重的修士的家里。她问这位修士，自杀是否违背上帝的意志。因为她的主人、她的丈夫已死去，她对人生无可眷恋。但这位修士告诉她：",
+        "“自杀确实是一种罪过。因为上帝给予我们生命，并且会在他认为合适的时候收回。”",
+        "之后，这位王后流下眼泪，因为她即将犯下深重的罪孽。但第二日清晨，她又来到修士这里，问道，一个人能吃多么少而不会惹上帝生气？这次，修士怜悯她，说：",
+        "“如果你一天吃一个苹果，这就足够了。”",
+        "之后，泰王后在她的躺椅上躺了下来，命令所有的侍女退下，这样她便可以和她的悲伤独处，并命令她最信任的一个侍女每日早晨用金色的杯子为她送上一枚苹果。这样过了八天，第九天早晨，当侍女来到王后身边，发现王后已经随她的丈夫去了天堂。",
+        "科特合上书。他的嘴唇动了动，就好像他在对自己重复刚才说过的话。阿德尔海德若有所思地看着炉火，然后说：",
+        "“那些去世的老一辈人真幸运。他们都有一位圣人，每当他们感到沮丧，就可以向他倾诉。”",
+        "科特听到这话，摇了摇头。",
+        "“你扭曲了事实，阿德尔海德，”他说，“并不全是那样。王后想要死去，她就死去了。她去修士那里只是想要洗清罪过，虔诚地遵从他的命令。”",
+        "“那时候他们还相信上帝。”阿德尔海德说。",
+        "“是的，他们相信。古老而强大的上帝掌握着他们的命运。”",
+        "此时，科特很快地起身站到壁炉旁。",
+        "“你信上帝吗，科特？”",
+        "“不，”科特说道，“我不信。但我相信上帝曾经是存在的。而且我觉得，如果他此刻在的话，绝对是件好事。”",
+        "“我也觉得是。”",
+        "科特抱着自己的膝盖，脚踩在壁炉围栏上，说道：",
+        "“上帝仍然存在于某些地方。我并不畏惧上帝。如果我有机会直视他的脸，我敢说我一生荣耀高贵，坦坦荡荡。”",
+        "阿德尔海德笑笑，“你说的是那个古老而强大的上帝吗？”",
+        "科特瞥了一眼阿德尔海德，但却没有生气。他走到阿德尔海德身边，说道：",
+        "“就是那个古老而强大的上帝。没有他，我自己可以过得很好。但我需要他在我家里。”",
+        "阿德尔海德把头靠向了椅子，大笑道：",
+        "“确实如此，科特。你确实需要他在你的家里。”",
+        "她继续大笑，然后说道：",
+        "“如果他在的话，我敢肯定楼下那个，叫什么来着，再也不敢在账房抢你的钱了。你是这么想的吗，科特？还有，你的妻子每个早晨都会亲吻你的手，然后卑微地询问她那严厉的主人的命令。”",
+        "科特在屋里踱着步，没有说话。",
+        "阿德尔海德以为科特并没有在听她的调侃，因为她的话语不值得科特思考，她开始对自己不满，而且还生科特的气，“但是，要说到故事，当然还有哈格巴斯和西涅，更不用提罗密欧和朱丽叶，还有玛利亚·韦克则拉和埃尔韦拉·马迪根。”",
+        "科特自顾自地走着。",
+        "“我并没有说任何反对这故事的话。这是个美好的故事，说不定还是件真实的事情。不管怎样，应该给年轻人树立个正确的榜样。但就泰王后来讲，她对丈夫的爱肯定多多少少取决于他们结婚的时间。”",
+        "科特没怎么看阿德尔海德。阿德尔海德觉得自己被当成了孩子一样对待——无须费心去回答，这激起了她的斗志，她在努力寻找正确的词语，以伤到科特。",
+        "“每一段爱情都会消逝，”阿德尔海德说，“我们都知道这点儿。那些在爱情消逝前就死掉的人是很幸运的。他们美好地出现在历史里，但这并不能证明他们就要好过我们。”",
+        "科特仍旧不停地走来走去，然后他站在窗前向外看了看，继而又开始走。",
+        "“科特。”",
+        "科特在她的椅子前停下并看着她。",
+        "“你知道奥拉夫国王和泰王后结婚多久了吗？”",
+        "“问这个有什么意义呢，阿德尔海德？”",
+        "阿德尔海德向后推了推自己的椅子，站了起来。她一时没有组织好语言，无法表达自己想要说的意思，只是向科特跨了一步，又坐回了椅子里，她感到无力。",
+        "此时，科特眼神中的某种东西帮助了她，然后她站了起来，坚定地看着科特：“这意味着，你整天坐在这里，在你的旧书、旧物件和无聊的故事里生锈发霉，而真正的生活却绕过你在你的身边进行。用不了多久，你的胡子就会长到这桌子，这期间你根本不会说话，即便偶尔说那么一词半句，也过于深奥，没有人能够理解。”",
+        "“阿德尔海德，不会发生你说的那种情况的。”科特说。",
+        "“但是我不希望成为泰王后，也不希望成为西涅或者他们中的任何一个，”阿德尔海德的声音如此生硬，科特内心一阵酸楚，“我想成为现在的我，那个你爱上并拥入怀中的女人。我不生活在书里。不会有女学生在她们的书本里读到我的故事。我没有时间浪费在无聊的老式恋爱上，我无法理解这种爱情，所以也不相信这样的爱情。我想要疯狂的、激情的爱情。”",
+        "当她说话时，科特的视线已从她身上离开，这会儿又重新望着她，说道：",
+        "“难道你还没得到它吗，阿德尔海德？”",
+        "阿德尔海德重新坐到椅子上，用很陌生的眼神望着科特。科特从未看过这样的双眼。像是层层纱幕遮住她的双眼，阿德尔海德的眼睛非常暗，突然，她的眼睛里有一丝光闪现，但转瞬即逝，纱幕再次落下。“我不知道。”她回答。",
+        "她的声音那么轻，科特差点儿没听到。科特停了一会儿，看她是否还有别的要说。",
+        "然后，科特低下头，他那浓密的头发落到前额，然后他又把头发向后耙了一下，脸色惨白，“难怪。”",
+        "科特慢慢地穿过屋子，走向窗台，额头抵着窗户栅栏。阿德尔海德先是慢慢地转向科特，又转了回来，面向壁炉。",
+        "阿德尔海德似乎说了什么，然后，她就听到了科特压抑的回答，看到了科特惨白而严肃的脸。她知道那并不是她想要说的，同时，她所说的也都是真实的。看着她爱着的男人受伤，她有一些懊悔，因无法去做任何弥补而感到内心泛起一阵绝望。",
+        "这些情愫酝酿成了阿德尔海德对科特的愤怒，是科特激得她说了那样的话。最终，愤怒消散，留下的是阿德尔海德对自己深深的怜悯。",
+        "阿德尔海德从未像现在这样看透自己的灵魂，她变得茫然，被一阵疯狂而奇特的渴望笼罩。随即她感到俯身在井口，自己快速地跌落，她紧紧地抓住椅子的扶手，关节处都已发白。",
+        "在这恐惧之外，远处有只小鸟在金色和绿色的草地上歌唱，阿德尔海德从未在自己的梦中见过这样的景象……"
+      ],
+      "en_paragraphs": [
+        "Fru Adelheid was icy cold and had drawn her chair as near the chimney as she could.",
+        "It blazed and fared in there; the red glow scorched her face and her white gown. But she kept on adding logs to the fre and could not get warm.",
+        "Cordt sat in the other chair reading, with his book on his knees and his head leaning on his hands. The book was a large one, with yellow pages and old-fashioned characters.",
+        "Fru Adelheid looked at him despondently. She regretted that she had come up to the room and would have gone away, had she had the strength to. She sighed and looked into the fre with tired eyes.",
+        "“Adelheid…listen.”",
+        "He pushed his hair with both hands from his forehead and read:",
+        "But, when the tidings came to Queen Thyre that Olav Trygvasson was dead, she fell into a swoon and lay thus for long. And, when, at the last, she came to herself again, she was so sorrowful that it was pity for those of her house to behold. When the day was over, she went to a monk who dwelled near by and was known in all that land for a holy man. Him she asked if folk who died by their own hands sinned against God's law; since her lord and husband was dead and she had no more liking for life. But the monk answered and said:",
+        "“Indeed it is a sin. For God has given us life and will take it back again when He thinks right.”",
+        "Then the queen wept, because she must sin so grievously. But, early the next morning, she came again and asked the holy man how little one was allowed to eat without angering God. And the monk took pity on her and said:",
+        "“If you eat an apple every day, that will be enough.”",
+        "Then Queen Thyre lay down on her couch and bade all her handmaidens leave her, so that she might be alone with her dule and sorrow, bidding them that one of her maidens, whom she best loved, was to bring her each morning an apple in the golden cup from which she was wont to take her morning draught. And so it fell that, when the maiden came on the morning of the ninth day with the apple in the golden cup, the queen was in Heaven with her husband.",
+        "He closed the book; his lips moved as though he were repeating the words to himself. Fru Adelheid looked thoughtfully into the fre. Then she said:",
+        "“It was all very well for those old, dead people. They always had a holy man to whom they could go in their distress.”",
+        "But Cordt shook his head.",
+        "“You distort the chronicle, Adelheid,”he said.“It was not at all like that. The queen wanted to die and she died. She went to themonk to be released from sin and piously subjected herself to his command.”",
+        "“They had God, in those days,”said Fru Adelheid.",
+        "“Yes, they had. The old, strong God held them in His hands.”",
+        "He rose quickly and stood by the chimney.",
+        "“Do you believe in God, Cordt?”",
+        "“No,”he answered.“I do not. But I believe that He once existed. And I think that it would be a good thing if He were here now.”",
+        "“I think so too.”",
+        "He put his foot on the fender and folded his hands over his knee:",
+        "“God is somewhere still. And I do not fear His mighty face. If ever I come to look upon it, then I daresay I shall see all that was high and glorious for me in my days, all that made my blood red and my back straight.”",
+        "Fru Adelheid smiled:",
+        "“Is that the old, strong God, I wonder?”",
+        "He glanced at her face, but there was nothing there to rouse his anger. Then he crossed the room and stood beside her again with the same expression in his eyes:",
+        "“The old, strong God,”he said.“I myself can do well enough without Him. But I need Him in my house.”",
+        "She laid her head back in her chair and laughed:",
+        "“Yes, indeed, Cordt. That you certainly do.”",
+        "And she kept on laughing and said again:",
+        "“Then I daresay that wouldn't have happened with…what was his name, who robbed you down below, in the counting-house? Doyou think so, Cordt? And then your wife would kiss your hand every morning and ask to know her stern lord's commands.”",
+        "He walked up and down and did not answer.",
+        "Fru Adelheid understood that he paid no attention to her sally, because her words were too small for his thoughts and she was displeased with herself and angry with him:",
+        "“But, to come back to the story, surely there are also Hagbarth and Signe,”she said.“Not to speak of Romeo and Juliet. And Maria Veczera…and Elvira Madigan.”",
+        "Cordt continued his walk.",
+        "“I don't say anything against it. It is a beautiful story. And perhaps it is true besides. In any case, it is right to place a good example before the young. But, as for as Queen Thyre, it surely depends a little upon how long she had been Fru Trygvasson.”",
+        "He did not so much as look at her. She felt that she was being treated as a child whom one does not trouble to answer and she worked herself up into a steadily increasing passion and sought for words to wound him:",
+        "“Every love passes,”she said.“That we know. It is all very well for those who die frst. They show up prettily in history; but there is nothing to prove that they were better than the rest of us.”",
+        "Cordt was still walking. Now he stood over by the window and looked out. Then he began to walk again.",
+        "“Cordt.”",
+        "He stopped before her chair and looked at her.",
+        "“Do you know how long King Olav and Queen Thyre were married?”",
+        "“What is the point of all this, Adelheid?”",
+        "She pushed back her chair and stood up. She was not able to say at once what she wished, but took a step towards him and sat down again and felt quite powerless.",
+        "Then there was something in his glance that helped her. And she drew herself up and looked him frmly in the face:",
+        "“It means that you are sitting here and growing musty in old books and old stuff and nonsense, while life is taking its course around you. In time, your beard will grow fast to the table and you will never speak a word, except once every ten years, and then it will be so wise and deep that no one will understand it.”",
+        "“There is no danger of that, Adelheid,”he said.",
+        "“But I don't want to be Queen Thyre or Signe or any of them,”she said; and her voice was so hard that something gave a wrench inside him.“I want to be the woman I am, the woman you fell in love with and took in your arms. I am not in a book. They will never read about me in the girls' schools. I have no time to spare for this endless old drab affection beyond the grave. I don't understand it, I don't believe in it. I want the wild, red love…”",
+        "Cordt had turned his face from her, while she was speaking. Now he looked at her again:",
+        "“Haven't you got it, Adelheid?”",
+        "She lay back in her chair and gave him a strange look. He had never seen those eyes before. Veil after veil fell over them, till they were quite dark, and then there suddenly lighted in them a gleam that was gone at the same moment and the veils fell again.",
+        "“I do not know,”she said.",
+        "She said it so softly that he could only just hear. He listened a moment whether she would say any more.",
+        "Then he bowed his head, so that his thick hair fell over his forehead, and threw it back again and turned very pale:",
+        "“Indeed?”he said."
+      ]
+    },
+    {
+      "chapter_idx": 7,
+      "title_zh": "第六章",
+      "title_en": "Chapter 6",
+      "pairs": [
+        {
+          "zh": "壁炉里的火将要熄灭，蜡烛也快要燃尽。屋里屋外一样安静。",
+          "en": "The fre in the hearth was nearly out and the candles had burnt quite low. It was quiet in the room and quiet outside."
+        },
+        {
+          "zh": "科特仍坐在他的椅子上。他坐在那里已经很久了，一动不动，思考着什么。他的手指插进头发里，仔细听着阿德尔海德的脚步声。",
+          "en": "Cordt sat in his chair. He had been sitting there long and had not stirred, only pondered, with his fingers buried in his hair, and listened for Fru Adelheid's footsteps."
+        },
+        {
+          "zh": "阿德尔海德此刻待在家里，她已经在家里待了整整一个星期了。但在过去的两周里，她都没有去过那间屋子。",
+          "en": "She was at home, had been at home the whole week. But she had not set foot in the room for the last fortnight."
+        },
+        {
+          "zh": "科特看看时间，然后他站起来离开了屋子，走出了房子。",
+          "en": "Cordt looked at his watch. Then he rose and left the room, left the house."
+        },
+        {
+          "zh": "不久之后，阿德尔海德来到屋子里。",
+          "en": "A little later, Fru Adelheid came."
+        },
+        {
+          "zh": "她在门口站了一会儿，惊奇地发现屋子里竟然没人。她冲阳台喊了喊科特，没人回应。她迟疑地走向窗户朝外望去，那里也没有人。",
+          "en": "She remained standing at the door, surprised to fnd the room empty. She called to the balcony, but no one answered. Lingeringly, she went to the window and looked out. There was no one there."
+        },
+        {
+          "zh": "她迅速地转身离开。科特不在屋里让她有点儿小懊恼，尤其是想到为了来这屋子她付出了什么样的代价。但这懊恼仅持续了一小会儿，随即她又为没有和科特正面相遇而感到开心。比起前些日子，此刻她心情舒畅了不少。",
+          "en": "She turned quickly to go. Then the thought came to her of what it had cost her to come up here; and she was annoyed that Cordt was not there. But that was only for a moment; then she was happy again at escaping the encounter. She felt in a lighter mood than she had for many days."
+        },
+        {
+          "zh": "她好奇地看了看这屋子。她从未独自在这里待过，也似乎从未仔细地观察过这里。",
+          "en": "She looked about her curiously. She had never been alone in the room and she seemed not to have seen it properly before."
+        },
+        {
+          "zh": "阿德尔海德在那对古老的椅子前站了许久，对着椅子上雕刻的怪异脸庞陷入了沉思。她极尽所能地摆弄那对椅子，一会儿让它们面对面，一会儿让它们并排挨着，然后她坐下来，好像要试试看是什么感觉。她回想起所知道的那些曾坐在这里的人，想象他们的对话，觉得很有意思。",
+          "en": "She stood long in front of the old chairs, lost in contemplationof the strange faces in the woodwork. She pushed them round the foor, placed them opposite each other and beside each other and sat down in them as though to try what it was like. She summoned up in her memory all that she knew about those who had sat in them and amused herself with imagining what one had said and the other."
+        },
+        {
+          "zh": "然后她走到天球仪那里，按下按键，于是星星动了起来，闪耀着光芒。她高兴地看着这个奇怪的玩具，一遍遍地转动这玩具的发条。",
+          "en": "Then she went to the celestial globe and looked at it. She pressed the spring, so that the stars ran and shone. She looked with delight at the queer plaything and, when the clockwork stopped, set it in motion again."
+        },
+        {
+          "zh": "她拉出了那台老旧的纺车，开始纺起布来。纺车的轮子在安静的屋里有力地转着，那呜呜的声音让阿德尔海德快活极了。她甚至希望那位曾祖母此刻来到这里，表扬她如此勤劳。",
+          "en": "She pulled out the old spinning-wheel and sat down beside it and set it going. The wheel whirred lustily in the silent room and its whirring put Fru Adelheid in a very cheerful mood. She wished the great-grandmother would come in at the door and praise her for being so industrious."
+        },
+        {
+          "zh": "她从纺车边站了起来，站在屋子的中央，环视屋子。她想到了一个场景，她站在一座印度寺庙里，极度冷静地审视那里的每一件古老物件，也冷静地审视这印度教圣地。",
+          "en": "She rose from the spinning-wheel and stood in the middle of the room and looked round. She thought of an occasion when she had stood in an Indian temple and refected that she was examining these singular old things just as calmly as she had contemplated the Hindu sanctuary."
+        },
+        {
+          "zh": "阿德尔海德感到如同站在一座停尸房里一样，古老有趣的物件摆放在这屋里，但一张张充满愚蠢想法和荒谬迷信的木乃伊的脸却盯着她。她并不害怕，因为她知道他们都已死去，再也回不来了。",
+          "en": "It seemed to her as though she were standing in a mortuary chapel, where old and interesting, but foolish ideas and preposterous superstitions stared at her from the sunken faces of mummies. She felt no terror, for she knew that all that was dead and gone and could never return."
+        },
+        {
+          "zh": "她的视线落在了墙上的那浅浅的污迹上，那里曾挂过一幅肖像。",
+          "en": "Her eyes fell on the light stain on the wall, where the portrait had hung."
+        },
+        {
+          "zh": "“可怜的莱克！”她大声感叹道，“你被关在了这神殿之外了，因为你的丈夫欺骗了你。”",
+          "en": "“Poor Fru Lykke!”she said, aloud.“You were shut out of the temple, because your husband deceived you.”"
+        },
+        {
+          "zh": "她抬起双臂，欢呼雀跃，她出生在平和的年代，生活在平和的年代，她依旧能感受到温热的血液在她心中涌动。",
+          "en": "And she lifted her arms in the air in jubilant gladness that she was born in gentler times and still lived and felt the warm blood beating in her heart."
+        },
+        {
+          "zh": "阿德尔海德在屋里转了一圈，放声大笑，她如此轻易地便破除了这老屋子的魔咒。她拍拍那大椅子硬邦邦的后背，友好地跟它们对话。她曾经忌恨这椅子：曾经每当她坐在椅子里时，就感觉她的血液变得冰冷。而现在，这椅子只不过就是两把时髦的、价值不菲的椅子而已。",
+          "en": "Fru Adelheid went round the room and laughed aloud to think how easily she had broken the spell of the old room. She patted the big chairs on their stiff backs and talked kindly to them. She used to hate them; her blood had turned to ice each time she sat in them. Now they were two handsome, valuable chairs and nothing more."
+        },
+        {
+          "zh": "她把那“神圣之地”的薄纱撕了下来，后面什么都没有。",
+          "en": "She had torn the veil from the Holy of Holies. There was nothing behind it. She ran to the window and pulled the curtain aside with a jerk."
+        },
+        {
+          "zh": "她跑向窗户，猛地拉开了窗帘。",
+          "en": "There sat the doll…stiff and stupid."
+        },
+        {
+          "zh": "那洋娃娃僵硬可笑地坐在那里。",
+          "en": "She laid her face on its waxen cheek and kissed it with her red mouth."
+        },
+        {
+          "zh": "她把她的脸贴近洋娃娃的蜡制脸颊，用她那红艳的唇吻了吻它。",
+          "en": "Humming a tune, she sat down to the old spinet. She sought for a hymn that should celebrate her victory over the ghost."
+        },
+        {
+          "zh": "哼着小曲，她又坐在那古老的钢琴边。她在寻找一首圣歌以庆贺她的胜利。",
+          "en": "But, when she struck the first notes, she suddenly grew frightened."
+        },
+        {
+          "zh": "但刚弹奏第一个音符，她突然就害怕起来。",
+          "en": "She had an uncomfortable feeling that there was some one in the room."
+        },
+        {
+          "zh": "她感到屋子里还有其他人。",
+          "en": "She sprang up, so that the chair upset, and looked around her."
+        },
+        {
+          "zh": "阿德尔海德跳了起来，弄倒了椅子，她四处张望。",
+          "en": "There was no one."
+        },
+        {
+          "zh": "没有人。",
+          "en": "The candles were all burnt out but one and it was dark in every corner. Now the last candle flickered up and struggled a little and went out."
+        },
+        {
+          "zh": "蜡烛还剩一支就全部熄灭了，屋子里一片漆黑。终于，剩余的那只蜡烛也摇摇曳曳，坚持了一会儿，也熄灭了。",
+          "en": "And then there came a treacherous and threatening muttering and whispering all round the room."
+        },
+        {
+          "zh": "然后，屋里传来一阵令人毛骨悚然的喃喃声和低语声。",
+          "en": "People passed over the foor…many and heavy footsteps. Thespinning-wheel whirred, the spinet sang behind her back. The stars ran and shone, the doll rocked at her. The faces in the old chairs raised themselves on their long necks and pecked at her and grinned uncannily."
+        },
+        {
+          "zh": "有人走过地板……好多重重的脚步声。纺车开始旋转，钢琴也在她背后唱起歌来。星星疯跑，闪烁光芒，洋娃娃也摇晃起来。那些雕刻在老木椅上的脸庞伸长了脖子要啄她，诡异地发出笑声。",
+          "en": "But the man who writhed through thorns called for help…She could hear him call. He grew bigger…he came nearer…She saw the blood drip from his naked limbs…"
+        },
+        {
+          "zh": "罐子上那个在荆棘中穿行的男人喊着救命……她能听到他的喊声。他越来越大……越来越近……她看到他裸露的肢体上滴下的鲜血……",
+          "en": "Fru Adelheid crept to the door with quivering hands and fearful eyes."
+        },
+        {
+          "zh": "阿德尔海德颤抖着爬到了门口，眼中充满了恐惧。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "壁炉里的火将要熄灭，蜡烛也快要燃尽。屋里屋外一样安静。",
+        "科特仍坐在他的椅子上。他坐在那里已经很久了，一动不动，思考着什么。他的手指插进头发里，仔细听着阿德尔海德的脚步声。",
+        "阿德尔海德此刻待在家里，她已经在家里待了整整一个星期了。但在过去的两周里，她都没有去过那间屋子。",
+        "科特看看时间，然后他站起来离开了屋子，走出了房子。",
+        "不久之后，阿德尔海德来到屋子里。",
+        "她在门口站了一会儿，惊奇地发现屋子里竟然没人。她冲阳台喊了喊科特，没人回应。她迟疑地走向窗户朝外望去，那里也没有人。",
+        "她迅速地转身离开。科特不在屋里让她有点儿小懊恼，尤其是想到为了来这屋子她付出了什么样的代价。但这懊恼仅持续了一小会儿，随即她又为没有和科特正面相遇而感到开心。比起前些日子，此刻她心情舒畅了不少。",
+        "她好奇地看了看这屋子。她从未独自在这里待过，也似乎从未仔细地观察过这里。",
+        "阿德尔海德在那对古老的椅子前站了许久，对着椅子上雕刻的怪异脸庞陷入了沉思。她极尽所能地摆弄那对椅子，一会儿让它们面对面，一会儿让它们并排挨着，然后她坐下来，好像要试试看是什么感觉。她回想起所知道的那些曾坐在这里的人，想象他们的对话，觉得很有意思。",
+        "然后她走到天球仪那里，按下按键，于是星星动了起来，闪耀着光芒。她高兴地看着这个奇怪的玩具，一遍遍地转动这玩具的发条。",
+        "她拉出了那台老旧的纺车，开始纺起布来。纺车的轮子在安静的屋里有力地转着，那呜呜的声音让阿德尔海德快活极了。她甚至希望那位曾祖母此刻来到这里，表扬她如此勤劳。",
+        "她从纺车边站了起来，站在屋子的中央，环视屋子。她想到了一个场景，她站在一座印度寺庙里，极度冷静地审视那里的每一件古老物件，也冷静地审视这印度教圣地。",
+        "阿德尔海德感到如同站在一座停尸房里一样，古老有趣的物件摆放在这屋里，但一张张充满愚蠢想法和荒谬迷信的木乃伊的脸却盯着她。她并不害怕，因为她知道他们都已死去，再也回不来了。",
+        "她的视线落在了墙上的那浅浅的污迹上，那里曾挂过一幅肖像。",
+        "“可怜的莱克！”她大声感叹道，“你被关在了这神殿之外了，因为你的丈夫欺骗了你。”",
+        "她抬起双臂，欢呼雀跃，她出生在平和的年代，生活在平和的年代，她依旧能感受到温热的血液在她心中涌动。",
+        "阿德尔海德在屋里转了一圈，放声大笑，她如此轻易地便破除了这老屋子的魔咒。她拍拍那大椅子硬邦邦的后背，友好地跟它们对话。她曾经忌恨这椅子：曾经每当她坐在椅子里时，就感觉她的血液变得冰冷。而现在，这椅子只不过就是两把时髦的、价值不菲的椅子而已。",
+        "她把那“神圣之地”的薄纱撕了下来，后面什么都没有。",
+        "她跑向窗户，猛地拉开了窗帘。",
+        "那洋娃娃僵硬可笑地坐在那里。",
+        "她把她的脸贴近洋娃娃的蜡制脸颊，用她那红艳的唇吻了吻它。",
+        "哼着小曲，她又坐在那古老的钢琴边。她在寻找一首圣歌以庆贺她的胜利。",
+        "但刚弹奏第一个音符，她突然就害怕起来。",
+        "她感到屋子里还有其他人。",
+        "阿德尔海德跳了起来，弄倒了椅子，她四处张望。",
+        "没有人。",
+        "蜡烛还剩一支就全部熄灭了，屋子里一片漆黑。终于，剩余的那只蜡烛也摇摇曳曳，坚持了一会儿，也熄灭了。",
+        "然后，屋里传来一阵令人毛骨悚然的喃喃声和低语声。",
+        "有人走过地板……好多重重的脚步声。纺车开始旋转，钢琴也在她背后唱起歌来。星星疯跑，闪烁光芒，洋娃娃也摇晃起来。那些雕刻在老木椅上的脸庞伸长了脖子要啄她，诡异地发出笑声。",
+        "罐子上那个在荆棘中穿行的男人喊着救命……她能听到他的喊声。他越来越大……越来越近……她看到他裸露的肢体上滴下的鲜血……",
+        "阿德尔海德颤抖着爬到了门口，眼中充满了恐惧。"
+      ],
+      "en_paragraphs": [
+        "The fre in the hearth was nearly out and the candles had burnt quite low. It was quiet in the room and quiet outside.",
+        "Cordt sat in his chair. He had been sitting there long and had not stirred, only pondered, with his fingers buried in his hair, and listened for Fru Adelheid's footsteps.",
+        "She was at home, had been at home the whole week. But she had not set foot in the room for the last fortnight.",
+        "Cordt looked at his watch. Then he rose and left the room, left the house.",
+        "A little later, Fru Adelheid came.",
+        "She remained standing at the door, surprised to fnd the room empty. She called to the balcony, but no one answered. Lingeringly, she went to the window and looked out. There was no one there.",
+        "She turned quickly to go. Then the thought came to her of what it had cost her to come up here; and she was annoyed that Cordt was not there. But that was only for a moment; then she was happy again at escaping the encounter. She felt in a lighter mood than she had for many days.",
+        "She looked about her curiously. She had never been alone in the room and she seemed not to have seen it properly before.",
+        "She stood long in front of the old chairs, lost in contemplationof the strange faces in the woodwork. She pushed them round the foor, placed them opposite each other and beside each other and sat down in them as though to try what it was like. She summoned up in her memory all that she knew about those who had sat in them and amused herself with imagining what one had said and the other.",
+        "Then she went to the celestial globe and looked at it. She pressed the spring, so that the stars ran and shone. She looked with delight at the queer plaything and, when the clockwork stopped, set it in motion again.",
+        "She pulled out the old spinning-wheel and sat down beside it and set it going. The wheel whirred lustily in the silent room and its whirring put Fru Adelheid in a very cheerful mood. She wished the great-grandmother would come in at the door and praise her for being so industrious.",
+        "She rose from the spinning-wheel and stood in the middle of the room and looked round. She thought of an occasion when she had stood in an Indian temple and refected that she was examining these singular old things just as calmly as she had contemplated the Hindu sanctuary.",
+        "It seemed to her as though she were standing in a mortuary chapel, where old and interesting, but foolish ideas and preposterous superstitions stared at her from the sunken faces of mummies. She felt no terror, for she knew that all that was dead and gone and could never return.",
+        "Her eyes fell on the light stain on the wall, where the portrait had hung.",
+        "“Poor Fru Lykke!”she said, aloud.“You were shut out of the temple, because your husband deceived you.”",
+        "And she lifted her arms in the air in jubilant gladness that she was born in gentler times and still lived and felt the warm blood beating in her heart.",
+        "Fru Adelheid went round the room and laughed aloud to think how easily she had broken the spell of the old room. She patted the big chairs on their stiff backs and talked kindly to them. She used to hate them; her blood had turned to ice each time she sat in them. Now they were two handsome, valuable chairs and nothing more.",
+        "She had torn the veil from the Holy of Holies. There was nothing behind it. She ran to the window and pulled the curtain aside with a jerk.",
+        "There sat the doll…stiff and stupid.",
+        "She laid her face on its waxen cheek and kissed it with her red mouth.",
+        "Humming a tune, she sat down to the old spinet. She sought for a hymn that should celebrate her victory over the ghost.",
+        "But, when she struck the first notes, she suddenly grew frightened.",
+        "She had an uncomfortable feeling that there was some one in the room.",
+        "She sprang up, so that the chair upset, and looked around her.",
+        "There was no one.",
+        "The candles were all burnt out but one and it was dark in every corner. Now the last candle flickered up and struggled a little and went out.",
+        "And then there came a treacherous and threatening muttering and whispering all round the room.",
+        "People passed over the foor…many and heavy footsteps. Thespinning-wheel whirred, the spinet sang behind her back. The stars ran and shone, the doll rocked at her. The faces in the old chairs raised themselves on their long necks and pecked at her and grinned uncannily.",
+        "But the man who writhed through thorns called for help…She could hear him call. He grew bigger…he came nearer…She saw the blood drip from his naked limbs…",
+        "Fru Adelheid crept to the door with quivering hands and fearful eyes."
+      ]
+    },
+    {
+      "chapter_idx": 8,
+      "title_zh": "第七章",
+      "title_en": "Chapter 7",
+      "pairs": [
+        {
+          "zh": "阿德尔海德伸手放在科特的书上，说道：",
+          "en": "Fru Adelheid laid her hands over Cordt's book:"
+        },
+        {
+          "zh": "“我能和你谈谈吗？我能告诉你一件事吗？我能跟你说，你现在所做的是愚蠢的行为吗？”",
+          "en": "“May I talk to you a little? May I tell you something? May I tell you that what you are doing is madness?”"
+        },
+        {
+          "zh": "科特挪开阿德尔海德的手，抬起了头。",
+          "en": "He moved her hands from his book and looked up:"
+        },
+        {
+          "zh": "“坐下，阿德尔海德，”他疲倦地说，“坐在那椅子里。”",
+          "en": "“Sit down, Adelheid,”he said wearily.“Sit down in that chair.”"
+        },
+        {
+          "zh": "阿德尔海德从科特手里夺过书，扔到了地板上，“你病了，科特。你在这间可怕的屋子里得了病。”",
+          "en": "But she took the book from him and threw it on the foor:"
+        },
+        {
+          "zh": "“那你有家庭良方吗？”科特问。",
+          "en": "“You are ill, Cordt. You have become ill up here in this dreadful room.”"
+        },
+        {
+          "zh": "“你怎么还有心情说笑？”",
+          "en": "“Have you a household remedy?”he asked."
+        },
+        {
+          "zh": "“如果是笑话，也是个冷笑话，”他说道，“但这并不是笑话。我相信传统的治疗方法。”",
+          "en": "“How can you have the heart to make a jest of it?”"
+        },
+        {
+          "zh": "阿德尔海德坐在她的椅子里，无助地看着前方。",
+          "en": "“It would be a bitter jest, if it were one,”he said.“But it was not a jest. I believe in the old household remedies.”"
+        },
+        {
+          "zh": "“你当然会信，”她说，“你还信老书本，以及所有死去的东西。”",
+          "en": "Fru Adelheid sat down in her chair and stared helplessly before her:"
+        },
+        {
+          "zh": "科特没有回应，疲倦地打着哈欠。",
+          "en": "“Of course you do,”she said.“And in old books and in everything that has ceased to exist.”"
+        },
+        {
+          "zh": "“上帝会回到他的宝座上，我呢，会坐到纺车上，然后我们会有幸福的婚姻，从此过上美好的生活。”",
+          "en": "He said nothing, but yawned wearily."
+        },
+        {
+          "zh": "科特双腿交叠，看着他的指甲。",
+          "en": "“And God shall be set on His throne again and I shall sit at the spinning-wheel and we shall enjoy a blessed married life and be happy ever after.”"
+        },
+        {
+          "zh": "“是的，这是我的计划，”他静静说道，“差不多就是那样。你刚刚真挚动人地表述了这个计划。”",
+          "en": "Cordt crossed his legs and looked at his nails:"
+        },
+        {
+          "zh": "“科特，你怎么还有这样的心情？”",
+          "en": "“Yes…that is my programme,”he said quietly.“Something likethat. And you have stated it in your usual affectionate manner.”"
+        },
+        {
+          "zh": "阿德尔海德晃来晃去，她的手放在膝盖上，她的眼睛湿润了。她想再说些什么，但又说不出来，泪水让她哽咽。她无法理解他为什么不帮她。然后她说道：",
+          "en": "“Cordt, how can you have the heart?”"
+        },
+        {
+          "zh": "“科特，我们的关系很糟糕。”",
+          "en": "She swung her body to and fro; her hands lay folded in her lap, her eyes were moist. She wanted to say something, but could not, because the tears prevented her. She could not understand that he did not help her. Then she said:"
+        },
+        {
+          "zh": "科特依旧沉默。阿德尔海德努力让自己镇定，她闭上转来转去的眼睛，说道：",
+          "en": "“Things are going badly with us, Cordt.”"
+        },
+        {
+          "zh": "“我们必须遵循我们所处的这个时代的规律，不是吗，科特？毕竟，我们是现代人，我们俩都是。或许你觉得现代人是疲倦的、空虚的，但我们的感受和想法毕竟与你喜欢的那些人不一样。并且，我们无法改变自己。但像我们这样的人，就是现在，我们可以尽可能地快乐……我们有什么不开心的呢，科特？”",
+          "en": "And, as he was still silent, she pulled herself together with an effort and spoke with closed eyes, constantly rocking to and fro:"
+        },
+        {
+          "zh": "“我不开心。”",
+          "en": "“We must obey the law under which we were born…must we not, Cordt? After all, we are modern people…both of us. Tired, empty people, if you like. But we do think and feel otherwise than people did when…when they were the sort of people whom you like. And we cannot alter ourselves. But we can be as happy as it is possible to be…nowadays, being what we are. Why should we not be happy, Cordt ?”"
+        },
+        {
+          "zh": "“哦，科特！”",
+          "en": "“I am not happy.”"
+        },
+        {
+          "zh": "阿德尔海德双手合十，十指交叉，紧紧握着，她低下头，眼泪滴在手上。然后她泪流满面地转向科特，问道：",
+          "en": "“Oh, Cordt!”"
+        },
+        {
+          "zh": "“那么，我是不是不再漂亮了，科特？”",
+          "en": "She pressed her hands together and wrung them and bent over them so that her tears fell upon them. Then she turned her wet face to him and asked, softly:"
+        },
+        {
+          "zh": "科特站起身来，亲吻了她那雪白的额头。",
+          "en": "“Then am I no longer pretty, Cordt?”"
+        },
+        {
+          "zh": "“你依旧非常漂亮，”他说道，“但这对于我们糟糕的关系已没什么作用了。”",
+          "en": "He stood up and kissed her white forehead:"
+        },
+        {
+          "zh": "科特开始来回踱步。阿德尔海德默默地、狠狠地哭泣着。一会儿后，她说：",
+          "en": "“That you are,”he said.“But that won't help us any longer.”"
+        },
+        {
+          "zh": "“你在逼我离开你，科特。我想趁着还有时间，告诉你这些话，如果我能找到合适的言语。你能坐下来吗，科特？我的头疼得很。”",
+          "en": "He began to walk up and down. Fru Adelheid wept hard and silently. A little later, she said:"
+        },
+        {
+          "zh": "科特坐在椅子里，然后阿德尔海德站起来，往壁炉里添了些木头，继而又坐下，说道：",
+          "en": "“You are driving me away from you, Cordt. I do so want to tell you this, while there is still time, if only I could fnd the right words.Won't you sit down a little, Cordt? My head aches so.”"
+        },
+        {
+          "zh": "“每当我们一起说话的时候，科特，我就很害怕我自己，这不仅仅是因为我有点儿邪恶，总是说一些不是我本意的话。是的，我也总是口是心非。但你那么好，你让我看到我脑子里的想法，这些想法在你没有说出来的时候并不存在。但当你说出来的时候，我会意识到你是对的，并且这正是我所想的。科特，这可真糟糕。”",
+          "en": "He sat down in the chair. Then she rose and put some wood on the fre and sat down again:"
+        },
+        {
+          "zh": "沉默再一次降临。阿德尔海德闭上眼睛，科特不安地在椅子里挪动。",
+          "en": "“I am so afraid of myself when we talk together, Cordt,”she said.“It is not only that I am wicked and say what I do not mean. I do that, too. But you are so good. And you show me thoughts in my mind which are not there before you utter them. But then they come and I think that you are right and that they have been there always. That is so terrible, Cordt.”"
+        },
+        {
+          "zh": "“阿德尔海德，”科特说道，“那晚你告诉我……”",
+          "en": "They sat silent. Fru Adelheid closed her eyes; Cordt moved restlessly in his chair:"
+        },
+        {
+          "zh": "“你不要说那个，你不要说出来。”",
+          "en": "“Adelheid,”he said…“You told me that evening…”"
+        },
+        {
+          "zh": "“你还记得吗，你说……关于那狂野、激情的爱情，你说我们所拥有的不是这样的爱？”",
+          "en": "“You must not say that…you must not.”"
+        },
+        {
+          "zh": "阿德尔海德摇了摇科特的手，然后紧紧握住。",
+          "en": "“Do you remember, you said…about the wild, red love…that it was not the love which you have?”"
+        },
+        {
+          "zh": "“就是这样的，”她说，“我感激你，因为你这么好，还因为你不会生我的气。但是，一开始我并没有意识到我内心的想法，科特。我当时不知道。但你说了那些话，然后使得我说了我所说的。但是就在那一刻，我明白，我说的是真的。这让我感到很难过，我从未那么难过过。但同时我也觉得我似乎比以前更加富有。我不再害怕未来，因为女人在她们还年轻的时候有时会想到那种爱情，科特。而当这一切都已成过去，一切将变得空虚。”",
+          "en": "She shook his hand and pressed it:"
+        },
+        {
+          "zh": "科特面向壁炉，静静地听着。",
+          "en": "“That is just it,”she said.“I am grateful to you because you were so good. And because you did not take it ill. But that was not in me, Cordt. I did not know it. But then you said it…and made me say…what I said. But then, at that very moment, I understood that it was so. And that made me feel so terribly bad…as I did. But then I felt a sort of secret joy…a secret treasure. It seemed to me that I was richer than before. I was no longer afraid of what may come…for women sometimes think of that, Cordt, while they are young, how empty everything will be, when that is past.”"
+        },
+        {
+          "zh": "“我敢肯定，世界上没有一个男人能够理解我刚才说的话。”她说道。",
+          "en": "He listened, with his face turned to the fre."
+        },
+        {
+          "zh": "然后，阿德尔海德平躺在地板上，头靠在壁炉的围栏上，眼睛里充满光芒。",
+          "en": "“I am sure that there is not a man who can understand that,”she said."
+        },
+        {
+          "zh": "“女人年轻的时光太短，”她说，“而且女人总是在担心时光会匆匆流逝。当她突然怀疑：还有比她本以为是最好的爱情更好的。然后，她或许会突然意识到这一切还没有结束，难道你不能理解那时她所经历的悲伤害怕吗？”",
+          "en": "And then she lay down on the floor, with her chin on the fender…and her eyes shone:"
+        },
+        {
+          "zh": "科特大笑，“本以为已经拥有最好的了，结果却发现还有更好的，这实在不是什么愉快的事情。”科特说。",
+          "en": "“A woman is young for so short a time,”she said.“And she is always dreading that it will pass. Can't you understand, when she suddenly suspects that there is something greater than the greatest…and then, when she is sad and afraid…that then it may suddenly dawn upon her that all is not over yet?”"
+        },
+        {
+          "zh": "但阿德尔海德摇摇头，说道：",
+          "en": "Cordt laughed:"
+        },
+        {
+          "zh": "“不是那样的，科特。”",
+          "en": "“It is a poor pleasure to be the greatest when there is something greater still,”he said."
+        },
+        {
+          "zh": "科特向后推了推椅子，站了起来，开始在屋里踱步，沉默又一次笼罩了这间屋子。然后他在她身边坐了下来，“你所说的是真的。但它的确在你的骨子里，我很高兴是我让你看清了它。当我意识到这一点时，我就无法再做别的选择。我无法静静等待另外的男人打开你的心扉，给你那最伟大的爱情。”",
+          "en": "But Fru Adelheid shook her head:"
+        },
+        {
+          "zh": "阿德尔海德脸靠着围栏看着科特，“不，科特。如果是那样的话，我所说的就是错的。”",
+          "en": "“It's not like that, Cordt,”she said."
+        },
+        {
+          "zh": "他摆摆手，不耐烦地摇摇头，“或许不是今天或者明天。但可能会是一年、两年后，或是十年后。如果没有发生，那也只是因为意外。”",
+          "en": "He pushed back his chair and walked up and down many times and it was silent in the room. Then he sat down again beside her and said:"
+        },
+        {
+          "zh": "阿德尔海德向科特靠近，将自己的头放在科特的膝盖上。她抬头看了看科特是否介意自己这样。但科特迷失在自己的思绪中，并没有注意到。",
+          "en": "“What you say is true. But it was in you and I am glad I showed it to you. I could not do differently, when I once saw it. I cannot go and wait until another man knocks at the secret door of your heart and offers you the greatest of all.”"
+        },
+        {
+          "zh": "阿德尔海德突然感到内心平静且满足。她很开心说出了自己想要说的话。她感到似乎这件事情已被远远地移开，甚至消失了，她不能明白为什么科特还要继续谈论它。",
+          "en": "She laid her cheek against the fender and looked at him:"
+        },
+        {
+          "zh": "科特所说的另外一个男人，在阿德尔海德看来如此遥远，毫无可能。她像思考别人的事情一样想着此事，说道：",
+          "en": "“No, Cordt,”she said.“If it is like that, then what I said was not true.”"
+        },
+        {
+          "zh": "“我爱你，科特。如果有一天，有另外一个男人出现了，并且我爱上了他，难道我能控制住吗？”",
+          "en": "He waved his hand and shook his head impatiently:"
+        },
+        {
+          "zh": "科特猛地站起来，靠在他膝盖上的阿德尔海德赶紧抓住椅子的扶手以免摔倒。",
+          "en": "“Not to-day or to-morrow,”he said.“But in a year, or two years, or ten. And, if it does not happen, then it is only an accident.”"
+        },
+        {
+          "zh": "“不，”科特讽刺地说，“你当然控制不住。”",
+          "en": "Then she moved nearer to him and laid her head on his knee. She looked up to see if he minded. But he was far away in his thoughts and did not notice it."
+        },
+        {
+          "zh": "他在屋子里疾速穿行，将自己的话重复了三四遍。阿德尔海德从地板上站起来，坐到了她的椅子里，闭上眼睛。",
+          "en": "She suddenly felt peaceful and contented. She was glad that she had got it said. She felt as if it was removed to a distance…perhaps it was quite gone…she could not understand why he continued to speak of it."
+        },
+        {
+          "zh": "“想到这个借口的人真是个天才，把人生活下去的一大部分力量都驱散了。”",
+          "en": "And what he said about another man seemed so far to her and so impossible. She thought about it as though it concerned somebody else:"
+        },
+        {
+          "zh": "科特一头扎进他的椅子，然后静静地坐了很久。看到科特安静下来，阿德尔海德很欣慰。",
+          "en": "“I love you, Cordt,”she said.“And, if, one day, another man came and I loved him…could I help it?”"
+        },
+        {
+          "zh": "“为什么一个人控制不了他的心？”科特最终说道，“假设我有一个妻子和一个孩子，我的妻子是我自己选择的伴侣。有一天，我遇到另外一个女人，她勾起我的欲望。我与她在舞会上相识，那里有灯光、美酒和音乐，我们并非真实的自己，她与我，我们有着与平常不一样的心情，所做的一切都是为了让我们从日常的烦琐中脱离。但我难道不应该跳出这个游戏，衷心地感谢我所拥有的一切吗？”",
+          "en": "He sprang up so suddenly that she had to seize the arm of the chair lest she should fall:"
+        }
+      ],
+      "zh_paragraphs": [
+        "阿德尔海德伸手放在科特的书上，说道：",
+        "“我能和你谈谈吗？我能告诉你一件事吗？我能跟你说，你现在所做的是愚蠢的行为吗？”",
+        "科特挪开阿德尔海德的手，抬起了头。",
+        "“坐下，阿德尔海德，”他疲倦地说，“坐在那椅子里。”",
+        "阿德尔海德从科特手里夺过书，扔到了地板上，“你病了，科特。你在这间可怕的屋子里得了病。”",
+        "“那你有家庭良方吗？”科特问。",
+        "“你怎么还有心情说笑？”",
+        "“如果是笑话，也是个冷笑话，”他说道，“但这并不是笑话。我相信传统的治疗方法。”",
+        "阿德尔海德坐在她的椅子里，无助地看着前方。",
+        "“你当然会信，”她说，“你还信老书本，以及所有死去的东西。”",
+        "科特没有回应，疲倦地打着哈欠。",
+        "“上帝会回到他的宝座上，我呢，会坐到纺车上，然后我们会有幸福的婚姻，从此过上美好的生活。”",
+        "科特双腿交叠，看着他的指甲。",
+        "“是的，这是我的计划，”他静静说道，“差不多就是那样。你刚刚真挚动人地表述了这个计划。”",
+        "“科特，你怎么还有这样的心情？”",
+        "阿德尔海德晃来晃去，她的手放在膝盖上，她的眼睛湿润了。她想再说些什么，但又说不出来，泪水让她哽咽。她无法理解他为什么不帮她。然后她说道：",
+        "“科特，我们的关系很糟糕。”",
+        "科特依旧沉默。阿德尔海德努力让自己镇定，她闭上转来转去的眼睛，说道：",
+        "“我们必须遵循我们所处的这个时代的规律，不是吗，科特？毕竟，我们是现代人，我们俩都是。或许你觉得现代人是疲倦的、空虚的，但我们的感受和想法毕竟与你喜欢的那些人不一样。并且，我们无法改变自己。但像我们这样的人，就是现在，我们可以尽可能地快乐……我们有什么不开心的呢，科特？”",
+        "“我不开心。”",
+        "“哦，科特！”",
+        "阿德尔海德双手合十，十指交叉，紧紧握着，她低下头，眼泪滴在手上。然后她泪流满面地转向科特，问道：",
+        "“那么，我是不是不再漂亮了，科特？”",
+        "科特站起身来，亲吻了她那雪白的额头。",
+        "“你依旧非常漂亮，”他说道，“但这对于我们糟糕的关系已没什么作用了。”",
+        "科特开始来回踱步。阿德尔海德默默地、狠狠地哭泣着。一会儿后，她说：",
+        "“你在逼我离开你，科特。我想趁着还有时间，告诉你这些话，如果我能找到合适的言语。你能坐下来吗，科特？我的头疼得很。”",
+        "科特坐在椅子里，然后阿德尔海德站起来，往壁炉里添了些木头，继而又坐下，说道：",
+        "“每当我们一起说话的时候，科特，我就很害怕我自己，这不仅仅是因为我有点儿邪恶，总是说一些不是我本意的话。是的，我也总是口是心非。但你那么好，你让我看到我脑子里的想法，这些想法在你没有说出来的时候并不存在。但当你说出来的时候，我会意识到你是对的，并且这正是我所想的。科特，这可真糟糕。”",
+        "沉默再一次降临。阿德尔海德闭上眼睛，科特不安地在椅子里挪动。",
+        "“阿德尔海德，”科特说道，“那晚你告诉我……”",
+        "“你不要说那个，你不要说出来。”",
+        "“你还记得吗，你说……关于那狂野、激情的爱情，你说我们所拥有的不是这样的爱？”",
+        "阿德尔海德摇了摇科特的手，然后紧紧握住。",
+        "“就是这样的，”她说，“我感激你，因为你这么好，还因为你不会生我的气。但是，一开始我并没有意识到我内心的想法，科特。我当时不知道。但你说了那些话，然后使得我说了我所说的。但是就在那一刻，我明白，我说的是真的。这让我感到很难过，我从未那么难过过。但同时我也觉得我似乎比以前更加富有。我不再害怕未来，因为女人在她们还年轻的时候有时会想到那种爱情，科特。而当这一切都已成过去，一切将变得空虚。”",
+        "科特面向壁炉，静静地听着。",
+        "“我敢肯定，世界上没有一个男人能够理解我刚才说的话。”她说道。",
+        "然后，阿德尔海德平躺在地板上，头靠在壁炉的围栏上，眼睛里充满光芒。",
+        "“女人年轻的时光太短，”她说，“而且女人总是在担心时光会匆匆流逝。当她突然怀疑：还有比她本以为是最好的爱情更好的。然后，她或许会突然意识到这一切还没有结束，难道你不能理解那时她所经历的悲伤害怕吗？”",
+        "科特大笑，“本以为已经拥有最好的了，结果却发现还有更好的，这实在不是什么愉快的事情。”科特说。",
+        "但阿德尔海德摇摇头，说道：",
+        "“不是那样的，科特。”",
+        "科特向后推了推椅子，站了起来，开始在屋里踱步，沉默又一次笼罩了这间屋子。然后他在她身边坐了下来，“你所说的是真的。但它的确在你的骨子里，我很高兴是我让你看清了它。当我意识到这一点时，我就无法再做别的选择。我无法静静等待另外的男人打开你的心扉，给你那最伟大的爱情。”",
+        "阿德尔海德脸靠着围栏看着科特，“不，科特。如果是那样的话，我所说的就是错的。”",
+        "他摆摆手，不耐烦地摇摇头，“或许不是今天或者明天。但可能会是一年、两年后，或是十年后。如果没有发生，那也只是因为意外。”",
+        "阿德尔海德向科特靠近，将自己的头放在科特的膝盖上。她抬头看了看科特是否介意自己这样。但科特迷失在自己的思绪中，并没有注意到。",
+        "阿德尔海德突然感到内心平静且满足。她很开心说出了自己想要说的话。她感到似乎这件事情已被远远地移开，甚至消失了，她不能明白为什么科特还要继续谈论它。",
+        "科特所说的另外一个男人，在阿德尔海德看来如此遥远，毫无可能。她像思考别人的事情一样想着此事，说道：",
+        "“我爱你，科特。如果有一天，有另外一个男人出现了，并且我爱上了他，难道我能控制住吗？”",
+        "科特猛地站起来，靠在他膝盖上的阿德尔海德赶紧抓住椅子的扶手以免摔倒。",
+        "“不，”科特讽刺地说，“你当然控制不住。”",
+        "他在屋子里疾速穿行，将自己的话重复了三四遍。阿德尔海德从地板上站起来，坐到了她的椅子里，闭上眼睛。",
+        "“想到这个借口的人真是个天才，把人生活下去的一大部分力量都驱散了。”",
+        "科特一头扎进他的椅子，然后静静地坐了很久。看到科特安静下来，阿德尔海德很欣慰。",
+        "“为什么一个人控制不了他的心？”科特最终说道，“假设我有一个妻子和一个孩子，我的妻子是我自己选择的伴侣。有一天，我遇到另外一个女人，她勾起我的欲望。我与她在舞会上相识，那里有灯光、美酒和音乐，我们并非真实的自己，她与我，我们有着与平常不一样的心情，所做的一切都是为了让我们从日常的烦琐中脱离。但我难道不应该跳出这个游戏，衷心地感谢我所拥有的一切吗？”"
+      ],
+      "en_paragraphs": [
+        "Fru Adelheid laid her hands over Cordt's book:",
+        "“May I talk to you a little? May I tell you something? May I tell you that what you are doing is madness?”",
+        "He moved her hands from his book and looked up:",
+        "“Sit down, Adelheid,”he said wearily.“Sit down in that chair.”",
+        "But she took the book from him and threw it on the foor:",
+        "“You are ill, Cordt. You have become ill up here in this dreadful room.”",
+        "“Have you a household remedy?”he asked.",
+        "“How can you have the heart to make a jest of it?”",
+        "“It would be a bitter jest, if it were one,”he said.“But it was not a jest. I believe in the old household remedies.”",
+        "Fru Adelheid sat down in her chair and stared helplessly before her:",
+        "“Of course you do,”she said.“And in old books and in everything that has ceased to exist.”",
+        "He said nothing, but yawned wearily.",
+        "“And God shall be set on His throne again and I shall sit at the spinning-wheel and we shall enjoy a blessed married life and be happy ever after.”",
+        "Cordt crossed his legs and looked at his nails:",
+        "“Yes…that is my programme,”he said quietly.“Something likethat. And you have stated it in your usual affectionate manner.”",
+        "“Cordt, how can you have the heart?”",
+        "She swung her body to and fro; her hands lay folded in her lap, her eyes were moist. She wanted to say something, but could not, because the tears prevented her. She could not understand that he did not help her. Then she said:",
+        "“Things are going badly with us, Cordt.”",
+        "And, as he was still silent, she pulled herself together with an effort and spoke with closed eyes, constantly rocking to and fro:",
+        "“We must obey the law under which we were born…must we not, Cordt? After all, we are modern people…both of us. Tired, empty people, if you like. But we do think and feel otherwise than people did when…when they were the sort of people whom you like. And we cannot alter ourselves. But we can be as happy as it is possible to be…nowadays, being what we are. Why should we not be happy, Cordt ?”",
+        "“I am not happy.”",
+        "“Oh, Cordt!”",
+        "She pressed her hands together and wrung them and bent over them so that her tears fell upon them. Then she turned her wet face to him and asked, softly:",
+        "“Then am I no longer pretty, Cordt?”",
+        "He stood up and kissed her white forehead:",
+        "“That you are,”he said.“But that won't help us any longer.”",
+        "He began to walk up and down. Fru Adelheid wept hard and silently. A little later, she said:",
+        "“You are driving me away from you, Cordt. I do so want to tell you this, while there is still time, if only I could fnd the right words.Won't you sit down a little, Cordt? My head aches so.”",
+        "He sat down in the chair. Then she rose and put some wood on the fre and sat down again:",
+        "“I am so afraid of myself when we talk together, Cordt,”she said.“It is not only that I am wicked and say what I do not mean. I do that, too. But you are so good. And you show me thoughts in my mind which are not there before you utter them. But then they come and I think that you are right and that they have been there always. That is so terrible, Cordt.”",
+        "They sat silent. Fru Adelheid closed her eyes; Cordt moved restlessly in his chair:",
+        "“Adelheid,”he said…“You told me that evening…”",
+        "“You must not say that…you must not.”",
+        "“Do you remember, you said…about the wild, red love…that it was not the love which you have?”",
+        "She shook his hand and pressed it:",
+        "“That is just it,”she said.“I am grateful to you because you were so good. And because you did not take it ill. But that was not in me, Cordt. I did not know it. But then you said it…and made me say…what I said. But then, at that very moment, I understood that it was so. And that made me feel so terribly bad…as I did. But then I felt a sort of secret joy…a secret treasure. It seemed to me that I was richer than before. I was no longer afraid of what may come…for women sometimes think of that, Cordt, while they are young, how empty everything will be, when that is past.”",
+        "He listened, with his face turned to the fre.",
+        "“I am sure that there is not a man who can understand that,”she said.",
+        "And then she lay down on the floor, with her chin on the fender…and her eyes shone:",
+        "“A woman is young for so short a time,”she said.“And she is always dreading that it will pass. Can't you understand, when she suddenly suspects that there is something greater than the greatest…and then, when she is sad and afraid…that then it may suddenly dawn upon her that all is not over yet?”",
+        "Cordt laughed:",
+        "“It is a poor pleasure to be the greatest when there is something greater still,”he said.",
+        "But Fru Adelheid shook her head:",
+        "“It's not like that, Cordt,”she said.",
+        "He pushed back his chair and walked up and down many times and it was silent in the room. Then he sat down again beside her and said:",
+        "“What you say is true. But it was in you and I am glad I showed it to you. I could not do differently, when I once saw it. I cannot go and wait until another man knocks at the secret door of your heart and offers you the greatest of all.”",
+        "She laid her cheek against the fender and looked at him:",
+        "“No, Cordt,”she said.“If it is like that, then what I said was not true.”",
+        "He waved his hand and shook his head impatiently:",
+        "“Not to-day or to-morrow,”he said.“But in a year, or two years, or ten. And, if it does not happen, then it is only an accident.”",
+        "Then she moved nearer to him and laid her head on his knee. She looked up to see if he minded. But he was far away in his thoughts and did not notice it.",
+        "She suddenly felt peaceful and contented. She was glad that she had got it said. She felt as if it was removed to a distance…perhaps it was quite gone…she could not understand why he continued to speak of it.",
+        "And what he said about another man seemed so far to her and so impossible. She thought about it as though it concerned somebody else:",
+        "“I love you, Cordt,”she said.“And, if, one day, another man came and I loved him…could I help it?”",
+        "He sprang up so suddenly that she had to seize the arm of the chair lest she should fall:"
+      ]
+    },
+    {
+      "chapter_idx": 9,
+      "title_zh": "第八章",
+      "title_en": "Chapter 8",
+      "pairs": [
+        {
+          "zh": "“真希望我们没有结婚，科特。”阿德尔海德说。",
+          "en": "“I could wish we were not married, Cordt,”said Fru Adelheid."
+        },
+        {
+          "zh": "她双臂交叉在胸前，那双深邃的黑色眼睛望着科特。",
+          "en": "She laid her arms across her breast and looked at him with deep, dark eyes:"
+        },
+        {
+          "zh": "“我希望我是你的情人。做情人的话，我们的关系会在黎明时分结束，不会有这些不愉快，也不会有恐惧。而我们享受的快乐会更美好。”",
+          "en": "“I could wish I were your mistress. If it meant that, all would be over and done with in the morning. Then there would be no more of this unpleasantness. And no fear, either. And the joys we have would be all the fairer.”"
+        },
+        {
+          "zh": "科特站在壁炉旁，摆弄着他口袋里的钥匙。",
+          "en": "He stood by the fre and played with the keys in his pocket."
+        },
+        {
+          "zh": "“那样，你会有光滑的额头，明亮的眼睛，因为你会跟我做爱。”",
+          "en": "“Then your forehead would be smooth and your eyes bright, Cordt, for then you would be making love to me.”"
+        },
+        {
+          "zh": "科特抬头望着阿德尔海德，温柔地说：",
+          "en": "He looked up and said gently:"
+        },
+        {
+          "zh": "“难道我跟你不做爱吗，阿德尔海德？”",
+          "en": "“Don't I make love to you, Adelheid?”"
+        },
+        {
+          "zh": "阿德尔海德叹气，没再说什么。科特坐了下来，过了许久，问道：",
+          "en": "She sighed and said nothing. Cordt sat down in his chair and time passed. Then he asked:"
+        },
+        {
+          "zh": "“阿德尔海德，你听到我刚才说的了吗？”",
+          "en": "“Do you hear what I say, Adelheid?”"
+        },
+        {
+          "zh": "“我更希望听到你接下来要说什么。”",
+          "en": "“I am longing to hear what you will say next.”"
+        },
+        {
+          "zh": "“我最近在一本书里看到跟你刚才说的类似的话，”科特说，“我忘记那书叫什么名字。书中作者痛责婚姻，以及它所象征的安全感，它的习俗等等。这样的观点在好多书里不断重复。”",
+          "en": "“I read something similar to what you have been saying in a book lately,”he said.“I forget what the book was called. I was looking into it…just where the author railed against marriage, with its security and its habits and all that. I have read exactly the same thing in a hundred books, I think.”"
+        },
+        {
+          "zh": "“是的，那些作者总是唱老调，”阿德尔海德回答道，“这观点当然并不讨好，但我敢说，它有它合理的地方。”",
+          "en": "“Yes…they all sing the same song,”she replied.“It is notparticularly entertaining. But it is true enough, I daresay.”"
+        },
+        {
+          "zh": "科特轻轻地拍了拍双手说：“如今的诗人想象力贫乏得可怜，这真奇怪。就好像世界上就那么几个女人，他们还跟这些女人结了婚，然后又从她们身边跑开了。我很惊讶，歌颂传统这件事从来没在他们脑子里出现过。”",
+          "en": "Cordt struck his hands together lightly:"
+        },
+        {
+          "zh": "科特向前拉了拉他的椅子，双手抱头，看着壁炉说：",
+          "en": "“It is curious how little imagination the poets have nowadays,”he said.“One would think there were only half a dozen women, whom they have all kissed and married and run away from. I wonder that it never occurs to one of them to glorify custom.”"
+        },
+        {
+          "zh": "“如果我是个诗人，我会歌颂赞美神圣的传统。”",
+          "en": "Cordt pulled his chair forward and sat with his head in his hands and looked into the fre:"
+        },
+        {
+          "zh": "“你会吗，科特？”",
+          "en": "“If I were a poet, I would sing a song in honour of sacred custom,”he said."
+        },
+        {
+          "zh": "“是，是的，我会。”",
+          "en": "“Would you, Cordt?”"
+        },
+        {
+          "zh": "此刻，科特背靠在椅子上，听着烟囱里大风的呜呜声，说：",
+          "en": "“Yes, yes…that I would.”"
+        },
+        {
+          "zh": "“你看，阿德尔海德，两个人被这世界上最强大的力量驱使而拥抱彼此。白昼与黑夜，时间与地点对于他们而言都已不存在。整个大地都充满紫罗兰的芬芳。他们的快乐是一种恐惧，这恐惧又充满了狂喜的欢乐。之后，一个小婴儿会躺在女人的膝盖上，她眼里的光芒更加深邃。时间流逝，大地上的紫罗兰越来越少。她承受分娩之痛给予孩子生命，这种痛损耗了她的容颜。孩子吸干了她的乳汁，她的眼睛由于经常熬夜而干涩。路过的陌生人只会看到一个青春已逝的女人。但他，那个被女人年轻时的眼睛迷倒、亲吻过女人坚挺的乳房的男人，他眼里的女人不是那样的。他早已习惯了女人的存在。她平息了他年轻的欲望，取而代之，她给了他平静的快乐。”",
+          "en": "He laid his head back and listened to the gale whistling in the chimney:"
+        },
+        {
+          "zh": "科特沉默了一会儿。然后，他转向阿德尔海德，接着说：",
+          "en": "“Now just look, Adelheid, at two people thrown into each other's arms by the strongest power on earth. For them there exists neither day nor night, neither time nor place. The whole earth is fragrant with violets. Their joy is terror and their terror is full of exultant gladness. Then a child lies in her lap and the light in her eyes is deeper than before. And then the years go by…there are fewer violets on the earth as the years go by, Adelheid. She bears her children in pain. And the pain sears her cheek. The children have sucked her breast dry; her eyes are weary with the night-watches. The stranger who passes the house sees only the faded woman. But he who drank intoxication from her young eyes and kissed the strength of her bosom…he does not see it. He has grown accustomed to that woman. She has quenched the longing of his youth and given him peaceful happiness instead.”"
+        },
+        {
+          "zh": "“他再不会像过去那样渴望那些激情约会的时刻了，而会寻找她身边那个他早已习惯的睡椅。习惯已将两人捆成了一个家庭。这难道不美好吗，阿德尔海德？”",
+          "en": "He was silent for a while. Then he turned his face towards her:"
+        },
+        {
+          "zh": "“是的，很美好，正如你说的那样。但那不是青春。”",
+          "en": "“He does not live in his frst eager longing for the trysting-hour, but confdently seeks his accustomed couch by her side. Custom has gently bound the two people into one family. Is that not beautiful, Adelheid? And good?”"
+        },
+        {
+          "zh": "“那什么是青春，阿德尔海德？”",
+          "en": "“Yes,”she said.“It is beautiful, as you tell it. But it is not youth.”"
+        },
+        {
+          "zh": "“青春是不安稳。”",
+          "en": "“Then what is youth, Adelheid?”"
+        },
+        {
+          "zh": "“那人们不应该在年老之前结婚，因为婚姻就是安稳。深沉的，有力的，快乐的……带来安稳。”",
+          "en": "“Youth is not rest.”"
+        },
+        {
+          "zh": "“确实不应该，”阿德尔海德回答，“这也正是为什么我希望我是你的情人。”",
+          "en": "“Then one should not marry before one is old,”said Cordt.“For marriage is rest. Deep, powerful, happy…generating rest.”"
+        },
+        {
+          "zh": "阿德尔海德说这些话的时候看着科特，科特也看着她。",
+          "en": "“No more one should,”replied Fru Adelheid.“And that is why I could wish I were your mistress.”"
+        },
+        {
+          "zh": "然后科特站起来，手放在阿德尔海德椅子的后背上，俯下身对她说：",
+          "en": "She looked at him, as she said this, and he at her."
+        },
+        {
+          "zh": "“我们之间已经变得太陌生了！”",
+          "en": "Then he stood up and laid his hand on the back of her chair and bent close down to her:"
+        },
+        {
+          "zh": "阿德尔海德伤心地点点头，科特穿过屋子，站在壁炉旁，“我从各个角度说明我的想法，都是徒劳。我祖先搭建的这间屋子毫无益处，他的后代在这里，一代又一代的见证，没有任何意义。”",
+          "en": "“How far estranged from each other we have become!”he said."
+        },
+        {
+          "zh": "一阵疾风吹来，将阳台门吹开。",
+          "en": "And Fru Adelheid nodded sadly and Cordt crossed the room and stood by the fre again:"
+        },
+        {
+          "zh": "阿德尔海德打了个寒战，看向阳台，科特走了过去，关上了阳台门。之后，他站在天球仪旁，按下了按键，“我经常想起那个把这玩具放在这里的可怜人。他的社交圈无法满足他，于是他失去了理智，将自己的精力全部放在摆弄这些星星上。对于我们现代人来讲，正好是相反的，我们发疯是因为社交圈太大了。我们把这些星星留给孩子们玩了。我们去摆弄更大的玩具。当然，要是有兴趣，我们可以与上帝较量一下……如果我们还没玩腻那玩意儿的话！我们不敢说爱，我们嘲笑婚姻。我们蔑视勇气，不相信诚实，对于道德，我们每个人都有自己的一套说辞。”",
+          "en": "“In vain I pitch my call in every key,”he said.“It has availed me nothing that my ancestor built this room…his heirs have borne witness here, generation after generation, to no purpose.”"
+        },
+        {
+          "zh": "阿德尔海德漫不经心地听着，如同人们听音乐那般，并不介意是否听清楚了每个音符。",
+          "en": "A gust of wind came and blew the balcony-door open."
+        },
+        {
+          "zh": "“然后，碰巧我们渴望在我们生活中有一个固定的点。只是那么一个点，无法被批驳被讨论，无法成为过去。”",
+          "en": "Fru Adelheid shuddered and looked that way, while Cordt went and closed it. Then he remained standing by the celestial globe and pressed the spring:"
+        },
+        {
+          "zh": "科特坐了下来，在他的椅子里挪来挪去，无法安定。",
+          "en": "“I so often think of the poor man who placed this toy up here,”he said.“He was a man who could not be content with the circlein which he moved. So he lost his reason and devoted himself to playing with the stars…For us modern people it is different…the other way round. We go mad because the circle in which we move is too large. We leave the stars to the babies. We play ball with bigger things. We try a fall with God Himself, if the fancy takes us…provided that we have not outgrown that plaything too! We dare not speak of love and we smile at marriage. We despise courage and do not believe in honesty and each of us has his own opinion about virtue.”"
+        },
+        {
+          "zh": "“如果我能在这屋里放置任何东西的话，”科特说，“我打算从远方的乡下挪一座小房子放在这里。这幢小房子有一个门，两个窗户。夜晚，烟囱里炊烟袅袅。房子要尽可能地小，但那是为了显示屋内无法容纳任何疑虑。丈夫和妻子会一起进进出出这个房子，直到他们生命的最后一天。”",
+          "en": "She heard what he said even as people listen to music when it does not so very much matter if they catch every note."
+        },
+        {
+          "zh": "现在，阿德尔海德终于听清了科特的话，她望着科特。",
+          "en": "“Then it happens that we long for a fxed point in our lives…just one point. Something that cannot be pulled to pieces and discussed. And something that is not past.”"
+        },
+        {
+          "zh": "“那才是我应该有的婚姻，阿德尔海德。如果我有任何才能，如果我得为了生活而工作，我敢说我对婚姻的期待会有所不同。我跟其他男人没什么两样，既没有更加强壮，也没有更加勇敢。我不了解上帝，对人类也没有过多的信仰。”",
+          "en": "Cordt sat and moved about in his chair and could not settle down:"
+        },
+        {
+          "zh": "科特降低了自己的音量，说话的时候并没有看着阿德尔海德。但阿德尔海德知道，科特希望听到她说点儿什么，然而她的心在哭泣，因为她没有任何能对科特说的话。",
+          "en": "“If I were to put anything in this room,”he said,“it would be a little tiny house…from far away in the country. There would be only one door and two windows and it would be evening and the smoke would rise up gently from the chimney. The house would have to be as small as could be; but that would show that there was no room for doubt inside it. Husband and wife would go in and out of the door to the end of their days.”"
+        },
+        {
+          "zh": "“我的固定点。”科特说。",
+          "en": "Now she heard what he said and looked at him."
+        },
+        {
+          "zh": "之后，他沉默了一会儿。但不久，科特就站了起来，手臂搭在阿德尔海德的椅子上，说道：",
+          "en": "“That is what my marriage ought to be, Adelheid. If I had had any talent, I daresay it would have been different. Or if I had to work for my bread…And I am no different from other men of today…no stronger, no braver. I know nothing about God and I have noexcessive belief in men.”"
+        },
+        {
+          "zh": "“我曾经在家里经常看到这样的场景。父亲和母亲非常和蔼，非常坚强。他们现在就在我眼前，就像以前那样在晚饭后相互亲吻对方，不管周围还有多少客人在场。他们会互相亲吻对方问候早安和晚安，直到他们死去。当我父亲和他的哥哥在大街上遇到，他们总是亲吻对方。人们总是大笑。这曾是多么美好的习惯。”",
+          "en": "He had lowered his voice and spoke without looking at her. But she understood that he was listening for a word from her and her heart wept because she had nothing to say to him."
+        },
+        {
+          "zh": "当科特说话的时候，阿德尔海德试图打断他。",
+          "en": "“My fxed point,”he said."
+        },
+        {
+          "zh": "“我对家人的感情一直很强烈，”科特说道，“直到现在也是这样。不过，我也曾有过一位情人。”",
+          "en": "Then he was silent for a little. But, soon after, he rose and stood with his arm on the back of her chair and spoke again:"
+        },
+        {
+          "zh": "科特停了下来。阿德尔海德坐起来看着他。她的眼睛闪烁着光芒。",
+          "en": "“There was also something in what I used to see at home. Father and mother were so kind…and so strong. I see them before me now, as they used to kiss each other after dinner, however numerous the company might be. And they kissed each other good-morning and good-night until they died. And when father and his brother met in the street, they always kissed…people used to laugh…and it was such a pretty habit.”"
+        },
+        {
+          "zh": "“或者只是一种肉体关系，如果你喜欢这样归类的话。”",
+          "en": "While he spoke, she sought for an opportunity to interrupt him."
+        },
+        {
+          "zh": "“你从未告诉过我这些！”阿德尔海德说。",
+          "en": "“My family-feeling has always been too strong,”he said.“Until now. And yet…I once had a sweetheart…”"
+        },
+        {
+          "zh": "科特抬头看着阿德尔海德，而阿德尔海德垂下了眼睑。",
+          "en": "He stopped. Fru Adelheid sat up and looked at him. Her eyes shone."
+        },
+        {
+          "zh": "“没什么可说的啊。”科特说。",
+          "en": "“Or a connection, if you like…”"
+        },
+        {
+          "zh": "然后，科特没再说什么，他向窗户那边走去。",
+          "en": "“You never told me about that!”she said."
+        },
+        {
+          "zh": "阿德尔海德又一次在这巨大的古老的椅子里感到渺小而局促。",
+          "en": "Cordt raised his head and looked at her and she lowered her eyes."
+        },
+        {
+          "zh": "",
+          "en": "“There is nothing to tell,”he said."
+        },
+        {
+          "zh": "",
+          "en": "Then he said no more, but went to the window and stood there."
+        },
+        {
+          "zh": "",
+          "en": "And Fru Adelheid again felt small and ill at ease in the big old chair."
+        }
+      ],
+      "zh_paragraphs": [
+        "“真希望我们没有结婚，科特。”阿德尔海德说。",
+        "她双臂交叉在胸前，那双深邃的黑色眼睛望着科特。",
+        "“我希望我是你的情人。做情人的话，我们的关系会在黎明时分结束，不会有这些不愉快，也不会有恐惧。而我们享受的快乐会更美好。”",
+        "科特站在壁炉旁，摆弄着他口袋里的钥匙。",
+        "“那样，你会有光滑的额头，明亮的眼睛，因为你会跟我做爱。”",
+        "科特抬头望着阿德尔海德，温柔地说：",
+        "“难道我跟你不做爱吗，阿德尔海德？”",
+        "阿德尔海德叹气，没再说什么。科特坐了下来，过了许久，问道：",
+        "“阿德尔海德，你听到我刚才说的了吗？”",
+        "“我更希望听到你接下来要说什么。”",
+        "“我最近在一本书里看到跟你刚才说的类似的话，”科特说，“我忘记那书叫什么名字。书中作者痛责婚姻，以及它所象征的安全感，它的习俗等等。这样的观点在好多书里不断重复。”",
+        "“是的，那些作者总是唱老调，”阿德尔海德回答道，“这观点当然并不讨好，但我敢说，它有它合理的地方。”",
+        "科特轻轻地拍了拍双手说：“如今的诗人想象力贫乏得可怜，这真奇怪。就好像世界上就那么几个女人，他们还跟这些女人结了婚，然后又从她们身边跑开了。我很惊讶，歌颂传统这件事从来没在他们脑子里出现过。”",
+        "科特向前拉了拉他的椅子，双手抱头，看着壁炉说：",
+        "“如果我是个诗人，我会歌颂赞美神圣的传统。”",
+        "“你会吗，科特？”",
+        "“是，是的，我会。”",
+        "此刻，科特背靠在椅子上，听着烟囱里大风的呜呜声，说：",
+        "“你看，阿德尔海德，两个人被这世界上最强大的力量驱使而拥抱彼此。白昼与黑夜，时间与地点对于他们而言都已不存在。整个大地都充满紫罗兰的芬芳。他们的快乐是一种恐惧，这恐惧又充满了狂喜的欢乐。之后，一个小婴儿会躺在女人的膝盖上，她眼里的光芒更加深邃。时间流逝，大地上的紫罗兰越来越少。她承受分娩之痛给予孩子生命，这种痛损耗了她的容颜。孩子吸干了她的乳汁，她的眼睛由于经常熬夜而干涩。路过的陌生人只会看到一个青春已逝的女人。但他，那个被女人年轻时的眼睛迷倒、亲吻过女人坚挺的乳房的男人，他眼里的女人不是那样的。他早已习惯了女人的存在。她平息了他年轻的欲望，取而代之，她给了他平静的快乐。”",
+        "科特沉默了一会儿。然后，他转向阿德尔海德，接着说：",
+        "“他再不会像过去那样渴望那些激情约会的时刻了，而会寻找她身边那个他早已习惯的睡椅。习惯已将两人捆成了一个家庭。这难道不美好吗，阿德尔海德？”",
+        "“是的，很美好，正如你说的那样。但那不是青春。”",
+        "“那什么是青春，阿德尔海德？”",
+        "“青春是不安稳。”",
+        "“那人们不应该在年老之前结婚，因为婚姻就是安稳。深沉的，有力的，快乐的……带来安稳。”",
+        "“确实不应该，”阿德尔海德回答，“这也正是为什么我希望我是你的情人。”",
+        "阿德尔海德说这些话的时候看着科特，科特也看着她。",
+        "然后科特站起来，手放在阿德尔海德椅子的后背上，俯下身对她说：",
+        "“我们之间已经变得太陌生了！”",
+        "阿德尔海德伤心地点点头，科特穿过屋子，站在壁炉旁，“我从各个角度说明我的想法，都是徒劳。我祖先搭建的这间屋子毫无益处，他的后代在这里，一代又一代的见证，没有任何意义。”",
+        "一阵疾风吹来，将阳台门吹开。",
+        "阿德尔海德打了个寒战，看向阳台，科特走了过去，关上了阳台门。之后，他站在天球仪旁，按下了按键，“我经常想起那个把这玩具放在这里的可怜人。他的社交圈无法满足他，于是他失去了理智，将自己的精力全部放在摆弄这些星星上。对于我们现代人来讲，正好是相反的，我们发疯是因为社交圈太大了。我们把这些星星留给孩子们玩了。我们去摆弄更大的玩具。当然，要是有兴趣，我们可以与上帝较量一下……如果我们还没玩腻那玩意儿的话！我们不敢说爱，我们嘲笑婚姻。我们蔑视勇气，不相信诚实，对于道德，我们每个人都有自己的一套说辞。”",
+        "阿德尔海德漫不经心地听着，如同人们听音乐那般，并不介意是否听清楚了每个音符。",
+        "“然后，碰巧我们渴望在我们生活中有一个固定的点。只是那么一个点，无法被批驳被讨论，无法成为过去。”",
+        "科特坐了下来，在他的椅子里挪来挪去，无法安定。",
+        "“如果我能在这屋里放置任何东西的话，”科特说，“我打算从远方的乡下挪一座小房子放在这里。这幢小房子有一个门，两个窗户。夜晚，烟囱里炊烟袅袅。房子要尽可能地小，但那是为了显示屋内无法容纳任何疑虑。丈夫和妻子会一起进进出出这个房子，直到他们生命的最后一天。”",
+        "现在，阿德尔海德终于听清了科特的话，她望着科特。",
+        "“那才是我应该有的婚姻，阿德尔海德。如果我有任何才能，如果我得为了生活而工作，我敢说我对婚姻的期待会有所不同。我跟其他男人没什么两样，既没有更加强壮，也没有更加勇敢。我不了解上帝，对人类也没有过多的信仰。”",
+        "科特降低了自己的音量，说话的时候并没有看着阿德尔海德。但阿德尔海德知道，科特希望听到她说点儿什么，然而她的心在哭泣，因为她没有任何能对科特说的话。",
+        "“我的固定点。”科特说。",
+        "之后，他沉默了一会儿。但不久，科特就站了起来，手臂搭在阿德尔海德的椅子上，说道：",
+        "“我曾经在家里经常看到这样的场景。父亲和母亲非常和蔼，非常坚强。他们现在就在我眼前，就像以前那样在晚饭后相互亲吻对方，不管周围还有多少客人在场。他们会互相亲吻对方问候早安和晚安，直到他们死去。当我父亲和他的哥哥在大街上遇到，他们总是亲吻对方。人们总是大笑。这曾是多么美好的习惯。”",
+        "当科特说话的时候，阿德尔海德试图打断他。",
+        "“我对家人的感情一直很强烈，”科特说道，“直到现在也是这样。不过，我也曾有过一位情人。”",
+        "科特停了下来。阿德尔海德坐起来看着他。她的眼睛闪烁着光芒。",
+        "“或者只是一种肉体关系，如果你喜欢这样归类的话。”",
+        "“你从未告诉过我这些！”阿德尔海德说。",
+        "科特抬头看着阿德尔海德，而阿德尔海德垂下了眼睑。",
+        "“没什么可说的啊。”科特说。",
+        "然后，科特没再说什么，他向窗户那边走去。",
+        "阿德尔海德又一次在这巨大的古老的椅子里感到渺小而局促。"
+      ],
+      "en_paragraphs": [
+        "“I could wish we were not married, Cordt,”said Fru Adelheid.",
+        "She laid her arms across her breast and looked at him with deep, dark eyes:",
+        "“I could wish I were your mistress. If it meant that, all would be over and done with in the morning. Then there would be no more of this unpleasantness. And no fear, either. And the joys we have would be all the fairer.”",
+        "He stood by the fre and played with the keys in his pocket.",
+        "“Then your forehead would be smooth and your eyes bright, Cordt, for then you would be making love to me.”",
+        "He looked up and said gently:",
+        "“Don't I make love to you, Adelheid?”",
+        "She sighed and said nothing. Cordt sat down in his chair and time passed. Then he asked:",
+        "“Do you hear what I say, Adelheid?”",
+        "“I am longing to hear what you will say next.”",
+        "“I read something similar to what you have been saying in a book lately,”he said.“I forget what the book was called. I was looking into it…just where the author railed against marriage, with its security and its habits and all that. I have read exactly the same thing in a hundred books, I think.”",
+        "“Yes…they all sing the same song,”she replied.“It is notparticularly entertaining. But it is true enough, I daresay.”",
+        "Cordt struck his hands together lightly:",
+        "“It is curious how little imagination the poets have nowadays,”he said.“One would think there were only half a dozen women, whom they have all kissed and married and run away from. I wonder that it never occurs to one of them to glorify custom.”",
+        "Cordt pulled his chair forward and sat with his head in his hands and looked into the fre:",
+        "“If I were a poet, I would sing a song in honour of sacred custom,”he said.",
+        "“Would you, Cordt?”",
+        "“Yes, yes…that I would.”",
+        "He laid his head back and listened to the gale whistling in the chimney:",
+        "“Now just look, Adelheid, at two people thrown into each other's arms by the strongest power on earth. For them there exists neither day nor night, neither time nor place. The whole earth is fragrant with violets. Their joy is terror and their terror is full of exultant gladness. Then a child lies in her lap and the light in her eyes is deeper than before. And then the years go by…there are fewer violets on the earth as the years go by, Adelheid. She bears her children in pain. And the pain sears her cheek. The children have sucked her breast dry; her eyes are weary with the night-watches. The stranger who passes the house sees only the faded woman. But he who drank intoxication from her young eyes and kissed the strength of her bosom…he does not see it. He has grown accustomed to that woman. She has quenched the longing of his youth and given him peaceful happiness instead.”",
+        "He was silent for a while. Then he turned his face towards her:",
+        "“He does not live in his frst eager longing for the trysting-hour, but confdently seeks his accustomed couch by her side. Custom has gently bound the two people into one family. Is that not beautiful, Adelheid? And good?”",
+        "“Yes,”she said.“It is beautiful, as you tell it. But it is not youth.”",
+        "“Then what is youth, Adelheid?”",
+        "“Youth is not rest.”",
+        "“Then one should not marry before one is old,”said Cordt.“For marriage is rest. Deep, powerful, happy…generating rest.”",
+        "“No more one should,”replied Fru Adelheid.“And that is why I could wish I were your mistress.”",
+        "She looked at him, as she said this, and he at her.",
+        "Then he stood up and laid his hand on the back of her chair and bent close down to her:",
+        "“How far estranged from each other we have become!”he said.",
+        "And Fru Adelheid nodded sadly and Cordt crossed the room and stood by the fre again:",
+        "“In vain I pitch my call in every key,”he said.“It has availed me nothing that my ancestor built this room…his heirs have borne witness here, generation after generation, to no purpose.”",
+        "A gust of wind came and blew the balcony-door open.",
+        "Fru Adelheid shuddered and looked that way, while Cordt went and closed it. Then he remained standing by the celestial globe and pressed the spring:",
+        "“I so often think of the poor man who placed this toy up here,”he said.“He was a man who could not be content with the circlein which he moved. So he lost his reason and devoted himself to playing with the stars…For us modern people it is different…the other way round. We go mad because the circle in which we move is too large. We leave the stars to the babies. We play ball with bigger things. We try a fall with God Himself, if the fancy takes us…provided that we have not outgrown that plaything too! We dare not speak of love and we smile at marriage. We despise courage and do not believe in honesty and each of us has his own opinion about virtue.”",
+        "She heard what he said even as people listen to music when it does not so very much matter if they catch every note.",
+        "“Then it happens that we long for a fxed point in our lives…just one point. Something that cannot be pulled to pieces and discussed. And something that is not past.”",
+        "Cordt sat and moved about in his chair and could not settle down:",
+        "“If I were to put anything in this room,”he said,“it would be a little tiny house…from far away in the country. There would be only one door and two windows and it would be evening and the smoke would rise up gently from the chimney. The house would have to be as small as could be; but that would show that there was no room for doubt inside it. Husband and wife would go in and out of the door to the end of their days.”",
+        "Now she heard what he said and looked at him.",
+        "“That is what my marriage ought to be, Adelheid. If I had had any talent, I daresay it would have been different. Or if I had to work for my bread…And I am no different from other men of today…no stronger, no braver. I know nothing about God and I have noexcessive belief in men.”",
+        "He had lowered his voice and spoke without looking at her. But she understood that he was listening for a word from her and her heart wept because she had nothing to say to him.",
+        "“My fxed point,”he said.",
+        "Then he was silent for a little. But, soon after, he rose and stood with his arm on the back of her chair and spoke again:",
+        "“There was also something in what I used to see at home. Father and mother were so kind…and so strong. I see them before me now, as they used to kiss each other after dinner, however numerous the company might be. And they kissed each other good-morning and good-night until they died. And when father and his brother met in the street, they always kissed…people used to laugh…and it was such a pretty habit.”",
+        "While he spoke, she sought for an opportunity to interrupt him.",
+        "“My family-feeling has always been too strong,”he said.“Until now. And yet…I once had a sweetheart…”",
+        "He stopped. Fru Adelheid sat up and looked at him. Her eyes shone.",
+        "“Or a connection, if you like…”",
+        "“You never told me about that!”she said.",
+        "Cordt raised his head and looked at her and she lowered her eyes.",
+        "“There is nothing to tell,”he said.",
+        "Then he said no more, but went to the window and stood there.",
+        "And Fru Adelheid again felt small and ill at ease in the big old chair."
+      ]
+    },
+    {
+      "chapter_idx": 10,
+      "title_zh": "第九章",
+      "title_en": "Chapter 9",
+      "pairs": [
+        {
+          "zh": "科特站在门槛处，等待。但随后他又关上屋门，走向壁炉那里。",
+          "en": "Cordt stood on the threshold and waited, but then closed the door and went to the fre."
+        },
+        {
+          "zh": "科特穿着正装，疲惫而脸色苍白，但他的眼睛因为喝过酒显得明亮。在壁炉旁坐了一会儿后，科特觉得燥热无比，于是他把椅子挪到了阳台门那儿，坐在那里摆弄那些红色的花朵。",
+          "en": "He was in dress-clothes and tired and pale and his eyes were bright with wine. When he had been sitting for a little while, it grew too warm for him and he drew his chair to the balcony-door. There he sat and let his hands play with the red fowers."
+        },
+        {
+          "zh": "当阿德尔海德走进来时，并没有看到科特。",
+          "en": "Fru Adelheid did not see him when she entered."
+        },
+        {
+          "zh": "她缓缓移动到了屋子正中央，看到科特并没有在壁炉旁，感到十分惊奇，但不久就忘记了这一点，沉浸在夜晚消遣的欢乐和兴奋中，满脑子都是那些机灵、讨巧的话语，灯光在她的眼睛里闪闪发光。",
+          "en": "She sat down to the spinet and laid her forehead against the keys. Something was singing inside her; her foot softly beat the carpet."
+        },
+        {
+          "zh": "阿德尔海德坐到钢琴前，前额抵在键盘上。她内心正在欢唱，她的一只脚随之轻轻地在地板上打起拍子。",
+          "en": "Then she sought among the music and sang:"
+        },
+        {
+          "zh": "然后，阿德尔海德找了个小调，唱了起来：",
+          "en": "Lenore, my heart is wrung."
+        },
+        {
+          "zh": "丽诺尔，我心如刀绞。",
+          "en": "Thine is so dauntless, thine is so young."
+        },
+        {
+          "zh": "你如此大胆年轻。",
+          "en": "Tell me, Lenore, the truth confessing"
+        },
+        {
+          "zh": "告诉我，丽诺尔，让事实坦白；",
+          "en": "(Which never were mine by guessing):"
+        },
+        {
+          "zh": "（我从来都猜不到）：",
+          "en": "Whence do thy soul's fresh fountains pour?"
+        },
+        {
+          "zh": "你灵魂的泉水何时喷涌？",
+          "en": "Where the mountains dip or the valleys soar?"
+        },
+        {
+          "zh": "大山在哪里下沉，溪谷在哪里高耸？",
+          "en": "Tell me, the truth confessing;"
+        },
+        {
+          "zh": "告诉我，让事实坦白；",
+          "en": "Open to me youth's door."
+        },
+        {
+          "zh": "向我打开你年轻的门。",
+          "en": "Lenore, my heart is sad."
+        },
+        {
+          "zh": "丽诺尔，我心感悲伤。",
+          "en": "Thine is so constant, thine is so glad."
+        },
+        {
+          "zh": "你如此开心如此坚定。",
+          "en": "Teach me thine equable gait to borrow;"
+        },
+        {
+          "zh": "教给我你那平静的步态；",
+          "en": "Teach me laughter and sorrow."
+        },
+        {
+          "zh": "教给我欢笑和伤悲。",
+          "en": "My heart is a desert, sterile and bare;"
+        },
+        {
+          "zh": "我的心是一片沙漠，荒凉贫瘠；",
+          "en": "My heart is thine: do thou whisper there"
+        },
+        {
+          "zh": "我的心属于你，你在那里低语。",
+          "en": "Of a fount that shall flood to-morrow,"
+        },
+        {
+          "zh": "一个明天将要喷涌的泉水，",
+          "en": "Of a sun that shall gild God's air."
+        },
+        {
+          "zh": "一轮将要镀上上帝光辉的太阳。",
+          "en": "She put one hand on the music-sheet and played with the other and hummed the tune again."
+        },
+        {
+          "zh": "阿德尔海德一只手放在一份乐谱上，另外一只手弹着钢琴，又哼了一遍。",
+          "en": "Then Cordt clapped his hands in applause. She started and her hand fell heavily on the key-board:"
+        },
+        {
+          "zh": "此时，科特赞赏地鼓起掌来。阿德尔海德吓了一跳，手重重地落在键盘上。",
+          "en": "“How you frightened me, Cordt!”"
+        },
+        {
+          "zh": "“吓死我了，科特！”",
+          "en": "He came and stood beside the spinet. Fru Adelheid looked at his face and sighed. Then she stood up, put the music away and went and sat in a chair by the freplace:"
+        },
+        {
+          "zh": "科特走了过来，站在钢琴旁。阿德尔海德看着他的脸，叹了口气。然后她站起来，不再弹奏钢琴，坐到了壁炉旁的椅子里，“科特，你不到这边来吗？”",
+          "en": "“Won't you come here, Cordt?”"
+        },
+        {
+          "zh": "科特在屋里不停地走来走去。",
+          "en": "Cordt walked to and fro again and up and down."
+        },
+        {
+          "zh": "“在这里坐一会儿。”阿德尔海德说。",
+          "en": "“Sit down here for a little,”she said."
+        },
+        {
+          "zh": "“为什么我要坐下来？”科特问，“你并不在这里，你知道的。”",
+          "en": "“Why should I?”he asked.“You are not here, you know.”"
+        },
+        {
+          "zh": "阿德尔海德望着科特那沉静的眼睛。",
+          "en": "She looked up and met his calm eyes."
+        },
+        {
+          "zh": "“你还在楼下客厅里，在我们那群客人中间。难道你没有意识到吗，阿德尔海德？走出大门的那些马车都是空的。因为，每当有客人来跟你说再见时，你都会要求他们再待一会儿。”",
+          "en": "“You are still down below, among the crowd of our guests. Don't you know that, Adelheid? They are all empty carriages thatdrove out at the gate. For, as each one came to shake hands and say good-bye, you entreated him to stay a little longer.”"
+        },
+        {
+          "zh": "阿德尔海德叹了口气，双手交握放在膝盖上。科特站在壁炉旁，想要看到阿德尔海德的脸。",
+          "en": "Fru Adelheid sighed and crossed her hands in her lap. He stood up by the freplace so that he could see her face."
+        },
+        {
+          "zh": "“当你进来时，我就坐在那儿，在那些花的中间，我都看见了。你进来的时候带着微光和沙沙声，伴随你的是那一大群客人……你是他们中最漂亮的。你旁边走着马顿斯，灵活帅气。后面远远地跟着的是他的妻子……那个眼神总是很疲惫，笑容充满苦涩的女人。她都没看到她的丈夫在向谁献殷勤。”",
+          "en": "“I was sitting over there among the fowers, when you came in, and I saw it all. You entered with a gleam and a rustle, accompanied by the whole throng…you were the fairest of them all. By your side went Martens, supple and handsome. A long way after came his wife…the woman who wears those tired eyes and that painful smile. She did not even look to see to whom he was offering his homage.”"
+        },
+        {
+          "zh": "她皱了皱眉头，生气地看着科特。",
+          "en": "She puckered her forehead and looked at him angrily."
+        },
+        {
+          "zh": "“然后，马顿斯恳求你再唱一遍这首歌，客人们全都簇拥着你，跟他一样哀求你。你穿过屋子，步子缓慢而自信。你总是这样走路，阿德尔海德，好像一个无法被阻止的人。你白色的裙摆在你身后拖行，屋子里全都安静下来。”",
+          "en": "“Then he begged you to sing the song once more and they crowded round you and added their entreaties to his. You crossed the foor…with your slow, sure gait…You always walk in the same way, Adelheid…like one who is not to be stopped. Your white dress trailed behind you; there was silence in the room.”"
+        },
+        {
+          "zh": "科特停顿了一会儿。阿德尔海德将头靠回椅子里，闭上了眼睛。",
+          "en": "Cordt ceased for a moment. Fru Adelheid laid her head back in the chair and closed her eyes."
+        },
+        {
+          "zh": "“然后你唱了他要求你唱的歌，就是那首几分钟前你在老钢琴上边弹边唱的歌。是的，你听到我鼓掌了，阿德尔海德。马顿斯站在你身旁，看着你，无比恭敬开心。你望向他的眼睛，在那里反射出你是多么的魅力无敌。”",
+          "en": "“Then you sang…his song…the one you were singing a minute ago at the old spinet…Yes, you heard me applauding, Adelheid. He stood beside you and looked at you…deferentially, happily. And you looked at him to read in his eyes how charming you were.”"
+        },
+        {
+          "zh": "“你把这一切说得真邪恶！”阿德尔海德说。",
+          "en": "“How wicked you make it all seem!”she said."
+        },
+        {
+          "zh": "科特向她弯下腰说：",
+          "en": "Cordt bent over her:"
+        },
+        {
+          "zh": "“看着我，阿德尔海德。”",
+          "en": "“Look at me, Adelheid.”"
+        },
+        {
+          "zh": "她看着他，感到害怕。",
+          "en": "She looked at him and was afraid."
+        },
+        {
+          "zh": "“你怎么敢带着你的追随者们进这个屋子？”科特问，“来这儿？来见我？在这间屋子？看着我，阿德尔海德。这房子其他地方的空间还不够大吗？这城市里你能随意玩你喜欢的这类游戏的地方还不够多吗？”",
+          "en": "“How dare you come up here with your retinue?”he asked.“Uphere…to me…in this room? Look at me, Adelheid. Is there not room enough in the house besides? Are there not a hundred houses in the town where you can play the game you love?”"
+        },
+        {
+          "zh": "阿德尔海德向他伸出手：",
+          "en": "Fru Adelheid stretched out her hands to him:"
+        },
+        {
+          "zh": "“科特！”",
+          "en": "“Cordt!”"
+        },
+        {
+          "zh": "但科特怒目圆睁，她不敢直视。",
+          "en": "But his eyes were large and stern and she could not bear to look into them. Then she rose and stood before him with bowed head:"
+        },
+        {
+          "zh": "然后，她在科特面前站起来，低着头。",
+          "en": "“Shall I go, Cordt?”she asked, softly."
+        },
+        {
+          "zh": "“我能走吗，科特？”她轻声地问。",
+          "en": "He did not answer, but crossed the room. And Fru Adelheid sat down on the edge of the big chair, as if she were not at home in the room."
+        },
+        {
+          "zh": "科特没有回答，径直穿过屋子。阿德尔海德坐在大椅子的边缘，就好像她并不是在自己家一样。",
+          "en": "“Yes…Martens,”he said."
+        },
+        {
+          "zh": "“是的，马顿斯。”科特说。",
+          "en": "“You were not at all friendly to him this evening, Cordt.”"
+        },
+        {
+          "zh": "“你今晚对他非常不友好，科特。”",
+          "en": "She said this in order to say something and without thinking, but regretted it at the same moment and looked at him dejectedly. But he made a gesture with his hand and answered, calmly:"
+        },
+        {
+          "zh": "她说这话仅仅是为了说些什么，当她想都没想地脱口而出时便后悔起来，可怜兮兮地看了一眼科特。但科特做了个手势，平静地说：",
+          "en": "“Indeed I was. As friendly as he could wish and a great deal more so than I feel.”"
+        },
+        {
+          "zh": "“事实上我对他已经很友好了，尽他所愿地友好，甚至比我想象的还要友好一些。”",
+          "en": "He stood by the mantel and looked down before him. She took his hand and laid her cheek against it:"
+        },
+        {
+          "zh": "科特站在壁炉架旁，低头看着前方。阿德尔海德拉着他的手，放在自己的脸上。",
+          "en": "“Martens is nothing to me,”she said."
+        },
+        {
+          "zh": "“马顿斯对我来说什么都不是。”她说。",
+          "en": "“No,”said Cordt.“Not really. It is not the man…it is men. It has not gone so far as that. But it has gone farther.”"
+        },
+        {
+          "zh": "“不，”科特否定道，“不完全是。不是特指那个男人，而是男人们。现在还没有发展成那样，但已经向前发展了。”",
+          "en": "“I don't understand you,”she said, sadly."
+        }
+      ],
+      "zh_paragraphs": [
+        "科特站在门槛处，等待。但随后他又关上屋门，走向壁炉那里。",
+        "科特穿着正装，疲惫而脸色苍白，但他的眼睛因为喝过酒显得明亮。在壁炉旁坐了一会儿后，科特觉得燥热无比，于是他把椅子挪到了阳台门那儿，坐在那里摆弄那些红色的花朵。",
+        "当阿德尔海德走进来时，并没有看到科特。",
+        "她缓缓移动到了屋子正中央，看到科特并没有在壁炉旁，感到十分惊奇，但不久就忘记了这一点，沉浸在夜晚消遣的欢乐和兴奋中，满脑子都是那些机灵、讨巧的话语，灯光在她的眼睛里闪闪发光。",
+        "阿德尔海德坐到钢琴前，前额抵在键盘上。她内心正在欢唱，她的一只脚随之轻轻地在地板上打起拍子。",
+        "然后，阿德尔海德找了个小调，唱了起来：",
+        "丽诺尔，我心如刀绞。",
+        "你如此大胆年轻。",
+        "告诉我，丽诺尔，让事实坦白；",
+        "（我从来都猜不到）：",
+        "你灵魂的泉水何时喷涌？",
+        "大山在哪里下沉，溪谷在哪里高耸？",
+        "告诉我，让事实坦白；",
+        "向我打开你年轻的门。",
+        "丽诺尔，我心感悲伤。",
+        "你如此开心如此坚定。",
+        "教给我你那平静的步态；",
+        "教给我欢笑和伤悲。",
+        "我的心是一片沙漠，荒凉贫瘠；",
+        "我的心属于你，你在那里低语。",
+        "一个明天将要喷涌的泉水，",
+        "一轮将要镀上上帝光辉的太阳。",
+        "阿德尔海德一只手放在一份乐谱上，另外一只手弹着钢琴，又哼了一遍。",
+        "此时，科特赞赏地鼓起掌来。阿德尔海德吓了一跳，手重重地落在键盘上。",
+        "“吓死我了，科特！”",
+        "科特走了过来，站在钢琴旁。阿德尔海德看着他的脸，叹了口气。然后她站起来，不再弹奏钢琴，坐到了壁炉旁的椅子里，“科特，你不到这边来吗？”",
+        "科特在屋里不停地走来走去。",
+        "“在这里坐一会儿。”阿德尔海德说。",
+        "“为什么我要坐下来？”科特问，“你并不在这里，你知道的。”",
+        "阿德尔海德望着科特那沉静的眼睛。",
+        "“你还在楼下客厅里，在我们那群客人中间。难道你没有意识到吗，阿德尔海德？走出大门的那些马车都是空的。因为，每当有客人来跟你说再见时，你都会要求他们再待一会儿。”",
+        "阿德尔海德叹了口气，双手交握放在膝盖上。科特站在壁炉旁，想要看到阿德尔海德的脸。",
+        "“当你进来时，我就坐在那儿，在那些花的中间，我都看见了。你进来的时候带着微光和沙沙声，伴随你的是那一大群客人……你是他们中最漂亮的。你旁边走着马顿斯，灵活帅气。后面远远地跟着的是他的妻子……那个眼神总是很疲惫，笑容充满苦涩的女人。她都没看到她的丈夫在向谁献殷勤。”",
+        "她皱了皱眉头，生气地看着科特。",
+        "“然后，马顿斯恳求你再唱一遍这首歌，客人们全都簇拥着你，跟他一样哀求你。你穿过屋子，步子缓慢而自信。你总是这样走路，阿德尔海德，好像一个无法被阻止的人。你白色的裙摆在你身后拖行，屋子里全都安静下来。”",
+        "科特停顿了一会儿。阿德尔海德将头靠回椅子里，闭上了眼睛。",
+        "“然后你唱了他要求你唱的歌，就是那首几分钟前你在老钢琴上边弹边唱的歌。是的，你听到我鼓掌了，阿德尔海德。马顿斯站在你身旁，看着你，无比恭敬开心。你望向他的眼睛，在那里反射出你是多么的魅力无敌。”",
+        "“你把这一切说得真邪恶！”阿德尔海德说。",
+        "科特向她弯下腰说：",
+        "“看着我，阿德尔海德。”",
+        "她看着他，感到害怕。",
+        "“你怎么敢带着你的追随者们进这个屋子？”科特问，“来这儿？来见我？在这间屋子？看着我，阿德尔海德。这房子其他地方的空间还不够大吗？这城市里你能随意玩你喜欢的这类游戏的地方还不够多吗？”",
+        "阿德尔海德向他伸出手：",
+        "“科特！”",
+        "但科特怒目圆睁，她不敢直视。",
+        "然后，她在科特面前站起来，低着头。",
+        "“我能走吗，科特？”她轻声地问。",
+        "科特没有回答，径直穿过屋子。阿德尔海德坐在大椅子的边缘，就好像她并不是在自己家一样。",
+        "“是的，马顿斯。”科特说。",
+        "“你今晚对他非常不友好，科特。”",
+        "她说这话仅仅是为了说些什么，当她想都没想地脱口而出时便后悔起来，可怜兮兮地看了一眼科特。但科特做了个手势，平静地说：",
+        "“事实上我对他已经很友好了，尽他所愿地友好，甚至比我想象的还要友好一些。”",
+        "科特站在壁炉架旁，低头看着前方。阿德尔海德拉着他的手，放在自己的脸上。",
+        "“马顿斯对我来说什么都不是。”她说。",
+        "“不，”科特否定道，“不完全是。不是特指那个男人，而是男人们。现在还没有发展成那样，但已经向前发展了。”"
+      ],
+      "en_paragraphs": [
+        "Cordt stood on the threshold and waited, but then closed the door and went to the fre.",
+        "He was in dress-clothes and tired and pale and his eyes were bright with wine. When he had been sitting for a little while, it grew too warm for him and he drew his chair to the balcony-door. There he sat and let his hands play with the red fowers.",
+        "Fru Adelheid did not see him when she entered.",
+        "She sat down to the spinet and laid her forehead against the keys. Something was singing inside her; her foot softly beat the carpet.",
+        "Then she sought among the music and sang:",
+        "Lenore, my heart is wrung.",
+        "Thine is so dauntless, thine is so young.",
+        "Tell me, Lenore, the truth confessing",
+        "(Which never were mine by guessing):",
+        "Whence do thy soul's fresh fountains pour?",
+        "Where the mountains dip or the valleys soar?",
+        "Tell me, the truth confessing;",
+        "Open to me youth's door.",
+        "Lenore, my heart is sad.",
+        "Thine is so constant, thine is so glad.",
+        "Teach me thine equable gait to borrow;",
+        "Teach me laughter and sorrow.",
+        "My heart is a desert, sterile and bare;",
+        "My heart is thine: do thou whisper there",
+        "Of a fount that shall flood to-morrow,",
+        "Of a sun that shall gild God's air.",
+        "She put one hand on the music-sheet and played with the other and hummed the tune again.",
+        "Then Cordt clapped his hands in applause. She started and her hand fell heavily on the key-board:",
+        "“How you frightened me, Cordt!”",
+        "He came and stood beside the spinet. Fru Adelheid looked at his face and sighed. Then she stood up, put the music away and went and sat in a chair by the freplace:",
+        "“Won't you come here, Cordt?”",
+        "Cordt walked to and fro again and up and down.",
+        "“Sit down here for a little,”she said.",
+        "“Why should I?”he asked.“You are not here, you know.”",
+        "She looked up and met his calm eyes.",
+        "“You are still down below, among the crowd of our guests. Don't you know that, Adelheid? They are all empty carriages thatdrove out at the gate. For, as each one came to shake hands and say good-bye, you entreated him to stay a little longer.”",
+        "Fru Adelheid sighed and crossed her hands in her lap. He stood up by the freplace so that he could see her face.",
+        "“I was sitting over there among the fowers, when you came in, and I saw it all. You entered with a gleam and a rustle, accompanied by the whole throng…you were the fairest of them all. By your side went Martens, supple and handsome. A long way after came his wife…the woman who wears those tired eyes and that painful smile. She did not even look to see to whom he was offering his homage.”",
+        "She puckered her forehead and looked at him angrily.",
+        "“Then he begged you to sing the song once more and they crowded round you and added their entreaties to his. You crossed the foor…with your slow, sure gait…You always walk in the same way, Adelheid…like one who is not to be stopped. Your white dress trailed behind you; there was silence in the room.”",
+        "Cordt ceased for a moment. Fru Adelheid laid her head back in the chair and closed her eyes.",
+        "“Then you sang…his song…the one you were singing a minute ago at the old spinet…Yes, you heard me applauding, Adelheid. He stood beside you and looked at you…deferentially, happily. And you looked at him to read in his eyes how charming you were.”",
+        "“How wicked you make it all seem!”she said.",
+        "Cordt bent over her:",
+        "“Look at me, Adelheid.”",
+        "She looked at him and was afraid.",
+        "“How dare you come up here with your retinue?”he asked.“Uphere…to me…in this room? Look at me, Adelheid. Is there not room enough in the house besides? Are there not a hundred houses in the town where you can play the game you love?”",
+        "Fru Adelheid stretched out her hands to him:",
+        "“Cordt!”",
+        "But his eyes were large and stern and she could not bear to look into them. Then she rose and stood before him with bowed head:",
+        "“Shall I go, Cordt?”she asked, softly.",
+        "He did not answer, but crossed the room. And Fru Adelheid sat down on the edge of the big chair, as if she were not at home in the room.",
+        "“Yes…Martens,”he said.",
+        "“You were not at all friendly to him this evening, Cordt.”",
+        "She said this in order to say something and without thinking, but regretted it at the same moment and looked at him dejectedly. But he made a gesture with his hand and answered, calmly:",
+        "“Indeed I was. As friendly as he could wish and a great deal more so than I feel.”",
+        "He stood by the mantel and looked down before him. She took his hand and laid her cheek against it:",
+        "“Martens is nothing to me,”she said.",
+        "“No,”said Cordt.“Not really. It is not the man…it is men. It has not gone so far as that. But it has gone farther.”",
+        "“I don't understand you,”she said, sadly."
+      ]
+    },
+    {
+      "chapter_idx": 11,
+      "title_zh": "第十章",
+      "title_en": "Chapter 10",
+      "pairs": [
+        {
+          "zh": "阿德尔海德躺在她椅子前的地板上，将她花环上的花朵撕成碎片。科特头倚着手，坐在旁边，看着那些花。",
+          "en": "Fru Adelheid lay on the floor before her chair and pulled the fowers of her bouquet to pieces. Cordt sat with his head leaning on his hand and looked at the fowers."
+        },
+        {
+          "zh": "“但愿你能说点儿什么，科特，但愿你能问我点儿什么。你为什么不问我点儿什么呢？”",
+          "en": "“If only you would speak, Cordt…If only you would ask me something. Why don't you ask me something?”"
+        },
+        {
+          "zh": "“我能问你什么？”",
+          "en": "“What can I ask you?”"
+        },
+        {
+          "zh": "“问问我在想什么。我为什么回来得这么早。为什么我这么久都没有来过这里。”",
+          "en": "“Ask me what I am thinking about. Why I have come home so early. Why I have not been here for so long.”"
+        },
+        {
+          "zh": "“我都知道，阿德尔海德。”",
+          "en": "“I know all that, Adelheid.”"
+        },
+        {
+          "zh": "阿德尔海德双手交叉放在她的膝盖上，身子摇来摇去，用那双黝黑的眼睛生气地望着科特，“有什么是你不知道的吗，科特？”",
+          "en": "She crossed her hands on her knee and swayed to and fro and looked at him with dark and angry eyes:"
+        },
+        {
+          "zh": "“没有。”",
+          "en": "“Is there anything you do not know, Cordt?”"
+        },
+        {
+          "zh": "“我也这么觉得。你知道这大千世界里所有一切事情的对错。你从不疑虑，也从不觉得迷茫。你立刻就能辨别一切的对错，然后你会毫不犹豫地做正确的选择。”",
+          "en": "“No.”"
+        },
+        {
+          "zh": "科特摇摇头，什么都没说，而阿德尔海德变得更加生气，“只有你无所不知。那些不顺从你意见的人都消失了。这房子里，除了你和那些为你服务的人，根本没有给其他的人预留一点儿空间。”",
+          "en": "“I don't think so either. You know the right and the wrong of everything between heaven and earth. You are never in doubt and never at a loss. You know at once what is good and what is bad; and then you go away and do what is good.”"
+        },
+        {
+          "zh": "科特将阿德尔海德从地板上提了起来。",
+          "en": "He shook his head and said nothing and she grew still more angry:"
+        },
+        {
+          "zh": "“安静一会儿，阿德尔海德，”科特说，“安静一小会儿。”",
+          "en": "“You alone know. Whoever does not obey you is lost. There is no room in the house for any but you and those who serve you.”"
+        },
+        {
+          "zh": "但阿德尔海德再次滑倒在地板上，蔑视地看着科特。",
+          "en": "Cordt bent over her and lifted her up in the chair."
+        },
+        {
+          "zh": "“我不会坐在那把椅子里，”她说，“再也不会坐那椅子了。我不配这样的荣誉。你并不是什么都懂，科特。你不了解我。”",
+          "en": "“Be silent for a little, Adelheid,”he said.“And stay quiet for a little.”"
+        },
+        {
+          "zh": "科特用手摸了摸阿德尔海德的头发，强迫她抬起头。",
+          "en": "But she slipped to the foor again and looked at him defantly:"
+        },
+        {
+          "zh": "“那么，让我了解你。”科特说道。",
+          "en": "“I will not sit in that chair,”she said.“Never again. I am not worthy of the honor. You do not know everything, Cordt. You do not know me.”"
+        },
+        {
+          "zh": "阿德尔海德挣脱科特的束缚，眼睛变得湿润起来：",
+          "en": "He stroked her hair with his two hands and forced her head back:"
+        },
+        {
+          "zh": "“你千万不要对我好。你不了解我。我不是你想象的那个女人。”",
+          "en": "“Then show yourself to me,”he said."
+        },
+        {
+          "zh": "然后阿德尔海德把头靠在椅子上，轻轻地说：",
+          "en": "She released her head and her eyes grew moist:"
+        },
+        {
+          "zh": "“我是如此悲伤，科特。”",
+          "en": "“You must not be good to me,”she said.“You don't know me. I am not the woman you think.”"
+        },
+        {
+          "zh": "“你会开心起来的。”",
+          "en": "Then she laid her head on the chair and said, softly:"
+        },
+        {
+          "zh": "“我敢说，”阿德尔海德回答道，“我会长久地悲伤。”",
+          "en": "“I am so sad, Cordt.”"
+        },
+        {
+          "zh": "阿德尔海德捡起毁掉的花环放在椅子上，她的脸贴着椅子，眼睛闭着。科特看着她——她看起来如此疲惫——他们俩陷入长久的沉默。然后，阿德尔海德说：",
+          "en": "“You will be glad again.”"
+        },
+        {
+          "zh": "“这里可真冷。”",
+          "en": "“I daresay,”she said.“But I shall always be sad.”"
+        },
+        {
+          "zh": "接着，沉默再次降临。",
+          "en": "She took the ruined bouquet and laid it on the chair and her cheek upon it. She closed her eyes. Cordt looked at her—she seemed so tired—and they were long silent. Then she said:"
+        },
+        {
+          "zh": "“科特！”",
+          "en": "“It is so cold in here.”"
+        },
+        {
+          "zh": "阿德尔海德坐在地板上，背靠着椅子，眼睛盯着壁火，神情诡异，说道：",
+          "en": "And then silence fell upon the room again."
+        },
+        {
+          "zh": "“科特，你知道吗？有时，当我在外面正开心的时候，我好像听到了小孩子的哭声。”",
+          "en": "“Cordt!”"
+        },
+        {
+          "zh": "科特仍旧沉默。",
+          "en": "Fru Adelheid sat with her back against the chair and stared into the fre with strange eyes:"
+        },
+        {
+          "zh": "“我听到小孩子们的哭声，科特。有时在我跳舞的时候。有时在我唱歌的时候。有的时候在剧院，灯光明亮，人流涌动，我很开心，然后，我就经常听到……我听到小孩子们在哭，远远地，但我还是可以清晰地听到，我不自禁就会听到。科特，你知道是为什么吗？”",
+          "en": "“Cordt…do you know…that sometimes, when I am merriest…outside…it is as though I heard little children crying.”"
+        },
+        {
+          "zh": "“是的，我知道，阿德尔海德。”",
+          "en": "He sat silent."
+        },
+        {
+          "zh": "阿德尔海德看着他，眼睛再次转向壁炉说：",
+          "en": "“I hear little children crying, Cordt. When I am dancing…andsometimes when I am singing. And at the theatre…when there are many lights and people and I am happy…then it comes so often. Then I hear little children crying…far, far away, but still I can hear them distinctly…I can never help hearing them…Cordt…do you know what it is?”"
+        },
+        {
+          "zh": "“有时，发生的情况不一样。当我听到一个孩子在哭……确实是一个孩子在哭……一个陌生的孩子，跟我一点儿关系都没有，我对他什么都不知道，我甚至不需要看他，科特，但之后我自己也禁不住哭起来。”",
+          "en": "“Yes, I know, Adelheid.”"
+        },
+        {
+          "zh": "阿德尔海德沉默了一阵，然后转向科特，问道：",
+          "en": "Adelheid looked at him and turned her eyes to the fireplace again:"
+        },
+        {
+          "zh": "“你知道那是什么吗，科特？”",
+          "en": "“Sometimes it happens differently,”she said.“When I hear a child crying…when it is really a child crying…a strange child, which has nothing to do with me, which I know nothing at all about…I needn't even see it, Cordt…but then I have to cry myself.”"
+        },
+        {
+          "zh": "科特平静地看着她，说道：",
+          "en": "She was silent for a little. Then she turned her face to him and asked:"
+        },
+        {
+          "zh": "“我不知道，”阿德尔海德说道，轻轻地摇了摇头，“我爱我们的儿子，也非常乐意他跟我在一起。难道不是这样吗，科特？”",
+          "en": "“Do you know what that is, Cordt?”"
+        },
+        {
+          "zh": "“是。”",
+          "en": "And he looked at her calmly and said again:"
+        },
+        {
+          "zh": "“但他跟老玛丽在一起的时候更快乐。他更喜欢跟她在一起。当我进来的时候，他向我伸出他那双小手。但当我抱了他一会儿，他就想去找老玛丽。他还那么小。”",
+          "en": "“I do not know,”she said and shook her head softly.“I love our little boy and love to have him with me. Don't I, Cordt?”"
+        },
+        {
+          "zh": "“有时他无论怎样都不肯亲我，但他总是亲吻老玛丽。”",
+          "en": "“Yes.”"
+        },
+        {
+          "zh": "“当老玛丽去世的时候，我们会给她的坟墓立块碑。在这碑上，我们就写‘这里躺着孩子们曾愿意亲吻的人’。”科特说道。",
+          "en": "“But he is much happier with old Marie. He prefers to be with her. He puts out his little hands to me when I come in. But, when I have had him in my arms for a while, he wants to go back to Marie. He is so small still.”"
+        },
+        {
+          "zh": "阿德尔海德双手搂着脖子，仰头看着天花板，“曾经，你总是跟我讲你的母亲。那是很久很久以前的事了，科特。那时，你那么爱谈她，为什么你现在不这么做了？”",
+          "en": "“Sometimes he will not kiss me on any account. He always kisses old Marie.”"
+        },
+        {
+          "zh": "“我现在只想你。”",
+          "en": "“When she comes to die, we will put a tombstone on her grave,”he said.“And on the stone we will write,‘Here lies one whom the children in the house kissed.’”"
+        },
+        {
+          "zh": "阿德尔海德向科特这边挪了挪，把头靠在了他的膝盖上，“我能这样躺着么，科特？”",
+          "en": "Fru Adelheid folded her hands behind her neck and looked up at the ceiling:"
+        },
+        {
+          "zh": "科特轻抚她的头发，他的手留在了她的肩头。",
+          "en": "“At one time, you used to tell me about your mother…that is long, long ago, Cordt. You talked of her so often, in those days…why do you never do so now?”"
+        },
+        {
+          "zh": "“这样很好。”阿德尔海德说。",
+          "en": "“I think only of you.”"
+        },
+        {
+          "zh": "科特看着她的头发，又摸了摸。阿德尔海德闭上眼，依偎在他身旁。",
+          "en": "She moved nearer to him and laid her head on his knee:"
+        },
+        {
+          "zh": "“这儿很安静，”阿德尔海德说，“现在我想去睡觉了。”",
+          "en": "“May I lie like this, Cordt?”"
+        },
+        {
+          "zh": "但突然，她又变得焦躁不安起来。阿德尔海德跪在地上，双手撑着膝盖。她的头发散落在肩膀上，眼睛盯着壁炉里的火苗，“你曾告诉我，你还是小孩子的时候，你的母亲会每晚给你脱衣服，每个早晨会给你穿衣服。”",
+          "en": "He stroked her hair and left his hand lying on her shoulder."
+        },
+        {
+          "zh": "“是的。”",
+          "en": "“That's nice,”she said."
+        },
+        {
+          "zh": "“你说，这总会造成她去剧院迟到。或者，当餐桌上还有客人的时候她就会离开。你父亲曾为此生她的气。”",
+          "en": "Cordt looked at her hair and stroked it again. She closed her eyes and nestled up against him:"
+        },
+        {
+          "zh": "科特点点头。",
+          "en": "“It is so quiet here,”she said.“Now I will go to sleep.”"
+        },
+        {
+          "zh": "“我觉得你父亲是对的，”阿德尔海德说，“我觉得你母亲有点儿怪，有点儿……有点儿不自然。”",
+          "en": "But then she grew restless again. She half raised herself and lay on her knees, with her hands folded in her lap. Her hair had become undone and slipped down over her shoulders. Her eyes stared into the fre:"
+        },
+        {
+          "zh": "科特将额前的头发捋到后面，什么都没说。",
+          "en": "“You used to tell me that your mother undressed you every night when you were a little boy,”she said.“And every morning she dressed you…always.”"
+        },
+        {
+          "zh": "“我知道，你想让我做同样的事情。但是我做不到。我做不来老玛丽所做的，我也不觉得只有那样才能是个好母亲。你还告诉我，有一天晚上，当你母亲不得不出门，你一直不停地哭泣，直到她回来。”",
+          "en": "“So she did.”"
+        },
+        {
+          "zh": "“但如果你母亲像我一样，如果是老玛丽天天哄你睡觉，那么你将会为老玛丽而流眼泪了。”",
+          "en": "“You said that it so often made her late when she was going to the theatre…or else she would get up from the table when there were guests. And your father used to be so angry with her.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "阿德尔海德躺在她椅子前的地板上，将她花环上的花朵撕成碎片。科特头倚着手，坐在旁边，看着那些花。",
+        "“但愿你能说点儿什么，科特，但愿你能问我点儿什么。你为什么不问我点儿什么呢？”",
+        "“我能问你什么？”",
+        "“问问我在想什么。我为什么回来得这么早。为什么我这么久都没有来过这里。”",
+        "“我都知道，阿德尔海德。”",
+        "阿德尔海德双手交叉放在她的膝盖上，身子摇来摇去，用那双黝黑的眼睛生气地望着科特，“有什么是你不知道的吗，科特？”",
+        "“没有。”",
+        "“我也这么觉得。你知道这大千世界里所有一切事情的对错。你从不疑虑，也从不觉得迷茫。你立刻就能辨别一切的对错，然后你会毫不犹豫地做正确的选择。”",
+        "科特摇摇头，什么都没说，而阿德尔海德变得更加生气，“只有你无所不知。那些不顺从你意见的人都消失了。这房子里，除了你和那些为你服务的人，根本没有给其他的人预留一点儿空间。”",
+        "科特将阿德尔海德从地板上提了起来。",
+        "“安静一会儿，阿德尔海德，”科特说，“安静一小会儿。”",
+        "但阿德尔海德再次滑倒在地板上，蔑视地看着科特。",
+        "“我不会坐在那把椅子里，”她说，“再也不会坐那椅子了。我不配这样的荣誉。你并不是什么都懂，科特。你不了解我。”",
+        "科特用手摸了摸阿德尔海德的头发，强迫她抬起头。",
+        "“那么，让我了解你。”科特说道。",
+        "阿德尔海德挣脱科特的束缚，眼睛变得湿润起来：",
+        "“你千万不要对我好。你不了解我。我不是你想象的那个女人。”",
+        "然后阿德尔海德把头靠在椅子上，轻轻地说：",
+        "“我是如此悲伤，科特。”",
+        "“你会开心起来的。”",
+        "“我敢说，”阿德尔海德回答道，“我会长久地悲伤。”",
+        "阿德尔海德捡起毁掉的花环放在椅子上，她的脸贴着椅子，眼睛闭着。科特看着她——她看起来如此疲惫——他们俩陷入长久的沉默。然后，阿德尔海德说：",
+        "“这里可真冷。”",
+        "接着，沉默再次降临。",
+        "“科特！”",
+        "阿德尔海德坐在地板上，背靠着椅子，眼睛盯着壁火，神情诡异，说道：",
+        "“科特，你知道吗？有时，当我在外面正开心的时候，我好像听到了小孩子的哭声。”",
+        "科特仍旧沉默。",
+        "“我听到小孩子们的哭声，科特。有时在我跳舞的时候。有时在我唱歌的时候。有的时候在剧院，灯光明亮，人流涌动，我很开心，然后，我就经常听到……我听到小孩子们在哭，远远地，但我还是可以清晰地听到，我不自禁就会听到。科特，你知道是为什么吗？”",
+        "“是的，我知道，阿德尔海德。”",
+        "阿德尔海德看着他，眼睛再次转向壁炉说：",
+        "“有时，发生的情况不一样。当我听到一个孩子在哭……确实是一个孩子在哭……一个陌生的孩子，跟我一点儿关系都没有，我对他什么都不知道，我甚至不需要看他，科特，但之后我自己也禁不住哭起来。”",
+        "阿德尔海德沉默了一阵，然后转向科特，问道：",
+        "“你知道那是什么吗，科特？”",
+        "科特平静地看着她，说道：",
+        "“我不知道，”阿德尔海德说道，轻轻地摇了摇头，“我爱我们的儿子，也非常乐意他跟我在一起。难道不是这样吗，科特？”",
+        "“是。”",
+        "“但他跟老玛丽在一起的时候更快乐。他更喜欢跟她在一起。当我进来的时候，他向我伸出他那双小手。但当我抱了他一会儿，他就想去找老玛丽。他还那么小。”",
+        "“有时他无论怎样都不肯亲我，但他总是亲吻老玛丽。”",
+        "“当老玛丽去世的时候，我们会给她的坟墓立块碑。在这碑上，我们就写‘这里躺着孩子们曾愿意亲吻的人’。”科特说道。",
+        "阿德尔海德双手搂着脖子，仰头看着天花板，“曾经，你总是跟我讲你的母亲。那是很久很久以前的事了，科特。那时，你那么爱谈她，为什么你现在不这么做了？”",
+        "“我现在只想你。”",
+        "阿德尔海德向科特这边挪了挪，把头靠在了他的膝盖上，“我能这样躺着么，科特？”",
+        "科特轻抚她的头发，他的手留在了她的肩头。",
+        "“这样很好。”阿德尔海德说。",
+        "科特看着她的头发，又摸了摸。阿德尔海德闭上眼，依偎在他身旁。",
+        "“这儿很安静，”阿德尔海德说，“现在我想去睡觉了。”",
+        "但突然，她又变得焦躁不安起来。阿德尔海德跪在地上，双手撑着膝盖。她的头发散落在肩膀上，眼睛盯着壁炉里的火苗，“你曾告诉我，你还是小孩子的时候，你的母亲会每晚给你脱衣服，每个早晨会给你穿衣服。”",
+        "“是的。”",
+        "“你说，这总会造成她去剧院迟到。或者，当餐桌上还有客人的时候她就会离开。你父亲曾为此生她的气。”",
+        "科特点点头。",
+        "“我觉得你父亲是对的，”阿德尔海德说，“我觉得你母亲有点儿怪，有点儿……有点儿不自然。”",
+        "科特将额前的头发捋到后面，什么都没说。",
+        "“我知道，你想让我做同样的事情。但是我做不到。我做不来老玛丽所做的，我也不觉得只有那样才能是个好母亲。你还告诉我，有一天晚上，当你母亲不得不出门，你一直不停地哭泣，直到她回来。”",
+        "“但如果你母亲像我一样，如果是老玛丽天天哄你睡觉，那么你将会为老玛丽而流眼泪了。”"
+      ],
+      "en_paragraphs": [
+        "Fru Adelheid lay on the floor before her chair and pulled the fowers of her bouquet to pieces. Cordt sat with his head leaning on his hand and looked at the fowers.",
+        "“If only you would speak, Cordt…If only you would ask me something. Why don't you ask me something?”",
+        "“What can I ask you?”",
+        "“Ask me what I am thinking about. Why I have come home so early. Why I have not been here for so long.”",
+        "“I know all that, Adelheid.”",
+        "She crossed her hands on her knee and swayed to and fro and looked at him with dark and angry eyes:",
+        "“Is there anything you do not know, Cordt?”",
+        "“No.”",
+        "“I don't think so either. You know the right and the wrong of everything between heaven and earth. You are never in doubt and never at a loss. You know at once what is good and what is bad; and then you go away and do what is good.”",
+        "He shook his head and said nothing and she grew still more angry:",
+        "“You alone know. Whoever does not obey you is lost. There is no room in the house for any but you and those who serve you.”",
+        "Cordt bent over her and lifted her up in the chair.",
+        "“Be silent for a little, Adelheid,”he said.“And stay quiet for a little.”",
+        "But she slipped to the foor again and looked at him defantly:",
+        "“I will not sit in that chair,”she said.“Never again. I am not worthy of the honor. You do not know everything, Cordt. You do not know me.”",
+        "He stroked her hair with his two hands and forced her head back:",
+        "“Then show yourself to me,”he said.",
+        "She released her head and her eyes grew moist:",
+        "“You must not be good to me,”she said.“You don't know me. I am not the woman you think.”",
+        "Then she laid her head on the chair and said, softly:",
+        "“I am so sad, Cordt.”",
+        "“You will be glad again.”",
+        "“I daresay,”she said.“But I shall always be sad.”",
+        "She took the ruined bouquet and laid it on the chair and her cheek upon it. She closed her eyes. Cordt looked at her—she seemed so tired—and they were long silent. Then she said:",
+        "“It is so cold in here.”",
+        "And then silence fell upon the room again.",
+        "“Cordt!”",
+        "Fru Adelheid sat with her back against the chair and stared into the fre with strange eyes:",
+        "“Cordt…do you know…that sometimes, when I am merriest…outside…it is as though I heard little children crying.”",
+        "He sat silent.",
+        "“I hear little children crying, Cordt. When I am dancing…andsometimes when I am singing. And at the theatre…when there are many lights and people and I am happy…then it comes so often. Then I hear little children crying…far, far away, but still I can hear them distinctly…I can never help hearing them…Cordt…do you know what it is?”",
+        "“Yes, I know, Adelheid.”",
+        "Adelheid looked at him and turned her eyes to the fireplace again:",
+        "“Sometimes it happens differently,”she said.“When I hear a child crying…when it is really a child crying…a strange child, which has nothing to do with me, which I know nothing at all about…I needn't even see it, Cordt…but then I have to cry myself.”",
+        "She was silent for a little. Then she turned her face to him and asked:",
+        "“Do you know what that is, Cordt?”",
+        "And he looked at her calmly and said again:",
+        "“I do not know,”she said and shook her head softly.“I love our little boy and love to have him with me. Don't I, Cordt?”",
+        "“Yes.”",
+        "“But he is much happier with old Marie. He prefers to be with her. He puts out his little hands to me when I come in. But, when I have had him in my arms for a while, he wants to go back to Marie. He is so small still.”",
+        "“Sometimes he will not kiss me on any account. He always kisses old Marie.”",
+        "“When she comes to die, we will put a tombstone on her grave,”he said.“And on the stone we will write,‘Here lies one whom the children in the house kissed.’”",
+        "Fru Adelheid folded her hands behind her neck and looked up at the ceiling:",
+        "“At one time, you used to tell me about your mother…that is long, long ago, Cordt. You talked of her so often, in those days…why do you never do so now?”",
+        "“I think only of you.”",
+        "She moved nearer to him and laid her head on his knee:",
+        "“May I lie like this, Cordt?”",
+        "He stroked her hair and left his hand lying on her shoulder.",
+        "“That's nice,”she said.",
+        "Cordt looked at her hair and stroked it again. She closed her eyes and nestled up against him:",
+        "“It is so quiet here,”she said.“Now I will go to sleep.”",
+        "But then she grew restless again. She half raised herself and lay on her knees, with her hands folded in her lap. Her hair had become undone and slipped down over her shoulders. Her eyes stared into the fre:",
+        "“You used to tell me that your mother undressed you every night when you were a little boy,”she said.“And every morning she dressed you…always.”",
+        "“So she did.”",
+        "“You said that it so often made her late when she was going to the theatre…or else she would get up from the table when there were guests. And your father used to be so angry with her.”"
+      ]
+    },
+    {
+      "chapter_idx": 12,
+      "title_zh": "第十一章",
+      "title_en": "Chapter 11",
+      "pairs": [
+        {
+          "zh": "壁炉架上的蜡烛又亮了起来，那昏黄的灯光一如既往地穿过阳台洒在广场上。",
+          "en": "The candles on the mantelpiece were lighted and their gleam fell through the balcony-door over the square, as it had done every evening since the house was built."
+        },
+        {
+          "zh": "房间外，广场上灯火辉煌，马车声响阵阵，但声音极其遥远，因为房子离广场还有一段距离，且房间的墙壁厚如城堡。",
+          "en": "Outside, the square shone with a thousand lights. There was a sound of carriages, but at a distance, for the house was thrust a long way back and its walls were as thick as the walls of a castle."
+        },
+        {
+          "zh": "夜晚降临时，噪音消逝，在房间里便能听到喷泉的潺潺声，绵延不绝，还有哭喊声，没人知道那声音来自哪里，还有脚步声，渐渐靠近又渐渐远去。",
+          "en": "And, when time passed and night came, the noise died away and you could hear the rippling of the fountain, which never begins and never stops, and cries, no one knowing what they are, solitary steps that approach and retreat again."
+        },
+        {
+          "zh": "科特站在壁炉旁，房间里空空荡荡的。",
+          "en": "Cordt stood by the freplace of the empty room."
+        },
+        {
+          "zh": "他盯着那些奇特的老古董原来伫立的地方，这些老家伙事儿目睹了他的家族一代又一代的子孙在这屋子里度过的时光。",
+          "en": "He stared at the places where the quaint old things had stood which had seen his race pass through the room."
+        },
+        {
+          "zh": "科特记得这屋子里的每件物品，注视着每件物品原来摆放的位置，如今都已空空如也。他闭上眼，仿佛屋子里的一切又都重现：钢琴歌唱，阿德尔海德白色裙子的裙裾滑过地毯。",
+          "en": "He remembered every single piece that had been brought there and looked at the empty spot where each had stood. He closed his eyes and saw everything in its place again…the spinet sang…Fru Adelheid's white train rustled over the carpet."
+        },
+        {
+          "zh": "科特想到曾经盖这所房子和这房间的人，他把这个房间叫作这房子的灵魂、传统和密室。他想到所有那些把妻子带进这屋子的人，想到他第一次来这屋子的情景。",
+          "en": "He thought of the man who had built the house and the room and who had called it the soul of the house and its tradition and its secret chamber. Of all those after him who had brought their wives in here…of the day when he himself stood in the room for the frst time."
+        },
+        {
+          "zh": "然后，他走过去打开了墙上藏着古老泛黄的羊皮纸的壁龛，上面写着每一个曾拥有这屋子的人和他的妻子的姓名。",
+          "en": "And he went and opened the secret recess in the wall which hid the old, yellow document on which each of them who took possession of the room had written his name and his wife's."
+        },
+        {
+          "zh": "科特读着房子建造者那朴素而亲切的记述。",
+          "en": "He read the report of the builder of the house, with its plain, homely phrases."
+        },
+        {
+          "zh": "他读了一遍又一遍，然后，他划掉了他和阿德尔海德的名字，门也不关地离开了房间。",
+          "en": "And, when he had read it and read it again, he struck out his own name and Fru Adelheid's and went away and left the door open behind him."
+        }
+      ],
+      "zh_paragraphs": [
+        "壁炉架上的蜡烛又亮了起来，那昏黄的灯光一如既往地穿过阳台洒在广场上。",
+        "房间外，广场上灯火辉煌，马车声响阵阵，但声音极其遥远，因为房子离广场还有一段距离，且房间的墙壁厚如城堡。",
+        "夜晚降临时，噪音消逝，在房间里便能听到喷泉的潺潺声，绵延不绝，还有哭喊声，没人知道那声音来自哪里，还有脚步声，渐渐靠近又渐渐远去。",
+        "科特站在壁炉旁，房间里空空荡荡的。",
+        "他盯着那些奇特的老古董原来伫立的地方，这些老家伙事儿目睹了他的家族一代又一代的子孙在这屋子里度过的时光。",
+        "科特记得这屋子里的每件物品，注视着每件物品原来摆放的位置，如今都已空空如也。他闭上眼，仿佛屋子里的一切又都重现：钢琴歌唱，阿德尔海德白色裙子的裙裾滑过地毯。",
+        "科特想到曾经盖这所房子和这房间的人，他把这个房间叫作这房子的灵魂、传统和密室。他想到所有那些把妻子带进这屋子的人，想到他第一次来这屋子的情景。",
+        "然后，他走过去打开了墙上藏着古老泛黄的羊皮纸的壁龛，上面写着每一个曾拥有这屋子的人和他的妻子的姓名。",
+        "科特读着房子建造者那朴素而亲切的记述。",
+        "他读了一遍又一遍，然后，他划掉了他和阿德尔海德的名字，门也不关地离开了房间。"
+      ],
+      "en_paragraphs": [
+        "The candles on the mantelpiece were lighted and their gleam fell through the balcony-door over the square, as it had done every evening since the house was built.",
+        "Outside, the square shone with a thousand lights. There was a sound of carriages, but at a distance, for the house was thrust a long way back and its walls were as thick as the walls of a castle.",
+        "And, when time passed and night came, the noise died away and you could hear the rippling of the fountain, which never begins and never stops, and cries, no one knowing what they are, solitary steps that approach and retreat again.",
+        "Cordt stood by the freplace of the empty room.",
+        "He stared at the places where the quaint old things had stood which had seen his race pass through the room.",
+        "He remembered every single piece that had been brought there and looked at the empty spot where each had stood. He closed his eyes and saw everything in its place again…the spinet sang…Fru Adelheid's white train rustled over the carpet.",
+        "He thought of the man who had built the house and the room and who had called it the soul of the house and its tradition and its secret chamber. Of all those after him who had brought their wives in here…of the day when he himself stood in the room for the frst time.",
+        "And he went and opened the secret recess in the wall which hid the old, yellow document on which each of them who took possession of the room had written his name and his wife's.",
+        "He read the report of the builder of the house, with its plain, homely phrases.",
+        "And, when he had read it and read it again, he struck out his own name and Fru Adelheid's and went away and left the door open behind him."
       ]
     }
   ]

@@ -4,319 +4,155 @@
   "title_en": "The Black Tulip",
   "category": "情感故事经典",
   "author": "大仲马（法） &nbsp;著",
-  "total_chapters": 2,
+  "total_chapters": 8,
   "chapters": [
     {
       "chapter_idx": 1,
-      "title_zh": "正文",
-      "title_en": "part0116",
+      "title_zh": "第 1 讲: 缘起与序章",
+      "title_en": "Part 1: The Beginning",
       "pairs": [
         {
-          "zh": "正文",
-          "en": "Chapter 1 A Grateful People 第一章 一个感恩的民族"
-        },
-        {
-          "zh": "第一章 一个感恩的民族",
-          "en": "Chapter 2 The Two Brothers 第二章 患难兄弟"
-        },
-        {
-          "zh": "海牙城一直是那么充满活力、整洁干净，公园绿树成阴，哥特式的房屋周围布满了高大的树木，运河像一面大镜子，倒映着尖塔和带有东方色彩的炮塔楼，这一切会让人以为每天都是礼拜日——一六七二年八月二十日那天，在七省联邦的首府海牙，所有交通要道都涌满了穿着黑色和红色衣服的人流。那些行色匆匆、气喘吁吁、焦躁不安的人们，有的腰间插着刀，有的肩上扛着枪，还有人手里拿着棍子。他们纷纷奔向布伊坦霍夫，那是一座阴森的监狱，现在都能看到那里的带铁栏的窗户。荷兰议长的哥哥科尔内留斯·德维特就关在那里，因为一个叫第克莱尔的外科医生指控他试图谋杀。",
-          "en": "Chapter 3 The Pupil of John de Witt 第三章 约翰·德维特的学生"
-        },
-        {
-          "zh": "如果那个时代的历史，尤其是我们故事开始那一年的历史，与刚刚提及的两个名字没有密不可分的关系的话，我们将要补充说明的篇章似乎显得相当累赘。但我们开门见山就告知读者——我们的老朋友，我们在第一页就向你们保证，你们会饶有兴致地读下去，我们也总是就我们能力所及信守诺言——要正确理解我们的故事以及该故事背后的那一重大事件本身，这一解释说明是必不可少的。",
-          "en": "Chapter 4 The Murderers 第四章 一群刽子手"
-        },
-        {
           "zh": "科尔内留斯·德维特，“普尔唐的留亚特”，也就是海堤视察官，曾当过他的故乡多特市的市长，也曾当过荷兰国会议员。他四十九岁那年，荷兰人民厌倦了荷兰议长约翰·德维特所理解的共和制，突然更强烈地拥护起总督制，而总督制早已由约翰·德维特在七省联邦颁布实行的《永久法令》在荷兰永久废除了。",
-          "en": "Chapter 5 The Tulip-fancier and his Neighbour 第五章 郁金香迷和他的邻居"
+          "en": "On the 20th of August, 1672, the city of the Hague, always so lively, so neat, and so trim that one might believe every day to be Sunday, with its shady park, with its tall trees, spreading over its Gothic houses, with its canals like large mirrors, in which its steeples and its almost Eastern cupolas are reflected,—the city of the Hague, the capital of the Seven United Provinces, was swelling in all its arteries with a black and red stream of hurried, panting, and restless citizens, who, with their knives in their girdles, muskets on their shoulders, or sticks in their hands, were pushing on to the Buytenhof, a terrible prison, the grated windows of which are still shown, where, on the charge of attempted murder preferred against him by the surgeon Tyckelaer, Cornelius de Witt, the brother of the Grand Pensionary of Holland was confined."
         },
         {
           "zh": "民意反复无常，很少不拿某一个人来界定一个政治理念。因此，人们看到的共和制化身就是德维特兄弟俩的严厉形象。这两个荷兰的罗马人，不屑去迎合民众的喜好，坚持认为要不屈不挠地忠于自由，但不散漫放肆，要不屈不挠地忠于繁荣，但不铺张浪费，但另一方面，总督制以年轻的奥兰治亲王威廉严肃多思的形象越来越深入民心。",
-          "en": "Chapter 6 The Hatred of a Tulip-fancier 第六章 一个郁金香迷的仇恨"
+          "en": "If the history of that time, and especially that of the year in the middle of which our narrative commences, were not indissolubly connected with the two names just mentioned, the few explanatory pages which we are about to add might appear quite supererogatory; but we will, from the very first, apprise the reader—our old friend, to whom we are wont on the first page to promise amusement, and with whom we always try to keep our word as well as is in our power—that this explanation is as indispensable to the right understanding of our story as to that of the great event itself on which it is based."
         },
         {
           "zh": "德维特兄弟处处迎合路易十四，他的道德影响力遍及整个欧洲，荷兰在那场不可思议的莱茵河战役中也感受到了他巨大的威慑力，只用了短短三个月，那场战争就让七省联邦俯首称臣了。",
-          "en": "Chapter 7 The Happy Man Makes Acquaintance with Misforture 第七章 幸运的人交厄运"
+          "en": "Cornelius de Witt, Ruart de Pulten, that is to say, warden of the dikes, ex-burgomaster of Dort, his native town, and member of the Assembly of the States of Holland, was forty-nine years of age, when the Dutch people, tired of the Republic such as John de Witt, the Grand Pensionary of Holland, understood it, at once conceived a most violent affection for the Stadtholderate, which had been abolished for ever in Holland by the \"Perpetual Edict\" forced by John de Witt upon the United Provinces."
         },
         {
           "zh": "路易十四一直以来都是荷兰人的敌人，他们恣意侮辱或奚落他，尽管必须指出的是他们一般是借法国难民之口宣泄他们的怨恨。他们的民族自尊心把他推崇为共和的米特拉达梯。因此，德维特兄弟要对抗双重困难，一是要对抗全民的抵触情绪，此外还要对抗败北的民众自然而然产生的一种厌倦感，他们希望有新的领袖能救他们于毁灭和耻辱之中。",
-          "en": "Chapter 8 An Invasion 第八章 入侵"
+          "en": "As it rarely happens that public opinion, in its whimsical flights, does not identify a principle with a man, thus the people saw the personification of the Republic in the two stern figures of the brothers De Witt, those Romans of Holland, spurning to pander to the fancies of the mob, and wedding themselves with unbending fidelity to liberty without licentiousness, and prosperity without the waste of superfluity; on the other hand, the Stadtholderate recalled to the popular mind the grave and thoughtful image of the young Prince William of Orange."
         },
         {
           "zh": "这个新领袖，早就准备好登上政治舞台去和路易十四较量了，无论这位伟大的君主未来的前途看起来多么远大。这个新领袖就是奥兰治亲王威廉，威廉二世和亨利埃特·斯图亚特的儿子，也就是英王查理一世的外孙。我们前面提到过他，人们就是期望通过他实现总督制的复辟。",
-          "en": "Chapter 9 The Family Cell 第九章 家族的专用牢房"
+          "en": "The brothers De Witt humoured Louis XIV., whose moral influence was felt by the whole of Europe, and the pressure of whose material power Holland had been made to feel in that marvellous campaign on the Rhine, which, in the space of three months, had laid the power of the United Provinces prostrate."
         },
         {
           "zh": "一六七二年，这位年轻人二十二岁。他的家庭教师约翰·德维特把他培养成人，期望他成为一个好公民。在自己的学生和国家之间，这位老师更爱自己的国家，他通过颁布《永久法令》，扑灭了这位年轻亲王曾经可能怀揣的有朝一日成为总督的希望。但是上帝嘲笑人类的自以为是，居然不征求上天的意见就擅自建立和推翻世间的政权。荷兰人民的反复无常，再加上路易十四造成的恐惧，使人们撤销了《永久法令》，重建总督制，拥戴奥兰治亲王威廉登上宝座。上帝之手已经在那张未来的隐形地图上为威廉勾画出他将来的命运。",
-          "en": "Chapter 10 The Jailer's Daughter 第十章 监狱看守的女儿"
+          "en": "Louis XIV. had long been the enemy of the Dutch, who insulted or ridiculed him to their hearts' content, although it must be said that they generally used French refugees for the mouthpiece of their spite. Their national pride held him up as the Mithridates of the Republic. The brothers De Witt, therefore, had to strive against a double difficulty,—against the force of national antipathy, and, besides, against the feeling of weariness which is natural to all vanquished people, when they hope that a new chief will be able to save them from ruin and shame."
         },
         {
           "zh": "议长屈从了他国民同胞们的意见，但科尔内留斯·德维特却更为固执一些，尽管奥兰治派的暴民包围了他在多特的房子，频频威胁他的生命，他还是断然拒绝在复辟总督制的法案上签字。在他妻子的眼泪与哀求之下，他终于屈从了，但他在他的签名后加了两个字母V. C.（为暴力所迫），以此表明他仅仅是为暴力所迫。",
-          "en": "Chapter 11 Cornelius van Baerle's Will 第十一章 科尔内留斯·范巴尔莱的遗愿"
+          "en": "This new chief, quite ready to appear on the political stage, and to measure himself against Louis XIV., however gigantic the fortunes of the Grand Monarch loomed in the future, was William, Prince of Orange, son of William II., and grandson, by his mother Henrietta Stuart, of Charles I. of England. We have mentioned him before as the person by whom the people expected to see the office of Stadtholder restored."
         },
         {
           "zh": "那一天，他能躲过敌人的毒手，真是天大的奇迹。",
-          "en": "Chapter 12 The Execution 第十二章 处决"
+          "en": "This young man was, in 1672, twenty-two years of age. John de Witt, who was his tutor, had brought him up with the view of making him a good citizen. Loving his country better than he did his disciple, the master had, by the Perpetual Edict, extinguished the hope which the young Prince might have entertained of one day becoming Stadtholder. But God laughs at the presumption of man, who wants to raise and prostrate the powers on earth without consulting the King above; and the fickleness and caprice of the Dutch combined with the terror inspired by Louis XIV., in repealing the Perpetual Edict, and re-establishing the office of Stadtholder in favour of William of Orange, for whom the hand of Providence had traced out ulterior destinies on the hidden map of the future."
         },
         {
           "zh": "约翰·德维特虽然很乐意地顺从了他同胞们的意愿，但却没从中得到任何好处。此后没几天就有人企图刺杀他，伤势虽不致命，但也够严重的。",
-          "en": "Chapter 13 What Was Going on All This Time in the Mind of One of the Spectators 第十三章 一名看客这段时间心境的变化"
+          "en": "The Grand Pensionary bowed before the will of his fellow citizens; Cornelius de Witt, however, was more obstinate, and notwithstanding all the threats of death from the Orangist rabble, who besieged him in his house at Dort, he stoutly refused to sign the act by which the office of Stadtholder was restored. Moved by the tears and entreaties of his wife, he at last complied, only adding to his signature the two letters V. C. (Vi Coactus), notifying thereby that he only yielded to force."
         },
         {
           "zh": "奥兰治派绝不会善罢甘休。只要这两兄弟活着，就始终是他们实施计划的绊脚石，于是，他们改变了策略，打算用诽谤达到他们用匕首未能达到的效果。",
-          "en": "Chapter 14 The Pigeons of Dort 第十四章 多特的鸽子"
+          "en": "It was a real miracle that on that day he escaped from the doom intended for him."
         },
         {
           "zh": "在恰当的时刻，能有一个伟大的人来领导执行这些宏伟高尚的计划，这是非常难得的。因此，一旦有这样机缘巧合的事出现，历史会立刻铭记这位上帝选民的姓名，并让他名垂青史，受到子孙的景仰。可是，当撒旦要想介入世事，给某人幸福的生活投下阴影，或是推翻一个王朝时，他几乎总能在自己身边找到某个卑劣的帮手，他只需在那人耳边低语几句，就能让他立即开始执行任务。",
-          "en": "Chapter 15 The Little Grated Window 第十五章 带铁栏的小窗"
+          "en": "John de Witt derived no advantage from his ready compliance with the wishes of his fellow citizens. Only a few days after, an attempt was made to stab him, in which he was severely although not mortally wounded."
         },
         {
           "zh": "手头这个无耻的工具，也就是这次卑鄙阴谋的代理人，就是我们前面已经提过的那个叫第克莱尔的外科医生。",
-          "en": "Chapter 16 Master and Pupil 第十六章 老师与学生"
+          "en": "This by no means suited the views of the Orange faction. The life of the two brothers being a constant obstacle to their plans, they changed their tactics, and tried to obtain by calumny what they had not been able to effect by the aid of the poniard."
         },
         {
           "zh": "他向有关当局揭发科尔内留斯·德维特，他信口雌黄地说视察官签名后加的两个字母表明，他对撤销《永久法令》极为恼火。因此，出于对奥兰治亲王威廉的仇恨，他雇了一个杀手准备行刺新共和国的新总督。而他，第克莱尔就是被选中的杀手，可是一想到人家要他干这种勾当，他就毛骨悚然，所以他情愿揭发此罪行，也不愿明知故犯。",
-          "en": "Chapter 17 The First Bulb 第十七章 第一个球茎"
+          "en": "How rarely does it happen that, in the right moment, a great man is found to head the execution of vast and noble designs; and for that reason, when such a providential concurrence of circumstances does occur, history is prompt to record the name of the chosen one, and to hold him up to the admiration of posterity. But when Satan interposes in human affairs to cast a shadow upon some happy existence, or to overthrow a kingdom, it seldom happens that he does not find at his side some miserable tool, in whose ear he has but to whisper a word to set him at once about his task."
         },
         {
           "zh": "这一消息的披露，确实在奥兰治派间掀起了狂风骤雨。一六七二年八月十六日，首席监察官派人逮捕了科尔内留斯·德维特。于是约翰·德维特的这位贵族兄弟，像最恶劣的罪犯一样，被关进了城里监狱的一间牢房里，将被施以酷刑，那些法官们希望以此让他对自己谋害奥兰治亲王威廉的阴谋供认不讳。",
-          "en": "Chapter 18 Rosa's Lover 第十八章 罗莎的情人"
+          "en": "The wretched tool who was at hand to be the agent of this dastardly plot was one Tyckelaer whom we have already mentioned, a surgeon by profession."
         },
         {
           "zh": "然而，科尔内留斯不仅有大智，而且有大勇。他属于那种宁死不屈的先烈，像先辈们坚守信仰那样固守着他们的政治理念，并能够笑对苦难：当他被绑在受刑架上时，他还用决绝的声音按照韵律节奏背诵着贺拉斯的诗歌《正直而意志坚定的人》的第一节。他什么都不招认，这不仅让他的行刑人精疲力竭，也打消了他们的痴心妄想。",
-          "en": "Chapter 19 The Maid and the Flower 第十九章 姑娘和花"
+          "en": "He lodged an information against Cornelius de Witt, setting forth that the warden—who, as he had shown by the letters added to his signature, was fuming at the repeal of the Perpetual Edict—had, from hatred against William of Orange, hired an assassin to deliver the new Republic of its new Stadtholder; and he, Tyckelaer was the person thus chosen; but that, horrified at the bare idea of the act which he was asked to perpetrate, he had preferred rather to reveal the crime than to commit it."
         },
         {
           "zh": "尽管如此，法官还是宣判第克莱尔无罪，与此同时判决科尔内留斯免除一切职务及爵位，承担全部诉讼费用，并被永远驱逐出共和国国境。",
-          "en": "Chapter 20 The Events which took place during those Eight Days 第二十章 这八天里发生的事"
+          "en": "This disclosure was, indeed, well calculated to call forth a furious outbreak among the Orange faction. The Attorney General caused, on the 16th of August, 1672, Cornelius de Witt to be arrested; and the noble brother of John de Witt had, like the vilest criminal, to undergo, in one of the apartments of the town prison, the preparatory degrees of torture, by means of which his judges expected to force from him the confession of his alleged plot against William of Orange."
         },
         {
           "zh": "对一个清白无辜的公民作出这样的判决确实使民众的激昂情绪得到了满足，然而这些人的利益却是伟大的科尔内留斯·德维特终身奋斗的目标。我们马上会看到，事情远不止如此。",
-          "en": "Chapter 21 The Second Bulb 第二十一章 第二个球茎"
+          "en": "But Cornelius was not only possessed of a great mind, but also of a great heart. He belonged to that race of martyrs who, indissolubly wedded to their political convictions as their ancestors were to their faith, are able to smile on pain: while being stretched on the rack, he recited with a firm voice, and scanning the lines according to measure, the first strophe of the \"Justum ac tenacem\" of Horace, and, making no confession, tired not only the strength, but even the fanaticism, of his executioners."
         },
         {
           "zh": "雅典人因忘恩负义而声名狼藉，但在这一点上，荷兰人比他们更胜一筹。至少，雅典人只把阿里斯蒂德驱逐出去就满足了。",
-          "en": "Chapter 22 The Opening of the Flower 第二十二章 花开了"
+          "en": "The judges, notwithstanding, acquitted Tyckelaer from every charge; at the same time sentencing Cornelius to be deposed from all his offices and dignities; to pay all the costs of the trial; and to be banished from the soil of the Republic for ever."
         },
         {
           "zh": "一听到自己的哥哥被指控，约翰·德维特就辞去了议长的职位。他也因为尽心于祖国的利益而获得了丰厚的回报，带着众多敌人的仇恨和暗杀者留下的新伤疤归隐。而这通常就是那些为祖国效力而忘了自己利益的老实人的唯一奖赏。",
-          "en": "Chapter 23 The Rival 第二十三章 死对头"
+          "en": "This judgment against not only an innocent, but also a great man, was indeed some gratification to the passions of the people, to whose interests Cornelius de Witt had always devoted himself: but, as we shall soon see, it was not enough."
         },
         {
           "zh": "与此同时，奥兰治亲王威廉在职权范围内使尽浑身解数推进事情发展，迫切地等待着时机。他期待着对他顶礼膜拜的民众能够用这两兄弟的身躯铺就他登上总督宝座的台阶。",
-          "en": "Chapter 24 The Black Tulip Changes Masters 第二十四章 黑郁金香易主"
+          "en": "The Athenians, who indeed have left behind them a pretty tolerable reputation for ingratitude, have in this respect to yield precedence to the Dutch. They, at least in the case of Aristides, contented themselves with banishing him."
         },
         {
           "zh": "因此，一六七二年八月二十日，如本章开头所描述的那样，全城的人都涌向布伊坦霍夫，他们要亲眼目睹科尔内留斯·德维特离狱被流放，要看看酷刑在这位熟谙贺拉斯的贵族身上留下了怎样的痕迹。",
-          "en": "Chapter 25 The President van Systens 第二十五章 范西斯当主席"
+          "en": "John de Witt, at the first intimation of the charge brought against his brother, had resigned his office of Grand Pensionary. He too received a noble recompense for his devotedness to the best interests of his country, taking with him into the retirement of private life the hatred of a host of enemies, and the fresh scars of wounds inflicted by assassins, only too often the sole guerdon obtained by honest people, who are guilty of having worked for their country, and of having forgotten their own private interests."
         },
         {
           "zh": "然而不是所有涌向布伊坦霍夫的人单纯只是为了看看热闹，当中不少人极为活跃，他们想替那些他们认为失职的人履行职责——也就是行刑人的职责。",
-          "en": "Chapter 26 A Member of the Horticultural Society 第二十六章 园艺协会的一个会员"
+          "en": "In the meanwhile William of Orange urged on the course of events by every means in his power, eagerly waiting for the time when the people, by whom he was idolised, should have made of the bodies of the brothers the two steps over which he might ascend to the chair of Stadtholder."
         },
         {
           "zh": "当然，也有那么一些人是没什么敌意的。他们只关心场面是否宏大，这对民众来说是一贯都有吸引力的，看着曾经的大人物趴在尘土里，他们本能的自豪感得到了满足。",
-          "en": "Chapter 27 The Third Bulb 第二十七章 第三个球茎"
+          "en": "Thus, then, on the 20th of August, 1672, as we have already stated in the beginning of this chapter, the whole town was crowding towards the Buytenhof, to witness the departure of Cornelius de Witt from prison, as he was going to exile; and to see what traces the torture of the rack had left on the noble frame of the man who knew his Horace so well."
         },
         {
           "zh": "他们会说“这个科尔内留斯·德维特不是锒铛入狱，被酷刑折磨垮了吗？我们应该会看到他虚弱苍白、鲜血淋淋、满面羞愧吧？”这对海牙市民来说难道不是一次辉煌的胜利吗？要知道他们的忌妒心比一般民众更甚，恐怕每一个老实巴交的市民都期待着分享这一胜利吧？",
-          "en": "Chapter 28 The Hymn of the Flowers 第二十八章 花颂"
+          "en": "Yet all this multitude was not crowding to the Buytenhof with the innocent view of merely feasting their eyes with the spectacle; there were many who went there to play an active part in it, and to take upon themselves an office which they conceived had been badly filled,—that of the executioner."
         },
         {
           "zh": "“另外，”那些混迹在人群中的奥兰治派的煽动者暗示着，“另外，在从布伊坦霍夫到城门口的这段路上，难道就没有朝科尔内留斯·德维特扔几把沙土或几个石子儿的好机会吗？他在被暴力所迫的情况下才授权给奥兰治亲王当总督，还打算派人暗杀他呢。”他们希望以此来操纵群众，就像掌控一件既锋利又夯实的器具一样。",
-          "en": "Chapter 29 In Which Van Baerle, before Leaving Loewestein, Settles Accounts with Gryphus 第二十九章 范巴尔莱离开洛维斯坦因前，与格里弗斯算账"
+          "en": "There were, indeed, others with less hostile intentions. All that they cared for was the spectacle, always so attractive to the mob, whose instinctive pride is flattered by it,—the sight of greatness hurled down into the dust."
         },
         {
           "zh": "那些极端仇视法国的人也附和道，“那还用说，如果这事真在海牙办成了并且办得漂亮的话，科尔内留斯·德维特根本就不该被流放，一旦流放出去，他就会重新与法国勾结，跟他的无赖弟弟约翰靠着德卢瓦侯爵的接济过日子。”",
-          "en": "Chapter 30 Wherein the Reader begins to guess the Kind of Execution that was awaiting Van Baerle 第三十章 读者开始猜测等待范巴尔莱的是怎样的刑罚"
+          "en": "\"Has not,\" they would say, \"this Cornelius de Witt been locked up and broken by the rack? Shall we not see him pale, streaming with blood, covered with shame?\" And was not this a sweet triumph for the burghers of the Hague, whose envy even beat that of the common rabble; a triumph in which every honest citizen and townsman might be expected to share?"
         },
         {
           "zh": "在这样的心情下，人们自然不会慢慢走，而是疾步跑了，这正是海牙居民急匆匆地赶往布伊坦霍夫的原因。",
-          "en": "Chapter 32 A Last Request 第三十二章 最后的请求"
+          "en": "\"Moreover,\" hinted the Orange agitators interspersed through the crowd, whom they hoped to manage like a sharp-edged and at the same time crushing instrument,—\"moreover, will there not, from the Buytenhof to the gate of the town, a nice little opportunity present itself to throw some handfuls of dirt, or a few stones, at this Cornelius de Witt, who not only conferred the dignity of Stadtholder on the Prince of Orange merely vi coactus, but who also intended to have him assassinated?\""
         },
         {
           "zh": "正直的第克莱尔就是跑得最匆忙的一个，这家伙一肚子坏主意，却没盘算好具体该干啥，奥兰治党人簇拥着他前行，就像拥戴一个诚实正直、具有民族荣誉感和基督徒博爱精神的英雄那样。",
-          "en": "Chapter 33 Conclusion 第三十三章 尾声"
+          "en": "\"Besides which,\" the fierce enemies of France chimed in, \"if the work were done well and bravely at the Hague, Cornelius would certainly not be allowed to go into exile, where he will renew his intrigues with France, and live with his big scoundrel of a brother, John, on the gold of the Marquis de Louvois.\""
         },
         {
           "zh": "这个无耻之徒运用他卑劣的聪明才智和想象力，添枝加叶地描述着当初科尔内留斯·德维特如何收买他，贿赂他的金额有多少，以及为他第克莱尔谋杀亲王扫除障碍而事先设下的所有阴谋诡计。",
-          "en": ""
+          "en": "Being in such a temper, people generally will run rather than walk; which was the reason why the inhabitants of the Hague were hurrying so fast towards the Buytenhof."
         },
         {
           "zh": "百姓们热切地听着他的演讲，他的每一句话都激起民众拥护奥兰治亲王的热情欢呼和盲目憎恨德维特兄弟的不满和诅咒。",
-          "en": ""
+          "en": "Honest Tyckelaer, with a heart full of spite and malice, and with no particular plan settled in his mind, was one of the foremost, being paraded about by the Orange party like a hero of probity, national honour, and Christian charity."
         },
         {
           "zh": "民众甚至开始把怒气撒到法官身上，他们痛骂法官不公平，让坏人科尔内留斯这样一个恶贯满盈的罪犯就这么走了，太便宜他了。",
-          "en": ""
+          "en": "This daring miscreant detailed, with all the embellishments and flourishes suggested by his base mind and his ruffianly imagination, the attempts which he pretended Cornelius de Witt had made to corrupt him; the sums of money which were promised, and all the diabolical stratagems planned beforehand to smooth for him, Tyckelaer, all the difficulties in the path of murder."
         },
         {
           "zh": "一些煽动者窃窃私语道：“他会走的，他会从我们手里逃走的！”",
-          "en": ""
+          "en": "And every phase of his speech, eagerly listened to by the populace, called forth enthusiastic cheers for the Prince of Orange, and groans and imprecations of blind fury against the brothers De Witt."
         },
         {
           "zh": "又有人接过话说：“一艘船在什文宁根等着他咧，一艘法国船。第克莱尔还看见那船了。”",
-          "en": ""
+          "en": "The mob even began to vent its rage by inveighing against the iniquitous judges, who had allowed such a detestable criminal as the villain Cornelius to get off so cheaply."
         },
         {
           "zh": "“正直的第克莱尔！第克莱尔，好样的！”民众齐声喊道。",
-          "en": ""
+          "en": "Some of the agitators whispered, \"He will be off, he will escape from us!\""
         },
         {
           "zh": "“我们别忘了，”人群里一个声音喊道，“同时和科尔内留斯一块儿逃走的还有他的兄弟约翰，这两个无耻的卖国贼。”",
-          "en": ""
-        },
-        {
-          "zh": "“这两个混蛋在法国会花我们的钱寻欢作乐，他们是把我们的船、兵工厂和造船厂卖给了路易十四换来的钱。”",
-          "en": ""
-        },
-        {
-          "zh": "“那咱们就别让他们走！”一个比其他人更激动的爱国者建议道。",
-          "en": ""
-        },
-        {
-          "zh": "“上监狱去，去监狱！”人群重复道。",
-          "en": ""
-        },
-        {
-          "zh": "叫喊声中，市民从四面八方汇集，越跑越快，架着火枪，挥舞着斧头，一副天不怕地不怕的模样。",
-          "en": ""
-        },
-        {
-          "zh": "然而，目前尚未引发任何暴力事件，一列骑兵按兵不动，沉着冷静地守护着布伊坦霍夫的入口，他们的镇静比民众的叫嚷、煽动和威胁更有威慑力。马背上的士兵们在他们长官的注视下如雕塑般纹丝不动，这个海牙骑兵队队长蒂莉伯爵拔剑出鞘，却剑锋朝下，抵着马镫。",
-          "en": ""
-        },
-        {
-          "zh": "不仅乱哄哄的暴民被这支部队——监狱唯一的防御力量——给震住了，它的那种镇静把派遣到监狱对面帮助士兵维持秩序的民兵护卫队都慑服了，他们继而带领着那群暴民煽动性地呼喊：",
-          "en": ""
-        },
-        {
-          "zh": "“奥兰治万岁！打倒卖国贼！”",
-          "en": ""
-        },
-        {
-          "zh": "蒂莉和他的骑兵在场有益于抑制那些民兵的情绪，但那些民兵却逐渐在自己的叫喊声中变得越来越愤怒，因为他们没法理解一个人如果不喊不叫怎么彰显自己的勇气，他们认为骑兵沉默是懦弱的表现，于是他们领着骚乱的人群向监狱逼近了一步。",
-          "en": ""
-        },
-        {
-          "zh": "这时，蒂莉伯爵单枪匹马地迎向人群，他举起剑，紧锁眉头，问道：",
-          "en": ""
-        },
-        {
-          "zh": "“那么，民兵护卫队的先生们，你们冲上前是为了什么，你们想要什么？”",
-          "en": ""
-        },
-        {
-          "zh": "市民们挥着他们的火枪，重复着他们的口号：",
-          "en": ""
-        },
-        {
-          "zh": "“奥兰治万岁！处死卖国贼！”",
-          "en": ""
-        },
-        {
-          "zh": "“‘奥兰治万岁！’，这没错！”蒂莉回答道，“大家开心当然好了，我可不想看到有人哭丧着脸。‘处死卖国贼！’，如果你们喊这口号只是想表达你们的愿望，那就随你们喊吧。但是如果你们真的要杀死他们，我会阻止你们的，我一定会阻止的。”",
-          "en": ""
-        },
-        {
-          "zh": "他说罢，回过头去，对手下的士兵下达了命令：",
-          "en": ""
-        },
-        {
-          "zh": "“弟兄们，准备射击！”",
-          "en": ""
-        },
-        {
-          "zh": "骑兵们精准地执行命令，吓得民兵护卫队和群众立刻慌乱地向后退，看到这一幕，骑兵长官的嘴角浮现了微笑。",
-          "en": ""
-        },
-        {
-          "zh": "“听着！”他用他那一行人特有的嘲弄语气喊道，“先生们，放轻松些，我的士兵们不会开枪的，但是，你们也甭想向监狱踏近一步。”",
-          "en": ""
-        },
-        {
-          "zh": "“先生，你可知道我们是有火枪的！”民兵护卫队的指挥官不满地喊道。",
-          "en": ""
-        },
-        {
-          "zh": "“我当然知道了，你们拿着枪在我眼前晃得够多了。不过拜托你们瞧仔细了，我们这边使的可是手枪，手枪的射程可是惊人的五十码，你们离我们却只有二十五码。",
-          "en": ""
-        },
-        {
-          "zh": "“处死卖国贼！”被激怒的市民喊道。",
-          "en": ""
-        },
-        {
-          "zh": "“得了吧，”军官咆哮道，“喊来喊去总是那一套。真烦人。”",
-          "en": ""
-        },
-        {
-          "zh": "说着，他归位回到队伍前面，布伊坦霍夫周围越来越混乱。",
-          "en": ""
-        },
-        {
-          "zh": "然而，愤怒的群众不知道，就在他们嗅着其中一只猎物的气息赶到监狱的时候，另一只猎物在人群和骑兵身后不到一百码远的地方经过，来到了布伊坦霍夫监狱，像是迫不及待地要自投罗网。",
-          "en": ""
-        },
-        {
-          "zh": "事实上约翰·德维特已经带着他的随从下了马车，悄悄穿过了监狱的庭院。",
-          "en": ""
-        },
-        {
-          "zh": "虽然监狱看守认识他，他还是通报了自己的身份，他说：",
-          "en": ""
-        },
-        {
-          "zh": "“早上好，格里弗斯。我是来接我哥哥的，你知道的，他被流放了，我来把他带出城。”",
-          "en": ""
-        },
-        {
-          "zh": "于是，看守跟约翰打了声招呼便让他进去了，随手又把门锁上，他就像马戏团的熊，是被训练来开关监狱大门的。",
-          "en": ""
-        },
-        {
-          "zh": "朝前走了十码，约翰·德维特碰见一个年轻漂亮的姑娘，十七八岁的样子，穿着弗里斯兰妇女的民族服饰，端庄地行了一个屈膝礼。他抚弄着她的下巴，对她说：",
-          "en": ""
-        },
-        {
-          "zh": "“早上好，我美丽的好罗莎，我哥哥好吗？”",
-          "en": ""
-        },
-        {
-          "zh": "“啊，约翰先生，”姑娘答道，“我倒不担心他已经遭受的伤害。这一切现在都结束了。”",
-          "en": ""
-        },
-        {
-          "zh": "“那你担心什么呢？”",
-          "en": ""
-        },
-        {
-          "zh": "“我担心他们即将给他的伤害。”",
-          "en": ""
-        },
-        {
-          "zh": "“是啊，”德维特说，“你指下面那群人，对吧？”",
-          "en": ""
-        },
-        {
-          "zh": "“你听见他们的话了吗？”",
-          "en": ""
-        },
-        {
-          "zh": "“他们现在是很激动，不过，他们看见我们时也许会平静些，毕竟我们为他们办的都是好事。”",
-          "en": ""
-        },
-        {
-          "zh": "“遗憾的是，这不是理由，事实恰好相反。”姑娘低声说，看见她父亲的命令手势，她走开了。",
-          "en": ""
+          "en": "Others replied, \"A vessel is waiting for him at Schevening, a French craft. Tyckelaer has seen her.\""
         }
       ],
       "zh_paragraphs": [
-        "正文",
-        "第一章 一个感恩的民族",
-        "海牙城一直是那么充满活力、整洁干净，公园绿树成阴，哥特式的房屋周围布满了高大的树木，运河像一面大镜子，倒映着尖塔和带有东方色彩的炮塔楼，这一切会让人以为每天都是礼拜日——一六七二年八月二十日那天，在七省联邦的首府海牙，所有交通要道都涌满了穿着黑色和红色衣服的人流。那些行色匆匆、气喘吁吁、焦躁不安的人们，有的腰间插着刀，有的肩上扛着枪，还有人手里拿着棍子。他们纷纷奔向布伊坦霍夫，那是一座阴森的监狱，现在都能看到那里的带铁栏的窗户。荷兰议长的哥哥科尔内留斯·德维特就关在那里，因为一个叫第克莱尔的外科医生指控他试图谋杀。",
-        "如果那个时代的历史，尤其是我们故事开始那一年的历史，与刚刚提及的两个名字没有密不可分的关系的话，我们将要补充说明的篇章似乎显得相当累赘。但我们开门见山就告知读者——我们的老朋友，我们在第一页就向你们保证，你们会饶有兴致地读下去，我们也总是就我们能力所及信守诺言——要正确理解我们的故事以及该故事背后的那一重大事件本身，这一解释说明是必不可少的。",
         "科尔内留斯·德维特，“普尔唐的留亚特”，也就是海堤视察官，曾当过他的故乡多特市的市长，也曾当过荷兰国会议员。他四十九岁那年，荷兰人民厌倦了荷兰议长约翰·德维特所理解的共和制，突然更强烈地拥护起总督制，而总督制早已由约翰·德维特在七省联邦颁布实行的《永久法令》在荷兰永久废除了。",
         "民意反复无常，很少不拿某一个人来界定一个政治理念。因此，人们看到的共和制化身就是德维特兄弟俩的严厉形象。这两个荷兰的罗马人，不屑去迎合民众的喜好，坚持认为要不屈不挠地忠于自由，但不散漫放肆，要不屈不挠地忠于繁荣，但不铺张浪费，但另一方面，总督制以年轻的奥兰治亲王威廉严肃多思的形象越来越深入民心。",
         "德维特兄弟处处迎合路易十四，他的道德影响力遍及整个欧洲，荷兰在那场不可思议的莱茵河战役中也感受到了他巨大的威慑力，只用了短短三个月，那场战争就让七省联邦俯首称臣了。",
@@ -351,388 +187,9 @@
         "一些煽动者窃窃私语道：“他会走的，他会从我们手里逃走的！”",
         "又有人接过话说：“一艘船在什文宁根等着他咧，一艘法国船。第克莱尔还看见那船了。”",
         "“正直的第克莱尔！第克莱尔，好样的！”民众齐声喊道。",
-        "“我们别忘了，”人群里一个声音喊道，“同时和科尔内留斯一块儿逃走的还有他的兄弟约翰，这两个无耻的卖国贼。”",
-        "“这两个混蛋在法国会花我们的钱寻欢作乐，他们是把我们的船、兵工厂和造船厂卖给了路易十四换来的钱。”",
-        "“那咱们就别让他们走！”一个比其他人更激动的爱国者建议道。",
-        "“上监狱去，去监狱！”人群重复道。",
-        "叫喊声中，市民从四面八方汇集，越跑越快，架着火枪，挥舞着斧头，一副天不怕地不怕的模样。",
-        "然而，目前尚未引发任何暴力事件，一列骑兵按兵不动，沉着冷静地守护着布伊坦霍夫的入口，他们的镇静比民众的叫嚷、煽动和威胁更有威慑力。马背上的士兵们在他们长官的注视下如雕塑般纹丝不动，这个海牙骑兵队队长蒂莉伯爵拔剑出鞘，却剑锋朝下，抵着马镫。",
-        "不仅乱哄哄的暴民被这支部队——监狱唯一的防御力量——给震住了，它的那种镇静把派遣到监狱对面帮助士兵维持秩序的民兵护卫队都慑服了，他们继而带领着那群暴民煽动性地呼喊：",
-        "“奥兰治万岁！打倒卖国贼！”",
-        "蒂莉和他的骑兵在场有益于抑制那些民兵的情绪，但那些民兵却逐渐在自己的叫喊声中变得越来越愤怒，因为他们没法理解一个人如果不喊不叫怎么彰显自己的勇气，他们认为骑兵沉默是懦弱的表现，于是他们领着骚乱的人群向监狱逼近了一步。",
-        "这时，蒂莉伯爵单枪匹马地迎向人群，他举起剑，紧锁眉头，问道：",
-        "“那么，民兵护卫队的先生们，你们冲上前是为了什么，你们想要什么？”",
-        "市民们挥着他们的火枪，重复着他们的口号：",
-        "“奥兰治万岁！处死卖国贼！”",
-        "“‘奥兰治万岁！’，这没错！”蒂莉回答道，“大家开心当然好了，我可不想看到有人哭丧着脸。‘处死卖国贼！’，如果你们喊这口号只是想表达你们的愿望，那就随你们喊吧。但是如果你们真的要杀死他们，我会阻止你们的，我一定会阻止的。”",
-        "他说罢，回过头去，对手下的士兵下达了命令：",
-        "“弟兄们，准备射击！”",
-        "骑兵们精准地执行命令，吓得民兵护卫队和群众立刻慌乱地向后退，看到这一幕，骑兵长官的嘴角浮现了微笑。",
-        "“听着！”他用他那一行人特有的嘲弄语气喊道，“先生们，放轻松些，我的士兵们不会开枪的，但是，你们也甭想向监狱踏近一步。”",
-        "“先生，你可知道我们是有火枪的！”民兵护卫队的指挥官不满地喊道。",
-        "“我当然知道了，你们拿着枪在我眼前晃得够多了。不过拜托你们瞧仔细了，我们这边使的可是手枪，手枪的射程可是惊人的五十码，你们离我们却只有二十五码。",
-        "“处死卖国贼！”被激怒的市民喊道。",
-        "“得了吧，”军官咆哮道，“喊来喊去总是那一套。真烦人。”",
-        "说着，他归位回到队伍前面，布伊坦霍夫周围越来越混乱。",
-        "然而，愤怒的群众不知道，就在他们嗅着其中一只猎物的气息赶到监狱的时候，另一只猎物在人群和骑兵身后不到一百码远的地方经过，来到了布伊坦霍夫监狱，像是迫不及待地要自投罗网。",
-        "事实上约翰·德维特已经带着他的随从下了马车，悄悄穿过了监狱的庭院。",
-        "虽然监狱看守认识他，他还是通报了自己的身份，他说：",
-        "“早上好，格里弗斯。我是来接我哥哥的，你知道的，他被流放了，我来把他带出城。”",
-        "于是，看守跟约翰打了声招呼便让他进去了，随手又把门锁上，他就像马戏团的熊，是被训练来开关监狱大门的。",
-        "朝前走了十码，约翰·德维特碰见一个年轻漂亮的姑娘，十七八岁的样子，穿着弗里斯兰妇女的民族服饰，端庄地行了一个屈膝礼。他抚弄着她的下巴，对她说：",
-        "“早上好，我美丽的好罗莎，我哥哥好吗？”",
-        "“啊，约翰先生，”姑娘答道，“我倒不担心他已经遭受的伤害。这一切现在都结束了。”",
-        "“那你担心什么呢？”",
-        "“我担心他们即将给他的伤害。”",
-        "“是啊，”德维特说，“你指下面那群人，对吧？”",
-        "“你听见他们的话了吗？”",
-        "“他们现在是很激动，不过，他们看见我们时也许会平静些，毕竟我们为他们办的都是好事。”",
-        "“遗憾的是，这不是理由，事实恰好相反。”姑娘低声说，看见她父亲的命令手势，她走开了。"
+        "“我们别忘了，”人群里一个声音喊道，“同时和科尔内留斯一块儿逃走的还有他的兄弟约翰，这两个无耻的卖国贼。”"
       ],
       "en_paragraphs": [
-        "Chapter 1 A Grateful People 第一章 一个感恩的民族",
-        "Chapter 2 The Two Brothers 第二章 患难兄弟",
-        "Chapter 3 The Pupil of John de Witt 第三章 约翰·德维特的学生",
-        "Chapter 4 The Murderers 第四章 一群刽子手",
-        "Chapter 5 The Tulip-fancier and his Neighbour 第五章 郁金香迷和他的邻居",
-        "Chapter 6 The Hatred of a Tulip-fancier 第六章 一个郁金香迷的仇恨",
-        "Chapter 7 The Happy Man Makes Acquaintance with Misforture 第七章 幸运的人交厄运",
-        "Chapter 8 An Invasion 第八章 入侵",
-        "Chapter 9 The Family Cell 第九章 家族的专用牢房",
-        "Chapter 10 The Jailer's Daughter 第十章 监狱看守的女儿",
-        "Chapter 11 Cornelius van Baerle's Will 第十一章 科尔内留斯·范巴尔莱的遗愿",
-        "Chapter 12 The Execution 第十二章 处决",
-        "Chapter 13 What Was Going on All This Time in the Mind of One of the Spectators 第十三章 一名看客这段时间心境的变化",
-        "Chapter 14 The Pigeons of Dort 第十四章 多特的鸽子",
-        "Chapter 15 The Little Grated Window 第十五章 带铁栏的小窗",
-        "Chapter 16 Master and Pupil 第十六章 老师与学生",
-        "Chapter 17 The First Bulb 第十七章 第一个球茎",
-        "Chapter 18 Rosa's Lover 第十八章 罗莎的情人",
-        "Chapter 19 The Maid and the Flower 第十九章 姑娘和花",
-        "Chapter 20 The Events which took place during those Eight Days 第二十章 这八天里发生的事",
-        "Chapter 21 The Second Bulb 第二十一章 第二个球茎",
-        "Chapter 22 The Opening of the Flower 第二十二章 花开了",
-        "Chapter 23 The Rival 第二十三章 死对头",
-        "Chapter 24 The Black Tulip Changes Masters 第二十四章 黑郁金香易主",
-        "Chapter 25 The President van Systens 第二十五章 范西斯当主席",
-        "Chapter 26 A Member of the Horticultural Society 第二十六章 园艺协会的一个会员",
-        "Chapter 27 The Third Bulb 第二十七章 第三个球茎",
-        "Chapter 28 The Hymn of the Flowers 第二十八章 花颂",
-        "Chapter 29 In Which Van Baerle, before Leaving Loewestein, Settles Accounts with Gryphus 第二十九章 范巴尔莱离开洛维斯坦因前，与格里弗斯算账",
-        "Chapter 30 Wherein the Reader begins to guess the Kind of Execution that was awaiting Van Baerle 第三十章 读者开始猜测等待范巴尔莱的是怎样的刑罚",
-        "Chapter 32 A Last Request 第三十二章 最后的请求",
-        "Chapter 33 Conclusion 第三十三章 尾声"
-      ]
-    },
-    {
-      "chapter_idx": 2,
-      "title_zh": "第 2 章",
-      "title_en": "CHAPTER 1 A Grateful People",
-      "pairs": [
-        {
-          "zh": "",
-          "en": "CHAPTER 1 A Grateful People"
-        },
-        {
-          "zh": "",
-          "en": "On the 20th of August, 1672, the city of the Hague, always so lively, so neat, and so trim that one might believe every day to be Sunday, with its shady park, with its tall trees, spreading over its Gothic houses, with its canals like large mirrors, in which its steeples and its almost Eastern cupolas are reflected,—the city of the Hague, the capital of the Seven United Provinces, was swelling in all its arteries with a black and red stream of hurried, panting, and restless citizens, who, with their knives in their girdles, muskets on their shoulders, or sticks in their hands, were pushing on to the Buytenhof, a terrible prison, the grated windows of which are still shown, where, on the charge of attempted murder preferred against him by the surgeon Tyckelaer, Cornelius de Witt, the brother of the Grand Pensionary of Holland was confined."
-        },
-        {
-          "zh": "",
-          "en": "If the history of that time, and especially that of the year in the middle of which our narrative commences, were not indissolubly connected with the two names just mentioned, the few explanatory pages which we are about to add might appear quite supererogatory; but we will, from the very first, apprise the reader—our old friend, to whom we are wont on the first page to promise amusement, and with whom we always try to keep our word as well as is in our power—that this explanation is as indispensable to the right understanding of our story as to that of the great event itself on which it is based."
-        },
-        {
-          "zh": "",
-          "en": "Cornelius de Witt, Ruart de Pulten, that is to say, warden of the dikes, ex-burgomaster of Dort, his native town, and member of the Assembly of the States of Holland, was forty-nine years of age, when the Dutch people, tired of the Republic such as John de Witt, the Grand Pensionary of Holland, understood it, at once conceived a most violent affection for the Stadtholderate, which had been abolished for ever in Holland by the \"Perpetual Edict\" forced by John de Witt upon the United Provinces."
-        },
-        {
-          "zh": "",
-          "en": "As it rarely happens that public opinion, in its whimsical flights, does not identify a principle with a man, thus the people saw the personification of the Republic in the two stern figures of the brothers De Witt, those Romans of Holland, spurning to pander to the fancies of the mob, and wedding themselves with unbending fidelity to liberty without licentiousness, and prosperity without the waste of superfluity; on the other hand, the Stadtholderate recalled to the popular mind the grave and thoughtful image of the young Prince William of Orange."
-        },
-        {
-          "zh": "",
-          "en": "The brothers De Witt humoured Louis XIV., whose moral influence was felt by the whole of Europe, and the pressure of whose material power Holland had been made to feel in that marvellous campaign on the Rhine, which, in the space of three months, had laid the power of the United Provinces prostrate."
-        },
-        {
-          "zh": "",
-          "en": "Louis XIV. had long been the enemy of the Dutch, who insulted or ridiculed him to their hearts' content, although it must be said that they generally used French refugees for the mouthpiece of their spite. Their national pride held him up as the Mithridates of the Republic. The brothers De Witt, therefore, had to strive against a double difficulty,—against the force of national antipathy, and, besides, against the feeling of weariness which is natural to all vanquished people, when they hope that a new chief will be able to save them from ruin and shame."
-        },
-        {
-          "zh": "",
-          "en": "This new chief, quite ready to appear on the political stage, and to measure himself against Louis XIV., however gigantic the fortunes of the Grand Monarch loomed in the future, was William, Prince of Orange, son of William II., and grandson, by his mother Henrietta Stuart, of Charles I. of England. We have mentioned him before as the person by whom the people expected to see the office of Stadtholder restored."
-        },
-        {
-          "zh": "",
-          "en": "This young man was, in 1672, twenty-two years of age. John de Witt, who was his tutor, had brought him up with the view of making him a good citizen. Loving his country better than he did his disciple, the master had, by the Perpetual Edict, extinguished the hope which the young Prince might have entertained of one day becoming Stadtholder. But God laughs at the presumption of man, who wants to raise and prostrate the powers on earth without consulting the King above; and the fickleness and caprice of the Dutch combined with the terror inspired by Louis XIV., in repealing the Perpetual Edict, and re-establishing the office of Stadtholder in favour of William of Orange, for whom the hand of Providence had traced out ulterior destinies on the hidden map of the future."
-        },
-        {
-          "zh": "",
-          "en": "The Grand Pensionary bowed before the will of his fellow citizens; Cornelius de Witt, however, was more obstinate, and notwithstanding all the threats of death from the Orangist rabble, who besieged him in his house at Dort, he stoutly refused to sign the act by which the office of Stadtholder was restored. Moved by the tears and entreaties of his wife, he at last complied, only adding to his signature the two letters V. C. (Vi Coactus), notifying thereby that he only yielded to force."
-        },
-        {
-          "zh": "",
-          "en": "It was a real miracle that on that day he escaped from the doom intended for him."
-        },
-        {
-          "zh": "",
-          "en": "John de Witt derived no advantage from his ready compliance with the wishes of his fellow citizens. Only a few days after, an attempt was made to stab him, in which he was severely although not mortally wounded."
-        },
-        {
-          "zh": "",
-          "en": "This by no means suited the views of the Orange faction. The life of the two brothers being a constant obstacle to their plans, they changed their tactics, and tried to obtain by calumny what they had not been able to effect by the aid of the poniard."
-        },
-        {
-          "zh": "",
-          "en": "How rarely does it happen that, in the right moment, a great man is found to head the execution of vast and noble designs; and for that reason, when such a providential concurrence of circumstances does occur, history is prompt to record the name of the chosen one, and to hold him up to the admiration of posterity. But when Satan interposes in human affairs to cast a shadow upon some happy existence, or to overthrow a kingdom, it seldom happens that he does not find at his side some miserable tool, in whose ear he has but to whisper a word to set him at once about his task."
-        },
-        {
-          "zh": "",
-          "en": "The wretched tool who was at hand to be the agent of this dastardly plot was one Tyckelaer whom we have already mentioned, a surgeon by profession."
-        },
-        {
-          "zh": "",
-          "en": "He lodged an information against Cornelius de Witt, setting forth that the warden—who, as he had shown by the letters added to his signature, was fuming at the repeal of the Perpetual Edict—had, from hatred against William of Orange, hired an assassin to deliver the new Republic of its new Stadtholder; and he, Tyckelaer was the person thus chosen; but that, horrified at the bare idea of the act which he was asked to perpetrate, he had preferred rather to reveal the crime than to commit it."
-        },
-        {
-          "zh": "",
-          "en": "This disclosure was, indeed, well calculated to call forth a furious outbreak among the Orange faction. The Attorney General caused, on the 16th of August, 1672, Cornelius de Witt to be arrested; and the noble brother of John de Witt had, like the vilest criminal, to undergo, in one of the apartments of the town prison, the preparatory degrees of torture, by means of which his judges expected to force from him the confession of his alleged plot against William of Orange."
-        },
-        {
-          "zh": "",
-          "en": "But Cornelius was not only possessed of a great mind, but also of a great heart. He belonged to that race of martyrs who, indissolubly wedded to their political convictions as their ancestors were to their faith, are able to smile on pain: while being stretched on the rack, he recited with a firm voice, and scanning the lines according to measure, the first strophe of the \"Justum ac tenacem\" of Horace, and, making no confession, tired not only the strength, but even the fanaticism, of his executioners."
-        },
-        {
-          "zh": "",
-          "en": "The judges, notwithstanding, acquitted Tyckelaer from every charge; at the same time sentencing Cornelius to be deposed from all his offices and dignities; to pay all the costs of the trial; and to be banished from the soil of the Republic for ever."
-        },
-        {
-          "zh": "",
-          "en": "This judgment against not only an innocent, but also a great man, was indeed some gratification to the passions of the people, to whose interests Cornelius de Witt had always devoted himself: but, as we shall soon see, it was not enough."
-        },
-        {
-          "zh": "",
-          "en": "The Athenians, who indeed have left behind them a pretty tolerable reputation for ingratitude, have in this respect to yield precedence to the Dutch. They, at least in the case of Aristides, contented themselves with banishing him."
-        },
-        {
-          "zh": "",
-          "en": "John de Witt, at the first intimation of the charge brought against his brother, had resigned his office of Grand Pensionary. He too received a noble recompense for his devotedness to the best interests of his country, taking with him into the retirement of private life the hatred of a host of enemies, and the fresh scars of wounds inflicted by assassins, only too often the sole guerdon obtained by honest people, who are guilty of having worked for their country, and of having forgotten their own private interests."
-        },
-        {
-          "zh": "",
-          "en": "In the meanwhile William of Orange urged on the course of events by every means in his power, eagerly waiting for the time when the people, by whom he was idolised, should have made of the bodies of the brothers the two steps over which he might ascend to the chair of Stadtholder."
-        },
-        {
-          "zh": "",
-          "en": "Thus, then, on the 20th of August, 1672, as we have already stated in the beginning of this chapter, the whole town was crowding towards the Buytenhof, to witness the departure of Cornelius de Witt from prison, as he was going to exile; and to see what traces the torture of the rack had left on the noble frame of the man who knew his Horace so well."
-        },
-        {
-          "zh": "",
-          "en": "Yet all this multitude was not crowding to the Buytenhof with the innocent view of merely feasting their eyes with the spectacle; there were many who went there to play an active part in it, and to take upon themselves an office which they conceived had been badly filled,—that of the executioner."
-        },
-        {
-          "zh": "",
-          "en": "There were, indeed, others with less hostile intentions. All that they cared for was the spectacle, always so attractive to the mob, whose instinctive pride is flattered by it,—the sight of greatness hurled down into the dust."
-        },
-        {
-          "zh": "",
-          "en": "\"Has not,\" they would say, \"this Cornelius de Witt been locked up and broken by the rack? Shall we not see him pale, streaming with blood, covered with shame?\" And was not this a sweet triumph for the burghers of the Hague, whose envy even beat that of the common rabble; a triumph in which every honest citizen and townsman might be expected to share?"
-        },
-        {
-          "zh": "",
-          "en": "\"Moreover,\" hinted the Orange agitators interspersed through the crowd, whom they hoped to manage like a sharp-edged and at the same time crushing instrument,—\"moreover, will there not, from the Buytenhof to the gate of the town, a nice little opportunity present itself to throw some handfuls of dirt, or a few stones, at this Cornelius de Witt, who not only conferred the dignity of Stadtholder on the Prince of Orange merely vi coactus, but who also intended to have him assassinated?\""
-        },
-        {
-          "zh": "",
-          "en": "\"Besides which,\" the fierce enemies of France chimed in, \"if the work were done well and bravely at the Hague, Cornelius would certainly not be allowed to go into exile, where he will renew his intrigues with France, and live with his big scoundrel of a brother, John, on the gold of the Marquis de Louvois.\""
-        },
-        {
-          "zh": "",
-          "en": "Being in such a temper, people generally will run rather than walk; which was the reason why the inhabitants of the Hague were hurrying so fast towards the Buytenhof."
-        },
-        {
-          "zh": "",
-          "en": "Honest Tyckelaer, with a heart full of spite and malice, and with no particular plan settled in his mind, was one of the foremost, being paraded about by the Orange party like a hero of probity, national honour, and Christian charity."
-        },
-        {
-          "zh": "",
-          "en": "This daring miscreant detailed, with all the embellishments and flourishes suggested by his base mind and his ruffianly imagination, the attempts which he pretended Cornelius de Witt had made to corrupt him; the sums of money which were promised, and all the diabolical stratagems planned beforehand to smooth for him, Tyckelaer, all the difficulties in the path of murder."
-        },
-        {
-          "zh": "",
-          "en": "And every phase of his speech, eagerly listened to by the populace, called forth enthusiastic cheers for the Prince of Orange, and groans and imprecations of blind fury against the brothers De Witt."
-        },
-        {
-          "zh": "",
-          "en": "The mob even began to vent its rage by inveighing against the iniquitous judges, who had allowed such a detestable criminal as the villain Cornelius to get off so cheaply."
-        },
-        {
-          "zh": "",
-          "en": "Some of the agitators whispered, \"He will be off, he will escape from us!\""
-        },
-        {
-          "zh": "",
-          "en": "Others replied, \"A vessel is waiting for him at Schevening, a French craft. Tyckelaer has seen her.\""
-        },
-        {
-          "zh": "",
-          "en": "\"Honest Tyckelaer! Hurrah for Tyckelaer!\" the mob cried in chorus."
-        },
-        {
-          "zh": "",
-          "en": "\"And let us not forget,\" a voice exclaimed from the crowd, \"that at the same time with Cornelius his brother John, who is as rascally a traitor as himself, will likewise make his escape.\""
-        },
-        {
-          "zh": "",
-          "en": "\"And the two rogues will in France make merry with our money, with the money for our vessels, our arsenals, and our dockyards, which they have sold to Louis XIV.\""
-        },
-        {
-          "zh": "",
-          "en": "\"Well, then, don't let us allow them to depart!\" advised one of the patriots who had gained the start of the others."
-        },
-        {
-          "zh": "",
-          "en": "\"Forward to the prison, to the prison!\" echoed the crowd."
-        },
-        {
-          "zh": "",
-          "en": "Amid these cries, the citizens ran along faster and faster, cocking their muskets, brandishing their hatchets, and looking death and defiance in all directions."
-        },
-        {
-          "zh": "",
-          "en": "No violence, however, had as yet been committed; and the file of horsemen who were guarding the approaches of the Buytenhof remained cool, unmoved, silent, much more threatening in their impassibility than all this crowd of burghers, with their cries, their agitation, and their threats. The men on their horses, indeed, stood like so many statues, under the eye of their chief, Count Tilly, the captain of the mounted troops of the Hague, who had his sword drawn, but held it with its point downwards, in a line with the straps of his stirrup."
-        },
-        {
-          "zh": "",
-          "en": "This troop, the only defence of the prison, overawed by its firm attitude not only the disorderly riotous mass of the populace, but also the detachment of the burgher guard, which, being placed opposite the Buytenhof to support the soldiers in keeping order, gave to the rioters the example of seditious cries, shouting,—"
-        },
-        {
-          "zh": "",
-          "en": "\"Hurrah for Orange! Down with the traitors!\""
-        },
-        {
-          "zh": "",
-          "en": "The presence of Tilly and his horsemen, indeed, exercised a salutary check on these civic warriors; but by degrees they waxed more and more angry by their own shouts, and as they were not able to understand how any one could have courage without showing it by cries, they attributed the silence of the dragoons to pusillanimity, and advanced one step towards the prison, with all the turbulent mob following in their wake."
-        },
-        {
-          "zh": "",
-          "en": "In this moment, Count Tilly rode forth towards them single-handed, merely lifting his sword and contracting his brow whilst he addressed them:—"
-        },
-        {
-          "zh": "",
-          "en": "\"Well, gentlemen of the burgher guard, what are you advancing for, and what do you wish?\""
-        },
-        {
-          "zh": "",
-          "en": "The burghers shook their muskets, repeating their cry,—"
-        },
-        {
-          "zh": "",
-          "en": "\"Hurrah for Orange! Death to the traitors!\""
-        },
-        {
-          "zh": "",
-          "en": "\"'Hurrah for Orange!' all well and good!\" replied Tilly, \"although I certainly am more partial to happy faces than to gloomy ones. 'Death to the traitors!' as much of it as you like, as long as you show your wishes only by cries. But, as to putting them to death in good earnest, I am here to prevent that, and I shall prevent it.\""
-        },
-        {
-          "zh": "",
-          "en": "Then, turning round to his men, he gave the word of command,—"
-        },
-        {
-          "zh": "",
-          "en": "\"Soldiers, ready!\""
-        },
-        {
-          "zh": "",
-          "en": "The troopers obeyed orders with a precision which immediately caused the burgher guard and the people to fall back, in a degree of confusion which excited the smile of the cavalry officer."
-        },
-        {
-          "zh": "",
-          "en": "\"Holloa!\" he exclaimed, with that bantering tone which is peculiar to men of his profession; \"be easy, gentlemen, my soldiers will not fire a shot; but, on the other hand, you will not advance by one step towards the prison.\""
-        },
-        {
-          "zh": "",
-          "en": "\"And do you know, sir, that we have muskets?\" roared the commandant of the burghers."
-        },
-        {
-          "zh": "",
-          "en": "\"I must know it, by Jove, you have made them glitter enough before my eyes; but I beg you to observe also that we on our side have pistols, that the pistol carries admirably to a distance of fifty yards, and that you are only twenty-five from us.\""
-        },
-        {
-          "zh": "",
-          "en": "\"Death to the traitors!\" cried the exasperated burghers."
-        },
-        {
-          "zh": "",
-          "en": "\"Go along with you,\" growled the officer, \"you always cry the same thing over again. It is very tiresome.\""
-        },
-        {
-          "zh": "",
-          "en": "With this, he took his post at the head of his troops, whilst the tumult grew fiercer and fiercer about the Buytenhof."
-        },
-        {
-          "zh": "",
-          "en": "And yet the fuming crowd did not know that, at that very moment when they were tracking the scent of one of their victims, the other, as if hurrying to meet his fate, passed, at a distance of not more than a hundred yards, behind the groups of people and the dragoons, to betake himself to the Buytenhof."
-        },
-        {
-          "zh": "",
-          "en": "John de Witt, indeed, had alighted from his coach with his servant, and quietly walked across the courtyard of the prison."
-        },
-        {
-          "zh": "",
-          "en": "Mentioning his name to the turnkey, who however knew him, he said,—"
-        },
-        {
-          "zh": "",
-          "en": "\"Good morning, Gryphus; I am coming to take away my brother, who, as you know, is condemned to exile, and to carry him out of the town.\""
-        },
-        {
-          "zh": "",
-          "en": "Whereupon the jailer, a sort of bear, trained to lock and unlock the gates of the prison, had greeted him and admitted him into the building, the doors of which were immediately closed again."
-        },
-        {
-          "zh": "",
-          "en": "Ten yards farther on, John de Witt met a lovely young girl, of about seventeen or eighteen, dressed in the national costume of the Frisian women, who, with pretty demureness, dropped a courtesy to him. Chucking her under the chin, he said to her,—"
-        },
-        {
-          "zh": "",
-          "en": "\"Good morning, my good and fair Rosa; how is my brother?\""
-        },
-        {
-          "zh": "",
-          "en": "\"Oh, Mynheer John!\" the young girl replied, \"I am not afraid of the harm which has been done to him. That's all over now.\""
-        },
-        {
-          "zh": "",
-          "en": "\"But what is it you are afraid of?\""
-        },
-        {
-          "zh": "",
-          "en": "\"I am afraid of the harm which they are going to do to him.\""
-        },
-        {
-          "zh": "",
-          "en": "\"Oh, yes,\" said De Witt, \"you mean to speak of the people down below, don't you?\""
-        },
-        {
-          "zh": "",
-          "en": "\"Do you hear them?\""
-        },
-        {
-          "zh": "",
-          "en": "\"They are indeed in a state of great excitement; but when they see us perhaps they will grow calmer, as we have never done them anything but good.\""
-        },
-        {
-          "zh": "",
-          "en": "\"That's unfortunately no reason, except for the contrary,\" muttered the girl, as, on an imperative sign from her father, she withdrew."
-        },
-        {
-          "zh": "",
-          "en": "\"Indeed, child, what you say is only too true.\""
-        }
-      ],
-      "zh_paragraphs": [],
-      "en_paragraphs": [
-        "CHAPTER 1 A Grateful People",
         "On the 20th of August, 1672, the city of the Hague, always so lively, so neat, and so trim that one might believe every day to be Sunday, with its shady park, with its tall trees, spreading over its Gothic houses, with its canals like large mirrors, in which its steeples and its almost Eastern cupolas are reflected,—the city of the Hague, the capital of the Seven United Provinces, was swelling in all its arteries with a black and red stream of hurried, panting, and restless citizens, who, with their knives in their girdles, muskets on their shoulders, or sticks in their hands, were pushing on to the Buytenhof, a terrible prison, the grated windows of which are still shown, where, on the charge of attempted murder preferred against him by the surgeon Tyckelaer, Cornelius de Witt, the brother of the Grand Pensionary of Holland was confined.",
         "If the history of that time, and especially that of the year in the middle of which our narrative commences, were not indissolubly connected with the two names just mentioned, the few explanatory pages which we are about to add might appear quite supererogatory; but we will, from the very first, apprise the reader—our old friend, to whom we are wont on the first page to promise amusement, and with whom we always try to keep our word as well as is in our power—that this explanation is as indispensable to the right understanding of our story as to that of the great event itself on which it is based.",
         "Cornelius de Witt, Ruart de Pulten, that is to say, warden of the dikes, ex-burgomaster of Dort, his native town, and member of the Assembly of the States of Holland, was forty-nine years of age, when the Dutch people, tired of the Republic such as John de Witt, the Grand Pensionary of Holland, understood it, at once conceived a most violent affection for the Stadtholderate, which had been abolished for ever in Holland by the \"Perpetual Edict\" forced by John de Witt upon the United Provinces.",
@@ -767,7 +224,193 @@
         "And every phase of his speech, eagerly listened to by the populace, called forth enthusiastic cheers for the Prince of Orange, and groans and imprecations of blind fury against the brothers De Witt.",
         "The mob even began to vent its rage by inveighing against the iniquitous judges, who had allowed such a detestable criminal as the villain Cornelius to get off so cheaply.",
         "Some of the agitators whispered, \"He will be off, he will escape from us!\"",
-        "Others replied, \"A vessel is waiting for him at Schevening, a French craft. Tyckelaer has seen her.\"",
+        "Others replied, \"A vessel is waiting for him at Schevening, a French craft. Tyckelaer has seen her.\""
+      ]
+    },
+    {
+      "chapter_idx": 2,
+      "title_zh": "第 2 讲: 命运初显",
+      "title_en": "Part 2: Destiny Unfolds",
+      "pairs": [
+        {
+          "zh": "“这两个混蛋在法国会花我们的钱寻欢作乐，他们是把我们的船、兵工厂和造船厂卖给了路易十四换来的钱。”",
+          "en": "\"Honest Tyckelaer! Hurrah for Tyckelaer!\" the mob cried in chorus."
+        },
+        {
+          "zh": "“那咱们就别让他们走！”一个比其他人更激动的爱国者建议道。",
+          "en": "\"And let us not forget,\" a voice exclaimed from the crowd, \"that at the same time with Cornelius his brother John, who is as rascally a traitor as himself, will likewise make his escape.\""
+        },
+        {
+          "zh": "“上监狱去，去监狱！”人群重复道。",
+          "en": "\"And the two rogues will in France make merry with our money, with the money for our vessels, our arsenals, and our dockyards, which they have sold to Louis XIV.\""
+        },
+        {
+          "zh": "叫喊声中，市民从四面八方汇集，越跑越快，架着火枪，挥舞着斧头，一副天不怕地不怕的模样。",
+          "en": "\"Well, then, don't let us allow them to depart!\" advised one of the patriots who had gained the start of the others."
+        },
+        {
+          "zh": "然而，目前尚未引发任何暴力事件，一列骑兵按兵不动，沉着冷静地守护着布伊坦霍夫的入口，他们的镇静比民众的叫嚷、煽动和威胁更有威慑力。马背上的士兵们在他们长官的注视下如雕塑般纹丝不动，这个海牙骑兵队队长蒂莉伯爵拔剑出鞘，却剑锋朝下，抵着马镫。",
+          "en": "\"Forward to the prison, to the prison!\" echoed the crowd."
+        },
+        {
+          "zh": "不仅乱哄哄的暴民被这支部队——监狱唯一的防御力量——给震住了，它的那种镇静把派遣到监狱对面帮助士兵维持秩序的民兵护卫队都慑服了，他们继而带领着那群暴民煽动性地呼喊：",
+          "en": "Amid these cries, the citizens ran along faster and faster, cocking their muskets, brandishing their hatchets, and looking death and defiance in all directions."
+        },
+        {
+          "zh": "“奥兰治万岁！打倒卖国贼！”",
+          "en": "No violence, however, had as yet been committed; and the file of horsemen who were guarding the approaches of the Buytenhof remained cool, unmoved, silent, much more threatening in their impassibility than all this crowd of burghers, with their cries, their agitation, and their threats. The men on their horses, indeed, stood like so many statues, under the eye of their chief, Count Tilly, the captain of the mounted troops of the Hague, who had his sword drawn, but held it with its point downwards, in a line with the straps of his stirrup."
+        },
+        {
+          "zh": "蒂莉和他的骑兵在场有益于抑制那些民兵的情绪，但那些民兵却逐渐在自己的叫喊声中变得越来越愤怒，因为他们没法理解一个人如果不喊不叫怎么彰显自己的勇气，他们认为骑兵沉默是懦弱的表现，于是他们领着骚乱的人群向监狱逼近了一步。",
+          "en": "This troop, the only defence of the prison, overawed by its firm attitude not only the disorderly riotous mass of the populace, but also the detachment of the burgher guard, which, being placed opposite the Buytenhof to support the soldiers in keeping order, gave to the rioters the example of seditious cries, shouting,—"
+        },
+        {
+          "zh": "这时，蒂莉伯爵单枪匹马地迎向人群，他举起剑，紧锁眉头，问道：",
+          "en": "\"Hurrah for Orange! Down with the traitors!\""
+        },
+        {
+          "zh": "“那么，民兵护卫队的先生们，你们冲上前是为了什么，你们想要什么？”",
+          "en": "The presence of Tilly and his horsemen, indeed, exercised a salutary check on these civic warriors; but by degrees they waxed more and more angry by their own shouts, and as they were not able to understand how any one could have courage without showing it by cries, they attributed the silence of the dragoons to pusillanimity, and advanced one step towards the prison, with all the turbulent mob following in their wake."
+        },
+        {
+          "zh": "市民们挥着他们的火枪，重复着他们的口号：",
+          "en": "In this moment, Count Tilly rode forth towards them single-handed, merely lifting his sword and contracting his brow whilst he addressed them:—"
+        },
+        {
+          "zh": "“奥兰治万岁！处死卖国贼！”",
+          "en": "\"Well, gentlemen of the burgher guard, what are you advancing for, and what do you wish?\""
+        },
+        {
+          "zh": "“‘奥兰治万岁！’，这没错！”蒂莉回答道，“大家开心当然好了，我可不想看到有人哭丧着脸。‘处死卖国贼！’，如果你们喊这口号只是想表达你们的愿望，那就随你们喊吧。但是如果你们真的要杀死他们，我会阻止你们的，我一定会阻止的。”",
+          "en": "The burghers shook their muskets, repeating their cry,—"
+        },
+        {
+          "zh": "他说罢，回过头去，对手下的士兵下达了命令：",
+          "en": "\"Hurrah for Orange! Death to the traitors!\""
+        },
+        {
+          "zh": "“弟兄们，准备射击！”",
+          "en": "\"'Hurrah for Orange!' all well and good!\" replied Tilly, \"although I certainly am more partial to happy faces than to gloomy ones. 'Death to the traitors!' as much of it as you like, as long as you show your wishes only by cries. But, as to putting them to death in good earnest, I am here to prevent that, and I shall prevent it.\""
+        },
+        {
+          "zh": "骑兵们精准地执行命令，吓得民兵护卫队和群众立刻慌乱地向后退，看到这一幕，骑兵长官的嘴角浮现了微笑。",
+          "en": "Then, turning round to his men, he gave the word of command,—"
+        },
+        {
+          "zh": "“听着！”他用他那一行人特有的嘲弄语气喊道，“先生们，放轻松些，我的士兵们不会开枪的，但是，你们也甭想向监狱踏近一步。”",
+          "en": "\"Soldiers, ready!\""
+        },
+        {
+          "zh": "“先生，你可知道我们是有火枪的！”民兵护卫队的指挥官不满地喊道。",
+          "en": "The troopers obeyed orders with a precision which immediately caused the burgher guard and the people to fall back, in a degree of confusion which excited the smile of the cavalry officer."
+        },
+        {
+          "zh": "“我当然知道了，你们拿着枪在我眼前晃得够多了。不过拜托你们瞧仔细了，我们这边使的可是手枪，手枪的射程可是惊人的五十码，你们离我们却只有二十五码。",
+          "en": "\"Holloa!\" he exclaimed, with that bantering tone which is peculiar to men of his profession; \"be easy, gentlemen, my soldiers will not fire a shot; but, on the other hand, you will not advance by one step towards the prison.\""
+        },
+        {
+          "zh": "“处死卖国贼！”被激怒的市民喊道。",
+          "en": "\"And do you know, sir, that we have muskets?\" roared the commandant of the burghers."
+        },
+        {
+          "zh": "“得了吧，”军官咆哮道，“喊来喊去总是那一套。真烦人。”",
+          "en": "\"I must know it, by Jove, you have made them glitter enough before my eyes; but I beg you to observe also that we on our side have pistols, that the pistol carries admirably to a distance of fifty yards, and that you are only twenty-five from us.\""
+        },
+        {
+          "zh": "说着，他归位回到队伍前面，布伊坦霍夫周围越来越混乱。",
+          "en": "\"Death to the traitors!\" cried the exasperated burghers."
+        },
+        {
+          "zh": "然而，愤怒的群众不知道，就在他们嗅着其中一只猎物的气息赶到监狱的时候，另一只猎物在人群和骑兵身后不到一百码远的地方经过，来到了布伊坦霍夫监狱，像是迫不及待地要自投罗网。",
+          "en": "\"Go along with you,\" growled the officer, \"you always cry the same thing over again. It is very tiresome.\""
+        },
+        {
+          "zh": "事实上约翰·德维特已经带着他的随从下了马车，悄悄穿过了监狱的庭院。",
+          "en": "With this, he took his post at the head of his troops, whilst the tumult grew fiercer and fiercer about the Buytenhof."
+        },
+        {
+          "zh": "虽然监狱看守认识他，他还是通报了自己的身份，他说：",
+          "en": "And yet the fuming crowd did not know that, at that very moment when they were tracking the scent of one of their victims, the other, as if hurrying to meet his fate, passed, at a distance of not more than a hundred yards, behind the groups of people and the dragoons, to betake himself to the Buytenhof."
+        },
+        {
+          "zh": "“早上好，格里弗斯。我是来接我哥哥的，你知道的，他被流放了，我来把他带出城。”",
+          "en": "John de Witt, indeed, had alighted from his coach with his servant, and quietly walked across the courtyard of the prison."
+        },
+        {
+          "zh": "于是，看守跟约翰打了声招呼便让他进去了，随手又把门锁上，他就像马戏团的熊，是被训练来开关监狱大门的。",
+          "en": "Mentioning his name to the turnkey, who however knew him, he said,—"
+        },
+        {
+          "zh": "朝前走了十码，约翰·德维特碰见一个年轻漂亮的姑娘，十七八岁的样子，穿着弗里斯兰妇女的民族服饰，端庄地行了一个屈膝礼。他抚弄着她的下巴，对她说：",
+          "en": "\"Good morning, Gryphus; I am coming to take away my brother, who, as you know, is condemned to exile, and to carry him out of the town.\""
+        },
+        {
+          "zh": "“早上好，我美丽的好罗莎，我哥哥好吗？”",
+          "en": "Whereupon the jailer, a sort of bear, trained to lock and unlock the gates of the prison, had greeted him and admitted him into the building, the doors of which were immediately closed again."
+        },
+        {
+          "zh": "“啊，约翰先生，”姑娘答道，“我倒不担心他已经遭受的伤害。这一切现在都结束了。”",
+          "en": "Ten yards farther on, John de Witt met a lovely young girl, of about seventeen or eighteen, dressed in the national costume of the Frisian women, who, with pretty demureness, dropped a courtesy to him. Chucking her under the chin, he said to her,—"
+        },
+        {
+          "zh": "“那你担心什么呢？”",
+          "en": "\"Good morning, my good and fair Rosa; how is my brother?\""
+        },
+        {
+          "zh": "“我担心他们即将给他的伤害。”",
+          "en": "\"Oh, Mynheer John!\" the young girl replied, \"I am not afraid of the harm which has been done to him. That's all over now.\""
+        },
+        {
+          "zh": "“是啊，”德维特说，“你指下面那群人，对吧？”",
+          "en": "\"But what is it you are afraid of?\""
+        },
+        {
+          "zh": "“你听见他们的话了吗？”",
+          "en": "\"I am afraid of the harm which they are going to do to him.\""
+        },
+        {
+          "zh": "“他们现在是很激动，不过，他们看见我们时也许会平静些，毕竟我们为他们办的都是好事。”",
+          "en": "\"Oh, yes,\" said De Witt, \"you mean to speak of the people down below, don't you?\""
+        }
+      ],
+      "zh_paragraphs": [
+        "“这两个混蛋在法国会花我们的钱寻欢作乐，他们是把我们的船、兵工厂和造船厂卖给了路易十四换来的钱。”",
+        "“那咱们就别让他们走！”一个比其他人更激动的爱国者建议道。",
+        "“上监狱去，去监狱！”人群重复道。",
+        "叫喊声中，市民从四面八方汇集，越跑越快，架着火枪，挥舞着斧头，一副天不怕地不怕的模样。",
+        "然而，目前尚未引发任何暴力事件，一列骑兵按兵不动，沉着冷静地守护着布伊坦霍夫的入口，他们的镇静比民众的叫嚷、煽动和威胁更有威慑力。马背上的士兵们在他们长官的注视下如雕塑般纹丝不动，这个海牙骑兵队队长蒂莉伯爵拔剑出鞘，却剑锋朝下，抵着马镫。",
+        "不仅乱哄哄的暴民被这支部队——监狱唯一的防御力量——给震住了，它的那种镇静把派遣到监狱对面帮助士兵维持秩序的民兵护卫队都慑服了，他们继而带领着那群暴民煽动性地呼喊：",
+        "“奥兰治万岁！打倒卖国贼！”",
+        "蒂莉和他的骑兵在场有益于抑制那些民兵的情绪，但那些民兵却逐渐在自己的叫喊声中变得越来越愤怒，因为他们没法理解一个人如果不喊不叫怎么彰显自己的勇气，他们认为骑兵沉默是懦弱的表现，于是他们领着骚乱的人群向监狱逼近了一步。",
+        "这时，蒂莉伯爵单枪匹马地迎向人群，他举起剑，紧锁眉头，问道：",
+        "“那么，民兵护卫队的先生们，你们冲上前是为了什么，你们想要什么？”",
+        "市民们挥着他们的火枪，重复着他们的口号：",
+        "“奥兰治万岁！处死卖国贼！”",
+        "“‘奥兰治万岁！’，这没错！”蒂莉回答道，“大家开心当然好了，我可不想看到有人哭丧着脸。‘处死卖国贼！’，如果你们喊这口号只是想表达你们的愿望，那就随你们喊吧。但是如果你们真的要杀死他们，我会阻止你们的，我一定会阻止的。”",
+        "他说罢，回过头去，对手下的士兵下达了命令：",
+        "“弟兄们，准备射击！”",
+        "骑兵们精准地执行命令，吓得民兵护卫队和群众立刻慌乱地向后退，看到这一幕，骑兵长官的嘴角浮现了微笑。",
+        "“听着！”他用他那一行人特有的嘲弄语气喊道，“先生们，放轻松些，我的士兵们不会开枪的，但是，你们也甭想向监狱踏近一步。”",
+        "“先生，你可知道我们是有火枪的！”民兵护卫队的指挥官不满地喊道。",
+        "“我当然知道了，你们拿着枪在我眼前晃得够多了。不过拜托你们瞧仔细了，我们这边使的可是手枪，手枪的射程可是惊人的五十码，你们离我们却只有二十五码。",
+        "“处死卖国贼！”被激怒的市民喊道。",
+        "“得了吧，”军官咆哮道，“喊来喊去总是那一套。真烦人。”",
+        "说着，他归位回到队伍前面，布伊坦霍夫周围越来越混乱。",
+        "然而，愤怒的群众不知道，就在他们嗅着其中一只猎物的气息赶到监狱的时候，另一只猎物在人群和骑兵身后不到一百码远的地方经过，来到了布伊坦霍夫监狱，像是迫不及待地要自投罗网。",
+        "事实上约翰·德维特已经带着他的随从下了马车，悄悄穿过了监狱的庭院。",
+        "虽然监狱看守认识他，他还是通报了自己的身份，他说：",
+        "“早上好，格里弗斯。我是来接我哥哥的，你知道的，他被流放了，我来把他带出城。”",
+        "于是，看守跟约翰打了声招呼便让他进去了，随手又把门锁上，他就像马戏团的熊，是被训练来开关监狱大门的。",
+        "朝前走了十码，约翰·德维特碰见一个年轻漂亮的姑娘，十七八岁的样子，穿着弗里斯兰妇女的民族服饰，端庄地行了一个屈膝礼。他抚弄着她的下巴，对她说：",
+        "“早上好，我美丽的好罗莎，我哥哥好吗？”",
+        "“啊，约翰先生，”姑娘答道，“我倒不担心他已经遭受的伤害。这一切现在都结束了。”",
+        "“那你担心什么呢？”",
+        "“我担心他们即将给他的伤害。”",
+        "“是啊，”德维特说，“你指下面那群人，对吧？”",
+        "“你听见他们的话了吗？”",
+        "“他们现在是很激动，不过，他们看见我们时也许会平静些，毕竟我们为他们办的都是好事。”"
+      ],
+      "en_paragraphs": [
         "\"Honest Tyckelaer! Hurrah for Tyckelaer!\" the mob cried in chorus.",
         "\"And let us not forget,\" a voice exclaimed from the crowd, \"that at the same time with Cornelius his brother John, who is as rascally a traitor as himself, will likewise make his escape.\"",
         "\"And the two rogues will in France make merry with our money, with the money for our vessels, our arsenals, and our dockyards, which they have sold to Louis XIV.\"",
@@ -802,11 +445,1333 @@
         "\"Oh, Mynheer John!\" the young girl replied, \"I am not afraid of the harm which has been done to him. That's all over now.\"",
         "\"But what is it you are afraid of?\"",
         "\"I am afraid of the harm which they are going to do to him.\"",
-        "\"Oh, yes,\" said De Witt, \"you mean to speak of the people down below, don't you?\"",
+        "\"Oh, yes,\" said De Witt, \"you mean to speak of the people down below, don't you?\""
+      ]
+    },
+    {
+      "chapter_idx": 3,
+      "title_zh": "第 3 讲: 剧情渐进",
+      "title_en": "Part 3: Rising Drama",
+      "pairs": [
+        {
+          "zh": "“遗憾的是，这不是理由，事实恰好相反。”姑娘低声说，看见她父亲的命令手势，她走开了。",
+          "en": "\"Do you hear them?\""
+        },
+        {
+          "zh": "“是的，孩子，你说得挺对。”",
+          "en": "\"They are indeed in a state of great excitement; but when they see us perhaps they will grow calmer, as we have never done them anything but good.\""
+        },
+        {
+          "zh": "随后，他边走边自言自语：",
+          "en": "\"That's unfortunately no reason, except for the contrary,\" muttered the girl, as, on an imperative sign from her father, she withdrew."
+        },
+        {
+          "zh": "“这个小姑娘很可能不识字，因此她肯定也没读过书，但她却用一句话概括了世界的整个历史。”",
+          "en": "\"Indeed, child, what you say is only too true.\""
+        },
+        {
+          "zh": "同刚刚踏进监狱的那一刻一样，前议长约翰还是那么镇定自若，只是脸上多了些忧伤；他径直朝他哥哥的牢房走去。",
+          "en": "Then, in pursuing his way, he said to himself,—"
+        },
+        {
+          "zh": "美丽的罗莎预感到会有不祥之事发生；她说对了，事情真的发生了。当约翰·德维特沿着蜿蜒狭窄的楼梯到他哥哥科尔内留斯的牢房去时，市民们正想方设法地赶走拦住他们去路的蒂莉的军队。",
+          "en": "\"Here is a damsel who very likely does not know how to read, who consequently has never read anything, and yet with one word she has just told the whole history of the world.\""
+        },
+        {
+          "zh": "看到这种倾向，民众头目非常欣赏自己亲爱的民兵护卫队这种值得赞美的意图，他激昂地呼喊：",
+          "en": "And with the same calm mien, but more melancholy than he had been on entering the prison, the Grand Pensionary proceeded towards the cell of his brother."
+        },
+        {
+          "zh": "“市民万岁！”",
+          "en": "As the fair Rosa, with foreboding doubt, had foretold, so it happened. Whilst John de Witt was climbing the narrow winding stairs which led to the prison of his brother Cornelius, the burghers did their best to have the troop of Tilly, which was in their way, removed."
+        },
+        {
+          "zh": "蒂莉伯爵呢，既坚决又谨慎，在骑兵们的扛枪保护下，他开始与市民和谈，跟这群勇敢的市民们解释国会给他下的命令：他和三个连队必须守住监狱和监狱入口。",
+          "en": "Seeing this disposition, King Mob, who fully appreciated the laudable intentions of his own beloved militia, shouted most lustily,—"
+        },
+        {
+          "zh": "“为什么会下这样的命令？为什么要守住监狱？”奥兰治派嚷嚷着。",
+          "en": "\"Hurrah for the burghers!\""
+        },
+        {
+          "zh": "“安静，”伯爵答道，“你们一下子问我这么多，我没法儿回答。上级让我‘守住监狱’，我只有遵循命令。先生们，你们自己差不多就是军人，你们清楚军令不可违。”",
+          "en": "As to Count Tilly, who was as prudent as he was firm, he began to parley with the burghers, under the protection of the cocked pistols of his dragoons, explaining to the valiant townsmen, that his order from the States commanded him to guard the prison and its approaches with three companies."
+        },
+        {
+          "zh": "“但是他们给你的这个命令会让那两个叛徒从城里逃走。”",
+          "en": "\"Wherefore such an order? Why guard the prison?\" cried the Orangists."
+        },
+        {
+          "zh": "“那当然，因为他们被判处流放了。”蒂莉回答。",
+          "en": "\"Stop,\" replied the Count, \"there you at once ask me more than I can tell you. I was told, 'Guard the prison,' and I guard it. You, gentlemen, who are almost military men yourselves, you are aware that an order must never be gainsaid.\""
+        },
+        {
+          "zh": "“谁下的命令？”",
+          "en": "\"But this order has been given to you that the traitors may be enabled to leave the town.\""
+        },
+        {
+          "zh": "“自然是国会了！”",
+          "en": "\"Very possibly, as the traitors are condemned to exile,\" replied Tilly."
+        },
+        {
+          "zh": "“国会是叛徒。”",
+          "en": "\"But who has given this order?\""
+        },
+        {
+          "zh": "“这个我毫不知情了！”",
+          "en": "\"The States, to be sure!\""
+        },
+        {
+          "zh": "“你自己就是叛徒！”",
+          "en": "\"The States are traitors.\""
+        },
+        {
+          "zh": "“我？”“是的，就是你。”",
+          "en": "\"I don't know anything about that!\""
+        },
+        {
+          "zh": "“这样吧，先生们，关于这点我们还是互相体谅一下。我能背叛谁？国会吗？我当然不会背叛国会，怎么说我也是拿他们发的军饷，拿了钱我就得效命。”",
+          "en": "\"And you are a traitor yourself!\""
+        },
+        {
+          "zh": "伯爵的理由很充分，无从辩驳，群众只有用变本加厉的喧闹和威胁来回应，对此伯爵彬彬有礼地应对着。",
+          "en": "\"I?\" \"Yes, you.\""
+        },
+        {
+          "zh": "“先生们，”他说，“把你们火枪的扳机退回来吧，要是当中哪支不小心走火了，又碰巧伤到我的人，我们可要放倒你们几百个。到时候我们很遗憾，你们更遗憾，特别是这样的事我们谁都不希望发生。”",
+          "en": "\"Well, as to that, let us understand each other gentlemen. Whom should I betray? The States? Why, I cannot betray them, whilst, being in their pay, I faithfully obey their orders.\""
+        },
+        {
+          "zh": "“你要是这么做，”市民叫嚣着，“我们就一枪崩了你。”",
+          "en": "As the Count was so indisputably in the right that it was impossible to argue against him, the mob answered only by redoubled clamour and horrible threats, to which the Count opposed the most perfect urbanity."
+        },
+        {
+          "zh": "“你们当然可以打死我，但是你们想想，就算你们把我们都干掉了又怎样，我们杀了的人也不会再活过来。”",
+          "en": "\"Gentlemen,\" he said, \"uncock your muskets, one of them may go off by accident; and if the shot chanced to wound one of my men, we should knock over a couple of hundreds of yours, for which we should, indeed, be very sorry, but you even more so; especially as such a thing is neither contemplated by you nor by myself.\""
+        },
+        {
+          "zh": "“那你就给我们闪开，闪开你就尽了一个好公民应尽的义务。”",
+          "en": "\"If you did that,\" cried the burghers, \"we should have a pop at you, too.\""
+        },
+        {
+          "zh": "“首先我想声明，”伯爵说，“我不是普通公民，而是军官，这是两码事；其次，我不是荷兰人，而是法国人，这就更不一样了。我只认给我发军饷的国会，要我闪开，就给我看国会的命令，命令拿来了，我即刻掉头，我在这儿也呆腻味了。”",
+          "en": "\"Of course you would; but suppose you killed every man Jack of us, those whom we should have killed would not, for all that, be less dead.\""
+        },
+        {
+          "zh": "“没错，没错！”上百个人喊道，立刻又有五百个人附和，“去市政厅，去见议员！赶紧了！快走！”",
+          "en": "\"Then leave the place to us, and you will perform the part of a good citizen.\""
+        },
+        {
+          "zh": "“这就对了，”蒂莉望着人群中最凶暴的人走开了，嘀咕着，“上市政厅请求干坏事，瞧好了吧，看他们会不会答应。走吧，兄弟们！”",
+          "en": "\"First of all,\" said the Count, \"I am not a citizen, but an officer, which is a very different thing; and secondly, I am not a Hollander, but a Frenchman, which is more different still. I have to do with no one but the States, by whom I am paid; let me see an order from them to leave the place to you, and I shall only be too glad to wheel off in an instant, as I am confoundedly bored here.\""
+        },
+        {
+          "zh": "这位可敬的军官信赖行政长官们的品行，而行政长官们又指望他能恪守军人的品德。",
+          "en": "\"Yes, yes!\" cried a hundred voices; the din of which was immediately swelled by five hundred others; \"let us march to the Town-hall; let us go and see the deputies! Come along! Come along!\""
+        },
+        {
+          "zh": "“队长，我说，”第一中尉跟伯爵耳语，“我倒是希望议员会断然拒绝这群疯子，但要是他们能给我们派点儿援兵，这也不是什么坏事。”",
+          "en": "\"That's it,\" Tilly muttered between his teeth, as he saw the most violent among the crowd turning away; \"go and ask for a meanness at the Town-hall, and you will see whether they will grant it; go, my fine fellows, go!\""
+        },
+        {
+          "zh": "与此同时，刚刚我们说到的约翰·德维特在同监狱看守格里弗斯及其女儿罗莎交谈后，爬梯上楼，现在已经来到牢房门口。他的哥哥科尔内留斯，饱受预审酷刑的折磨，正躺在褥垫上休息。流放的判决一宣告，他们就没理由再严刑拷打了。",
+          "en": "The worthy officer relied on the honour of the magistrates, who, on their side, relied on his honour as a soldier."
+        },
+        {
+          "zh": "科尔内留斯躺在床上，腕部折了，手指也断了。尽管如此，他没有承认自己没有犯过的罪行；而现在，三天的痛苦煎熬后，当他得知原以为会判他死刑的法官只判决他流放，他终于又能松一口气了。",
+          "en": "\"I say, Captain,\" the first lieutenant whispered into the ear of the Count, \"I hope the deputies will give these madmen a flat refusal; but, after all, it would do no harm if they would send us some reinforcement.\""
+        },
+        {
+          "zh": "他生就一副铮铮铁骨和一颗坚毅勇敢的心。他的敌人要是在布伊坦霍夫漆黑的牢房里看到他惨白的脸上还挂着笑容会多失望啊，那分明是瞥见天堂荣耀，忘却尘世污秽的殉道者才会有的笑容。",
+          "en": "In the meanwhile, John de Witt, whom we left climbing the stairs, after the conversation with the jailer Gryphus and his daughter Rosa, had reached the door of the cell, where on a mattress his brother Cornelius was resting, after having undergone the preparatory degrees of the torture. The sentence of banishment having been pronounced, there was no occasion for inflicting the torture extraordinary."
+        },
+        {
+          "zh": "事实上，监视官科尔内留斯已经完全恢复了体力，这很大程度上归功于他自己的强大意志，而不是实际的帮助。他正盘算着按照冗杂的法律程序，他还要在监狱里呆多久。",
+          "en": "Cornelius was stretched on his couch, with broken wrists and crushed fingers. He had not confessed a crime of which he was not guilty; and now, after three days of agony, he once more breathed freely, on being informed that the judges, from whom he had expected death, were only condemning him to exile."
+        },
+        {
+          "zh": "也正是这一时刻，民兵护卫队和民众人声鼎沸，怒气冲冲地要置两兄弟于死地，威胁着保护他们的蒂莉队长。监狱围墙外的咆哮怒号声，犹如惊涛拍岸，现在传到了囚犯的耳里。",
+          "en": "Endowed with an iron frame and a stout heart, how would he have disappointed his enemies if they could only have seen, in the dark cell of the Buytenhof, his pale face lit up by the smile of the martyr, who forgets the dross of this earth after having obtained a glimpse of the bright glory of heaven."
+        }
+      ],
+      "zh_paragraphs": [
+        "“遗憾的是，这不是理由，事实恰好相反。”姑娘低声说，看见她父亲的命令手势，她走开了。",
+        "“是的，孩子，你说得挺对。”",
+        "随后，他边走边自言自语：",
+        "“这个小姑娘很可能不识字，因此她肯定也没读过书，但她却用一句话概括了世界的整个历史。”",
+        "同刚刚踏进监狱的那一刻一样，前议长约翰还是那么镇定自若，只是脸上多了些忧伤；他径直朝他哥哥的牢房走去。",
+        "美丽的罗莎预感到会有不祥之事发生；她说对了，事情真的发生了。当约翰·德维特沿着蜿蜒狭窄的楼梯到他哥哥科尔内留斯的牢房去时，市民们正想方设法地赶走拦住他们去路的蒂莉的军队。",
+        "看到这种倾向，民众头目非常欣赏自己亲爱的民兵护卫队这种值得赞美的意图，他激昂地呼喊：",
+        "“市民万岁！”",
+        "蒂莉伯爵呢，既坚决又谨慎，在骑兵们的扛枪保护下，他开始与市民和谈，跟这群勇敢的市民们解释国会给他下的命令：他和三个连队必须守住监狱和监狱入口。",
+        "“为什么会下这样的命令？为什么要守住监狱？”奥兰治派嚷嚷着。",
+        "“安静，”伯爵答道，“你们一下子问我这么多，我没法儿回答。上级让我‘守住监狱’，我只有遵循命令。先生们，你们自己差不多就是军人，你们清楚军令不可违。”",
+        "“但是他们给你的这个命令会让那两个叛徒从城里逃走。”",
+        "“那当然，因为他们被判处流放了。”蒂莉回答。",
+        "“谁下的命令？”",
+        "“自然是国会了！”",
+        "“国会是叛徒。”",
+        "“这个我毫不知情了！”",
+        "“你自己就是叛徒！”",
+        "“我？”“是的，就是你。”",
+        "“这样吧，先生们，关于这点我们还是互相体谅一下。我能背叛谁？国会吗？我当然不会背叛国会，怎么说我也是拿他们发的军饷，拿了钱我就得效命。”",
+        "伯爵的理由很充分，无从辩驳，群众只有用变本加厉的喧闹和威胁来回应，对此伯爵彬彬有礼地应对着。",
+        "“先生们，”他说，“把你们火枪的扳机退回来吧，要是当中哪支不小心走火了，又碰巧伤到我的人，我们可要放倒你们几百个。到时候我们很遗憾，你们更遗憾，特别是这样的事我们谁都不希望发生。”",
+        "“你要是这么做，”市民叫嚣着，“我们就一枪崩了你。”",
+        "“你们当然可以打死我，但是你们想想，就算你们把我们都干掉了又怎样，我们杀了的人也不会再活过来。”",
+        "“那你就给我们闪开，闪开你就尽了一个好公民应尽的义务。”",
+        "“首先我想声明，”伯爵说，“我不是普通公民，而是军官，这是两码事；其次，我不是荷兰人，而是法国人，这就更不一样了。我只认给我发军饷的国会，要我闪开，就给我看国会的命令，命令拿来了，我即刻掉头，我在这儿也呆腻味了。”",
+        "“没错，没错！”上百个人喊道，立刻又有五百个人附和，“去市政厅，去见议员！赶紧了！快走！”",
+        "“这就对了，”蒂莉望着人群中最凶暴的人走开了，嘀咕着，“上市政厅请求干坏事，瞧好了吧，看他们会不会答应。走吧，兄弟们！”",
+        "这位可敬的军官信赖行政长官们的品行，而行政长官们又指望他能恪守军人的品德。",
+        "“队长，我说，”第一中尉跟伯爵耳语，“我倒是希望议员会断然拒绝这群疯子，但要是他们能给我们派点儿援兵，这也不是什么坏事。”",
+        "与此同时，刚刚我们说到的约翰·德维特在同监狱看守格里弗斯及其女儿罗莎交谈后，爬梯上楼，现在已经来到牢房门口。他的哥哥科尔内留斯，饱受预审酷刑的折磨，正躺在褥垫上休息。流放的判决一宣告，他们就没理由再严刑拷打了。",
+        "科尔内留斯躺在床上，腕部折了，手指也断了。尽管如此，他没有承认自己没有犯过的罪行；而现在，三天的痛苦煎熬后，当他得知原以为会判他死刑的法官只判决他流放，他终于又能松一口气了。",
+        "他生就一副铮铮铁骨和一颗坚毅勇敢的心。他的敌人要是在布伊坦霍夫漆黑的牢房里看到他惨白的脸上还挂着笑容会多失望啊，那分明是瞥见天堂荣耀，忘却尘世污秽的殉道者才会有的笑容。",
+        "事实上，监视官科尔内留斯已经完全恢复了体力，这很大程度上归功于他自己的强大意志，而不是实际的帮助。他正盘算着按照冗杂的法律程序，他还要在监狱里呆多久。",
+        "也正是这一时刻，民兵护卫队和民众人声鼎沸，怒气冲冲地要置两兄弟于死地，威胁着保护他们的蒂莉队长。监狱围墙外的咆哮怒号声，犹如惊涛拍岸，现在传到了囚犯的耳里。"
+      ],
+      "en_paragraphs": [
         "\"Do you hear them?\"",
         "\"They are indeed in a state of great excitement; but when they see us perhaps they will grow calmer, as we have never done them anything but good.\"",
         "\"That's unfortunately no reason, except for the contrary,\" muttered the girl, as, on an imperative sign from her father, she withdrew.",
-        "\"Indeed, child, what you say is only too true.\""
+        "\"Indeed, child, what you say is only too true.\"",
+        "Then, in pursuing his way, he said to himself,—",
+        "\"Here is a damsel who very likely does not know how to read, who consequently has never read anything, and yet with one word she has just told the whole history of the world.\"",
+        "And with the same calm mien, but more melancholy than he had been on entering the prison, the Grand Pensionary proceeded towards the cell of his brother.",
+        "As the fair Rosa, with foreboding doubt, had foretold, so it happened. Whilst John de Witt was climbing the narrow winding stairs which led to the prison of his brother Cornelius, the burghers did their best to have the troop of Tilly, which was in their way, removed.",
+        "Seeing this disposition, King Mob, who fully appreciated the laudable intentions of his own beloved militia, shouted most lustily,—",
+        "\"Hurrah for the burghers!\"",
+        "As to Count Tilly, who was as prudent as he was firm, he began to parley with the burghers, under the protection of the cocked pistols of his dragoons, explaining to the valiant townsmen, that his order from the States commanded him to guard the prison and its approaches with three companies.",
+        "\"Wherefore such an order? Why guard the prison?\" cried the Orangists.",
+        "\"Stop,\" replied the Count, \"there you at once ask me more than I can tell you. I was told, 'Guard the prison,' and I guard it. You, gentlemen, who are almost military men yourselves, you are aware that an order must never be gainsaid.\"",
+        "\"But this order has been given to you that the traitors may be enabled to leave the town.\"",
+        "\"Very possibly, as the traitors are condemned to exile,\" replied Tilly.",
+        "\"But who has given this order?\"",
+        "\"The States, to be sure!\"",
+        "\"The States are traitors.\"",
+        "\"I don't know anything about that!\"",
+        "\"And you are a traitor yourself!\"",
+        "\"I?\" \"Yes, you.\"",
+        "\"Well, as to that, let us understand each other gentlemen. Whom should I betray? The States? Why, I cannot betray them, whilst, being in their pay, I faithfully obey their orders.\"",
+        "As the Count was so indisputably in the right that it was impossible to argue against him, the mob answered only by redoubled clamour and horrible threats, to which the Count opposed the most perfect urbanity.",
+        "\"Gentlemen,\" he said, \"uncock your muskets, one of them may go off by accident; and if the shot chanced to wound one of my men, we should knock over a couple of hundreds of yours, for which we should, indeed, be very sorry, but you even more so; especially as such a thing is neither contemplated by you nor by myself.\"",
+        "\"If you did that,\" cried the burghers, \"we should have a pop at you, too.\"",
+        "\"Of course you would; but suppose you killed every man Jack of us, those whom we should have killed would not, for all that, be less dead.\"",
+        "\"Then leave the place to us, and you will perform the part of a good citizen.\"",
+        "\"First of all,\" said the Count, \"I am not a citizen, but an officer, which is a very different thing; and secondly, I am not a Hollander, but a Frenchman, which is more different still. I have to do with no one but the States, by whom I am paid; let me see an order from them to leave the place to you, and I shall only be too glad to wheel off in an instant, as I am confoundedly bored here.\"",
+        "\"Yes, yes!\" cried a hundred voices; the din of which was immediately swelled by five hundred others; \"let us march to the Town-hall; let us go and see the deputies! Come along! Come along!\"",
+        "\"That's it,\" Tilly muttered between his teeth, as he saw the most violent among the crowd turning away; \"go and ask for a meanness at the Town-hall, and you will see whether they will grant it; go, my fine fellows, go!\"",
+        "The worthy officer relied on the honour of the magistrates, who, on their side, relied on his honour as a soldier.",
+        "\"I say, Captain,\" the first lieutenant whispered into the ear of the Count, \"I hope the deputies will give these madmen a flat refusal; but, after all, it would do no harm if they would send us some reinforcement.\"",
+        "In the meanwhile, John de Witt, whom we left climbing the stairs, after the conversation with the jailer Gryphus and his daughter Rosa, had reached the door of the cell, where on a mattress his brother Cornelius was resting, after having undergone the preparatory degrees of the torture. The sentence of banishment having been pronounced, there was no occasion for inflicting the torture extraordinary.",
+        "Cornelius was stretched on his couch, with broken wrists and crushed fingers. He had not confessed a crime of which he was not guilty; and now, after three days of agony, he once more breathed freely, on being informed that the judges, from whom he had expected death, were only condemning him to exile.",
+        "Endowed with an iron frame and a stout heart, how would he have disappointed his enemies if they could only have seen, in the dark cell of the Buytenhof, his pale face lit up by the smile of the martyr, who forgets the dross of this earth after having obtained a glimpse of the bright glory of heaven."
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "第 4 讲: 冲突交织",
+      "title_en": "Part 4: Entwined Conflicts",
+      "pairs": [
+        {
+          "zh": "尽管吵闹声听起来很吓人，但科尔内留斯看起来并不想打听原委，也懒得站起来朝狭小的铁窗外眺望一下，光线和外界的喧闹就是从那扇窗户传进来的。",
+          "en": "This was just at the very moment when the mingled shouts of the burgher guard and of the mob were raging against the two brothers, and threatening Captain Tilly, who served as a rampart to them. This noise, which roared outside of the walls of the prison, as the surf dashing against the rocks, now reached the ears of the prisoner."
+        },
+        {
+          "zh": "他专注于那时时刻刻牵扯着他的疼痛，疼痛对他来说几乎成了常态。他感到，他不朽灵魂和他肉体凡胎之间的纽带慢慢松掉了。为此他满心的欢喜，就好像他的精神已经摆脱了肉体的束缚，正漂浮于躯壳之上，犹如即将被扑灭的余烬里窜出的火苗。",
+          "en": "But, threatening as it sounded, Cornelius appeared not to deem it worth his while to inquire after its cause; nor did he get up to look out of the narrow grated window, which gave access to the light and to the noise of the world without."
+        },
+        {
+          "zh": "他还想起了他弟弟，当他弟弟的形象鲜活地映入他脑海的时候，门开了。约翰进来了，匆匆来到他的床前。他朝他光荣的弟弟伸出伤残的双臂和缠着绷带的双手。他现在已经超越了他弟弟，不是因为为国效力，而是荷兰人对他所怀的仇恨胜过对他弟弟的仇恨。",
+          "en": "He was so absorbed in his never-ceasing pain that it had almost become a habit with him. He felt with such delight the bonds which connected his immortal being with his perishable frame gradually loosening, that it seemed to him as if his spirit, freed from the trammels of the body, were hovering above it, like the expiring flame which rises from the half-extinguished embers."
+        },
+        {
+          "zh": "约翰轻柔地吻着他哥哥的前额，轻轻地把那受伤的手放回到床褥上。",
+          "en": "He also thought of his brother; and whilst the latter was thus vividly present to his mind the door opened, and John entered, hurrying to the bedside of the prisoner, who stretched out his broken limbs and his hands tied up in bandages towards that glorious brother, whom he now excelled, not in services rendered to the country, but in the hatred which the Dutch bore him."
+        },
+        {
+          "zh": "“科尔内留斯，我可怜的哥哥，很疼，不是吗？”",
+          "en": "John tenderly kissed his brother on the forehead, and put his sore hands gently back on the mattress."
+        },
+        {
+          "zh": "“弟弟，一看见你，我就不觉得疼了。”",
+          "en": "\"Cornelius, my poor brother, you are suffering great pain, are you not?\""
+        },
+        {
+          "zh": "“哎！我可怜的、亲爱的科尔内留斯！看到你这个样子，我真是难受。”",
+          "en": "\"I am suffering no longer, since I see you, my brother.\""
+        },
+        {
+          "zh": "“其实我更多想到的是你而不是我自己。他们折磨我的时候，我从没想过吐露一丝抱怨，就是有一次，我说了声，‘可怜的弟弟！’如今你来了，让我们忘掉一切。你是来接我走的，对吗？”",
+          "en": "\"Oh, my poor dear Cornelius! I feel most wretched to see you in such a state.\""
+        },
+        {
+          "zh": "“嗯。”",
+          "en": "\"And, indeed, I have thought more of you than of myself; and whilst they were torturing me, I never thought of uttering a complaint, except once, to say, 'Poor brother!' But now that you are here, let us forget all. You are coming to take me away, are you not?\""
+        },
+        {
+          "zh": "“我痊愈得差不多了，扶我站起来，让你看看我可以走路了。”",
+          "en": "\"I am.\""
+        },
+        {
+          "zh": "“你不用走多远，我的马车就停在池塘边，就在蒂莉骑兵的后面。”",
+          "en": "\"I am quite healed; help me to get up, and you shall see how I can walk.\""
+        },
+        {
+          "zh": "“蒂莉的骑兵！他们到池塘边干嘛？”",
+          "en": "\"You will not have to walk far, as I have my coach near the pond, behind Tilly's dragoons.\""
+        },
+        {
+          "zh": "“是这样的，”前议长带着他惯有的忧郁笑容说，“市政厅的先生们认为海牙人会来看你离开，担心会出乱子。”",
+          "en": "\"Tilly's dragoons! What are they near the pond for?\""
+        },
+        {
+          "zh": "“出乱子？”科尔内留斯盯着他不知所措的弟弟，问道，“出乱子？”",
+          "en": "\"Well,\" said the Grand Pensionary with a melancholy smile which was habitual to him, \"the gentlemen at the Town-hall expect that the people at the Hague would like to see you depart, and there is some apprehension of a tumult.\""
+        },
+        {
+          "zh": "“嗯，是的，科尔内留斯。”",
+          "en": "\"Of a tumult?\" replied Cornelius, fixing his eyes on his perplexed brother; \"a tumult?\""
+        },
+        {
+          "zh": "“哦！我刚才听到的就是这个了。”犯人说道，好像是在自言自语。接着又转身问他弟弟：",
+          "en": "\"Yes, Cornelius.\""
+        },
+        {
+          "zh": "“监狱下面是不是有很多人？”",
+          "en": "\"Oh! that's what I heard just now,\" said the prisoner, as if speaking to himself. Then, turning to his brother, he continued,—"
+        },
+        {
+          "zh": "“是的，哥哥，有不少。”",
+          "en": "\"Are there many persons down before the prison.\""
+        },
+        {
+          "zh": "“可这么说来，他们是冲着我来的——”",
+          "en": "\"Yes, my brother, there are.\""
+        },
+        {
+          "zh": "“怎样？”",
+          "en": "\"But then, to come here to me—”"
+        },
+        {
+          "zh": "“他们是怎么让你上来的？”",
+          "en": "\"Well?\""
+        },
+        {
+          "zh": "“科尔内留斯，你很清楚咱们不受欢迎。”议长黯然神伤地说，“我都是抄小道来的。”",
+          "en": "\"How is it that they have allowed you to pass?\""
+        },
+        {
+          "zh": "“约翰，你都不敢抛头露面了吗？”",
+          "en": "\"You know well that we are not very popular, Cornelius,\" said the Grand Pensionary, with gloomy bitterness. \"I have made my way through all sorts of bystreets and alleys.\""
+        },
+        {
+          "zh": "“我想马上赶到你这儿，我只是做了官场上的人都会做的——海上遭遇逆风不也是见风使舵嘛。”",
+          "en": "\"You hid yourself, John?\""
+        },
+        {
+          "zh": "这时，从下面广场传来的喧闹声夹杂着更多的怒火。蒂莉正和他们谈判。",
+          "en": "\"I wished to reach you without loss of time, and I did what people will do in politics, or on the sea when the wind is against them,—I tacked.\""
+        },
+        {
+          "zh": "“是啊，是啊，”科尔内留斯说，“约翰，你是一个技术娴熟的舵手，但我担心你还能不能像你以前一样，率领特罗普舰队从斯凯尔特河的浅滩一路开到安特卫普，在这阵狂风中，在民众仇恨的惊涛骇浪中，安全地把你哥哥从布伊坦霍夫送出去。”",
+          "en": "At this moment the noise in the square below was heard to roar with increasing fury. Tilly was parleying with the burghers."
+        },
+        {
+          "zh": "“上帝会帮咱们的，科尔内留斯，我们总得试试吧，”约翰回答到，“不过，我事先得跟你说件事。”",
+          "en": "\"Well, well,\" said Cornelius, \"you are a very skilful pilot, John; but I doubt whether you will as safely guide your brother out of the Buytenhof in the midst of this gale, and through the raging surf of popular hatred, as you did the fleet of Van Tromp past the shoals of the Scheldt to Antwerp.\""
+        },
+        {
+          "zh": "“说吧！”",
+          "en": "\"With the help of God, Cornelius, we'll at least try,\" answered John; \"but, first of all, a word with you.\""
+        },
+        {
+          "zh": "叫喊声又掀起一轮高潮。",
+          "en": "\"Speak!\""
+        },
+        {
+          "zh": "“听听，”科尔内留斯继续说道，“这些人多愤怒啊！这愤怒是冲着你，还是冲我呢？”",
+          "en": "The shouts began anew."
+        },
+        {
+          "zh": "“应该是冲我们俩，科尔内留斯。我跟你说过，我亲爱的哥哥，奥兰治派不仅中伤诽谤我们，还指责我们跟法国谈判。”",
+          "en": "\"Hark, hark!\" continued Cornelius, \"how angry those people are! Is it against you, or against me?\""
+        },
+        {
+          "zh": "“这些白痴！”",
+          "en": "\"I should say it is against us both, Cornelius. I told you, my dear brother, that the Orange party, while assailing us with their absurd calumnies, have also made it a reproach against us that we have negotiated with France.\""
+        },
+        {
+          "zh": "“但他们就是抓住这点不放。”",
+          "en": "\"What blockheads they are!\""
+        },
+        {
+          "zh": "可是一旦这些谈判成功了，他们就不会在里斯、奥尔赛、威塞尔和莱茵堡打败仗了，也不会让人家打过莱茵河，荷兰还可以在沼泽和运河中编织着自己不可战胜的神话。",
+          "en": "\"But, indeed, they reproach us with it.\""
+        },
+        {
+          "zh": "“你说的都没错，我亲爱的科尔内留斯，但我更确定的是，如果现在有人发现我们跟德卢瓦侯爵的通信，我这个舵手就是本领再强，也救不了这艘要把德维特兄弟及其财产运出荷兰的脆弱小船。这些信件会向正直的人证明我是多么爱我的国家，为了祖国的自由和荣耀，我作出了怎样的牺牲，但要是这些信件落入奥兰治派之手，我们就完了。我希望你在离开多特来海牙与我会合前，把这些信给烧了。”",
+          "en": "\"And yet, if these negotiations had been successful, they would have prevented the defeats of Rees, Orsay, Wesel, and Rheinberg; the Rhine would not have been crossed, and Holland might still consider herself invincible in the midst of her marshes and canals.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "尽管吵闹声听起来很吓人，但科尔内留斯看起来并不想打听原委，也懒得站起来朝狭小的铁窗外眺望一下，光线和外界的喧闹就是从那扇窗户传进来的。",
+        "他专注于那时时刻刻牵扯着他的疼痛，疼痛对他来说几乎成了常态。他感到，他不朽灵魂和他肉体凡胎之间的纽带慢慢松掉了。为此他满心的欢喜，就好像他的精神已经摆脱了肉体的束缚，正漂浮于躯壳之上，犹如即将被扑灭的余烬里窜出的火苗。",
+        "他还想起了他弟弟，当他弟弟的形象鲜活地映入他脑海的时候，门开了。约翰进来了，匆匆来到他的床前。他朝他光荣的弟弟伸出伤残的双臂和缠着绷带的双手。他现在已经超越了他弟弟，不是因为为国效力，而是荷兰人对他所怀的仇恨胜过对他弟弟的仇恨。",
+        "约翰轻柔地吻着他哥哥的前额，轻轻地把那受伤的手放回到床褥上。",
+        "“科尔内留斯，我可怜的哥哥，很疼，不是吗？”",
+        "“弟弟，一看见你，我就不觉得疼了。”",
+        "“哎！我可怜的、亲爱的科尔内留斯！看到你这个样子，我真是难受。”",
+        "“其实我更多想到的是你而不是我自己。他们折磨我的时候，我从没想过吐露一丝抱怨，就是有一次，我说了声，‘可怜的弟弟！’如今你来了，让我们忘掉一切。你是来接我走的，对吗？”",
+        "“嗯。”",
+        "“我痊愈得差不多了，扶我站起来，让你看看我可以走路了。”",
+        "“你不用走多远，我的马车就停在池塘边，就在蒂莉骑兵的后面。”",
+        "“蒂莉的骑兵！他们到池塘边干嘛？”",
+        "“是这样的，”前议长带着他惯有的忧郁笑容说，“市政厅的先生们认为海牙人会来看你离开，担心会出乱子。”",
+        "“出乱子？”科尔内留斯盯着他不知所措的弟弟，问道，“出乱子？”",
+        "“嗯，是的，科尔内留斯。”",
+        "“哦！我刚才听到的就是这个了。”犯人说道，好像是在自言自语。接着又转身问他弟弟：",
+        "“监狱下面是不是有很多人？”",
+        "“是的，哥哥，有不少。”",
+        "“可这么说来，他们是冲着我来的——”",
+        "“怎样？”",
+        "“他们是怎么让你上来的？”",
+        "“科尔内留斯，你很清楚咱们不受欢迎。”议长黯然神伤地说，“我都是抄小道来的。”",
+        "“约翰，你都不敢抛头露面了吗？”",
+        "“我想马上赶到你这儿，我只是做了官场上的人都会做的——海上遭遇逆风不也是见风使舵嘛。”",
+        "这时，从下面广场传来的喧闹声夹杂着更多的怒火。蒂莉正和他们谈判。",
+        "“是啊，是啊，”科尔内留斯说，“约翰，你是一个技术娴熟的舵手，但我担心你还能不能像你以前一样，率领特罗普舰队从斯凯尔特河的浅滩一路开到安特卫普，在这阵狂风中，在民众仇恨的惊涛骇浪中，安全地把你哥哥从布伊坦霍夫送出去。”",
+        "“上帝会帮咱们的，科尔内留斯，我们总得试试吧，”约翰回答到，“不过，我事先得跟你说件事。”",
+        "“说吧！”",
+        "叫喊声又掀起一轮高潮。",
+        "“听听，”科尔内留斯继续说道，“这些人多愤怒啊！这愤怒是冲着你，还是冲我呢？”",
+        "“应该是冲我们俩，科尔内留斯。我跟你说过，我亲爱的哥哥，奥兰治派不仅中伤诽谤我们，还指责我们跟法国谈判。”",
+        "“这些白痴！”",
+        "“但他们就是抓住这点不放。”",
+        "可是一旦这些谈判成功了，他们就不会在里斯、奥尔赛、威塞尔和莱茵堡打败仗了，也不会让人家打过莱茵河，荷兰还可以在沼泽和运河中编织着自己不可战胜的神话。",
+        "“你说的都没错，我亲爱的科尔内留斯，但我更确定的是，如果现在有人发现我们跟德卢瓦侯爵的通信，我这个舵手就是本领再强，也救不了这艘要把德维特兄弟及其财产运出荷兰的脆弱小船。这些信件会向正直的人证明我是多么爱我的国家，为了祖国的自由和荣耀，我作出了怎样的牺牲，但要是这些信件落入奥兰治派之手，我们就完了。我希望你在离开多特来海牙与我会合前，把这些信给烧了。”"
+      ],
+      "en_paragraphs": [
+        "This was just at the very moment when the mingled shouts of the burgher guard and of the mob were raging against the two brothers, and threatening Captain Tilly, who served as a rampart to them. This noise, which roared outside of the walls of the prison, as the surf dashing against the rocks, now reached the ears of the prisoner.",
+        "But, threatening as it sounded, Cornelius appeared not to deem it worth his while to inquire after its cause; nor did he get up to look out of the narrow grated window, which gave access to the light and to the noise of the world without.",
+        "He was so absorbed in his never-ceasing pain that it had almost become a habit with him. He felt with such delight the bonds which connected his immortal being with his perishable frame gradually loosening, that it seemed to him as if his spirit, freed from the trammels of the body, were hovering above it, like the expiring flame which rises from the half-extinguished embers.",
+        "He also thought of his brother; and whilst the latter was thus vividly present to his mind the door opened, and John entered, hurrying to the bedside of the prisoner, who stretched out his broken limbs and his hands tied up in bandages towards that glorious brother, whom he now excelled, not in services rendered to the country, but in the hatred which the Dutch bore him.",
+        "John tenderly kissed his brother on the forehead, and put his sore hands gently back on the mattress.",
+        "\"Cornelius, my poor brother, you are suffering great pain, are you not?\"",
+        "\"I am suffering no longer, since I see you, my brother.\"",
+        "\"Oh, my poor dear Cornelius! I feel most wretched to see you in such a state.\"",
+        "\"And, indeed, I have thought more of you than of myself; and whilst they were torturing me, I never thought of uttering a complaint, except once, to say, 'Poor brother!' But now that you are here, let us forget all. You are coming to take me away, are you not?\"",
+        "\"I am.\"",
+        "\"I am quite healed; help me to get up, and you shall see how I can walk.\"",
+        "\"You will not have to walk far, as I have my coach near the pond, behind Tilly's dragoons.\"",
+        "\"Tilly's dragoons! What are they near the pond for?\"",
+        "\"Well,\" said the Grand Pensionary with a melancholy smile which was habitual to him, \"the gentlemen at the Town-hall expect that the people at the Hague would like to see you depart, and there is some apprehension of a tumult.\"",
+        "\"Of a tumult?\" replied Cornelius, fixing his eyes on his perplexed brother; \"a tumult?\"",
+        "\"Yes, Cornelius.\"",
+        "\"Oh! that's what I heard just now,\" said the prisoner, as if speaking to himself. Then, turning to his brother, he continued,—",
+        "\"Are there many persons down before the prison.\"",
+        "\"Yes, my brother, there are.\"",
+        "\"But then, to come here to me—”",
+        "\"Well?\"",
+        "\"How is it that they have allowed you to pass?\"",
+        "\"You know well that we are not very popular, Cornelius,\" said the Grand Pensionary, with gloomy bitterness. \"I have made my way through all sorts of bystreets and alleys.\"",
+        "\"You hid yourself, John?\"",
+        "\"I wished to reach you without loss of time, and I did what people will do in politics, or on the sea when the wind is against them,—I tacked.\"",
+        "At this moment the noise in the square below was heard to roar with increasing fury. Tilly was parleying with the burghers.",
+        "\"Well, well,\" said Cornelius, \"you are a very skilful pilot, John; but I doubt whether you will as safely guide your brother out of the Buytenhof in the midst of this gale, and through the raging surf of popular hatred, as you did the fleet of Van Tromp past the shoals of the Scheldt to Antwerp.\"",
+        "\"With the help of God, Cornelius, we'll at least try,\" answered John; \"but, first of all, a word with you.\"",
+        "\"Speak!\"",
+        "The shouts began anew.",
+        "\"Hark, hark!\" continued Cornelius, \"how angry those people are! Is it against you, or against me?\"",
+        "\"I should say it is against us both, Cornelius. I told you, my dear brother, that the Orange party, while assailing us with their absurd calumnies, have also made it a reproach against us that we have negotiated with France.\"",
+        "\"What blockheads they are!\"",
+        "\"But, indeed, they reproach us with it.\"",
+        "\"And yet, if these negotiations had been successful, they would have prevented the defeats of Rees, Orsay, Wesel, and Rheinberg; the Rhine would not have been crossed, and Holland might still consider herself invincible in the midst of her marshes and canals.\""
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "第 5 讲: 沉浮试炼",
+      "title_en": "Part 5: Trials and Tribulations",
+      "pairs": [
+        {
+          "zh": "“亲爱的弟弟，”科尔内留斯回答，“你和德卢瓦侯爵的来往信件可以充分证明你是近几年来七省联邦最伟大、最慷慨和最能干的公民。我为祖国的荣誉感到高兴，我更为你的荣誉而欣慰，约翰。信件我已经妥善处理了，说什么也不能烧。”",
+          "en": "\"All this is quite true, my dear Cornelius, but still more certain it is, that if at this moment our correspondence with the Marquis de Louvois were discovered, skilful pilot as I am, I should not be able to save the frail barque which is to carry the brothers De Witt and their fortunes out of Holland. That correspondence, which might prove to honest people how dearly I love my country, and what sacrifices I have offered to make for its liberty and glory, would be ruin to us if it fell into the hands of the Orange party. I hope you have burned the letters before you left Dort to join me at the Hague.\""
+        },
+        {
+          "zh": "“那样的话，这辈子我们是完了，”议长踱向窗口，静静地说。",
+          "en": "\"My dear brother,\" Cornelius answered, \"your correspondence with M. de Louvois affords ample proof of your having been of late the greatest, most generous, and most able citizen of the Seven United Provinces. I rejoice in the glory of my country; and particularly do I rejoice in your glory, John. I have taken good care not to burn that correspondence.\""
+        },
+        {
+          "zh": "“不，约翰，恰恰相反，我们不仅得拯救自己的生命，还要重获众望。”",
+          "en": "\"Then we are lost, as far as this life is concerned,\" quietly said the Grand Pensionary, approaching the window."
+        },
+        {
+          "zh": "“那这些信件，你怎么处置了？”",
+          "en": "\"No, on the contrary, John, we shall at the same time save our lives and regain our popularity.\""
+        },
+        {
+          "zh": "我把它们交给我的教子，科尔内留斯·范巴尔莱托管了，你也认识他的，他住在多特。",
+          "en": "\"But what have you done with these letters?\""
+        },
+        {
+          "zh": "“可怜的范巴尔莱，这个耿直的孩子！他知识渊博，却只关注花和创造花的上帝。你托付他守住这么重要的秘密，会毁了他的，可怜的孩子！”",
+          "en": "\"I have intrusted them to the care of Cornelius van Baerle, my godson, whom you know, and who lives at Dort.\""
+        },
+        {
+          "zh": "“毁了他？”",
+          "en": "\"Poor honest Van Baerle! who knows so much, and yet thinks of nothing but of flowers and of God who made them. You have intrusted him with this fatal secret; it will be his ruin, poor soul!\""
+        },
+        {
+          "zh": "“是啊，不论他坚强或是懦弱。如果他坚强，当他听说了我们的遭遇，他会以与我们相识为豪；倘若他懦弱的话，他会因为与我们的关系而胆怯；如果他坚强，他会大胆地说出秘密；如果他懦弱，他会被人逼着说出秘密。无论哪种情况，他都完了，我们也完了。因此，趁着还有时间，我们赶紧逃吧！”",
+          "en": "\"His ruin?\""
+        },
+        {
+          "zh": "科尔内留斯·德维特从床榻上起身，握住了他弟弟的手，约翰触碰到亚麻绷带，不禁打了个寒颤。科尔内留斯说：",
+          "en": "\"Yes, for he will either be strong or he will be weak. If he is strong, he will, when he hears of what has happened to us, boast of our acquaintance; if he is weak, he will be afraid on account of his connection with us: if he is strong, he will betray the secret by his boldness; if he is weak, he will allow it to be forced from him. In either case he is lost, and so are we. Let us, therefore, fly, fly, as long as there is still time.\""
+        },
+        {
+          "zh": "“难道我还不了解我的教子吗？难道我还不清楚他脑子里的每一个想法，心里的每一种情愫吗？你问我他是坚强还是懦弱。我看他既不坚强也不懦弱，但现在这不是问题。关键是他一定不会泄露秘密，因为他压根就不知道秘密。”",
+          "en": "Cornelius de Witt, raising himself on his couch, and grasping the hand of his brother, who shuddered at the touch of his linen bandages, replied,—"
+        },
+        {
+          "zh": "约翰惊讶地转过身。",
+          "en": "\"Do not I know my godson? have not I been enabled to read every thought in Van Baerle's mind, and every sentiment in his heart? You ask whether he is strong or weak. He is neither the one nor the other; but that is not now the question. The principal point is, that he is sure not to divulge the secret, for the very good reason that he does not know it himself.\""
+        },
+        {
+          "zh": "“你应该知道，弟弟，我可是杰出的政治家约翰·德维特一手培养出来的。我再说一遍，范巴尔莱不知道我交他托管的是什么东西，更不清楚那东西的重要性。”",
+          "en": "John turned round in surprise."
+        },
+        {
+          "zh": "“那赶快，”约翰大声说道，“趁还有时间，咱们派人给他捎个信儿，让他烧了那包裹。”",
+          "en": "\"You must know, my dear brother, that I have been trained in the school of that distinguished politician John de Witt; and I repeat to you, that Van Baerle is not aware of the nature and importance of the deposit which I have intrusted to him.\""
+        },
+        {
+          "zh": "“派谁？”",
+          "en": "\"Quick then,\" cried John, \"as there is still time, let us convey to him directions to burn the parcel.\""
+        },
+        {
+          "zh": "“派我的随从克莱克，他本来要骑马送我们，他和我一块儿进了监狱，来扶你下楼的。”",
+          "en": "\"Through whom?\""
+        },
+        {
+          "zh": "“约翰，在烧掉那些珍贵的文件之前，你可得想清楚了！”",
+          "en": "\"Through my servant Craeke, who was to have accompanied us on horseback, and who has entered the prison with me, to assist you downstairs.\""
+        },
+        {
+          "zh": "“我首先考虑的，是德维特兄弟一定得活命，才能挽救他们的声誉。倘若我们死了，谁来为我们正名？谁会明白我们的一片苦心呢？”",
+          "en": "\"Consider well before having those precious documents burnt, John!\""
+        },
+        {
+          "zh": "“那你认为他们发现那些信件后会杀了我们吗？”",
+          "en": "\"I consider, above all things, that the brothers De Witt must necessarily save their lives, to be able to save their character. If we are dead, who will defend us? Who will have fully understood our intentions?\""
+        },
+        {
+          "zh": "约翰没有答话，伸手指着广场，就从那儿，就在那一刻传来了狂野的叫喊声。",
+          "en": "\"You expect, then, that they would kill us if those papers were found?\""
+        },
+        {
+          "zh": "“是啊，是啊，”科尔内留斯说，“那些叫喊声我听得一清二楚，可他们想干什么呀？”",
+          "en": "John, without answering, pointed with his hand to the square, whence, at that very moment, fierce shouts and savage yells made themselves heard."
+        },
+        {
+          "zh": "约翰打开窗户。",
+          "en": "\"Yes, yes,\" said Cornelius, \"I hear these shouts very plainly, but what is their meaning?\""
+        },
+        {
+          "zh": "“处死卖国贼！”民众吼道。",
+          "en": "John opened the window."
+        },
+        {
+          "zh": "“哥哥，你现在听清了？”",
+          "en": "\"Death to the traitors!\" howled the populace."
+        },
+        {
+          "zh": "“卖国贼！这是指我们啊！”囚犯仰头望天，耸了耸肩。",
+          "en": "\"Do you hear now, Cornelius?\""
+        },
+        {
+          "zh": "“嗯，是指我们。”约翰重复着。",
+          "en": "\"To the traitors! that means us!\" said the prisoner, raising his eyes to heaven and shrugging his shoulders."
+        },
+        {
+          "zh": "“克莱克在哪儿？”",
+          "en": "\"Yes, it means us,\" repeated John."
+        },
+        {
+          "zh": "“应该就在你牢房门外。”",
+          "en": "\"Where is Craeke?\""
+        },
+        {
+          "zh": "“让他进来。”",
+          "en": "\"At the door of your cell, I suppose.\""
+        },
+        {
+          "zh": "约翰打开门，那忠实的随从果然守在门口。",
+          "en": "\"Let him enter then.\""
+        },
+        {
+          "zh": "“进来吧，克莱克，仔细听我哥跟你说的话。”",
+          "en": "John opened the door; the faithful servant was waiting on the threshold."
+        },
+        {
+          "zh": "“不，约翰，口信不行。很遗憾，我必须得写封信。",
+          "en": "\"Come in, Craeke, and mind well what my brother will tell you.\""
+        },
+        {
+          "zh": "“为啥？”",
+          "en": "\"No, John; it will not suffice to send a verbal message; unfortunately, I shall be obliged to write.\""
+        },
+        {
+          "zh": "“因为范巴尔莱没见到专门指示，是决不会交出或烧掉包裹的。”",
+          "en": "\"And why that?\""
+        },
+        {
+          "zh": "“可是，老兄，你能写字吗？”约翰看着这个不幸的被迫害者那双满是烫伤和瘀青的手问。",
+          "en": "\"Because Van Baerle will neither give up the parcel nor burn it without a special command to do so.\""
+        },
+        {
+          "zh": "“如果有笔和墨水，你就知道了。”科尔内留斯说。",
+          "en": "\"But will you be able to write, poor old fellow?\" John asked, with a look on the scorched and bruised hands of the unfortunate sufferer."
+        }
+      ],
+      "zh_paragraphs": [
+        "“亲爱的弟弟，”科尔内留斯回答，“你和德卢瓦侯爵的来往信件可以充分证明你是近几年来七省联邦最伟大、最慷慨和最能干的公民。我为祖国的荣誉感到高兴，我更为你的荣誉而欣慰，约翰。信件我已经妥善处理了，说什么也不能烧。”",
+        "“那样的话，这辈子我们是完了，”议长踱向窗口，静静地说。",
+        "“不，约翰，恰恰相反，我们不仅得拯救自己的生命，还要重获众望。”",
+        "“那这些信件，你怎么处置了？”",
+        "我把它们交给我的教子，科尔内留斯·范巴尔莱托管了，你也认识他的，他住在多特。",
+        "“可怜的范巴尔莱，这个耿直的孩子！他知识渊博，却只关注花和创造花的上帝。你托付他守住这么重要的秘密，会毁了他的，可怜的孩子！”",
+        "“毁了他？”",
+        "“是啊，不论他坚强或是懦弱。如果他坚强，当他听说了我们的遭遇，他会以与我们相识为豪；倘若他懦弱的话，他会因为与我们的关系而胆怯；如果他坚强，他会大胆地说出秘密；如果他懦弱，他会被人逼着说出秘密。无论哪种情况，他都完了，我们也完了。因此，趁着还有时间，我们赶紧逃吧！”",
+        "科尔内留斯·德维特从床榻上起身，握住了他弟弟的手，约翰触碰到亚麻绷带，不禁打了个寒颤。科尔内留斯说：",
+        "“难道我还不了解我的教子吗？难道我还不清楚他脑子里的每一个想法，心里的每一种情愫吗？你问我他是坚强还是懦弱。我看他既不坚强也不懦弱，但现在这不是问题。关键是他一定不会泄露秘密，因为他压根就不知道秘密。”",
+        "约翰惊讶地转过身。",
+        "“你应该知道，弟弟，我可是杰出的政治家约翰·德维特一手培养出来的。我再说一遍，范巴尔莱不知道我交他托管的是什么东西，更不清楚那东西的重要性。”",
+        "“那赶快，”约翰大声说道，“趁还有时间，咱们派人给他捎个信儿，让他烧了那包裹。”",
+        "“派谁？”",
+        "“派我的随从克莱克，他本来要骑马送我们，他和我一块儿进了监狱，来扶你下楼的。”",
+        "“约翰，在烧掉那些珍贵的文件之前，你可得想清楚了！”",
+        "“我首先考虑的，是德维特兄弟一定得活命，才能挽救他们的声誉。倘若我们死了，谁来为我们正名？谁会明白我们的一片苦心呢？”",
+        "“那你认为他们发现那些信件后会杀了我们吗？”",
+        "约翰没有答话，伸手指着广场，就从那儿，就在那一刻传来了狂野的叫喊声。",
+        "“是啊，是啊，”科尔内留斯说，“那些叫喊声我听得一清二楚，可他们想干什么呀？”",
+        "约翰打开窗户。",
+        "“处死卖国贼！”民众吼道。",
+        "“哥哥，你现在听清了？”",
+        "“卖国贼！这是指我们啊！”囚犯仰头望天，耸了耸肩。",
+        "“嗯，是指我们。”约翰重复着。",
+        "“克莱克在哪儿？”",
+        "“应该就在你牢房门外。”",
+        "“让他进来。”",
+        "约翰打开门，那忠实的随从果然守在门口。",
+        "“进来吧，克莱克，仔细听我哥跟你说的话。”",
+        "“不，约翰，口信不行。很遗憾，我必须得写封信。",
+        "“为啥？”",
+        "“因为范巴尔莱没见到专门指示，是决不会交出或烧掉包裹的。”",
+        "“可是，老兄，你能写字吗？”约翰看着这个不幸的被迫害者那双满是烫伤和瘀青的手问。",
+        "“如果有笔和墨水，你就知道了。”科尔内留斯说。"
+      ],
+      "en_paragraphs": [
+        "\"All this is quite true, my dear Cornelius, but still more certain it is, that if at this moment our correspondence with the Marquis de Louvois were discovered, skilful pilot as I am, I should not be able to save the frail barque which is to carry the brothers De Witt and their fortunes out of Holland. That correspondence, which might prove to honest people how dearly I love my country, and what sacrifices I have offered to make for its liberty and glory, would be ruin to us if it fell into the hands of the Orange party. I hope you have burned the letters before you left Dort to join me at the Hague.\"",
+        "\"My dear brother,\" Cornelius answered, \"your correspondence with M. de Louvois affords ample proof of your having been of late the greatest, most generous, and most able citizen of the Seven United Provinces. I rejoice in the glory of my country; and particularly do I rejoice in your glory, John. I have taken good care not to burn that correspondence.\"",
+        "\"Then we are lost, as far as this life is concerned,\" quietly said the Grand Pensionary, approaching the window.",
+        "\"No, on the contrary, John, we shall at the same time save our lives and regain our popularity.\"",
+        "\"But what have you done with these letters?\"",
+        "\"I have intrusted them to the care of Cornelius van Baerle, my godson, whom you know, and who lives at Dort.\"",
+        "\"Poor honest Van Baerle! who knows so much, and yet thinks of nothing but of flowers and of God who made them. You have intrusted him with this fatal secret; it will be his ruin, poor soul!\"",
+        "\"His ruin?\"",
+        "\"Yes, for he will either be strong or he will be weak. If he is strong, he will, when he hears of what has happened to us, boast of our acquaintance; if he is weak, he will be afraid on account of his connection with us: if he is strong, he will betray the secret by his boldness; if he is weak, he will allow it to be forced from him. In either case he is lost, and so are we. Let us, therefore, fly, fly, as long as there is still time.\"",
+        "Cornelius de Witt, raising himself on his couch, and grasping the hand of his brother, who shuddered at the touch of his linen bandages, replied,—",
+        "\"Do not I know my godson? have not I been enabled to read every thought in Van Baerle's mind, and every sentiment in his heart? You ask whether he is strong or weak. He is neither the one nor the other; but that is not now the question. The principal point is, that he is sure not to divulge the secret, for the very good reason that he does not know it himself.\"",
+        "John turned round in surprise.",
+        "\"You must know, my dear brother, that I have been trained in the school of that distinguished politician John de Witt; and I repeat to you, that Van Baerle is not aware of the nature and importance of the deposit which I have intrusted to him.\"",
+        "\"Quick then,\" cried John, \"as there is still time, let us convey to him directions to burn the parcel.\"",
+        "\"Through whom?\"",
+        "\"Through my servant Craeke, who was to have accompanied us on horseback, and who has entered the prison with me, to assist you downstairs.\"",
+        "\"Consider well before having those precious documents burnt, John!\"",
+        "\"I consider, above all things, that the brothers De Witt must necessarily save their lives, to be able to save their character. If we are dead, who will defend us? Who will have fully understood our intentions?\"",
+        "\"You expect, then, that they would kill us if those papers were found?\"",
+        "John, without answering, pointed with his hand to the square, whence, at that very moment, fierce shouts and savage yells made themselves heard.",
+        "\"Yes, yes,\" said Cornelius, \"I hear these shouts very plainly, but what is their meaning?\"",
+        "John opened the window.",
+        "\"Death to the traitors!\" howled the populace.",
+        "\"Do you hear now, Cornelius?\"",
+        "\"To the traitors! that means us!\" said the prisoner, raising his eyes to heaven and shrugging his shoulders.",
+        "\"Yes, it means us,\" repeated John.",
+        "\"Where is Craeke?\"",
+        "\"At the door of your cell, I suppose.\"",
+        "\"Let him enter then.\"",
+        "John opened the door; the faithful servant was waiting on the threshold.",
+        "\"Come in, Craeke, and mind well what my brother will tell you.\"",
+        "\"No, John; it will not suffice to send a verbal message; unfortunately, I shall be obliged to write.\"",
+        "\"And why that?\"",
+        "\"Because Van Baerle will neither give up the parcel nor burn it without a special command to do so.\"",
+        "\"But will you be able to write, poor old fellow?\" John asked, with a look on the scorched and bruised hands of the unfortunate sufferer."
+      ]
+    },
+    {
+      "chapter_idx": 6,
+      "title_zh": "第 6 讲: 核心转折",
+      "title_en": "Part 6: Critical Turning Point",
+      "pairs": [
+        {
+          "zh": "“无论如何，还有一支铅笔。”",
+          "en": "\"If I had pen and ink you would soon see,\" said Cornelius."
+        },
+        {
+          "zh": "“你有纸吗？我这儿可什么都没有。”",
+          "en": "\"Here is a pencil, at any rate.\""
+        },
+        {
+          "zh": "“喏，这本《圣经》，把扉页撕下来。”",
+          "en": "\"Have you any paper? for they have left me nothing.\""
+        },
+        {
+          "zh": "“太好了，这个行。”",
+          "en": "\"Here, take this Bible, and tear out the fly-leaf.\""
+        },
+        {
+          "zh": "“不过你的字迹会很难认。”",
+          "en": "\"Very well, that will do.\""
+        },
+        {
+          "zh": "“交给我好了，”科尔内留斯说，“行刑的人是折磨得我够呛，但我的手，写那几行必须得写的字，抖都不会抖一下。”",
+          "en": "\"But your writing will be illegible.\""
+        },
+        {
+          "zh": "科尔内留斯真的拿起笔来写，由于手指捏笔用力，肉里渗出的鲜血浸透了白色亚麻绷带。",
+          "en": "\"Just leave me alone for that,\" said Cornelius. \"The executioners have indeed pinched me badly enough, but my hand will not tremble once in tracing the few lines which are requisite.\""
+        },
+        {
+          "zh": "议长的额头上沁着冷汗。",
+          "en": "And really Cornelius took the pencil and began to write, when through the white linen bandages drops of blood oozed out which the pressure of the fingers against the pencil squeezed from the raw flesh."
+        },
+        {
+          "zh": "科尔内留斯写道：",
+          "en": "A cold sweat stood on the brow of the Grand Pensionary."
+        },
+        {
+          "zh": "“亲爱的教子：",
+          "en": "Cornelius wrote:—"
+        },
+        {
+          "zh": "“你把我交付给你的包裹烧了。“不要看它，也不要打开，这样你就永远不知道里面的内容了。“这里面的秘密会让任何保管这东西的人丧命。烧了它，你就救了德维特兄弟。",
+          "en": "\"My dear Godson,—"
+        },
+        {
+          "zh": "“再见，爱我。",
+          "en": "\"Burn the parcel which I have intrusted to you. \"Burn it without looking at it, and without opening it, so that its contents may for ever remain unknown to yourself. \"Secrets of this description are death to those with whom they are deposited. Burn it, and you will have saved John and Cornelius de Witt."
+        },
+        {
+          "zh": "科尔内留斯·德维特",
+          "en": "\"Farewell, and love me."
+        },
+        {
+          "zh": "一六七二年八月二十日。”",
+          "en": "Cornelius de Witt"
+        },
+        {
+          "zh": "约翰眼里噙着泪水，抹去沾染在纸上的一滴高贵的血，把纸条交给克莱克，又嘱咐了一番，回到科尔内留斯的身边。科尔内留斯好像剧痛难忍，几近昏厥过去。",
+          "en": "\"August 20th, 1672.\""
+        },
+        {
+          "zh": "“好了，”约翰说，“要是可靠的克莱克吹响了他的水手哨，就说明他已经穿过人群，到了池塘的另一边。那时候咱们也该动身了。”",
+          "en": "John, with tears in his eyes, wiped off a drop of the noble blood which had soiled the leaf, and, after having handed the despatch to Craeke with a last direction, returned to Cornelius, who seemed overcome by intense pain, and near fainting."
+        },
+        {
+          "zh": "不到五分钟，一声长而尖锐的哨声响过，那声音压过了布伊坦霍夫广场的喧闹嘈杂。",
+          "en": "\"Now,\" said he, \"when honest Craeke sounds his coxswain's whistle, it will be a signal of his being clear of the crowd, and of his having reached the other side of the pond. And then it will be our turn to depart.\""
+        },
+        {
+          "zh": "约翰充满感激地仰望天空。",
+          "en": "Five minutes had not elapsed, before a long and shrill whistle was heard through the din and noise of the square of the Buytenhof."
+        },
+        {
+          "zh": "“好了，”他说，“咱们走吧，科尔内留斯。”",
+          "en": "John gratefully raised his eyes to heaven."
+        },
+        {
+          "zh": "布伊坦霍夫广场的喧闹声，一浪高过一浪，越来越威胁到两兄弟的生命。约翰因此决定得赶快带哥哥科尔内留斯离开。与此同时，市民代表团已经在去市政厅的路上，他们要求撤走蒂莉的骑兵。",
+          "en": "\"And now,\" said he, \"let us off, Cornelius.\""
+        },
+        {
+          "zh": "从布伊坦霍夫到市政厅所在的荷格斯特莱特（主街）并不远。一个陌生的面孔，从一开始就兴致盎然地关注着事情的始末，这时候和其他人一起，准确地说是跟着人群朝市政厅走去，这样就能尽早打听到目前的最新消息。",
+          "en": "Whilst the clamour of the crowd in the square of Buytenhof, which grew more and more menacing against the two brothers, determined John de Witt to hasten the departure of his brother Cornelius, a deputation of burghers had gone to the Town-hall to demand the withdrawal of Tilly's horse."
+        },
+        {
+          "zh": "陌生人很年轻，不过二十二三岁的光景，但看不出他蕴藏着什么活力。他显然有足够的理由不想让别人认出他，因为他用精细的弗里斯兰亚麻手绢挡住了脸，不时地还用它擦着额头的汗珠和滚烫的嘴唇。",
+          "en": "It was not far from the Buytenhof to Hoogstraet (High Street); and a stranger, who since the beginning of this scene had watched all its incidents with intense interest, was seen to wend his way with, or rather in the wake of, the others towards the Town-hall, to hear as soon as possible the current news of the hour."
+        },
+        {
+          "zh": "他的目光如此敏锐，犹如猛禽——长长的鹰钩鼻，棱角分明，总是微张的嘴就像咧开的伤口——要是拉瓦特尔还活在那时代的话，这人一定是拉瓦特尔相面观察的范本，替他看相，一开始都说不出啥好话。",
+          "en": "This stranger was a very young man, of scarcely twenty-two or three, with nothing about him that bespoke any great energy. He evidently had his good reasons for not making himself known, as he hid his face in a handkerchief of fine Frisian linen, with which he incessantly wiped his brow or his burning lips."
+        },
+        {
+          "zh": "“征服者和海盗的面相有何差别？”古人问。他们的差别仅在于鹰和秃鹫之间差别——一个安详，一个焦躁。",
+          "en": "With an eye keen as that of a bird of prey,—with a long aquiline nose, a finely cut mouth, which he generally kept open, or rather which was gaping like the edges of a wound,—this man would have presented to Lavater, if Lavater had lived at that time, a subject for physiognomical observations which at the first blush would not have been very favourable to the person in question."
+        },
+        {
+          "zh": "的确，这个陌生人蜡黄的面孔，单薄孱弱的身体，鬼鬼祟祟的举止，正是多疑的主子或是不安的小偷的典型。这个神秘人物如此煞费苦心地遮掩自己，要是警察，一定会怀疑他是小偷。",
+          "en": "\"What difference is there between the figure of the conqueror and that of the pirate?\" said the ancients. The difference only between the eagle and the vulture,—serenity or restlessness."
+        },
+        {
+          "zh": "他穿着朴素，明显没带武器，胳膊纤长结实，手虽干燥，但有着贵族的白皙和精致，他倚着一个军官的肩膀。军官握着剑，热切而好奇地关注着布伊坦霍夫广场上发生一切——对一个军人来说，这不足为奇——直到他的同伴把他拉开了。",
+          "en": "And indeed the sallow physiognomy, the thin and sickly body, and the prowling ways of the stranger, were the very type of a suspecting master, or an unquiet thief; and a police officer would certainly have decided in favour of the latter supposition, on account of the great care which the mysterious person evidently took to hide himself."
+        },
+        {
+          "zh": "一到荷格斯特莱特广场，那个脸色蜡黄的人就推着他的同伴来到一扇开着的护窗板后，并开始从那里观察市政厅的阳台。",
+          "en": "He was plainly dressed, and apparently unarmed; his arm was lean but wiry, and his hands dry, but of an aristocratic whiteness and delicacy, and he leaned on the shoulder of an officer, who, with his hand on his sword, had watched the scenes in the Buytenhof with eager curiosity, very natural in a military man, until his companion drew him away with him."
+        },
+        {
+          "zh": "在民众猛烈的叫喊声中，市政厅的窗户开了，一个人走出来同民众讲话。",
+          "en": "On arriving at the square of the Hoogstraet, the man with the sallow face pushed the other behind an open shutter, from which corner he himself began to survey the balcony of the Town-hall."
+        },
+        {
+          "zh": "“阳台上那人是谁？”年轻人瞟了一眼说话人，问道。",
+          "en": "At the savage yells of the mob, the window of the Town-hall opened, and a man came forth to address the people."
+        },
+        {
+          "zh": "“议员鲍维尔特。”军官回答。",
+          "en": "\"Who is that on the balcony?\" asked the young man, glancing at the orator."
+        },
+        {
+          "zh": "“他这人怎样？你了解他吗？”",
+          "en": "\"It is the Deputy Bowelt,\" replied the officer."
+        },
+        {
+          "zh": "“一个正直的人，至少我这么认为的，殿下。”",
+          "en": "\"What sort of a man is he? Do you know anything of him?\""
+        },
+        {
+          "zh": "听到军官如此评价鲍维尔特的为人，年轻人居然很失望，不满之情溢于言表。军官见此不得不补充说道：",
+          "en": "\"An honest man; at least I believe so, Monseigneur.\""
+        },
+        {
+          "zh": "“至少人们都这么说，殿下。对此我不能发表任何看法，因为我同鲍维尔特先生并无私交。”",
+          "en": "Hearing this character given of Bowelt, the young man showed signs of such a strange disappointment and evident dissatisfaction that the officer could not but remark it, and therefore added,—"
+        },
+        {
+          "zh": "“一个正直的人，”那个被称为殿下的人重复着这几个字；“你的意思是说他正直（brave homme)呢，还是勇敢(homme brave)?\"",
+          "en": "\"At least people say so, Monseigneur. I cannot say anything about it myself, as I have no personal acquaintance with Mynheer Bowelt.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "“无论如何，还有一支铅笔。”",
+        "“你有纸吗？我这儿可什么都没有。”",
+        "“喏，这本《圣经》，把扉页撕下来。”",
+        "“太好了，这个行。”",
+        "“不过你的字迹会很难认。”",
+        "“交给我好了，”科尔内留斯说，“行刑的人是折磨得我够呛，但我的手，写那几行必须得写的字，抖都不会抖一下。”",
+        "科尔内留斯真的拿起笔来写，由于手指捏笔用力，肉里渗出的鲜血浸透了白色亚麻绷带。",
+        "议长的额头上沁着冷汗。",
+        "科尔内留斯写道：",
+        "“亲爱的教子：",
+        "“你把我交付给你的包裹烧了。“不要看它，也不要打开，这样你就永远不知道里面的内容了。“这里面的秘密会让任何保管这东西的人丧命。烧了它，你就救了德维特兄弟。",
+        "“再见，爱我。",
+        "科尔内留斯·德维特",
+        "一六七二年八月二十日。”",
+        "约翰眼里噙着泪水，抹去沾染在纸上的一滴高贵的血，把纸条交给克莱克，又嘱咐了一番，回到科尔内留斯的身边。科尔内留斯好像剧痛难忍，几近昏厥过去。",
+        "“好了，”约翰说，“要是可靠的克莱克吹响了他的水手哨，就说明他已经穿过人群，到了池塘的另一边。那时候咱们也该动身了。”",
+        "不到五分钟，一声长而尖锐的哨声响过，那声音压过了布伊坦霍夫广场的喧闹嘈杂。",
+        "约翰充满感激地仰望天空。",
+        "“好了，”他说，“咱们走吧，科尔内留斯。”",
+        "布伊坦霍夫广场的喧闹声，一浪高过一浪，越来越威胁到两兄弟的生命。约翰因此决定得赶快带哥哥科尔内留斯离开。与此同时，市民代表团已经在去市政厅的路上，他们要求撤走蒂莉的骑兵。",
+        "从布伊坦霍夫到市政厅所在的荷格斯特莱特（主街）并不远。一个陌生的面孔，从一开始就兴致盎然地关注着事情的始末，这时候和其他人一起，准确地说是跟着人群朝市政厅走去，这样就能尽早打听到目前的最新消息。",
+        "陌生人很年轻，不过二十二三岁的光景，但看不出他蕴藏着什么活力。他显然有足够的理由不想让别人认出他，因为他用精细的弗里斯兰亚麻手绢挡住了脸，不时地还用它擦着额头的汗珠和滚烫的嘴唇。",
+        "他的目光如此敏锐，犹如猛禽——长长的鹰钩鼻，棱角分明，总是微张的嘴就像咧开的伤口——要是拉瓦特尔还活在那时代的话，这人一定是拉瓦特尔相面观察的范本，替他看相，一开始都说不出啥好话。",
+        "“征服者和海盗的面相有何差别？”古人问。他们的差别仅在于鹰和秃鹫之间差别——一个安详，一个焦躁。",
+        "的确，这个陌生人蜡黄的面孔，单薄孱弱的身体，鬼鬼祟祟的举止，正是多疑的主子或是不安的小偷的典型。这个神秘人物如此煞费苦心地遮掩自己，要是警察，一定会怀疑他是小偷。",
+        "他穿着朴素，明显没带武器，胳膊纤长结实，手虽干燥，但有着贵族的白皙和精致，他倚着一个军官的肩膀。军官握着剑，热切而好奇地关注着布伊坦霍夫广场上发生一切——对一个军人来说，这不足为奇——直到他的同伴把他拉开了。",
+        "一到荷格斯特莱特广场，那个脸色蜡黄的人就推着他的同伴来到一扇开着的护窗板后，并开始从那里观察市政厅的阳台。",
+        "在民众猛烈的叫喊声中，市政厅的窗户开了，一个人走出来同民众讲话。",
+        "“阳台上那人是谁？”年轻人瞟了一眼说话人，问道。",
+        "“议员鲍维尔特。”军官回答。",
+        "“他这人怎样？你了解他吗？”",
+        "“一个正直的人，至少我这么认为的，殿下。”",
+        "听到军官如此评价鲍维尔特的为人，年轻人居然很失望，不满之情溢于言表。军官见此不得不补充说道：",
+        "“至少人们都这么说，殿下。对此我不能发表任何看法，因为我同鲍维尔特先生并无私交。”",
+        "“一个正直的人，”那个被称为殿下的人重复着这几个字；“你的意思是说他正直（brave homme)呢，还是勇敢(homme brave)?\""
+      ],
+      "en_paragraphs": [
+        "\"If I had pen and ink you would soon see,\" said Cornelius.",
+        "\"Here is a pencil, at any rate.\"",
+        "\"Have you any paper? for they have left me nothing.\"",
+        "\"Here, take this Bible, and tear out the fly-leaf.\"",
+        "\"Very well, that will do.\"",
+        "\"But your writing will be illegible.\"",
+        "\"Just leave me alone for that,\" said Cornelius. \"The executioners have indeed pinched me badly enough, but my hand will not tremble once in tracing the few lines which are requisite.\"",
+        "And really Cornelius took the pencil and began to write, when through the white linen bandages drops of blood oozed out which the pressure of the fingers against the pencil squeezed from the raw flesh.",
+        "A cold sweat stood on the brow of the Grand Pensionary.",
+        "Cornelius wrote:—",
+        "\"My dear Godson,—",
+        "\"Burn the parcel which I have intrusted to you. \"Burn it without looking at it, and without opening it, so that its contents may for ever remain unknown to yourself. \"Secrets of this description are death to those with whom they are deposited. Burn it, and you will have saved John and Cornelius de Witt.",
+        "\"Farewell, and love me.",
+        "Cornelius de Witt",
+        "\"August 20th, 1672.\"",
+        "John, with tears in his eyes, wiped off a drop of the noble blood which had soiled the leaf, and, after having handed the despatch to Craeke with a last direction, returned to Cornelius, who seemed overcome by intense pain, and near fainting.",
+        "\"Now,\" said he, \"when honest Craeke sounds his coxswain's whistle, it will be a signal of his being clear of the crowd, and of his having reached the other side of the pond. And then it will be our turn to depart.\"",
+        "Five minutes had not elapsed, before a long and shrill whistle was heard through the din and noise of the square of the Buytenhof.",
+        "John gratefully raised his eyes to heaven.",
+        "\"And now,\" said he, \"let us off, Cornelius.\"",
+        "Whilst the clamour of the crowd in the square of Buytenhof, which grew more and more menacing against the two brothers, determined John de Witt to hasten the departure of his brother Cornelius, a deputation of burghers had gone to the Town-hall to demand the withdrawal of Tilly's horse.",
+        "It was not far from the Buytenhof to Hoogstraet (High Street); and a stranger, who since the beginning of this scene had watched all its incidents with intense interest, was seen to wend his way with, or rather in the wake of, the others towards the Town-hall, to hear as soon as possible the current news of the hour.",
+        "This stranger was a very young man, of scarcely twenty-two or three, with nothing about him that bespoke any great energy. He evidently had his good reasons for not making himself known, as he hid his face in a handkerchief of fine Frisian linen, with which he incessantly wiped his brow or his burning lips.",
+        "With an eye keen as that of a bird of prey,—with a long aquiline nose, a finely cut mouth, which he generally kept open, or rather which was gaping like the edges of a wound,—this man would have presented to Lavater, if Lavater had lived at that time, a subject for physiognomical observations which at the first blush would not have been very favourable to the person in question.",
+        "\"What difference is there between the figure of the conqueror and that of the pirate?\" said the ancients. The difference only between the eagle and the vulture,—serenity or restlessness.",
+        "And indeed the sallow physiognomy, the thin and sickly body, and the prowling ways of the stranger, were the very type of a suspecting master, or an unquiet thief; and a police officer would certainly have decided in favour of the latter supposition, on account of the great care which the mysterious person evidently took to hide himself.",
+        "He was plainly dressed, and apparently unarmed; his arm was lean but wiry, and his hands dry, but of an aristocratic whiteness and delicacy, and he leaned on the shoulder of an officer, who, with his hand on his sword, had watched the scenes in the Buytenhof with eager curiosity, very natural in a military man, until his companion drew him away with him.",
+        "On arriving at the square of the Hoogstraet, the man with the sallow face pushed the other behind an open shutter, from which corner he himself began to survey the balcony of the Town-hall.",
+        "At the savage yells of the mob, the window of the Town-hall opened, and a man came forth to address the people.",
+        "\"Who is that on the balcony?\" asked the young man, glancing at the orator.",
+        "\"It is the Deputy Bowelt,\" replied the officer.",
+        "\"What sort of a man is he? Do you know anything of him?\"",
+        "\"An honest man; at least I believe so, Monseigneur.\"",
+        "Hearing this character given of Bowelt, the young man showed signs of such a strange disappointment and evident dissatisfaction that the officer could not but remark it, and therefore added,—",
+        "\"At least people say so, Monseigneur. I cannot say anything about it myself, as I have no personal acquaintance with Mynheer Bowelt.\""
+      ]
+    },
+    {
+      "chapter_idx": 7,
+      "title_zh": "第 7 讲: 激流回响",
+      "title_en": "Part 7: Resonating Currents",
+      "pairs": [
+        {
+          "zh": "“啊，请殿下原谅，对于他是什么样的人，我不敢妄下论断，我再次向殿下保证，我跟他只是会过面，并无交往。”",
+          "en": "\"An honest man,\" repeated he who was addressed as Monseigneur; \"do you mean to say that he is an honest man (brave homme), or a brave one (homme brave)?\""
+        },
+        {
+          "zh": "“如果这个鲍维尔特是个正直的人，”殿下继续说道，“他不会答应这群愤怒的请愿者的要求的。”",
+          "en": "\"Ah, Monseigneur must excuse me; I would not presume to draw such a fine distinction in the case of a man whom, I assure your Highness once more, I know only by sight.\""
+        },
+        {
+          "zh": "他的手在他同伴的肩上紧张地颤抖着，像大键琴琴键上演奏者的手指。这泄露了他那冰冷严峻的面孔有时也掩盖不住的焦躁，尤其是在那一刻。",
+          "en": "\"If this Bowelt is an honest man,\" his Highness continued, \"he will give to the demand of these furibund petitioners a very queer reception.\""
+        },
+        {
+          "zh": "此时，市民代表团的负责人正质询鲍维尔特先生，要求他告知他的同僚，也就是其他议员的去处。",
+          "en": "The nervous quiver of his hand, which moved on the shoulder of his companion as the fingers of a player on the keys of a harpsichord, betrayed his burning impatience, so ill concealed at certain times, and particularly at that moment, under the icy and sombre expression of his face."
+        },
+        {
+          "zh": "“先生们，”鲍维尔特再次强调，“我向大家保证，现在只有达斯佩朗先生同我一块儿，我不能擅作任何决议。”",
+          "en": "The chief of the deputation of the burghers was then heard addressing an interpellation to Mynheer Bowelt, whom he requested to let them know where the other deputies, his colleagues, were."
+        },
+        {
+          "zh": "“命令！我们要命令！”几千号人喊道。",
+          "en": "\"Gentlemen,\" Bowelt repeated for the second time, \"I assure you that in this moment I am here alone with Mynheer d'Asperen, and I cannot take any resolution on my own responsibility.\""
+        },
+        {
+          "zh": "鲍维尔特先生想说点儿什么，可根本听不见他说了啥，只见他挥舞着他的胳膊，做出各种手势，显然，他对此局势已无能为力了。最后，当他清楚自己没法让大家听见自己说话时，就转身向开着的窗户喊达斯佩朗先生过来。",
+          "en": "\"The order! we want the order!\" cried several thousand voices."
+        },
+        {
+          "zh": "达斯佩朗先生在阳台上露了面，迎接他的是群众热烈的呼喊声，那呼喊声比十分钟前迎接鲍维尔特先生的更为有力。",
+          "en": "Mynheer Bowelt wished to speak, but his words were not heard, and he was only seen moving his arms in all sorts of gestures, which plainly showed that he felt his position to be desperate. When, at last, he saw that he could not make himself heard, he turned round towards the open window, and called Mynheer d'Asperen."
+        },
+        {
+          "zh": "当然，这并不会阻止达斯佩朗先生在民众前高谈阔论一番，尽管这项任务在目前的形势下十分艰巨。但是民众更希望向国会卫兵施压——虽然卫兵并未阻碍这些闹革命的群众——而不是听达斯佩朗先生在这里演讲。",
+          "en": "The latter gentleman now made his appearance on the balcony, where he was saluted with shouts even more energetic than those with which, ten minutes before, his colleague had been received."
+        },
+        {
+          "zh": "当群众涌向市政厅的大门时，“看现在的形势，”年轻人冷冷地评价道，“问题会在里面解决了，上尉。走，咱们去听听。”",
+          "en": "This did not prevent him from undertaking the difficult task of haranguing the mob; but the mob preferred forcing the guard of the States—which, however, offered no resistance to the sovereign people—to listening to the speech of Mynheer d'Asperen."
+        },
+        {
+          "zh": "“啊，殿下！殿下！当心啊！”",
+          "en": "\"Now, then,\" the young man coolly remarked, whilst the crowd was rushing into the principal gate of the Town-hall, \"it seems the question will be discussed indoors, Captain. Come along, and let us hear the debate.\""
+        },
+        {
+          "zh": "“当心什么？”",
+          "en": "\"Oh, Monseigneur! Monseigneur! take care!\""
+        },
+        {
+          "zh": "“这些议员中，不少人都跟您打过交道，只要其中一个认出殿下就麻烦了。”",
+          "en": "\"Of what?\""
+        },
+        {
+          "zh": "“是啊，我可能被指控煽动这一切，你说得对，”年轻人说，为自己表现得太迫切而后悔羞愧了好一会儿。“从这儿我们就能看到他们出来时，是否能拿到撤走骑兵的命令，这样我们就能判断鲍维尔特先生是正直还是勇敢了。”",
+          "en": "\"Among these deputies there are many who have had dealings with you, and it would be sufficient, that one of them should recognize your Highness.\""
+        },
+        {
+          "zh": "“可是，”军官惊讶地望着眼前这个他称为殿下的人，回答，“可是殿下，想必您从来都不会认为议员们会命令蒂莉的骑兵撤走的，对吗？”",
+          "en": "\"Yes, that I might be charged with having been the instigator of all this work, indeed, you are right,\" said the young man, blushing for a moment from regret of having betrayed so much eagerness. \"From this place we shall see them return with or without the order for the withdrawal of the dragoons, then we may judge which is greater, Mynheer Bowelt's honesty or his courage.\""
+        },
+        {
+          "zh": "“为什么不呢？”年轻人轻声反驳道。",
+          "en": "\"But,\" replied the officer, looking with astonishment at the personage whom he addressed as Monseigneur, \"but your Highness surely does not suppose for one instant that the deputies will order Tilly's horse to quit their post?\""
+        },
+        {
+          "zh": "“因为这么做简直就意味着签署了判德·维特兄弟死刑的文件。”",
+          "en": "\"Why not?\" the young man quietly retorted."
+        },
+        {
+          "zh": "“我们会看到，”殿下冷漠淡然地说，“只有上帝才知道这些人心里想什么。”",
+          "en": "\"Because doing so would simply be signing the death warrant of Cornelius and John de Witt.\""
+        },
+        {
+          "zh": "军官斜睨着自己同伴那张无动于衷的脸，脸色变得苍白：他是一个既勇敢又正直的人。",
+          "en": "\"We shall see,\" his Highness replied, with the most perfect coolness; \"God alone knows what is going on within the hearts of men.\""
+        },
+        {
+          "zh": "殿下和他的随从就在他们所站的位置，听到人群的吵闹声和踩踏市政厅楼梯的脚步声。嘈杂声随即从大厅的窗户传出，先前鲍维尔特和达斯佩朗先生曾出现在这个大厅的阳台上。这两位先生已经躲到里面去了，很可能是因为担心迫于群众的压力，被挤下阳台栏杆。",
+          "en": "The officer looked askance at the impassible figure of his companion, and grew pale: he was an honest man as well as a brave one."
+        },
+        {
+          "zh": "此后，窗户上不停掠过一片喧闹混乱中来回走动的人影：议会厅挤满了人。",
+          "en": "From the spot where they stood, his Highness and his attendant heard the tumult and the heavy tramp of the crowd on the staircase of the Town-hall. The noise thereupon sounded through the windows of the hall, on the balcony of which Mynheers Bowelt and D'Asperen had presented themselves. These two gentlemen had retired into the building, very likely from fear of being forced over the balustrade by the pressure of the crowd."
+        },
+        {
+          "zh": "忽然吵闹声平息下来，跟着人群仿佛又炸开了锅，吵得比先前更厉害，后来简直连老建筑的房顶都快被掀了。",
+          "en": "After this, fluctuating shadows in tumultuous confusion were seen flitting to and fro across the windows: the council hall was filling."
+        },
+        {
+          "zh": "最后，人流穿过走廊、楼梯，涌向拱形大门，从大门涌出的人群就如同喷泉喷涌而出的汩汩水流。",
+          "en": "Suddenly the noise subsided, and as suddenly again it rose with redoubled intensity, and at last reached such a pitch that the old building shook to the very roof."
+        },
+        {
+          "zh": "一个人跑在第一批队伍的前面，与其说是跑，还不如说他在飞。他魔鬼般地笑着，脸都扭曲变形了，让人觉得面目可憎：这个人就是外科医生第克莱尔。",
+          "en": "At length, the living stream poured back through the galleries and stairs to the arched gateway, from which it was seen issuing like waters from a spout."
+        },
+        {
+          "zh": "“我们拿到了！我们拿到了！”他叫喊着，一边挥舞着一张纸。",
+          "en": "At the head of the first group, man was flying rather than running, his face hideously distorted with satanic glee: this man was the surgeon Tyckelaer."
+        },
+        {
+          "zh": "“他们拿到命令了！”军官惊愕地咕哝着。",
+          "en": "\"We have it! we have it!\" he cried, brandishing a paper in the air."
+        },
+        {
+          "zh": "“哦，这么说，”殿下淡淡地说，“关于鲍维尔特先生是正直还是勇敢，我想现在也可以得出结论了：他既不正直也不勇敢。”",
+          "en": "\"They have got the order!\" muttered the officer in amazement."
+        },
+        {
+          "zh": "然后，他的视线一直跟随着从他前面跑过的人群，继续说道：",
+          "en": "\"Well, then,\" his Highness quietly remarked, \"now I know what to believe with regard to Mynheer Bowelt's honesty and courage: he has neither the one nor the other.\""
+        },
+        {
+          "zh": "“我们去布伊坦霍夫吧，上尉。我想一场好戏正等着我们呢。”",
+          "en": "Then, looking with a steady glance after the crowd which was rushing along before him, he continued,—"
+        },
+        {
+          "zh": "军官鞠了个躬，什么话都没说，跟在他主人的后面。",
+          "en": "\"Let us now go to the Buytenhof, Captain; I expect we shall see a very strange sight there.\""
+        },
+        {
+          "zh": "广场上人山人海，连监狱周围都挤满了人。但是蒂莉的骑兵仍旧成功而坚决地控制着局势。",
+          "en": "The officer bowed, and, without making any reply, followed in the steps of his master."
+        },
+        {
+          "zh": "伯爵不久就听到不断逼近的人群喧闹声越来越大，人群的前几排简直像飞流直下的瀑布那样迅猛。",
+          "en": "There was an immense crowd in the square and about the neighbourhood of the prison. But the dragoons of Tilly still kept it in check with the same success and with the same firmness."
+        },
+        {
+          "zh": "同时他注意到那张纸，那张挥舞在紧握的拳头和闪闪发光的武器之上的纸。",
+          "en": "It was not long before the Count heard the increasing din of the approaching multitude, the first ranks of which rushed on with the rapidity of a cataract."
+        },
+        {
+          "zh": "“啊呀！”他说着踩着马镫站起来，用剑柄碰了碰他的中尉，“我看这群无赖真拿到命令了。”",
+          "en": "At the same time he observed the paper, which was waving above the surface of clenched fists and glittering arms."
+        },
+        {
+          "zh": "“一群卑鄙的暴徒。”中尉叫道。",
+          "en": "\"Halloa!\" he said, rising in his stirrups, and touching his lieutenant with the knob of his sword; \"I really believe those rascals have got the order.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "“啊，请殿下原谅，对于他是什么样的人，我不敢妄下论断，我再次向殿下保证，我跟他只是会过面，并无交往。”",
+        "“如果这个鲍维尔特是个正直的人，”殿下继续说道，“他不会答应这群愤怒的请愿者的要求的。”",
+        "他的手在他同伴的肩上紧张地颤抖着，像大键琴琴键上演奏者的手指。这泄露了他那冰冷严峻的面孔有时也掩盖不住的焦躁，尤其是在那一刻。",
+        "此时，市民代表团的负责人正质询鲍维尔特先生，要求他告知他的同僚，也就是其他议员的去处。",
+        "“先生们，”鲍维尔特再次强调，“我向大家保证，现在只有达斯佩朗先生同我一块儿，我不能擅作任何决议。”",
+        "“命令！我们要命令！”几千号人喊道。",
+        "鲍维尔特先生想说点儿什么，可根本听不见他说了啥，只见他挥舞着他的胳膊，做出各种手势，显然，他对此局势已无能为力了。最后，当他清楚自己没法让大家听见自己说话时，就转身向开着的窗户喊达斯佩朗先生过来。",
+        "达斯佩朗先生在阳台上露了面，迎接他的是群众热烈的呼喊声，那呼喊声比十分钟前迎接鲍维尔特先生的更为有力。",
+        "当然，这并不会阻止达斯佩朗先生在民众前高谈阔论一番，尽管这项任务在目前的形势下十分艰巨。但是民众更希望向国会卫兵施压——虽然卫兵并未阻碍这些闹革命的群众——而不是听达斯佩朗先生在这里演讲。",
+        "当群众涌向市政厅的大门时，“看现在的形势，”年轻人冷冷地评价道，“问题会在里面解决了，上尉。走，咱们去听听。”",
+        "“啊，殿下！殿下！当心啊！”",
+        "“当心什么？”",
+        "“这些议员中，不少人都跟您打过交道，只要其中一个认出殿下就麻烦了。”",
+        "“是啊，我可能被指控煽动这一切，你说得对，”年轻人说，为自己表现得太迫切而后悔羞愧了好一会儿。“从这儿我们就能看到他们出来时，是否能拿到撤走骑兵的命令，这样我们就能判断鲍维尔特先生是正直还是勇敢了。”",
+        "“可是，”军官惊讶地望着眼前这个他称为殿下的人，回答，“可是殿下，想必您从来都不会认为议员们会命令蒂莉的骑兵撤走的，对吗？”",
+        "“为什么不呢？”年轻人轻声反驳道。",
+        "“因为这么做简直就意味着签署了判德·维特兄弟死刑的文件。”",
+        "“我们会看到，”殿下冷漠淡然地说，“只有上帝才知道这些人心里想什么。”",
+        "军官斜睨着自己同伴那张无动于衷的脸，脸色变得苍白：他是一个既勇敢又正直的人。",
+        "殿下和他的随从就在他们所站的位置，听到人群的吵闹声和踩踏市政厅楼梯的脚步声。嘈杂声随即从大厅的窗户传出，先前鲍维尔特和达斯佩朗先生曾出现在这个大厅的阳台上。这两位先生已经躲到里面去了，很可能是因为担心迫于群众的压力，被挤下阳台栏杆。",
+        "此后，窗户上不停掠过一片喧闹混乱中来回走动的人影：议会厅挤满了人。",
+        "忽然吵闹声平息下来，跟着人群仿佛又炸开了锅，吵得比先前更厉害，后来简直连老建筑的房顶都快被掀了。",
+        "最后，人流穿过走廊、楼梯，涌向拱形大门，从大门涌出的人群就如同喷泉喷涌而出的汩汩水流。",
+        "一个人跑在第一批队伍的前面，与其说是跑，还不如说他在飞。他魔鬼般地笑着，脸都扭曲变形了，让人觉得面目可憎：这个人就是外科医生第克莱尔。",
+        "“我们拿到了！我们拿到了！”他叫喊着，一边挥舞着一张纸。",
+        "“他们拿到命令了！”军官惊愕地咕哝着。",
+        "“哦，这么说，”殿下淡淡地说，“关于鲍维尔特先生是正直还是勇敢，我想现在也可以得出结论了：他既不正直也不勇敢。”",
+        "然后，他的视线一直跟随着从他前面跑过的人群，继续说道：",
+        "“我们去布伊坦霍夫吧，上尉。我想一场好戏正等着我们呢。”",
+        "军官鞠了个躬，什么话都没说，跟在他主人的后面。",
+        "广场上人山人海，连监狱周围都挤满了人。但是蒂莉的骑兵仍旧成功而坚决地控制着局势。",
+        "伯爵不久就听到不断逼近的人群喧闹声越来越大，人群的前几排简直像飞流直下的瀑布那样迅猛。",
+        "同时他注意到那张纸，那张挥舞在紧握的拳头和闪闪发光的武器之上的纸。",
+        "“啊呀！”他说着踩着马镫站起来，用剑柄碰了碰他的中尉，“我看这群无赖真拿到命令了。”",
+        "“一群卑鄙的暴徒。”中尉叫道。"
+      ],
+      "en_paragraphs": [
+        "\"An honest man,\" repeated he who was addressed as Monseigneur; \"do you mean to say that he is an honest man (brave homme), or a brave one (homme brave)?\"",
+        "\"Ah, Monseigneur must excuse me; I would not presume to draw such a fine distinction in the case of a man whom, I assure your Highness once more, I know only by sight.\"",
+        "\"If this Bowelt is an honest man,\" his Highness continued, \"he will give to the demand of these furibund petitioners a very queer reception.\"",
+        "The nervous quiver of his hand, which moved on the shoulder of his companion as the fingers of a player on the keys of a harpsichord, betrayed his burning impatience, so ill concealed at certain times, and particularly at that moment, under the icy and sombre expression of his face.",
+        "The chief of the deputation of the burghers was then heard addressing an interpellation to Mynheer Bowelt, whom he requested to let them know where the other deputies, his colleagues, were.",
+        "\"Gentlemen,\" Bowelt repeated for the second time, \"I assure you that in this moment I am here alone with Mynheer d'Asperen, and I cannot take any resolution on my own responsibility.\"",
+        "\"The order! we want the order!\" cried several thousand voices.",
+        "Mynheer Bowelt wished to speak, but his words were not heard, and he was only seen moving his arms in all sorts of gestures, which plainly showed that he felt his position to be desperate. When, at last, he saw that he could not make himself heard, he turned round towards the open window, and called Mynheer d'Asperen.",
+        "The latter gentleman now made his appearance on the balcony, where he was saluted with shouts even more energetic than those with which, ten minutes before, his colleague had been received.",
+        "This did not prevent him from undertaking the difficult task of haranguing the mob; but the mob preferred forcing the guard of the States—which, however, offered no resistance to the sovereign people—to listening to the speech of Mynheer d'Asperen.",
+        "\"Now, then,\" the young man coolly remarked, whilst the crowd was rushing into the principal gate of the Town-hall, \"it seems the question will be discussed indoors, Captain. Come along, and let us hear the debate.\"",
+        "\"Oh, Monseigneur! Monseigneur! take care!\"",
+        "\"Of what?\"",
+        "\"Among these deputies there are many who have had dealings with you, and it would be sufficient, that one of them should recognize your Highness.\"",
+        "\"Yes, that I might be charged with having been the instigator of all this work, indeed, you are right,\" said the young man, blushing for a moment from regret of having betrayed so much eagerness. \"From this place we shall see them return with or without the order for the withdrawal of the dragoons, then we may judge which is greater, Mynheer Bowelt's honesty or his courage.\"",
+        "\"But,\" replied the officer, looking with astonishment at the personage whom he addressed as Monseigneur, \"but your Highness surely does not suppose for one instant that the deputies will order Tilly's horse to quit their post?\"",
+        "\"Why not?\" the young man quietly retorted.",
+        "\"Because doing so would simply be signing the death warrant of Cornelius and John de Witt.\"",
+        "\"We shall see,\" his Highness replied, with the most perfect coolness; \"God alone knows what is going on within the hearts of men.\"",
+        "The officer looked askance at the impassible figure of his companion, and grew pale: he was an honest man as well as a brave one.",
+        "From the spot where they stood, his Highness and his attendant heard the tumult and the heavy tramp of the crowd on the staircase of the Town-hall. The noise thereupon sounded through the windows of the hall, on the balcony of which Mynheers Bowelt and D'Asperen had presented themselves. These two gentlemen had retired into the building, very likely from fear of being forced over the balustrade by the pressure of the crowd.",
+        "After this, fluctuating shadows in tumultuous confusion were seen flitting to and fro across the windows: the council hall was filling.",
+        "Suddenly the noise subsided, and as suddenly again it rose with redoubled intensity, and at last reached such a pitch that the old building shook to the very roof.",
+        "At length, the living stream poured back through the galleries and stairs to the arched gateway, from which it was seen issuing like waters from a spout.",
+        "At the head of the first group, man was flying rather than running, his face hideously distorted with satanic glee: this man was the surgeon Tyckelaer.",
+        "\"We have it! we have it!\" he cried, brandishing a paper in the air.",
+        "\"They have got the order!\" muttered the officer in amazement.",
+        "\"Well, then,\" his Highness quietly remarked, \"now I know what to believe with regard to Mynheer Bowelt's honesty and courage: he has neither the one nor the other.\"",
+        "Then, looking with a steady glance after the crowd which was rushing along before him, he continued,—",
+        "\"Let us now go to the Buytenhof, Captain; I expect we shall see a very strange sight there.\"",
+        "The officer bowed, and, without making any reply, followed in the steps of his master.",
+        "There was an immense crowd in the square and about the neighbourhood of the prison. But the dragoons of Tilly still kept it in check with the same success and with the same firmness.",
+        "It was not long before the Count heard the increasing din of the approaching multitude, the first ranks of which rushed on with the rapidity of a cataract.",
+        "At the same time he observed the paper, which was waving above the surface of clenched fists and glittering arms.",
+        "\"Halloa!\" he said, rising in his stirrups, and touching his lieutenant with the knob of his sword; \"I really believe those rascals have got the order.\""
+      ]
+    },
+    {
+      "chapter_idx": 8,
+      "title_zh": "第 8 讲: 命运抉择",
+      "title_en": "Part 8: Crucial Choices",
+      "pairs": [
+        {
+          "zh": "民兵护卫队正是因为拿到了命令，才在那儿胜利欢呼。拿到命令，他们即刻出发，低低地端着武器，一路狂呼地来会蒂莉的骑兵。",
+          "en": "\"Dastardly ruffians they are,\" cried the lieutenant."
+        },
+        {
+          "zh": "可伯爵是不会轻易让这些人靠得太近的。",
+          "en": "It was indeed the order, which the burgher guard received with a roar of triumph. They immediately sallied forth, with lowered arms and fierce shouts, to meet Count Tilly's dragoons."
+        },
+        {
+          "zh": "“站住！”他喝道，“站住！和我的马保持距离，否则的话我就下令进攻。”",
+          "en": "But the Count was not the man to allow them to approach within an inconvenient distance."
+        },
+        {
+          "zh": "“这就是命令！”上百个声音傲慢无礼地答道。",
+          "en": "\"Stop!\" he cried, \"stop, and keep off from my horse, or I shall give the word of command to advance.\""
+        },
+        {
+          "zh": "他诧异地接过那张纸，匆匆瞥了一眼上面的内容，高声说道：",
+          "en": "\"Here is the order!\" a hundred insolent voices answered at once."
+        },
+        {
+          "zh": "“签署这命令的人就是杀害科尔内留斯·德维特的真凶。就算砍断了我双手，我也不会在这臭名昭著的命令上写一笔。”",
+          "en": "He took it in amazement, cast a rapid glance on it, and said quite aloud,—"
+        },
+        {
+          "zh": "有人想把命令从蒂莉手里拿回来，蒂莉用剑柄把他挡了回去，他补充道：",
+          "en": "\"Those who have signed this order are the real murderers of Cornelius de Witt. I would rather have my two hands cut off than have written one single letter of this infamous order.\""
+        },
+        {
+          "zh": "“等等，这样的文件很重要，可是要小心保管的。”",
+          "en": "And, pushing back with the hilt of his sword the man who wanted to take it from him, he added,—"
+        },
+        {
+          "zh": "说着，他折起文件，小心翼翼地把它放进了上衣口袋。",
+          "en": "\"Wait a minute, papers like this are of importance, and are to be kept.\""
+        },
+        {
+          "zh": "然后转身对自己军队下达了命令：",
+          "en": "Saying this, he folded up the document, and carefully put it in the pocket of his coat."
+        },
+        {
+          "zh": "“全体蒂莉士兵，向右转，走！”",
+          "en": "Then, turning round towards his troop, he gave the word of command,—"
+        },
+        {
+          "zh": "之后，他又低声说了一句，但足以让周围的人听清楚，——",
+          "en": "\"Tilly's dragoons, wheel to the right!\""
+        },
+        {
+          "zh": "“现在好了，你们这群刽子手，干你们的活儿去吧！”",
+          "en": "After this, he added, in an undertone, yet loud enough for his words to be not altogether lost to those about him,—"
+        },
+        {
+          "zh": "监狱周围迸发出近乎疯狂的叫喊声，叫声中既有刻骨的仇恨，又有残酷的喜悦，他们就用这样的叫喊来欢送默默离去的骑兵。",
+          "en": "\"And now, ye butchers, do your work!\""
+        },
+        {
+          "zh": "伯爵断后，直到最后一刻他还面对着愤怒的民众。伯爵退一步，民众就前进一步。",
+          "en": "A savage yell, in which all the keen hatred and ferocious triumph rife in the precincts of the prison simultaneously burst forth, and accompanied the departure of the dragoons, as they were quietly filing off."
+        },
+        {
+          "zh": "由此看出，约翰·德维特一点儿都没有夸大当时的危险，当时，他正扶着他哥哥起来，催哥哥赶快离开。科尔内留斯扶着前议长的胳膊，走下通往院子的楼梯。在楼梯底下，他看到浑身发抖的罗莎。",
+          "en": "The Count tarried behind, facing to the last the infuriated populace, which advanced at the same rate as the Count retired."
+        },
+        {
+          "zh": "“约翰先生，”她说，“这真是一场灾难！”",
+          "en": "John de Witt, therefore, had by no means exaggerated the danger, when, assisting his brother in getting up, he hurried his departure. Cornelius, leaning on the arm of the Ex-Grand Pensionary, descended the stairs which led to the courtyard. At the bottom of the staircase he found little Rosa, trembling all over."
+        },
+        {
+          "zh": "“怎么了，孩子？”德维特问。",
+          "en": "\"Oh, Mynheer John,\" she said, \"what a misfortune!\""
+        },
+        {
+          "zh": "“听说他们去了市政厅，说是要取让蒂莉骑兵撤退的命令。”",
+          "en": "\"What is it, my child?\" asked De Witt."
+        },
+        {
+          "zh": "“这可不是说着玩儿的！”约翰说。“亲爱的孩子，要是骑兵真撤了，我们的处境确实会很艰难。”",
+          "en": "\"They say that they are gone to the Town-hall to fetch the order for Tilly's horse to withdraw.\""
+        },
+        {
+          "zh": "“我有些建议。”罗莎说，她颤抖得比先前更厉害了。",
+          "en": "\"You do not say so!\" replied John. \"Indeed, my dear child, if the dragoons are off, we shall be in a very sad plight.\""
+        },
+        {
+          "zh": "“说吧，我的孩子，就听听你的想法。上帝为什么不借你之口说点儿什么呢？”",
+          "en": "\"I have some advice to give you,\" Rosa said, trembling even more violently than before."
+        },
+        {
+          "zh": "“嗯，约翰先生，如果我是您，我可不会走大道。”",
+          "en": "\"Well, let us hear what you have to say, my child. Why should not God speak by your mouth?\""
+        },
+        {
+          "zh": "“为什么？蒂莉的骑兵不是还守在那儿吗？”",
+          "en": "\"Now, then, Mynheer John, if I were in your place, I should not go out through the main street.\""
+        },
+        {
+          "zh": "“没错，可是只要命令未撤回，他们就得遵命守在监狱前。”",
+          "en": "\"And why so, as the dragoons of Tilly are still at their post?\""
+        },
+        {
+          "zh": "“的确。”",
+          "en": "\"Yes, but their order, as long as it is not revoked, enjoins them to stop before the prison.\""
+        },
+        {
+          "zh": "“你接到让他们护送你们出城的命令了吗？”",
+          "en": "\"Undoubtedly.\""
+        },
+        {
+          "zh": "“没有，怎么了？”",
+          "en": "\"Have you got an order for them to accompany you out of the town?\""
+        },
+        {
+          "zh": "“那样的话，你们一过骑兵的队列，就会落到民众的手里。”",
+          "en": "\"We have not?\""
+        },
+        {
+          "zh": "“可是，不是还有民兵护卫队吗？”",
+          "en": "\"Well, then, in the very moment when you have passed the ranks of the dragoons you will fall into the hands of the people.\""
+        },
+        {
+          "zh": "“哎呀！就数民兵护卫队最愤怒了。”",
+          "en": "\"But the burgher guard?\""
+        },
+        {
+          "zh": "“那我们怎么办？”",
+          "en": "\"Alas! the burgher guard are the most enraged of all.\""
+        },
+        {
+          "zh": "“约翰先生，如果我是您，”小姑娘怯怯地继续说道，“我就从后门出，那儿通向一个偏僻小巷，所有人都在大街上等着您从大门出呢。我就从那儿出去，到你们要出城的那个门。”",
+          "en": "\"What are we to do, then?\""
+        },
+        {
+          "zh": "“可我哥哥走不了路啊。”约翰说。",
+          "en": "\"If I were in your place, Mynheer John,\" the young girl timidly continued, \"I should leave by the postern, which leads into a deserted by-lane, whilst all the people are waiting in the High Street to see you come out by the principal entrance. From there I should try to reach the gate by which you intend to leave the town.\""
+        },
+        {
+          "zh": "“我可以试试，”科尔内留斯说，脸上写着可敬的坚毅。",
+          "en": "\"But my brother is not able to walk,\" said John."
+        }
+      ],
+      "zh_paragraphs": [
+        "民兵护卫队正是因为拿到了命令，才在那儿胜利欢呼。拿到命令，他们即刻出发，低低地端着武器，一路狂呼地来会蒂莉的骑兵。",
+        "可伯爵是不会轻易让这些人靠得太近的。",
+        "“站住！”他喝道，“站住！和我的马保持距离，否则的话我就下令进攻。”",
+        "“这就是命令！”上百个声音傲慢无礼地答道。",
+        "他诧异地接过那张纸，匆匆瞥了一眼上面的内容，高声说道：",
+        "“签署这命令的人就是杀害科尔内留斯·德维特的真凶。就算砍断了我双手，我也不会在这臭名昭著的命令上写一笔。”",
+        "有人想把命令从蒂莉手里拿回来，蒂莉用剑柄把他挡了回去，他补充道：",
+        "“等等，这样的文件很重要，可是要小心保管的。”",
+        "说着，他折起文件，小心翼翼地把它放进了上衣口袋。",
+        "然后转身对自己军队下达了命令：",
+        "“全体蒂莉士兵，向右转，走！”",
+        "之后，他又低声说了一句，但足以让周围的人听清楚，——",
+        "“现在好了，你们这群刽子手，干你们的活儿去吧！”",
+        "监狱周围迸发出近乎疯狂的叫喊声，叫声中既有刻骨的仇恨，又有残酷的喜悦，他们就用这样的叫喊来欢送默默离去的骑兵。",
+        "伯爵断后，直到最后一刻他还面对着愤怒的民众。伯爵退一步，民众就前进一步。",
+        "由此看出，约翰·德维特一点儿都没有夸大当时的危险，当时，他正扶着他哥哥起来，催哥哥赶快离开。科尔内留斯扶着前议长的胳膊，走下通往院子的楼梯。在楼梯底下，他看到浑身发抖的罗莎。",
+        "“约翰先生，”她说，“这真是一场灾难！”",
+        "“怎么了，孩子？”德维特问。",
+        "“听说他们去了市政厅，说是要取让蒂莉骑兵撤退的命令。”",
+        "“这可不是说着玩儿的！”约翰说。“亲爱的孩子，要是骑兵真撤了，我们的处境确实会很艰难。”",
+        "“我有些建议。”罗莎说，她颤抖得比先前更厉害了。",
+        "“说吧，我的孩子，就听听你的想法。上帝为什么不借你之口说点儿什么呢？”",
+        "“嗯，约翰先生，如果我是您，我可不会走大道。”",
+        "“为什么？蒂莉的骑兵不是还守在那儿吗？”",
+        "“没错，可是只要命令未撤回，他们就得遵命守在监狱前。”",
+        "“的确。”",
+        "“你接到让他们护送你们出城的命令了吗？”",
+        "“没有，怎么了？”",
+        "“那样的话，你们一过骑兵的队列，就会落到民众的手里。”",
+        "“可是，不是还有民兵护卫队吗？”",
+        "“哎呀！就数民兵护卫队最愤怒了。”",
+        "“那我们怎么办？”",
+        "“约翰先生，如果我是您，”小姑娘怯怯地继续说道，“我就从后门出，那儿通向一个偏僻小巷，所有人都在大街上等着您从大门出呢。我就从那儿出去，到你们要出城的那个门。”",
+        "“可我哥哥走不了路啊。”约翰说。",
+        "“我可以试试，”科尔内留斯说，脸上写着可敬的坚毅。"
+      ],
+      "en_paragraphs": [
+        "\"Dastardly ruffians they are,\" cried the lieutenant.",
+        "It was indeed the order, which the burgher guard received with a roar of triumph. They immediately sallied forth, with lowered arms and fierce shouts, to meet Count Tilly's dragoons.",
+        "But the Count was not the man to allow them to approach within an inconvenient distance.",
+        "\"Stop!\" he cried, \"stop, and keep off from my horse, or I shall give the word of command to advance.\"",
+        "\"Here is the order!\" a hundred insolent voices answered at once.",
+        "He took it in amazement, cast a rapid glance on it, and said quite aloud,—",
+        "\"Those who have signed this order are the real murderers of Cornelius de Witt. I would rather have my two hands cut off than have written one single letter of this infamous order.\"",
+        "And, pushing back with the hilt of his sword the man who wanted to take it from him, he added,—",
+        "\"Wait a minute, papers like this are of importance, and are to be kept.\"",
+        "Saying this, he folded up the document, and carefully put it in the pocket of his coat.",
+        "Then, turning round towards his troop, he gave the word of command,—",
+        "\"Tilly's dragoons, wheel to the right!\"",
+        "After this, he added, in an undertone, yet loud enough for his words to be not altogether lost to those about him,—",
+        "\"And now, ye butchers, do your work!\"",
+        "A savage yell, in which all the keen hatred and ferocious triumph rife in the precincts of the prison simultaneously burst forth, and accompanied the departure of the dragoons, as they were quietly filing off.",
+        "The Count tarried behind, facing to the last the infuriated populace, which advanced at the same rate as the Count retired.",
+        "John de Witt, therefore, had by no means exaggerated the danger, when, assisting his brother in getting up, he hurried his departure. Cornelius, leaning on the arm of the Ex-Grand Pensionary, descended the stairs which led to the courtyard. At the bottom of the staircase he found little Rosa, trembling all over.",
+        "\"Oh, Mynheer John,\" she said, \"what a misfortune!\"",
+        "\"What is it, my child?\" asked De Witt.",
+        "\"They say that they are gone to the Town-hall to fetch the order for Tilly's horse to withdraw.\"",
+        "\"You do not say so!\" replied John. \"Indeed, my dear child, if the dragoons are off, we shall be in a very sad plight.\"",
+        "\"I have some advice to give you,\" Rosa said, trembling even more violently than before.",
+        "\"Well, let us hear what you have to say, my child. Why should not God speak by your mouth?\"",
+        "\"Now, then, Mynheer John, if I were in your place, I should not go out through the main street.\"",
+        "\"And why so, as the dragoons of Tilly are still at their post?\"",
+        "\"Yes, but their order, as long as it is not revoked, enjoins them to stop before the prison.\"",
+        "\"Undoubtedly.\"",
+        "\"Have you got an order for them to accompany you out of the town?\"",
+        "\"We have not?\"",
+        "\"Well, then, in the very moment when you have passed the ranks of the dragoons you will fall into the hands of the people.\"",
+        "\"But the burgher guard?\"",
+        "\"Alas! the burgher guard are the most enraged of all.\"",
+        "\"What are we to do, then?\"",
+        "\"If I were in your place, Mynheer John,\" the young girl timidly continued, \"I should leave by the postern, which leads into a deserted by-lane, whilst all the people are waiting in the High Street to see you come out by the principal entrance. From there I should try to reach the gate by which you intend to leave the town.\"",
+        "\"But my brother is not able to walk,\" said John."
       ]
     }
   ]

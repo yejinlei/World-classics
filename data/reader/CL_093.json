@@ -4,10 +4,156 @@
   "title_en": "仲夏夜之梦",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "total_chapters": 5,
+  "total_chapters": 6,
   "chapters": [
     {
       "chapter_idx": 1,
+      "title_zh": "剧中人物",
+      "title_en": "DRAMATIS PERSONAE",
+      "pairs": [
+        {
+          "zh": "# 剧中人物",
+          "en": "# DRAMATIS PERSONAE"
+        },
+        {
+          "zh": "忒修斯 雅典公爵",
+          "en": "THESEUS, Duke of Athens"
+        },
+        {
+          "zh": "伊吉斯 赫米娅之父",
+          "en": "EGEUS, Father to Hermia"
+        },
+        {
+          "zh": "拉山德/狄米特律斯 同恋赫米娅",
+          "en": "LYSANDER, in love with Hermia"
+        },
+        {
+          "zh": "菲劳斯特莱特 忒修斯的掌戏乐之官",
+          "en": "DEMETRIUS, in love with Hermia"
+        },
+        {
+          "zh": "昆斯 木匠",
+          "en": "PHILOSTRATE, Master of the Revels to Theseus"
+        },
+        {
+          "zh": "斯纳格 细工木匠",
+          "en": "QUINCE, a Carpenter"
+        },
+        {
+          "zh": "波顿 织工",
+          "en": "SNUG, a Joiner"
+        },
+        {
+          "zh": "弗鲁特 修风箱者",
+          "en": "BOTTOM, a Weaver"
+        },
+        {
+          "zh": "斯诺特 补锅匠",
+          "en": "FLUTE, a Bellows-mender"
+        },
+        {
+          "zh": "斯塔佛林 裁缝",
+          "en": "SNOUT, a Tinker"
+        },
+        {
+          "zh": "希波吕忒 阿玛宗女王，忒修斯之未婚妻",
+          "en": "STARVELING, a Tailor"
+        },
+        {
+          "zh": "赫米娅 伊吉斯之女，恋拉山德",
+          "en": "HIPPOLYTA, Queen of the Amazons, bethrothed to Theseus"
+        },
+        {
+          "zh": "海丽娜 恋狄米特律斯",
+          "en": "HERMIA, Daughter to Egeus, in love with Lysander"
+        },
+        {
+          "zh": "奥布朗 仙王",
+          "en": "HELENA, in love with Demetrius"
+        },
+        {
+          "zh": "提泰妮娅 仙后",
+          "en": "OBERON, King of the Fairies"
+        },
+        {
+          "zh": "迫克 又名好人儿罗宾",
+          "en": "TITANIA, Queen of the Fairies"
+        },
+        {
+          "zh": "豆花/蛛网/飞蛾/芥子 小神仙",
+          "en": "PUCK, or Robin Goodfellow"
+        },
+        {
+          "zh": "其他侍奉仙王仙后的神仙们",
+          "en": "PEASEBLOSSOM, fairy"
+        },
+        {
+          "zh": "忒修斯及希波吕忒的侍从",
+          "en": "COBWEB, fairy"
+        },
+        {
+          "zh": "",
+          "en": "MOTH, fairy"
+        },
+        {
+          "zh": "",
+          "en": "MUSTARDSEED, fairy"
+        },
+        {
+          "zh": "",
+          "en": "Other Fairies attending their King and Queen. Attendants on Theseus and Hippolyta"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 剧中人物",
+        "忒修斯 雅典公爵",
+        "伊吉斯 赫米娅之父",
+        "拉山德/狄米特律斯 同恋赫米娅",
+        "菲劳斯特莱特 忒修斯的掌戏乐之官",
+        "昆斯 木匠",
+        "斯纳格 细工木匠",
+        "波顿 织工",
+        "弗鲁特 修风箱者",
+        "斯诺特 补锅匠",
+        "斯塔佛林 裁缝",
+        "希波吕忒 阿玛宗女王，忒修斯之未婚妻",
+        "赫米娅 伊吉斯之女，恋拉山德",
+        "海丽娜 恋狄米特律斯",
+        "奥布朗 仙王",
+        "提泰妮娅 仙后",
+        "迫克 又名好人儿罗宾",
+        "豆花/蛛网/飞蛾/芥子 小神仙",
+        "其他侍奉仙王仙后的神仙们",
+        "忒修斯及希波吕忒的侍从"
+      ],
+      "en_paragraphs": [
+        "# DRAMATIS PERSONAE",
+        "THESEUS, Duke of Athens",
+        "EGEUS, Father to Hermia",
+        "LYSANDER, in love with Hermia",
+        "DEMETRIUS, in love with Hermia",
+        "PHILOSTRATE, Master of the Revels to Theseus",
+        "QUINCE, a Carpenter",
+        "SNUG, a Joiner",
+        "BOTTOM, a Weaver",
+        "FLUTE, a Bellows-mender",
+        "SNOUT, a Tinker",
+        "STARVELING, a Tailor",
+        "HIPPOLYTA, Queen of the Amazons, bethrothed to Theseus",
+        "HERMIA, Daughter to Egeus, in love with Lysander",
+        "HELENA, in love with Demetrius",
+        "OBERON, King of the Fairies",
+        "TITANIA, Queen of the Fairies",
+        "PUCK, or Robin Goodfellow",
+        "PEASEBLOSSOM, fairy",
+        "COBWEB, fairy",
+        "MOTH, fairy",
+        "MUSTARDSEED, fairy",
+        "Other Fairies attending their King and Queen. Attendants on Theseus and Hippolyta"
+      ]
+    },
+    {
+      "chapter_idx": 2,
       "title_zh": "第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
       "title_en": "ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2",
       "pairs": [
@@ -193,123 +339,43 @@
         },
         {
           "zh": "海丽娜 我越是爱他，他越是讨厌我。",
-          "en": "I beg the ancient privilege of Athens，"
-        },
-        {
-          "zh": "赫米娅 海丽娜，他的傻并不是我的错。",
           "en": "As she is mine I may dispose of her；"
         },
         {
-          "zh": "海丽娜 但那是你的美貌的错处，要是那错处是我的就好了！",
+          "zh": "赫米娅 海丽娜，他的傻并不是我的错。",
           "en": "Which shall be either to this gentleman，"
         },
         {
-          "zh": "赫米娅 宽心吧，他不会再见我的脸了；拉山德和我将要逃开此地。在我不曾遇见拉山德之前，雅典对于我就像是一座天堂；啊，有怎样一种神奇在我的爱人身上，使他能把天堂变成一座地狱！",
+          "zh": "海丽娜 但那是你的美貌的错处，要是那错处是我的就好了！",
           "en": "Or to her death, according to our law"
         },
         {
-          "zh": "拉山德 海丽娜，我们不愿瞒你。明天夜里，当月亮在镜波中反映她的银色的容颜、晶莹的露珠点缀在草叶尖上的时候——那往往是私奔最适当的时候，我们预备溜出雅典的城门。",
+          "zh": "赫米娅 宽心吧，他不会再见我的脸了；拉山德和我将要逃开此地。在我不曾遇见拉山德之前，雅典对于我就像是一座天堂；啊，有怎样一种神奇在我的爱人身上，使他能把天堂变成一座地狱！",
           "en": "Immediately provided in that case."
         },
         {
-          "zh": "赫米娅 我的拉山德和我将要在林中会合，就是你我常常在那边淡雅的樱草花的花坛上躺着彼此吐露柔情的衷曲的所在，从那里我们便将告别雅典，去访寻新的朋友，和陌生人做伴了。再会吧，亲爱的游侣！请你为我们祈祷；愿你重新得到狄米特律斯的心！不要失约，拉山德；我们现在必须暂时挨受一下离别的痛苦，到明晚夜深时再见面吧！",
+          "zh": "拉山德 海丽娜，我们不愿瞒你。明天夜里，当月亮在镜波中反映她的银色的容颜、晶莹的露珠点缀在草叶尖上的时候——那往往是私奔最适当的时候，我们预备溜出雅典的城门。",
           "en": "THESEUS. What say you, Hermia?Be advis'd, fair maid."
         },
         {
-          "zh": "拉山德 一定的，我的赫米娅。（赫米娅下）海丽娜，别了；如同你恋着他一样，但愿狄米特律斯也恋着你！（下）",
+          "zh": "赫米娅 我的拉山德和我将要在林中会合，就是你我常常在那边淡雅的樱草花的花坛上躺着彼此吐露柔情的衷曲的所在，从那里我们便将告别雅典，去访寻新的朋友，和陌生人做伴了。再会吧，亲爱的游侣！请你为我们祈祷；愿你重新得到狄米特律斯的心！不要失约，拉山德；我们现在必须暂时挨受一下离别的痛苦，到明晚夜深时再见面吧！",
           "en": "To you, your father should be as a god；"
         },
         {
-          "zh": "海丽娜 有些人比起其他的人来是多么幸福！在全雅典，大家都认为我跟她一样美；但那又能怎么样呢？狄米特律斯是不以为如此的；除了他一个人之外大家都知道的事情，他不会知道。正如他那样错误地迷恋着赫米娅的秋波一样，我也是只知道爱慕他的才智；一切卑劣的弱点，在恋爱中都变得无足轻重，变成美满和庄严。爱情是不用眼睛而用心灵看着的，因此生着翅膀的丘比特常被描成盲目；而且爱情的判断全然没有理性，光有翅膀不生眼睛表示出鲁莽的急躁，因此爱神便据说是一个孩子，因为在选择方面他常会弄错。正如顽皮的孩子惯爱发假誓一样，司爱情的小儿也到处赌着口不应心的咒。狄米特律斯在没有看见赫米娅之前，他也曾像下冰雹一样发着誓，说他是完全属于我的，但这阵冰雹一感到一丝赫米娅身上的热力，他便溶解了，无数的誓言都化为乌有。我要去告诉他美丽的赫米娅的出逃；他知道了以后，明夜一定会到林中去追寻她。如果因为这次的通报消息，我能得到一些酬谢，我的代价也一定不小；但我的目的是要增加我的苦痛，使我能再一次聆接他的音容。（下）",
+          "zh": "拉山德 一定的，我的赫米娅。（赫米娅下）海丽娜，别了；如同你恋着他一样，但愿狄米特律斯也恋着你！（下）",
           "en": "One that compos'd your beauties, yea, and one"
         },
         {
-          "zh": "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
+          "zh": "海丽娜 有些人比起其他的人来是多么幸福！在全雅典，大家都认为我跟她一样美；但那又能怎么样呢？狄米特律斯是不以为如此的；除了他一个人之外大家都知道的事情，他不会知道。正如他那样错误地迷恋着赫米娅的秋波一样，我也是只知道爱慕他的才智；一切卑劣的弱点，在恋爱中都变得无足轻重，变成美满和庄严。爱情是不用眼睛而用心灵看着的，因此生着翅膀的丘比特常被描成盲目；而且爱情的判断全然没有理性，光有翅膀不生眼睛表示出鲁莽的急躁，因此爱神便据说是一个孩子，因为在选择方面他常会弄错。正如顽皮的孩子惯爱发假誓一样，司爱情的小儿也到处赌着口不应心的咒。狄米特律斯在没有看见赫米娅之前，他也曾像下冰雹一样发着誓，说他是完全属于我的，但这阵冰雹一感到一丝赫米娅身上的热力，他便溶解了，无数的誓言都化为乌有。我要去告诉他美丽的赫米娅的出逃；他知道了以后，明夜一定会到林中去追寻她。如果因为这次的通报消息，我能得到一些酬谢，我的代价也一定不小；但我的目的是要增加我的苦痛，使我能再一次聆接他的音容。（下）",
           "en": "To whom you are but as a form in wax，"
         },
         {
-          "zh": "昆斯 咱们一伙人都到了吗？",
+          "zh": "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
           "en": "By him imprinted, and within his power"
         },
         {
-          "zh": "波顿 你最好照着名单一个儿一个儿拢总地点一下名。",
+          "zh": "昆斯 咱们一伙人都到了吗？",
           "en": "To leave the fgure, or disfgure it."
-        },
-        {
-          "zh": "昆斯 这不过是每个人名字都在上头的名单，整个雅典都承认，在公爵跟公爵夫人结婚那晚上当着他们的面扮演咱们这一出插戏，这张名单上的弟兄们是再合适不过的了。",
-          "en": "Demetrius is a worthy gentleman."
-        },
-        {
-          "zh": "波顿 第一，好彼得·昆斯，说出来这出戏讲的是什么，然后再把扮戏的人名字念出来，好有个头绪。",
-          "en": "HERMIA. So is Lysander."
-        },
-        {
-          "zh": "昆斯 好，咱们的戏名是《最可悲的喜剧，以及皮拉摩斯和提斯柏的最残酷的死》。",
-          "en": "THESEUS. In himself he is；"
-        },
-        {
-          "zh": "波顿 那一定是篇出色的东西，咱可以担保，而且是挺有趣的。现在，好彼得·昆斯，照着名单把你的角儿们的名字念出来吧。列位，大家站开。",
-          "en": "But, in this kind, wanting your father's voice，"
-        },
-        {
-          "zh": "昆斯 咱一叫谁的名字，谁就答应。尼克·波顿，织布的。",
-          "en": "The other must be held the worthier."
-        },
-        {
-          "zh": "波顿 有。先说咱应该扮哪一个角儿，然后再挨次叫下去。",
-          "en": "HERMIA. I would my father look'd but with my eyes."
-        },
-        {
-          "zh": "昆斯 你，尼克·波顿，派着扮皮拉摩斯。",
-          "en": "THESEUS. Rather your eyes must with his judgment look."
-        },
-        {
-          "zh": "波顿 皮拉摩斯是谁呀？一个情郎呢，还是一个霸王？",
-          "en": "HERMIA. I do entreat your grace to pardon me."
-        },
-        {
-          "zh": "昆斯 是一个情郎，为着爱情的缘故，他挺勇敢地把自己毁了。",
-          "en": "I know not by what power I am made bold，"
-        },
-        {
-          "zh": "波顿 要是演得活灵活现，那准可以引人掉下几滴泪来。要是咱演起来的话，让看客们大家留心着自个儿的眼睛吧；咱要让全场痛哭流涕，管保风云失色。把其余的人叫下去吧。但是扮霸王挺适合咱的胃口。咱会把厄剌克勒斯6扮得非常好，或者什么吹牛的角色，管保吓破了人的胆。",
-          "en": "Nor how it may concern my modesty"
-        },
-        {
-          "zh": "山岳狂怒的震动，",
-          "en": "In such a presence here to plead my thoughts；"
-        },
-        {
-          "zh": "裂开了牢狱的门；",
-          "en": "But I beseech your grace, that I may know"
-        },
-        {
-          "zh": "太阳在远方高升，",
-          "en": "The worst that may befall me in this case，"
-        },
-        {
-          "zh": "慑伏了神灵的魂。",
-          "en": "If I refuse to wed Demetrius."
-        },
-        {
-          "zh": "那真是了不得！现在把其余的名字念下去吧。这是厄剌克勒斯的神气，霸王的神气；情郎还得忧愁一点儿。",
-          "en": "THESEUS. Either to die the death, or to abjure"
-        },
-        {
-          "zh": "昆斯 法兰西斯·弗鲁特，修风箱的。",
-          "en": "For ever the society of men."
-        },
-        {
-          "zh": "弗鲁特 有，彼得·昆斯。",
-          "en": "Therefore, fair Hermia, question your desires；"
-        },
-        {
-          "zh": "昆斯 你得扮提斯柏。",
-          "en": "Know of your youth, examine well your blood，"
-        },
-        {
-          "zh": "弗鲁特 提斯柏是谁呀？一个游行的侠客吗？",
-          "en": "Whether, if you yield not to your father's choice，"
         }
       ],
       "zh_paragraphs": [
@@ -367,27 +433,7 @@
         "拉山德 一定的，我的赫米娅。（赫米娅下）海丽娜，别了；如同你恋着他一样，但愿狄米特律斯也恋着你！（下）",
         "海丽娜 有些人比起其他的人来是多么幸福！在全雅典，大家都认为我跟她一样美；但那又能怎么样呢？狄米特律斯是不以为如此的；除了他一个人之外大家都知道的事情，他不会知道。正如他那样错误地迷恋着赫米娅的秋波一样，我也是只知道爱慕他的才智；一切卑劣的弱点，在恋爱中都变得无足轻重，变成美满和庄严。爱情是不用眼睛而用心灵看着的，因此生着翅膀的丘比特常被描成盲目；而且爱情的判断全然没有理性，光有翅膀不生眼睛表示出鲁莽的急躁，因此爱神便据说是一个孩子，因为在选择方面他常会弄错。正如顽皮的孩子惯爱发假誓一样，司爱情的小儿也到处赌着口不应心的咒。狄米特律斯在没有看见赫米娅之前，他也曾像下冰雹一样发着誓，说他是完全属于我的，但这阵冰雹一感到一丝赫米娅身上的热力，他便溶解了，无数的誓言都化为乌有。我要去告诉他美丽的赫米娅的出逃；他知道了以后，明夜一定会到林中去追寻她。如果因为这次的通报消息，我能得到一些酬谢，我的代价也一定不小；但我的目的是要增加我的苦痛，使我能再一次聆接他的音容。（下）",
         "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
-        "昆斯 咱们一伙人都到了吗？",
-        "波顿 你最好照着名单一个儿一个儿拢总地点一下名。",
-        "昆斯 这不过是每个人名字都在上头的名单，整个雅典都承认，在公爵跟公爵夫人结婚那晚上当着他们的面扮演咱们这一出插戏，这张名单上的弟兄们是再合适不过的了。",
-        "波顿 第一，好彼得·昆斯，说出来这出戏讲的是什么，然后再把扮戏的人名字念出来，好有个头绪。",
-        "昆斯 好，咱们的戏名是《最可悲的喜剧，以及皮拉摩斯和提斯柏的最残酷的死》。",
-        "波顿 那一定是篇出色的东西，咱可以担保，而且是挺有趣的。现在，好彼得·昆斯，照着名单把你的角儿们的名字念出来吧。列位，大家站开。",
-        "昆斯 咱一叫谁的名字，谁就答应。尼克·波顿，织布的。",
-        "波顿 有。先说咱应该扮哪一个角儿，然后再挨次叫下去。",
-        "昆斯 你，尼克·波顿，派着扮皮拉摩斯。",
-        "波顿 皮拉摩斯是谁呀？一个情郎呢，还是一个霸王？",
-        "昆斯 是一个情郎，为着爱情的缘故，他挺勇敢地把自己毁了。",
-        "波顿 要是演得活灵活现，那准可以引人掉下几滴泪来。要是咱演起来的话，让看客们大家留心着自个儿的眼睛吧；咱要让全场痛哭流涕，管保风云失色。把其余的人叫下去吧。但是扮霸王挺适合咱的胃口。咱会把厄剌克勒斯6扮得非常好，或者什么吹牛的角色，管保吓破了人的胆。",
-        "山岳狂怒的震动，",
-        "裂开了牢狱的门；",
-        "太阳在远方高升，",
-        "慑伏了神灵的魂。",
-        "那真是了不得！现在把其余的名字念下去吧。这是厄剌克勒斯的神气，霸王的神气；情郎还得忧愁一点儿。",
-        "昆斯 法兰西斯·弗鲁特，修风箱的。",
-        "弗鲁特 有，彼得·昆斯。",
-        "昆斯 你得扮提斯柏。",
-        "弗鲁特 提斯柏是谁呀？一个游行的侠客吗？"
+        "昆斯 咱们一伙人都到了吗？"
       ],
       "en_paragraphs": [
         "# ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2",
@@ -435,7 +481,6 @@
         "To stubborn harshness. And, my gracious duke，",
         "Be it so she will not here before your grace",
         "Consent to marry with Demetrius，",
-        "I beg the ancient privilege of Athens，",
         "As she is mine I may dispose of her；",
         "Which shall be either to this gentleman，",
         "Or to her death, according to our law",
@@ -445,332 +490,915 @@
         "One that compos'd your beauties, yea, and one",
         "To whom you are but as a form in wax，",
         "By him imprinted, and within his power",
-        "To leave the fgure, or disfgure it.",
-        "Demetrius is a worthy gentleman.",
-        "HERMIA. So is Lysander.",
-        "THESEUS. In himself he is；",
-        "But, in this kind, wanting your father's voice，",
-        "The other must be held the worthier.",
-        "HERMIA. I would my father look'd but with my eyes.",
-        "THESEUS. Rather your eyes must with his judgment look.",
-        "HERMIA. I do entreat your grace to pardon me.",
-        "I know not by what power I am made bold，",
-        "Nor how it may concern my modesty",
-        "In such a presence here to plead my thoughts；",
-        "But I beseech your grace, that I may know",
-        "The worst that may befall me in this case，",
-        "If I refuse to wed Demetrius.",
-        "THESEUS. Either to die the death, or to abjure",
-        "For ever the society of men.",
-        "Therefore, fair Hermia, question your desires；",
-        "Know of your youth, examine well your blood，",
-        "Whether, if you yield not to your father's choice，"
+        "To leave the fgure, or disfgure it."
       ]
     },
     {
-      "chapter_idx": 2,
-      "title_zh": "第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+      "chapter_idx": 3,
+      "title_zh": "第二幕第一场 雅典附近的森林第二场 林中的另一处",
       "title_en": "ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
       "pairs": [
         {
-          "zh": "# 第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+          "zh": "# 第二幕第一场 雅典附近的森林第二场 林中的另一处",
           "en": "# ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P"
         },
         {
-          "zh": "提泰妮娅及波顿上，众仙随侍；奥布朗潜随其后。",
+          "zh": "一神仙及迫克自相对方向上。",
           "en": "[Enter a Fairy at one side, and PUCK on the aother.]"
         },
         {
-          "zh": "提泰妮娅 来，坐在这花床上。我要爱抚你可爱的脸颊；我要把麝香玫瑰插在你柔软光滑的头颅上；我要吻你美丽的大耳朵，我的温柔的宝贝！",
+          "zh": "迫克 喂，精灵！你漂流到哪里去？",
           "en": "PUCK. How now, spirit！Whither wander you?"
         },
         {
-          "zh": "波顿 豆花呢？",
+          "zh": "神仙 越过了溪谷和山陵，",
           "en": "FAIRY. Over hill, over dale，"
         },
         {
-          "zh": "豆花 有。",
+          "zh": "穿过了荆棘和丛薮，",
           "en": "Thorough bush, thorough brier，"
         },
         {
-          "zh": "波顿 替咱把头搔搔，豆花儿。蛛网先生在哪儿？",
+          "zh": "越过了围场和园庭，",
           "en": "Over park, over pale，"
         },
         {
-          "zh": "蛛网 有。",
+          "zh": "穿过了激流和爝火；",
           "en": "Thorough food, thorough fre，"
         },
         {
-          "zh": "波顿 蛛网先生，好先生，把您的刀拿好，替咱把那蓟草叶尖上的红屁股的野蜂儿杀了；然后，好先生，替咱把蜜囊儿拿来。干那事的时候可别太性急，先生；而且，好先生，当心别把蜜囊儿给弄破了；要是您在蜜囊里头淹死了，那咱可不很乐意，先生。芥子先生在哪儿？",
-          "en": "I do wander every where，"
-        },
-        {
-          "zh": "芥子 有。",
+          "zh": "我在各地漂游流浪，",
           "en": "Swifter than the moon's sphere；"
         },
         {
-          "zh": "波顿 把您的小手儿给我，芥子先生。请您不用多礼了吧，好先生。",
+          "zh": "轻快得像是月亮光；",
           "en": "And I serve the fairy queen，"
         },
         {
-          "zh": "芥子 你有什么吩咐？",
+          "zh": "我给仙后奔走服务，",
           "en": "To dew her orbs upon the green："
         },
         {
-          "zh": "波顿 没有什么，好先生，只是帮蛛网君替咱搔搔痒。咱一定得理发去，先生，因为咱觉得脸上毛得很，咱是一头感觉非常灵敏的驴子，要是一根毛把咱触痒了，咱就非得搔一下子不可。",
+          "zh": "草环7上缀满轻轻露。",
           "en": "The cowslips tall her pensioners be；"
         },
         {
-          "zh": "提泰妮娅 你要不要听一些音乐，我的好人？",
+          "zh": "亭亭的莲馨花是她的近侍，",
           "en": "In their gold coats spots you see；"
         },
         {
-          "zh": "波顿 咱很懂得一点儿音乐。咱们来一下子锣鼓吧。",
+          "zh": "黄金的衣上饰着点点斑痣；",
           "en": "Those be rubies, fairy favours，"
         },
         {
-          "zh": "提泰妮娅 好人，你要吃些什么呢？",
+          "zh": "那些是仙人们投赠的红玉，",
           "en": "In their freckles live their savours："
         },
         {
-          "zh": "波顿 真的，来一堆刍秣吧；您要是有好的干麦秆，也可以给咱大嚼一顿。咱想，咱怪想吃那么一捆干草；好干草，美味的干草，什么也比不上它。",
-          "en": "I must go seek some dewdrops here，"
-        },
-        {
-          "zh": "提泰妮娅 我有一个善于冒险的小神仙，可以给你到松鼠的仓里取下些新鲜的榛栗来。",
+          "zh": "中藏着一缕缕的芳香馥郁；",
           "en": "And hang a pearl in every cowslip's ear."
         },
         {
-          "zh": "波顿 咱宁可吃一把两把干豌豆。但是谢谢您，吩咐您那些人别惊动咱吧，咱想要睡他妈的一个觉。",
+          "zh": "我要在这里访寻几滴露水，",
           "en": "Farewell, thou lob of spirits：I'll be gone."
         },
         {
-          "zh": "提泰妮娅 睡吧，我要把你抱在我的臂中。神仙们，往各处散开去吧。（众仙下）菟丝也正是这样温柔地缠附着芬芳的金银花，女萝也正是这样缱绻着榆树的臂枝。啊，我是多么爱你！我是多么热恋着你！（同睡去）",
+          "zh": "给每朵花挂上珍珠的耳坠。",
           "en": "Our queen and all her elves come here anon."
         },
         {
-          "zh": "迫克上。",
+          "zh": "再会，再会吧，你粗野的精灵！",
           "en": "PUCK. The king doth keep his revels here tonight."
         },
         {
-          "zh": "奥布朗 （上前）欢迎，好罗宾！你见没见这种可爱的情景？我对于她的痴恋开始有点不忍了。刚才我在树林后面遇见她正在为这个可憎的蠢货找寻爱情的礼物，我就谴责她，因为那时她把芬芳的鲜花制成花环，环绕着他那毛茸茸的额角；原来在嫩蕊上晶莹饱满，如同东方的明珠一样的露水，如今却含在那一朵朵美艳的小花的眼中，像是盈盈欲泣的眼泪，痛心着它们所受的耻辱。我把她尽情嘲骂一番之后，她低声下气地请求我息怒，于是我便乘机向她索讨那个换儿；她立刻把他给了我，差她的仙侍把他送到了我的寝宫里。现在我已经把这个孩子弄到手了，我将解去她眼中这种可憎的迷惑。好迫克，你去把这雅典村夫头上的变形的头盖揭下，好让他和大家一同醒来的时候，可以回到雅典去，把这晚间一切发生的事，只当作一场梦魇。但是先让我给仙后解去了魔法吧。",
+          "zh": "因为仙后的大驾快要来临。",
           "en": "Take heed the queen come not within his sight；"
         },
         {
-          "zh": "（以草触她的眼睛）",
+          "zh": "迫克 今夜大王在这里大开欢宴，",
           "en": "For Oberon is passing fell and wrath，"
         },
         {
-          "zh": "回复你原来的本性，",
+          "zh": "千万不要让他俩彼此相见；",
           "en": "Because that she as her attendant hath"
         },
         {
-          "zh": "解去你眼前的幻景；",
+          "zh": "奥布朗的脾气可不是顶好，",
           "en": "A lovely boy, stolen from an Indian king；"
         },
         {
-          "zh": "这一朵女贞花采自月姐园庭，",
+          "zh": "为着王后的固执十分着恼；",
           "en": "She never had so sweet a changeling；"
         },
         {
-          "zh": "它会使爱情的小卉失去功能。",
+          "zh": "她偷到了一个印度小王子，",
           "en": "And jealous Oberon would have the child"
         },
         {
-          "zh": "喂，我的提泰妮娅，醒醒吧，我的好王后！",
+          "zh": "就像心肝一样怜爱和珍视；",
           "en": "Knight of his train, to trace the forests wild；"
         },
         {
-          "zh": "提泰妮娅 我的奥布朗！我看见了怎样的幻景！好像我爱上了一头驴子啦。",
+          "zh": "奥布朗看见了有些儿眼红，",
           "en": "But she, perforce, withholds the loved boy，"
         },
         {
-          "zh": "奥布朗 那边就是你的爱人。",
+          "zh": "想要把他充作自己的侍童；",
           "en": "Crowns him with fowers, and makes him all her joy."
         },
         {
-          "zh": "提泰妮娅 这一切事情怎么会发生的呢？啊，现在我看见他的样子是多么惹气！",
+          "zh": "可是她哪里便肯把他割爱，",
           "en": "And now they never meet in grove or green，"
         },
         {
-          "zh": "奥布朗 静一会儿。罗宾，把他的头壳揭下了。提泰妮娅，叫他们奏起音乐来吧，让这五个人睡得全然失去了知觉。",
+          "zh": "满头花朵她为他亲手插戴。",
           "en": "By fountain clear, or spangled starlight sheen，"
         },
         {
-          "zh": "提泰妮娅 来，奏起催眠的柔婉乐声！（音乐）",
+          "zh": "从此林中、草上、泉畔和月下，",
           "en": "But they do square；that all their elves for fear，"
         },
         {
-          "zh": "迫克 等你一醒来的时候，蠢汉，用你自己的傻眼睛瞧看。",
+          "zh": "他们一见面便要破口相骂；",
           "en": "Creep into acorn-cups and hide them there."
         },
         {
-          "zh": "奥布朗 奏下去，音乐！（音乐渐强）来，我的王后，让我们携手同行，让我们的舞蹈震动这些人睡着的地面。现在我们已经言归于好，明天夜半将要一同到忒修斯公爵的府中跳着庄严的欢舞，祝福他家繁荣昌盛。这两对忠心的恋人也将在那里和忒修斯同时举行婚礼，大家心中充满了喜乐。",
+          "zh": "小妖们往往吓得胆战心慌，",
           "en": "FAIRY. Either I mistake your shape and making quite，"
         },
         {
-          "zh": "迫克 仙王，仙王，留心听，",
+          "zh": "没命地钻向橡斗中间躲藏。",
           "en": "Or else you are that shrewd and knavish sprite"
         },
         {
-          "zh": "我听见云雀歌吟。",
+          "zh": "神仙 要是我没有把你认错，你大概便是名叫罗宾好人儿的狡猾淘气的精灵了。你就是惯爱吓唬乡村的女郎，在人家的牛乳上撮去了乳脂，使那气喘吁吁的主妇整天也搅不出奶油来；有时你暗中替人家磨谷，有时弄坏了酒使它不能发酵；夜里走路的人，你把他们引入了迷路，自己却躲在一旁窃笑；谁叫你“大仙”或是“好迫克”的，你就给他幸运，帮他做工：那就是你吗？",
           "en": "Call'd Robin Goodfellow：are not you he"
         },
         {
-          "zh": "奥布朗 王后，让我们静静",
+          "zh": "迫克 仙人，你说得正是；我就是那个快活的夜游者。我在奥布朗跟前想出种种笑话来逗他发笑，看见一匹肥胖精壮的马儿，我就学着雌马的嘶声把它迷昏了头；有时我化作一颗炽熟的野苹果，躲在老太婆的酒碗里，等她举起碗想喝的时候，我就啪地弹到她嘴唇上，把一碗麦酒都倒在她那皱瘪的喉皮上；有时我化作三脚的凳子，满肚皮人情世故的婶婶刚要坐下来讲她那感伤的故事，我便从她的屁股底下滑走，把她翻了一个大元宝，一头喊“好家伙”，一头咳呛个不住，于是周围的人笑得前仰后合，他们越想越好笑，鼻涕眼泪都笑了出来，发誓说从来没有碰到过比这更有趣的事。但是让开路来，仙人，奥布朗来了。",
           "en": "That frights the maidens of the villagery；"
         },
         {
-          "zh": "追随着夜的踪影；",
+          "zh": "神仙 娘娘也来了。他要是走开了才好！",
           "en": "Skim milk, and sometimes labour in the quern，"
         },
         {
-          "zh": "我们环绕着地球，",
+          "zh": "奥布朗及提泰妮娅各带侍从，自相对方向上。",
           "en": "And bootless make the breathless housewife churn；"
         },
         {
-          "zh": "快过明月的光流。",
+          "zh": "奥布朗 真不巧又在月光下碰见你，骄傲的提泰妮娅！",
           "en": "And sometime make the drink to bear no barm；"
         },
         {
-          "zh": "提泰妮娅 夫君，请你在一路",
+          "zh": "提泰妮娅 嘿，嫉妒的奥布朗！神仙们，快快走开，我已经发誓不和他同游同寝了。",
           "en": "Mislead night-wanderers, laughing at their harm?"
         },
         {
-          "zh": "告诉我一切缘故，",
+          "zh": "奥布朗 等一等，坏脾气的女人！我不是你的夫君吗？",
           "en": "Those that Hobgoblin call you and sweet Puck，"
         },
         {
-          "zh": "这些人来自何方，",
+          "zh": "提泰妮娅 那么我也一定是你的尊夫人了。但是你从前溜出了仙境，扮作牧人的样子，整天吹着麦笛，向风骚的牧女调情，这种事我全知道。今番你为什么要从迢迢的印度平原上赶到这里来呢？无非是为着那位高傲的阿玛宗女王，你的勇武的爱人，要嫁给忒修斯了；所以你得来向他们道贺道贺。",
           "en": "You do their work, and they shall have good luck："
         },
         {
-          "zh": "当我熟睡的时光。（同下。幕内号角声）",
+          "zh": "奥布朗 你怎么好意思说出这种话来，提泰妮娅，把我的名字和希波吕忒牵涉在一起侮蔑我？你自己知道你和忒修斯的私情瞒不过我。不是你在朦胧的夜里引导他离开被他所俘虏的佩丽古娜？不是你使他负心地遗弃了美丽的伊葛尔、爱丽亚邓和安提奥巴8？",
           "en": "Are not you he?"
         },
         {
-          "zh": "忒修斯、希波吕忒、伊吉斯及侍从等上。",
+          "zh": "提泰妮娅 这些都是因为嫉妒而捏造出来的谎话。自从仲夏之初，我们每次在山上、谷中、树林里、草场上、细石铺底的泉旁，或是海滨的沙滩上聚集，预备和着鸣啸的风声跳环舞的时候，总是被你吵断了我们的兴致。风因为我们不理会他的吹奏，生了气，便从海中吸起了毒雾；毒雾化成瘴雨下降地上，使每一条小小的溪河都耀武扬威地泛滥到岸上：因此牛儿白白牵着轭，农夫枉费了他的血汗，青青的嫩禾还没有长上芒须，便腐烂了；空了的羊栏露出在一片汪洋的田中，乌鸦饱啖着瘟死了的羊群的尸体；草坪上满是湿泥，杂草乱生的曲径，因为没有人行走，已经辨不出来。执掌潮汐的月亮，因为再也听不见夜间颂神的歌声，气得脸孔发白，把空气中播满了湿气，一沾染上身就要使人害风湿症。因为天时不正，季候也反了常：白头的寒霜倾倒在红颜的蔷薇的怀里，年迈的冬神薄薄的冰冠上，却嘲讽似的缀上了夏天芬芳的蓓蕾的花环。春季、夏季、丰收的秋季、暴怒的冬季，都改换了他们素来的装束，惊愕的世界不能再从他们的出产上辨别出是谁来。这都因为我们的不和所致，我们是一切灾祸的根源。",
           "en": "PUCK. Fairy, thou speakest aright："
         },
         {
-          "zh": "忒修斯 你们中间谁去把猎奴唤来。我们已把五月节的仪式遵行，现在还不过是清晨，我的爱人应当听一听猎犬的音乐。把它们放在西面的山谷里，快去把猎奴唤来。（一侍从下）美丽的王后，让我们到山顶上去，领略着猎犬们的吠叫和山谷中的回声应和在一起的妙乐吧。",
+          "zh": "奥布朗 那么你就该设法补救，这全然在你的手中。为什么提泰妮娅要违拗她的奥布朗呢？我所要求的，不过是一个小小的换儿9做我的侍童罢了。",
           "en": "I am that merry wanderer of the night."
         },
         {
-          "zh": "希波吕忒 我曾经同赫拉克勒斯和卡德摩斯一起在克里特林中行猎，25他们用斯巴达的猎犬追赶着巨熊，那种雄壮的吠声我真是第一次听到；除了丛林之外，天空和群山，以及一切附近的区域，似乎混成了一片交互的呐喊。我从来不曾听见过那样谐美的喧声，那样悦耳的雷鸣。",
-          "en": "I jest to Oberon, and make him smile，"
-        },
-        {
-          "zh": "忒修斯 我的猎犬也是斯巴达种，一样的颊肉下垂，一样的黄沙的毛色；它们的头上垂着两片挥拂晨露的耳朵；它们的膝骨是弯曲的，并且像色萨利26种的公牛一样喉头长着垂肉。它们在追逐时不很迅速，但它们的吠声彼此高下相应，就像钟声那样合调。无论在克里特、斯巴达，或是色萨利，都不曾有过这么一队吠得这样好听的猎犬；你听见了之后便可以自己判断。但是且慢！这些都是什么仙女？",
+          "zh": "提泰妮娅 请你死了心吧，整个仙境谁也不能从我手里换得这个孩子。他的母亲是我神坛前的一个信徒，在芬芳的印度的夜晚，她常常在我身旁闲谈，陪我坐在海边的黄沙上，凝望着水面的商船；我们一起笑看着那些船帆因狂荡的风而怀孕，一个个凸起了肚皮；她那时也正怀孕着这个小宝贝，便学着船帆的样子，美妙而轻快地凌风而行，为我往岸上寻取各种杂物，回来时就像航海而归，带来了无数的商品。但因为她是一个凡人，所以在产下这孩子时便死了。为着她的缘故我才抚养她的孩子，也为着她的缘故我不愿舍弃他。",
           "en": "When I a fat and bean-fed horse beguile"
         },
         {
-          "zh": "伊吉斯 殿下，这儿躺着的是我的女儿；这是拉山德；这是狄米特律斯；这是海丽娜，奈达老人的女儿。我不知道他们怎么都在这儿。",
+          "zh": "奥布朗 你预备在这林中耽搁多久？",
           "en": "Neighing in likeness of a flly foal："
         },
         {
-          "zh": "忒修斯 他们一定早起守五月节，因为闻知了我们的意旨，所以赶到这儿来参加我们的典礼。但是，伊吉斯，今天不是赫米娅应该决定她的选择的日子吗？",
+          "zh": "提泰妮娅 也许要到忒修斯的婚礼以后。要是你肯耐心地和我们一起跳舞，看看我们月光下的游戏，那么跟我们一块儿走吧；不然的话，请你不要见我，我也决不到你的地方来。",
           "en": "And sometime lurk I in a gossip's bowl，"
         },
         {
-          "zh": "伊吉斯 是的，殿下。",
+          "zh": "奥布朗 把那个孩子给我，我就和你一块儿走。",
           "en": "In very likeness of a roasted crab；"
         },
         {
-          "zh": "忒修斯 去，叫猎奴们吹起号角来惊醒他们。（幕内号角及呐喊声，拉山德、狄米特律斯、赫米娅、海丽娜四人惊醒跳起）早安，朋友们！情人节早已过去了，你们这一班林鸟到现在才配起对来吗？27",
+          "zh": "提泰妮娅 把你的仙国跟我调换都别想。神仙们，去吧！要是我再多留一刻，我们就要吵起来了。（率侍从等下）",
           "en": "And, when she drinks, against her lips I bob，"
         },
         {
-          "zh": "拉山德 请殿下恕罪！（偕余人并跪下）",
+          "zh": "奥布朗 好，去你的吧！为着这次的侮辱，我一定要在你离开这座林子之前给你一些惩罚。我的好迫克，过来。你记得有一次我坐在一个海岬上，望见一个美人鱼骑在海豚的背上，她的歌声是那样婉转而谐美，镇静了狂暴的怒海，好几个星星都疯狂地跳出了它们的轨道，为要听这海女的音乐。10",
           "en": "And on her withered dewlap pour the ale."
         },
         {
-          "zh": "忒修斯 请你们站起来吧。我知道你们两人是对头冤家，怎么会变得这样和气，大家睡在一块儿，没有一点儿猜忌了呢？",
+          "zh": "迫克 我记得。",
           "en": "The wisest aunt, telling the saddest tale，"
         },
         {
-          "zh": "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——",
+          "zh": "奥布朗 就在那个时候，你看不见，但我能看见持着弓箭的丘比特在冷月和地球之间飞着；他瞄准了坐在西方宝座上的一个童贞女11，很灵巧地从他的弓上射出他的爱情之箭，好像它能刺透十万颗心的样子。否则我也许可以看见小丘比特的火箭在如水冷洁的月光中熄灭，那位童贞的女王心中一尘不染，在纯洁的思念中安然无恙；但是我看见那支箭却落在西方一朵小小的花上，它本来是乳白色的，现在已因爱情的创伤而被染成紫色，少女们把它称作“爱懒花”。去给我把那花采来。我曾经给你看过它的样子；它的汁液如果滴在睡着的人的眼皮上，无论男女，醒来一眼看见什么生物，都会发疯似的对它恋爱。给我采这种花来；在鲸鱼还不曾游过三英里路之前，必须回来复命。",
           "en": "Sometime for three-foot stool mistaketh me；"
         },
         {
-          "zh": "伊吉斯 够了，够了，殿下；话已经说得够了。我要求依法，依法惩办他。他们打算，他们打算逃走，狄米特律斯，他们打算用那种手段欺弄我们，使你的妻子落了空，使我给你的允许也落了空。",
+          "zh": "迫克 我可以在四十分钟内环绕世界一周。（下）",
           "en": "Then slip I from her bum, down topples she，"
         },
         {
-          "zh": "狄米特律斯 殿下，海丽娜告诉了我他们的出奔，告诉了我他们到这林中来的目的；我在盛怒之下追踪他们，同时海丽娜因为痴心的缘故也追踪着我。但是，殿下，我不知道一种什么力量——但一定是有一种力量——使我对于赫米娅的爱情会像霜雪一样融解，现在想起来就像一段童年时所爱好的一件玩物的记忆一样；我一切的忠信，一切的心思，一切乐意的眼光，都是属于海丽娜一个人的了。我在没有认识赫米娅之前，殿下，就已经和她订过盟约；但正如一个人在生病的时候一样，我厌弃着这一道珍馐，等到健康恢复，就会恢复了正常的胃口。现在我希求着她，珍爱着她，思慕着她，将要永远忠心于她。",
+          "zh": "奥布朗 这种花汁一到了手，我便留心着等提泰妮娅睡了的时候把它滴在她的眼皮上；她一醒来第一眼看见的东西，无论是狮子也好，熊也好，狼也好，公牛也好，或者好事的猕猴、忙碌的无尾猿也好，她都会用最强烈的爱情追求它。我可以用另一种草解去这种魔力，但第一我先要叫她把那个孩子让给我。可是谁到这儿来啦？他们看不见我，让我听听他们的谈话。",
           "en": "And‘tailor'cries, and falls into a cough；"
         },
         {
-          "zh": "忒修斯 俊美的恋人们，我们相遇得很巧；等会儿我们便可以再听你们把这段话讲下去。伊吉斯，你的意志只好屈服一下了；这两对少年不久便将跟我们一起在庙堂中缔结永久的鸳盟。现在清晨快将过去，我们本来准备的行猎只好中止。跟我们一起到雅典去吧；三三成对地，我们将要大张盛宴。来，希波吕忒。（忒修斯、希波吕忒、伊吉斯及侍从下）",
+          "zh": "狄米特律斯上，海丽娜随其后。",
           "en": "And then the whole quire hold their hips and loff；"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二幕第一场 雅典附近的森林第二场 林中的另一处",
+        "一神仙及迫克自相对方向上。",
+        "迫克 喂，精灵！你漂流到哪里去？",
+        "神仙 越过了溪谷和山陵，",
+        "穿过了荆棘和丛薮，",
+        "越过了围场和园庭，",
+        "穿过了激流和爝火；",
+        "我在各地漂游流浪，",
+        "轻快得像是月亮光；",
+        "我给仙后奔走服务，",
+        "草环7上缀满轻轻露。",
+        "亭亭的莲馨花是她的近侍，",
+        "黄金的衣上饰着点点斑痣；",
+        "那些是仙人们投赠的红玉，",
+        "中藏着一缕缕的芳香馥郁；",
+        "我要在这里访寻几滴露水，",
+        "给每朵花挂上珍珠的耳坠。",
+        "再会，再会吧，你粗野的精灵！",
+        "因为仙后的大驾快要来临。",
+        "迫克 今夜大王在这里大开欢宴，",
+        "千万不要让他俩彼此相见；",
+        "奥布朗的脾气可不是顶好，",
+        "为着王后的固执十分着恼；",
+        "她偷到了一个印度小王子，",
+        "就像心肝一样怜爱和珍视；",
+        "奥布朗看见了有些儿眼红，",
+        "想要把他充作自己的侍童；",
+        "可是她哪里便肯把他割爱，",
+        "满头花朵她为他亲手插戴。",
+        "从此林中、草上、泉畔和月下，",
+        "他们一见面便要破口相骂；",
+        "小妖们往往吓得胆战心慌，",
+        "没命地钻向橡斗中间躲藏。",
+        "神仙 要是我没有把你认错，你大概便是名叫罗宾好人儿的狡猾淘气的精灵了。你就是惯爱吓唬乡村的女郎，在人家的牛乳上撮去了乳脂，使那气喘吁吁的主妇整天也搅不出奶油来；有时你暗中替人家磨谷，有时弄坏了酒使它不能发酵；夜里走路的人，你把他们引入了迷路，自己却躲在一旁窃笑；谁叫你“大仙”或是“好迫克”的，你就给他幸运，帮他做工：那就是你吗？",
+        "迫克 仙人，你说得正是；我就是那个快活的夜游者。我在奥布朗跟前想出种种笑话来逗他发笑，看见一匹肥胖精壮的马儿，我就学着雌马的嘶声把它迷昏了头；有时我化作一颗炽熟的野苹果，躲在老太婆的酒碗里，等她举起碗想喝的时候，我就啪地弹到她嘴唇上，把一碗麦酒都倒在她那皱瘪的喉皮上；有时我化作三脚的凳子，满肚皮人情世故的婶婶刚要坐下来讲她那感伤的故事，我便从她的屁股底下滑走，把她翻了一个大元宝，一头喊“好家伙”，一头咳呛个不住，于是周围的人笑得前仰后合，他们越想越好笑，鼻涕眼泪都笑了出来，发誓说从来没有碰到过比这更有趣的事。但是让开路来，仙人，奥布朗来了。",
+        "神仙 娘娘也来了。他要是走开了才好！",
+        "奥布朗及提泰妮娅各带侍从，自相对方向上。",
+        "奥布朗 真不巧又在月光下碰见你，骄傲的提泰妮娅！",
+        "提泰妮娅 嘿，嫉妒的奥布朗！神仙们，快快走开，我已经发誓不和他同游同寝了。",
+        "奥布朗 等一等，坏脾气的女人！我不是你的夫君吗？",
+        "提泰妮娅 那么我也一定是你的尊夫人了。但是你从前溜出了仙境，扮作牧人的样子，整天吹着麦笛，向风骚的牧女调情，这种事我全知道。今番你为什么要从迢迢的印度平原上赶到这里来呢？无非是为着那位高傲的阿玛宗女王，你的勇武的爱人，要嫁给忒修斯了；所以你得来向他们道贺道贺。",
+        "奥布朗 你怎么好意思说出这种话来，提泰妮娅，把我的名字和希波吕忒牵涉在一起侮蔑我？你自己知道你和忒修斯的私情瞒不过我。不是你在朦胧的夜里引导他离开被他所俘虏的佩丽古娜？不是你使他负心地遗弃了美丽的伊葛尔、爱丽亚邓和安提奥巴8？",
+        "提泰妮娅 这些都是因为嫉妒而捏造出来的谎话。自从仲夏之初，我们每次在山上、谷中、树林里、草场上、细石铺底的泉旁，或是海滨的沙滩上聚集，预备和着鸣啸的风声跳环舞的时候，总是被你吵断了我们的兴致。风因为我们不理会他的吹奏，生了气，便从海中吸起了毒雾；毒雾化成瘴雨下降地上，使每一条小小的溪河都耀武扬威地泛滥到岸上：因此牛儿白白牵着轭，农夫枉费了他的血汗，青青的嫩禾还没有长上芒须，便腐烂了；空了的羊栏露出在一片汪洋的田中，乌鸦饱啖着瘟死了的羊群的尸体；草坪上满是湿泥，杂草乱生的曲径，因为没有人行走，已经辨不出来。执掌潮汐的月亮，因为再也听不见夜间颂神的歌声，气得脸孔发白，把空气中播满了湿气，一沾染上身就要使人害风湿症。因为天时不正，季候也反了常：白头的寒霜倾倒在红颜的蔷薇的怀里，年迈的冬神薄薄的冰冠上，却嘲讽似的缀上了夏天芬芳的蓓蕾的花环。春季、夏季、丰收的秋季、暴怒的冬季，都改换了他们素来的装束，惊愕的世界不能再从他们的出产上辨别出是谁来。这都因为我们的不和所致，我们是一切灾祸的根源。",
+        "奥布朗 那么你就该设法补救，这全然在你的手中。为什么提泰妮娅要违拗她的奥布朗呢？我所要求的，不过是一个小小的换儿9做我的侍童罢了。",
+        "提泰妮娅 请你死了心吧，整个仙境谁也不能从我手里换得这个孩子。他的母亲是我神坛前的一个信徒，在芬芳的印度的夜晚，她常常在我身旁闲谈，陪我坐在海边的黄沙上，凝望着水面的商船；我们一起笑看着那些船帆因狂荡的风而怀孕，一个个凸起了肚皮；她那时也正怀孕着这个小宝贝，便学着船帆的样子，美妙而轻快地凌风而行，为我往岸上寻取各种杂物，回来时就像航海而归，带来了无数的商品。但因为她是一个凡人，所以在产下这孩子时便死了。为着她的缘故我才抚养她的孩子，也为着她的缘故我不愿舍弃他。",
+        "奥布朗 你预备在这林中耽搁多久？",
+        "提泰妮娅 也许要到忒修斯的婚礼以后。要是你肯耐心地和我们一起跳舞，看看我们月光下的游戏，那么跟我们一块儿走吧；不然的话，请你不要见我，我也决不到你的地方来。",
+        "奥布朗 把那个孩子给我，我就和你一块儿走。",
+        "提泰妮娅 把你的仙国跟我调换都别想。神仙们，去吧！要是我再多留一刻，我们就要吵起来了。（率侍从等下）",
+        "奥布朗 好，去你的吧！为着这次的侮辱，我一定要在你离开这座林子之前给你一些惩罚。我的好迫克，过来。你记得有一次我坐在一个海岬上，望见一个美人鱼骑在海豚的背上，她的歌声是那样婉转而谐美，镇静了狂暴的怒海，好几个星星都疯狂地跳出了它们的轨道，为要听这海女的音乐。10",
+        "迫克 我记得。",
+        "奥布朗 就在那个时候，你看不见，但我能看见持着弓箭的丘比特在冷月和地球之间飞着；他瞄准了坐在西方宝座上的一个童贞女11，很灵巧地从他的弓上射出他的爱情之箭，好像它能刺透十万颗心的样子。否则我也许可以看见小丘比特的火箭在如水冷洁的月光中熄灭，那位童贞的女王心中一尘不染，在纯洁的思念中安然无恙；但是我看见那支箭却落在西方一朵小小的花上，它本来是乳白色的，现在已因爱情的创伤而被染成紫色，少女们把它称作“爱懒花”。去给我把那花采来。我曾经给你看过它的样子；它的汁液如果滴在睡着的人的眼皮上，无论男女，醒来一眼看见什么生物，都会发疯似的对它恋爱。给我采这种花来；在鲸鱼还不曾游过三英里路之前，必须回来复命。",
+        "迫克 我可以在四十分钟内环绕世界一周。（下）",
+        "奥布朗 这种花汁一到了手，我便留心着等提泰妮娅睡了的时候把它滴在她的眼皮上；她一醒来第一眼看见的东西，无论是狮子也好，熊也好，狼也好，公牛也好，或者好事的猕猴、忙碌的无尾猿也好，她都会用最强烈的爱情追求它。我可以用另一种草解去这种魔力，但第一我先要叫她把那个孩子让给我。可是谁到这儿来啦？他们看不见我，让我听听他们的谈话。",
+        "狄米特律斯上，海丽娜随其后。"
+      ],
+      "en_paragraphs": [
+        "# ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
+        "[Enter a Fairy at one side, and PUCK on the aother.]",
+        "PUCK. How now, spirit！Whither wander you?",
+        "FAIRY. Over hill, over dale，",
+        "Thorough bush, thorough brier，",
+        "Over park, over pale，",
+        "Thorough food, thorough fre，",
+        "Swifter than the moon's sphere；",
+        "And I serve the fairy queen，",
+        "To dew her orbs upon the green：",
+        "The cowslips tall her pensioners be；",
+        "In their gold coats spots you see；",
+        "Those be rubies, fairy favours，",
+        "In their freckles live their savours：",
+        "And hang a pearl in every cowslip's ear.",
+        "Farewell, thou lob of spirits：I'll be gone.",
+        "Our queen and all her elves come here anon.",
+        "PUCK. The king doth keep his revels here tonight.",
+        "Take heed the queen come not within his sight；",
+        "For Oberon is passing fell and wrath，",
+        "Because that she as her attendant hath",
+        "A lovely boy, stolen from an Indian king；",
+        "She never had so sweet a changeling；",
+        "And jealous Oberon would have the child",
+        "Knight of his train, to trace the forests wild；",
+        "But she, perforce, withholds the loved boy，",
+        "Crowns him with fowers, and makes him all her joy.",
+        "And now they never meet in grove or green，",
+        "By fountain clear, or spangled starlight sheen，",
+        "But they do square；that all their elves for fear，",
+        "Creep into acorn-cups and hide them there.",
+        "FAIRY. Either I mistake your shape and making quite，",
+        "Or else you are that shrewd and knavish sprite",
+        "Call'd Robin Goodfellow：are not you he",
+        "That frights the maidens of the villagery；",
+        "Skim milk, and sometimes labour in the quern，",
+        "And bootless make the breathless housewife churn；",
+        "And sometime make the drink to bear no barm；",
+        "Mislead night-wanderers, laughing at their harm?",
+        "Those that Hobgoblin call you and sweet Puck，",
+        "You do their work, and they shall have good luck：",
+        "Are not you he?",
+        "PUCK. Fairy, thou speakest aright：",
+        "I am that merry wanderer of the night.",
+        "When I a fat and bean-fed horse beguile",
+        "Neighing in likeness of a flly foal：",
+        "And sometime lurk I in a gossip's bowl，",
+        "In very likeness of a roasted crab；",
+        "And, when she drinks, against her lips I bob，",
+        "And on her withered dewlap pour the ale.",
+        "The wisest aunt, telling the saddest tale，",
+        "Sometime for three-foot stool mistaketh me；",
+        "Then slip I from her bum, down topples she，",
+        "And‘tailor'cries, and falls into a cough；",
+        "And then the whole quire hold their hips and loff；"
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
+      "title_en": "ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
+      "pairs": [
+        {
+          "zh": "# 第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
+          "en": "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2."
         },
         {
-          "zh": "狄米特律斯 这些事情似乎微细而无从捉摸，好像化为云雾的远山一样。",
-          "en": "And waxen in their mirth, and neeze, and swear."
+          "zh": "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
+          "en": "[Enter QUINCE, SNUG, BOTTOM, FLUTE, SNOUT, and STARVELING.]"
         },
         {
-          "zh": "赫米娅 我觉得好像这些事情我都用昏花的眼睛看着，一切都化作了层叠的两重似的。",
-          "en": "A merrier hour was never wasted there."
+          "zh": "波顿 咱们都会齐了吗？",
+          "en": "BOTTOM. Are we all met?"
         },
         {
-          "zh": "海丽娜 我也是这样想。我得到了狄米特律斯，像是得到了颗宝石；好像是我自己的，又好像不是我自己的。",
-          "en": "But, room, fairy！here comes Oberon."
+          "zh": "昆斯 妙极了，妙极了，这儿真是给咱们练戏用的一块再方便不过的地方。这块草地可以做咱们的戏台，这一丛山楂树便是咱们的后台。咱们可以认真扮演一下，就像当着公爵殿下的面一样。",
+          "en": "QUINCE. Pat, pat；and here's a marvellous convenient place for our rehearsal.This green plot shall be our stage, this hawthorn-brake our tiring-house；and we will do it in action as we will do it before the duke."
         },
         {
-          "zh": "狄米特律斯 你们真能断定我们现在是醒着吗？我觉得我们还是在睡着做梦。你们是不是以为公爵在这儿，叫我们跟他走吗？",
-          "en": "FAIRY. And here my mistress.Would that he were gone！"
+          "zh": "波顿 彼得·昆斯——",
+          "en": "BOTTOM. Peter Quince，—"
         },
         {
-          "zh": "赫米娅 是的，我的父亲也在。",
-          "en": "[Enter OBERON from one side, with his Train；and TITANIA"
+          "zh": "昆斯 你说什么，波顿好家伙？",
+          "en": "QUINCE. What sayest thou, bully Bottom?"
         },
         {
-          "zh": "海丽娜 还有希波吕忒。",
-          "en": "from the other, with hers.]"
+          "zh": "波顿 在这本《皮拉摩斯和提斯柏》的戏文里，有几个地方准难叫人家满意。第一，皮拉摩斯该拔出剑来结果自己的性命，这是太太小姐们受不了的。你们说对不对？",
+          "en": "BOTTOM. There are things in this comedy of Pyramus and Thisby that will never please.First, Pyramus must draw a sword to kill himself, which the ladies cannot abide.How answer you that?"
         },
         {
-          "zh": "拉山德 他确曾叫我们跟他到庙里去。",
-          "en": "OBERON. Ill met by moonlight, proud Titania."
+          "zh": "斯诺特 凭着圣母娘娘的名字，这可真不是玩儿的事。",
+          "en": "SNOUT. By'r lakin, a parlous fear."
         },
         {
-          "zh": "狄米特律斯 那么我们真的已经醒了。让我们跟着他走，一路上讲着我们的梦。（同下）",
-          "en": "TITANIA. What！jealous Oberon, Fairies, skip hence："
+          "zh": "斯塔佛林 我说咱们把什么都做完了之后，这一段自杀可以不用表演。",
+          "en": "STARVELING. I believe we must leave the killing out, when all is done."
         },
         {
-          "zh": "波顿（醒）轮到咱的尾白的时候，请你们叫咱一声，咱就会答应；咱下面的一句是，“最美丽的皮拉摩斯。”喂！喂！彼得·昆斯！弗鲁特，修风箱的！斯诺特，补锅子的！斯塔佛林！他妈的！悄悄地溜走了，把咱撇下在这儿一个人睡觉吗？咱做了一个奇怪得了不得的梦。没有人说得出那是怎样的一个梦；要是谁想把这个梦解释一下，那他一定是一头驴子。咱好像是没有人说得出那是什么东西；咱好像是——咱好像有——但要是谁敢说出来咱好像有什么东西，那他一定是一个蠢材。咱那个梦啊，人们的眼睛从来没有听到过，人们的耳朵从来没有看见过，人们的手也尝不出来是什么味道，人们的舌头也想不出来是什么道理，人们的心也说不出来究竟那是怎样的一个梦。咱要叫彼得·昆斯给咱写一首歌儿咏一下这个梦，题目就叫作“波顿的梦”；咱要在演完戏之后在公爵大人的面前唱这个歌——或者还是等咱死了之后再唱吧。（下）",
-          "en": "I have forsworn his bed and company."
+          "zh": "波顿 不必，咱有一个好法子。给咱写一段开场诗，让这段开场诗大概这么说：咱们的剑是不会伤人的；皮拉摩斯并不是实实在在真的把自己干掉了；顶好再那么声明一下，咱扮着皮拉摩斯的，并不是皮拉摩斯，实在是织工波顿：这么一下她们就不会被吓到了。",
+          "en": "BOTTOM. Not a whit：I have a device to make all well.Write me a prologue；and let the prologue seem to say, we will do no harm with our swords, and that Pyramus is not kill'd ；indeed；and for the more better assurance, tell them that I, Pyramus, am not Pyramus, but Bottom the weaver：this will put them out of fear."
         },
         {
-          "zh": "昆斯、弗鲁特、斯诺特、斯塔佛林上。",
-          "en": "OBERON. Tarry, rash wanton！am not I thy lord?"
+          "zh": "昆斯 好吧，就让咱们有这么一段开场诗，咱可以把它写成八六体13。",
+          "en": "QUINCE. Well, we will have such a prologue, and it shall be written in eight and six."
         },
         {
-          "zh": "昆斯 你们差人到波顿家里去过了吗？他还没有回家吗？",
-          "en": "TITANIA. Then I must be thy lady；but I know"
+          "zh": "波顿 把它再加上两个字，让它是八个字八个字那么的吧。",
+          "en": "BOTTOM. No, make it two more；let it be written in eight and eight."
         },
         {
-          "zh": "斯塔佛林 一点儿消息都没有。他准是给妖精拐了去了。",
-          "en": "When thou hast stolen away from fairy land，"
+          "zh": "斯诺特 太太小姐们见了狮子不会哆嗦吗？",
+          "en": "SNOUT. Will not the ladies be afeard of the lion?"
         },
         {
-          "zh": "弗鲁特 要是他不回来，那么咱们的戏就要搁起来啦；它不能再演下去，是不是？",
-          "en": "And in the shape of Corin sat all day，"
+          "zh": "斯塔佛林 咱担保她们一定会害怕。",
+          "en": "STARVELING. I fear it, I promise you."
         },
         {
-          "zh": "昆斯 那当然演不下去喽，整个雅典城里除了他之外就没有第二个人可以演皮拉摩斯。",
-          "en": "Playing on pipes of corn, and versing love"
+          "zh": "波顿 列位，你们得好好想一想：把一头狮子——老天爷保佑咱们！——带到太太小姐们的中间，还有比这更荒唐得可怕的事吗？在野兽中间，狮子是再凶恶不过的。咱们可得考虑考虑。",
+          "en": "BOTTOM. Masters, you ought to consider with yourselves：to bring in，—God shield us！—a lion among ladies, is a most dreadful thing；for there is not a more fearful wild-fowl than your lion living, and we ought to look to it."
         },
         {
-          "zh": "弗鲁特 谁也演不了。他在雅典手艺人中间简直是最聪明的一个。",
-          "en": "To amorous Phillida. Why art thou here，"
+          "zh": "斯诺特 那么说，就得再写一段开场诗，说他并不是真的狮子。",
+          "en": "SNOUT. Therefore, another prologue must tell he is not a lion."
         },
         {
-          "zh": "昆斯 对，而且也是顶好的人；他有一副好喉咙，吊起膀子来真是顶呱呱的。",
-          "en": "Come from the farthest steppe of India?"
+          "zh": "波顿 不，你应当把他的名字说出来，他的脸蛋的一半要露在狮子头颈的外边。他自己就该说着这样或者诸如此类的话：“太太小姐们，”或者说，“尊贵的太太小姐们，咱要求你们，”或者说，“咱请求你们，”或者说，“咱恳求你们，不用害怕，不用发抖；咱可以用生命给你们担保。要是你们想咱真是一头狮子，那咱才真是倒霉啦！不，咱完全不是这种东西；咱是跟别人一样的人。”这么着让他说出自己的名字来，明明白白地告诉她们，他是细木工匠斯纳格。",
+          "en": "BOTTOM. Nay, you must name his name, and half his face must be seen through the lion's neck；and he himself must speak through, saying thus, or to the same defect，‘Ladies，'or，‘Fair ladies，'‘I would wish you'or，‘I would request you'or，‘I would entreat you, not to fear, not to tremble：my life for yours.If you think I come hither as a lion, it were pity of my life：no, I am no such thing：I am a man as other men are；’And there indeed let him name his name, and tell them plainly he is Snug the joiner."
         },
         {
-          "zh": "弗鲁特 你说错了，你应当说“吊嗓子”。吊膀子，老天爷！那是一件难为情的事。",
-          "en": "But that, forsooth, the bouncing Amazon，"
+          "zh": "昆斯 好吧，就这么办。但是还有两件难事。第一，咱们要把月亮光搬进屋子里来，你们知道皮拉摩斯和提斯柏是在月亮底下相见的。",
+          "en": "QUINCE. Well, it shall be so.But there is two hard things, that is, to bring the moonlight into a chamber；for, you know, Pyramus and Thisby meet by moonlight."
+        },
+        {
+          "zh": "斯纳格 咱们演戏的那天可有月亮吗？",
+          "en": "SNOUT. Doth the moon shine that night we play our play?"
+        },
+        {
+          "zh": "波顿 拿历本来，拿历本来！瞧历本上有没有月亮，有没有月亮。",
+          "en": "BOTTOM. A calendar, a calendar！Look in the almanack；find out moonshine, fnd out moonshine."
+        },
+        {
+          "zh": "昆斯 有的，那晚上有好月亮。",
+          "en": "QUINCE. Yes, it doth shine that night."
+        },
+        {
+          "zh": "波顿 啊，那么你就可以把大厅上的一扇窗打开，月亮就会打窗子里照进来啦。",
+          "en": "BOTTOM. Why, then may you leave a casement of the great chamber-window, where we play, open；and the moon may shine in at the casement."
+        },
+        {
+          "zh": "昆斯 对了；否则就得叫一个人一手拿着柴枝，一手举起灯笼，登场说他是代表着月亮。现在还有一件事，咱们在大厅里应该有一堵墙；因为故事上说，皮拉摩斯和提斯柏凑着墙缝彼此讲话。",
+          "en": "QUINCE. Ay；or else one must come in with a bush of thorns and a lantern, and say he comes to disfgure, or to present, the person of Moonshine.Then, there is another thing：we must have a wall in the great chamber：for Pyramus and Thisby, says the story, did talk through the chink of a wall."
+        },
+        {
+          "zh": "斯纳格 你可不能把一堵墙搬进来。你怎么说，波顿？",
+          "en": "SNOUT. You can never bring in a wall.What say you, Bottom?"
+        },
+        {
+          "zh": "波顿 让什么人扮作墙头；让他身上涂着些灰泥黏土之类，表明他是墙头；让他把手指举起做成那个样儿，皮拉摩斯和提斯柏就可以在手指缝里低声谈话了。",
+          "en": "BOTTOM. Some man or other must present Wall；and let him have some plaster, or some loam, or some rough-cast about him, to signify wall；and let him hold his fngers thus, and through that cranny shall Pyramus and Thisby whisper."
+        },
+        {
+          "zh": "昆斯 那样的话，一切就都已齐全了。来，每个老娘的儿子都坐下来，念着你们的台词。皮拉摩斯，你开头；你说完了之后，就走进那簇树后，这样大家可以按着尾白14挨次说下去。",
+          "en": "QUINCE. If that may be, then all is well.Come, sit down, every mother's son, and rehearse your parts.Pyramus, you begin：when you have spoken your speech, enter into that brake；and so every one according to his cue."
+        },
+        {
+          "zh": "迫克自后上。",
+          "en": "[Enter PUCK behind.]"
+        },
+        {
+          "zh": "迫克 那一群伧夫俗子胆敢在仙后卧榻之旁鼓唇弄舌？哈，在那儿演戏！让我做一个听戏的吧；要是觑着机会的话，也许我还要做一个演员哩。",
+          "en": "PUCK. What hempen home-spuns have we swaggering here，"
+        },
+        {
+          "zh": "昆斯 说吧，皮拉摩斯。提斯柏，站出来。",
+          "en": "so near the cradle of the fairy queen?"
+        },
+        {
+          "zh": "波顿 提斯柏，花儿开得十分腥——",
+          "en": "What！a play toward；I'll be an auditor；"
+        },
+        {
+          "zh": "昆斯 十分香，十分香。",
+          "en": "An actor too perhaps, if I see cause."
+        },
+        {
+          "zh": "波顿——开得十分香；",
+          "en": "QUINCE. Speak, Pyramus.—Thisby, stand forth."
+        },
+        {
+          "zh": "你的气息，好人儿，也是一个样。",
+          "en": "BOTTOM. Thisby, the flowers of odious savours sweet，—"
+        },
+        {
+          "zh": "听，那边有一个声音，你且等一等，",
+          "en": "QUINCE. Odious, odorous."
+        },
+        {
+          "zh": "一会儿咱再来和你诉衷情。（下）",
+          "en": "BOTTOM.—odours savours sweet："
+        },
+        {
+          "zh": "迫克 请看皮拉摩斯变成了怪妖精。（下）",
+          "en": "So hath thy breath, my dearest Thisby dear."
+        },
+        {
+          "zh": "弗鲁特 现在该咱说了吧？",
+          "en": "But hark, a voice！Stay thou but here awhile，"
+        },
+        {
+          "zh": "昆斯 是的，该你说。你得弄清楚，他是去瞧瞧什么声音去的，等一会儿就要回来。",
+          "en": "And by and by I will to thee appear.[Exit.]"
+        },
+        {
+          "zh": "弗鲁特 最俊美的皮拉摩斯，脸孔红如红玫瑰，",
+          "en": "PUCK. A stranger Pyramus than e'er played here！[Exit.]"
+        },
+        {
+          "zh": "肌肤白得赛过纯白的百合花，",
+          "en": "FLUTE. Must I speak now?"
+        },
+        {
+          "zh": "活泼的青年，最可爱的宝贝，",
+          "en": "QUINCE. Ay, marry, must you；for you must understand, he goes but to see a noise that he heard, and is to come again."
+        },
+        {
+          "zh": "忠心耿耿像一匹顶好的马。",
+          "en": "FLUTE. Most radiant Pyramus, most lily-white of hue，"
+        },
+        {
+          "zh": "皮拉摩斯，咱们在宁尼15的坟头相会。",
+          "en": "Of colour like the red rose on triumphant brier，"
+        },
+        {
+          "zh": "昆斯“尼纳斯的坟头”，老兄。你不要就把这句说出来，那是要你答应皮拉摩斯的；你把要你说的话不管什么尾白不尾白都一股脑儿说出来啦。皮拉摩斯，进来；你的尾白已经给你说过了，是“顶好的马”。",
+          "en": "Most brisky juvenal, and eke most lovely Jew，"
+        },
+        {
+          "zh": "弗鲁特 噢。——忠心耿耿像一匹顶好的马。",
+          "en": "As true as truest horse that would never tire，"
+        },
+        {
+          "zh": "迫克重上；波顿戴驴头随上。",
+          "en": "I'll meet thee, Pyramus, at Ninny's tomb."
+        },
+        {
+          "zh": "波顿 美丽的提斯柏，咱是整个儿属于你的！",
+          "en": "QUINCE.‘Ninus'tomb，'man. Why, you must not speak that yet；that you answer to Pyramus：You speak all your part at once, cues, and all.Pyramus, enter：your cue is past；it is‘never tire.'"
+        },
+        {
+          "zh": "昆斯 怪事！怪事！咱们见了鬼啦！列位，快逃！快逃！救命哪！（众下）",
+          "en": "FLUTE. O！—As true as truest horse, that yet would never tire."
+        },
+        {
+          "zh": "迫克 我要把你们带领得团团乱转，",
+          "en": "[Re-enter PUCK, and BOTTOM with an ass's head.]"
+        },
+        {
+          "zh": "经过一处处沼地、草莽和林薮；",
+          "en": "BOTTOM. If I were, fair Thisby, I were only thine."
+        },
+        {
+          "zh": "有时我化作马，有时化作猎犬，",
+          "en": "QUINCE. O monstrous！O strange！We are haunted."
+        },
+        {
+          "zh": "化作野猪、没头的熊，或是磷火；",
+          "en": "Pray, masters！Fly, masters！—Help！"
+        },
+        {
+          "zh": "我要学马样嘶，犬样吠，猪样嗥，",
+          "en": "[Exeunt Clowns.]"
+        },
+        {
+          "zh": "熊一样地咆哮，野火一样燃烧。（下）",
+          "en": "PUCK. I'll follow you；I'll lead you about a round，"
+        },
+        {
+          "zh": "波顿 他们干吗都跑走了呢？这准是他们的恶计，要把咱吓一跳。",
+          "en": "Through bog, through bush, through brake, through brier：Sometime a horse I'll be, sometime a hound，"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
+        "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
+        "波顿 咱们都会齐了吗？",
+        "昆斯 妙极了，妙极了，这儿真是给咱们练戏用的一块再方便不过的地方。这块草地可以做咱们的戏台，这一丛山楂树便是咱们的后台。咱们可以认真扮演一下，就像当着公爵殿下的面一样。",
+        "波顿 彼得·昆斯——",
+        "昆斯 你说什么，波顿好家伙？",
+        "波顿 在这本《皮拉摩斯和提斯柏》的戏文里，有几个地方准难叫人家满意。第一，皮拉摩斯该拔出剑来结果自己的性命，这是太太小姐们受不了的。你们说对不对？",
+        "斯诺特 凭着圣母娘娘的名字，这可真不是玩儿的事。",
+        "斯塔佛林 我说咱们把什么都做完了之后，这一段自杀可以不用表演。",
+        "波顿 不必，咱有一个好法子。给咱写一段开场诗，让这段开场诗大概这么说：咱们的剑是不会伤人的；皮拉摩斯并不是实实在在真的把自己干掉了；顶好再那么声明一下，咱扮着皮拉摩斯的，并不是皮拉摩斯，实在是织工波顿：这么一下她们就不会被吓到了。",
+        "昆斯 好吧，就让咱们有这么一段开场诗，咱可以把它写成八六体13。",
+        "波顿 把它再加上两个字，让它是八个字八个字那么的吧。",
+        "斯诺特 太太小姐们见了狮子不会哆嗦吗？",
+        "斯塔佛林 咱担保她们一定会害怕。",
+        "波顿 列位，你们得好好想一想：把一头狮子——老天爷保佑咱们！——带到太太小姐们的中间，还有比这更荒唐得可怕的事吗？在野兽中间，狮子是再凶恶不过的。咱们可得考虑考虑。",
+        "斯诺特 那么说，就得再写一段开场诗，说他并不是真的狮子。",
+        "波顿 不，你应当把他的名字说出来，他的脸蛋的一半要露在狮子头颈的外边。他自己就该说着这样或者诸如此类的话：“太太小姐们，”或者说，“尊贵的太太小姐们，咱要求你们，”或者说，“咱请求你们，”或者说，“咱恳求你们，不用害怕，不用发抖；咱可以用生命给你们担保。要是你们想咱真是一头狮子，那咱才真是倒霉啦！不，咱完全不是这种东西；咱是跟别人一样的人。”这么着让他说出自己的名字来，明明白白地告诉她们，他是细木工匠斯纳格。",
+        "昆斯 好吧，就这么办。但是还有两件难事。第一，咱们要把月亮光搬进屋子里来，你们知道皮拉摩斯和提斯柏是在月亮底下相见的。",
+        "斯纳格 咱们演戏的那天可有月亮吗？",
+        "波顿 拿历本来，拿历本来！瞧历本上有没有月亮，有没有月亮。",
+        "昆斯 有的，那晚上有好月亮。",
+        "波顿 啊，那么你就可以把大厅上的一扇窗打开，月亮就会打窗子里照进来啦。",
+        "昆斯 对了；否则就得叫一个人一手拿着柴枝，一手举起灯笼，登场说他是代表着月亮。现在还有一件事，咱们在大厅里应该有一堵墙；因为故事上说，皮拉摩斯和提斯柏凑着墙缝彼此讲话。",
+        "斯纳格 你可不能把一堵墙搬进来。你怎么说，波顿？",
+        "波顿 让什么人扮作墙头；让他身上涂着些灰泥黏土之类，表明他是墙头；让他把手指举起做成那个样儿，皮拉摩斯和提斯柏就可以在手指缝里低声谈话了。",
+        "昆斯 那样的话，一切就都已齐全了。来，每个老娘的儿子都坐下来，念着你们的台词。皮拉摩斯，你开头；你说完了之后，就走进那簇树后，这样大家可以按着尾白14挨次说下去。",
+        "迫克自后上。",
+        "迫克 那一群伧夫俗子胆敢在仙后卧榻之旁鼓唇弄舌？哈，在那儿演戏！让我做一个听戏的吧；要是觑着机会的话，也许我还要做一个演员哩。",
+        "昆斯 说吧，皮拉摩斯。提斯柏，站出来。",
+        "波顿 提斯柏，花儿开得十分腥——",
+        "昆斯 十分香，十分香。",
+        "波顿——开得十分香；",
+        "你的气息，好人儿，也是一个样。",
+        "听，那边有一个声音，你且等一等，",
+        "一会儿咱再来和你诉衷情。（下）",
+        "迫克 请看皮拉摩斯变成了怪妖精。（下）",
+        "弗鲁特 现在该咱说了吧？",
+        "昆斯 是的，该你说。你得弄清楚，他是去瞧瞧什么声音去的，等一会儿就要回来。",
+        "弗鲁特 最俊美的皮拉摩斯，脸孔红如红玫瑰，",
+        "肌肤白得赛过纯白的百合花，",
+        "活泼的青年，最可爱的宝贝，",
+        "忠心耿耿像一匹顶好的马。",
+        "皮拉摩斯，咱们在宁尼15的坟头相会。",
+        "昆斯“尼纳斯的坟头”，老兄。你不要就把这句说出来，那是要你答应皮拉摩斯的；你把要你说的话不管什么尾白不尾白都一股脑儿说出来啦。皮拉摩斯，进来；你的尾白已经给你说过了，是“顶好的马”。",
+        "弗鲁特 噢。——忠心耿耿像一匹顶好的马。",
+        "迫克重上；波顿戴驴头随上。",
+        "波顿 美丽的提斯柏，咱是整个儿属于你的！",
+        "昆斯 怪事！怪事！咱们见了鬼啦！列位，快逃！快逃！救命哪！（众下）",
+        "迫克 我要把你们带领得团团乱转，",
+        "经过一处处沼地、草莽和林薮；",
+        "有时我化作马，有时化作猎犬，",
+        "化作野猪、没头的熊，或是磷火；",
+        "我要学马样嘶，犬样吠，猪样嗥，",
+        "熊一样地咆哮，野火一样燃烧。（下）",
+        "波顿 他们干吗都跑走了呢？这准是他们的恶计，要把咱吓一跳。"
+      ],
+      "en_paragraphs": [
+        "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
+        "[Enter QUINCE, SNUG, BOTTOM, FLUTE, SNOUT, and STARVELING.]",
+        "BOTTOM. Are we all met?",
+        "QUINCE. Pat, pat；and here's a marvellous convenient place for our rehearsal.This green plot shall be our stage, this hawthorn-brake our tiring-house；and we will do it in action as we will do it before the duke.",
+        "BOTTOM. Peter Quince，—",
+        "QUINCE. What sayest thou, bully Bottom?",
+        "BOTTOM. There are things in this comedy of Pyramus and Thisby that will never please.First, Pyramus must draw a sword to kill himself, which the ladies cannot abide.How answer you that?",
+        "SNOUT. By'r lakin, a parlous fear.",
+        "STARVELING. I believe we must leave the killing out, when all is done.",
+        "BOTTOM. Not a whit：I have a device to make all well.Write me a prologue；and let the prologue seem to say, we will do no harm with our swords, and that Pyramus is not kill'd ；indeed；and for the more better assurance, tell them that I, Pyramus, am not Pyramus, but Bottom the weaver：this will put them out of fear.",
+        "QUINCE. Well, we will have such a prologue, and it shall be written in eight and six.",
+        "BOTTOM. No, make it two more；let it be written in eight and eight.",
+        "SNOUT. Will not the ladies be afeard of the lion?",
+        "STARVELING. I fear it, I promise you.",
+        "BOTTOM. Masters, you ought to consider with yourselves：to bring in，—God shield us！—a lion among ladies, is a most dreadful thing；for there is not a more fearful wild-fowl than your lion living, and we ought to look to it.",
+        "SNOUT. Therefore, another prologue must tell he is not a lion.",
+        "BOTTOM. Nay, you must name his name, and half his face must be seen through the lion's neck；and he himself must speak through, saying thus, or to the same defect，‘Ladies，'or，‘Fair ladies，'‘I would wish you'or，‘I would request you'or，‘I would entreat you, not to fear, not to tremble：my life for yours.If you think I come hither as a lion, it were pity of my life：no, I am no such thing：I am a man as other men are；’And there indeed let him name his name, and tell them plainly he is Snug the joiner.",
+        "QUINCE. Well, it shall be so.But there is two hard things, that is, to bring the moonlight into a chamber；for, you know, Pyramus and Thisby meet by moonlight.",
+        "SNOUT. Doth the moon shine that night we play our play?",
+        "BOTTOM. A calendar, a calendar！Look in the almanack；find out moonshine, fnd out moonshine.",
+        "QUINCE. Yes, it doth shine that night.",
+        "BOTTOM. Why, then may you leave a casement of the great chamber-window, where we play, open；and the moon may shine in at the casement.",
+        "QUINCE. Ay；or else one must come in with a bush of thorns and a lantern, and say he comes to disfgure, or to present, the person of Moonshine.Then, there is another thing：we must have a wall in the great chamber：for Pyramus and Thisby, says the story, did talk through the chink of a wall.",
+        "SNOUT. You can never bring in a wall.What say you, Bottom?",
+        "BOTTOM. Some man or other must present Wall；and let him have some plaster, or some loam, or some rough-cast about him, to signify wall；and let him hold his fngers thus, and through that cranny shall Pyramus and Thisby whisper.",
+        "QUINCE. If that may be, then all is well.Come, sit down, every mother's son, and rehearse your parts.Pyramus, you begin：when you have spoken your speech, enter into that brake；and so every one according to his cue.",
+        "[Enter PUCK behind.]",
+        "PUCK. What hempen home-spuns have we swaggering here，",
+        "so near the cradle of the fairy queen?",
+        "What！a play toward；I'll be an auditor；",
+        "An actor too perhaps, if I see cause.",
+        "QUINCE. Speak, Pyramus.—Thisby, stand forth.",
+        "BOTTOM. Thisby, the flowers of odious savours sweet，—",
+        "QUINCE. Odious, odorous.",
+        "BOTTOM.—odours savours sweet：",
+        "So hath thy breath, my dearest Thisby dear.",
+        "But hark, a voice！Stay thou but here awhile，",
+        "And by and by I will to thee appear.[Exit.]",
+        "PUCK. A stranger Pyramus than e'er played here！[Exit.]",
+        "FLUTE. Must I speak now?",
+        "QUINCE. Ay, marry, must you；for you must understand, he goes but to see a noise that he heard, and is to come again.",
+        "FLUTE. Most radiant Pyramus, most lily-white of hue，",
+        "Of colour like the red rose on triumphant brier，",
+        "Most brisky juvenal, and eke most lovely Jew，",
+        "As true as truest horse that would never tire，",
+        "I'll meet thee, Pyramus, at Ninny's tomb.",
+        "QUINCE.‘Ninus'tomb，'man. Why, you must not speak that yet；that you answer to Pyramus：You speak all your part at once, cues, and all.Pyramus, enter：your cue is past；it is‘never tire.'",
+        "FLUTE. O！—As true as truest horse, that yet would never tire.",
+        "[Re-enter PUCK, and BOTTOM with an ass's head.]",
+        "BOTTOM. If I were, fair Thisby, I were only thine.",
+        "QUINCE. O monstrous！O strange！We are haunted.",
+        "Pray, masters！Fly, masters！—Help！",
+        "[Exeunt Clowns.]",
+        "PUCK. I'll follow you；I'll lead you about a round，",
+        "Through bog, through bush, through brake, through brier：Sometime a horse I'll be, sometime a hound，"
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+      "title_en": "ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
+      "pairs": [
+        {
+          "zh": "# 第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+          "en": "# ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,"
+        },
+        {
+          "zh": "提泰妮娅及波顿上，众仙随侍；奥布朗潜随其后。",
+          "en": "[Enter TITANIA and BOTTOM, fairies attending；OBERON behind unseen.]"
+        },
+        {
+          "zh": "提泰妮娅 来，坐在这花床上。我要爱抚你可爱的脸颊；我要把麝香玫瑰插在你柔软光滑的头颅上；我要吻你美丽的大耳朵，我的温柔的宝贝！",
+          "en": "TITANIA. Come, sit thee down upon this fowery bed，"
+        },
+        {
+          "zh": "波顿 豆花呢？",
+          "en": "While I thy amiable cheeks do coy，"
+        },
+        {
+          "zh": "豆花 有。",
+          "en": "And stick musk-roses in thy sleek smooth head，"
+        },
+        {
+          "zh": "波顿 替咱把头搔搔，豆花儿。蛛网先生在哪儿？",
+          "en": "And kiss thy fair large ears, my gentle joy."
+        },
+        {
+          "zh": "蛛网 有。",
+          "en": "BOTTOM. Where's Pease-blossom?"
+        },
+        {
+          "zh": "波顿 蛛网先生，好先生，把您的刀拿好，替咱把那蓟草叶尖上的红屁股的野蜂儿杀了；然后，好先生，替咱把蜜囊儿拿来。干那事的时候可别太性急，先生；而且，好先生，当心别把蜜囊儿给弄破了；要是您在蜜囊里头淹死了，那咱可不很乐意，先生。芥子先生在哪儿？",
+          "en": "PeAse-BLossoM. Ready."
+        },
+        {
+          "zh": "芥子 有。",
+          "en": "BOTTOM. Scratch my head, Pease-blossom.Where's Mounsieur Cobweb?"
+        },
+        {
+          "zh": "波顿 把您的小手儿给我，芥子先生。请您不用多礼了吧，好先生。",
+          "en": "COBWEB. Ready."
+        },
+        {
+          "zh": "芥子 你有什么吩咐？",
+          "en": "BOTTOM. Mounsieur Cobweb, good mounsieur, get you your weapons in your hand, and kill me a red-hipp'd humble-bee on the top of a thistle；and, good mounsieur, bring me the honey-bag.Do not fret yourself too much in the action, mounsieur；and, good mounsieur, have a care the honey-bag break not；I would be loath to have you overflown with a honey-bag, signior.Where's Mounsieur Mustard-seed?"
+        },
+        {
+          "zh": "波顿 没有什么，好先生，只是帮蛛网君替咱搔搔痒。咱一定得理发去，先生，因为咱觉得脸上毛得很，咱是一头感觉非常灵敏的驴子，要是一根毛把咱触痒了，咱就非得搔一下子不可。",
+          "en": "MUstARD-seeD. Ready."
+        },
+        {
+          "zh": "提泰妮娅 你要不要听一些音乐，我的好人？",
+          "en": "BOTTOM. Give me your neaf, Mounsieur Mustard-seed.Pray you, leave your curtsy, good mounsieur."
+        },
+        {
+          "zh": "波顿 咱很懂得一点儿音乐。咱们来一下子锣鼓吧。",
+          "en": "MUSTARDSEED. What's your will?"
+        },
+        {
+          "zh": "提泰妮娅 好人，你要吃些什么呢？",
+          "en": "BOTTOM. Nothing, good mounsieur, but to help Cavalery Cobweb to scratch.I must to the barber's, mounsieur, for methinks I am marvellous hairy about the face；and I am such a tender ass, if my hair do but tickle me, I must scratch."
+        },
+        {
+          "zh": "波顿 真的，来一堆刍秣吧；您要是有好的干麦秆，也可以给咱大嚼一顿。咱想，咱怪想吃那么一捆干草；好干草，美味的干草，什么也比不上它。",
+          "en": "TITANIA. What, wilt thou hear some music, my sweet love?"
+        },
+        {
+          "zh": "提泰妮娅 我有一个善于冒险的小神仙，可以给你到松鼠的仓里取下些新鲜的榛栗来。",
+          "en": "BOTTOM. I have a reasonable good ear in music.Let's have the tongs and the bones."
+        },
+        {
+          "zh": "波顿 咱宁可吃一把两把干豌豆。但是谢谢您，吩咐您那些人别惊动咱吧，咱想要睡他妈的一个觉。",
+          "en": "TITANIA. Or say, sweet love, what thou desirest to eat."
+        },
+        {
+          "zh": "提泰妮娅 睡吧，我要把你抱在我的臂中。神仙们，往各处散开去吧。（众仙下）菟丝也正是这样温柔地缠附着芬芳的金银花，女萝也正是这样缱绻着榆树的臂枝。啊，我是多么爱你！我是多么热恋着你！（同睡去）",
+          "en": "BOTTOM. Truly, a peck of provender：I could munch your good dry oats.Methinks I have a great desire to a bottle of hay：good hay, sweet hay, hath no fellow."
+        },
+        {
+          "zh": "迫克上。",
+          "en": "TITANIA. I have a venturous fairy that shall seek"
+        },
+        {
+          "zh": "奥布朗 （上前）欢迎，好罗宾！你见没见这种可爱的情景？我对于她的痴恋开始有点不忍了。刚才我在树林后面遇见她正在为这个可憎的蠢货找寻爱情的礼物，我就谴责她，因为那时她把芬芳的鲜花制成花环，环绕着他那毛茸茸的额角；原来在嫩蕊上晶莹饱满，如同东方的明珠一样的露水，如今却含在那一朵朵美艳的小花的眼中，像是盈盈欲泣的眼泪，痛心着它们所受的耻辱。我把她尽情嘲骂一番之后，她低声下气地请求我息怒，于是我便乘机向她索讨那个换儿；她立刻把他给了我，差她的仙侍把他送到了我的寝宫里。现在我已经把这个孩子弄到手了，我将解去她眼中这种可憎的迷惑。好迫克，你去把这雅典村夫头上的变形的头盖揭下，好让他和大家一同醒来的时候，可以回到雅典去，把这晚间一切发生的事，只当作一场梦魇。但是先让我给仙后解去了魔法吧。",
+          "en": "The squirrel's hoard, and fetch thee new nuts."
+        },
+        {
+          "zh": "（以草触她的眼睛）",
+          "en": "BOTTOM. I had rather have a handful or two of dried pease.But, I pray you, let none of your people stir me：I have an exposition of sleep come upon me."
+        },
+        {
+          "zh": "回复你原来的本性，",
+          "en": "TITANIA. Sleep thou, and I will wind thee in my arms."
+        },
+        {
+          "zh": "解去你眼前的幻景；",
+          "en": "Fairies, be gone, and be all ways away.[Exeunt Fairies.]"
+        },
+        {
+          "zh": "这一朵女贞花采自月姐园庭，",
+          "en": "So doth the woodbine the sweet honeysuckle"
+        },
+        {
+          "zh": "它会使爱情的小卉失去功能。",
+          "en": "Gently entwist；the female ivy so"
+        },
+        {
+          "zh": "喂，我的提泰妮娅，醒醒吧，我的好王后！",
+          "en": "Enrings the barky fngers of the elm."
+        },
+        {
+          "zh": "提泰妮娅 我的奥布朗！我看见了怎样的幻景！好像我爱上了一头驴子啦。",
+          "en": "O！how I love thee；how I dote on thee！[They sleep.]"
+        },
+        {
+          "zh": "奥布朗 那边就是你的爱人。",
+          "en": "[Enter PUCK.]"
+        },
+        {
+          "zh": "提泰妮娅 这一切事情怎么会发生的呢？啊，现在我看见他的样子是多么惹气！",
+          "en": "OBERON.[Advancing.]Welcome, good Robin."
+        },
+        {
+          "zh": "奥布朗 静一会儿。罗宾，把他的头壳揭下了。提泰妮娅，叫他们奏起音乐来吧，让这五个人睡得全然失去了知觉。",
+          "en": "Seest thou this sweet sight?"
+        },
+        {
+          "zh": "提泰妮娅 来，奏起催眠的柔婉乐声！（音乐）",
+          "en": "Her dotage now I do begin to pity："
+        },
+        {
+          "zh": "迫克 等你一醒来的时候，蠢汉，用你自己的傻眼睛瞧看。",
+          "en": "For, meeting her of late behind the wood，"
+        },
+        {
+          "zh": "奥布朗 奏下去，音乐！（音乐渐强）来，我的王后，让我们携手同行，让我们的舞蹈震动这些人睡着的地面。现在我们已经言归于好，明天夜半将要一同到忒修斯公爵的府中跳着庄严的欢舞，祝福他家繁荣昌盛。这两对忠心的恋人也将在那里和忒修斯同时举行婚礼，大家心中充满了喜乐。",
+          "en": "Seeking sweet favours for this hateful fool，"
+        },
+        {
+          "zh": "迫克 仙王，仙王，留心听，",
+          "en": "For she his hairy temples then had rounded"
+        },
+        {
+          "zh": "我听见云雀歌吟。",
+          "en": "With coronet of fresh and fragrant fowers；"
+        },
+        {
+          "zh": "奥布朗 王后，让我们静静",
+          "en": "And that same dew, which sometime on the buds"
+        },
+        {
+          "zh": "追随着夜的踪影；",
+          "en": "Was wont to swell like round and orient pearls，"
+        },
+        {
+          "zh": "我们环绕着地球，",
+          "en": "Stood now within the pretty fowerets'eyes"
+        },
+        {
+          "zh": "快过明月的光流。",
+          "en": "Like tears that did their own disgrace bewail."
+        },
+        {
+          "zh": "提泰妮娅 夫君，请你在一路",
+          "en": "When I had at my pleasure taunted her，"
+        },
+        {
+          "zh": "告诉我一切缘故，",
+          "en": "And she in mild terms begg'd my patience，"
+        },
+        {
+          "zh": "这些人来自何方，",
+          "en": "Which straight she gave me, and her fairy sent"
+        },
+        {
+          "zh": "当我熟睡的时光。（同下。幕内号角声）",
+          "en": "To bear him to my bower in fairy land."
+        },
+        {
+          "zh": "忒修斯、希波吕忒、伊吉斯及侍从等上。",
+          "en": "And now I have the boy, I will undo"
+        },
+        {
+          "zh": "忒修斯 你们中间谁去把猎奴唤来。我们已把五月节的仪式遵行，现在还不过是清晨，我的爱人应当听一听猎犬的音乐。把它们放在西面的山谷里，快去把猎奴唤来。（一侍从下）美丽的王后，让我们到山顶上去，领略着猎犬们的吠叫和山谷中的回声应和在一起的妙乐吧。",
+          "en": "This hateful imperfection of her eyes："
+        },
+        {
+          "zh": "希波吕忒 我曾经同赫拉克勒斯和卡德摩斯一起在克里特林中行猎，25他们用斯巴达的猎犬追赶着巨熊，那种雄壮的吠声我真是第一次听到；除了丛林之外，天空和群山，以及一切附近的区域，似乎混成了一片交互的呐喊。我从来不曾听见过那样谐美的喧声，那样悦耳的雷鸣。",
+          "en": "And, gentle Puck, take this transformed scalp"
+        },
+        {
+          "zh": "忒修斯 我的猎犬也是斯巴达种，一样的颊肉下垂，一样的黄沙的毛色；它们的头上垂着两片挥拂晨露的耳朵；它们的膝骨是弯曲的，并且像色萨利26种的公牛一样喉头长着垂肉。它们在追逐时不很迅速，但它们的吠声彼此高下相应，就像钟声那样合调。无论在克里特、斯巴达，或是色萨利，都不曾有过这么一队吠得这样好听的猎犬；你听见了之后便可以自己判断。但是且慢！这些都是什么仙女？",
+          "en": "From off the head of this Athenian swain，"
+        },
+        {
+          "zh": "伊吉斯 殿下，这儿躺着的是我的女儿；这是拉山德；这是狄米特律斯；这是海丽娜，奈达老人的女儿。我不知道他们怎么都在这儿。",
+          "en": "That he, awaking when the other do，"
+        },
+        {
+          "zh": "忒修斯 他们一定早起守五月节，因为闻知了我们的意旨，所以赶到这儿来参加我们的典礼。但是，伊吉斯，今天不是赫米娅应该决定她的选择的日子吗？",
+          "en": "May all to Athens back again repair，"
+        },
+        {
+          "zh": "伊吉斯 是的，殿下。",
+          "en": "And think no more of this night's accidents"
+        },
+        {
+          "zh": "忒修斯 去，叫猎奴们吹起号角来惊醒他们。（幕内号角及呐喊声，拉山德、狄米特律斯、赫米娅、海丽娜四人惊醒跳起）早安，朋友们！情人节早已过去了，你们这一班林鸟到现在才配起对来吗？27",
+          "en": "But as the ferce vexation of a dream."
+        },
+        {
+          "zh": "拉山德 请殿下恕罪！（偕余人并跪下）",
+          "en": "But frst I will release the fairy queen."
+        },
+        {
+          "zh": "忒修斯 请你们站起来吧。我知道你们两人是对头冤家，怎么会变得这样和气，大家睡在一块儿，没有一点儿猜忌了呢？",
+          "en": "[Touching her eyes with an herb.]"
+        },
+        {
+          "zh": "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——",
+          "en": "Be as thou wast wont to be；"
         }
       ],
       "zh_paragraphs": [
@@ -828,837 +1456,8 @@
         "忒修斯 去，叫猎奴们吹起号角来惊醒他们。（幕内号角及呐喊声，拉山德、狄米特律斯、赫米娅、海丽娜四人惊醒跳起）早安，朋友们！情人节早已过去了，你们这一班林鸟到现在才配起对来吗？27",
         "拉山德 请殿下恕罪！（偕余人并跪下）",
         "忒修斯 请你们站起来吧。我知道你们两人是对头冤家，怎么会变得这样和气，大家睡在一块儿，没有一点儿猜忌了呢？",
-        "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——",
-        "伊吉斯 够了，够了，殿下；话已经说得够了。我要求依法，依法惩办他。他们打算，他们打算逃走，狄米特律斯，他们打算用那种手段欺弄我们，使你的妻子落了空，使我给你的允许也落了空。",
-        "狄米特律斯 殿下，海丽娜告诉了我他们的出奔，告诉了我他们到这林中来的目的；我在盛怒之下追踪他们，同时海丽娜因为痴心的缘故也追踪着我。但是，殿下，我不知道一种什么力量——但一定是有一种力量——使我对于赫米娅的爱情会像霜雪一样融解，现在想起来就像一段童年时所爱好的一件玩物的记忆一样；我一切的忠信，一切的心思，一切乐意的眼光，都是属于海丽娜一个人的了。我在没有认识赫米娅之前，殿下，就已经和她订过盟约；但正如一个人在生病的时候一样，我厌弃着这一道珍馐，等到健康恢复，就会恢复了正常的胃口。现在我希求着她，珍爱着她，思慕着她，将要永远忠心于她。",
-        "忒修斯 俊美的恋人们，我们相遇得很巧；等会儿我们便可以再听你们把这段话讲下去。伊吉斯，你的意志只好屈服一下了；这两对少年不久便将跟我们一起在庙堂中缔结永久的鸳盟。现在清晨快将过去，我们本来准备的行猎只好中止。跟我们一起到雅典去吧；三三成对地，我们将要大张盛宴。来，希波吕忒。（忒修斯、希波吕忒、伊吉斯及侍从下）",
-        "狄米特律斯 这些事情似乎微细而无从捉摸，好像化为云雾的远山一样。",
-        "赫米娅 我觉得好像这些事情我都用昏花的眼睛看着，一切都化作了层叠的两重似的。",
-        "海丽娜 我也是这样想。我得到了狄米特律斯，像是得到了颗宝石；好像是我自己的，又好像不是我自己的。",
-        "狄米特律斯 你们真能断定我们现在是醒着吗？我觉得我们还是在睡着做梦。你们是不是以为公爵在这儿，叫我们跟他走吗？",
-        "赫米娅 是的，我的父亲也在。",
-        "海丽娜 还有希波吕忒。",
-        "拉山德 他确曾叫我们跟他到庙里去。",
-        "狄米特律斯 那么我们真的已经醒了。让我们跟着他走，一路上讲着我们的梦。（同下）",
-        "波顿（醒）轮到咱的尾白的时候，请你们叫咱一声，咱就会答应；咱下面的一句是，“最美丽的皮拉摩斯。”喂！喂！彼得·昆斯！弗鲁特，修风箱的！斯诺特，补锅子的！斯塔佛林！他妈的！悄悄地溜走了，把咱撇下在这儿一个人睡觉吗？咱做了一个奇怪得了不得的梦。没有人说得出那是怎样的一个梦；要是谁想把这个梦解释一下，那他一定是一头驴子。咱好像是没有人说得出那是什么东西；咱好像是——咱好像有——但要是谁敢说出来咱好像有什么东西，那他一定是一个蠢材。咱那个梦啊，人们的眼睛从来没有听到过，人们的耳朵从来没有看见过，人们的手也尝不出来是什么味道，人们的舌头也想不出来是什么道理，人们的心也说不出来究竟那是怎样的一个梦。咱要叫彼得·昆斯给咱写一首歌儿咏一下这个梦，题目就叫作“波顿的梦”；咱要在演完戏之后在公爵大人的面前唱这个歌——或者还是等咱死了之后再唱吧。（下）",
-        "昆斯、弗鲁特、斯诺特、斯塔佛林上。",
-        "昆斯 你们差人到波顿家里去过了吗？他还没有回家吗？",
-        "斯塔佛林 一点儿消息都没有。他准是给妖精拐了去了。",
-        "弗鲁特 要是他不回来，那么咱们的戏就要搁起来啦；它不能再演下去，是不是？",
-        "昆斯 那当然演不下去喽，整个雅典城里除了他之外就没有第二个人可以演皮拉摩斯。",
-        "弗鲁特 谁也演不了。他在雅典手艺人中间简直是最聪明的一个。",
-        "昆斯 对，而且也是顶好的人；他有一副好喉咙，吊起膀子来真是顶呱呱的。",
-        "弗鲁特 你说错了，你应当说“吊嗓子”。吊膀子，老天爷！那是一件难为情的事。"
+        "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——"
       ],
-      "en_paragraphs": [
-        "# ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
-        "[Enter a Fairy at one side, and PUCK on the aother.]",
-        "PUCK. How now, spirit！Whither wander you?",
-        "FAIRY. Over hill, over dale，",
-        "Thorough bush, thorough brier，",
-        "Over park, over pale，",
-        "Thorough food, thorough fre，",
-        "I do wander every where，",
-        "Swifter than the moon's sphere；",
-        "And I serve the fairy queen，",
-        "To dew her orbs upon the green：",
-        "The cowslips tall her pensioners be；",
-        "In their gold coats spots you see；",
-        "Those be rubies, fairy favours，",
-        "In their freckles live their savours：",
-        "I must go seek some dewdrops here，",
-        "And hang a pearl in every cowslip's ear.",
-        "Farewell, thou lob of spirits：I'll be gone.",
-        "Our queen and all her elves come here anon.",
-        "PUCK. The king doth keep his revels here tonight.",
-        "Take heed the queen come not within his sight；",
-        "For Oberon is passing fell and wrath，",
-        "Because that she as her attendant hath",
-        "A lovely boy, stolen from an Indian king；",
-        "She never had so sweet a changeling；",
-        "And jealous Oberon would have the child",
-        "Knight of his train, to trace the forests wild；",
-        "But she, perforce, withholds the loved boy，",
-        "Crowns him with fowers, and makes him all her joy.",
-        "And now they never meet in grove or green，",
-        "By fountain clear, or spangled starlight sheen，",
-        "But they do square；that all their elves for fear，",
-        "Creep into acorn-cups and hide them there.",
-        "FAIRY. Either I mistake your shape and making quite，",
-        "Or else you are that shrewd and knavish sprite",
-        "Call'd Robin Goodfellow：are not you he",
-        "That frights the maidens of the villagery；",
-        "Skim milk, and sometimes labour in the quern，",
-        "And bootless make the breathless housewife churn；",
-        "And sometime make the drink to bear no barm；",
-        "Mislead night-wanderers, laughing at their harm?",
-        "Those that Hobgoblin call you and sweet Puck，",
-        "You do their work, and they shall have good luck：",
-        "Are not you he?",
-        "PUCK. Fairy, thou speakest aright：",
-        "I am that merry wanderer of the night.",
-        "I jest to Oberon, and make him smile，",
-        "When I a fat and bean-fed horse beguile",
-        "Neighing in likeness of a flly foal：",
-        "And sometime lurk I in a gossip's bowl，",
-        "In very likeness of a roasted crab；",
-        "And, when she drinks, against her lips I bob，",
-        "And on her withered dewlap pour the ale.",
-        "The wisest aunt, telling the saddest tale，",
-        "Sometime for three-foot stool mistaketh me；",
-        "Then slip I from her bum, down topples she，",
-        "And‘tailor'cries, and falls into a cough；",
-        "And then the whole quire hold their hips and loff；",
-        "And waxen in their mirth, and neeze, and swear.",
-        "A merrier hour was never wasted there.",
-        "But, room, fairy！here comes Oberon.",
-        "FAIRY. And here my mistress.Would that he were gone！",
-        "[Enter OBERON from one side, with his Train；and TITANIA",
-        "from the other, with hers.]",
-        "OBERON. Ill met by moonlight, proud Titania.",
-        "TITANIA. What！jealous Oberon, Fairies, skip hence：",
-        "I have forsworn his bed and company.",
-        "OBERON. Tarry, rash wanton！am not I thy lord?",
-        "TITANIA. Then I must be thy lady；but I know",
-        "When thou hast stolen away from fairy land，",
-        "And in the shape of Corin sat all day，",
-        "Playing on pipes of corn, and versing love",
-        "To amorous Phillida. Why art thou here，",
-        "Come from the farthest steppe of India?",
-        "But that, forsooth, the bouncing Amazon，"
-      ]
-    },
-    {
-      "chapter_idx": 3,
-      "title_zh": "第10章",
-      "title_en": "ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
-      "pairs": [
-        {
-          "zh": "# 第10章",
-          "en": "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2."
-        },
-        {
-          "zh": "[1]忒修斯远征阿玛宗（Amazon），克之，娶其女王希波吕忒。",
-          "en": "[Enter QUINCE, SNUG, BOTTOM, FLUTE, SNOUT, and STARVELING.]"
-        },
-        {
-          "zh": "[2]黛安娜（Diana），月之女神；其实应当作阿耳忒弥斯（Artemis），黛安娜是罗马名字。",
-          "en": "BOTTOM. Are we all met?"
-        },
-        {
-          "zh": "[3]旧俗于5月1日早起以露盥身，采花唱歌。",
-          "en": "QUINCE. Pat, pat；and here's a marvellous convenient place for our rehearsal.This green plot shall be our stage, this hawthorn-brake our tiring-house；and we will do it in action as we will do it before the duke."
-        },
-        {
-          "zh": "[4]丘比特（Cupid），爱神，背生两翼，手持弓箭；他的金镞箭主爱，铅镞箭主爱情的冷淡。",
-          "en": "BOTTOM. Peter Quince，—"
-        },
-        {
-          "zh": "[5]古代迦太基（Carthage）女王是狄多（Dido），爱特洛伊（Troy）英雄埃涅阿斯（Aeneas），失恋自焚而死。",
-          "en": "QUINCE. What sayest thou, bully Bottom?"
-        },
-        {
-          "zh": "[6]厄剌克勒斯为赫拉克勒斯（Hercules）之讹，古希腊著名英雄。",
-          "en": "BOTTOM. There are things in this comedy of Pyramus and Thisby that will never please.First, Pyramus must draw a sword to kill himself, which the ladies cannot abide.How answer you that?"
-        },
-        {
-          "zh": "[7]野地上有时发现环形的茂草，传谓仙人夜间在此跳舞所成。",
-          "en": "SNOUT. By'r lakin, a parlous fear."
-        },
-        {
-          "zh": "[8]皆忒修斯情人，先后为其所弃。",
-          "en": "STARVELING. I believe we must leave the killing out, when all is done."
-        },
-        {
-          "zh": "[9]传说中仙人常于夜间将人家美丽小儿窃去，以愚蠢的妖童换置其处。",
-          "en": "BOTTOM. Not a whit：I have a device to make all well.Write me a prologue；and let the prologue seem to say, we will do no harm with our swords, and that Pyramus is not kill'd ；indeed；and for the more better assurance, tell them that I, Pyramus, am not Pyramus, but Bottom the weaver：this will put them out of fear."
-        },
-        {
-          "zh": "[10]此段及下一段中的寓意自来有各种猜测。据云美人鱼影射苏格兰女王玛丽；玛丽才貌无双，为伊丽莎白女王所嫉杀，举世悼之。玛丽尝婚法国王太子，故云“骑在海豚的背上”，因法国王太子的称号Dauphin与海豚（dolphin）发音相似。“星星跳出轨道”云者，指英廷党玛丽的大臣。莎士比亚因恐犯忌讳，故特以隐语出之。",
-          "en": "QUINCE. Well, we will have such a prologue, and it shall be written in eight and six."
-        },
-        {
-          "zh": "[11]当指伊丽莎白女王。女王终身不嫁，故云。",
-          "en": "BOTTOM. No, make it two more；let it be written in eight and eight."
-        },
-        {
-          "zh": "[12]阿波罗（Apollo）是太阳神，爱仙女达芙妮（Daphne），达芙妮避之而化为月桂树。",
-          "en": "SNOUT. Will not the ladies be afeard of the lion?"
-        },
-        {
-          "zh": "[13]八音节六音节相间的诗体。",
-          "en": "STARVELING. I fear it, I promise you."
-        },
-        {
-          "zh": "[14]指一句特定的名词。第一个演员念到“尾白”时，第二个演员便开始接话。",
-          "en": "BOTTOM. Masters, you ought to consider with yourselves：to bring in，—God shield us！—a lion among ladies, is a most dreadful thing；for there is not a more fearful wild-fowl than your lion living, and we ought to look to it."
-        },
-        {
-          "zh": "[15]宁尼（Ninny）是尼纳斯（Ninus）之讹，尼尼微城的建立者。Ninny照字面讲有“傻子”之意。",
-          "en": "SNOUT. Therefore, another prologue must tell he is not a lion."
-        },
-        {
-          "zh": "[16]杜鹃下卵于他鸟的巢中，故用以喻奸夫，但其后cuckold（由cuckoo化出）一词却用作奸妇本夫的代名词。杜鹃的鸣声即为cuckoo，不啻骂人为“乌龟”。但因闻者不能知其妻子是否贞洁，故虽恼而不敢做声。",
-          "en": "BOTTOM. Nay, you must name his name, and half his face must be seen through the lion's neck；and he himself must speak through, saying thus, or to the same defect，‘Ladies，'or，‘Fair ladies，'‘I would wish you'or，‘I would request you'or，‘I would entreat you, not to fear, not to tremble：my life for yours.If you think I come hither as a lion, it were pity of my life：no, I am no such thing：I am a man as other men are；’And there indeed let him name his name, and tell them plainly he is Snug the joiner."
-        },
-        {
-          "zh": "[17]俗云蛛丝能止血。",
-          "en": "QUINCE. Well, it shall be so.But there is two hard things, that is, to bring the moonlight into a chamber；for, you know, Pyramus and Thisby meet by moonlight."
-        },
-        {
-          "zh": "[18]希腊神话中，月神菲碧（Phoebe）是太阳神福玻斯（Phoebus）的妹妹。",
-          "en": "SNOUT. Doth the moon shine that night we play our play?"
-        },
-        {
-          "zh": "[19]在罗马神话中，金星被称为维纳斯。",
-          "en": "BOTTOM. A calendar, a calendar！Look in the almanack；find out moonshine, fnd out moonshine."
-        },
-        {
-          "zh": "[20]此句意义很曲折。大意谓沉忧唯睡眠可以补偿，但因沉忧过多，而睡眠不足，故睡眠负沉忧之债。",
-          "en": "QUINCE. Yes, it doth shine that night."
-        },
-        {
-          "zh": "[21]这里的海伦是海丽娜的爱称。",
-          "en": "BOTTOM. Why, then may you leave a casement of the great chamber-window, where we play, open；and the moon may shine in at the casement."
-        },
-        {
-          "zh": "[22]小亚细亚山脉名。",
-          "en": "QUINCE. Ay；or else one must come in with a bush of thorns and a lantern, and say he comes to disfgure, or to present, the person of Moonshine.Then, there is another thing：we must have a wall in the great chamber：for Pyramus and Thisby, says the story, did talk through the chink of a wall."
-        },
-        {
-          "zh": "[23]原文“You Ethiop！”因赫米娅肤色微黑，故云。第二幕中有“把乌鸦换白鸽”之语，亦此意；海丽娜肤色白皙，故云白鸽也。",
-          "en": "SNOUT. You can never bring in a wall.What say you, Bottom?"
-        },
-        {
-          "zh": "[24]牛蒡（burdock）所结的子，上有针刺，易攀附人衣。",
-          "en": "BOTTOM. Some man or other must present Wall；and let him have some plaster, or some loam, or some rough-cast about him, to signify wall；and let him hold his fngers thus, and through that cranny shall Pyramus and Thisby whisper."
-        },
-        {
-          "zh": "[25]卡德摩斯（Cadmus）是底比斯（Thebes）的创建者。克里特（Crete）为地中海岛名。",
-          "en": "QUINCE. If that may be, then all is well.Come, sit down, every mother's son, and rehearse your parts.Pyramus, you begin：when you have spoken your speech, enter into that brake；and so every one according to his cue."
-        },
-        {
-          "zh": "[26]色萨利（Thessaly），希腊地名。",
-          "en": "[Enter PUCK behind.]"
-        },
-        {
-          "zh": "[27]情人节（St.Valentine’s Day）在2月14日，众鸟于是日择偶。",
-          "en": "PUCK. What hempen home-spuns have we swaggering here，"
-        },
-        {
-          "zh": "[28]这里的海伦指希腊神话里的美人，特洛伊战争即是因她而起。",
-          "en": "so near the cradle of the fairy queen?"
-        },
-        {
-          "zh": "[29]身毒（Centaurs）一名乃借译，是希腊神话中一种半人半马的怪物，赫拉克勒斯曾战而胜之。",
-          "en": "What！a play toward；I'll be an auditor；"
-        },
-        {
-          "zh": "[30]色雷斯（Thrace）歌人指俄耳甫斯（Orpheus），其歌声能感动百兽草木，后被酗酒妇人肢裂而死。",
-          "en": "An actor too perhaps, if I see cause."
-        },
-        {
-          "zh": "[31]九缪斯神（Nine Muses），即司文学艺术的九女神。",
-          "en": "QUINCE. Speak, Pyramus.—Thisby, stand forth."
-        },
-        {
-          "zh": "[32]此段句读完全错误。",
-          "en": "BOTTOM. Thisby, the flowers of odious savours sweet，—"
-        },
-        {
-          "zh": "[33]里芒德（Limander）是利安德（Leander）之讹，传说中的情人，爱恋少女希罗（Hero），泳过赫勒思滂河（Hellespont）以赴约，卒遭灭顶。下行弗鲁特误以海伦（Helen）为希罗。",
-          "en": "QUINCE. Odious, odorous."
-        },
-        {
-          "zh": "[34]沙发勒斯（Shafalus）为刻法罗斯（Cephalus）之讹，为黎明女神欧若拉（Aurora）所恋，但彼卒忠于其妻普洛克里斯（Procris），此处误为普洛克勒斯（Procrus）。",
-          "en": "BOTTOM.—odours savours sweet："
-        },
-        {
-          "zh": "[35]头上出角是西方讥人作“乌龟”的俗话。",
-          "en": "So hath thy breath, my dearest Thisby dear."
-        },
-        {
-          "zh": "[36]贝加莫（Bergamo）为意大利米兰（Milan）东北地名，以产小丑著名。",
-          "en": "But hark, a voice！Stay thou but here awhile，"
-        },
-        {
-          "zh": "[37]赫卡忒（Hecate）为下界的女神，原文作“triple Hecate”，其像有时为三个身体三个头，有时为一个身体三个头，相背而立。",
-          "en": "And by and by I will to thee appear.[Exit.]"
-        },
-        {
-          "zh": "",
-          "en": "PUCK. A stranger Pyramus than e'er played here！[Exit.]"
-        },
-        {
-          "zh": "",
-          "en": "FLUTE. Must I speak now?"
-        },
-        {
-          "zh": "",
-          "en": "QUINCE. Ay, marry, must you；for you must understand, he goes but to see a noise that he heard, and is to come again."
-        },
-        {
-          "zh": "",
-          "en": "FLUTE. Most radiant Pyramus, most lily-white of hue，"
-        },
-        {
-          "zh": "",
-          "en": "Of colour like the red rose on triumphant brier，"
-        },
-        {
-          "zh": "",
-          "en": "Most brisky juvenal, and eke most lovely Jew，"
-        },
-        {
-          "zh": "",
-          "en": "As true as truest horse that would never tire，"
-        },
-        {
-          "zh": "",
-          "en": "I'll meet thee, Pyramus, at Ninny's tomb."
-        },
-        {
-          "zh": "",
-          "en": "QUINCE.‘Ninus'tomb，'man. Why, you must not speak that yet；that you answer to Pyramus：You speak all your part at once, cues, and all.Pyramus, enter：your cue is past；it is‘never tire.'"
-        },
-        {
-          "zh": "",
-          "en": "FLUTE. O！—As true as truest horse, that yet would never tire."
-        },
-        {
-          "zh": "",
-          "en": "[Re-enter PUCK, and BOTTOM with an ass's head.]"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. If I were, fair Thisby, I were only thine."
-        },
-        {
-          "zh": "",
-          "en": "QUINCE. O monstrous！O strange！We are haunted."
-        },
-        {
-          "zh": "",
-          "en": "Pray, masters！Fly, masters！—Help！"
-        },
-        {
-          "zh": "",
-          "en": "[Exeunt Clowns.]"
-        },
-        {
-          "zh": "",
-          "en": "PUCK. I'll follow you；I'll lead you about a round，"
-        },
-        {
-          "zh": "",
-          "en": "Through bog, through bush, through brake, through brier：Sometime a horse I'll be, sometime a hound，"
-        },
-        {
-          "zh": "",
-          "en": "A hog, a headless bear, sometime a fre；"
-        },
-        {
-          "zh": "",
-          "en": "And neigh, and bark, and grunt, and roar, and burn，"
-        },
-        {
-          "zh": "",
-          "en": "Like horse, hound, hog, bear, fre, at every turn.[Exit.]"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Why do they run away?This is a knavery of them to make me afeard."
-        },
-        {
-          "zh": "",
-          "en": "[Re-enter SNOUT.]"
-        },
-        {
-          "zh": "",
-          "en": "SNOUT. O Bottom, thou art changed！What do I see on thee?"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. What do you see?You see an ass-head of your own, do you?[Exit SNOUT.]"
-        },
-        {
-          "zh": "",
-          "en": "[Re-enter QUINCE.]"
-        },
-        {
-          "zh": "",
-          "en": "QUINCE. Bless thee, Bottom！bless thee！thou art translated."
-        },
-        {
-          "zh": "",
-          "en": "[Exit.]"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. I see their knavery：this is to make an ass of me；to fright me, if they could.But I will not stir from this place, do what they can：I will walk up and down here, and I will sing, that they shall hear I am not afraid."
-        },
-        {
-          "zh": "",
-          "en": "The ousel cock, so black of hue，"
-        },
-        {
-          "zh": "",
-          "en": "With orange-tawny bill，"
-        },
-        {
-          "zh": "",
-          "en": "The throstle with his note so true，"
-        },
-        {
-          "zh": "",
-          "en": "The wren with little quill."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA.[Awaking.]What angel wakes me from my fowery bed?"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. The finch, the sparrow, and the lark，"
-        },
-        {
-          "zh": "",
-          "en": "The plain-song cuckoo grey，"
-        },
-        {
-          "zh": "",
-          "en": "Whose note full many a man doth mark，"
-        },
-        {
-          "zh": "",
-          "en": "And dares not answer, nay；"
-        }
-      ],
-      "zh_paragraphs": [
-        "# 第10章",
-        "[1]忒修斯远征阿玛宗（Amazon），克之，娶其女王希波吕忒。",
-        "[2]黛安娜（Diana），月之女神；其实应当作阿耳忒弥斯（Artemis），黛安娜是罗马名字。",
-        "[3]旧俗于5月1日早起以露盥身，采花唱歌。",
-        "[4]丘比特（Cupid），爱神，背生两翼，手持弓箭；他的金镞箭主爱，铅镞箭主爱情的冷淡。",
-        "[5]古代迦太基（Carthage）女王是狄多（Dido），爱特洛伊（Troy）英雄埃涅阿斯（Aeneas），失恋自焚而死。",
-        "[6]厄剌克勒斯为赫拉克勒斯（Hercules）之讹，古希腊著名英雄。",
-        "[7]野地上有时发现环形的茂草，传谓仙人夜间在此跳舞所成。",
-        "[8]皆忒修斯情人，先后为其所弃。",
-        "[9]传说中仙人常于夜间将人家美丽小儿窃去，以愚蠢的妖童换置其处。",
-        "[10]此段及下一段中的寓意自来有各种猜测。据云美人鱼影射苏格兰女王玛丽；玛丽才貌无双，为伊丽莎白女王所嫉杀，举世悼之。玛丽尝婚法国王太子，故云“骑在海豚的背上”，因法国王太子的称号Dauphin与海豚（dolphin）发音相似。“星星跳出轨道”云者，指英廷党玛丽的大臣。莎士比亚因恐犯忌讳，故特以隐语出之。",
-        "[11]当指伊丽莎白女王。女王终身不嫁，故云。",
-        "[12]阿波罗（Apollo）是太阳神，爱仙女达芙妮（Daphne），达芙妮避之而化为月桂树。",
-        "[13]八音节六音节相间的诗体。",
-        "[14]指一句特定的名词。第一个演员念到“尾白”时，第二个演员便开始接话。",
-        "[15]宁尼（Ninny）是尼纳斯（Ninus）之讹，尼尼微城的建立者。Ninny照字面讲有“傻子”之意。",
-        "[16]杜鹃下卵于他鸟的巢中，故用以喻奸夫，但其后cuckold（由cuckoo化出）一词却用作奸妇本夫的代名词。杜鹃的鸣声即为cuckoo，不啻骂人为“乌龟”。但因闻者不能知其妻子是否贞洁，故虽恼而不敢做声。",
-        "[17]俗云蛛丝能止血。",
-        "[18]希腊神话中，月神菲碧（Phoebe）是太阳神福玻斯（Phoebus）的妹妹。",
-        "[19]在罗马神话中，金星被称为维纳斯。",
-        "[20]此句意义很曲折。大意谓沉忧唯睡眠可以补偿，但因沉忧过多，而睡眠不足，故睡眠负沉忧之债。",
-        "[21]这里的海伦是海丽娜的爱称。",
-        "[22]小亚细亚山脉名。",
-        "[23]原文“You Ethiop！”因赫米娅肤色微黑，故云。第二幕中有“把乌鸦换白鸽”之语，亦此意；海丽娜肤色白皙，故云白鸽也。",
-        "[24]牛蒡（burdock）所结的子，上有针刺，易攀附人衣。",
-        "[25]卡德摩斯（Cadmus）是底比斯（Thebes）的创建者。克里特（Crete）为地中海岛名。",
-        "[26]色萨利（Thessaly），希腊地名。",
-        "[27]情人节（St.Valentine’s Day）在2月14日，众鸟于是日择偶。",
-        "[28]这里的海伦指希腊神话里的美人，特洛伊战争即是因她而起。",
-        "[29]身毒（Centaurs）一名乃借译，是希腊神话中一种半人半马的怪物，赫拉克勒斯曾战而胜之。",
-        "[30]色雷斯（Thrace）歌人指俄耳甫斯（Orpheus），其歌声能感动百兽草木，后被酗酒妇人肢裂而死。",
-        "[31]九缪斯神（Nine Muses），即司文学艺术的九女神。",
-        "[32]此段句读完全错误。",
-        "[33]里芒德（Limander）是利安德（Leander）之讹，传说中的情人，爱恋少女希罗（Hero），泳过赫勒思滂河（Hellespont）以赴约，卒遭灭顶。下行弗鲁特误以海伦（Helen）为希罗。",
-        "[34]沙发勒斯（Shafalus）为刻法罗斯（Cephalus）之讹，为黎明女神欧若拉（Aurora）所恋，但彼卒忠于其妻普洛克里斯（Procris），此处误为普洛克勒斯（Procrus）。",
-        "[35]头上出角是西方讥人作“乌龟”的俗话。",
-        "[36]贝加莫（Bergamo）为意大利米兰（Milan）东北地名，以产小丑著名。",
-        "[37]赫卡忒（Hecate）为下界的女神，原文作“triple Hecate”，其像有时为三个身体三个头，有时为一个身体三个头，相背而立。"
-      ],
-      "en_paragraphs": [
-        "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
-        "[Enter QUINCE, SNUG, BOTTOM, FLUTE, SNOUT, and STARVELING.]",
-        "BOTTOM. Are we all met?",
-        "QUINCE. Pat, pat；and here's a marvellous convenient place for our rehearsal.This green plot shall be our stage, this hawthorn-brake our tiring-house；and we will do it in action as we will do it before the duke.",
-        "BOTTOM. Peter Quince，—",
-        "QUINCE. What sayest thou, bully Bottom?",
-        "BOTTOM. There are things in this comedy of Pyramus and Thisby that will never please.First, Pyramus must draw a sword to kill himself, which the ladies cannot abide.How answer you that?",
-        "SNOUT. By'r lakin, a parlous fear.",
-        "STARVELING. I believe we must leave the killing out, when all is done.",
-        "BOTTOM. Not a whit：I have a device to make all well.Write me a prologue；and let the prologue seem to say, we will do no harm with our swords, and that Pyramus is not kill'd ；indeed；and for the more better assurance, tell them that I, Pyramus, am not Pyramus, but Bottom the weaver：this will put them out of fear.",
-        "QUINCE. Well, we will have such a prologue, and it shall be written in eight and six.",
-        "BOTTOM. No, make it two more；let it be written in eight and eight.",
-        "SNOUT. Will not the ladies be afeard of the lion?",
-        "STARVELING. I fear it, I promise you.",
-        "BOTTOM. Masters, you ought to consider with yourselves：to bring in，—God shield us！—a lion among ladies, is a most dreadful thing；for there is not a more fearful wild-fowl than your lion living, and we ought to look to it.",
-        "SNOUT. Therefore, another prologue must tell he is not a lion.",
-        "BOTTOM. Nay, you must name his name, and half his face must be seen through the lion's neck；and he himself must speak through, saying thus, or to the same defect，‘Ladies，'or，‘Fair ladies，'‘I would wish you'or，‘I would request you'or，‘I would entreat you, not to fear, not to tremble：my life for yours.If you think I come hither as a lion, it were pity of my life：no, I am no such thing：I am a man as other men are；’And there indeed let him name his name, and tell them plainly he is Snug the joiner.",
-        "QUINCE. Well, it shall be so.But there is two hard things, that is, to bring the moonlight into a chamber；for, you know, Pyramus and Thisby meet by moonlight.",
-        "SNOUT. Doth the moon shine that night we play our play?",
-        "BOTTOM. A calendar, a calendar！Look in the almanack；find out moonshine, fnd out moonshine.",
-        "QUINCE. Yes, it doth shine that night.",
-        "BOTTOM. Why, then may you leave a casement of the great chamber-window, where we play, open；and the moon may shine in at the casement.",
-        "QUINCE. Ay；or else one must come in with a bush of thorns and a lantern, and say he comes to disfgure, or to present, the person of Moonshine.Then, there is another thing：we must have a wall in the great chamber：for Pyramus and Thisby, says the story, did talk through the chink of a wall.",
-        "SNOUT. You can never bring in a wall.What say you, Bottom?",
-        "BOTTOM. Some man or other must present Wall；and let him have some plaster, or some loam, or some rough-cast about him, to signify wall；and let him hold his fngers thus, and through that cranny shall Pyramus and Thisby whisper.",
-        "QUINCE. If that may be, then all is well.Come, sit down, every mother's son, and rehearse your parts.Pyramus, you begin：when you have spoken your speech, enter into that brake；and so every one according to his cue.",
-        "[Enter PUCK behind.]",
-        "PUCK. What hempen home-spuns have we swaggering here，",
-        "so near the cradle of the fairy queen?",
-        "What！a play toward；I'll be an auditor；",
-        "An actor too perhaps, if I see cause.",
-        "QUINCE. Speak, Pyramus.—Thisby, stand forth.",
-        "BOTTOM. Thisby, the flowers of odious savours sweet，—",
-        "QUINCE. Odious, odorous.",
-        "BOTTOM.—odours savours sweet：",
-        "So hath thy breath, my dearest Thisby dear.",
-        "But hark, a voice！Stay thou but here awhile，",
-        "And by and by I will to thee appear.[Exit.]",
-        "PUCK. A stranger Pyramus than e'er played here！[Exit.]",
-        "FLUTE. Must I speak now?",
-        "QUINCE. Ay, marry, must you；for you must understand, he goes but to see a noise that he heard, and is to come again.",
-        "FLUTE. Most radiant Pyramus, most lily-white of hue，",
-        "Of colour like the red rose on triumphant brier，",
-        "Most brisky juvenal, and eke most lovely Jew，",
-        "As true as truest horse that would never tire，",
-        "I'll meet thee, Pyramus, at Ninny's tomb.",
-        "QUINCE.‘Ninus'tomb，'man. Why, you must not speak that yet；that you answer to Pyramus：You speak all your part at once, cues, and all.Pyramus, enter：your cue is past；it is‘never tire.'",
-        "FLUTE. O！—As true as truest horse, that yet would never tire.",
-        "[Re-enter PUCK, and BOTTOM with an ass's head.]",
-        "BOTTOM. If I were, fair Thisby, I were only thine.",
-        "QUINCE. O monstrous！O strange！We are haunted.",
-        "Pray, masters！Fly, masters！—Help！",
-        "[Exeunt Clowns.]",
-        "PUCK. I'll follow you；I'll lead you about a round，",
-        "Through bog, through bush, through brake, through brier：Sometime a horse I'll be, sometime a hound，",
-        "A hog, a headless bear, sometime a fre；",
-        "And neigh, and bark, and grunt, and roar, and burn，",
-        "Like horse, hound, hog, bear, fre, at every turn.[Exit.]",
-        "BOTTOM. Why do they run away?This is a knavery of them to make me afeard.",
-        "[Re-enter SNOUT.]",
-        "SNOUT. O Bottom, thou art changed！What do I see on thee?",
-        "BOTTOM. What do you see?You see an ass-head of your own, do you?[Exit SNOUT.]",
-        "[Re-enter QUINCE.]",
-        "QUINCE. Bless thee, Bottom！bless thee！thou art translated.",
-        "[Exit.]",
-        "BOTTOM. I see their knavery：this is to make an ass of me；to fright me, if they could.But I will not stir from this place, do what they can：I will walk up and down here, and I will sing, that they shall hear I am not afraid.",
-        "The ousel cock, so black of hue，",
-        "With orange-tawny bill，",
-        "The throstle with his note so true，",
-        "The wren with little quill.",
-        "TITANIA.[Awaking.]What angel wakes me from my fowery bed?",
-        "BOTTOM. The finch, the sparrow, and the lark，",
-        "The plain-song cuckoo grey，",
-        "Whose note full many a man doth mark，",
-        "And dares not answer, nay；"
-      ]
-    },
-    {
-      "chapter_idx": 4,
-      "title_zh": "第 4 章",
-      "title_en": "ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
-      "pairs": [
-        {
-          "zh": "",
-          "en": "# ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,"
-        },
-        {
-          "zh": "",
-          "en": "[Enter TITANIA and BOTTOM, fairies attending；OBERON behind unseen.]"
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. Come, sit thee down upon this fowery bed，"
-        },
-        {
-          "zh": "",
-          "en": "While I thy amiable cheeks do coy，"
-        },
-        {
-          "zh": "",
-          "en": "And stick musk-roses in thy sleek smooth head，"
-        },
-        {
-          "zh": "",
-          "en": "And kiss thy fair large ears, my gentle joy."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Where's Pease-blossom?"
-        },
-        {
-          "zh": "",
-          "en": "PeAse-BLossoM. Ready."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Scratch my head, Pease-blossom.Where's Mounsieur Cobweb?"
-        },
-        {
-          "zh": "",
-          "en": "COBWEB. Ready."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Mounsieur Cobweb, good mounsieur, get you your weapons in your hand, and kill me a red-hipp'd humble-bee on the top of a thistle；and, good mounsieur, bring me the honey-bag.Do not fret yourself too much in the action, mounsieur；and, good mounsieur, have a care the honey-bag break not；I would be loath to have you overflown with a honey-bag, signior.Where's Mounsieur Mustard-seed?"
-        },
-        {
-          "zh": "",
-          "en": "MUstARD-seeD. Ready."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Give me your neaf, Mounsieur Mustard-seed.Pray you, leave your curtsy, good mounsieur."
-        },
-        {
-          "zh": "",
-          "en": "MUSTARDSEED. What's your will?"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Nothing, good mounsieur, but to help Cavalery Cobweb to scratch.I must to the barber's, mounsieur, for methinks I am marvellous hairy about the face；and I am such a tender ass, if my hair do but tickle me, I must scratch."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. What, wilt thou hear some music, my sweet love?"
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. I have a reasonable good ear in music.Let's have the tongs and the bones."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. Or say, sweet love, what thou desirest to eat."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. Truly, a peck of provender：I could munch your good dry oats.Methinks I have a great desire to a bottle of hay：good hay, sweet hay, hath no fellow."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. I have a venturous fairy that shall seek"
-        },
-        {
-          "zh": "",
-          "en": "The squirrel's hoard, and fetch thee new nuts."
-        },
-        {
-          "zh": "",
-          "en": "BOTTOM. I had rather have a handful or two of dried pease.But, I pray you, let none of your people stir me：I have an exposition of sleep come upon me."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. Sleep thou, and I will wind thee in my arms."
-        },
-        {
-          "zh": "",
-          "en": "Fairies, be gone, and be all ways away.[Exeunt Fairies.]"
-        },
-        {
-          "zh": "",
-          "en": "So doth the woodbine the sweet honeysuckle"
-        },
-        {
-          "zh": "",
-          "en": "Gently entwist；the female ivy so"
-        },
-        {
-          "zh": "",
-          "en": "Enrings the barky fngers of the elm."
-        },
-        {
-          "zh": "",
-          "en": "O！how I love thee；how I dote on thee！[They sleep.]"
-        },
-        {
-          "zh": "",
-          "en": "[Enter PUCK.]"
-        },
-        {
-          "zh": "",
-          "en": "OBERON.[Advancing.]Welcome, good Robin."
-        },
-        {
-          "zh": "",
-          "en": "Seest thou this sweet sight?"
-        },
-        {
-          "zh": "",
-          "en": "Her dotage now I do begin to pity："
-        },
-        {
-          "zh": "",
-          "en": "For, meeting her of late behind the wood，"
-        },
-        {
-          "zh": "",
-          "en": "Seeking sweet favours for this hateful fool，"
-        },
-        {
-          "zh": "",
-          "en": "I did upbraid her and fall out with her；"
-        },
-        {
-          "zh": "",
-          "en": "For she his hairy temples then had rounded"
-        },
-        {
-          "zh": "",
-          "en": "With coronet of fresh and fragrant fowers；"
-        },
-        {
-          "zh": "",
-          "en": "And that same dew, which sometime on the buds"
-        },
-        {
-          "zh": "",
-          "en": "Was wont to swell like round and orient pearls，"
-        },
-        {
-          "zh": "",
-          "en": "Stood now within the pretty fowerets'eyes"
-        },
-        {
-          "zh": "",
-          "en": "Like tears that did their own disgrace bewail."
-        },
-        {
-          "zh": "",
-          "en": "When I had at my pleasure taunted her，"
-        },
-        {
-          "zh": "",
-          "en": "And she in mild terms begg'd my patience，"
-        },
-        {
-          "zh": "",
-          "en": "I then did ask of her her changeling child；"
-        },
-        {
-          "zh": "",
-          "en": "Which straight she gave me, and her fairy sent"
-        },
-        {
-          "zh": "",
-          "en": "To bear him to my bower in fairy land."
-        },
-        {
-          "zh": "",
-          "en": "And now I have the boy, I will undo"
-        },
-        {
-          "zh": "",
-          "en": "This hateful imperfection of her eyes："
-        },
-        {
-          "zh": "",
-          "en": "And, gentle Puck, take this transformed scalp"
-        },
-        {
-          "zh": "",
-          "en": "From off the head of this Athenian swain，"
-        },
-        {
-          "zh": "",
-          "en": "That he, awaking when the other do，"
-        },
-        {
-          "zh": "",
-          "en": "May all to Athens back again repair，"
-        },
-        {
-          "zh": "",
-          "en": "And think no more of this night's accidents"
-        },
-        {
-          "zh": "",
-          "en": "But as the ferce vexation of a dream."
-        },
-        {
-          "zh": "",
-          "en": "But frst I will release the fairy queen."
-        },
-        {
-          "zh": "",
-          "en": "[Touching her eyes with an herb.]"
-        },
-        {
-          "zh": "",
-          "en": "Be as thou wast wont to be；"
-        },
-        {
-          "zh": "",
-          "en": "See as thou was wont to see："
-        },
-        {
-          "zh": "",
-          "en": "Dian's bud o'er Cupid's fower"
-        },
-        {
-          "zh": "",
-          "en": "Hath such force and blessed power."
-        },
-        {
-          "zh": "",
-          "en": "Now, my Titania；wake you, my sweet queen."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. My Oberon！What visions have I seen！"
-        },
-        {
-          "zh": "",
-          "en": "Methought I was enamour'd of an ass."
-        },
-        {
-          "zh": "",
-          "en": "OBERON. There lies your love."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. How came these things to pass?"
-        },
-        {
-          "zh": "",
-          "en": "O！how mine eyes do loathe his visage now."
-        },
-        {
-          "zh": "",
-          "en": "OBERON. Silence, awhile.Robin, take off this head."
-        },
-        {
-          "zh": "",
-          "en": "Titania, music call；and strike more dead"
-        },
-        {
-          "zh": "",
-          "en": "Than common sleep of all these fve the sense."
-        },
-        {
-          "zh": "",
-          "en": "TITANIA. Music, ho！music！such as charmeth sleep！[Music.]"
-        },
-        {
-          "zh": "",
-          "en": "PUCK. When thou wak'st, with thine own fool's eyes peep."
-        },
-        {
-          "zh": "",
-          "en": "OBERON. Sound, music！[Still, music.]Come, my Queen, take hands with me，"
-        },
-        {
-          "zh": "",
-          "en": "And rock the ground whereon these sleepers be."
-        },
-        {
-          "zh": "",
-          "en": "Now thou and I are new in amity，"
-        },
-        {
-          "zh": "",
-          "en": "And will to-morrow midnight solemnly"
-        }
-      ],
-      "zh_paragraphs": [],
       "en_paragraphs": [
         "# ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
         "[Enter TITANIA and BOTTOM, fairies attending；OBERON behind unseen.]",
@@ -1694,7 +1493,6 @@
         "Her dotage now I do begin to pity：",
         "For, meeting her of late behind the wood，",
         "Seeking sweet favours for this hateful fool，",
-        "I did upbraid her and fall out with her；",
         "For she his hairy temples then had rounded",
         "With coronet of fresh and fragrant fowers；",
         "And that same dew, which sometime on the buds",
@@ -1703,7 +1501,6 @@
         "Like tears that did their own disgrace bewail.",
         "When I had at my pleasure taunted her，",
         "And she in mild terms begg'd my patience，",
-        "I then did ask of her her changeling child；",
         "Which straight she gave me, and her fairy sent",
         "To bear him to my bower in fairy land.",
         "And now I have the boy, I will undo",
@@ -1716,334 +1513,292 @@
         "But as the ferce vexation of a dream.",
         "But frst I will release the fairy queen.",
         "[Touching her eyes with an herb.]",
-        "Be as thou wast wont to be；",
-        "See as thou was wont to see：",
-        "Dian's bud o'er Cupid's fower",
-        "Hath such force and blessed power.",
-        "Now, my Titania；wake you, my sweet queen.",
-        "TITANIA. My Oberon！What visions have I seen！",
-        "Methought I was enamour'd of an ass.",
-        "OBERON. There lies your love.",
-        "TITANIA. How came these things to pass?",
-        "O！how mine eyes do loathe his visage now.",
-        "OBERON. Silence, awhile.Robin, take off this head.",
-        "Titania, music call；and strike more dead",
-        "Than common sleep of all these fve the sense.",
-        "TITANIA. Music, ho！music！such as charmeth sleep！[Music.]",
-        "PUCK. When thou wak'st, with thine own fool's eyes peep.",
-        "OBERON. Sound, music！[Still, music.]Come, my Queen, take hands with me，",
-        "And rock the ground whereon these sleepers be.",
-        "Now thou and I are new in amity，",
-        "And will to-morrow midnight solemnly"
+        "Be as thou wast wont to be；"
       ]
     },
     {
-      "chapter_idx": 5,
-      "title_zh": "第 5 章",
+      "chapter_idx": 6,
+      "title_zh": "第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
       "title_en": "ACT 5.SCENE 1.Athens.An Apartment in the Palace of",
       "pairs": [
         {
-          "zh": "",
+          "zh": "# 第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
           "en": "# ACT 5.SCENE 1.Athens.An Apartment in the Palace of"
         },
         {
-          "zh": "",
+          "zh": "忒修斯、希波吕忒、菲劳斯特莱特及大臣侍从等上。",
           "en": "[Enter THESEUS, HIPPOLYTA, PHILOSTRATE, Lords，"
         },
         {
-          "zh": "",
+          "zh": "希波吕忒 忒修斯，这些恋人们所说的话真是奇怪得很。",
           "en": "and Attendants.]"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 奇怪得不像是真实的。我永不相信这种古怪的传说和神仙的游戏。情人们和疯子们都富于纷乱的思想和成形的幻觉，他们所理会到的永远不是冷静的理智所能充分了解的。疯子、情人和诗人，都是空想的产儿：疯子眼中所见的鬼，多过于广大的地狱所能容纳的；情人，同样是那么疯狂，能从埃及人的黑脸上看见海伦28的美貌；诗人的眼睛在神奇的狂放的一转中，便能从天上看到地下，从地下看到天上。想象会把不知名的事物用一种方式呈现出来，诗人的笔再使它们具有如实的形象，空虚的无物也会有了居处和名字。强烈的想象往往具有这种本领，只要一领略到一些快乐，就会相信那种快乐的背后有一个赐予的人；夜间一转到恐惧的念头，一株灌木一下子便会变成一头熊。",
           "en": "HIPPOLYTA.'Tis strange, my Theseus, that these lovers speak of."
         },
         {
-          "zh": "",
+          "zh": "希波吕忒 但他们所说的一夜间全部的经历，以及他们大家心理上都受到同样影响的事实，可以证明那不会是幻想。虽然那故事是怪异而惊人的，却并不令人不能置信。",
           "en": "THESEUS. More strange than true.I never may believe"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 这一班恋人们高高兴兴地来了。",
           "en": "These antique fables, nor these fairy toys."
         },
         {
-          "zh": "",
+          "zh": "拉山德、狄米特律斯、赫米娅、海丽娜上。",
           "en": "Lovers and madmen have such seething brains，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 恭喜，好朋友们！恭喜！愿你们心灵里永远享受着没有阴翳的爱情日子！",
           "en": "Such shaping fantasies, that apprehend"
         },
         {
-          "zh": "",
+          "zh": "拉山德 愿更大的幸福永远追随着殿下的起居！",
           "en": "More than cool reason ever comprehends."
         },
         {
-          "zh": "",
+          "zh": "忒修斯 来，我们应当用什么假面剧或是舞蹈来消磨在尾餐和就寝之间的三点钟悠长的岁月呢？我们一向掌管戏乐的人在哪里？有哪几种余兴准备着？有没有一出戏剧可以祛除难挨的时辰里按捺不住的焦灼呢？叫菲劳斯特莱特过来。",
           "en": "The lunatic, the lover, and the poet，"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 有，伟大的忒修斯。",
           "en": "Are of imagination all compact："
         },
         {
-          "zh": "",
+          "zh": "忒修斯 说，你有些什么可以缩短这黄昏的节目？有些什么假面剧？有些什么音乐？要是一点儿娱乐都没有，我们怎么把这迟迟的时间消度过去呢？",
           "en": "One sees more devils than vast hell can hold，"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 这是一张预备好的各种戏目的单子，请殿下自己拣选哪一项先来。（呈上单子）",
           "en": "That is, the madman；the lover, all as frantic，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 “身毒29之战，由一个雅典太监和竖琴而唱。”那个我们不要听；我已经告诉过我的爱人这一段表彰我的姻兄赫拉克勒斯武功的故事了。“醉酒者之狂暴，色雷斯歌人惨遭肢裂的始末。”30那是老调，当我上次征服底比斯凯旋回来的时候就已经表演过了。“九缪斯神31痛悼学术的沦亡。”那是一段犀利尖刻的讽刺，不适合于婚礼时的表演。“关于年轻的皮拉摩斯及其爱人提斯柏的冗长的短戏，非常悲哀的趣剧。”悲哀的趣剧！冗长的短戏！那简直是说灼热的冰，发烧的雪。这种矛盾怎么能调和起来呢？",
           "en": "Sees Helen's beauty in a brow of Egypt："
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 殿下，一出一共只有十来个字那么长的戏，当然是再短不过了；即使只有十个字，也会嫌太长，叫人看了厌倦；因为在全剧之中，没有一个字是用得恰当的，没有一个演员是支配得恰如其分的。那本戏的确很悲哀，殿下，因为皮拉摩斯在戏里要把自己杀死。那一场我看他们预演的时候，我得承认确曾使我的眼中充满眼泪，但那些泪都是在纵声大笑的时候忍俊不住而流着的，再没有人流过比那更开心的泪了。",
           "en": "The poet's eye, in a fne frenzy rolling，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 扮演这戏的是些什么人呢？",
           "en": "Doth glance from heaven to earth, from earth to heaven；"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 都是在这雅典城里做工过活的胼手胝足的汉子。他们从来不曾用过头脑，今番为了准备参加殿下的婚礼，才辛辛苦苦地把这本戏记诵起来。",
           "en": "And, as imagination bodies forth"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 好，就让我们听一下吧。",
           "en": "The forms of things unknown, the poet's pen"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 不，殿下，那是不配烦渎您的耳朵的。我已经听完过他们一次，简直一无足取；除非你嘉纳他们的一片诚心和苦苦背诵的辛勤。",
           "en": "Turns them to shapes, and gives to airy nothing"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 我要把那本戏听一次，因为淳朴和忠诚所呈献的礼物，总是可取的。去把他们带来。各位夫人女士们，大家请坐下。（菲劳斯特莱特下）",
           "en": "A local habitation and a name."
         },
         {
-          "zh": "",
+          "zh": "希波吕忒 我不欢喜看见微贱的人做他们力量所不及的事，忠诚因为努力的狂妄而变得毫无价值。",
           "en": "Such tricks hath strong imagination，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 啊，亲爱的，你不会看见他们糟到那地步。",
           "en": "That, if it would but apprehend some joy，"
         },
         {
-          "zh": "",
+          "zh": "希波吕忒 他说他们根本不会演戏。",
           "en": "It comprehends Some bringer of that joy；"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 那更显得我们的宽宏大度，虽然他们的劳力毫无价值，他们仍能得到我们的嘉纳。我们可以把他们的错误作为取笑的资料。我们不必较量他们那可怜的忠诚所不能达到的成就，而该重视他们的辛勤。凡是我所到的地方，那些有学问的人都预先准备好欢迎词迎接我；但是一看见了我，便发抖脸色变白，句子没有说完便中途顿住，话儿梗在喉中，吓得说不出来，结果是一句欢迎我的话都没有说。相信我，亲爱的，从这种无言中我却领受了他们一片欢迎的诚意；在诚惶诚恐的忠诚的畏怯上表示出来的意味，并不少于一条娓娓动听的辩舌。因此，爱人，照我所观察到的，无言的淳朴所表示的情感，才是最丰富的。",
           "en": "Or in the night, imagining some fear，"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特重上。",
           "en": "How easy is a bush suppos'd a bear！"
         },
         {
-          "zh": "",
+          "zh": "菲劳斯特莱特 请殿下示意，念开场诗的预备登场了。",
           "en": "HIPPOLYTA. But all the story of the night told over，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 让他上来吧。（喇叭奏花腔）",
           "en": "And all their minds transfgur'd so together，"
         },
         {
-          "zh": "",
+          "zh": "昆斯上，念开场诗。",
           "en": "More witnesseth than fancy's images，"
         },
         {
-          "zh": "",
+          "zh": "昆斯 要是咱们，得罪了请原谅。",
           "en": "And grows to something of great constancy，"
         },
         {
-          "zh": "",
+          "zh": "咱们本来是，一片的好意，",
           "en": "But, howsoever, strange and admirable."
         },
         {
-          "zh": "",
+          "zh": "想要显一显。薄薄的伎俩，",
           "en": "THESEUS. Here come the lovers, full of joy and mirth."
         },
         {
-          "zh": "",
+          "zh": "那才是咱们原来的本意。",
           "en": "[Enter LYSANDER, DEMETRIUS, HERMIA, and HELENA.]"
         },
         {
-          "zh": "",
+          "zh": "因此列位咱们到这儿来。",
           "en": "Joy, gentle friends！joy, and fresh days of love"
         },
         {
-          "zh": "",
+          "zh": "为的要让列位欢笑，",
           "en": "Accompany your hearts！"
         },
         {
-          "zh": "",
+          "zh": "否则就是不曾。到这儿来，",
           "en": "LYSANDER. More than to us"
         },
         {
-          "zh": "",
+          "zh": "如果咱们。惹动列位气恼，",
           "en": "Wait in your royal walks, your board, your bed！"
         },
         {
-          "zh": "",
+          "zh": "一个个演员，都将，要登场，",
           "en": "THESEUS. Come now；what masques, what dances shall we have，"
         },
         {
-          "zh": "",
+          "zh": "你们可以仔细听个端详。32",
           "en": "To wear away this long age of three hours"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 这家伙简直乱来。",
           "en": "Between our after-supper and bed-time?"
         },
         {
-          "zh": "",
+          "zh": "拉山德 他念他的开场诗就像骑一匹顽劣的小马一样，乱冲乱撞，该停的地方不停，不该停的地方偏偏停下。殿下，这是一个好教训：单是会讲话不能算数，要讲话总该讲得有个路数。",
           "en": "Where is our usual manager of mirth?"
         },
         {
-          "zh": "",
+          "zh": "希波吕忒 真的，他就像一个小孩子学吹笛，呜哩呜哩了一下，可是全不入调。",
           "en": "What revels are in hand?Is there no play，"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 他的话像是一段纠缠在一起的索链，并没有毛病，可是全弄乱了。跟着是谁登场呢？",
           "en": "To ease the anguish of a torturing hour?"
         },
         {
-          "zh": "",
+          "zh": "皮拉摩斯及提斯柏、墙、月亮、狮子上。",
           "en": "Call Philostrate."
         },
         {
-          "zh": "",
+          "zh": "昆斯 列位大人，也许你们会奇怪这一班人跑出来干吗，不必寻根究底，自然而然地你们总会明白过来。这个人是皮拉摩斯，要是你们想要知道的话；这位美丽的姑娘不用说便是提斯柏啦。这个人身上涂着石灰和黏土，是代表着墙头，那堵隔开这两个情人的坏墙头；他们这两个可怜的人只好在墙缝里低声谈话，这是要请大家明白的。这个人提着灯笼，牵着犬，拿着柴枝，是代表着月亮；因为你们要知道，这两个情人只在月光底下才肯在尼纳斯的坟头聚首谈情。这一头可怕的畜生名叫狮子，那晚上忠实的提斯柏先到约会的地方，给它吓跑了，或者不如说是被它惊走了，她在逃走的时候脱落了她的外套，那件外套因为给那恶狮子咬在它那张血嘴里，所以沾满了血斑。隔了不久，皮拉摩斯，那个高个儿的美少年，也来了，一见他那忠实的提斯柏的外套“死”在地上，便哧的一声拔出一把血淋淋的剑来，对准他那热辣辣的胸脯里豁啦啦地刺了进去。那时提斯柏却躲在桑树的树荫里，等到她发现了这回事，便把他身上的剑拔出来，结果了她自己的性命。至于其余的一切，可以让狮子、月亮、墙头和两个情人详详细细地告诉你们，当他们上场的时候。（昆斯及皮拉摩斯、提斯柏、狮子、月亮同下）",
           "en": "PHILOSTRATE. Here, mighty Theseus."
         },
         {
-          "zh": "",
+          "zh": "忒修斯 我不知道狮子要不要说话。",
           "en": "THESEUS. Say, what abridgment have you for this evening?"
         },
         {
-          "zh": "",
+          "zh": "狄米特律斯 殿下，这可不用怀疑，要是一班驴子都会讲人话，狮子当然也会说话啦。",
           "en": "What masque?What music?How shall we beguile"
         },
         {
-          "zh": "",
+          "zh": "墙 小子斯诺特是也，在这本戏文里扮作墙头；须知此墙不是他墙，乃是一堵有裂缝的墙，在那条裂缝里，皮拉摩斯和提斯柏两个情人常常偷偷地低声谈话。这一把石灰、这一撮黏土、这一块砖头，表明咱是一堵真正的墙头，并非滑头冒牌之流。这便是那个鬼缝儿，这两个胆小的情人在那儿谈着知心话儿的。",
           "en": "The lazy time, if not with some delight?"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 石灰和泥土筑成的东西，居然这样会说话，难得难得！",
           "en": "PHILOSTRATE. There is a brief how many sports are ripe；Make choice of which your highness will see frst.[Gives a paper]"
         },
         {
-          "zh": "",
+          "zh": "狄米特律斯 殿下，这是我所听到的中间最俏皮的一段。",
           "en": "THESEUS. The battle with the Centaurs, to be sung"
         },
         {
-          "zh": "",
+          "zh": "忒修斯 皮拉摩斯走近墙边来了。静听！",
           "en": "by an Athenian eunuch to the harp."
         },
         {
-          "zh": "",
+          "zh": "皮拉摩斯重上。",
           "en": "We'll none of that：that have I told my love，"
         },
         {
-          "zh": "",
+          "zh": "皮拉摩斯 板着脸孔的夜啊！漆黑的夜啊！",
           "en": "in glory of my kinsman Hercules."
         },
         {
-          "zh": "",
+          "zh": "夜啊，白天一去，你就来啦！",
           "en": "The riot of the tipsy Bacchanals，"
         },
         {
-          "zh": "",
+          "zh": "夜啊！夜啊！唉呀！唉呀！唉呀！",
           "en": "Tearing the Thracian singer in their rage."
         },
         {
-          "zh": "",
+          "zh": "咱担心咱的提斯柏要失约啦！",
           "en": "That is an old device；and it was play'd"
-        },
-        {
-          "zh": "",
-          "en": "When I from Thebes came last a conqueror."
-        },
-        {
-          "zh": "",
-          "en": "The thrice three Muses mourning for the death"
-        },
-        {
-          "zh": "",
-          "en": "of Learning, late deceas'd in beggary."
-        },
-        {
-          "zh": "",
-          "en": "That is some satire, keen and critical，"
-        },
-        {
-          "zh": "",
-          "en": "Not sorting with a nuptial ceremony."
-        },
-        {
-          "zh": "",
-          "en": "A tedious brief scene of young Pyramus"
-        },
-        {
-          "zh": "",
-          "en": "And his love Thisbe：very tragical mirth."
-        },
-        {
-          "zh": "",
-          "en": "Merry and tragical！Tedious and brief！"
-        },
-        {
-          "zh": "",
-          "en": "That is hot ice and wondrous strange snow."
-        },
-        {
-          "zh": "",
-          "en": "How shall we fnd the concord of this discord?"
-        },
-        {
-          "zh": "",
-          "en": "PHILOSTRATE. A play there is, my lord, some ten words long，"
-        },
-        {
-          "zh": "",
-          "en": "Which is as brief as I have known a play；"
-        },
-        {
-          "zh": "",
-          "en": "But by ten words, my lord, it is too long，"
-        },
-        {
-          "zh": "",
-          "en": "Which makes it tedious；for in all the play"
-        },
-        {
-          "zh": "",
-          "en": "There is not one word apt, one player ftted."
-        },
-        {
-          "zh": "",
-          "en": "And tragical, my noble lord, it is；"
-        },
-        {
-          "zh": "",
-          "en": "For Pyramus therein doth kill himself."
-        },
-        {
-          "zh": "",
-          "en": "Which when I saw rehears'd, I must confess，"
-        },
-        {
-          "zh": "",
-          "en": "Made mine eyes water；but more merry tears"
-        },
-        {
-          "zh": "",
-          "en": "The passion of loud laughter never shed."
         }
       ],
-      "zh_paragraphs": [],
+      "zh_paragraphs": [
+        "# 第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
+        "忒修斯、希波吕忒、菲劳斯特莱特及大臣侍从等上。",
+        "希波吕忒 忒修斯，这些恋人们所说的话真是奇怪得很。",
+        "忒修斯 奇怪得不像是真实的。我永不相信这种古怪的传说和神仙的游戏。情人们和疯子们都富于纷乱的思想和成形的幻觉，他们所理会到的永远不是冷静的理智所能充分了解的。疯子、情人和诗人，都是空想的产儿：疯子眼中所见的鬼，多过于广大的地狱所能容纳的；情人，同样是那么疯狂，能从埃及人的黑脸上看见海伦28的美貌；诗人的眼睛在神奇的狂放的一转中，便能从天上看到地下，从地下看到天上。想象会把不知名的事物用一种方式呈现出来，诗人的笔再使它们具有如实的形象，空虚的无物也会有了居处和名字。强烈的想象往往具有这种本领，只要一领略到一些快乐，就会相信那种快乐的背后有一个赐予的人；夜间一转到恐惧的念头，一株灌木一下子便会变成一头熊。",
+        "希波吕忒 但他们所说的一夜间全部的经历，以及他们大家心理上都受到同样影响的事实，可以证明那不会是幻想。虽然那故事是怪异而惊人的，却并不令人不能置信。",
+        "忒修斯 这一班恋人们高高兴兴地来了。",
+        "拉山德、狄米特律斯、赫米娅、海丽娜上。",
+        "忒修斯 恭喜，好朋友们！恭喜！愿你们心灵里永远享受着没有阴翳的爱情日子！",
+        "拉山德 愿更大的幸福永远追随着殿下的起居！",
+        "忒修斯 来，我们应当用什么假面剧或是舞蹈来消磨在尾餐和就寝之间的三点钟悠长的岁月呢？我们一向掌管戏乐的人在哪里？有哪几种余兴准备着？有没有一出戏剧可以祛除难挨的时辰里按捺不住的焦灼呢？叫菲劳斯特莱特过来。",
+        "菲劳斯特莱特 有，伟大的忒修斯。",
+        "忒修斯 说，你有些什么可以缩短这黄昏的节目？有些什么假面剧？有些什么音乐？要是一点儿娱乐都没有，我们怎么把这迟迟的时间消度过去呢？",
+        "菲劳斯特莱特 这是一张预备好的各种戏目的单子，请殿下自己拣选哪一项先来。（呈上单子）",
+        "忒修斯 “身毒29之战，由一个雅典太监和竖琴而唱。”那个我们不要听；我已经告诉过我的爱人这一段表彰我的姻兄赫拉克勒斯武功的故事了。“醉酒者之狂暴，色雷斯歌人惨遭肢裂的始末。”30那是老调，当我上次征服底比斯凯旋回来的时候就已经表演过了。“九缪斯神31痛悼学术的沦亡。”那是一段犀利尖刻的讽刺，不适合于婚礼时的表演。“关于年轻的皮拉摩斯及其爱人提斯柏的冗长的短戏，非常悲哀的趣剧。”悲哀的趣剧！冗长的短戏！那简直是说灼热的冰，发烧的雪。这种矛盾怎么能调和起来呢？",
+        "菲劳斯特莱特 殿下，一出一共只有十来个字那么长的戏，当然是再短不过了；即使只有十个字，也会嫌太长，叫人看了厌倦；因为在全剧之中，没有一个字是用得恰当的，没有一个演员是支配得恰如其分的。那本戏的确很悲哀，殿下，因为皮拉摩斯在戏里要把自己杀死。那一场我看他们预演的时候，我得承认确曾使我的眼中充满眼泪，但那些泪都是在纵声大笑的时候忍俊不住而流着的，再没有人流过比那更开心的泪了。",
+        "忒修斯 扮演这戏的是些什么人呢？",
+        "菲劳斯特莱特 都是在这雅典城里做工过活的胼手胝足的汉子。他们从来不曾用过头脑，今番为了准备参加殿下的婚礼，才辛辛苦苦地把这本戏记诵起来。",
+        "忒修斯 好，就让我们听一下吧。",
+        "菲劳斯特莱特 不，殿下，那是不配烦渎您的耳朵的。我已经听完过他们一次，简直一无足取；除非你嘉纳他们的一片诚心和苦苦背诵的辛勤。",
+        "忒修斯 我要把那本戏听一次，因为淳朴和忠诚所呈献的礼物，总是可取的。去把他们带来。各位夫人女士们，大家请坐下。（菲劳斯特莱特下）",
+        "希波吕忒 我不欢喜看见微贱的人做他们力量所不及的事，忠诚因为努力的狂妄而变得毫无价值。",
+        "忒修斯 啊，亲爱的，你不会看见他们糟到那地步。",
+        "希波吕忒 他说他们根本不会演戏。",
+        "忒修斯 那更显得我们的宽宏大度，虽然他们的劳力毫无价值，他们仍能得到我们的嘉纳。我们可以把他们的错误作为取笑的资料。我们不必较量他们那可怜的忠诚所不能达到的成就，而该重视他们的辛勤。凡是我所到的地方，那些有学问的人都预先准备好欢迎词迎接我；但是一看见了我，便发抖脸色变白，句子没有说完便中途顿住，话儿梗在喉中，吓得说不出来，结果是一句欢迎我的话都没有说。相信我，亲爱的，从这种无言中我却领受了他们一片欢迎的诚意；在诚惶诚恐的忠诚的畏怯上表示出来的意味，并不少于一条娓娓动听的辩舌。因此，爱人，照我所观察到的，无言的淳朴所表示的情感，才是最丰富的。",
+        "菲劳斯特莱特重上。",
+        "菲劳斯特莱特 请殿下示意，念开场诗的预备登场了。",
+        "忒修斯 让他上来吧。（喇叭奏花腔）",
+        "昆斯上，念开场诗。",
+        "昆斯 要是咱们，得罪了请原谅。",
+        "咱们本来是，一片的好意，",
+        "想要显一显。薄薄的伎俩，",
+        "那才是咱们原来的本意。",
+        "因此列位咱们到这儿来。",
+        "为的要让列位欢笑，",
+        "否则就是不曾。到这儿来，",
+        "如果咱们。惹动列位气恼，",
+        "一个个演员，都将，要登场，",
+        "你们可以仔细听个端详。32",
+        "忒修斯 这家伙简直乱来。",
+        "拉山德 他念他的开场诗就像骑一匹顽劣的小马一样，乱冲乱撞，该停的地方不停，不该停的地方偏偏停下。殿下，这是一个好教训：单是会讲话不能算数，要讲话总该讲得有个路数。",
+        "希波吕忒 真的，他就像一个小孩子学吹笛，呜哩呜哩了一下，可是全不入调。",
+        "忒修斯 他的话像是一段纠缠在一起的索链，并没有毛病，可是全弄乱了。跟着是谁登场呢？",
+        "皮拉摩斯及提斯柏、墙、月亮、狮子上。",
+        "昆斯 列位大人，也许你们会奇怪这一班人跑出来干吗，不必寻根究底，自然而然地你们总会明白过来。这个人是皮拉摩斯，要是你们想要知道的话；这位美丽的姑娘不用说便是提斯柏啦。这个人身上涂着石灰和黏土，是代表着墙头，那堵隔开这两个情人的坏墙头；他们这两个可怜的人只好在墙缝里低声谈话，这是要请大家明白的。这个人提着灯笼，牵着犬，拿着柴枝，是代表着月亮；因为你们要知道，这两个情人只在月光底下才肯在尼纳斯的坟头聚首谈情。这一头可怕的畜生名叫狮子，那晚上忠实的提斯柏先到约会的地方，给它吓跑了，或者不如说是被它惊走了，她在逃走的时候脱落了她的外套，那件外套因为给那恶狮子咬在它那张血嘴里，所以沾满了血斑。隔了不久，皮拉摩斯，那个高个儿的美少年，也来了，一见他那忠实的提斯柏的外套“死”在地上，便哧的一声拔出一把血淋淋的剑来，对准他那热辣辣的胸脯里豁啦啦地刺了进去。那时提斯柏却躲在桑树的树荫里，等到她发现了这回事，便把他身上的剑拔出来，结果了她自己的性命。至于其余的一切，可以让狮子、月亮、墙头和两个情人详详细细地告诉你们，当他们上场的时候。（昆斯及皮拉摩斯、提斯柏、狮子、月亮同下）",
+        "忒修斯 我不知道狮子要不要说话。",
+        "狄米特律斯 殿下，这可不用怀疑，要是一班驴子都会讲人话，狮子当然也会说话啦。",
+        "墙 小子斯诺特是也，在这本戏文里扮作墙头；须知此墙不是他墙，乃是一堵有裂缝的墙，在那条裂缝里，皮拉摩斯和提斯柏两个情人常常偷偷地低声谈话。这一把石灰、这一撮黏土、这一块砖头，表明咱是一堵真正的墙头，并非滑头冒牌之流。这便是那个鬼缝儿，这两个胆小的情人在那儿谈着知心话儿的。",
+        "忒修斯 石灰和泥土筑成的东西，居然这样会说话，难得难得！",
+        "狄米特律斯 殿下，这是我所听到的中间最俏皮的一段。",
+        "忒修斯 皮拉摩斯走近墙边来了。静听！",
+        "皮拉摩斯重上。",
+        "皮拉摩斯 板着脸孔的夜啊！漆黑的夜啊！",
+        "夜啊，白天一去，你就来啦！",
+        "夜啊！夜啊！唉呀！唉呀！唉呀！",
+        "咱担心咱的提斯柏要失约啦！"
+      ],
       "en_paragraphs": [
         "# ACT 5.SCENE 1.Athens.An Apartment in the Palace of",
         "[Enter THESEUS, HIPPOLYTA, PHILOSTRATE, Lords，",
@@ -2099,27 +1854,7 @@
         "in glory of my kinsman Hercules.",
         "The riot of the tipsy Bacchanals，",
         "Tearing the Thracian singer in their rage.",
-        "That is an old device；and it was play'd",
-        "When I from Thebes came last a conqueror.",
-        "The thrice three Muses mourning for the death",
-        "of Learning, late deceas'd in beggary.",
-        "That is some satire, keen and critical，",
-        "Not sorting with a nuptial ceremony.",
-        "A tedious brief scene of young Pyramus",
-        "And his love Thisbe：very tragical mirth.",
-        "Merry and tragical！Tedious and brief！",
-        "That is hot ice and wondrous strange snow.",
-        "How shall we fnd the concord of this discord?",
-        "PHILOSTRATE. A play there is, my lord, some ten words long，",
-        "Which is as brief as I have known a play；",
-        "But by ten words, my lord, it is too long，",
-        "Which makes it tedious；for in all the play",
-        "There is not one word apt, one player ftted.",
-        "And tragical, my noble lord, it is；",
-        "For Pyramus therein doth kill himself.",
-        "Which when I saw rehears'd, I must confess，",
-        "Made mine eyes water；but more merry tears",
-        "The passion of loud laughter never shed."
+        "That is an old device；and it was play'd"
       ]
     }
   ]

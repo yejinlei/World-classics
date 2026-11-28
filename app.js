@@ -599,7 +599,7 @@ function renderCurrentReaderContent() {
   
   if (g_readerMode === 'bilingual') {
     let rowsHtml = "";
-    pairs.forEach(p => {
+    pairs.forEach((p, pIdx) => {
       const zp = (p.zh || "").trim();
       const ep = (p.en || "").trim();
       
@@ -619,7 +619,8 @@ function renderCurrentReaderContent() {
         `;
       } else {
         rowsHtml += `
-          <div class="reader-pair-card grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl">
+          <div class="reader-pair-card grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl cursor-pointer select-text" onclick="this.classList.toggle('active-focus')" title="点击锁定高亮此双语对照段落">
+            <span class="para-num-badge">§ ${pIdx + 1}</span>
             <div class="reader-zh leading-relaxed text-justify">
               ${zp}
             </div>

@@ -4,606 +4,382 @@
   "title_en": "修辞学：英汉对照",
   "category": "社会文化经典",
   "author": "",
-  "total_chapters": 5,
+  "total_chapters": 2,
   "chapters": [
     {
       "chapter_idx": 1,
-      "title_zh": "修辞学：英汉对照",
-      "title_en": "part0303",
+      "title_zh": "第 1 讲: 缘起与序章",
+      "title_en": "Part 1: The Beginning",
       "pairs": [
         {
-          "zh": "修辞学：英汉对照",
-          "en": "For example, to prove that Dionysius is aiming at a tyranny, because he asks for a bodyguard…"
+          "zh": "紧接着前面所讲的内容，我们现在简要地谈一谈所谓的不属于修辞艺术本身的证明，因为这些理当属于诉讼演说的范畴。这些证明可分为五类：法律、证人、契约、刑讯、誓言。我们先说法律，讲一讲劝说或者劝阻、指控或者辩护时应该如何使用它们。很明显，如果一项成文法对我们的案件不利，那么我们就应该诉诸普通法和衡平法，以期更符合公正；我们应当做如下的据理力争：当法官发誓会根据自己的最佳判断来做判决，他的意思就是他不会拘泥于成文法；衡平法是永恒不变的，就像基于自然法则的普通法一样，而成文法则是经常变化的（正因如此，索福克勒斯［悲剧］中的安提戈涅才这样为自己埋葬波吕涅刻斯的行为辩护，认为这虽然违反了克瑞翁的法律，却没有违反不成文法：“须知这项天条不属于昨今，而归于永恒……我不会因为惧于任何人的骄矜而违反它”）；还有，正义是真实的、有益的，仅仅貌似正义的东西则不是［真实的、有益的］；成文法也不［总］是［真实的、有益的］，因为它并非［总是］履行法律的职能；法官就像鉴定银子的技师，其职责是区分假冒的和真正的正义；好人的本分就是使用和遵守不成文法而不是成文法。再者，我们还需要考查某项法律是否有悖于另一项已被认可的法律或者其自身；比如，一项法律要求所有的合同都应有约束力，而另一项法律则禁止制定违反法律的合同。如果某项法律的意思模棱两可，我们就应该仔细权衡，看以何种方式阐释它才能符合正义或利益的要求，进而诉诸此种阐释。如果促成该法律颁布的情况已过时，而该法律仍在使用，我们就应该努力澄清这一点，并据此反对该法律。但是，如果一项成文法对我们的案件有利，我们就应该这样说：法官“根据自己的最佳判断来做判决”的誓词不能成为他违反法律［进行判决］的借口，而只是在他因不明白该法律的意思［而做出错误判决］时使他免遭作伪誓的指控；没有人会选择绝对好的东西，而只会选择对自己有好处的东西；不使用法律无异于不颁布法律；在［以医术为代表的］其他技艺中，试图比医生更聪明没有任何好处，因为医生即使犯错，他所造成的伤害也没有漠视［医生］权威的恶习所造成的伤害多；［同样，］试图比法律更高明恰是那些最被认可的法律所禁止的。关于法律我们就说这些。",
+          "en": "One topic of demonstrative enthymemes is derived from opposites; for it is necessary to consider whether one opposite is predicable of the other, as a means of destroying an argument, if it is not, as a means of constructing one, if it is; for instance, self-control is good, for lack of self-control is harmful; or as in the Messeniacus38, \"If the war is responsible for the present evils, one must repair them with the aid of peace.\" And, \"For if it is unfair to be angry with those who have done wrong unintentionally, it is not fitting to feel beholden to one who is forced to do us good.\" Or, \"If men are in the habit of gaining credit for false statements, you must also admit the contrary, that men often disbelieve what is true.\""
         },
         {
-          "zh": "总序",
-          "en": "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him…"
+          "zh": "证人分两种，古代的和近代的；在后者中，有些要分担被审判的风险，其他的则置身审判之外。我所说的古代的［证人］是指诗人和其他知名人士，他们的判断是人所共知的；比如，雅典人在萨拉米斯事件中就把荷马引为证人，最近忒涅多斯岛的居民也把科林斯的佩里安德引为证人，来反驳西革昂人。克莱奥丰也曾经用过梭伦的挽歌来攻击克里提阿斯，以证明后者的家族长久以来因淫荡而臭名昭著，否则梭伦绝不会这样写道：“叫红头发的克里提阿斯听他父亲的话。”对于过往之事，我们必须诉诸这些［古代的］证人，但是对于未来之事则还需要求助于神谕的解释者；比如地米斯托克利对［神谕中的］木墙的解释是他们必须在海上作战。另外，谚语，如前所述，也是证据；比如，如果一个人建议另一个人不要与老年人交友，他可以诉诸这条谚语：“莫敬老者。”而如果他建议另一个人杀了父亲之后还要杀孩子，就可以说：“愚蠢啊，那些杀了父亲却饶了子女的人！”",
+          "en": "Another topic is derived from similar inflections, for in like manner the derivatives must either be predicable of the subject or not; for instance, that the just is not entirely good, for in that case good would be predicable of anything that happens justly; but to be justly put to death is not desirable."
         },
         {
-          "zh": "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
-          "en": "This also depends upon bodily excellences and good fortune; for unless a man is free from illness and is strong, he will never be free from suffering, nor will he live long and painlessly without good fortune."
+          "zh": "我所说的近代的证人是指对某一问题做过判断的知名人士，因为他们的判断对于正在论证类似案件的人来说是有用的。比如，欧部罗斯在法庭上攻击卡瑞斯时，引用了柏拉图攻击阿耳喀比俄斯的话，即：“在这座城市里，对自己的恶行大言不惭的人越来越多了。”还有一些人，如果他们被认为作了伪誓，就会有被审判的危险［，这类人也可以充当证人］。［不过］这类证人的作用只是确定某个行为是否曾经发生，是否属实；但是对于涉及该行为的性质的问题，比如，该行为是否正义，是否有益，这些人就不是合格的证人了；而来自远方的证人在这一点上则依然值得信赖［，因为他们与案件毫无瓜葛］。不过，古代的证人是所有证人中最可信的，因为他们不可能被贿赂。针对证据的确认［效果］，如果一个人没有证人，那么他可以说：法庭应该根据或然性来判决，这才是［法官的］誓词“根据自己的最佳判断来做判决”的意思；或然之事不可能被贿赂而说谎，也不可能被判伪证罪［，因此应该根据或然性而不是证人来判决］。但是如果一个人有证人而对方没有，那么他可以说或然之事不会招致任何责任［，所以不可信］，而且如果单凭论辩揆清已经足够，就不需要证据了。就事实本身或者道德品性而言，证据一部分与我们自身有关，一部分与我们的对手有关；因此可以显见，我们永远都不会缺少有用的证据。要知道即使我们缺乏证据来证明事实本身——既缺乏证实我方的证据，也缺乏攻击对方的证据——我们也总有可能找到一些证据来证明在品格上我们是高尚的，或者对方是可鄙的。至于与证人有关的所有其他问题，［例如，］他是朋友、敌人或者中立者，他的名声是好、坏或者普通，以及诸如此类的其他差异，我们都应该诉诸那些用于制造修辞式推理的部目。",
+          "en": "Another topic is derived from relative terms. For if to have done rightly or justly may be predicated of one, then to have suffered similarly may be predicated of the other; there is the same relation between having ordered and having carried out, as Diomedon the tax-gatherer said about the taxes, \"If selling is not disgraceful for you, neither is buying disgraceful for us.\"39 And if rightly or justly can be predicated of the sufferer, it can equally be predicated of the one who inflicts suffering; if of the latter, then also of the former. However, in this there is room for a fallacy. For if a man has suffered justly, he has suffered justly, but perhaps not at your hands. Wherefore one must consider separately whether the sufferer deserves to suffer, and whether he who inflicts suffering is the right person to do so, and then make use of the argument either way; for sometimes there is a difference in such a case, and nothing prevents [its being argued], as in the Alcmaeon of Theodectes: \"And did no one of mortals loathe thy mother?\" Alcmaeon replied: \"We must make a division before we examine the matter.\" And when Alphesiboea asked \"How?\", he rejoined, \"Their decision was that she should die, but that it was not for me to kill her.\" Another example may be found in the trial of Demosthenes and those who slew Nicanor. For since it was decided that they had justly slain him, it was thought that he had been justly put to death. Again, in the case of the man who was murdered at Thebes, when the defendants demanded that the judges should decide whether the murdered man deserved to die, since a man who deserved it could be put to death without injustice."
         },
         {
-          "zh": "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
-          "en": "It is evident, then, what things, likely to happen or already existing, the orator should aim at, when exhorting, and what when dissuading; for they are opposites."
+          "zh": "而契约则可以利用论证来夸大或贬低其重要性，证明它们值得或不值得信赖。如果契约对我们有利，我们就应该努力证明它们是可信的、权威的；但是如果契约对我们的对手有利，我们就应该证明它们不足信、不权威。如何让契约可信或不可信，可用的方法与证明证人可信或不可信的方法完全一样；因为契约的信度取决于其签署方或受托人的品德。在承认存在契约的情况下，如果它对我们有利，我们就应该强化它，坚称契约就是法律，是特设的、不完全的法律；不是契约使法律具有权威，而是法律赋予了合法的契约以效力。而且从一般意义上讲，法律本身就是一种契约，因此无论谁违反或者破坏契约，都是在破坏法律。再者，大多数普通的以及所有自愿的交易都是根据契约实施的；因此如果你破坏了契约的权威，你就破坏了人们之间的交往。适合这种情形［即契约对我们有利］的所有其他论点都是显而易见的。但是如果契约对我们不利，而对对方有利，那么首先那些可用于反驳不利于我们的法律的论点就是可用的；［我们还可以说：］如果我们认为自己有权拒绝遵守因制定者的错误而谬定的法律，但是却必须永远受契约约束，那也未免太奇怪了。［我们还］可以说，法官是掌管正义的人，因此他应该考虑的不是契约的内容，而是什么［判决］更加正义。再者，［我们还可以说］正义是不会因造假或强迫而更改的，因为它建立在自然法则之上，但这两种情况［即造假和强迫］都可能导致契约的签订。除此之外，我们还应该考查所涉契约是否与我们国家或外国的任何一项成文法、或者普通法、或者其他的之前或之后的契约相左。因为［在这种情况下］要么后者有效，前者无效；要么前者正确，后者虚假。我们可以按照任何一种看起来合适的方式来进行申述。我们还应该考虑利益的问题——即契约是否在某种程度上不利于法官的利益。其他同类论点还有不少，不过都很容易厘清。",
+          "en": "Another topic is derived from the more and less40. For instance, if not even the gods know everything, hardly can men; for this amounts to saying that if a predicate, which is more probably affirmable of one thing, does not belong to it, it is clear that it does not belong to another of which it is less probably affirmable. And to say that a man who beats his father also beats his neighbors, is an instance of the rule that, if the less exists, the more also exists. Either of these arguments41 may be used, according as it is necessary to prove either that a predicate is affirmable or that it is not. Further, if there is no question of greater or less; whence it was said, \"Thy father deserves to be pitied for having lost his children; is not Oeneus then equally to be pitied for having lost an illustrious offspring?\" Other instances are: if Theseus did no wrong, neither did Alexander [Paris]42; if the sons of Tyndareus43 did no wrong, neither did Alexander; and if Hector did no wrong in slaying Patroclus, neither did Alexander in slaying Achilles; if no other professional men are contemptible, then neither are philosophers; if generals are not despised because they are frequently defeated, neither are the sophists; or, if it behoves a private citizen to take care of your reputation, it is your duty to take care of that of Greece."
         },
         {
-          "zh": "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
-          "en": "... the fact of being temperate produces in the temperate man good opinions and desires in the matter of pleasant things, in the intemperate man the contrary."
+          "zh": "刑讯［也］是一种证据，因其带有一种强迫性而似乎值得相信。关于刑讯可讲的东西和可以使用的论点是不难找到的：如果它对我们有利，就坚称它是唯一一种真实的证据，以夸大它的重要性；但是，如果它不利于我们，却利于对方，我们就可以指出各类刑讯的普遍真相，以破坏它的价值；［这个真相即是：］那些处于强迫之下的人既有可能说出实情，亦有可能提供伪证；有些人宁可忍受各种酷刑也不吐露真相；同样，另一些人则随时准备诬告他人，以求尽早摆脱刑讯之苦。我们还应该能够引用为法官所熟悉的上述种种实例。我们还可以说，刑讯逼供的证据是不真实的；因为很多头脑迟钝、皮糙肉厚的人，还有那些意志坚定的人，在酷刑之下仍会坚贞不屈，而那些生性懦弱、谨小慎微的人，没看到酷刑之前可能还足够嘴硬［，看到之后就会屈服了］；因此，刑讯得来的证据可以说是完全不足信的。",
+          "en": "Another topic is derived from the consideration of time. Thus Iphicrates, in his speech against Harmodius, says: \"If, before accomplishing anything, I had demanded the statue from you in the event of my success, you would have granted it; will you then refuse it, now that I have succeeded? Do not therefore make a promise when you expect something, and break it when you have received it.\" Again, to persuade the Thebans to allow Philip to pass through their territory into Attica, they were told that \"if he had made this request before helping them against the Phocians, they would have promised; it would be absurd, therefore, if they refused to let him through now, because he had thrown away his opportunity and had trusted them.\""
         },
         {
-          "zh": "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
-          "en": "In a word, it will be necessary to take account of all the circumstances that make men's characters different; for instance, if a man fancies himself rich or poor, fortunate or unfortunate, it will make a difference."
+          "zh": "至于誓言，有四种情形：我们提供并接受誓言；我们既不提供也不接受誓言；我们只做其一，不做其二，即：要么我们只提供但是不接受誓言；要么我们只接受但是不提供誓言。除此之外，我们还可以考虑我们或对方是否已经立下某项誓言。如果你不向对方提供誓言，［你可以这样为自己辩解：］你这样做是因为人们总是立伪誓，而且立誓之后就会拒绝赔款，但如果一个人不立誓，法官就会判他有罪；［你还可以说你不向对方提供誓言是］因为让法官来裁决的风险比较小，因为你相信法官，不相信对方。如果是你自己拒绝立誓，那么你可以辩解说：人们立誓都是为了钱；如果你是一条恶棍，你早就立誓了，因为与其不立誓而枉担虚名，还不如立誓而自认恶棍；而且如果你立誓，你就可以打赢官司，不立誓就可能输掉；因此，你拒绝立誓是由于道德高尚，而不是由于害怕犯伪誓罪。色诺芬尼的名言［对此］很适切，即：“让一个不虔诚的人挑战一个虔诚的人，这是不公平的”，就如同一个强壮的人要和一个体弱的人决斗一样。如果你接受了誓言，你可以说［这是因为］你相信自己，但是不相信对方；你还可以颠倒色诺芬尼的名言，说唯一公平的方式就是让不虔诚的人提供誓言，让虔诚的人接受誓言；自己拒绝立誓，却要求法官在宣判前立誓，这是很荒谬的。但是如果是你提供的誓言，你就可以这样说：愿意让神明来判决是一种虔诚的行为；你的对手不需要寻找其他法官，因为你允许他［通过是否接受誓言］自己来作决定；如果他不愿意立誓，却要求法官立誓，那将是很可笑的。",
+          "en": "Another topic consists in turning upon the opponent what has been said against ourselves; and this is an excellent method. For instance, in the Teucer...44 and Iphicrates employed it against Aristophon, when he asked him whether he would have betrayed the fleet for a bribe; when Aristophon said no, \"Then,\" retorted Iphicrates, \"if you, Aristophon, would not have betrayed it, would I, Iphicrates, have done so?45\" But the opponent must be a man who seems the more likely to have committed a crime; otherwise, it would appear ridiculous, if anyone were to make use of such an argument in reference to such an opponent, for instance, as Aristides46; it should only be used to discredit the accuser. For in general the accuser aspires to be better than the defendant; accordingly, it must always be shown that this is not the case. And generally, it is ridiculous for a man to reproach others for what he does or would do himself, or to encourage others to do what he does not or would not do himself."
         },
         {
-          "zh": "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
-          "en": "This being so, it is evident that there is pleasure both for those who remember and for those who hope, since there is sensation."
+          "zh": "至此，既然我们已经介绍了如何分别应对每一种情形，那么两种情形放在一起该如何应对也就很清楚了；比如，如果我们想接受但是不想提供誓言，或者想提供但是不想接受誓言，或者既想接受又想提供誓言，或者既不想接受又不想提供誓言。这些情形以及［与其相应的］论点，必然是上述论点的组合。另外，如果我们曾经立过的誓言与现今的这个相矛盾，我们可以辩解说它［即曾经立的誓］并不是伪誓；因为虽然犯罪是故意的，而立伪誓的确是犯罪，但是出于过失或强迫的事情不能算故意。至此，我们应该得出这样的结论：伪誓体现在［做伪誓的］意图上，而不是所说的内容上。但是，如果对方立过这样的［与现今的誓言相矛盾的］誓言，我们就可以说一个不遵守自己的誓言的人败坏了一切，正因如此，法官才在使用法律之前立誓；而且（我们还可做此指控）：“他们要求你作为法官遵守你的誓言，可是他们自己却不遵守他们的誓言。”另外，我们还应该利用所有的铺陈法。关于不属于修辞艺术本身的各种证明，就说这些吧。",
+          "en": "Another topic is derived from definition. For instance, that the daimonion is nothing else than a god or the work of a god; but he who thinks it to be the work of a god necessarily thinks that gods exist. When Iphicrates desired to prove that the best man is the noblest, he declared that there was nothing noble attaching to Harmodius and Aristogiton, before they did something noble; and, \"I myself am more akin to them than you; at any rate, my deeds are more akin to theirs than yours.\" And as it is said in the Alexander47 that it would be generally admitted that men of disorderly passions are not satisfied with the enjoyment of one woman's person alone. Also, the reason why Socrates refused to visit Archelaus48, declaring that it was disgraceful not to be in a position to return a favor as well as an injury. In all these cases, it is by definition and the knowledge of what the thing is in itself that conclusions are drawn upon the subject in question."
         },
         {
-          "zh": "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
-          "en": "Whatever reason might assign to each and whatever reason does assign to each in individual cases, that is good for each; and that whose presence makes a man fit and also independent; and independence in general; and that which produces or preserves such things, or on which such things follow, or all that is likely to prevent or destroy their opposites."
+          "zh": "1 以前的修辞学“技艺”的编纂者（previous compilers of “Arts” of Rhetoric），编纂并出售公共演讲技巧手册的人。",
+          "en": "Another topic is derived from the different significations of a word, as explained in the Topics, where the correct use of these terms has been discussed."
         },
         {
-          "zh": "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。",
-          "en": "In a word, being wealthy consists rather in use than in possession; for the actualization and use of such things is wealth."
+          "zh": "2 在亚里士多德的时代，诉讼／法庭演讲是最重要的演讲形式，也是修辞学讨论的主要内容。因此，在本书中反复出现“案情”、“诉讼当事人”、“裁决人”、“法官”等与诉讼演讲有关的内容。",
+          "en": "Another, from division. For example, \"There are always three motives for wrongdoing; two are excluded from consideration as impossible; as for the third, not even the accusers assert it.\""
         },
         {
-          "zh": "",
-          "en": "Let loving, then, be defined as wishing for anyone the things which we believe to be good, for his sake but not for our own, and procuring them for him as far as lies in our power."
+          "zh": "3 法官（dicast），此处的法官指古希腊时代雅典等城邦的审判员。他们并非专业的法官，而是由城邦定期从公民中挑选、在审理案件时负责判理案件的人，大概综合了当今法官和陪审员的功能。",
+          "en": "Another, from induction. For instance, from the case of the woman of Peparethus, it is argued that in matters of parentage women always discern the truth; similarly, at Athens, when Mantias the orator was litigating with his son, the mother declared the truth; and again, at Thebes, when Ismenias and Stilbon were disputing about a child, Dodonis declared that Ismenias was its father, Thettaliscus being accordingly recognized as the son of Ismenias. There is another instance in the Law of Theodectes: \"If we do not entrust our own horses to those who have neglected the horses of others, or our ships to those who have upset the ships of others; then, if this is so in all cases, we must not entrust our own safety to those who have failed to preserve the safety of others.\" Similarly, in order to prove that men of talent are everywhere honored, Alcidamas said: \"The Parians honored Archilochus, in spite of his evil-speaking; the Chians Homer, although he had rendered no public services; the Mytilenaeans Sappho, although she was a woman; the Lacedaemonians, by no means a people fond of learning, elected Chilon one of their senators; the Italiotes honored Pythagoras, and the Lampsacenes buried Anaxagoras, although he was a foreigner, and still hold him in honor... The Athenians were happy as long as they lived under the laws of Solon, and the Lacedaemonians under those of Lycurgus; and at Thebes, as soon as those who had the conduct of affairs became philosophers, the city flourished.\""
         },
         {
-          "zh": "",
-          "en": "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him, since he was a poltroon."
+          "zh": "4 最高法院（Areopagus），指雅典的阿勒奥珀格斯山，因古雅典城邦的最高法院院址在阿勒奥珀格斯山，此山名便成为了最高法院的代名词。",
+          "en": "Another topic is that from a previous judgment in regard to the same or a similar or contrary matter, if possible when the judgment was unanimous or the same at all times; if not, when it was at least that of the majority, or of the wise, either all or most, or of the good; or of the judges themselves or of those whose judgment they accept, or of those whose judgment it is not possible to contradict, for instance, those in authority, or of those whose judgment it is unseemly to contradict, for instance, the gods, a father, or instructors; as Autocles said in his attack on Mixidemides, \"If the awful goddesses were content to stand their trial before the Areopagus, should not Mixidemides?\" Or Sappho, \"Death is an evil; the gods have so decided, for otherwise they would die.\" Or as Aristippus, when in his opinion Plato had expressed himself too presumptuously, said, \"Our friend at any rate never spoke like that,\" referring to Socrates. Hegesippus, after having first consulted the oracle at Olympia, asked the god at Delphi whether his opinion was the same as his father's, meaning that it would be disgraceful to contradict him. Helen was a virtuous woman, wrote Isocrates, because Theseus so judged; the same applies to Alexander [Paris], whom the goddesses chose before others. Evagoras was virtuous, as Isocrates says, for at any rate Conon in his misfortune, passing over everyone else, sought his assistance."
         },
         {
-          "zh": "",
-          "en": "通过对比，我们发现此处Kennedy（2007）的处理更圆通，他没有用poltroon一词，而用的是worthless（[he regarded him] as worthless, chosen because he alone would not be a rival）。据此，我们将上文翻译为："
+          "zh": "5 《部目篇》（Topics），亚里士多德的辩证法著作，探讨如何利用或然之事进行论证。",
+          "en": "Another topic is that from enumerating the parts, as in the Topics: What kind of movement is the soul? for it must be this or that. There is an instance of this in the Socrates of Theodectes49: \"What holy place has he profaned? Which of the gods recognized by the city has he neglected to honor?\""
         },
         {
-          "zh": "",
-          "en": "[We will discuss these matters in detail when we come to speak of the emotions.]"
+          "zh": "6 尽管亚里士多德反对将情感诉诸作为唯一的劝说手段，但他还是在第二卷第二章至第十一章做了详细讨论。",
+          "en": "Again, since in most human affairs the same thing is accompanied by some bad or good result, another topic consists in employing the consequence to exhort or dissuade, accuse or defend, praise or blame. For instance, education is attended by the evil of being envied, and by the good of being wise; therefore we should not be educated, for we should avoid being envied; nay rather, we should be educated, for we should be wise. This topic is identical with the \"Art\" of Callippus50, when you have also included the topic of the possible and the others which have been mentioned."
         },
         {
-          "zh": "",
-          "en": "1 参考Barnes, Jonathan. 1982. Aristotle. Oxford: Oxford University Press，pp. 1-3."
+          "zh": "7 《分析篇》（Analytics），亚里士多德的逻辑学著作，主要讨论三段论，包括《前分析篇》（Prior Analytics）和《后分析篇》（Post Analytics）。",
+          "en": "Another topic may be employed when it is necessary to exhort or dissuade in regard to two opposites, and one has to employ the method previously stated in the case of both. But there is this difference, that in the former case things of any kind whatever are opposed, in the latter opposites. For instance, a priestess refused to allow her son to speak in public; \"For if,\" said she, \"you say what is just, men will hate you; if you say what is unjust, the gods will.\" On the other hand, \"you should speak in public; for if you say what is just, the gods will love you, if you say what is unjust, men will.\" This is the same as the proverb, \"To buy the swamp with the salt\"51; and retorting a dilemma on its proposer takes place when, two things being opposite, good and evil follow on each, the good and evil being opposite like the things themselves."
         },
         {
-          "zh": "",
-          "en": "2 参考Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press, pp. x-xi."
+          "zh": "8 《方法篇》（Methodica），亚里士多德的著作，已佚失，据传其内容与逻辑学相关。",
+          "en": "Again, since men do not praise the same things in public and in secret, but in public chiefly praise what is just and beautiful, and in secret rather wish for what is expedient, another topic consists in endeavoring to infer its opposite from one or other of these statements. This topic is the most weighty of those that deal with paradox."
         },
         {
-          "zh": "",
-          "en": "5 Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press."
+          "zh": "9 参见第二卷第二十至第二十四章。",
+          "en": "Another topic is derived from analogy in things. For instance, Iphicrates, when they tried to force his son to perform public services because he was tall, although under the legal age, said: \"If you consider tall boys men, you must vote that short men are boys.\" Similarly, Theodectes in his \"law,\" says: \"Since you bestow the rights of citizenship upon mercenaries such as Strabax and Charidemus on account of their merits, will you not banish those of them who have wrought such irreparable misfortunes?\""
+        },
+        {
+          "zh": "10 比较部目（the topic of the more or less），又称“较多或较少部目”，该部目下的事例比较两者之间哪个更多、哪个更少。参见第二卷第二十三章“4.多和少部目”。",
+          "en": "Another topic consists in concluding the identity of antecedents from the identity of results. Thus Xenophanes said: \"There is as much impiety in asserting that the gods are born as in saying that they die; for either way the result is that at some time or other they did not exist.\" And, generally speaking, one may always regard as identical the results produced by one or other of any two things: \"You are about to decide, not about Isocrates alone, but about education generally, whether it is right to study philosophy.\" And, \"to give earth and water is slavery,\" and \"to be included in the common peace implies obeying orders.\" Of two alternatives, you should take that which is useful."
+        },
+        {
+          "zh": "11 阿喀琉斯（Achilles）和普特洛克勒斯（Patroclus）是荷马史诗《伊利亚特》中的人物。他们所属的希腊联军攻打特洛伊时，普特洛克勒斯被特洛伊的赫克托耳（Hector）杀死。阿喀琉斯要为同伴报仇，但是他的母亲警告他，如果他去报仇自己也会丧命。阿喀琉斯不顾警告，杀死了赫克托耳，终为同伴报仇，但是他自己也被特洛伊王子帕里斯（Paris）杀死。",
+          "en": "Another topic is derived from the fact that the same men do not always choose the same thing before and after, but the contrary. The following enthymeme is an example: \"If, when in exile, we fought to return to our country, [it would be monstrous] if, now that we have returned, we were to return to exile to avoid fighting!\" This amounts to saying that at one time they preferred to hold their ground at the price of fighting; at another, not to fight at the price of not remaining."
+        },
+        {
+          "zh": "12 合法性（legitimacy），指父母在合法婚姻的前提下生下孩子。",
+          "en": "Another topic consists in maintaining that the cause of something which is or has been is something which would generally, or possibly might, be the cause of it; for example, if one were to make a present of something to another, in order to cause him pain by depriving him of it. Whence it has been said: \"It is not from benevolence that the deity bestows great blessings upon many, but in order that they may suffer more striking calamities.\" And these verses from the Meleager of Antiphon: \"Not in order to slay the monster, but that they may be witnesses to Greece of the valor of Meleager.\" And the following remark from the Ajax of Theodectes, that Diomedes chose Odysseus before all others, not to do him honor, but that his companion might be his inferior; for this may have been the reason."
+        },
+        {
+          "zh": "13 拉栖第梦（Lacedaemon），斯巴达的古称。",
+          "en": "Another topic common to forensic and deliberative rhetoric consists in examining what is hortatory and dissuasive, and the reasons which make men act or not. Now, these are the reasons which, if they exist, determine us to act, if not, not; for instance, if a thing is possible, easy, or useful to ourselves or our friends, or injurious and prejudicial to our enemies, or if the penalty is less than the profit. From these grounds we exhort, and dissuade from their contraries. It is on the same grounds that we accuse and defend; for what dissuades serves for defence, what persuades, for accusation.52 This topic comprises the whole \"Art\" of Pamphilus and Callippus."
+        },
+        {
+          "zh": "14 赫洛狄科斯（Herodicus），古希腊时代的一位医生，主张运动疗法，备受柏拉图的嘲讽。",
+          "en": "Another topic is derived from things which are thought to happen but are incredible, because it would never have been thought so, if they had not happened or almost happened. And further, these things are even more likely to be true; for we only believe in that which is, or that which is probable: if then a thing is incredible and not probable, it will be true; for it is not because it is probable and credible that we think it true. Thus, Androcles of Pitthus, speaking against the law, being shouted at when he said \"the laws need a law to correct them,\" went on, \"and fishes need salt, although it is neither probable nor credible that they should, being brought up in brine; similarly, pressed olives need oil, although it is incredible that what produces oil should itself need oil.\""
+        },
+        {
+          "zh": "15 铁人五项竞赛（pentathlon），古希腊时代的运动项目，包括跳远、跑步、掷铁饼、掷标枪和摔跤。",
+          "en": "Another topic, appropriate to refutation, consists in examining contradictories, whether in dates, actions, or words, first, separately in the case of the adversary, for instance, \"he says that he loves you, and yet he conspired with the Thirty;\" next, separately in your own case, \"he says that I am litigious, but he cannot prove that I have ever brought an action against anyone\"; lastly, separately in the case of your adversary and yourself together: \"he has never yet lent anything, but I have ransomed many of you.\""
+        },
+        {
+          "zh": "16 拳击摔跤比赛（pancratium），古希腊的一种结合了拳击和摔跤的竞技运动。",
+          "en": "Another topic, when men or things have been attacked by slander, in reality or in appearance, consists in stating the reason for the false opinion; for there must be a reason for the supposition of guilt. For example, a woman embraced her son in a manner that suggested she had illicit relations with him, but when the reason was explained, the slander was quashed. Again, in the Ajax of Theodectes, Odysseus explains to Ajax why, although really more courageous than Ajax, he is not considered to be so."
+        },
+        {
+          "zh": "17 参见本卷第九章。",
+          "en": "Another topic is derived from the cause. If the cause exists, the effect exists; if the cause does not exist, the effect does not exist; for the effect exists with the cause, and without cause there is nothing. For example, Leodamas, when defending himself against the accusation of Thrasybulus that his name had been posted in the Acropolis but that he had erased it in the time of the Thirty, declared that it was impossible, for the Thirty would have had more confidence in him if his hatred against the people had been graven on the stone.53"
+        },
+        {
+          "zh": "18 普里阿摩斯（Priam），特洛伊的末代国王，特洛伊王子帕里斯的父亲，统治期间发生了特洛伊战争。",
+          "en": "Another topic consists in examining whether there was or is another better course than that which is advised, or is being, or has been, carried out. For it is evident that, if this has not been done, a person has not committed a certain action; because no one, purposely or knowingly, chooses what is bad. However, this argument may be false; for often it is not until later that it becomes clear what was the better course, which previously was uncertain."
+        },
+        {
+          "zh": "19 这句话引自荷马史诗《伊利亚特》（Iliad），是希腊智者内斯特（Nestor）所说。当时正值特洛伊战争，希腊这方的阿喀琉斯和阿伽门农（Agamemnon）在争吵，所以内斯特说：“［特洛伊国王］普里阿摩斯若是知道我们在争吵，一定会欢呼。”",
+          "en": "Another topic, when something contrary to what has already been done is on the point of being done, consists in examining them together. For instance, when the people of Elea asked Xenophanes if they ought to sacrifice and sing dirges to Leucothea54, or not, he advised them that, if they believed her to be a goddess they ought not to sing dirges, but if they believed her to be a mortal, they ought not to sacrifice to her."
+        },
+        {
+          "zh": "20 这句话引自荷马史诗《伊利亚特》，是赫拉（Hera）对雅典娜（Athena）讲的，请求雅典娜阻止希腊人撤退，以便把希腊的海伦（Helen）留在特洛伊，让他们去夸耀。",
+          "en": "Another topic consists in making use of errors committed, for purposes of accusation or defence. For instance, in the Medea55 of Carcinus, some accuse Medea of having killed her children,—at any rate, they had disappeared; for she had made the mistake of sending them out of the way. Medea herself pleads that she would have slain, not her children, but her husband Jason; for it would have been a mistake on her part not to have done this, if she had done the other. This topic and kind of enthymeme is the subject of the whole of the first \"Art\" of Theodorus56."
+        },
+        {
+          "zh": "21 这句话引自荷马史诗《伊利亚特》，是奥德修斯（Odysseus）所说。他劝告军队不要撤退，因为已经在特洛伊停留了很久，若无功而返乃是耻辱，所以应该继续坚持，争取胜利。",
+          "en": "Another topic is derived from the meaning of a name. For instance, Sophocles says, \"Certainly thou art iron, like thy name.57\" This topic is also commonly employed in praising the gods. Conon used to call Thrasybulus \"the man bold in counsel,\" and Herodicus said of Thrasymachus, \"Thou art ever bold in fight,\"58 and of Polus, \"Thou art ever Polus [colt] by name and colt by nature,\" and of Draco59 the legislator that his laws were not those of a man, but of a dragon, so severe were they. Hecuba in Euripides speaks thus of Aphro-dite: \"And rightly does the name of the goddess begin like the word aphro-syne [folly];\" and Chaeremon of Pentheus60, \"Pentheus named after his unhappy future.\""
+        },
+        {
+          "zh": "22 这句谚语是指从水井打水回来，到了门口时水罐摔坏了。以上三个例子都是用来说明花费了很多气力获得的东西是好的。",
+          "en": "Enthymemes that serve to refute are more popular than those that serve to demonstrate, because the former is a conclusion of opposites in a small compass, and things in juxtaposition are always clearer to the audience. But of all syllogisms, whether refutative or demonstrative, those are specially applauded, the result of which the hearers foresee as soon as they are begun, and not because they are superficial [for as they listen they congratulate themselves on anticipating the conclusion]; and also those which the hearers are only so little behind that they understand what they mean as soon as they are delivered."
+        },
+        {
+          "zh": "23 俄罗波斯城（Oropos），于公元前366年被忒拜（Thebai）人占领。卡利特剌托斯（Callistratus）建议该城暂归忒拜人所有，这个建议由卡布里阿斯（Chabrias）执行，后来，忒拜人拒绝返还俄罗波斯，靳俄达马斯（Leodamas）因而指控卡利特剌托斯和卡布里阿斯。",
+          "en": ""
+        },
+        {
+          "zh": "24 伯里克利（Pericles，约公元前495—前429），古雅典民主派政治家，出身贵族，公元前444年前后历任首席将军，成为雅典国家的实际统治者。",
+          "en": ""
+        },
+        {
+          "zh": "25 《政治学》（Politics），亚里士多德专门讨论政治问题和原理的著作。",
+          "en": ""
+        },
+        {
+          "zh": "26 第二种论证方法（second method of proof），在本卷第八章结尾处，作者提到两种论证方法，即推理论证和道德论证，此处的“第二种论证方法”指后者。",
+          "en": ""
+        },
+        {
+          "zh": "27 此处所引西摩尼得斯（Simonides）的话：“她是暴君的女儿，暴君的妻子，暴君的姐妹。尽管如此，她还是很谦逊。”这是西摩尼得斯为阿尔克迪克（Arkhedike）所写的墓志铭，阿尔克迪克的父亲、丈夫和兄弟都是独裁君主。",
+          "en": ""
+        },
+        {
+          "zh": "29 伊索克拉底（Isoc-rates，436-338BC），雅典雄辩家、教育教，其演说反映当时社会的重大问题，呼吁马其顿国王领导希腊各城邦反对波斯帝国，希腊丧失独立后绝食身亡。",
+          "en": ""
         }
       ],
       "zh_paragraphs": [
-        "修辞学：英汉对照",
-        "总序",
-        "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
-        "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
-        "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
-        "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
-        "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
-        "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
-        "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。"
+        "紧接着前面所讲的内容，我们现在简要地谈一谈所谓的不属于修辞艺术本身的证明，因为这些理当属于诉讼演说的范畴。这些证明可分为五类：法律、证人、契约、刑讯、誓言。我们先说法律，讲一讲劝说或者劝阻、指控或者辩护时应该如何使用它们。很明显，如果一项成文法对我们的案件不利，那么我们就应该诉诸普通法和衡平法，以期更符合公正；我们应当做如下的据理力争：当法官发誓会根据自己的最佳判断来做判决，他的意思就是他不会拘泥于成文法；衡平法是永恒不变的，就像基于自然法则的普通法一样，而成文法则是经常变化的（正因如此，索福克勒斯［悲剧］中的安提戈涅才这样为自己埋葬波吕涅刻斯的行为辩护，认为这虽然违反了克瑞翁的法律，却没有违反不成文法：“须知这项天条不属于昨今，而归于永恒……我不会因为惧于任何人的骄矜而违反它”）；还有，正义是真实的、有益的，仅仅貌似正义的东西则不是［真实的、有益的］；成文法也不［总］是［真实的、有益的］，因为它并非［总是］履行法律的职能；法官就像鉴定银子的技师，其职责是区分假冒的和真正的正义；好人的本分就是使用和遵守不成文法而不是成文法。再者，我们还需要考查某项法律是否有悖于另一项已被认可的法律或者其自身；比如，一项法律要求所有的合同都应有约束力，而另一项法律则禁止制定违反法律的合同。如果某项法律的意思模棱两可，我们就应该仔细权衡，看以何种方式阐释它才能符合正义或利益的要求，进而诉诸此种阐释。如果促成该法律颁布的情况已过时，而该法律仍在使用，我们就应该努力澄清这一点，并据此反对该法律。但是，如果一项成文法对我们的案件有利，我们就应该这样说：法官“根据自己的最佳判断来做判决”的誓词不能成为他违反法律［进行判决］的借口，而只是在他因不明白该法律的意思［而做出错误判决］时使他免遭作伪誓的指控；没有人会选择绝对好的东西，而只会选择对自己有好处的东西；不使用法律无异于不颁布法律；在［以医术为代表的］其他技艺中，试图比医生更聪明没有任何好处，因为医生即使犯错，他所造成的伤害也没有漠视［医生］权威的恶习所造成的伤害多；［同样，］试图比法律更高明恰是那些最被认可的法律所禁止的。关于法律我们就说这些。",
+        "证人分两种，古代的和近代的；在后者中，有些要分担被审判的风险，其他的则置身审判之外。我所说的古代的［证人］是指诗人和其他知名人士，他们的判断是人所共知的；比如，雅典人在萨拉米斯事件中就把荷马引为证人，最近忒涅多斯岛的居民也把科林斯的佩里安德引为证人，来反驳西革昂人。克莱奥丰也曾经用过梭伦的挽歌来攻击克里提阿斯，以证明后者的家族长久以来因淫荡而臭名昭著，否则梭伦绝不会这样写道：“叫红头发的克里提阿斯听他父亲的话。”对于过往之事，我们必须诉诸这些［古代的］证人，但是对于未来之事则还需要求助于神谕的解释者；比如地米斯托克利对［神谕中的］木墙的解释是他们必须在海上作战。另外，谚语，如前所述，也是证据；比如，如果一个人建议另一个人不要与老年人交友，他可以诉诸这条谚语：“莫敬老者。”而如果他建议另一个人杀了父亲之后还要杀孩子，就可以说：“愚蠢啊，那些杀了父亲却饶了子女的人！”",
+        "我所说的近代的证人是指对某一问题做过判断的知名人士，因为他们的判断对于正在论证类似案件的人来说是有用的。比如，欧部罗斯在法庭上攻击卡瑞斯时，引用了柏拉图攻击阿耳喀比俄斯的话，即：“在这座城市里，对自己的恶行大言不惭的人越来越多了。”还有一些人，如果他们被认为作了伪誓，就会有被审判的危险［，这类人也可以充当证人］。［不过］这类证人的作用只是确定某个行为是否曾经发生，是否属实；但是对于涉及该行为的性质的问题，比如，该行为是否正义，是否有益，这些人就不是合格的证人了；而来自远方的证人在这一点上则依然值得信赖［，因为他们与案件毫无瓜葛］。不过，古代的证人是所有证人中最可信的，因为他们不可能被贿赂。针对证据的确认［效果］，如果一个人没有证人，那么他可以说：法庭应该根据或然性来判决，这才是［法官的］誓词“根据自己的最佳判断来做判决”的意思；或然之事不可能被贿赂而说谎，也不可能被判伪证罪［，因此应该根据或然性而不是证人来判决］。但是如果一个人有证人而对方没有，那么他可以说或然之事不会招致任何责任［，所以不可信］，而且如果单凭论辩揆清已经足够，就不需要证据了。就事实本身或者道德品性而言，证据一部分与我们自身有关，一部分与我们的对手有关；因此可以显见，我们永远都不会缺少有用的证据。要知道即使我们缺乏证据来证明事实本身——既缺乏证实我方的证据，也缺乏攻击对方的证据——我们也总有可能找到一些证据来证明在品格上我们是高尚的，或者对方是可鄙的。至于与证人有关的所有其他问题，［例如，］他是朋友、敌人或者中立者，他的名声是好、坏或者普通，以及诸如此类的其他差异，我们都应该诉诸那些用于制造修辞式推理的部目。",
+        "而契约则可以利用论证来夸大或贬低其重要性，证明它们值得或不值得信赖。如果契约对我们有利，我们就应该努力证明它们是可信的、权威的；但是如果契约对我们的对手有利，我们就应该证明它们不足信、不权威。如何让契约可信或不可信，可用的方法与证明证人可信或不可信的方法完全一样；因为契约的信度取决于其签署方或受托人的品德。在承认存在契约的情况下，如果它对我们有利，我们就应该强化它，坚称契约就是法律，是特设的、不完全的法律；不是契约使法律具有权威，而是法律赋予了合法的契约以效力。而且从一般意义上讲，法律本身就是一种契约，因此无论谁违反或者破坏契约，都是在破坏法律。再者，大多数普通的以及所有自愿的交易都是根据契约实施的；因此如果你破坏了契约的权威，你就破坏了人们之间的交往。适合这种情形［即契约对我们有利］的所有其他论点都是显而易见的。但是如果契约对我们不利，而对对方有利，那么首先那些可用于反驳不利于我们的法律的论点就是可用的；［我们还可以说：］如果我们认为自己有权拒绝遵守因制定者的错误而谬定的法律，但是却必须永远受契约约束，那也未免太奇怪了。［我们还］可以说，法官是掌管正义的人，因此他应该考虑的不是契约的内容，而是什么［判决］更加正义。再者，［我们还可以说］正义是不会因造假或强迫而更改的，因为它建立在自然法则之上，但这两种情况［即造假和强迫］都可能导致契约的签订。除此之外，我们还应该考查所涉契约是否与我们国家或外国的任何一项成文法、或者普通法、或者其他的之前或之后的契约相左。因为［在这种情况下］要么后者有效，前者无效；要么前者正确，后者虚假。我们可以按照任何一种看起来合适的方式来进行申述。我们还应该考虑利益的问题——即契约是否在某种程度上不利于法官的利益。其他同类论点还有不少，不过都很容易厘清。",
+        "刑讯［也］是一种证据，因其带有一种强迫性而似乎值得相信。关于刑讯可讲的东西和可以使用的论点是不难找到的：如果它对我们有利，就坚称它是唯一一种真实的证据，以夸大它的重要性；但是，如果它不利于我们，却利于对方，我们就可以指出各类刑讯的普遍真相，以破坏它的价值；［这个真相即是：］那些处于强迫之下的人既有可能说出实情，亦有可能提供伪证；有些人宁可忍受各种酷刑也不吐露真相；同样，另一些人则随时准备诬告他人，以求尽早摆脱刑讯之苦。我们还应该能够引用为法官所熟悉的上述种种实例。我们还可以说，刑讯逼供的证据是不真实的；因为很多头脑迟钝、皮糙肉厚的人，还有那些意志坚定的人，在酷刑之下仍会坚贞不屈，而那些生性懦弱、谨小慎微的人，没看到酷刑之前可能还足够嘴硬［，看到之后就会屈服了］；因此，刑讯得来的证据可以说是完全不足信的。",
+        "至于誓言，有四种情形：我们提供并接受誓言；我们既不提供也不接受誓言；我们只做其一，不做其二，即：要么我们只提供但是不接受誓言；要么我们只接受但是不提供誓言。除此之外，我们还可以考虑我们或对方是否已经立下某项誓言。如果你不向对方提供誓言，［你可以这样为自己辩解：］你这样做是因为人们总是立伪誓，而且立誓之后就会拒绝赔款，但如果一个人不立誓，法官就会判他有罪；［你还可以说你不向对方提供誓言是］因为让法官来裁决的风险比较小，因为你相信法官，不相信对方。如果是你自己拒绝立誓，那么你可以辩解说：人们立誓都是为了钱；如果你是一条恶棍，你早就立誓了，因为与其不立誓而枉担虚名，还不如立誓而自认恶棍；而且如果你立誓，你就可以打赢官司，不立誓就可能输掉；因此，你拒绝立誓是由于道德高尚，而不是由于害怕犯伪誓罪。色诺芬尼的名言［对此］很适切，即：“让一个不虔诚的人挑战一个虔诚的人，这是不公平的”，就如同一个强壮的人要和一个体弱的人决斗一样。如果你接受了誓言，你可以说［这是因为］你相信自己，但是不相信对方；你还可以颠倒色诺芬尼的名言，说唯一公平的方式就是让不虔诚的人提供誓言，让虔诚的人接受誓言；自己拒绝立誓，却要求法官在宣判前立誓，这是很荒谬的。但是如果是你提供的誓言，你就可以这样说：愿意让神明来判决是一种虔诚的行为；你的对手不需要寻找其他法官，因为你允许他［通过是否接受誓言］自己来作决定；如果他不愿意立誓，却要求法官立誓，那将是很可笑的。",
+        "至此，既然我们已经介绍了如何分别应对每一种情形，那么两种情形放在一起该如何应对也就很清楚了；比如，如果我们想接受但是不想提供誓言，或者想提供但是不想接受誓言，或者既想接受又想提供誓言，或者既不想接受又不想提供誓言。这些情形以及［与其相应的］论点，必然是上述论点的组合。另外，如果我们曾经立过的誓言与现今的这个相矛盾，我们可以辩解说它［即曾经立的誓］并不是伪誓；因为虽然犯罪是故意的，而立伪誓的确是犯罪，但是出于过失或强迫的事情不能算故意。至此，我们应该得出这样的结论：伪誓体现在［做伪誓的］意图上，而不是所说的内容上。但是，如果对方立过这样的［与现今的誓言相矛盾的］誓言，我们就可以说一个不遵守自己的誓言的人败坏了一切，正因如此，法官才在使用法律之前立誓；而且（我们还可做此指控）：“他们要求你作为法官遵守你的誓言，可是他们自己却不遵守他们的誓言。”另外，我们还应该利用所有的铺陈法。关于不属于修辞艺术本身的各种证明，就说这些吧。",
+        "1 以前的修辞学“技艺”的编纂者（previous compilers of “Arts” of Rhetoric），编纂并出售公共演讲技巧手册的人。",
+        "2 在亚里士多德的时代，诉讼／法庭演讲是最重要的演讲形式，也是修辞学讨论的主要内容。因此，在本书中反复出现“案情”、“诉讼当事人”、“裁决人”、“法官”等与诉讼演讲有关的内容。",
+        "3 法官（dicast），此处的法官指古希腊时代雅典等城邦的审判员。他们并非专业的法官，而是由城邦定期从公民中挑选、在审理案件时负责判理案件的人，大概综合了当今法官和陪审员的功能。",
+        "4 最高法院（Areopagus），指雅典的阿勒奥珀格斯山，因古雅典城邦的最高法院院址在阿勒奥珀格斯山，此山名便成为了最高法院的代名词。",
+        "5 《部目篇》（Topics），亚里士多德的辩证法著作，探讨如何利用或然之事进行论证。",
+        "6 尽管亚里士多德反对将情感诉诸作为唯一的劝说手段，但他还是在第二卷第二章至第十一章做了详细讨论。",
+        "7 《分析篇》（Analytics），亚里士多德的逻辑学著作，主要讨论三段论，包括《前分析篇》（Prior Analytics）和《后分析篇》（Post Analytics）。",
+        "8 《方法篇》（Methodica），亚里士多德的著作，已佚失，据传其内容与逻辑学相关。",
+        "9 参见第二卷第二十至第二十四章。",
+        "10 比较部目（the topic of the more or less），又称“较多或较少部目”，该部目下的事例比较两者之间哪个更多、哪个更少。参见第二卷第二十三章“4.多和少部目”。",
+        "11 阿喀琉斯（Achilles）和普特洛克勒斯（Patroclus）是荷马史诗《伊利亚特》中的人物。他们所属的希腊联军攻打特洛伊时，普特洛克勒斯被特洛伊的赫克托耳（Hector）杀死。阿喀琉斯要为同伴报仇，但是他的母亲警告他，如果他去报仇自己也会丧命。阿喀琉斯不顾警告，杀死了赫克托耳，终为同伴报仇，但是他自己也被特洛伊王子帕里斯（Paris）杀死。",
+        "12 合法性（legitimacy），指父母在合法婚姻的前提下生下孩子。",
+        "13 拉栖第梦（Lacedaemon），斯巴达的古称。",
+        "14 赫洛狄科斯（Herodicus），古希腊时代的一位医生，主张运动疗法，备受柏拉图的嘲讽。",
+        "15 铁人五项竞赛（pentathlon），古希腊时代的运动项目，包括跳远、跑步、掷铁饼、掷标枪和摔跤。",
+        "16 拳击摔跤比赛（pancratium），古希腊的一种结合了拳击和摔跤的竞技运动。",
+        "17 参见本卷第九章。",
+        "18 普里阿摩斯（Priam），特洛伊的末代国王，特洛伊王子帕里斯的父亲，统治期间发生了特洛伊战争。",
+        "19 这句话引自荷马史诗《伊利亚特》（Iliad），是希腊智者内斯特（Nestor）所说。当时正值特洛伊战争，希腊这方的阿喀琉斯和阿伽门农（Agamemnon）在争吵，所以内斯特说：“［特洛伊国王］普里阿摩斯若是知道我们在争吵，一定会欢呼。”",
+        "20 这句话引自荷马史诗《伊利亚特》，是赫拉（Hera）对雅典娜（Athena）讲的，请求雅典娜阻止希腊人撤退，以便把希腊的海伦（Helen）留在特洛伊，让他们去夸耀。",
+        "21 这句话引自荷马史诗《伊利亚特》，是奥德修斯（Odysseus）所说。他劝告军队不要撤退，因为已经在特洛伊停留了很久，若无功而返乃是耻辱，所以应该继续坚持，争取胜利。",
+        "22 这句谚语是指从水井打水回来，到了门口时水罐摔坏了。以上三个例子都是用来说明花费了很多气力获得的东西是好的。",
+        "23 俄罗波斯城（Oropos），于公元前366年被忒拜（Thebai）人占领。卡利特剌托斯（Callistratus）建议该城暂归忒拜人所有，这个建议由卡布里阿斯（Chabrias）执行，后来，忒拜人拒绝返还俄罗波斯，靳俄达马斯（Leodamas）因而指控卡利特剌托斯和卡布里阿斯。",
+        "24 伯里克利（Pericles，约公元前495—前429），古雅典民主派政治家，出身贵族，公元前444年前后历任首席将军，成为雅典国家的实际统治者。",
+        "25 《政治学》（Politics），亚里士多德专门讨论政治问题和原理的著作。",
+        "26 第二种论证方法（second method of proof），在本卷第八章结尾处，作者提到两种论证方法，即推理论证和道德论证，此处的“第二种论证方法”指后者。",
+        "27 此处所引西摩尼得斯（Simonides）的话：“她是暴君的女儿，暴君的妻子，暴君的姐妹。尽管如此，她还是很谦逊。”这是西摩尼得斯为阿尔克迪克（Arkhedike）所写的墓志铭，阿尔克迪克的父亲、丈夫和兄弟都是独裁君主。",
+        "29 伊索克拉底（Isoc-rates，436-338BC），雅典雄辩家、教育教，其演说反映当时社会的重大问题，呼吁马其顿国王领导希腊各城邦反对波斯帝国，希腊丧失独立后绝食身亡。"
       ],
       "en_paragraphs": [
-        "For example, to prove that Dionysius is aiming at a tyranny, because he asks for a bodyguard…",
-        "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him…",
-        "This also depends upon bodily excellences and good fortune; for unless a man is free from illness and is strong, he will never be free from suffering, nor will he live long and painlessly without good fortune.",
-        "It is evident, then, what things, likely to happen or already existing, the orator should aim at, when exhorting, and what when dissuading; for they are opposites.",
-        "... the fact of being temperate produces in the temperate man good opinions and desires in the matter of pleasant things, in the intemperate man the contrary.",
-        "In a word, it will be necessary to take account of all the circumstances that make men's characters different; for instance, if a man fancies himself rich or poor, fortunate or unfortunate, it will make a difference.",
-        "This being so, it is evident that there is pleasure both for those who remember and for those who hope, since there is sensation.",
-        "Whatever reason might assign to each and whatever reason does assign to each in individual cases, that is good for each; and that whose presence makes a man fit and also independent; and independence in general; and that which produces or preserves such things, or on which such things follow, or all that is likely to prevent or destroy their opposites.",
-        "In a word, being wealthy consists rather in use than in possession; for the actualization and use of such things is wealth.",
-        "Let loving, then, be defined as wishing for anyone the things which we believe to be good, for his sake but not for our own, and procuring them for him as far as lies in our power.",
-        "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him, since he was a poltroon.",
-        "通过对比，我们发现此处Kennedy（2007）的处理更圆通，他没有用poltroon一词，而用的是worthless（[he regarded him] as worthless, chosen because he alone would not be a rival）。据此，我们将上文翻译为：",
-        "[We will discuss these matters in detail when we come to speak of the emotions.]",
-        "1 参考Barnes, Jonathan. 1982. Aristotle. Oxford: Oxford University Press，pp. 1-3.",
-        "2 参考Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press, pp. x-xi.",
-        "5 Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press."
+        "One topic of demonstrative enthymemes is derived from opposites; for it is necessary to consider whether one opposite is predicable of the other, as a means of destroying an argument, if it is not, as a means of constructing one, if it is; for instance, self-control is good, for lack of self-control is harmful; or as in the Messeniacus38, \"If the war is responsible for the present evils, one must repair them with the aid of peace.\" And, \"For if it is unfair to be angry with those who have done wrong unintentionally, it is not fitting to feel beholden to one who is forced to do us good.\" Or, \"If men are in the habit of gaining credit for false statements, you must also admit the contrary, that men often disbelieve what is true.\"",
+        "Another topic is derived from similar inflections, for in like manner the derivatives must either be predicable of the subject or not; for instance, that the just is not entirely good, for in that case good would be predicable of anything that happens justly; but to be justly put to death is not desirable.",
+        "Another topic is derived from relative terms. For if to have done rightly or justly may be predicated of one, then to have suffered similarly may be predicated of the other; there is the same relation between having ordered and having carried out, as Diomedon the tax-gatherer said about the taxes, \"If selling is not disgraceful for you, neither is buying disgraceful for us.\"39 And if rightly or justly can be predicated of the sufferer, it can equally be predicated of the one who inflicts suffering; if of the latter, then also of the former. However, in this there is room for a fallacy. For if a man has suffered justly, he has suffered justly, but perhaps not at your hands. Wherefore one must consider separately whether the sufferer deserves to suffer, and whether he who inflicts suffering is the right person to do so, and then make use of the argument either way; for sometimes there is a difference in such a case, and nothing prevents [its being argued], as in the Alcmaeon of Theodectes: \"And did no one of mortals loathe thy mother?\" Alcmaeon replied: \"We must make a division before we examine the matter.\" And when Alphesiboea asked \"How?\", he rejoined, \"Their decision was that she should die, but that it was not for me to kill her.\" Another example may be found in the trial of Demosthenes and those who slew Nicanor. For since it was decided that they had justly slain him, it was thought that he had been justly put to death. Again, in the case of the man who was murdered at Thebes, when the defendants demanded that the judges should decide whether the murdered man deserved to die, since a man who deserved it could be put to death without injustice.",
+        "Another topic is derived from the more and less40. For instance, if not even the gods know everything, hardly can men; for this amounts to saying that if a predicate, which is more probably affirmable of one thing, does not belong to it, it is clear that it does not belong to another of which it is less probably affirmable. And to say that a man who beats his father also beats his neighbors, is an instance of the rule that, if the less exists, the more also exists. Either of these arguments41 may be used, according as it is necessary to prove either that a predicate is affirmable or that it is not. Further, if there is no question of greater or less; whence it was said, \"Thy father deserves to be pitied for having lost his children; is not Oeneus then equally to be pitied for having lost an illustrious offspring?\" Other instances are: if Theseus did no wrong, neither did Alexander [Paris]42; if the sons of Tyndareus43 did no wrong, neither did Alexander; and if Hector did no wrong in slaying Patroclus, neither did Alexander in slaying Achilles; if no other professional men are contemptible, then neither are philosophers; if generals are not despised because they are frequently defeated, neither are the sophists; or, if it behoves a private citizen to take care of your reputation, it is your duty to take care of that of Greece.",
+        "Another topic is derived from the consideration of time. Thus Iphicrates, in his speech against Harmodius, says: \"If, before accomplishing anything, I had demanded the statue from you in the event of my success, you would have granted it; will you then refuse it, now that I have succeeded? Do not therefore make a promise when you expect something, and break it when you have received it.\" Again, to persuade the Thebans to allow Philip to pass through their territory into Attica, they were told that \"if he had made this request before helping them against the Phocians, they would have promised; it would be absurd, therefore, if they refused to let him through now, because he had thrown away his opportunity and had trusted them.\"",
+        "Another topic consists in turning upon the opponent what has been said against ourselves; and this is an excellent method. For instance, in the Teucer...44 and Iphicrates employed it against Aristophon, when he asked him whether he would have betrayed the fleet for a bribe; when Aristophon said no, \"Then,\" retorted Iphicrates, \"if you, Aristophon, would not have betrayed it, would I, Iphicrates, have done so?45\" But the opponent must be a man who seems the more likely to have committed a crime; otherwise, it would appear ridiculous, if anyone were to make use of such an argument in reference to such an opponent, for instance, as Aristides46; it should only be used to discredit the accuser. For in general the accuser aspires to be better than the defendant; accordingly, it must always be shown that this is not the case. And generally, it is ridiculous for a man to reproach others for what he does or would do himself, or to encourage others to do what he does not or would not do himself.",
+        "Another topic is derived from definition. For instance, that the daimonion is nothing else than a god or the work of a god; but he who thinks it to be the work of a god necessarily thinks that gods exist. When Iphicrates desired to prove that the best man is the noblest, he declared that there was nothing noble attaching to Harmodius and Aristogiton, before they did something noble; and, \"I myself am more akin to them than you; at any rate, my deeds are more akin to theirs than yours.\" And as it is said in the Alexander47 that it would be generally admitted that men of disorderly passions are not satisfied with the enjoyment of one woman's person alone. Also, the reason why Socrates refused to visit Archelaus48, declaring that it was disgraceful not to be in a position to return a favor as well as an injury. In all these cases, it is by definition and the knowledge of what the thing is in itself that conclusions are drawn upon the subject in question.",
+        "Another topic is derived from the different significations of a word, as explained in the Topics, where the correct use of these terms has been discussed.",
+        "Another, from division. For example, \"There are always three motives for wrongdoing; two are excluded from consideration as impossible; as for the third, not even the accusers assert it.\"",
+        "Another, from induction. For instance, from the case of the woman of Peparethus, it is argued that in matters of parentage women always discern the truth; similarly, at Athens, when Mantias the orator was litigating with his son, the mother declared the truth; and again, at Thebes, when Ismenias and Stilbon were disputing about a child, Dodonis declared that Ismenias was its father, Thettaliscus being accordingly recognized as the son of Ismenias. There is another instance in the Law of Theodectes: \"If we do not entrust our own horses to those who have neglected the horses of others, or our ships to those who have upset the ships of others; then, if this is so in all cases, we must not entrust our own safety to those who have failed to preserve the safety of others.\" Similarly, in order to prove that men of talent are everywhere honored, Alcidamas said: \"The Parians honored Archilochus, in spite of his evil-speaking; the Chians Homer, although he had rendered no public services; the Mytilenaeans Sappho, although she was a woman; the Lacedaemonians, by no means a people fond of learning, elected Chilon one of their senators; the Italiotes honored Pythagoras, and the Lampsacenes buried Anaxagoras, although he was a foreigner, and still hold him in honor... The Athenians were happy as long as they lived under the laws of Solon, and the Lacedaemonians under those of Lycurgus; and at Thebes, as soon as those who had the conduct of affairs became philosophers, the city flourished.\"",
+        "Another topic is that from a previous judgment in regard to the same or a similar or contrary matter, if possible when the judgment was unanimous or the same at all times; if not, when it was at least that of the majority, or of the wise, either all or most, or of the good; or of the judges themselves or of those whose judgment they accept, or of those whose judgment it is not possible to contradict, for instance, those in authority, or of those whose judgment it is unseemly to contradict, for instance, the gods, a father, or instructors; as Autocles said in his attack on Mixidemides, \"If the awful goddesses were content to stand their trial before the Areopagus, should not Mixidemides?\" Or Sappho, \"Death is an evil; the gods have so decided, for otherwise they would die.\" Or as Aristippus, when in his opinion Plato had expressed himself too presumptuously, said, \"Our friend at any rate never spoke like that,\" referring to Socrates. Hegesippus, after having first consulted the oracle at Olympia, asked the god at Delphi whether his opinion was the same as his father's, meaning that it would be disgraceful to contradict him. Helen was a virtuous woman, wrote Isocrates, because Theseus so judged; the same applies to Alexander [Paris], whom the goddesses chose before others. Evagoras was virtuous, as Isocrates says, for at any rate Conon in his misfortune, passing over everyone else, sought his assistance.",
+        "Another topic is that from enumerating the parts, as in the Topics: What kind of movement is the soul? for it must be this or that. There is an instance of this in the Socrates of Theodectes49: \"What holy place has he profaned? Which of the gods recognized by the city has he neglected to honor?\"",
+        "Again, since in most human affairs the same thing is accompanied by some bad or good result, another topic consists in employing the consequence to exhort or dissuade, accuse or defend, praise or blame. For instance, education is attended by the evil of being envied, and by the good of being wise; therefore we should not be educated, for we should avoid being envied; nay rather, we should be educated, for we should be wise. This topic is identical with the \"Art\" of Callippus50, when you have also included the topic of the possible and the others which have been mentioned.",
+        "Another topic may be employed when it is necessary to exhort or dissuade in regard to two opposites, and one has to employ the method previously stated in the case of both. But there is this difference, that in the former case things of any kind whatever are opposed, in the latter opposites. For instance, a priestess refused to allow her son to speak in public; \"For if,\" said she, \"you say what is just, men will hate you; if you say what is unjust, the gods will.\" On the other hand, \"you should speak in public; for if you say what is just, the gods will love you, if you say what is unjust, men will.\" This is the same as the proverb, \"To buy the swamp with the salt\"51; and retorting a dilemma on its proposer takes place when, two things being opposite, good and evil follow on each, the good and evil being opposite like the things themselves.",
+        "Again, since men do not praise the same things in public and in secret, but in public chiefly praise what is just and beautiful, and in secret rather wish for what is expedient, another topic consists in endeavoring to infer its opposite from one or other of these statements. This topic is the most weighty of those that deal with paradox.",
+        "Another topic is derived from analogy in things. For instance, Iphicrates, when they tried to force his son to perform public services because he was tall, although under the legal age, said: \"If you consider tall boys men, you must vote that short men are boys.\" Similarly, Theodectes in his \"law,\" says: \"Since you bestow the rights of citizenship upon mercenaries such as Strabax and Charidemus on account of their merits, will you not banish those of them who have wrought such irreparable misfortunes?\"",
+        "Another topic consists in concluding the identity of antecedents from the identity of results. Thus Xenophanes said: \"There is as much impiety in asserting that the gods are born as in saying that they die; for either way the result is that at some time or other they did not exist.\" And, generally speaking, one may always regard as identical the results produced by one or other of any two things: \"You are about to decide, not about Isocrates alone, but about education generally, whether it is right to study philosophy.\" And, \"to give earth and water is slavery,\" and \"to be included in the common peace implies obeying orders.\" Of two alternatives, you should take that which is useful.",
+        "Another topic is derived from the fact that the same men do not always choose the same thing before and after, but the contrary. The following enthymeme is an example: \"If, when in exile, we fought to return to our country, [it would be monstrous] if, now that we have returned, we were to return to exile to avoid fighting!\" This amounts to saying that at one time they preferred to hold their ground at the price of fighting; at another, not to fight at the price of not remaining.",
+        "Another topic consists in maintaining that the cause of something which is or has been is something which would generally, or possibly might, be the cause of it; for example, if one were to make a present of something to another, in order to cause him pain by depriving him of it. Whence it has been said: \"It is not from benevolence that the deity bestows great blessings upon many, but in order that they may suffer more striking calamities.\" And these verses from the Meleager of Antiphon: \"Not in order to slay the monster, but that they may be witnesses to Greece of the valor of Meleager.\" And the following remark from the Ajax of Theodectes, that Diomedes chose Odysseus before all others, not to do him honor, but that his companion might be his inferior; for this may have been the reason.",
+        "Another topic common to forensic and deliberative rhetoric consists in examining what is hortatory and dissuasive, and the reasons which make men act or not. Now, these are the reasons which, if they exist, determine us to act, if not, not; for instance, if a thing is possible, easy, or useful to ourselves or our friends, or injurious and prejudicial to our enemies, or if the penalty is less than the profit. From these grounds we exhort, and dissuade from their contraries. It is on the same grounds that we accuse and defend; for what dissuades serves for defence, what persuades, for accusation.52 This topic comprises the whole \"Art\" of Pamphilus and Callippus.",
+        "Another topic is derived from things which are thought to happen but are incredible, because it would never have been thought so, if they had not happened or almost happened. And further, these things are even more likely to be true; for we only believe in that which is, or that which is probable: if then a thing is incredible and not probable, it will be true; for it is not because it is probable and credible that we think it true. Thus, Androcles of Pitthus, speaking against the law, being shouted at when he said \"the laws need a law to correct them,\" went on, \"and fishes need salt, although it is neither probable nor credible that they should, being brought up in brine; similarly, pressed olives need oil, although it is incredible that what produces oil should itself need oil.\"",
+        "Another topic, appropriate to refutation, consists in examining contradictories, whether in dates, actions, or words, first, separately in the case of the adversary, for instance, \"he says that he loves you, and yet he conspired with the Thirty;\" next, separately in your own case, \"he says that I am litigious, but he cannot prove that I have ever brought an action against anyone\"; lastly, separately in the case of your adversary and yourself together: \"he has never yet lent anything, but I have ransomed many of you.\"",
+        "Another topic, when men or things have been attacked by slander, in reality or in appearance, consists in stating the reason for the false opinion; for there must be a reason for the supposition of guilt. For example, a woman embraced her son in a manner that suggested she had illicit relations with him, but when the reason was explained, the slander was quashed. Again, in the Ajax of Theodectes, Odysseus explains to Ajax why, although really more courageous than Ajax, he is not considered to be so.",
+        "Another topic is derived from the cause. If the cause exists, the effect exists; if the cause does not exist, the effect does not exist; for the effect exists with the cause, and without cause there is nothing. For example, Leodamas, when defending himself against the accusation of Thrasybulus that his name had been posted in the Acropolis but that he had erased it in the time of the Thirty, declared that it was impossible, for the Thirty would have had more confidence in him if his hatred against the people had been graven on the stone.53",
+        "Another topic consists in examining whether there was or is another better course than that which is advised, or is being, or has been, carried out. For it is evident that, if this has not been done, a person has not committed a certain action; because no one, purposely or knowingly, chooses what is bad. However, this argument may be false; for often it is not until later that it becomes clear what was the better course, which previously was uncertain.",
+        "Another topic, when something contrary to what has already been done is on the point of being done, consists in examining them together. For instance, when the people of Elea asked Xenophanes if they ought to sacrifice and sing dirges to Leucothea54, or not, he advised them that, if they believed her to be a goddess they ought not to sing dirges, but if they believed her to be a mortal, they ought not to sacrifice to her.",
+        "Another topic consists in making use of errors committed, for purposes of accusation or defence. For instance, in the Medea55 of Carcinus, some accuse Medea of having killed her children,—at any rate, they had disappeared; for she had made the mistake of sending them out of the way. Medea herself pleads that she would have slain, not her children, but her husband Jason; for it would have been a mistake on her part not to have done this, if she had done the other. This topic and kind of enthymeme is the subject of the whole of the first \"Art\" of Theodorus56.",
+        "Another topic is derived from the meaning of a name. For instance, Sophocles says, \"Certainly thou art iron, like thy name.57\" This topic is also commonly employed in praising the gods. Conon used to call Thrasybulus \"the man bold in counsel,\" and Herodicus said of Thrasymachus, \"Thou art ever bold in fight,\"58 and of Polus, \"Thou art ever Polus [colt] by name and colt by nature,\" and of Draco59 the legislator that his laws were not those of a man, but of a dragon, so severe were they. Hecuba in Euripides speaks thus of Aphro-dite: \"And rightly does the name of the goddess begin like the word aphro-syne [folly];\" and Chaeremon of Pentheus60, \"Pentheus named after his unhappy future.\"",
+        "Enthymemes that serve to refute are more popular than those that serve to demonstrate, because the former is a conclusion of opposites in a small compass, and things in juxtaposition are always clearer to the audience. But of all syllogisms, whether refutative or demonstrative, those are specially applauded, the result of which the hearers foresee as soon as they are begun, and not because they are superficial [for as they listen they congratulate themselves on anticipating the conclusion]; and also those which the hearers are only so little behind that they understand what they mean as soon as they are delivered."
       ]
     },
     {
       "chapter_idx": 2,
-      "title_zh": "修辞学：英汉对照",
-      "title_en": "CHAPTER 1",
+      "title_zh": "第 2 讲: 命运初显",
+      "title_en": "Part 2: Destiny Unfolds",
       "pairs": [
         {
-          "zh": "修辞学：英汉对照",
-          "en": "CHAPTER 1"
-        },
-        {
-          "zh": "译者 序",
-          "en": "Rhetoric is a counterpart of Dialectic; for both have to do with matters that are in a manner within the cognizance of all men and not confined to any special science. Hence all men in a manner have a share of both; for all, up to a certain point, endeavor to criticize or uphold an argument, to defend themselves or to accuse. Now, the majority of people do this either at random or with a familiarity arising from habit. But since both these ways are possible, it is clear that matters can be reduced to a system, for it is possible to examine the reason why some attain their end by familiarity and others by chance; and such an examination all would at once admit to be the function of an art."
-        },
-        {
-          "zh": "亚里士多德（公元前384年—前322年）是古希腊著名哲学家，他与苏格拉底和柏拉图一起被公认为西方哲学的奠基者。亚里士多德在许多领域都留下了开拓性的著作，包括物理学、形而上学、诗学、生物学、动物学、心理学、逻辑学、政治学、伦理学以及修辞学等。1",
-          "en": "Now, previous compilers of \"Arts\" of Rhetoric1 have provided us with only a small portion of this art, for proofs are the only things in it that come within the province of art; everything else is merely an accessory. And yet they say nothing about enthymemes which are the body of proof, but chiefly devote their attention to matters outside the subject; for the arousing of prejudice, compassion, anger, and similar emotions has no connection with the matter in hand,2 but is directed only to the dicast3. The result would be that, if all trials were now carried on as they are in some States, especially those that are well administered, there would be nothing left for the rhetorician to say. For all men either think that all the laws ought so to prescribe, or in fact carry out the principle and forbid speaking outside the subject, as in the court of Areopagus4, and in this they are right. For it is wrong to warp the dicast's feelings, to arouse him to anger, jealousy or compassion, which would be like making the rule crooked which one intended to use. Further, it is evident that the only business of the litigant is to prove that the fact in question is or is not so, that it has happened or not; whether it is important or unimportant, just or unjust, in all cases in which the legislator has not laid down a ruling, is a matter for the dicast himself to decide; it is not the business of the litigants to instruct him."
-        },
-        {
-          "zh": "亚里士多德的《修辞学》是欧洲第一部系统完整的修辞学著作。在该书中，亚里士多德将古希腊的修辞学实践和理论进行了提炼和升华，不但总结了古希腊修辞学的精髓，也奠定了后世西方修辞学的基本理论框架。2有些学者甚至认为“不仅是西塞罗和昆提利安的修辞学，而且连中世纪、文艺复兴时期和现代的修辞学，就其精华而言，根本上还是亚里士多德的东西”3。从实质上来看，亚里士多德以后的修辞学家们只是对他的理论进行加工和提炼，至多偶有扩充而已。时至今日，西方修辞学界所研究的根本问题仍然不外乎亚里士多德所规定的一些内容，包括修辞行为的五个步骤和修辞语篇的分类，以及修辞的目的、手段、受众、修辞者等问题。4而这正是我们翻译此书的意义所在。",
-          "en": "First of all, therefore, it is proper that laws, properly enacted, should themselves define the issue of all cases as far as possible, and leave as little as possible to the discretion of the judges; in the first place, because it is easier to find one or a few men of good sense, capable of framing laws and pronouncing judgments, than a large number; secondly, legislation is the result of long consideration, whereas judgments are delivered on the spur of the moment, so that it is difficult for the judges properly to decide questions of justice or expediency. But what is most important of all is that the judgment of the legislator does not apply to a particular case, but is universal and applies to the future, whereas the member of the public assembly and the dicast have to decide present and definite issues, and in their case love, hate, or personal interest is often involved, so that they are no longer capable of discerning the truth adequately, their judgment being obscured by their own pleasure or pain."
-        },
-        {
-          "zh": "1．全书概览",
-          "en": "All other cases, as we have just said, should be left to the authority of the judge as seldom as possible, except where it is a question of a thing having happened or not, of its going to happen or not, of being or not being so; this must be left to the discretion of the judges, for it is impossible for the legislator to foresee such questions. If this is so, it is obvious that all those who definitely lay down, for instance, what should be the contents of the exordium or the narrative, or of the other parts of the discourse, are bringing under the rules of art what is outside the subject; for the only thing to which their attention is devoted is how to put the judge into a certain frame of mind. They give no account of the artificial proofs, which make a man a master of rhetorical argument."
-        },
-        {
-          "zh": "《修辞学》全书共分三卷，第一卷阐述修辞学的定义、证明的分类、修辞演说的分类和各类修辞演说的部目；第二卷着重分析受众的情感和性格以及与之相应的情感诉求方式和人品诉求方式，此外还分析了理性诉求的方式和进行修辞式推理的方法；第三卷在总结卷一、卷二的基础上，重点讨论文体风格与谋篇布局，涉及演说的立意、取材、辞格运用、风格的把握和锤炼等。",
-          "en": "Hence, although the method of deliberative and forensic Rhetoric is the same, and although the pursuit of the former is nobler and more worthy of a statesman than that of the latter, which is limited to transactions between private citizens, they say nothing about the former, but without exception endeavor to bring forensic speaking under the rules of art. The reason of this is that in public speaking it is less worthwhile to talk of what is outside the subject, and that deliberative oratory lends itself to trickery less than forensic, because it is of more general interest. For in the assembly the judges decide upon their own affairs, so that the only thing necessary is to prove the truth of the statement of one who recommends a measure, but in the law courts this is not sufficient; there it is useful to win over the hearers, for the decision concerns other interests than those of the judges, who, having only themselves to consider and listening merely for their own pleasure, surrender to the pleaders but do not give a real decision. That is why, as I have said before, in many places the law prohibits speaking outside the subject in the law courts, whereas in the assembly the judges themselves take adequate precautions against this."
-        },
-        {
-          "zh": "下面是全书的基本框架：",
-          "en": "It is obvious, therefore, that a system arranged according to the rules of art is only concerned with proofs; that proof is a sort of demonstration, since we are most strongly convinced when we suppose anything to have been demonstrated; that rhetorical demonstration is an enthymeme, which, generally speaking, is the strongest of rhetorical proofs and lastly, that the enthymeme is a kind of syllogism. Now, as it is the function of Dialectic as a whole, or of one of its parts, to consider every kind of syllogism in a similar manner, it is clear that he who is most capable of examining the matter and forms of a syllogism will be in the highest degree a master of rhetorical argument, if to this he adds a knowledge of the subjects with which enthymemes deal and the differences between them and logical syllogisms. For, in fact, the true and that which resembles it come under the purview of the same faculty, and at the same time men have a sufficient natural capacity for the truth and indeed in most cases attain to it; wherefore one who divines well in regard to the truth will also be able to divine well in regard to probabilities."
-        },
-        {
-          "zh": "第一卷：",
-          "en": "It is clear, then, that all other rhetoricians bring under the rules of art what is outside the subject, and have rather inclined to the forensic branch of oratory. Nevertheless, Rhetoric is useful, because the true and the just are naturally superior to their opposites, so that, if decisions are improperly made, they must owe their defeat to their own advocates; which is reprehensible. Further, in dealing with certain persons, even if we possessed the most accurate scientific knowledge, we should not find it easy to persuade them by the employment of such knowledge. For scientific discourse is concerned with instruction, but in the case of such persons instruction is impossible; our proofs and arguments must rest on generally accepted principles, as we said in the Topics5, when speaking of converse with the multitude. Further, the orator should be able to prove opposites, as in logical arguments; not that we should do both [for one ought not to persuade people to do what is wrong], but that the real state of the case may not escape us, and that we ourselves may be able to counteract false arguments, if another makes an unfair use of them. Rhetoric and Dialectic alone of all the arts prove opposites; for both are equally concerned with them. However, it is not the same with the subject matter, but, generally speaking, that which is true and better is naturally always easier to prove and more likely to persuade. Besides, it would be absurd if it were considered disgraceful not to be able to defend oneself with the help of the body, but not disgraceful as far as speech is concerned, whose use is more characteristic of man than that of the body. If it is argued that one who makes an unfair use of such faculty of speech may do a great deal of harm, this objection applies equally to all good things except virtue, and above all to those things which are most useful, such as strength, health, wealth, generalship; for as these, rightly used, may be of the greatest benefit, so, wrongly used, they may do an equal amount of harm."
-        },
-        {
-          "zh": "第一章：修辞学与辩证法的联系和区别、修辞学的作用、对修辞学研究的误区",
-          "en": "It is thus evident that Rhetoric does not deal with any one definite class of subjects, but, like Dialectic, [is of general application]; also, that it is useful; and further, that its function is not so much to persuade, as to find out in each case the existing means of persuasion. The same holds good in respect to all the other arts. For instance, it is not the function of medicine to restore a patient to health, but only to promote this end as far as possible; for even those whose recovery is impossible may be properly treated. It is further evident that it belongs to Rhetoric to discover the real and apparent means of persuasion, just as it belongs to Dialectic to discover the real and apparent syllogism. For what makes the sophist is not the faculty but the moral purpose. But there is a difference: in Rhetoric, one who acts in accordance with sound argument, and one who acts in accordance with moral purpose, are both called rhetoricians; but in Dialectic it is the moral purpose that makes the sophist, the dialectician being one whose arguments rest, not on moral purpose but on the faculty."
-        },
-        {
-          "zh": "第二章：修辞学定义、证明的分类、修辞式推理和例证法、普遍部目和专用部目",
-          "en": "Let us now endeavor to treat of the method itself, to see how and by what means we shall be able to attain our objects. And so let us as it were start again, and having defined Rhetoric anew, pass on to the remainder of the subject."
-        },
-        {
-          "zh": "第三章：三种修辞演说（议政演说、诉讼演说和宣德演说）",
-          "en": ""
-        },
-        {
-          "zh": "第四至八章：议政修辞的专用部目",
-          "en": ""
-        },
-        {
-          "zh": "第九章：宣德修辞的专用部目",
-          "en": ""
-        },
-        {
-          "zh": "第十至十四章：诉讼修辞的专用部目",
-          "en": ""
-        },
-        {
-          "zh": "第十五章：不属于修辞学的五类证明",
-          "en": ""
-        },
-        {
-          "zh": "第二卷：",
-          "en": ""
-        },
-        {
-          "zh": "第一章：情感诉求和人品诉求概述",
-          "en": ""
-        },
-        {
-          "zh": "第二至十一章：各种情感的分析",
-          "en": ""
-        },
-        {
-          "zh": "第十二至十七章：各种性格的分析",
-          "en": ""
-        },
-        {
-          "zh": "第十八至二十六章：理性诉求的部目和修辞式推理",
-          "en": ""
-        },
-        {
-          "zh": "第三卷：",
-          "en": ""
-        },
-        {
-          "zh": "第一章：卷一和卷二总结、朗诵和风格概述",
-          "en": ""
-        },
-        {
-          "zh": "第二至十二章：文体风格的详细探讨",
-          "en": ""
-        },
-        {
-          "zh": "第十三至十九章：演讲的谋篇布局",
-          "en": ""
-        },
-        {
-          "zh": "2．翻译说明",
-          "en": ""
-        },
-        {
-          "zh": "在翻译过程中，为了明晰地传达原文的意思，便于读者理解，我们在必要的情况下采用了加译，并将加译的文字放在中括号内以示区别。加译主要出于以下考虑：",
-          "en": ""
-        },
-        {
-          "zh": "2.1.1解释、补充背景知识",
-          "en": ""
-        },
-        {
-          "zh": "例1 第一卷第二章：",
-          "en": ""
-        },
-        {
-          "zh": "比如，为了证明［叙拉古僭主］狄奥西奥斯企图专权，因为他要求贴身护卫……",
-          "en": ""
-        },
-        {
-          "zh": "例2 第三卷第十五章：",
-          "en": ""
-        },
-        {
-          "zh": "例如，当狄俄墨得斯挑选奥德修斯作为［侦察敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人……",
-          "en": ""
-        },
-        {
-          "zh": "2.1.2明确代词的所指",
-          "en": ""
-        },
-        {
-          "zh": "例3 第一卷第五章：",
-          "en": ""
-        },
-        {
-          "zh": "这［即安乐的晚年］也取决于良好的身体素质和好运气；须知一个人除非无疾无患、身体强壮，否则就无法避免病痛；除非有好运气，否则就无法长寿，无法无痛无苦。",
-          "en": ""
-        },
-        {
-          "zh": "例4 第一卷第六章：",
-          "en": ""
-        },
-        {
-          "zh": "至此，在劝说和劝阻时，演讲者应该分别瞄准哪些可能发生的事情或者业已存在的事物，答案已经很明确；须知它们［即劝说之事和劝阻之事］截然相反。",
-          "en": ""
-        },
-        {
-          "zh": "2.1.3使中文句子结构或意思完整",
-          "en": ""
-        },
-        {
-          "zh": "例5 第一卷第十章：",
-          "en": ""
-        },
-        {
-          "zh": "……节制可以让节制之人对愉悦之事产生好的想法和欲望，而让无节制之人［产生］相反的［想法和欲望］。",
-          "en": ""
-        },
-        {
-          "zh": "例6 第一卷第十章：",
-          "en": ""
-        },
-        {
-          "zh": "总之，我们有必要考虑塑造人们不同性格的所有因素；比如，一个人觉得自己是富还是穷，是幸运还是不幸，［对其性格］是会有影响的。",
-          "en": ""
-        },
-        {
-          "zh": "例7 第一卷第十一章：",
-          "en": ""
-        },
-        {
-          "zh": "这样的话，很显然，心存回忆或期望的人都是愉悦的，因为［在回忆和期望中］存在着感知。",
-          "en": ""
-        },
-        {
-          "zh": "2.1.4使篇章结构以及句子与句子之间的关系更明显",
-          "en": ""
-        },
-        {
-          "zh": "例8 第一卷第六章：",
-          "en": ""
-        },
-        {
-          "zh": "理性可能赋予每个人的所有事物，以及理性在具体情况下赋予每个人的所有事物，对接受者来说都是好的。［此外还有：］其存在能使人健康而且自主的事物；普遍意义上的独立；产生或保存这类好事物的事物，或者好事情紧随其后的事物，以及所有可能阻止或破坏好事物的对立面的事物。",
+          "zh": "30 参见第二卷第十二至十七章关于性格的论述。",
           "en": ""
         },
         {
-          "zh": "2.1.5强化意义",
+          "zh": "31 参见第二卷第二章关于愤怒的论述。",
           "en": ""
         },
         {
-          "zh": "例9 第一卷第五章：",
+          "zh": "32 参见本卷第六章。",
           "en": ""
         },
         {
-          "zh": "总之，财富体现在使用而不是拥有上；因为驾驭和使用财产才是［真正的］财富。",
+          "zh": "33 这句话选自荷马史诗《奥德赛》，是牧猪奴对奥德修斯讲述自己的悲惨身世时所说的话。",
           "en": ""
         },
         {
-          "zh": "2.2 译本",
+          "zh": "34 这句话选自荷马史诗《伊利亚特》，是阿喀琉斯在好友普特洛克勒斯战死之后所发的感慨。原话是：“那使聪明人变得荒唐的暴怒，它像一滴比蜂蜜还甜的汁液，迷住了我们的心智，然后又像烟雾一样，涨满了我的胸膛。”",
           "en": ""
         },
         {
-          "zh": "2.2.1译本版本问题",
+          "zh": "35 这是荷马史诗《伊利亚特》中对众人哀悼普特洛克勒斯的描述。",
           "en": ""
         },
         {
-          "zh": "本书翻译的底本是John Henry Freese的英语译本，该译本风格古雅，行文流畅，独具魅力。但我们发现Freese出于种种考虑，在某些地方牺牲了一定的准确性。为此，我们在翻译过程中参考了其他译本，特别是George Kennedy（2007）5的英译本和罗念生（2005）6的汉译本，以期尽可能准确贴切地传达亚里士多德想表达的意思。例如，第二卷第四章开篇对love这一概念的界定，Freese的译本是这样写的：",
+          "zh": "36 《诗学》（Poetics），亚里士多德的著作，主要探讨悲剧和史诗。",
           "en": ""
         },
         {
-          "zh": "根据上下文可以判断，这里的love不限于男女之间的“爱情”，Kennedy（2007）证实了我们的这一理解，因为Kennedy没有用love一词，而用的是friendliness和being friendly。因此我们将love译为“关爱”：",
+          "zh": "37 参见第二卷第十九章。",
           "en": ""
         },
         {
-          "zh": "不妨把关爱定义为出于利他而不是利己的考虑希望某人获得我们认为好的东西，并尽力为他谋取这些好东西。",
+          "zh": "38 密细亚牺牲者（Mysian booty），指非常容易被欺侮的人。在古希腊时期，密细亚人有懦弱和不好战的名声。",
           "en": ""
         },
         {
-          "zh": "再比如，在第三卷第十五章中，有一段话讲到Odysseus（奥德修斯），但前半部分称其bravest（最勇敢），后面却又说他是poltroon（懦夫），这显然自相矛盾：",
+          "zh": "39 卡利波斯（Callippus）曾帮助狄翁（Dio）征服西西里港市锡拉库扎（Siracusa），后暗杀狄翁，自己成为独裁者。",
           "en": ""
         },
         {
-          "zh": "例如，当狄俄墨得斯挑选奥德修斯作为［侦查敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人，因为［他认为］奥德修斯无足挂齿。",
+          "zh": "40 泼酒游戏（cottabus），源起于西西里岛，后流行于古希腊。席间宾客斜倚而坐，将自己杯中所余之酒泼入一金属盂中，必须发出响亮的响声，但不得溅出；也可以将残酒泼在漂浮于盂中的浅碟内，要求相同。在这里，埃奈西德穆（Aenesidemus）将奖品送给革隆（Gelon），意在讽刺革隆赢了掠城的“游戏”。",
           "en": ""
         },
         {
-          "zh": "2.2.2译本中加译的处理",
+          "zh": "41 伊阿宋（Jason），帖撒利王子，曾率领阿尔戈的英雄们到海外寻找金羊毛，历经艰险，终于在美狄亚（Medea）的帮助下取得了成功。",
           "en": ""
         },
         {
-          "zh": "在John Henry Freese的英文译本中，为了更加明晰地传达原著的意思，Freese在必要的情况下采取了加译，并将加译的文字放在中括号中以示区别，我们在译文中将相应文字放在圆括号中以示区别。",
+          "zh": "42 安提戈涅（Antig-one），索福克勒斯（Sophocles）的悲剧《俄狄浦斯王》中的人物，是俄狄浦斯（Oedipus）的女儿。她不顾其舅父克瑞翁（Creon）的禁令，埋葬了阵亡之兄波吕涅刻斯（Polynices），因而被囚入岩洞墓穴，后自缢身亡。",
           "en": ""
         },
         {
-          "zh": "例1 第一卷第二章",
+          "zh": "43 《墨塞尼阿克斯辞》（Messeniacus），阿尔西达麦（Alcidamas）为支持麦西尼亚人摆脱斯巴达人奴役而作的演说辞。",
           "en": ""
         },
         {
-          "zh": "（在后文讨论情感时我们将详细探讨这些内容。）",
+          "zh": "44 参见本卷第十章。",
           "en": ""
         },
         {
-          "zh": "2.3 背景知识",
+          "zh": "45 参见本卷第六章。",
           "en": ""
         },
         {
-          "zh": "在翻译过程中，我们深感背景知识的重要。要读懂英文原文，必须了解相关的背景知识。比如，亚里士多德在论及叙述的作用时，说过这样一段话：",
+          "zh": "46 参见本卷第十章。",
           "en": ""
         },
         {
-          "zh": "再者，应该只讲那些如果描述得栩栩如生便能激发同情或者义愤的往事。例如，［奥德修斯讲给］阿尔喀诺俄斯听的故事，在讲给珀涅罗珀听的时候被缩减为60行。（第三卷第十六章）",
+          "zh": "47 参见第二卷第二章。",
           "en": ""
         },
         {
-          "zh": "这段话中提到奥德修斯的两个讲话对象，一个是国王阿尔喀诺俄斯，一个是奥德修斯的妻子珀涅罗珀。对象不同，讲述的目的不同，因此讲述的方式也不同。要正确理解这段话，读者必须对荷马史诗《奥德赛》的相关内容有所了解，否则就会如坠雾中，不知所云。",
+          "zh": "48 法律规定用铁器伤人者有罪，这个人戴着铁戒指打人，按照成文法他就犯了罪。但是，戒指虽然是铁器，却不是凶器，因此，按照衡平法，可以恕此人无罪。",
           "en": ""
         },
         {
-          "zh": "类似的情况比比皆是。除了《奥德赛》，亚里士多德还大量引用了《伊里亚特》中的典故，例如：“为宙斯所宠爱的国王［总是］怒气冲天”，而且“事后他可能仍不善罢甘休”（第二卷第二章）。这里“国王”是谁？为什么他会怒气冲天？答案必须去《伊利亚特》第一章寻找。",
+          "zh": "49 奥波币（obol），指古代希腊的银币，相当于10分，小奥波币（half-obol）则相当于5分。",
           "en": ""
         },
         {
-          "zh": "因此，如果读者对西方修辞学，特别是亚里士多德的著作感兴趣，浏览荷马史诗将会大有裨益。此外，了解古希腊神话故事和古希腊悲剧也很有必要。这些背景知识不仅能帮助我们理解亚里士多德的修辞学，而且有助于我们更好地把握西方文化的源流和脉络。",
+          "zh": "50 最微小的罪行有时是最严重的，而最微小的正义之举则不是最重要的。",
           "en": ""
         },
         {
-          "zh": "3．结语",
+          "zh": "51 如果不因强迫而做好事更高尚，那么因为没有法律的强制性就去做坏事就更卑劣。",
           "en": ""
         },
         {
-          "zh": "亚里士多德虽然生活在两千多年前，但所幸透过他的文字，我们仍然能够捕捉到他的理性、坦诚、博学和睿智。本书虽然探讨的是修辞学理论，但亚里士多德在介绍演讲的各个部目时，涉及了许多普世话题，不需要高深的知识就能看懂；仔细阅读，还会发现其中很多内容能让人会心一笑，甚至忍俊不禁。",
+          "zh": "52 关于这个例子的注释参见本卷第十三章第127页注1。",
           "en": ""
         },
         {
-          "zh": "比如，千百年来，人们都在追求幸福，然而幸福之于每个人究竟意味着什么，则众说纷纭，莫衷一是。亚里士多德开列的幸福的必备要素是这样的：",
+          "zh": "53 雅典人曾经同麦加拉人争夺萨拉米斯岛（Salamis），斯巴达人出面仲裁时，雅典人用荷马史诗中的诗句来证明萨拉米斯岛是他们的。",
           "en": ""
         },
         {
-          "zh": "高贵的出身、众多的朋友、知己、财富、优秀的子嗣、众多的子嗣和安乐的晚年；还包括身体方面的优点，比如健康、美貌、力量、身材和体育竞技素质，此外还有好名声、荣誉、好运气和美德。（第一卷第五章）",
+          "zh": "54 克莱奥丰（Cleophon）攻击的是克里提阿斯（Critias）三世，而梭伦（Solon）的挽歌提及的是他的祖父克里提阿斯一世。克莱奥丰抓住挽歌中“叫红头发的克里提阿斯听他父亲的话”这一句，指责克里提阿斯的祖先是不孝子。事实上，梭伦对这个家族非常敬重，他说这句话的重点是赞扬父亲，而不是批评儿子。",
           "en": ""
         },
         {
-          "zh": "逐一审视，我们会发现这个概括实在是太精妙了。又比如，亚里士多德认为表扬和劝告彼此相通，劝告的事情在措辞上稍作修改即可成为赞颂之词。例如，“人不应该以运气所赐自居，而应以自身努力所获为荣”，若这样表达，就有劝谏之意；但若改为“他不以运气所赐自居，而以自身努力所获为荣”，就成了表扬。亚里士多德建议：“如果你想进行表扬，不妨先看看你会劝谏的事情；如果你想提出忠告，不妨先看看你会表扬的事情。”（第一卷第九章）这样的世事洞明和人情练达，以这样客观平和的方式陈述出来，实在叫人感叹不已。",
+          "zh": "55 据说在萨拉米斯海战前，雅典人求得一道神谕，说宙斯会给雅典人一片攻不破的木墙。地米斯托克利（Themistocles）对木墙的解释是雅典人应该在海上作战，因为那时的战船是木质的。最终，雅典人打败了波斯海军。",
           "en": ""
         },
         {
-          "zh": "亚里士多德应该是个极理性的人，但他对爱的理解却入木三分。探讨愉悦时，他提到了热恋之人的心态：",
+          "zh": "56 阿耳喀比俄斯（Archibius），古希腊喜剧诗人，与阿里斯托芬（Ari-stophanes）处于同一时代，但是作品全部失传，只剩题目。",
           "en": ""
         },
         {
-          "zh": "……正因如此，虽然爱人不在是痛苦的，但是甚至在悲恸和哀伤中也有一点快乐的成分；因为痛苦是由于爱人不在，但在回忆起［爱人］时，在恍如爱人就在眼前、他的举止和品貌历历在目时，是有一种快乐的。（第一卷第十一章）",
+          "zh": "57 在古希腊，庭审之前或之中，可以通过“向神明立誓以申明无罪”进行判决。诉讼双方或一方可挑战对方，要求其向神祗立誓。这里所说的“提供誓言”是指一方提供誓言的内容，要求对方立誓；“接受誓言”是指接受对方提供的誓言，即立誓。这样做的前提是假定神祗会惩罚故意立伪誓的人，因此下文说“立誓对不虔诚的人是无用的”。",
           "en": ""
         },
         {
-          "zh": "对这样明察秋毫的智者，爱会不会无处遁形、无由产生？",
+          "zh": "58 这样做是拒绝给对方立誓的机会，让法官凭判断做判决，而不是根据立誓做判决。",
           "en": ""
         },
         {
-          "zh": "两千多年前的亚里士多德在没有任何科技手段辅助的情况下，仅凭一双慧眼，便能将世间万象看得如此透彻，直接洞穿人心。两千多年过去了，我们进化得更好、更聪明了吗？这是我们在翻译过程中常常忍不住扪心自问的问题。",
+          "zh": "59 这样做是拒绝对方的挑战，即拒绝对方提供的誓言内容，也即拒绝立誓。",
           "en": ""
         }
       ],
       "zh_paragraphs": [
-        "修辞学：英汉对照",
-        "译者 序",
-        "亚里士多德（公元前384年—前322年）是古希腊著名哲学家，他与苏格拉底和柏拉图一起被公认为西方哲学的奠基者。亚里士多德在许多领域都留下了开拓性的著作，包括物理学、形而上学、诗学、生物学、动物学、心理学、逻辑学、政治学、伦理学以及修辞学等。1",
-        "亚里士多德的《修辞学》是欧洲第一部系统完整的修辞学著作。在该书中，亚里士多德将古希腊的修辞学实践和理论进行了提炼和升华，不但总结了古希腊修辞学的精髓，也奠定了后世西方修辞学的基本理论框架。2有些学者甚至认为“不仅是西塞罗和昆提利安的修辞学，而且连中世纪、文艺复兴时期和现代的修辞学，就其精华而言，根本上还是亚里士多德的东西”3。从实质上来看，亚里士多德以后的修辞学家们只是对他的理论进行加工和提炼，至多偶有扩充而已。时至今日，西方修辞学界所研究的根本问题仍然不外乎亚里士多德所规定的一些内容，包括修辞行为的五个步骤和修辞语篇的分类，以及修辞的目的、手段、受众、修辞者等问题。4而这正是我们翻译此书的意义所在。",
-        "1．全书概览",
-        "《修辞学》全书共分三卷，第一卷阐述修辞学的定义、证明的分类、修辞演说的分类和各类修辞演说的部目；第二卷着重分析受众的情感和性格以及与之相应的情感诉求方式和人品诉求方式，此外还分析了理性诉求的方式和进行修辞式推理的方法；第三卷在总结卷一、卷二的基础上，重点讨论文体风格与谋篇布局，涉及演说的立意、取材、辞格运用、风格的把握和锤炼等。",
-        "下面是全书的基本框架：",
-        "第一卷：",
-        "第一章：修辞学与辩证法的联系和区别、修辞学的作用、对修辞学研究的误区",
-        "第二章：修辞学定义、证明的分类、修辞式推理和例证法、普遍部目和专用部目",
-        "第三章：三种修辞演说（议政演说、诉讼演说和宣德演说）",
-        "第四至八章：议政修辞的专用部目",
-        "第九章：宣德修辞的专用部目",
-        "第十至十四章：诉讼修辞的专用部目",
-        "第十五章：不属于修辞学的五类证明",
-        "第二卷：",
-        "第一章：情感诉求和人品诉求概述",
-        "第二至十一章：各种情感的分析",
-        "第十二至十七章：各种性格的分析",
-        "第十八至二十六章：理性诉求的部目和修辞式推理",
-        "第三卷：",
-        "第一章：卷一和卷二总结、朗诵和风格概述",
-        "第二至十二章：文体风格的详细探讨",
-        "第十三至十九章：演讲的谋篇布局",
-        "2．翻译说明",
-        "在翻译过程中，为了明晰地传达原文的意思，便于读者理解，我们在必要的情况下采用了加译，并将加译的文字放在中括号内以示区别。加译主要出于以下考虑：",
-        "2.1.1解释、补充背景知识",
-        "例1 第一卷第二章：",
-        "比如，为了证明［叙拉古僭主］狄奥西奥斯企图专权，因为他要求贴身护卫……",
-        "例2 第三卷第十五章：",
-        "例如，当狄俄墨得斯挑选奥德修斯作为［侦察敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人……",
-        "2.1.2明确代词的所指",
-        "例3 第一卷第五章：",
-        "这［即安乐的晚年］也取决于良好的身体素质和好运气；须知一个人除非无疾无患、身体强壮，否则就无法避免病痛；除非有好运气，否则就无法长寿，无法无痛无苦。",
-        "例4 第一卷第六章：",
-        "至此，在劝说和劝阻时，演讲者应该分别瞄准哪些可能发生的事情或者业已存在的事物，答案已经很明确；须知它们［即劝说之事和劝阻之事］截然相反。",
-        "2.1.3使中文句子结构或意思完整",
-        "例5 第一卷第十章：",
-        "……节制可以让节制之人对愉悦之事产生好的想法和欲望，而让无节制之人［产生］相反的［想法和欲望］。",
-        "例6 第一卷第十章：",
-        "总之，我们有必要考虑塑造人们不同性格的所有因素；比如，一个人觉得自己是富还是穷，是幸运还是不幸，［对其性格］是会有影响的。",
-        "例7 第一卷第十一章：",
-        "这样的话，很显然，心存回忆或期望的人都是愉悦的，因为［在回忆和期望中］存在着感知。",
-        "2.1.4使篇章结构以及句子与句子之间的关系更明显",
-        "例8 第一卷第六章：",
-        "理性可能赋予每个人的所有事物，以及理性在具体情况下赋予每个人的所有事物，对接受者来说都是好的。［此外还有：］其存在能使人健康而且自主的事物；普遍意义上的独立；产生或保存这类好事物的事物，或者好事情紧随其后的事物，以及所有可能阻止或破坏好事物的对立面的事物。",
-        "2.1.5强化意义",
-        "例9 第一卷第五章：",
-        "总之，财富体现在使用而不是拥有上；因为驾驭和使用财产才是［真正的］财富。",
-        "2.2 译本",
-        "2.2.1译本版本问题",
-        "本书翻译的底本是John Henry Freese的英语译本，该译本风格古雅，行文流畅，独具魅力。但我们发现Freese出于种种考虑，在某些地方牺牲了一定的准确性。为此，我们在翻译过程中参考了其他译本，特别是George Kennedy（2007）5的英译本和罗念生（2005）6的汉译本，以期尽可能准确贴切地传达亚里士多德想表达的意思。例如，第二卷第四章开篇对love这一概念的界定，Freese的译本是这样写的：",
-        "根据上下文可以判断，这里的love不限于男女之间的“爱情”，Kennedy（2007）证实了我们的这一理解，因为Kennedy没有用love一词，而用的是friendliness和being friendly。因此我们将love译为“关爱”：",
-        "不妨把关爱定义为出于利他而不是利己的考虑希望某人获得我们认为好的东西，并尽力为他谋取这些好东西。",
-        "再比如，在第三卷第十五章中，有一段话讲到Odysseus（奥德修斯），但前半部分称其bravest（最勇敢），后面却又说他是poltroon（懦夫），这显然自相矛盾：",
-        "例如，当狄俄墨得斯挑选奥德修斯作为［侦查敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人，因为［他认为］奥德修斯无足挂齿。",
-        "2.2.2译本中加译的处理",
-        "在John Henry Freese的英文译本中，为了更加明晰地传达原著的意思，Freese在必要的情况下采取了加译，并将加译的文字放在中括号中以示区别，我们在译文中将相应文字放在圆括号中以示区别。",
-        "例1 第一卷第二章",
-        "（在后文讨论情感时我们将详细探讨这些内容。）",
-        "2.3 背景知识",
-        "在翻译过程中，我们深感背景知识的重要。要读懂英文原文，必须了解相关的背景知识。比如，亚里士多德在论及叙述的作用时，说过这样一段话：",
-        "再者，应该只讲那些如果描述得栩栩如生便能激发同情或者义愤的往事。例如，［奥德修斯讲给］阿尔喀诺俄斯听的故事，在讲给珀涅罗珀听的时候被缩减为60行。（第三卷第十六章）",
-        "这段话中提到奥德修斯的两个讲话对象，一个是国王阿尔喀诺俄斯，一个是奥德修斯的妻子珀涅罗珀。对象不同，讲述的目的不同，因此讲述的方式也不同。要正确理解这段话，读者必须对荷马史诗《奥德赛》的相关内容有所了解，否则就会如坠雾中，不知所云。",
-        "类似的情况比比皆是。除了《奥德赛》，亚里士多德还大量引用了《伊里亚特》中的典故，例如：“为宙斯所宠爱的国王［总是］怒气冲天”，而且“事后他可能仍不善罢甘休”（第二卷第二章）。这里“国王”是谁？为什么他会怒气冲天？答案必须去《伊利亚特》第一章寻找。",
-        "因此，如果读者对西方修辞学，特别是亚里士多德的著作感兴趣，浏览荷马史诗将会大有裨益。此外，了解古希腊神话故事和古希腊悲剧也很有必要。这些背景知识不仅能帮助我们理解亚里士多德的修辞学，而且有助于我们更好地把握西方文化的源流和脉络。",
-        "3．结语",
-        "亚里士多德虽然生活在两千多年前，但所幸透过他的文字，我们仍然能够捕捉到他的理性、坦诚、博学和睿智。本书虽然探讨的是修辞学理论，但亚里士多德在介绍演讲的各个部目时，涉及了许多普世话题，不需要高深的知识就能看懂；仔细阅读，还会发现其中很多内容能让人会心一笑，甚至忍俊不禁。",
-        "比如，千百年来，人们都在追求幸福，然而幸福之于每个人究竟意味着什么，则众说纷纭，莫衷一是。亚里士多德开列的幸福的必备要素是这样的：",
-        "高贵的出身、众多的朋友、知己、财富、优秀的子嗣、众多的子嗣和安乐的晚年；还包括身体方面的优点，比如健康、美貌、力量、身材和体育竞技素质，此外还有好名声、荣誉、好运气和美德。（第一卷第五章）",
-        "逐一审视，我们会发现这个概括实在是太精妙了。又比如，亚里士多德认为表扬和劝告彼此相通，劝告的事情在措辞上稍作修改即可成为赞颂之词。例如，“人不应该以运气所赐自居，而应以自身努力所获为荣”，若这样表达，就有劝谏之意；但若改为“他不以运气所赐自居，而以自身努力所获为荣”，就成了表扬。亚里士多德建议：“如果你想进行表扬，不妨先看看你会劝谏的事情；如果你想提出忠告，不妨先看看你会表扬的事情。”（第一卷第九章）这样的世事洞明和人情练达，以这样客观平和的方式陈述出来，实在叫人感叹不已。",
-        "亚里士多德应该是个极理性的人，但他对爱的理解却入木三分。探讨愉悦时，他提到了热恋之人的心态：",
-        "……正因如此，虽然爱人不在是痛苦的，但是甚至在悲恸和哀伤中也有一点快乐的成分；因为痛苦是由于爱人不在，但在回忆起［爱人］时，在恍如爱人就在眼前、他的举止和品貌历历在目时，是有一种快乐的。（第一卷第十一章）",
-        "对这样明察秋毫的智者，爱会不会无处遁形、无由产生？",
-        "两千多年前的亚里士多德在没有任何科技手段辅助的情况下，仅凭一双慧眼，便能将世间万象看得如此透彻，直接洞穿人心。两千多年过去了，我们进化得更好、更聪明了吗？这是我们在翻译过程中常常忍不住扪心自问的问题。"
+        "30 参见第二卷第十二至十七章关于性格的论述。",
+        "31 参见第二卷第二章关于愤怒的论述。",
+        "32 参见本卷第六章。",
+        "33 这句话选自荷马史诗《奥德赛》，是牧猪奴对奥德修斯讲述自己的悲惨身世时所说的话。",
+        "34 这句话选自荷马史诗《伊利亚特》，是阿喀琉斯在好友普特洛克勒斯战死之后所发的感慨。原话是：“那使聪明人变得荒唐的暴怒，它像一滴比蜂蜜还甜的汁液，迷住了我们的心智，然后又像烟雾一样，涨满了我的胸膛。”",
+        "35 这是荷马史诗《伊利亚特》中对众人哀悼普特洛克勒斯的描述。",
+        "36 《诗学》（Poetics），亚里士多德的著作，主要探讨悲剧和史诗。",
+        "37 参见第二卷第十九章。",
+        "38 密细亚牺牲者（Mysian booty），指非常容易被欺侮的人。在古希腊时期，密细亚人有懦弱和不好战的名声。",
+        "39 卡利波斯（Callippus）曾帮助狄翁（Dio）征服西西里港市锡拉库扎（Siracusa），后暗杀狄翁，自己成为独裁者。",
+        "40 泼酒游戏（cottabus），源起于西西里岛，后流行于古希腊。席间宾客斜倚而坐，将自己杯中所余之酒泼入一金属盂中，必须发出响亮的响声，但不得溅出；也可以将残酒泼在漂浮于盂中的浅碟内，要求相同。在这里，埃奈西德穆（Aenesidemus）将奖品送给革隆（Gelon），意在讽刺革隆赢了掠城的“游戏”。",
+        "41 伊阿宋（Jason），帖撒利王子，曾率领阿尔戈的英雄们到海外寻找金羊毛，历经艰险，终于在美狄亚（Medea）的帮助下取得了成功。",
+        "42 安提戈涅（Antig-one），索福克勒斯（Sophocles）的悲剧《俄狄浦斯王》中的人物，是俄狄浦斯（Oedipus）的女儿。她不顾其舅父克瑞翁（Creon）的禁令，埋葬了阵亡之兄波吕涅刻斯（Polynices），因而被囚入岩洞墓穴，后自缢身亡。",
+        "43 《墨塞尼阿克斯辞》（Messeniacus），阿尔西达麦（Alcidamas）为支持麦西尼亚人摆脱斯巴达人奴役而作的演说辞。",
+        "44 参见本卷第十章。",
+        "45 参见本卷第六章。",
+        "46 参见本卷第十章。",
+        "47 参见第二卷第二章。",
+        "48 法律规定用铁器伤人者有罪，这个人戴着铁戒指打人，按照成文法他就犯了罪。但是，戒指虽然是铁器，却不是凶器，因此，按照衡平法，可以恕此人无罪。",
+        "49 奥波币（obol），指古代希腊的银币，相当于10分，小奥波币（half-obol）则相当于5分。",
+        "50 最微小的罪行有时是最严重的，而最微小的正义之举则不是最重要的。",
+        "51 如果不因强迫而做好事更高尚，那么因为没有法律的强制性就去做坏事就更卑劣。",
+        "52 关于这个例子的注释参见本卷第十三章第127页注1。",
+        "53 雅典人曾经同麦加拉人争夺萨拉米斯岛（Salamis），斯巴达人出面仲裁时，雅典人用荷马史诗中的诗句来证明萨拉米斯岛是他们的。",
+        "54 克莱奥丰（Cleophon）攻击的是克里提阿斯（Critias）三世，而梭伦（Solon）的挽歌提及的是他的祖父克里提阿斯一世。克莱奥丰抓住挽歌中“叫红头发的克里提阿斯听他父亲的话”这一句，指责克里提阿斯的祖先是不孝子。事实上，梭伦对这个家族非常敬重，他说这句话的重点是赞扬父亲，而不是批评儿子。",
+        "55 据说在萨拉米斯海战前，雅典人求得一道神谕，说宙斯会给雅典人一片攻不破的木墙。地米斯托克利（Themistocles）对木墙的解释是雅典人应该在海上作战，因为那时的战船是木质的。最终，雅典人打败了波斯海军。",
+        "56 阿耳喀比俄斯（Archibius），古希腊喜剧诗人，与阿里斯托芬（Ari-stophanes）处于同一时代，但是作品全部失传，只剩题目。",
+        "57 在古希腊，庭审之前或之中，可以通过“向神明立誓以申明无罪”进行判决。诉讼双方或一方可挑战对方，要求其向神祗立誓。这里所说的“提供誓言”是指一方提供誓言的内容，要求对方立誓；“接受誓言”是指接受对方提供的誓言，即立誓。这样做的前提是假定神祗会惩罚故意立伪誓的人，因此下文说“立誓对不虔诚的人是无用的”。",
+        "58 这样做是拒绝给对方立誓的机会，让法官凭判断做判决，而不是根据立誓做判决。",
+        "59 这样做是拒绝对方的挑战，即拒绝对方提供的誓言内容，也即拒绝立誓。"
       ],
-      "en_paragraphs": [
-        "CHAPTER 1",
-        "Rhetoric is a counterpart of Dialectic; for both have to do with matters that are in a manner within the cognizance of all men and not confined to any special science. Hence all men in a manner have a share of both; for all, up to a certain point, endeavor to criticize or uphold an argument, to defend themselves or to accuse. Now, the majority of people do this either at random or with a familiarity arising from habit. But since both these ways are possible, it is clear that matters can be reduced to a system, for it is possible to examine the reason why some attain their end by familiarity and others by chance; and such an examination all would at once admit to be the function of an art.",
-        "Now, previous compilers of \"Arts\" of Rhetoric1 have provided us with only a small portion of this art, for proofs are the only things in it that come within the province of art; everything else is merely an accessory. And yet they say nothing about enthymemes which are the body of proof, but chiefly devote their attention to matters outside the subject; for the arousing of prejudice, compassion, anger, and similar emotions has no connection with the matter in hand,2 but is directed only to the dicast3. The result would be that, if all trials were now carried on as they are in some States, especially those that are well administered, there would be nothing left for the rhetorician to say. For all men either think that all the laws ought so to prescribe, or in fact carry out the principle and forbid speaking outside the subject, as in the court of Areopagus4, and in this they are right. For it is wrong to warp the dicast's feelings, to arouse him to anger, jealousy or compassion, which would be like making the rule crooked which one intended to use. Further, it is evident that the only business of the litigant is to prove that the fact in question is or is not so, that it has happened or not; whether it is important or unimportant, just or unjust, in all cases in which the legislator has not laid down a ruling, is a matter for the dicast himself to decide; it is not the business of the litigants to instruct him.",
-        "First of all, therefore, it is proper that laws, properly enacted, should themselves define the issue of all cases as far as possible, and leave as little as possible to the discretion of the judges; in the first place, because it is easier to find one or a few men of good sense, capable of framing laws and pronouncing judgments, than a large number; secondly, legislation is the result of long consideration, whereas judgments are delivered on the spur of the moment, so that it is difficult for the judges properly to decide questions of justice or expediency. But what is most important of all is that the judgment of the legislator does not apply to a particular case, but is universal and applies to the future, whereas the member of the public assembly and the dicast have to decide present and definite issues, and in their case love, hate, or personal interest is often involved, so that they are no longer capable of discerning the truth adequately, their judgment being obscured by their own pleasure or pain.",
-        "All other cases, as we have just said, should be left to the authority of the judge as seldom as possible, except where it is a question of a thing having happened or not, of its going to happen or not, of being or not being so; this must be left to the discretion of the judges, for it is impossible for the legislator to foresee such questions. If this is so, it is obvious that all those who definitely lay down, for instance, what should be the contents of the exordium or the narrative, or of the other parts of the discourse, are bringing under the rules of art what is outside the subject; for the only thing to which their attention is devoted is how to put the judge into a certain frame of mind. They give no account of the artificial proofs, which make a man a master of rhetorical argument.",
-        "Hence, although the method of deliberative and forensic Rhetoric is the same, and although the pursuit of the former is nobler and more worthy of a statesman than that of the latter, which is limited to transactions between private citizens, they say nothing about the former, but without exception endeavor to bring forensic speaking under the rules of art. The reason of this is that in public speaking it is less worthwhile to talk of what is outside the subject, and that deliberative oratory lends itself to trickery less than forensic, because it is of more general interest. For in the assembly the judges decide upon their own affairs, so that the only thing necessary is to prove the truth of the statement of one who recommends a measure, but in the law courts this is not sufficient; there it is useful to win over the hearers, for the decision concerns other interests than those of the judges, who, having only themselves to consider and listening merely for their own pleasure, surrender to the pleaders but do not give a real decision. That is why, as I have said before, in many places the law prohibits speaking outside the subject in the law courts, whereas in the assembly the judges themselves take adequate precautions against this.",
-        "It is obvious, therefore, that a system arranged according to the rules of art is only concerned with proofs; that proof is a sort of demonstration, since we are most strongly convinced when we suppose anything to have been demonstrated; that rhetorical demonstration is an enthymeme, which, generally speaking, is the strongest of rhetorical proofs and lastly, that the enthymeme is a kind of syllogism. Now, as it is the function of Dialectic as a whole, or of one of its parts, to consider every kind of syllogism in a similar manner, it is clear that he who is most capable of examining the matter and forms of a syllogism will be in the highest degree a master of rhetorical argument, if to this he adds a knowledge of the subjects with which enthymemes deal and the differences between them and logical syllogisms. For, in fact, the true and that which resembles it come under the purview of the same faculty, and at the same time men have a sufficient natural capacity for the truth and indeed in most cases attain to it; wherefore one who divines well in regard to the truth will also be able to divine well in regard to probabilities.",
-        "It is clear, then, that all other rhetoricians bring under the rules of art what is outside the subject, and have rather inclined to the forensic branch of oratory. Nevertheless, Rhetoric is useful, because the true and the just are naturally superior to their opposites, so that, if decisions are improperly made, they must owe their defeat to their own advocates; which is reprehensible. Further, in dealing with certain persons, even if we possessed the most accurate scientific knowledge, we should not find it easy to persuade them by the employment of such knowledge. For scientific discourse is concerned with instruction, but in the case of such persons instruction is impossible; our proofs and arguments must rest on generally accepted principles, as we said in the Topics5, when speaking of converse with the multitude. Further, the orator should be able to prove opposites, as in logical arguments; not that we should do both [for one ought not to persuade people to do what is wrong], but that the real state of the case may not escape us, and that we ourselves may be able to counteract false arguments, if another makes an unfair use of them. Rhetoric and Dialectic alone of all the arts prove opposites; for both are equally concerned with them. However, it is not the same with the subject matter, but, generally speaking, that which is true and better is naturally always easier to prove and more likely to persuade. Besides, it would be absurd if it were considered disgraceful not to be able to defend oneself with the help of the body, but not disgraceful as far as speech is concerned, whose use is more characteristic of man than that of the body. If it is argued that one who makes an unfair use of such faculty of speech may do a great deal of harm, this objection applies equally to all good things except virtue, and above all to those things which are most useful, such as strength, health, wealth, generalship; for as these, rightly used, may be of the greatest benefit, so, wrongly used, they may do an equal amount of harm.",
-        "It is thus evident that Rhetoric does not deal with any one definite class of subjects, but, like Dialectic, [is of general application]; also, that it is useful; and further, that its function is not so much to persuade, as to find out in each case the existing means of persuasion. The same holds good in respect to all the other arts. For instance, it is not the function of medicine to restore a patient to health, but only to promote this end as far as possible; for even those whose recovery is impossible may be properly treated. It is further evident that it belongs to Rhetoric to discover the real and apparent means of persuasion, just as it belongs to Dialectic to discover the real and apparent syllogism. For what makes the sophist is not the faculty but the moral purpose. But there is a difference: in Rhetoric, one who acts in accordance with sound argument, and one who acts in accordance with moral purpose, are both called rhetoricians; but in Dialectic it is the moral purpose that makes the sophist, the dialectician being one whose arguments rest, not on moral purpose but on the faculty.",
-        "Let us now endeavor to treat of the method itself, to see how and by what means we shall be able to attain our objects. And so let us as it were start again, and having defined Rhetoric anew, pass on to the remainder of the subject."
-      ]
-    },
-    {
-      "chapter_idx": 3,
-      "title_zh": "修辞学：英汉对照",
-      "title_en": "CHAPTER 5",
-      "pairs": [
-        {
-          "zh": "修辞学：英汉对照",
-          "en": "CHAPTER 5"
-        },
-        {
-          "zh": "第四章",
-          "en": "Such then are the elements of speech. But purity, which is the foundation of style, depends upon five rules. First, connecting particles24 should be introduced in their natural order, before or after, as they require; thus, μέν and ἐγὼ μέν require to be followed by δέ and ὁ δέ, they should be made to correspond whilst the hearer still recollects; they should not be put too far apart, nor should a clause be introduced before the necessary connection; for this is rarely appropriate. For instance, \"As for me, I, after he had told me—for Cleon came begging and praying—set out, taking them with me.\" For in this phrase several connecting words have been foisted in before the one which is to furnish the apodosis25; and if the interval between \"I\" and \"set out\" is too great, the result is obscurity. The first rule therefore is to make a proper use of connecting particles; the second, to employ special, not generic terms26. The third consists in avoiding ambiguous terms, unless you deliberately intend the opposite, like those who, having nothing to say, yet pretend to say something; such people accomplish this by the use of verse, after the manner of Empedocles. For the long circumlocution takes in the hearers, who find themselves affected like the majority of those who listen to the soothsayers. For when the latter utter their ambiguities, they also assent; for example, \"Croesus, by crossing the Halys, shall ruin a mighty dominion.\" 27 And as there is less chance of making a mistake when speaking generally, diviners express themselves in general terms on the question of fact; for, in playing odd or even, one is more likely to be right if he says \"even\" or \"odd\" than if he gives a definite number, and similarly one who says \"it will be\" than if he states \"when.\" This is why soothsayers do not further define the exact time. All such ambiguities are alike, wherefore they should be avoided, except for some such reason. The fourth rule consists in keeping the genders distinct—masculine, feminine, and neuter, as laid down by Protagoras; these also must be properly introduced: \"She, having come [fem.] and having conversed [fem.] with me, went away.28\" The fifth rule consists in observing number, according as many, few, or one are referred to: \"They, having come [pl.], began to beat [pl.] me.29\""
-        },
-        {
-          "zh": "明喻也是一种隐喻，两者之间的差异很小。诗人［荷马］在提到阿喀琉斯时，如果说“他像一头雄狮一样奔跑”，这是明喻；如果说“他这头雄狮在奔跑”，这便是隐喻；因为［喻体和本体］两者都是勇敢的，所以诗人转移意义，直接把阿喀琉斯叫做雄狮。明喻对散文也是有用的，但是使用频率应该低一些，因为明喻中有诗化因素。使用明喻应该和使用隐喻一样，差异只有上面提到的一点。下面都是明喻的例子。安德洛提翁提到伊德里欧斯时，说他像刚刚被解开锁链的恶犬：狗会攻击和咬人，伊德里欧斯一旦被释放也会如此，所以很危险。再比如，忒俄达玛斯用类比法把阿尔喀达摩斯比作不懂几何学的欧克塞诺斯，因为欧克塞诺斯就是“懂几何学的阿尔喀达摩斯”。再比如，柏拉图在《理想国》中把剥死者衣服的人比作恶犬，后者撕咬石头，却不敢碰扔石头的人；他还说民众就像一艘船的船长，精力充沛却未免耳聋；又说诗人的诗行就像正值青春却缺乏美貌的人，因为诗行一旦被打乱，就如同没有美丽容颜的青年人失去青春，会显得跟从前大不一样。伯里克利说萨摩斯岛的人就像孩子，一边接受面包屑，一边哭泣。他还把皮奥夏人比作圣栎树，因为圣栎树是被用圣栎树做把手的斧头砍倒的，同样，皮奥夏人是被国内纷争拖垮的。狄摩西尼把民众比作晕船的乘客。德摩克拉提斯说演说家就像奶妈，自己把食物一口吞下，只用唾沫擦擦婴儿的嘴。安提斯忒涅斯把瘦削的刻菲索多托斯比作熏香，因为他也［像熏香一样］消耗自己，愉悦他人。所有这些表达都既可用作明喻，亦可用作隐喻，因此所有受欢迎的隐喻显然也都可以用作明喻，而明喻去掉了细节其实就是隐喻。不过，在所有情形下，类比式隐喻［的本体和喻体］都应当是可以互换的，而且对同一种类的两个事物都适用；比如，如果说酒杯是狄俄尼索斯的盾，那么盾也可以说是阿瑞斯的酒杯。",
-          "en": "Generally speaking, that which is written should be easy to read or easy to utter, which is the same thing. Now, this is not the case when there are a number of connecting particles, or when the punctuation is hard, as in the writings of Heraclitus. For it is hard, since it is uncertain to which word another belongs, whether to that which follows or that which precedes; for instance, at the beginning of his composition he says: \"Of this reason which exists always men are ignorant,\" where it is uncertain whether \"always\" should go with \"which exists\" or with \"are ignorant.\" Further, a solecism results from not appropriately connecting or joining two words with a word which is equally suitable to both. For instance, in speaking of \"sound\" and \"color\", the word \"seeing\" should not be used, for it is not suitable to both, whereas \"perceiving\" is. It also causes obscurity, if you do not say at the outset what you mean, when you intend to insert a number of details in the middle; for instance, if you say: \"I intended after having spoken to him thus and thus and in this way to set out\" instead of \"I intended to set out after having spoken to him,\" and then this or that happened, in this or that manner30."
-        }
-      ],
-      "zh_paragraphs": [
-        "修辞学：英汉对照",
-        "第四章",
-        "明喻也是一种隐喻，两者之间的差异很小。诗人［荷马］在提到阿喀琉斯时，如果说“他像一头雄狮一样奔跑”，这是明喻；如果说“他这头雄狮在奔跑”，这便是隐喻；因为［喻体和本体］两者都是勇敢的，所以诗人转移意义，直接把阿喀琉斯叫做雄狮。明喻对散文也是有用的，但是使用频率应该低一些，因为明喻中有诗化因素。使用明喻应该和使用隐喻一样，差异只有上面提到的一点。下面都是明喻的例子。安德洛提翁提到伊德里欧斯时，说他像刚刚被解开锁链的恶犬：狗会攻击和咬人，伊德里欧斯一旦被释放也会如此，所以很危险。再比如，忒俄达玛斯用类比法把阿尔喀达摩斯比作不懂几何学的欧克塞诺斯，因为欧克塞诺斯就是“懂几何学的阿尔喀达摩斯”。再比如，柏拉图在《理想国》中把剥死者衣服的人比作恶犬，后者撕咬石头，却不敢碰扔石头的人；他还说民众就像一艘船的船长，精力充沛却未免耳聋；又说诗人的诗行就像正值青春却缺乏美貌的人，因为诗行一旦被打乱，就如同没有美丽容颜的青年人失去青春，会显得跟从前大不一样。伯里克利说萨摩斯岛的人就像孩子，一边接受面包屑，一边哭泣。他还把皮奥夏人比作圣栎树，因为圣栎树是被用圣栎树做把手的斧头砍倒的，同样，皮奥夏人是被国内纷争拖垮的。狄摩西尼把民众比作晕船的乘客。德摩克拉提斯说演说家就像奶妈，自己把食物一口吞下，只用唾沫擦擦婴儿的嘴。安提斯忒涅斯把瘦削的刻菲索多托斯比作熏香，因为他也［像熏香一样］消耗自己，愉悦他人。所有这些表达都既可用作明喻，亦可用作隐喻，因此所有受欢迎的隐喻显然也都可以用作明喻，而明喻去掉了细节其实就是隐喻。不过，在所有情形下，类比式隐喻［的本体和喻体］都应当是可以互换的，而且对同一种类的两个事物都适用；比如，如果说酒杯是狄俄尼索斯的盾，那么盾也可以说是阿瑞斯的酒杯。"
-      ],
-      "en_paragraphs": [
-        "CHAPTER 5",
-        "Such then are the elements of speech. But purity, which is the foundation of style, depends upon five rules. First, connecting particles24 should be introduced in their natural order, before or after, as they require; thus, μέν and ἐγὼ μέν require to be followed by δέ and ὁ δέ, they should be made to correspond whilst the hearer still recollects; they should not be put too far apart, nor should a clause be introduced before the necessary connection; for this is rarely appropriate. For instance, \"As for me, I, after he had told me—for Cleon came begging and praying—set out, taking them with me.\" For in this phrase several connecting words have been foisted in before the one which is to furnish the apodosis25; and if the interval between \"I\" and \"set out\" is too great, the result is obscurity. The first rule therefore is to make a proper use of connecting particles; the second, to employ special, not generic terms26. The third consists in avoiding ambiguous terms, unless you deliberately intend the opposite, like those who, having nothing to say, yet pretend to say something; such people accomplish this by the use of verse, after the manner of Empedocles. For the long circumlocution takes in the hearers, who find themselves affected like the majority of those who listen to the soothsayers. For when the latter utter their ambiguities, they also assent; for example, \"Croesus, by crossing the Halys, shall ruin a mighty dominion.\" 27 And as there is less chance of making a mistake when speaking generally, diviners express themselves in general terms on the question of fact; for, in playing odd or even, one is more likely to be right if he says \"even\" or \"odd\" than if he gives a definite number, and similarly one who says \"it will be\" than if he states \"when.\" This is why soothsayers do not further define the exact time. All such ambiguities are alike, wherefore they should be avoided, except for some such reason. The fourth rule consists in keeping the genders distinct—masculine, feminine, and neuter, as laid down by Protagoras; these also must be properly introduced: \"She, having come [fem.] and having conversed [fem.] with me, went away.28\" The fifth rule consists in observing number, according as many, few, or one are referred to: \"They, having come [pl.], began to beat [pl.] me.29\"",
-        "Generally speaking, that which is written should be easy to read or easy to utter, which is the same thing. Now, this is not the case when there are a number of connecting particles, or when the punctuation is hard, as in the writings of Heraclitus. For it is hard, since it is uncertain to which word another belongs, whether to that which follows or that which precedes; for instance, at the beginning of his composition he says: \"Of this reason which exists always men are ignorant,\" where it is uncertain whether \"always\" should go with \"which exists\" or with \"are ignorant.\" Further, a solecism results from not appropriately connecting or joining two words with a word which is equally suitable to both. For instance, in speaking of \"sound\" and \"color\", the word \"seeing\" should not be used, for it is not suitable to both, whereas \"perceiving\" is. It also causes obscurity, if you do not say at the outset what you mean, when you intend to insert a number of details in the middle; for instance, if you say: \"I intended after having spoken to him thus and thus and in this way to set out\" instead of \"I intended to set out after having spoken to him,\" and then this or that happened, in this or that manner30."
-      ]
-    },
-    {
-      "chapter_idx": 4,
-      "title_zh": "修辞学：英汉对照",
-      "title_en": "CHAPTER 7",
-      "pairs": [
-        {
-          "zh": "修辞学：英汉对照",
-          "en": "CHAPTER 7"
-        },
-        {
-          "zh": "第五章",
-          "en": "Propriety of style will be obtained by the expression of emotion and character, and by proportion to the subject matter. Style is proportionate to the subject matter when neither weighty matters are treated offhand, nor trifling matters with dignity, and no embellishment is attached to an ordinary word; otherwise there is an appearance of comedy, as in the poetry of Cleophon, who used certain expressions that reminded one of saying \"madam fig.\" Style expresses emotion, when a man speaks with anger of wanton outrage; with indignation and reserve, even in mentioning them, of things foul or impious; with admiration of things praiseworthy; with lowliness of things pitiable; and so in all other cases. Appropriate style also makes the fact appear credible; for the mind of the hearer is imposed upon under the impression that the speaker is speaking the truth, because, in such circumstances, his feelings are the same, so that he thinks [even if it is not the case as the speaker puts it] that things are as he represents them; and the hearer always sympathizes with one who speaks emotionally, even though he really says nothing. This is why speakers often confound their hearers by mere noise."
-        },
-        {
-          "zh": "以上就是语言的组成部分。但是，作为风格的基础，［语言的］纯洁性依赖于五条准则。第一，连接词必须以其自然的顺序出现，或前或后，视需要而定；比如，μέν［他一方面……］和ἐγὼ μέν［我一方面……］之后需要跟δέ［另一方面……］和ὁδέ［［我另一方面……］。再者，应该在听众仍有印象时使用相呼应的连接词，而且还不应分得太开；另外，进行必要的连接之前不应引出子句，要知道这样做很少是适宜的。比如，“至于我，在他告诉我之后——因为克勒翁过来又是乞求又是祈祷——出发了，还带上了他们。”在这个短句中，插入了好几个连接词之后才用一个连接词引出完结子句；而且，因为“我”和“出发”之间间隔太长，所以造成了模糊。因此，第一条规则就是恰当地使用连接词；第二条是使用具体［名称］，而不是泛指名称。第三条是避免使用含糊的说法，除非你有意讲含糊的话。比如有些人，明明没什么可说的，却假装有话要说；这些人［通常］效法［哲学家］恩培多克勒，利用韵文来做到这一点。要知道冗长而又迂回的话语可以欺骗听众，他们会发现自己受到感染，就像听占卜者讲话的大多数人一样。因为当后者［即占卜者］讲模棱两可的话时，听众也会表示同意，比如：“克洛索斯王，渡过哈律斯河，将毁灭一个强大的帝国。”另外，因为讲笼统的话比较不容易犯错，所以预言者谈论事实问题时总是用笼统的说法；要知道，在奇偶猜数游戏中，说“奇数”或“偶数”比给出一个具体数字猜对的机会要大得多；类似地，［预言者］说“将会发生”比说“何时发生”［正确的机会也要大得多］。正因如此，占卜者们都不会进一步明示具体的时间。所有这些含糊的话语皆大同小异，因此都应该避免，除非为了上述［误导听众的］目的。第四条规则是遵循［修辞学家］普罗泰哥拉确定的标准，分清词性——阳性、阴性和中性，将这些都交待清楚，比如：“她来了，与我交谈了一番，然后走了。”第五条规则是遵守数［的要求］，厘清所指的是多数、少数还是单数，比如：“他们来了之后，开始打我。”",
-          "en": "Character also may be expressed by the proof from signs, because to each class and habit there is an appropriate style. I mean class in reference to age—child, man, or old man; to sex—man or woman; to country—Lacedaemonian or Thessalian. I call habits those moral states which form a man's character in life; for not all habits do this. If then anyone uses the language appropriate to each habit, he will represent the character; for the uneducated man will not say the same things in the same way as the educated. But the hearers also are impressed in a certain way by a device employed ad nauseam by writers of speeches: \"Who does not know?\" \"Everybody knows\"; for the hearer agrees, because he is ashamed to appear not to share what is a matter of common knowledge."
-        },
-        {
-          "zh": "一般而言，写出来的东西应该易于阅读或言说，两者其实是一回事。不过，如果有很多连接词，或者很难加标点断句（比如赫拉克利特的著作），就不是这么回事了。［给赫拉克利特的著作加标点］很难，因为不确定哪个字从属哪个字，是后面的还是前面的。比如，在其著作的开头，他说：“这个原因存在着永远人们却不了解”，在这里我们无法确定“永远”是和“存在着”在一起还是和“不了解”在一起。另外，如果有一个词与两个词连用同样适合，却未能恰当地使用该词来连接或组合这两个词，也会造成语法错误。比如，提到“声音”和“颜色”时，就不应该用“看”字，因为这个字不能同时描述声音和颜色，而“感知”却可以。一开始没有把意思交代清楚，却打算在中间插入大量细节，也会造成含糊；比如，如果你说：“我打算先跟他谈谈这事那事，以这种方式出发”，而不是说“我打算跟他谈过之后就出发”，然后“这事那事以这种那种方式发生了”［，意思就会含糊不清］。",
-          "en": "The opportune or inopportune use of these devices applies to all kinds of Rhetoric. But whenever one has gone too far, the remedy may be found in the common piece of advice—that he should rebuke himself in advance; then the excess seems true, since the orator is obviously aware of what he is doing33. Further, one ought not to make use of all kinds of correspondence together; for in this manner the hearer is deceived. I mean, for instance, if the language is harsh, the voice, features, and all things connected should not be equally harsh; otherwise what each really is becomes evident. But if you do this in one instance and not in another, the art escapes notice, although the result is the same. If mild sentiments are harshly expressed or harsh sentiments mildly, the speech lacks persuasiveness."
-        },
-        {
-          "zh": "",
-          "en": "Compound words, a number of epithets, and \"foreign\" words especially, are appropriate to an emotional speaker; for when a man is enraged it is excusable for him to call an evil \"high-as-heaven\" or \"stupendous.\" He may do the same when he has gripped his audience and filled it with enthusiasm, either by praise, blame, anger, or friendliness, as Isocrates does at the end of his Panegyricus: \"Oh, the fame and the name!\" and \"In that they endured.\" For such is the language of enthusiastic orators, and it is clear that the hearers accept what they say in a sympathetic spirit. Wherefore this style is appropriate to poetry; for there is something inspired in poetry. It should therefore be used either in this way or when speaking ironically, after the manner of Gorgias, or of Plato in the Phaedrus34."
-        }
-      ],
-      "zh_paragraphs": [
-        "修辞学：英汉对照",
-        "第五章",
-        "以上就是语言的组成部分。但是，作为风格的基础，［语言的］纯洁性依赖于五条准则。第一，连接词必须以其自然的顺序出现，或前或后，视需要而定；比如，μέν［他一方面……］和ἐγὼ μέν［我一方面……］之后需要跟δέ［另一方面……］和ὁδέ［［我另一方面……］。再者，应该在听众仍有印象时使用相呼应的连接词，而且还不应分得太开；另外，进行必要的连接之前不应引出子句，要知道这样做很少是适宜的。比如，“至于我，在他告诉我之后——因为克勒翁过来又是乞求又是祈祷——出发了，还带上了他们。”在这个短句中，插入了好几个连接词之后才用一个连接词引出完结子句；而且，因为“我”和“出发”之间间隔太长，所以造成了模糊。因此，第一条规则就是恰当地使用连接词；第二条是使用具体［名称］，而不是泛指名称。第三条是避免使用含糊的说法，除非你有意讲含糊的话。比如有些人，明明没什么可说的，却假装有话要说；这些人［通常］效法［哲学家］恩培多克勒，利用韵文来做到这一点。要知道冗长而又迂回的话语可以欺骗听众，他们会发现自己受到感染，就像听占卜者讲话的大多数人一样。因为当后者［即占卜者］讲模棱两可的话时，听众也会表示同意，比如：“克洛索斯王，渡过哈律斯河，将毁灭一个强大的帝国。”另外，因为讲笼统的话比较不容易犯错，所以预言者谈论事实问题时总是用笼统的说法；要知道，在奇偶猜数游戏中，说“奇数”或“偶数”比给出一个具体数字猜对的机会要大得多；类似地，［预言者］说“将会发生”比说“何时发生”［正确的机会也要大得多］。正因如此，占卜者们都不会进一步明示具体的时间。所有这些含糊的话语皆大同小异，因此都应该避免，除非为了上述［误导听众的］目的。第四条规则是遵循［修辞学家］普罗泰哥拉确定的标准，分清词性——阳性、阴性和中性，将这些都交待清楚，比如：“她来了，与我交谈了一番，然后走了。”第五条规则是遵守数［的要求］，厘清所指的是多数、少数还是单数，比如：“他们来了之后，开始打我。”",
-        "一般而言，写出来的东西应该易于阅读或言说，两者其实是一回事。不过，如果有很多连接词，或者很难加标点断句（比如赫拉克利特的著作），就不是这么回事了。［给赫拉克利特的著作加标点］很难，因为不确定哪个字从属哪个字，是后面的还是前面的。比如，在其著作的开头，他说：“这个原因存在着永远人们却不了解”，在这里我们无法确定“永远”是和“存在着”在一起还是和“不了解”在一起。另外，如果有一个词与两个词连用同样适合，却未能恰当地使用该词来连接或组合这两个词，也会造成语法错误。比如，提到“声音”和“颜色”时，就不应该用“看”字，因为这个字不能同时描述声音和颜色，而“感知”却可以。一开始没有把意思交代清楚，却打算在中间插入大量细节，也会造成含糊；比如，如果你说：“我打算先跟他谈谈这事那事，以这种方式出发”，而不是说“我打算跟他谈过之后就出发”，然后“这事那事以这种那种方式发生了”［，意思就会含糊不清］。"
-      ],
-      "en_paragraphs": [
-        "CHAPTER 7",
-        "Propriety of style will be obtained by the expression of emotion and character, and by proportion to the subject matter. Style is proportionate to the subject matter when neither weighty matters are treated offhand, nor trifling matters with dignity, and no embellishment is attached to an ordinary word; otherwise there is an appearance of comedy, as in the poetry of Cleophon, who used certain expressions that reminded one of saying \"madam fig.\" Style expresses emotion, when a man speaks with anger of wanton outrage; with indignation and reserve, even in mentioning them, of things foul or impious; with admiration of things praiseworthy; with lowliness of things pitiable; and so in all other cases. Appropriate style also makes the fact appear credible; for the mind of the hearer is imposed upon under the impression that the speaker is speaking the truth, because, in such circumstances, his feelings are the same, so that he thinks [even if it is not the case as the speaker puts it] that things are as he represents them; and the hearer always sympathizes with one who speaks emotionally, even though he really says nothing. This is why speakers often confound their hearers by mere noise.",
-        "Character also may be expressed by the proof from signs, because to each class and habit there is an appropriate style. I mean class in reference to age—child, man, or old man; to sex—man or woman; to country—Lacedaemonian or Thessalian. I call habits those moral states which form a man's character in life; for not all habits do this. If then anyone uses the language appropriate to each habit, he will represent the character; for the uneducated man will not say the same things in the same way as the educated. But the hearers also are impressed in a certain way by a device employed ad nauseam by writers of speeches: \"Who does not know?\" \"Everybody knows\"; for the hearer agrees, because he is ashamed to appear not to share what is a matter of common knowledge.",
-        "The opportune or inopportune use of these devices applies to all kinds of Rhetoric. But whenever one has gone too far, the remedy may be found in the common piece of advice—that he should rebuke himself in advance; then the excess seems true, since the orator is obviously aware of what he is doing33. Further, one ought not to make use of all kinds of correspondence together; for in this manner the hearer is deceived. I mean, for instance, if the language is harsh, the voice, features, and all things connected should not be equally harsh; otherwise what each really is becomes evident. But if you do this in one instance and not in another, the art escapes notice, although the result is the same. If mild sentiments are harshly expressed or harsh sentiments mildly, the speech lacks persuasiveness.",
-        "Compound words, a number of epithets, and \"foreign\" words especially, are appropriate to an emotional speaker; for when a man is enraged it is excusable for him to call an evil \"high-as-heaven\" or \"stupendous.\" He may do the same when he has gripped his audience and filled it with enthusiasm, either by praise, blame, anger, or friendliness, as Isocrates does at the end of his Panegyricus: \"Oh, the fame and the name!\" and \"In that they endured.\" For such is the language of enthusiastic orators, and it is clear that the hearers accept what they say in a sympathetic spirit. Wherefore this style is appropriate to poetry; for there is something inspired in poetry. It should therefore be used either in this way or when speaking ironically, after the manner of Gorgias, or of Plato in the Phaedrus34."
-      ]
-    },
-    {
-      "chapter_idx": 5,
-      "title_zh": "修辞学：英汉对照",
-      "title_en": "CHAPTER 8",
-      "pairs": [
-        {
-          "zh": "修辞学：英汉对照",
-          "en": "CHAPTER 8"
-        },
-        {
-          "zh": "第六章",
-          "en": "The form of diction should be neither metrical nor without rhythm. If it is metrical, it lacks persuasiveness, for it appears artificial, and at the same time it distracts the hearer's attention, since it sets him on the watch for the recurrence of such and such a cadence; just as, when the public criers ask, \"Whom does the emancipated choose for his patron?\" the children shout \"Cleon.\" If it is without rhythm, it is unlimited, whereas it ought to be limited [but not by meter]; for that which is unlimited is unpleasant and unknowable. Now all things are limited by number, and the number belonging to the form of diction is rhythm, of which the meters are divisions35. Wherefore prose must be rhythmical, but not metrical, otherwise it will be a poem. Nor must this rhythm be rigorously carried out, but only up to a certain point."
-        },
-        {
-          "zh": "下面这些准则可以帮助实现崇高的风格。［第一，］描述某物而不称其名，比如，不说“圆圈”，而说“平面中到中心点的距离为等值的所有点的集合”。但是，为了精简起见，就需要使用相反的手法——称某物的名而不是描述它。讲述不雅或粗鄙之事时应使用同样的手法；若不雅之处在于描述，就称其名；若在于名称，就述其状。［第二，］使用隐喻和附加描述词来说明，但是要谨慎，避免过于诗化。［第三，］使用复数代替单数，诗人们便是这样做的，比如即使只有一个港口，他们也会说“去亚加亚的各个港口”，再比如“这就是写字板的众多折页”。［第四，］避免［用一个冠词］统领不同的词，而应该让每个词都拥有自己的冠词，比如：τῆς γυναικὸς τῆς ἡμετέρας［属于属于我们的女人］。但是为了精简起见，就要使用相反的手法，比如：τῆς ἡμετέρας γυναικός［属于我们的女人］。［第五，］使用连接词，或者为了精简省去连接词，但要避免破坏衔接；比如“去到那里并且与他谈了话”，或者“我去到那里，与他谈了话”。［诗人］安提玛科斯的做法也很有用，即描述一件东西不具备的品质。比如讲到特摩索斯山的时候，他说：“有一座微风拂过的小山”；须知用这种方式进行铺陈，可以没有止境。这种方法既适于好事物，也适于坏事物，就看哪种对描写有用。诗人们也用此法创造新词，比如说“无弦的”或“无琴的”乐曲；这里他们用否定的方法使用附加描述词，这也是类比式隐喻中被认可的做法，比如，说号角的声音是无琴的曲调。",
-          "en": "Of the different rhythms the heroic is dignified, but lacking the harmony of ordinary conversation; the iambic is the language of the many, wherefore of all meters it is most used in common speech; but speech should be dignified and calculated to rouse the hearer. The trochaic is too much like the cordax; this is clear from the tetrameters, which form a tripping rhythm. There remains the paean, used by rhetoricians from the time of Thrasymachus, although they could not define it."
-        },
-        {
-          "zh": "",
-          "en": "The paean is a third kind of rhythm closely related to those already mentioned; for its proportion is 3 to 2, that of the others 1 to 1 and 2 to 1, with both of which the paean, whose proportion is 1 1/2 to 1, is connected. All the other meters then are to be disregarded for the reasons stated, and also because they are metrical; but the paean should be retained, because it is the only one of the rhythms mentioned which is not adapted to a metrical system, so that it is most likely to be undetected. At the present day one kind of paean alone is employed, at the beginning as well as at the end; the end, however, ought to differ from the beginning. Now there are two kinds of paeans, opposed to each other. The one is appropriate at the beginning, where in fact it is used. It begins with a long syllable and ends with three short: \"Δα¯λο˘γε˘νε˘ς εἴτε Λυ˘κι˘αν, [\"O Delos-born, or it may be Lycia\"],\" and \"Χρυ¯σε˘ο˘κό˘μα¯ Ἕ˘κα˘τε˘ παῖ Διό˘ς [\"Golden-haired far-darter, son of Zeus\"].\" The other on the contrary begins with three short syllables and ends with one long one: \"με˘τὰ˘ δε˘ γᾶν ὕ˘δα˘τά˘ τ᾽ ὠκε˘α˘νὸν ἠφά˘νι˘σε˘νύξ [\"after earth and waters, night obscured ocean\"].\" This is a suitable ending, for the short syllable, being incomplete, mutilates the cadence. But the period should be broken off by a long syllable and the end should be clearly marked, not by the scribe nor by a punctuation mark36, but by the rhythm itself. That the style should be rhythmical and not unrhythmical, and what rhythms and what arrangement of them make it of this character, has now been sufficiently shown."
-        }
-      ],
-      "zh_paragraphs": [
-        "修辞学：英汉对照",
-        "第六章",
-        "下面这些准则可以帮助实现崇高的风格。［第一，］描述某物而不称其名，比如，不说“圆圈”，而说“平面中到中心点的距离为等值的所有点的集合”。但是，为了精简起见，就需要使用相反的手法——称某物的名而不是描述它。讲述不雅或粗鄙之事时应使用同样的手法；若不雅之处在于描述，就称其名；若在于名称，就述其状。［第二，］使用隐喻和附加描述词来说明，但是要谨慎，避免过于诗化。［第三，］使用复数代替单数，诗人们便是这样做的，比如即使只有一个港口，他们也会说“去亚加亚的各个港口”，再比如“这就是写字板的众多折页”。［第四，］避免［用一个冠词］统领不同的词，而应该让每个词都拥有自己的冠词，比如：τῆς γυναικὸς τῆς ἡμετέρας［属于属于我们的女人］。但是为了精简起见，就要使用相反的手法，比如：τῆς ἡμετέρας γυναικός［属于我们的女人］。［第五，］使用连接词，或者为了精简省去连接词，但要避免破坏衔接；比如“去到那里并且与他谈了话”，或者“我去到那里，与他谈了话”。［诗人］安提玛科斯的做法也很有用，即描述一件东西不具备的品质。比如讲到特摩索斯山的时候，他说：“有一座微风拂过的小山”；须知用这种方式进行铺陈，可以没有止境。这种方法既适于好事物，也适于坏事物，就看哪种对描写有用。诗人们也用此法创造新词，比如说“无弦的”或“无琴的”乐曲；这里他们用否定的方法使用附加描述词，这也是类比式隐喻中被认可的做法，比如，说号角的声音是无琴的曲调。"
-      ],
-      "en_paragraphs": [
-        "CHAPTER 8",
-        "The form of diction should be neither metrical nor without rhythm. If it is metrical, it lacks persuasiveness, for it appears artificial, and at the same time it distracts the hearer's attention, since it sets him on the watch for the recurrence of such and such a cadence; just as, when the public criers ask, \"Whom does the emancipated choose for his patron?\" the children shout \"Cleon.\" If it is without rhythm, it is unlimited, whereas it ought to be limited [but not by meter]; for that which is unlimited is unpleasant and unknowable. Now all things are limited by number, and the number belonging to the form of diction is rhythm, of which the meters are divisions35. Wherefore prose must be rhythmical, but not metrical, otherwise it will be a poem. Nor must this rhythm be rigorously carried out, but only up to a certain point.",
-        "Of the different rhythms the heroic is dignified, but lacking the harmony of ordinary conversation; the iambic is the language of the many, wherefore of all meters it is most used in common speech; but speech should be dignified and calculated to rouse the hearer. The trochaic is too much like the cordax; this is clear from the tetrameters, which form a tripping rhythm. There remains the paean, used by rhetoricians from the time of Thrasymachus, although they could not define it.",
-        "The paean is a third kind of rhythm closely related to those already mentioned; for its proportion is 3 to 2, that of the others 1 to 1 and 2 to 1, with both of which the paean, whose proportion is 1 1/2 to 1, is connected. All the other meters then are to be disregarded for the reasons stated, and also because they are metrical; but the paean should be retained, because it is the only one of the rhythms mentioned which is not adapted to a metrical system, so that it is most likely to be undetected. At the present day one kind of paean alone is employed, at the beginning as well as at the end; the end, however, ought to differ from the beginning. Now there are two kinds of paeans, opposed to each other. The one is appropriate at the beginning, where in fact it is used. It begins with a long syllable and ends with three short: \"Δα¯λο˘γε˘νε˘ς εἴτε Λυ˘κι˘αν, [\"O Delos-born, or it may be Lycia\"],\" and \"Χρυ¯σε˘ο˘κό˘μα¯ Ἕ˘κα˘τε˘ παῖ Διό˘ς [\"Golden-haired far-darter, son of Zeus\"].\" The other on the contrary begins with three short syllables and ends with one long one: \"με˘τὰ˘ δε˘ γᾶν ὕ˘δα˘τά˘ τ᾽ ὠκε˘α˘νὸν ἠφά˘νι˘σε˘νύξ [\"after earth and waters, night obscured ocean\"].\" This is a suitable ending, for the short syllable, being incomplete, mutilates the cadence. But the period should be broken off by a long syllable and the end should be clearly marked, not by the scribe nor by a punctuation mark36, but by the rhythm itself. That the style should be rhythmical and not unrhythmical, and what rhythms and what arrangement of them make it of this character, has now been sufficiently shown."
-      ]
+      "en_paragraphs": []
     }
   ]
 }
