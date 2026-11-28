@@ -219,6 +219,53 @@
           <div id="chart-ontology-epochs" style="height: 320px;"></div>
         </div>
       </div>
+
+      <!-- Charts Row 4: Top Authors Bar & Geocultural Treemap -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-panel p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white flex items-center font-cinzel">
+              <i class="fa-solid fa-trophy text-amber-400 mr-2"></i>世界文学巨匠创作丰碑 Top 10
+            </h3>
+            <span class="text-xs text-slate-400 font-mono">典藏部数与字数</span>
+          </div>
+          <div id="chart-top-authors" style="height: 340px;"></div>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white flex items-center font-cinzel">
+              <i class="fa-solid fa-map-location-dot text-emerald-400 mr-2"></i>全球文学地缘与文化圈层版图
+            </h3>
+            <span class="text-xs text-slate-400 font-mono">地域发生学 (Treemap)</span>
+          </div>
+          <div id="chart-geocultural-treemap" style="height: 340px;"></div>
+        </div>
+      </div>
+
+      <!-- Charts Row 5: Bilingual Scatter & Literary Form Spectrum -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-panel p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white flex items-center font-cinzel">
+              <i class="fa-solid fa-atom text-cyan-400 mr-2"></i>中英语篇膨胀率与翻译稠密度散点图
+            </h3>
+            <span class="text-xs text-slate-400 font-mono">302部全景坐标 (万字/万词)</span>
+          </div>
+          <div id="chart-bilingual-scatter" style="height: 340px;"></div>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white flex items-center font-cinzel">
+              <i class="fa-solid fa-layer-group text-purple-400 mr-2"></i>叙事体裁形态与经典文体谱系
+            </h3>
+            <span class="text-xs text-slate-400 font-mono">结构主义体裁</span>
+          </div>
+          <div id="chart-literary-forms" style="height: 340px;"></div>
+        </div>
+      </div>
+
     </div>
 
     <!-- Tab 2: Ontology Explorer -->
@@ -583,6 +630,6 @@ wco:alludesTo a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wc
     </div>
   </footer>
 
-  <script src="app.js?v=20261129_V10_AUTHOR_FIXED"></script>
+  <script src="app.js?v=20261129_V11_MEGA_CHARTS"></script>
 </body>
 </html>
