@@ -13,7 +13,7 @@
 }
 
 body {
-  font-family: 'Noto Serif SC', -apple-system, BlinkMacSystemFont, serif;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', -apple-system, BlinkMacSystemFont, serif;
   background-color: var(--bg-primary);
   color: var(--text-main);
   background-image: 
@@ -69,23 +69,27 @@ body {
   border-bottom: 2px solid #fbbf24;
 }
 
-/* Reader Typography */
+/* Reader Typography - High Clarity & System Fallback */
 .reader-zh {
-  font-family: 'Noto Serif SC', serif;
-  line-height: 1.85;
-  font-size: 1.05rem;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif, -apple-system;
+  line-height: 1.95;
+  font-size: 1.08rem;
+  color: #f8fafc !important; /* Pure crisp bright white */
 }
 
 .reader-en {
-  font-family: 'Georgia', serif;
-  line-height: 1.75;
-  font-size: 1.02rem;
+  font-family: 'Georgia', 'Cambria', 'Times New Roman', serif;
+  line-height: 1.85;
+  font-size: 1.04rem;
+  color: #e2e8f0 !important;
 }
 
-/* Badge Glow */
-.glow-gold {
-  box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+/* Pair Card Hover */
+.reader-pair-card {
+  transition: all 0.2s ease-in-out;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.4);
 }
-.glow-purple {
-  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+.reader-pair-card:hover {
+  background: rgba(30, 41, 59, 0.45);
+  border-radius: 0.75rem;
 }

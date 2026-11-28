@@ -1,10 +1,246 @@
 {
   "id": "CL_092",
   "title_zh": "汤姆·索亚历险记",
-  "title_en": "",
+  "title_en": "汤姆·索亚历险记",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "Contents\n\n作者序\n\n尾声\n\nPREFACE\n\nCHAPTER Ⅰ\n\nCHAPTER Ⅱ\n\nCHAPTER Ⅲ\n\nCHAPTER Ⅳ\n\nCHAPTER Ⅴ\n\nCHAPTER Ⅵ\n\nCHAPTER Ⅶ\n\nCHAPTER Ⅷ\n\nCHAPTER Ⅸ\n\nCHAPTER Ⅹ\n\nCHAPTER Ⅺ\n\nCHAPTER Ⅻ\n\nCHAPTER ⅩⅢ\n\nCHAPTER ⅩⅣ\n\nCHAPTER ⅩⅤ\n\nCHAPTER ⅩⅥ\n\nCHAPTER ⅩⅦ\n\nCHAPTER ⅩⅧ\n\nCHAPTER ⅩⅨ\n\nCHAPTER ⅩⅩ\n\nCHAPTER ⅩⅪ\n\nCHAPTER ⅩⅫ\n\nCHAPTER ⅩⅩⅢ\n\nCHAPTER ⅩⅩⅣ\n\nCHAPTER ⅩⅩⅤ\n\nCHAPTER ⅩⅩⅥ\n\nCHAPTER ⅩⅩⅦ\n\nCHAPTER ⅩⅩⅧ\n\nCHAPTER ⅩⅩⅨ\n\nCHAPTER ⅩⅩⅩ\n\nCHAPTER ⅩⅩⅪ\n\nCHAPTER ⅩⅩⅫ\n\nCHAPTER ⅩⅩⅩⅢ\n\nCHAPTER ⅩⅩⅩⅣ\n\nCHAPTER ⅩⅩⅩⅤ\n\nCONCLUSION",
-  "en_text": "# PREFACE\n\nMost of the adventures recorded in this book really occurred；one or two were experiences of my own,the rest those of boys who were schoolmates of mine.Huck Finn is drawn from life；Tom Sawyer also,but not from an individual—he is a combination of the characteristics of three boys whom I knew,and therefore belongs to the composite order of architecture.\n\nThe odd superstitions touched upon were all prevalent among children and slaves in the West at the period of this story—that is to say,thirty or forty years ago.\n\nAlthough my book is intended mainly for the entertainment of boys and girls,I hope it will not be shunned by men and women on that account,for part of my plan has been to try to pleasantly remind adults of what they once were themselves,and of how they felt and thought and talked,and what queer enterprises they sometimes engaged in.\n\nTHE AUTHOR\n\nHARTFORD，1876",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# PREFACE"
+    },
+    {
+      "zh": "Contents",
+      "en": "Most of the adventures recorded in this book really occurred；one or two were experiences of my own,the rest those of boys who were schoolmates of mine.Huck Finn is drawn from life；Tom Sawyer also,but not from an individual—he is a combination of the characteristics of three boys whom I knew,and therefore belongs to the composite order of architecture."
+    },
+    {
+      "zh": "目录",
+      "en": "The odd superstitions touched upon were all prevalent among children and slaves in the West at the period of this story—that is to say,thirty or forty years ago."
+    },
+    {
+      "zh": "作者序",
+      "en": "Although my book is intended mainly for the entertainment of boys and girls,I hope it will not be shunned by men and women on that account,for part of my plan has been to try to pleasantly remind adults of what they once were themselves,and of how they felt and thought and talked,and what queer enterprises they sometimes engaged in."
+    },
+    {
+      "zh": "第一章",
+      "en": "THE AUTHOR"
+    },
+    {
+      "zh": "第二章",
+      "en": "HARTFORD，1876"
+    },
+    {
+      "zh": "第三章",
+      "en": ""
+    },
+    {
+      "zh": "第四章",
+      "en": ""
+    },
+    {
+      "zh": "第五章",
+      "en": ""
+    },
+    {
+      "zh": "第六章",
+      "en": ""
+    },
+    {
+      "zh": "第七章",
+      "en": ""
+    },
+    {
+      "zh": "第八章",
+      "en": ""
+    },
+    {
+      "zh": "第九章",
+      "en": ""
+    },
+    {
+      "zh": "第十章",
+      "en": ""
+    },
+    {
+      "zh": "第十一章",
+      "en": ""
+    },
+    {
+      "zh": "第十二章",
+      "en": ""
+    },
+    {
+      "zh": "第十三章",
+      "en": ""
+    },
+    {
+      "zh": "第十四章",
+      "en": ""
+    },
+    {
+      "zh": "第十五章",
+      "en": ""
+    },
+    {
+      "zh": "第十六章",
+      "en": ""
+    },
+    {
+      "zh": "第十七章",
+      "en": ""
+    },
+    {
+      "zh": "第十八章",
+      "en": ""
+    },
+    {
+      "zh": "第十九章",
+      "en": ""
+    },
+    {
+      "zh": "第二十章",
+      "en": ""
+    },
+    {
+      "zh": "第二十一章",
+      "en": ""
+    },
+    {
+      "zh": "第二十二章",
+      "en": ""
+    },
+    {
+      "zh": "第二十三章",
+      "en": ""
+    },
+    {
+      "zh": "第二十四章",
+      "en": ""
+    },
+    {
+      "zh": "第二十五章",
+      "en": ""
+    },
+    {
+      "zh": "第二十六章",
+      "en": ""
+    },
+    {
+      "zh": "第二十七章",
+      "en": ""
+    },
+    {
+      "zh": "第二十八章",
+      "en": ""
+    },
+    {
+      "zh": "第二十九章",
+      "en": ""
+    },
+    {
+      "zh": "第三十章",
+      "en": ""
+    },
+    {
+      "zh": "第三十一章",
+      "en": ""
+    },
+    {
+      "zh": "第三十二章",
+      "en": ""
+    },
+    {
+      "zh": "第三十三章",
+      "en": ""
+    },
+    {
+      "zh": "第三十四章",
+      "en": ""
+    },
+    {
+      "zh": "第三十五章",
+      "en": ""
+    },
+    {
+      "zh": "尾声",
+      "en": ""
+    },
+    {
+      "zh": "PREFACE",
+      "en": ""
+    },
+    {
+      "zh": "CHAPTER Ⅰ",
+      "en": ""
+    },
+    {
+      "zh": "CHAPTER Ⅱ",
+      "en": ""
+    },
+    {
+      "zh": "CHAPTER Ⅲ",
+      "en": ""
+    },
+    {
+      "zh": "CHAPTER Ⅳ",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "Contents",
+    "目录",
+    "作者序",
+    "第一章",
+    "第二章",
+    "第三章",
+    "第四章",
+    "第五章",
+    "第六章",
+    "第七章",
+    "第八章",
+    "第九章",
+    "第十章",
+    "第十一章",
+    "第十二章",
+    "第十三章",
+    "第十四章",
+    "第十五章",
+    "第十六章",
+    "第十七章",
+    "第十八章",
+    "第十九章",
+    "第二十章",
+    "第二十一章",
+    "第二十二章",
+    "第二十三章",
+    "第二十四章",
+    "第二十五章",
+    "第二十六章",
+    "第二十七章",
+    "第二十八章",
+    "第二十九章",
+    "第三十章",
+    "第三十一章",
+    "第三十二章",
+    "第三十三章",
+    "第三十四章",
+    "第三十五章",
+    "尾声",
+    "PREFACE",
+    "CHAPTER Ⅰ",
+    "CHAPTER Ⅱ",
+    "CHAPTER Ⅲ",
+    "CHAPTER Ⅳ"
+  ],
+  "en_paragraphs": [
+    "# PREFACE",
+    "Most of the adventures recorded in this book really occurred；one or two were experiences of my own,the rest those of boys who were schoolmates of mine.Huck Finn is drawn from life；Tom Sawyer also,but not from an individual—he is a combination of the characteristics of three boys whom I knew,and therefore belongs to the composite order of architecture.",
+    "The odd superstitions touched upon were all prevalent among children and slaves in the West at the period of this story—that is to say,thirty or forty years ago.",
+    "Although my book is intended mainly for the entertainment of boys and girls,I hope it will not be shunned by men and women on that account,for part of my plan has been to try to pleasantly remind adults of what they once were themselves,and of how they felt and thought and talked,and what queer enterprises they sometimes engaged in.",
+    "THE AUTHOR",
+    "HARTFORD，1876"
+  ],
+  "zh_text": "# 第01章\n\nContents\n\n目录\n\n作者序\n\n第一章\n\n第二章\n\n第三章\n\n第四章\n\n第五章\n\n第六章\n\n第七章\n\n第八章\n\n第九章\n\n第十章\n\n第十一章\n\n第十二章\n\n第十三章\n\n第十四章\n\n第十五章\n\n第十六章\n\n第十七章\n\n第十八章\n\n第十九章\n\n第二十章\n\n第二十一章\n\n第二十二章\n\n第二十三章\n\n第二十四章\n\n第二十五章\n\n第二十六章\n\n第二十七章\n\n第二十八章\n\n第二十九章\n\n第三十章\n\n第三十一章\n\n第三十二章\n\n第三十三章\n\n第三十四章\n\n第三十五章\n\n尾声\n\nPREFACE\n\nCHAPTER Ⅰ\n\nCHAPTER Ⅱ\n\nCHAPTER Ⅲ\n\nCHAPTER Ⅳ",
+  "en_text": "# PREFACE\n\nMost of the adventures recorded in this book really occurred；one or two were experiences of my own,the rest those of boys who were schoolmates of mine.Huck Finn is drawn from life；Tom Sawyer also,but not from an individual—he is a combination of the characteristics of three boys whom I knew,and therefore belongs to the composite order of architecture.\n\nThe odd superstitions touched upon were all prevalent among children and slaves in the West at the period of this story—that is to say,thirty or forty years ago.\n\nAlthough my book is intended mainly for the entertainment of boys and girls,I hope it will not be shunned by men and women on that account,for part of my plan has been to try to pleasantly remind adults of what they once were themselves,and of how they felt and thought and talked,and what queer enterprises they sometimes engaged in.\n\nTHE AUTHOR\n\nHARTFORD，1876"
 }

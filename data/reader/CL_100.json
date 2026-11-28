@@ -1,10 +1,38 @@
 {
   "id": "CL_100",
   "title_zh": "傲慢与偏见",
-  "title_en": "",
+  "title_en": "傲慢与偏见",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "# 作者简介\n\n作者简介\n\n简·奥斯汀（1775—1817），英国女作家。生于乡村小镇斯蒂文顿一个牧师家庭。没有上过正规学校，但受到较好的家庭教育，主要教材就是父亲的文学藏书。20岁左右开始写作，共出版了6部长篇小说。奥斯汀以女性特有的细致入微的观察力，真实地描绘了她周围的小天地，尤其是绅士淑女间的婚姻和爱情。她的作品格调轻松诙谐，富有喜剧性冲突，深受读者欢迎。主要作品有《理智与情感》、《傲慢与偏见》、《曼斯菲尔德庄园》、《爱玛》等。",
-  "en_text": "作者简介\n\nJane Austen (1775—1817) was born in Steventon, Hampshire, England. Her education was mainly conducted within her family. She wrote six novels in her life. They center on the lives of young women of the middle class, and every novel ends with a happy marriage or two. As an unmarried woman of very modest financial means, Jane Austen understood the hopes and fears of women who had to rely on marriage and family connections to provide them with a home and means to live.",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# Chapter_02"
+    },
+    {
+      "zh": "总目录",
+      "en": "PRIDE AND PREJUDICE"
+    },
+    {
+      "zh": "PRIDE AND PREJUDICE",
+      "en": "Jane Austen"
+    },
+    {
+      "zh": "傲慢与偏见",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "总目录",
+    "PRIDE AND PREJUDICE",
+    "傲慢与偏见"
+  ],
+  "en_paragraphs": [
+    "# Chapter_02",
+    "PRIDE AND PREJUDICE",
+    "Jane Austen"
+  ],
+  "zh_text": "# 第01章\n\n总目录\n\nPRIDE AND PREJUDICE\n\n傲慢与偏见",
+  "en_text": "# Chapter_02\n\nPRIDE AND PREJUDICE\n\nJane Austen"
 }

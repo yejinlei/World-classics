@@ -1,10 +1,243 @@
 {
   "id": "CL_032",
   "title_zh": "王子与贫儿",
-  "title_en": "",
+  "title_en": "王子与贫儿",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "Contents\n\n小引\n\n第十四章 老王驾崩——新王万岁\n\n尾声 赏罚分明\n\n译后记\n\nPreface\n\nChapter I.The Birth of the Prince and the Pauper\n\nChapter II.Tom’s Early Life\n\nChapter III.Tom’s Meeting with the Prince\n\nChapter IV.The Prince’s Troubles Begin\n\nChapter V.Tom as a Patrician\n\nChapter VI.Tom Receives Instructions\n\nChapter VII.Tom’s First Royal Dinner\n\nChapter VIII.The Question of the Seal\n\nChapter IX.The River Pageant\n\nChapter X.The Prince in the Toils\n\nChapter XI.At Guildhall\n\nChapter XII.The Prince and His Deliverer\n\nChapter XIII.The Disappearance of the Prince\n\nChapter XIV.“Le Roi Est Mort—Vive Le Roi”\n\nChapter XV.Tom as King\n\nChapter XVI.The State Dinner\n\nChapter XVII.Foo-Foo the First\n\nChapter XVIII.The Prince with the Tramps\n\nChapter XIX.The Prince with the Peasants\n\nChapter XX.The Prince and the Hermit\n\nChapter XXI.Hendon to the Rescue\n\nChapter XXII.A Victim of Treachery\n\nChapter XXIII.The Prince a Prisoner\n\nChapter XXIV.The Escape\n\nChapter XXV.Hendon Hall\n\nChapter XXVI.Disowned\n\nChapter XXVII.In Prison\n\nChapter XXVIII.The Sacrifice\n\nChapter XXIX.To London\n\nChapter XXX.Tom’s Progress\n\nChapter XXXI.The Recognition Procession\n\nChapter XXXII.Coronation Day\n\nChapter XXXIII.Edward as King\n\nConclusion.Justice and Retribution",
-  "en_text": "# Preface\n\nI will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.\n\nTHE AUTHOR",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# Preface"
+    },
+    {
+      "zh": "Contents",
+      "en": "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it."
+    },
+    {
+      "zh": "目录",
+      "en": "THE AUTHOR"
+    },
+    {
+      "zh": "小引",
+      "en": ""
+    },
+    {
+      "zh": "第一章 王子和贫儿的诞生",
+      "en": ""
+    },
+    {
+      "zh": "第二章 汤姆的幼年时代",
+      "en": ""
+    },
+    {
+      "zh": "第三章 汤姆和王子的会见",
+      "en": ""
+    },
+    {
+      "zh": "第四章 王子开始遭难",
+      "en": ""
+    },
+    {
+      "zh": "第五章 汤姆当了王子",
+      "en": ""
+    },
+    {
+      "zh": "第六章 汤姆习礼",
+      "en": ""
+    },
+    {
+      "zh": "第七章 汤姆的初次御餐",
+      "en": ""
+    },
+    {
+      "zh": "第八章 玉玺的问题",
+      "en": ""
+    },
+    {
+      "zh": "第九章 河上的盛况",
+      "en": ""
+    },
+    {
+      "zh": "第十章 落难的王子",
+      "en": ""
+    },
+    {
+      "zh": "第十一章 市会厅的盛会",
+      "en": ""
+    },
+    {
+      "zh": "第十二章 王子和他的救星",
+      "en": ""
+    },
+    {
+      "zh": "第十三章 王子失踪",
+      "en": ""
+    },
+    {
+      "zh": "第十四章 老王驾崩——新王万岁",
+      "en": ""
+    },
+    {
+      "zh": "第十五章 汤姆当了国王",
+      "en": ""
+    },
+    {
+      "zh": "第十六章 御餐",
+      "en": ""
+    },
+    {
+      "zh": "第十七章 疯子一世",
+      "en": ""
+    },
+    {
+      "zh": "第十八章 王子与游民一同流浪",
+      "en": ""
+    },
+    {
+      "zh": "第十九章 王子在农民家里",
+      "en": ""
+    },
+    {
+      "zh": "第二十章 王子与隐士",
+      "en": ""
+    },
+    {
+      "zh": "第二十一章 亨顿救驾",
+      "en": ""
+    },
+    {
+      "zh": "第二十二章 诡计下的牺牲者",
+      "en": ""
+    },
+    {
+      "zh": "第二十三章 王子当了囚犯",
+      "en": ""
+    },
+    {
+      "zh": "第二十四章 脱逃",
+      "en": ""
+    },
+    {
+      "zh": "第二十五章 亨顿府",
+      "en": ""
+    },
+    {
+      "zh": "第二十六章 被否认了",
+      "en": ""
+    },
+    {
+      "zh": "第二十七章 在狱中",
+      "en": ""
+    },
+    {
+      "zh": "第二十八章 牺牲",
+      "en": ""
+    },
+    {
+      "zh": "第二十九章 到伦敦去",
+      "en": ""
+    },
+    {
+      "zh": "第三十章 汤姆的进步",
+      "en": ""
+    },
+    {
+      "zh": "第三十一章 新王出巡受贺",
+      "en": ""
+    },
+    {
+      "zh": "第三十二章 加冕大典",
+      "en": ""
+    },
+    {
+      "zh": "第三十三章 爱德华当了国王",
+      "en": ""
+    },
+    {
+      "zh": "尾声 赏罚分明",
+      "en": ""
+    },
+    {
+      "zh": "译后记",
+      "en": ""
+    },
+    {
+      "zh": "Preface",
+      "en": ""
+    },
+    {
+      "zh": "Chapter I.The Birth of the Prince and the Pauper",
+      "en": ""
+    },
+    {
+      "zh": "Chapter II.Tom’s Early Life",
+      "en": ""
+    },
+    {
+      "zh": "Chapter III.Tom’s Meeting with the Prince",
+      "en": ""
+    },
+    {
+      "zh": "Chapter IV.The Prince’s Troubles Begin",
+      "en": ""
+    },
+    {
+      "zh": "Chapter V.Tom as a Patrician",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "Contents",
+    "目录",
+    "小引",
+    "第一章 王子和贫儿的诞生",
+    "第二章 汤姆的幼年时代",
+    "第三章 汤姆和王子的会见",
+    "第四章 王子开始遭难",
+    "第五章 汤姆当了王子",
+    "第六章 汤姆习礼",
+    "第七章 汤姆的初次御餐",
+    "第八章 玉玺的问题",
+    "第九章 河上的盛况",
+    "第十章 落难的王子",
+    "第十一章 市会厅的盛会",
+    "第十二章 王子和他的救星",
+    "第十三章 王子失踪",
+    "第十四章 老王驾崩——新王万岁",
+    "第十五章 汤姆当了国王",
+    "第十六章 御餐",
+    "第十七章 疯子一世",
+    "第十八章 王子与游民一同流浪",
+    "第十九章 王子在农民家里",
+    "第二十章 王子与隐士",
+    "第二十一章 亨顿救驾",
+    "第二十二章 诡计下的牺牲者",
+    "第二十三章 王子当了囚犯",
+    "第二十四章 脱逃",
+    "第二十五章 亨顿府",
+    "第二十六章 被否认了",
+    "第二十七章 在狱中",
+    "第二十八章 牺牲",
+    "第二十九章 到伦敦去",
+    "第三十章 汤姆的进步",
+    "第三十一章 新王出巡受贺",
+    "第三十二章 加冕大典",
+    "第三十三章 爱德华当了国王",
+    "尾声 赏罚分明",
+    "译后记",
+    "Preface",
+    "Chapter I.The Birth of the Prince and the Pauper",
+    "Chapter II.Tom’s Early Life",
+    "Chapter III.Tom’s Meeting with the Prince",
+    "Chapter IV.The Prince’s Troubles Begin",
+    "Chapter V.Tom as a Patrician"
+  ],
+  "en_paragraphs": [
+    "# Preface",
+    "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.",
+    "THE AUTHOR"
+  ],
+  "zh_text": "# 第01章\n\nContents\n\n目录\n\n小引\n\n第一章 王子和贫儿的诞生\n\n第二章 汤姆的幼年时代\n\n第三章 汤姆和王子的会见\n\n第四章 王子开始遭难\n\n第五章 汤姆当了王子\n\n第六章 汤姆习礼\n\n第七章 汤姆的初次御餐\n\n第八章 玉玺的问题\n\n第九章 河上的盛况\n\n第十章 落难的王子\n\n第十一章 市会厅的盛会\n\n第十二章 王子和他的救星\n\n第十三章 王子失踪\n\n第十四章 老王驾崩——新王万岁\n\n第十五章 汤姆当了国王\n\n第十六章 御餐\n\n第十七章 疯子一世\n\n第十八章 王子与游民一同流浪\n\n第十九章 王子在农民家里\n\n第二十章 王子与隐士\n\n第二十一章 亨顿救驾\n\n第二十二章 诡计下的牺牲者\n\n第二十三章 王子当了囚犯\n\n第二十四章 脱逃\n\n第二十五章 亨顿府\n\n第二十六章 被否认了\n\n第二十七章 在狱中\n\n第二十八章 牺牲\n\n第二十九章 到伦敦去\n\n第三十章 汤姆的进步\n\n第三十一章 新王出巡受贺\n\n第三十二章 加冕大典\n\n第三十三章 爱德华当了国王\n\n尾声 赏罚分明\n\n译后记\n\nPreface\n\nChapter I.The Birth of the Prince and the Pauper\n\nChapter II.Tom’s Early Life\n\nChapter III.Tom’s Meeting with the Prince\n\nChapter IV.The Prince’s Troubles Begin\n\nChapter V.Tom as a Patrician",
+  "en_text": "# Preface\n\nI will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.\n\nTHE AUTHOR"
 }

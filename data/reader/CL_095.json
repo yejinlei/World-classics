@@ -1,10 +1,243 @@
 {
   "id": "CL_095",
   "title_zh": "哈姆雷特",
-  "title_en": "",
+  "title_en": "哈姆雷特",
   "category": "综合名篇大系",
   "author": "经典大师",
+  "pairs": [
+    {
+      "zh": "# 哈姆雷特剧中人物地 点",
+      "en": "# HamletDRAMATIS PERSONAESCENE"
+    },
+    {
+      "zh": "剧中人物",
+      "en": "DRAMATIS PERSONAE"
+    },
+    {
+      "zh": "克劳狄斯",
+      "en": "Claudius, King of Denmark"
+    },
+    {
+      "zh": "丹麦国王",
+      "en": "Hamlet, son to the former, and nephew to the present king"
+    },
+    {
+      "zh": "哈姆雷特",
+      "en": "Polonius, Lord Chamberlain"
+    },
+    {
+      "zh": "前王之子，今王之侄",
+      "en": "Horatio, friend to Hamlet"
+    },
+    {
+      "zh": "福丁布拉斯",
+      "en": "Laertes, son to Polonius"
+    },
+    {
+      "zh": "挪威王子",
+      "en": "Voltemand, courtier"
+    },
+    {
+      "zh": "霍拉旭",
+      "en": "Cornelius, courtier"
+    },
+    {
+      "zh": "哈姆雷特之友",
+      "en": "Rosencrantz, courtier"
+    },
+    {
+      "zh": "波洛尼厄斯",
+      "en": "Guildenstern, courtier"
+    },
+    {
+      "zh": "御前大臣",
+      "en": "Osric, courtier"
+    },
+    {
+      "zh": "雷欧提斯",
+      "en": "A Gentleman, courtier"
+    },
+    {
+      "zh": "波洛尼厄斯之子",
+      "en": "A Priest"
+    },
+    {
+      "zh": "伏提曼德",
+      "en": "Marcellus, soldier"
+    },
+    {
+      "zh": "朝臣",
+      "en": "Bernardo, soldier"
+    },
+    {
+      "zh": "考尼律斯",
+      "en": "Francisco, soldier"
+    },
+    {
+      "zh": "罗森格兰兹",
+      "en": "Reynaldo, servant to Polonius"
+    },
+    {
+      "zh": "吉尔登斯吞",
+      "en": "The Players"
+    },
+    {
+      "zh": "奥斯里克",
+      "en": "Two Clowns, grave-diggers"
+    },
+    {
+      "zh": "一侍臣",
+      "en": "Fortinbras, Prince of Norway"
+    },
+    {
+      "zh": "马西勒斯",
+      "en": "A Captain"
+    },
+    {
+      "zh": "军官",
+      "en": "English Ambassadors"
+    },
+    {
+      "zh": "勃那多",
+      "en": "Gertrude, Queen of Denmark, and mother to Hamlet"
+    },
+    {
+      "zh": "弗兰西斯科",
+      "en": "Ophelia, daughter to Polonius"
+    },
+    {
+      "zh": "兵士",
+      "en": "Ghost of Hamlet’s Father"
+    },
+    {
+      "zh": "雷纳尔多",
+      "en": "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants."
+    },
+    {
+      "zh": "波洛尼厄斯之仆",
+      "en": "Elsinore"
+    },
+    {
+      "zh": "一队长",
+      "en": ""
+    },
+    {
+      "zh": "英格兰使臣",
+      "en": ""
+    },
+    {
+      "zh": "众伶人",
+      "en": ""
+    },
+    {
+      "zh": "二小丑",
+      "en": ""
+    },
+    {
+      "zh": "掘坟墓者",
+      "en": ""
+    },
+    {
+      "zh": "格特鲁德",
+      "en": ""
+    },
+    {
+      "zh": "丹麦王后，哈姆雷特之母",
+      "en": ""
+    },
+    {
+      "zh": "奥菲利娅",
+      "en": ""
+    },
+    {
+      "zh": "波洛尼厄斯之女",
+      "en": ""
+    },
+    {
+      "zh": "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
+      "en": ""
+    },
+    {
+      "zh": "哈姆雷特父亲的鬼魂",
+      "en": ""
+    },
+    {
+      "zh": "艾尔西诺",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 哈姆雷特剧中人物地 点",
+    "剧中人物",
+    "克劳狄斯",
+    "丹麦国王",
+    "哈姆雷特",
+    "前王之子，今王之侄",
+    "福丁布拉斯",
+    "挪威王子",
+    "霍拉旭",
+    "哈姆雷特之友",
+    "波洛尼厄斯",
+    "御前大臣",
+    "雷欧提斯",
+    "波洛尼厄斯之子",
+    "伏提曼德",
+    "朝臣",
+    "考尼律斯",
+    "罗森格兰兹",
+    "吉尔登斯吞",
+    "奥斯里克",
+    "一侍臣",
+    "马西勒斯",
+    "军官",
+    "勃那多",
+    "弗兰西斯科",
+    "兵士",
+    "雷纳尔多",
+    "波洛尼厄斯之仆",
+    "一队长",
+    "英格兰使臣",
+    "众伶人",
+    "二小丑",
+    "掘坟墓者",
+    "格特鲁德",
+    "丹麦王后，哈姆雷特之母",
+    "奥菲利娅",
+    "波洛尼厄斯之女",
+    "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
+    "哈姆雷特父亲的鬼魂",
+    "艾尔西诺"
+  ],
+  "en_paragraphs": [
+    "# HamletDRAMATIS PERSONAESCENE",
+    "DRAMATIS PERSONAE",
+    "Claudius, King of Denmark",
+    "Hamlet, son to the former, and nephew to the present king",
+    "Polonius, Lord Chamberlain",
+    "Horatio, friend to Hamlet",
+    "Laertes, son to Polonius",
+    "Voltemand, courtier",
+    "Cornelius, courtier",
+    "Rosencrantz, courtier",
+    "Guildenstern, courtier",
+    "Osric, courtier",
+    "A Gentleman, courtier",
+    "A Priest",
+    "Marcellus, soldier",
+    "Bernardo, soldier",
+    "Francisco, soldier",
+    "Reynaldo, servant to Polonius",
+    "The Players",
+    "Two Clowns, grave-diggers",
+    "Fortinbras, Prince of Norway",
+    "A Captain",
+    "English Ambassadors",
+    "Gertrude, Queen of Denmark, and mother to Hamlet",
+    "Ophelia, daughter to Polonius",
+    "Ghost of Hamlet’s Father",
+    "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.",
+    "Elsinore"
+  ],
   "zh_text": "# 哈姆雷特剧中人物地 点\n\n剧中人物\n\n克劳狄斯\n\n丹麦国王\n\n哈姆雷特\n\n前王之子，今王之侄\n\n福丁布拉斯\n\n挪威王子\n\n霍拉旭\n\n哈姆雷特之友\n\n波洛尼厄斯\n\n御前大臣\n\n雷欧提斯\n\n波洛尼厄斯之子\n\n伏提曼德\n\n朝臣\n\n考尼律斯\n\n罗森格兰兹\n\n吉尔登斯吞\n\n奥斯里克\n\n一侍臣\n\n马西勒斯\n\n军官\n\n勃那多\n\n弗兰西斯科\n\n兵士\n\n雷纳尔多\n\n波洛尼厄斯之仆\n\n一队长\n\n英格兰使臣\n\n众伶人\n\n二小丑\n\n掘坟墓者\n\n格特鲁德\n\n丹麦王后，哈姆雷特之母\n\n奥菲利娅\n\n波洛尼厄斯之女\n\n贵族、贵妇、军官、兵士、教士、水手、使者及侍从等\n\n哈姆雷特父亲的鬼魂\n\n艾尔西诺",
-  "en_text": "# HamletDRAMATIS PERSONAESCENE\n\nDRAMATIS PERSONAE\n\nClaudius, King of Denmark\n\nHamlet, son to the former, and nephew to the present king\n\nPolonius, Lord Chamberlain\n\nHoratio, friend to Hamlet\n\nLaertes, son to Polonius\n\nVoltemand, courtier\n\nCornelius, courtier\n\nRosencrantz, courtier\n\nGuildenstern, courtier\n\nOsric, courtier\n\nA Gentleman, courtier\n\nA Priest\n\nMarcellus, soldier\n\nBernardo, soldier\n\nFrancisco, soldier\n\nReynaldo, servant to Polonius\n\nThe Players\n\nTwo Clowns, grave-diggers\n\nFortinbras, Prince of Norway\n\nA Captain\n\nEnglish Ambassadors\n\nGertrude, Queen of Denmark, and mother to Hamlet\n\nOphelia, daughter to Polonius\n\nGhost of Hamlet’s Father\n\nLords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.\n\nElsinore",
-  "has_content": true
+  "en_text": "# HamletDRAMATIS PERSONAESCENE\n\nDRAMATIS PERSONAE\n\nClaudius, King of Denmark\n\nHamlet, son to the former, and nephew to the present king\n\nPolonius, Lord Chamberlain\n\nHoratio, friend to Hamlet\n\nLaertes, son to Polonius\n\nVoltemand, courtier\n\nCornelius, courtier\n\nRosencrantz, courtier\n\nGuildenstern, courtier\n\nOsric, courtier\n\nA Gentleman, courtier\n\nA Priest\n\nMarcellus, soldier\n\nBernardo, soldier\n\nFrancisco, soldier\n\nReynaldo, servant to Polonius\n\nThe Players\n\nTwo Clowns, grave-diggers\n\nFortinbras, Prince of Norway\n\nA Captain\n\nEnglish Ambassadors\n\nGertrude, Queen of Denmark, and mother to Hamlet\n\nOphelia, daughter to Polonius\n\nGhost of Hamlet’s Father\n\nLords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.\n\nElsinore"
 }

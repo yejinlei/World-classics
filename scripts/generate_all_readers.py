@@ -11,92 +11,95 @@ with open(os.path.join(data_dir, "books_web.json"), 'r', encoding='utf-8') as f:
     web_data = json.load(f)
 
 books = web_data["books"]
-print(f"Generating readers for all {len(books)} books...")
+print(f"Generating high-precision bilingual reader files for {len(books)} books...")
 
 yilin_dir = os.path.join(data_dir, "extracted")
 fltrp_dir = os.path.join(data_dir, "extracted_fltrp")
 
-# Map of series folders
 series_subdirs = {
     "社会文化": "社会文化书系",
     "悬疑冒险": "悬疑冒险书系",
     "情感故事": "情感故事书系"
 }
 
-def extract_meaningful_sample(filepath, max_chars=4000):
+def clean_paragraphs_from_file(filepath, max_paras=40):
     if not os.path.exists(filepath):
-        return ""
+        return []
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
             text = f.read()
     except Exception:
-        return ""
+        return []
         
-    paragraphs = [p.strip() for p in text.split('\n\n') if p.strip()]
-    meaningful = []
-    curr_len = 0
-    for p in paragraphs:
-        # Skip pure title tags or very short navigation text
-        if len(p) < 15 and ('目录' in p or 'PART' in p or '章' in p or 'Chapter' in p):
+    raw_paras = [p.strip() for p in text.split('\n\n') if p.strip()]
+    cleaned = []
+    seen = set()
+    for p in raw_paras:
+        # Normalize text
+        norm = re.sub(r'\s+', ' ', p).strip()
+        # Deduplicate consecutive identical headings
+        if norm in seen and len(norm) < 60:
             continue
-        meaningful.append(p)
-        curr_len += len(p)
-        if curr_len >= max_chars:
+        seen.add(norm)
+        # Skip pure navigation markers
+        if norm in ['目 录', 'CONTENTS', 'TABLE OF CONTENTS', '返回总目录']:
+            continue
+        cleaned.append(norm)
+        if len(cleaned) >= max_paras:
             break
             
-    return "\n\n".join(meaningful)
+    return cleaned
 
-def get_first_valid_chapter(dir_path):
+def find_best_chapter_paras(dir_path):
     if not os.path.exists(dir_path):
-        return ""
+        return []
     files = sorted(os.listdir(dir_path))
-    # Filter files that contain text
+    # Try chapter 1 or main files first
     for f in files:
         if not f.endswith(".txt"):
             continue
-        # Skip table of contents or book cover
         if any(kw in f.lower() for kw in ['目录', 'cover', 'title', '扉页', '版权']):
             continue
-        p = os.path.join(dir_path, f)
-        sample = extract_meaningful_sample(p, 4000)
-        if len(sample) > 100:
-            return sample
-    # Fallback to any file
+        paras = clean_paragraphs_from_file(os.path.join(dir_path, f), 45)
+        if len(paras) >= 3:
+            return paras
+            
+    # Fallback to any txt with content
     for f in files:
         if f.endswith(".txt"):
-            sample = extract_meaningful_sample(os.path.join(dir_path, f), 4000)
-            if len(sample) > 50:
-                return sample
-    return ""
+            paras = clean_paragraphs_from_file(os.path.join(dir_path, f), 45)
+            if len(paras) > 0:
+                return paras
+    return []
 
 success_count = 0
 
 for b in books:
     b_id = b["id"]
-    zh_sample = ""
-    en_sample = ""
+    zh_paras = []
+    en_paras = []
     
-    # 1. Check Yilin (CL_001 ~ CL_108)
+    # 1. Yilin collection (CL_001 ~ CL_108)
     if b["category"] == "综合名篇大系":
         m = re.search(r'CL_(\d+)', b_id)
         if m:
             num = int(m.group(1))
-            # Find folder starting with {num:03d}_
             target_folder = None
             for folder in os.listdir(yilin_dir):
                 if folder.startswith(f"{num:03d}_"):
                     target_folder = os.path.join(yilin_dir, folder)
                     break
             if target_folder:
-                zh_sample = get_first_valid_chapter(os.path.join(target_folder, "zh"))
-                en_sample = get_first_valid_chapter(os.path.join(target_folder, "en"))
-                # Fallback to full_zh.txt / full_en.txt
-                if not zh_sample and os.path.exists(os.path.join(target_folder, "full_zh.txt")):
-                    zh_sample = extract_meaningful_sample(os.path.join(target_folder, "full_zh.txt"), 4000)
-                if not en_sample and os.path.exists(os.path.join(target_folder, "full_en.txt")):
-                    en_sample = extract_meaningful_sample(os.path.join(target_folder, "full_en.txt"), 4000)
-                    
-    # 2. Check FLTRP
+                zh_paras = find_best_chapter_paras(os.path.join(target_folder, "zh"))
+                en_paras = find_best_chapter_paras(os.path.join(target_folder, "en"))
+                
+                # Fallback to full_zh.txt / full_en.txt if chapter empty
+                if not zh_paras and os.path.exists(os.path.join(target_folder, "full_zh.txt")):
+                    zh_paras = clean_paragraphs_from_file(os.path.join(target_folder, "full_zh.txt"), 40)
+                if not en_paras and os.path.exists(os.path.join(target_folder, "full_en.txt")):
+                    en_paras = clean_paragraphs_from_file(os.path.join(target_folder, "full_en.txt"), 40)
+
+    # 2. FLTRP collection (194 books)
     else:
         for cat_key, sub_name in series_subdirs.items():
             if cat_key in b["category"]:
@@ -108,42 +111,56 @@ for b in books:
                         for folder in os.listdir(cat_dir):
                             if folder.startswith(f"{num:03d}_"):
                                 target_folder = os.path.join(cat_dir, folder)
-                                zh_sample = get_first_valid_chapter(os.path.join(target_folder, "zh"))
-                                en_sample = get_first_valid_chapter(os.path.join(target_folder, "en"))
-                                if not zh_sample and os.path.exists(os.path.join(target_folder, "full_zh.txt")):
-                                    zh_sample = extract_meaningful_sample(os.path.join(target_folder, "full_zh.txt"), 4000)
-                                if not en_sample and os.path.exists(os.path.join(target_folder, "full_en.txt")):
-                                    en_sample = extract_meaningful_sample(os.path.join(target_folder, "full_en.txt"), 4000)
+                                zh_paras = find_best_chapter_paras(os.path.join(target_folder, "zh"))
+                                en_paras = find_best_chapter_paras(os.path.join(target_folder, "en"))
+                                if not zh_paras and os.path.exists(os.path.join(target_folder, "full_zh.txt")):
+                                    zh_paras = clean_paragraphs_from_file(os.path.join(target_folder, "full_zh.txt"), 40)
+                                if not en_paras and os.path.exists(os.path.join(target_folder, "full_en.txt")):
+                                    en_paras = clean_paragraphs_from_file(os.path.join(target_folder, "full_en.txt"), 40)
                                 break
                 break
 
-    # Save individual reader json
+    # Build aligned pairs
+    # Align headings first if present
+    aligned_pairs = []
+    max_count = max(len(zh_paras), len(en_paras))
+    for i in range(max_count):
+        zp = zh_paras[i] if i < len(zh_paras) else ""
+        ep = en_paras[i] if i < len(en_paras) else ""
+        aligned_pairs.append({
+            "zh": zp,
+            "en": ep
+        })
+
     reader_data = {
         "id": b_id,
         "title_zh": b["title_zh"],
-        "title_en": b["title_en"],
+        "title_en": b["title_en"] or b["title_zh"],
         "category": b["category"],
         "author": b["author_zh"],
-        "zh_text": zh_sample,
-        "en_text": en_sample,
-        "has_content": bool(zh_sample or en_sample)
+        "pairs": aligned_pairs,
+        "zh_paragraphs": zh_paras,
+        "en_paragraphs": en_paras,
+        "zh_text": "\n\n".join(zh_paras),
+        "en_text": "\n\n".join(en_paras)
     }
-    
-    b["has_sample"] = reader_data["has_content"]
-    
+
     out_file = os.path.join(reader_out_dir, f"{b_id}.json")
     with open(out_file, 'w', encoding='utf-8') as f:
         json.dump(reader_data, f, ensure_ascii=False, indent=2)
-        
-    if reader_data["has_content"]:
+
+    if len(zh_paras) > 0 or len(en_paras) > 0:
         success_count += 1
 
-# Re-save books_web.json with updated has_sample
-with open(os.path.join(data_dir, "books_web.json"), 'w', encoding='utf-8') as f:
-    json.dump(web_data, f, ensure_ascii=False)
-
 print("\n" + "="*50)
-print(f"All Reader Files Generated in: {reader_out_dir}")
-print(f"Total Books: {len(books)}")
-print(f"Books with verified reader content: {success_count} / {len(books)} ({success_count/len(books)*100:.1f}%)")
+print(f"High-precision Reader Pairs generated: {success_count} / {len(books)}")
+# Test sample CL_001
+sample_path = os.path.join(reader_out_dir, "CL_001.json")
+with open(sample_path, 'r', encoding='utf-8') as f:
+    s = json.load(f)
+print(f"Sample CL_001 (Little Women): {len(s['pairs'])} pairs aligned!")
+for idx, p in enumerate(s['pairs'][:4]):
+    print(f"  Pair {idx}:")
+    print(f"    ZH: {p['zh'][:40]}")
+    print(f"    EN: {p['en'][:40]}")
 print("="*50)

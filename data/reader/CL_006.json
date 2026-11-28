@@ -1,10 +1,43 @@
 {
   "id": "CL_006",
   "title_zh": "流动的盛宴",
-  "title_en": "",
+  "title_en": "流动的盛宴",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "Contents\n\n译序\n\n第一章 圣米歇尔广场一家惬意的咖啡馆\n\n第九章 福特·马多克斯·福特和魔鬼的门徒\n\n第十一章 和帕斯金邂逅于圆亭咖啡馆\n\n第十二章 埃兹拉·庞德以及“才子圈”\n\n第十五章 埃文·希普曼在丁香园咖啡馆",
-  "en_text": "Contents\n\nCONTENTS\n\nA Good Café on the Place St.-Michel\n\nMiss Stein Instructs\n\n“Une Génération Perdue”\n\nShakespeare and Company\n\nPeople of the Seine\n\nA False Spring\n\nThe End of an Avocation\n\nHunger Was Good Discipline\n\nFord Madox Ford and the Devil’s Disciple\n\nBirth of a New School\n\nWith Pascin at the Dôme\n\nEzra Pound and His Bel Esprit\n\nA Strange Enough Ending\n\nThe Man Who Was Marked for Death\n\nEvan Shipman at the Lilas\n\nAn Agent of Evil\n\nScott Fitzgerald\n\nHawks Do Not Share\n\nA Matter of Measurements\n\nThere Is Never Any End to Paris\n\nBack",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# Chapter_02"
+    },
+    {
+      "zh": "Contents",
+      "en": "A MOVEABLE FEAST"
+    },
+    {
+      "zh": "总目录",
+      "en": "Ernest Hemingway"
+    },
+    {
+      "zh": "流动的盛宴",
+      "en": ""
+    },
+    {
+      "zh": "A MOVEABLE FEAST",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "Contents",
+    "总目录",
+    "流动的盛宴",
+    "A MOVEABLE FEAST"
+  ],
+  "en_paragraphs": [
+    "# Chapter_02",
+    "A MOVEABLE FEAST",
+    "Ernest Hemingway"
+  ],
+  "zh_text": "# 第01章\n\nContents\n\n总目录\n\n流动的盛宴\n\nA MOVEABLE FEAST",
+  "en_text": "# Chapter_02\n\nA MOVEABLE FEAST\n\nErnest Hemingway"
 }

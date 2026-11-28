@@ -1,10 +1,44 @@
 {
   "id": "CL_037",
   "title_zh": "豪夫童话",
-  "title_en": "",
+  "title_en": "豪夫童话",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "Contents\n\n译序 威廉·豪夫和德国艺术童话\n\n童话装扮成年鉴\n\n大漠商旅\n\n鹭鸶哈里发\n\n幽灵船\n\n断手\n\n营救法特美\n\n小矮子穆克\n\n假王子\n\n亚历山大城总督和他的奴隶\n\n矮子长鼻儿\n\n阿布纳尔，什么也没看见的犹太人\n\n年轻的英国人\n\n阿尔曼索尔的故事\n\n施佩萨特林中客栈\n\n鹿金币的传说\n\n冷酷的心（上）\n\n赛义德历险记\n\n施廷福岩洞——苏格兰传说\n\n冷酷的心（下）",
-  "en_text": "Contents\n\nCONTENTS\n\nIntroduction\n\nThe Caravan\n\nThe Caliph Stork\n\nThe History of the Spectre Ship\n\nThe Amputated Hand\n\nThe Rescue of Fatima\n\nLittle Muck\n\nThe False Prince\n\nThe Sheik’s Palace and His Slaves\n\nThe Dwarf Nosey\n\nAbner, the Jew Who Had Seen Nothing\n\nThe Young Englishman\n\nThe Story of Almansor\n\nThe Inn in the Spessart\n\nThe Hirsch-gulden\n\nThe Marble Heart (First Part)\n\nSaid’s Adventures\n\nThe Cave of Steenfoll——A Scottish Legend\n\nThe Marble Heart (Second Part)\n\nBack",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# Chapter_02"
+    },
+    {
+      "zh": "Contents",
+      "en": "HAUFF’S FAIRY TALES"
+    },
+    {
+      "zh": "总目录",
+      "en": "Wilhelm Hauff"
+    },
+    {
+      "zh": "豪夫童话",
+      "en": "Yinlin Translation Publishing House"
+    },
+    {
+      "zh": "HAUFF’S FAIRY TALES",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "Contents",
+    "总目录",
+    "豪夫童话",
+    "HAUFF’S FAIRY TALES"
+  ],
+  "en_paragraphs": [
+    "# Chapter_02",
+    "HAUFF’S FAIRY TALES",
+    "Wilhelm Hauff",
+    "Yinlin Translation Publishing House"
+  ],
+  "zh_text": "# 第01章\n\nContents\n\n总目录\n\n豪夫童话\n\nHAUFF’S FAIRY TALES",
+  "en_text": "# Chapter_02\n\nHAUFF’S FAIRY TALES\n\nWilhelm Hauff\n\nYinlin Translation Publishing House"
 }

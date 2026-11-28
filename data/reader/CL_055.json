@@ -1,10 +1,260 @@
 {
   "id": "CL_055",
   "title_zh": "西尔维娅·普拉斯诗集",
-  "title_en": "",
+  "title_en": "西尔维娅·普拉斯诗集",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "zh_text": "Contents\n\n晨歌\n\n信使\n\n捕兔陷阱\n\n镇静剂\n\n申请人\n\n不孕的女人\n\n女拉撒路\n\n郁金香\n\n一个秘密\n\n狱卒\n\n残片\n\n榆树\n\n夜间舞蹈\n\n侦探\n\n艾丽尔\n\n死亡与伴侣\n\n贤士\n\n莱斯博斯岛\n\n另一个\n\n突然死亡\n\n十月的虞美人\n\n闭嘴的勇气\n\n尼克和烛台\n\n贝尔克海滩\n\n格列佛\n\n去那里\n\n美杜莎\n\n深闺\n\n月亮与紫杉树\n\n生日礼物\n\n十一月的信\n\n遗忘\n\n对手\n\n爸爸\n\n你是\n\n高烧103度\n\n蜜蜂会议\n\n蜂箱的到来\n\n蜂蜇\n\n蜂群\n\n过冬\n\n玛丽之歌\n\n慕尼黑时装模特\n\n岁月\n\n瘫痪\n\n图腾\n\n雾中羊\n\n小赋格曲\n\n悬挂着的人\n\n气球\n\n七月的虞美人\n\n仁慈\n\n瘀伤\n\n边缘\n\n词语\n\n译后记\n\n双语译林 壹力文库\n\nMorning Song\n\nThe Couriers\n\nThe Rabbit Catcher\n\nThalidomide\n\nThe Applicant\n\nBarren Woman\n\nLady Lazarus\n\nTulips\n\nA Secret\n\nThe Jailor\n\nCut\n\nElm\n\nThe Night Dances\n\nThe Detective\n\nAriel\n\nDeath&Co.\n\nMagi\n\nLesbos\n\nThe Other\n\nStopped Dead\n\nPoppies in October\n\nThe Courage of Shutting-Up\n\nNick and the Candlestick\n\nBerck-Plage\n\nGulliver\n\nGetting There\n\nMedusa\n\nPurdah\n\nThe Moon and the Yew Tree\n\nA Birthday Present\n\nLetter in November\n\nAmnesiac\n\nThe Rival\n\nDaddy\n\nYou’re\n\nFever 103°\n\nThe Bee Meeting\n\nThe Arrival of the Bee Box\n\nStings\n\nThe Swarm\n\nWintering\n\nMary’s Song\n\nThe Munich Mannequins\n\nYears\n\nParalytic\n\nTotem\n\nSheep in Fog\n\nLittle Fugue\n\nThe Hanging Man\n\nBalloons\n\nPoppies in July\n\nKindness\n\nContusion\n\nEdge\n\nWords",
-  "en_text": "# Morning Song\n\nLove set you going like a fat gold watch.\n\nThe midwife slapped your footsoles, and your bald cry\n\nTook its place among the elements.\n\nOur voices echo, magnifying your arrival. New statue.\n\nIn a drafty museum, your nakedness\n\nShadows our safety. We stand round blankly as walls.\n\nI’m no more your mother\n\nThan the cloud that distills a mirror to reflect its own slow\n\nEffacement at the wind’s hand.\n\nAll night your moth-breath\n\nFlickers among the flat pink roses. I wake to listen:\n\nA far sea moves in my ear.\n\nOne cry, and I stumble from bed, cow-heavy and floral\n\nIn my Victorian nightgown.\n\nYour mouth opens clean as a cat’s. The window square\n\nWhitens and swallows its dull stars. And now you try\n\nYour handful of notes;\n\nThe clear vowels rise like balloons.\n\n(1961/02/19. pp.156—157. No.138)",
-  "has_content": true
+  "pairs": [
+    {
+      "zh": "# 第01章",
+      "en": "# Morning Song"
+    },
+    {
+      "zh": "Contents",
+      "en": "Love set you going like a fat gold watch."
+    },
+    {
+      "zh": "目录",
+      "en": "The midwife slapped your footsoles, and your bald cry"
+    },
+    {
+      "zh": "晨歌",
+      "en": "Took its place among the elements."
+    },
+    {
+      "zh": "信使",
+      "en": "Our voices echo, magnifying your arrival. New statue."
+    },
+    {
+      "zh": "捕兔陷阱",
+      "en": "In a drafty museum, your nakedness"
+    },
+    {
+      "zh": "镇静剂",
+      "en": "Shadows our safety. We stand round blankly as walls."
+    },
+    {
+      "zh": "申请人",
+      "en": "I’m no more your mother"
+    },
+    {
+      "zh": "不孕的女人",
+      "en": "Than the cloud that distills a mirror to reflect its own slow"
+    },
+    {
+      "zh": "女拉撒路",
+      "en": "Effacement at the wind’s hand."
+    },
+    {
+      "zh": "郁金香",
+      "en": "All night your moth-breath"
+    },
+    {
+      "zh": "一个秘密",
+      "en": "Flickers among the flat pink roses. I wake to listen:"
+    },
+    {
+      "zh": "狱卒",
+      "en": "A far sea moves in my ear."
+    },
+    {
+      "zh": "残片",
+      "en": "One cry, and I stumble from bed, cow-heavy and floral"
+    },
+    {
+      "zh": "榆树",
+      "en": "In my Victorian nightgown."
+    },
+    {
+      "zh": "夜间舞蹈",
+      "en": "Your mouth opens clean as a cat’s. The window square"
+    },
+    {
+      "zh": "侦探",
+      "en": "Whitens and swallows its dull stars. And now you try"
+    },
+    {
+      "zh": "艾丽尔",
+      "en": "Your handful of notes;"
+    },
+    {
+      "zh": "死亡与伴侣",
+      "en": "The clear vowels rise like balloons."
+    },
+    {
+      "zh": "贤士",
+      "en": "(1961/02/19. pp.156—157. No.138)"
+    },
+    {
+      "zh": "莱斯博斯岛",
+      "en": ""
+    },
+    {
+      "zh": "另一个",
+      "en": ""
+    },
+    {
+      "zh": "突然死亡",
+      "en": ""
+    },
+    {
+      "zh": "十月的虞美人",
+      "en": ""
+    },
+    {
+      "zh": "闭嘴的勇气",
+      "en": ""
+    },
+    {
+      "zh": "尼克和烛台",
+      "en": ""
+    },
+    {
+      "zh": "贝尔克海滩",
+      "en": ""
+    },
+    {
+      "zh": "格列佛",
+      "en": ""
+    },
+    {
+      "zh": "去那里",
+      "en": ""
+    },
+    {
+      "zh": "美杜莎",
+      "en": ""
+    },
+    {
+      "zh": "深闺",
+      "en": ""
+    },
+    {
+      "zh": "月亮与紫杉树",
+      "en": ""
+    },
+    {
+      "zh": "生日礼物",
+      "en": ""
+    },
+    {
+      "zh": "十一月的信",
+      "en": ""
+    },
+    {
+      "zh": "遗忘",
+      "en": ""
+    },
+    {
+      "zh": "对手",
+      "en": ""
+    },
+    {
+      "zh": "爸爸",
+      "en": ""
+    },
+    {
+      "zh": "你是",
+      "en": ""
+    },
+    {
+      "zh": "高烧103度",
+      "en": ""
+    },
+    {
+      "zh": "蜜蜂会议",
+      "en": ""
+    },
+    {
+      "zh": "蜂箱的到来",
+      "en": ""
+    },
+    {
+      "zh": "蜂蜇",
+      "en": ""
+    },
+    {
+      "zh": "蜂群",
+      "en": ""
+    },
+    {
+      "zh": "过冬",
+      "en": ""
+    },
+    {
+      "zh": "玛丽之歌",
+      "en": ""
+    }
+  ],
+  "zh_paragraphs": [
+    "# 第01章",
+    "Contents",
+    "目录",
+    "晨歌",
+    "信使",
+    "捕兔陷阱",
+    "镇静剂",
+    "申请人",
+    "不孕的女人",
+    "女拉撒路",
+    "郁金香",
+    "一个秘密",
+    "狱卒",
+    "残片",
+    "榆树",
+    "夜间舞蹈",
+    "侦探",
+    "艾丽尔",
+    "死亡与伴侣",
+    "贤士",
+    "莱斯博斯岛",
+    "另一个",
+    "突然死亡",
+    "十月的虞美人",
+    "闭嘴的勇气",
+    "尼克和烛台",
+    "贝尔克海滩",
+    "格列佛",
+    "去那里",
+    "美杜莎",
+    "深闺",
+    "月亮与紫杉树",
+    "生日礼物",
+    "十一月的信",
+    "遗忘",
+    "对手",
+    "爸爸",
+    "你是",
+    "高烧103度",
+    "蜜蜂会议",
+    "蜂箱的到来",
+    "蜂蜇",
+    "蜂群",
+    "过冬",
+    "玛丽之歌"
+  ],
+  "en_paragraphs": [
+    "# Morning Song",
+    "Love set you going like a fat gold watch.",
+    "The midwife slapped your footsoles, and your bald cry",
+    "Took its place among the elements.",
+    "Our voices echo, magnifying your arrival. New statue.",
+    "In a drafty museum, your nakedness",
+    "Shadows our safety. We stand round blankly as walls.",
+    "I’m no more your mother",
+    "Than the cloud that distills a mirror to reflect its own slow",
+    "Effacement at the wind’s hand.",
+    "All night your moth-breath",
+    "Flickers among the flat pink roses. I wake to listen:",
+    "A far sea moves in my ear.",
+    "One cry, and I stumble from bed, cow-heavy and floral",
+    "In my Victorian nightgown.",
+    "Your mouth opens clean as a cat’s. The window square",
+    "Whitens and swallows its dull stars. And now you try",
+    "Your handful of notes;",
+    "The clear vowels rise like balloons.",
+    "(1961/02/19. pp.156—157. No.138)"
+  ],
+  "zh_text": "# 第01章\n\nContents\n\n目录\n\n晨歌\n\n信使\n\n捕兔陷阱\n\n镇静剂\n\n申请人\n\n不孕的女人\n\n女拉撒路\n\n郁金香\n\n一个秘密\n\n狱卒\n\n残片\n\n榆树\n\n夜间舞蹈\n\n侦探\n\n艾丽尔\n\n死亡与伴侣\n\n贤士\n\n莱斯博斯岛\n\n另一个\n\n突然死亡\n\n十月的虞美人\n\n闭嘴的勇气\n\n尼克和烛台\n\n贝尔克海滩\n\n格列佛\n\n去那里\n\n美杜莎\n\n深闺\n\n月亮与紫杉树\n\n生日礼物\n\n十一月的信\n\n遗忘\n\n对手\n\n爸爸\n\n你是\n\n高烧103度\n\n蜜蜂会议\n\n蜂箱的到来\n\n蜂蜇\n\n蜂群\n\n过冬\n\n玛丽之歌",
+  "en_text": "# Morning Song\n\nLove set you going like a fat gold watch.\n\nThe midwife slapped your footsoles, and your bald cry\n\nTook its place among the elements.\n\nOur voices echo, magnifying your arrival. New statue.\n\nIn a drafty museum, your nakedness\n\nShadows our safety. We stand round blankly as walls.\n\nI’m no more your mother\n\nThan the cloud that distills a mirror to reflect its own slow\n\nEffacement at the wind’s hand.\n\nAll night your moth-breath\n\nFlickers among the flat pink roses. I wake to listen:\n\nA far sea moves in my ear.\n\nOne cry, and I stumble from bed, cow-heavy and floral\n\nIn my Victorian nightgown.\n\nYour mouth opens clean as a cat’s. The window square\n\nWhitens and swallows its dull stars. And now you try\n\nYour handful of notes;\n\nThe clear vowels rise like balloons.\n\n(1961/02/19. pp.156—157. No.138)"
 }

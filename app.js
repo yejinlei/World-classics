@@ -508,13 +508,11 @@ function renderCurrentReaderContent() {
   const data = g_cachedReaderData[g_currentReaderBookId];
   if (!data) return;
   
-  const zhText = data.zh_text || "";
-  const enText = data.en_text || "";
+  const pairs = data.pairs || [];
+  const zhParas = data.zh_paragraphs || [];
+  const enParas = data.en_paragraphs || [];
   
-  const zhParas = zhText.split("\n\n").map(p => p.trim()).filter(p => p.length > 0);
-  const enParas = enText.split("\n\n").map(p => p.trim()).filter(p => p.length > 0);
-  
-  if (zhParas.length === 0 && enParas.length === 0) {
+  if (pairs.length === 0 && zhParas.length === 0 && enParas.length === 0) {
     container.innerHTML = `<div class="py-16 text-center text-slate-500">本名著暂无预置段落</div>`;
     return;
   }
@@ -524,10 +522,10 @@ function renderCurrentReaderContent() {
     <div class="mb-6 pb-4 border-b border-slate-800 flex items-center justify-between flex-wrap gap-2">
       <div>
         <h3 class="text-2xl font-bold text-white font-cinzel">${data.title_zh}</h3>
-        <p class="text-xs text-amber-400/90 font-serif italic mt-0.5">${data.title_en || 'World Classics Reading'}</p>
+        <p class="text-xs text-amber-400 font-serif italic mt-0.5">${data.title_en || 'World Classics Reading'}</p>
       </div>
-      <div class="text-xs text-slate-400 font-mono">
-        <span class="mr-3">创作者: <strong class="text-slate-200">${data.author || '经典名家'}</strong></span>
+      <div class="text-xs text-slate-300 font-mono">
+        <span class="mr-3">创作者: <strong class="text-amber-300 font-medium">${data.author || '经典名家'}</strong></span>
         <span>大系: <span class="px-2 py-0.5 rounded bg-slate-800 text-amber-300 border border-slate-700">${data.category}</span></span>
       </div>
     </div>
@@ -536,37 +534,57 @@ function renderCurrentReaderContent() {
   let bodyHtml = "";
   
   if (g_readerMode === 'bilingual') {
-    const maxLen = Math.max(zhParas.length, enParas.length);
     let rowsHtml = "";
-    for (let i = 0; i < maxLen; i++) {
-      const zp = zhParas[i] || "";
-      const ep = enParas[i] || "";
-      rowsHtml += `
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl hover:bg-slate-900/60 transition border-b border-slate-800/40">
-          <div class="reader-zh text-slate-200 leading-relaxed text-justify">
-            ${zp.startsWith('#') ? `<h4 class="text-base font-bold text-amber-400 mb-2">${zp.replace(/#\s*/g, '')}</h4>` : zp}
+    pairs.forEach((p, idx) => {
+      const zp = (p.zh || "").trim();
+      const ep = (p.en || "").trim();
+      
+      const isZhHeading = zp.startsWith('#') || zp.startsWith('第') && zp.length < 25;
+      const isEnHeading = ep.startsWith('#') || ep.toUpperCase().startsWith('CHAPTER') && ep.length < 35;
+      
+      if (isZhHeading || isEnHeading) {
+        rowsHtml += `
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 mb-3">
+            <div class="reader-zh text-amber-300 font-bold text-lg">
+              ${zp.replace(/#\s*/g, '')}
+            </div>
+            <div class="reader-en text-amber-200 font-bold text-lg font-cinzel">
+              ${ep.replace(/#\s*/g, '')}
+            </div>
           </div>
-          <div class="reader-en text-slate-300 leading-relaxed text-justify font-serif">
-            ${ep.startsWith('#') ? `<h4 class="text-base font-bold text-indigo-400 mb-2 font-cinzel">${ep.replace(/#\s*/g, '')}</h4>` : ep}
+        `;
+      } else {
+        rowsHtml += `
+          <div class="reader-pair-card grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl">
+            <div class="reader-zh leading-relaxed text-justify">
+              ${zp}
+            </div>
+            <div class="reader-en leading-relaxed text-justify">
+              ${ep}
+            </div>
           </div>
-        </div>
-      `;
-    }
-    bodyHtml = `<div class="space-y-3">${rowsHtml}</div>`;
+        `;
+      }
+    });
+    bodyHtml = `<div class="space-y-2">${rowsHtml}</div>`;
   } else if (g_readerMode === 'zh') {
     bodyHtml = `
-      <div class="max-w-3xl mx-auto space-y-5 reader-zh text-slate-200 leading-relaxed text-justify">
+      <div class="max-w-3xl mx-auto space-y-6 reader-zh leading-relaxed text-justify">
         ${zhParas.map(p => {
-          if (p.startsWith('#')) return `<h4 class="text-lg font-bold text-amber-400 pt-2 pb-1 text-center font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
+          if (p.startsWith('#') || p.startsWith('第') && p.length < 25) {
+            return `<h4 class="text-xl font-bold text-amber-400 pt-4 pb-2 text-center border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
+          }
           return `<p class="indent-8">${p}</p>`;
         }).join("")}
       </div>
     `;
   } else if (g_readerMode === 'en') {
     bodyHtml = `
-      <div class="max-w-3xl mx-auto space-y-5 reader-en text-slate-200 leading-relaxed text-justify font-serif">
+      <div class="max-w-3xl mx-auto space-y-6 reader-en leading-relaxed text-justify">
         ${enParas.map(p => {
-          if (p.startsWith('#')) return `<h4 class="text-lg font-bold text-indigo-400 pt-2 pb-1 text-center font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
+          if (p.startsWith('#') || p.toUpperCase().startsWith('CHAPTER') && p.length < 35) {
+            return `<h4 class="text-xl font-bold text-indigo-400 pt-4 pb-2 text-center font-cinzel border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
+          }
           return `<p>${p}</p>`;
         }).join("")}
       </div>
