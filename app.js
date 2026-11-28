@@ -1,13 +1,13 @@
 // World Classics Ontology & Corpus Platform - Main App JS
 let g_booksData = [];
-let g_readerSamples = {};
 let g_activeTab = 'dashboard';
-let g_currentReaderBookId = 'CL_002';
+let g_currentReaderBookId = 'CL_001'; // Default to Little Women
 let g_readerMode = 'bilingual';
 let g_chartInstance1 = null;
 let g_chartInstance2 = null;
+let g_cachedReaderData = {}; // Cache loaded reader texts
 
-// 4x7xN Domains & Facets Definition (Completely free of publisher / translator)
+// 4x7xN Domains & Facets Definition
 const ONTOLOGY_DOMAINS = [
   {
     id: "d1",
@@ -105,7 +105,7 @@ function switchTab(tabId) {
   
   if (tabId === 'dashboard') renderCharts();
   else if (tabId === 'catalog') filterAndRenderCatalog();
-  else if (tabId === 'reader') renderReader();
+  else if (tabId === 'reader') loadAndRenderReader(g_currentReaderBookId);
 }
 
 async function loadData() {
@@ -113,7 +113,6 @@ async function loadData() {
     const res = await fetch("data/books_web.json");
     const json = await res.json();
     g_booksData = json.books || [];
-    g_readerSamples = json.reader_samples || {};
     
     document.getElementById("kpi-total-books").textContent = json.total_works || 302;
     document.getElementById("kpi-total-zh").textContent = (json.total_zh_chars || 27956107).toLocaleString();
@@ -122,7 +121,7 @@ async function loadData() {
     renderCharts();
     setupCatalogFilters();
     filterAndRenderCatalog();
-    setupReaderControls();
+    populateReaderSelect();
   } catch (err) {
     console.error("Failed to load books_web.json:", err);
   }
@@ -131,7 +130,6 @@ async function loadData() {
 function renderCharts() {
   if (typeof echarts === "undefined" || !g_booksData.length) return;
   
-  // 1. Literary Categories Distribution Chart
   const dom1 = document.getElementById("chart-publisher");
   if (dom1) {
     if (!g_chartInstance1) g_chartInstance1 = echarts.init(dom1);
@@ -169,7 +167,6 @@ function renderCharts() {
     g_chartInstance1.setOption(option1);
   }
 
-  // 2. Length (Words / Chars) Comparison Top 8
   const dom2 = document.getElementById("chart-length");
   if (dom2) {
     if (!g_chartInstance2) g_chartInstance2 = echarts.init(dom2);
@@ -320,11 +317,9 @@ function renderCatalogPage() {
         <button onclick="showBookDetail('${b.id}')" class="flex-1 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 font-medium transition text-center">
           <i class="fa-solid fa-circle-nodes mr-1 text-amber-400"></i>本体映射
         </button>
-        ${b.has_sample ? `
-          <button onclick="openInReader('${b.id}')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-medium transition">
-            <i class="fa-solid fa-book-open"></i> 阅读
-          </button>
-        ` : ''}
+        <button onclick="openInReader('${b.id}')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-semibold transition">
+          <i class="fa-solid fa-book-open mr-1"></i>阅读
+        </button>
       </div>
     `;
     grid.appendChild(card);
@@ -406,14 +401,44 @@ function closeModal() {
   document.getElementById("book-modal")?.classList.add("hidden");
 }
 
-function setupReaderControls() {
+// ==================== 302 Books Full Reader Module ====================
+
+// Populate the select dropdown with all 302 books grouped by category
+function populateReaderSelect() {
   const selector = document.getElementById("reader-book-select");
-  if (selector) {
-    selector.addEventListener("change", (e) => {
-      g_currentReaderBookId = e.target.value;
-      renderReader();
+  if (!selector || !g_booksData.length) return;
+  
+  selector.innerHTML = "";
+  
+  const categories = [
+    { key: "综合名篇大系", label: "📚 综合名篇大系 (108部)" },
+    { key: "社会文化经典", label: "🏛️ 社会文化大系 (61部)" },
+    { key: "悬疑冒险经典", label: "🔍 悬疑冒险大系 (67部)" },
+    { key: "情感故事经典", label: "🌹 情感故事大系 (66部)" }
+  ];
+  
+  categories.forEach(cat => {
+    const group = document.createElement("optgroup");
+    group.label = cat.label;
+    
+    const booksInCat = g_booksData.filter(b => b.category.includes(cat.key.replace("经典","")));
+    booksInCat.forEach(b => {
+      const opt = document.createElement("option");
+      opt.value = b.id;
+      opt.textContent = `${b.title_zh} (${b.author_zh || '名作'})`;
+      if (b.id === g_currentReaderBookId) {
+        opt.selected = true;
+      }
+      group.appendChild(opt);
     });
-  }
+    
+    selector.appendChild(group);
+  });
+  
+  selector.addEventListener("change", (e) => {
+    g_currentReaderBookId = e.target.value;
+    loadAndRenderReader(g_currentReaderBookId);
+  });
 }
 
 function openInReader(bookId) {
@@ -424,6 +449,7 @@ function openInReader(bookId) {
   document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
   document.querySelector('.nav-tab[data-tab="reader"]')?.classList.add("active");
   switchTab("reader");
+  loadAndRenderReader(bookId);
 }
 
 function setReaderMode(mode) {
@@ -437,47 +463,115 @@ function setReaderMode(mode) {
     activeBtn.classList.remove("bg-slate-800", "text-slate-300");
     activeBtn.classList.add("bg-amber-500", "text-slate-950");
   }
-  renderReader();
+  renderCurrentReaderContent();
 }
 
-function renderReader() {
+async function loadAndRenderReader(bookId) {
   const container = document.getElementById("reader-content-body");
   if (!container) return;
   
-  const sample = g_readerSamples[g_currentReaderBookId];
-  if (!sample) {
-    container.innerHTML = `<div class="p-8 text-center text-slate-400">暂无该作品的精选章节预览</div>`;
+  // Show loading indicator
+  container.innerHTML = `
+    <div class="py-20 text-center text-slate-400 space-y-3">
+      <i class="fa-solid fa-spinner fa-spin text-3xl text-amber-400"></i>
+      <p class="text-sm font-medium">正在加载名著正文与双语对齐段落...</p>
+    </div>
+  `;
+  
+  // Check in-memory cache
+  if (g_cachedReaderData[bookId]) {
+    renderCurrentReaderContent();
     return;
   }
   
-  const zhParas = sample.zh_text.split("\n\n").filter(p => p.trim());
-  const enParas = sample.en_text.split("\n\n").filter(p => p.trim());
+  try {
+    const res = await fetch(`data/reader/${bookId}.json`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    g_cachedReaderData[bookId] = data;
+    renderCurrentReaderContent();
+  } catch (err) {
+    console.error("Failed to fetch reader data:", err);
+    container.innerHTML = `
+      <div class="py-16 text-center text-slate-400 space-y-2">
+        <i class="fa-solid fa-triangle-exclamation text-2xl text-amber-400"></i>
+        <p class="text-sm">该作品正文加载失败，请稍后重试。</p>
+      </div>
+    `;
+  }
+}
+
+function renderCurrentReaderContent() {
+  const container = document.getElementById("reader-content-body");
+  if (!container) return;
+  
+  const data = g_cachedReaderData[g_currentReaderBookId];
+  if (!data) return;
+  
+  const zhText = data.zh_text || "";
+  const enText = data.en_text || "";
+  
+  const zhParas = zhText.split("\n\n").map(p => p.trim()).filter(p => p.length > 0);
+  const enParas = enText.split("\n\n").map(p => p.trim()).filter(p => p.length > 0);
+  
+  if (zhParas.length === 0 && enParas.length === 0) {
+    container.innerHTML = `<div class="py-16 text-center text-slate-500">本名著暂无预置段落</div>`;
+    return;
+  }
+  
+  // Header info in reader
+  const headerHtml = `
+    <div class="mb-6 pb-4 border-b border-slate-800 flex items-center justify-between flex-wrap gap-2">
+      <div>
+        <h3 class="text-2xl font-bold text-white font-cinzel">${data.title_zh}</h3>
+        <p class="text-xs text-amber-400/90 font-serif italic mt-0.5">${data.title_en || 'World Classics Reading'}</p>
+      </div>
+      <div class="text-xs text-slate-400 font-mono">
+        <span class="mr-3">创作者: <strong class="text-slate-200">${data.author || '经典名家'}</strong></span>
+        <span>大系: <span class="px-2 py-0.5 rounded bg-slate-800 text-amber-300 border border-slate-700">${data.category}</span></span>
+      </div>
+    </div>
+  `;
+  
+  let bodyHtml = "";
   
   if (g_readerMode === 'bilingual') {
-    let rowsHtml = "";
     const maxLen = Math.max(zhParas.length, enParas.length);
+    let rowsHtml = "";
     for (let i = 0; i < maxLen; i++) {
       const zp = zhParas[i] || "";
       const ep = enParas[i] || "";
       rowsHtml += `
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4 rounded-lg hover:bg-slate-900/60 transition border-b border-slate-800/60">
-          <div class="reader-zh text-slate-200">${zp.replace(/#\s*/g, '')}</div>
-          <div class="reader-en text-slate-400">${ep.replace(/#\s*/g, '')}</div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl hover:bg-slate-900/60 transition border-b border-slate-800/40">
+          <div class="reader-zh text-slate-200 leading-relaxed text-justify">
+            ${zp.startsWith('#') ? `<h4 class="text-base font-bold text-amber-400 mb-2">${zp.replace(/#\s*/g, '')}</h4>` : zp}
+          </div>
+          <div class="reader-en text-slate-300 leading-relaxed text-justify font-serif">
+            ${ep.startsWith('#') ? `<h4 class="text-base font-bold text-indigo-400 mb-2 font-cinzel">${ep.replace(/#\s*/g, '')}</h4>` : ep}
+          </div>
         </div>
       `;
     }
-    container.innerHTML = `<div class="space-y-2">${rowsHtml}</div>`;
+    bodyHtml = `<div class="space-y-3">${rowsHtml}</div>`;
   } else if (g_readerMode === 'zh') {
-    container.innerHTML = `
-      <div class="max-w-2xl mx-auto space-y-4 reader-zh text-slate-200">
-        ${zhParas.map(p => `<p class="leading-relaxed indent-8">${p.replace(/#\s*/g, '')}</p>`).join("")}
+    bodyHtml = `
+      <div class="max-w-3xl mx-auto space-y-5 reader-zh text-slate-200 leading-relaxed text-justify">
+        ${zhParas.map(p => {
+          if (p.startsWith('#')) return `<h4 class="text-lg font-bold text-amber-400 pt-2 pb-1 text-center font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
+          return `<p class="indent-8">${p}</p>`;
+        }).join("")}
       </div>
     `;
   } else if (g_readerMode === 'en') {
-    container.innerHTML = `
-      <div class="max-w-2xl mx-auto space-y-4 reader-en text-slate-300">
-        ${enParas.map(p => `<p class="leading-relaxed">${p.replace(/#\s*/g, '')}</p>`).join("")}
+    bodyHtml = `
+      <div class="max-w-3xl mx-auto space-y-5 reader-en text-slate-200 leading-relaxed text-justify font-serif">
+        ${enParas.map(p => {
+          if (p.startsWith('#')) return `<h4 class="text-lg font-bold text-indigo-400 pt-2 pb-1 text-center font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
+          return `<p>${p}</p>`;
+        }).join("")}
       </div>
     `;
   }
+  
+  container.innerHTML = headerHtml + bodyHtml;
 }
