@@ -4,240 +4,2008 @@
   "title_en": "哈姆雷特",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 哈姆雷特剧中人物地 点",
-      "en": "# HamletDRAMATIS PERSONAESCENE"
+      "chapter_idx": 1,
+      "title_zh": "第五幕第一场 墓地第二场 城堡中的厅堂",
+      "title_en": "ACT I.Scene I. A platform before the Castle.Scene",
+      "pairs": [
+        {
+          "zh": "# 第五幕第一场 墓地第二场 城堡中的厅堂",
+          "en": "# ACT I.Scene I. A platform before the Castle.Scene"
+        },
+        {
+          "zh": "第五幕",
+          "en": "ACT I."
+        },
+        {
+          "zh": "二小丑携锄锹等上。",
+          "en": "Francisco at his post. Enter to him Bernardo."
+        },
+        {
+          "zh": "甲丑 她存心自己脱离人世，却要照基督徒的仪式下葬吗？",
+          "en": "Ber. Who’s there?"
+        },
+        {
+          "zh": "乙丑 我对你说是的，所以你赶快把她的坟掘好吧；验尸官已经验明她的死状，宣布应该按照基督徒的仪式把她下葬。",
+          "en": "Fran. Nay, answer me. Stand and unfold yourself."
+        },
+        {
+          "zh": "甲丑 这可奇了，难道她是因为自卫而跳下水里的吗？",
+          "en": "Ber. Long live the king!"
+        },
+        {
+          "zh": "乙丑 他们验明是这样的。",
+          "en": "Fran. Bernardo?"
+        },
+        {
+          "zh": "甲丑 那一定是自杀了，不可能有别的原因。因为问题是这样的：要是我有意投水自杀，那必须成立一个行为；一个行为可以分为三部分，那就是干，行，做；所以，她是有意投水自杀的。",
+          "en": "Ber. He."
+        },
+        {
+          "zh": "乙丑 唉，你听我说——",
+          "en": "Fran. You come most carefully upon your hour."
+        },
+        {
+          "zh": "甲丑 让我说完。这儿是水；好。这儿站着人；好。要是这个人跑到这个水里，把他自己淹死了，那么，不管他自己愿不愿意，总是他自己跑下去的；你听见了没有？可是要是那水走到他的身上把他淹死了，那就不是他自己把自己淹死；所以，对于他自己的死无罪的人，并没有杀害他自己的生命。",
+          "en": "Ber. ’Tis now struck twelve. Get thee to bed, Francisco."
+        },
+        {
+          "zh": "乙丑 法律上是这样说的吗？",
+          "en": "Fran. For this relief much thanks. ’Tis bitter cold, and I am sick at heart."
+        },
+        {
+          "zh": "甲丑 嗯，是的，这是验尸官的验尸法。",
+          "en": "Ber. Have you had quiet guard?"
+        },
+        {
+          "zh": "乙丑 说一句老实话，要是这个死的不是一位贵家女子，他们绝不会按照基督徒的仪式把她下葬的。",
+          "en": "Fran. Not a mouse stirring."
+        },
+        {
+          "zh": "甲丑 对了，你说得有理；有财有势的人，就是要投河上吊，比起他们同教的基督徒来也可以格外通融，世上的事情真是太不公平了！来，我的锄头。古时候没有什么绅士，只有一些种地的，开沟的，掘坟的人；他们都继承着亚当的行业。",
+          "en": "Ber. Well, good night."
+        },
+        {
+          "zh": "乙丑 亚当也算是世家？",
+          "en": "If you do meet Horatio and Marcellus,"
+        },
+        {
+          "zh": "甲丑 当然，他在创立家业方面很有一套呢！",
+          "en": "The rivals of my watch, bid them make haste."
+        },
+        {
+          "zh": "乙丑 他有一套？",
+          "en": "Fran. I think I hear them. Stand, ho! Who is there?"
+        },
+        {
+          "zh": "甲丑 怎么？你是个异教徒吗？你有没有读过《圣经》？《圣经》上说：“亚当掘地。”没有一套，能够掘地吗？让我再问你一个问题；要是你回答得不对，那么你就承认你自己——",
+          "en": "Enter Horatio and Marcellus."
+        },
+        {
+          "zh": "乙丑 你问吧。",
+          "en": "Hor. Friends to this ground."
+        },
+        {
+          "zh": "甲丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
+          "en": "Mar. And liegemen to the Dane."
+        },
+        {
+          "zh": "乙丑 造绞架的人；因为一千个在它上面悬挂过的人都已经先后死去，它还是站在那儿动都不动。",
+          "en": "Fran. Give you good night."
+        },
+        {
+          "zh": "甲丑 我很喜欢你的聪明，真的。绞架是很合适的；可是它怎么是合适的？它对于那些有罪的人是合适的。你说绞架造得比教堂还坚固，说这样的话是罪过的；所以，绞架对于你是合适的。来，重新说过。",
+          "en": "Mar. O, farewell, honest soldier. Who hath reliev’d you?"
+        },
+        {
+          "zh": "乙丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
+          "en": "Fran. Bernardo hath my place. Give you good night."
+        },
+        {
+          "zh": "甲丑 嗯，你回答了这个问题，我就让你下工。",
+          "en": "Exit Francisco."
+        },
+        {
+          "zh": "乙丑 呃，现在我知道了。",
+          "en": "Mar. Holla, Bernardo!"
+        },
+        {
+          "zh": "甲丑 说吧。",
+          "en": "Ber. Say, What, is Horatio there ?"
+        },
+        {
+          "zh": "乙丑 真的，我可回答不出来。",
+          "en": "Hor. A piece of him."
+        },
+        {
+          "zh": "哈姆雷特及霍拉旭上；立远处。",
+          "en": "Ber. Welcome, Horatio. Welcome, good Marcellus."
+        },
+        {
+          "zh": "甲丑 别绞尽你的脑汁了，懒驴子是打死也走不快的；下回有人问你这个问题的时候，你就对他说：“掘坟的人。”因为他造的房子是可以一直住到世界末日的。去，到酒店里去给我倒一杯酒来。",
+          "en": "Mar. What, has this thing appear’d again tonight?"
+        },
+        {
+          "zh": "（乙丑下。甲丑且掘且歌）",
+          "en": "Ber. I have seen nothing."
+        },
+        {
+          "zh": "年轻时候最爱偷情，",
+          "en": "Mar. Horatio says, ’tis but our fantasy,"
+        },
+        {
+          "zh": "觉得那事很有趣味；",
+          "en": "And will not let belief take hold of him"
+        },
+        {
+          "zh": "规规矩矩学做好人，",
+          "en": "Touching this dreaded sight, twice seen of us."
+        },
+        {
+          "zh": "在我看来太无意义。",
+          "en": "Therefore I have entreated him along,"
+        },
+        {
+          "zh": "哈姆雷特 这家伙难道对于他的工作一点没有什么感觉，在掘坟的时候还会唱歌吗？",
+          "en": "With us, to watch the minutes of this night,"
+        },
+        {
+          "zh": "霍拉旭 他做惯了这种事，所以不以为意。",
+          "en": "That if again this apparition come,"
+        },
+        {
+          "zh": "哈姆雷特 正是；不大劳动的手，它的感觉要比较灵敏一些。",
+          "en": "He may approve our eyes and speak to it."
+        },
+        {
+          "zh": "甲丑 （唱）",
+          "en": "Hor. Tush, tush, ’twill not appear."
+        },
+        {
+          "zh": "谁料如今岁月潜移，",
+          "en": "Ber. Sit down a while,"
+        },
+        {
+          "zh": "老景催人急于星火，",
+          "en": "And let us once again assail your ears,"
+        },
+        {
+          "zh": "两腿挺直，一命归西，",
+          "en": "That are so fortified against our story,"
+        },
+        {
+          "zh": "世上原来不曾有我。（掷起一骷髅）",
+          "en": "What we two nights have seen."
+        },
+        {
+          "zh": "哈姆雷特 那个骷髅里面曾经有一条舌头，它还会唱歌哩；瞧这家伙把它摔在地上，好像它是第一个杀人凶手该隐[1]的颚骨似的！它也许是一个政客的头颅，现在却让这蠢货把它丢来踢去；也许他生前是个偷天换日的好手，你看是不是？",
+          "en": "Hor. Well, sit we down,"
+        },
+        {
+          "zh": "霍拉旭 也许是的，殿下。",
+          "en": "And let us hear Bernardo speak of this."
+        },
+        {
+          "zh": "哈姆雷特 也许是一个朝臣，他会说：“早安，大人！您好，大人！”也许他就是某大人，嘴里称赞某大人的马好，心里却想把它讨了来，你看是不是？",
+          "en": "Ber. Last night of all,"
+        },
+        {
+          "zh": "霍拉旭 是，殿下。",
+          "en": "When yond same star that’s westward from the pole"
+        },
+        {
+          "zh": "哈姆雷特 啊，正是；现在却让蛆虫伴寝，他的下巴也脱掉了，一柄工役的锄头可以在他头上敲来敲去。从这种变化上，我们大可看透了生命的无常。难道这些枯骨生前受了那么多的教养，死后却只好给人家当木块一般抛着玩吗？想起来我的骨头都痛了。",
+          "en": "Had made his course t’illume that part of heaven"
+        },
+        {
+          "zh": "锄头一柄，铁铲一把，",
+          "en": "Where now it burns, Marcellus and myself,"
+        },
+        {
+          "zh": "殓衾一方掩面遮身；",
+          "en": "The bell then beating one—"
+        },
+        {
+          "zh": "挖松泥土深深掘下，",
+          "en": "Mar. Peace! break thee off! Look where it comes again!"
+        },
+        {
+          "zh": "掘了个坑招待客人。（掷起另一骷髅）",
+          "en": "Enter Ghost."
+        },
+        {
+          "zh": "哈姆雷特 又是一个；谁知道那不会是一个律师的骷髅？他的玩弄刀笔的手段，颠倒黑白的雄辩，现在都到哪儿去了？为什么他让这个放肆的家伙用龌龊的铁铲敲他的脑壳，不去控告他一个殴打罪？哼！这家伙生前也许曾经买下许多地产，开口闭口用那些条文、具结、罚款、证据、赔偿一类的名词吓人；现在他的脑壳里塞满了泥土，这就算是他所取得的罚款和最后的赔偿了吗？除了两张契约大小的一方地面以外，谁能替他证明他究竟有多少地产？这一撮黄土，就是他所有的一切了吗，吓？",
+          "en": "Ber. In the same figure, like the king that’s dead."
+        },
+        {
+          "zh": "霍拉旭 这就是他所有的一切了，殿下。",
+          "en": "Mar. Thou art a scholar; speak to it, Horatio."
+        },
+        {
+          "zh": "哈姆雷特 契约纸不是羊皮做的吗？",
+          "en": "Ber. Looks it not like the king? Mark it, Horatio."
+        },
+        {
+          "zh": "霍拉旭 是的，殿下，也有用小牛皮做的。",
+          "en": "Hor. Most like. It harrows me with fear and wonder."
+        },
+        {
+          "zh": "哈姆雷特 我看痴心指靠那些玩意儿的人，比牲口聪明不了多少。我要去跟这家伙谈谈。喂，这是谁的坟墓？",
+          "en": "Ber. It would be spoke to."
+        },
+        {
+          "zh": "甲丑 我的，先生——",
+          "en": "Mar. Question it, Horatio."
+        },
+        {
+          "zh": "掘了个坑招待客人。",
+          "en": "Hor. What art thou that usurp’st this time of night,"
+        },
+        {
+          "zh": "哈姆雷特 胡说！坟墓是死人睡的，怎么说是你的？我看也是你的，因为你在里头胡闹。",
+          "en": "Together with that fair and warlike form"
+        },
+        {
+          "zh": "甲丑 您在外头也不老实，先生，所以这坟不是您的；至于说我，我倒没有在里头胡闹，可是这坟的确是我的。",
+          "en": "In which the majesty of buried Denmark"
+        },
+        {
+          "zh": "哈姆雷特 你在里头，又说是你的，这就是“在里头胡闹”。因为挖坟是为死人，不是为会蹦会跳的活人，所以说你胡闹。",
+          "en": "Did sometimes march? By heaven I charge thee, speak!"
+        },
+        {
+          "zh": "甲丑 这套胡闹的话果然会蹦会跳，先生，等会儿又该从我这里跳到您那里去了。",
+          "en": "Mar. It is offended."
+        },
+        {
+          "zh": "哈姆雷特 你是在给什么人掘这坟墓？是个男人吗？",
+          "en": "Ber. See, it stalks away!"
+        },
+        {
+          "zh": "甲丑 不是男人，先生。",
+          "en": "Hor. Stay! Speak, speak! I charge thee, speak!"
+        },
+        {
+          "zh": "哈姆雷特 那么是个女人？",
+          "en": "Exit the Ghost."
+        },
+        {
+          "zh": "甲丑 也不是女人。",
+          "en": "Mar. ’Tis gone, and will not answer."
+        },
+        {
+          "zh": "哈姆雷特 不是男人，也不是女人，那么谁葬在这里面？",
+          "en": "Ber. How now, Horatio? You tremble and look pale."
+        },
+        {
+          "zh": "甲丑 先生，她本来是一个女人，可是上帝让她的灵魂得到安息，她已经死了。",
+          "en": "Is not this something more than fantasy?"
+        },
+        {
+          "zh": "哈姆雷特 这混蛋倒会分辨得这样清楚！我们讲话必须直截痛快，要是像这样含含糊糊的，可把人烦死了。凭着上帝发誓，霍拉旭，我觉得这三年来，时世变得越发不成样子了，一个平民也敢用他的脚趾去踢痛贵人的后跟，庄稼汉的脚趾头已经挨近贵族的脚后跟，可以磨破那上面的冻疮了——你做这掘墓的营生，已经多少年了？",
+          "en": "What think you on’t?"
+        },
+        {
+          "zh": "甲丑 我开始干这营生，是在我们的老王爷哈姆雷特打败福丁布拉斯那一天。",
+          "en": "Hor. Before my God, I might not this believe"
+        },
+        {
+          "zh": "哈姆雷特 那是多久以前的事？",
+          "en": "Without the sensible and true avouch"
+        },
+        {
+          "zh": "甲丑 你不知道吗？每一个傻子都知道的；那正是小哈姆雷特出世的那一天，就是那个发了疯给他们送到英格兰去的。",
+          "en": "Of mine own eyes."
+        },
+        {
+          "zh": "哈姆雷特 嗯，对了；为什么他们叫他到英格兰去？",
+          "en": "Mar. Is it not like the king?"
+        },
+        {
+          "zh": "甲丑 就是因为他发了疯呀；他到英格兰去，他的疯病就会好的，即使疯病不会好，在那边也没有什么关系。",
+          "en": "Hor. As thou art to thyself."
+        },
+        {
+          "zh": "哈姆雷特 为什么？",
+          "en": "Such was the very armour he had on,"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五幕第一场 墓地第二场 城堡中的厅堂",
+        "第五幕",
+        "二小丑携锄锹等上。",
+        "甲丑 她存心自己脱离人世，却要照基督徒的仪式下葬吗？",
+        "乙丑 我对你说是的，所以你赶快把她的坟掘好吧；验尸官已经验明她的死状，宣布应该按照基督徒的仪式把她下葬。",
+        "甲丑 这可奇了，难道她是因为自卫而跳下水里的吗？",
+        "乙丑 他们验明是这样的。",
+        "甲丑 那一定是自杀了，不可能有别的原因。因为问题是这样的：要是我有意投水自杀，那必须成立一个行为；一个行为可以分为三部分，那就是干，行，做；所以，她是有意投水自杀的。",
+        "乙丑 唉，你听我说——",
+        "甲丑 让我说完。这儿是水；好。这儿站着人；好。要是这个人跑到这个水里，把他自己淹死了，那么，不管他自己愿不愿意，总是他自己跑下去的；你听见了没有？可是要是那水走到他的身上把他淹死了，那就不是他自己把自己淹死；所以，对于他自己的死无罪的人，并没有杀害他自己的生命。",
+        "乙丑 法律上是这样说的吗？",
+        "甲丑 嗯，是的，这是验尸官的验尸法。",
+        "乙丑 说一句老实话，要是这个死的不是一位贵家女子，他们绝不会按照基督徒的仪式把她下葬的。",
+        "甲丑 对了，你说得有理；有财有势的人，就是要投河上吊，比起他们同教的基督徒来也可以格外通融，世上的事情真是太不公平了！来，我的锄头。古时候没有什么绅士，只有一些种地的，开沟的，掘坟的人；他们都继承着亚当的行业。",
+        "乙丑 亚当也算是世家？",
+        "甲丑 当然，他在创立家业方面很有一套呢！",
+        "乙丑 他有一套？",
+        "甲丑 怎么？你是个异教徒吗？你有没有读过《圣经》？《圣经》上说：“亚当掘地。”没有一套，能够掘地吗？让我再问你一个问题；要是你回答得不对，那么你就承认你自己——",
+        "乙丑 你问吧。",
+        "甲丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
+        "乙丑 造绞架的人；因为一千个在它上面悬挂过的人都已经先后死去，它还是站在那儿动都不动。",
+        "甲丑 我很喜欢你的聪明，真的。绞架是很合适的；可是它怎么是合适的？它对于那些有罪的人是合适的。你说绞架造得比教堂还坚固，说这样的话是罪过的；所以，绞架对于你是合适的。来，重新说过。",
+        "乙丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
+        "甲丑 嗯，你回答了这个问题，我就让你下工。",
+        "乙丑 呃，现在我知道了。",
+        "甲丑 说吧。",
+        "乙丑 真的，我可回答不出来。",
+        "哈姆雷特及霍拉旭上；立远处。",
+        "甲丑 别绞尽你的脑汁了，懒驴子是打死也走不快的；下回有人问你这个问题的时候，你就对他说：“掘坟的人。”因为他造的房子是可以一直住到世界末日的。去，到酒店里去给我倒一杯酒来。",
+        "（乙丑下。甲丑且掘且歌）",
+        "年轻时候最爱偷情，",
+        "觉得那事很有趣味；",
+        "规规矩矩学做好人，",
+        "在我看来太无意义。",
+        "哈姆雷特 这家伙难道对于他的工作一点没有什么感觉，在掘坟的时候还会唱歌吗？",
+        "霍拉旭 他做惯了这种事，所以不以为意。",
+        "哈姆雷特 正是；不大劳动的手，它的感觉要比较灵敏一些。",
+        "甲丑 （唱）",
+        "谁料如今岁月潜移，",
+        "老景催人急于星火，",
+        "两腿挺直，一命归西，",
+        "世上原来不曾有我。（掷起一骷髅）",
+        "哈姆雷特 那个骷髅里面曾经有一条舌头，它还会唱歌哩；瞧这家伙把它摔在地上，好像它是第一个杀人凶手该隐[1]的颚骨似的！它也许是一个政客的头颅，现在却让这蠢货把它丢来踢去；也许他生前是个偷天换日的好手，你看是不是？",
+        "霍拉旭 也许是的，殿下。",
+        "哈姆雷特 也许是一个朝臣，他会说：“早安，大人！您好，大人！”也许他就是某大人，嘴里称赞某大人的马好，心里却想把它讨了来，你看是不是？",
+        "霍拉旭 是，殿下。",
+        "哈姆雷特 啊，正是；现在却让蛆虫伴寝，他的下巴也脱掉了，一柄工役的锄头可以在他头上敲来敲去。从这种变化上，我们大可看透了生命的无常。难道这些枯骨生前受了那么多的教养，死后却只好给人家当木块一般抛着玩吗？想起来我的骨头都痛了。",
+        "锄头一柄，铁铲一把，",
+        "殓衾一方掩面遮身；",
+        "挖松泥土深深掘下，",
+        "掘了个坑招待客人。（掷起另一骷髅）",
+        "哈姆雷特 又是一个；谁知道那不会是一个律师的骷髅？他的玩弄刀笔的手段，颠倒黑白的雄辩，现在都到哪儿去了？为什么他让这个放肆的家伙用龌龊的铁铲敲他的脑壳，不去控告他一个殴打罪？哼！这家伙生前也许曾经买下许多地产，开口闭口用那些条文、具结、罚款、证据、赔偿一类的名词吓人；现在他的脑壳里塞满了泥土，这就算是他所取得的罚款和最后的赔偿了吗？除了两张契约大小的一方地面以外，谁能替他证明他究竟有多少地产？这一撮黄土，就是他所有的一切了吗，吓？",
+        "霍拉旭 这就是他所有的一切了，殿下。",
+        "哈姆雷特 契约纸不是羊皮做的吗？",
+        "霍拉旭 是的，殿下，也有用小牛皮做的。",
+        "哈姆雷特 我看痴心指靠那些玩意儿的人，比牲口聪明不了多少。我要去跟这家伙谈谈。喂，这是谁的坟墓？",
+        "甲丑 我的，先生——",
+        "掘了个坑招待客人。",
+        "哈姆雷特 胡说！坟墓是死人睡的，怎么说是你的？我看也是你的，因为你在里头胡闹。",
+        "甲丑 您在外头也不老实，先生，所以这坟不是您的；至于说我，我倒没有在里头胡闹，可是这坟的确是我的。",
+        "哈姆雷特 你在里头，又说是你的，这就是“在里头胡闹”。因为挖坟是为死人，不是为会蹦会跳的活人，所以说你胡闹。",
+        "甲丑 这套胡闹的话果然会蹦会跳，先生，等会儿又该从我这里跳到您那里去了。",
+        "哈姆雷特 你是在给什么人掘这坟墓？是个男人吗？",
+        "甲丑 不是男人，先生。",
+        "哈姆雷特 那么是个女人？",
+        "甲丑 也不是女人。",
+        "哈姆雷特 不是男人，也不是女人，那么谁葬在这里面？",
+        "甲丑 先生，她本来是一个女人，可是上帝让她的灵魂得到安息，她已经死了。",
+        "哈姆雷特 这混蛋倒会分辨得这样清楚！我们讲话必须直截痛快，要是像这样含含糊糊的，可把人烦死了。凭着上帝发誓，霍拉旭，我觉得这三年来，时世变得越发不成样子了，一个平民也敢用他的脚趾去踢痛贵人的后跟，庄稼汉的脚趾头已经挨近贵族的脚后跟，可以磨破那上面的冻疮了——你做这掘墓的营生，已经多少年了？",
+        "甲丑 我开始干这营生，是在我们的老王爷哈姆雷特打败福丁布拉斯那一天。",
+        "哈姆雷特 那是多久以前的事？",
+        "甲丑 你不知道吗？每一个傻子都知道的；那正是小哈姆雷特出世的那一天，就是那个发了疯给他们送到英格兰去的。",
+        "哈姆雷特 嗯，对了；为什么他们叫他到英格兰去？",
+        "甲丑 就是因为他发了疯呀；他到英格兰去，他的疯病就会好的，即使疯病不会好，在那边也没有什么关系。",
+        "哈姆雷特 为什么？"
+      ],
+      "en_paragraphs": [
+        "# ACT I.Scene I. A platform before the Castle.Scene",
+        "ACT I.",
+        "Francisco at his post. Enter to him Bernardo.",
+        "Ber. Who’s there?",
+        "Fran. Nay, answer me. Stand and unfold yourself.",
+        "Ber. Long live the king!",
+        "Fran. Bernardo?",
+        "Ber. He.",
+        "Fran. You come most carefully upon your hour.",
+        "Ber. ’Tis now struck twelve. Get thee to bed, Francisco.",
+        "Fran. For this relief much thanks. ’Tis bitter cold, and I am sick at heart.",
+        "Ber. Have you had quiet guard?",
+        "Fran. Not a mouse stirring.",
+        "Ber. Well, good night.",
+        "If you do meet Horatio and Marcellus,",
+        "The rivals of my watch, bid them make haste.",
+        "Fran. I think I hear them. Stand, ho! Who is there?",
+        "Enter Horatio and Marcellus.",
+        "Hor. Friends to this ground.",
+        "Mar. And liegemen to the Dane.",
+        "Fran. Give you good night.",
+        "Mar. O, farewell, honest soldier. Who hath reliev’d you?",
+        "Fran. Bernardo hath my place. Give you good night.",
+        "Exit Francisco.",
+        "Mar. Holla, Bernardo!",
+        "Ber. Say, What, is Horatio there ?",
+        "Hor. A piece of him.",
+        "Ber. Welcome, Horatio. Welcome, good Marcellus.",
+        "Mar. What, has this thing appear’d again tonight?",
+        "Ber. I have seen nothing.",
+        "Mar. Horatio says, ’tis but our fantasy,",
+        "And will not let belief take hold of him",
+        "Touching this dreaded sight, twice seen of us.",
+        "Therefore I have entreated him along,",
+        "With us, to watch the minutes of this night,",
+        "That if again this apparition come,",
+        "He may approve our eyes and speak to it.",
+        "Hor. Tush, tush, ’twill not appear.",
+        "Ber. Sit down a while,",
+        "And let us once again assail your ears,",
+        "That are so fortified against our story,",
+        "What we two nights have seen.",
+        "Hor. Well, sit we down,",
+        "And let us hear Bernardo speak of this.",
+        "Ber. Last night of all,",
+        "When yond same star that’s westward from the pole",
+        "Had made his course t’illume that part of heaven",
+        "Where now it burns, Marcellus and myself,",
+        "The bell then beating one—",
+        "Mar. Peace! break thee off! Look where it comes again!",
+        "Enter Ghost.",
+        "Ber. In the same figure, like the king that’s dead.",
+        "Mar. Thou art a scholar; speak to it, Horatio.",
+        "Ber. Looks it not like the king? Mark it, Horatio.",
+        "Hor. Most like. It harrows me with fear and wonder.",
+        "Ber. It would be spoke to.",
+        "Mar. Question it, Horatio.",
+        "Hor. What art thou that usurp’st this time of night,",
+        "Together with that fair and warlike form",
+        "In which the majesty of buried Denmark",
+        "Did sometimes march? By heaven I charge thee, speak!",
+        "Mar. It is offended.",
+        "Ber. See, it stalks away!",
+        "Hor. Stay! Speak, speak! I charge thee, speak!",
+        "Exit the Ghost.",
+        "Mar. ’Tis gone, and will not answer.",
+        "Ber. How now, Horatio? You tremble and look pale.",
+        "Is not this something more than fantasy?",
+        "What think you on’t?",
+        "Hor. Before my God, I might not this believe",
+        "Without the sensible and true avouch",
+        "Of mine own eyes.",
+        "Mar. Is it not like the king?",
+        "Hor. As thou art to thyself.",
+        "Such was the very armour he had on,"
+      ]
     },
     {
-      "zh": "剧中人物",
-      "en": "DRAMATIS PERSONAE"
+      "chapter_idx": 2,
+      "title_zh": "第 2 章",
+      "title_en": "ACT II.Scene I. A room in the house of Polonius.Sc",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# ACT II.Scene I. A room in the house of Polonius.Sc"
+        },
+        {
+          "zh": "",
+          "en": "ACT II."
+        },
+        {
+          "zh": "",
+          "en": "Enter Polonius and Reynaldo."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Give him this money and these notes, Reynaldo."
+        },
+        {
+          "zh": "",
+          "en": "Rey. I will, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Pol. You shall do marvell’s wisely, good Reynaldo,"
+        },
+        {
+          "zh": "",
+          "en": "Before you visit him, to make inquire of his behaviour."
+        },
+        {
+          "zh": "",
+          "en": "Rey. My lord, I did intend it."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Marry, well said, very well said. Look you, sir,"
+        },
+        {
+          "zh": "",
+          "en": "Enquire me first what Danskers are in Paris;"
+        },
+        {
+          "zh": "",
+          "en": "And how, and who: what means; and where they keep:"
+        },
+        {
+          "zh": "",
+          "en": "What company, at what expense: and finding"
+        },
+        {
+          "zh": "",
+          "en": "By this encompassment and drift of question,"
+        },
+        {
+          "zh": "",
+          "en": "That they do know my son, come you more nearer"
+        },
+        {
+          "zh": "",
+          "en": "Than your particular demands will touch it,"
+        },
+        {
+          "zh": "",
+          "en": "Take you, as ’twere, some distant knowledge of him,"
+        },
+        {
+          "zh": "",
+          "en": "As thus, ‘I know his father and his friends,"
+        },
+        {
+          "zh": "",
+          "en": "And in part him.’Do you mark this, Reynaldo?"
+        },
+        {
+          "zh": "",
+          "en": "Rey. Ay, very well my lord."
+        },
+        {
+          "zh": "",
+          "en": "Pol. ‘And in part him, but,’you may say, ‘not well;"
+        },
+        {
+          "zh": "",
+          "en": "But if’t be he I mean, he’s very wild;"
+        },
+        {
+          "zh": "",
+          "en": "Addicted so and so;’and there put on him"
+        },
+        {
+          "zh": "",
+          "en": "What forgeries you please; marry, none so rank,"
+        },
+        {
+          "zh": "",
+          "en": "As may dishonour him; take heed of that:"
+        },
+        {
+          "zh": "",
+          "en": "But sir, such wanton, wild, and usual slips,"
+        },
+        {
+          "zh": "",
+          "en": "As are companions noted and most known"
+        },
+        {
+          "zh": "",
+          "en": "To youth and liberty."
+        },
+        {
+          "zh": "",
+          "en": "Rey. As gaming, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Ay, or drinking, fencing, swearing, quarrelling,"
+        },
+        {
+          "zh": "",
+          "en": "Drabbing. You may go so far."
+        },
+        {
+          "zh": "",
+          "en": "Rey. My lord, that would dishonour him."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Faith no, as you may season it in the charge."
+        },
+        {
+          "zh": "",
+          "en": "You must not put another scandal on him,"
+        },
+        {
+          "zh": "",
+          "en": "That he is open to incontinency;"
+        },
+        {
+          "zh": "",
+          "en": "That’s not my meaning: but breathe his faults so quaintly,"
+        },
+        {
+          "zh": "",
+          "en": "That they may seem the taints of liberty;"
+        },
+        {
+          "zh": "",
+          "en": "The flash and outbreak of a fiery mind,"
+        },
+        {
+          "zh": "",
+          "en": "A savageness in unreclaimed blood"
+        },
+        {
+          "zh": "",
+          "en": "Of general assault."
+        },
+        {
+          "zh": "",
+          "en": "Rey. But my good lord—"
+        },
+        {
+          "zh": "",
+          "en": "Pol. Wherefore should you do this?"
+        },
+        {
+          "zh": "",
+          "en": "Rey. Ay, my lord,"
+        },
+        {
+          "zh": "",
+          "en": "I would know that."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Marry sir, here’s my drift,"
+        },
+        {
+          "zh": "",
+          "en": "And I believe it is a fetch of warrant:"
+        },
+        {
+          "zh": "",
+          "en": "You laying these slight sullies on my son,"
+        },
+        {
+          "zh": "",
+          "en": "As ’twere a thing a little soil’d i’th’working:"
+        },
+        {
+          "zh": "",
+          "en": "Mark you,"
+        },
+        {
+          "zh": "",
+          "en": "Your party in converse, him you would sound,"
+        },
+        {
+          "zh": "",
+          "en": "Having ever seen in the prenominate crimes,"
+        },
+        {
+          "zh": "",
+          "en": "The youth you breathe of guilty, be assur’d"
+        },
+        {
+          "zh": "",
+          "en": "He closes with you in this consequence:"
+        },
+        {
+          "zh": "",
+          "en": "Good sir, or so, or friend, or gentleman,"
+        },
+        {
+          "zh": "",
+          "en": "According to the phrase or the addition,"
+        },
+        {
+          "zh": "",
+          "en": "Of man and country."
+        },
+        {
+          "zh": "",
+          "en": "Rey. Very good, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Pol. And then, sir, does he this, a does what was I about to say? By the mass, I was about to say something: Where did I leave?"
+        },
+        {
+          "zh": "",
+          "en": "Rey. At ‘closes in the consequence.’At ‘friend or so,’and ‘gentleman.’"
+        },
+        {
+          "zh": "",
+          "en": "Pol. At ‘closes in the consequence,’ay marry."
+        },
+        {
+          "zh": "",
+          "en": "He closes with you thus. I know the gentleman,"
+        },
+        {
+          "zh": "",
+          "en": "I saw him yesterday, or t’other day,"
+        },
+        {
+          "zh": "",
+          "en": "Or then, or then; with such or such; and as you say,"
+        },
+        {
+          "zh": "",
+          "en": "There was a, gaming, there o’ertook in’s rouse,"
+        },
+        {
+          "zh": "",
+          "en": "There falling out at tennis; or perchance,"
+        },
+        {
+          "zh": "",
+          "en": "‘I saw him enter such a house of sale;’"
+        },
+        {
+          "zh": "",
+          "en": "‘Videlicet,’a brothel, or so forth."
+        },
+        {
+          "zh": "",
+          "en": "See you now;"
+        },
+        {
+          "zh": "",
+          "en": "Your bait of falsehood, takes this carp of truth;"
+        },
+        {
+          "zh": "",
+          "en": "And thus do we of wisdom and of reach"
+        },
+        {
+          "zh": "",
+          "en": "With windlasses, and with assays of bias,"
+        },
+        {
+          "zh": "",
+          "en": "By indirections find directions out:"
+        },
+        {
+          "zh": "",
+          "en": "So by my former lecture and advice,"
+        },
+        {
+          "zh": "",
+          "en": "Shall you my son; you have me, have you not?"
+        },
+        {
+          "zh": "",
+          "en": "Rey. My lord, I have."
+        },
+        {
+          "zh": "",
+          "en": "Pol. God be wi’you; fare you well."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# ACT II.Scene I. A room in the house of Polonius.Sc",
+        "ACT II.",
+        "Enter Polonius and Reynaldo.",
+        "Pol. Give him this money and these notes, Reynaldo.",
+        "Rey. I will, my lord.",
+        "Pol. You shall do marvell’s wisely, good Reynaldo,",
+        "Before you visit him, to make inquire of his behaviour.",
+        "Rey. My lord, I did intend it.",
+        "Pol. Marry, well said, very well said. Look you, sir,",
+        "Enquire me first what Danskers are in Paris;",
+        "And how, and who: what means; and where they keep:",
+        "What company, at what expense: and finding",
+        "By this encompassment and drift of question,",
+        "That they do know my son, come you more nearer",
+        "Than your particular demands will touch it,",
+        "Take you, as ’twere, some distant knowledge of him,",
+        "As thus, ‘I know his father and his friends,",
+        "And in part him.’Do you mark this, Reynaldo?",
+        "Rey. Ay, very well my lord.",
+        "Pol. ‘And in part him, but,’you may say, ‘not well;",
+        "But if’t be he I mean, he’s very wild;",
+        "Addicted so and so;’and there put on him",
+        "What forgeries you please; marry, none so rank,",
+        "As may dishonour him; take heed of that:",
+        "But sir, such wanton, wild, and usual slips,",
+        "As are companions noted and most known",
+        "To youth and liberty.",
+        "Rey. As gaming, my lord.",
+        "Pol. Ay, or drinking, fencing, swearing, quarrelling,",
+        "Drabbing. You may go so far.",
+        "Rey. My lord, that would dishonour him.",
+        "Pol. Faith no, as you may season it in the charge.",
+        "You must not put another scandal on him,",
+        "That he is open to incontinency;",
+        "That’s not my meaning: but breathe his faults so quaintly,",
+        "That they may seem the taints of liberty;",
+        "The flash and outbreak of a fiery mind,",
+        "A savageness in unreclaimed blood",
+        "Of general assault.",
+        "Rey. But my good lord—",
+        "Pol. Wherefore should you do this?",
+        "Rey. Ay, my lord,",
+        "I would know that.",
+        "Pol. Marry sir, here’s my drift,",
+        "And I believe it is a fetch of warrant:",
+        "You laying these slight sullies on my son,",
+        "As ’twere a thing a little soil’d i’th’working:",
+        "Mark you,",
+        "Your party in converse, him you would sound,",
+        "Having ever seen in the prenominate crimes,",
+        "The youth you breathe of guilty, be assur’d",
+        "He closes with you in this consequence:",
+        "Good sir, or so, or friend, or gentleman,",
+        "According to the phrase or the addition,",
+        "Of man and country.",
+        "Rey. Very good, my lord.",
+        "Pol. And then, sir, does he this, a does what was I about to say? By the mass, I was about to say something: Where did I leave?",
+        "Rey. At ‘closes in the consequence.’At ‘friend or so,’and ‘gentleman.’",
+        "Pol. At ‘closes in the consequence,’ay marry.",
+        "He closes with you thus. I know the gentleman,",
+        "I saw him yesterday, or t’other day,",
+        "Or then, or then; with such or such; and as you say,",
+        "There was a, gaming, there o’ertook in’s rouse,",
+        "There falling out at tennis; or perchance,",
+        "‘I saw him enter such a house of sale;’",
+        "‘Videlicet,’a brothel, or so forth.",
+        "See you now;",
+        "Your bait of falsehood, takes this carp of truth;",
+        "And thus do we of wisdom and of reach",
+        "With windlasses, and with assays of bias,",
+        "By indirections find directions out:",
+        "So by my former lecture and advice,",
+        "Shall you my son; you have me, have you not?",
+        "Rey. My lord, I have.",
+        "Pol. God be wi’you; fare you well."
+      ]
     },
     {
-      "zh": "克劳狄斯",
-      "en": "Claudius, King of Denmark"
+      "chapter_idx": 3,
+      "title_zh": "第 3 章",
+      "title_en": "ACT III.Scene I. A room in the Castle.Scene II. Ha",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# ACT III.Scene I. A room in the Castle.Scene II. Ha"
+        },
+        {
+          "zh": "",
+          "en": "ACT III."
+        },
+        {
+          "zh": "",
+          "en": "Enter King, Queen, Polonius, Ophelia, Rosencrantz, Guildenstern."
+        },
+        {
+          "zh": "",
+          "en": "King. And can you by no drift of circumstance"
+        },
+        {
+          "zh": "",
+          "en": "Get from him why he puts on this confusion,"
+        },
+        {
+          "zh": "",
+          "en": "Grating so harshly all his days of quiet"
+        },
+        {
+          "zh": "",
+          "en": "With turbulent and dangerous lunacy?"
+        },
+        {
+          "zh": "",
+          "en": "Ros. He does confess he feels himself distracted,"
+        },
+        {
+          "zh": "",
+          "en": "But from what cause he will by no means speak."
+        },
+        {
+          "zh": "",
+          "en": "Guil. Nor do we find him forward to be sounded,"
+        },
+        {
+          "zh": "",
+          "en": "But with a crafty madness keeps aloof,"
+        },
+        {
+          "zh": "",
+          "en": "When we would bring him on to some confession"
+        },
+        {
+          "zh": "",
+          "en": "Of his true state."
+        },
+        {
+          "zh": "",
+          "en": "Queen. Did he receive you well?"
+        },
+        {
+          "zh": "",
+          "en": "Ros. Most like a gentleman."
+        },
+        {
+          "zh": "",
+          "en": "Guil. But with much forcing of his disposition."
+        },
+        {
+          "zh": "",
+          "en": "Ros. Niggard of question, but of our demands"
+        },
+        {
+          "zh": "",
+          "en": "Most free in his reply."
+        },
+        {
+          "zh": "",
+          "en": "Queen. Did you assay him to any pastime?"
+        },
+        {
+          "zh": "",
+          "en": "Ros. Madam, it so fell out that certain players."
+        },
+        {
+          "zh": "",
+          "en": "We o’erraught on the way: of these we told him,"
+        },
+        {
+          "zh": "",
+          "en": "And there did seem in him a kind of joy"
+        },
+        {
+          "zh": "",
+          "en": "To hear of it: they are here about the court,"
+        },
+        {
+          "zh": "",
+          "en": "And, as I think, they have already order"
+        },
+        {
+          "zh": "",
+          "en": "This night to play before him."
+        },
+        {
+          "zh": "",
+          "en": "Pol. ’Tis most true;"
+        },
+        {
+          "zh": "",
+          "en": "And he beseech’d me to entreat your majesties"
+        },
+        {
+          "zh": "",
+          "en": "To hear, and see the matter."
+        },
+        {
+          "zh": "",
+          "en": "King. With all my heart, and it doth much content me"
+        },
+        {
+          "zh": "",
+          "en": "To hear him so inclin’d."
+        },
+        {
+          "zh": "",
+          "en": "Good gentlemen, give him a further edge,"
+        },
+        {
+          "zh": "",
+          "en": "And drive his purpose on to these delights."
+        },
+        {
+          "zh": "",
+          "en": "Ros. We shall, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Exeunt Rosencrantz and Guildenstern."
+        },
+        {
+          "zh": "",
+          "en": "King. Sweet Gertrude, leave us too;"
+        },
+        {
+          "zh": "",
+          "en": "For we have closely sent for Hamlet hither,"
+        },
+        {
+          "zh": "",
+          "en": "That he, as ’twere by accident, may here"
+        },
+        {
+          "zh": "",
+          "en": "Affront Ophelia."
+        },
+        {
+          "zh": "",
+          "en": "Her father and myself, lawful espials,"
+        },
+        {
+          "zh": "",
+          "en": "Will so bestow ourselves, that, seeing, unseen,"
+        },
+        {
+          "zh": "",
+          "en": "We may of their encounter frankly judge"
+        },
+        {
+          "zh": "",
+          "en": "And gather by him, as he is behav’d,"
+        },
+        {
+          "zh": "",
+          "en": "If’t be th’affliction of his love, or no,"
+        },
+        {
+          "zh": "",
+          "en": "That thus he suffers for."
+        },
+        {
+          "zh": "",
+          "en": "Queen. I shall obey you;"
+        },
+        {
+          "zh": "",
+          "en": "And for your part, Ophelia, I do wish"
+        },
+        {
+          "zh": "",
+          "en": "That your good beauties be the happy cause"
+        },
+        {
+          "zh": "",
+          "en": "Of Hamlet’s wildness: so shall I hope your virtues"
+        },
+        {
+          "zh": "",
+          "en": "Will bring him to his wonted way again,"
+        },
+        {
+          "zh": "",
+          "en": "To both your honours."
+        },
+        {
+          "zh": "",
+          "en": "Oph. Madam, I wish it may."
+        },
+        {
+          "zh": "",
+          "en": "Exit Queen."
+        },
+        {
+          "zh": "",
+          "en": "Pol. Ophelia, walk you here. Gracious so please you,"
+        },
+        {
+          "zh": "",
+          "en": "We will bestow ourselves: [To Ophelia.] Read on this book,"
+        },
+        {
+          "zh": "",
+          "en": "That show of such an exercise may colour"
+        },
+        {
+          "zh": "",
+          "en": "Your loneliness. We are oft to blame in this,"
+        },
+        {
+          "zh": "",
+          "en": "’Tis too much prov’d, that with devotion’s visage,"
+        },
+        {
+          "zh": "",
+          "en": "And pious action, we do sugar o’er"
+        },
+        {
+          "zh": "",
+          "en": "The devil himself."
+        },
+        {
+          "zh": "",
+          "en": "King. [Aside.] O, ’tis too true!"
+        },
+        {
+          "zh": "",
+          "en": "How smart a lash that speech doth give my conscience!"
+        },
+        {
+          "zh": "",
+          "en": "The harlot’s cheek, beautied with plast' ring art,"
+        },
+        {
+          "zh": "",
+          "en": "Is not more ugly to the thing that helps it,"
+        },
+        {
+          "zh": "",
+          "en": "Than is my deed to my most painted word."
+        },
+        {
+          "zh": "",
+          "en": "O heavy burthen!"
+        },
+        {
+          "zh": "",
+          "en": "Pol. I hear him coming. Let’s withdraw, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Exeunt King and Polonius."
+        },
+        {
+          "zh": "",
+          "en": "Enter Hamlet."
+        },
+        {
+          "zh": "",
+          "en": "Ham. To be, or not to be, that is the question:"
+        },
+        {
+          "zh": "",
+          "en": "Whether ’tis nobler in the mind to suffer"
+        },
+        {
+          "zh": "",
+          "en": "The slings and arrows of outrageous fortune,"
+        },
+        {
+          "zh": "",
+          "en": "Or to take arms against a sea of troubles,"
+        },
+        {
+          "zh": "",
+          "en": "And by opposing end them: to die to sleep;"
+        },
+        {
+          "zh": "",
+          "en": "No more; and by a sleep, to say we end"
+        },
+        {
+          "zh": "",
+          "en": "The heart-ache, and the thousand natural shocks"
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# ACT III.Scene I. A room in the Castle.Scene II. Ha",
+        "ACT III.",
+        "Enter King, Queen, Polonius, Ophelia, Rosencrantz, Guildenstern.",
+        "King. And can you by no drift of circumstance",
+        "Get from him why he puts on this confusion,",
+        "Grating so harshly all his days of quiet",
+        "With turbulent and dangerous lunacy?",
+        "Ros. He does confess he feels himself distracted,",
+        "But from what cause he will by no means speak.",
+        "Guil. Nor do we find him forward to be sounded,",
+        "But with a crafty madness keeps aloof,",
+        "When we would bring him on to some confession",
+        "Of his true state.",
+        "Queen. Did he receive you well?",
+        "Ros. Most like a gentleman.",
+        "Guil. But with much forcing of his disposition.",
+        "Ros. Niggard of question, but of our demands",
+        "Most free in his reply.",
+        "Queen. Did you assay him to any pastime?",
+        "Ros. Madam, it so fell out that certain players.",
+        "We o’erraught on the way: of these we told him,",
+        "And there did seem in him a kind of joy",
+        "To hear of it: they are here about the court,",
+        "And, as I think, they have already order",
+        "This night to play before him.",
+        "Pol. ’Tis most true;",
+        "And he beseech’d me to entreat your majesties",
+        "To hear, and see the matter.",
+        "King. With all my heart, and it doth much content me",
+        "To hear him so inclin’d.",
+        "Good gentlemen, give him a further edge,",
+        "And drive his purpose on to these delights.",
+        "Ros. We shall, my lord.",
+        "Exeunt Rosencrantz and Guildenstern.",
+        "King. Sweet Gertrude, leave us too;",
+        "For we have closely sent for Hamlet hither,",
+        "That he, as ’twere by accident, may here",
+        "Affront Ophelia.",
+        "Her father and myself, lawful espials,",
+        "Will so bestow ourselves, that, seeing, unseen,",
+        "We may of their encounter frankly judge",
+        "And gather by him, as he is behav’d,",
+        "If’t be th’affliction of his love, or no,",
+        "That thus he suffers for.",
+        "Queen. I shall obey you;",
+        "And for your part, Ophelia, I do wish",
+        "That your good beauties be the happy cause",
+        "Of Hamlet’s wildness: so shall I hope your virtues",
+        "Will bring him to his wonted way again,",
+        "To both your honours.",
+        "Oph. Madam, I wish it may.",
+        "Exit Queen.",
+        "Pol. Ophelia, walk you here. Gracious so please you,",
+        "We will bestow ourselves: [To Ophelia.] Read on this book,",
+        "That show of such an exercise may colour",
+        "Your loneliness. We are oft to blame in this,",
+        "’Tis too much prov’d, that with devotion’s visage,",
+        "And pious action, we do sugar o’er",
+        "The devil himself.",
+        "King. [Aside.] O, ’tis too true!",
+        "How smart a lash that speech doth give my conscience!",
+        "The harlot’s cheek, beautied with plast' ring art,",
+        "Is not more ugly to the thing that helps it,",
+        "Than is my deed to my most painted word.",
+        "O heavy burthen!",
+        "Pol. I hear him coming. Let’s withdraw, my lord.",
+        "Exeunt King and Polonius.",
+        "Enter Hamlet.",
+        "Ham. To be, or not to be, that is the question:",
+        "Whether ’tis nobler in the mind to suffer",
+        "The slings and arrows of outrageous fortune,",
+        "Or to take arms against a sea of troubles,",
+        "And by opposing end them: to die to sleep;",
+        "No more; and by a sleep, to say we end",
+        "The heart-ache, and the thousand natural shocks"
+      ]
     },
     {
-      "zh": "丹麦国王",
-      "en": "Hamlet, son to the former, and nephew to the present king"
+      "chapter_idx": 4,
+      "title_zh": "第 4 章",
+      "title_en": "ACT IV.Scene I. A room in the Castle.Scene II. A p",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# ACT IV.Scene I. A room in the Castle.Scene II. A p"
+        },
+        {
+          "zh": "",
+          "en": "ACT IV."
+        },
+        {
+          "zh": "",
+          "en": "Enter King and Queen, with Rosencrantz and Guildenstern."
+        },
+        {
+          "zh": "",
+          "en": "King. There’s matter in these sighs. These profound heaves"
+        },
+        {
+          "zh": "",
+          "en": "You must translate; ’tis fit we understand them."
+        },
+        {
+          "zh": "",
+          "en": "Where is your son?"
+        },
+        {
+          "zh": "",
+          "en": "Queen. [To Rosencrantz and Guildenstern.] Bestow this place on us a little while."
+        },
+        {
+          "zh": "",
+          "en": "Exeunt Rosencrantz and Guildenstern."
+        },
+        {
+          "zh": "",
+          "en": "Ah, my own lord, what have I seen tonight!"
+        },
+        {
+          "zh": "",
+          "en": "King. What, Gertrude? How does Hamlet?"
+        },
+        {
+          "zh": "",
+          "en": "Queen. Mad as the seas and wind, when both contend"
+        },
+        {
+          "zh": "",
+          "en": "Which is the mightier: in his lawless fit"
+        },
+        {
+          "zh": "",
+          "en": "Behind the arras, hearing something stir,"
+        },
+        {
+          "zh": "",
+          "en": "Whips out his rapier, cries ‘A rat, a rat!’"
+        },
+        {
+          "zh": "",
+          "en": "And in this brainish apprehension kills"
+        },
+        {
+          "zh": "",
+          "en": "The unseen good old man."
+        },
+        {
+          "zh": "",
+          "en": "King. O heavy deed!"
+        },
+        {
+          "zh": "",
+          "en": "It had been so with us, had we been there."
+        },
+        {
+          "zh": "",
+          "en": "His liberty is full of threats to all,"
+        },
+        {
+          "zh": "",
+          "en": "To you yourself, to us, to every one."
+        },
+        {
+          "zh": "",
+          "en": "Alas, how shall this bloody deed be answer’d?"
+        },
+        {
+          "zh": "",
+          "en": "It will be laid to us, whose providence"
+        },
+        {
+          "zh": "",
+          "en": "Should have kept short, restrain’d, and out of haunt"
+        },
+        {
+          "zh": "",
+          "en": "This mad young man. But so much was our love,"
+        },
+        {
+          "zh": "",
+          "en": "We would not understand what was most fit,"
+        },
+        {
+          "zh": "",
+          "en": "But like the owner of a foul disease,"
+        },
+        {
+          "zh": "",
+          "en": "To keep it from divulging, let it feed"
+        },
+        {
+          "zh": "",
+          "en": "Even on the pith of life. Where is he gone?"
+        },
+        {
+          "zh": "",
+          "en": "Queen. To draw apart the body he hath kill’d;"
+        },
+        {
+          "zh": "",
+          "en": "O’er whom his very madness like some ore"
+        },
+        {
+          "zh": "",
+          "en": "Among a mineral of metals base,"
+        },
+        {
+          "zh": "",
+          "en": "Shows itself pure. He weeps for what is done."
+        },
+        {
+          "zh": "",
+          "en": "King. O Gertrude! come away."
+        },
+        {
+          "zh": "",
+          "en": "The sun no sooner shall the mountains touch,"
+        },
+        {
+          "zh": "",
+          "en": "But we will ship him hence and this vile deed,"
+        },
+        {
+          "zh": "",
+          "en": "We must with all our majesty and skill"
+        },
+        {
+          "zh": "",
+          "en": "Both countenance and excuse. Ho Guildenstern!"
+        },
+        {
+          "zh": "",
+          "en": "Enter Rosencrantz and Guildenstern."
+        },
+        {
+          "zh": "",
+          "en": "Friends both, go join you with some further aid:"
+        },
+        {
+          "zh": "",
+          "en": "Hamlet in madness hath Polonius slain,"
+        },
+        {
+          "zh": "",
+          "en": "And from his mother’s closet hath he dragg’d him."
+        },
+        {
+          "zh": "",
+          "en": "Go seek him out, speak fair, and bring the body"
+        },
+        {
+          "zh": "",
+          "en": "Into the chapel. I pray you haste in this."
+        },
+        {
+          "zh": "",
+          "en": "Come Gertrude, we’ll call up our wisest friends,"
+        },
+        {
+          "zh": "",
+          "en": "And let them know both what we mean to do,"
+        },
+        {
+          "zh": "",
+          "en": "And what’s untimely done."
+        },
+        {
+          "zh": "",
+          "en": "Whose whisper o’er the world’s diameter,"
+        },
+        {
+          "zh": "",
+          "en": "As level as the cannon to his blank,"
+        },
+        {
+          "zh": "",
+          "en": "Transports his poisoned shot, may miss our name,"
+        },
+        {
+          "zh": "",
+          "en": "And hit the woundless air. O come away."
+        },
+        {
+          "zh": "",
+          "en": "My soul is full of discord and dismay."
+        },
+        {
+          "zh": "",
+          "en": "Exeunt."
+        },
+        {
+          "zh": "",
+          "en": "Enter Hamlet."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Safely stow’d."
+        },
+        {
+          "zh": "",
+          "en": "Gentlemen. [Within.] Hamlet! Lord Hamlet!"
+        },
+        {
+          "zh": "",
+          "en": "Ham. What noise? Who calls on Hamlet? O here they come."
+        },
+        {
+          "zh": "",
+          "en": "Ros. What have you done, my lord, with the dead body?"
+        },
+        {
+          "zh": "",
+          "en": "Ham. Compounded it with dust, whereto ’tis kin."
+        },
+        {
+          "zh": "",
+          "en": "Ros. Tell us where ’tis, that we may take it thence,"
+        },
+        {
+          "zh": "",
+          "en": "And bear it to the chapel."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Do not believe it."
+        },
+        {
+          "zh": "",
+          "en": "Ros. Believe what?"
+        },
+        {
+          "zh": "",
+          "en": "Ham. That I can keep your counsel, and not mine own. Besides, to be demanded of a sponge, what replication should be made by the son of a king?"
+        },
+        {
+          "zh": "",
+          "en": "Ros. Take you me for a sponge, my lord?"
+        },
+        {
+          "zh": "",
+          "en": "Ham. Ay, sir; that soaks up the king’s countenance, his rewards, his authorities. But such officers do the king best service in the end. He keeps them like an ape in the corner of his jaw; first mouth’d, to be last swallowed. When he needs what you have glean’d, it is but squeezing you and sponge, you shall be dry again."
+        },
+        {
+          "zh": "",
+          "en": "Ros. I understand you not, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Ham. I am glad of it; a knavish speech sleeps in a foolish ear."
+        },
+        {
+          "zh": "",
+          "en": "Ros. My lord, you must tell us where the body is, and go with us to the king."
+        },
+        {
+          "zh": "",
+          "en": "Ham. The body is with the king, but the king is not with the body. The king is a thing—"
+        },
+        {
+          "zh": "",
+          "en": "Guil. A thing my lord?"
+        },
+        {
+          "zh": "",
+          "en": "Ham. Of nothing: bring me to him, hide fox, and all after."
+        },
+        {
+          "zh": "",
+          "en": "Enter King."
+        },
+        {
+          "zh": "",
+          "en": "King. I have sent to seek him, and to find the body."
+        },
+        {
+          "zh": "",
+          "en": "How dangerous is it that this man goes loose!"
+        },
+        {
+          "zh": "",
+          "en": "Yet must not we put the strong law on him,"
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# ACT IV.Scene I. A room in the Castle.Scene II. A p",
+        "ACT IV.",
+        "Enter King and Queen, with Rosencrantz and Guildenstern.",
+        "King. There’s matter in these sighs. These profound heaves",
+        "You must translate; ’tis fit we understand them.",
+        "Where is your son?",
+        "Queen. [To Rosencrantz and Guildenstern.] Bestow this place on us a little while.",
+        "Exeunt Rosencrantz and Guildenstern.",
+        "Ah, my own lord, what have I seen tonight!",
+        "King. What, Gertrude? How does Hamlet?",
+        "Queen. Mad as the seas and wind, when both contend",
+        "Which is the mightier: in his lawless fit",
+        "Behind the arras, hearing something stir,",
+        "Whips out his rapier, cries ‘A rat, a rat!’",
+        "And in this brainish apprehension kills",
+        "The unseen good old man.",
+        "King. O heavy deed!",
+        "It had been so with us, had we been there.",
+        "His liberty is full of threats to all,",
+        "To you yourself, to us, to every one.",
+        "Alas, how shall this bloody deed be answer’d?",
+        "It will be laid to us, whose providence",
+        "Should have kept short, restrain’d, and out of haunt",
+        "This mad young man. But so much was our love,",
+        "We would not understand what was most fit,",
+        "But like the owner of a foul disease,",
+        "To keep it from divulging, let it feed",
+        "Even on the pith of life. Where is he gone?",
+        "Queen. To draw apart the body he hath kill’d;",
+        "O’er whom his very madness like some ore",
+        "Among a mineral of metals base,",
+        "Shows itself pure. He weeps for what is done.",
+        "King. O Gertrude! come away.",
+        "The sun no sooner shall the mountains touch,",
+        "But we will ship him hence and this vile deed,",
+        "We must with all our majesty and skill",
+        "Both countenance and excuse. Ho Guildenstern!",
+        "Enter Rosencrantz and Guildenstern.",
+        "Friends both, go join you with some further aid:",
+        "Hamlet in madness hath Polonius slain,",
+        "And from his mother’s closet hath he dragg’d him.",
+        "Go seek him out, speak fair, and bring the body",
+        "Into the chapel. I pray you haste in this.",
+        "Come Gertrude, we’ll call up our wisest friends,",
+        "And let them know both what we mean to do,",
+        "And what’s untimely done.",
+        "Whose whisper o’er the world’s diameter,",
+        "As level as the cannon to his blank,",
+        "Transports his poisoned shot, may miss our name,",
+        "And hit the woundless air. O come away.",
+        "My soul is full of discord and dismay.",
+        "Exeunt.",
+        "Enter Hamlet.",
+        "Ham. Safely stow’d.",
+        "Gentlemen. [Within.] Hamlet! Lord Hamlet!",
+        "Ham. What noise? Who calls on Hamlet? O here they come.",
+        "Ros. What have you done, my lord, with the dead body?",
+        "Ham. Compounded it with dust, whereto ’tis kin.",
+        "Ros. Tell us where ’tis, that we may take it thence,",
+        "And bear it to the chapel.",
+        "Ham. Do not believe it.",
+        "Ros. Believe what?",
+        "Ham. That I can keep your counsel, and not mine own. Besides, to be demanded of a sponge, what replication should be made by the son of a king?",
+        "Ros. Take you me for a sponge, my lord?",
+        "Ham. Ay, sir; that soaks up the king’s countenance, his rewards, his authorities. But such officers do the king best service in the end. He keeps them like an ape in the corner of his jaw; first mouth’d, to be last swallowed. When he needs what you have glean’d, it is but squeezing you and sponge, you shall be dry again.",
+        "Ros. I understand you not, my lord.",
+        "Ham. I am glad of it; a knavish speech sleeps in a foolish ear.",
+        "Ros. My lord, you must tell us where the body is, and go with us to the king.",
+        "Ham. The body is with the king, but the king is not with the body. The king is a thing—",
+        "Guil. A thing my lord?",
+        "Ham. Of nothing: bring me to him, hide fox, and all after.",
+        "Enter King.",
+        "King. I have sent to seek him, and to find the body.",
+        "How dangerous is it that this man goes loose!",
+        "Yet must not we put the strong law on him,"
+      ]
     },
     {
-      "zh": "哈姆雷特",
-      "en": "Polonius, Lord Chamberlain"
-    },
-    {
-      "zh": "前王之子，今王之侄",
-      "en": "Horatio, friend to Hamlet"
-    },
-    {
-      "zh": "福丁布拉斯",
-      "en": "Laertes, son to Polonius"
-    },
-    {
-      "zh": "挪威王子",
-      "en": "Voltemand, courtier"
-    },
-    {
-      "zh": "霍拉旭",
-      "en": "Cornelius, courtier"
-    },
-    {
-      "zh": "哈姆雷特之友",
-      "en": "Rosencrantz, courtier"
-    },
-    {
-      "zh": "波洛尼厄斯",
-      "en": "Guildenstern, courtier"
-    },
-    {
-      "zh": "御前大臣",
-      "en": "Osric, courtier"
-    },
-    {
-      "zh": "雷欧提斯",
-      "en": "A Gentleman, courtier"
-    },
-    {
-      "zh": "波洛尼厄斯之子",
-      "en": "A Priest"
-    },
-    {
-      "zh": "伏提曼德",
-      "en": "Marcellus, soldier"
-    },
-    {
-      "zh": "朝臣",
-      "en": "Bernardo, soldier"
-    },
-    {
-      "zh": "考尼律斯",
-      "en": "Francisco, soldier"
-    },
-    {
-      "zh": "罗森格兰兹",
-      "en": "Reynaldo, servant to Polonius"
-    },
-    {
-      "zh": "吉尔登斯吞",
-      "en": "The Players"
-    },
-    {
-      "zh": "奥斯里克",
-      "en": "Two Clowns, grave-diggers"
-    },
-    {
-      "zh": "一侍臣",
-      "en": "Fortinbras, Prince of Norway"
-    },
-    {
-      "zh": "马西勒斯",
-      "en": "A Captain"
-    },
-    {
-      "zh": "军官",
-      "en": "English Ambassadors"
-    },
-    {
-      "zh": "勃那多",
-      "en": "Gertrude, Queen of Denmark, and mother to Hamlet"
-    },
-    {
-      "zh": "弗兰西斯科",
-      "en": "Ophelia, daughter to Polonius"
-    },
-    {
-      "zh": "兵士",
-      "en": "Ghost of Hamlet’s Father"
-    },
-    {
-      "zh": "雷纳尔多",
-      "en": "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants."
-    },
-    {
-      "zh": "波洛尼厄斯之仆",
-      "en": "Elsinore"
-    },
-    {
-      "zh": "一队长",
-      "en": ""
-    },
-    {
-      "zh": "英格兰使臣",
-      "en": ""
-    },
-    {
-      "zh": "众伶人",
-      "en": ""
-    },
-    {
-      "zh": "二小丑",
-      "en": ""
-    },
-    {
-      "zh": "掘坟墓者",
-      "en": ""
-    },
-    {
-      "zh": "格特鲁德",
-      "en": ""
-    },
-    {
-      "zh": "丹麦王后，哈姆雷特之母",
-      "en": ""
-    },
-    {
-      "zh": "奥菲利娅",
-      "en": ""
-    },
-    {
-      "zh": "波洛尼厄斯之女",
-      "en": ""
-    },
-    {
-      "zh": "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
-      "en": ""
-    },
-    {
-      "zh": "哈姆雷特父亲的鬼魂",
-      "en": ""
-    },
-    {
-      "zh": "艾尔西诺",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第 5 章",
+      "title_en": "ACT V.Scene I. A churchyard.Scene II. A hall in th",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# ACT V.Scene I. A churchyard.Scene II. A hall in th"
+        },
+        {
+          "zh": "",
+          "en": "ACT V."
+        },
+        {
+          "zh": "",
+          "en": "Enter two clowns, with spades and pickaxes."
+        },
+        {
+          "zh": "",
+          "en": "Clown. Is she to be buried in Christian burial, that wilfully seeks her own salvation?"
+        },
+        {
+          "zh": "",
+          "en": "Other. I tell thee she is, and therefore make her grave straight. The crowner hath sat on her, and finds it Christian burial."
+        },
+        {
+          "zh": "",
+          "en": "Clown. How can that be, unless she drown’d herself in her own defence?"
+        },
+        {
+          "zh": "",
+          "en": "Other. Why, ’tis found so."
+        },
+        {
+          "zh": "",
+          "en": "Clown. It must be se offendendo, it cannot be else. For here lies the point: if I drown myself wittingly, it argues an act; and an act hath three branches; it is to act, to do, and to perform; argal, she drown’d herself wittingly."
+        },
+        {
+          "zh": "",
+          "en": "Other. Nay, but hear you, goodman delver!"
+        },
+        {
+          "zh": "",
+          "en": "Clown. Give me leave. Here lies the water; good; here stands the man; good; if the man go to this water and drown himself, it is, will he nill he, he goes; mark you that? But if the water come to him and drown him, he drowns not himself. Argal, he that is not guilty of his own death, shortens not his own life."
+        },
+        {
+          "zh": "",
+          "en": "Other. But is this law?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. Ay marry is ’t, crowner’s quest law."
+        },
+        {
+          "zh": "",
+          "en": "Other. Will you ha’the truth on ’t? If this had not been a gentlewoman, she should have been buried out o’Christian burial."
+        },
+        {
+          "zh": "",
+          "en": "Clown. Why, there thou say’st! And the more pity that great folk should have count’nance in this world to drown or hang themselves, more than their even Christen. Come, my spade; there is no ancient gentlemen but gard’ners, ditchers and grave-makers; they hold up Adam’s profession."
+        },
+        {
+          "zh": "",
+          "en": "Other. Was he a gentleman?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. He was the first that ever bore arms."
+        },
+        {
+          "zh": "",
+          "en": "Other. Why, he had none."
+        },
+        {
+          "zh": "",
+          "en": "Clown. What, art a heathen? How dost thou understand the Scripture? The Scripture says Adam digg’d. Could he dig without arms? I’ll put another question to thee; if thou answerest me not to the purpose, confess thyself—"
+        },
+        {
+          "zh": "",
+          "en": "Other. Go to."
+        },
+        {
+          "zh": "",
+          "en": "Clown. What is he that builds stronger than either the mason, the shipwright, or the carpenter?"
+        },
+        {
+          "zh": "",
+          "en": "Other. The gallows-maker; for that frame outlives a thousand tenants."
+        },
+        {
+          "zh": "",
+          "en": "Clown. I like thy wit well in good faith. The gallows does well. But how does it well? It does well to those that do ill. Now, thou dost ill to say the gallows is built stronger than the church. Argal, the gallows may do well to thee. To ’t again, come."
+        },
+        {
+          "zh": "",
+          "en": "Other. Who builds stronger than a mason, a shipwright, or a carpenter?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. Ay, tell me that, and unyoke."
+        },
+        {
+          "zh": "",
+          "en": "Other. Marry, now I can tell."
+        },
+        {
+          "zh": "",
+          "en": "Clown. To ’t."
+        },
+        {
+          "zh": "",
+          "en": "Other. Mass, I cannot tell."
+        },
+        {
+          "zh": "",
+          "en": "Enter Hamlet and Horatio afar off."
+        },
+        {
+          "zh": "",
+          "en": "Clown. Cudgel thy brains no more about it, for your dull ass will not mend his pace with beating; and when you are ask’d this question next, say ‘a grave-maker’. The houses he makes lasts till doomsday: go, get thee to yaughan; fetch me a stoup of liquor."
+        },
+        {
+          "zh": "",
+          "en": "Exit Second Clown."
+        },
+        {
+          "zh": "",
+          "en": "Clown digs and sings."
+        },
+        {
+          "zh": "",
+          "en": "In youth when I did love, did love,"
+        },
+        {
+          "zh": "",
+          "en": "Methought it was very sweet;"
+        },
+        {
+          "zh": "",
+          "en": "To contract, O! the time for a my behove,"
+        },
+        {
+          "zh": "",
+          "en": "O methought there was nothing meet."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Has this fellow no feeling of his business, that he sings at grave-making?"
+        },
+        {
+          "zh": "",
+          "en": "Hor. Custom hath made it in him a Property of easiness."
+        },
+        {
+          "zh": "",
+          "en": "Ham. ’Tis e’en so; the hand of little employment hath the daintier sense."
+        },
+        {
+          "zh": "",
+          "en": "Clown. [Sings.] But age with his stealing steps"
+        },
+        {
+          "zh": "",
+          "en": "Hath clawed me in his clutch,"
+        },
+        {
+          "zh": "",
+          "en": "And hath shipped me intil the land,"
+        },
+        {
+          "zh": "",
+          "en": "As if I had never been such."
+        },
+        {
+          "zh": "",
+          "en": "Throws up a skull."
+        },
+        {
+          "zh": "",
+          "en": "Ham. That skull had a tongue in it, and could sing once: how the knave jowls it to the ground, as if ’twere Cain’s jaw-bone, that did the first murther: it might be the pate of a politician, which this ass now o’erreaches; one that would circumvent god, might it not?"
+        },
+        {
+          "zh": "",
+          "en": "Hor. It might, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Or of a courtier, which could say, good morrow, sweet lord: how dost thou, good lord? This might be my lord such-a-one, that prais’d my lord such-a-one’s horse, when he meant to beg it; might it not?"
+        },
+        {
+          "zh": "",
+          "en": "Hor. Ay, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Why e’en so: and now my lady Worm’s, chapless, and knock’d about the mazzard with a sexton’s spade; here’s fine revolution, if we had the trick to see’t. Did these bones cost no more the breeding but to play at loggets with ’em? Mine ache to think on’t."
+        },
+        {
+          "zh": "",
+          "en": "Clown. [Sings.] A pick-haxe and a spade, a spade,"
+        },
+        {
+          "zh": "",
+          "en": "For and a shrouding sheet;"
+        },
+        {
+          "zh": "",
+          "en": "O a Pit of clay for to be made,"
+        },
+        {
+          "zh": "",
+          "en": "For such a guest is meet."
+        },
+        {
+          "zh": "",
+          "en": "Throws up another skull."
+        },
+        {
+          "zh": "",
+          "en": "Ham. There’s another: why might not that be the skull of a lawyer? Where be his quiddits now? his quillets, his cases, his tenures, and his tricks? Why does he suffer this rude knave now to knock him about the sconce with a dirty shovel, and will not tell him of his action of battery? Hum. This fellow might be in’s time a great buyer of land, with his statutes, his recognizances, his fines, his double vouchers, his recoveries: is this the fine of his fines, and the recovery of his recoveries, to have his fine pate full of fine dirt? Will his vouchers vouch him no more of his purchases, and double ones too, than the length and breadth of a pair of indentures? The very conveyances of his lands will scarcely lie in this box; and must th’inheritor himself have no more, ha?"
+        },
+        {
+          "zh": "",
+          "en": "Hor. Not a jot more, my lord."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Is not parchment made of sheep-skins?"
+        },
+        {
+          "zh": "",
+          "en": "Hor. Ay, my lord, and of calv-skins too."
+        },
+        {
+          "zh": "",
+          "en": "Ham. They are sheep and calves which seek out assurance in that. I will speak to this fellow: whose grave’s this, sir?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. Mine, sir:"
+        },
+        {
+          "zh": "",
+          "en": "[Sings.] O a pit of clay for to be made,"
+        },
+        {
+          "zh": "",
+          "en": "Ham. I think it be thine indeed, for thou liest in ’t."
+        },
+        {
+          "zh": "",
+          "en": "Clown. You lie out on ’t sir, and therefore ’tis not yours:"
+        },
+        {
+          "zh": "",
+          "en": "For my part, I do not lie in ’t, and yet it is mine."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Thou dost lie in ’t to be in ’t and say it is thine: ’tis for the dead, not for the quick, therefore thou liest."
+        },
+        {
+          "zh": "",
+          "en": "Clown. ’Tis a quick lie, sir; ’twill away again from me to you."
+        },
+        {
+          "zh": "",
+          "en": "Ham. What man dost thou dig it for?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. For no man, sir."
+        },
+        {
+          "zh": "",
+          "en": "Ham. What woman then?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. For none neither."
+        },
+        {
+          "zh": "",
+          "en": "Ham. Who is to be buried in’t?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. One that was a woman sir; but, rest her soul, she’s dead."
+        },
+        {
+          "zh": "",
+          "en": "Ham. How absolute the knave is! We must speak by the card, or equivocation will undo us. By the lord, Horatio, this three years I have taken note of it, the age is grown so picked that the toe of the peasant comes so near the heel of the courtier, he galls his kibe. How long hast thou been a grave-maker?"
+        },
+        {
+          "zh": "",
+          "en": "Clown. Of all the days i’th’year, I came to ’t that day that our last king"
+        },
+        {
+          "zh": "",
+          "en": "Hamlet overcame Fortinbras."
+        },
+        {
+          "zh": "",
+          "en": "Ham. How long is that since?"
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# ACT V.Scene I. A churchyard.Scene II. A hall in th",
+        "ACT V.",
+        "Enter two clowns, with spades and pickaxes.",
+        "Clown. Is she to be buried in Christian burial, that wilfully seeks her own salvation?",
+        "Other. I tell thee she is, and therefore make her grave straight. The crowner hath sat on her, and finds it Christian burial.",
+        "Clown. How can that be, unless she drown’d herself in her own defence?",
+        "Other. Why, ’tis found so.",
+        "Clown. It must be se offendendo, it cannot be else. For here lies the point: if I drown myself wittingly, it argues an act; and an act hath three branches; it is to act, to do, and to perform; argal, she drown’d herself wittingly.",
+        "Other. Nay, but hear you, goodman delver!",
+        "Clown. Give me leave. Here lies the water; good; here stands the man; good; if the man go to this water and drown himself, it is, will he nill he, he goes; mark you that? But if the water come to him and drown him, he drowns not himself. Argal, he that is not guilty of his own death, shortens not his own life.",
+        "Other. But is this law?",
+        "Clown. Ay marry is ’t, crowner’s quest law.",
+        "Other. Will you ha’the truth on ’t? If this had not been a gentlewoman, she should have been buried out o’Christian burial.",
+        "Clown. Why, there thou say’st! And the more pity that great folk should have count’nance in this world to drown or hang themselves, more than their even Christen. Come, my spade; there is no ancient gentlemen but gard’ners, ditchers and grave-makers; they hold up Adam’s profession.",
+        "Other. Was he a gentleman?",
+        "Clown. He was the first that ever bore arms.",
+        "Other. Why, he had none.",
+        "Clown. What, art a heathen? How dost thou understand the Scripture? The Scripture says Adam digg’d. Could he dig without arms? I’ll put another question to thee; if thou answerest me not to the purpose, confess thyself—",
+        "Other. Go to.",
+        "Clown. What is he that builds stronger than either the mason, the shipwright, or the carpenter?",
+        "Other. The gallows-maker; for that frame outlives a thousand tenants.",
+        "Clown. I like thy wit well in good faith. The gallows does well. But how does it well? It does well to those that do ill. Now, thou dost ill to say the gallows is built stronger than the church. Argal, the gallows may do well to thee. To ’t again, come.",
+        "Other. Who builds stronger than a mason, a shipwright, or a carpenter?",
+        "Clown. Ay, tell me that, and unyoke.",
+        "Other. Marry, now I can tell.",
+        "Clown. To ’t.",
+        "Other. Mass, I cannot tell.",
+        "Enter Hamlet and Horatio afar off.",
+        "Clown. Cudgel thy brains no more about it, for your dull ass will not mend his pace with beating; and when you are ask’d this question next, say ‘a grave-maker’. The houses he makes lasts till doomsday: go, get thee to yaughan; fetch me a stoup of liquor.",
+        "Exit Second Clown.",
+        "Clown digs and sings.",
+        "In youth when I did love, did love,",
+        "Methought it was very sweet;",
+        "To contract, O! the time for a my behove,",
+        "O methought there was nothing meet.",
+        "Ham. Has this fellow no feeling of his business, that he sings at grave-making?",
+        "Hor. Custom hath made it in him a Property of easiness.",
+        "Ham. ’Tis e’en so; the hand of little employment hath the daintier sense.",
+        "Clown. [Sings.] But age with his stealing steps",
+        "Hath clawed me in his clutch,",
+        "And hath shipped me intil the land,",
+        "As if I had never been such.",
+        "Throws up a skull.",
+        "Ham. That skull had a tongue in it, and could sing once: how the knave jowls it to the ground, as if ’twere Cain’s jaw-bone, that did the first murther: it might be the pate of a politician, which this ass now o’erreaches; one that would circumvent god, might it not?",
+        "Hor. It might, my lord.",
+        "Ham. Or of a courtier, which could say, good morrow, sweet lord: how dost thou, good lord? This might be my lord such-a-one, that prais’d my lord such-a-one’s horse, when he meant to beg it; might it not?",
+        "Hor. Ay, my lord.",
+        "Ham. Why e’en so: and now my lady Worm’s, chapless, and knock’d about the mazzard with a sexton’s spade; here’s fine revolution, if we had the trick to see’t. Did these bones cost no more the breeding but to play at loggets with ’em? Mine ache to think on’t.",
+        "Clown. [Sings.] A pick-haxe and a spade, a spade,",
+        "For and a shrouding sheet;",
+        "O a Pit of clay for to be made,",
+        "For such a guest is meet.",
+        "Throws up another skull.",
+        "Ham. There’s another: why might not that be the skull of a lawyer? Where be his quiddits now? his quillets, his cases, his tenures, and his tricks? Why does he suffer this rude knave now to knock him about the sconce with a dirty shovel, and will not tell him of his action of battery? Hum. This fellow might be in’s time a great buyer of land, with his statutes, his recognizances, his fines, his double vouchers, his recoveries: is this the fine of his fines, and the recovery of his recoveries, to have his fine pate full of fine dirt? Will his vouchers vouch him no more of his purchases, and double ones too, than the length and breadth of a pair of indentures? The very conveyances of his lands will scarcely lie in this box; and must th’inheritor himself have no more, ha?",
+        "Hor. Not a jot more, my lord.",
+        "Ham. Is not parchment made of sheep-skins?",
+        "Hor. Ay, my lord, and of calv-skins too.",
+        "Ham. They are sheep and calves which seek out assurance in that. I will speak to this fellow: whose grave’s this, sir?",
+        "Clown. Mine, sir:",
+        "[Sings.] O a pit of clay for to be made,",
+        "Ham. I think it be thine indeed, for thou liest in ’t.",
+        "Clown. You lie out on ’t sir, and therefore ’tis not yours:",
+        "For my part, I do not lie in ’t, and yet it is mine.",
+        "Ham. Thou dost lie in ’t to be in ’t and say it is thine: ’tis for the dead, not for the quick, therefore thou liest.",
+        "Clown. ’Tis a quick lie, sir; ’twill away again from me to you.",
+        "Ham. What man dost thou dig it for?",
+        "Clown. For no man, sir.",
+        "Ham. What woman then?",
+        "Clown. For none neither.",
+        "Ham. Who is to be buried in’t?",
+        "Clown. One that was a woman sir; but, rest her soul, she’s dead.",
+        "Ham. How absolute the knave is! We must speak by the card, or equivocation will undo us. By the lord, Horatio, this three years I have taken note of it, the age is grown so picked that the toe of the peasant comes so near the heel of the courtier, he galls his kibe. How long hast thou been a grave-maker?",
+        "Clown. Of all the days i’th’year, I came to ’t that day that our last king",
+        "Hamlet overcame Fortinbras.",
+        "Ham. How long is that since?"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 哈姆雷特剧中人物地 点",
-    "剧中人物",
-    "克劳狄斯",
-    "丹麦国王",
-    "哈姆雷特",
-    "前王之子，今王之侄",
-    "福丁布拉斯",
-    "挪威王子",
-    "霍拉旭",
-    "哈姆雷特之友",
-    "波洛尼厄斯",
-    "御前大臣",
-    "雷欧提斯",
-    "波洛尼厄斯之子",
-    "伏提曼德",
-    "朝臣",
-    "考尼律斯",
-    "罗森格兰兹",
-    "吉尔登斯吞",
-    "奥斯里克",
-    "一侍臣",
-    "马西勒斯",
-    "军官",
-    "勃那多",
-    "弗兰西斯科",
-    "兵士",
-    "雷纳尔多",
-    "波洛尼厄斯之仆",
-    "一队长",
-    "英格兰使臣",
-    "众伶人",
-    "二小丑",
-    "掘坟墓者",
-    "格特鲁德",
-    "丹麦王后，哈姆雷特之母",
-    "奥菲利娅",
-    "波洛尼厄斯之女",
-    "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
-    "哈姆雷特父亲的鬼魂",
-    "艾尔西诺"
-  ],
-  "en_paragraphs": [
-    "# HamletDRAMATIS PERSONAESCENE",
-    "DRAMATIS PERSONAE",
-    "Claudius, King of Denmark",
-    "Hamlet, son to the former, and nephew to the present king",
-    "Polonius, Lord Chamberlain",
-    "Horatio, friend to Hamlet",
-    "Laertes, son to Polonius",
-    "Voltemand, courtier",
-    "Cornelius, courtier",
-    "Rosencrantz, courtier",
-    "Guildenstern, courtier",
-    "Osric, courtier",
-    "A Gentleman, courtier",
-    "A Priest",
-    "Marcellus, soldier",
-    "Bernardo, soldier",
-    "Francisco, soldier",
-    "Reynaldo, servant to Polonius",
-    "The Players",
-    "Two Clowns, grave-diggers",
-    "Fortinbras, Prince of Norway",
-    "A Captain",
-    "English Ambassadors",
-    "Gertrude, Queen of Denmark, and mother to Hamlet",
-    "Ophelia, daughter to Polonius",
-    "Ghost of Hamlet’s Father",
-    "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.",
-    "Elsinore"
-  ],
-  "zh_text": "# 哈姆雷特剧中人物地 点\n\n剧中人物\n\n克劳狄斯\n\n丹麦国王\n\n哈姆雷特\n\n前王之子，今王之侄\n\n福丁布拉斯\n\n挪威王子\n\n霍拉旭\n\n哈姆雷特之友\n\n波洛尼厄斯\n\n御前大臣\n\n雷欧提斯\n\n波洛尼厄斯之子\n\n伏提曼德\n\n朝臣\n\n考尼律斯\n\n罗森格兰兹\n\n吉尔登斯吞\n\n奥斯里克\n\n一侍臣\n\n马西勒斯\n\n军官\n\n勃那多\n\n弗兰西斯科\n\n兵士\n\n雷纳尔多\n\n波洛尼厄斯之仆\n\n一队长\n\n英格兰使臣\n\n众伶人\n\n二小丑\n\n掘坟墓者\n\n格特鲁德\n\n丹麦王后，哈姆雷特之母\n\n奥菲利娅\n\n波洛尼厄斯之女\n\n贵族、贵妇、军官、兵士、教士、水手、使者及侍从等\n\n哈姆雷特父亲的鬼魂\n\n艾尔西诺",
-  "en_text": "# HamletDRAMATIS PERSONAESCENE\n\nDRAMATIS PERSONAE\n\nClaudius, King of Denmark\n\nHamlet, son to the former, and nephew to the present king\n\nPolonius, Lord Chamberlain\n\nHoratio, friend to Hamlet\n\nLaertes, son to Polonius\n\nVoltemand, courtier\n\nCornelius, courtier\n\nRosencrantz, courtier\n\nGuildenstern, courtier\n\nOsric, courtier\n\nA Gentleman, courtier\n\nA Priest\n\nMarcellus, soldier\n\nBernardo, soldier\n\nFrancisco, soldier\n\nReynaldo, servant to Polonius\n\nThe Players\n\nTwo Clowns, grave-diggers\n\nFortinbras, Prince of Norway\n\nA Captain\n\nEnglish Ambassadors\n\nGertrude, Queen of Denmark, and mother to Hamlet\n\nOphelia, daughter to Polonius\n\nGhost of Hamlet’s Father\n\nLords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.\n\nElsinore"
+  ]
 }

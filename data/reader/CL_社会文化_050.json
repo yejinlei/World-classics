@@ -4,80 +4,606 @@
   "title_en": "修辞学：英汉对照",
   "category": "社会文化经典",
   "author": "",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "修辞学：英汉对照",
-      "en": "书名原文：Rhetoric"
+      "chapter_idx": 1,
+      "title_zh": "修辞学：英汉对照",
+      "title_en": "part0303",
+      "pairs": [
+        {
+          "zh": "修辞学：英汉对照",
+          "en": "For example, to prove that Dionysius is aiming at a tyranny, because he asks for a bodyguard…"
+        },
+        {
+          "zh": "总序",
+          "en": "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him…"
+        },
+        {
+          "zh": "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+          "en": "This also depends upon bodily excellences and good fortune; for unless a man is free from illness and is strong, he will never be free from suffering, nor will he live long and painlessly without good fortune."
+        },
+        {
+          "zh": "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+          "en": "It is evident, then, what things, likely to happen or already existing, the orator should aim at, when exhorting, and what when dissuading; for they are opposites."
+        },
+        {
+          "zh": "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+          "en": "... the fact of being temperate produces in the temperate man good opinions and desires in the matter of pleasant things, in the intemperate man the contrary."
+        },
+        {
+          "zh": "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+          "en": "In a word, it will be necessary to take account of all the circumstances that make men's characters different; for instance, if a man fancies himself rich or poor, fortunate or unfortunate, it will make a difference."
+        },
+        {
+          "zh": "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+          "en": "This being so, it is evident that there is pleasure both for those who remember and for those who hope, since there is sensation."
+        },
+        {
+          "zh": "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+          "en": "Whatever reason might assign to each and whatever reason does assign to each in individual cases, that is good for each; and that whose presence makes a man fit and also independent; and independence in general; and that which produces or preserves such things, or on which such things follow, or all that is likely to prevent or destroy their opposites."
+        },
+        {
+          "zh": "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。",
+          "en": "In a word, being wealthy consists rather in use than in possession; for the actualization and use of such things is wealth."
+        },
+        {
+          "zh": "",
+          "en": "Let loving, then, be defined as wishing for anyone the things which we believe to be good, for his sake but not for our own, and procuring them for him as far as lies in our power."
+        },
+        {
+          "zh": "",
+          "en": "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him, since he was a poltroon."
+        },
+        {
+          "zh": "",
+          "en": "通过对比，我们发现此处Kennedy（2007）的处理更圆通，他没有用poltroon一词，而用的是worthless（[he regarded him] as worthless, chosen because he alone would not be a rival）。据此，我们将上文翻译为："
+        },
+        {
+          "zh": "",
+          "en": "[We will discuss these matters in detail when we come to speak of the emotions.]"
+        },
+        {
+          "zh": "",
+          "en": "1 参考Barnes, Jonathan. 1982. Aristotle. Oxford: Oxford University Press，pp. 1-3."
+        },
+        {
+          "zh": "",
+          "en": "2 参考Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press, pp. x-xi."
+        },
+        {
+          "zh": "",
+          "en": "5 Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press."
+        }
+      ],
+      "zh_paragraphs": [
+        "修辞学：英汉对照",
+        "总序",
+        "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+        "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+        "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+        "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+        "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+        "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+        "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。"
+      ],
+      "en_paragraphs": [
+        "For example, to prove that Dionysius is aiming at a tyranny, because he asks for a bodyguard…",
+        "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him…",
+        "This also depends upon bodily excellences and good fortune; for unless a man is free from illness and is strong, he will never be free from suffering, nor will he live long and painlessly without good fortune.",
+        "It is evident, then, what things, likely to happen or already existing, the orator should aim at, when exhorting, and what when dissuading; for they are opposites.",
+        "... the fact of being temperate produces in the temperate man good opinions and desires in the matter of pleasant things, in the intemperate man the contrary.",
+        "In a word, it will be necessary to take account of all the circumstances that make men's characters different; for instance, if a man fancies himself rich or poor, fortunate or unfortunate, it will make a difference.",
+        "This being so, it is evident that there is pleasure both for those who remember and for those who hope, since there is sensation.",
+        "Whatever reason might assign to each and whatever reason does assign to each in individual cases, that is good for each; and that whose presence makes a man fit and also independent; and independence in general; and that which produces or preserves such things, or on which such things follow, or all that is likely to prevent or destroy their opposites.",
+        "In a word, being wealthy consists rather in use than in possession; for the actualization and use of such things is wealth.",
+        "Let loving, then, be defined as wishing for anyone the things which we believe to be good, for his sake but not for our own, and procuring them for him as far as lies in our power.",
+        "For instance, when Diomedes chose Odysseus for his companion, it may be said on the one hand that he did so because he considered him to be the bravest of men, on the other, that it was because Odysseus was the only man who was no possible rival for him, since he was a poltroon.",
+        "通过对比，我们发现此处Kennedy（2007）的处理更圆通，他没有用poltroon一词，而用的是worthless（[he regarded him] as worthless, chosen because he alone would not be a rival）。据此，我们将上文翻译为：",
+        "[We will discuss these matters in detail when we come to speak of the emotions.]",
+        "1 参考Barnes, Jonathan. 1982. Aristotle. Oxford: Oxford University Press，pp. 1-3.",
+        "2 参考Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press, pp. x-xi.",
+        "5 Aristotle. 2007. On Rhetoric: A Theory of Civic Discourse (George Kennedy, Trans). New York: Oxford University Press."
+      ]
     },
     {
-      "zh": "（外研社双语读库．学·书系）",
-      "en": "网 址 http://www.fltrp.com"
+      "chapter_idx": 2,
+      "title_zh": "修辞学：英汉对照",
+      "title_en": "CHAPTER 1",
+      "pairs": [
+        {
+          "zh": "修辞学：英汉对照",
+          "en": "CHAPTER 1"
+        },
+        {
+          "zh": "译者 序",
+          "en": "Rhetoric is a counterpart of Dialectic; for both have to do with matters that are in a manner within the cognizance of all men and not confined to any special science. Hence all men in a manner have a share of both; for all, up to a certain point, endeavor to criticize or uphold an argument, to defend themselves or to accuse. Now, the majority of people do this either at random or with a familiarity arising from habit. But since both these ways are possible, it is clear that matters can be reduced to a system, for it is possible to examine the reason why some attain their end by familiarity and others by chance; and such an examination all would at once admit to be the function of an art."
+        },
+        {
+          "zh": "亚里士多德（公元前384年—前322年）是古希腊著名哲学家，他与苏格拉底和柏拉图一起被公认为西方哲学的奠基者。亚里士多德在许多领域都留下了开拓性的著作，包括物理学、形而上学、诗学、生物学、动物学、心理学、逻辑学、政治学、伦理学以及修辞学等。1",
+          "en": "Now, previous compilers of \"Arts\" of Rhetoric1 have provided us with only a small portion of this art, for proofs are the only things in it that come within the province of art; everything else is merely an accessory. And yet they say nothing about enthymemes which are the body of proof, but chiefly devote their attention to matters outside the subject; for the arousing of prejudice, compassion, anger, and similar emotions has no connection with the matter in hand,2 but is directed only to the dicast3. The result would be that, if all trials were now carried on as they are in some States, especially those that are well administered, there would be nothing left for the rhetorician to say. For all men either think that all the laws ought so to prescribe, or in fact carry out the principle and forbid speaking outside the subject, as in the court of Areopagus4, and in this they are right. For it is wrong to warp the dicast's feelings, to arouse him to anger, jealousy or compassion, which would be like making the rule crooked which one intended to use. Further, it is evident that the only business of the litigant is to prove that the fact in question is or is not so, that it has happened or not; whether it is important or unimportant, just or unjust, in all cases in which the legislator has not laid down a ruling, is a matter for the dicast himself to decide; it is not the business of the litigants to instruct him."
+        },
+        {
+          "zh": "亚里士多德的《修辞学》是欧洲第一部系统完整的修辞学著作。在该书中，亚里士多德将古希腊的修辞学实践和理论进行了提炼和升华，不但总结了古希腊修辞学的精髓，也奠定了后世西方修辞学的基本理论框架。2有些学者甚至认为“不仅是西塞罗和昆提利安的修辞学，而且连中世纪、文艺复兴时期和现代的修辞学，就其精华而言，根本上还是亚里士多德的东西”3。从实质上来看，亚里士多德以后的修辞学家们只是对他的理论进行加工和提炼，至多偶有扩充而已。时至今日，西方修辞学界所研究的根本问题仍然不外乎亚里士多德所规定的一些内容，包括修辞行为的五个步骤和修辞语篇的分类，以及修辞的目的、手段、受众、修辞者等问题。4而这正是我们翻译此书的意义所在。",
+          "en": "First of all, therefore, it is proper that laws, properly enacted, should themselves define the issue of all cases as far as possible, and leave as little as possible to the discretion of the judges; in the first place, because it is easier to find one or a few men of good sense, capable of framing laws and pronouncing judgments, than a large number; secondly, legislation is the result of long consideration, whereas judgments are delivered on the spur of the moment, so that it is difficult for the judges properly to decide questions of justice or expediency. But what is most important of all is that the judgment of the legislator does not apply to a particular case, but is universal and applies to the future, whereas the member of the public assembly and the dicast have to decide present and definite issues, and in their case love, hate, or personal interest is often involved, so that they are no longer capable of discerning the truth adequately, their judgment being obscured by their own pleasure or pain."
+        },
+        {
+          "zh": "1．全书概览",
+          "en": "All other cases, as we have just said, should be left to the authority of the judge as seldom as possible, except where it is a question of a thing having happened or not, of its going to happen or not, of being or not being so; this must be left to the discretion of the judges, for it is impossible for the legislator to foresee such questions. If this is so, it is obvious that all those who definitely lay down, for instance, what should be the contents of the exordium or the narrative, or of the other parts of the discourse, are bringing under the rules of art what is outside the subject; for the only thing to which their attention is devoted is how to put the judge into a certain frame of mind. They give no account of the artificial proofs, which make a man a master of rhetorical argument."
+        },
+        {
+          "zh": "《修辞学》全书共分三卷，第一卷阐述修辞学的定义、证明的分类、修辞演说的分类和各类修辞演说的部目；第二卷着重分析受众的情感和性格以及与之相应的情感诉求方式和人品诉求方式，此外还分析了理性诉求的方式和进行修辞式推理的方法；第三卷在总结卷一、卷二的基础上，重点讨论文体风格与谋篇布局，涉及演说的立意、取材、辞格运用、风格的把握和锤炼等。",
+          "en": "Hence, although the method of deliberative and forensic Rhetoric is the same, and although the pursuit of the former is nobler and more worthy of a statesman than that of the latter, which is limited to transactions between private citizens, they say nothing about the former, but without exception endeavor to bring forensic speaking under the rules of art. The reason of this is that in public speaking it is less worthwhile to talk of what is outside the subject, and that deliberative oratory lends itself to trickery less than forensic, because it is of more general interest. For in the assembly the judges decide upon their own affairs, so that the only thing necessary is to prove the truth of the statement of one who recommends a measure, but in the law courts this is not sufficient; there it is useful to win over the hearers, for the decision concerns other interests than those of the judges, who, having only themselves to consider and listening merely for their own pleasure, surrender to the pleaders but do not give a real decision. That is why, as I have said before, in many places the law prohibits speaking outside the subject in the law courts, whereas in the assembly the judges themselves take adequate precautions against this."
+        },
+        {
+          "zh": "下面是全书的基本框架：",
+          "en": "It is obvious, therefore, that a system arranged according to the rules of art is only concerned with proofs; that proof is a sort of demonstration, since we are most strongly convinced when we suppose anything to have been demonstrated; that rhetorical demonstration is an enthymeme, which, generally speaking, is the strongest of rhetorical proofs and lastly, that the enthymeme is a kind of syllogism. Now, as it is the function of Dialectic as a whole, or of one of its parts, to consider every kind of syllogism in a similar manner, it is clear that he who is most capable of examining the matter and forms of a syllogism will be in the highest degree a master of rhetorical argument, if to this he adds a knowledge of the subjects with which enthymemes deal and the differences between them and logical syllogisms. For, in fact, the true and that which resembles it come under the purview of the same faculty, and at the same time men have a sufficient natural capacity for the truth and indeed in most cases attain to it; wherefore one who divines well in regard to the truth will also be able to divine well in regard to probabilities."
+        },
+        {
+          "zh": "第一卷：",
+          "en": "It is clear, then, that all other rhetoricians bring under the rules of art what is outside the subject, and have rather inclined to the forensic branch of oratory. Nevertheless, Rhetoric is useful, because the true and the just are naturally superior to their opposites, so that, if decisions are improperly made, they must owe their defeat to their own advocates; which is reprehensible. Further, in dealing with certain persons, even if we possessed the most accurate scientific knowledge, we should not find it easy to persuade them by the employment of such knowledge. For scientific discourse is concerned with instruction, but in the case of such persons instruction is impossible; our proofs and arguments must rest on generally accepted principles, as we said in the Topics5, when speaking of converse with the multitude. Further, the orator should be able to prove opposites, as in logical arguments; not that we should do both [for one ought not to persuade people to do what is wrong], but that the real state of the case may not escape us, and that we ourselves may be able to counteract false arguments, if another makes an unfair use of them. Rhetoric and Dialectic alone of all the arts prove opposites; for both are equally concerned with them. However, it is not the same with the subject matter, but, generally speaking, that which is true and better is naturally always easier to prove and more likely to persuade. Besides, it would be absurd if it were considered disgraceful not to be able to defend oneself with the help of the body, but not disgraceful as far as speech is concerned, whose use is more characteristic of man than that of the body. If it is argued that one who makes an unfair use of such faculty of speech may do a great deal of harm, this objection applies equally to all good things except virtue, and above all to those things which are most useful, such as strength, health, wealth, generalship; for as these, rightly used, may be of the greatest benefit, so, wrongly used, they may do an equal amount of harm."
+        },
+        {
+          "zh": "第一章：修辞学与辩证法的联系和区别、修辞学的作用、对修辞学研究的误区",
+          "en": "It is thus evident that Rhetoric does not deal with any one definite class of subjects, but, like Dialectic, [is of general application]; also, that it is useful; and further, that its function is not so much to persuade, as to find out in each case the existing means of persuasion. The same holds good in respect to all the other arts. For instance, it is not the function of medicine to restore a patient to health, but only to promote this end as far as possible; for even those whose recovery is impossible may be properly treated. It is further evident that it belongs to Rhetoric to discover the real and apparent means of persuasion, just as it belongs to Dialectic to discover the real and apparent syllogism. For what makes the sophist is not the faculty but the moral purpose. But there is a difference: in Rhetoric, one who acts in accordance with sound argument, and one who acts in accordance with moral purpose, are both called rhetoricians; but in Dialectic it is the moral purpose that makes the sophist, the dialectician being one whose arguments rest, not on moral purpose but on the faculty."
+        },
+        {
+          "zh": "第二章：修辞学定义、证明的分类、修辞式推理和例证法、普遍部目和专用部目",
+          "en": "Let us now endeavor to treat of the method itself, to see how and by what means we shall be able to attain our objects. And so let us as it were start again, and having defined Rhetoric anew, pass on to the remainder of the subject."
+        },
+        {
+          "zh": "第三章：三种修辞演说（议政演说、诉讼演说和宣德演说）",
+          "en": ""
+        },
+        {
+          "zh": "第四至八章：议政修辞的专用部目",
+          "en": ""
+        },
+        {
+          "zh": "第九章：宣德修辞的专用部目",
+          "en": ""
+        },
+        {
+          "zh": "第十至十四章：诉讼修辞的专用部目",
+          "en": ""
+        },
+        {
+          "zh": "第十五章：不属于修辞学的五类证明",
+          "en": ""
+        },
+        {
+          "zh": "第二卷：",
+          "en": ""
+        },
+        {
+          "zh": "第一章：情感诉求和人品诉求概述",
+          "en": ""
+        },
+        {
+          "zh": "第二至十一章：各种情感的分析",
+          "en": ""
+        },
+        {
+          "zh": "第十二至十七章：各种性格的分析",
+          "en": ""
+        },
+        {
+          "zh": "第十八至二十六章：理性诉求的部目和修辞式推理",
+          "en": ""
+        },
+        {
+          "zh": "第三卷：",
+          "en": ""
+        },
+        {
+          "zh": "第一章：卷一和卷二总结、朗诵和风格概述",
+          "en": ""
+        },
+        {
+          "zh": "第二至十二章：文体风格的详细探讨",
+          "en": ""
+        },
+        {
+          "zh": "第十三至十九章：演讲的谋篇布局",
+          "en": ""
+        },
+        {
+          "zh": "2．翻译说明",
+          "en": ""
+        },
+        {
+          "zh": "在翻译过程中，为了明晰地传达原文的意思，便于读者理解，我们在必要的情况下采用了加译，并将加译的文字放在中括号内以示区别。加译主要出于以下考虑：",
+          "en": ""
+        },
+        {
+          "zh": "2.1.1解释、补充背景知识",
+          "en": ""
+        },
+        {
+          "zh": "例1 第一卷第二章：",
+          "en": ""
+        },
+        {
+          "zh": "比如，为了证明［叙拉古僭主］狄奥西奥斯企图专权，因为他要求贴身护卫……",
+          "en": ""
+        },
+        {
+          "zh": "例2 第三卷第十五章：",
+          "en": ""
+        },
+        {
+          "zh": "例如，当狄俄墨得斯挑选奥德修斯作为［侦察敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人……",
+          "en": ""
+        },
+        {
+          "zh": "2.1.2明确代词的所指",
+          "en": ""
+        },
+        {
+          "zh": "例3 第一卷第五章：",
+          "en": ""
+        },
+        {
+          "zh": "这［即安乐的晚年］也取决于良好的身体素质和好运气；须知一个人除非无疾无患、身体强壮，否则就无法避免病痛；除非有好运气，否则就无法长寿，无法无痛无苦。",
+          "en": ""
+        },
+        {
+          "zh": "例4 第一卷第六章：",
+          "en": ""
+        },
+        {
+          "zh": "至此，在劝说和劝阻时，演讲者应该分别瞄准哪些可能发生的事情或者业已存在的事物，答案已经很明确；须知它们［即劝说之事和劝阻之事］截然相反。",
+          "en": ""
+        },
+        {
+          "zh": "2.1.3使中文句子结构或意思完整",
+          "en": ""
+        },
+        {
+          "zh": "例5 第一卷第十章：",
+          "en": ""
+        },
+        {
+          "zh": "……节制可以让节制之人对愉悦之事产生好的想法和欲望，而让无节制之人［产生］相反的［想法和欲望］。",
+          "en": ""
+        },
+        {
+          "zh": "例6 第一卷第十章：",
+          "en": ""
+        },
+        {
+          "zh": "总之，我们有必要考虑塑造人们不同性格的所有因素；比如，一个人觉得自己是富还是穷，是幸运还是不幸，［对其性格］是会有影响的。",
+          "en": ""
+        },
+        {
+          "zh": "例7 第一卷第十一章：",
+          "en": ""
+        },
+        {
+          "zh": "这样的话，很显然，心存回忆或期望的人都是愉悦的，因为［在回忆和期望中］存在着感知。",
+          "en": ""
+        },
+        {
+          "zh": "2.1.4使篇章结构以及句子与句子之间的关系更明显",
+          "en": ""
+        },
+        {
+          "zh": "例8 第一卷第六章：",
+          "en": ""
+        },
+        {
+          "zh": "理性可能赋予每个人的所有事物，以及理性在具体情况下赋予每个人的所有事物，对接受者来说都是好的。［此外还有：］其存在能使人健康而且自主的事物；普遍意义上的独立；产生或保存这类好事物的事物，或者好事情紧随其后的事物，以及所有可能阻止或破坏好事物的对立面的事物。",
+          "en": ""
+        },
+        {
+          "zh": "2.1.5强化意义",
+          "en": ""
+        },
+        {
+          "zh": "例9 第一卷第五章：",
+          "en": ""
+        },
+        {
+          "zh": "总之，财富体现在使用而不是拥有上；因为驾驭和使用财产才是［真正的］财富。",
+          "en": ""
+        },
+        {
+          "zh": "2.2 译本",
+          "en": ""
+        },
+        {
+          "zh": "2.2.1译本版本问题",
+          "en": ""
+        },
+        {
+          "zh": "本书翻译的底本是John Henry Freese的英语译本，该译本风格古雅，行文流畅，独具魅力。但我们发现Freese出于种种考虑，在某些地方牺牲了一定的准确性。为此，我们在翻译过程中参考了其他译本，特别是George Kennedy（2007）5的英译本和罗念生（2005）6的汉译本，以期尽可能准确贴切地传达亚里士多德想表达的意思。例如，第二卷第四章开篇对love这一概念的界定，Freese的译本是这样写的：",
+          "en": ""
+        },
+        {
+          "zh": "根据上下文可以判断，这里的love不限于男女之间的“爱情”，Kennedy（2007）证实了我们的这一理解，因为Kennedy没有用love一词，而用的是friendliness和being friendly。因此我们将love译为“关爱”：",
+          "en": ""
+        },
+        {
+          "zh": "不妨把关爱定义为出于利他而不是利己的考虑希望某人获得我们认为好的东西，并尽力为他谋取这些好东西。",
+          "en": ""
+        },
+        {
+          "zh": "再比如，在第三卷第十五章中，有一段话讲到Odysseus（奥德修斯），但前半部分称其bravest（最勇敢），后面却又说他是poltroon（懦夫），这显然自相矛盾：",
+          "en": ""
+        },
+        {
+          "zh": "例如，当狄俄墨得斯挑选奥德修斯作为［侦查敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人，因为［他认为］奥德修斯无足挂齿。",
+          "en": ""
+        },
+        {
+          "zh": "2.2.2译本中加译的处理",
+          "en": ""
+        },
+        {
+          "zh": "在John Henry Freese的英文译本中，为了更加明晰地传达原著的意思，Freese在必要的情况下采取了加译，并将加译的文字放在中括号中以示区别，我们在译文中将相应文字放在圆括号中以示区别。",
+          "en": ""
+        },
+        {
+          "zh": "例1 第一卷第二章",
+          "en": ""
+        },
+        {
+          "zh": "（在后文讨论情感时我们将详细探讨这些内容。）",
+          "en": ""
+        },
+        {
+          "zh": "2.3 背景知识",
+          "en": ""
+        },
+        {
+          "zh": "在翻译过程中，我们深感背景知识的重要。要读懂英文原文，必须了解相关的背景知识。比如，亚里士多德在论及叙述的作用时，说过这样一段话：",
+          "en": ""
+        },
+        {
+          "zh": "再者，应该只讲那些如果描述得栩栩如生便能激发同情或者义愤的往事。例如，［奥德修斯讲给］阿尔喀诺俄斯听的故事，在讲给珀涅罗珀听的时候被缩减为60行。（第三卷第十六章）",
+          "en": ""
+        },
+        {
+          "zh": "这段话中提到奥德修斯的两个讲话对象，一个是国王阿尔喀诺俄斯，一个是奥德修斯的妻子珀涅罗珀。对象不同，讲述的目的不同，因此讲述的方式也不同。要正确理解这段话，读者必须对荷马史诗《奥德赛》的相关内容有所了解，否则就会如坠雾中，不知所云。",
+          "en": ""
+        },
+        {
+          "zh": "类似的情况比比皆是。除了《奥德赛》，亚里士多德还大量引用了《伊里亚特》中的典故，例如：“为宙斯所宠爱的国王［总是］怒气冲天”，而且“事后他可能仍不善罢甘休”（第二卷第二章）。这里“国王”是谁？为什么他会怒气冲天？答案必须去《伊利亚特》第一章寻找。",
+          "en": ""
+        },
+        {
+          "zh": "因此，如果读者对西方修辞学，特别是亚里士多德的著作感兴趣，浏览荷马史诗将会大有裨益。此外，了解古希腊神话故事和古希腊悲剧也很有必要。这些背景知识不仅能帮助我们理解亚里士多德的修辞学，而且有助于我们更好地把握西方文化的源流和脉络。",
+          "en": ""
+        },
+        {
+          "zh": "3．结语",
+          "en": ""
+        },
+        {
+          "zh": "亚里士多德虽然生活在两千多年前，但所幸透过他的文字，我们仍然能够捕捉到他的理性、坦诚、博学和睿智。本书虽然探讨的是修辞学理论，但亚里士多德在介绍演讲的各个部目时，涉及了许多普世话题，不需要高深的知识就能看懂；仔细阅读，还会发现其中很多内容能让人会心一笑，甚至忍俊不禁。",
+          "en": ""
+        },
+        {
+          "zh": "比如，千百年来，人们都在追求幸福，然而幸福之于每个人究竟意味着什么，则众说纷纭，莫衷一是。亚里士多德开列的幸福的必备要素是这样的：",
+          "en": ""
+        },
+        {
+          "zh": "高贵的出身、众多的朋友、知己、财富、优秀的子嗣、众多的子嗣和安乐的晚年；还包括身体方面的优点，比如健康、美貌、力量、身材和体育竞技素质，此外还有好名声、荣誉、好运气和美德。（第一卷第五章）",
+          "en": ""
+        },
+        {
+          "zh": "逐一审视，我们会发现这个概括实在是太精妙了。又比如，亚里士多德认为表扬和劝告彼此相通，劝告的事情在措辞上稍作修改即可成为赞颂之词。例如，“人不应该以运气所赐自居，而应以自身努力所获为荣”，若这样表达，就有劝谏之意；但若改为“他不以运气所赐自居，而以自身努力所获为荣”，就成了表扬。亚里士多德建议：“如果你想进行表扬，不妨先看看你会劝谏的事情；如果你想提出忠告，不妨先看看你会表扬的事情。”（第一卷第九章）这样的世事洞明和人情练达，以这样客观平和的方式陈述出来，实在叫人感叹不已。",
+          "en": ""
+        },
+        {
+          "zh": "亚里士多德应该是个极理性的人，但他对爱的理解却入木三分。探讨愉悦时，他提到了热恋之人的心态：",
+          "en": ""
+        },
+        {
+          "zh": "……正因如此，虽然爱人不在是痛苦的，但是甚至在悲恸和哀伤中也有一点快乐的成分；因为痛苦是由于爱人不在，但在回忆起［爱人］时，在恍如爱人就在眼前、他的举止和品貌历历在目时，是有一种快乐的。（第一卷第十一章）",
+          "en": ""
+        },
+        {
+          "zh": "对这样明察秋毫的智者，爱会不会无处遁形、无由产生？",
+          "en": ""
+        },
+        {
+          "zh": "两千多年前的亚里士多德在没有任何科技手段辅助的情况下，仅凭一双慧眼，便能将世间万象看得如此透彻，直接洞穿人心。两千多年过去了，我们进化得更好、更聪明了吗？这是我们在翻译过程中常常忍不住扪心自问的问题。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "修辞学：英汉对照",
+        "译者 序",
+        "亚里士多德（公元前384年—前322年）是古希腊著名哲学家，他与苏格拉底和柏拉图一起被公认为西方哲学的奠基者。亚里士多德在许多领域都留下了开拓性的著作，包括物理学、形而上学、诗学、生物学、动物学、心理学、逻辑学、政治学、伦理学以及修辞学等。1",
+        "亚里士多德的《修辞学》是欧洲第一部系统完整的修辞学著作。在该书中，亚里士多德将古希腊的修辞学实践和理论进行了提炼和升华，不但总结了古希腊修辞学的精髓，也奠定了后世西方修辞学的基本理论框架。2有些学者甚至认为“不仅是西塞罗和昆提利安的修辞学，而且连中世纪、文艺复兴时期和现代的修辞学，就其精华而言，根本上还是亚里士多德的东西”3。从实质上来看，亚里士多德以后的修辞学家们只是对他的理论进行加工和提炼，至多偶有扩充而已。时至今日，西方修辞学界所研究的根本问题仍然不外乎亚里士多德所规定的一些内容，包括修辞行为的五个步骤和修辞语篇的分类，以及修辞的目的、手段、受众、修辞者等问题。4而这正是我们翻译此书的意义所在。",
+        "1．全书概览",
+        "《修辞学》全书共分三卷，第一卷阐述修辞学的定义、证明的分类、修辞演说的分类和各类修辞演说的部目；第二卷着重分析受众的情感和性格以及与之相应的情感诉求方式和人品诉求方式，此外还分析了理性诉求的方式和进行修辞式推理的方法；第三卷在总结卷一、卷二的基础上，重点讨论文体风格与谋篇布局，涉及演说的立意、取材、辞格运用、风格的把握和锤炼等。",
+        "下面是全书的基本框架：",
+        "第一卷：",
+        "第一章：修辞学与辩证法的联系和区别、修辞学的作用、对修辞学研究的误区",
+        "第二章：修辞学定义、证明的分类、修辞式推理和例证法、普遍部目和专用部目",
+        "第三章：三种修辞演说（议政演说、诉讼演说和宣德演说）",
+        "第四至八章：议政修辞的专用部目",
+        "第九章：宣德修辞的专用部目",
+        "第十至十四章：诉讼修辞的专用部目",
+        "第十五章：不属于修辞学的五类证明",
+        "第二卷：",
+        "第一章：情感诉求和人品诉求概述",
+        "第二至十一章：各种情感的分析",
+        "第十二至十七章：各种性格的分析",
+        "第十八至二十六章：理性诉求的部目和修辞式推理",
+        "第三卷：",
+        "第一章：卷一和卷二总结、朗诵和风格概述",
+        "第二至十二章：文体风格的详细探讨",
+        "第十三至十九章：演讲的谋篇布局",
+        "2．翻译说明",
+        "在翻译过程中，为了明晰地传达原文的意思，便于读者理解，我们在必要的情况下采用了加译，并将加译的文字放在中括号内以示区别。加译主要出于以下考虑：",
+        "2.1.1解释、补充背景知识",
+        "例1 第一卷第二章：",
+        "比如，为了证明［叙拉古僭主］狄奥西奥斯企图专权，因为他要求贴身护卫……",
+        "例2 第三卷第十五章：",
+        "例如，当狄俄墨得斯挑选奥德修斯作为［侦察敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人……",
+        "2.1.2明确代词的所指",
+        "例3 第一卷第五章：",
+        "这［即安乐的晚年］也取决于良好的身体素质和好运气；须知一个人除非无疾无患、身体强壮，否则就无法避免病痛；除非有好运气，否则就无法长寿，无法无痛无苦。",
+        "例4 第一卷第六章：",
+        "至此，在劝说和劝阻时，演讲者应该分别瞄准哪些可能发生的事情或者业已存在的事物，答案已经很明确；须知它们［即劝说之事和劝阻之事］截然相反。",
+        "2.1.3使中文句子结构或意思完整",
+        "例5 第一卷第十章：",
+        "……节制可以让节制之人对愉悦之事产生好的想法和欲望，而让无节制之人［产生］相反的［想法和欲望］。",
+        "例6 第一卷第十章：",
+        "总之，我们有必要考虑塑造人们不同性格的所有因素；比如，一个人觉得自己是富还是穷，是幸运还是不幸，［对其性格］是会有影响的。",
+        "例7 第一卷第十一章：",
+        "这样的话，很显然，心存回忆或期望的人都是愉悦的，因为［在回忆和期望中］存在着感知。",
+        "2.1.4使篇章结构以及句子与句子之间的关系更明显",
+        "例8 第一卷第六章：",
+        "理性可能赋予每个人的所有事物，以及理性在具体情况下赋予每个人的所有事物，对接受者来说都是好的。［此外还有：］其存在能使人健康而且自主的事物；普遍意义上的独立；产生或保存这类好事物的事物，或者好事情紧随其后的事物，以及所有可能阻止或破坏好事物的对立面的事物。",
+        "2.1.5强化意义",
+        "例9 第一卷第五章：",
+        "总之，财富体现在使用而不是拥有上；因为驾驭和使用财产才是［真正的］财富。",
+        "2.2 译本",
+        "2.2.1译本版本问题",
+        "本书翻译的底本是John Henry Freese的英语译本，该译本风格古雅，行文流畅，独具魅力。但我们发现Freese出于种种考虑，在某些地方牺牲了一定的准确性。为此，我们在翻译过程中参考了其他译本，特别是George Kennedy（2007）5的英译本和罗念生（2005）6的汉译本，以期尽可能准确贴切地传达亚里士多德想表达的意思。例如，第二卷第四章开篇对love这一概念的界定，Freese的译本是这样写的：",
+        "根据上下文可以判断，这里的love不限于男女之间的“爱情”，Kennedy（2007）证实了我们的这一理解，因为Kennedy没有用love一词，而用的是friendliness和being friendly。因此我们将love译为“关爱”：",
+        "不妨把关爱定义为出于利他而不是利己的考虑希望某人获得我们认为好的东西，并尽力为他谋取这些好东西。",
+        "再比如，在第三卷第十五章中，有一段话讲到Odysseus（奥德修斯），但前半部分称其bravest（最勇敢），后面却又说他是poltroon（懦夫），这显然自相矛盾：",
+        "例如，当狄俄墨得斯挑选奥德修斯作为［侦查敌营的］同伴时，一方面可以说他这么做是因为他认为奥德修斯最勇敢；另一方面也可以说原因在于奥德修斯是唯一不可能抢他风头的人，因为［他认为］奥德修斯无足挂齿。",
+        "2.2.2译本中加译的处理",
+        "在John Henry Freese的英文译本中，为了更加明晰地传达原著的意思，Freese在必要的情况下采取了加译，并将加译的文字放在中括号中以示区别，我们在译文中将相应文字放在圆括号中以示区别。",
+        "例1 第一卷第二章",
+        "（在后文讨论情感时我们将详细探讨这些内容。）",
+        "2.3 背景知识",
+        "在翻译过程中，我们深感背景知识的重要。要读懂英文原文，必须了解相关的背景知识。比如，亚里士多德在论及叙述的作用时，说过这样一段话：",
+        "再者，应该只讲那些如果描述得栩栩如生便能激发同情或者义愤的往事。例如，［奥德修斯讲给］阿尔喀诺俄斯听的故事，在讲给珀涅罗珀听的时候被缩减为60行。（第三卷第十六章）",
+        "这段话中提到奥德修斯的两个讲话对象，一个是国王阿尔喀诺俄斯，一个是奥德修斯的妻子珀涅罗珀。对象不同，讲述的目的不同，因此讲述的方式也不同。要正确理解这段话，读者必须对荷马史诗《奥德赛》的相关内容有所了解，否则就会如坠雾中，不知所云。",
+        "类似的情况比比皆是。除了《奥德赛》，亚里士多德还大量引用了《伊里亚特》中的典故，例如：“为宙斯所宠爱的国王［总是］怒气冲天”，而且“事后他可能仍不善罢甘休”（第二卷第二章）。这里“国王”是谁？为什么他会怒气冲天？答案必须去《伊利亚特》第一章寻找。",
+        "因此，如果读者对西方修辞学，特别是亚里士多德的著作感兴趣，浏览荷马史诗将会大有裨益。此外，了解古希腊神话故事和古希腊悲剧也很有必要。这些背景知识不仅能帮助我们理解亚里士多德的修辞学，而且有助于我们更好地把握西方文化的源流和脉络。",
+        "3．结语",
+        "亚里士多德虽然生活在两千多年前，但所幸透过他的文字，我们仍然能够捕捉到他的理性、坦诚、博学和睿智。本书虽然探讨的是修辞学理论，但亚里士多德在介绍演讲的各个部目时，涉及了许多普世话题，不需要高深的知识就能看懂；仔细阅读，还会发现其中很多内容能让人会心一笑，甚至忍俊不禁。",
+        "比如，千百年来，人们都在追求幸福，然而幸福之于每个人究竟意味着什么，则众说纷纭，莫衷一是。亚里士多德开列的幸福的必备要素是这样的：",
+        "高贵的出身、众多的朋友、知己、财富、优秀的子嗣、众多的子嗣和安乐的晚年；还包括身体方面的优点，比如健康、美貌、力量、身材和体育竞技素质，此外还有好名声、荣誉、好运气和美德。（第一卷第五章）",
+        "逐一审视，我们会发现这个概括实在是太精妙了。又比如，亚里士多德认为表扬和劝告彼此相通，劝告的事情在措辞上稍作修改即可成为赞颂之词。例如，“人不应该以运气所赐自居，而应以自身努力所获为荣”，若这样表达，就有劝谏之意；但若改为“他不以运气所赐自居，而以自身努力所获为荣”，就成了表扬。亚里士多德建议：“如果你想进行表扬，不妨先看看你会劝谏的事情；如果你想提出忠告，不妨先看看你会表扬的事情。”（第一卷第九章）这样的世事洞明和人情练达，以这样客观平和的方式陈述出来，实在叫人感叹不已。",
+        "亚里士多德应该是个极理性的人，但他对爱的理解却入木三分。探讨愉悦时，他提到了热恋之人的心态：",
+        "……正因如此，虽然爱人不在是痛苦的，但是甚至在悲恸和哀伤中也有一点快乐的成分；因为痛苦是由于爱人不在，但在回忆起［爱人］时，在恍如爱人就在眼前、他的举止和品貌历历在目时，是有一种快乐的。（第一卷第十一章）",
+        "对这样明察秋毫的智者，爱会不会无处遁形、无由产生？",
+        "两千多年前的亚里士多德在没有任何科技手段辅助的情况下，仅凭一双慧眼，便能将世间万象看得如此透彻，直接洞穿人心。两千多年过去了，我们进化得更好、更聪明了吗？这是我们在翻译过程中常常忍不住扪心自问的问题。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 1",
+        "Rhetoric is a counterpart of Dialectic; for both have to do with matters that are in a manner within the cognizance of all men and not confined to any special science. Hence all men in a manner have a share of both; for all, up to a certain point, endeavor to criticize or uphold an argument, to defend themselves or to accuse. Now, the majority of people do this either at random or with a familiarity arising from habit. But since both these ways are possible, it is clear that matters can be reduced to a system, for it is possible to examine the reason why some attain their end by familiarity and others by chance; and such an examination all would at once admit to be the function of an art.",
+        "Now, previous compilers of \"Arts\" of Rhetoric1 have provided us with only a small portion of this art, for proofs are the only things in it that come within the province of art; everything else is merely an accessory. And yet they say nothing about enthymemes which are the body of proof, but chiefly devote their attention to matters outside the subject; for the arousing of prejudice, compassion, anger, and similar emotions has no connection with the matter in hand,2 but is directed only to the dicast3. The result would be that, if all trials were now carried on as they are in some States, especially those that are well administered, there would be nothing left for the rhetorician to say. For all men either think that all the laws ought so to prescribe, or in fact carry out the principle and forbid speaking outside the subject, as in the court of Areopagus4, and in this they are right. For it is wrong to warp the dicast's feelings, to arouse him to anger, jealousy or compassion, which would be like making the rule crooked which one intended to use. Further, it is evident that the only business of the litigant is to prove that the fact in question is or is not so, that it has happened or not; whether it is important or unimportant, just or unjust, in all cases in which the legislator has not laid down a ruling, is a matter for the dicast himself to decide; it is not the business of the litigants to instruct him.",
+        "First of all, therefore, it is proper that laws, properly enacted, should themselves define the issue of all cases as far as possible, and leave as little as possible to the discretion of the judges; in the first place, because it is easier to find one or a few men of good sense, capable of framing laws and pronouncing judgments, than a large number; secondly, legislation is the result of long consideration, whereas judgments are delivered on the spur of the moment, so that it is difficult for the judges properly to decide questions of justice or expediency. But what is most important of all is that the judgment of the legislator does not apply to a particular case, but is universal and applies to the future, whereas the member of the public assembly and the dicast have to decide present and definite issues, and in their case love, hate, or personal interest is often involved, so that they are no longer capable of discerning the truth adequately, their judgment being obscured by their own pleasure or pain.",
+        "All other cases, as we have just said, should be left to the authority of the judge as seldom as possible, except where it is a question of a thing having happened or not, of its going to happen or not, of being or not being so; this must be left to the discretion of the judges, for it is impossible for the legislator to foresee such questions. If this is so, it is obvious that all those who definitely lay down, for instance, what should be the contents of the exordium or the narrative, or of the other parts of the discourse, are bringing under the rules of art what is outside the subject; for the only thing to which their attention is devoted is how to put the judge into a certain frame of mind. They give no account of the artificial proofs, which make a man a master of rhetorical argument.",
+        "Hence, although the method of deliberative and forensic Rhetoric is the same, and although the pursuit of the former is nobler and more worthy of a statesman than that of the latter, which is limited to transactions between private citizens, they say nothing about the former, but without exception endeavor to bring forensic speaking under the rules of art. The reason of this is that in public speaking it is less worthwhile to talk of what is outside the subject, and that deliberative oratory lends itself to trickery less than forensic, because it is of more general interest. For in the assembly the judges decide upon their own affairs, so that the only thing necessary is to prove the truth of the statement of one who recommends a measure, but in the law courts this is not sufficient; there it is useful to win over the hearers, for the decision concerns other interests than those of the judges, who, having only themselves to consider and listening merely for their own pleasure, surrender to the pleaders but do not give a real decision. That is why, as I have said before, in many places the law prohibits speaking outside the subject in the law courts, whereas in the assembly the judges themselves take adequate precautions against this.",
+        "It is obvious, therefore, that a system arranged according to the rules of art is only concerned with proofs; that proof is a sort of demonstration, since we are most strongly convinced when we suppose anything to have been demonstrated; that rhetorical demonstration is an enthymeme, which, generally speaking, is the strongest of rhetorical proofs and lastly, that the enthymeme is a kind of syllogism. Now, as it is the function of Dialectic as a whole, or of one of its parts, to consider every kind of syllogism in a similar manner, it is clear that he who is most capable of examining the matter and forms of a syllogism will be in the highest degree a master of rhetorical argument, if to this he adds a knowledge of the subjects with which enthymemes deal and the differences between them and logical syllogisms. For, in fact, the true and that which resembles it come under the purview of the same faculty, and at the same time men have a sufficient natural capacity for the truth and indeed in most cases attain to it; wherefore one who divines well in regard to the truth will also be able to divine well in regard to probabilities.",
+        "It is clear, then, that all other rhetoricians bring under the rules of art what is outside the subject, and have rather inclined to the forensic branch of oratory. Nevertheless, Rhetoric is useful, because the true and the just are naturally superior to their opposites, so that, if decisions are improperly made, they must owe their defeat to their own advocates; which is reprehensible. Further, in dealing with certain persons, even if we possessed the most accurate scientific knowledge, we should not find it easy to persuade them by the employment of such knowledge. For scientific discourse is concerned with instruction, but in the case of such persons instruction is impossible; our proofs and arguments must rest on generally accepted principles, as we said in the Topics5, when speaking of converse with the multitude. Further, the orator should be able to prove opposites, as in logical arguments; not that we should do both [for one ought not to persuade people to do what is wrong], but that the real state of the case may not escape us, and that we ourselves may be able to counteract false arguments, if another makes an unfair use of them. Rhetoric and Dialectic alone of all the arts prove opposites; for both are equally concerned with them. However, it is not the same with the subject matter, but, generally speaking, that which is true and better is naturally always easier to prove and more likely to persuade. Besides, it would be absurd if it were considered disgraceful not to be able to defend oneself with the help of the body, but not disgraceful as far as speech is concerned, whose use is more characteristic of man than that of the body. If it is argued that one who makes an unfair use of such faculty of speech may do a great deal of harm, this objection applies equally to all good things except virtue, and above all to those things which are most useful, such as strength, health, wealth, generalship; for as these, rightly used, may be of the greatest benefit, so, wrongly used, they may do an equal amount of harm.",
+        "It is thus evident that Rhetoric does not deal with any one definite class of subjects, but, like Dialectic, [is of general application]; also, that it is useful; and further, that its function is not so much to persuade, as to find out in each case the existing means of persuasion. The same holds good in respect to all the other arts. For instance, it is not the function of medicine to restore a patient to health, but only to promote this end as far as possible; for even those whose recovery is impossible may be properly treated. It is further evident that it belongs to Rhetoric to discover the real and apparent means of persuasion, just as it belongs to Dialectic to discover the real and apparent syllogism. For what makes the sophist is not the faculty but the moral purpose. But there is a difference: in Rhetoric, one who acts in accordance with sound argument, and one who acts in accordance with moral purpose, are both called rhetoricians; but in Dialectic it is the moral purpose that makes the sophist, the dialectician being one whose arguments rest, not on moral purpose but on the faculty.",
+        "Let us now endeavor to treat of the method itself, to see how and by what means we shall be able to attain our objects. And so let us as it were start again, and having defined Rhetoric anew, pass on to the remainder of the subject."
+      ]
     },
     {
-      "zh": "Ⅰ．①修… Ⅱ．①亚… ②蓝… Ⅲ．①英语－汉语－对照读物②修辞学－古希腊 Ⅳ．①H319.4: H",
-      "en": "电子邮箱：banquan@fltrp.com"
+      "chapter_idx": 3,
+      "title_zh": "修辞学：英汉对照",
+      "title_en": "CHAPTER 5",
+      "pairs": [
+        {
+          "zh": "修辞学：英汉对照",
+          "en": "CHAPTER 5"
+        },
+        {
+          "zh": "第四章",
+          "en": "Such then are the elements of speech. But purity, which is the foundation of style, depends upon five rules. First, connecting particles24 should be introduced in their natural order, before or after, as they require; thus, μέν and ἐγὼ μέν require to be followed by δέ and ὁ δέ, they should be made to correspond whilst the hearer still recollects; they should not be put too far apart, nor should a clause be introduced before the necessary connection; for this is rarely appropriate. For instance, \"As for me, I, after he had told me—for Cleon came begging and praying—set out, taking them with me.\" For in this phrase several connecting words have been foisted in before the one which is to furnish the apodosis25; and if the interval between \"I\" and \"set out\" is too great, the result is obscurity. The first rule therefore is to make a proper use of connecting particles; the second, to employ special, not generic terms26. The third consists in avoiding ambiguous terms, unless you deliberately intend the opposite, like those who, having nothing to say, yet pretend to say something; such people accomplish this by the use of verse, after the manner of Empedocles. For the long circumlocution takes in the hearers, who find themselves affected like the majority of those who listen to the soothsayers. For when the latter utter their ambiguities, they also assent; for example, \"Croesus, by crossing the Halys, shall ruin a mighty dominion.\" 27 And as there is less chance of making a mistake when speaking generally, diviners express themselves in general terms on the question of fact; for, in playing odd or even, one is more likely to be right if he says \"even\" or \"odd\" than if he gives a definite number, and similarly one who says \"it will be\" than if he states \"when.\" This is why soothsayers do not further define the exact time. All such ambiguities are alike, wherefore they should be avoided, except for some such reason. The fourth rule consists in keeping the genders distinct—masculine, feminine, and neuter, as laid down by Protagoras; these also must be properly introduced: \"She, having come [fem.] and having conversed [fem.] with me, went away.28\" The fifth rule consists in observing number, according as many, few, or one are referred to: \"They, having come [pl.], began to beat [pl.] me.29\""
+        },
+        {
+          "zh": "明喻也是一种隐喻，两者之间的差异很小。诗人［荷马］在提到阿喀琉斯时，如果说“他像一头雄狮一样奔跑”，这是明喻；如果说“他这头雄狮在奔跑”，这便是隐喻；因为［喻体和本体］两者都是勇敢的，所以诗人转移意义，直接把阿喀琉斯叫做雄狮。明喻对散文也是有用的，但是使用频率应该低一些，因为明喻中有诗化因素。使用明喻应该和使用隐喻一样，差异只有上面提到的一点。下面都是明喻的例子。安德洛提翁提到伊德里欧斯时，说他像刚刚被解开锁链的恶犬：狗会攻击和咬人，伊德里欧斯一旦被释放也会如此，所以很危险。再比如，忒俄达玛斯用类比法把阿尔喀达摩斯比作不懂几何学的欧克塞诺斯，因为欧克塞诺斯就是“懂几何学的阿尔喀达摩斯”。再比如，柏拉图在《理想国》中把剥死者衣服的人比作恶犬，后者撕咬石头，却不敢碰扔石头的人；他还说民众就像一艘船的船长，精力充沛却未免耳聋；又说诗人的诗行就像正值青春却缺乏美貌的人，因为诗行一旦被打乱，就如同没有美丽容颜的青年人失去青春，会显得跟从前大不一样。伯里克利说萨摩斯岛的人就像孩子，一边接受面包屑，一边哭泣。他还把皮奥夏人比作圣栎树，因为圣栎树是被用圣栎树做把手的斧头砍倒的，同样，皮奥夏人是被国内纷争拖垮的。狄摩西尼把民众比作晕船的乘客。德摩克拉提斯说演说家就像奶妈，自己把食物一口吞下，只用唾沫擦擦婴儿的嘴。安提斯忒涅斯把瘦削的刻菲索多托斯比作熏香，因为他也［像熏香一样］消耗自己，愉悦他人。所有这些表达都既可用作明喻，亦可用作隐喻，因此所有受欢迎的隐喻显然也都可以用作明喻，而明喻去掉了细节其实就是隐喻。不过，在所有情形下，类比式隐喻［的本体和喻体］都应当是可以互换的，而且对同一种类的两个事物都适用；比如，如果说酒杯是狄俄尼索斯的盾，那么盾也可以说是阿瑞斯的酒杯。",
+          "en": "Generally speaking, that which is written should be easy to read or easy to utter, which is the same thing. Now, this is not the case when there are a number of connecting particles, or when the punctuation is hard, as in the writings of Heraclitus. For it is hard, since it is uncertain to which word another belongs, whether to that which follows or that which precedes; for instance, at the beginning of his composition he says: \"Of this reason which exists always men are ignorant,\" where it is uncertain whether \"always\" should go with \"which exists\" or with \"are ignorant.\" Further, a solecism results from not appropriately connecting or joining two words with a word which is equally suitable to both. For instance, in speaking of \"sound\" and \"color\", the word \"seeing\" should not be used, for it is not suitable to both, whereas \"perceiving\" is. It also causes obscurity, if you do not say at the outset what you mean, when you intend to insert a number of details in the middle; for instance, if you say: \"I intended after having spoken to him thus and thus and in this way to set out\" instead of \"I intended to set out after having spoken to him,\" and then this or that happened, in this or that manner30."
+        }
+      ],
+      "zh_paragraphs": [
+        "修辞学：英汉对照",
+        "第四章",
+        "明喻也是一种隐喻，两者之间的差异很小。诗人［荷马］在提到阿喀琉斯时，如果说“他像一头雄狮一样奔跑”，这是明喻；如果说“他这头雄狮在奔跑”，这便是隐喻；因为［喻体和本体］两者都是勇敢的，所以诗人转移意义，直接把阿喀琉斯叫做雄狮。明喻对散文也是有用的，但是使用频率应该低一些，因为明喻中有诗化因素。使用明喻应该和使用隐喻一样，差异只有上面提到的一点。下面都是明喻的例子。安德洛提翁提到伊德里欧斯时，说他像刚刚被解开锁链的恶犬：狗会攻击和咬人，伊德里欧斯一旦被释放也会如此，所以很危险。再比如，忒俄达玛斯用类比法把阿尔喀达摩斯比作不懂几何学的欧克塞诺斯，因为欧克塞诺斯就是“懂几何学的阿尔喀达摩斯”。再比如，柏拉图在《理想国》中把剥死者衣服的人比作恶犬，后者撕咬石头，却不敢碰扔石头的人；他还说民众就像一艘船的船长，精力充沛却未免耳聋；又说诗人的诗行就像正值青春却缺乏美貌的人，因为诗行一旦被打乱，就如同没有美丽容颜的青年人失去青春，会显得跟从前大不一样。伯里克利说萨摩斯岛的人就像孩子，一边接受面包屑，一边哭泣。他还把皮奥夏人比作圣栎树，因为圣栎树是被用圣栎树做把手的斧头砍倒的，同样，皮奥夏人是被国内纷争拖垮的。狄摩西尼把民众比作晕船的乘客。德摩克拉提斯说演说家就像奶妈，自己把食物一口吞下，只用唾沫擦擦婴儿的嘴。安提斯忒涅斯把瘦削的刻菲索多托斯比作熏香，因为他也［像熏香一样］消耗自己，愉悦他人。所有这些表达都既可用作明喻，亦可用作隐喻，因此所有受欢迎的隐喻显然也都可以用作明喻，而明喻去掉了细节其实就是隐喻。不过，在所有情形下，类比式隐喻［的本体和喻体］都应当是可以互换的，而且对同一种类的两个事物都适用；比如，如果说酒杯是狄俄尼索斯的盾，那么盾也可以说是阿瑞斯的酒杯。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 5",
+        "Such then are the elements of speech. But purity, which is the foundation of style, depends upon five rules. First, connecting particles24 should be introduced in their natural order, before or after, as they require; thus, μέν and ἐγὼ μέν require to be followed by δέ and ὁ δέ, they should be made to correspond whilst the hearer still recollects; they should not be put too far apart, nor should a clause be introduced before the necessary connection; for this is rarely appropriate. For instance, \"As for me, I, after he had told me—for Cleon came begging and praying—set out, taking them with me.\" For in this phrase several connecting words have been foisted in before the one which is to furnish the apodosis25; and if the interval between \"I\" and \"set out\" is too great, the result is obscurity. The first rule therefore is to make a proper use of connecting particles; the second, to employ special, not generic terms26. The third consists in avoiding ambiguous terms, unless you deliberately intend the opposite, like those who, having nothing to say, yet pretend to say something; such people accomplish this by the use of verse, after the manner of Empedocles. For the long circumlocution takes in the hearers, who find themselves affected like the majority of those who listen to the soothsayers. For when the latter utter their ambiguities, they also assent; for example, \"Croesus, by crossing the Halys, shall ruin a mighty dominion.\" 27 And as there is less chance of making a mistake when speaking generally, diviners express themselves in general terms on the question of fact; for, in playing odd or even, one is more likely to be right if he says \"even\" or \"odd\" than if he gives a definite number, and similarly one who says \"it will be\" than if he states \"when.\" This is why soothsayers do not further define the exact time. All such ambiguities are alike, wherefore they should be avoided, except for some such reason. The fourth rule consists in keeping the genders distinct—masculine, feminine, and neuter, as laid down by Protagoras; these also must be properly introduced: \"She, having come [fem.] and having conversed [fem.] with me, went away.28\" The fifth rule consists in observing number, according as many, few, or one are referred to: \"They, having come [pl.], began to beat [pl.] me.29\"",
+        "Generally speaking, that which is written should be easy to read or easy to utter, which is the same thing. Now, this is not the case when there are a number of connecting particles, or when the punctuation is hard, as in the writings of Heraclitus. For it is hard, since it is uncertain to which word another belongs, whether to that which follows or that which precedes; for instance, at the beginning of his composition he says: \"Of this reason which exists always men are ignorant,\" where it is uncertain whether \"always\" should go with \"which exists\" or with \"are ignorant.\" Further, a solecism results from not appropriately connecting or joining two words with a word which is equally suitable to both. For instance, in speaking of \"sound\" and \"color\", the word \"seeing\" should not be used, for it is not suitable to both, whereas \"perceiving\" is. It also causes obscurity, if you do not say at the outset what you mean, when you intend to insert a number of details in the middle; for instance, if you say: \"I intended after having spoken to him thus and thus and in this way to set out\" instead of \"I intended to set out after having spoken to him,\" and then this or that happened, in this or that manner30."
+      ]
     },
     {
-      "zh": "出版人 蔡剑峰",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "修辞学：英汉对照",
+      "title_en": "CHAPTER 7",
+      "pairs": [
+        {
+          "zh": "修辞学：英汉对照",
+          "en": "CHAPTER 7"
+        },
+        {
+          "zh": "第五章",
+          "en": "Propriety of style will be obtained by the expression of emotion and character, and by proportion to the subject matter. Style is proportionate to the subject matter when neither weighty matters are treated offhand, nor trifling matters with dignity, and no embellishment is attached to an ordinary word; otherwise there is an appearance of comedy, as in the poetry of Cleophon, who used certain expressions that reminded one of saying \"madam fig.\" Style expresses emotion, when a man speaks with anger of wanton outrage; with indignation and reserve, even in mentioning them, of things foul or impious; with admiration of things praiseworthy; with lowliness of things pitiable; and so in all other cases. Appropriate style also makes the fact appear credible; for the mind of the hearer is imposed upon under the impression that the speaker is speaking the truth, because, in such circumstances, his feelings are the same, so that he thinks [even if it is not the case as the speaker puts it] that things are as he represents them; and the hearer always sympathizes with one who speaks emotionally, even though he really says nothing. This is why speakers often confound their hearers by mere noise."
+        },
+        {
+          "zh": "以上就是语言的组成部分。但是，作为风格的基础，［语言的］纯洁性依赖于五条准则。第一，连接词必须以其自然的顺序出现，或前或后，视需要而定；比如，μέν［他一方面……］和ἐγὼ μέν［我一方面……］之后需要跟δέ［另一方面……］和ὁδέ［［我另一方面……］。再者，应该在听众仍有印象时使用相呼应的连接词，而且还不应分得太开；另外，进行必要的连接之前不应引出子句，要知道这样做很少是适宜的。比如，“至于我，在他告诉我之后——因为克勒翁过来又是乞求又是祈祷——出发了，还带上了他们。”在这个短句中，插入了好几个连接词之后才用一个连接词引出完结子句；而且，因为“我”和“出发”之间间隔太长，所以造成了模糊。因此，第一条规则就是恰当地使用连接词；第二条是使用具体［名称］，而不是泛指名称。第三条是避免使用含糊的说法，除非你有意讲含糊的话。比如有些人，明明没什么可说的，却假装有话要说；这些人［通常］效法［哲学家］恩培多克勒，利用韵文来做到这一点。要知道冗长而又迂回的话语可以欺骗听众，他们会发现自己受到感染，就像听占卜者讲话的大多数人一样。因为当后者［即占卜者］讲模棱两可的话时，听众也会表示同意，比如：“克洛索斯王，渡过哈律斯河，将毁灭一个强大的帝国。”另外，因为讲笼统的话比较不容易犯错，所以预言者谈论事实问题时总是用笼统的说法；要知道，在奇偶猜数游戏中，说“奇数”或“偶数”比给出一个具体数字猜对的机会要大得多；类似地，［预言者］说“将会发生”比说“何时发生”［正确的机会也要大得多］。正因如此，占卜者们都不会进一步明示具体的时间。所有这些含糊的话语皆大同小异，因此都应该避免，除非为了上述［误导听众的］目的。第四条规则是遵循［修辞学家］普罗泰哥拉确定的标准，分清词性——阳性、阴性和中性，将这些都交待清楚，比如：“她来了，与我交谈了一番，然后走了。”第五条规则是遵守数［的要求］，厘清所指的是多数、少数还是单数，比如：“他们来了之后，开始打我。”",
+          "en": "Character also may be expressed by the proof from signs, because to each class and habit there is an appropriate style. I mean class in reference to age—child, man, or old man; to sex—man or woman; to country—Lacedaemonian or Thessalian. I call habits those moral states which form a man's character in life; for not all habits do this. If then anyone uses the language appropriate to each habit, he will represent the character; for the uneducated man will not say the same things in the same way as the educated. But the hearers also are impressed in a certain way by a device employed ad nauseam by writers of speeches: \"Who does not know?\" \"Everybody knows\"; for the hearer agrees, because he is ashamed to appear not to share what is a matter of common knowledge."
+        },
+        {
+          "zh": "一般而言，写出来的东西应该易于阅读或言说，两者其实是一回事。不过，如果有很多连接词，或者很难加标点断句（比如赫拉克利特的著作），就不是这么回事了。［给赫拉克利特的著作加标点］很难，因为不确定哪个字从属哪个字，是后面的还是前面的。比如，在其著作的开头，他说：“这个原因存在着永远人们却不了解”，在这里我们无法确定“永远”是和“存在着”在一起还是和“不了解”在一起。另外，如果有一个词与两个词连用同样适合，却未能恰当地使用该词来连接或组合这两个词，也会造成语法错误。比如，提到“声音”和“颜色”时，就不应该用“看”字，因为这个字不能同时描述声音和颜色，而“感知”却可以。一开始没有把意思交代清楚，却打算在中间插入大量细节，也会造成含糊；比如，如果你说：“我打算先跟他谈谈这事那事，以这种方式出发”，而不是说“我打算跟他谈过之后就出发”，然后“这事那事以这种那种方式发生了”［，意思就会含糊不清］。",
+          "en": "The opportune or inopportune use of these devices applies to all kinds of Rhetoric. But whenever one has gone too far, the remedy may be found in the common piece of advice—that he should rebuke himself in advance; then the excess seems true, since the orator is obviously aware of what he is doing33. Further, one ought not to make use of all kinds of correspondence together; for in this manner the hearer is deceived. I mean, for instance, if the language is harsh, the voice, features, and all things connected should not be equally harsh; otherwise what each really is becomes evident. But if you do this in one instance and not in another, the art escapes notice, although the result is the same. If mild sentiments are harshly expressed or harsh sentiments mildly, the speech lacks persuasiveness."
+        },
+        {
+          "zh": "",
+          "en": "Compound words, a number of epithets, and \"foreign\" words especially, are appropriate to an emotional speaker; for when a man is enraged it is excusable for him to call an evil \"high-as-heaven\" or \"stupendous.\" He may do the same when he has gripped his audience and filled it with enthusiasm, either by praise, blame, anger, or friendliness, as Isocrates does at the end of his Panegyricus: \"Oh, the fame and the name!\" and \"In that they endured.\" For such is the language of enthusiastic orators, and it is clear that the hearers accept what they say in a sympathetic spirit. Wherefore this style is appropriate to poetry; for there is something inspired in poetry. It should therefore be used either in this way or when speaking ironically, after the manner of Gorgias, or of Plato in the Phaedrus34."
+        }
+      ],
+      "zh_paragraphs": [
+        "修辞学：英汉对照",
+        "第五章",
+        "以上就是语言的组成部分。但是，作为风格的基础，［语言的］纯洁性依赖于五条准则。第一，连接词必须以其自然的顺序出现，或前或后，视需要而定；比如，μέν［他一方面……］和ἐγὼ μέν［我一方面……］之后需要跟δέ［另一方面……］和ὁδέ［［我另一方面……］。再者，应该在听众仍有印象时使用相呼应的连接词，而且还不应分得太开；另外，进行必要的连接之前不应引出子句，要知道这样做很少是适宜的。比如，“至于我，在他告诉我之后——因为克勒翁过来又是乞求又是祈祷——出发了，还带上了他们。”在这个短句中，插入了好几个连接词之后才用一个连接词引出完结子句；而且，因为“我”和“出发”之间间隔太长，所以造成了模糊。因此，第一条规则就是恰当地使用连接词；第二条是使用具体［名称］，而不是泛指名称。第三条是避免使用含糊的说法，除非你有意讲含糊的话。比如有些人，明明没什么可说的，却假装有话要说；这些人［通常］效法［哲学家］恩培多克勒，利用韵文来做到这一点。要知道冗长而又迂回的话语可以欺骗听众，他们会发现自己受到感染，就像听占卜者讲话的大多数人一样。因为当后者［即占卜者］讲模棱两可的话时，听众也会表示同意，比如：“克洛索斯王，渡过哈律斯河，将毁灭一个强大的帝国。”另外，因为讲笼统的话比较不容易犯错，所以预言者谈论事实问题时总是用笼统的说法；要知道，在奇偶猜数游戏中，说“奇数”或“偶数”比给出一个具体数字猜对的机会要大得多；类似地，［预言者］说“将会发生”比说“何时发生”［正确的机会也要大得多］。正因如此，占卜者们都不会进一步明示具体的时间。所有这些含糊的话语皆大同小异，因此都应该避免，除非为了上述［误导听众的］目的。第四条规则是遵循［修辞学家］普罗泰哥拉确定的标准，分清词性——阳性、阴性和中性，将这些都交待清楚，比如：“她来了，与我交谈了一番，然后走了。”第五条规则是遵守数［的要求］，厘清所指的是多数、少数还是单数，比如：“他们来了之后，开始打我。”",
+        "一般而言，写出来的东西应该易于阅读或言说，两者其实是一回事。不过，如果有很多连接词，或者很难加标点断句（比如赫拉克利特的著作），就不是这么回事了。［给赫拉克利特的著作加标点］很难，因为不确定哪个字从属哪个字，是后面的还是前面的。比如，在其著作的开头，他说：“这个原因存在着永远人们却不了解”，在这里我们无法确定“永远”是和“存在着”在一起还是和“不了解”在一起。另外，如果有一个词与两个词连用同样适合，却未能恰当地使用该词来连接或组合这两个词，也会造成语法错误。比如，提到“声音”和“颜色”时，就不应该用“看”字，因为这个字不能同时描述声音和颜色，而“感知”却可以。一开始没有把意思交代清楚，却打算在中间插入大量细节，也会造成含糊；比如，如果你说：“我打算先跟他谈谈这事那事，以这种方式出发”，而不是说“我打算跟他谈过之后就出发”，然后“这事那事以这种那种方式发生了”［，意思就会含糊不清］。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 7",
+        "Propriety of style will be obtained by the expression of emotion and character, and by proportion to the subject matter. Style is proportionate to the subject matter when neither weighty matters are treated offhand, nor trifling matters with dignity, and no embellishment is attached to an ordinary word; otherwise there is an appearance of comedy, as in the poetry of Cleophon, who used certain expressions that reminded one of saying \"madam fig.\" Style expresses emotion, when a man speaks with anger of wanton outrage; with indignation and reserve, even in mentioning them, of things foul or impious; with admiration of things praiseworthy; with lowliness of things pitiable; and so in all other cases. Appropriate style also makes the fact appear credible; for the mind of the hearer is imposed upon under the impression that the speaker is speaking the truth, because, in such circumstances, his feelings are the same, so that he thinks [even if it is not the case as the speaker puts it] that things are as he represents them; and the hearer always sympathizes with one who speaks emotionally, even though he really says nothing. This is why speakers often confound their hearers by mere noise.",
+        "Character also may be expressed by the proof from signs, because to each class and habit there is an appropriate style. I mean class in reference to age—child, man, or old man; to sex—man or woman; to country—Lacedaemonian or Thessalian. I call habits those moral states which form a man's character in life; for not all habits do this. If then anyone uses the language appropriate to each habit, he will represent the character; for the uneducated man will not say the same things in the same way as the educated. But the hearers also are impressed in a certain way by a device employed ad nauseam by writers of speeches: \"Who does not know?\" \"Everybody knows\"; for the hearer agrees, because he is ashamed to appear not to share what is a matter of common knowledge.",
+        "The opportune or inopportune use of these devices applies to all kinds of Rhetoric. But whenever one has gone too far, the remedy may be found in the common piece of advice—that he should rebuke himself in advance; then the excess seems true, since the orator is obviously aware of what he is doing33. Further, one ought not to make use of all kinds of correspondence together; for in this manner the hearer is deceived. I mean, for instance, if the language is harsh, the voice, features, and all things connected should not be equally harsh; otherwise what each really is becomes evident. But if you do this in one instance and not in another, the art escapes notice, although the result is the same. If mild sentiments are harshly expressed or harsh sentiments mildly, the speech lacks persuasiveness.",
+        "Compound words, a number of epithets, and \"foreign\" words especially, are appropriate to an emotional speaker; for when a man is enraged it is excusable for him to call an evil \"high-as-heaven\" or \"stupendous.\" He may do the same when he has gripped his audience and filled it with enthusiasm, either by praise, blame, anger, or friendliness, as Isocrates does at the end of his Panegyricus: \"Oh, the fame and the name!\" and \"In that they endured.\" For such is the language of enthusiastic orators, and it is clear that the hearers accept what they say in a sympathetic spirit. Wherefore this style is appropriate to poetry; for there is something inspired in poetry. It should therefore be used either in this way or when speaking ironically, after the manner of Gorgias, or of Plato in the Phaedrus34."
+      ]
     },
     {
-      "zh": "责任编辑 李文静",
-      "en": ""
-    },
-    {
-      "zh": "版式设计 张苏梅",
-      "en": ""
-    },
-    {
-      "zh": "封面设计 袁 璐",
-      "en": ""
-    },
-    {
-      "zh": "社 址 北京市西三环北路19号（100089）",
-      "en": ""
-    },
-    {
-      "zh": "版 次 2011年8月第1版",
-      "en": ""
-    },
-    {
-      "zh": "凡侵权、盗版书籍线索，请联系我社法律事务部",
-      "en": ""
-    },
-    {
-      "zh": "举报电话：（010）88817519",
-      "en": ""
-    },
-    {
-      "zh": "法律顾问：立方律师事务所 刘旭东律师",
-      "en": ""
-    },
-    {
-      "zh": "中咨律师事务所 殷 斌律师",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "修辞学：英汉对照",
+      "title_en": "CHAPTER 8",
+      "pairs": [
+        {
+          "zh": "修辞学：英汉对照",
+          "en": "CHAPTER 8"
+        },
+        {
+          "zh": "第六章",
+          "en": "The form of diction should be neither metrical nor without rhythm. If it is metrical, it lacks persuasiveness, for it appears artificial, and at the same time it distracts the hearer's attention, since it sets him on the watch for the recurrence of such and such a cadence; just as, when the public criers ask, \"Whom does the emancipated choose for his patron?\" the children shout \"Cleon.\" If it is without rhythm, it is unlimited, whereas it ought to be limited [but not by meter]; for that which is unlimited is unpleasant and unknowable. Now all things are limited by number, and the number belonging to the form of diction is rhythm, of which the meters are divisions35. Wherefore prose must be rhythmical, but not metrical, otherwise it will be a poem. Nor must this rhythm be rigorously carried out, but only up to a certain point."
+        },
+        {
+          "zh": "下面这些准则可以帮助实现崇高的风格。［第一，］描述某物而不称其名，比如，不说“圆圈”，而说“平面中到中心点的距离为等值的所有点的集合”。但是，为了精简起见，就需要使用相反的手法——称某物的名而不是描述它。讲述不雅或粗鄙之事时应使用同样的手法；若不雅之处在于描述，就称其名；若在于名称，就述其状。［第二，］使用隐喻和附加描述词来说明，但是要谨慎，避免过于诗化。［第三，］使用复数代替单数，诗人们便是这样做的，比如即使只有一个港口，他们也会说“去亚加亚的各个港口”，再比如“这就是写字板的众多折页”。［第四，］避免［用一个冠词］统领不同的词，而应该让每个词都拥有自己的冠词，比如：τῆς γυναικὸς τῆς ἡμετέρας［属于属于我们的女人］。但是为了精简起见，就要使用相反的手法，比如：τῆς ἡμετέρας γυναικός［属于我们的女人］。［第五，］使用连接词，或者为了精简省去连接词，但要避免破坏衔接；比如“去到那里并且与他谈了话”，或者“我去到那里，与他谈了话”。［诗人］安提玛科斯的做法也很有用，即描述一件东西不具备的品质。比如讲到特摩索斯山的时候，他说：“有一座微风拂过的小山”；须知用这种方式进行铺陈，可以没有止境。这种方法既适于好事物，也适于坏事物，就看哪种对描写有用。诗人们也用此法创造新词，比如说“无弦的”或“无琴的”乐曲；这里他们用否定的方法使用附加描述词，这也是类比式隐喻中被认可的做法，比如，说号角的声音是无琴的曲调。",
+          "en": "Of the different rhythms the heroic is dignified, but lacking the harmony of ordinary conversation; the iambic is the language of the many, wherefore of all meters it is most used in common speech; but speech should be dignified and calculated to rouse the hearer. The trochaic is too much like the cordax; this is clear from the tetrameters, which form a tripping rhythm. There remains the paean, used by rhetoricians from the time of Thrasymachus, although they could not define it."
+        },
+        {
+          "zh": "",
+          "en": "The paean is a third kind of rhythm closely related to those already mentioned; for its proportion is 3 to 2, that of the others 1 to 1 and 2 to 1, with both of which the paean, whose proportion is 1 1/2 to 1, is connected. All the other meters then are to be disregarded for the reasons stated, and also because they are metrical; but the paean should be retained, because it is the only one of the rhythms mentioned which is not adapted to a metrical system, so that it is most likely to be undetected. At the present day one kind of paean alone is employed, at the beginning as well as at the end; the end, however, ought to differ from the beginning. Now there are two kinds of paeans, opposed to each other. The one is appropriate at the beginning, where in fact it is used. It begins with a long syllable and ends with three short: \"Δα¯λο˘γε˘νε˘ς εἴτε Λυ˘κι˘αν, [\"O Delos-born, or it may be Lycia\"],\" and \"Χρυ¯σε˘ο˘κό˘μα¯ Ἕ˘κα˘τε˘ παῖ Διό˘ς [\"Golden-haired far-darter, son of Zeus\"].\" The other on the contrary begins with three short syllables and ends with one long one: \"με˘τὰ˘ δε˘ γᾶν ὕ˘δα˘τά˘ τ᾽ ὠκε˘α˘νὸν ἠφά˘νι˘σε˘νύξ [\"after earth and waters, night obscured ocean\"].\" This is a suitable ending, for the short syllable, being incomplete, mutilates the cadence. But the period should be broken off by a long syllable and the end should be clearly marked, not by the scribe nor by a punctuation mark36, but by the rhythm itself. That the style should be rhythmical and not unrhythmical, and what rhythms and what arrangement of them make it of this character, has now been sufficiently shown."
+        }
+      ],
+      "zh_paragraphs": [
+        "修辞学：英汉对照",
+        "第六章",
+        "下面这些准则可以帮助实现崇高的风格。［第一，］描述某物而不称其名，比如，不说“圆圈”，而说“平面中到中心点的距离为等值的所有点的集合”。但是，为了精简起见，就需要使用相反的手法——称某物的名而不是描述它。讲述不雅或粗鄙之事时应使用同样的手法；若不雅之处在于描述，就称其名；若在于名称，就述其状。［第二，］使用隐喻和附加描述词来说明，但是要谨慎，避免过于诗化。［第三，］使用复数代替单数，诗人们便是这样做的，比如即使只有一个港口，他们也会说“去亚加亚的各个港口”，再比如“这就是写字板的众多折页”。［第四，］避免［用一个冠词］统领不同的词，而应该让每个词都拥有自己的冠词，比如：τῆς γυναικὸς τῆς ἡμετέρας［属于属于我们的女人］。但是为了精简起见，就要使用相反的手法，比如：τῆς ἡμετέρας γυναικός［属于我们的女人］。［第五，］使用连接词，或者为了精简省去连接词，但要避免破坏衔接；比如“去到那里并且与他谈了话”，或者“我去到那里，与他谈了话”。［诗人］安提玛科斯的做法也很有用，即描述一件东西不具备的品质。比如讲到特摩索斯山的时候，他说：“有一座微风拂过的小山”；须知用这种方式进行铺陈，可以没有止境。这种方法既适于好事物，也适于坏事物，就看哪种对描写有用。诗人们也用此法创造新词，比如说“无弦的”或“无琴的”乐曲；这里他们用否定的方法使用附加描述词，这也是类比式隐喻中被认可的做法，比如，说号角的声音是无琴的曲调。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 8",
+        "The form of diction should be neither metrical nor without rhythm. If it is metrical, it lacks persuasiveness, for it appears artificial, and at the same time it distracts the hearer's attention, since it sets him on the watch for the recurrence of such and such a cadence; just as, when the public criers ask, \"Whom does the emancipated choose for his patron?\" the children shout \"Cleon.\" If it is without rhythm, it is unlimited, whereas it ought to be limited [but not by meter]; for that which is unlimited is unpleasant and unknowable. Now all things are limited by number, and the number belonging to the form of diction is rhythm, of which the meters are divisions35. Wherefore prose must be rhythmical, but not metrical, otherwise it will be a poem. Nor must this rhythm be rigorously carried out, but only up to a certain point.",
+        "Of the different rhythms the heroic is dignified, but lacking the harmony of ordinary conversation; the iambic is the language of the many, wherefore of all meters it is most used in common speech; but speech should be dignified and calculated to rouse the hearer. The trochaic is too much like the cordax; this is clear from the tetrameters, which form a tripping rhythm. There remains the paean, used by rhetoricians from the time of Thrasymachus, although they could not define it.",
+        "The paean is a third kind of rhythm closely related to those already mentioned; for its proportion is 3 to 2, that of the others 1 to 1 and 2 to 1, with both of which the paean, whose proportion is 1 1/2 to 1, is connected. All the other meters then are to be disregarded for the reasons stated, and also because they are metrical; but the paean should be retained, because it is the only one of the rhythms mentioned which is not adapted to a metrical system, so that it is most likely to be undetected. At the present day one kind of paean alone is employed, at the beginning as well as at the end; the end, however, ought to differ from the beginning. Now there are two kinds of paeans, opposed to each other. The one is appropriate at the beginning, where in fact it is used. It begins with a long syllable and ends with three short: \"Δα¯λο˘γε˘νε˘ς εἴτε Λυ˘κι˘αν, [\"O Delos-born, or it may be Lycia\"],\" and \"Χρυ¯σε˘ο˘κό˘μα¯ Ἕ˘κα˘τε˘ παῖ Διό˘ς [\"Golden-haired far-darter, son of Zeus\"].\" The other on the contrary begins with three short syllables and ends with one long one: \"με˘τὰ˘ δε˘ γᾶν ὕ˘δα˘τά˘ τ᾽ ὠκε˘α˘νὸν ἠφά˘νι˘σε˘νύξ [\"after earth and waters, night obscured ocean\"].\" This is a suitable ending, for the short syllable, being incomplete, mutilates the cadence. But the period should be broken off by a long syllable and the end should be clearly marked, not by the scribe nor by a punctuation mark36, but by the rhythm itself. That the style should be rhythmical and not unrhythmical, and what rhythms and what arrangement of them make it of this character, has now been sufficiently shown."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "修辞学：英汉对照",
-    "（外研社双语读库．学·书系）",
-    "Ⅰ．①修… Ⅱ．①亚… ②蓝… Ⅲ．①英语－汉语－对照读物②修辞学－古希腊 Ⅳ．①H319.4: H",
-    "出版人 蔡剑峰",
-    "责任编辑 李文静",
-    "版式设计 张苏梅",
-    "封面设计 袁 璐",
-    "社 址 北京市西三环北路19号（100089）",
-    "版 次 2011年8月第1版",
-    "凡侵权、盗版书籍线索，请联系我社法律事务部",
-    "举报电话：（010）88817519",
-    "法律顾问：立方律师事务所 刘旭东律师",
-    "中咨律师事务所 殷 斌律师"
-  ],
-  "en_paragraphs": [
-    "书名原文：Rhetoric",
-    "网 址 http://www.fltrp.com",
-    "电子邮箱：banquan@fltrp.com"
-  ],
-  "zh_text": "修辞学：英汉对照\n\n（外研社双语读库．学·书系）\n\nⅠ．①修… Ⅱ．①亚… ②蓝… Ⅲ．①英语－汉语－对照读物②修辞学－古希腊 Ⅳ．①H319.4: H\n\n出版人 蔡剑峰\n\n责任编辑 李文静\n\n版式设计 张苏梅\n\n封面设计 袁 璐\n\n社 址 北京市西三环北路19号（100089）\n\n版 次 2011年8月第1版\n\n凡侵权、盗版书籍线索，请联系我社法律事务部\n\n举报电话：（010）88817519\n\n法律顾问：立方律师事务所 刘旭东律师\n\n中咨律师事务所 殷 斌律师",
-  "en_text": "书名原文：Rhetoric\n\n网 址 http://www.fltrp.com\n\n电子邮箱：banquan@fltrp.com"
+  ]
 }

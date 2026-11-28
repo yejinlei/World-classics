@@ -4,30 +4,737 @@
   "title_en": "The Book of Snobs",
   "category": "社会文化经典",
   "author": "威廉·梅克庇斯·萨克雷（英） 著",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "William Makepeace Thackeray"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "part0245",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER I THE SNOB PLAYFULLY DEALT WITH 第一章 为人可笑的势利者"
+        },
+        {
+          "zh": "第一章 为人可笑的势利者",
+          "en": "CHAPTER II THE SNOB ROYAL 第二章 皇家势利者"
+        },
+        {
+          "zh": "势利者分相对和绝对两种。我所指的绝对势利者天赋秉性，他们无处不在、不分人群、从早到晚、从生至死——而另一类人则只在某些情况和某种社会关系中才变成势利者。",
+          "en": "CHAPTER III THE INFLUENCE OF THE ARISTOCRACY ON SNOBS 第三章 贵族对势利者的影响"
+        },
+        {
+          "zh": "比如：我曾认识一个人，他在我面前表现出了令人反感的行为——就像我在前言中提到的我为了引起斯劳布勒上校的反感所做的那样，将餐叉用作牙签。比如，我曾认识一位男士，他和我同在“欧罗巴咖啡屋”（就是大剧院对面的那家，大家都知道，那是那不勒斯唯一一个体面的用餐地点）用餐，他用餐刀吃豌豆。最初跟他的接触是相当愉悦的——事实上，我们是在维苏威火山的火山口碰到的，后来我们在卡拉布里亚遭遇了抢劫，被歹徒敲诈了一笔赎金，当然这些都与这里所说的无关——他是个很有能力的人，心地善良、见多识广。但我之前从来没有见过他吃豌豆，而且他在吃豌豆时的举止也令我痛苦至极。",
+          "en": "CHAPTER IV THE COURT CIRCULAR, AND ITS INFLUENCE ON SNOBS 第四章 《宫廷公报》及其对势利者的影响"
+        },
+        {
+          "zh": "看到了他在公共场合的这种举动之后，我只有一条路可走了——与他绝交。我托我们共同的一个朋友（可敬的波利·安沙斯）尽量委婉地将这件事向这位绅士和盘托出，说既然这种难堪的局面已经出现——这绝不会影响马罗法特先生的荣誉，而我对他也会一如既往地尊敬——我不得不斩断与他的亲密关系。所以我们当晚在蒙特·菲斯科公爵夫人的舞会上会了面，并直接断了彼此间的联系。",
+          "en": "CHAPTER V WHAT SNOBS ADMIRE 第五章 势利者们崇拜什么"
+        },
+        {
+          "zh": "那不勒斯的每个人都谈到过戴蒙和皮西厄斯的分离——确实，马罗法特曾不止一次地搭救过我的性命——然而，作为一个英国绅士，我能怎么做呢？",
+          "en": "CHAPTER VI ON SOME RESPECTABLE SNOBS 第六章 一些体面的势利者"
+        },
+        {
+          "zh": "在这件事情上，我亲爱的朋友就是相对势利者。在其他任何国家，如果一些有地位的人也用刚才所说的那种方式使用餐刀，他们并不能算作势利之徒。我曾看见蒙特·菲斯科用餐刀来清理木餐盘，而与他同坐的每一个普林西比人都这样做。",
+          "en": "CHAPTER VII ON SOME RESPECTABLE SNOBS 第七章 一些体面的势利者"
+        },
+        {
+          "zh": "我曾看见，在巴登的斯蒂法妮大公爵夫人——（如果这些卑微的词句有幸被殿下看到，那么我恳求她仁慈地记住她这个最忠诚的仆人）好客的餐桌上——呐，我看见世袭公主波兹托森德·唐勒威特（那个沉稳而美丽的女人）用餐刀来代替餐叉和汤匙。啊，我看见她都快把它给吞下去了！像印度杂耍人拉莫·沙麦一样。难道我退缩了？难道我对公主的尊敬减少了？不，可爱的阿玛莉亚！那位女士激发了鄙人心中曾被女人激起的最真挚的情感。真是一位美人儿！愿餐刀足够长，长到可以将食物直接送到她的唇边！那世界上最红最可爱的嘴唇！",
+          "en": "CHAPTER VIII GREAT CITY SNOBS 第八章 了不起的城市势利者"
+        },
+        {
+          "zh": "四年来，我从未向世人提及我和马罗法特之间发生争吵的原因。我们在贵族亲友的厅堂里会了面。我们在舞池里或是饭桌旁擦肩而过，但是彼此间的隔阂仍在，而且似乎不可调和，直到去年六月四日。",
+          "en": "CHAPTER IX ON SOME MILITARY SNOBS 第九章 军队里的势利者"
+        },
+        {
+          "zh": "我们在乔治·戈洛普爵士家中见到了对方。我们的座位是这样安排的：他在尊敬的戈洛普夫人的右边，而鄙人则在她的左边。当时宴席的菜肴中用到了豌豆——有一道菜是用鸭肉和嫩豌豆做的。我一看见马罗法特吃东西就战栗，觉得阵阵恶心，于是转过身去，以免亲眼目睹餐具冲向他那可怕的嘴里。",
+          "en": "CHAPTER X MILITARY SNOBS 第十章 军队势利者"
+        },
+        {
+          "zh": "看到他像其他基督教徒那样使用餐叉时，我是何等震惊、何等欣喜啊！他可是从没有使用过这种冷冰冰的钢制器皿。我一下子想起了以前的事——想起了他曾经提供给我的帮助——他将我从强盗手中救出——他在与德·斯宾纳奇女伯爵相好时的侠义行为——他借给了我一千七百镑。我差点喜极而泣了——我激动得声音都在颤抖。“乔治，好样的！”我惊呼，“乔治·马罗法特，我亲爱的朋友！我们干一杯！”",
+          "en": "CHAPTER XI ON CLERICAL SNOBS 第十一章 神职势利者"
+        },
+        {
+          "zh": "乔治的脸红了——深受感动——颤抖得几乎和我一样厉害。他回答说：“弗兰克，喝霍克酒还是马德拉白葡萄酒？”当时要不是有人在场，我就深深拥抱他了。戈洛普夫人几乎不知道我为什么如此激动，把切着的鸭肉都掉到了她粉红色的绸缎裙兜里。这位脾气极好的女士原谅了我的过失，男管家将这块肉弄走了。",
+          "en": "CHAPTER XII ON CLERICAL SNOBS AND SNOBBISHNESS 第十二章 神职势利者及其势利之风"
+        },
+        {
+          "zh": "从那以后，我们成了亲密无间的朋友。当然，乔治再也没有了那样的恶习。他是在一所乡村学校养成那种习惯的，在那里，人们种植豌豆，而且只使用两分叉的餐叉，在欧洲大陆生活过之后，他发现人们普遍使用四分叉的餐叉，这才丢掉了那个可怕的习惯。",
+          "en": "CHAPTER XIII ON CLERICAL SNOBS 第十三章 神职势利者"
+        },
+        {
+          "zh": "在这一点上——也只有在这一点上——我承认自己是银叉族的一员。如果这个故事仅仅能使我的一个读者停下来，认真地清理一下思绪之后问：“我是不是用餐刀吃豌豆呢？”——且意识到如果继续那样的行为就会把自己给毁了，或者他的家人若以此为榜样，也会给毁了，那么我上面的话就没有白写。现在，不管其他作家会是怎样，我自诩可以称得上一个懂得寓意的人。",
+          "en": "CHAPTER XIV ON UNIVERSITY SNOBS 第十四章 大学势利者"
+        },
+        {
+          "zh": "顺便说一下，因为有的读者理解能力有限，那么我就谈谈这件旧事寓意何在。寓意在于——既然社会规定了某些习俗，人们就必须遵守社会的规则，遵照其无害的秩序。",
+          "en": "CHAPTER XV ON UNIVERSITY SNOBS 第十五章 大学势利者"
+        },
+        {
+          "zh": "我要是去“英国与外国学会” （我绝不能找任何借口或是穿着随意的服饰去）——如果我穿着晨衣和拖鞋去参加一个茶会，而不穿一位绅士通常所穿的盛装，即无带轻软舞鞋、金色的马甲、软毡帽、仿荷叶边以及白色宽领带——我就是在侮辱社会，成了用餐刀吃豌豆的人。让这个学会的门卫将如此冒犯的人拒之门外吧。对社会而言，这样一个冒犯者是最顽固、最难对付的势利者。一个社会有着自己的政府，也有其相应的规范和治安力量，要是谁想从为了人们共同的舒适而制定的法令中获益，他就必须遵守这些规范。",
+          "en": "CHAPTER XVI ON LITERARY SNOBS 第十六章 文学势利者"
+        },
+        {
+          "zh": "我天生反感以个人为中心，非常讨厌大肆自我称赞的行为。但是，在此我不由地联想到一个正好可以对这个问题进行解释的例子，我必须认为自己在其中的行为是谨慎的。",
+          "en": "CHAPTER XVII A LITTLE ABOUT IRISH SNOBS 第十七章 爱尔兰势利者略记"
+        },
+        {
+          "zh": "几年前我在君士坦丁堡（执行一个棘手的任务），那时俄国人在背地里玩双重花招，因此我方有必要雇佣一个“谈判高手”——罗麦里亚的莱克比斯·帕夏。帕夏时任土耳其宫廷的一名主要官员，在他于布朱克迪尔的避暑宫殿里举行了一个外交宴会。我就在这位官员的左边，而俄国代理迪德罗夫伯爵则在他的右边。迪德罗夫是一个纨绔子弟，他会为了一个美丽女子在芳香的痛苦中死去。在谈判的过程中，他有三次差点置我于死地。当然，我们在公众眼里是朋友，都用最热诚、最优雅的方式向彼此致意。",
+          "en": "CHAPTER XVIII PARTY-GIVING SNOBS 第十八章 举办聚会的势利者"
+        },
+        {
+          "zh": "这个官员是——或者说曾经是，哎！因为一根绳索就能把他给解决掉——土耳其政治老派的一个坚定的支持者。我们用手指吃饭，用面包片作盘子。他唯一喜欢的一个新点子就是喝欧洲烈性酒，他喝得非常痛快。他真是一个大胃王。在众多菜肴中，有一道很大的菜放在他面前，那是一只未去毛的羔羊，里面填塞着梅干、大蒜、阿魏胶、辣椒和其他调味品，简直是人能闻到或是尝到的最可恶的混杂物。那个官员却吃得很带劲，并按照东方的方式，不断地帮助左右的朋友，当他吃到一道特别辛辣的美食时，便会亲自用手将其塞进客人们的嘴里。",
+          "en": "CHAPTER XIX DINING-OUT SNOBS 第十九章 外出就餐的势利者"
+        },
+        {
+          "zh": "我永远也不会忘记，当大人将一大块羊肉卷成一团，吆喝着\"Buk Buk\" （好极了！）并把这个可怕的肉团递给他时，可怜的迪德罗夫的样子。接过这个肉团，这个俄国人害怕得眼睛直打转：他面露难色地吞下了那个肉团，我想随后一定痉挛了一下。他抓起旁边的一瓶酒就饮，他本以为是苏特恩白葡萄酒，没想到却是一瓶法国白兰地，他差不多喝完了一品脱才知道自己弄错了。这酒把他给灌翻了；他像死人一样被人从餐室里抬出去，放到了博斯普鲁斯的花园凉亭里让他醒酒。",
+          "en": "CHAPTER XX DINNER-GIVING SNOBS FURTHER CONSIDERED 第二十章 对请人吃饭的势利者的进一步思考"
+        },
+        {
+          "zh": "轮到我了，我笑着吃下了那辛辣的食物，嘴里说着“真主”，轻松满足地舔了舔嘴唇。等下一道菜上来时，我灵巧地卷起一个肉团，优雅地将其放入老官员的嘴里，赢得了他的心。俄国立马出局，而我们则签订了“卡波巴罗普尔条约”。至于迪德罗夫，他一切都完了：他被召回到圣彼得堡，罗德里克·默奇森爵士曾看见过他，他身上标着“3967号”，在乌拉尔山的矿井中工作。",
+          "en": "CHAPTER XXI SOME CONTINENTAL SNOBS 第二十一章 一些欧洲大陆势利者"
+        },
+        {
+          "zh": "无需我讲，这个故事的寓意在于：社会上有许多不称心的事要你接受，并面带微笑去做。",
+          "en": "CHAPTER XXII CONTINENTAL SNOBBERY CONTINUED 第二十二章 欧洲大陆势利者(续)"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXIII ENGLISH SNOBS ON THE CONTINENT 第二十三章 欧洲大陆的英国势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXIV ON SOME COUNTRY SNOBS 第二十四章 某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXV A VISIT TO SOME COUNTRY SNOBS 第二十五章 拜访某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXVI ON SOME COUNTRY SNOBS 第二十六章 某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXVII A VISIT TO SOME COUNTRY SNOBS 第二十七章 拜访某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXVIII ON SOME COUNTRY SNOBS 第二十八章 关于某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXIX A VISIT TO SOME COUNTRY SNOBS 第二十九章 拜访某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXX ON SOME COUNTRY SNOBS 第三十章 一些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXI A VISIT TO SOME COUNTRY SNOBS 第三十一章 拜访某些乡村势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXII SNOBBIUM GATHERUM 第三十二章 势利者集合"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXIII SNOBS AND MARRIAGE 第三十三章 势利者与婚姻"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXIV SNOBS AND MARRIAGE 第三十四章 势利者与婚姻"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXV SNOBS AND MARRIAGE 第三十五章 势利者与婚姻"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXVI SNOBS AND MARRIAGE 第三十六章 势利者与婚姻"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXVII CLUB SNOBS 第三十七章 俱乐部势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXVIII CLUB SNOBS 第三十八章 俱乐部势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XXXIX CLUB SNOBS 第三十九章 俱乐部势利者"
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER XLIII CLUB SNOBS 第四十三章 俱乐部势利者"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章 为人可笑的势利者",
+        "势利者分相对和绝对两种。我所指的绝对势利者天赋秉性，他们无处不在、不分人群、从早到晚、从生至死——而另一类人则只在某些情况和某种社会关系中才变成势利者。",
+        "比如：我曾认识一个人，他在我面前表现出了令人反感的行为——就像我在前言中提到的我为了引起斯劳布勒上校的反感所做的那样，将餐叉用作牙签。比如，我曾认识一位男士，他和我同在“欧罗巴咖啡屋”（就是大剧院对面的那家，大家都知道，那是那不勒斯唯一一个体面的用餐地点）用餐，他用餐刀吃豌豆。最初跟他的接触是相当愉悦的——事实上，我们是在维苏威火山的火山口碰到的，后来我们在卡拉布里亚遭遇了抢劫，被歹徒敲诈了一笔赎金，当然这些都与这里所说的无关——他是个很有能力的人，心地善良、见多识广。但我之前从来没有见过他吃豌豆，而且他在吃豌豆时的举止也令我痛苦至极。",
+        "看到了他在公共场合的这种举动之后，我只有一条路可走了——与他绝交。我托我们共同的一个朋友（可敬的波利·安沙斯）尽量委婉地将这件事向这位绅士和盘托出，说既然这种难堪的局面已经出现——这绝不会影响马罗法特先生的荣誉，而我对他也会一如既往地尊敬——我不得不斩断与他的亲密关系。所以我们当晚在蒙特·菲斯科公爵夫人的舞会上会了面，并直接断了彼此间的联系。",
+        "那不勒斯的每个人都谈到过戴蒙和皮西厄斯的分离——确实，马罗法特曾不止一次地搭救过我的性命——然而，作为一个英国绅士，我能怎么做呢？",
+        "在这件事情上，我亲爱的朋友就是相对势利者。在其他任何国家，如果一些有地位的人也用刚才所说的那种方式使用餐刀，他们并不能算作势利之徒。我曾看见蒙特·菲斯科用餐刀来清理木餐盘，而与他同坐的每一个普林西比人都这样做。",
+        "我曾看见，在巴登的斯蒂法妮大公爵夫人——（如果这些卑微的词句有幸被殿下看到，那么我恳求她仁慈地记住她这个最忠诚的仆人）好客的餐桌上——呐，我看见世袭公主波兹托森德·唐勒威特（那个沉稳而美丽的女人）用餐刀来代替餐叉和汤匙。啊，我看见她都快把它给吞下去了！像印度杂耍人拉莫·沙麦一样。难道我退缩了？难道我对公主的尊敬减少了？不，可爱的阿玛莉亚！那位女士激发了鄙人心中曾被女人激起的最真挚的情感。真是一位美人儿！愿餐刀足够长，长到可以将食物直接送到她的唇边！那世界上最红最可爱的嘴唇！",
+        "四年来，我从未向世人提及我和马罗法特之间发生争吵的原因。我们在贵族亲友的厅堂里会了面。我们在舞池里或是饭桌旁擦肩而过，但是彼此间的隔阂仍在，而且似乎不可调和，直到去年六月四日。",
+        "我们在乔治·戈洛普爵士家中见到了对方。我们的座位是这样安排的：他在尊敬的戈洛普夫人的右边，而鄙人则在她的左边。当时宴席的菜肴中用到了豌豆——有一道菜是用鸭肉和嫩豌豆做的。我一看见马罗法特吃东西就战栗，觉得阵阵恶心，于是转过身去，以免亲眼目睹餐具冲向他那可怕的嘴里。",
+        "看到他像其他基督教徒那样使用餐叉时，我是何等震惊、何等欣喜啊！他可是从没有使用过这种冷冰冰的钢制器皿。我一下子想起了以前的事——想起了他曾经提供给我的帮助——他将我从强盗手中救出——他在与德·斯宾纳奇女伯爵相好时的侠义行为——他借给了我一千七百镑。我差点喜极而泣了——我激动得声音都在颤抖。“乔治，好样的！”我惊呼，“乔治·马罗法特，我亲爱的朋友！我们干一杯！”",
+        "乔治的脸红了——深受感动——颤抖得几乎和我一样厉害。他回答说：“弗兰克，喝霍克酒还是马德拉白葡萄酒？”当时要不是有人在场，我就深深拥抱他了。戈洛普夫人几乎不知道我为什么如此激动，把切着的鸭肉都掉到了她粉红色的绸缎裙兜里。这位脾气极好的女士原谅了我的过失，男管家将这块肉弄走了。",
+        "从那以后，我们成了亲密无间的朋友。当然，乔治再也没有了那样的恶习。他是在一所乡村学校养成那种习惯的，在那里，人们种植豌豆，而且只使用两分叉的餐叉，在欧洲大陆生活过之后，他发现人们普遍使用四分叉的餐叉，这才丢掉了那个可怕的习惯。",
+        "在这一点上——也只有在这一点上——我承认自己是银叉族的一员。如果这个故事仅仅能使我的一个读者停下来，认真地清理一下思绪之后问：“我是不是用餐刀吃豌豆呢？”——且意识到如果继续那样的行为就会把自己给毁了，或者他的家人若以此为榜样，也会给毁了，那么我上面的话就没有白写。现在，不管其他作家会是怎样，我自诩可以称得上一个懂得寓意的人。",
+        "顺便说一下，因为有的读者理解能力有限，那么我就谈谈这件旧事寓意何在。寓意在于——既然社会规定了某些习俗，人们就必须遵守社会的规则，遵照其无害的秩序。",
+        "我要是去“英国与外国学会” （我绝不能找任何借口或是穿着随意的服饰去）——如果我穿着晨衣和拖鞋去参加一个茶会，而不穿一位绅士通常所穿的盛装，即无带轻软舞鞋、金色的马甲、软毡帽、仿荷叶边以及白色宽领带——我就是在侮辱社会，成了用餐刀吃豌豆的人。让这个学会的门卫将如此冒犯的人拒之门外吧。对社会而言，这样一个冒犯者是最顽固、最难对付的势利者。一个社会有着自己的政府，也有其相应的规范和治安力量，要是谁想从为了人们共同的舒适而制定的法令中获益，他就必须遵守这些规范。",
+        "我天生反感以个人为中心，非常讨厌大肆自我称赞的行为。但是，在此我不由地联想到一个正好可以对这个问题进行解释的例子，我必须认为自己在其中的行为是谨慎的。",
+        "几年前我在君士坦丁堡（执行一个棘手的任务），那时俄国人在背地里玩双重花招，因此我方有必要雇佣一个“谈判高手”——罗麦里亚的莱克比斯·帕夏。帕夏时任土耳其宫廷的一名主要官员，在他于布朱克迪尔的避暑宫殿里举行了一个外交宴会。我就在这位官员的左边，而俄国代理迪德罗夫伯爵则在他的右边。迪德罗夫是一个纨绔子弟，他会为了一个美丽女子在芳香的痛苦中死去。在谈判的过程中，他有三次差点置我于死地。当然，我们在公众眼里是朋友，都用最热诚、最优雅的方式向彼此致意。",
+        "这个官员是——或者说曾经是，哎！因为一根绳索就能把他给解决掉——土耳其政治老派的一个坚定的支持者。我们用手指吃饭，用面包片作盘子。他唯一喜欢的一个新点子就是喝欧洲烈性酒，他喝得非常痛快。他真是一个大胃王。在众多菜肴中，有一道很大的菜放在他面前，那是一只未去毛的羔羊，里面填塞着梅干、大蒜、阿魏胶、辣椒和其他调味品，简直是人能闻到或是尝到的最可恶的混杂物。那个官员却吃得很带劲，并按照东方的方式，不断地帮助左右的朋友，当他吃到一道特别辛辣的美食时，便会亲自用手将其塞进客人们的嘴里。",
+        "我永远也不会忘记，当大人将一大块羊肉卷成一团，吆喝着\"Buk Buk\" （好极了！）并把这个可怕的肉团递给他时，可怜的迪德罗夫的样子。接过这个肉团，这个俄国人害怕得眼睛直打转：他面露难色地吞下了那个肉团，我想随后一定痉挛了一下。他抓起旁边的一瓶酒就饮，他本以为是苏特恩白葡萄酒，没想到却是一瓶法国白兰地，他差不多喝完了一品脱才知道自己弄错了。这酒把他给灌翻了；他像死人一样被人从餐室里抬出去，放到了博斯普鲁斯的花园凉亭里让他醒酒。",
+        "轮到我了，我笑着吃下了那辛辣的食物，嘴里说着“真主”，轻松满足地舔了舔嘴唇。等下一道菜上来时，我灵巧地卷起一个肉团，优雅地将其放入老官员的嘴里，赢得了他的心。俄国立马出局，而我们则签订了“卡波巴罗普尔条约”。至于迪德罗夫，他一切都完了：他被召回到圣彼得堡，罗德里克·默奇森爵士曾看见过他，他身上标着“3967号”，在乌拉尔山的矿井中工作。",
+        "无需我讲，这个故事的寓意在于：社会上有许多不称心的事要你接受，并面带微笑去做。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER I THE SNOB PLAYFULLY DEALT WITH 第一章 为人可笑的势利者",
+        "CHAPTER II THE SNOB ROYAL 第二章 皇家势利者",
+        "CHAPTER III THE INFLUENCE OF THE ARISTOCRACY ON SNOBS 第三章 贵族对势利者的影响",
+        "CHAPTER IV THE COURT CIRCULAR, AND ITS INFLUENCE ON SNOBS 第四章 《宫廷公报》及其对势利者的影响",
+        "CHAPTER V WHAT SNOBS ADMIRE 第五章 势利者们崇拜什么",
+        "CHAPTER VI ON SOME RESPECTABLE SNOBS 第六章 一些体面的势利者",
+        "CHAPTER VII ON SOME RESPECTABLE SNOBS 第七章 一些体面的势利者",
+        "CHAPTER VIII GREAT CITY SNOBS 第八章 了不起的城市势利者",
+        "CHAPTER IX ON SOME MILITARY SNOBS 第九章 军队里的势利者",
+        "CHAPTER X MILITARY SNOBS 第十章 军队势利者",
+        "CHAPTER XI ON CLERICAL SNOBS 第十一章 神职势利者",
+        "CHAPTER XII ON CLERICAL SNOBS AND SNOBBISHNESS 第十二章 神职势利者及其势利之风",
+        "CHAPTER XIII ON CLERICAL SNOBS 第十三章 神职势利者",
+        "CHAPTER XIV ON UNIVERSITY SNOBS 第十四章 大学势利者",
+        "CHAPTER XV ON UNIVERSITY SNOBS 第十五章 大学势利者",
+        "CHAPTER XVI ON LITERARY SNOBS 第十六章 文学势利者",
+        "CHAPTER XVII A LITTLE ABOUT IRISH SNOBS 第十七章 爱尔兰势利者略记",
+        "CHAPTER XVIII PARTY-GIVING SNOBS 第十八章 举办聚会的势利者",
+        "CHAPTER XIX DINING-OUT SNOBS 第十九章 外出就餐的势利者",
+        "CHAPTER XX DINNER-GIVING SNOBS FURTHER CONSIDERED 第二十章 对请人吃饭的势利者的进一步思考",
+        "CHAPTER XXI SOME CONTINENTAL SNOBS 第二十一章 一些欧洲大陆势利者",
+        "CHAPTER XXII CONTINENTAL SNOBBERY CONTINUED 第二十二章 欧洲大陆势利者(续)",
+        "CHAPTER XXIII ENGLISH SNOBS ON THE CONTINENT 第二十三章 欧洲大陆的英国势利者",
+        "CHAPTER XXIV ON SOME COUNTRY SNOBS 第二十四章 某些乡村势利者",
+        "CHAPTER XXV A VISIT TO SOME COUNTRY SNOBS 第二十五章 拜访某些乡村势利者",
+        "CHAPTER XXVI ON SOME COUNTRY SNOBS 第二十六章 某些乡村势利者",
+        "CHAPTER XXVII A VISIT TO SOME COUNTRY SNOBS 第二十七章 拜访某些乡村势利者",
+        "CHAPTER XXVIII ON SOME COUNTRY SNOBS 第二十八章 关于某些乡村势利者",
+        "CHAPTER XXIX A VISIT TO SOME COUNTRY SNOBS 第二十九章 拜访某些乡村势利者",
+        "CHAPTER XXX ON SOME COUNTRY SNOBS 第三十章 一些乡村势利者",
+        "CHAPTER XXXI A VISIT TO SOME COUNTRY SNOBS 第三十一章 拜访某些乡村势利者",
+        "CHAPTER XXXII SNOBBIUM GATHERUM 第三十二章 势利者集合",
+        "CHAPTER XXXIII SNOBS AND MARRIAGE 第三十三章 势利者与婚姻",
+        "CHAPTER XXXIV SNOBS AND MARRIAGE 第三十四章 势利者与婚姻",
+        "CHAPTER XXXV SNOBS AND MARRIAGE 第三十五章 势利者与婚姻",
+        "CHAPTER XXXVI SNOBS AND MARRIAGE 第三十六章 势利者与婚姻",
+        "CHAPTER XXXVII CLUB SNOBS 第三十七章 俱乐部势利者",
+        "CHAPTER XXXVIII CLUB SNOBS 第三十八章 俱乐部势利者",
+        "CHAPTER XXXIX CLUB SNOBS 第三十九章 俱乐部势利者",
+        "CHAPTER XLIII CLUB SNOBS 第四十三章 俱乐部势利者"
+      ]
     },
     {
-      "zh": "势利者集",
-      "en": "The Book of Snobs"
+      "chapter_idx": 2,
+      "title_zh": "正文",
+      "title_en": "part0246_split_000",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER I THE SNOB PLAYFULLY DEALT WITH"
+        },
+        {
+          "zh": "第二章 皇家势利者",
+          "en": "There are relative and positive Snobs. I mean by positive, such persons as are Snobs everywhere, in all companies, from morning till night, from youth to the grave, being by Nature endowed with Snobbishness—and others who are Snobs only in certain circumstances and relations of life."
+        },
+        {
+          "zh": "在我们当下这位仁慈的陛下开始她的统治很久之后，正如詹姆斯先生所说的那样，“在一个美好的夏夜”，三四个年轻的骑士吃完晚饭后，正在一个叫做“国王之徽”的客店里喝酒，这家客店坐落在肯辛顿的一个皇家村庄里，是安德森小姐开的。那是一个舒适的夜晚，徒步旅行者看着外面令人愉悦的景色。在这个古老的院落中，高高的榆树枝繁叶茂，无数辆英格兰贵族马车正疾驰而过，奔向旁边的宫殿。在那里，高贵的苏塞克斯（近来他的收入仅仅够他举办一些茶会）正在举办一个正式的宴会来款待他的皇家侄女。待这些贵族的马车将主人送进宴会厅之后，他们的侍从便到旁边“国王之徽”的花园中畅饮装在大肚酒瓶里的栗色的麦芽啤酒。我们从窗格中看到了这些人。按圣卜尼法斯的标准，这也是一幕罕见的景象！",
+          "en": "For instance: I once knew a man who committed before me an act as atrocious as that which I have indicated in the last chapter as performed by me for the purpose of disgusting Colonel Snobley; viz, the using the fork in the guise of a toothpick. I once, I say, knew a man who, dining in my company at the 'Europa Coffee-house,' (opposite the Grand Opera, and, as everybody knows, the only decent place for dining at Naples,) ate peas with the assistance of his knife. He was a person with whose society I was greatly pleased at first—indeed, we had met in the crater of Mount Vesuvius, and were subsequently robbed and held to ransom by brigands in Calabria, which is nothing to the purpose—a man of great powers, excellent heart, and varied information; but I had never before seen him with a dish of pease, and his conduct in regard to them caused me the deepest pain."
+        },
+        {
+          "zh": "就算是范·唐克先生花园里的郁金香，也不及侍从们五颜六色的制服光鲜。田野里所有的花儿都开放在他们打了褶裥的胸前，彩虹所有的颜色都闪烁在他们的毛绒裤上。那些高高瘦瘦的人在园子里庄严地走来走去，风度翩翩。他们像笨拙的男人那样摇摆着，样子非常可笑，令我们无比着迷。这些穿着淡黄色、深红色和淡蓝色衣服，还戴着肩章的侍从们在这里昂首阔步，走道都显得不够宽阔。",
+          "en": "After having seen him thus publicly comport himself, but one course was open to me—to cut his acquaintance. I commissioned a mutual friend (the Honourable Poly Anthus) to break the matter to this gentleman as delicately as possible, and to say that painful circumstances—in nowise affecting Mr. Marrowfat's honour, or my esteem for him—had occurred, which obliged me to forego my intimacy with him; and accordingly we met and gave each other the cut direct that night at the Duchess of Monte Fiasco's ball."
+        },
+        {
+          "zh": "正当他们神气活现的时候，突然响起了一阵铃声，一扇侧门开了。皇家小姐下了马车之后，她那些穿着深红色制服、戴着肩章、穿着黑色毛绒裤的男仆们便走了进来。",
+          "en": "Everybody at Naples remarked the separation of the Damon and Pythias—indeed, Marrowfat had saved my life more than once—but, as an English gentleman, what was I to do?"
+        },
+        {
+          "zh": "他们一到，其他那些可怜的无名小卒便灰溜溜地走了，真是可怜啊！在这些皇室仆人面前，没有一个忠实的私家仆人敢站出来。他们离开了走道，溜进了黑暗之中，悄无声息地喝起啤酒来。这些皇室仆人一直占着花园，直到宣布他们要开始吃晚餐了才走。我们在亭子里听见他们在哪里用餐，听见他们谨慎地干杯、谈话，还在那儿鼓噪拍掌。我们之后再也没有见到过其他的仆人。",
+          "en": "My dear friend was, in this instance, the Snob RELATIVE. It is not snobbish of persons of rank of any other nation to employ their knife in the manner alluded to. I have seen Monte Fiasco clean his trencher with his knife, and every Principe in company doing likewise."
+        },
+        {
+          "zh": "我亲爱的男仆们真是荒唐，这一刻还自高自大，下一刻便卑贱至极了，他们在这个世界上只不过是他们主人的代表。卑贱地崇拜那些卑鄙之物的人就是势利者——对于这类人物，也许这就是一种较为稳妥的定义。",
+          "en": "I have seen, at the hospitable board of H.I.H. the Grand Duchess Stephanie of Baden—(who, if these humble lines should come under her Imperial eyes, is besought to remember graciously the most devoted of her servants)—I have seen, I say, the Hereditary Princess of Potztausend Donnerwetter (that serenely-beautiful woman) use her knife in lieu of a fork or spoon; I have seen her almost swallow it, by Jove! like Ramo Samee, the Indian juggler. And did I blench? Did my estimation for the Princess diminish? No, lovely Amalia! One of the truest passions that ever was inspired by woman was raised in this bosom by that lady. Beautiful one! long, long may the knife carry food to those lips! the reddest and loveliest in the world!"
+        },
+        {
+          "zh": "这就是我为什么满怀敬意地冒昧将皇室势利者放在我名单的前面，让所有其他类型的势利者给他让道的原因，就像在肯辛顿花园，那些男仆们要在皇室代表面前让道一样。要说某个宽厚仁慈的君主是个势利者，其实就像是在说陛下是个男人一样。国王们同样也是男人和势利者。在一个势利者占多数的国家，最势利的人当然不会不适合统治国家。在我们看来，这些人已经获到了大家的赞赏。",
+          "en": "The cause of my quarrel with Marrowfat I never breathed to mortal soul for four years. We met in the halls of the aristocracy—our friends and relatives. We jostled each other in the dance or at the board; but the estrangement continued, and seemed irrevocable, until the fourth of June, last year."
+        },
+        {
+          "zh": "例如，詹姆斯一世就是个势利者，一个苏格兰势利者，这世上找不到比他更无礼的人了。一个男人所应具备的好品质，他似乎一个都不具备——他没有勇气，欠缺大度，并不诚实，也没有智慧。但是读读英国那些伟大的神学人士和博士是怎么评价他的吧！他的孙子查理二世喜欢胡作非为，但他并不是一个势利者。而与他同时代的一个守旧人物路易十四——一个了不起的大亨崇拜者——始终给我的印象就是一个彻彻底底的皇室势利者。",
+          "en": "We met at Sir George Golloper's. We were placed, he on the right, your humble servant on the left of the admirable Lady G.. Peas formed part of the banquet—ducks and green peas. I trembled as I saw Marrowfat helped, and turned away sickening, lest I should behold the weapon darting down his horrid jaws."
+        },
+        {
+          "zh": "但是，我不会以我国的皇室势利者为例，而是以邻国，即布伦特福德——以及它的君主，也就是已故的、伟大而令人怀念的乔杰斯四世为例。就像在“国王之徽”的仆人要在皇家仆从面前让道一样，布伦特福德的贵族也谦卑地在乔杰斯面前卑躬屈膝、讨好拍马，称他是欧洲第一绅士。当他们给予乔杰斯这一称呼时，这些上流人士如何看待绅士，是一件令人好奇的事。",
+          "en": "What was my astonishment, what my delight, when I saw him use his fork like any other Christian! He did not administer the cold steel once. Old times rushed back upon me—the remembrance of old services—his rescuing me from the brigands—his gallant conduct in the affair with the Countess Dei Spinachi—his lending me the 1,700L. I almost burst into tears with joy—my voice trembled with emotion. 'George, my boy!' I exclaimed, 'George Marrowfat, my dear fellow! a glass of wine!'"
+        },
+        {
+          "zh": "要成为一名绅士应该具备什么条件呢？是不是拥有诚实、温柔、大方、英勇、聪慧所有这些特点，并将它们用最优雅的外在方式展现出来？绅士是不是应该是一个忠诚的儿子、一个真诚的丈夫和一个诚实的父亲呢？他是不是应该生活体面——没有负债——品味高雅——生活目标崇高呢？总之，难道欧洲第一绅士的传记不应该拥有此种本质，使年轻淑女学校的学生读到时获得益处，青年绅士研究院的学生们研究后也能从中受益吗？我向所有的青年教师提出这个问题——向埃利斯太太和全英国的女人们提出；向所有的校长们提出，上到霍特里博士，下至斯奎尔士先生。我想象着，面前出现了一个由年轻单纯的人组成的可怕的法庭，他们尊敬的老师也在场（就像圣保罗上万个脸颊通红的儿童慈善人士一样），年轻人坐着审案，而乔杰斯正在法庭上申辩。出去，滚出法庭去，又老又胖的弗洛里热尔！差役，把那个满脸脓疱的肥家伙弄出去！——如果必须为乔杰斯在布伦特福德正在修建的新宫殿里立一个雕塑的话，地点应该会选在仆从大厅。应该雕出他正剪裁衣服的样子，据说他在这项技术上是非常杰出的。他还发明了黑樱桃潘趣酒、一种鞋扣（青春活力之作，活力是他发明的主要动力），还有一个中式凉亭，那简直是世界上最丑陋的建筑。他驾驶四乘驾的技术好得可以和布赖顿的马车夫媲美，他的击剑姿势十分优雅，而且听说他小提琴也拉得不错。他微笑时，魅力不可抵挡。凡是被引荐到令人敬畏的他面前的人，其身心都会成为他的牺牲品，就像一只小兔成为一条大蟒蛇的猎物那样。",
+          "en": "Blushing—deeply moved—almost as tremulous as I was myself, George answered, 'FRANK, SHALL IT BE HOCK OR MADEIRA?' I could have hugged him to my heart but for the presence of the company. Little did Lady Golloper know what was the cause of the emotion which sent the duckling I was carving into her ladyship's pink satin lap. The most good-natured of women pardoned the error, and the butler removed the bird."
+        },
+        {
+          "zh": "我打赌，要是威迪科布先生通过一次革命被推上布伦特福德的王位，人们同样会被他异常威严的笑容所吸引，跪下去吻他的手时也会瑟瑟发抖。如果他去都柏林，人们将会在他首次着陆的地方立一块碑，就像乔杰斯来访时爱尔兰人所做的那样。我们都十分愉悦地阅读过关于国王航行到哈杰斯岛的故事。他一驾临那儿，人们便疯狂地对其表示忠诚，就连全国最有名的人——布拉德沃丁男爵——都来到这艘皇家游艇上，找到乔杰斯曾用过的一个玻璃杯，将其当作一件无价的纪念品放入自己的上衣口袋，然后乘自己的小船上了岸。但男爵坐在了玻璃杯上，把它弄坏了，还划坏了他衣服的燕尾。那件无价的纪念品就此在这个世界上永远消失了。噢，高贵的布拉德沃丁！是怎样的旧时代迷信让你跪倒在那样的一个偶像面前？",
+          "en": "We have been the closest friends over since, nor, of course, has George repeated his odious habit. He acquired it at a country school, where they cultivated peas and only used two-pronged forks, and it was only by living on the Continent where the usage of the four-prong is general, that he lost the horrible custom."
+        },
+        {
+          "zh": "如果你想对于世间人事的易变性进行一番说教，就去蜡像馆看看穿着本人的长袍、栩栩如生的乔杰斯雕像——需要一先令的入场费。小孩和仆人只需六便士。去吧，付六便士。",
+          "en": "In this point—and in this only—I confess myself a member of the Silver-Fork School; and if this tale but induce one of my readers to pause, to examine in his own mind solemnly, and ask, 'Do I or do I not eat peas with a knife?'—to see the ruin which may fall upon himself by continuing the practice, or his family by beholding the example, these lines will not have been written in vain. And now, whatever other authors may be, I flatter myself, it will be allowed that I, at least, am a moral man."
+        },
+        {
+          "zh": "",
+          "en": "By the way, as some readers are dull of comprehension, I may as well say what the moral of this history is. The moral is this—Society having ordained certain customs, men are bound to obey the law of society, and conform to its harmless orders."
+        },
+        {
+          "zh": "",
+          "en": "If I should go to the British and Foreign Institute (and heaven forbid I should go under any pretext or in any costume whatever)—if I should go to one of the tea-parties in a dressing-gown and slippers, and not in the usual attire of a gentleman, viz, pumps, a gold waistcoat, a crush hat, a sham frill, and a white choker—I should be insulting society, and EATING PEASE WITH MY KNIFE. Let the porters of the Institute hustle out the individual who shall so offend. Such an offender is, as regards society, a most emphatical and refractory Snob. It has its code and police as well as governments, and he must conform who would profit by the decrees set forth for their common comfort."
+        },
+        {
+          "zh": "",
+          "en": "I am naturally averse to egotism, and hate selflaudation consumedly; but I can't help relating here a circumstance illustrative of the point in question, in which I must think I acted with considerable prudence."
+        },
+        {
+          "zh": "",
+          "en": "Being at Constantinople a few years since—(on a delicate mission),—the Russians were playing a double game, between ourselves, and it became necessary on our part to employ an EXTRA NEGOTIATOR—Leckerbiss Pasha of Roumelia, then Chief Galeongee of the Porte, gave a diplomatic banquet at his summer palace at Bujukdere. I was on the left of the Galeongee, and the Russian agent, Count de Diddloff, on his dexter side. Diddloff is a dandy who would die of a rose in aromatic pain: he had tried to have me assassinated three times in the course of the negotiation; but of course we were friends in public, and saluted each other in the most cordial and charming manner."
+        },
+        {
+          "zh": "",
+          "en": "The Galeongee is—or was, alas! for a bow-string has done for him—a staunch supporter of the old school of Turkish politics. We dined with our fingers, and had flaps of bread for plates; the only innovation he admitted was the use of European liquors, in which he indulged with great gusto. He was an enormous eater. Amongst the dishes a very large one was placed before him of a lamb dressed in its wool, stuffed with prunes, garlic, assafoetida, capsicums, and other condiments, the most abominable mixture that ever mortal smelt or tasted. The Galeongee ate of this hugely; and pursuing the Eastern fashion, insisted on helping his friends right and left, and when he came to a particularly spicy morsel, would push it with his own hands into his guests' very mouths."
+        },
+        {
+          "zh": "",
+          "en": "I never shall forget the look of poor Diddloff, when his Excellency, rolling up a large quantity of this into a ball and exclaiming, 'Buk Buk' (it is very good), administered the horrible bolus to Diddloff. The Russian's eyes rolled dreadfully as he received it: he swallowed it with a grimace that I thought must precede a convulsion, and seizing a bottle next him, which he thought was Sauterne, but which turned out to be French brandy, he drank off nearly a pint before he know his error. It finished him; he was carried away from the dining-room almost dead, and laid out to cool in a summer-house on the Bosphorus."
+        },
+        {
+          "zh": "",
+          "en": "When it came to my turn, I took down the condiment with a smile, said 'Bismillah,' licked my lips with easy gratification, and when the next dish was served, made up a ball myself so dexterously, and popped it down the old Galeongee's mouth with so much grace, that his heart was won. Russia was put out of court at once and THE TREATY of Kabobanople WAS SIGNED. As for Diddloff, all was over with HIM: he was recalled to St. Petersburg, and Sir Roderick Murchison saw him, under the No.3967, working in the Ural mines."
+        },
+        {
+          "zh": "",
+          "en": "The moral of this tale, I need not say, is, that there are many disagreeable things in society which you are bound to take down, and to do so with a smiling face."
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第二章 皇家势利者",
+        "在我们当下这位仁慈的陛下开始她的统治很久之后，正如詹姆斯先生所说的那样，“在一个美好的夏夜”，三四个年轻的骑士吃完晚饭后，正在一个叫做“国王之徽”的客店里喝酒，这家客店坐落在肯辛顿的一个皇家村庄里，是安德森小姐开的。那是一个舒适的夜晚，徒步旅行者看着外面令人愉悦的景色。在这个古老的院落中，高高的榆树枝繁叶茂，无数辆英格兰贵族马车正疾驰而过，奔向旁边的宫殿。在那里，高贵的苏塞克斯（近来他的收入仅仅够他举办一些茶会）正在举办一个正式的宴会来款待他的皇家侄女。待这些贵族的马车将主人送进宴会厅之后，他们的侍从便到旁边“国王之徽”的花园中畅饮装在大肚酒瓶里的栗色的麦芽啤酒。我们从窗格中看到了这些人。按圣卜尼法斯的标准，这也是一幕罕见的景象！",
+        "就算是范·唐克先生花园里的郁金香，也不及侍从们五颜六色的制服光鲜。田野里所有的花儿都开放在他们打了褶裥的胸前，彩虹所有的颜色都闪烁在他们的毛绒裤上。那些高高瘦瘦的人在园子里庄严地走来走去，风度翩翩。他们像笨拙的男人那样摇摆着，样子非常可笑，令我们无比着迷。这些穿着淡黄色、深红色和淡蓝色衣服，还戴着肩章的侍从们在这里昂首阔步，走道都显得不够宽阔。",
+        "正当他们神气活现的时候，突然响起了一阵铃声，一扇侧门开了。皇家小姐下了马车之后，她那些穿着深红色制服、戴着肩章、穿着黑色毛绒裤的男仆们便走了进来。",
+        "他们一到，其他那些可怜的无名小卒便灰溜溜地走了，真是可怜啊！在这些皇室仆人面前，没有一个忠实的私家仆人敢站出来。他们离开了走道，溜进了黑暗之中，悄无声息地喝起啤酒来。这些皇室仆人一直占着花园，直到宣布他们要开始吃晚餐了才走。我们在亭子里听见他们在哪里用餐，听见他们谨慎地干杯、谈话，还在那儿鼓噪拍掌。我们之后再也没有见到过其他的仆人。",
+        "我亲爱的男仆们真是荒唐，这一刻还自高自大，下一刻便卑贱至极了，他们在这个世界上只不过是他们主人的代表。卑贱地崇拜那些卑鄙之物的人就是势利者——对于这类人物，也许这就是一种较为稳妥的定义。",
+        "这就是我为什么满怀敬意地冒昧将皇室势利者放在我名单的前面，让所有其他类型的势利者给他让道的原因，就像在肯辛顿花园，那些男仆们要在皇室代表面前让道一样。要说某个宽厚仁慈的君主是个势利者，其实就像是在说陛下是个男人一样。国王们同样也是男人和势利者。在一个势利者占多数的国家，最势利的人当然不会不适合统治国家。在我们看来，这些人已经获到了大家的赞赏。",
+        "例如，詹姆斯一世就是个势利者，一个苏格兰势利者，这世上找不到比他更无礼的人了。一个男人所应具备的好品质，他似乎一个都不具备——他没有勇气，欠缺大度，并不诚实，也没有智慧。但是读读英国那些伟大的神学人士和博士是怎么评价他的吧！他的孙子查理二世喜欢胡作非为，但他并不是一个势利者。而与他同时代的一个守旧人物路易十四——一个了不起的大亨崇拜者——始终给我的印象就是一个彻彻底底的皇室势利者。",
+        "但是，我不会以我国的皇室势利者为例，而是以邻国，即布伦特福德——以及它的君主，也就是已故的、伟大而令人怀念的乔杰斯四世为例。就像在“国王之徽”的仆人要在皇家仆从面前让道一样，布伦特福德的贵族也谦卑地在乔杰斯面前卑躬屈膝、讨好拍马，称他是欧洲第一绅士。当他们给予乔杰斯这一称呼时，这些上流人士如何看待绅士，是一件令人好奇的事。",
+        "要成为一名绅士应该具备什么条件呢？是不是拥有诚实、温柔、大方、英勇、聪慧所有这些特点，并将它们用最优雅的外在方式展现出来？绅士是不是应该是一个忠诚的儿子、一个真诚的丈夫和一个诚实的父亲呢？他是不是应该生活体面——没有负债——品味高雅——生活目标崇高呢？总之，难道欧洲第一绅士的传记不应该拥有此种本质，使年轻淑女学校的学生读到时获得益处，青年绅士研究院的学生们研究后也能从中受益吗？我向所有的青年教师提出这个问题——向埃利斯太太和全英国的女人们提出；向所有的校长们提出，上到霍特里博士，下至斯奎尔士先生。我想象着，面前出现了一个由年轻单纯的人组成的可怕的法庭，他们尊敬的老师也在场（就像圣保罗上万个脸颊通红的儿童慈善人士一样），年轻人坐着审案，而乔杰斯正在法庭上申辩。出去，滚出法庭去，又老又胖的弗洛里热尔！差役，把那个满脸脓疱的肥家伙弄出去！——如果必须为乔杰斯在布伦特福德正在修建的新宫殿里立一个雕塑的话，地点应该会选在仆从大厅。应该雕出他正剪裁衣服的样子，据说他在这项技术上是非常杰出的。他还发明了黑樱桃潘趣酒、一种鞋扣（青春活力之作，活力是他发明的主要动力），还有一个中式凉亭，那简直是世界上最丑陋的建筑。他驾驶四乘驾的技术好得可以和布赖顿的马车夫媲美，他的击剑姿势十分优雅，而且听说他小提琴也拉得不错。他微笑时，魅力不可抵挡。凡是被引荐到令人敬畏的他面前的人，其身心都会成为他的牺牲品，就像一只小兔成为一条大蟒蛇的猎物那样。",
+        "我打赌，要是威迪科布先生通过一次革命被推上布伦特福德的王位，人们同样会被他异常威严的笑容所吸引，跪下去吻他的手时也会瑟瑟发抖。如果他去都柏林，人们将会在他首次着陆的地方立一块碑，就像乔杰斯来访时爱尔兰人所做的那样。我们都十分愉悦地阅读过关于国王航行到哈杰斯岛的故事。他一驾临那儿，人们便疯狂地对其表示忠诚，就连全国最有名的人——布拉德沃丁男爵——都来到这艘皇家游艇上，找到乔杰斯曾用过的一个玻璃杯，将其当作一件无价的纪念品放入自己的上衣口袋，然后乘自己的小船上了岸。但男爵坐在了玻璃杯上，把它弄坏了，还划坏了他衣服的燕尾。那件无价的纪念品就此在这个世界上永远消失了。噢，高贵的布拉德沃丁！是怎样的旧时代迷信让你跪倒在那样的一个偶像面前？",
+        "如果你想对于世间人事的易变性进行一番说教，就去蜡像馆看看穿着本人的长袍、栩栩如生的乔杰斯雕像——需要一先令的入场费。小孩和仆人只需六便士。去吧，付六便士。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER I THE SNOB PLAYFULLY DEALT WITH",
+        "There are relative and positive Snobs. I mean by positive, such persons as are Snobs everywhere, in all companies, from morning till night, from youth to the grave, being by Nature endowed with Snobbishness—and others who are Snobs only in certain circumstances and relations of life.",
+        "For instance: I once knew a man who committed before me an act as atrocious as that which I have indicated in the last chapter as performed by me for the purpose of disgusting Colonel Snobley; viz, the using the fork in the guise of a toothpick. I once, I say, knew a man who, dining in my company at the 'Europa Coffee-house,' (opposite the Grand Opera, and, as everybody knows, the only decent place for dining at Naples,) ate peas with the assistance of his knife. He was a person with whose society I was greatly pleased at first—indeed, we had met in the crater of Mount Vesuvius, and were subsequently robbed and held to ransom by brigands in Calabria, which is nothing to the purpose—a man of great powers, excellent heart, and varied information; but I had never before seen him with a dish of pease, and his conduct in regard to them caused me the deepest pain.",
+        "After having seen him thus publicly comport himself, but one course was open to me—to cut his acquaintance. I commissioned a mutual friend (the Honourable Poly Anthus) to break the matter to this gentleman as delicately as possible, and to say that painful circumstances—in nowise affecting Mr. Marrowfat's honour, or my esteem for him—had occurred, which obliged me to forego my intimacy with him; and accordingly we met and gave each other the cut direct that night at the Duchess of Monte Fiasco's ball.",
+        "Everybody at Naples remarked the separation of the Damon and Pythias—indeed, Marrowfat had saved my life more than once—but, as an English gentleman, what was I to do?",
+        "My dear friend was, in this instance, the Snob RELATIVE. It is not snobbish of persons of rank of any other nation to employ their knife in the manner alluded to. I have seen Monte Fiasco clean his trencher with his knife, and every Principe in company doing likewise.",
+        "I have seen, at the hospitable board of H.I.H. the Grand Duchess Stephanie of Baden—(who, if these humble lines should come under her Imperial eyes, is besought to remember graciously the most devoted of her servants)—I have seen, I say, the Hereditary Princess of Potztausend Donnerwetter (that serenely-beautiful woman) use her knife in lieu of a fork or spoon; I have seen her almost swallow it, by Jove! like Ramo Samee, the Indian juggler. And did I blench? Did my estimation for the Princess diminish? No, lovely Amalia! One of the truest passions that ever was inspired by woman was raised in this bosom by that lady. Beautiful one! long, long may the knife carry food to those lips! the reddest and loveliest in the world!",
+        "The cause of my quarrel with Marrowfat I never breathed to mortal soul for four years. We met in the halls of the aristocracy—our friends and relatives. We jostled each other in the dance or at the board; but the estrangement continued, and seemed irrevocable, until the fourth of June, last year.",
+        "We met at Sir George Golloper's. We were placed, he on the right, your humble servant on the left of the admirable Lady G.. Peas formed part of the banquet—ducks and green peas. I trembled as I saw Marrowfat helped, and turned away sickening, lest I should behold the weapon darting down his horrid jaws.",
+        "What was my astonishment, what my delight, when I saw him use his fork like any other Christian! He did not administer the cold steel once. Old times rushed back upon me—the remembrance of old services—his rescuing me from the brigands—his gallant conduct in the affair with the Countess Dei Spinachi—his lending me the 1,700L. I almost burst into tears with joy—my voice trembled with emotion. 'George, my boy!' I exclaimed, 'George Marrowfat, my dear fellow! a glass of wine!'",
+        "Blushing—deeply moved—almost as tremulous as I was myself, George answered, 'FRANK, SHALL IT BE HOCK OR MADEIRA?' I could have hugged him to my heart but for the presence of the company. Little did Lady Golloper know what was the cause of the emotion which sent the duckling I was carving into her ladyship's pink satin lap. The most good-natured of women pardoned the error, and the butler removed the bird.",
+        "We have been the closest friends over since, nor, of course, has George repeated his odious habit. He acquired it at a country school, where they cultivated peas and only used two-pronged forks, and it was only by living on the Continent where the usage of the four-prong is general, that he lost the horrible custom.",
+        "In this point—and in this only—I confess myself a member of the Silver-Fork School; and if this tale but induce one of my readers to pause, to examine in his own mind solemnly, and ask, 'Do I or do I not eat peas with a knife?'—to see the ruin which may fall upon himself by continuing the practice, or his family by beholding the example, these lines will not have been written in vain. And now, whatever other authors may be, I flatter myself, it will be allowed that I, at least, am a moral man.",
+        "By the way, as some readers are dull of comprehension, I may as well say what the moral of this history is. The moral is this—Society having ordained certain customs, men are bound to obey the law of society, and conform to its harmless orders.",
+        "If I should go to the British and Foreign Institute (and heaven forbid I should go under any pretext or in any costume whatever)—if I should go to one of the tea-parties in a dressing-gown and slippers, and not in the usual attire of a gentleman, viz, pumps, a gold waistcoat, a crush hat, a sham frill, and a white choker—I should be insulting society, and EATING PEASE WITH MY KNIFE. Let the porters of the Institute hustle out the individual who shall so offend. Such an offender is, as regards society, a most emphatical and refractory Snob. It has its code and police as well as governments, and he must conform who would profit by the decrees set forth for their common comfort.",
+        "I am naturally averse to egotism, and hate selflaudation consumedly; but I can't help relating here a circumstance illustrative of the point in question, in which I must think I acted with considerable prudence.",
+        "Being at Constantinople a few years since—(on a delicate mission),—the Russians were playing a double game, between ourselves, and it became necessary on our part to employ an EXTRA NEGOTIATOR—Leckerbiss Pasha of Roumelia, then Chief Galeongee of the Porte, gave a diplomatic banquet at his summer palace at Bujukdere. I was on the left of the Galeongee, and the Russian agent, Count de Diddloff, on his dexter side. Diddloff is a dandy who would die of a rose in aromatic pain: he had tried to have me assassinated three times in the course of the negotiation; but of course we were friends in public, and saluted each other in the most cordial and charming manner.",
+        "The Galeongee is—or was, alas! for a bow-string has done for him—a staunch supporter of the old school of Turkish politics. We dined with our fingers, and had flaps of bread for plates; the only innovation he admitted was the use of European liquors, in which he indulged with great gusto. He was an enormous eater. Amongst the dishes a very large one was placed before him of a lamb dressed in its wool, stuffed with prunes, garlic, assafoetida, capsicums, and other condiments, the most abominable mixture that ever mortal smelt or tasted. The Galeongee ate of this hugely; and pursuing the Eastern fashion, insisted on helping his friends right and left, and when he came to a particularly spicy morsel, would push it with his own hands into his guests' very mouths.",
+        "I never shall forget the look of poor Diddloff, when his Excellency, rolling up a large quantity of this into a ball and exclaiming, 'Buk Buk' (it is very good), administered the horrible bolus to Diddloff. The Russian's eyes rolled dreadfully as he received it: he swallowed it with a grimace that I thought must precede a convulsion, and seizing a bottle next him, which he thought was Sauterne, but which turned out to be French brandy, he drank off nearly a pint before he know his error. It finished him; he was carried away from the dining-room almost dead, and laid out to cool in a summer-house on the Bosphorus.",
+        "When it came to my turn, I took down the condiment with a smile, said 'Bismillah,' licked my lips with easy gratification, and when the next dish was served, made up a ball myself so dexterously, and popped it down the old Galeongee's mouth with so much grace, that his heart was won. Russia was put out of court at once and THE TREATY of Kabobanople WAS SIGNED. As for Diddloff, all was over with HIM: he was recalled to St. Petersburg, and Sir Roderick Murchison saw him, under the No.3967, working in the Ural mines.",
+        "The moral of this tale, I need not say, is, that there are many disagreeable things in society which you are bound to take down, and to do so with a smiling face."
+      ]
     },
     {
-      "zh": "威廉·梅克庇斯·萨克雷（英） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 3,
+      "title_zh": "正文",
+      "title_en": "CHAPTER II THE SNOB ROYAL",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER II THE SNOB ROYAL"
+        },
+        {
+          "zh": "第三章 贵族对势利者的影响",
+          "en": "Long since at the commencement of the reign of her present Gracious Majesty, it chanced 'on a fair summer evening,' as Mr. James would say, that three or four young cavaliers were drinking a cup of wine after dinner at the hostelry called the 'King's Arms,' kept by Mistress Anderson, in the royal village of Kensington. 'Twas a balmy evening, and the wayfarers looked out on a cheerful scene. The tall elms of the ancient gardens were in full leaf, and countless chariots of the nobility of England whirled by to the neighbouring palace, where princely Sussex (whose income latterly only allowed him to give tea-parties) entertained his royal niece at a state banquet. When the caroches of the nobles had set down their owners at the banquethall, their varlets and servitors came to quaff a flagon of nut-brown ale in the 'King's Arms' gardens hard by. We watched these fellows from our lattice. By Saint Boniface 'twas a rare sight!"
+        },
+        {
+          "zh": "上周日，我在这个城市的教堂里做完礼拜后，听到了两个势利者关于牧师的谈话。其中一个问另一个那个牧师是何人。“他是某某先生，”另一个势利者答道，“是那个叫什么来着的伯爵的家庭牧师。” “噢，这样呀。” 前一个势利者带着无法描述的满意语气说道。牧师的正统信仰及身份便立刻定格在这个势利者的脑海中。他对这个伯爵的了解并不比对牧师的了解多，但他却根据前者的权威来判断后者的品质。然后，他对牧师感到非常满意，就像一个奉承谄媚的小势利者一样回家了。",
+          "en": "The tulips in Mynheer Van Dunck's gardens were not more gorgeous than the liveries of these pie-coated retainers. All the flowers of the field bloomed in their ruffled bosoms, all the hues of the rainbow gleamed in their plush breeches, and the long-caned ones walked up and down the garden with that charming solemnity, that delightful quivering swagger of the calves, which has always had a frantic fascination for us. The walk was not wide enough for them as the shoulder-knots strutted up and down it in canary, and crimson, and light blue."
+        },
+        {
+          "zh": "这件事情比布道让我思考得更多：在这个国家，人们对于贵族的崇拜范围之广、程度之深令人惊叹。那位牧师是不是贵族的牧师，对势利者来说有何关系呢？在这整个自由的国度里，贵族崇拜是多么盛行！我们所有的人都被牵连到其中，多多少少地对其卑躬屈膝。就眼前这个重大话题来看，我认为贵族对于势利者的影响已经远远超过了其他任何机构。就像约翰·罗素勋爵所说，势利者数量增多、受到鼓励，得以维持都包含在“无价的服务”之中，而我们要将这些都归功于贵族。",
+          "en": "Suddenly, in the midst of their pride, a little bell was rung, a side door opened, and (after setting down their Royal Mistress) her Majesty's own crimson footmen, with epaulets and black plushes, came in."
+        },
+        {
+          "zh": "事情只能是这样。如果一个人变得非常富有，或在某位大臣的帮助下工作做得十分成功，或打了一场大胜仗，或搞定了某个条约，或是一个聪明的律师，赚了大笔酬金，还坐上了法官席；国家用一顶金制冠冕（多多少少会有一些球状物或者叶子在上面）、一个头衔以及立法者的地位来给他永久的奖励。“你有此般丰功伟绩，”国家说，“所以你的孩子们可以以某种方式统治我们。即使你的长子是个傻瓜也一点都不要紧：我们认为你的功绩是如此卓越，所以死神将你带走之后，他可以继承你的荣誉。如果你很穷，我们会给你大量的钱财，足以让你和你的长子永远过上光鲜富足的生活。我们希望对这个幸福的国家里的某个家族进行区别对待，他们会在所有的政府工作和赞助中拥有一流的地位，享有头等奖赏和机会。我们不能让你所有的爱子都成为贵族——那样会让贵族阶级变得普通，而且会让上议院变得拥挤不堪，令人很不舒服——但那些年幼的孩子会拥有一切政府能够提供的东西：他们将获得最好的地位，十九岁时就能成为上尉和中校，这是那些头发花白的老中尉要花三十年的时间进行操练才能达到的。他们要在二十一岁时就指挥舰队，并统领那些在他们出生前就打过仗的老兵。又由于我们是一个十分自由的民族，为了鼓励所有人尽其职责，我们对任何阶层的任何人都说——努力变得非常富有，当律师赚大笔的佣金，或者发表伟大的演讲，或让自己出类拔萃，赢取战争胜利——那么你，甚至是你，将会踏入特权阶级，你的孩子们自然而然地将会统治我们的孩子。”",
+          "en": "It was pitiable to see the other poor Johns slink off at this arrival! Not one of the honest private Plushes could stand up before the Royal Flunkeys. They left the walk: they sneaked into dark holes and drank their beer in silence. The Royal Plush kept possession of the garden until the Royal Plush dinner was announced, when it retired, and we heard from the pavilion where they dined, conservative cheers, and speeches, and Kentish fires. The other Flunkeys we never saw more."
+        },
+        {
+          "zh": "在这样一个因贵族崇拜而建立的庞大的国家体制面前，我们怎样才能阻止势利之风呢？我们怎样才能阻止人们在贵族面前卑躬屈膝呢？血肉之躯唯有如此。什么样的人能够抵制这么大的诱惑呢？有些人受到所谓的高尚竞争的鼓舞，竭尽全力赢得了荣誉；有些人弱小而普通，盲目地拜倒在那些拥有荣誉的人面前；其他一些人，由于没有能力获得荣誉，于是便满怀憎恨和嫉妒，加以谩骂诅咒。只有数量极少的哲学家对此满不在乎，也并不自高自大，他们能够看清这个社会的状态，那就是，阿谀奉承之风在有组织地盛行——在规则控制下卑鄙地对人和金钱进行崇拜。总之，势利之风在不断地延续——而他们只是冷静地注视着这一切的发生。我想知道，在这些冷静的道德家中，有哪一位在被人看见自己正和几位公爵手挽手地在蓓尔美尔街散步时，内心不会因喜悦而怦怦直跳呢？不，在我们这样的社会中，不偶尔做个势利者是不可能的。",
+          "en": "My dear Flunkeys, so absurdly conceited at one moment and so abject at the next, are but the types of their masters in this world. HE WHO MEANLY ADMIRES MEAN THINGS IS A SNOB—perhaps that is a safe definition of the character."
+        },
+        {
+          "zh": "一方面，这使得平民们因势利而变得卑贱，而贵族则因势利而变得傲慢。有一位高贵的女侯爵在她的游记中谈到了蒸汽船上的游客们不可避免与“各种类型、各种条件的人”打交道，暗示让上帝的那些平凡之辈与更加高贵的她交往让人很不愉快。这位叫什么来着的女侯爵用这样的方式进行描述时，我们一定要觉得她真心认为其他任何女人都不可能有这样的情感。但是，周围所有的人都有谄媚讨好这位漂亮华丽的女士的习惯——这个大量黑色金刚石与其他钻石的拥有者——这已经真正使她觉得自己是凌驾于所有世人之上的，因此人们便只能保持相当的距离与她交往。我回忆起自己曾经去到大开罗。那时，一位欧洲王子正在去印度的路上，路过此地。一天晚上，旅店里发生了一次大骚乱：一个男子在近旁的一口井里溺水而亡。住在旅店里的所有人都涌进了院子，鄙人也在那里，向一位年轻人打听骚乱的原因。我怎么知道那个年轻人就是王子呢？他没头戴皇冠，也没手拿权杖：他穿着一件白色的夹克，戴了一顶毡帽。但是，他却吃惊地看着任何一个同他讲话的人，不知所云地说出简单的几个词，而且——他招手让他的副官来同我讲话。大人物们觉得自己高高在上，错在我们，而不是他们。如果你愿意扑倒在车轮下，那些“世界主宰者”肯定会直接从你身上碾过去。我亲爱的朋友，如果每天有人在你我这些人面前叩头——不论我们出现在哪里都会有人奴颜婢膝地拜倒，我们会自然而然地觉得高人一等，并接受这个世界坚持要赋予我们的不凡地位。",
+          "en": "And this is why I have, with the utmost respect, ventured to place The Snob Royal at the head of my list, causing all others to give way before him, as the Flunkeys before the royal representative in Kensington Gardens. To say of such and such a Gracious Sovereign that he is a Snob, is but to say that his Majesty is a man. Kings, too, are men and Snobs. In a country where Snobs are in the majority, a prime one, surely, cannot be unfit to govern. With us they have succeeded to admiration."
+        },
+        {
+          "zh": "我们现在就以L 勋爵的游记为例，看看一个了不起的人怎样以一种平静温和而且不容怀疑的方式接受地位低于他的人的致敬。在对布鲁塞尔城作了一番深远而巧妙的评价之后，勋爵说：“有一天，我住在“美景酒店”，其实它名不副实，还不如在“法国酒店”住着舒适——我认识了L 医生，他是这个教区的医生。他很想对我尽地主之谊，在大饭店为我们订了一桌美食，一直强调它比巴黎的罗切尔餐厅还要好。参加聚会的大约有六七个人，我们都觉得这里的味道比起巴黎的绝对差远了，而且更为浪费。这里的仿效也就仅此而已。”",
+          "en": "For instance, James I. was a Snob, and a Scotch Snob, than which the world contains no more offensive creature. He appears to have had not one of the good qualities of a man—neither courage, nor generosity, nor honesty, nor brains; but read what the great Divines and Doctors of England said about him! Charles II., his grandson, was a rogue, but not a Snob; whilst Louis XIV., his old squaretoes of a contemporary,—the great worshipper of Bigwiggery—has always struck me as a most undoubted Royal Snob."
+        },
+        {
+          "zh": "提供晚宴的L医生也不过是仅此而已。L医生想要对这位贵族尽地主之谊，花钱用最好的美味来款待他，而这位勋爵却觉得这顿饭既浪费又缺乏档次。浪费！这对他来说不是浪费——而是低档！L先生尽最大的努力去满足这些贵族的胃口，这位勋爵接受了这次款待，然后训斥着将这位款待者赶走。这就像一个穿三尾服饰的高级官员在抱怨一份令人不满意的小费一样。",
+          "en": "I will not, however, take instances from our own country of Royal Snobs, but refer to a neighbouring kingdom, that of Brentford—and its monarch, the late great and lamented Gorgius IV. With the same humility with which the footmen at the 'King's Arms' gave way before the Plush Royal, the aristocracy of the Brentford nation bent down and truckled before Gorgius, and proclaimed him the first gentleman in Europe. And it's a wonder to think what is the gentlefolks' opinion of a gentleman, when they gave Gorgius such a title."
+        },
+        {
+          "zh": "但是，在这个以贵族崇拜为部分人生信条，将《贵族名册》当作英国人的第二《圣经》来教育孩子的国度，怎么可能不是这种情况呢？",
+          "en": "What is it to be a gentleman? Is it to be honest, to be gentle, to be generous, to be brave, to be wise, and, possessing all these qualities, to exercise them in the most graceful outward manner? Ought a gentleman to be a loyal son, a true husband, and honest father? Ought his life to be decent—his bills to be paid—his tastes to be high and elegant—his aims in life lofty and noble? In a word, ought not the Biography of a First Gentleman in Europe to be of such a nature that it might be read in Young Ladies' Schools with advantage, and studied with profit in the Seminaries of Young Gentlemen? I put this question to all instructors of youth—to Mrs. Ellis and the Women of England; to all schoolmasters, from Doctor Hawtrey down to Mr. Squeers. I conjure up before me an awful tribunal of youth and innocence, attended by its venerable instructors (like the ten thousand red-cheeked charity-children in Saint Paul's), sitting in judgment, and Gorgius pleading his cause in the midst. Out of Court, out of Court, fat old Florizel! Beadles, turn out that bloated, pimple-faced man!—If Gorgius MUST have a statue in the new Palace which the Brentford nation is building, it ought to be set up in the Flunkeys' Hall. He should be represented cutting out a coat, in which art he is said to have excelled. He also invented Maraschino punch, a shoe-buckle (this was in the vigour of his youth, and the prime force of his invention), and a Chinese pavilion, the most hideous building in the world. He could drive a four-in-hand very nearly as well as the Brighton coachman, could fence elegantly, and it is said, played the fiddle well. And he smiled with such irresistible fascination, that persons who were introduced into his august presence became his victims, body and soul, as a rabbit becomes the prey of a great big boa-constrictor."
+        },
+        {
+          "zh": "",
+          "en": "I would wager that if Mr. Widdicomb were, by a revolution, placed on the throne of Brentford, people would be equally fascinated by his irresistibly majestic smile and tremble as they knelt down to kiss his hand. If he went to Dublin they would erect an obelisk on the spot where he first landed, as the Paddylanders did when Gorgius visited them. We have all of us read with delight that story of the King's voyage to Haggisland, where his presence inspired such a fury of loyalty and where the most famous man of the country—the Baron of Bradwardine—coming on board the royal yacht, and finding a glass out of which Gorgius had drunk, put it into his coatpocket as an inestimable relic, and went ashore in his boat again. But the Baron sat down upon the glass and broke it, and cut his coat-tails very much; and the inestimable relic was lost to the world for ever. O noble Bradwardine! what old-world superstition could set you on your knees before such an idol as that?"
+        },
+        {
+          "zh": "",
+          "en": "If you want to moralise upon the mutability of human affairs, go and see the figure of Gorgius in his real, identical robes, at the waxwork.—Admittance one shilling. Children and flunkeys sixpence. Go, and pay sixpence."
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第三章 贵族对势利者的影响",
+        "上周日，我在这个城市的教堂里做完礼拜后，听到了两个势利者关于牧师的谈话。其中一个问另一个那个牧师是何人。“他是某某先生，”另一个势利者答道，“是那个叫什么来着的伯爵的家庭牧师。” “噢，这样呀。” 前一个势利者带着无法描述的满意语气说道。牧师的正统信仰及身份便立刻定格在这个势利者的脑海中。他对这个伯爵的了解并不比对牧师的了解多，但他却根据前者的权威来判断后者的品质。然后，他对牧师感到非常满意，就像一个奉承谄媚的小势利者一样回家了。",
+        "这件事情比布道让我思考得更多：在这个国家，人们对于贵族的崇拜范围之广、程度之深令人惊叹。那位牧师是不是贵族的牧师，对势利者来说有何关系呢？在这整个自由的国度里，贵族崇拜是多么盛行！我们所有的人都被牵连到其中，多多少少地对其卑躬屈膝。就眼前这个重大话题来看，我认为贵族对于势利者的影响已经远远超过了其他任何机构。就像约翰·罗素勋爵所说，势利者数量增多、受到鼓励，得以维持都包含在“无价的服务”之中，而我们要将这些都归功于贵族。",
+        "事情只能是这样。如果一个人变得非常富有，或在某位大臣的帮助下工作做得十分成功，或打了一场大胜仗，或搞定了某个条约，或是一个聪明的律师，赚了大笔酬金，还坐上了法官席；国家用一顶金制冠冕（多多少少会有一些球状物或者叶子在上面）、一个头衔以及立法者的地位来给他永久的奖励。“你有此般丰功伟绩，”国家说，“所以你的孩子们可以以某种方式统治我们。即使你的长子是个傻瓜也一点都不要紧：我们认为你的功绩是如此卓越，所以死神将你带走之后，他可以继承你的荣誉。如果你很穷，我们会给你大量的钱财，足以让你和你的长子永远过上光鲜富足的生活。我们希望对这个幸福的国家里的某个家族进行区别对待，他们会在所有的政府工作和赞助中拥有一流的地位，享有头等奖赏和机会。我们不能让你所有的爱子都成为贵族——那样会让贵族阶级变得普通，而且会让上议院变得拥挤不堪，令人很不舒服——但那些年幼的孩子会拥有一切政府能够提供的东西：他们将获得最好的地位，十九岁时就能成为上尉和中校，这是那些头发花白的老中尉要花三十年的时间进行操练才能达到的。他们要在二十一岁时就指挥舰队，并统领那些在他们出生前就打过仗的老兵。又由于我们是一个十分自由的民族，为了鼓励所有人尽其职责，我们对任何阶层的任何人都说——努力变得非常富有，当律师赚大笔的佣金，或者发表伟大的演讲，或让自己出类拔萃，赢取战争胜利——那么你，甚至是你，将会踏入特权阶级，你的孩子们自然而然地将会统治我们的孩子。”",
+        "在这样一个因贵族崇拜而建立的庞大的国家体制面前，我们怎样才能阻止势利之风呢？我们怎样才能阻止人们在贵族面前卑躬屈膝呢？血肉之躯唯有如此。什么样的人能够抵制这么大的诱惑呢？有些人受到所谓的高尚竞争的鼓舞，竭尽全力赢得了荣誉；有些人弱小而普通，盲目地拜倒在那些拥有荣誉的人面前；其他一些人，由于没有能力获得荣誉，于是便满怀憎恨和嫉妒，加以谩骂诅咒。只有数量极少的哲学家对此满不在乎，也并不自高自大，他们能够看清这个社会的状态，那就是，阿谀奉承之风在有组织地盛行——在规则控制下卑鄙地对人和金钱进行崇拜。总之，势利之风在不断地延续——而他们只是冷静地注视着这一切的发生。我想知道，在这些冷静的道德家中，有哪一位在被人看见自己正和几位公爵手挽手地在蓓尔美尔街散步时，内心不会因喜悦而怦怦直跳呢？不，在我们这样的社会中，不偶尔做个势利者是不可能的。",
+        "一方面，这使得平民们因势利而变得卑贱，而贵族则因势利而变得傲慢。有一位高贵的女侯爵在她的游记中谈到了蒸汽船上的游客们不可避免与“各种类型、各种条件的人”打交道，暗示让上帝的那些平凡之辈与更加高贵的她交往让人很不愉快。这位叫什么来着的女侯爵用这样的方式进行描述时，我们一定要觉得她真心认为其他任何女人都不可能有这样的情感。但是，周围所有的人都有谄媚讨好这位漂亮华丽的女士的习惯——这个大量黑色金刚石与其他钻石的拥有者——这已经真正使她觉得自己是凌驾于所有世人之上的，因此人们便只能保持相当的距离与她交往。我回忆起自己曾经去到大开罗。那时，一位欧洲王子正在去印度的路上，路过此地。一天晚上，旅店里发生了一次大骚乱：一个男子在近旁的一口井里溺水而亡。住在旅店里的所有人都涌进了院子，鄙人也在那里，向一位年轻人打听骚乱的原因。我怎么知道那个年轻人就是王子呢？他没头戴皇冠，也没手拿权杖：他穿着一件白色的夹克，戴了一顶毡帽。但是，他却吃惊地看着任何一个同他讲话的人，不知所云地说出简单的几个词，而且——他招手让他的副官来同我讲话。大人物们觉得自己高高在上，错在我们，而不是他们。如果你愿意扑倒在车轮下，那些“世界主宰者”肯定会直接从你身上碾过去。我亲爱的朋友，如果每天有人在你我这些人面前叩头——不论我们出现在哪里都会有人奴颜婢膝地拜倒，我们会自然而然地觉得高人一等，并接受这个世界坚持要赋予我们的不凡地位。",
+        "我们现在就以L 勋爵的游记为例，看看一个了不起的人怎样以一种平静温和而且不容怀疑的方式接受地位低于他的人的致敬。在对布鲁塞尔城作了一番深远而巧妙的评价之后，勋爵说：“有一天，我住在“美景酒店”，其实它名不副实，还不如在“法国酒店”住着舒适——我认识了L 医生，他是这个教区的医生。他很想对我尽地主之谊，在大饭店为我们订了一桌美食，一直强调它比巴黎的罗切尔餐厅还要好。参加聚会的大约有六七个人，我们都觉得这里的味道比起巴黎的绝对差远了，而且更为浪费。这里的仿效也就仅此而已。”",
+        "提供晚宴的L医生也不过是仅此而已。L医生想要对这位贵族尽地主之谊，花钱用最好的美味来款待他，而这位勋爵却觉得这顿饭既浪费又缺乏档次。浪费！这对他来说不是浪费——而是低档！L先生尽最大的努力去满足这些贵族的胃口，这位勋爵接受了这次款待，然后训斥着将这位款待者赶走。这就像一个穿三尾服饰的高级官员在抱怨一份令人不满意的小费一样。",
+        "但是，在这个以贵族崇拜为部分人生信条，将《贵族名册》当作英国人的第二《圣经》来教育孩子的国度，怎么可能不是这种情况呢？"
+      ],
+      "en_paragraphs": [
+        "CHAPTER II THE SNOB ROYAL",
+        "Long since at the commencement of the reign of her present Gracious Majesty, it chanced 'on a fair summer evening,' as Mr. James would say, that three or four young cavaliers were drinking a cup of wine after dinner at the hostelry called the 'King's Arms,' kept by Mistress Anderson, in the royal village of Kensington. 'Twas a balmy evening, and the wayfarers looked out on a cheerful scene. The tall elms of the ancient gardens were in full leaf, and countless chariots of the nobility of England whirled by to the neighbouring palace, where princely Sussex (whose income latterly only allowed him to give tea-parties) entertained his royal niece at a state banquet. When the caroches of the nobles had set down their owners at the banquethall, their varlets and servitors came to quaff a flagon of nut-brown ale in the 'King's Arms' gardens hard by. We watched these fellows from our lattice. By Saint Boniface 'twas a rare sight!",
+        "The tulips in Mynheer Van Dunck's gardens were not more gorgeous than the liveries of these pie-coated retainers. All the flowers of the field bloomed in their ruffled bosoms, all the hues of the rainbow gleamed in their plush breeches, and the long-caned ones walked up and down the garden with that charming solemnity, that delightful quivering swagger of the calves, which has always had a frantic fascination for us. The walk was not wide enough for them as the shoulder-knots strutted up and down it in canary, and crimson, and light blue.",
+        "Suddenly, in the midst of their pride, a little bell was rung, a side door opened, and (after setting down their Royal Mistress) her Majesty's own crimson footmen, with epaulets and black plushes, came in.",
+        "It was pitiable to see the other poor Johns slink off at this arrival! Not one of the honest private Plushes could stand up before the Royal Flunkeys. They left the walk: they sneaked into dark holes and drank their beer in silence. The Royal Plush kept possession of the garden until the Royal Plush dinner was announced, when it retired, and we heard from the pavilion where they dined, conservative cheers, and speeches, and Kentish fires. The other Flunkeys we never saw more.",
+        "My dear Flunkeys, so absurdly conceited at one moment and so abject at the next, are but the types of their masters in this world. HE WHO MEANLY ADMIRES MEAN THINGS IS A SNOB—perhaps that is a safe definition of the character.",
+        "And this is why I have, with the utmost respect, ventured to place The Snob Royal at the head of my list, causing all others to give way before him, as the Flunkeys before the royal representative in Kensington Gardens. To say of such and such a Gracious Sovereign that he is a Snob, is but to say that his Majesty is a man. Kings, too, are men and Snobs. In a country where Snobs are in the majority, a prime one, surely, cannot be unfit to govern. With us they have succeeded to admiration.",
+        "For instance, James I. was a Snob, and a Scotch Snob, than which the world contains no more offensive creature. He appears to have had not one of the good qualities of a man—neither courage, nor generosity, nor honesty, nor brains; but read what the great Divines and Doctors of England said about him! Charles II., his grandson, was a rogue, but not a Snob; whilst Louis XIV., his old squaretoes of a contemporary,—the great worshipper of Bigwiggery—has always struck me as a most undoubted Royal Snob.",
+        "I will not, however, take instances from our own country of Royal Snobs, but refer to a neighbouring kingdom, that of Brentford—and its monarch, the late great and lamented Gorgius IV. With the same humility with which the footmen at the 'King's Arms' gave way before the Plush Royal, the aristocracy of the Brentford nation bent down and truckled before Gorgius, and proclaimed him the first gentleman in Europe. And it's a wonder to think what is the gentlefolks' opinion of a gentleman, when they gave Gorgius such a title.",
+        "What is it to be a gentleman? Is it to be honest, to be gentle, to be generous, to be brave, to be wise, and, possessing all these qualities, to exercise them in the most graceful outward manner? Ought a gentleman to be a loyal son, a true husband, and honest father? Ought his life to be decent—his bills to be paid—his tastes to be high and elegant—his aims in life lofty and noble? In a word, ought not the Biography of a First Gentleman in Europe to be of such a nature that it might be read in Young Ladies' Schools with advantage, and studied with profit in the Seminaries of Young Gentlemen? I put this question to all instructors of youth—to Mrs. Ellis and the Women of England; to all schoolmasters, from Doctor Hawtrey down to Mr. Squeers. I conjure up before me an awful tribunal of youth and innocence, attended by its venerable instructors (like the ten thousand red-cheeked charity-children in Saint Paul's), sitting in judgment, and Gorgius pleading his cause in the midst. Out of Court, out of Court, fat old Florizel! Beadles, turn out that bloated, pimple-faced man!—If Gorgius MUST have a statue in the new Palace which the Brentford nation is building, it ought to be set up in the Flunkeys' Hall. He should be represented cutting out a coat, in which art he is said to have excelled. He also invented Maraschino punch, a shoe-buckle (this was in the vigour of his youth, and the prime force of his invention), and a Chinese pavilion, the most hideous building in the world. He could drive a four-in-hand very nearly as well as the Brighton coachman, could fence elegantly, and it is said, played the fiddle well. And he smiled with such irresistible fascination, that persons who were introduced into his august presence became his victims, body and soul, as a rabbit becomes the prey of a great big boa-constrictor.",
+        "I would wager that if Mr. Widdicomb were, by a revolution, placed on the throne of Brentford, people would be equally fascinated by his irresistibly majestic smile and tremble as they knelt down to kiss his hand. If he went to Dublin they would erect an obelisk on the spot where he first landed, as the Paddylanders did when Gorgius visited them. We have all of us read with delight that story of the King's voyage to Haggisland, where his presence inspired such a fury of loyalty and where the most famous man of the country—the Baron of Bradwardine—coming on board the royal yacht, and finding a glass out of which Gorgius had drunk, put it into his coatpocket as an inestimable relic, and went ashore in his boat again. But the Baron sat down upon the glass and broke it, and cut his coat-tails very much; and the inestimable relic was lost to the world for ever. O noble Bradwardine! what old-world superstition could set you on your knees before such an idol as that?",
+        "If you want to moralise upon the mutability of human affairs, go and see the figure of Gorgius in his real, identical robes, at the waxwork.—Admittance one shilling. Children and flunkeys sixpence. Go, and pay sixpence."
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "正文",
+      "title_en": "part0246_split_002",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER III THE INFLUENCE OF THE ARISTOCRACY ON SNOBS"
+        },
+        {
+          "zh": "第四章 《宫廷公报》及其对势利者的影响",
+          "en": "Last Sunday week, being at church in this city, and the service just ended, I heard two Snobs conversing about the Parson. One was asking the other who the clergyman was? 'He is Mr. So-and-so,' the second Snob answered, 'domestic chaplain to the Earl of What-d'ye-call'im.’' Oh, is he,' said the first Snob, with a tone of indescribable satisfaction.—The Parson's orthodoxy and identity were at once settled in this Snob's mind. He knew no more about the Earl than about the Chaplain, but he took the latter's character upon the authority of the former; and went home quite contented with his Reverence, like a little truckling Snob."
+        },
+        {
+          "zh": "实例是最好的箴言。所以，让我们从一个千真万确的故事开始，看看那些年轻的贵族势利者是怎样成长的，看看他们的势利行为多么早就已经盛行。有一个漂亮时髦的小姐（仁慈的女士，对不起，你的故事要公之于众了。因为它太具寓意了，我们应该将它昭告天下）告诉我她年轻的时候认识一个人，那个人现在真是一个漂亮时髦的小姐。一提到斯罗布比·斯罗布基爵士的女儿斯罗布基小姐——她在宫廷的出现曾引起了那么大的轰动——还需要我多说吗？",
+          "en": "This incident gave me more matter for reflection even than the sermon: and wonderment at the extent and prevalence of Lordolatory in this country. What could it matter to Snob whether his Reverence were chaplain to his Lordship or not? What Peerageworship there is all through this free country! How we are all implicated in it, and more or less down on our knees.—And with regard to the great subject on hand, I think that the influence of the Peerage upon Snobbishness has been more remarkable than that of any other institution. The increase, encouragement, and maintenance of Snobs are among the 'priceless services,' as Lord John Russell says, which we owe to the nobility."
+        },
+        {
+          "zh": "斯罗布基小姐很小还在上幼儿园时，每天清晨都要跟着法国家庭教师到圣詹姆斯公园去散步，有一个高大多毛、身着斯罗布基家淡黄色仆人制服的男仆跟随其后。在这儿散步时，她有时候会遇到斯拉巴布侯爵的小儿子，即年轻的克劳德·罗里波普勋爵。正当社交季节处在高峰时，不知是出于什么原因，斯罗布基一家突然决定离开这个小城。斯罗布基小姐跟她的闺中密友谈话。“可怜的克劳德·罗里波普听到我离开会说什么呢？”这个心善的小孩问道。",
+          "en": "It can't be otherwise. A man becomes enormously rich, or he jobs successfully in the aid of a Minister, or he wins a great battle, or executes a treaty, or is a clever lawyer who makes a multitude of fees and ascends the bench; and the country rewards him for ever with a gold coronet (with more or less balls or leaves) and a title, and a rank as legislator. 'Your merits are so great,' says the nation, 'that your children shall be allowed to reign over us, in a manner. It does not in the least matter that your eldest son be a fool: we think your services so remarkable, that he shall have the reversion of your honours when death vacates your noble shoes. If you are poor, we will give you such a sum of money as shall enable you and the eldest-born of your race for ever to live in fat and splendour. It is our wish that there should be a race set apart in this happy country, who shall hold the first rank, have the first prizes and chances in all government jobs and patronages. We cannot make all your dear children Peers—that would make Peerage common and crowd the House of Lords uncomfortably—but the young ones shall have everything a Government can give: they shall get the pick of all the places: they shall be Captains and Lieutenant-Colonels at nineteen, when hoary-headed old lieutenants are spending thirty years at drill: they shall command ships at one-and-twenty, and veterans who fought before they were born. And as we are eminently a free people, and in order to encourage all men to do their duty, we say to any man of any rank—get enormously rich, make immense fees as a lawyer, or great speeches, or distinguish yourself and win battles—and you, even you, shall come into the privileged class, and your children shall reign naturally over ours.’"
+        },
+        {
+          "zh": "“哦，也许他根本就不会听说吧。”她的密友答道。",
+          "en": "How can we help Snobbishness, with such a prodigious national institution erected for its worship? How can we help cringing to Lords? Flesh and blood can't do otherwise. What man can withstand this prodigious temptation? Inspired by what is called a noble emulation, some people grasp at honours and win them; others, too weak or mean, blindly admire and grovel before those who have gained them; others, not being able to acquire them, furiously hate, abuse, and envy. There are only a few bland and not-in-the-least-conceited philosophers, who can behold the state of society, viz., Toadyism, organised:—base Man-and-Mammon worship, instituted by command of law:—Snobbishness, in a word, perpetuated,—and mark the phenomenon calmly. And of these calm moralists, is there one, I wonder, whose heart would not throb with pleasure if he could be seen walking arm-in-arm with a couple of dukes down Pall Mall? No it is impossible in our condition of society, not to be sometimes a Snob."
+        },
+        {
+          "zh": "“亲爱的，他会在报纸上看到的。”这个可爱时髦的七岁小捣蛋鬼回答说。她已经知道自己的重要性，知道整个英国，所有即将成为上流社会的人、所有的银叉崇拜者、所有爱说闲话的人、所有杂货商、裁缝、律师和商人的太太们、住在克拉珀姆和不伦瑞克广场的人——虽然他们不可能结交斯罗布基家的某一个人，就像我亲爱的读者不可能和中国皇帝一起进餐一样——却饶有兴趣地注意斯诺罗基家的动向，而且很高兴知道他们何时到达和离开伦敦。",
+          "en": "On one hand it encourages the commoner to be snobbishly mean, and the noble to be snobbishly arrogant. When a noble marchioness writes in her travels about the hard necessity under which steam-boat travellers labour of being brought into contact 'with all sorts and conditions of people': implying that a fellowship with God's creatures is disagreeable to to her Ladyship, who is their superior:—when, I say , the Marchioness of —— writes in this fashion, we must consider that out of her natural heart it would have been impossible for any woman to have had such a sentiment; but that the habit of truckling and cringing, which all who surround her have adopted towards this beautiful and magnificent lady,—this proprietor of so many black and other diamonds,—has really induced her to believe that she is the superior of the world in general: and that people are not to associate with her except awfully at a distance. I recollect being once at the city of Grand Cairo, through which a European Royal Prince was passing India-wards. One night at the inn there was a great disturbance: a man had drowned himself in the well hard by: all the inhabitants of the hotel came bustling into the Court, and amongst others your humble servant, who asked of a certain young man the reason of the disturbance. How was I to know that this young gent was a prince? He had not his crown and sceptre on: he was dressed in a white jacket and felt hat: but he looked surprised at anybody speaking to him: answered an unintelligible monosyllable, and—BECKONED HIS AID-DE-CAMP TO COME AND SPEAK TO ME. It is our fault, not that of the great, that they should fancy themselves so far above us. If you WILL fling yourself under the wheels, Juggernaut will go over you, depend upon it; and if you and I, my dear friend, had Kotow performed before us every day,—found people whenever we appeared grovelling in slavish adoration, we should drop into the airs of superiority quite naturally, and accept the greatness with which the world insisted upon endowing us."
+        },
+        {
+          "zh": "报纸上关于斯罗布基小姐及其母亲的裙子的描述内容如下：",
+          "en": "Here is an instance, out of Lord L——’s travels, of that calm, good-natured, undoubting way in which a great man accepts the homage of his inferiors. After making some profound and ingenious remarks about the town of Brussells, his lordship says:‘Staying some day at the Hotel de Belle Vue, a greatly overrated establishment, and not nearly as comfortable as the Hotel de France—I made acquaintance with Dr. L——, the physician of the Mission. He was desirous of doing the honours of the place to me, and he ordered for us a DINER EN GOURMAND at the chief restaurateur's, maintaining it surpassed the Rocher at Paris. Six or eight partook of the entertainment, and we all agreed it was infinitely inferior to the Paris display, and much more extravagant. So much for the copy.’"
+        },
+        {
+          "zh": "“斯罗布基小姐：",
+          "en": "And so much for the gentleman who gave the dinner. Dr. L——, desirous to do his lordship 'the honour of the place,' feasts him with the best victuals money can procure—and my lord finds the entertainment extravagant and inferior. Extravagant! it was not extravagant to HIM;—Inferior! Mr. L—— did his best to satisfy those noble jaws, and my lord receives the entertainment, and dismisses the giver with a rebuke. It is like a three-tailed Pasha grumbling about an unsatisfactory backsheesh."
+        },
+        {
+          "zh": "她身穿一袭宫廷服饰，淡黄色的纱裙里面套着一片鲜艳的豌豆绿灯芯绒，围裙上有几束球芽甘蓝作为修饰，身上和袖子上则是漂亮的比利时毛呢，还有一段粉红色的裙裾和白萝卜图案作为点缀。头饰则是一些胡萝卜图案和垂饰。”",
+          "en": "But how should it be otherwise in a country where Lordolatry is part of our creed, and where our children are brought up to respect the Peerage as the Englishman's second Bible?"
+        },
+        {
+          "zh": "“斯罗布基夫人：",
+          "en": ""
+        },
+        {
+          "zh": "身穿宫廷服饰，有最上乘的北京班丹纳印花绸，上面优雅地点缀着一些金属片、锡箔和红带。她的紧身胸衣和内衣都是天蓝色的平绒，并饰以一些蓬松的裙裾和复杂的铃扣作为装饰。V字形肚兜上面是一个松饼图案。头饰上有一个鸟巢的形状，上面是一个极乐鸟，下面是一个镶嵌着宝石垂额的富贵黄铜环。这套由里杰里特街的克莉罗琳夫人制作的华美服饰，让所有人都非常仰慕。”",
+          "en": ""
+        },
+        {
+          "zh": "这是你读到的内容。噢，埃利斯夫人！噢，英国的母亲们、女儿们、阿姨们、祖母们，这就是你们能在报纸上读到的东西！只要这种梦呓般的东西出现在你面前，你怎能避免成为势利者的母亲或是女儿或是其他什么呢？",
+          "en": ""
+        },
+        {
+          "zh": "要是你将一位时髦的中国小姐那红润的小脚塞进一个只有盐瓶那么大的鞋子里，让那可怜的小脚趾束缚在里面，扭曲变形，到最后那短小的脚再也无药可救了。之后，即使你给她一个洗衣盆让她放脚，她的脚再也不能舒展到正常大小了。她将一辈子有一双小脚，一辈子都是个跛子。噢，我亲爱的威金斯小姐，谢天谢地，你拥有这样漂亮的一双脚——虽然我敢说你走路时，你的脚小得几乎看不见了——谢天谢地，这个社会并没有那样对待你的脚。但是看看我们的周围，那些上流社会圈子里，有多少朋友让自己的大脑过早地、毫无希望地遭到挤压和扭曲啊。",
+          "en": ""
+        },
+        {
+          "zh": "当整个世界甚至是他们自己的父母都在残忍地损毁他们时，你怎么能期望他们这些可怜虫可以自然前行呢？只要《宫廷公报》还在，那些名字出现在报上的人怎么会相信自己与那些每天读可恶的垃圾、奴颜婢膝的人平等呢？我认为我国是世界上唯一一个《宫廷公报》仍在盛行的国家——在那上面你会读到，“今天，尊贵的帕蒂潘王子乘坐他的轻便马车外出兜风。”“皮米尼公主坐着车出去了，由她那些尊贵的小姐以及她的玩具陪伴。”如此这般。在圣西蒙宣布“国王陛下今天要吃药了”的时候，我们便嘲笑起他那一本正经的样子来。相同的蠢事每天都在我们的眼皮底下继续着。那个优秀而神秘的男人，即《宫廷公报》的作者，每天晚上都要带上他的新闻稿到各个报社去。我曾经请求一家报纸的编辑允许我排队等候去见他一面。",
+          "en": ""
+        },
+        {
+          "zh": "我听人说，某一个王国里的女王有一个德国丈夫（一定是葡萄牙，因为葡萄牙的女王嫁给了一个德国王子，他深受当地人的爱戴与尊重），王夫不管何时去辛特拉兔场或是马夫拉野鸡保护区打猎消遣，都会理所当然地要求猎场看守人为他把弹药装进枪内，然后把枪递给他的贵族掌马官，贵族掌马官又递给王子让他连续射击——接着，王子会把射击完毕的枪支交给贵族掌马官，他又把它传给猎场看守人，如此这般。但是，这个王子是不会从装弹药的人手里接过枪支的。",
+          "en": ""
+        },
+        {
+          "zh": "只要这种怪异而可怕的礼仪还在继续，势利者就一定会存在。这个事件中涉及到的三个人在当时的情况下都是势利者。",
+          "en": ""
+        },
+        {
+          "zh": "1猎场看守人——他是其中势利气最轻的一个人，因为他只是在履行自己的日常职责。但是，他是以势利者的面貌出现在这里的，也就是说，他在别人（王夫）面前处于一种卑微的地位，只有通过第三方才能同其交流。他是一个自由的葡萄牙猎场看守人，自称自己不配直接与别人交流，便自认是一个势利者。",
+          "en": ""
+        },
+        {
+          "zh": "2等候差遣的那位贵族是一个势利者。如果说王子接过猎场看守人递来的枪是自降身段的话，这个贵族要等候着服侍也有失体面。他不让猎场看守人同王子交流，他在猎场看守人面前就是一个势利者——一个对于王子的势利者，低声下气表示效忠。",
+          "en": ""
+        },
+        {
+          "zh": "3葡萄牙的王夫这样侮辱国人，也是个势利者。直接接受猎场看守人的服务并没有什么坏处。但是，他间接地侮辱了提供的服务以及提供服务的侍者。因此，我不无尊敬地说，他真是一个不折不扣的势利者，虽然是王室势力者。",
+          "en": ""
+        },
+        {
+          "zh": "然后你会在《迪亚沃多—哥贝尔罗》报上读到：“昨天，国王陛下在尊敬的维斯克兰罗·索姆布雷罗上校的陪同下，到辛特拉旁的树林里去打猎消遣。陛下回到勒塞斯达德士午餐，在......”诸如此类。",
+          "en": ""
+        },
+        {
+          "zh": "噢！",
+          "en": ""
+        },
+        {
+          "zh": "《宫廷公报》啊！我又一次发出惊叹。",
+          "en": ""
+        },
+        {
+          "zh": "打倒《宫廷公报》——打倒那个势利之风的发动机和传播者！任何一种日报只要上面不刊登《宫廷公报》的内容，我都保证会订一年——哪怕它就是《黎明先驱报》。我读到那些垃圾时，便会愤怒地跳起来。我觉得自己不忠，是个弑君之徒，是“牛头俱乐部”的一个成员。《宫廷公报》上唯一一个令我觉得有趣的故事是关于西班牙国王的。由于首相没来得及命令内侍大臣让大金杖官命令第一侍从吩咐仆从领班要求尊敬的女仆去提一桶水来为陛下消暑，国王几乎被烤熟了。",
+          "en": ""
+        },
+        {
+          "zh": "我就像穿着三尾服的高级官员一样，苏丹送来了我的《宫廷公报》——绞索。",
+          "en": ""
+        },
+        {
+          "zh": "它使我窒息。希望这种做法被永远废除。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第四章 《宫廷公报》及其对势利者的影响",
+        "实例是最好的箴言。所以，让我们从一个千真万确的故事开始，看看那些年轻的贵族势利者是怎样成长的，看看他们的势利行为多么早就已经盛行。有一个漂亮时髦的小姐（仁慈的女士，对不起，你的故事要公之于众了。因为它太具寓意了，我们应该将它昭告天下）告诉我她年轻的时候认识一个人，那个人现在真是一个漂亮时髦的小姐。一提到斯罗布比·斯罗布基爵士的女儿斯罗布基小姐——她在宫廷的出现曾引起了那么大的轰动——还需要我多说吗？",
+        "斯罗布基小姐很小还在上幼儿园时，每天清晨都要跟着法国家庭教师到圣詹姆斯公园去散步，有一个高大多毛、身着斯罗布基家淡黄色仆人制服的男仆跟随其后。在这儿散步时，她有时候会遇到斯拉巴布侯爵的小儿子，即年轻的克劳德·罗里波普勋爵。正当社交季节处在高峰时，不知是出于什么原因，斯罗布基一家突然决定离开这个小城。斯罗布基小姐跟她的闺中密友谈话。“可怜的克劳德·罗里波普听到我离开会说什么呢？”这个心善的小孩问道。",
+        "“哦，也许他根本就不会听说吧。”她的密友答道。",
+        "“亲爱的，他会在报纸上看到的。”这个可爱时髦的七岁小捣蛋鬼回答说。她已经知道自己的重要性，知道整个英国，所有即将成为上流社会的人、所有的银叉崇拜者、所有爱说闲话的人、所有杂货商、裁缝、律师和商人的太太们、住在克拉珀姆和不伦瑞克广场的人——虽然他们不可能结交斯罗布基家的某一个人，就像我亲爱的读者不可能和中国皇帝一起进餐一样——却饶有兴趣地注意斯诺罗基家的动向，而且很高兴知道他们何时到达和离开伦敦。",
+        "报纸上关于斯罗布基小姐及其母亲的裙子的描述内容如下：",
+        "“斯罗布基小姐：",
+        "她身穿一袭宫廷服饰，淡黄色的纱裙里面套着一片鲜艳的豌豆绿灯芯绒，围裙上有几束球芽甘蓝作为修饰，身上和袖子上则是漂亮的比利时毛呢，还有一段粉红色的裙裾和白萝卜图案作为点缀。头饰则是一些胡萝卜图案和垂饰。”",
+        "“斯罗布基夫人：",
+        "身穿宫廷服饰，有最上乘的北京班丹纳印花绸，上面优雅地点缀着一些金属片、锡箔和红带。她的紧身胸衣和内衣都是天蓝色的平绒，并饰以一些蓬松的裙裾和复杂的铃扣作为装饰。V字形肚兜上面是一个松饼图案。头饰上有一个鸟巢的形状，上面是一个极乐鸟，下面是一个镶嵌着宝石垂额的富贵黄铜环。这套由里杰里特街的克莉罗琳夫人制作的华美服饰，让所有人都非常仰慕。”",
+        "这是你读到的内容。噢，埃利斯夫人！噢，英国的母亲们、女儿们、阿姨们、祖母们，这就是你们能在报纸上读到的东西！只要这种梦呓般的东西出现在你面前，你怎能避免成为势利者的母亲或是女儿或是其他什么呢？",
+        "要是你将一位时髦的中国小姐那红润的小脚塞进一个只有盐瓶那么大的鞋子里，让那可怜的小脚趾束缚在里面，扭曲变形，到最后那短小的脚再也无药可救了。之后，即使你给她一个洗衣盆让她放脚，她的脚再也不能舒展到正常大小了。她将一辈子有一双小脚，一辈子都是个跛子。噢，我亲爱的威金斯小姐，谢天谢地，你拥有这样漂亮的一双脚——虽然我敢说你走路时，你的脚小得几乎看不见了——谢天谢地，这个社会并没有那样对待你的脚。但是看看我们的周围，那些上流社会圈子里，有多少朋友让自己的大脑过早地、毫无希望地遭到挤压和扭曲啊。",
+        "当整个世界甚至是他们自己的父母都在残忍地损毁他们时，你怎么能期望他们这些可怜虫可以自然前行呢？只要《宫廷公报》还在，那些名字出现在报上的人怎么会相信自己与那些每天读可恶的垃圾、奴颜婢膝的人平等呢？我认为我国是世界上唯一一个《宫廷公报》仍在盛行的国家——在那上面你会读到，“今天，尊贵的帕蒂潘王子乘坐他的轻便马车外出兜风。”“皮米尼公主坐着车出去了，由她那些尊贵的小姐以及她的玩具陪伴。”如此这般。在圣西蒙宣布“国王陛下今天要吃药了”的时候，我们便嘲笑起他那一本正经的样子来。相同的蠢事每天都在我们的眼皮底下继续着。那个优秀而神秘的男人，即《宫廷公报》的作者，每天晚上都要带上他的新闻稿到各个报社去。我曾经请求一家报纸的编辑允许我排队等候去见他一面。",
+        "我听人说，某一个王国里的女王有一个德国丈夫（一定是葡萄牙，因为葡萄牙的女王嫁给了一个德国王子，他深受当地人的爱戴与尊重），王夫不管何时去辛特拉兔场或是马夫拉野鸡保护区打猎消遣，都会理所当然地要求猎场看守人为他把弹药装进枪内，然后把枪递给他的贵族掌马官，贵族掌马官又递给王子让他连续射击——接着，王子会把射击完毕的枪支交给贵族掌马官，他又把它传给猎场看守人，如此这般。但是，这个王子是不会从装弹药的人手里接过枪支的。",
+        "只要这种怪异而可怕的礼仪还在继续，势利者就一定会存在。这个事件中涉及到的三个人在当时的情况下都是势利者。",
+        "1猎场看守人——他是其中势利气最轻的一个人，因为他只是在履行自己的日常职责。但是，他是以势利者的面貌出现在这里的，也就是说，他在别人（王夫）面前处于一种卑微的地位，只有通过第三方才能同其交流。他是一个自由的葡萄牙猎场看守人，自称自己不配直接与别人交流，便自认是一个势利者。",
+        "2等候差遣的那位贵族是一个势利者。如果说王子接过猎场看守人递来的枪是自降身段的话，这个贵族要等候着服侍也有失体面。他不让猎场看守人同王子交流，他在猎场看守人面前就是一个势利者——一个对于王子的势利者，低声下气表示效忠。",
+        "3葡萄牙的王夫这样侮辱国人，也是个势利者。直接接受猎场看守人的服务并没有什么坏处。但是，他间接地侮辱了提供的服务以及提供服务的侍者。因此，我不无尊敬地说，他真是一个不折不扣的势利者，虽然是王室势力者。",
+        "然后你会在《迪亚沃多—哥贝尔罗》报上读到：“昨天，国王陛下在尊敬的维斯克兰罗·索姆布雷罗上校的陪同下，到辛特拉旁的树林里去打猎消遣。陛下回到勒塞斯达德士午餐，在......”诸如此类。",
+        "噢！",
+        "《宫廷公报》啊！我又一次发出惊叹。",
+        "打倒《宫廷公报》——打倒那个势利之风的发动机和传播者！任何一种日报只要上面不刊登《宫廷公报》的内容，我都保证会订一年——哪怕它就是《黎明先驱报》。我读到那些垃圾时，便会愤怒地跳起来。我觉得自己不忠，是个弑君之徒，是“牛头俱乐部”的一个成员。《宫廷公报》上唯一一个令我觉得有趣的故事是关于西班牙国王的。由于首相没来得及命令内侍大臣让大金杖官命令第一侍从吩咐仆从领班要求尊敬的女仆去提一桶水来为陛下消暑，国王几乎被烤熟了。",
+        "我就像穿着三尾服的高级官员一样，苏丹送来了我的《宫廷公报》——绞索。",
+        "它使我窒息。希望这种做法被永远废除。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER III THE INFLUENCE OF THE ARISTOCRACY ON SNOBS",
+        "Last Sunday week, being at church in this city, and the service just ended, I heard two Snobs conversing about the Parson. One was asking the other who the clergyman was? 'He is Mr. So-and-so,' the second Snob answered, 'domestic chaplain to the Earl of What-d'ye-call'im.’' Oh, is he,' said the first Snob, with a tone of indescribable satisfaction.—The Parson's orthodoxy and identity were at once settled in this Snob's mind. He knew no more about the Earl than about the Chaplain, but he took the latter's character upon the authority of the former; and went home quite contented with his Reverence, like a little truckling Snob.",
+        "This incident gave me more matter for reflection even than the sermon: and wonderment at the extent and prevalence of Lordolatory in this country. What could it matter to Snob whether his Reverence were chaplain to his Lordship or not? What Peerageworship there is all through this free country! How we are all implicated in it, and more or less down on our knees.—And with regard to the great subject on hand, I think that the influence of the Peerage upon Snobbishness has been more remarkable than that of any other institution. The increase, encouragement, and maintenance of Snobs are among the 'priceless services,' as Lord John Russell says, which we owe to the nobility.",
+        "It can't be otherwise. A man becomes enormously rich, or he jobs successfully in the aid of a Minister, or he wins a great battle, or executes a treaty, or is a clever lawyer who makes a multitude of fees and ascends the bench; and the country rewards him for ever with a gold coronet (with more or less balls or leaves) and a title, and a rank as legislator. 'Your merits are so great,' says the nation, 'that your children shall be allowed to reign over us, in a manner. It does not in the least matter that your eldest son be a fool: we think your services so remarkable, that he shall have the reversion of your honours when death vacates your noble shoes. If you are poor, we will give you such a sum of money as shall enable you and the eldest-born of your race for ever to live in fat and splendour. It is our wish that there should be a race set apart in this happy country, who shall hold the first rank, have the first prizes and chances in all government jobs and patronages. We cannot make all your dear children Peers—that would make Peerage common and crowd the House of Lords uncomfortably—but the young ones shall have everything a Government can give: they shall get the pick of all the places: they shall be Captains and Lieutenant-Colonels at nineteen, when hoary-headed old lieutenants are spending thirty years at drill: they shall command ships at one-and-twenty, and veterans who fought before they were born. And as we are eminently a free people, and in order to encourage all men to do their duty, we say to any man of any rank—get enormously rich, make immense fees as a lawyer, or great speeches, or distinguish yourself and win battles—and you, even you, shall come into the privileged class, and your children shall reign naturally over ours.’",
+        "How can we help Snobbishness, with such a prodigious national institution erected for its worship? How can we help cringing to Lords? Flesh and blood can't do otherwise. What man can withstand this prodigious temptation? Inspired by what is called a noble emulation, some people grasp at honours and win them; others, too weak or mean, blindly admire and grovel before those who have gained them; others, not being able to acquire them, furiously hate, abuse, and envy. There are only a few bland and not-in-the-least-conceited philosophers, who can behold the state of society, viz., Toadyism, organised:—base Man-and-Mammon worship, instituted by command of law:—Snobbishness, in a word, perpetuated,—and mark the phenomenon calmly. And of these calm moralists, is there one, I wonder, whose heart would not throb with pleasure if he could be seen walking arm-in-arm with a couple of dukes down Pall Mall? No it is impossible in our condition of society, not to be sometimes a Snob.",
+        "On one hand it encourages the commoner to be snobbishly mean, and the noble to be snobbishly arrogant. When a noble marchioness writes in her travels about the hard necessity under which steam-boat travellers labour of being brought into contact 'with all sorts and conditions of people': implying that a fellowship with God's creatures is disagreeable to to her Ladyship, who is their superior:—when, I say , the Marchioness of —— writes in this fashion, we must consider that out of her natural heart it would have been impossible for any woman to have had such a sentiment; but that the habit of truckling and cringing, which all who surround her have adopted towards this beautiful and magnificent lady,—this proprietor of so many black and other diamonds,—has really induced her to believe that she is the superior of the world in general: and that people are not to associate with her except awfully at a distance. I recollect being once at the city of Grand Cairo, through which a European Royal Prince was passing India-wards. One night at the inn there was a great disturbance: a man had drowned himself in the well hard by: all the inhabitants of the hotel came bustling into the Court, and amongst others your humble servant, who asked of a certain young man the reason of the disturbance. How was I to know that this young gent was a prince? He had not his crown and sceptre on: he was dressed in a white jacket and felt hat: but he looked surprised at anybody speaking to him: answered an unintelligible monosyllable, and—BECKONED HIS AID-DE-CAMP TO COME AND SPEAK TO ME. It is our fault, not that of the great, that they should fancy themselves so far above us. If you WILL fling yourself under the wheels, Juggernaut will go over you, depend upon it; and if you and I, my dear friend, had Kotow performed before us every day,—found people whenever we appeared grovelling in slavish adoration, we should drop into the airs of superiority quite naturally, and accept the greatness with which the world insisted upon endowing us.",
+        "Here is an instance, out of Lord L——’s travels, of that calm, good-natured, undoubting way in which a great man accepts the homage of his inferiors. After making some profound and ingenious remarks about the town of Brussells, his lordship says:‘Staying some day at the Hotel de Belle Vue, a greatly overrated establishment, and not nearly as comfortable as the Hotel de France—I made acquaintance with Dr. L——, the physician of the Mission. He was desirous of doing the honours of the place to me, and he ordered for us a DINER EN GOURMAND at the chief restaurateur's, maintaining it surpassed the Rocher at Paris. Six or eight partook of the entertainment, and we all agreed it was infinitely inferior to the Paris display, and much more extravagant. So much for the copy.’",
+        "And so much for the gentleman who gave the dinner. Dr. L——, desirous to do his lordship 'the honour of the place,' feasts him with the best victuals money can procure—and my lord finds the entertainment extravagant and inferior. Extravagant! it was not extravagant to HIM;—Inferior! Mr. L—— did his best to satisfy those noble jaws, and my lord receives the entertainment, and dismisses the giver with a rebuke. It is like a three-tailed Pasha grumbling about an unsatisfactory backsheesh.",
+        "But how should it be otherwise in a country where Lordolatry is part of our creed, and where our children are brought up to respect the Peerage as the Englishman's second Bible?"
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "正文",
+      "title_en": "part0246_split_003",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER IV THE COURT CIRCULAR, AND ITS INFLUENCE ON SNOBS"
+        },
+        {
+          "zh": "第五章 势利者们崇拜什么",
+          "en": "Example is the best of precepts; so let us begin with a true and authentic story, showing how young aristocratic snobs are reared, and how early their Snobbishness may be made to bloom. A beautiful and fashionable lady—(pardon, gracious madam, that your story should be made public; but it is so moral that it ought to be known to the universal world)—told me that in her early youth she had a little acquaintance, who is now indeed a beautiful and fashionable lady too. In mentioning Miss Snobky, daughter of Sir Snobby Snobky, whose presentation at Court caused such a sensation, need I say more?"
+        },
+        {
+          "zh": "现在我们来看看，即使是大人物，要想避免成为势利者有多么困难。国王、王子以及贵族们都是势利者的论断把读者美好的心情都破坏了。他自然要说：“你公开承认自己是一个势利者。你把描写势利者当作职业，你只不过带着希神般的自负与昏庸，在复写自己的丑恶嘴脸。”但是，一想到我忠实的读者不幸地出生在这个国度，我就会原谅他如此发脾气了。也许，任何一个英国人都不可能不在某种程度上成为势利者。如果大家相信这个事实，那我无疑已经完成了一大步。如果我已经指出了顽疾，那就让我们期待其他的科学家能够发现治愈的办法。",
+          "en": "When Miss Snobky was so very young as to be in the nursery regions, and to walk off early mornings in St. James's Park, protected by a French governess and followed by a huge hirsute flunkey in the canary coloured livery of the Snobkys, she used occasionally in these promenades to meet with young Lord Claude Lollipop, the Marquis of Sillabub's younger son. In the very height of the season, from some unexplained cause, the Snobkys suddenly determined upon leaving town. Miss Snobky spoke to her female friend and confidante. 'What will poor Claude Lollipop say when he hears of my absence?' asked the tender-hearted child."
+        },
+        {
+          "zh": "如果你是一个生活在中等阶层的势利者——并没有什么人来特意地拍你的马屁，你没有谄媚者，没有哪个奴颜婢膝的仆从或是店员会在门外朝你点头哈腰，警察命令你快点走开，你在这个世界拥挤的人群里、在我们的势利者兄弟中跌跌撞撞：想一想，一个没有你这样优越条件的人要穷其一生去奉承讨好他人，成为卑鄙者的靶子，要让他逃离势利之风该有多难啊；想一想，要让势利者们的偶像不成为一个势利者多么困难。",
+          "en": "'Oh, perhaps he won't hear of it,' answers the confidante."
+        },
+        {
+          "zh": "我正同我的朋友欧亨利奥以这种令人印象深刻的方式交谈时，巴格威格侯爵之子巴克兰勋爵从我们面前走过去，敲响了红狮广场那座住宅的门。正如大家所知，他高贵的父亲和母亲在最近历朝的宫廷中身居要职。侯爵曾是餐具室的主管，他的夫人则是夏洛特女王脂粉间的女主管。巴克（我们很熟，所以我这么叫他）经过时朝我点了点头，我继续向欧亨利奥展示想不让这个贵族成为我们中的一员是多么地不可能，因为他一生都被势利者们训练着。",
+          "en": "'MY DEAR, HE WILL READ IT IN THE PAPERS,' replied the dear little fashionable rogue of seven years old. She knew already her importance, and how all the world of England, how all the would-be-genteel people, how all the silver-fork worshippers, how all the tattle-mongers, how all the grocers' ladies, the tailors' ladies, the attorneys' and merchants' ladies, and the people living at Clapham and Brunswick Square,—who have no more chance of consorting with a Snobky than my beloved reader has of dining with the Emperor of China—yet watched the movements of the Snobkys with interest and were glad to know when they came to London and left it."
+        },
+        {
+          "zh": "他的父母决定让他接受公共教育，还尽早把他送到了学校。培训年轻贵族与绅士的“里奇蒙－洛吉预备学校”的校长、可敬的神学博士奥托·罗斯拉着这个小勋爵的手，下跪向他致敬。他总是把他介绍给来学校看孩子的家长们。他无比自豪而喜悦地将最高贵的巴格威格侯爵说成是他一个善良的朋友、该校的一个赞助人。他将巴克兰勋爵作为吸引众多学生的诱饵，使得“里奇蒙—洛吉学校”新建了一座侧楼，并新增了三十五个有白色麻纱的小床。罗斯夫人过去外出拜访时，常常带着这个小勋爵和她一起坐单马双轮马车，让教区长家的小姐和外科医生的太太嫉妒得要命。博士的儿子和巴克兰勋爵被人发现一起在果园里偷了东西时，他无情地把自己的骨肉痛打了一顿，说他把小勋爵引入歧途。他和小勋爵道别时，眼里还噙着热泪。每当有客人到访，博士的书桌上总是摆着一封写给最高贵的巴格威格侯爵的信。",
+          "en": "Here is the account of Miss Snobky's dress, and that of her mother, Lady Snobky, from the papers:—"
+        },
+        {
+          "zh": "在伊顿，一大批势利行为因为巴克兰勋爵而遭到了铲除，他自己也受到了非常公正的惩罚。但是，即使在这儿，也有一群千挑万选、乳臭未干的势利小人跟随他。年轻的克罗苏斯从他父亲的银行里借给了他二十三镑崭新的金币。年轻的斯勒里替他做作业，试着“深入了解他”。但是年轻的布尔揍了他一顿，他俩打架打了五十五分钟，而他因为没有把其主人史密斯的皮鞋擦得足够亮而遭了几次毒打。看来男孩子们年轻时并不都是拍马屁的人。",
+          "en": "'MISS SNOBKY."
+        },
+        {
+          "zh": "但等他一进入大学，一大群马屁精总是围着他转。老师讨好他，食堂里的人也极力地说些笨拙的恭维之词。系主任从没注意到他没去教堂，也听不到从他房间里传出来的杂音。一大批体面的年轻人（势利之风在贝克街那些体面人之中比在英国的其他任何人群中都更盛行）——这一大批人就像水蛭一样地依附着他。克罗苏斯目前正无休止地借钱给他。巴克兰不能带着猎犬越过某些地方，但是斯勒里（一个天性怯懦之徒）会在场上替他的朋友越过任何一个他选择的地方。年轻的罗斯也到了这所学院，尽管由于那个明确的原因，他父亲曾阻止过他。他花了一个季度的津贴请巴克兰吃了一顿饭，但是他知道家人会原谅他出于这种原因的奢侈。只要他在信中提到巴克兰的名字，家里就会给他寄来一张十英镑的钞票。巴克兰勋爵所在学院的校长的妻子波奇夫人和女儿波奇小姐到底有些什么奇怪的想法，我不知道，但那位尊敬的老绅士真是天生一副奴才相，他从来也没有想过他的孩子会嫁给一个贵族。因此他加速女儿与克拉比教授的结合。",
+          "en": "Habit de Cour, composed of a yellow nankeen illusion dress over a slip of rich pea-green corduroy, trimmed en tablier, with bouquets of Brussels sprouts: the body and sleeves handsomely trimmed with calimanco, and festooned with a pink train and white radishes. Head-dress, carrots and lappets."
+        },
+        {
+          "zh": "在巴克兰勋爵拿到他的荣誉学位之后（因为他的母校也是一个势利者，同其他人一样讨好贵族）——当巴克兰勋爵去国外完成学业时，你们都知道他冒着怎样的危险，有多少女人在追随于他。利奇夫人和她的女儿们从巴黎到罗马、从罗马到巴登巴登一直追随于他；当他宣布说决心要离开那不勒斯时，莱吉特小姐立即就在他的面前哭了出来，昏厥在她母亲的肩膀上；蒂珀雷里郡马克拉冈斯镇的马克拉冈上尉拜访过他，说“他是为了他在马克拉冈斯镇的妹妹阿玛莉亚·马克拉冈来的”，并放话说要是巴克兰不娶他那纯洁无暇、年轻漂亮的妹妹，他就会开枪杀了他。而后来，她在切尔藤纳姆被穆夫先生领着走向了婚礼的圣坛。如果坚持不懈和四万英镑能够吸引住他，那么莉迪娅·克罗苏斯一定能成为巴克兰夫人。正如上流社会的人所知，只要有那一半的钱，托罗斯基伯爵就很高兴娶她了。",
+          "en": "'LADY SNOBKY."
+        },
+        {
+          "zh": "也许，现在读者急于知道这是一个什么样的人，伤了这么多女人的心，还在男人堆里大受欢迎。要是我们想对他进行描述，那将是私人的事情。而且，他到底是什么样的人或他的人品到底如何一点都没关系。",
+          "en": "'Costume de Cour, composed of a train of the most superb Pekin bandannas, elegantly trimmed with spangles, tinfoil, and red-tape. Bodice and underdress of sky-blue velveteen, trimmed with bouffants and noeuds of bell-pulls. Stomacher a muffin. Head-dress a bird's nest, with a bird of paradise, over a rich brass knocker en ferroniere. This splendid costume, by Madame Crinoline, of Regent Street, was the object of universal admiration.’"
+        },
+        {
+          "zh": "假设他是一个爱好文学的年轻贵族，还发表过一些非常愚蠢幼稚的诗，势利者们肯定会购买成千上万本他的集子。出版商们（那些不论何种价格都拒绝出版我的《西番莲》和宏大的《史诗》的人）会把稿费支付给他。假设他是一个爱说笑的贵族，喜欢扭掉门环，频繁出入酒馆，还把警察弄个半死，大家会好心地同情他的有趣，会说他是一个热诚、诚实的人。假设他喜欢赌博和赛马，喜欢当赌场骗子，有时在赌博中骗一骗傻瓜的钱，公众会原谅他，很多老实的人会朝他喝彩，正如他们会向一个入室抢劫者喝彩一样，如果他碰巧是个贵族的话。假设他是个白痴，但是，根据荣耀的宪法，他都好得足以治理美国了。假设他是一个诚实而又思想崇高的绅士，这样对他更好。但是他可能是个傻瓜却受人尊敬；要么是个流氓，却大受欢迎；或者是一个无赖，却总是能够得到原谅。势利者们会向他致敬。男势利者向他表示敬意，女势利者则善良地崇拜他，不论他有多么可怕。",
+          "en": "This is what you read. Oh, Mrs. Ellis! Oh, mothers, daughters, aunts, grandmothers of England, this is the sort of writing which is put in the newspapers for you! How can you help being the mothers, daughters, &c. of Snobs, so long as this balderdash is set before you?"
+        },
+        {
+          "zh": "",
+          "en": "You stuff the little rosy foot of a Chinese young lady of fashion into a slipper that is about the size of a salt-cruet, and keep the poor little toes there imprisoned and twisted up so long that the dwarfishness becomes irremediable. Later, the foot would not expand to the natural size were you to give her a washing-tub for a shoe and for all her life she has little feet, and is a cripple. Oh, my dear Miss Wiggins, thank your stars that those beautiful feet of yours—though I declare when you walk they are so small as to be almost invisible—thank your stars that society never so practised upon them; but look around and see how many friends of ours in the highest circles have had their BRAINS so prematurely and hopelessly pinched and distorted."
+        },
+        {
+          "zh": "",
+          "en": "How can you expect that those poor creatures are to move naturally when the world and their parents have mutilated them so cruelly? As long as a COURT CIRCULAR exists, how the deuce are people whose names are chronicled in it ever to believe themselves the equals of the cringing race which daily reads that abominable trash? I believe that ours is the only country in the world now where the COURT CIRCULAR remains in full flourish—where you read, 'This day his Royal Highness Prince Pattypan was taken an airing in his go-cart.' 'The Princess Pimminy was taken a drive, attended by her ladies of honour, and accompanied by her doll,' &c. We laugh at the solemnity with which Saint Simon announces that SA MAJESTE SE MEDICAMENTE AUJOURD'HUI. Under our very noses the same folly is daily going on. That wonderful and mysterious man, the author of the COURT CIRCULAR, drops in with his budget at the newspaper offices every night. I once asked the editor of a paper to allow me to lie in wait and see him."
+        },
+        {
+          "zh": "",
+          "en": "I am told that in a kingdom where there is a German King-Consort (Portugal it must be, for the Queen of that country married a German Prince, who is greatly admired and respected by the natives), whenever the Consort takes the diversion of shooting among the rabbit-warrens of Cintra, or the pheasant-preserve of Mafra, he has a keeper to load his guns, as a matter of course, and then they are handed to the nobleman, his equerry, and the nobleman hands them to the Prince who blazes away—gives back the discharged gun to the nobleman, who gives it to the keeper, and so on. But the Prince WON'T TAKE THE GUN FROM THE HANDS OF THE LOADER."
+        },
+        {
+          "zh": "",
+          "en": "As long as this unnatural and monstrous etiquette continues, Snobs there must be. The three persons engaged in this transaction are, for the time being, Snobs."
+        },
+        {
+          "zh": "",
+          "en": "1 The keeper—the least Snob of all, because he is discharging his daily duty; but he appears here as a Snob, that is to say, in a position of debasement before another human being (the Prince), with whom he is allowed to communicate through another party. A free Portuguese gamekeeper, who professes himself to be unworthy to communicate directly with any person, confesses himself to be a Snob."
+        },
+        {
+          "zh": "",
+          "en": "2 The nobleman in waiting is a Snob. If it degrades the Prince to receive the gun from the gamekeeper, it is degrading to the nobleman in waiting to execute that service. He acts as a Snob towards the keeper, whom he keeps from communication with the Prince—a Snob to the Prince, to whom he pays a degrading homage."
+        },
+        {
+          "zh": "",
+          "en": "3 The King-Consort of Portugal is a Snob for insulting fellow-men in this way. There's no harm in his accepting the services of the keeper directly; but indirectly he insults the service performed, and the servants who perform it; and therefore, I say, respectfully, is a most undoubted, though royal Snob."
+        },
+        {
+          "zh": "",
+          "en": "And then you read in the DIARIO DO GOBERNO—'Yesterday his Majesty the King took the diversion of shooting the woods off Cintra, attended by Colonel the honourable Whiskerando Sombrero. His Majesty returned to the Necessidades to lunch, at,' &c.&c.."
+        },
+        {
+          "zh": "",
+          "en": "Oh!"
+        },
+        {
+          "zh": "",
+          "en": "that COURT CIRCULAR! once more, I exclaim."
+        },
+        {
+          "zh": "",
+          "en": "Down with the COURT CIRCULAR—that engine and propagator of Snobbishness! I promise to subscribe for a year to any daily paper that shall come out without a COURT CIRCULAR—were it the MORNING HERALD itself. When I read that trash, I rise in my wrath; I feel myself disloyal, a regicide, a member of the Calf's Head Club. The only COURT CIRCULAR story which ever pleased me, was that of the King of Spain, who in great part was roasted, because there was not time for the Prime Minister to command the Lord Chamberlain to desire the Grand Gold Stick to order the first page in waiting to bid the chief of the flunkeys to request the House-maid of Honour to bring up a pail of water to put his Majesty out."
+        },
+        {
+          "zh": "",
+          "en": "I am like the Pasha of three tails, to whom the Sultan sends HIS COURT CIRCULAR, the bowstring."
+        },
+        {
+          "zh": "",
+          "en": "It CHOKES me. May its usage be abolished for ever."
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第五章 势利者们崇拜什么",
+        "现在我们来看看，即使是大人物，要想避免成为势利者有多么困难。国王、王子以及贵族们都是势利者的论断把读者美好的心情都破坏了。他自然要说：“你公开承认自己是一个势利者。你把描写势利者当作职业，你只不过带着希神般的自负与昏庸，在复写自己的丑恶嘴脸。”但是，一想到我忠实的读者不幸地出生在这个国度，我就会原谅他如此发脾气了。也许，任何一个英国人都不可能不在某种程度上成为势利者。如果大家相信这个事实，那我无疑已经完成了一大步。如果我已经指出了顽疾，那就让我们期待其他的科学家能够发现治愈的办法。",
+        "如果你是一个生活在中等阶层的势利者——并没有什么人来特意地拍你的马屁，你没有谄媚者，没有哪个奴颜婢膝的仆从或是店员会在门外朝你点头哈腰，警察命令你快点走开，你在这个世界拥挤的人群里、在我们的势利者兄弟中跌跌撞撞：想一想，一个没有你这样优越条件的人要穷其一生去奉承讨好他人，成为卑鄙者的靶子，要让他逃离势利之风该有多难啊；想一想，要让势利者们的偶像不成为一个势利者多么困难。",
+        "我正同我的朋友欧亨利奥以这种令人印象深刻的方式交谈时，巴格威格侯爵之子巴克兰勋爵从我们面前走过去，敲响了红狮广场那座住宅的门。正如大家所知，他高贵的父亲和母亲在最近历朝的宫廷中身居要职。侯爵曾是餐具室的主管，他的夫人则是夏洛特女王脂粉间的女主管。巴克（我们很熟，所以我这么叫他）经过时朝我点了点头，我继续向欧亨利奥展示想不让这个贵族成为我们中的一员是多么地不可能，因为他一生都被势利者们训练着。",
+        "他的父母决定让他接受公共教育，还尽早把他送到了学校。培训年轻贵族与绅士的“里奇蒙－洛吉预备学校”的校长、可敬的神学博士奥托·罗斯拉着这个小勋爵的手，下跪向他致敬。他总是把他介绍给来学校看孩子的家长们。他无比自豪而喜悦地将最高贵的巴格威格侯爵说成是他一个善良的朋友、该校的一个赞助人。他将巴克兰勋爵作为吸引众多学生的诱饵，使得“里奇蒙—洛吉学校”新建了一座侧楼，并新增了三十五个有白色麻纱的小床。罗斯夫人过去外出拜访时，常常带着这个小勋爵和她一起坐单马双轮马车，让教区长家的小姐和外科医生的太太嫉妒得要命。博士的儿子和巴克兰勋爵被人发现一起在果园里偷了东西时，他无情地把自己的骨肉痛打了一顿，说他把小勋爵引入歧途。他和小勋爵道别时，眼里还噙着热泪。每当有客人到访，博士的书桌上总是摆着一封写给最高贵的巴格威格侯爵的信。",
+        "在伊顿，一大批势利行为因为巴克兰勋爵而遭到了铲除，他自己也受到了非常公正的惩罚。但是，即使在这儿，也有一群千挑万选、乳臭未干的势利小人跟随他。年轻的克罗苏斯从他父亲的银行里借给了他二十三镑崭新的金币。年轻的斯勒里替他做作业，试着“深入了解他”。但是年轻的布尔揍了他一顿，他俩打架打了五十五分钟，而他因为没有把其主人史密斯的皮鞋擦得足够亮而遭了几次毒打。看来男孩子们年轻时并不都是拍马屁的人。",
+        "但等他一进入大学，一大群马屁精总是围着他转。老师讨好他，食堂里的人也极力地说些笨拙的恭维之词。系主任从没注意到他没去教堂，也听不到从他房间里传出来的杂音。一大批体面的年轻人（势利之风在贝克街那些体面人之中比在英国的其他任何人群中都更盛行）——这一大批人就像水蛭一样地依附着他。克罗苏斯目前正无休止地借钱给他。巴克兰不能带着猎犬越过某些地方，但是斯勒里（一个天性怯懦之徒）会在场上替他的朋友越过任何一个他选择的地方。年轻的罗斯也到了这所学院，尽管由于那个明确的原因，他父亲曾阻止过他。他花了一个季度的津贴请巴克兰吃了一顿饭，但是他知道家人会原谅他出于这种原因的奢侈。只要他在信中提到巴克兰的名字，家里就会给他寄来一张十英镑的钞票。巴克兰勋爵所在学院的校长的妻子波奇夫人和女儿波奇小姐到底有些什么奇怪的想法，我不知道，但那位尊敬的老绅士真是天生一副奴才相，他从来也没有想过他的孩子会嫁给一个贵族。因此他加速女儿与克拉比教授的结合。",
+        "在巴克兰勋爵拿到他的荣誉学位之后（因为他的母校也是一个势利者，同其他人一样讨好贵族）——当巴克兰勋爵去国外完成学业时，你们都知道他冒着怎样的危险，有多少女人在追随于他。利奇夫人和她的女儿们从巴黎到罗马、从罗马到巴登巴登一直追随于他；当他宣布说决心要离开那不勒斯时，莱吉特小姐立即就在他的面前哭了出来，昏厥在她母亲的肩膀上；蒂珀雷里郡马克拉冈斯镇的马克拉冈上尉拜访过他，说“他是为了他在马克拉冈斯镇的妹妹阿玛莉亚·马克拉冈来的”，并放话说要是巴克兰不娶他那纯洁无暇、年轻漂亮的妹妹，他就会开枪杀了他。而后来，她在切尔藤纳姆被穆夫先生领着走向了婚礼的圣坛。如果坚持不懈和四万英镑能够吸引住他，那么莉迪娅·克罗苏斯一定能成为巴克兰夫人。正如上流社会的人所知，只要有那一半的钱，托罗斯基伯爵就很高兴娶她了。",
+        "也许，现在读者急于知道这是一个什么样的人，伤了这么多女人的心，还在男人堆里大受欢迎。要是我们想对他进行描述，那将是私人的事情。而且，他到底是什么样的人或他的人品到底如何一点都没关系。",
+        "假设他是一个爱好文学的年轻贵族，还发表过一些非常愚蠢幼稚的诗，势利者们肯定会购买成千上万本他的集子。出版商们（那些不论何种价格都拒绝出版我的《西番莲》和宏大的《史诗》的人）会把稿费支付给他。假设他是一个爱说笑的贵族，喜欢扭掉门环，频繁出入酒馆，还把警察弄个半死，大家会好心地同情他的有趣，会说他是一个热诚、诚实的人。假设他喜欢赌博和赛马，喜欢当赌场骗子，有时在赌博中骗一骗傻瓜的钱，公众会原谅他，很多老实的人会朝他喝彩，正如他们会向一个入室抢劫者喝彩一样，如果他碰巧是个贵族的话。假设他是个白痴，但是，根据荣耀的宪法，他都好得足以治理美国了。假设他是一个诚实而又思想崇高的绅士，这样对他更好。但是他可能是个傻瓜却受人尊敬；要么是个流氓，却大受欢迎；或者是一个无赖，却总是能够得到原谅。势利者们会向他致敬。男势利者向他表示敬意，女势利者则善良地崇拜他，不论他有多么可怕。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER IV THE COURT CIRCULAR, AND ITS INFLUENCE ON SNOBS",
+        "Example is the best of precepts; so let us begin with a true and authentic story, showing how young aristocratic snobs are reared, and how early their Snobbishness may be made to bloom. A beautiful and fashionable lady—(pardon, gracious madam, that your story should be made public; but it is so moral that it ought to be known to the universal world)—told me that in her early youth she had a little acquaintance, who is now indeed a beautiful and fashionable lady too. In mentioning Miss Snobky, daughter of Sir Snobby Snobky, whose presentation at Court caused such a sensation, need I say more?",
+        "When Miss Snobky was so very young as to be in the nursery regions, and to walk off early mornings in St. James's Park, protected by a French governess and followed by a huge hirsute flunkey in the canary coloured livery of the Snobkys, she used occasionally in these promenades to meet with young Lord Claude Lollipop, the Marquis of Sillabub's younger son. In the very height of the season, from some unexplained cause, the Snobkys suddenly determined upon leaving town. Miss Snobky spoke to her female friend and confidante. 'What will poor Claude Lollipop say when he hears of my absence?' asked the tender-hearted child.",
+        "'Oh, perhaps he won't hear of it,' answers the confidante.",
+        "'MY DEAR, HE WILL READ IT IN THE PAPERS,' replied the dear little fashionable rogue of seven years old. She knew already her importance, and how all the world of England, how all the would-be-genteel people, how all the silver-fork worshippers, how all the tattle-mongers, how all the grocers' ladies, the tailors' ladies, the attorneys' and merchants' ladies, and the people living at Clapham and Brunswick Square,—who have no more chance of consorting with a Snobky than my beloved reader has of dining with the Emperor of China—yet watched the movements of the Snobkys with interest and were glad to know when they came to London and left it.",
+        "Here is the account of Miss Snobky's dress, and that of her mother, Lady Snobky, from the papers:—",
+        "'MISS SNOBKY.",
+        "Habit de Cour, composed of a yellow nankeen illusion dress over a slip of rich pea-green corduroy, trimmed en tablier, with bouquets of Brussels sprouts: the body and sleeves handsomely trimmed with calimanco, and festooned with a pink train and white radishes. Head-dress, carrots and lappets.",
+        "'LADY SNOBKY.",
+        "'Costume de Cour, composed of a train of the most superb Pekin bandannas, elegantly trimmed with spangles, tinfoil, and red-tape. Bodice and underdress of sky-blue velveteen, trimmed with bouffants and noeuds of bell-pulls. Stomacher a muffin. Head-dress a bird's nest, with a bird of paradise, over a rich brass knocker en ferroniere. This splendid costume, by Madame Crinoline, of Regent Street, was the object of universal admiration.’",
+        "This is what you read. Oh, Mrs. Ellis! Oh, mothers, daughters, aunts, grandmothers of England, this is the sort of writing which is put in the newspapers for you! How can you help being the mothers, daughters, &c. of Snobs, so long as this balderdash is set before you?",
+        "You stuff the little rosy foot of a Chinese young lady of fashion into a slipper that is about the size of a salt-cruet, and keep the poor little toes there imprisoned and twisted up so long that the dwarfishness becomes irremediable. Later, the foot would not expand to the natural size were you to give her a washing-tub for a shoe and for all her life she has little feet, and is a cripple. Oh, my dear Miss Wiggins, thank your stars that those beautiful feet of yours—though I declare when you walk they are so small as to be almost invisible—thank your stars that society never so practised upon them; but look around and see how many friends of ours in the highest circles have had their BRAINS so prematurely and hopelessly pinched and distorted.",
+        "How can you expect that those poor creatures are to move naturally when the world and their parents have mutilated them so cruelly? As long as a COURT CIRCULAR exists, how the deuce are people whose names are chronicled in it ever to believe themselves the equals of the cringing race which daily reads that abominable trash? I believe that ours is the only country in the world now where the COURT CIRCULAR remains in full flourish—where you read, 'This day his Royal Highness Prince Pattypan was taken an airing in his go-cart.' 'The Princess Pimminy was taken a drive, attended by her ladies of honour, and accompanied by her doll,' &c. We laugh at the solemnity with which Saint Simon announces that SA MAJESTE SE MEDICAMENTE AUJOURD'HUI. Under our very noses the same folly is daily going on. That wonderful and mysterious man, the author of the COURT CIRCULAR, drops in with his budget at the newspaper offices every night. I once asked the editor of a paper to allow me to lie in wait and see him.",
+        "I am told that in a kingdom where there is a German King-Consort (Portugal it must be, for the Queen of that country married a German Prince, who is greatly admired and respected by the natives), whenever the Consort takes the diversion of shooting among the rabbit-warrens of Cintra, or the pheasant-preserve of Mafra, he has a keeper to load his guns, as a matter of course, and then they are handed to the nobleman, his equerry, and the nobleman hands them to the Prince who blazes away—gives back the discharged gun to the nobleman, who gives it to the keeper, and so on. But the Prince WON'T TAKE THE GUN FROM THE HANDS OF THE LOADER.",
+        "As long as this unnatural and monstrous etiquette continues, Snobs there must be. The three persons engaged in this transaction are, for the time being, Snobs.",
+        "1 The keeper—the least Snob of all, because he is discharging his daily duty; but he appears here as a Snob, that is to say, in a position of debasement before another human being (the Prince), with whom he is allowed to communicate through another party. A free Portuguese gamekeeper, who professes himself to be unworthy to communicate directly with any person, confesses himself to be a Snob.",
+        "2 The nobleman in waiting is a Snob. If it degrades the Prince to receive the gun from the gamekeeper, it is degrading to the nobleman in waiting to execute that service. He acts as a Snob towards the keeper, whom he keeps from communication with the Prince—a Snob to the Prince, to whom he pays a degrading homage.",
+        "3 The King-Consort of Portugal is a Snob for insulting fellow-men in this way. There's no harm in his accepting the services of the keeper directly; but indirectly he insults the service performed, and the servants who perform it; and therefore, I say, respectfully, is a most undoubted, though royal Snob.",
+        "And then you read in the DIARIO DO GOBERNO—'Yesterday his Majesty the King took the diversion of shooting the woods off Cintra, attended by Colonel the honourable Whiskerando Sombrero. His Majesty returned to the Necessidades to lunch, at,' &c.&c..",
+        "Oh!",
+        "that COURT CIRCULAR! once more, I exclaim.",
+        "Down with the COURT CIRCULAR—that engine and propagator of Snobbishness! I promise to subscribe for a year to any daily paper that shall come out without a COURT CIRCULAR—were it the MORNING HERALD itself. When I read that trash, I rise in my wrath; I feel myself disloyal, a regicide, a member of the Calf's Head Club. The only COURT CIRCULAR story which ever pleased me, was that of the King of Spain, who in great part was roasted, because there was not time for the Prime Minister to command the Lord Chamberlain to desire the Grand Gold Stick to order the first page in waiting to bid the chief of the flunkeys to request the House-maid of Honour to bring up a pail of water to put his Majesty out.",
+        "I am like the Pasha of three tails, to whom the Sultan sends HIS COURT CIRCULAR, the bowstring.",
+        "It CHOKES me. May its usage be abolished for ever."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "势利者集",
-    "威廉·梅克庇斯·萨克雷（英） 著"
-  ],
-  "en_paragraphs": [
-    "William Makepeace Thackeray",
-    "The Book of Snobs",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n势利者集\n\n威廉·梅克庇斯·萨克雷（英） 著",
-  "en_text": "William Makepeace Thackeray\n\nThe Book of Snobs\n\n北京 Beijing"
+  ]
 }

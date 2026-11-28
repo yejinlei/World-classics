@@ -4,226 +4,1913 @@
   "title_en": "简爱",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第02章",
-      "en": "# PREFACE"
+      "chapter_idx": 1,
+      "title_zh": "第一章",
+      "title_en": "PREFACE",
+      "pairs": [
+        {
+          "zh": "# 第一章",
+          "en": "# PREFACE"
+        },
+        {
+          "zh": "第一章",
+          "en": "PREFACE"
+        },
+        {
+          "zh": "那天，出去散步是不可能了。实际上，上午我们已经在光秃秃的灌木丛中闲逛了一个小时。但是午饭以后（在家里没有客人时，里德太太总是开饭很早），冬日凛冽的寒风刮来密布的阴云，接着就是大雨倾盆，在这样糟糕的天气下不可能再有什么户外活动了。",
+          "en": "A preface to the first edition of Jane Eyre being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark."
+        },
+        {
+          "zh": "我却很高兴，因为我向来不喜欢长距离的散步，尤其是在阴冷的午后。在冰冷的黄昏回到家中，手脚都冻僵了，还会因为保姆贝茜的训斥而心情忧郁，因为自己身体没有伊丽莎、约翰和乔治亚娜好而羞愧。那种感觉真可怕。",
+          "en": "My thanks are due in three quarters."
+        },
+        {
+          "zh": "此时此刻，刚才提到的伊丽莎、约翰和乔治亚娜都在客厅里围着他们的妈妈。她则躺在壁炉边的沙发上，身边坐着自己的小宝贝们（眼下既未争吵也未哭叫），看上去十分幸福满足。而我呢，她准许我不必加入他们了，还会说，不得不让我独自一人待在一旁她很遗憾。但是要等到保姆贝茜向她报告，或者是她亲眼看到，我确实是在认真努力养成更为随和、更为活泼可爱的行为举止——也就是更欢快、更坦白、更自然一些，否则，她不会让我享受只有快乐知足的孩子才能享受到的特权。",
+          "en": "To the Public, for the indulgent ear it has inclined to a plain tale with few pretensions."
+        },
+        {
+          "zh": "“贝茜说我干什么啦？”我问。",
+          "en": "To the Press, for the fair field its honest suffrage has opened to an obscure aspirant."
+        },
+        {
+          "zh": "“简，我不喜欢吹毛求疵或者刨根问底的人，况且，一个小孩子这样和长辈顶嘴实在让人讨厌。去找个地方待着，在学会好好说话之前，把嘴闭上。”",
+          "en": "Having thus acknowledged what I owe those who have aided and approved me, I turn to another class; a small one, so far as I know, but not, therefore, to be overlooked. I mean the timorous or carping few who doubt the tendency of such books as Jane Eyre in whose eyes whatever is unusual is wrong; whose ears detect in each protest against bigotry—that parent of crime—an insult to piety, that regent of God on earth. I would suggest to such doubters certain obvious distinctions; I would remind them of certain simple truths."
+        },
+        {
+          "zh": "客厅的隔壁有一间小餐室，我溜了进去。里面有一个书架。我很快地就挑了一本书——特意挑了一本插图多的，然后爬上窗台，收拢双脚，像土耳其人那样盘腿坐下，将红色的波纹窗帘几乎完全拉严，把自己双重地隐蔽起来。",
+          "en": "Conventionality is not morality. Self-righteousness is not religion. To attack the first is not to assail the last. To pluck the mask from the face of the Pharisee, is not to lift an impious hand to the Crown of Thorns. These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men too often confound them: they should not be confounded; appearance should not be mistaken for truth; narrow human doctrines, that only tend to elate and magnify a few, should not be substituted for the world-redeeming creed of Christ. There is—I repeat it—a difference; and it is a good, and not a bad action to mark broadly and clearly the line of separation between them."
+        },
+        {
+          "zh": "在我的右侧，褶皱重重的猩红色窗幔遮住了我的视线；在我的左侧，是明亮的玻璃窗，它们保护着我，让我免受十一月阴沉天气的侵害，却又没有把我和外面的世界隔绝。在翻书的间隙，我时不时地向窗外眺望一下冬日的景色。只见远方白茫茫一片云雾，近处则是湿漉漉的草地和被风雨袭击的灌木。一阵持久凄厉的狂风驱赶着冬季连绵的暴雨横扫而过。",
+          "en": "The world may not like to see these ideas dissevered, for it has been accustomed to blend them; finding it convenient to make external show pass for sterling worth—to let white-washed walls vouch for clean shrines. It may hate him who dares to scrutinize and expose, to rase the gilding, and show base metal under it, to penetrate the sepulchre and reveal charnal relics; but hate as it will, it is indebted to him."
+        },
+        {
+          "zh": "我重又低下头来看书——比维克[1]的《英国禽鸟史》。我一般对文字部分不感兴趣，但是有几页导言，虽说我是孩子，却也不愿意完全当做空白随手翻过去。它的内容写的是只有海鸟们栖居的“孤寂的岩石和海岬”；写到了挪威的海岸，从最南端的林纳斯尼斯[2]，也就是纳斯，到北角[3]，沿着海岸线，许多小岛星罗棋布：",
+          "en": "Ahab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he liked the sycophant son of Chenaannah better; yet might Ahab have escaped a bloody death, had he but stopped his ears to flattery, and opened them to faithful counsel."
+        },
+        {
+          "zh": "那里，北冰洋掀起的巨大旋涡，",
+          "en": "There is a man in our own days whose words are not framed to tickle delicate ears; who, to my thinking, comes before the great ones of society much as the son of Imlah came before the throned Kings of Judah and Israel, and who speaks truth as deep, with a power as prophet-like and as vital, a mien as dauntless and as daring. Is the satirist of Vanity Fair admired in high places? I cannot tell; but I think if some of those amongst whom he hurls the Greek fire of his sarcasm, and over whom he flashes the levin-brand of his denunciation, were to take his warnings in time, they or their seed might yet escape a fatal Ramoth-Gilead."
+        },
+        {
+          "zh": "围绕着极地光秃凄凉的小岛咆哮；",
+          "en": "Why have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intellect profounder and more unique than his contemporaries have yet recognized; because I regard him as the first social regenerator of the day, as the very master of that working corps who would restore to rectitude the warped system of things; because I think no commentator on his writings has yet found the comparison that suits him, the terms which rightly characterize his talent. They say he is like Fielding: they talk of his wit, humour, comic powers. He resembles Fielding as an eagle does a vulture: Fielding could stoop on carrion, but Thackeray never does.His wit is bright, his humour attractive, but both bear the same relation to his serious genius that the mere lambent sheet-lightning playing under the edge of the summer-cloud does the electric death—spark hid in its womb. Finally, I have alluded to Mr. Thackeray, because to him-if he will accept the tribute of a total stranger—I have dedicated this second edition of Jane Eyre."
+        },
+        {
+          "zh": "大西洋的汹涌波涛，",
+          "en": "CURRER BELL"
+        },
+        {
+          "zh": "泻入了风雨交加的赫布里底群岛[4]。",
+          "en": "December 21st, 1847"
+        },
+        {
+          "zh": "还有一些地方我也不能不看，那就是书中提到的拉普兰[5]、西伯利亚、斯匹次卑尔根群岛、新地岛[6]、冰岛和格陵兰的荒凉海岸。那里“广袤无垠的北极地带和一片片凄凉广漠荒无人烟的地区——那里储存着千百年的冰雪，千百个寒冬积聚成的坚硬的冰原，像阿尔卑斯山的层层高峰——晶莹光滑，它们包围着极地，日复一日堆积着严寒”。我对这些惨白色的区域，已经形成了自己的想法：朦朦胧胧，就像所有那些似懂非懂的概念那样，它们隐约掠过孩子们的脑海，但却又出奇的生动。导言中的这几页文字，与后面的小插图都是有关系的，使得那些孤立在浪花飞溅、波涛汹涌的大海中的礁石，搁浅在荒凉海岸上的破船，以及从云缝间俯视沉船的像幽灵般冷漠的月亮，都显得意味深长了。",
+          "en": ""
+        },
+        {
+          "zh": "我说不清楚是一种什么样的感情萦绕在墓地上：那里有刻有铭文的墓碑、一扇大门、两棵树、低低的地平线、衰败的围墙。还有一弯初升的新月，表明正是黄昏时分。",
+          "en": ""
+        },
+        {
+          "zh": "两艘轮船停泊在水波不兴的海面上，我觉得它们好像是海上的鬼怪。",
+          "en": ""
+        },
+        {
+          "zh": "魔鬼从背后按住窃贼的背包，那情景实在可怕，我赶快翻了过去。",
+          "en": ""
+        },
+        {
+          "zh": "头上长角的黑色怪物独踞于岩石之上，远远望着一大群人围着绞架，也同样可怕。",
+          "en": ""
+        },
+        {
+          "zh": "每幅画都在讲述一个故事；由于我理解力不足，欣赏水平也有限，它们往往显得神秘莫测，但仍旧令人颇感兴趣，就像在某些冬夜，贝茜碰巧心情不错时讲述的故事一样。那时，她会把熨衣桌搬到育儿室的壁炉旁边，让我们围着它坐好，她一边熨里德太太的蕾丝装饰，把她睡帽边缘烫出褶皱来，一边让我们迫不及待地听着她讲的一段段爱情和历险的故事。她的这些片段都来自于古老的神话传说和更古老的歌谣，或者是我后来的发现，来自《帕梅拉》[7]和《莫兰伯爵亨利》[8]的故事。",
+          "en": ""
+        },
+        {
+          "zh": "我把比维克的书放在膝上，觉得很快乐，至少是自得其乐。我最担心的是有人来打搅，但打扰偏偏来得很快。餐室的门开了。",
+          "en": ""
+        },
+        {
+          "zh": "“嗨，忧郁小姐！”约翰·里德大喊着，接着停下了，显然他已经发觉房间里空无一人。",
+          "en": ""
+        },
+        {
+          "zh": "“见鬼，她去哪儿了？”他接着喊，“丽茜[9]！乔琪[10]！”（喊着他的姐妹）“琼[11]不在这儿，告诉妈妈她跑到雨地里去了——坏东西！”",
+          "en": ""
+        },
+        {
+          "zh": "“幸好我拉上了窗帘。”我想，我真希望他发现不了我的藏身之处。约翰·里德自己是发现不了我的，他眼不尖，头脑也不灵敏。但是伊丽莎刚在门口探头一望，就立刻说：",
+          "en": ""
+        },
+        {
+          "zh": "“她在窗台上，肯定没错，杰克[12]。”",
+          "en": ""
+        },
+        {
+          "zh": "我立即走了出来，因为一想到要被这个杰克硬拖出去浑身就开始发抖。",
+          "en": ""
+        },
+        {
+          "zh": "“什么事？”我既尴尬又害怕。",
+          "en": ""
+        },
+        {
+          "zh": "“要说‘什么事，里德少爷？’”他说，“我要你到这里来。”他在扶手椅上坐下，打了个手势示意我到他面前去。",
+          "en": ""
+        },
+        {
+          "zh": "约翰·里德是一个十四岁的小学生，比我大四岁，因为我才十岁。以他的年龄来说，他长得又大又胖，皮肤发暗，一副病态；宽脸盘，粗线条，胖胖的四肢，手脚都很大；还喜欢暴饮暴食，结果肝火很旺，目光迟钝，两颊松弛。现在，他本应该待在学校里，可是他妈妈把他接回家住一两个月，说是“身体虚弱”。但他的老师迈尔斯先生却断言，如果家里少送些糕点、糖果去，他会什么都很好的。但是他的母亲不能接受这么粗暴的意见，而倾向于一种更体面的想法，认为约翰之所以脸色不好，是因为过于用功，或者是想家造成的。",
+          "en": ""
+        },
+        {
+          "zh": "约翰对母亲和姐妹们没有多少感情，而对我更是厌恶。他欺侮我，虐待我，不是一周两三次，也不是一天一两次，而是经常如此。我的每根神经都怕他，只要他一靠近我，我骨头上的每块肌肉都会收缩起来。有时我会被他吓得手足无措，因为面对他的恐吓和欺侮，我无处哭诉。用人们不愿站在我这边去得罪他们的少爷，而里德太太则装聋作哑，仿佛她从来没有见过他打我骂我，尽管他动不动就当着她的面这样做，当然不用说，背着她的时候就更多了。",
+          "en": ""
+        },
+        {
+          "zh": "我已经习惯对约翰逆来顺受，走到他椅子前。足有两三分钟，他拼命向我伸着舌头，就差没有绷断舌根。我知道他马上就会动手打我了，一面担心挨打，一面打量着这个就要动手的人的那副令人厌恶的丑态。我不知道他是不是从我的脸上看到了这个想法，反正他二话没说，突然朝我使劲打过来。我一个踉跄，从他椅子前倒退了一两步才站稳身子。",
+          "en": ""
+        },
+        {
+          "zh": "“这是对你的教训，谁叫你刚才那么无礼跟我妈妈顶嘴，”他说，“谁叫你鬼鬼祟祟躲到窗帘后面，谁叫你两分钟之前眼里那副神气，你这只耗子！”",
+          "en": ""
+        },
+        {
+          "zh": "我已经习惯约翰·里德的辱骂，从来不愿去理睬，一心只想着如何去忍受辱骂以后必然而来的殴打。",
+          "en": ""
+        },
+        {
+          "zh": "“你躲在窗帘后面干什么？”他问。",
+          "en": ""
+        },
+        {
+          "zh": "“看书。”",
+          "en": ""
+        },
+        {
+          "zh": "“把书拿来。”",
+          "en": ""
+        },
+        {
+          "zh": "我回到窗前把书拿过来。",
+          "en": ""
+        },
+        {
+          "zh": "“你没有资格动我们的书。妈妈说，你靠别人养活，你没有钱，你爸爸什么也没留给你，你应当去讨饭，而不该和我们这样体面人家的孩子一起生活，不该和我们吃一样的饭，穿妈妈花钱买来的衣服。现在我要教训教训你，让你知道乱翻我的书架的后果。这些书都是我的，连整座房子都是，或者说过几年就是了。滚，站到门口去，别站在镜子和窗子前。”",
+          "en": ""
+        },
+        {
+          "zh": "我照他的话做了，起初并不知道他的用意。但一看到他把书举起，站起身子要朝我扔过来的架势时，我本能地发出一声惊叫，往旁边一躲。但已经晚了，书已经扔过来，打中了我。我跌倒了，头撞在门上磕破了。伤口开始流血，疼痛难忍；我的恐惧心理已经超过了极限，被其他情感所代替。",
+          "en": ""
+        },
+        {
+          "zh": "“你是个恶毒残暴的坏孩子！”我说，“你像个杀人犯——你是个奴隶监工——你像罗马的暴君！”",
+          "en": ""
+        },
+        {
+          "zh": "我读过哥尔德斯密[13]的《罗马史》，对尼禄[14]、卡利古拉[15]等人物已有自己的看法，并暗暗作过一些对比，但绝没想到竟然会如此大声地说出来。",
+          "en": ""
+        },
+        {
+          "zh": "“什么！什么！”他嚷起来，“她竟敢对我说这样的话？伊丽莎、乔治亚娜，你们听见了吗？我是不是应该告诉妈妈？不过我得先——”",
+          "en": ""
+        },
+        {
+          "zh": "他向我直冲过来，我只觉得他抓住了我的头发和肩膀，他和一个像我这样不顾死活的人扭打在一起了。我发现他真是一个暴君，一个杀人犯。我觉得有一两滴血从我头上顺着脖子淌下来，感到一阵剧痛。这些感觉压倒了恐惧，我发疯似的与他对打起来。我不太清楚自己的双手究竟干了些什么，只听见他骂我“耗子！耗子！”，一面大声号叫。他的帮手就在身边，伊丽莎和乔治亚娜早已经跑出去搬救兵了。里德太太本来在楼上，她来到现场，后面跟随着贝茜和女佣艾博特。我们被拉开了，我只听到她们说：",
+          "en": ""
+        },
+        {
+          "zh": "“哎呀！哎呀！这么大的脾气，敢打约翰少爷！”",
+          "en": ""
+        },
+        {
+          "zh": "“谁见过发这么大脾气的！”",
+          "en": ""
+        },
+        {
+          "zh": "里德太太接着说：",
+          "en": ""
+        },
+        {
+          "zh": "“把她带到红房子里关起来。”立刻有两双手按住了我，把我推上了楼。",
+          "en": ""
+        },
+        {
+          "zh": "[1]比维克（Thomas Bewick, 1753—1828），英国画家、木刻家、博物学家。",
+          "en": ""
+        },
+        {
+          "zh": "[2]林纳斯尼斯，又名纳斯，在北海，是挪威南部的一个海角。",
+          "en": ""
+        },
+        {
+          "zh": "[3]北角，在挪威北部马格吕岛北端。",
+          "en": ""
+        },
+        {
+          "zh": "[4]这是苏格兰诗人汤姆逊（James Thomson, 1700—1748）所著《秋天》一诗中的诗句。赫布里底群岛，在英国苏格兰西部，被小明奇海峡分为内赫布里底群岛（Inner Hebrides）和外赫布里底群岛（Outer Hebrides）。",
+          "en": ""
+        },
+        {
+          "zh": "[5]拉普兰，北欧一地区，这里指的是拉普兰人居住的地区，包括挪威、瑞典、芬兰等国的北部和俄罗斯的科拉半岛。",
+          "en": ""
+        },
+        {
+          "zh": "[6]新地岛，位于俄罗斯西伯利亚北部海岸外，由南北两岛组成，在巴伦支海和喀拉海之间。",
+          "en": ""
+        },
+        {
+          "zh": "[7]《帕梅拉》，英国作家理查逊（Samuel Richardson）的作品，是一部书信体小说。",
+          "en": ""
+        },
+        {
+          "zh": "[8]《莫兰伯爵亨利》，韦斯利（John Wesley）根据爱尔兰小说家和剧作家布鲁克（Henry Brooke）的小说《显赫的傻瓜》（The Fool of Quality）删节而成的一部畅销书，首次出版于1781年。",
+          "en": ""
+        },
+        {
+          "zh": "[9]丽茜，伊丽莎的昵称。",
+          "en": ""
+        },
+        {
+          "zh": "[10]乔琪，乔治亚娜的昵称。",
+          "en": ""
+        },
+        {
+          "zh": "[11]琼，简的昵称。",
+          "en": ""
+        },
+        {
+          "zh": "[12]杰克，约翰的昵称。",
+          "en": ""
+        },
+        {
+          "zh": "[13]哥尔德斯密（Oliver Goldsmith, 1728—1774），英国作家。",
+          "en": ""
+        },
+        {
+          "zh": "[14]尼禄，罗马皇帝，专横残暴，先后处死其母、其妻。",
+          "en": ""
+        },
+        {
+          "zh": "[15]卡利古拉，罗马皇帝，专横残暴，处决将他扶上皇位的禁卫军长官，屠杀犹太人。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章",
+        "第一章",
+        "那天，出去散步是不可能了。实际上，上午我们已经在光秃秃的灌木丛中闲逛了一个小时。但是午饭以后（在家里没有客人时，里德太太总是开饭很早），冬日凛冽的寒风刮来密布的阴云，接着就是大雨倾盆，在这样糟糕的天气下不可能再有什么户外活动了。",
+        "我却很高兴，因为我向来不喜欢长距离的散步，尤其是在阴冷的午后。在冰冷的黄昏回到家中，手脚都冻僵了，还会因为保姆贝茜的训斥而心情忧郁，因为自己身体没有伊丽莎、约翰和乔治亚娜好而羞愧。那种感觉真可怕。",
+        "此时此刻，刚才提到的伊丽莎、约翰和乔治亚娜都在客厅里围着他们的妈妈。她则躺在壁炉边的沙发上，身边坐着自己的小宝贝们（眼下既未争吵也未哭叫），看上去十分幸福满足。而我呢，她准许我不必加入他们了，还会说，不得不让我独自一人待在一旁她很遗憾。但是要等到保姆贝茜向她报告，或者是她亲眼看到，我确实是在认真努力养成更为随和、更为活泼可爱的行为举止——也就是更欢快、更坦白、更自然一些，否则，她不会让我享受只有快乐知足的孩子才能享受到的特权。",
+        "“贝茜说我干什么啦？”我问。",
+        "“简，我不喜欢吹毛求疵或者刨根问底的人，况且，一个小孩子这样和长辈顶嘴实在让人讨厌。去找个地方待着，在学会好好说话之前，把嘴闭上。”",
+        "客厅的隔壁有一间小餐室，我溜了进去。里面有一个书架。我很快地就挑了一本书——特意挑了一本插图多的，然后爬上窗台，收拢双脚，像土耳其人那样盘腿坐下，将红色的波纹窗帘几乎完全拉严，把自己双重地隐蔽起来。",
+        "在我的右侧，褶皱重重的猩红色窗幔遮住了我的视线；在我的左侧，是明亮的玻璃窗，它们保护着我，让我免受十一月阴沉天气的侵害，却又没有把我和外面的世界隔绝。在翻书的间隙，我时不时地向窗外眺望一下冬日的景色。只见远方白茫茫一片云雾，近处则是湿漉漉的草地和被风雨袭击的灌木。一阵持久凄厉的狂风驱赶着冬季连绵的暴雨横扫而过。",
+        "我重又低下头来看书——比维克[1]的《英国禽鸟史》。我一般对文字部分不感兴趣，但是有几页导言，虽说我是孩子，却也不愿意完全当做空白随手翻过去。它的内容写的是只有海鸟们栖居的“孤寂的岩石和海岬”；写到了挪威的海岸，从最南端的林纳斯尼斯[2]，也就是纳斯，到北角[3]，沿着海岸线，许多小岛星罗棋布：",
+        "那里，北冰洋掀起的巨大旋涡，",
+        "围绕着极地光秃凄凉的小岛咆哮；",
+        "大西洋的汹涌波涛，",
+        "泻入了风雨交加的赫布里底群岛[4]。",
+        "还有一些地方我也不能不看，那就是书中提到的拉普兰[5]、西伯利亚、斯匹次卑尔根群岛、新地岛[6]、冰岛和格陵兰的荒凉海岸。那里“广袤无垠的北极地带和一片片凄凉广漠荒无人烟的地区——那里储存着千百年的冰雪，千百个寒冬积聚成的坚硬的冰原，像阿尔卑斯山的层层高峰——晶莹光滑，它们包围着极地，日复一日堆积着严寒”。我对这些惨白色的区域，已经形成了自己的想法：朦朦胧胧，就像所有那些似懂非懂的概念那样，它们隐约掠过孩子们的脑海，但却又出奇的生动。导言中的这几页文字，与后面的小插图都是有关系的，使得那些孤立在浪花飞溅、波涛汹涌的大海中的礁石，搁浅在荒凉海岸上的破船，以及从云缝间俯视沉船的像幽灵般冷漠的月亮，都显得意味深长了。",
+        "我说不清楚是一种什么样的感情萦绕在墓地上：那里有刻有铭文的墓碑、一扇大门、两棵树、低低的地平线、衰败的围墙。还有一弯初升的新月，表明正是黄昏时分。",
+        "两艘轮船停泊在水波不兴的海面上，我觉得它们好像是海上的鬼怪。",
+        "魔鬼从背后按住窃贼的背包，那情景实在可怕，我赶快翻了过去。",
+        "头上长角的黑色怪物独踞于岩石之上，远远望着一大群人围着绞架，也同样可怕。",
+        "每幅画都在讲述一个故事；由于我理解力不足，欣赏水平也有限，它们往往显得神秘莫测，但仍旧令人颇感兴趣，就像在某些冬夜，贝茜碰巧心情不错时讲述的故事一样。那时，她会把熨衣桌搬到育儿室的壁炉旁边，让我们围着它坐好，她一边熨里德太太的蕾丝装饰，把她睡帽边缘烫出褶皱来，一边让我们迫不及待地听着她讲的一段段爱情和历险的故事。她的这些片段都来自于古老的神话传说和更古老的歌谣，或者是我后来的发现，来自《帕梅拉》[7]和《莫兰伯爵亨利》[8]的故事。",
+        "我把比维克的书放在膝上，觉得很快乐，至少是自得其乐。我最担心的是有人来打搅，但打扰偏偏来得很快。餐室的门开了。",
+        "“嗨，忧郁小姐！”约翰·里德大喊着，接着停下了，显然他已经发觉房间里空无一人。",
+        "“见鬼，她去哪儿了？”他接着喊，“丽茜[9]！乔琪[10]！”（喊着他的姐妹）“琼[11]不在这儿，告诉妈妈她跑到雨地里去了——坏东西！”",
+        "“幸好我拉上了窗帘。”我想，我真希望他发现不了我的藏身之处。约翰·里德自己是发现不了我的，他眼不尖，头脑也不灵敏。但是伊丽莎刚在门口探头一望，就立刻说：",
+        "“她在窗台上，肯定没错，杰克[12]。”",
+        "我立即走了出来，因为一想到要被这个杰克硬拖出去浑身就开始发抖。",
+        "“什么事？”我既尴尬又害怕。",
+        "“要说‘什么事，里德少爷？’”他说，“我要你到这里来。”他在扶手椅上坐下，打了个手势示意我到他面前去。",
+        "约翰·里德是一个十四岁的小学生，比我大四岁，因为我才十岁。以他的年龄来说，他长得又大又胖，皮肤发暗，一副病态；宽脸盘，粗线条，胖胖的四肢，手脚都很大；还喜欢暴饮暴食，结果肝火很旺，目光迟钝，两颊松弛。现在，他本应该待在学校里，可是他妈妈把他接回家住一两个月，说是“身体虚弱”。但他的老师迈尔斯先生却断言，如果家里少送些糕点、糖果去，他会什么都很好的。但是他的母亲不能接受这么粗暴的意见，而倾向于一种更体面的想法，认为约翰之所以脸色不好，是因为过于用功，或者是想家造成的。",
+        "约翰对母亲和姐妹们没有多少感情，而对我更是厌恶。他欺侮我，虐待我，不是一周两三次，也不是一天一两次，而是经常如此。我的每根神经都怕他，只要他一靠近我，我骨头上的每块肌肉都会收缩起来。有时我会被他吓得手足无措，因为面对他的恐吓和欺侮，我无处哭诉。用人们不愿站在我这边去得罪他们的少爷，而里德太太则装聋作哑，仿佛她从来没有见过他打我骂我，尽管他动不动就当着她的面这样做，当然不用说，背着她的时候就更多了。",
+        "我已经习惯对约翰逆来顺受，走到他椅子前。足有两三分钟，他拼命向我伸着舌头，就差没有绷断舌根。我知道他马上就会动手打我了，一面担心挨打，一面打量着这个就要动手的人的那副令人厌恶的丑态。我不知道他是不是从我的脸上看到了这个想法，反正他二话没说，突然朝我使劲打过来。我一个踉跄，从他椅子前倒退了一两步才站稳身子。",
+        "“这是对你的教训，谁叫你刚才那么无礼跟我妈妈顶嘴，”他说，“谁叫你鬼鬼祟祟躲到窗帘后面，谁叫你两分钟之前眼里那副神气，你这只耗子！”",
+        "我已经习惯约翰·里德的辱骂，从来不愿去理睬，一心只想着如何去忍受辱骂以后必然而来的殴打。",
+        "“你躲在窗帘后面干什么？”他问。",
+        "“看书。”",
+        "“把书拿来。”",
+        "我回到窗前把书拿过来。",
+        "“你没有资格动我们的书。妈妈说，你靠别人养活，你没有钱，你爸爸什么也没留给你，你应当去讨饭，而不该和我们这样体面人家的孩子一起生活，不该和我们吃一样的饭，穿妈妈花钱买来的衣服。现在我要教训教训你，让你知道乱翻我的书架的后果。这些书都是我的，连整座房子都是，或者说过几年就是了。滚，站到门口去，别站在镜子和窗子前。”",
+        "我照他的话做了，起初并不知道他的用意。但一看到他把书举起，站起身子要朝我扔过来的架势时，我本能地发出一声惊叫，往旁边一躲。但已经晚了，书已经扔过来，打中了我。我跌倒了，头撞在门上磕破了。伤口开始流血，疼痛难忍；我的恐惧心理已经超过了极限，被其他情感所代替。",
+        "“你是个恶毒残暴的坏孩子！”我说，“你像个杀人犯——你是个奴隶监工——你像罗马的暴君！”",
+        "我读过哥尔德斯密[13]的《罗马史》，对尼禄[14]、卡利古拉[15]等人物已有自己的看法，并暗暗作过一些对比，但绝没想到竟然会如此大声地说出来。",
+        "“什么！什么！”他嚷起来，“她竟敢对我说这样的话？伊丽莎、乔治亚娜，你们听见了吗？我是不是应该告诉妈妈？不过我得先——”",
+        "他向我直冲过来，我只觉得他抓住了我的头发和肩膀，他和一个像我这样不顾死活的人扭打在一起了。我发现他真是一个暴君，一个杀人犯。我觉得有一两滴血从我头上顺着脖子淌下来，感到一阵剧痛。这些感觉压倒了恐惧，我发疯似的与他对打起来。我不太清楚自己的双手究竟干了些什么，只听见他骂我“耗子！耗子！”，一面大声号叫。他的帮手就在身边，伊丽莎和乔治亚娜早已经跑出去搬救兵了。里德太太本来在楼上，她来到现场，后面跟随着贝茜和女佣艾博特。我们被拉开了，我只听到她们说：",
+        "“哎呀！哎呀！这么大的脾气，敢打约翰少爷！”",
+        "“谁见过发这么大脾气的！”",
+        "里德太太接着说：",
+        "“把她带到红房子里关起来。”立刻有两双手按住了我，把我推上了楼。",
+        "[1]比维克（Thomas Bewick, 1753—1828），英国画家、木刻家、博物学家。",
+        "[2]林纳斯尼斯，又名纳斯，在北海，是挪威南部的一个海角。",
+        "[3]北角，在挪威北部马格吕岛北端。",
+        "[4]这是苏格兰诗人汤姆逊（James Thomson, 1700—1748）所著《秋天》一诗中的诗句。赫布里底群岛，在英国苏格兰西部，被小明奇海峡分为内赫布里底群岛（Inner Hebrides）和外赫布里底群岛（Outer Hebrides）。",
+        "[5]拉普兰，北欧一地区，这里指的是拉普兰人居住的地区，包括挪威、瑞典、芬兰等国的北部和俄罗斯的科拉半岛。",
+        "[6]新地岛，位于俄罗斯西伯利亚北部海岸外，由南北两岛组成，在巴伦支海和喀拉海之间。",
+        "[7]《帕梅拉》，英国作家理查逊（Samuel Richardson）的作品，是一部书信体小说。",
+        "[8]《莫兰伯爵亨利》，韦斯利（John Wesley）根据爱尔兰小说家和剧作家布鲁克（Henry Brooke）的小说《显赫的傻瓜》（The Fool of Quality）删节而成的一部畅销书，首次出版于1781年。",
+        "[9]丽茜，伊丽莎的昵称。",
+        "[10]乔琪，乔治亚娜的昵称。",
+        "[11]琼，简的昵称。",
+        "[12]杰克，约翰的昵称。",
+        "[13]哥尔德斯密（Oliver Goldsmith, 1728—1774），英国作家。",
+        "[14]尼禄，罗马皇帝，专横残暴，先后处死其母、其妻。",
+        "[15]卡利古拉，罗马皇帝，专横残暴，处决将他扶上皇位的禁卫军长官，屠杀犹太人。"
+      ],
+      "en_paragraphs": [
+        "# PREFACE",
+        "PREFACE",
+        "A preface to the first edition of Jane Eyre being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark.",
+        "My thanks are due in three quarters.",
+        "To the Public, for the indulgent ear it has inclined to a plain tale with few pretensions.",
+        "To the Press, for the fair field its honest suffrage has opened to an obscure aspirant.",
+        "Having thus acknowledged what I owe those who have aided and approved me, I turn to another class; a small one, so far as I know, but not, therefore, to be overlooked. I mean the timorous or carping few who doubt the tendency of such books as Jane Eyre in whose eyes whatever is unusual is wrong; whose ears detect in each protest against bigotry—that parent of crime—an insult to piety, that regent of God on earth. I would suggest to such doubters certain obvious distinctions; I would remind them of certain simple truths.",
+        "Conventionality is not morality. Self-righteousness is not religion. To attack the first is not to assail the last. To pluck the mask from the face of the Pharisee, is not to lift an impious hand to the Crown of Thorns. These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men too often confound them: they should not be confounded; appearance should not be mistaken for truth; narrow human doctrines, that only tend to elate and magnify a few, should not be substituted for the world-redeeming creed of Christ. There is—I repeat it—a difference; and it is a good, and not a bad action to mark broadly and clearly the line of separation between them.",
+        "The world may not like to see these ideas dissevered, for it has been accustomed to blend them; finding it convenient to make external show pass for sterling worth—to let white-washed walls vouch for clean shrines. It may hate him who dares to scrutinize and expose, to rase the gilding, and show base metal under it, to penetrate the sepulchre and reveal charnal relics; but hate as it will, it is indebted to him.",
+        "Ahab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he liked the sycophant son of Chenaannah better; yet might Ahab have escaped a bloody death, had he but stopped his ears to flattery, and opened them to faithful counsel.",
+        "There is a man in our own days whose words are not framed to tickle delicate ears; who, to my thinking, comes before the great ones of society much as the son of Imlah came before the throned Kings of Judah and Israel, and who speaks truth as deep, with a power as prophet-like and as vital, a mien as dauntless and as daring. Is the satirist of Vanity Fair admired in high places? I cannot tell; but I think if some of those amongst whom he hurls the Greek fire of his sarcasm, and over whom he flashes the levin-brand of his denunciation, were to take his warnings in time, they or their seed might yet escape a fatal Ramoth-Gilead.",
+        "Why have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intellect profounder and more unique than his contemporaries have yet recognized; because I regard him as the first social regenerator of the day, as the very master of that working corps who would restore to rectitude the warped system of things; because I think no commentator on his writings has yet found the comparison that suits him, the terms which rightly characterize his talent. They say he is like Fielding: they talk of his wit, humour, comic powers. He resembles Fielding as an eagle does a vulture: Fielding could stoop on carrion, but Thackeray never does.His wit is bright, his humour attractive, but both bear the same relation to his serious genius that the mere lambent sheet-lightning playing under the edge of the summer-cloud does the electric death—spark hid in its womb. Finally, I have alluded to Mr. Thackeray, because to him-if he will accept the tribute of a total stranger—I have dedicated this second edition of Jane Eyre.",
+        "CURRER BELL",
+        "December 21st, 1847"
+      ]
     },
     {
-      "zh": "第一章",
-      "en": "PREFACE"
+      "chapter_idx": 2,
+      "title_zh": "第二章",
+      "title_en": "NOTE TO THE THIRD EDITION",
+      "pairs": [
+        {
+          "zh": "# 第二章",
+          "en": "# NOTE TO THE THIRD EDITION"
+        },
+        {
+          "zh": "第二章",
+          "en": "NOTE TO THE THIRD EDITION"
+        },
+        {
+          "zh": "我一路反抗，这对我来说还是头一次，这大大加深了贝茜和艾博特小姐对我的厌恶。我确实有点儿难以自制，或者如法国人所说，失常了。我知道，一时的反抗会给我带来难以想象的惩罚。因此，像其他造反的奴隶一样，我在绝望中下定决心，决计不顾一切了。",
+          "en": "I avail myself of the opportunity which a third edition of Jane Eyre affords me, of again addressing a word to the Public, to explain that my claim to the title of novelist rests on this one work alone. If, therefore, the authorship of other works of fiction has been attributed to me, an honour is awarded where it is not merited: and consequently, denied where it is justly due."
+        },
+        {
+          "zh": "“抓住她的胳膊，艾博特小姐，她像一只发了疯的猫。”",
+          "en": "This explanation will serve to rectify mistakes which may already have been made, and to prevent future errors."
+        },
+        {
+          "zh": "“真丢脸！真丢脸！”这位女主人的侍女叫道，“多可怕的举动，爱小姐，居然打起小少爷来了，他是你恩人的儿子，你的小主人！”",
+          "en": "CURRER BELL"
+        },
+        {
+          "zh": "“主人，他怎么会是我的主人，难道我是仆人吗？”",
+          "en": "April 13th, 1848"
+        },
+        {
+          "zh": "“不是，你连仆人都不如。你白吃白住，什么也不干。好啦，坐下来，好好想一想你自己干的坏事。”",
+          "en": ""
+        },
+        {
+          "zh": "这时候她们已经把我拖进了里德太太指定的那个房间，把我按在一张凳子上，我禁不住像弹簧一样跳起来，但立刻又被两双手按住了。",
+          "en": ""
+        },
+        {
+          "zh": "“如果你不老老实实地坐着，我们就得把你绑起来了。”贝茜说，“艾博特小姐，把你的吊袜带借给我，我那副肯定会被她一下子绷断的。”",
+          "en": ""
+        },
+        {
+          "zh": "艾博特小姐动手从她粗壮的腿上解下要用的带子。捆绑前的准备工作以及由此带来的加倍的羞辱，使我激动的情绪稍稍得到了缓解。",
+          "en": ""
+        },
+        {
+          "zh": "“不要解了，”我叫道，“我不动就是了。”",
+          "en": ""
+        },
+        {
+          "zh": "作为保证，我双手紧抓着凳子。",
+          "en": ""
+        },
+        {
+          "zh": "“记住别动。”贝茜说。当她确信我真的平静下来了，就放开了我。然后她和艾博特小姐抱着胳膊站在那儿，沉着脸，不放心地瞪着我，仿佛不相信我的精神还是正常似的。",
+          "en": ""
+        },
+        {
+          "zh": "“她以前从来没有这样过呀。”最后贝茜转向阿比盖尔[1]说。",
+          "en": ""
+        },
+        {
+          "zh": "“不过这种本性她一直都有。”对方回答，“我经常和太太说我对这孩子的看法，太太也同意。她真是一个狡猾的小东西，我还从来没见过哪个像她这样年纪的小姑娘，有这么多鬼心眼的。”",
+          "en": ""
+        },
+        {
+          "zh": "贝茜没有说话，但过了一会儿，她对我说：“小姐，你应该明白，你受了里德太太的恩惠，是她养着你的。如果她把你赶走，你就得进贫民院了。”",
+          "en": ""
+        },
+        {
+          "zh": "对于她的这番话，我无话可说，因为这听起来并不新鲜。事实上，我生活的最早的记忆中就包含着类似的暗示。靠别人养活，这种责备在我的耳朵中已经成了含义模糊的老生常谈：让人痛苦难忍，但我又似懂非懂。艾博特小姐接着说：",
+          "en": ""
+        },
+        {
+          "zh": "“你不能因为太太好心让你和里德小姐和少爷一起长大，就以为自己与他们平等了。他们将来会有很多很多钱，而你却一个子儿也不会有。你得学着谦恭些，尽力去讨好他们。”",
+          "en": ""
+        },
+        {
+          "zh": "“我们这么说，都是为了你好，”贝茜补充道，口气并不严厉，“你应该学得有用一点，讨人喜欢一点，那样也许还可以在这儿住下去。如果你一味倔犟，动不动就使性子，那么，我敢说，太太肯定会把你撵走的。”",
+          "en": ""
+        },
+        {
+          "zh": "“再说，”艾博特小姐说，“上帝会惩罚她，也许会在她乱发脾气的时候，把她处死，到时候她能上哪儿呢？来吧，贝茜，咱们走吧，别管她。反正我是没有办法得到她的好感的。爱小姐，你一个人待着的时候，做做祈祷吧。如果你不忏悔的话，说不定有个邪恶的东西会从烟囱里进来，把你带走。”",
+          "en": ""
+        },
+        {
+          "zh": "她们走了，关了门，还上了锁。",
+          "en": ""
+        },
+        {
+          "zh": "红房子是个空房间，很少有人在这儿过夜。其实，也可以说，从来没有。除非偶尔盖茨黑德府上来了一大批客人，有必要动用全部房间时。但它却是整座房子里最宽敞、最富丽堂皇的了。正中间摆放着一张由很粗的红木柱子支撑起来的床，罩着深红色的锦缎帐幔，像一个帐篷。屋子里还有两扇大窗户，但是窗帘总是紧闭，被同一色帷幔布制成的流苏遮得严严的。地毯是红色的，床脚边的桌子上铺着深红色的台布，墙是柔和的淡褐色，略带粉红。衣橱、梳妆台和椅子都是乌黑发亮的红木做的。床上堆着层层的褥垫和枕头，上面铺着雪白的马赛布床罩，在周围深色调陈设的映衬下，白得耀眼。几乎同样显眼的是床头一把铺着坐垫的大安乐椅，一样的白色，前面还放着一只脚凳，在我看来，它像一个苍白的宝座。",
+          "en": ""
+        },
+        {
+          "zh": "屋子里难得生火，所以很冷；因为离育儿室和厨房都很远，所以很静；又因为谁都知道很少有人进来，所以显得庄严肃穆。只有女佣每逢星期六到这里来，把一周内静悄悄落在镜子上和家具上的灰尘抹去。还有里德太太本人，隔很长时间才来一次，查看一下衣橱里某个秘密抽屉里的东西。那里面存放着各类羊皮纸文契、她的首饰盒，还有她已故丈夫的肖像。这最后一点就是红房子的神秘和魔力所在，使得它虽然富丽堂皇，却分外凄凉。",
+          "en": ""
+        },
+        {
+          "zh": "里德先生已经过世九年了，他就是在这间房子里咽气的，也是在这里入殓的，殡葬工从这里抬走了他的灵柩。从此之后，这里便始终弥漫着一种阴森森的祭奠氛围，所以很少有人进来。",
+          "en": ""
+        },
+        {
+          "zh": "贝茜和刻薄的艾博特小姐让我一动不动坐在靠近大理石壁炉的一条软垫矮凳上。我面前就耸立着这张床，我的右面是黑沉沉的衣橱，柔和斑驳的反光使橱壁板的光泽摇曳变幻。我左面是关得紧紧的窗子，两扇窗子中间有一面大镜子，映照出床和房间的空旷和肃穆。我不能肯定她们是否把门锁上了，等我敢走动的时候，就起来去看。哎呀，真锁上了，比牢房锁得还紧。走回原处时，必须经过那面大镜子。我的目光被吸引着不由自主地向镜中去看个究竟。在虚幻的映像中，一切都显得比现实中更冷漠、更阴沉。里面那个陌生的小家伙直瞪着我，苍白的胳膊和脸上都蒙上了斑驳的阴影，在一切都凝滞时，只有那双惊惶发亮的眼睛在转动，看上去真像是一个幽灵。我觉得它就像那种半神半妖的小精灵，贝茜在夜晚的故事中讲过，它们从沼泽地带山蕨丛生的荒谷中冒出来，出现在迟归的旅行者眼前。我回到了我的矮凳上。",
+          "en": ""
+        },
+        {
+          "zh": "那时我真有点迷信了，不过还没有到完全听凭它摆布的程度，我依然热血沸腾，奴隶反叛的那种情绪依然激励着我。要我在可怕的现实面前低头，就得首先克制住自己不再去回忆那些如潮的往事。",
+          "en": ""
+        },
+        {
+          "zh": "约翰·里德的专横霸道，他姐妹们的高傲冷漠，他母亲的憎恶，仆人们的偏心，像一口混沌的井中黑色的沉淀物，在我混乱的脑海中不断翻滚着。为什么我总是受苦，总是遭人白眼，受人欺侮，受到责备呢？为什么我永远不能讨人喜欢？为什么我竭力想赢得别人的好感，却总是徒劳呢？伊丽莎自私任性，却受到尊敬；乔治亚娜脾气被惯坏了，尖酸刻薄，而且强词夺理，盛气凌人，偏偏得到所有人的纵容。她的美貌，她红润的面颊，金色的鬈发，使得她人见人爱，不管有什么错都可以得到原谅。至于约翰，没有人敢顶撞他，更不用说受到惩罚了，尽管他扭断鸽子的脖颈，弄死小孔雀，放狗去咬羊，摘掉温室中的葡萄，掐断暖房珍贵花木的嫩芽；有时还叫他母亲“老姑娘”，还骂她皮肤黑，尽管他的皮肤也是一样黑。他蛮横，不听她的话，经常撕破她的丝绸服装，而他却依然是“她的心肝宝贝”。而我不敢犯一点错，尽力把每一件事做好，不敢有丝毫闪失，别人却还是说我淘气、讨厌、阴险、鬼鬼祟祟，从早上说到下午，从下午说到晚上。",
+          "en": ""
+        },
+        {
+          "zh": "我被他打倒，头还在疼，还流着血。约翰蛮横地打了我，却没有人责备他，而我不过为了免遭进一步无理殴打，反抗了一下，便受到了众人的指责。",
+          "en": ""
+        },
+        {
+          "zh": "“不公平——太不公平了！”我的理智呼喊着。在痛苦的刺激下我的理智变得早熟，化作一种短暂的力量。而同样被激起来的决心也在怂恿着我采取某种不寻常的办法来逃脱这难以忍受的压迫——比如逃跑，或者不行的话，就不吃不喝，活活饿死。",
+          "en": ""
+        },
+        {
+          "zh": "在那个阴沉的下午，我心里多么惶恐不安！我的整个脑子乱成一团，我的整颗心在反抗：然而那场内心斗争又显得多么茫然，多么无知啊！我无法回答心底那不断提出的疑问——为什么我要如此受苦？如今，在相隔——我不愿说隔了多少年以后，我才完全明白。",
+          "en": ""
+        },
+        {
+          "zh": "我在盖茨黑德府上格格不入。在那里我和谁都不像。和里德太太、她的孩子、她赏识的仆人没有一点一致的地方。他们不爱我，说实在的，我也一样不爱他们。他们没有必要热情对待一个与自己合不来的家伙，无论是个性、地位，还是爱好都和他们相反；在他们看来，我是个毫无用处的家伙，既不能给他们提供帮助，也不能给他们增添欢乐；我是一个讨厌的家伙，对他们的虐待越来越憎恨，对他们的想法越来越不屑一顾。我明白，如果我是一个乐观开朗、聪明伶俐、无忧无虑、漂亮顽皮的孩子，即使同样是寄人篱下，同样是无亲无故，里德太太也会对我的处境更加宽容忍耐，她的孩子们也会对我亲切热情一些，用人们也不会动辄在育儿室把我当做替罪羊了。",
+          "en": ""
+        },
+        {
+          "zh": "阳光开始从红房子里退去，已经四点多了，阴沉的下午正在变为凄凉的黄昏。我听见雨点仍不停地敲打着楼梯的窗户，狂风在屋后的树丛中怒号。我渐渐地冻得像块石头，勇气也随之消失了。我惯有的自卑心理、自我怀疑和孤独沮丧的情绪，像凉水一样浇灭了我越来越弱的怒火。大家都说我坏，也许我真的不好吧。我刚才不是还想着饿死自己吗？这当然是一种罪过。而我该不该死呢？或者，盖茨黑德教堂圣坛下的墓穴是个令人向往的归宿？听说里德先生就被埋葬在那样的墓穴里。这一念头又勾起了我对他的回忆，而且越想越害怕。我已经记不起他了，只知道他是我的舅舅——我母亲的哥哥——他收养了我这个襁褓中的孤儿，而且在弥留之际，要里德太太答应，把我当做她自己的孩子来抚养。里德太太也许认为自己是遵守诺言的，我敢说在她的天性允许的范围内，她确实是这样做的。可是她怎么能真心喜欢一个丈夫死后就和她毫无关系的人呢？她为了勉强做出的保证而不得不去当一个她无法喜爱的孩子的母亲，眼看着一个趣味不相投的外人永远硬挤在自己的家人中间。对她来说，这肯定是件最恼人的事情了。",
+          "en": ""
+        },
+        {
+          "zh": "我忽然有了一个奇怪的想法。我不怀疑——也从来没有怀疑过——里德先生如果还在世的话，一定会待我很好。此刻，我坐在这里，打量着白色的床和昏暗的墙壁，不时还用禁不住诱惑的目光瞥一眼隐隐发亮的镜子，不由得想起了关于死人的种种传说。据说由于人们违背了他们临终的嘱托，他们在坟墓里也不安宁，便重回人间，惩罚不遵守誓言的人，为受害者报仇。我想，里德先生的幽灵为外甥女的冤屈所动，会离开他的住所，不管那是教堂的墓穴，还是死者居住的无人知晓的世界，来到这间房子，站在我面前。我抹去眼泪，忍住哭泣，担心号啕大哭会惊动什么不可知的声音来安慰我，或者在昏暗中招来某些带光环的面孔，带着怪异的怜悯表情俯身看着我。这个想法，从理论上来说会令人感到安慰，但如果真的实现了却十分可怕。我竭力不去想它，把垂在眼睛上的头发甩开，抬起头来，大着胆子环顾了一下漆黑的房间。就在这时，墙上闪过一道亮光。我问自己，会不会是一缕月光，透过百叶窗的缝隙照了进来？不，月光是静止的，而这道亮光却是流动的。我正看着时，它滑到了天花板上，在我头顶上抖动起来。现在我会很自然地联想到，那很可能是有人提着灯笼穿过草地时射进来的光。但那时，我脑子里只想到恐惧的事，我的神经也由于激动而极其脆弱，我认为那道飞快掠过的光，是某个幽灵从另一个世界到来的先兆。我的心怦怦乱跳，头发晕，耳朵里充满了一种声音，我以为是翅膀的拍击声，好像什么东西已经逼近我了。我感到压抑，感到窒息，再也忍不住了。我冲向门口，不顾一切地拼命摇着门锁。外面走廊上响起了飞奔而来的脚步声，钥匙转动了，贝茜和艾博特走进房间。",
+          "en": ""
+        },
+        {
+          "zh": "“爱小姐，你不舒服吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“多可怕的声音！简直钻到我的心里去了！”",
+          "en": ""
+        },
+        {
+          "zh": "“把我带出去！让我到育儿室去！”我喊道。",
+          "en": ""
+        },
+        {
+          "zh": "“怎么了？你受伤了吗？你看到什么东西了吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“啊！我看到了一道光，我想一定是鬼来了。”这时，我拉住了贝茜的手，她没有抽回去。",
+          "en": ""
+        },
+        {
+          "zh": "“她是故意乱叫的，”艾博特厌烦地说，“而且叫得那么凶！如果她真有那么大的痛苦，倒还可以原谅，可她只不过要把我们骗到这里来，我知道她那套鬼把戏。”",
+          "en": ""
+        },
+        {
+          "zh": "“到底是怎么回事？”一个严厉的声音问道。里德太太从走廊里走过来，松开的帽带飘动着，长衣沙沙作响。“艾博特、贝茜，我想我吩咐过，让简·爱待在红房子里，直到我自己来看她。”",
+          "en": ""
+        },
+        {
+          "zh": "“简小姐叫得那么响，太太。”贝茜辩解道。",
+          "en": ""
+        },
+        {
+          "zh": "“别管她。”这是唯一的回答，“松开贝茜的手，孩子。你尽可放心，靠这些办法，是出不去的，我讨厌耍花招，尤其是小孩子，我有责任让你知道，鬼把戏不管用。现在你要在这里多待一个小时，而且只有你完全顺从，安静下来，才会放你出来。”",
+          "en": ""
+        },
+        {
+          "zh": "“啊，舅妈，可怜可怜我吧。饶了我吧！我实在受不了啦，用别的办法惩罚我吧！我会吓死的，如果——”",
+          "en": ""
+        },
+        {
+          "zh": "“住嘴！这么闹闹嚷嚷讨厌透了。”她无疑就是这么感觉的。在她眼里我是个早熟的演员，她从心底认为，我是个本性恶毒、心灵卑劣、为人阴险的货色。",
+          "en": ""
+        },
+        {
+          "zh": "贝茜和艾博特退了出去。里德太太对我疯也似的痛苦号叫很不耐烦，不想再和我多费口舌，猛地把我往后一推，锁上了门。我听见她匆匆走开了；她走后不久，我大概经历了一阵痉挛，昏了过去，结束了这场吵闹。",
+          "en": ""
+        },
+        {
+          "zh": "[1]阿比盖尔，英国剧作家波蒙和弗莱契所著《傲慢的贵妇人》中的一个典型的贵族使女形象。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章",
+        "第二章",
+        "我一路反抗，这对我来说还是头一次，这大大加深了贝茜和艾博特小姐对我的厌恶。我确实有点儿难以自制，或者如法国人所说，失常了。我知道，一时的反抗会给我带来难以想象的惩罚。因此，像其他造反的奴隶一样，我在绝望中下定决心，决计不顾一切了。",
+        "“抓住她的胳膊，艾博特小姐，她像一只发了疯的猫。”",
+        "“真丢脸！真丢脸！”这位女主人的侍女叫道，“多可怕的举动，爱小姐，居然打起小少爷来了，他是你恩人的儿子，你的小主人！”",
+        "“主人，他怎么会是我的主人，难道我是仆人吗？”",
+        "“不是，你连仆人都不如。你白吃白住，什么也不干。好啦，坐下来，好好想一想你自己干的坏事。”",
+        "这时候她们已经把我拖进了里德太太指定的那个房间，把我按在一张凳子上，我禁不住像弹簧一样跳起来，但立刻又被两双手按住了。",
+        "“如果你不老老实实地坐着，我们就得把你绑起来了。”贝茜说，“艾博特小姐，把你的吊袜带借给我，我那副肯定会被她一下子绷断的。”",
+        "艾博特小姐动手从她粗壮的腿上解下要用的带子。捆绑前的准备工作以及由此带来的加倍的羞辱，使我激动的情绪稍稍得到了缓解。",
+        "“不要解了，”我叫道，“我不动就是了。”",
+        "作为保证，我双手紧抓着凳子。",
+        "“记住别动。”贝茜说。当她确信我真的平静下来了，就放开了我。然后她和艾博特小姐抱着胳膊站在那儿，沉着脸，不放心地瞪着我，仿佛不相信我的精神还是正常似的。",
+        "“她以前从来没有这样过呀。”最后贝茜转向阿比盖尔[1]说。",
+        "“不过这种本性她一直都有。”对方回答，“我经常和太太说我对这孩子的看法，太太也同意。她真是一个狡猾的小东西，我还从来没见过哪个像她这样年纪的小姑娘，有这么多鬼心眼的。”",
+        "贝茜没有说话，但过了一会儿，她对我说：“小姐，你应该明白，你受了里德太太的恩惠，是她养着你的。如果她把你赶走，你就得进贫民院了。”",
+        "对于她的这番话，我无话可说，因为这听起来并不新鲜。事实上，我生活的最早的记忆中就包含着类似的暗示。靠别人养活，这种责备在我的耳朵中已经成了含义模糊的老生常谈：让人痛苦难忍，但我又似懂非懂。艾博特小姐接着说：",
+        "“你不能因为太太好心让你和里德小姐和少爷一起长大，就以为自己与他们平等了。他们将来会有很多很多钱，而你却一个子儿也不会有。你得学着谦恭些，尽力去讨好他们。”",
+        "“我们这么说，都是为了你好，”贝茜补充道，口气并不严厉，“你应该学得有用一点，讨人喜欢一点，那样也许还可以在这儿住下去。如果你一味倔犟，动不动就使性子，那么，我敢说，太太肯定会把你撵走的。”",
+        "“再说，”艾博特小姐说，“上帝会惩罚她，也许会在她乱发脾气的时候，把她处死，到时候她能上哪儿呢？来吧，贝茜，咱们走吧，别管她。反正我是没有办法得到她的好感的。爱小姐，你一个人待着的时候，做做祈祷吧。如果你不忏悔的话，说不定有个邪恶的东西会从烟囱里进来，把你带走。”",
+        "她们走了，关了门，还上了锁。",
+        "红房子是个空房间，很少有人在这儿过夜。其实，也可以说，从来没有。除非偶尔盖茨黑德府上来了一大批客人，有必要动用全部房间时。但它却是整座房子里最宽敞、最富丽堂皇的了。正中间摆放着一张由很粗的红木柱子支撑起来的床，罩着深红色的锦缎帐幔，像一个帐篷。屋子里还有两扇大窗户，但是窗帘总是紧闭，被同一色帷幔布制成的流苏遮得严严的。地毯是红色的，床脚边的桌子上铺着深红色的台布，墙是柔和的淡褐色，略带粉红。衣橱、梳妆台和椅子都是乌黑发亮的红木做的。床上堆着层层的褥垫和枕头，上面铺着雪白的马赛布床罩，在周围深色调陈设的映衬下，白得耀眼。几乎同样显眼的是床头一把铺着坐垫的大安乐椅，一样的白色，前面还放着一只脚凳，在我看来，它像一个苍白的宝座。",
+        "屋子里难得生火，所以很冷；因为离育儿室和厨房都很远，所以很静；又因为谁都知道很少有人进来，所以显得庄严肃穆。只有女佣每逢星期六到这里来，把一周内静悄悄落在镜子上和家具上的灰尘抹去。还有里德太太本人，隔很长时间才来一次，查看一下衣橱里某个秘密抽屉里的东西。那里面存放着各类羊皮纸文契、她的首饰盒，还有她已故丈夫的肖像。这最后一点就是红房子的神秘和魔力所在，使得它虽然富丽堂皇，却分外凄凉。",
+        "里德先生已经过世九年了，他就是在这间房子里咽气的，也是在这里入殓的，殡葬工从这里抬走了他的灵柩。从此之后，这里便始终弥漫着一种阴森森的祭奠氛围，所以很少有人进来。",
+        "贝茜和刻薄的艾博特小姐让我一动不动坐在靠近大理石壁炉的一条软垫矮凳上。我面前就耸立着这张床，我的右面是黑沉沉的衣橱，柔和斑驳的反光使橱壁板的光泽摇曳变幻。我左面是关得紧紧的窗子，两扇窗子中间有一面大镜子，映照出床和房间的空旷和肃穆。我不能肯定她们是否把门锁上了，等我敢走动的时候，就起来去看。哎呀，真锁上了，比牢房锁得还紧。走回原处时，必须经过那面大镜子。我的目光被吸引着不由自主地向镜中去看个究竟。在虚幻的映像中，一切都显得比现实中更冷漠、更阴沉。里面那个陌生的小家伙直瞪着我，苍白的胳膊和脸上都蒙上了斑驳的阴影，在一切都凝滞时，只有那双惊惶发亮的眼睛在转动，看上去真像是一个幽灵。我觉得它就像那种半神半妖的小精灵，贝茜在夜晚的故事中讲过，它们从沼泽地带山蕨丛生的荒谷中冒出来，出现在迟归的旅行者眼前。我回到了我的矮凳上。",
+        "那时我真有点迷信了，不过还没有到完全听凭它摆布的程度，我依然热血沸腾，奴隶反叛的那种情绪依然激励着我。要我在可怕的现实面前低头，就得首先克制住自己不再去回忆那些如潮的往事。",
+        "约翰·里德的专横霸道，他姐妹们的高傲冷漠，他母亲的憎恶，仆人们的偏心，像一口混沌的井中黑色的沉淀物，在我混乱的脑海中不断翻滚着。为什么我总是受苦，总是遭人白眼，受人欺侮，受到责备呢？为什么我永远不能讨人喜欢？为什么我竭力想赢得别人的好感，却总是徒劳呢？伊丽莎自私任性，却受到尊敬；乔治亚娜脾气被惯坏了，尖酸刻薄，而且强词夺理，盛气凌人，偏偏得到所有人的纵容。她的美貌，她红润的面颊，金色的鬈发，使得她人见人爱，不管有什么错都可以得到原谅。至于约翰，没有人敢顶撞他，更不用说受到惩罚了，尽管他扭断鸽子的脖颈，弄死小孔雀，放狗去咬羊，摘掉温室中的葡萄，掐断暖房珍贵花木的嫩芽；有时还叫他母亲“老姑娘”，还骂她皮肤黑，尽管他的皮肤也是一样黑。他蛮横，不听她的话，经常撕破她的丝绸服装，而他却依然是“她的心肝宝贝”。而我不敢犯一点错，尽力把每一件事做好，不敢有丝毫闪失，别人却还是说我淘气、讨厌、阴险、鬼鬼祟祟，从早上说到下午，从下午说到晚上。",
+        "我被他打倒，头还在疼，还流着血。约翰蛮横地打了我，却没有人责备他，而我不过为了免遭进一步无理殴打，反抗了一下，便受到了众人的指责。",
+        "“不公平——太不公平了！”我的理智呼喊着。在痛苦的刺激下我的理智变得早熟，化作一种短暂的力量。而同样被激起来的决心也在怂恿着我采取某种不寻常的办法来逃脱这难以忍受的压迫——比如逃跑，或者不行的话，就不吃不喝，活活饿死。",
+        "在那个阴沉的下午，我心里多么惶恐不安！我的整个脑子乱成一团，我的整颗心在反抗：然而那场内心斗争又显得多么茫然，多么无知啊！我无法回答心底那不断提出的疑问——为什么我要如此受苦？如今，在相隔——我不愿说隔了多少年以后，我才完全明白。",
+        "我在盖茨黑德府上格格不入。在那里我和谁都不像。和里德太太、她的孩子、她赏识的仆人没有一点一致的地方。他们不爱我，说实在的，我也一样不爱他们。他们没有必要热情对待一个与自己合不来的家伙，无论是个性、地位，还是爱好都和他们相反；在他们看来，我是个毫无用处的家伙，既不能给他们提供帮助，也不能给他们增添欢乐；我是一个讨厌的家伙，对他们的虐待越来越憎恨，对他们的想法越来越不屑一顾。我明白，如果我是一个乐观开朗、聪明伶俐、无忧无虑、漂亮顽皮的孩子，即使同样是寄人篱下，同样是无亲无故，里德太太也会对我的处境更加宽容忍耐，她的孩子们也会对我亲切热情一些，用人们也不会动辄在育儿室把我当做替罪羊了。",
+        "阳光开始从红房子里退去，已经四点多了，阴沉的下午正在变为凄凉的黄昏。我听见雨点仍不停地敲打着楼梯的窗户，狂风在屋后的树丛中怒号。我渐渐地冻得像块石头，勇气也随之消失了。我惯有的自卑心理、自我怀疑和孤独沮丧的情绪，像凉水一样浇灭了我越来越弱的怒火。大家都说我坏，也许我真的不好吧。我刚才不是还想着饿死自己吗？这当然是一种罪过。而我该不该死呢？或者，盖茨黑德教堂圣坛下的墓穴是个令人向往的归宿？听说里德先生就被埋葬在那样的墓穴里。这一念头又勾起了我对他的回忆，而且越想越害怕。我已经记不起他了，只知道他是我的舅舅——我母亲的哥哥——他收养了我这个襁褓中的孤儿，而且在弥留之际，要里德太太答应，把我当做她自己的孩子来抚养。里德太太也许认为自己是遵守诺言的，我敢说在她的天性允许的范围内，她确实是这样做的。可是她怎么能真心喜欢一个丈夫死后就和她毫无关系的人呢？她为了勉强做出的保证而不得不去当一个她无法喜爱的孩子的母亲，眼看着一个趣味不相投的外人永远硬挤在自己的家人中间。对她来说，这肯定是件最恼人的事情了。",
+        "我忽然有了一个奇怪的想法。我不怀疑——也从来没有怀疑过——里德先生如果还在世的话，一定会待我很好。此刻，我坐在这里，打量着白色的床和昏暗的墙壁，不时还用禁不住诱惑的目光瞥一眼隐隐发亮的镜子，不由得想起了关于死人的种种传说。据说由于人们违背了他们临终的嘱托，他们在坟墓里也不安宁，便重回人间，惩罚不遵守誓言的人，为受害者报仇。我想，里德先生的幽灵为外甥女的冤屈所动，会离开他的住所，不管那是教堂的墓穴，还是死者居住的无人知晓的世界，来到这间房子，站在我面前。我抹去眼泪，忍住哭泣，担心号啕大哭会惊动什么不可知的声音来安慰我，或者在昏暗中招来某些带光环的面孔，带着怪异的怜悯表情俯身看着我。这个想法，从理论上来说会令人感到安慰，但如果真的实现了却十分可怕。我竭力不去想它，把垂在眼睛上的头发甩开，抬起头来，大着胆子环顾了一下漆黑的房间。就在这时，墙上闪过一道亮光。我问自己，会不会是一缕月光，透过百叶窗的缝隙照了进来？不，月光是静止的，而这道亮光却是流动的。我正看着时，它滑到了天花板上，在我头顶上抖动起来。现在我会很自然地联想到，那很可能是有人提着灯笼穿过草地时射进来的光。但那时，我脑子里只想到恐惧的事，我的神经也由于激动而极其脆弱，我认为那道飞快掠过的光，是某个幽灵从另一个世界到来的先兆。我的心怦怦乱跳，头发晕，耳朵里充满了一种声音，我以为是翅膀的拍击声，好像什么东西已经逼近我了。我感到压抑，感到窒息，再也忍不住了。我冲向门口，不顾一切地拼命摇着门锁。外面走廊上响起了飞奔而来的脚步声，钥匙转动了，贝茜和艾博特走进房间。",
+        "“爱小姐，你不舒服吗？”",
+        "“多可怕的声音！简直钻到我的心里去了！”",
+        "“把我带出去！让我到育儿室去！”我喊道。",
+        "“怎么了？你受伤了吗？你看到什么东西了吗？”",
+        "“啊！我看到了一道光，我想一定是鬼来了。”这时，我拉住了贝茜的手，她没有抽回去。",
+        "“她是故意乱叫的，”艾博特厌烦地说，“而且叫得那么凶！如果她真有那么大的痛苦，倒还可以原谅，可她只不过要把我们骗到这里来，我知道她那套鬼把戏。”",
+        "“到底是怎么回事？”一个严厉的声音问道。里德太太从走廊里走过来，松开的帽带飘动着，长衣沙沙作响。“艾博特、贝茜，我想我吩咐过，让简·爱待在红房子里，直到我自己来看她。”",
+        "“简小姐叫得那么响，太太。”贝茜辩解道。",
+        "“别管她。”这是唯一的回答，“松开贝茜的手，孩子。你尽可放心，靠这些办法，是出不去的，我讨厌耍花招，尤其是小孩子，我有责任让你知道，鬼把戏不管用。现在你要在这里多待一个小时，而且只有你完全顺从，安静下来，才会放你出来。”",
+        "“啊，舅妈，可怜可怜我吧。饶了我吧！我实在受不了啦，用别的办法惩罚我吧！我会吓死的，如果——”",
+        "“住嘴！这么闹闹嚷嚷讨厌透了。”她无疑就是这么感觉的。在她眼里我是个早熟的演员，她从心底认为，我是个本性恶毒、心灵卑劣、为人阴险的货色。",
+        "贝茜和艾博特退了出去。里德太太对我疯也似的痛苦号叫很不耐烦，不想再和我多费口舌，猛地把我往后一推，锁上了门。我听见她匆匆走开了；她走后不久，我大概经历了一阵痉挛，昏了过去，结束了这场吵闹。",
+        "[1]阿比盖尔，英国剧作家波蒙和弗莱契所著《傲慢的贵妇人》中的一个典型的贵族使女形象。"
+      ],
+      "en_paragraphs": [
+        "# NOTE TO THE THIRD EDITION",
+        "NOTE TO THE THIRD EDITION",
+        "I avail myself of the opportunity which a third edition of Jane Eyre affords me, of again addressing a word to the Public, to explain that my claim to the title of novelist rests on this one work alone. If, therefore, the authorship of other works of fiction has been attributed to me, an honour is awarded where it is not merited: and consequently, denied where it is justly due.",
+        "This explanation will serve to rectify mistakes which may already have been made, and to prevent future errors.",
+        "CURRER BELL",
+        "April 13th, 1848"
+      ]
     },
     {
-      "zh": "第二章",
-      "en": "A preface to the first edition of Jane Eyre being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark."
+      "chapter_idx": 3,
+      "title_zh": "第三章",
+      "title_en": "CHAPTER I",
+      "pairs": [
+        {
+          "zh": "# 第三章",
+          "en": "# CHAPTER I"
+        },
+        {
+          "zh": "第三章",
+          "en": "CHAPTER I"
+        },
+        {
+          "zh": "接下来我记得的是，我仿佛从一场可怕的噩梦中醒来，眼前闪烁着刺目的红光，中间横着一根根又粗又黑的线。我还听到了沉闷的说话声，仿佛被一阵风声或水声盖住了。激动不安以及压倒一切的恐怖感，使我神志模糊了。不久，我明白有人在照料我，把我扶起来，让我靠着他坐着。我觉得以前从来没有被人这么温柔体贴地抱起过，我把头倚在一个枕头上或是一条胳膊上，感到很舒服。",
+          "en": "There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out door exercise was now out of the question."
+        },
+        {
+          "zh": "五分钟后，迷茫的云烟消散了。我完全清醒了，知道我是在自己的床上，那红光是育儿室的炉火。已经是夜里了，桌上点着蜡烛。贝茜端着脸盆站在床脚边，一位老先生坐在我枕边的椅子上，俯身向着我。",
+          "en": "I was glad of it; I never liked long walks, especially on chilly afternoons: dreadful to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed."
+        },
+        {
+          "zh": "我知道房间里有一个陌生人，一个不属于盖茨黑德府，又和里德太太非亲非故的人。这时，我感到了一种难以言表的宽慰，一种安全感。我的目光离开贝茜（尽管有她在身边远没有艾博特那么讨厌），细细端详这位先生的脸。我认识他，他是劳埃德先生，是个药剂师，有时里德太太请他来给用人们看病。但她自己和孩子们不舒服时，请的是位内科医生。",
+          "en": "The said Eliza, John, and Georgiana were now clustered round their mama in the drawing-room: she lay reclined on a sofa by the fireside, and with her darlings about her (for the time neither quarrelling nor crying) looked perfectly happy. Me, she had dispensed from joining the group, saying, \"She regretted to be under the necessity of keeping me at a distance; but that until she heard from Bessie, and could discover by her own observation that I was endeavouring in good earnest to acquire a more sociable and childlike disposition, a more attractive and sprightly manner—something lighter, franker, more natural, as it were—she really must exclude me from privileges intended only for contented, happy little children.\""
+        },
+        {
+          "zh": "“瞧，我是谁？”他问。",
+          "en": "\"What does Bessie say I have done?\" I asked."
+        },
+        {
+          "zh": "我说出了他的名字，同时把手伸给他，他握住了我的手，微微一笑说：“慢慢会好起来的。”然后他扶我躺下，对贝茜说，一定要小心，夜里别让我受到打扰。他又交代了几句，说了第二天再来，就走了。我非常难过。有他坐在我枕边的椅子上，我感到既温暖又亲近，而他一走，门一关上，整个房间暗淡了下来，我的心再次沉重起来，一种无可名状的哀伤压在我的心头。",
+          "en": "\"Jane, I don't like cavillers or questioners; besides, there is something truly forbidding in a child taking up her elders in that manner. Be seated somewhere; and until you can speak pleasantly, remain silent.\""
+        },
+        {
+          "zh": "“你想睡了吗，小姐？”贝茜问，口气相当温和。",
+          "en": "A small breakfast-room adjoined the drawing-room, I slipped in there.It contained a bookcase; I soon possessed myself of a volume, taking care that it should be one stored with pictures. I mounted into the window-seat: gathering up my feet, I sat cross-legged, like a Turk; and, having drawn the red moreen curtain nearly close, I was shrined in double retirement."
+        },
+        {
+          "zh": "我几乎不敢回答她，生怕她下一句又是粗声粗气了。“我试试看。”",
+          "en": "Folds of scarlet drapery shut in my view to the right hand; to the left were the clear panes of glass, protecting, but not separating me from the drear November day. At intervals, while turning over the leaves of my book, I studied the aspect of that winter afternoon. Afar, it offered a pale blank of mist and cloud; near, a scene of wet lawn and storm-beat shrub, with ceaseless rain sweeping away wildly before a long and lamentable blast."
+        },
+        {
+          "zh": "“你想喝什么，或者能吃点什么吗？”",
+          "en": "I returned to my book—Bewick's History of British Birds: the letterpress thereof I cared little for, generally speaking; and yet there were certain introductory pages that, child as I was, I could not pass quite as a blank. They were those which treat of the haunts of sea-fowl of \"the solitary rocks and promontories\" by them only inhabited; of the coast of Norway, studded with isles from its southern extremity, the Lindeness, or Naze, to the North Cape—"
+        },
+        {
+          "zh": "“不想，谢谢，贝茜。”",
+          "en": "\"Where the Northern Ocean, in vast whirls,"
+        },
+        {
+          "zh": "“那我去睡了，已经过了十二点啦，不过如果你夜里需要什么，尽管叫我。”",
+          "en": "Boils round the naked, melancholy isles"
+        },
+        {
+          "zh": "多么殷勤有礼啊！于是我大着胆子问了个问题。",
+          "en": "Of farthest Thule; and the Atlantic surge"
+        },
+        {
+          "zh": "“贝茜，我怎么了？病了吗？”",
+          "en": "Pours in among the stormy Hebrides.\""
+        },
+        {
+          "zh": "“你是病了，是在红房子里哭得生病了，不过肯定很快就会好的。”",
+          "en": "Nor could I pass unnoticed the suggestion of the bleak shores of Lapland, Siberia, Spitzbergen, Nova Zembla, Iceland, Greenland, with \"the vast sweep of the Arctic Zone, and those forlorn regions of dreary space—that reservoir of frost and snow, where firm fields of ice, the accumulation of centuries of winters, glazed in Alpine heights above heights, surround the pole, and concentre the multiplied rigours of extreme cold.\" Of these death-white realms I formed an idea of my own: shadowy, like all the half-comprehended notions that float dim through children's brains, but strangely impressive. The words in these introductory pages connected themselves with the succeeding vignettes, and gave significance to the rock standing up alone in a sea of billow and spray; to the broken boat stranded on a desolate coast; to the cold and ghastly moon glancing through bars of cloud at a wreck just sinking."
+        },
+        {
+          "zh": "贝茜走进了附近用人的卧房。我听见她说：",
+          "en": "I cannot tell what sentiment haunted the quite solitary churchyard, with its inscribed headstone; its gate, its two trees, its low horizon, girdled by a broken wall, and its newly-risen crescent, attesting the hour of eventide."
+        },
+        {
+          "zh": "“萨拉，过来同我一起睡在育儿室吧。今天晚上，我怎么也不敢自己陪那个可怜的孩子过夜了。她说不定会死的。真奇怪她竟会昏过去。不知道她看见了什么。里德太太也太狠心了。”",
+          "en": "The two ships becalmed on a torpid sea, I believed to be marine phantoms."
+        },
+        {
+          "zh": "萨拉跟着她回来了，两个人都上了床，互相悄声低语地讲了半个小时才睡着。我只听到了只言片语，但我可以清楚地推断出她们谈论的主题。",
+          "en": "The fiend pinning down the thief's pack behind him, I passed over quickly: it was an object of terror."
+        },
+        {
+          "zh": "“有个东西从她身边经过，一身雪白的衣服，转眼就不见了……”“一条大黑狗跟在他后面……”“在房门上重重地敲了三下……”“一道白光正好照在他教堂的坟墓上……”如此等等。",
+          "en": "So was the black horned thing seated aloof on a rock, surveying a distant crowd surrounding a gallows."
+        },
+        {
+          "zh": "最后，两人都睡着了，炉火和烛光也熄灭了。我就这样充满恐惧地醒着挨过了漫漫长夜，害怕得耳朵、眼睛和头脑都紧张起来，这种恐惧只有孩子们才能感受到。",
+          "en": "Each picture told a story; mysterious often to my undeveloped understanding and imperfect feelings, yet ever profoundly interesting: as interesting as the tales Bessie sometimes narrated on winter evenings, when she chanced to be in good humour; and when, having brought her ironing-table to the nursery-hearth, she allowed us to sit about it, and while she got up Mrs. Reed's lace frills, and crimped her nightcap borders, fed our eager attention with passages of love and adventure taken from old fairy tales and other ballads; or (as at a later period I discovered) from the pages of Pamela, and Henry, Earl of Moreland."
+        },
+        {
+          "zh": "红房子事件并没有给我的身体留下严重或长期的后遗症，它只是使我的精神受了惊吓，对此我至今仍记忆犹新。是的，里德太太，你让我受了可怕的精神创伤，但我应当原谅你，因为你并不明白自己干了些什么，你折磨我的心的时候，却还以为是在根除我的恶习。",
+          "en": "With Bewick on my knee, I was then happy: happy at least in my way. I feared nothing but interruption, and that came too soon. The breakfast-room door was opened."
+        },
+        {
+          "zh": "第二天中午，我起来穿好衣服，裹了块浴巾，坐在育儿室的壁炉旁边。我身体虚弱，像要垮掉一样。但最大的痛楚却是内心难以言传的痛苦，我不断默默地流泪。我刚把一滴咸咸的眼泪从脸颊上抹去，另一滴又滚落下来。不过，我想我应该高兴，因为里德一家人都不在，他们坐马车出去了。艾博特在另一间屋里做针线活，而贝茜呢，来回忙碌着，一边把玩具收拾起来，把抽屉整理好，一边还不时地和我说两句少有的体贴话。对我来说，过惯了那种成天挨骂、辛辛苦苦吃力不讨好的日子后，眼前这种情况对我来说应该是个宁静的天堂了。然而，我的精神已被折磨得痛苦不堪，任何平静也无法让它们得到安慰，任何乐趣也难以让它们兴奋起来。",
+          "en": "\"Boh! Madam Mope!\" cried the voice of John Reed; then he paused: he found the room apparently empty."
+        },
+        {
+          "zh": "贝茜下楼去了一趟厨房，端上来一个馅饼，用一个图案鲜艳的瓷盘盛着，图案上画的是一只极乐鸟，偎依在旋花和玫瑰花苞上。这幅画曾引起我热烈的赞叹，我曾经恳求过几次，要把盘子拿在手里仔细瞧瞧，但总是被认为不配享受这样的特权。此刻，这只珍贵的器皿就放在我的膝头，我还受到热诚的邀请，品尝器皿里一小圈精美的糕点。徒然的好意啊！和其他久久盼望却始终得不到的期望一样，来得太晚了！我吃不下这馅饼，而那鸟的羽毛和花卉的色泽也奇怪地黯然无光了。我把盘子和馅饼推开，贝茜问我要不要看书。“书”这个字像一帖速效的兴奋剂产生了效力，我请她去图书室取来一本《格列佛游记》。我曾兴致勃勃地一遍又一遍地读过这本书，认为书中叙述的都是真事，觉得比童话中写的还有趣。就说那些小矮人吧，我曾在指顶花叶子与花冠之间，在蘑菇底下和爬满老墙角落的常春藤下遍寻无着之后，最后只好灰心丧气地承认：他们都已逃离英国到某个原始树林更茂密，人烟更稀少的荒凉乡间去了。在我的信念中，小人国和大人国都是地球表面实实在在的一部分。我毫不怀疑有朝一日我会去远航，亲眼看一看一个王国里小小的田野、小小的房子、小小的树木，看一看那里的小人、小牛、小羊和小鸟们，亲眼看一看另一个王国里如森林一般高耸的玉米地、硕大的猛犬、巨大无比的猫以及高塔一般的人们。然而，此刻当我手里捧着这本珍爱的书，一页页翻过去，从奇妙的插图中寻找以前从来不会落空的魅力时，我找到的只是怪诞和乏味。巨人成了瘦骨嶙峋的妖怪，小人全都是恶毒可怖的小鬼，而格列佛则已是陷身于险境的孤独的流浪者了。我不敢往下看了，合上书，把它放在桌上未尝过的馅饼旁边。",
+          "en": "\"Where the dickens is she!\" he continued. \"Lizzy! Georgy! (calling to his sisters) Joan is not here: tell mama she is run out into the rain—bad animal!\""
+        },
+        {
+          "zh": "现在贝茜已经收拾好房间，洗了手，她打开一个小抽屉，那里面装着一些漂亮的零碎绸缎，她要给乔治亚娜的洋娃娃做一顶新帽子。她边做边唱着：",
+          "en": "\"It is well I drew the curtain,\" thought I, and I wished fervently he might not discover my hiding-place: nor would John Reed have found it out himself; he was not quick either of vision or conception; but Eliza just put her head in at the door, and said at once—\"She is in the window-seat, to be sure, Jack.\""
+        },
+        {
+          "zh": "很久很久以前，",
+          "en": "And I came out immediately, for I trembled at the idea of being dragged forth by the said Jack."
+        },
+        {
+          "zh": "我们像吉卜赛人一样到处流浪。",
+          "en": "\"What do you want?\" I asked, with awkward diffidence."
+        },
+        {
+          "zh": "我以前常听这首歌，每次都觉得欢快悦耳，因为贝茜的嗓子很甜，至少我认为如此。而此刻，虽然她甜蜜的嗓子依旧，但歌里却透出了一种难以言喻的悲哀。有时，她干活出了神，把一句歌词拉得很长，唱得很低沉，一句“很久很久以前”唱出来，就像是送葬曲最哀伤的调子。她接着又唱起一首民谣来，这一首真的很悲伤凄凉。",
+          "en": "\"Say, 'What do you want, Master Reed,'\" was the answer. \"I want you to come here\"; and seating himself in an arm-chair, he intimated by a gesture that I was to approach and stand before him."
+        },
+        {
+          "zh": "我的双脚酸痛了，四肢酸麻了，",
+          "en": "John Reed was a schoolboy of fourteen years old; four years older than I, for I was but ten; large and stout for his age, with a dingy and unwholesome skin; thick lineaments in a spacious visage, heavy limbs and large extremities. He gorged himself habitually at table, which made him bilious, and gave him a dim and bleared eye and flabby cheeks. He ought now to have been at school; but his mama had taken him home for a month or two, \"on account of his delicate health.\" Mr. Miles, the master, affirmed that he would do very well if he had fewer cakes and sweetmeats sent him from home; but the mother's heart turned from an opinion so harsh, and inclined rather to the more refined idea that John's sallowness was owing to over-application, and, perhaps, to pining after home."
+        },
+        {
+          "zh": "可是，路途遥远，山野荒凉。",
+          "en": "John had not much affection for his mother and sisters, and an antipathy to me. He bullied and punished me; not two or three times in the week, nor once or twice in the day, but continually: every nerve I had feared him, and every morsel of flesh on my bones shrank when he came near. There were moments when I was bewildered by the terror he inspired, because I had no appeal whatever against either his menaces or his inflictions; the servants did not like to offend their young master by taking my part against him, and Mrs.Reed was blind and deaf on the subject: she never saw him strike or heard him abuse me, though he did both now and then in her very presence; more frequently, however, behind her back."
+        },
+        {
+          "zh": "没有月光啊暮色苍茫，",
+          "en": "Habitually obedient to John, I came up to his chair: he spent some three minutes in thrusting out his tongue at me as far as he could without damaging the roots: I knew he would soon strike, and while dreading the blow, I mused on the disgusting and ugly appearance of him who would presently deal it. I wonder if he read that notion in my face; for, all at once, without speaking, he struck suddenly and strongly. I tottered, and on regaining my equilibrium retired back a step or two from his chair."
+        },
+        {
+          "zh": "笼罩着苦命孤儿的旅途。",
+          "en": "\"That is for your impudence in answering mama a while since,\" said he, \"and for your sneaking way of getting behind curtains, and for the look you had in your eyes two minutes since, you rat!\""
+        },
+        {
+          "zh": "为什么要让我孤苦伶仃远走他乡，",
+          "en": "Accustomed to John Reed's abuse, I never had an idea of replying to it: my care was how to endure the blow which would certainly follow the insult."
+        },
+        {
+          "zh": "流落在荒野连绵、峭岩重叠的异地。",
+          "en": "\"What were you doing behind the curtain?\" he asked."
+        },
+        {
+          "zh": "人心狠毒啊，唯有天使善良，",
+          "en": "\"I was reading.\""
+        },
+        {
+          "zh": "保佑苦命孤儿的脚步。",
+          "en": "\"Show the book.\""
+        },
+        {
+          "zh": "从远处吹来了柔和的夜风，",
+          "en": "I returned to the window and fetched it thence."
+        },
+        {
+          "zh": "晴空中繁星闪烁着温煦的光芒。",
+          "en": "\"You have no business to take our books; you are a dependent, mama says; you have no money; your father left you none; you ought to beg, and not to live here with gentlemen's children like us, and eat the same meals we do, and wear clothes at our mama's expense. Now, I'll teach you to rummage my bookshelves: for they are mine; all the house belongs to me, or will do in a few years. Go and stand by the door, out of the way of the mirror and the windows.\""
+        },
+        {
+          "zh": "仁慈的上帝啊，你赐福于万众，",
+          "en": "I did so, not at first aware what was his intention; but when I saw him lift and poise the book and stand in act to hurl it, I instinctively started aside with a cry of alarm: not soon enough, however; the volume was flung, it hit me, and I fell, striking my head against the door and cutting it. The cut bled, the pain was sharp: my terror had passed its climax; other feelings succeeded."
+        },
+        {
+          "zh": "苦命的孤儿得到了保护、安慰和希望。",
+          "en": "\"Wicked and cruel boy!\" I said. \"You are like a murderer—you are like a slave-driver—you are like the Roman emperors!\""
+        },
+        {
+          "zh": "即使我从断桥跌入深渊，",
+          "en": "I had read Goldsmith's History of Rome, and had formed my opinion of Nero, Caligula, etc. Also I had drawn parallels in silence, which I never thought thus to have declared aloud."
+        },
+        {
+          "zh": "或是在迷茫恍惚中误入泥沼，",
+          "en": "\"What! what!\" he cried. \"Did she say that to me? Did you hear her, Eliza and Georgiana? Won't I tell mama? but first—\""
+        },
+        {
+          "zh": "天父啊，你带着祝福与许诺，",
+          "en": "He ran headlong at me: I felt him grasp my hair and my shoulder: he had closed with a desperate thing. I really saw in him a tyrant: a murderer.I felt a drop or two of blood from my head trickle down my neck, and was sensible of somewhat pungent suffering: these sensations for the time predominated over fear, and I received him in frantic sort. I don't very well know what I did with my hands, but he called me \"Rat! Rat!\" and bellowed out aloud. Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot. We were parted: I heard the words—"
+        },
+        {
+          "zh": "把苦命的孤儿搂入你怀抱。",
+          "en": "\"Dear! dear! What a fury to fly at Master John!\""
+        },
+        {
+          "zh": "即使我无家可归无亲无故，",
+          "en": "\"Did ever anybody see such a picture of passion!\""
+        },
+        {
+          "zh": "有个信念能赋予我力量。",
+          "en": "Then Mrs. Reed subjoined: \"Take her away to the red-room, and lock her in there.\" Four hands were immediately laid upon me, and I was borne upstairs."
+        },
+        {
+          "zh": "天堂啊，永远是归宿和安息之所，",
+          "en": ""
+        },
+        {
+          "zh": "上帝永远是苦命孤儿的朋友。",
+          "en": ""
+        },
+        {
+          "zh": "“来吧，简小姐，别哭了。”贝茜唱完了说。她还不如去对着炉火说：“别燃烧了！”不过，她又怎么能知道折磨我的巨大的痛苦呢？",
+          "en": ""
+        },
+        {
+          "zh": "早上劳埃德先生又来了。“怎么，已经起床了！”他一进育儿室就说，“嗯，保姆，她怎么样了？”",
+          "en": ""
+        },
+        {
+          "zh": "贝茜回答说我很好。",
+          "en": ""
+        },
+        {
+          "zh": "“那她应该高兴才是。过来，简小姐，你的名字叫简，是吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“是的，先生，我叫简·爱。”",
+          "en": ""
+        },
+        {
+          "zh": "“瞧，你一直在哭，简·爱小姐，你能告诉我为什么吗？哪儿疼吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“不疼，先生。”",
+          "en": ""
+        },
+        {
+          "zh": "“啊，我想是因为不能跟小姐们一起坐马车出去才哭的。”贝茜插嘴说。",
+          "en": ""
+        },
+        {
+          "zh": "“肯定不是！她那么大了，不会为这点小事哭鼻子的。”",
+          "en": ""
+        },
+        {
+          "zh": "这正是我的想法。而她这么冤枉我，伤了我的自尊，所以我当即回答：“我长这么大从来没有为这种事哭过，而且我又讨厌乘马车出去。我是因为心里难受才哭的。”",
+          "en": ""
+        },
+        {
+          "zh": "“呸，小姐！”贝茜说。",
+          "en": ""
+        },
+        {
+          "zh": "好心的药剂师似乎有些迷惑不解。我站在他面前，他目不转睛地看着我。他灰色的小眼睛并不十分有神，但现在想来也许应当说是非常锐利的。他其貌不扬，却和蔼可亲，他不慌不忙地打量了我一会儿说：",
+          "en": ""
+        },
+        {
+          "zh": "“昨天你怎么得病的呢？”",
+          "en": ""
+        },
+        {
+          "zh": "“她跌了一跤。”贝茜又插嘴了。",
+          "en": ""
+        },
+        {
+          "zh": "“摔倒了？这又像个小孩子了！她都这么大了还不会走路？总有八九岁了吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“我是被人给打倒的。”自尊心再次受到伤害引起我的不快，我脱口而出，冒昧地作了这样的辩解。“但光这样也不会生病。”这时劳埃德先生取了一撮鼻烟吸起来。",
+          "en": ""
+        },
+        {
+          "zh": "他把烟盒放入背心口袋。这时，铃声大作，叫用人们去吃饭。他知道这一点。“那是叫你的，保姆，”他说，“你下楼去吧，我来开导开导简小姐，等你回来。”",
+          "en": ""
+        },
+        {
+          "zh": "贝茜本想留下，可是又不得不走，准时吃饭是盖茨黑德府的一条严格的规矩。",
+          "en": ""
+        },
+        {
+          "zh": "“你不是因为摔了跤而生病吧？那么为什么呢？”贝茜一走，劳埃德先生接着问道。",
+          "en": ""
+        },
+        {
+          "zh": "“他们把我关在一间闹鬼的房子里，一直到天黑。”",
+          "en": ""
+        },
+        {
+          "zh": "我看到劳埃德先生微微一笑，同时又皱起眉头来。“鬼？瞧，你毕竟还是个小孩子！你怕鬼吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“我怕里德先生的鬼魂，他就死在那间房子里，还在那里停过灵。无论贝茜，还是别人，晚上只要能不进去，谁也不会去的。太狠心了，把我一个人关在里面，连支蜡烛也不点——那么狠心，我一辈子都忘不了。”",
+          "en": ""
+        },
+        {
+          "zh": "“胡说！就因为这个你心里难受吗，现在白天你还怕吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“现在不怕，不过马上又要到晚上了。再说，我不快活，很不快活，为了一些别的事情。”",
+          "en": ""
+        },
+        {
+          "zh": "“别的什么事？能说给我听听吗？”",
+          "en": ""
+        },
+        {
+          "zh": "我多么希望能详详细细地回答这个问题！然而，要做出回答又是多么困难：孩子们能够感觉，但无法分析自己的情感，即使在脑子里做了部分分析，却还不知道如何用语言去表达分析的结论。但是我又担心失去这第一次也是唯一一次诉苦的机会，所以局促不安地踌躇了一会儿以后，终于做出了一个尽管贫乏但就其本身来讲仍相当真实的回答。",
+          "en": ""
+        },
+        {
+          "zh": "“首先，我没有父母，没有兄弟姐妹。”",
+          "en": ""
+        },
+        {
+          "zh": "“可是你有一位和蔼可亲的舅母，还有表兄妹们。”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章",
+        "第三章",
+        "接下来我记得的是，我仿佛从一场可怕的噩梦中醒来，眼前闪烁着刺目的红光，中间横着一根根又粗又黑的线。我还听到了沉闷的说话声，仿佛被一阵风声或水声盖住了。激动不安以及压倒一切的恐怖感，使我神志模糊了。不久，我明白有人在照料我，把我扶起来，让我靠着他坐着。我觉得以前从来没有被人这么温柔体贴地抱起过，我把头倚在一个枕头上或是一条胳膊上，感到很舒服。",
+        "五分钟后，迷茫的云烟消散了。我完全清醒了，知道我是在自己的床上，那红光是育儿室的炉火。已经是夜里了，桌上点着蜡烛。贝茜端着脸盆站在床脚边，一位老先生坐在我枕边的椅子上，俯身向着我。",
+        "我知道房间里有一个陌生人，一个不属于盖茨黑德府，又和里德太太非亲非故的人。这时，我感到了一种难以言表的宽慰，一种安全感。我的目光离开贝茜（尽管有她在身边远没有艾博特那么讨厌），细细端详这位先生的脸。我认识他，他是劳埃德先生，是个药剂师，有时里德太太请他来给用人们看病。但她自己和孩子们不舒服时，请的是位内科医生。",
+        "“瞧，我是谁？”他问。",
+        "我说出了他的名字，同时把手伸给他，他握住了我的手，微微一笑说：“慢慢会好起来的。”然后他扶我躺下，对贝茜说，一定要小心，夜里别让我受到打扰。他又交代了几句，说了第二天再来，就走了。我非常难过。有他坐在我枕边的椅子上，我感到既温暖又亲近，而他一走，门一关上，整个房间暗淡了下来，我的心再次沉重起来，一种无可名状的哀伤压在我的心头。",
+        "“你想睡了吗，小姐？”贝茜问，口气相当温和。",
+        "我几乎不敢回答她，生怕她下一句又是粗声粗气了。“我试试看。”",
+        "“你想喝什么，或者能吃点什么吗？”",
+        "“不想，谢谢，贝茜。”",
+        "“那我去睡了，已经过了十二点啦，不过如果你夜里需要什么，尽管叫我。”",
+        "多么殷勤有礼啊！于是我大着胆子问了个问题。",
+        "“贝茜，我怎么了？病了吗？”",
+        "“你是病了，是在红房子里哭得生病了，不过肯定很快就会好的。”",
+        "贝茜走进了附近用人的卧房。我听见她说：",
+        "“萨拉，过来同我一起睡在育儿室吧。今天晚上，我怎么也不敢自己陪那个可怜的孩子过夜了。她说不定会死的。真奇怪她竟会昏过去。不知道她看见了什么。里德太太也太狠心了。”",
+        "萨拉跟着她回来了，两个人都上了床，互相悄声低语地讲了半个小时才睡着。我只听到了只言片语，但我可以清楚地推断出她们谈论的主题。",
+        "“有个东西从她身边经过，一身雪白的衣服，转眼就不见了……”“一条大黑狗跟在他后面……”“在房门上重重地敲了三下……”“一道白光正好照在他教堂的坟墓上……”如此等等。",
+        "最后，两人都睡着了，炉火和烛光也熄灭了。我就这样充满恐惧地醒着挨过了漫漫长夜，害怕得耳朵、眼睛和头脑都紧张起来，这种恐惧只有孩子们才能感受到。",
+        "红房子事件并没有给我的身体留下严重或长期的后遗症，它只是使我的精神受了惊吓，对此我至今仍记忆犹新。是的，里德太太，你让我受了可怕的精神创伤，但我应当原谅你，因为你并不明白自己干了些什么，你折磨我的心的时候，却还以为是在根除我的恶习。",
+        "第二天中午，我起来穿好衣服，裹了块浴巾，坐在育儿室的壁炉旁边。我身体虚弱，像要垮掉一样。但最大的痛楚却是内心难以言传的痛苦，我不断默默地流泪。我刚把一滴咸咸的眼泪从脸颊上抹去，另一滴又滚落下来。不过，我想我应该高兴，因为里德一家人都不在，他们坐马车出去了。艾博特在另一间屋里做针线活，而贝茜呢，来回忙碌着，一边把玩具收拾起来，把抽屉整理好，一边还不时地和我说两句少有的体贴话。对我来说，过惯了那种成天挨骂、辛辛苦苦吃力不讨好的日子后，眼前这种情况对我来说应该是个宁静的天堂了。然而，我的精神已被折磨得痛苦不堪，任何平静也无法让它们得到安慰，任何乐趣也难以让它们兴奋起来。",
+        "贝茜下楼去了一趟厨房，端上来一个馅饼，用一个图案鲜艳的瓷盘盛着，图案上画的是一只极乐鸟，偎依在旋花和玫瑰花苞上。这幅画曾引起我热烈的赞叹，我曾经恳求过几次，要把盘子拿在手里仔细瞧瞧，但总是被认为不配享受这样的特权。此刻，这只珍贵的器皿就放在我的膝头，我还受到热诚的邀请，品尝器皿里一小圈精美的糕点。徒然的好意啊！和其他久久盼望却始终得不到的期望一样，来得太晚了！我吃不下这馅饼，而那鸟的羽毛和花卉的色泽也奇怪地黯然无光了。我把盘子和馅饼推开，贝茜问我要不要看书。“书”这个字像一帖速效的兴奋剂产生了效力，我请她去图书室取来一本《格列佛游记》。我曾兴致勃勃地一遍又一遍地读过这本书，认为书中叙述的都是真事，觉得比童话中写的还有趣。就说那些小矮人吧，我曾在指顶花叶子与花冠之间，在蘑菇底下和爬满老墙角落的常春藤下遍寻无着之后，最后只好灰心丧气地承认：他们都已逃离英国到某个原始树林更茂密，人烟更稀少的荒凉乡间去了。在我的信念中，小人国和大人国都是地球表面实实在在的一部分。我毫不怀疑有朝一日我会去远航，亲眼看一看一个王国里小小的田野、小小的房子、小小的树木，看一看那里的小人、小牛、小羊和小鸟们，亲眼看一看另一个王国里如森林一般高耸的玉米地、硕大的猛犬、巨大无比的猫以及高塔一般的人们。然而，此刻当我手里捧着这本珍爱的书，一页页翻过去，从奇妙的插图中寻找以前从来不会落空的魅力时，我找到的只是怪诞和乏味。巨人成了瘦骨嶙峋的妖怪，小人全都是恶毒可怖的小鬼，而格列佛则已是陷身于险境的孤独的流浪者了。我不敢往下看了，合上书，把它放在桌上未尝过的馅饼旁边。",
+        "现在贝茜已经收拾好房间，洗了手，她打开一个小抽屉，那里面装着一些漂亮的零碎绸缎，她要给乔治亚娜的洋娃娃做一顶新帽子。她边做边唱着：",
+        "很久很久以前，",
+        "我们像吉卜赛人一样到处流浪。",
+        "我以前常听这首歌，每次都觉得欢快悦耳，因为贝茜的嗓子很甜，至少我认为如此。而此刻，虽然她甜蜜的嗓子依旧，但歌里却透出了一种难以言喻的悲哀。有时，她干活出了神，把一句歌词拉得很长，唱得很低沉，一句“很久很久以前”唱出来，就像是送葬曲最哀伤的调子。她接着又唱起一首民谣来，这一首真的很悲伤凄凉。",
+        "我的双脚酸痛了，四肢酸麻了，",
+        "可是，路途遥远，山野荒凉。",
+        "没有月光啊暮色苍茫，",
+        "笼罩着苦命孤儿的旅途。",
+        "为什么要让我孤苦伶仃远走他乡，",
+        "流落在荒野连绵、峭岩重叠的异地。",
+        "人心狠毒啊，唯有天使善良，",
+        "保佑苦命孤儿的脚步。",
+        "从远处吹来了柔和的夜风，",
+        "晴空中繁星闪烁着温煦的光芒。",
+        "仁慈的上帝啊，你赐福于万众，",
+        "苦命的孤儿得到了保护、安慰和希望。",
+        "即使我从断桥跌入深渊，",
+        "或是在迷茫恍惚中误入泥沼，",
+        "天父啊，你带着祝福与许诺，",
+        "把苦命的孤儿搂入你怀抱。",
+        "即使我无家可归无亲无故，",
+        "有个信念能赋予我力量。",
+        "天堂啊，永远是归宿和安息之所，",
+        "上帝永远是苦命孤儿的朋友。",
+        "“来吧，简小姐，别哭了。”贝茜唱完了说。她还不如去对着炉火说：“别燃烧了！”不过，她又怎么能知道折磨我的巨大的痛苦呢？",
+        "早上劳埃德先生又来了。“怎么，已经起床了！”他一进育儿室就说，“嗯，保姆，她怎么样了？”",
+        "贝茜回答说我很好。",
+        "“那她应该高兴才是。过来，简小姐，你的名字叫简，是吗？”",
+        "“是的，先生，我叫简·爱。”",
+        "“瞧，你一直在哭，简·爱小姐，你能告诉我为什么吗？哪儿疼吗？”",
+        "“不疼，先生。”",
+        "“啊，我想是因为不能跟小姐们一起坐马车出去才哭的。”贝茜插嘴说。",
+        "“肯定不是！她那么大了，不会为这点小事哭鼻子的。”",
+        "这正是我的想法。而她这么冤枉我，伤了我的自尊，所以我当即回答：“我长这么大从来没有为这种事哭过，而且我又讨厌乘马车出去。我是因为心里难受才哭的。”",
+        "“呸，小姐！”贝茜说。",
+        "好心的药剂师似乎有些迷惑不解。我站在他面前，他目不转睛地看着我。他灰色的小眼睛并不十分有神，但现在想来也许应当说是非常锐利的。他其貌不扬，却和蔼可亲，他不慌不忙地打量了我一会儿说：",
+        "“昨天你怎么得病的呢？”",
+        "“她跌了一跤。”贝茜又插嘴了。",
+        "“摔倒了？这又像个小孩子了！她都这么大了还不会走路？总有八九岁了吧。”",
+        "“我是被人给打倒的。”自尊心再次受到伤害引起我的不快，我脱口而出，冒昧地作了这样的辩解。“但光这样也不会生病。”这时劳埃德先生取了一撮鼻烟吸起来。",
+        "他把烟盒放入背心口袋。这时，铃声大作，叫用人们去吃饭。他知道这一点。“那是叫你的，保姆，”他说，“你下楼去吧，我来开导开导简小姐，等你回来。”",
+        "贝茜本想留下，可是又不得不走，准时吃饭是盖茨黑德府的一条严格的规矩。",
+        "“你不是因为摔了跤而生病吧？那么为什么呢？”贝茜一走，劳埃德先生接着问道。",
+        "“他们把我关在一间闹鬼的房子里，一直到天黑。”",
+        "我看到劳埃德先生微微一笑，同时又皱起眉头来。“鬼？瞧，你毕竟还是个小孩子！你怕鬼吗？”",
+        "“我怕里德先生的鬼魂，他就死在那间房子里，还在那里停过灵。无论贝茜，还是别人，晚上只要能不进去，谁也不会去的。太狠心了，把我一个人关在里面，连支蜡烛也不点——那么狠心，我一辈子都忘不了。”",
+        "“胡说！就因为这个你心里难受吗，现在白天你还怕吗？”",
+        "“现在不怕，不过马上又要到晚上了。再说，我不快活，很不快活，为了一些别的事情。”",
+        "“别的什么事？能说给我听听吗？”",
+        "我多么希望能详详细细地回答这个问题！然而，要做出回答又是多么困难：孩子们能够感觉，但无法分析自己的情感，即使在脑子里做了部分分析，却还不知道如何用语言去表达分析的结论。但是我又担心失去这第一次也是唯一一次诉苦的机会，所以局促不安地踌躇了一会儿以后，终于做出了一个尽管贫乏但就其本身来讲仍相当真实的回答。",
+        "“首先，我没有父母，没有兄弟姐妹。”",
+        "“可是你有一位和蔼可亲的舅母，还有表兄妹们。”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER I",
+        "CHAPTER I",
+        "There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out door exercise was now out of the question.",
+        "I was glad of it; I never liked long walks, especially on chilly afternoons: dreadful to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+        "The said Eliza, John, and Georgiana were now clustered round their mama in the drawing-room: she lay reclined on a sofa by the fireside, and with her darlings about her (for the time neither quarrelling nor crying) looked perfectly happy. Me, she had dispensed from joining the group, saying, \"She regretted to be under the necessity of keeping me at a distance; but that until she heard from Bessie, and could discover by her own observation that I was endeavouring in good earnest to acquire a more sociable and childlike disposition, a more attractive and sprightly manner—something lighter, franker, more natural, as it were—she really must exclude me from privileges intended only for contented, happy little children.\"",
+        "\"What does Bessie say I have done?\" I asked.",
+        "\"Jane, I don't like cavillers or questioners; besides, there is something truly forbidding in a child taking up her elders in that manner. Be seated somewhere; and until you can speak pleasantly, remain silent.\"",
+        "A small breakfast-room adjoined the drawing-room, I slipped in there.It contained a bookcase; I soon possessed myself of a volume, taking care that it should be one stored with pictures. I mounted into the window-seat: gathering up my feet, I sat cross-legged, like a Turk; and, having drawn the red moreen curtain nearly close, I was shrined in double retirement.",
+        "Folds of scarlet drapery shut in my view to the right hand; to the left were the clear panes of glass, protecting, but not separating me from the drear November day. At intervals, while turning over the leaves of my book, I studied the aspect of that winter afternoon. Afar, it offered a pale blank of mist and cloud; near, a scene of wet lawn and storm-beat shrub, with ceaseless rain sweeping away wildly before a long and lamentable blast.",
+        "I returned to my book—Bewick's History of British Birds: the letterpress thereof I cared little for, generally speaking; and yet there were certain introductory pages that, child as I was, I could not pass quite as a blank. They were those which treat of the haunts of sea-fowl of \"the solitary rocks and promontories\" by them only inhabited; of the coast of Norway, studded with isles from its southern extremity, the Lindeness, or Naze, to the North Cape—",
+        "\"Where the Northern Ocean, in vast whirls,",
+        "Boils round the naked, melancholy isles",
+        "Of farthest Thule; and the Atlantic surge",
+        "Pours in among the stormy Hebrides.\"",
+        "Nor could I pass unnoticed the suggestion of the bleak shores of Lapland, Siberia, Spitzbergen, Nova Zembla, Iceland, Greenland, with \"the vast sweep of the Arctic Zone, and those forlorn regions of dreary space—that reservoir of frost and snow, where firm fields of ice, the accumulation of centuries of winters, glazed in Alpine heights above heights, surround the pole, and concentre the multiplied rigours of extreme cold.\" Of these death-white realms I formed an idea of my own: shadowy, like all the half-comprehended notions that float dim through children's brains, but strangely impressive. The words in these introductory pages connected themselves with the succeeding vignettes, and gave significance to the rock standing up alone in a sea of billow and spray; to the broken boat stranded on a desolate coast; to the cold and ghastly moon glancing through bars of cloud at a wreck just sinking.",
+        "I cannot tell what sentiment haunted the quite solitary churchyard, with its inscribed headstone; its gate, its two trees, its low horizon, girdled by a broken wall, and its newly-risen crescent, attesting the hour of eventide.",
+        "The two ships becalmed on a torpid sea, I believed to be marine phantoms.",
+        "The fiend pinning down the thief's pack behind him, I passed over quickly: it was an object of terror.",
+        "So was the black horned thing seated aloof on a rock, surveying a distant crowd surrounding a gallows.",
+        "Each picture told a story; mysterious often to my undeveloped understanding and imperfect feelings, yet ever profoundly interesting: as interesting as the tales Bessie sometimes narrated on winter evenings, when she chanced to be in good humour; and when, having brought her ironing-table to the nursery-hearth, she allowed us to sit about it, and while she got up Mrs. Reed's lace frills, and crimped her nightcap borders, fed our eager attention with passages of love and adventure taken from old fairy tales and other ballads; or (as at a later period I discovered) from the pages of Pamela, and Henry, Earl of Moreland.",
+        "With Bewick on my knee, I was then happy: happy at least in my way. I feared nothing but interruption, and that came too soon. The breakfast-room door was opened.",
+        "\"Boh! Madam Mope!\" cried the voice of John Reed; then he paused: he found the room apparently empty.",
+        "\"Where the dickens is she!\" he continued. \"Lizzy! Georgy! (calling to his sisters) Joan is not here: tell mama she is run out into the rain—bad animal!\"",
+        "\"It is well I drew the curtain,\" thought I, and I wished fervently he might not discover my hiding-place: nor would John Reed have found it out himself; he was not quick either of vision or conception; but Eliza just put her head in at the door, and said at once—\"She is in the window-seat, to be sure, Jack.\"",
+        "And I came out immediately, for I trembled at the idea of being dragged forth by the said Jack.",
+        "\"What do you want?\" I asked, with awkward diffidence.",
+        "\"Say, 'What do you want, Master Reed,'\" was the answer. \"I want you to come here\"; and seating himself in an arm-chair, he intimated by a gesture that I was to approach and stand before him.",
+        "John Reed was a schoolboy of fourteen years old; four years older than I, for I was but ten; large and stout for his age, with a dingy and unwholesome skin; thick lineaments in a spacious visage, heavy limbs and large extremities. He gorged himself habitually at table, which made him bilious, and gave him a dim and bleared eye and flabby cheeks. He ought now to have been at school; but his mama had taken him home for a month or two, \"on account of his delicate health.\" Mr. Miles, the master, affirmed that he would do very well if he had fewer cakes and sweetmeats sent him from home; but the mother's heart turned from an opinion so harsh, and inclined rather to the more refined idea that John's sallowness was owing to over-application, and, perhaps, to pining after home.",
+        "John had not much affection for his mother and sisters, and an antipathy to me. He bullied and punished me; not two or three times in the week, nor once or twice in the day, but continually: every nerve I had feared him, and every morsel of flesh on my bones shrank when he came near. There were moments when I was bewildered by the terror he inspired, because I had no appeal whatever against either his menaces or his inflictions; the servants did not like to offend their young master by taking my part against him, and Mrs.Reed was blind and deaf on the subject: she never saw him strike or heard him abuse me, though he did both now and then in her very presence; more frequently, however, behind her back.",
+        "Habitually obedient to John, I came up to his chair: he spent some three minutes in thrusting out his tongue at me as far as he could without damaging the roots: I knew he would soon strike, and while dreading the blow, I mused on the disgusting and ugly appearance of him who would presently deal it. I wonder if he read that notion in my face; for, all at once, without speaking, he struck suddenly and strongly. I tottered, and on regaining my equilibrium retired back a step or two from his chair.",
+        "\"That is for your impudence in answering mama a while since,\" said he, \"and for your sneaking way of getting behind curtains, and for the look you had in your eyes two minutes since, you rat!\"",
+        "Accustomed to John Reed's abuse, I never had an idea of replying to it: my care was how to endure the blow which would certainly follow the insult.",
+        "\"What were you doing behind the curtain?\" he asked.",
+        "\"I was reading.\"",
+        "\"Show the book.\"",
+        "I returned to the window and fetched it thence.",
+        "\"You have no business to take our books; you are a dependent, mama says; you have no money; your father left you none; you ought to beg, and not to live here with gentlemen's children like us, and eat the same meals we do, and wear clothes at our mama's expense. Now, I'll teach you to rummage my bookshelves: for they are mine; all the house belongs to me, or will do in a few years. Go and stand by the door, out of the way of the mirror and the windows.\"",
+        "I did so, not at first aware what was his intention; but when I saw him lift and poise the book and stand in act to hurl it, I instinctively started aside with a cry of alarm: not soon enough, however; the volume was flung, it hit me, and I fell, striking my head against the door and cutting it. The cut bled, the pain was sharp: my terror had passed its climax; other feelings succeeded.",
+        "\"Wicked and cruel boy!\" I said. \"You are like a murderer—you are like a slave-driver—you are like the Roman emperors!\"",
+        "I had read Goldsmith's History of Rome, and had formed my opinion of Nero, Caligula, etc. Also I had drawn parallels in silence, which I never thought thus to have declared aloud.",
+        "\"What! what!\" he cried. \"Did she say that to me? Did you hear her, Eliza and Georgiana? Won't I tell mama? but first—\"",
+        "He ran headlong at me: I felt him grasp my hair and my shoulder: he had closed with a desperate thing. I really saw in him a tyrant: a murderer.I felt a drop or two of blood from my head trickle down my neck, and was sensible of somewhat pungent suffering: these sensations for the time predominated over fear, and I received him in frantic sort. I don't very well know what I did with my hands, but he called me \"Rat! Rat!\" and bellowed out aloud. Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot. We were parted: I heard the words—",
+        "\"Dear! dear! What a fury to fly at Master John!\"",
+        "\"Did ever anybody see such a picture of passion!\"",
+        "Then Mrs. Reed subjoined: \"Take her away to the red-room, and lock her in there.\" Four hands were immediately laid upon me, and I was borne upstairs."
+      ]
     },
     {
-      "zh": "第三章",
-      "en": "My thanks are due in three quarters."
+      "chapter_idx": 4,
+      "title_zh": "第四章",
+      "title_en": "CHAPTER II",
+      "pairs": [
+        {
+          "zh": "# 第四章",
+          "en": "# CHAPTER II"
+        },
+        {
+          "zh": "第四章",
+          "en": "CHAPTER II"
+        },
+        {
+          "zh": "从我和劳埃德先生的谈话，还有上次听到贝茜和艾博特之间的议论以后，我信心倍增，动力十足，盼望着一切都好起来。看来，即将发生某种变化了，我也会默默地期待着。然而，它迟迟未来。一天天过去了，一周周过去了，我的身体已经恢复了，但我朝思暮想的那件事，却并没有被重新提起。里德太太有时用严厉的目光打量我，但很少和我说话。自从我生病以后，她在我和她的孩子之间划了一条比以前更加明显的界限：指定一个小房间让我一个人睡，罚我单独用餐，整天待在育儿室里，而我的表兄妹们却经常在客厅玩耍。她丝毫没有要送我上学的意思，但我有一种很有把握的直觉，她不会长期容忍我与她一起生活的，因为她每次看我的目光中越来越多地流露出一种无法克制的、深深的厌恶。",
+          "en": "I resisted all the way: a new thing for me, and a circumstance which greatly strengthened the bad opinion Bessie and Miss Abbot were disposed to entertain of me. The fact is, I was a trifle beside myself; or rather out of myself, as the French would say. I was conscious that a moment's mutiny had already rendered me liable to strange penalties, and, like any other rebel slave, I felt resolved, in my desperation, to go all lengths."
+        },
+        {
+          "zh": "伊丽莎和乔治亚娜显然是按吩咐行事，尽量少和我说话。而约翰一见我就做鬼脸，有一回竟想对我动武。像上次一样，我被一种暴怒和死命反抗的情绪所激动，立刻转身扑了过去。他一想还是住手为好，就从我身边逃走了，一边嘴里还骂着，诬赖我打破了他的鼻子。我的拳头确实瞄准了他那个突起的部位，用力狠狠地打了他一拳。当我看到这一招或是我的目光使他吓破了胆时，我真想乘胜追击，达到目的，可是他已经逃到他妈妈那里去了。我听到他哭哭啼啼地开始诉说“那个讨厌的简·爱”如何像疯猫一样扑向他。但他的哭诉被严厉地喝住了。",
+          "en": "\"Hold her arms, Miss Abbot: she's like a mad cat.\""
+        },
+        {
+          "zh": "“别跟我提起她，约翰。我和你说过不要走近她，她不值得我们理睬。我不愿意你或者你妹妹和她打交道。”",
+          "en": "\"For shame, for shame!\" cried the lady's-maid. \"What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress's son!Your young master.\""
+        },
+        {
+          "zh": "这时，我正倚在栏杆上，突然不假思索地大叫了一声：",
+          "en": "\"Master! How is he my master? Am I a servant?\""
+        },
+        {
+          "zh": "“他们不配和我交往！”",
+          "en": "\"No; you are less than a servant, for you do nothing for your keep.There, sit down, and think over your wickedness.\""
+        },
+        {
+          "zh": "尽管里德太太的体态有些臃肿，但一听见我这大胆的不可思议的声明时，却十分敏捷地跑上楼梯，一阵风似的把我拖进育儿室，把我按倒在小床边上，气势汹汹地说，看我今天还敢不敢再从这儿爬起来再说一句话。",
+          "en": "They had got me by this time into the apartment indicated by Mrs.Reed, and had thrust me upon a stool: my impulse was to rise from it like a spring; their two pairs of hands arrested me instantly."
+        },
+        {
+          "zh": "“如果里德先生还活着，他会怎么说你？”我几乎无意中问了这个问题。我说几乎无意，是因为我的舌头似乎是未经意志的同意就自动吐出来了。",
+          "en": "\"If you don't sit still, you must be tied down,\" said Bessie. \"Miss Abbot, lend me your garters; she would break mine directly.\""
+        },
+        {
+          "zh": "“什么？”里德太太压低了声音说。她平日冷漠平静的灰色眸子显得惶惶不安，露出了近乎恐惧的神色。她的手从我的胳膊中抽出来，死死地盯着我，仿佛真的弄不明白我究竟是个孩子还是个魔鬼。这时，我真是骑虎难下了。",
+          "en": "Miss Abbot turned to divest a stout leg of the necessary ligature. This preparation for bonds, and the additional ignominy it inferred, took a little of the excitement out of me."
+        },
+        {
+          "zh": "“里德舅舅在天堂里，你做的和想的，他都看得清清楚楚。我爸爸妈妈也看得清清楚楚。他们知道你把我关了一整天，还巴不得我死掉。”",
+          "en": "\"Don't take them off,\" I cried; \"I will not stir.\""
+        },
+        {
+          "zh": "里德太太很快就恢复了常态，她用力地摇晃我，扇了我两记耳光，然后二话没说扔下我就走。在接下来的时间里，贝茜对我进行了长达一个小时的说教，证实我无疑是最坏、最任性的被人收养的孩子。我也有点相信她的话了。因为我确实觉得，在我的心里翻腾的尽是一些坏的想法。",
+          "en": "In guarantee whereof, I attached myself to my seat by my hands."
+        },
+        {
+          "zh": "十一月、十二月和一月的上半月都过去了。在盖茨黑德，圣诞节和元旦照例喜气洋洋地庆祝了一番，相互交换礼物，举行圣诞晚餐和晚会，当然，这些享受都与我无关，我的那份乐趣就是看着伊丽莎和乔治亚娜每天梳妆打扮，看她们穿上薄纱上衣，系着红腰带，头发被精心地卷过，下楼到客厅去。然后倾听楼下弹奏钢琴和竖琴的声音，管家和仆人来来往往的脚步声，上点心时杯盘相碰的声音，随着开关客厅门时断断续续传来的谈话声。当我对这种消遣感到厌烦时就离开楼梯口，走进冷清寂静的育儿室。在那儿虽然有点忧伤，但并不会让人心里难受。说实话，我不想去凑热闹，因为即使去了，也很少有人理我，如果贝茜能友好和善一些，我觉得和她一起安安静静地度过一个晚上，比在一间挤满了先生太太的房间里面对着里德太太那可怕的眼神要舒服多了。但是，贝茜给两位小姐打扮完，总会到厨房、女管家室等热闹的地方去，还总把蜡烛也带走。于是，我只好坐下来，把我的娃娃放在膝盖上，直到炉火渐渐熄灭，我偶尔向四周张望一下，以确信除了自己之外在这幽暗的房间里没有什么可怕的东西了。等炉火转为暗红色，我便赶紧脱衣服，用力地解开衣服上的纽扣和带子钻进小床，躲避寒冷与黑暗。我常把我的娃娃随身带到床上，人总得喜爱点什么。在缺乏更值得爱的东西的时候，我便想以珍爱一个退了色的布偶来得到一点乐趣。尽管这个娃娃已经破烂不堪，活像个小小的稻草人，此刻忆起这件往事，也使我迷惑不解，当时，我是多么可笑地喜爱着这个小玩具呀！我还有点相信它是活的，只有把它裹进了睡袍里我才能入睡，只有等它安安稳稳、暖暖和和地躺在那里，我才觉得愉快多了，而且相信它也一样的愉快。",
+          "en": "\"Mind you don't,\" said Bessie; and when she had ascertained that I was really subsiding, she loosened her hold of me; then she and Miss Abbot stood with folded arms, looking darkly and doubtfully on my face, as incredulous of my sanity."
+        },
+        {
+          "zh": "在我等客人们散去，听着贝茜上楼的脚步声时，时间仿佛过得很慢很慢：有时她会中间上楼来，找顶针或剪刀，或者端上一个小面包、奶酪饼什么的当做我的晚餐。她会坐在床上看我吃，我一吃完，她会替我把衣服塞好，亲我两下，说：“晚安，简小姐。”当贝茜这样温柔的时候，我觉得她是世界上最好、最漂亮、最善良的人，我特别希望她总是那样和颜悦色，那么和蔼可亲，不要老是支使我，骂我，无端责备我。现在想来，贝茜一定是位很有天赋的姑娘，因为她干什么活都很出色，还有讲故事的出色才能，至少在育儿室讲故事留给我的印象，让我可以做出这样的判断。如果我对她的面容和身材没有记错的话，她还长得很漂亮。在我的记忆中，她是个身材苗条的姑娘，黑头发、黑眼睛、端正的五官和光洁的皮肤，不过她的脾气有点任性急躁，缺乏原则性和正义感。尽管如此，和盖茨黑德府中其他人比起来，我最喜欢的还是她。",
+          "en": "\"She never did so before,\" at last said Bessie, turning to the Abigail."
+        },
+        {
+          "zh": "那是一月十五日早上九点钟左右。贝茜下楼吃早餐了，我的表兄妹们还没有被叫到他们妈妈的身边。伊丽莎正戴上宽边帽，穿上暖和的园艺服，准备去喂她的家禽。这活儿她最喜欢干了，她也同样喜欢把鸡蛋卖给管家，把卖来的钱攒起来。她有做生意的天赋，有突出的聚财癖，不仅表现在贩卖鸡蛋和鸡方面，还表现在和园艺工就花茎、花籽和插枝的讨价还价上，里德太太曾吩咐园艺工，凡是伊丽莎想卖掉的花圃产品，他都得统统买下。而如果能卖个好价钱，伊丽莎连出售自己的头发也心甘情愿。至于所得的钱，起初她用破布或陈旧的卷发纸包好，藏在偏僻的角落里，但后来有几包被女佣发现了，她生怕有一天丢失她值钱的宝藏，只得同意由她母亲保管，但要收取近乎高利贷的利息——百分之五十或六十，一个季度收一次。她还把账记在一个小本子上，算得分毫不差。",
+          "en": "\"But it was always in her,\" was the reply. \"I've told missis often my opinion about the child, and missis agreed with me. She's an underhand little thing: I never saw a girl of her age with so much cover.\""
+        },
+        {
+          "zh": "乔治亚娜坐在一条高脚凳上，对着镜子梳理着自己的头发。她把一朵朵人造花和一根根退色的羽毛插到鬈发上，这些东西是她在阁楼上的一个抽屉里找到的。我正在铺床，因为根据贝茜的严格命令，我必须在她回来之前把一切都收拾好（贝茜现在常常把我当做育儿室女佣下手来使唤，吩咐我整理房间，擦椅子上的灰尘等等），我铺好被子，叠好睡衣后，走向窗台，正要把散乱的图画书和玩具放好，突然听到乔治亚娜命令我不许动她的玩具（因为这些椅子、镜子、小盘子和小杯子都是她的财产），我马上停手。一时无事可做，便开始往凝结在窗上的霜花上哈气，在玻璃上化开了一小块地方，透过它可以眺望外面的院落，那里的一切在严霜的威力之下，仿佛凝固似的寂然不动。",
+          "en": "Bessie answered not; but ere long, addressing me, she said, \"You ought to be aware, miss, that you are under obligations to Mrs. Reed: she keeps you: if she were to turn you off you would have to go to the poorhouse.\""
+        },
+        {
+          "zh": "从窗口能望得见门房和马车道。我在蒙着一簇簇银白色霜花的窗玻璃上，正哈出一块可以往外窥视的地方时，只见大门开了，一辆马车驶了进来，我毫不在意地看着它爬上小道，因为尽管马车经常光临盖茨黑德府，却从来没有带来过一位我感兴趣的客人。这辆车在房子前面停下，门铃声响起，客人被请了进来，既然这种事情与我无关，我又被一种更有趣的景象吸引住了。那是一只饿坏了的小知更鸟，飞到紧贴靠窗的墙的一棵光秃秃的樱桃树枝上，唧唧喳喳叫个不停。我早餐吃剩的牛奶和面包就摆在桌子上，我把一小块面包弄碎，正推窗把碎屑放到窗台上时，贝茜跑上楼梯，走进了育儿室。",
+          "en": "I had nothing to say to these words: they were not new to me: my very first recollections of existence included hints of the same kind. This reproach of my dependence had become a vague sing song in my ear; very painful and crushing, but only half intelligible. Missis Abbot joined in—"
+        },
+        {
+          "zh": "“简小姐，快把围裙脱掉。你在那儿干什么呀？今天早上洗脸、洗手了吗？”",
+          "en": "\"And you ought not to think yourself on an equality with the Misses Reed and Master Reed, because missis kindly allows you to be brought up with them. They will have a great deal of money and you will have none: it is your place to be humble, and to try to make yourself agreeable to them.\""
+        },
+        {
+          "zh": "我没有回答，又推了一下窗子，因为我要让这鸟儿万无一失地吃到面包。窗子终于松动了，我撒出了面包屑，有的落在石头窗边，有的落在樱桃树枝上。我把窗户关好后说：“没有，贝茜，我刚把屋子打扫完。”",
+          "en": "\"What we tell you is for your good,\" added Bessie, in no harsh voice.\"You should try to be useful and pleasant, then, perhaps, you would have a home here; but if you become passionate and rude, missis will send you away, I am sure.\""
+        },
+        {
+          "zh": "“你这个粗心大意、难管的孩子！现在在干什么呢？看你满脸通红，好像干了什么坏事似的，你开窗干什么？”",
+          "en": "\"Besides,\" said Miss Abbot, \"God will punish her: He might strike her dead in the midst of her tantrums, and then where would she go? Come, Bessie, we will leave her: I wouldn't have her heart for anything. Say your prayers, Miss Eyre, when you are by yourself; for if you don't repent, something bad might be permitted to come down the chimney and fetch you away.\""
+        },
+        {
+          "zh": "贝茜似乎很着急，等不及听我解释，这省了我回答的麻烦。她一把把我拖到洗脸架前，不由分说往我脸上、手上擦了肥皂，洗了一遍，用一块粗糙的毛巾，虽然手脚很重但速度很快地擦完了我的脸。又用一把粗毛刷子，梳理了我的头发，脱下我的围裙，急急忙忙把我带到楼梯口，吩咐我立刻下楼去，说早餐室有人找我。",
+          "en": "They went, shutting the door, and locking it behind them."
+        },
+        {
+          "zh": "我想问她是谁在找我，还想问一问里德太太是不是也在那里。可是贝茜已经走了，育儿室的门在我身后关上。我只好慢慢地走下楼梯。近三个月来，里德太太从来没有叫过我。由于在育儿室里被禁闭了那么长时间，早餐室、餐厅和客厅都成了让我望而生畏的地方，我简直不敢进去。",
+          "en": "The red-room was a spare chamber, very seldom slept in, I might say never, indeed, unless when a chance influx of visitors at Gateshead Hall rendered it necessary to turn to account all the accommodation it contained: yet it was one of the largest and stateliest chambers in the mansion. A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre; the two large windows, with their blinds always drawn down, were half shrouded in festoons and falls of similar drapery; the carpet was red; the table at the foot of the bed was covered with a crimson cloth; the walls were a soft fawn colour, with a blush of pink in it; the wardrobe, the toilet-table, the chairs were of darkly-polished old mahogany. Out of these deep surrounding shades rose high, and glared white, the piled-up mattresses and pillows of the bed, spread with a snowy Marseilles counterpane. Scarcely less prominent was an ample cushioned easy-chair near the head of the bed, also white, with a footstool before it, and looking, as I thought, like a pale throne."
+        },
+        {
+          "zh": "现在，我站在空荡荡的大厅里，面前就是早餐室的门。我停住了脚步，吓得直发抖。在那些日子里，不公平的惩罚引起的恐惧使我变成了一个可怜的胆小鬼。我既不敢退回育儿室，又怕向前走向客厅。我焦虑不安、犹犹豫豫地站了十来分钟，直到早餐室一阵喧闹的铃声使我下定了决心：非进去不可了。",
+          "en": "This room was chill, because it seldom had a fire; it was silent, because remote from the nursery and kitchens; solemn, because it was known to be so seldom entered. The housemaid alone came here on Saturdays, to wipe from the mirrors and the furniture a week's quiet dust; and Mrs. Reed herself, at far intervals, visited it to review the contents of a certain secret drawer in the wardrobe, where were stored divers parchments, her jewel-casket, and a miniature of her deceased husband; and in those last words lies the secret of the red-room—the spell which kept it so lonely in spite of its grandeur."
+        },
+        {
+          "zh": "“谁会找我呢？”我心里有些纳闷，用两只手去转动僵硬的门把手，足有一两秒钟，那把手纹丝不动，“除了里德舅妈之外，我还会在客厅里见到谁呢？是男人还是女人？”把手转动了一下，门开了。我进去深深地行了一个屈膝礼，然后抬头一看——一根黑色的柱子！至少乍一看来是这样。一身黑色的衣服，一个直挺挺地站在壁炉前地毯上的笔直瘦长的高个子，上面那张冷漠无情的脸好像是雕刻的假面具被当做柱头安放在柱子身上。",
+          "en": "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker's men; and, since that day, a sense of dreary consecration had guarded it from frequent intrusion."
+        },
+        {
+          "zh": "里德太太坐在壁炉旁她平时坐的位置上，示意我走近她。我照着做了。她用这样的话把我介绍给那个毫无表情的陌生人：“这就是我向你提出申请的那个小女孩。”",
+          "en": "My seat, to which Bessie and the bitter Miss Abbot had left me riveted, was a low ottoman near the marble chimney-piece; the bed rose before me; to my right hand there was the high, dark wardrobe, with subdued, broken reflections varying the gloss of its panels; to my left were the muffled windows; a great looking-glass between them repeated the vacant majesty of the bed and room. I was not quite sure whether they had locked the door; and when I dared move, I got up and went to see. Alas! yes! no jail was ever more secure. Returning, I had to cross before the looking-glass; my fascinated glance involuntarily explored the depth it revealed. All looked colder and darker in that visionary hollow than in reality: and the strange little figure there gazing at me with a white face and arms specking the gloom, and glittering eyes of fear moving where all else was still, had the effect of a real spirit: I thought it like one of the tiny phantoms, half fairy, half imp, Bessie's evening stories represented as coming out of lone, ferny dells in moors, and appearing before the eyes of belated travellers. I returned to my stool."
+        },
+        {
+          "zh": "他——因为是个男人——缓缓地把头转向我站立的地方，用他那双浓眉下满含探究目光的灰色眼睛审视着我，然后响起了他严肃的男低音：“她个子很小，几岁了？”",
+          "en": "Superstition was with me at that moment; but it was not yet her hour for complete victory: my blood was still warm; the mood of the revolted slave was still bracing me with its bitter vigour; I had to stem a rapid rush of retrospective thought before I quailed to the dismal present."
+        },
+        {
+          "zh": "“十岁。”",
+          "en": "All John Reed's violent tyrannies, all his sisters' proud indifference, all his mother's aversion, all the servants' partiality, turned up in my disturbed mind like a dark deposit in a turbid well. Why was I always suffering, always browbeaten, always accused, for ever condemned?"
+        },
+        {
+          "zh": "“这么大了？”他有几分疑问地问道。然后又仔细打量了我几分钟，对我说：“你叫什么名字，小姑娘？”",
+          "en": "Why could I never please? Why was it useless to try to win any one's favour? Eliza, who was headstrong and selfish, was respected. Georgiana, who had a spoiled temper, a very acrid spite, a captious and insolent carriage, was universally indulged. Her beauty, her pink cheeks and golden curls, seemed to give delight to all who looked at her, and to purchase indemnity for every fault. John no one thwarted, much less punished, though he twisted the necks of the pigeons, killed the little pea—chicks, set the dogs at the sheep, stripped the hothouse vines of their fruit, and broke the buds off the choicest plants in the conservatory: he called his mother \"old girl,\" too; sometimes reviled her for her dark skin, similar to his own; bluntly disregarded her wishes; not unfrequently tore and spoiled her silk attire; and he was still \"her own darling\". I dared commit no fault: I strove to fulfil every duty; and I was termed naughty and tiresome, sullen and sneaking, from morning to noon, and from noon to night."
+        },
+        {
+          "zh": "“简·爱，先生。”",
+          "en": "My head still ached and bled with the blow and fall I had received; no one had reproved John for wantonly striking me; and because I had turned against him to avert further irrational violence, I was loaded with general opprobrium."
+        },
+        {
+          "zh": "这时，我抬头看了他一眼，我觉得他是位身材高大的先生，不过，当时我实在是太矮小了。他的五官粗大，每个部位以及骨架上的每根线条，都是同样粗糙和刻板。",
+          "en": "\"Unjust!—unjust!\" said my reason, forced by the agonizing stimulus into precocious though transitory power; and resolve, equally wrought up, instigated some strange expedient to achieve escape from insupportable oppression—as running away, or, if that could not be effected, never eating or drinking more, and letting myself die."
+        },
+        {
+          "zh": "“哦，简·爱，你是个好孩子吗？”",
+          "en": "What a consternation of soul was mine that dreary afternoon! How all my brain was in tumult, and all my heart in insurrection! Yet in what darkness, what dense ignorance, was the mental battle fought! I could not answer the ceaseless inward question—why I thus suffered; now, at the distance of—I will not say how many years, I see it clearly."
+        },
+        {
+          "zh": "我不可能回答说“是”，我那个小天地里的人都持有相反的意见，我只好保持沉默。里德太太意味深长地摇了一下头，等于替我做了回答，接着说：“这个话题也许还是少谈为妙，布罗克赫斯特先生。”",
+          "en": "I was a discord in Gateshead Hall; I was like nobody there; I had nothing in harmony with Mrs. Reed or her children, or her chosen vassalage.If they did not love me, in fact, as little did I love them. They were not bound to regard with affection a thing that could not sympathize with one amongst them; a heterogeneous thing, opposed to them in temperament, in capacity, in propensities; a useless thing, incapable of serving their interest, or adding to their pleasure; a noxious thing, cherishing the germs of indignation at their treatment, of contempt of their judgment. I know that had I been a sanguine, brilliant, careless, exacting, handsome, romping child—though equally dependent and friendless—Mrs. Reed would have endured my presence more complacently; her children would have entertained for me more of the cordiality of fellow-feeling; the servants would have been less prone to make me the scapegoat of the nursery."
+        },
+        {
+          "zh": "“很遗憾听你这么说，我必须和她谈一谈。”他弯下腰，坐在里德太太对面的扶手椅上，“过来。”他说。",
+          "en": "Daylight began to forsake the red-room; it was past four o'clock, and the beclouded afternoon was tending to drear twilight. I heard the rain still beating continuously on the staircase window, and the wind howling in the grove behind the hall; I grew by degrees cold as a stone, and then my courage sank. My habitual mood of humiliation, self-doubt, forlorn depression, fell damp on the embers of my decaying ire. All said I was wicked, and perhaps I might be so; what thought had I been but just conceiving of starving myself to death? That certainly was a crime: and was I fit to die? Or was the vault under the chancel of Gateshead Church an inviting bourne? In such vault I had been told did Mr. Reed lie buried; and led by this thought to recall his idea, I dwelt on it with gathering dread. I could not remember him; but I knew that he was my own uncle—my mother's brother—that he had taken me when a parentless infant to his house; and that in his last moments he had required a promise of Mrs. Reed that she would rear and maintain me as one of her own children. Mrs. Reed probably considered she had kept this promise; and so she had, I dare say, as well as her nature would permit her; but how could she really like an interloper not of her race, and unconnected with her, after her husband's death, by any tie? It must have been most irksome to find herself bound by a hard-wrung pledge to stand in the stead of a parent to a strange child she could not love, and to see an uncongenial alien permanently intruded on her own family group."
+        },
+        {
+          "zh": "我走过地毯，他让我笔直站在他面前，这时他的脸与我的几乎处在同一个水平面上，那是一张多怪的脸呀！多大的鼻子，多难看的嘴巴！还有那一口的大暴牙！",
+          "en": "A singular notion dawned upon me. I doubted not—never doubted—that if Mr. Reed had been alive he would have treated me kindly; and now, as I sat looking at the white bed and overshadowed walls—occasionally also turning a fascinated eye towards the dimly gleaming mirror—I began to recall what I had heard of dead men, troubled in their graves by the violation of their last wishes, revisiting the earth to punish the perjured and avenge the oppressed; and I thought Mr. Reed's spirit, harassed by the wrongs of his sister's child, might quit its abode—whether in the church vault or in the unknown world of the departed—and rise before me in this chamber. I wiped my tears and hushed my sobs, fearful lest any sign of violent grief might waken a preternatural voice to comfort me, or elicit from the gloom some haloed face, bending over me with strange pity. This idea, consolatory in theory, I felt would be terrible if realised: with all my might I endeavoured to stifle it—I endeavoured to be firm. Shaking my hair from my eyes, I lifted my head and tried to look boldly round the dark room; at this moment a light gleamed on the wall. Was it, I asked myself, a ray from the moon penetrating some aperture in the blind? No; moonlight was still, and this stirred; while I gazed, it glided up to the ceiling and quivered over my head. I can now conjecture readily that this streak of light was, in all likelihood, a gleam from a lantern carried by some one across the lawn; but then, prepared as my mind was for horror, shaken as my nerves were by agitation, I thought the swift-darting beam was a herald of some coming vision from another world. My heart beat thick, my head grew hot; a sound filled my ears, which I deemed the rushing of wings; something seemed near me; I was oppressed, suffocated: endurance broke down; I rushed to the door and shook the lock in desperate effort. Steps came running along the outer passage; the key turned, Bessie and Abbot entered."
+        },
+        {
+          "zh": "“没有比看到一个淘气孩子更让人丧气的了，”他开始说，“尤其是不听话的小姑娘。你知道坏人死后到哪里去吗？”",
+          "en": "\"Miss Eyre, are you ill?\" said Bessie."
+        },
+        {
+          "zh": "“他们下地狱。”我的回答既现成又正统。",
+          "en": "\"What a dreadful noise! It went quite through me!\" exclaimed Abbot."
+        },
+        {
+          "zh": "“地狱是什么地方？能告诉我吗？”",
+          "en": "\"Take me out! Let me go into the nursery!\" was my cry."
+        },
+        {
+          "zh": "“是个火坑。”",
+          "en": "\"What for? Are you hurt? Have you seen something?\" again demanded Bessie."
+        },
+        {
+          "zh": "“你愿意落到那个火坑里，永远被火烧吗？”",
+          "en": "\"Oh! I saw a light, and I thought a ghost would come.\" I had now got hold of Bessie's hand, and she did not snatch it from me."
+        },
+        {
+          "zh": "“不愿意，先生。”",
+          "en": "\"She has screamed out on purpose,\" declared Abbot, in some disgust.\"And what a scream! If she had been in great pain one would have excused it, but she only wanted to bring us all here; I know her naughty tricks.\""
+        },
+        {
+          "zh": "“那你怎样做才能避免呢？”",
+          "en": "\"What is all this?\" demanded another voice peremptorily; and Mrs.Reed came along the corridor, her cap flying wide, her gown rustling stormily. \"Abbot and Bessie, I believe I gave orders that Jane Eyre should be left in the red-room till I came to her myself.\""
+        },
+        {
+          "zh": "我认真地思考了一会儿，终于做出了不合时宜的回答：“我得保持健康，不要死掉。”",
+          "en": "\"Miss Jane screamed so loud, ma'am,\" pleaded Bessie."
+        },
+        {
+          "zh": "“你怎么才能保持健康呢？每天都有比你小的孩子死去。一两天前我还埋葬过一个只有五岁的孩子，一个好孩子，现在他的灵魂已经上了天，如果你被召唤去的话，恐怕很难说能同他一样了。”",
+          "en": "\"Let her go,\" was the only answer. \"Loose Bessie's hand, child: you cannot succeed in getting out by these means, be assured. I abhor artifice, particularly in children; it is my duty to show you that tricks will not answer; you will now stay here an hour longer, and it is only on condition of perfect submission and stillness that I shall liberate you then.\""
+        },
+        {
+          "zh": "我无法消除他的疑虑，便只好低下头去看他那双粘在地毯上的大脚，叹了一口气，巴不得自己离他远一些。",
+          "en": "\"O aunt! have pity! Forgive me! I cannot endure it—let me be punished some other way! I shall be killed if—\""
+        },
+        {
+          "zh": "“但愿你的叹息是发自内心的，但愿你已经后悔不该给你的大恩人带来烦恼。”",
+          "en": "\"Silence! This violence is all most repulsive;\" and so, no doubt, she felt it. I was a precocious actress in her eyes: she sincerely looked on me as a compound of virulent passions, mean spirit, and dangerous duplicity."
+        },
+        {
+          "zh": "“恩人！恩人！”我心里嘀咕着，“他们都说里德太太是我的恩人，如果真是这样的话，那么恩人真是个令人讨厌的东西了。”",
+          "en": "Bessie and Abbot having retreated, Mrs. Reed, impatient of my now frantic anguish and wild sobs, abruptly thrust me back and locked me in, without further parley. I heard her sweeping away; and soon after she was gone, I suppose I had a species of fit: unconsciousness closed the scene."
+        },
+        {
+          "zh": "“你每天早晚都做祷告吗？”我的询问者继续说。",
+          "en": ""
+        },
+        {
+          "zh": "“是的，先生。”",
+          "en": ""
+        },
+        {
+          "zh": "“你读《圣经》吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“有时候读。”",
+          "en": ""
+        },
+        {
+          "zh": "“高兴读吗？你喜欢读吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“我喜欢《启示录》、《但以理书》、《创世记》和《撒母耳记》，《出埃及记》的一小部分、《列王记》和《历代志》的几个部分，还有《约伯记》和《约拿书》。”",
+          "en": ""
+        },
+        {
+          "zh": "“还有《诗篇》呢？我想你也喜欢吧？”",
+          "en": ""
+        },
+        {
+          "zh": "“不喜欢，先生。”",
+          "en": ""
+        },
+        {
+          "zh": "“不喜欢？哎呀，真让人吃惊！有个小男孩，比你年纪还小，却能背六首赞美诗。如果你问他，是愿意吃一块姜饼呢，还是学一首赞美诗，他就会说：‘啊，学赞美诗吧！因为天使总是唱赞美诗。’还说：‘我真希望做一个人间的小天使。’他小小年纪就那么虔诚，为此他得到了两块姜饼作为奖赏。”",
+          "en": ""
+        },
+        {
+          "zh": "“赞美诗很乏味。”我说。",
+          "en": ""
+        },
+        {
+          "zh": "“这说明你心很坏，你应当祈求上帝给你换一颗新的纯洁的心，把那颗石头般的心取走，赐给你一颗血肉之心。”",
+          "en": ""
+        },
+        {
+          "zh": "我正要问他换心的手术怎样做时，里德太太插嘴了，吩咐我坐下来，然后谈起她自己的话题来。",
+          "en": ""
+        },
+        {
+          "zh": "“布罗克赫斯特先生，我相信三个星期以前我给你的信中曾经提到，这个小姑娘缺乏我所期望的人品与气质。如果你准许她进洛伍德学校，我乐意请校长和教师们对她严加看管，尤其要提防她身上最大的毛病——爱说谎。我当着你的面说这件事，简，目的是让你别再去欺骗布罗克赫斯特先生。”",
+          "en": ""
+        },
+        {
+          "zh": "我有理由害怕、讨厌里德太太，因为她生性就爱刻毒地伤害我，在她面前我永远不会快活。不管我怎样小心听话，千方百计讨她欢喜，我的努力仍然是白费，反而换来她上面说的那些话。她当着陌生人的面这样指责我，实在伤透了我的心。我依稀感到，她抹去了我对新生活所怀的希望，这种生活是她特意为我安排的。尽管我无法把这种感情表达出来，但我感到，她在我通向未来的道路上，播下了反感和无情的种子。我看到自己在布罗克赫斯特先生的眼睛里，已变成了一个工于心计、令人讨厌的孩子，我还能有什么办法来弥合这种伤痕呢？",
+          "en": ""
+        },
+        {
+          "zh": "“确实没有。”我一边想，一边竭力忍住哭泣，急忙擦掉几滴泪水，那是我极端痛苦的懦弱的表现。",
+          "en": ""
+        },
+        {
+          "zh": "“在孩子身上，说谎确实是一种可悲的缺点，”布罗克赫斯特先生说，“它近似于欺骗，而所有的说谎者，都会落到燃烧着硫黄烈火的湖里。不过，里德太太，我们会对她严加看管的，我会告诉坦普尔小姐和教师们的。”",
+          "en": ""
+        },
+        {
+          "zh": "“我希望能用和她将来前途适用的方式去培养她，”我的恩人继续说，“让她成为有用之才，永远保持谦卑。至于假期嘛，如果你允许的话，就让她在洛伍德过吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“您的决定非常明智，太太。”布罗克赫斯特先生回答，“谦恭是基督教徒的美德，对洛伍德的学生尤其适用，所以我指示要特别注意在她们中间培养这种美德。我研究过如何最有效地克制她们世俗的傲慢情绪。而且，就在前几天得到了一个可喜的成功例证。我的第二个女儿奥古斯塔和她的妈妈一起访问了学校，一回来就感叹说：‘啊，亲爱的爸爸，洛伍德学校的姑娘都那么文静朴实！头发都梳在耳后，系长围裙，上衣外面还有一个亚麻布小口袋，她们简直就像穷人家的孩子！而且，’她说，‘她们都看着我和妈妈的穿着，好像从来没有看过丝绸衣服似的。’”",
+          "en": ""
+        },
+        {
+          "zh": "“这种情况我十分赞赏，”里德太太回答，“就是找遍整个英国，也很难找到一个更适合像简·爱这样孩子待的机构了。坚持不懈，亲爱的布罗克赫斯特先生，我主张干什么都要坚持不懈。”",
+          "en": ""
+        },
+        {
+          "zh": "“太太，坚持不懈是基督教徒的首要职责。它贯穿于洛伍德学校的一切安排之中：简单的饭菜，朴素的服装，简单的住宿，自觉吃苦耐劳的习惯。这就是这所学校和全校学生的生活准则。”",
+          "en": ""
+        },
+        {
+          "zh": "“您说得很对，先生。那我可以相信这个孩子已经被洛伍德学校收为学生，并在那里受到与她的地位和前途相称的教育了，是吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“太太，您可以放心：她将被放在培植珍贵花草的苗圃里，我相信她会因为无比荣幸地被选中而心怀感激的。”",
+          "en": ""
+        },
+        {
+          "zh": "“既然这样，我会尽快送她去的，布罗克赫斯特先生，因为说实在的，我急于卸掉这副令人厌烦的担子呢。”",
+          "en": ""
+        },
+        {
+          "zh": "“的确，的确是这样，太太。现在我就向你告辞了。一两周之后我才回到布罗克赫斯特府去，我的好朋友一位副主教不肯让我早点离开。我会通知坦普尔小姐，一位新来的姑娘要到。这样，在接待方面就不会有什么困难了，再见。”",
+          "en": ""
+        },
+        {
+          "zh": "“再见，布罗克赫斯特先生。请向布罗克赫斯特太太和小姐、奥古斯塔、西奥多和布劳顿·布罗克赫斯特少爷问好。”",
+          "en": ""
+        },
+        {
+          "zh": "“我会的，太太。小姑娘，这里有本书叫《儿童指南》，你每次做完祷告后读一读，尤其要注意那个部分，说的是‘一个满口谎言、欺骗成性的孩子，玛莎·格××暴死的经过’。”",
+          "en": ""
+        },
+        {
+          "zh": "说完，布罗克赫斯特先生把一本装有封皮的薄薄小册子塞进我手里，接着打铃让人备好马车，离开了。",
+          "en": ""
+        },
+        {
+          "zh": "房间里只剩下了里德太太和我，在沉默中过了几分钟。她在做针线活，我在打量着她，当时里德太太也许只有三十六七岁，是个体魄健壮的女人，肩膀宽阔，四肢结实，个子不高，身体粗壮但并不肥胖，她的下颚很发达也很壮实，所以显得她的脸就有些大了。她的眉毛很低，下巴又大又突出，嘴巴和鼻子倒是十分匀称。在她浅色的眉毛下，闪动着一双缺乏同情心的眼睛。她的皮肤发黑，没有光泽，头发近乎亚麻色。她的体质很好，从不生病。她是一位精明能干的总管，家庭和租赁的产业都由她一手控制，只有她的孩子敢偶尔蔑视嘲笑她的权威。她穿着讲究，还有一种能衬托那些漂亮服饰的风度和举止。",
+          "en": ""
+        },
+        {
+          "zh": "我坐在离她的扶手椅几码远的一条矮凳上，打量着她的身材，仔细端详着她的五官。我手里拿着那本记述说谎者暴死经过的小册子，他们把这个故事作为一种恰当的警告要我特别注意。刚才发生的那一切，里德太太对布罗克赫斯特先生说的关于我的话，他们谈话的内容，仍在耳边回响，刺痛着我的心。每句话都听得明明白白，每句话都那么刺耳。一种怨恨之情在我的内心升起。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章",
+        "第四章",
+        "从我和劳埃德先生的谈话，还有上次听到贝茜和艾博特之间的议论以后，我信心倍增，动力十足，盼望着一切都好起来。看来，即将发生某种变化了，我也会默默地期待着。然而，它迟迟未来。一天天过去了，一周周过去了，我的身体已经恢复了，但我朝思暮想的那件事，却并没有被重新提起。里德太太有时用严厉的目光打量我，但很少和我说话。自从我生病以后，她在我和她的孩子之间划了一条比以前更加明显的界限：指定一个小房间让我一个人睡，罚我单独用餐，整天待在育儿室里，而我的表兄妹们却经常在客厅玩耍。她丝毫没有要送我上学的意思，但我有一种很有把握的直觉，她不会长期容忍我与她一起生活的，因为她每次看我的目光中越来越多地流露出一种无法克制的、深深的厌恶。",
+        "伊丽莎和乔治亚娜显然是按吩咐行事，尽量少和我说话。而约翰一见我就做鬼脸，有一回竟想对我动武。像上次一样，我被一种暴怒和死命反抗的情绪所激动，立刻转身扑了过去。他一想还是住手为好，就从我身边逃走了，一边嘴里还骂着，诬赖我打破了他的鼻子。我的拳头确实瞄准了他那个突起的部位，用力狠狠地打了他一拳。当我看到这一招或是我的目光使他吓破了胆时，我真想乘胜追击，达到目的，可是他已经逃到他妈妈那里去了。我听到他哭哭啼啼地开始诉说“那个讨厌的简·爱”如何像疯猫一样扑向他。但他的哭诉被严厉地喝住了。",
+        "“别跟我提起她，约翰。我和你说过不要走近她，她不值得我们理睬。我不愿意你或者你妹妹和她打交道。”",
+        "这时，我正倚在栏杆上，突然不假思索地大叫了一声：",
+        "“他们不配和我交往！”",
+        "尽管里德太太的体态有些臃肿，但一听见我这大胆的不可思议的声明时，却十分敏捷地跑上楼梯，一阵风似的把我拖进育儿室，把我按倒在小床边上，气势汹汹地说，看我今天还敢不敢再从这儿爬起来再说一句话。",
+        "“如果里德先生还活着，他会怎么说你？”我几乎无意中问了这个问题。我说几乎无意，是因为我的舌头似乎是未经意志的同意就自动吐出来了。",
+        "“什么？”里德太太压低了声音说。她平日冷漠平静的灰色眸子显得惶惶不安，露出了近乎恐惧的神色。她的手从我的胳膊中抽出来，死死地盯着我，仿佛真的弄不明白我究竟是个孩子还是个魔鬼。这时，我真是骑虎难下了。",
+        "“里德舅舅在天堂里，你做的和想的，他都看得清清楚楚。我爸爸妈妈也看得清清楚楚。他们知道你把我关了一整天，还巴不得我死掉。”",
+        "里德太太很快就恢复了常态，她用力地摇晃我，扇了我两记耳光，然后二话没说扔下我就走。在接下来的时间里，贝茜对我进行了长达一个小时的说教，证实我无疑是最坏、最任性的被人收养的孩子。我也有点相信她的话了。因为我确实觉得，在我的心里翻腾的尽是一些坏的想法。",
+        "十一月、十二月和一月的上半月都过去了。在盖茨黑德，圣诞节和元旦照例喜气洋洋地庆祝了一番，相互交换礼物，举行圣诞晚餐和晚会，当然，这些享受都与我无关，我的那份乐趣就是看着伊丽莎和乔治亚娜每天梳妆打扮，看她们穿上薄纱上衣，系着红腰带，头发被精心地卷过，下楼到客厅去。然后倾听楼下弹奏钢琴和竖琴的声音，管家和仆人来来往往的脚步声，上点心时杯盘相碰的声音，随着开关客厅门时断断续续传来的谈话声。当我对这种消遣感到厌烦时就离开楼梯口，走进冷清寂静的育儿室。在那儿虽然有点忧伤，但并不会让人心里难受。说实话，我不想去凑热闹，因为即使去了，也很少有人理我，如果贝茜能友好和善一些，我觉得和她一起安安静静地度过一个晚上，比在一间挤满了先生太太的房间里面对着里德太太那可怕的眼神要舒服多了。但是，贝茜给两位小姐打扮完，总会到厨房、女管家室等热闹的地方去，还总把蜡烛也带走。于是，我只好坐下来，把我的娃娃放在膝盖上，直到炉火渐渐熄灭，我偶尔向四周张望一下，以确信除了自己之外在这幽暗的房间里没有什么可怕的东西了。等炉火转为暗红色，我便赶紧脱衣服，用力地解开衣服上的纽扣和带子钻进小床，躲避寒冷与黑暗。我常把我的娃娃随身带到床上，人总得喜爱点什么。在缺乏更值得爱的东西的时候，我便想以珍爱一个退了色的布偶来得到一点乐趣。尽管这个娃娃已经破烂不堪，活像个小小的稻草人，此刻忆起这件往事，也使我迷惑不解，当时，我是多么可笑地喜爱着这个小玩具呀！我还有点相信它是活的，只有把它裹进了睡袍里我才能入睡，只有等它安安稳稳、暖暖和和地躺在那里，我才觉得愉快多了，而且相信它也一样的愉快。",
+        "在我等客人们散去，听着贝茜上楼的脚步声时，时间仿佛过得很慢很慢：有时她会中间上楼来，找顶针或剪刀，或者端上一个小面包、奶酪饼什么的当做我的晚餐。她会坐在床上看我吃，我一吃完，她会替我把衣服塞好，亲我两下，说：“晚安，简小姐。”当贝茜这样温柔的时候，我觉得她是世界上最好、最漂亮、最善良的人，我特别希望她总是那样和颜悦色，那么和蔼可亲，不要老是支使我，骂我，无端责备我。现在想来，贝茜一定是位很有天赋的姑娘，因为她干什么活都很出色，还有讲故事的出色才能，至少在育儿室讲故事留给我的印象，让我可以做出这样的判断。如果我对她的面容和身材没有记错的话，她还长得很漂亮。在我的记忆中，她是个身材苗条的姑娘，黑头发、黑眼睛、端正的五官和光洁的皮肤，不过她的脾气有点任性急躁，缺乏原则性和正义感。尽管如此，和盖茨黑德府中其他人比起来，我最喜欢的还是她。",
+        "那是一月十五日早上九点钟左右。贝茜下楼吃早餐了，我的表兄妹们还没有被叫到他们妈妈的身边。伊丽莎正戴上宽边帽，穿上暖和的园艺服，准备去喂她的家禽。这活儿她最喜欢干了，她也同样喜欢把鸡蛋卖给管家，把卖来的钱攒起来。她有做生意的天赋，有突出的聚财癖，不仅表现在贩卖鸡蛋和鸡方面，还表现在和园艺工就花茎、花籽和插枝的讨价还价上，里德太太曾吩咐园艺工，凡是伊丽莎想卖掉的花圃产品，他都得统统买下。而如果能卖个好价钱，伊丽莎连出售自己的头发也心甘情愿。至于所得的钱，起初她用破布或陈旧的卷发纸包好，藏在偏僻的角落里，但后来有几包被女佣发现了，她生怕有一天丢失她值钱的宝藏，只得同意由她母亲保管，但要收取近乎高利贷的利息——百分之五十或六十，一个季度收一次。她还把账记在一个小本子上，算得分毫不差。",
+        "乔治亚娜坐在一条高脚凳上，对着镜子梳理着自己的头发。她把一朵朵人造花和一根根退色的羽毛插到鬈发上，这些东西是她在阁楼上的一个抽屉里找到的。我正在铺床，因为根据贝茜的严格命令，我必须在她回来之前把一切都收拾好（贝茜现在常常把我当做育儿室女佣下手来使唤，吩咐我整理房间，擦椅子上的灰尘等等），我铺好被子，叠好睡衣后，走向窗台，正要把散乱的图画书和玩具放好，突然听到乔治亚娜命令我不许动她的玩具（因为这些椅子、镜子、小盘子和小杯子都是她的财产），我马上停手。一时无事可做，便开始往凝结在窗上的霜花上哈气，在玻璃上化开了一小块地方，透过它可以眺望外面的院落，那里的一切在严霜的威力之下，仿佛凝固似的寂然不动。",
+        "从窗口能望得见门房和马车道。我在蒙着一簇簇银白色霜花的窗玻璃上，正哈出一块可以往外窥视的地方时，只见大门开了，一辆马车驶了进来，我毫不在意地看着它爬上小道，因为尽管马车经常光临盖茨黑德府，却从来没有带来过一位我感兴趣的客人。这辆车在房子前面停下，门铃声响起，客人被请了进来，既然这种事情与我无关，我又被一种更有趣的景象吸引住了。那是一只饿坏了的小知更鸟，飞到紧贴靠窗的墙的一棵光秃秃的樱桃树枝上，唧唧喳喳叫个不停。我早餐吃剩的牛奶和面包就摆在桌子上，我把一小块面包弄碎，正推窗把碎屑放到窗台上时，贝茜跑上楼梯，走进了育儿室。",
+        "“简小姐，快把围裙脱掉。你在那儿干什么呀？今天早上洗脸、洗手了吗？”",
+        "我没有回答，又推了一下窗子，因为我要让这鸟儿万无一失地吃到面包。窗子终于松动了，我撒出了面包屑，有的落在石头窗边，有的落在樱桃树枝上。我把窗户关好后说：“没有，贝茜，我刚把屋子打扫完。”",
+        "“你这个粗心大意、难管的孩子！现在在干什么呢？看你满脸通红，好像干了什么坏事似的，你开窗干什么？”",
+        "贝茜似乎很着急，等不及听我解释，这省了我回答的麻烦。她一把把我拖到洗脸架前，不由分说往我脸上、手上擦了肥皂，洗了一遍，用一块粗糙的毛巾，虽然手脚很重但速度很快地擦完了我的脸。又用一把粗毛刷子，梳理了我的头发，脱下我的围裙，急急忙忙把我带到楼梯口，吩咐我立刻下楼去，说早餐室有人找我。",
+        "我想问她是谁在找我，还想问一问里德太太是不是也在那里。可是贝茜已经走了，育儿室的门在我身后关上。我只好慢慢地走下楼梯。近三个月来，里德太太从来没有叫过我。由于在育儿室里被禁闭了那么长时间，早餐室、餐厅和客厅都成了让我望而生畏的地方，我简直不敢进去。",
+        "现在，我站在空荡荡的大厅里，面前就是早餐室的门。我停住了脚步，吓得直发抖。在那些日子里，不公平的惩罚引起的恐惧使我变成了一个可怜的胆小鬼。我既不敢退回育儿室，又怕向前走向客厅。我焦虑不安、犹犹豫豫地站了十来分钟，直到早餐室一阵喧闹的铃声使我下定了决心：非进去不可了。",
+        "“谁会找我呢？”我心里有些纳闷，用两只手去转动僵硬的门把手，足有一两秒钟，那把手纹丝不动，“除了里德舅妈之外，我还会在客厅里见到谁呢？是男人还是女人？”把手转动了一下，门开了。我进去深深地行了一个屈膝礼，然后抬头一看——一根黑色的柱子！至少乍一看来是这样。一身黑色的衣服，一个直挺挺地站在壁炉前地毯上的笔直瘦长的高个子，上面那张冷漠无情的脸好像是雕刻的假面具被当做柱头安放在柱子身上。",
+        "里德太太坐在壁炉旁她平时坐的位置上，示意我走近她。我照着做了。她用这样的话把我介绍给那个毫无表情的陌生人：“这就是我向你提出申请的那个小女孩。”",
+        "他——因为是个男人——缓缓地把头转向我站立的地方，用他那双浓眉下满含探究目光的灰色眼睛审视着我，然后响起了他严肃的男低音：“她个子很小，几岁了？”",
+        "“十岁。”",
+        "“这么大了？”他有几分疑问地问道。然后又仔细打量了我几分钟，对我说：“你叫什么名字，小姑娘？”",
+        "“简·爱，先生。”",
+        "这时，我抬头看了他一眼，我觉得他是位身材高大的先生，不过，当时我实在是太矮小了。他的五官粗大，每个部位以及骨架上的每根线条，都是同样粗糙和刻板。",
+        "“哦，简·爱，你是个好孩子吗？”",
+        "我不可能回答说“是”，我那个小天地里的人都持有相反的意见，我只好保持沉默。里德太太意味深长地摇了一下头，等于替我做了回答，接着说：“这个话题也许还是少谈为妙，布罗克赫斯特先生。”",
+        "“很遗憾听你这么说，我必须和她谈一谈。”他弯下腰，坐在里德太太对面的扶手椅上，“过来。”他说。",
+        "我走过地毯，他让我笔直站在他面前，这时他的脸与我的几乎处在同一个水平面上，那是一张多怪的脸呀！多大的鼻子，多难看的嘴巴！还有那一口的大暴牙！",
+        "“没有比看到一个淘气孩子更让人丧气的了，”他开始说，“尤其是不听话的小姑娘。你知道坏人死后到哪里去吗？”",
+        "“他们下地狱。”我的回答既现成又正统。",
+        "“地狱是什么地方？能告诉我吗？”",
+        "“是个火坑。”",
+        "“你愿意落到那个火坑里，永远被火烧吗？”",
+        "“不愿意，先生。”",
+        "“那你怎样做才能避免呢？”",
+        "我认真地思考了一会儿，终于做出了不合时宜的回答：“我得保持健康，不要死掉。”",
+        "“你怎么才能保持健康呢？每天都有比你小的孩子死去。一两天前我还埋葬过一个只有五岁的孩子，一个好孩子，现在他的灵魂已经上了天，如果你被召唤去的话，恐怕很难说能同他一样了。”",
+        "我无法消除他的疑虑，便只好低下头去看他那双粘在地毯上的大脚，叹了一口气，巴不得自己离他远一些。",
+        "“但愿你的叹息是发自内心的，但愿你已经后悔不该给你的大恩人带来烦恼。”",
+        "“恩人！恩人！”我心里嘀咕着，“他们都说里德太太是我的恩人，如果真是这样的话，那么恩人真是个令人讨厌的东西了。”",
+        "“你每天早晚都做祷告吗？”我的询问者继续说。",
+        "“是的，先生。”",
+        "“你读《圣经》吗？”",
+        "“有时候读。”",
+        "“高兴读吗？你喜欢读吗？”",
+        "“我喜欢《启示录》、《但以理书》、《创世记》和《撒母耳记》，《出埃及记》的一小部分、《列王记》和《历代志》的几个部分，还有《约伯记》和《约拿书》。”",
+        "“还有《诗篇》呢？我想你也喜欢吧？”",
+        "“不喜欢，先生。”",
+        "“不喜欢？哎呀，真让人吃惊！有个小男孩，比你年纪还小，却能背六首赞美诗。如果你问他，是愿意吃一块姜饼呢，还是学一首赞美诗，他就会说：‘啊，学赞美诗吧！因为天使总是唱赞美诗。’还说：‘我真希望做一个人间的小天使。’他小小年纪就那么虔诚，为此他得到了两块姜饼作为奖赏。”",
+        "“赞美诗很乏味。”我说。",
+        "“这说明你心很坏，你应当祈求上帝给你换一颗新的纯洁的心，把那颗石头般的心取走，赐给你一颗血肉之心。”",
+        "我正要问他换心的手术怎样做时，里德太太插嘴了，吩咐我坐下来，然后谈起她自己的话题来。",
+        "“布罗克赫斯特先生，我相信三个星期以前我给你的信中曾经提到，这个小姑娘缺乏我所期望的人品与气质。如果你准许她进洛伍德学校，我乐意请校长和教师们对她严加看管，尤其要提防她身上最大的毛病——爱说谎。我当着你的面说这件事，简，目的是让你别再去欺骗布罗克赫斯特先生。”",
+        "我有理由害怕、讨厌里德太太，因为她生性就爱刻毒地伤害我，在她面前我永远不会快活。不管我怎样小心听话，千方百计讨她欢喜，我的努力仍然是白费，反而换来她上面说的那些话。她当着陌生人的面这样指责我，实在伤透了我的心。我依稀感到，她抹去了我对新生活所怀的希望，这种生活是她特意为我安排的。尽管我无法把这种感情表达出来，但我感到，她在我通向未来的道路上，播下了反感和无情的种子。我看到自己在布罗克赫斯特先生的眼睛里，已变成了一个工于心计、令人讨厌的孩子，我还能有什么办法来弥合这种伤痕呢？",
+        "“确实没有。”我一边想，一边竭力忍住哭泣，急忙擦掉几滴泪水，那是我极端痛苦的懦弱的表现。",
+        "“在孩子身上，说谎确实是一种可悲的缺点，”布罗克赫斯特先生说，“它近似于欺骗，而所有的说谎者，都会落到燃烧着硫黄烈火的湖里。不过，里德太太，我们会对她严加看管的，我会告诉坦普尔小姐和教师们的。”",
+        "“我希望能用和她将来前途适用的方式去培养她，”我的恩人继续说，“让她成为有用之才，永远保持谦卑。至于假期嘛，如果你允许的话，就让她在洛伍德过吧。”",
+        "“您的决定非常明智，太太。”布罗克赫斯特先生回答，“谦恭是基督教徒的美德，对洛伍德的学生尤其适用，所以我指示要特别注意在她们中间培养这种美德。我研究过如何最有效地克制她们世俗的傲慢情绪。而且，就在前几天得到了一个可喜的成功例证。我的第二个女儿奥古斯塔和她的妈妈一起访问了学校，一回来就感叹说：‘啊，亲爱的爸爸，洛伍德学校的姑娘都那么文静朴实！头发都梳在耳后，系长围裙，上衣外面还有一个亚麻布小口袋，她们简直就像穷人家的孩子！而且，’她说，‘她们都看着我和妈妈的穿着，好像从来没有看过丝绸衣服似的。’”",
+        "“这种情况我十分赞赏，”里德太太回答，“就是找遍整个英国，也很难找到一个更适合像简·爱这样孩子待的机构了。坚持不懈，亲爱的布罗克赫斯特先生，我主张干什么都要坚持不懈。”",
+        "“太太，坚持不懈是基督教徒的首要职责。它贯穿于洛伍德学校的一切安排之中：简单的饭菜，朴素的服装，简单的住宿，自觉吃苦耐劳的习惯。这就是这所学校和全校学生的生活准则。”",
+        "“您说得很对，先生。那我可以相信这个孩子已经被洛伍德学校收为学生，并在那里受到与她的地位和前途相称的教育了，是吗？”",
+        "“太太，您可以放心：她将被放在培植珍贵花草的苗圃里，我相信她会因为无比荣幸地被选中而心怀感激的。”",
+        "“既然这样，我会尽快送她去的，布罗克赫斯特先生，因为说实在的，我急于卸掉这副令人厌烦的担子呢。”",
+        "“的确，的确是这样，太太。现在我就向你告辞了。一两周之后我才回到布罗克赫斯特府去，我的好朋友一位副主教不肯让我早点离开。我会通知坦普尔小姐，一位新来的姑娘要到。这样，在接待方面就不会有什么困难了，再见。”",
+        "“再见，布罗克赫斯特先生。请向布罗克赫斯特太太和小姐、奥古斯塔、西奥多和布劳顿·布罗克赫斯特少爷问好。”",
+        "“我会的，太太。小姑娘，这里有本书叫《儿童指南》，你每次做完祷告后读一读，尤其要注意那个部分，说的是‘一个满口谎言、欺骗成性的孩子，玛莎·格××暴死的经过’。”",
+        "说完，布罗克赫斯特先生把一本装有封皮的薄薄小册子塞进我手里，接着打铃让人备好马车，离开了。",
+        "房间里只剩下了里德太太和我，在沉默中过了几分钟。她在做针线活，我在打量着她，当时里德太太也许只有三十六七岁，是个体魄健壮的女人，肩膀宽阔，四肢结实，个子不高，身体粗壮但并不肥胖，她的下颚很发达也很壮实，所以显得她的脸就有些大了。她的眉毛很低，下巴又大又突出，嘴巴和鼻子倒是十分匀称。在她浅色的眉毛下，闪动着一双缺乏同情心的眼睛。她的皮肤发黑，没有光泽，头发近乎亚麻色。她的体质很好，从不生病。她是一位精明能干的总管，家庭和租赁的产业都由她一手控制，只有她的孩子敢偶尔蔑视嘲笑她的权威。她穿着讲究，还有一种能衬托那些漂亮服饰的风度和举止。",
+        "我坐在离她的扶手椅几码远的一条矮凳上，打量着她的身材，仔细端详着她的五官。我手里拿着那本记述说谎者暴死经过的小册子，他们把这个故事作为一种恰当的警告要我特别注意。刚才发生的那一切，里德太太对布罗克赫斯特先生说的关于我的话，他们谈话的内容，仍在耳边回响，刺痛着我的心。每句话都听得明明白白，每句话都那么刺耳。一种怨恨之情在我的内心升起。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER II",
+        "CHAPTER II",
+        "I resisted all the way: a new thing for me, and a circumstance which greatly strengthened the bad opinion Bessie and Miss Abbot were disposed to entertain of me. The fact is, I was a trifle beside myself; or rather out of myself, as the French would say. I was conscious that a moment's mutiny had already rendered me liable to strange penalties, and, like any other rebel slave, I felt resolved, in my desperation, to go all lengths.",
+        "\"Hold her arms, Miss Abbot: she's like a mad cat.\"",
+        "\"For shame, for shame!\" cried the lady's-maid. \"What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress's son!Your young master.\"",
+        "\"Master! How is he my master? Am I a servant?\"",
+        "\"No; you are less than a servant, for you do nothing for your keep.There, sit down, and think over your wickedness.\"",
+        "They had got me by this time into the apartment indicated by Mrs.Reed, and had thrust me upon a stool: my impulse was to rise from it like a spring; their two pairs of hands arrested me instantly.",
+        "\"If you don't sit still, you must be tied down,\" said Bessie. \"Miss Abbot, lend me your garters; she would break mine directly.\"",
+        "Miss Abbot turned to divest a stout leg of the necessary ligature. This preparation for bonds, and the additional ignominy it inferred, took a little of the excitement out of me.",
+        "\"Don't take them off,\" I cried; \"I will not stir.\"",
+        "In guarantee whereof, I attached myself to my seat by my hands.",
+        "\"Mind you don't,\" said Bessie; and when she had ascertained that I was really subsiding, she loosened her hold of me; then she and Miss Abbot stood with folded arms, looking darkly and doubtfully on my face, as incredulous of my sanity.",
+        "\"She never did so before,\" at last said Bessie, turning to the Abigail.",
+        "\"But it was always in her,\" was the reply. \"I've told missis often my opinion about the child, and missis agreed with me. She's an underhand little thing: I never saw a girl of her age with so much cover.\"",
+        "Bessie answered not; but ere long, addressing me, she said, \"You ought to be aware, miss, that you are under obligations to Mrs. Reed: she keeps you: if she were to turn you off you would have to go to the poorhouse.\"",
+        "I had nothing to say to these words: they were not new to me: my very first recollections of existence included hints of the same kind. This reproach of my dependence had become a vague sing song in my ear; very painful and crushing, but only half intelligible. Missis Abbot joined in—",
+        "\"And you ought not to think yourself on an equality with the Misses Reed and Master Reed, because missis kindly allows you to be brought up with them. They will have a great deal of money and you will have none: it is your place to be humble, and to try to make yourself agreeable to them.\"",
+        "\"What we tell you is for your good,\" added Bessie, in no harsh voice.\"You should try to be useful and pleasant, then, perhaps, you would have a home here; but if you become passionate and rude, missis will send you away, I am sure.\"",
+        "\"Besides,\" said Miss Abbot, \"God will punish her: He might strike her dead in the midst of her tantrums, and then where would she go? Come, Bessie, we will leave her: I wouldn't have her heart for anything. Say your prayers, Miss Eyre, when you are by yourself; for if you don't repent, something bad might be permitted to come down the chimney and fetch you away.\"",
+        "They went, shutting the door, and locking it behind them.",
+        "The red-room was a spare chamber, very seldom slept in, I might say never, indeed, unless when a chance influx of visitors at Gateshead Hall rendered it necessary to turn to account all the accommodation it contained: yet it was one of the largest and stateliest chambers in the mansion. A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre; the two large windows, with their blinds always drawn down, were half shrouded in festoons and falls of similar drapery; the carpet was red; the table at the foot of the bed was covered with a crimson cloth; the walls were a soft fawn colour, with a blush of pink in it; the wardrobe, the toilet-table, the chairs were of darkly-polished old mahogany. Out of these deep surrounding shades rose high, and glared white, the piled-up mattresses and pillows of the bed, spread with a snowy Marseilles counterpane. Scarcely less prominent was an ample cushioned easy-chair near the head of the bed, also white, with a footstool before it, and looking, as I thought, like a pale throne.",
+        "This room was chill, because it seldom had a fire; it was silent, because remote from the nursery and kitchens; solemn, because it was known to be so seldom entered. The housemaid alone came here on Saturdays, to wipe from the mirrors and the furniture a week's quiet dust; and Mrs. Reed herself, at far intervals, visited it to review the contents of a certain secret drawer in the wardrobe, where were stored divers parchments, her jewel-casket, and a miniature of her deceased husband; and in those last words lies the secret of the red-room—the spell which kept it so lonely in spite of its grandeur.",
+        "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker's men; and, since that day, a sense of dreary consecration had guarded it from frequent intrusion.",
+        "My seat, to which Bessie and the bitter Miss Abbot had left me riveted, was a low ottoman near the marble chimney-piece; the bed rose before me; to my right hand there was the high, dark wardrobe, with subdued, broken reflections varying the gloss of its panels; to my left were the muffled windows; a great looking-glass between them repeated the vacant majesty of the bed and room. I was not quite sure whether they had locked the door; and when I dared move, I got up and went to see. Alas! yes! no jail was ever more secure. Returning, I had to cross before the looking-glass; my fascinated glance involuntarily explored the depth it revealed. All looked colder and darker in that visionary hollow than in reality: and the strange little figure there gazing at me with a white face and arms specking the gloom, and glittering eyes of fear moving where all else was still, had the effect of a real spirit: I thought it like one of the tiny phantoms, half fairy, half imp, Bessie's evening stories represented as coming out of lone, ferny dells in moors, and appearing before the eyes of belated travellers. I returned to my stool.",
+        "Superstition was with me at that moment; but it was not yet her hour for complete victory: my blood was still warm; the mood of the revolted slave was still bracing me with its bitter vigour; I had to stem a rapid rush of retrospective thought before I quailed to the dismal present.",
+        "All John Reed's violent tyrannies, all his sisters' proud indifference, all his mother's aversion, all the servants' partiality, turned up in my disturbed mind like a dark deposit in a turbid well. Why was I always suffering, always browbeaten, always accused, for ever condemned?",
+        "Why could I never please? Why was it useless to try to win any one's favour? Eliza, who was headstrong and selfish, was respected. Georgiana, who had a spoiled temper, a very acrid spite, a captious and insolent carriage, was universally indulged. Her beauty, her pink cheeks and golden curls, seemed to give delight to all who looked at her, and to purchase indemnity for every fault. John no one thwarted, much less punished, though he twisted the necks of the pigeons, killed the little pea—chicks, set the dogs at the sheep, stripped the hothouse vines of their fruit, and broke the buds off the choicest plants in the conservatory: he called his mother \"old girl,\" too; sometimes reviled her for her dark skin, similar to his own; bluntly disregarded her wishes; not unfrequently tore and spoiled her silk attire; and he was still \"her own darling\". I dared commit no fault: I strove to fulfil every duty; and I was termed naughty and tiresome, sullen and sneaking, from morning to noon, and from noon to night.",
+        "My head still ached and bled with the blow and fall I had received; no one had reproved John for wantonly striking me; and because I had turned against him to avert further irrational violence, I was loaded with general opprobrium.",
+        "\"Unjust!—unjust!\" said my reason, forced by the agonizing stimulus into precocious though transitory power; and resolve, equally wrought up, instigated some strange expedient to achieve escape from insupportable oppression—as running away, or, if that could not be effected, never eating or drinking more, and letting myself die.",
+        "What a consternation of soul was mine that dreary afternoon! How all my brain was in tumult, and all my heart in insurrection! Yet in what darkness, what dense ignorance, was the mental battle fought! I could not answer the ceaseless inward question—why I thus suffered; now, at the distance of—I will not say how many years, I see it clearly.",
+        "I was a discord in Gateshead Hall; I was like nobody there; I had nothing in harmony with Mrs. Reed or her children, or her chosen vassalage.If they did not love me, in fact, as little did I love them. They were not bound to regard with affection a thing that could not sympathize with one amongst them; a heterogeneous thing, opposed to them in temperament, in capacity, in propensities; a useless thing, incapable of serving their interest, or adding to their pleasure; a noxious thing, cherishing the germs of indignation at their treatment, of contempt of their judgment. I know that had I been a sanguine, brilliant, careless, exacting, handsome, romping child—though equally dependent and friendless—Mrs. Reed would have endured my presence more complacently; her children would have entertained for me more of the cordiality of fellow-feeling; the servants would have been less prone to make me the scapegoat of the nursery.",
+        "Daylight began to forsake the red-room; it was past four o'clock, and the beclouded afternoon was tending to drear twilight. I heard the rain still beating continuously on the staircase window, and the wind howling in the grove behind the hall; I grew by degrees cold as a stone, and then my courage sank. My habitual mood of humiliation, self-doubt, forlorn depression, fell damp on the embers of my decaying ire. All said I was wicked, and perhaps I might be so; what thought had I been but just conceiving of starving myself to death? That certainly was a crime: and was I fit to die? Or was the vault under the chancel of Gateshead Church an inviting bourne? In such vault I had been told did Mr. Reed lie buried; and led by this thought to recall his idea, I dwelt on it with gathering dread. I could not remember him; but I knew that he was my own uncle—my mother's brother—that he had taken me when a parentless infant to his house; and that in his last moments he had required a promise of Mrs. Reed that she would rear and maintain me as one of her own children. Mrs. Reed probably considered she had kept this promise; and so she had, I dare say, as well as her nature would permit her; but how could she really like an interloper not of her race, and unconnected with her, after her husband's death, by any tie? It must have been most irksome to find herself bound by a hard-wrung pledge to stand in the stead of a parent to a strange child she could not love, and to see an uncongenial alien permanently intruded on her own family group.",
+        "A singular notion dawned upon me. I doubted not—never doubted—that if Mr. Reed had been alive he would have treated me kindly; and now, as I sat looking at the white bed and overshadowed walls—occasionally also turning a fascinated eye towards the dimly gleaming mirror—I began to recall what I had heard of dead men, troubled in their graves by the violation of their last wishes, revisiting the earth to punish the perjured and avenge the oppressed; and I thought Mr. Reed's spirit, harassed by the wrongs of his sister's child, might quit its abode—whether in the church vault or in the unknown world of the departed—and rise before me in this chamber. I wiped my tears and hushed my sobs, fearful lest any sign of violent grief might waken a preternatural voice to comfort me, or elicit from the gloom some haloed face, bending over me with strange pity. This idea, consolatory in theory, I felt would be terrible if realised: with all my might I endeavoured to stifle it—I endeavoured to be firm. Shaking my hair from my eyes, I lifted my head and tried to look boldly round the dark room; at this moment a light gleamed on the wall. Was it, I asked myself, a ray from the moon penetrating some aperture in the blind? No; moonlight was still, and this stirred; while I gazed, it glided up to the ceiling and quivered over my head. I can now conjecture readily that this streak of light was, in all likelihood, a gleam from a lantern carried by some one across the lawn; but then, prepared as my mind was for horror, shaken as my nerves were by agitation, I thought the swift-darting beam was a herald of some coming vision from another world. My heart beat thick, my head grew hot; a sound filled my ears, which I deemed the rushing of wings; something seemed near me; I was oppressed, suffocated: endurance broke down; I rushed to the door and shook the lock in desperate effort. Steps came running along the outer passage; the key turned, Bessie and Abbot entered.",
+        "\"Miss Eyre, are you ill?\" said Bessie.",
+        "\"What a dreadful noise! It went quite through me!\" exclaimed Abbot.",
+        "\"Take me out! Let me go into the nursery!\" was my cry.",
+        "\"What for? Are you hurt? Have you seen something?\" again demanded Bessie.",
+        "\"Oh! I saw a light, and I thought a ghost would come.\" I had now got hold of Bessie's hand, and she did not snatch it from me.",
+        "\"She has screamed out on purpose,\" declared Abbot, in some disgust.\"And what a scream! If she had been in great pain one would have excused it, but she only wanted to bring us all here; I know her naughty tricks.\"",
+        "\"What is all this?\" demanded another voice peremptorily; and Mrs.Reed came along the corridor, her cap flying wide, her gown rustling stormily. \"Abbot and Bessie, I believe I gave orders that Jane Eyre should be left in the red-room till I came to her myself.\"",
+        "\"Miss Jane screamed so loud, ma'am,\" pleaded Bessie.",
+        "\"Let her go,\" was the only answer. \"Loose Bessie's hand, child: you cannot succeed in getting out by these means, be assured. I abhor artifice, particularly in children; it is my duty to show you that tricks will not answer; you will now stay here an hour longer, and it is only on condition of perfect submission and stillness that I shall liberate you then.\"",
+        "\"O aunt! have pity! Forgive me! I cannot endure it—let me be punished some other way! I shall be killed if—\"",
+        "\"Silence! This violence is all most repulsive;\" and so, no doubt, she felt it. I was a precocious actress in her eyes: she sincerely looked on me as a compound of virulent passions, mean spirit, and dangerous duplicity.",
+        "Bessie and Abbot having retreated, Mrs. Reed, impatient of my now frantic anguish and wild sobs, abruptly thrust me back and locked me in, without further parley. I heard her sweeping away; and soon after she was gone, I suppose I had a species of fit: unconsciousness closed the scene."
+      ]
     },
     {
-      "zh": "第四章",
-      "en": "To the Public, for the indulgent ear it has inclined to a plain tale with few pretensions."
-    },
-    {
-      "zh": "第五章",
-      "en": "To the Press, for the fair field its honest suffrage has opened to an obscure aspirant."
-    },
-    {
-      "zh": "第六章",
-      "en": "Having thus acknowledged what I owe those who have aided and approved me, I turn to another class; a small one, so far as I know, but not, therefore, to be overlooked. I mean the timorous or carping few who doubt the tendency of such books as Jane Eyre in whose eyes whatever is unusual is wrong; whose ears detect in each protest against bigotry—that parent of crime—an insult to piety, that regent of God on earth. I would suggest to such doubters certain obvious distinctions; I would remind them of certain simple truths."
-    },
-    {
-      "zh": "第七章",
-      "en": "Conventionality is not morality. Self-righteousness is not religion. To attack the first is not to assail the last. To pluck the mask from the face of the Pharisee, is not to lift an impious hand to the Crown of Thorns. These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men too often confound them: they should not be confounded; appearance should not be mistaken for truth; narrow human doctrines, that only tend to elate and magnify a few, should not be substituted for the world-redeeming creed of Christ. There is—I repeat it—a difference; and it is a good, and not a bad action to mark broadly and clearly the line of separation between them."
-    },
-    {
-      "zh": "第八章",
-      "en": "The world may not like to see these ideas dissevered, for it has been accustomed to blend them; finding it convenient to make external show pass for sterling worth—to let white-washed walls vouch for clean shrines. It may hate him who dares to scrutinize and expose, to rase the gilding, and show base metal under it, to penetrate the sepulchre and reveal charnal relics; but hate as it will, it is indebted to him."
-    },
-    {
-      "zh": "第九章",
-      "en": "Ahab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he liked the sycophant son of Chenaannah better; yet might Ahab have escaped a bloody death, had he but stopped his ears to flattery, and opened them to faithful counsel."
-    },
-    {
-      "zh": "第十章",
-      "en": "There is a man in our own days whose words are not framed to tickle delicate ears; who, to my thinking, comes before the great ones of society much as the son of Imlah came before the throned Kings of Judah and Israel, and who speaks truth as deep, with a power as prophet-like and as vital, a mien as dauntless and as daring. Is the satirist of Vanity Fair admired in high places? I cannot tell; but I think if some of those amongst whom he hurls the Greek fire of his sarcasm, and over whom he flashes the levin-brand of his denunciation, were to take his warnings in time, they or their seed might yet escape a fatal Ramoth-Gilead."
-    },
-    {
-      "zh": "第十一章",
-      "en": "Why have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intellect profounder and more unique than his contemporaries have yet recognized; because I regard him as the first social regenerator of the day, as the very master of that working corps who would restore to rectitude the warped system of things; because I think no commentator on his writings has yet found the comparison that suits him, the terms which rightly characterize his talent. They say he is like Fielding: they talk of his wit, humour, comic powers. He resembles Fielding as an eagle does a vulture: Fielding could stoop on carrion, but Thackeray never does.His wit is bright, his humour attractive, but both bear the same relation to his serious genius that the mere lambent sheet-lightning playing under the edge of the summer-cloud does the electric death—spark hid in its womb. Finally, I have alluded to Mr. Thackeray, because to him-if he will accept the tribute of a total stranger—I have dedicated this second edition of Jane Eyre."
-    },
-    {
-      "zh": "第十二章",
-      "en": "CURRER BELL"
-    },
-    {
-      "zh": "第十三章",
-      "en": "December 21st, 1847"
-    },
-    {
-      "zh": "第十四章",
-      "en": ""
-    },
-    {
-      "zh": "第十五章",
-      "en": ""
-    },
-    {
-      "zh": "第十六章",
-      "en": ""
-    },
-    {
-      "zh": "第十七章",
-      "en": ""
-    },
-    {
-      "zh": "第十八章",
-      "en": ""
-    },
-    {
-      "zh": "第十九章",
-      "en": ""
-    },
-    {
-      "zh": "第二十章",
-      "en": ""
-    },
-    {
-      "zh": "第二十一章",
-      "en": ""
-    },
-    {
-      "zh": "第二十二章",
-      "en": ""
-    },
-    {
-      "zh": "第二十三章",
-      "en": ""
-    },
-    {
-      "zh": "第二十四章",
-      "en": ""
-    },
-    {
-      "zh": "第二十五章",
-      "en": ""
-    },
-    {
-      "zh": "第二十六章",
-      "en": ""
-    },
-    {
-      "zh": "第二十七章",
-      "en": ""
-    },
-    {
-      "zh": "第二十八章",
-      "en": ""
-    },
-    {
-      "zh": "第二十九章",
-      "en": ""
-    },
-    {
-      "zh": "第三十章",
-      "en": ""
-    },
-    {
-      "zh": "第三十一章",
-      "en": ""
-    },
-    {
-      "zh": "第三十二章",
-      "en": ""
-    },
-    {
-      "zh": "第三十三章",
-      "en": ""
-    },
-    {
-      "zh": "第三十四章",
-      "en": ""
-    },
-    {
-      "zh": "第三十五章",
-      "en": ""
-    },
-    {
-      "zh": "第三十六章",
-      "en": ""
-    },
-    {
-      "zh": "第三十七章",
-      "en": ""
-    },
-    {
-      "zh": "第三十八章",
-      "en": ""
-    },
-    {
-      "zh": "双语译林 壹力文库 丛书书目",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第五章",
+      "title_en": "CHAPTER III",
+      "pairs": [
+        {
+          "zh": "# 第五章",
+          "en": "# CHAPTER III"
+        },
+        {
+          "zh": "第五章",
+          "en": "CHAPTER III"
+        },
+        {
+          "zh": "一月十九日早晨，钟刚敲过五点，贝茜就端了蜡烛来到我的房间，看到我已经起床，衣服也几乎穿戴整齐了。其实在她进来之前半个小时，我就起床了。那时，半月正在下沉，月光从床边狭窄的窗户泻进房间，我借着月光洗了脸，穿好了衣服，那天我就要乘坐早晨六点钟经过院子门口的马车离开盖茨黑德。只有贝茜一个人起床了。她在育儿室里生了火，正在动手给我做早餐。孩子们想到出门总会兴奋不已，很少能吃得下饭，我也不例外，贝茜徒劳地劝我吃几口为我准备的热牛奶和面包，最后只得用纸包了些饼干，塞进了我的包里。接着她帮我穿上长外衣，戴好帽子，她自己也披上一个披肩，我们两个便离开了育儿室，经过里德太太卧室的时候，她说：“你要进去和太太告个别吗？”",
+          "en": "The next thing I remember is waking up with a feeling as if I had had a frightful nightmare, and seeing before me a terrible red glare, crossed with thick black bars. I heard voices, too, speaking with a hollow sound, and as if muffled by a rush of wind or water: agitation, uncertainty, and an all-predominating sense of terror confused my faculties. Ere long, I became aware that some one was handling me; lifting me up and supporting me in a sitting posture, and that more tenderly than I had ever been raised or upheld before. I rested my head against a pillow or an arm, and felt easy."
+        },
+        {
+          "zh": "“不啦，贝茜，昨天晚上你下楼去吃晚饭的时候，她到我的床边，说早晨不必吵醒她或者表兄妹们了，她还让我记住，她永远是我最好的朋友，说如果我以后这么谈起她她会万分感激的。”",
+          "en": "In five minutes more the cloud of bewilderment dissolved: I knew quite well that I was in my own bed, and that the red glare was the nursery fire.It was night: a candle burnt on the table: Bessie stood at the bed-foot with a basin in her hand, and a gentleman sat in a chair near my pillow, leaning over me."
+        },
+        {
+          "zh": "“你是怎么说的呢，小姐？”",
+          "en": "I felt an inexpressible relief, a soothing conviction of protection and security, when I knew that there was a stranger in the room, an individual not belonging to Gateshead, and not related to Mrs. Reed. Turning from Bessie (though her presence was far less obnoxious to me than that of Abbot, for instance, would have been), I scrutinised the face of the gentleman: I knew him; it was Mr. Lloyd, an apothecary, sometimes called in by Mrs. Reed when the servants were ailing: for herself and the children she employed a physician."
+        },
+        {
+          "zh": "“我什么也没说，只是用床单蒙住脸，转过身去对着墙壁。”",
+          "en": "\"Well, who am I?\" he asked."
+        },
+        {
+          "zh": "“这可不对，简小姐。”",
+          "en": "I pronounced his name, offering him at the same time my hand: he took it, smiling and saying, \"We shall do very well by and by.\" Then he laid me down, and addressing Bessie, charged her to be very careful that I was not disturbed during the night. Having given some further directions, and intimated that he should call again the next day, he departed; to my grief: I felt so sheltered and befriended while he sat in the chair near my pillow; and as he closed the door after him, all the room darkened and my heart again sank: inexpressible sadness weighed it down."
+        },
+        {
+          "zh": "“我没有做错，贝茜。你的太太从来都不是我的朋友，她是我的敌人。”",
+          "en": "\"Do you feel as if you should sleep, miss?\" asked Bessie, rather softly."
+        },
+        {
+          "zh": "“噢，简小姐！别这样说！”",
+          "en": "Scarcely dared I answer her; for I feared the next sentence might be rough. \"I will try.\""
+        },
+        {
+          "zh": "“再见了，盖茨黑德！”穿过大厅走出前门时，我说。",
+          "en": "\"Would you like to drink, or could you eat anything?\""
+        },
+        {
+          "zh": "月亮已经下沉，天空一片漆黑。贝茜提着灯，灯光闪烁在刚刚解冻而变得湿漉漉的台阶和砂石路上。冬天的清晨阴湿寒冷。我匆匆沿着车道走去，冻得牙齿直打冷战，门房的灯亮着。我们走到那儿时，只见他的妻子正在生火。前一天晚上我的箱子就已经被拿下楼，用绳子捆好放在了门边。这时离六点还差几分钟。不一会儿，钟响了，远处传来车轮声，说明马车已经驶来。我走到门口，看着车上的灯在黑暗中越来越近。",
+          "en": "\"No, thank you, Bessie.\""
+        },
+        {
+          "zh": "“她一个人走吗？”门房的妻子问道。",
+          "en": "\"Then I think I shall go to bed, for it is past twelve o'clock; but you may call me if you want anything in the night.\""
+        },
+        {
+          "zh": "“是呀。”",
+          "en": "Wonderful civility this! It emboldened me to ask a question."
+        },
+        {
+          "zh": "“离这儿有多远？”",
+          "en": "\"Bessie, what is the matter with me? Am I ill?\""
+        },
+        {
+          "zh": "“五十英里。”",
+          "en": "\"You fell sick, I suppose, in the red-room with crying; you'll be better soon, no doubt.\""
+        },
+        {
+          "zh": "“那么远的路啊！真奇怪，里德太太怎么能放心让她一个人走那么远的路。”",
+          "en": "Bessie went into the housemaid's apartment which was near. I heard her say—"
+        },
+        {
+          "zh": "马车停了下来，就在大门口，套着四匹马，顶座上坐满了乘客。车夫和管车人大声吆喝着催促快些上车，我的箱子被递了上去，当时我正搂着贝茜的脖子跟她连连亲吻呢。",
+          "en": "\"Sarah, come and sleep with me in the nursery; I daren't for my life be alone with that poor child tonight; she might die; it's such a strange thing she should have that fit: I wonder if she saw anything. Missis was rather too hard.\""
+        },
+        {
+          "zh": "“一定要好好照顾她呀。”管车人把我提起来放进车里时，贝茜对他说。",
+          "en": "Sarah came back with her; they both went to bed; they were whispering together for half an hour before they fell asleep. I caught scraps of their conversation, from which I was able only too distinctly to infer the main subject discussed."
+        },
+        {
+          "zh": "“行啊，行啊！”那人回答。车门关上了，“好啦”，一声吆喝，我们便上路了。就这样我告别了贝茜和盖茨黑德，就像一阵风似的被卷往陌生的、当时看来遥远而神秘的地方。",
+          "en": "\"Something passed her, all dressed in white, and vanished\"—\"A great black dog behind him\"—\"Three loud raps on the chamber door\"—\"A light in the churchyard just over his grave\" etc., etc."
+        },
+        {
+          "zh": "一路上的情形，我已经记不太清了。我只知道那一天对于我来说似乎特别长，好像是走了几百英里路似的。我们经过几个城镇，其中有一个很大，马车在那里停了下来。马匹被卸下，乘客们也下车吃点东西。我被带进一家客栈，管车人让我吃点饭，可是我却一点儿胃口也没有，于是他把我留在了一间大房间里。屋子的两头都有一个壁炉，天花板上挂着枝形吊灯，靠墙的高处有一个小小的红色陈列窗，里面放满了乐器。我在房间里来回走了很久，心里很不自在，害怕有人会进来把我拐走。我相信肯定有拐骗小孩的人，他们所干的勾当常常出现在贝茜在火炉旁所讲的故事中。管车人终于回来了，我再次被塞进车厢，我的保护人登上他的座位，吹起了瓮声瓮气的号角，车声辘辘地驶过L镇的“石头路”。",
+          "en": "At last both slept; the fire and the candle went out. For me, the watches of that long night passed in ghastly wakefulness; ear, eye, and mind were alike strained by dread, such dread as children only can feel."
+        },
+        {
+          "zh": "午后，天气潮湿，雾气蒙蒙。将近黄昏时，我开始感到离盖茨黑德真的很远了。我们不再经过城镇，乡村的景色也起了变化，一座座灰暗的大山耸立在地平线上。随着暮色渐浓，车子驶进一个山谷，这里长着一片树木。夜幕完全笼罩着周围的景色，之后很久，我听见狂风在林中呼啸。",
+          "en": "No severe or prolonged bodily illness followed this incident of the redroom: it only gave my nerves a shock, on which I feel the reverberation to this day. Yes, Mrs. Reed, to you I owe some fearful pangs of mental suffering. But I ought to forgive you, for you knew not what you did: while rending my heart-strings, you thought you were only uprooting my bad propensities."
+        },
+        {
+          "zh": "那声音好像是催眠曲，我终于昏昏入睡了。没睡多久，车子突然停了下来，我被惊醒了。车门已经打开，一个仆人模样的人站在门边。我借着灯光看清了她的面容和穿着。",
+          "en": "Next day, by noon, I was up and dressed, and sat wrapped in a shawl by the nursery hearth. I felt physically weak and broken down: but my worst ailment was an unutterable wretchedness of mind: a wretchedness which kept drawing from me silent tears. No sooner had I wiped one salt drop from my cheek than another followed. Yet, I thought I ought to have been happy, for none of the Reeds were there—they were all gone out in the carriage with their mama. Abbot, too, was sewing in another room, and Bessie, as she moved hither and thither, putting away toys and arranging drawers, addressed to me every now and then a word of unwonted kindness. This state of things should have been to me a paradise of peace, accustomed as I was to a life of ceaseless reprimand and thankless fagging; but, in fact, my racked nerves were now in such a state that no calm could soothe, and no pleasure excite them agreeably."
+        },
+        {
+          "zh": "“这里有个叫简·爱的小姑娘吗？”她问。我回答说：“有。”然后被抱下了车，箱子也卸了下来，马车立即就驶走了。",
+          "en": "Bessie had been down into the kitchen, and she brought up with her a tart on a certain brightly painted china plate, whose bird of paradise, nestling in a wreath of convolvuli and rosebuds, had been wont to stir in me a most enthusiastic sense of admiration; and which plate I had often petitioned to be allowed to take in my hand in order to examine it more closely, but had always hitherto been deemed unworthy of such a privilege. This precious vessel was now placed on my knee, and I was cordially invited to eat the circlet of delicate pastry upon it. Vain favour! coming, like most other favours long deferred and often wished for, too late! I could not eat the tart: and the plumage of the bird, the tints of the flowers, seemed strangely faded! I put both plate and tart away. Bessie asked if I would have a book: the word book acted as a transient stimulus, and I begged her to fetch Gulliver's Travels from the library. This book I had again and again perused with delight. I considered it a narrative of facts, and discovered in it a vein of interest deeper than what I found in fairy tales: for as to the elves, having sought them in vain among foxglove leaves and bells, under mushrooms and beneath the ground-ivy mantling old wall-nooks, I had at length made up my mind to the sad truth, that they were all gone out of England to some savage country where the woods were wilder and thicker, and the population more scant; whereas, Lilliput and Brobdingnag being, in my creed, solid parts of the earth's surface, I doubted not that I might one day, by taking a long voyage, see with my own eyes the little fields, houses, and trees, the diminutive people, the tiny cows, sheep, and birds of the one realm; and the corn fields forest-high, the mighty mastiffs, the monster cats, the tower-?like men and women of the other. Yet, when this cherished volume was now placed in my hands—when I turned over its leaves, and sought in its marvellous pictures the charm I had, till now, never failed to find—all was eerie and dreary; the giants were gaunt goblins, the pigmies malevolent and fearful imps, Gulliver a most desolate wanderer in most dread and dangerous regions. I closed the book, which I dared no longer peruse, and put it on the table beside the untasted tart."
+        },
+        {
+          "zh": "因为坐得时间太长，我身子都僵硬了，马车的喧闹声和一路的颠簸弄得我迷迷糊糊。我定下神来，环顾左右，只见漫天的风雨，周围一片漆黑。不过我还是依稀看到面前有一堵墙，墙上有一扇门，我跟着我的新向导走进门去，她随手把门关上，锁好。这时可以看见一幢或者几幢房子——因为整座建筑物铺得很开——有很多窗子，其中有几扇透出灯光。我们走上一条宽阔的湿漉漉的石子路，又进了一扇门。接着仆人带我穿过一条过道，进了一个生着火的房间，把我一个人留下走了。",
+          "en": "Bessie had now finished dusting and tidying the room, and having washed her hands, she opened a certain little drawer, full of splendid shreds of silk and satin, and began making a new bonnet for Georgiana's doll.Meantime she sang: her song was—"
+        },
+        {
+          "zh": "我站着在火上烤着冻僵了的手指，举目四顾，房间里没有蜡烛，不过，壁炉中摇曳的火光，不时地映出糊过壁纸的墙、地毯、窗帘、发亮的红木家具。这是一间客厅，虽没有盖茨黑德客厅宽敞华丽，却也十分舒适。我正迷惑地猜测墙上的一幅画的主题时，门开了，有一个人手里提着灯走了进来，还有一个人紧跟在后面。",
+          "en": "\"In the days when we went gipsying,"
+        },
+        {
+          "zh": "走在前面的是一位高个子的女士，黑头发，黑眼睛，白皙宽大的额头。她半个身子裹在一条大披巾里，神情严肃，体态挺拔。",
+          "en": "A long time ago.\""
+        },
+        {
+          "zh": "“这孩子这么小，真不该让她一个人来。”她说着，把蜡烛放在桌子上，仔细地打量了我一两分钟，随后补充道：",
+          "en": "I had often heard the song before, and always with lively delight; for Bessie had a sweet voice—at least, I thought so. But now, though her voice was still sweet, I found in its melody an indescribable sadness. Sometimes, preoccupied with her work, she sang the refrain very low, very lingeringly\"a long time ago\" came out like the saddest cadence of a funeral hymn. She passed into another ballad, this time a really doleful one."
+        },
+        {
+          "zh": "“还是早点送她上床吧，看来她累了。你累了吗？”她把手放在我肩上问道。",
+          "en": "\"My feet they are sore, and my limbs they are weary;"
+        },
+        {
+          "zh": "“有点累，小姐。”",
+          "en": "Long is the way, and the mountains are wild;"
+        },
+        {
+          "zh": "“肯定也饿了。米勒小姐，让她上床前吃点晚饭。你是第一次离开父母来上学吗，我的小姑娘？”",
+          "en": "Soon will the twilight close moonless and dreary"
+        },
+        {
+          "zh": "我向她解释说我没有父母。她问我他们去世多久了，还问我的年龄，叫什么名字，会不会读写，会不会做一点儿缝纫，然后用食指轻轻摸了摸我的脸说，希望我是一个好孩子，说完便打发我与米勒小姐走了。",
+          "en": "Over the path of the poor orphan child."
+        },
+        {
+          "zh": "那位刚离开的小姐大约二十九岁，带我一起走的那位比她略小几岁。前者说话的声调、外表和神态都给了我很深的印象，而米勒小姐则比较一般，看上去显得有些疲倦，但面色却还红润，步态和行动显得十分匆忙，好像总有忙不完的事情。她看上去的确像一个助理教师，后来我发现果真如此，她领着我在一个形状不规则的大楼里，走过一个又一个房间，穿过一条又一条过道，这些地方都颇为寂静，甚至还有几分凄凉。终于听到嗡嗡的嘈杂的人声，走进了一个又宽又长的房间里，屋子两头各摆着两张大木板桌。每张桌子上点着两支蜡烛，一群年龄在九或十岁到二十岁之间的姑娘，围着桌子坐在长凳上。在昏暗的烛光下，我感到她们似乎多得难以计数，尽管实际上不会超过八十个。她们清一色地穿着式样古怪的棕色毛料罩衫，系着粗麻布长围裙。正是学习时间，她们正忙于默记明天的功课，我听到的嗡嗡声，原来是她们小声背书的声音。",
+          "en": "Why did they send me so far and so lonely,"
+        },
+        {
+          "zh": "米勒小姐示意我坐在门边的长凳上，随后走到这个长房间的尽头，大声叫道：",
+          "en": "Up where the moors spread and grey rocks are piled?"
+        },
+        {
+          "zh": "“班长们，把课本收起来，放到一边！”",
+          "en": "Men are hard-hearted, and kind angels only"
+        },
+        {
+          "zh": "四个高个子的姑娘分别从不同的桌子旁边站起来，转了一圈，把课本收集起来放好。米勒小姐再次发布命令：",
+          "en": "Watch o'er the steps of a poor orphan child."
+        },
+        {
+          "zh": "“班长们，去把晚饭托盘端来！”",
+          "en": "Yet distant and soft the night breeze is blowing,"
+        },
+        {
+          "zh": "高个子姑娘们走了出去，很快又回来了，每人端了一个盘子，盘子里放着一份份分好了的东西，我不知道究竟是什么，中间是一大罐水和一只大杯子。那一份份的东西依次传递下去，谁想喝水就喝口水，那大杯子是公用的。轮到我的时候，因为口渴，我喝了点水，但没有去动食物，兴奋和疲倦使我胃口全无。不过，这时我看清楚了，那是一张薄薄的燕麦饼，被分成了几小块。",
+          "en": "Clouds there are none, and clear stars beam mild,"
+        },
+        {
+          "zh": "吃过晚饭，米勒小姐念了祷告，各班的姑娘两个一排地排队上楼了。这时我已经疲惫不堪，几乎没去注意寝室是什么样子，只知道它和教室一样长。今天晚上我和米勒小姐睡同一张床，她帮我脱掉衣服。我躺下以后看了看很长的一排排床铺，每张床上都很快地睡下了两个人，十分钟以后，仅有的一盏灯也熄灭了，在一片寂静和漆黑中，我沉沉睡去。",
+          "en": "God, in His mercy, protection is showing,"
+        },
+        {
+          "zh": "一夜很快过去了，我累得连梦也没有做，只醒了一次，听见狂风阵阵，大雨倾盆，还知道米勒小姐睡在我身边。等我再一次睁开眼睛时，听见响亮的铃声，姑娘们已经起床穿衣服了。天还没有亮，房间里燃着一两支灯芯草蜡烛，我也无可奈何地起床了。天气冷得刺骨，我打着哆嗦，勉强把衣服穿好，等脸盆空出来时洗脸。这并不容易等到，因为六个姑娘合用一个脸盆，摆在楼下房间正中的架子上。铃声再次响起，大家一排排站好了，列队走下楼梯，走进阴冷而烛光暗淡的教室里，米勒小姐念了祷告，接着，她大声喊道：",
+          "en": "Comfort and hope to the poor orphan child."
+        },
+        {
+          "zh": "“按班级集中！”",
+          "en": "Ev'n should I fall o'er the broken bridge passing,"
+        },
+        {
+          "zh": "接下来是几分钟的混乱，米勒小姐不断地喊道：“安静！”“遵守秩序！”喧闹声平息下来之后，我看到她们排成了四个半圆形，分别面对着四张桌子后面的四把椅子，每人手里都拿着书。桌子上各有一部《圣经》似的大书，放在空着的座位上。几秒钟的安静之后，响起了低沉而含糊的嗡嗡声。米勒小姐从一个班走到另一个班，把这种模糊的闹声压下去。",
+          "en": "Or stray in the marshes, by false lights beguiled,"
+        },
+        {
+          "zh": "远处传来了叮咚的铃声，立刻有三位小姐进了房间，分别走向一张桌子，在椅子上坐下来。米勒小姐坐在了靠门最近的第四把空椅子上，椅子周围是一群年龄最小的孩子，我被叫到了这个低级班，安排在最末的位置。",
+          "en": "Still will my Father, with promise and blessing,"
+        },
+        {
+          "zh": "现在一天的功课开始了：反复诵读当天的祈祷以后，接着读了几篇经文，最后是慢声朗读《圣经》的章节，这用了一个小时的时间。等到这些功课做完，天色已经大亮，不知疲倦的钟声第四次响起，各个班级列队走进另一个房间去吃早饭。想到马上有东西吃，我多么高兴啊！前一天吃得太少，这时我简直饿坏了。",
+          "en": "Take to His bosom the poor orphan child."
+        },
+        {
+          "zh": "饭厅是一个光线昏暗的大房间，天花板很低；两张长桌上放着两大盆热气腾腾的东西。但令人失望的是，散发出来的气味却并不诱人，我发现，被叫来吃这种食物的人，鼻子中闻到了这种气味时，都露出不满的表情。站在最前面的第一班的高个子姑娘们开始窃窃私语：",
+          "en": "There is a thought that for strength should avail me,"
+        },
+        {
+          "zh": "“真讨厌，粥又煮糊了！”",
+          "en": "Though both of shelter and kindred despoiled;"
+        },
+        {
+          "zh": "“安静！”突然有人喊了一声。说话的不是米勒小姐，而是一个高级教师。她身材矮小、皮肤黝黑、穿着漂亮，但是脸色有些阴沉。她站在桌子上手，坐在另一张桌子上手的是一位体态丰满的女士。我想找头一天晚上见过的那位小姐，但是没有找到，米勒小姐坐在我坐着的那张桌子的下手。而一位看上去很怪、颇像外国人的年长妇女，坐在另外一张餐桌的下手，后来才知道她是法语教师。大家做了一个长长的感恩祷告，唱了一首赞美歌，然后一个仆人给教师们送来了茶点，早餐就这样开始了。",
+          "en": "Heaven is a home, and a rest will not fail me;"
+        },
+        {
+          "zh": "我饿极了，现在已经头昏眼花了，便把自己那份粥吞下了一两调羹，也顾不上是什么滋味。但是最初的饥饿感一消失，我便发觉手里拿着的东西令人作呕，烧焦的粥与烂马铃薯一样糟糕，连饥饿本身也很快厌恶起它来。汤匙在各人手里缓慢地移动着，我看见每个姑娘尝了尝自己的食物，竭力想把它咽下去，可是大多立刻放弃了这种努力。早餐时间结束了，可是谁也没有吃。我们做了感恩祷告，对我们实际没有得到的东西表示感恩，还唱了第二首赞美诗，接着便离开餐厅到教室去。我是走在最后的一个，经过餐桌时，看见一位教师端起一碗粥尝了尝。她看了看其他人，她们脸上都露出了不快的神色，其中的一个，就是体态较丰满的那位说：",
+          "en": "God is a friend to the poor orphan child.\""
+        },
+        {
+          "zh": "“多难吃的东西！真丢脸！”",
+          "en": "\"Come, Miss Jane, don't cry,\" said Bessie, as she finished. She might as well have said to the fire, \"Don't burn!\" but how could she divine the morbid suffering to which I was a prey? In the course of the morning Mr. Lloyd came again."
+        },
+        {
+          "zh": "一刻钟以后才开始上课。在这一刻钟里，教室里沸沸扬扬，乱作一团。在这段时间里，似乎允许自由地大声说话，大家都利用了自己的这份特权。整个谈话的内容都围绕着早餐，都狠狠骂了一通。可怜的人啊！这就是她们仅有的安慰。此刻米勒小姐是教室里唯一的一位教师，一群大姑娘围着她，严肃愤怒地做着手势和她说话。我听见有人提到了布罗克赫斯特先生的名字，米勒小姐听见了，不以为然地摇了摇头；但她无意去遏制这种普遍的愤怒，无疑她自己也在生气。",
+          "en": "\"What, already up!\" said he, as he entered the nursery. \"Well, nurse, how is she?\""
+        },
+        {
+          "zh": "教室里的钟敲了九点，米勒小姐离开了她的圈子，站到房间中间，喊道：",
+          "en": "Bessie answered that I was doing very well."
+        },
+        {
+          "zh": "“安静，回到自己的座位上去！”",
+          "en": "\"Then she ought to look more cheerful. Come here, Miss Jane: your name is Jane, is it not?\""
+        },
+        {
+          "zh": "纪律占了上风，不到五分钟，乱哄哄的人群就秩序井然了。相对的安静平息了嘈杂的喧闹。高级教师们都准时就位，不过似乎所有的人都在等待着。八十个姑娘坐在屋子两边的长凳上，坐得笔直，一动也不动。她们好像是一群聚集在一起的古怪人物，头发都平直地向后梳着，看不见一绺鬈发。穿的是褐色衣服，领口很高，颈部还围着一个窄窄的领布，罩衣前胸都系着一个亚麻布口袋（样子有点像苏格兰高地人的钱包），用做工作口袋，所有的人都穿着羊毛长袜和乡下人做的鞋子，鞋上装着铜扣。二十多位这身打扮的人都已经是成熟的大姑娘了，或者说是年轻的妇人了。这身打扮对她们很不合适，即使是最漂亮的姑娘看上去也很古怪。",
+          "en": "\"Yes, sir, Jane Eyre.\""
+        },
+        {
+          "zh": "我还在打量着她们，偶尔也审视一下教师们——确切地说没有一个看着顺眼的。身体健壮的那一个有点粗俗；黑的那个看起来很凶；那位外国人严厉而怪僻；而米勒小姐呢，可怜的人，她脸色发紫，一副饱经风霜、劳累过度的样子——当我的目光正从一张张脸上移开时，全校学生仿佛被同一个弹簧带动起来似的，同时站起来。",
+          "en": "\"Well, you have been crying, Miss Jane Eyre; can you tell me what about? Have you any pain?\""
+        },
+        {
+          "zh": "发生什么事情了？我没听到有人下命令啊，真是奇怪。我还没有定下神来，全体已经坐下了；既然所有人的目光都转向了那一点，我也就跟着看过去，看到的是昨天晚上接待我的那个人，她站在长长教室顶端的壁炉旁边，教室两头都生了火，她神情严肃地默默审视着站成两排的姑娘们。米勒小姐走近她，好像问了一个问题，得到回答后，又回到原来的地方，大声说道：",
+          "en": "\"No, sir.\""
+        },
+        {
+          "zh": "“一班班长，把地球仪拿来！”",
+          "en": "\"Oh! I dare say she is crying because she could not go out with missis in the carriage,\" interposed Bessie."
+        },
+        {
+          "zh": "这个命令正在执行时，米勒小姐刚才请示过的那位女士慢慢地从房间的一头走过来。我想我身上肯定有一种相当发达的崇敬的器官，因为至今我仍保存着当时目光紧随着她的脚步时的那种敬仰之情。当时，在大白天，她看上去修长、美丽、身材匀称，棕色的眸子透出慈祥的目光，细长如画的睫毛、白皙的宽额头，深棕色的鬓发照时尚梳成圆圆的发卷，那时光滑的发辫和长长的鬈发还没有流行。她的服装也很时髦，紫色的布料，衬上一种黑丝绒的西班牙饰边。一只金表（当时手表不像现在这么普遍）在她腰带上闪光。要使这幅画像更加完整，还请读者再加上秀丽的容貌、略显苍白却十分明净的肤色以及端庄的仪态。至少在文字所能表达清楚的范围内有了一个坦普尔小姐外表的正确概念，也就是玛丽亚·坦普尔。这个名字，是我后来有一次替她带一本祈祷书到教堂去时看到上面她的签名时才知道她的全名的。",
+          "en": "\"Surely not! Why, she is too old for such pettishness.\""
+        },
+        {
+          "zh": "这位洛伍德学校的校长（也就是这位女士的职务）在放在一张桌上的两个地球仪前面坐了下来，把第一班的人叫到她身边，开始上地理课。较低的几个班级被其他几个教师叫走，背诵历史、语法等等，这持续了一个小时。接着是写作和数学，坦普尔小姐还给大一点的姑娘上了音乐课，每节课的时间都是按钟点计算的。钟终于敲响了十二点，校长站了起来。",
+          "en": "I thought so too; and my self-esteem being wounded by the false charge, I answered promptly, \"I never cried for such a thing in my life: I hate going out in the carriage. I cry because I am miserable.\""
+        },
+        {
+          "zh": "“我有话要对同学们说。”她说。",
+          "en": "\"Oh fie, miss!\" said Bessie."
+        },
+        {
+          "zh": "下课时的喧闹本来已经开始，可是听到她的话又安静了下来，她继续说：",
+          "en": "The good apothecary appeared a little puzzled. I was standing before him; he fixed his eyes on me very steadily: his eyes were small and grey; not very bright; but I dare say I should think them shrewd now: he had a hard-featured yet good-natured looking face. Having considered me at leisure, he said, \"What made you ill yesterday?\""
+        },
+        {
+          "zh": "“今天早晨的饭，大家都吃不下去，一定饿坏了，我已经吩咐给大家准备了面包和乳酪当点心。”",
+          "en": "\"She had a fall,\" said Bessie, again putting in her word."
+        },
+        {
+          "zh": "教师们都吃惊地看着她。",
+          "en": "\"Fall! why, that is like a baby again! Can't she manage to walk at her age? She must be eight or nine years old.\""
+        },
+        {
+          "zh": "“此事由我负责。”她带着解释的口气向她们补充了一句，接着很快地离开了教室。",
+          "en": "\"I was knocked down,\" was the blunt explanation, jerked out of me by another pang of mortified pride; \"But that did not make me ill,\" I added; while Mr. Lloyd helped himself to a pinch of snuff."
+        },
+        {
+          "zh": "面包和乳酪立刻端了进来，分发给大家，全校学生无不欢欣鼓舞，精神振奋。这时来了命令，“到花园里去！”每个人都戴上一个粗糙的草帽，帽子上系着用染过的白布做成的带子，还披上了灰色的粗绒斗篷。我也是同样的打扮，随着人流走向户外。",
+          "en": "As he was returning the box to his waistcoat pocket, a loud bell rang for the servants' dinner; he knew what it was. \"That's for you, nurse,\" said he; \"You can go down; I'll give Miss Jane a lecture till you come back.\""
+        },
+        {
+          "zh": "花园是一大片圈起来的场地，四周围墙高耸，看不到外面的景色。花园的一边有一条带顶的游廊，几条宽阔的通道围着中间的一块地，这块地被分割成几十个小花坛，分配给学生们培植花草，每个花坛都有一个主人。百花盛开的时候，这些花坛肯定非常美丽，但是现在是一月底，一片冬日枯黄凋零的景象。我站在那儿，环顾四周，不觉打了个寒噤。这天的户外活动时间内，并没有下雨，不过迷蒙的雾霭让天色一片阴沉；脚下的地面由于昨天的大雨依然潮湿，身体比较健壮的几位姑娘跑来跑去，活泼地做起了游戏，但苍白瘦弱的姑娘们都挤在走廊这个温暖的藏身之处。浓雾渗进了她们颤抖着的身体，我不时听见一声声干咳。",
+          "en": "Bessie would rather have stayed, but she was obliged to go, because punctuality at meals was rigidly enforced at Gateshead Hall."
+        },
+        {
+          "zh": "我没有和别人说过话，似乎也没有人注意到我。我孤零零地站着，不过已经习惯于这种孤独感，并不觉得十分压抑，我倚在走廊的柱子上，拉着灰色的斗篷紧紧地裹住自己，竭力忘记身外刺骨的严寒，忘记肚子里折磨着我的饥饿，集中全部精力去观察和思考。我的思索过于凌乱含糊，不值一记。我几乎不知道自己身在何处。盖茨黑德和往昔的生活似乎已经逝去，眼前的一切模糊而陌生，将来的一切更是无法预测。我看了看四周修道院一般的花园，又抬头看了看校舍。大楼一半似乎灰暗古旧，另一半却很新。新的一半里安排了教室和寝室，由于装上了直棂的格子窗，光线很好，看上去有点像教堂。门上有一块石头牌子，刻有这样的文字：",
+          "en": "\"The fall did not make you ill; what did, then?\" pursued Mr. Lloyd, when Bessie was gone."
+        },
+        {
+          "zh": "洛伍德慈善学校——该部分由本郡布罗克赫斯特府的内奥米·布罗克赫斯特重建于公元××××年。",
+          "en": "\"I was shut up in a room where there is a ghost, till after dark.\""
+        },
+        {
+          "zh": "“你们的光也当这样照在人前，叫他们看见你们的好行为，便将荣耀归给你们在天上的父。”——《马太福音》第5章第16节。",
+          "en": "I saw Mr. Lloyd smile and frown at the same time. \"Ghost! What, you are a baby after all! You are afraid of ghosts?\""
+        },
+        {
+          "zh": "我反复读着这些文字，觉得它们肯定有某种解释，但还无法完全理解其中的内涵。我正在思索“慈善学校”一词的含义，竭力要找出第一句话与经文之间的联系，听见身后有人咳嗽，便回过头去，看到一个姑娘坐在附近的石凳上，正低头聚精会神地看书。从我站着的地方可以看到书名是《拉塞拉斯》[1]。这个看起来很特别的书名吸引了我。她翻书页的时候，碰巧抬起头来，我直截了当地对她说：",
+          "en": "\"Of Mr. Reed's ghost I am; he died in that room, and was laid out there.Neither Bessie nor any one else will go into it at night, if they can help it; and it was cruel to shut me up alone without a candle—so cruel that I think I shall never forget it.\""
+        },
+        {
+          "zh": "“你的书有趣吗？”我已经打算哪一天向她借书读一读。",
+          "en": "\"Nonsense! And is it that makes you so miserable? Are you afraid now in daylight?\""
+        },
+        {
+          "zh": "“我很喜欢。”她打量了我一两秒钟以后才回答。",
+          "en": "\"No: but night will come again before long; and besides, I am unhappy—very unhappy, for other things.\""
+        },
+        {
+          "zh": "“它讲的什么？”我继续问。我自己也不知道哪里来的勇气，去和一个陌生人说起话来。这不符合我的天性和习惯，不过也许是她的专注打动了我，因为我也喜欢读书，尽管是肤浅幼稚的一类。对那些主题严肃、内容充实的书，我是无法消化和理解的。",
+          "en": "\"What other things? Can you tell me some of them?\""
+        },
+        {
+          "zh": "“你可以看看。”女孩一边回答一边把书递给了我。",
+          "en": "How much I wished to reply fully to this question! How difficult it was to frame any answer! Children can feel, but they cannot analyse their feelings; and if the analysis is partially effected in thought, they know not how to express the result of the process in words. Fearful, however, of losing this first and only opportunity of relieving my grief by imparting it, I, after a disturbed pause, contrived to frame a meagre, though, as far as it went, true response."
+        },
+        {
+          "zh": "我看了看，只匆匆一翻，我就深信，书的内容不像书名那么有吸引力。《拉塞拉斯》对我不足称道的口味来说太枯燥了，没有仙女，没有妖怪，密密麻麻印着字的书页中连彩色的图画也没有。我把书还给她，她默默地接过去，什么也没有说，又要像刚才一样专心地去读时，我再次冒昧地打扰了她：",
+          "en": "\"For one thing, I have no father or mother, brothers or sisters.\""
+        },
+        {
+          "zh": "“你能告诉我，门上那块石匾上的字是什么意思吗？洛伍德学校是什么？”",
+          "en": "\"You have a kind aunt and cousins.\""
+        },
+        {
+          "zh": "“就是你来住宿的这所房子。”",
+          "en": "Again I paused; then bunglingly enounced—"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章",
+        "第五章",
+        "一月十九日早晨，钟刚敲过五点，贝茜就端了蜡烛来到我的房间，看到我已经起床，衣服也几乎穿戴整齐了。其实在她进来之前半个小时，我就起床了。那时，半月正在下沉，月光从床边狭窄的窗户泻进房间，我借着月光洗了脸，穿好了衣服，那天我就要乘坐早晨六点钟经过院子门口的马车离开盖茨黑德。只有贝茜一个人起床了。她在育儿室里生了火，正在动手给我做早餐。孩子们想到出门总会兴奋不已，很少能吃得下饭，我也不例外，贝茜徒劳地劝我吃几口为我准备的热牛奶和面包，最后只得用纸包了些饼干，塞进了我的包里。接着她帮我穿上长外衣，戴好帽子，她自己也披上一个披肩，我们两个便离开了育儿室，经过里德太太卧室的时候，她说：“你要进去和太太告个别吗？”",
+        "“不啦，贝茜，昨天晚上你下楼去吃晚饭的时候，她到我的床边，说早晨不必吵醒她或者表兄妹们了，她还让我记住，她永远是我最好的朋友，说如果我以后这么谈起她她会万分感激的。”",
+        "“你是怎么说的呢，小姐？”",
+        "“我什么也没说，只是用床单蒙住脸，转过身去对着墙壁。”",
+        "“这可不对，简小姐。”",
+        "“我没有做错，贝茜。你的太太从来都不是我的朋友，她是我的敌人。”",
+        "“噢，简小姐！别这样说！”",
+        "“再见了，盖茨黑德！”穿过大厅走出前门时，我说。",
+        "月亮已经下沉，天空一片漆黑。贝茜提着灯，灯光闪烁在刚刚解冻而变得湿漉漉的台阶和砂石路上。冬天的清晨阴湿寒冷。我匆匆沿着车道走去，冻得牙齿直打冷战，门房的灯亮着。我们走到那儿时，只见他的妻子正在生火。前一天晚上我的箱子就已经被拿下楼，用绳子捆好放在了门边。这时离六点还差几分钟。不一会儿，钟响了，远处传来车轮声，说明马车已经驶来。我走到门口，看着车上的灯在黑暗中越来越近。",
+        "“她一个人走吗？”门房的妻子问道。",
+        "“是呀。”",
+        "“离这儿有多远？”",
+        "“五十英里。”",
+        "“那么远的路啊！真奇怪，里德太太怎么能放心让她一个人走那么远的路。”",
+        "马车停了下来，就在大门口，套着四匹马，顶座上坐满了乘客。车夫和管车人大声吆喝着催促快些上车，我的箱子被递了上去，当时我正搂着贝茜的脖子跟她连连亲吻呢。",
+        "“一定要好好照顾她呀。”管车人把我提起来放进车里时，贝茜对他说。",
+        "“行啊，行啊！”那人回答。车门关上了，“好啦”，一声吆喝，我们便上路了。就这样我告别了贝茜和盖茨黑德，就像一阵风似的被卷往陌生的、当时看来遥远而神秘的地方。",
+        "一路上的情形，我已经记不太清了。我只知道那一天对于我来说似乎特别长，好像是走了几百英里路似的。我们经过几个城镇，其中有一个很大，马车在那里停了下来。马匹被卸下，乘客们也下车吃点东西。我被带进一家客栈，管车人让我吃点饭，可是我却一点儿胃口也没有，于是他把我留在了一间大房间里。屋子的两头都有一个壁炉，天花板上挂着枝形吊灯，靠墙的高处有一个小小的红色陈列窗，里面放满了乐器。我在房间里来回走了很久，心里很不自在，害怕有人会进来把我拐走。我相信肯定有拐骗小孩的人，他们所干的勾当常常出现在贝茜在火炉旁所讲的故事中。管车人终于回来了，我再次被塞进车厢，我的保护人登上他的座位，吹起了瓮声瓮气的号角，车声辘辘地驶过L镇的“石头路”。",
+        "午后，天气潮湿，雾气蒙蒙。将近黄昏时，我开始感到离盖茨黑德真的很远了。我们不再经过城镇，乡村的景色也起了变化，一座座灰暗的大山耸立在地平线上。随着暮色渐浓，车子驶进一个山谷，这里长着一片树木。夜幕完全笼罩着周围的景色，之后很久，我听见狂风在林中呼啸。",
+        "那声音好像是催眠曲，我终于昏昏入睡了。没睡多久，车子突然停了下来，我被惊醒了。车门已经打开，一个仆人模样的人站在门边。我借着灯光看清了她的面容和穿着。",
+        "“这里有个叫简·爱的小姑娘吗？”她问。我回答说：“有。”然后被抱下了车，箱子也卸了下来，马车立即就驶走了。",
+        "因为坐得时间太长，我身子都僵硬了，马车的喧闹声和一路的颠簸弄得我迷迷糊糊。我定下神来，环顾左右，只见漫天的风雨，周围一片漆黑。不过我还是依稀看到面前有一堵墙，墙上有一扇门，我跟着我的新向导走进门去，她随手把门关上，锁好。这时可以看见一幢或者几幢房子——因为整座建筑物铺得很开——有很多窗子，其中有几扇透出灯光。我们走上一条宽阔的湿漉漉的石子路，又进了一扇门。接着仆人带我穿过一条过道，进了一个生着火的房间，把我一个人留下走了。",
+        "我站着在火上烤着冻僵了的手指，举目四顾，房间里没有蜡烛，不过，壁炉中摇曳的火光，不时地映出糊过壁纸的墙、地毯、窗帘、发亮的红木家具。这是一间客厅，虽没有盖茨黑德客厅宽敞华丽，却也十分舒适。我正迷惑地猜测墙上的一幅画的主题时，门开了，有一个人手里提着灯走了进来，还有一个人紧跟在后面。",
+        "走在前面的是一位高个子的女士，黑头发，黑眼睛，白皙宽大的额头。她半个身子裹在一条大披巾里，神情严肃，体态挺拔。",
+        "“这孩子这么小，真不该让她一个人来。”她说着，把蜡烛放在桌子上，仔细地打量了我一两分钟，随后补充道：",
+        "“还是早点送她上床吧，看来她累了。你累了吗？”她把手放在我肩上问道。",
+        "“有点累，小姐。”",
+        "“肯定也饿了。米勒小姐，让她上床前吃点晚饭。你是第一次离开父母来上学吗，我的小姑娘？”",
+        "我向她解释说我没有父母。她问我他们去世多久了，还问我的年龄，叫什么名字，会不会读写，会不会做一点儿缝纫，然后用食指轻轻摸了摸我的脸说，希望我是一个好孩子，说完便打发我与米勒小姐走了。",
+        "那位刚离开的小姐大约二十九岁，带我一起走的那位比她略小几岁。前者说话的声调、外表和神态都给了我很深的印象，而米勒小姐则比较一般，看上去显得有些疲倦，但面色却还红润，步态和行动显得十分匆忙，好像总有忙不完的事情。她看上去的确像一个助理教师，后来我发现果真如此，她领着我在一个形状不规则的大楼里，走过一个又一个房间，穿过一条又一条过道，这些地方都颇为寂静，甚至还有几分凄凉。终于听到嗡嗡的嘈杂的人声，走进了一个又宽又长的房间里，屋子两头各摆着两张大木板桌。每张桌子上点着两支蜡烛，一群年龄在九或十岁到二十岁之间的姑娘，围着桌子坐在长凳上。在昏暗的烛光下，我感到她们似乎多得难以计数，尽管实际上不会超过八十个。她们清一色地穿着式样古怪的棕色毛料罩衫，系着粗麻布长围裙。正是学习时间，她们正忙于默记明天的功课，我听到的嗡嗡声，原来是她们小声背书的声音。",
+        "米勒小姐示意我坐在门边的长凳上，随后走到这个长房间的尽头，大声叫道：",
+        "“班长们，把课本收起来，放到一边！”",
+        "四个高个子的姑娘分别从不同的桌子旁边站起来，转了一圈，把课本收集起来放好。米勒小姐再次发布命令：",
+        "“班长们，去把晚饭托盘端来！”",
+        "高个子姑娘们走了出去，很快又回来了，每人端了一个盘子，盘子里放着一份份分好了的东西，我不知道究竟是什么，中间是一大罐水和一只大杯子。那一份份的东西依次传递下去，谁想喝水就喝口水，那大杯子是公用的。轮到我的时候，因为口渴，我喝了点水，但没有去动食物，兴奋和疲倦使我胃口全无。不过，这时我看清楚了，那是一张薄薄的燕麦饼，被分成了几小块。",
+        "吃过晚饭，米勒小姐念了祷告，各班的姑娘两个一排地排队上楼了。这时我已经疲惫不堪，几乎没去注意寝室是什么样子，只知道它和教室一样长。今天晚上我和米勒小姐睡同一张床，她帮我脱掉衣服。我躺下以后看了看很长的一排排床铺，每张床上都很快地睡下了两个人，十分钟以后，仅有的一盏灯也熄灭了，在一片寂静和漆黑中，我沉沉睡去。",
+        "一夜很快过去了，我累得连梦也没有做，只醒了一次，听见狂风阵阵，大雨倾盆，还知道米勒小姐睡在我身边。等我再一次睁开眼睛时，听见响亮的铃声，姑娘们已经起床穿衣服了。天还没有亮，房间里燃着一两支灯芯草蜡烛，我也无可奈何地起床了。天气冷得刺骨，我打着哆嗦，勉强把衣服穿好，等脸盆空出来时洗脸。这并不容易等到，因为六个姑娘合用一个脸盆，摆在楼下房间正中的架子上。铃声再次响起，大家一排排站好了，列队走下楼梯，走进阴冷而烛光暗淡的教室里，米勒小姐念了祷告，接着，她大声喊道：",
+        "“按班级集中！”",
+        "接下来是几分钟的混乱，米勒小姐不断地喊道：“安静！”“遵守秩序！”喧闹声平息下来之后，我看到她们排成了四个半圆形，分别面对着四张桌子后面的四把椅子，每人手里都拿着书。桌子上各有一部《圣经》似的大书，放在空着的座位上。几秒钟的安静之后，响起了低沉而含糊的嗡嗡声。米勒小姐从一个班走到另一个班，把这种模糊的闹声压下去。",
+        "远处传来了叮咚的铃声，立刻有三位小姐进了房间，分别走向一张桌子，在椅子上坐下来。米勒小姐坐在了靠门最近的第四把空椅子上，椅子周围是一群年龄最小的孩子，我被叫到了这个低级班，安排在最末的位置。",
+        "现在一天的功课开始了：反复诵读当天的祈祷以后，接着读了几篇经文，最后是慢声朗读《圣经》的章节，这用了一个小时的时间。等到这些功课做完，天色已经大亮，不知疲倦的钟声第四次响起，各个班级列队走进另一个房间去吃早饭。想到马上有东西吃，我多么高兴啊！前一天吃得太少，这时我简直饿坏了。",
+        "饭厅是一个光线昏暗的大房间，天花板很低；两张长桌上放着两大盆热气腾腾的东西。但令人失望的是，散发出来的气味却并不诱人，我发现，被叫来吃这种食物的人，鼻子中闻到了这种气味时，都露出不满的表情。站在最前面的第一班的高个子姑娘们开始窃窃私语：",
+        "“真讨厌，粥又煮糊了！”",
+        "“安静！”突然有人喊了一声。说话的不是米勒小姐，而是一个高级教师。她身材矮小、皮肤黝黑、穿着漂亮，但是脸色有些阴沉。她站在桌子上手，坐在另一张桌子上手的是一位体态丰满的女士。我想找头一天晚上见过的那位小姐，但是没有找到，米勒小姐坐在我坐着的那张桌子的下手。而一位看上去很怪、颇像外国人的年长妇女，坐在另外一张餐桌的下手，后来才知道她是法语教师。大家做了一个长长的感恩祷告，唱了一首赞美歌，然后一个仆人给教师们送来了茶点，早餐就这样开始了。",
+        "我饿极了，现在已经头昏眼花了，便把自己那份粥吞下了一两调羹，也顾不上是什么滋味。但是最初的饥饿感一消失，我便发觉手里拿着的东西令人作呕，烧焦的粥与烂马铃薯一样糟糕，连饥饿本身也很快厌恶起它来。汤匙在各人手里缓慢地移动着，我看见每个姑娘尝了尝自己的食物，竭力想把它咽下去，可是大多立刻放弃了这种努力。早餐时间结束了，可是谁也没有吃。我们做了感恩祷告，对我们实际没有得到的东西表示感恩，还唱了第二首赞美诗，接着便离开餐厅到教室去。我是走在最后的一个，经过餐桌时，看见一位教师端起一碗粥尝了尝。她看了看其他人，她们脸上都露出了不快的神色，其中的一个，就是体态较丰满的那位说：",
+        "“多难吃的东西！真丢脸！”",
+        "一刻钟以后才开始上课。在这一刻钟里，教室里沸沸扬扬，乱作一团。在这段时间里，似乎允许自由地大声说话，大家都利用了自己的这份特权。整个谈话的内容都围绕着早餐，都狠狠骂了一通。可怜的人啊！这就是她们仅有的安慰。此刻米勒小姐是教室里唯一的一位教师，一群大姑娘围着她，严肃愤怒地做着手势和她说话。我听见有人提到了布罗克赫斯特先生的名字，米勒小姐听见了，不以为然地摇了摇头；但她无意去遏制这种普遍的愤怒，无疑她自己也在生气。",
+        "教室里的钟敲了九点，米勒小姐离开了她的圈子，站到房间中间，喊道：",
+        "“安静，回到自己的座位上去！”",
+        "纪律占了上风，不到五分钟，乱哄哄的人群就秩序井然了。相对的安静平息了嘈杂的喧闹。高级教师们都准时就位，不过似乎所有的人都在等待着。八十个姑娘坐在屋子两边的长凳上，坐得笔直，一动也不动。她们好像是一群聚集在一起的古怪人物，头发都平直地向后梳着，看不见一绺鬈发。穿的是褐色衣服，领口很高，颈部还围着一个窄窄的领布，罩衣前胸都系着一个亚麻布口袋（样子有点像苏格兰高地人的钱包），用做工作口袋，所有的人都穿着羊毛长袜和乡下人做的鞋子，鞋上装着铜扣。二十多位这身打扮的人都已经是成熟的大姑娘了，或者说是年轻的妇人了。这身打扮对她们很不合适，即使是最漂亮的姑娘看上去也很古怪。",
+        "我还在打量着她们，偶尔也审视一下教师们——确切地说没有一个看着顺眼的。身体健壮的那一个有点粗俗；黑的那个看起来很凶；那位外国人严厉而怪僻；而米勒小姐呢，可怜的人，她脸色发紫，一副饱经风霜、劳累过度的样子——当我的目光正从一张张脸上移开时，全校学生仿佛被同一个弹簧带动起来似的，同时站起来。",
+        "发生什么事情了？我没听到有人下命令啊，真是奇怪。我还没有定下神来，全体已经坐下了；既然所有人的目光都转向了那一点，我也就跟着看过去，看到的是昨天晚上接待我的那个人，她站在长长教室顶端的壁炉旁边，教室两头都生了火，她神情严肃地默默审视着站成两排的姑娘们。米勒小姐走近她，好像问了一个问题，得到回答后，又回到原来的地方，大声说道：",
+        "“一班班长，把地球仪拿来！”",
+        "这个命令正在执行时，米勒小姐刚才请示过的那位女士慢慢地从房间的一头走过来。我想我身上肯定有一种相当发达的崇敬的器官，因为至今我仍保存着当时目光紧随着她的脚步时的那种敬仰之情。当时，在大白天，她看上去修长、美丽、身材匀称，棕色的眸子透出慈祥的目光，细长如画的睫毛、白皙的宽额头，深棕色的鬓发照时尚梳成圆圆的发卷，那时光滑的发辫和长长的鬈发还没有流行。她的服装也很时髦，紫色的布料，衬上一种黑丝绒的西班牙饰边。一只金表（当时手表不像现在这么普遍）在她腰带上闪光。要使这幅画像更加完整，还请读者再加上秀丽的容貌、略显苍白却十分明净的肤色以及端庄的仪态。至少在文字所能表达清楚的范围内有了一个坦普尔小姐外表的正确概念，也就是玛丽亚·坦普尔。这个名字，是我后来有一次替她带一本祈祷书到教堂去时看到上面她的签名时才知道她的全名的。",
+        "这位洛伍德学校的校长（也就是这位女士的职务）在放在一张桌上的两个地球仪前面坐了下来，把第一班的人叫到她身边，开始上地理课。较低的几个班级被其他几个教师叫走，背诵历史、语法等等，这持续了一个小时。接着是写作和数学，坦普尔小姐还给大一点的姑娘上了音乐课，每节课的时间都是按钟点计算的。钟终于敲响了十二点，校长站了起来。",
+        "“我有话要对同学们说。”她说。",
+        "下课时的喧闹本来已经开始，可是听到她的话又安静了下来，她继续说：",
+        "“今天早晨的饭，大家都吃不下去，一定饿坏了，我已经吩咐给大家准备了面包和乳酪当点心。”",
+        "教师们都吃惊地看着她。",
+        "“此事由我负责。”她带着解释的口气向她们补充了一句，接着很快地离开了教室。",
+        "面包和乳酪立刻端了进来，分发给大家，全校学生无不欢欣鼓舞，精神振奋。这时来了命令，“到花园里去！”每个人都戴上一个粗糙的草帽，帽子上系着用染过的白布做成的带子，还披上了灰色的粗绒斗篷。我也是同样的打扮，随着人流走向户外。",
+        "花园是一大片圈起来的场地，四周围墙高耸，看不到外面的景色。花园的一边有一条带顶的游廊，几条宽阔的通道围着中间的一块地，这块地被分割成几十个小花坛，分配给学生们培植花草，每个花坛都有一个主人。百花盛开的时候，这些花坛肯定非常美丽，但是现在是一月底，一片冬日枯黄凋零的景象。我站在那儿，环顾四周，不觉打了个寒噤。这天的户外活动时间内，并没有下雨，不过迷蒙的雾霭让天色一片阴沉；脚下的地面由于昨天的大雨依然潮湿，身体比较健壮的几位姑娘跑来跑去，活泼地做起了游戏，但苍白瘦弱的姑娘们都挤在走廊这个温暖的藏身之处。浓雾渗进了她们颤抖着的身体，我不时听见一声声干咳。",
+        "我没有和别人说过话，似乎也没有人注意到我。我孤零零地站着，不过已经习惯于这种孤独感，并不觉得十分压抑，我倚在走廊的柱子上，拉着灰色的斗篷紧紧地裹住自己，竭力忘记身外刺骨的严寒，忘记肚子里折磨着我的饥饿，集中全部精力去观察和思考。我的思索过于凌乱含糊，不值一记。我几乎不知道自己身在何处。盖茨黑德和往昔的生活似乎已经逝去，眼前的一切模糊而陌生，将来的一切更是无法预测。我看了看四周修道院一般的花园，又抬头看了看校舍。大楼一半似乎灰暗古旧，另一半却很新。新的一半里安排了教室和寝室，由于装上了直棂的格子窗，光线很好，看上去有点像教堂。门上有一块石头牌子，刻有这样的文字：",
+        "洛伍德慈善学校——该部分由本郡布罗克赫斯特府的内奥米·布罗克赫斯特重建于公元××××年。",
+        "“你们的光也当这样照在人前，叫他们看见你们的好行为，便将荣耀归给你们在天上的父。”——《马太福音》第5章第16节。",
+        "我反复读着这些文字，觉得它们肯定有某种解释，但还无法完全理解其中的内涵。我正在思索“慈善学校”一词的含义，竭力要找出第一句话与经文之间的联系，听见身后有人咳嗽，便回过头去，看到一个姑娘坐在附近的石凳上，正低头聚精会神地看书。从我站着的地方可以看到书名是《拉塞拉斯》[1]。这个看起来很特别的书名吸引了我。她翻书页的时候，碰巧抬起头来，我直截了当地对她说：",
+        "“你的书有趣吗？”我已经打算哪一天向她借书读一读。",
+        "“我很喜欢。”她打量了我一两秒钟以后才回答。",
+        "“它讲的什么？”我继续问。我自己也不知道哪里来的勇气，去和一个陌生人说起话来。这不符合我的天性和习惯，不过也许是她的专注打动了我，因为我也喜欢读书，尽管是肤浅幼稚的一类。对那些主题严肃、内容充实的书，我是无法消化和理解的。",
+        "“你可以看看。”女孩一边回答一边把书递给了我。",
+        "我看了看，只匆匆一翻，我就深信，书的内容不像书名那么有吸引力。《拉塞拉斯》对我不足称道的口味来说太枯燥了，没有仙女，没有妖怪，密密麻麻印着字的书页中连彩色的图画也没有。我把书还给她，她默默地接过去，什么也没有说，又要像刚才一样专心地去读时，我再次冒昧地打扰了她：",
+        "“你能告诉我，门上那块石匾上的字是什么意思吗？洛伍德学校是什么？”",
+        "“就是你来住宿的这所房子。”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER III",
+        "CHAPTER III",
+        "The next thing I remember is waking up with a feeling as if I had had a frightful nightmare, and seeing before me a terrible red glare, crossed with thick black bars. I heard voices, too, speaking with a hollow sound, and as if muffled by a rush of wind or water: agitation, uncertainty, and an all-predominating sense of terror confused my faculties. Ere long, I became aware that some one was handling me; lifting me up and supporting me in a sitting posture, and that more tenderly than I had ever been raised or upheld before. I rested my head against a pillow or an arm, and felt easy.",
+        "In five minutes more the cloud of bewilderment dissolved: I knew quite well that I was in my own bed, and that the red glare was the nursery fire.It was night: a candle burnt on the table: Bessie stood at the bed-foot with a basin in her hand, and a gentleman sat in a chair near my pillow, leaning over me.",
+        "I felt an inexpressible relief, a soothing conviction of protection and security, when I knew that there was a stranger in the room, an individual not belonging to Gateshead, and not related to Mrs. Reed. Turning from Bessie (though her presence was far less obnoxious to me than that of Abbot, for instance, would have been), I scrutinised the face of the gentleman: I knew him; it was Mr. Lloyd, an apothecary, sometimes called in by Mrs. Reed when the servants were ailing: for herself and the children she employed a physician.",
+        "\"Well, who am I?\" he asked.",
+        "I pronounced his name, offering him at the same time my hand: he took it, smiling and saying, \"We shall do very well by and by.\" Then he laid me down, and addressing Bessie, charged her to be very careful that I was not disturbed during the night. Having given some further directions, and intimated that he should call again the next day, he departed; to my grief: I felt so sheltered and befriended while he sat in the chair near my pillow; and as he closed the door after him, all the room darkened and my heart again sank: inexpressible sadness weighed it down.",
+        "\"Do you feel as if you should sleep, miss?\" asked Bessie, rather softly.",
+        "Scarcely dared I answer her; for I feared the next sentence might be rough. \"I will try.\"",
+        "\"Would you like to drink, or could you eat anything?\"",
+        "\"No, thank you, Bessie.\"",
+        "\"Then I think I shall go to bed, for it is past twelve o'clock; but you may call me if you want anything in the night.\"",
+        "Wonderful civility this! It emboldened me to ask a question.",
+        "\"Bessie, what is the matter with me? Am I ill?\"",
+        "\"You fell sick, I suppose, in the red-room with crying; you'll be better soon, no doubt.\"",
+        "Bessie went into the housemaid's apartment which was near. I heard her say—",
+        "\"Sarah, come and sleep with me in the nursery; I daren't for my life be alone with that poor child tonight; she might die; it's such a strange thing she should have that fit: I wonder if she saw anything. Missis was rather too hard.\"",
+        "Sarah came back with her; they both went to bed; they were whispering together for half an hour before they fell asleep. I caught scraps of their conversation, from which I was able only too distinctly to infer the main subject discussed.",
+        "\"Something passed her, all dressed in white, and vanished\"—\"A great black dog behind him\"—\"Three loud raps on the chamber door\"—\"A light in the churchyard just over his grave\" etc., etc.",
+        "At last both slept; the fire and the candle went out. For me, the watches of that long night passed in ghastly wakefulness; ear, eye, and mind were alike strained by dread, such dread as children only can feel.",
+        "No severe or prolonged bodily illness followed this incident of the redroom: it only gave my nerves a shock, on which I feel the reverberation to this day. Yes, Mrs. Reed, to you I owe some fearful pangs of mental suffering. But I ought to forgive you, for you knew not what you did: while rending my heart-strings, you thought you were only uprooting my bad propensities.",
+        "Next day, by noon, I was up and dressed, and sat wrapped in a shawl by the nursery hearth. I felt physically weak and broken down: but my worst ailment was an unutterable wretchedness of mind: a wretchedness which kept drawing from me silent tears. No sooner had I wiped one salt drop from my cheek than another followed. Yet, I thought I ought to have been happy, for none of the Reeds were there—they were all gone out in the carriage with their mama. Abbot, too, was sewing in another room, and Bessie, as she moved hither and thither, putting away toys and arranging drawers, addressed to me every now and then a word of unwonted kindness. This state of things should have been to me a paradise of peace, accustomed as I was to a life of ceaseless reprimand and thankless fagging; but, in fact, my racked nerves were now in such a state that no calm could soothe, and no pleasure excite them agreeably.",
+        "Bessie had been down into the kitchen, and she brought up with her a tart on a certain brightly painted china plate, whose bird of paradise, nestling in a wreath of convolvuli and rosebuds, had been wont to stir in me a most enthusiastic sense of admiration; and which plate I had often petitioned to be allowed to take in my hand in order to examine it more closely, but had always hitherto been deemed unworthy of such a privilege. This precious vessel was now placed on my knee, and I was cordially invited to eat the circlet of delicate pastry upon it. Vain favour! coming, like most other favours long deferred and often wished for, too late! I could not eat the tart: and the plumage of the bird, the tints of the flowers, seemed strangely faded! I put both plate and tart away. Bessie asked if I would have a book: the word book acted as a transient stimulus, and I begged her to fetch Gulliver's Travels from the library. This book I had again and again perused with delight. I considered it a narrative of facts, and discovered in it a vein of interest deeper than what I found in fairy tales: for as to the elves, having sought them in vain among foxglove leaves and bells, under mushrooms and beneath the ground-ivy mantling old wall-nooks, I had at length made up my mind to the sad truth, that they were all gone out of England to some savage country where the woods were wilder and thicker, and the population more scant; whereas, Lilliput and Brobdingnag being, in my creed, solid parts of the earth's surface, I doubted not that I might one day, by taking a long voyage, see with my own eyes the little fields, houses, and trees, the diminutive people, the tiny cows, sheep, and birds of the one realm; and the corn fields forest-high, the mighty mastiffs, the monster cats, the tower-?like men and women of the other. Yet, when this cherished volume was now placed in my hands—when I turned over its leaves, and sought in its marvellous pictures the charm I had, till now, never failed to find—all was eerie and dreary; the giants were gaunt goblins, the pigmies malevolent and fearful imps, Gulliver a most desolate wanderer in most dread and dangerous regions. I closed the book, which I dared no longer peruse, and put it on the table beside the untasted tart.",
+        "Bessie had now finished dusting and tidying the room, and having washed her hands, she opened a certain little drawer, full of splendid shreds of silk and satin, and began making a new bonnet for Georgiana's doll.Meantime she sang: her song was—",
+        "\"In the days when we went gipsying,",
+        "A long time ago.\"",
+        "I had often heard the song before, and always with lively delight; for Bessie had a sweet voice—at least, I thought so. But now, though her voice was still sweet, I found in its melody an indescribable sadness. Sometimes, preoccupied with her work, she sang the refrain very low, very lingeringly\"a long time ago\" came out like the saddest cadence of a funeral hymn. She passed into another ballad, this time a really doleful one.",
+        "\"My feet they are sore, and my limbs they are weary;",
+        "Long is the way, and the mountains are wild;",
+        "Soon will the twilight close moonless and dreary",
+        "Over the path of the poor orphan child.",
+        "Why did they send me so far and so lonely,",
+        "Up where the moors spread and grey rocks are piled?",
+        "Men are hard-hearted, and kind angels only",
+        "Watch o'er the steps of a poor orphan child.",
+        "Yet distant and soft the night breeze is blowing,",
+        "Clouds there are none, and clear stars beam mild,",
+        "God, in His mercy, protection is showing,",
+        "Comfort and hope to the poor orphan child.",
+        "Ev'n should I fall o'er the broken bridge passing,",
+        "Or stray in the marshes, by false lights beguiled,",
+        "Still will my Father, with promise and blessing,",
+        "Take to His bosom the poor orphan child.",
+        "There is a thought that for strength should avail me,",
+        "Though both of shelter and kindred despoiled;",
+        "Heaven is a home, and a rest will not fail me;",
+        "God is a friend to the poor orphan child.\"",
+        "\"Come, Miss Jane, don't cry,\" said Bessie, as she finished. She might as well have said to the fire, \"Don't burn!\" but how could she divine the morbid suffering to which I was a prey? In the course of the morning Mr. Lloyd came again.",
+        "\"What, already up!\" said he, as he entered the nursery. \"Well, nurse, how is she?\"",
+        "Bessie answered that I was doing very well.",
+        "\"Then she ought to look more cheerful. Come here, Miss Jane: your name is Jane, is it not?\"",
+        "\"Yes, sir, Jane Eyre.\"",
+        "\"Well, you have been crying, Miss Jane Eyre; can you tell me what about? Have you any pain?\"",
+        "\"No, sir.\"",
+        "\"Oh! I dare say she is crying because she could not go out with missis in the carriage,\" interposed Bessie.",
+        "\"Surely not! Why, she is too old for such pettishness.\"",
+        "I thought so too; and my self-esteem being wounded by the false charge, I answered promptly, \"I never cried for such a thing in my life: I hate going out in the carriage. I cry because I am miserable.\"",
+        "\"Oh fie, miss!\" said Bessie.",
+        "The good apothecary appeared a little puzzled. I was standing before him; he fixed his eyes on me very steadily: his eyes were small and grey; not very bright; but I dare say I should think them shrewd now: he had a hard-featured yet good-natured looking face. Having considered me at leisure, he said, \"What made you ill yesterday?\"",
+        "\"She had a fall,\" said Bessie, again putting in her word.",
+        "\"Fall! why, that is like a baby again! Can't she manage to walk at her age? She must be eight or nine years old.\"",
+        "\"I was knocked down,\" was the blunt explanation, jerked out of me by another pang of mortified pride; \"But that did not make me ill,\" I added; while Mr. Lloyd helped himself to a pinch of snuff.",
+        "As he was returning the box to his waistcoat pocket, a loud bell rang for the servants' dinner; he knew what it was. \"That's for you, nurse,\" said he; \"You can go down; I'll give Miss Jane a lecture till you come back.\"",
+        "Bessie would rather have stayed, but she was obliged to go, because punctuality at meals was rigidly enforced at Gateshead Hall.",
+        "\"The fall did not make you ill; what did, then?\" pursued Mr. Lloyd, when Bessie was gone.",
+        "\"I was shut up in a room where there is a ghost, till after dark.\"",
+        "I saw Mr. Lloyd smile and frown at the same time. \"Ghost! What, you are a baby after all! You are afraid of ghosts?\"",
+        "\"Of Mr. Reed's ghost I am; he died in that room, and was laid out there.Neither Bessie nor any one else will go into it at night, if they can help it; and it was cruel to shut me up alone without a candle—so cruel that I think I shall never forget it.\"",
+        "\"Nonsense! And is it that makes you so miserable? Are you afraid now in daylight?\"",
+        "\"No: but night will come again before long; and besides, I am unhappy—very unhappy, for other things.\"",
+        "\"What other things? Can you tell me some of them?\"",
+        "How much I wished to reply fully to this question! How difficult it was to frame any answer! Children can feel, but they cannot analyse their feelings; and if the analysis is partially effected in thought, they know not how to express the result of the process in words. Fearful, however, of losing this first and only opportunity of relieving my grief by imparting it, I, after a disturbed pause, contrived to frame a meagre, though, as far as it went, true response.",
+        "\"For one thing, I have no father or mother, brothers or sisters.\"",
+        "\"You have a kind aunt and cousins.\"",
+        "Again I paused; then bunglingly enounced—"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第02章",
-    "第一章",
-    "第二章",
-    "第三章",
-    "第四章",
-    "第五章",
-    "第六章",
-    "第七章",
-    "第八章",
-    "第九章",
-    "第十章",
-    "第十一章",
-    "第十二章",
-    "第十三章",
-    "第十四章",
-    "第十五章",
-    "第十六章",
-    "第十七章",
-    "第十八章",
-    "第十九章",
-    "第二十章",
-    "第二十一章",
-    "第二十二章",
-    "第二十三章",
-    "第二十四章",
-    "第二十五章",
-    "第二十六章",
-    "第二十七章",
-    "第二十八章",
-    "第二十九章",
-    "第三十章",
-    "第三十一章",
-    "第三十二章",
-    "第三十三章",
-    "第三十四章",
-    "第三十五章",
-    "第三十六章",
-    "第三十七章",
-    "第三十八章",
-    "双语译林 壹力文库 丛书书目"
-  ],
-  "en_paragraphs": [
-    "# PREFACE",
-    "PREFACE",
-    "A preface to the first edition of Jane Eyre being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark.",
-    "My thanks are due in three quarters.",
-    "To the Public, for the indulgent ear it has inclined to a plain tale with few pretensions.",
-    "To the Press, for the fair field its honest suffrage has opened to an obscure aspirant.",
-    "Having thus acknowledged what I owe those who have aided and approved me, I turn to another class; a small one, so far as I know, but not, therefore, to be overlooked. I mean the timorous or carping few who doubt the tendency of such books as Jane Eyre in whose eyes whatever is unusual is wrong; whose ears detect in each protest against bigotry—that parent of crime—an insult to piety, that regent of God on earth. I would suggest to such doubters certain obvious distinctions; I would remind them of certain simple truths.",
-    "Conventionality is not morality. Self-righteousness is not religion. To attack the first is not to assail the last. To pluck the mask from the face of the Pharisee, is not to lift an impious hand to the Crown of Thorns. These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men too often confound them: they should not be confounded; appearance should not be mistaken for truth; narrow human doctrines, that only tend to elate and magnify a few, should not be substituted for the world-redeeming creed of Christ. There is—I repeat it—a difference; and it is a good, and not a bad action to mark broadly and clearly the line of separation between them.",
-    "The world may not like to see these ideas dissevered, for it has been accustomed to blend them; finding it convenient to make external show pass for sterling worth—to let white-washed walls vouch for clean shrines. It may hate him who dares to scrutinize and expose, to rase the gilding, and show base metal under it, to penetrate the sepulchre and reveal charnal relics; but hate as it will, it is indebted to him.",
-    "Ahab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he liked the sycophant son of Chenaannah better; yet might Ahab have escaped a bloody death, had he but stopped his ears to flattery, and opened them to faithful counsel.",
-    "There is a man in our own days whose words are not framed to tickle delicate ears; who, to my thinking, comes before the great ones of society much as the son of Imlah came before the throned Kings of Judah and Israel, and who speaks truth as deep, with a power as prophet-like and as vital, a mien as dauntless and as daring. Is the satirist of Vanity Fair admired in high places? I cannot tell; but I think if some of those amongst whom he hurls the Greek fire of his sarcasm, and over whom he flashes the levin-brand of his denunciation, were to take his warnings in time, they or their seed might yet escape a fatal Ramoth-Gilead.",
-    "Why have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intellect profounder and more unique than his contemporaries have yet recognized; because I regard him as the first social regenerator of the day, as the very master of that working corps who would restore to rectitude the warped system of things; because I think no commentator on his writings has yet found the comparison that suits him, the terms which rightly characterize his talent. They say he is like Fielding: they talk of his wit, humour, comic powers. He resembles Fielding as an eagle does a vulture: Fielding could stoop on carrion, but Thackeray never does.His wit is bright, his humour attractive, but both bear the same relation to his serious genius that the mere lambent sheet-lightning playing under the edge of the summer-cloud does the electric death—spark hid in its womb. Finally, I have alluded to Mr. Thackeray, because to him-if he will accept the tribute of a total stranger—I have dedicated this second edition of Jane Eyre.",
-    "CURRER BELL",
-    "December 21st, 1847"
-  ],
-  "zh_text": "# 第02章\n\n第一章\n\n第二章\n\n第三章\n\n第四章\n\n第五章\n\n第六章\n\n第七章\n\n第八章\n\n第九章\n\n第十章\n\n第十一章\n\n第十二章\n\n第十三章\n\n第十四章\n\n第十五章\n\n第十六章\n\n第十七章\n\n第十八章\n\n第十九章\n\n第二十章\n\n第二十一章\n\n第二十二章\n\n第二十三章\n\n第二十四章\n\n第二十五章\n\n第二十六章\n\n第二十七章\n\n第二十八章\n\n第二十九章\n\n第三十章\n\n第三十一章\n\n第三十二章\n\n第三十三章\n\n第三十四章\n\n第三十五章\n\n第三十六章\n\n第三十七章\n\n第三十八章\n\n双语译林 壹力文库 丛书书目",
-  "en_text": "# PREFACE\n\nPREFACE\n\nA preface to the first edition of Jane Eyre being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark.\n\nMy thanks are due in three quarters.\n\nTo the Public, for the indulgent ear it has inclined to a plain tale with few pretensions.\n\nTo the Press, for the fair field its honest suffrage has opened to an obscure aspirant.\n\nHaving thus acknowledged what I owe those who have aided and approved me, I turn to another class; a small one, so far as I know, but not, therefore, to be overlooked. I mean the timorous or carping few who doubt the tendency of such books as Jane Eyre in whose eyes whatever is unusual is wrong; whose ears detect in each protest against bigotry—that parent of crime—an insult to piety, that regent of God on earth. I would suggest to such doubters certain obvious distinctions; I would remind them of certain simple truths.\n\nConventionality is not morality. Self-righteousness is not religion. To attack the first is not to assail the last. To pluck the mask from the face of the Pharisee, is not to lift an impious hand to the Crown of Thorns. These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men too often confound them: they should not be confounded; appearance should not be mistaken for truth; narrow human doctrines, that only tend to elate and magnify a few, should not be substituted for the world-redeeming creed of Christ. There is—I repeat it—a difference; and it is a good, and not a bad action to mark broadly and clearly the line of separation between them.\n\nThe world may not like to see these ideas dissevered, for it has been accustomed to blend them; finding it convenient to make external show pass for sterling worth—to let white-washed walls vouch for clean shrines. It may hate him who dares to scrutinize and expose, to rase the gilding, and show base metal under it, to penetrate the sepulchre and reveal charnal relics; but hate as it will, it is indebted to him.\n\nAhab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he liked the sycophant son of Chenaannah better; yet might Ahab have escaped a bloody death, had he but stopped his ears to flattery, and opened them to faithful counsel.\n\nThere is a man in our own days whose words are not framed to tickle delicate ears; who, to my thinking, comes before the great ones of society much as the son of Imlah came before the throned Kings of Judah and Israel, and who speaks truth as deep, with a power as prophet-like and as vital, a mien as dauntless and as daring. Is the satirist of Vanity Fair admired in high places? I cannot tell; but I think if some of those amongst whom he hurls the Greek fire of his sarcasm, and over whom he flashes the levin-brand of his denunciation, were to take his warnings in time, they or their seed might yet escape a fatal Ramoth-Gilead.\n\nWhy have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intellect profounder and more unique than his contemporaries have yet recognized; because I regard him as the first social regenerator of the day, as the very master of that working corps who would restore to rectitude the warped system of things; because I think no commentator on his writings has yet found the comparison that suits him, the terms which rightly characterize his talent. They say he is like Fielding: they talk of his wit, humour, comic powers. He resembles Fielding as an eagle does a vulture: Fielding could stoop on carrion, but Thackeray never does.His wit is bright, his humour attractive, but both bear the same relation to his serious genius that the mere lambent sheet-lightning playing under the edge of the summer-cloud does the electric death—spark hid in its womb. Finally, I have alluded to Mr. Thackeray, because to him-if he will accept the tribute of a total stranger—I have dedicated this second edition of Jane Eyre.\n\nCURRER BELL\n\nDecember 21st, 1847"
+  ]
 }

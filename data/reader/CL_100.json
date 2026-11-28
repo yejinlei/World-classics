@@ -4,35 +4,808 @@
   "title_en": "傲慢与偏见",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# Chapter_02"
+      "chapter_idx": 1,
+      "title_zh": "译者序",
+      "title_en": "Chapter_03",
+      "pairs": [
+        {
+          "zh": "# 译者序",
+          "en": "# Chapter_03"
+        },
+        {
+          "zh": "“静女其姝，俟我于城隅。爱而不见，搔首踟蹰。”如果用《诗经·静女》来描述小说《傲慢与偏见》中达西和伊丽莎白（丽茨）这对情侣彼时彼地炽热的爱情感受，除了将“城隅”改为彭伯里庄园，其余的描述大体还是贴切的。",
+          "en": "作者简介"
+        },
+        {
+          "zh": "美丽而聪颖的姑娘丽茨由于成见和误会拒绝了达西的求爱，尔后得知达西高尚的人品懊悔不已，悔过之后才发觉自己深深爱上了达西，但又难以启齿。两颗年轻的心无数次相遇、相随，甚至相伴，却始终没能相撞。两颗心若隐若现，距离时远时近。要说近，邻里之间，一步之遥。要说远，咫尺天涯，形同路人。所以，达西焦虑万状也好，搔首踟蹰也罢，一切尽在不言之中。",
+          "en": "Jane Austen (1775—1817) was born in Steventon, Hampshire, England. Her education was mainly conducted within her family. She wrote six novels in her life. They center on the lives of young women of the middle class, and every novel ends with a happy marriage or two. As an unmarried woman of very modest financial means, Jane Austen understood the hopes and fears of women who had to rely on marriage and family connections to provide them with a home and means to live."
+        },
+        {
+          "zh": "人世间饮食男女寻找爱情、向往幸福的权利是上苍的恩赐，谁也不能剥夺。自然，每个人寻求爱情的途径、方式各不相同，有时还要受到某些规范的制约。只有矢志不移的追求者，才能最终获得幸福。英国十八世纪女作家奥斯汀所著《傲慢与偏见》就是讲述这类故事的文学作品。书中讲述四种不同类型的爱情婚姻故事，宾利和简、达西和丽茨的婚姻均是建立在爱情基础之上的，历经磨难，值得称道。而柯林斯和卢卡斯、威克姆与莉迪亚之间，除了金钱欲、享乐欲之外，再就是性欲的冲动。奥斯汀对达西与丽茨的爱情经历进行了浓墨重彩的描写。作家剖开当时英国社会的一个截面，以不同阶层的男女青年感情纠葛为线索，描绘出了一幅通俗的社会风情画。",
+          "en": ""
+        },
+        {
+          "zh": "十八世纪，经历了克伦威尔掀起的革命狂飙洗礼后的英国，依然保留了王室、王权以及贵族阶层的特权，人们恢复了旧日对王公贵族顶礼膜拜、心仪神往的情结。社会生活复归平静、保守的状态，各种等级观念重新渗入社会，影响并左右着社会生活。社会崇尚身世、门第、教养和彬彬有礼的言谈举止，即便是有钱的商人和气壮的财主，路遇高傲的贵族，也会自卑地低头。不同身份的人生活在不同的社会阶层，其生活方式、生活情趣、生活质量各有不同，“鸡犬之声相闻，老死不相往来”，遑论通婚联姻。鲁迅先生曾说：“煤油大王那会知道北京捡煤渣老婆子身受的酸辛，饥区的灾民，大约总不去种兰花，像阔人的老太爷一样，贾府里的焦大，也不爱林妹妹的。”达西和丽茨恰恰生活在不同的社会阶层，因而，他们之间从相识、相知到相爱，经历了一个艰难的过程。横亘在他们面前的，有亲朋的反对、门第的差别、社会舆论的障碍等鸿沟。",
+          "en": ""
+        },
+        {
+          "zh": "丽茨的家境既不贫寒，也不富裕。父亲年轻时贪图美貌而娶了头脑简单的母亲，婚后夫妻双方的生活情趣和志向完全不同，感情出现裂痕。父亲对膝下五个女儿有着养育之恩，同时也玩世不恭而未能恪尽教育职责，以致丽茨的妹妹莉迪亚年纪尚小就行为放荡，有辱门风。丽茨由于环境的磨炼，处事精明，善于察言观色，机智中流露出些许狡黠。在她的潜意识中，有着对高傲的豪门贵族本能的拒斥心理，这是自我保护意识使然。在达西和男友屡屡出现的社交场合中，她频频为姐姐简出谋划策，力促简与宾利结成良缘。至于达西，丽茨除却虚与委蛇外，表现出不屑一顾的神态，并且常常针对达西的傲慢以伶牙俐齿进行反击。",
+          "en": ""
+        },
+        {
+          "zh": "达西初次登场，就以傲慢而冷淡的神情伤害了丽茨，自己却并无觉察。他出身豪门，从小我行我素，不会看人脸色行事。平日里，他讷于言，敏于行，心地善良，为人诚恳，讲求礼仪，乐于助人。这种内热外冷的性格，很容易被人误以为是公子哥的做派。加之达西对丽茨母亲及妹妹莉迪亚的粗俗举止十分反感，从而殃及丽茨，使他对丽茨也产生了偏见。然而，他真正了解了丽茨一泓清泉般的品质之后，毅然抛弃门第观念，冲破姨母和女友的束缚，义无反顾地爱上了丽茨。今天的读者或许以为，达西与丽茨相亲相爱是十分自然的事情，其阻力亦不过是达西姨母及其女友的一把鼻涕一把泪。然而，你一旦对十八世纪英国的等级观念、门第风气等习俗有所了解之后，就会明白达西之举需要多么大的信心和勇气。",
+          "en": ""
+        },
+        {
+          "zh": "大凡描写男女私情，常见的有悲剧手法、喜剧手法，现如今还有朦胧手法，游离于悲喜、爱恨之间。正如一首流行歌所唱：“你问我爱你有多深……月亮代表我的心。”答非所问，环顾左右，趣味横生，妙理无穷。此曲既可以理解为手指一轮皓月对天盟誓，爱得死去活来非此不娶不嫁；又可以理解为身处九月广寒宫，冻得瑟瑟发抖，何来激情爱情。奥斯汀在《傲慢与偏见》中描写爱情，没有采用悲剧手法，也没有采用喜剧手法。她的手法类似今天的“肥皂剧”，场景窄小，情节简单，人物不多。出现在作家笔下的，是一场一场的舞会，是一次又一次的聊天喝茶和一顿又一顿的家宴。没有跌宕起伏的情节，没有大喜大悲的场面。书中多有的，是作家对人物性格的张扬和人物心理活动的描述。这是作家的精明之处，也是其高明之处。",
+          "en": ""
+        },
+        {
+          "zh": "奥斯汀一直生活在中产阶层，谙熟乡间中产阶层家庭平凡而琐碎的生活。她在书中刻意对人物进行性格和心理活动描述，既把人物写得活灵活现，能够博得读者的喜爱，又能不囿于时间和空间，任凭思绪在想象中遨游，犹行云流水，游刃有余，不受任何羁绊。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 译者序",
+        "“静女其姝，俟我于城隅。爱而不见，搔首踟蹰。”如果用《诗经·静女》来描述小说《傲慢与偏见》中达西和伊丽莎白（丽茨）这对情侣彼时彼地炽热的爱情感受，除了将“城隅”改为彭伯里庄园，其余的描述大体还是贴切的。",
+        "美丽而聪颖的姑娘丽茨由于成见和误会拒绝了达西的求爱，尔后得知达西高尚的人品懊悔不已，悔过之后才发觉自己深深爱上了达西，但又难以启齿。两颗年轻的心无数次相遇、相随，甚至相伴，却始终没能相撞。两颗心若隐若现，距离时远时近。要说近，邻里之间，一步之遥。要说远，咫尺天涯，形同路人。所以，达西焦虑万状也好，搔首踟蹰也罢，一切尽在不言之中。",
+        "人世间饮食男女寻找爱情、向往幸福的权利是上苍的恩赐，谁也不能剥夺。自然，每个人寻求爱情的途径、方式各不相同，有时还要受到某些规范的制约。只有矢志不移的追求者，才能最终获得幸福。英国十八世纪女作家奥斯汀所著《傲慢与偏见》就是讲述这类故事的文学作品。书中讲述四种不同类型的爱情婚姻故事，宾利和简、达西和丽茨的婚姻均是建立在爱情基础之上的，历经磨难，值得称道。而柯林斯和卢卡斯、威克姆与莉迪亚之间，除了金钱欲、享乐欲之外，再就是性欲的冲动。奥斯汀对达西与丽茨的爱情经历进行了浓墨重彩的描写。作家剖开当时英国社会的一个截面，以不同阶层的男女青年感情纠葛为线索，描绘出了一幅通俗的社会风情画。",
+        "十八世纪，经历了克伦威尔掀起的革命狂飙洗礼后的英国，依然保留了王室、王权以及贵族阶层的特权，人们恢复了旧日对王公贵族顶礼膜拜、心仪神往的情结。社会生活复归平静、保守的状态，各种等级观念重新渗入社会，影响并左右着社会生活。社会崇尚身世、门第、教养和彬彬有礼的言谈举止，即便是有钱的商人和气壮的财主，路遇高傲的贵族，也会自卑地低头。不同身份的人生活在不同的社会阶层，其生活方式、生活情趣、生活质量各有不同，“鸡犬之声相闻，老死不相往来”，遑论通婚联姻。鲁迅先生曾说：“煤油大王那会知道北京捡煤渣老婆子身受的酸辛，饥区的灾民，大约总不去种兰花，像阔人的老太爷一样，贾府里的焦大，也不爱林妹妹的。”达西和丽茨恰恰生活在不同的社会阶层，因而，他们之间从相识、相知到相爱，经历了一个艰难的过程。横亘在他们面前的，有亲朋的反对、门第的差别、社会舆论的障碍等鸿沟。",
+        "丽茨的家境既不贫寒，也不富裕。父亲年轻时贪图美貌而娶了头脑简单的母亲，婚后夫妻双方的生活情趣和志向完全不同，感情出现裂痕。父亲对膝下五个女儿有着养育之恩，同时也玩世不恭而未能恪尽教育职责，以致丽茨的妹妹莉迪亚年纪尚小就行为放荡，有辱门风。丽茨由于环境的磨炼，处事精明，善于察言观色，机智中流露出些许狡黠。在她的潜意识中，有着对高傲的豪门贵族本能的拒斥心理，这是自我保护意识使然。在达西和男友屡屡出现的社交场合中，她频频为姐姐简出谋划策，力促简与宾利结成良缘。至于达西，丽茨除却虚与委蛇外，表现出不屑一顾的神态，并且常常针对达西的傲慢以伶牙俐齿进行反击。",
+        "达西初次登场，就以傲慢而冷淡的神情伤害了丽茨，自己却并无觉察。他出身豪门，从小我行我素，不会看人脸色行事。平日里，他讷于言，敏于行，心地善良，为人诚恳，讲求礼仪，乐于助人。这种内热外冷的性格，很容易被人误以为是公子哥的做派。加之达西对丽茨母亲及妹妹莉迪亚的粗俗举止十分反感，从而殃及丽茨，使他对丽茨也产生了偏见。然而，他真正了解了丽茨一泓清泉般的品质之后，毅然抛弃门第观念，冲破姨母和女友的束缚，义无反顾地爱上了丽茨。今天的读者或许以为，达西与丽茨相亲相爱是十分自然的事情，其阻力亦不过是达西姨母及其女友的一把鼻涕一把泪。然而，你一旦对十八世纪英国的等级观念、门第风气等习俗有所了解之后，就会明白达西之举需要多么大的信心和勇气。",
+        "大凡描写男女私情，常见的有悲剧手法、喜剧手法，现如今还有朦胧手法，游离于悲喜、爱恨之间。正如一首流行歌所唱：“你问我爱你有多深……月亮代表我的心。”答非所问，环顾左右，趣味横生，妙理无穷。此曲既可以理解为手指一轮皓月对天盟誓，爱得死去活来非此不娶不嫁；又可以理解为身处九月广寒宫，冻得瑟瑟发抖，何来激情爱情。奥斯汀在《傲慢与偏见》中描写爱情，没有采用悲剧手法，也没有采用喜剧手法。她的手法类似今天的“肥皂剧”，场景窄小，情节简单，人物不多。出现在作家笔下的，是一场一场的舞会，是一次又一次的聊天喝茶和一顿又一顿的家宴。没有跌宕起伏的情节，没有大喜大悲的场面。书中多有的，是作家对人物性格的张扬和人物心理活动的描述。这是作家的精明之处，也是其高明之处。",
+        "奥斯汀一直生活在中产阶层，谙熟乡间中产阶层家庭平凡而琐碎的生活。她在书中刻意对人物进行性格和心理活动描述，既把人物写得活灵活现，能够博得读者的喜爱，又能不囿于时间和空间，任凭思绪在想象中遨游，犹行云流水，游刃有余，不受任何羁绊。"
+      ],
+      "en_paragraphs": [
+        "# Chapter_03",
+        "作者简介",
+        "Jane Austen (1775—1817) was born in Steventon, Hampshire, England. Her education was mainly conducted within her family. She wrote six novels in her life. They center on the lives of young women of the middle class, and every novel ends with a happy marriage or two. As an unmarried woman of very modest financial means, Jane Austen understood the hopes and fears of women who had to rely on marriage and family connections to provide them with a home and means to live."
+      ]
     },
     {
-      "zh": "总目录",
-      "en": "PRIDE AND PREJUDICE"
+      "chapter_idx": 2,
+      "title_zh": "第一章",
+      "title_en": "内容简介",
+      "pairs": [
+        {
+          "zh": "# 第一章",
+          "en": "# 内容简介"
+        },
+        {
+          "zh": "第一章",
+          "en": "内容简介"
+        },
+        {
+          "zh": "单身汉如果手中拥有一笔可观的钱财，势必需要讨房妻室，这已成为举世公认的真理。",
+          "en": "Pride and Prejudice was first published in 1813. The story follows the main character Elizabeth Bennet as she deals with issues of manners, upbringing, morality, education and marriage in the society of the landed gentry of early 19th-century England. Elizabeth is the second of five daughters of a country gentleman, living near the fictional town of Meryton in Hertfordshire, near London. She dislikes Darcy, the wealthy owner of the famous family estate Pamberley, because Darcy shows pride and mistreats his friend Wickham in her own thought. Thanks to a letter written by Darcy, who communicates with her and helps her little sister, Elizabeth understands him and accepts his love at last. Meanwhile, her sister Jane marries Darcy's friend Mr Bingley. The story ends with happiness of main characters."
+        },
+        {
+          "zh": "这样的单身汉，每逢乔迁新居，左邻右舍对他的感受和观点虽一无所知，但是，既然以上的真理早已在人们的心目中根深蒂固，所以邻居仍总是将其视为自己某一个女儿应该得到的一份财产。",
+          "en": ""
+        },
+        {
+          "zh": "一日，贝内特太太对她的丈夫说：“亲爱的，尼瑟费德别墅终于租出去了，你听说过没有？”",
+          "en": ""
+        },
+        {
+          "zh": "贝内特先生说自己没听说有这档子事。",
+          "en": ""
+        },
+        {
+          "zh": "“这是千真万确的，”她继续侃侃而谈，“朗太太刚刚上这儿来过，把事情原原本本都告诉了我。”",
+          "en": ""
+        },
+        {
+          "zh": "贝内特先生没有答理她。",
+          "en": ""
+        },
+        {
+          "zh": "“你难道不想知道是谁把别墅租了去吗？”贝太太耐不住性子，大声嚷嚷起来。",
+          "en": ""
+        },
+        {
+          "zh": "“既然你打定主意要讲给我听，我也只好洗耳恭听了。”",
+          "en": ""
+        },
+        {
+          "zh": "有了这样一句话，对贝内特太太来说就足够了。",
+          "en": ""
+        },
+        {
+          "zh": "“嗬，亲爱的，你要知道，朗太太说租尼瑟费德别墅的是英格兰北部的一个阔少爷，家里有的是钱；听说星期一那天，他乘坐一辆驷马大车来看过地方，对房子十分满意，当场就和莫里斯先生拍板成交了；他打算在米迦勒结账节之前搬进来，下个周末便派几位仆人来收拾。”",
+          "en": ""
+        },
+        {
+          "zh": "“这人叫什么名字？”",
+          "en": ""
+        },
+        {
+          "zh": "“他叫宾利。”",
+          "en": ""
+        },
+        {
+          "zh": "“是个有妻室的人，还是单身汉？”",
+          "en": ""
+        },
+        {
+          "zh": "“哈！是单身，亲爱的，这可是千真万确的！他是个家底非常殷实的单身男子，每年有四五千镑的进项。咱们的女儿要交好运啦！”",
+          "en": ""
+        },
+        {
+          "zh": "“你净东拉西扯！这与她们有什么关系？”",
+          "en": ""
+        },
+        {
+          "zh": "“我亲爱的老爷，”贝太太说道，“你怎么这样不开窍！实话告诉你吧，我正在盘算着怎样嫁一个女儿给他做太太哩。”",
+          "en": ""
+        },
+        {
+          "zh": "“他搬到这儿来，就为这个目的？”",
+          "en": ""
+        },
+        {
+          "zh": "“要说这是他的目的，那纯粹是不着边际的瞎猜！不过，说不定他真的会爱上咱们的某个女儿呢。所以，他一搬来，你就到他的府上拜访。”",
+          "en": ""
+        },
+        {
+          "zh": "“我到他家算应的哪门子景。你让女儿们自己去得了。要不然你和她们一道去，这样做更好些，因为论姿色你比她们哪个都不差，宾利先生或许会选中你呢。”",
+          "en": ""
+        },
+        {
+          "zh": "“亲爱的，你过分抬举我啦。我以前的确算得上个美人，可现在人老珠黄，没有什么出众之处了。五个女儿都已长大成人，我就更不该炫耀自己的脸蛋了。”",
+          "en": ""
+        },
+        {
+          "zh": "“这么说，一个女人到了这个年龄，值得炫耀的地方已经不多了。”",
+          "en": ""
+        },
+        {
+          "zh": "“亲爱的，说点正经话吧。宾利先生搬来的时候，你必须到他的府上走走。”",
+          "en": ""
+        },
+        {
+          "zh": "“我可以告诉你，我没有那份闲工夫。”",
+          "en": ""
+        },
+        {
+          "zh": "“可你得照顾一下女儿们的情面呀。不妨细想一下，她们当中无论哪一个，只要能结识宾利先生，都是一种造化。就连威廉爵士和卢卡斯夫人都动了念头，决计去拜访他呢。要知道，这两口子对新搬来的邻居通常是不闻不问的。总而言之，你必须去一趟。没有你去铺路，我们无法和他接近。”",
+          "en": ""
+        },
+        {
+          "zh": "“你没有必要拘泥于繁琐的礼节。你尽管去吧，宾利先生见到你一定会大喜过望。我可以写封信由你带去，就说不管他选中我的哪个女儿，我都心甘情愿把女儿嫁给他。不过，在信上我得提提小丽茨[1]的优点，为她说几句好话。”",
+          "en": ""
+        },
+        {
+          "zh": "“但愿你别写糊涂话，因为丽茨不论哪一点都不比别的几个女儿强。我敢说，论脸蛋她还不及简的一半；论性格，她无法与温和的莉迪亚相比。可你老是一味地偏向她。”",
+          "en": ""
+        },
+        {
+          "zh": "“她们和别的姑娘家没什么两样，都是既愚蠢又无知，不值得称赞。只是丽茨比她的几个姐妹伶俐些罢了。”",
+          "en": ""
+        },
+        {
+          "zh": "“贝内特先生，你怎舍得用这样的语言挖苦自己的亲生女儿！你是故意惹我伤心。我的神经原来就脆弱得很，可你一点儿也不体谅。”",
+          "en": ""
+        },
+        {
+          "zh": "“亲爱的，你错怪了我。我和你那神经衰弱症是老相识了，我对它可是怀有十二分敬意的。至少在这二十年来，我屡次三番听到你郑重其事提到它。”",
+          "en": ""
+        },
+        {
+          "zh": "“别卖乖啦！你根本不知道我受的是什么洋罪。”",
+          "en": ""
+        },
+        {
+          "zh": "“不过我衷心希望你无病无灾活下去。像这样年进项在四千镑的阔少爷有的是。你可以大饱眼福，看着他们一个个搬来做你的邻居。”",
+          "en": ""
+        },
+        {
+          "zh": "“你既然不愿意放下架子去拜访，就是有二十个阔少爷搬进来，对我们又有什么好处！”",
+          "en": ""
+        },
+        {
+          "zh": "“这要酌情而定，亲爱的。等到他们凑足了二十个整数，我便逐一登门造访。”",
+          "en": ""
+        },
+        {
+          "zh": "贝内特先生是个性情古怪的复杂人物，既喜欢讽刺嘲笑说风凉话，又显得态度矜持，真是变幻莫测，就连和他在一起生活了二十三年的贝内特太太也摸不透他的心思。相形之下，贝内特太太倒是容易让人理解。她智力低下、孤陋寡闻、喜怒无常，只要遇到不顺心的事，便自以为神经衰弱症复发。她生平的一件大事就是把女儿们嫁出去，整日以探亲访友和搜罗小道消息作为精神上的慰藉。",
+          "en": ""
+        },
+        {
+          "zh": "[1]丽茨是伊丽莎白的爱称。文中还出现丽莎、伊丽莎等爱称。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章",
+        "第一章",
+        "单身汉如果手中拥有一笔可观的钱财，势必需要讨房妻室，这已成为举世公认的真理。",
+        "这样的单身汉，每逢乔迁新居，左邻右舍对他的感受和观点虽一无所知，但是，既然以上的真理早已在人们的心目中根深蒂固，所以邻居仍总是将其视为自己某一个女儿应该得到的一份财产。",
+        "一日，贝内特太太对她的丈夫说：“亲爱的，尼瑟费德别墅终于租出去了，你听说过没有？”",
+        "贝内特先生说自己没听说有这档子事。",
+        "“这是千真万确的，”她继续侃侃而谈，“朗太太刚刚上这儿来过，把事情原原本本都告诉了我。”",
+        "贝内特先生没有答理她。",
+        "“你难道不想知道是谁把别墅租了去吗？”贝太太耐不住性子，大声嚷嚷起来。",
+        "“既然你打定主意要讲给我听，我也只好洗耳恭听了。”",
+        "有了这样一句话，对贝内特太太来说就足够了。",
+        "“嗬，亲爱的，你要知道，朗太太说租尼瑟费德别墅的是英格兰北部的一个阔少爷，家里有的是钱；听说星期一那天，他乘坐一辆驷马大车来看过地方，对房子十分满意，当场就和莫里斯先生拍板成交了；他打算在米迦勒结账节之前搬进来，下个周末便派几位仆人来收拾。”",
+        "“这人叫什么名字？”",
+        "“他叫宾利。”",
+        "“是个有妻室的人，还是单身汉？”",
+        "“哈！是单身，亲爱的，这可是千真万确的！他是个家底非常殷实的单身男子，每年有四五千镑的进项。咱们的女儿要交好运啦！”",
+        "“你净东拉西扯！这与她们有什么关系？”",
+        "“我亲爱的老爷，”贝太太说道，“你怎么这样不开窍！实话告诉你吧，我正在盘算着怎样嫁一个女儿给他做太太哩。”",
+        "“他搬到这儿来，就为这个目的？”",
+        "“要说这是他的目的，那纯粹是不着边际的瞎猜！不过，说不定他真的会爱上咱们的某个女儿呢。所以，他一搬来，你就到他的府上拜访。”",
+        "“我到他家算应的哪门子景。你让女儿们自己去得了。要不然你和她们一道去，这样做更好些，因为论姿色你比她们哪个都不差，宾利先生或许会选中你呢。”",
+        "“亲爱的，你过分抬举我啦。我以前的确算得上个美人，可现在人老珠黄，没有什么出众之处了。五个女儿都已长大成人，我就更不该炫耀自己的脸蛋了。”",
+        "“这么说，一个女人到了这个年龄，值得炫耀的地方已经不多了。”",
+        "“亲爱的，说点正经话吧。宾利先生搬来的时候，你必须到他的府上走走。”",
+        "“我可以告诉你，我没有那份闲工夫。”",
+        "“可你得照顾一下女儿们的情面呀。不妨细想一下，她们当中无论哪一个，只要能结识宾利先生，都是一种造化。就连威廉爵士和卢卡斯夫人都动了念头，决计去拜访他呢。要知道，这两口子对新搬来的邻居通常是不闻不问的。总而言之，你必须去一趟。没有你去铺路，我们无法和他接近。”",
+        "“你没有必要拘泥于繁琐的礼节。你尽管去吧，宾利先生见到你一定会大喜过望。我可以写封信由你带去，就说不管他选中我的哪个女儿，我都心甘情愿把女儿嫁给他。不过，在信上我得提提小丽茨[1]的优点，为她说几句好话。”",
+        "“但愿你别写糊涂话，因为丽茨不论哪一点都不比别的几个女儿强。我敢说，论脸蛋她还不及简的一半；论性格，她无法与温和的莉迪亚相比。可你老是一味地偏向她。”",
+        "“她们和别的姑娘家没什么两样，都是既愚蠢又无知，不值得称赞。只是丽茨比她的几个姐妹伶俐些罢了。”",
+        "“贝内特先生，你怎舍得用这样的语言挖苦自己的亲生女儿！你是故意惹我伤心。我的神经原来就脆弱得很，可你一点儿也不体谅。”",
+        "“亲爱的，你错怪了我。我和你那神经衰弱症是老相识了，我对它可是怀有十二分敬意的。至少在这二十年来，我屡次三番听到你郑重其事提到它。”",
+        "“别卖乖啦！你根本不知道我受的是什么洋罪。”",
+        "“不过我衷心希望你无病无灾活下去。像这样年进项在四千镑的阔少爷有的是。你可以大饱眼福，看着他们一个个搬来做你的邻居。”",
+        "“你既然不愿意放下架子去拜访，就是有二十个阔少爷搬进来，对我们又有什么好处！”",
+        "“这要酌情而定，亲爱的。等到他们凑足了二十个整数，我便逐一登门造访。”",
+        "贝内特先生是个性情古怪的复杂人物，既喜欢讽刺嘲笑说风凉话，又显得态度矜持，真是变幻莫测，就连和他在一起生活了二十三年的贝内特太太也摸不透他的心思。相形之下，贝内特太太倒是容易让人理解。她智力低下、孤陋寡闻、喜怒无常，只要遇到不顺心的事，便自以为神经衰弱症复发。她生平的一件大事就是把女儿们嫁出去，整日以探亲访友和搜罗小道消息作为精神上的慰藉。",
+        "[1]丽茨是伊丽莎白的爱称。文中还出现丽莎、伊丽莎等爱称。"
+      ],
+      "en_paragraphs": [
+        "# 内容简介",
+        "内容简介",
+        "Pride and Prejudice was first published in 1813. The story follows the main character Elizabeth Bennet as she deals with issues of manners, upbringing, morality, education and marriage in the society of the landed gentry of early 19th-century England. Elizabeth is the second of five daughters of a country gentleman, living near the fictional town of Meryton in Hertfordshire, near London. She dislikes Darcy, the wealthy owner of the famous family estate Pamberley, because Darcy shows pride and mistreats his friend Wickham in her own thought. Thanks to a letter written by Darcy, who communicates with her and helps her little sister, Elizabeth understands him and accepts his love at last. Meanwhile, her sister Jane marries Darcy's friend Mr Bingley. The story ends with happiness of main characters."
+      ]
     },
     {
-      "zh": "PRIDE AND PREJUDICE",
-      "en": "Jane Austen"
+      "chapter_idx": 3,
+      "title_zh": "第二章",
+      "title_en": "Chapter I",
+      "pairs": [
+        {
+          "zh": "# 第二章",
+          "en": "# Chapter I"
+        },
+        {
+          "zh": "第二章",
+          "en": "Chapter I"
+        },
+        {
+          "zh": "尽管贝内特先生在太太面前自始至终都撑得很硬，说他不愿意去拜访宾利先生，但实际上他在心里早已酝酿好了造访的计划，而且还是跟着第一批人去拜访他的。直到他去过宾利的府上之后的那天晚上，他的太太才知道了实情。消息是以这样的方式透露出去的——在观察二女儿调整帽子时，贝内特先生突然对她说：",
+          "en": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife."
+        },
+        {
+          "zh": "“但愿你的帽子能讨得宾利先生的欢心，丽茨。”",
+          "en": "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of someone or other of their daughters."
+        },
+        {
+          "zh": "“既然我们不打算拜访宾利先生，就无从知道他到底喜欢什么。”丽茨的母亲在一旁气哼哼地说。",
+          "en": "\"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\""
+        },
+        {
+          "zh": "“可是您忘啦，妈妈，”伊丽莎白说，“我们在参加舞会时会遇到他的。朗太太答应过要把他介绍给我们。”",
+          "en": "Mr. Bennet replied that he had not."
+        },
+        {
+          "zh": "“我才不相信朗太太的鬼话呢。她自己有两个亲侄女，还等着她引荐呢。她自私而虚伪，是个让人瞧不起的女人。”",
+          "en": "\"But it is,\" returned she; \"for Mrs. Long has just been here, and she told me all about it.\""
+        },
+        {
+          "zh": "“我和你看法相同，”贝内特先生说，“你能识破她的真面目，不指望她为你们牵线搭桥，听起来真叫人高兴。”",
+          "en": "Mr. Bennet made no answer."
+        },
+        {
+          "zh": "贝内特太太不屑于理睬他，可又按捺不住心头的怒火，于是便骂起女儿来。",
+          "en": "\"Do not you want to know who has taken it?\" cried his wife impatiently."
+        },
+        {
+          "zh": "“看在上帝的分上，请别一个劲儿地咳嗽，吉蒂！可怜可怜我吧，你要把我的神经都撕裂了。”",
+          "en": "\"You want to tell me, and I have no objection to hearing it.\""
+        },
+        {
+          "zh": "“吉蒂真不知趣，”做父亲的火上浇油地说，“咳嗽也不知道拣个时候。”",
+          "en": "This was invitation enough."
+        },
+        {
+          "zh": "“我又不是咳嗽着取乐儿。”吉蒂恼怒地还了一句嘴。",
+          "en": "\"Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.\""
+        },
+        {
+          "zh": "“你所说的那个舞会定在哪一天开，丽茨？”",
+          "en": "\"What is his name?\""
+        },
+        {
+          "zh": "“从明天算起，还得再过两个星期。”",
+          "en": "\"Bingley.\""
+        },
+        {
+          "zh": "“哦，原来如此，”她的母亲叫嚷道，“朗太太要在开舞会的前一天才能赶回来。这样一来，她便来不及结识宾利先生，也就谈不上由她牵线搭桥啦。”",
+          "en": "\"Is he married or single?\""
+        },
+        {
+          "zh": "“好啦，亲爱的，你可以比你的朋友先行一步，反过来把宾利先生介绍给她喽。”",
+          "en": "\"Oh! Single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!\""
+        },
+        {
+          "zh": "“无稽之谈，我的贝内特先生。我和他素昧平生，怎能充当介绍人呢！你不该这样冷嘲热讽。”",
+          "en": "\"How so? How can it affect them?\""
+        },
+        {
+          "zh": "“你考虑问题周到细致，令我不胜敬佩。要了解一个人，两个星期的时间的确短得不足挂齿。这样一丁点儿时光转瞬便逝，到头来你不可能弄清他的真正品质。然而，我们如果不去尝试，其他人就会捷足先登。朗太太和她的侄女们无论怎样都绝不会放过这种天赐的良机。因此，倘若你不愿担此重任，我可要毛遂自荐了，反正朗太太总会理解我们的一片苦心的。”",
+          "en": "\"My dear Mr. Bennet,\" replied his wife, \"how can you be so tiresome! You must know that I am thinking of his marrying one of them.\""
+        },
+        {
+          "zh": "女儿们瞪大眼瞧着自己的父亲。而贝内特太太只是在口里念叨着：“废话！废话！”",
+          "en": "\"Is that his design in settling here?\""
+        },
+        {
+          "zh": "“你大惊小怪地重复这两个字眼儿到底是什么意思？”他叫嚷道，“我所说的全是为旁人当月下老人的话，你难道觉得这是一通废话？对于你的狭隘见解，我可不能苟同。谈谈你的看法吧，玛丽。你博览群书，并录其精华，是个思想深邃、见解独到的才女。”",
+          "en": "\"Design! Nonsense, how can you talk so! But it is very likely that he may fall in love with one of them, and therefore you must visit him as soon as he comes.\""
+        },
+        {
+          "zh": "玛丽想说几句明智的话，可是不知道怎么说才好。",
+          "en": "\"I see no occasion for that. You and the girls may go, or you may send them by themselves, which perhaps will be still better; for, as you are as handsome as any of them, Mr. Bingley might like you the best of the party.\""
+        },
+        {
+          "zh": "于是，贝内特先生继续发表议论：“让玛丽考虑考虑再谈。咱们还是旧话重提，再说说宾利先生的事吧。”",
+          "en": "\"My dear, you flatter me. I certainly have had my share of beauty, but I do not pretend to be anything extraordinary now. When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.\""
+        },
+        {
+          "zh": "“宾利先生叫我感到厌恶。”他的太太大声说道。",
+          "en": "\"In such cases, a woman has not often much beauty to think of.\""
+        },
+        {
+          "zh": "“听到你的话，真让我觉得扫兴。你怎么不早点申明你的观点呢？要是今天上午听到你这样说，那我当然就不会去拜访他了，这真是天大的不幸。不过，现在生米已煮成熟饭，我们也就免不了要交这个朋友了。”",
+          "en": "\"But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.\""
+        },
+        {
+          "zh": "果然不出他所料，女人们一听此话，个个都惊诧万状。尤其是贝内特太太，比谁都感到意外。她欢天喜地嚷了几句，随后马上当众宣布，说她早就料到会有这样的结局。",
+          "en": "\"It is more than I engage for, I assure you.\""
+        },
+        {
+          "zh": "“你真是个好心的人儿，我亲爱的贝内特先生！我知道听了我的好言相劝，你一定会回心转意的。你既然将女儿们视为掌上明珠，肯定不会白白放弃这样的一个机会。你不知我有多么高兴。你也太会开玩笑了，上午去拜访了宾利先生，回来后却只字不提，直到现在才让真相大白。”",
+          "en": "\"But consider your daughters. Only think what an establishment it would be for one of them. Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know they visit no new comers. Indeed you must go, for it will be impossible for us to visit him, if you do not.\""
+        },
+        {
+          "zh": "“吉蒂，现在你可以放大胆咳嗽啦。”贝内特先生说着，抽身走出了房间。看到自己的太太那副喜形于色的样子，他不免有些厌恶。",
+          "en": "\"You are over scrupulous, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a few lines by you to assure him of my hearty consent to his marrying which ever he chooses of the girls; though I must throw in a good word for my little Lizzy.\""
+        },
+        {
+          "zh": "“孩子们，你们有一个多么出色的爸爸呀！”房门一关上，贝内特太太便对女儿们说道，“真不知你们怎样才能报答他的恩典。顺便提一下，这件事也耗费了我不少的心血。老实讲，活到我们这把岁数，哪有心思天天去结交新朋友。可是为了你们，我们老两口哪怕是肝脑涂地也在所不辞。莉迪亚，我的乖女儿，你的年龄虽然最小，但是到了开舞会的时候，宾利先生很可能会选中你做他的舞伴哩。”",
+          "en": "\"I desire you will do no such thing. Lizzy is not a bit better than the others; and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia. But you are always giving her the preference.\""
+        },
+        {
+          "zh": "莉迪亚满不在乎地说：“对这一点我毫不担忧。我的年龄虽然倒数第一，但我的个头却是最高的。”",
+          "en": "\"They have none of them much to recommend them,\" replied he; \"they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.\""
+        },
+        {
+          "zh": "接着，母女几个唧唧喳喳议论起宾利先生来，一方面猜测着他何时会来回访贝内特先生，一方面盘算着什么时候请他来吃饭。一个晚上的时光就这样在闲谈中度过了。",
+          "en": "\"Mr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion on my poor nerves.\""
+        },
+        {
+          "zh": "",
+          "en": "\"You mistake me, my dear. I have a high respect for your nerves. They are my old friends. I have heard you mention them with consideration these twenty years at least.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Ah! You do not know what I suffer.\""
+        },
+        {
+          "zh": "",
+          "en": "\"But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.\""
+        },
+        {
+          "zh": "",
+          "en": "\"It will be no use to us if twenty such should come, since you will not visit them.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Depend upon it, my dear, that when there are twenty I will visit them all.\""
+        },
+        {
+          "zh": "",
+          "en": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three and twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married; its solace was visiting and news."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章",
+        "第二章",
+        "尽管贝内特先生在太太面前自始至终都撑得很硬，说他不愿意去拜访宾利先生，但实际上他在心里早已酝酿好了造访的计划，而且还是跟着第一批人去拜访他的。直到他去过宾利的府上之后的那天晚上，他的太太才知道了实情。消息是以这样的方式透露出去的——在观察二女儿调整帽子时，贝内特先生突然对她说：",
+        "“但愿你的帽子能讨得宾利先生的欢心，丽茨。”",
+        "“既然我们不打算拜访宾利先生，就无从知道他到底喜欢什么。”丽茨的母亲在一旁气哼哼地说。",
+        "“可是您忘啦，妈妈，”伊丽莎白说，“我们在参加舞会时会遇到他的。朗太太答应过要把他介绍给我们。”",
+        "“我才不相信朗太太的鬼话呢。她自己有两个亲侄女，还等着她引荐呢。她自私而虚伪，是个让人瞧不起的女人。”",
+        "“我和你看法相同，”贝内特先生说，“你能识破她的真面目，不指望她为你们牵线搭桥，听起来真叫人高兴。”",
+        "贝内特太太不屑于理睬他，可又按捺不住心头的怒火，于是便骂起女儿来。",
+        "“看在上帝的分上，请别一个劲儿地咳嗽，吉蒂！可怜可怜我吧，你要把我的神经都撕裂了。”",
+        "“吉蒂真不知趣，”做父亲的火上浇油地说，“咳嗽也不知道拣个时候。”",
+        "“我又不是咳嗽着取乐儿。”吉蒂恼怒地还了一句嘴。",
+        "“你所说的那个舞会定在哪一天开，丽茨？”",
+        "“从明天算起，还得再过两个星期。”",
+        "“哦，原来如此，”她的母亲叫嚷道，“朗太太要在开舞会的前一天才能赶回来。这样一来，她便来不及结识宾利先生，也就谈不上由她牵线搭桥啦。”",
+        "“好啦，亲爱的，你可以比你的朋友先行一步，反过来把宾利先生介绍给她喽。”",
+        "“无稽之谈，我的贝内特先生。我和他素昧平生，怎能充当介绍人呢！你不该这样冷嘲热讽。”",
+        "“你考虑问题周到细致，令我不胜敬佩。要了解一个人，两个星期的时间的确短得不足挂齿。这样一丁点儿时光转瞬便逝，到头来你不可能弄清他的真正品质。然而，我们如果不去尝试，其他人就会捷足先登。朗太太和她的侄女们无论怎样都绝不会放过这种天赐的良机。因此，倘若你不愿担此重任，我可要毛遂自荐了，反正朗太太总会理解我们的一片苦心的。”",
+        "女儿们瞪大眼瞧着自己的父亲。而贝内特太太只是在口里念叨着：“废话！废话！”",
+        "“你大惊小怪地重复这两个字眼儿到底是什么意思？”他叫嚷道，“我所说的全是为旁人当月下老人的话，你难道觉得这是一通废话？对于你的狭隘见解，我可不能苟同。谈谈你的看法吧，玛丽。你博览群书，并录其精华，是个思想深邃、见解独到的才女。”",
+        "玛丽想说几句明智的话，可是不知道怎么说才好。",
+        "于是，贝内特先生继续发表议论：“让玛丽考虑考虑再谈。咱们还是旧话重提，再说说宾利先生的事吧。”",
+        "“宾利先生叫我感到厌恶。”他的太太大声说道。",
+        "“听到你的话，真让我觉得扫兴。你怎么不早点申明你的观点呢？要是今天上午听到你这样说，那我当然就不会去拜访他了，这真是天大的不幸。不过，现在生米已煮成熟饭，我们也就免不了要交这个朋友了。”",
+        "果然不出他所料，女人们一听此话，个个都惊诧万状。尤其是贝内特太太，比谁都感到意外。她欢天喜地嚷了几句，随后马上当众宣布，说她早就料到会有这样的结局。",
+        "“你真是个好心的人儿，我亲爱的贝内特先生！我知道听了我的好言相劝，你一定会回心转意的。你既然将女儿们视为掌上明珠，肯定不会白白放弃这样的一个机会。你不知我有多么高兴。你也太会开玩笑了，上午去拜访了宾利先生，回来后却只字不提，直到现在才让真相大白。”",
+        "“吉蒂，现在你可以放大胆咳嗽啦。”贝内特先生说着，抽身走出了房间。看到自己的太太那副喜形于色的样子，他不免有些厌恶。",
+        "“孩子们，你们有一个多么出色的爸爸呀！”房门一关上，贝内特太太便对女儿们说道，“真不知你们怎样才能报答他的恩典。顺便提一下，这件事也耗费了我不少的心血。老实讲，活到我们这把岁数，哪有心思天天去结交新朋友。可是为了你们，我们老两口哪怕是肝脑涂地也在所不辞。莉迪亚，我的乖女儿，你的年龄虽然最小，但是到了开舞会的时候，宾利先生很可能会选中你做他的舞伴哩。”",
+        "莉迪亚满不在乎地说：“对这一点我毫不担忧。我的年龄虽然倒数第一，但我的个头却是最高的。”",
+        "接着，母女几个唧唧喳喳议论起宾利先生来，一方面猜测着他何时会来回访贝内特先生，一方面盘算着什么时候请他来吃饭。一个晚上的时光就这样在闲谈中度过了。"
+      ],
+      "en_paragraphs": [
+        "# Chapter I",
+        "Chapter I",
+        "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+        "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of someone or other of their daughters.",
+        "\"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\"",
+        "Mr. Bennet replied that he had not.",
+        "\"But it is,\" returned she; \"for Mrs. Long has just been here, and she told me all about it.\"",
+        "Mr. Bennet made no answer.",
+        "\"Do not you want to know who has taken it?\" cried his wife impatiently.",
+        "\"You want to tell me, and I have no objection to hearing it.\"",
+        "This was invitation enough.",
+        "\"Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.\"",
+        "\"What is his name?\"",
+        "\"Bingley.\"",
+        "\"Is he married or single?\"",
+        "\"Oh! Single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!\"",
+        "\"How so? How can it affect them?\"",
+        "\"My dear Mr. Bennet,\" replied his wife, \"how can you be so tiresome! You must know that I am thinking of his marrying one of them.\"",
+        "\"Is that his design in settling here?\"",
+        "\"Design! Nonsense, how can you talk so! But it is very likely that he may fall in love with one of them, and therefore you must visit him as soon as he comes.\"",
+        "\"I see no occasion for that. You and the girls may go, or you may send them by themselves, which perhaps will be still better; for, as you are as handsome as any of them, Mr. Bingley might like you the best of the party.\"",
+        "\"My dear, you flatter me. I certainly have had my share of beauty, but I do not pretend to be anything extraordinary now. When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.\"",
+        "\"In such cases, a woman has not often much beauty to think of.\"",
+        "\"But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.\"",
+        "\"It is more than I engage for, I assure you.\"",
+        "\"But consider your daughters. Only think what an establishment it would be for one of them. Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know they visit no new comers. Indeed you must go, for it will be impossible for us to visit him, if you do not.\"",
+        "\"You are over scrupulous, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a few lines by you to assure him of my hearty consent to his marrying which ever he chooses of the girls; though I must throw in a good word for my little Lizzy.\"",
+        "\"I desire you will do no such thing. Lizzy is not a bit better than the others; and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia. But you are always giving her the preference.\"",
+        "\"They have none of them much to recommend them,\" replied he; \"they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.\"",
+        "\"Mr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion on my poor nerves.\"",
+        "\"You mistake me, my dear. I have a high respect for your nerves. They are my old friends. I have heard you mention them with consideration these twenty years at least.\"",
+        "\"Ah! You do not know what I suffer.\"",
+        "\"But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.\"",
+        "\"It will be no use to us if twenty such should come, since you will not visit them.\"",
+        "\"Depend upon it, my dear, that when there are twenty I will visit them all.\"",
+        "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three and twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married; its solace was visiting and news."
+      ]
     },
     {
-      "zh": "傲慢与偏见",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "第三章",
+      "title_en": "Chapter II",
+      "pairs": [
+        {
+          "zh": "# 第三章",
+          "en": "# Chapter II"
+        },
+        {
+          "zh": "第三章",
+          "en": "Chapter II"
+        },
+        {
+          "zh": "贝内特太太和五个女儿默契配合，千方百计想从丈夫口中套套有关宾利先生的情况，可听到的话却不尽如人意。她们可谓用尽了心机，左右夹攻贝内特先生——有赤裸裸的提问、巧妙的推测，也有漫无边际的想象，但贝内特先生计高一筹，终究未让她们得手。最后，她们只好舍近求远，去向她们的邻居卢卡斯夫人打听一些经过过滤的情报。从卢卡斯夫人口中听到的净是赞誉之词。她的丈夫威廉爵士对宾利先生非常满意，说他年轻英俊，态度和蔼可亲。最叫人兴奋的是，据说宾利先生意欲邀请许多人参加即将召开的舞会。还有什么消息能比这更激动人心呢！宾利先生很有可能会在舞会上寻觅可心人儿，因为喜欢跳舞就意味着坠入情网，前者是通向后者的一条途径。",
+          "en": "Mr. Bennet was among the earliest of those who waited on Mr. Bingley. He had always intended to visit him, though to the last always assuring his wife that he should not go; and till the evening after the visit was paid, she had no knowledge of it. It was then disclosed in the following manner. Observing his second daughter employed in trimming a hat, he suddenly addressed her with,"
+        },
+        {
+          "zh": "贝内特太太对丈夫说：“如果能看到我的一个女儿在尼瑟费德别墅幸福地安下家，看到另外的几个女儿也喜结良缘，我这一辈子就心满意足、别无他求了。”",
+          "en": "\"I hope Mr. Bingley will like it, Lizzy.\""
+        },
+        {
+          "zh": "过了几天，宾利先生赶来回拜贝内特先生，和他在书房里闲坐了约莫十分钟的光景。他原指望可以饱饱眼福，一睹贝家小姐们的风姿倩影（对于她们的美貌，他早已有所耳闻），可看到的仅仅是她们的父亲。贝家的姑娘们要比他幸运，利用得天独厚的条件，从上边的一扇窗户窥视到他穿着蓝外套，骑的是一匹黑色骏马。",
+          "en": "\"We are not in a way to know what Mr. Bingley likes,\" said her mother resentfully, \"since we are not to visit.\""
+        },
+        {
+          "zh": "没过多久，贝府便发出请柬，邀宾利先生赴晚宴。贝内特太太提前精心策划，筹备了几道能够反映她高超的理财管家水平的菜肴。可宾利先生回了个话，打乱了所有的步骤。他说自己翌日进城有事，故而没有口福如期赴宴，云云。贝内特太太感到困窘万分、大失所望。她无法想象，他来哈福德郡立足未稳，到城里去会有什么要紧的事情办。她不由得生了几分忧愁，害怕他总是这样东跑西颠，不能够在尼瑟费德安定下来过平静的生活。后来听卢卡斯夫人说，他到伦敦去只是为了邀一班人马来参加舞会，她这才算打消了一些顾虑。很快就有消息传来，据说宾利先生打算请来十二名女士和七名男客为舞会增辉添色。一听说要来一大帮子女士，贝家的小姐们不由有些伤感。可是到了举办舞会的前一天，有人说宾利先生只从伦敦带来了六名女宾——其中有五名是他的亲姐妹，而另一位是他的表妹。这消息使贝府的小姐们感到轻松了一截子。开舞会的那一天，宾利先生一行只剩下了五人，只见他伙同他的两个姐妹、大姐夫以及另外一位年轻男子走进了舞厅。",
+          "en": "\"But you forget, Mama,\" said Elizabeth, \"that we shall meet him at the assemblies, and that Mrs. Long has promised to introduce him.\""
+        },
+        {
+          "zh": "宾利先生相貌堂堂，举手投足都显示出绅士风度。他的表情温文尔雅，谈吐真挚自然。他的姐妹仪态万方，一眼便能看出是超凡脱俗的女子。他的姐夫赫斯特先生没有什么出众之处，只是显得很有修养而已。然而，他的朋友达西先生身材高大、眉清目秀且气度高贵，很快便令众人为之倾倒。此人走进舞厅不足五分钟，人们就把话传开了，说他每年拥有一万镑的进项。他所到之处，都有羡慕的眼光在追随着他。直到舞会开了一半的时候，他才劣迹败露，转变了众人的看法。原来，他是个傲慢的家伙，总是那样目空一切，难于与之相处。尽管他在德比郡有一座偌大的庄园，也改变不了他在人们心目中留下的坏印象。人们觉得他是那样可憎而讨厌，无法与宾利先生相提并论。",
+          "en": "\"I do not believe Mrs. Long will do any such thing. She has two nieces of her own. She is a selfish, hypocritical woman, and I have no opinion of her.\""
+        },
+        {
+          "zh": "宾利先生不大一会儿就和厅内的主要人物们混得烂熟。他热情洋溢、潇洒自如，每场舞都不落空，只恨舞会结束得太早。他声称要在尼瑟费德别墅再举办一次舞会。这样一个可亲可敬的绅士怎能不赢得人们的好感。他和自己的朋友相比，称得上是天壤之别。达西先生仅仅和赫斯特太太及宾利小姐各跳过一轮舞，然后便摆起架子，将其他的女士抛置一旁，整整一个晚上独自在大厅里来回踱步，只是偶尔同自己那一伙人谈上两句话。他那古怪的性格实在让人难以忍受。大家都觉得他是世界上最傲慢无礼、最可憎可恨的人，谁都不希望再见到他。尤其是贝内特太太，对他的成见最深。起先她只是不喜欢他的言谈举止，后来见他怠慢了她的一个女儿，便在心头燃起了一团仇恨的烈火。",
+          "en": "\"No more have I,\" said Mr. Bennet; \"and I am glad to find that you do not depend on her serving you.\""
+        },
+        {
+          "zh": "由于男少女多，伊丽莎白有两场舞都被冷落了下来，坐在一旁观看。一次，宾利先生从舞池步出，规劝自己的朋友加入跳舞的人群。他站的地方碰巧和伊丽莎白近在咫尺，结果他和达西先生的对话被她听了去。",
+          "en": "Mrs. Bennet deigned not to make any reply; but unable to contain herself, began scolding one of her daughters."
+        },
+        {
+          "zh": "“上场吧，达西，”宾利先生说，“你最好和大家一起跳跳。我真不愿看到你傻乎乎地站在那儿瞧热闹。你的舞跳得挺不赖呀。”",
+          "en": "\"Don't keep coughing so, Kitty, for heaven's sake! Have a little compassion on my nerves. You tear them to pieces.\""
+        },
+        {
+          "zh": "“我不会再跳啦。你心里清楚，除非有一个非常熟悉的人做舞伴，否则我讨厌跳舞。今天这样的舞会让我感到沮丧。你的妹妹忙得不可开交，而和别的女人跳舞对我来说简直是一种刑罚，只能给我带来痛苦。”",
+          "en": "\"Kitty has no discretion in her coughs,\" said her father; \"she times them ill.\""
+        },
+        {
+          "zh": "“听听你说的话，真是吹毛求疵！”宾利失声喊道，“我敢说，今晚的舞会叫我眼界大开，我这一辈子都没看到过这么多可爱的女子。其中有些姑娘是天姿国色的绝代佳人。”",
+          "en": "\"I do not cough for my own amusement,\" replied Kitty fretfully."
+        },
+        {
+          "zh": "“这大厅里只有一位漂亮的女子，就是和你跳舞的那个。”达西先生说着，用眼睛望了望贝家的大小姐。",
+          "en": "\"When is your next ball to be, Lizzy?\""
+        },
+        {
+          "zh": "“算你有眼力！她可是我所见到过的最美丽的姑娘！不过，她的妹妹也艳压群芳，同时相当活泼可爱。她就坐在你的身后。如果你不反对，我可以请我的舞伴为你们作个介绍。”",
+          "en": "\"Tomorrow fortnight.\""
+        },
+        {
+          "zh": "“你说的是哪一个？”达西转过身去，盯着伊丽莎白瞧了瞧。当遭遇到对方迎上来的目光，便把身子扭回来冲自己的朋友说道：“她的长相可以过得去，不过还没有美到令我神魂颠倒的程度。再说，现在我情绪不高，不愿侍候那些被男人们冷落的年轻小姐。你不必再在我的身上浪费时间啦。赶快去找你的舞伴，欣赏她迷人的微笑吧。”",
+          "en": "\"Aye, so it is,\" cried her mother, \"and Mrs. Long does not come back till the day before; so it will be impossible for her to introduce him, for she will not know him herself.\""
+        },
+        {
+          "zh": "宾利先生果真照他的话做了。达西也举步走开了。伊丽莎白却坐着没动，内心涌起了一股对达西的反感情绪。她生性活泼，喜欢恶作剧，对一切滑稽可笑的事情都兴趣盎然。于是，她把达西当做笑料，向自己的朋友们绘声绘色刻画了一遍。",
+          "en": "\"Then, my dear, you may have the advantage of your friend, and introduce Mr. Bingley to her.\""
+        },
+        {
+          "zh": "对贝家来说，这是一个愉快的夜晚。贝内特太太看到自己的大女儿赢得了尼瑟费德府上人的青睐，这就足够了。宾利先生邀请简跳了两轮舞，同时他的姐妹也对她另眼相看。简和自己的母亲一样感到由衷的高兴，不过没像她那般喜形于色。伊丽莎白觉察到了姐姐内心的欢乐。玛丽听到有人向宾利小姐提到了自己，说她是本地区最有造诣的女子。凯瑟琳和莉迪亚比较走运，从来就没缺少过舞伴，这是她们在舞场上最关心的一件事。就这样，母女几个兴高采烈地回到了浪搏恩村（贝内特一家是这个村庄的大户）。进了家门，她们发现贝内特先生还没有睡觉。平时，贝先生只要捧书在手，便会将时间抛置脑后。而这次迟迟不上床睡觉，却是因为他为好奇心所驱使，极想知道今晚的这个一直被大家朝思暮想的舞会究竟开得怎么样。他原以为他太太对那位初来乍到的贵人一定会大失所望，但他立刻就发现事实恰恰相反。",
+          "en": "\"Impossible, Mr. Bennet, impossible, when I am not acquainted with him myself; how can you be so teasing?\""
+        },
+        {
+          "zh": "“太叫人高兴了，我亲爱的丈夫，”贝太太一人房门，便嚷嚷开了，“这是一个多么愉快的夜晚，多么别开生面的舞会啊。遗憾的是你没有去。简非常吃香，那情景真是难以形容。人人都说她光彩照人。宾利先生认为她具有沉鱼落雁的容貌，竟然跟她跳了两轮舞！光想想就令人兴奋，亲爱的，他邀请她跳了两轮舞呀！大厅里倩女如云，但只有简一人和他跳过两次舞。头一场舞，他邀请了卢卡斯小姐。看到他们俩在一起，我简直伤心透了。不过，他根本没有垂青于她。说实在的，有谁能看得上那姑娘呢？当简款款步入舞池时，宾利先生像是完全着迷了。他立即打听她的姓名，并请人为他引荐，接着便邀她跳舞。他的第三场是跟金小姐跳的，第四场舞跟玛丽亚·卢卡斯跳，第五场又跟简跳，而第六场跟丽茨跳法国的布朗格舞。”",
+          "en": "\"I honour your circumspection. A fortnight's acquaintance is certainly very little. One cannot know what a man really is by the end of a fortnight. But if we do not venture, somebody else will; and after all, Mrs. Long and her nieces must stand their chance; and therefore, as she will think it an act of kindness, if you decline the office, I will take it on myself.\""
+        },
+        {
+          "zh": "“倘若他对我还有怜悯之心，就不会兴致勃勃地跳个没完！那么多舞，有一半就够我戗了！”她的丈夫不耐烦地叫喊了起来，“看在上帝的分上，别再提他的那些舞伴啦。天呀，但愿他跳头一场就扭了脚踝骨！”",
+          "en": "The girls stared at their father. Mrs. Bennet said only, \"Nonsense, nonsense!\""
+        },
+        {
+          "zh": "“啧啧！亲爱的，”贝太太继续滔滔不绝地朝下讲着，“我非常喜欢他。他真是太英俊啦！他的姐妹们也是那样迷人。她们的服饰典雅大方，我平生还未见过有任何其他人的衣服能与之媲美。我敢说，赫斯特太太衣裙上的花边……”",
+          "en": "\"What can be the meaning of that emphatic exclamation?\" cried he. \"Do you consider the forms of introduction, and the stress that is laid on them, as nonsense? I cannot quite agree with you there. What say you, Mary? For you are a young lady of deep reflection I know, and read great books, and make extracts.\""
+        },
+        {
+          "zh": "她把话说到此处，又被丈夫打断了。贝内特先生不愿听人谈论服装。于是，她只好另寻话题，谈起了达西先生那粗鲁傲慢的态度。此时，她措辞尖酸刻薄，并带着几分夸张。",
+          "en": "Mary wished to say something very sensible, but knew not how."
+        },
+        {
+          "zh": "“不过，请你尽管放心，”她在末尾补充说，“丽茨没有被他看中，这对丽茨并不可惜，因为他是个极端讨厌可憎的人，不值得去讨他的欢心。他趾高气扬、不可一世，没有人能容忍他！他这儿走走，那儿遛遛，把自己看得十分了不起！瞧他那德性，才没有姑娘愿和他跳舞呢！亲爱的，要是你在场的话，就可以杀杀他的威风。我打心眼儿里厌恶那家伙。”",
+          "en": "\"While Mary is adjusting her ideas,\" he continued, \"let us return to Mr. Bingley.\""
+        },
+        {
+          "zh": "",
+          "en": "\"I am sick of Mr. Bingley,\" cried his wife."
+        },
+        {
+          "zh": "",
+          "en": "\"I am sorry to hear that; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.\""
+        },
+        {
+          "zh": "",
+          "en": "The astonishment of the ladies was just what he wished; that of Mrs. Bennet perhaps surpassing the rest; though when the first tumult of joy was over, she began to declare that it was what she had expected all the while."
+        },
+        {
+          "zh": "",
+          "en": "\"How good it was in you, my dear Mr. Bennet! But I knew I should persuade you at last. I was sure you loved our girls too well to neglect such an acquaintance. Well, how pleased I am! And it is such a good joke, too, that you should have gone this morning, and never said a word about it till now.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Now, Kitty, you may cough as much as you choose,\" said Mr. Bennet; and, as he spoke, he left the room, fatigued with the raptures of his wife."
+        },
+        {
+          "zh": "",
+          "en": "\"What an excellent father you have, girls,\" said she, when the door was shut. \"I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant I can tell you, to be making new acquaintance every day; but for your sakes, we would do anything. Lydia, my love, though you are the youngest, I dare say Mr. Bingley will dance with you at the next ball.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Oh!\" said Lydia stoutly, \"I am not afraid; for though I am the youngest, I'm the tallest.\""
+        },
+        {
+          "zh": "",
+          "en": "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet's visit, and determining when they should ask him to dinner."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章",
+        "第三章",
+        "贝内特太太和五个女儿默契配合，千方百计想从丈夫口中套套有关宾利先生的情况，可听到的话却不尽如人意。她们可谓用尽了心机，左右夹攻贝内特先生——有赤裸裸的提问、巧妙的推测，也有漫无边际的想象，但贝内特先生计高一筹，终究未让她们得手。最后，她们只好舍近求远，去向她们的邻居卢卡斯夫人打听一些经过过滤的情报。从卢卡斯夫人口中听到的净是赞誉之词。她的丈夫威廉爵士对宾利先生非常满意，说他年轻英俊，态度和蔼可亲。最叫人兴奋的是，据说宾利先生意欲邀请许多人参加即将召开的舞会。还有什么消息能比这更激动人心呢！宾利先生很有可能会在舞会上寻觅可心人儿，因为喜欢跳舞就意味着坠入情网，前者是通向后者的一条途径。",
+        "贝内特太太对丈夫说：“如果能看到我的一个女儿在尼瑟费德别墅幸福地安下家，看到另外的几个女儿也喜结良缘，我这一辈子就心满意足、别无他求了。”",
+        "过了几天，宾利先生赶来回拜贝内特先生，和他在书房里闲坐了约莫十分钟的光景。他原指望可以饱饱眼福，一睹贝家小姐们的风姿倩影（对于她们的美貌，他早已有所耳闻），可看到的仅仅是她们的父亲。贝家的姑娘们要比他幸运，利用得天独厚的条件，从上边的一扇窗户窥视到他穿着蓝外套，骑的是一匹黑色骏马。",
+        "没过多久，贝府便发出请柬，邀宾利先生赴晚宴。贝内特太太提前精心策划，筹备了几道能够反映她高超的理财管家水平的菜肴。可宾利先生回了个话，打乱了所有的步骤。他说自己翌日进城有事，故而没有口福如期赴宴，云云。贝内特太太感到困窘万分、大失所望。她无法想象，他来哈福德郡立足未稳，到城里去会有什么要紧的事情办。她不由得生了几分忧愁，害怕他总是这样东跑西颠，不能够在尼瑟费德安定下来过平静的生活。后来听卢卡斯夫人说，他到伦敦去只是为了邀一班人马来参加舞会，她这才算打消了一些顾虑。很快就有消息传来，据说宾利先生打算请来十二名女士和七名男客为舞会增辉添色。一听说要来一大帮子女士，贝家的小姐们不由有些伤感。可是到了举办舞会的前一天，有人说宾利先生只从伦敦带来了六名女宾——其中有五名是他的亲姐妹，而另一位是他的表妹。这消息使贝府的小姐们感到轻松了一截子。开舞会的那一天，宾利先生一行只剩下了五人，只见他伙同他的两个姐妹、大姐夫以及另外一位年轻男子走进了舞厅。",
+        "宾利先生相貌堂堂，举手投足都显示出绅士风度。他的表情温文尔雅，谈吐真挚自然。他的姐妹仪态万方，一眼便能看出是超凡脱俗的女子。他的姐夫赫斯特先生没有什么出众之处，只是显得很有修养而已。然而，他的朋友达西先生身材高大、眉清目秀且气度高贵，很快便令众人为之倾倒。此人走进舞厅不足五分钟，人们就把话传开了，说他每年拥有一万镑的进项。他所到之处，都有羡慕的眼光在追随着他。直到舞会开了一半的时候，他才劣迹败露，转变了众人的看法。原来，他是个傲慢的家伙，总是那样目空一切，难于与之相处。尽管他在德比郡有一座偌大的庄园，也改变不了他在人们心目中留下的坏印象。人们觉得他是那样可憎而讨厌，无法与宾利先生相提并论。",
+        "宾利先生不大一会儿就和厅内的主要人物们混得烂熟。他热情洋溢、潇洒自如，每场舞都不落空，只恨舞会结束得太早。他声称要在尼瑟费德别墅再举办一次舞会。这样一个可亲可敬的绅士怎能不赢得人们的好感。他和自己的朋友相比，称得上是天壤之别。达西先生仅仅和赫斯特太太及宾利小姐各跳过一轮舞，然后便摆起架子，将其他的女士抛置一旁，整整一个晚上独自在大厅里来回踱步，只是偶尔同自己那一伙人谈上两句话。他那古怪的性格实在让人难以忍受。大家都觉得他是世界上最傲慢无礼、最可憎可恨的人，谁都不希望再见到他。尤其是贝内特太太，对他的成见最深。起先她只是不喜欢他的言谈举止，后来见他怠慢了她的一个女儿，便在心头燃起了一团仇恨的烈火。",
+        "由于男少女多，伊丽莎白有两场舞都被冷落了下来，坐在一旁观看。一次，宾利先生从舞池步出，规劝自己的朋友加入跳舞的人群。他站的地方碰巧和伊丽莎白近在咫尺，结果他和达西先生的对话被她听了去。",
+        "“上场吧，达西，”宾利先生说，“你最好和大家一起跳跳。我真不愿看到你傻乎乎地站在那儿瞧热闹。你的舞跳得挺不赖呀。”",
+        "“我不会再跳啦。你心里清楚，除非有一个非常熟悉的人做舞伴，否则我讨厌跳舞。今天这样的舞会让我感到沮丧。你的妹妹忙得不可开交，而和别的女人跳舞对我来说简直是一种刑罚，只能给我带来痛苦。”",
+        "“听听你说的话，真是吹毛求疵！”宾利失声喊道，“我敢说，今晚的舞会叫我眼界大开，我这一辈子都没看到过这么多可爱的女子。其中有些姑娘是天姿国色的绝代佳人。”",
+        "“这大厅里只有一位漂亮的女子，就是和你跳舞的那个。”达西先生说着，用眼睛望了望贝家的大小姐。",
+        "“算你有眼力！她可是我所见到过的最美丽的姑娘！不过，她的妹妹也艳压群芳，同时相当活泼可爱。她就坐在你的身后。如果你不反对，我可以请我的舞伴为你们作个介绍。”",
+        "“你说的是哪一个？”达西转过身去，盯着伊丽莎白瞧了瞧。当遭遇到对方迎上来的目光，便把身子扭回来冲自己的朋友说道：“她的长相可以过得去，不过还没有美到令我神魂颠倒的程度。再说，现在我情绪不高，不愿侍候那些被男人们冷落的年轻小姐。你不必再在我的身上浪费时间啦。赶快去找你的舞伴，欣赏她迷人的微笑吧。”",
+        "宾利先生果真照他的话做了。达西也举步走开了。伊丽莎白却坐着没动，内心涌起了一股对达西的反感情绪。她生性活泼，喜欢恶作剧，对一切滑稽可笑的事情都兴趣盎然。于是，她把达西当做笑料，向自己的朋友们绘声绘色刻画了一遍。",
+        "对贝家来说，这是一个愉快的夜晚。贝内特太太看到自己的大女儿赢得了尼瑟费德府上人的青睐，这就足够了。宾利先生邀请简跳了两轮舞，同时他的姐妹也对她另眼相看。简和自己的母亲一样感到由衷的高兴，不过没像她那般喜形于色。伊丽莎白觉察到了姐姐内心的欢乐。玛丽听到有人向宾利小姐提到了自己，说她是本地区最有造诣的女子。凯瑟琳和莉迪亚比较走运，从来就没缺少过舞伴，这是她们在舞场上最关心的一件事。就这样，母女几个兴高采烈地回到了浪搏恩村（贝内特一家是这个村庄的大户）。进了家门，她们发现贝内特先生还没有睡觉。平时，贝先生只要捧书在手，便会将时间抛置脑后。而这次迟迟不上床睡觉，却是因为他为好奇心所驱使，极想知道今晚的这个一直被大家朝思暮想的舞会究竟开得怎么样。他原以为他太太对那位初来乍到的贵人一定会大失所望，但他立刻就发现事实恰恰相反。",
+        "“太叫人高兴了，我亲爱的丈夫，”贝太太一人房门，便嚷嚷开了，“这是一个多么愉快的夜晚，多么别开生面的舞会啊。遗憾的是你没有去。简非常吃香，那情景真是难以形容。人人都说她光彩照人。宾利先生认为她具有沉鱼落雁的容貌，竟然跟她跳了两轮舞！光想想就令人兴奋，亲爱的，他邀请她跳了两轮舞呀！大厅里倩女如云，但只有简一人和他跳过两次舞。头一场舞，他邀请了卢卡斯小姐。看到他们俩在一起，我简直伤心透了。不过，他根本没有垂青于她。说实在的，有谁能看得上那姑娘呢？当简款款步入舞池时，宾利先生像是完全着迷了。他立即打听她的姓名，并请人为他引荐，接着便邀她跳舞。他的第三场是跟金小姐跳的，第四场舞跟玛丽亚·卢卡斯跳，第五场又跟简跳，而第六场跟丽茨跳法国的布朗格舞。”",
+        "“倘若他对我还有怜悯之心，就不会兴致勃勃地跳个没完！那么多舞，有一半就够我戗了！”她的丈夫不耐烦地叫喊了起来，“看在上帝的分上，别再提他的那些舞伴啦。天呀，但愿他跳头一场就扭了脚踝骨！”",
+        "“啧啧！亲爱的，”贝太太继续滔滔不绝地朝下讲着，“我非常喜欢他。他真是太英俊啦！他的姐妹们也是那样迷人。她们的服饰典雅大方，我平生还未见过有任何其他人的衣服能与之媲美。我敢说，赫斯特太太衣裙上的花边……”",
+        "她把话说到此处，又被丈夫打断了。贝内特先生不愿听人谈论服装。于是，她只好另寻话题，谈起了达西先生那粗鲁傲慢的态度。此时，她措辞尖酸刻薄，并带着几分夸张。",
+        "“不过，请你尽管放心，”她在末尾补充说，“丽茨没有被他看中，这对丽茨并不可惜，因为他是个极端讨厌可憎的人，不值得去讨他的欢心。他趾高气扬、不可一世，没有人能容忍他！他这儿走走，那儿遛遛，把自己看得十分了不起！瞧他那德性，才没有姑娘愿和他跳舞呢！亲爱的，要是你在场的话，就可以杀杀他的威风。我打心眼儿里厌恶那家伙。”"
+      ],
+      "en_paragraphs": [
+        "# Chapter II",
+        "Chapter II",
+        "Mr. Bennet was among the earliest of those who waited on Mr. Bingley. He had always intended to visit him, though to the last always assuring his wife that he should not go; and till the evening after the visit was paid, she had no knowledge of it. It was then disclosed in the following manner. Observing his second daughter employed in trimming a hat, he suddenly addressed her with,",
+        "\"I hope Mr. Bingley will like it, Lizzy.\"",
+        "\"We are not in a way to know what Mr. Bingley likes,\" said her mother resentfully, \"since we are not to visit.\"",
+        "\"But you forget, Mama,\" said Elizabeth, \"that we shall meet him at the assemblies, and that Mrs. Long has promised to introduce him.\"",
+        "\"I do not believe Mrs. Long will do any such thing. She has two nieces of her own. She is a selfish, hypocritical woman, and I have no opinion of her.\"",
+        "\"No more have I,\" said Mr. Bennet; \"and I am glad to find that you do not depend on her serving you.\"",
+        "Mrs. Bennet deigned not to make any reply; but unable to contain herself, began scolding one of her daughters.",
+        "\"Don't keep coughing so, Kitty, for heaven's sake! Have a little compassion on my nerves. You tear them to pieces.\"",
+        "\"Kitty has no discretion in her coughs,\" said her father; \"she times them ill.\"",
+        "\"I do not cough for my own amusement,\" replied Kitty fretfully.",
+        "\"When is your next ball to be, Lizzy?\"",
+        "\"Tomorrow fortnight.\"",
+        "\"Aye, so it is,\" cried her mother, \"and Mrs. Long does not come back till the day before; so it will be impossible for her to introduce him, for she will not know him herself.\"",
+        "\"Then, my dear, you may have the advantage of your friend, and introduce Mr. Bingley to her.\"",
+        "\"Impossible, Mr. Bennet, impossible, when I am not acquainted with him myself; how can you be so teasing?\"",
+        "\"I honour your circumspection. A fortnight's acquaintance is certainly very little. One cannot know what a man really is by the end of a fortnight. But if we do not venture, somebody else will; and after all, Mrs. Long and her nieces must stand their chance; and therefore, as she will think it an act of kindness, if you decline the office, I will take it on myself.\"",
+        "The girls stared at their father. Mrs. Bennet said only, \"Nonsense, nonsense!\"",
+        "\"What can be the meaning of that emphatic exclamation?\" cried he. \"Do you consider the forms of introduction, and the stress that is laid on them, as nonsense? I cannot quite agree with you there. What say you, Mary? For you are a young lady of deep reflection I know, and read great books, and make extracts.\"",
+        "Mary wished to say something very sensible, but knew not how.",
+        "\"While Mary is adjusting her ideas,\" he continued, \"let us return to Mr. Bingley.\"",
+        "\"I am sick of Mr. Bingley,\" cried his wife.",
+        "\"I am sorry to hear that; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.\"",
+        "The astonishment of the ladies was just what he wished; that of Mrs. Bennet perhaps surpassing the rest; though when the first tumult of joy was over, she began to declare that it was what she had expected all the while.",
+        "\"How good it was in you, my dear Mr. Bennet! But I knew I should persuade you at last. I was sure you loved our girls too well to neglect such an acquaintance. Well, how pleased I am! And it is such a good joke, too, that you should have gone this morning, and never said a word about it till now.\"",
+        "\"Now, Kitty, you may cough as much as you choose,\" said Mr. Bennet; and, as he spoke, he left the room, fatigued with the raptures of his wife.",
+        "\"What an excellent father you have, girls,\" said she, when the door was shut. \"I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant I can tell you, to be making new acquaintance every day; but for your sakes, we would do anything. Lydia, my love, though you are the youngest, I dare say Mr. Bingley will dance with you at the next ball.\"",
+        "\"Oh!\" said Lydia stoutly, \"I am not afraid; for though I am the youngest, I'm the tallest.\"",
+        "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet's visit, and determining when they should ask him to dinner."
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "第四章",
+      "title_en": "Chapter III",
+      "pairs": [
+        {
+          "zh": "# 第四章",
+          "en": "# Chapter III"
+        },
+        {
+          "zh": "第四章",
+          "en": "Chapter III"
+        },
+        {
+          "zh": "起初，简并不随口夸奖宾利先生，可是当她和伊丽莎白单独坐在一起时，便推心置腹地向自己的妹妹倾吐了她对宾利先生的爱慕之情。",
+          "en": "Not all that Mrs. Bennet, however, with the assistance of her five daughters, could ask on the subject was sufficient to draw from her husband any satisfactory description of Mr. Bingley. They attacked him in various ways—with barefaced questions, ingenious suppositions, and distant surmises—but he eluded the skill of them all; and they were at last obliged to accept the second-hand intelligence of their neighbour Lady Lucas. Her report was highly favourable. Sir William had been delighted with him. He was quite young, wonderfully handsome, extremely agreeable, and, to crown the whole, he meant to be at the next assembly with a large party. Nothing could be more delightful! To be fond of dancing was a certain step towards falling in love; and very lively hopes of Mr. Bingley's heart were entertained."
+        },
+        {
+          "zh": "“他是一个典型的出色青年，通情达理，风趣幽默，充满了朝气，”她说道，“我从未见过那样讨人喜欢的举止——既洒脱自如，又富于高深的教养！”",
+          "en": "\"If I can but see one of my daughters happily settled at Netherfield,\" said Mrs. Bennet to her husband, \"and all the others equally well married, I shall have nothing to wish for.\""
+        },
+        {
+          "zh": "“他也很英俊，”伊丽莎白又补充了一句，“作为一位年轻男子就应该像他一样，潇洒文雅。他够得上一个完美无瑕的人喽。”",
+          "en": "In a few days Mr. Bingley returned Mr. Bennet's visit, and sat about ten minutes with him in his library. He had entertained hopes of being admitted to a sight of the young ladies, of whose beauty he had heard much; but he saw only the father. The ladies were somewhat more fortunate, for they had the advantage of ascertaining, from an upper window, that he wore a blue coat and rode a black horse."
+        },
+        {
+          "zh": "“他第二次请我跳舞时，我简直感到受宠若惊了。想不到他那样看得起我。”",
+          "en": "An invitation to dinner was soon afterwards dispatched; and already had Mrs. Bennet planned the courses that were to do credit to her housekeeping, when an answer arrived which deferred it all. Mr. Bingley was obliged to be in town the following day, and consequently unable to accept the honour of their invitation, etc. Mrs. Bennet was quite disconcerted. She could not imagine what business he could have in town so soon after his arrival in Hertfordshire; and she began to fear that he might be always flying about from one place to another, and never settled at Netherfield as he ought to be. Lady Lucas quieted her fears a little by starting the idea of his being gone to London only to get a large party for the ball; and a report soon followed that Mr. Bingley was to bring twelve ladies and seven gentlemen with him to the assembly. The girls grieved over such a large number of ladies; but were comforted the day before the ball by hearing that, instead of twelve, he had brought only six with him from London, his five sisters and a cousin. And when the party entered the assembly room, it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the oldest, and another young man."
+        },
+        {
+          "zh": "“你真的没料到吗？我可是替你想到了。这正是我与你截然不同之处。遇到有人献个殷勤，你就手忙脚乱，而我却宠辱不惊。他第二次请你跳舞，这可是再自然不过的事情了。他怎能注意不到，你比舞厅里任何一位女士都要美丽得多。所以，你大可不必对他的热情感激涕零。说起来，他的确和蔼可亲，我也不反对你去喜欢他。但不要忘记，以前有许多蠢材也赢得过你的芳心。”",
+          "en": "Mr. Bingley was good looking and gentlemanlike; he had a pleasant countenance, and easy, unaffected manners. His brother-in-law, Mr. Hurst, merely looked the gentleman; but his friend Mr. Darcy soon drew the attention of the room by his fine, tall person, handsome features, noble mien; and the report which was in general circulation within five minutes after his entrance, of his having ten thousand a year. The gentlemen pronounced him to be a fine figure of a man, the ladies declared he was much handsomer than Mr. Bingley, and he was looked at with great admiration for about half the evening, till his manners gave a disgust which turned the tide of his popularity; for he was discovered to be proud, to be above his company, and above being pleased; and not all his large estate in Derbyshire could then save him from having a most forbidding, disagreeable countenance, and being unworthy to be compared with his friend."
+        },
+        {
+          "zh": "“别这样说，丽茨！”",
+          "en": "Mr. Bingley had soon made himself acquainted with all the principal people in the room; he was lively and unreserved, danced every dance, was angry that the ball closed so early, and talked of giving one himself at Netherfield. Such amiable qualities must speak for themselves. What a contrast between him and his friend! Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley, declined being introduced to any other lady, and spent the rest of the evening in walking about the room, speaking occasionally to one of his own party. His character was decided. He was the proudest, most disagreeable man in the world, and everybody hoped that he would never come there again. Amongst the most violent against him was Mrs. Bennet, whose dislike of his general behaviour was sharpened into particular resentment by his having slighted one of her daughters."
+        },
+        {
+          "zh": "“可不是么！你太容易对旁人产生好感，从来都看不到他们身上的缺点。在你的眼里，这个世界是美好的，天下净是善良人。我从未听你说过别人半句坏话。”",
+          "en": "Elizabeth Bennet had been obliged, by the scarcity of gentlemen, to sit down for two dances; and during part of that time, Mr. Darcy had been standing near enough for her to overhear a conversation between him and Mr. Bingley, who came from the dance for a few minutes to press his friend to join it."
+        },
+        {
+          "zh": "“虽然我的确不愿草率地对人横加挑剔，但我一向直抒己见，心里想什么嘴里就说什么。”",
+          "en": "\"Come, Darcy,\" said he, \"I must have you dance. I hate to see you standing about by yourself in this stupid manner. You had much better dance.\""
+        },
+        {
+          "zh": "“我知道你的为人是这样的，可这也正是令我感到纳闷的地方。你是一个明白人。可你竟然对有些人的愚蠢行为和荒唐举动视而不见、置若罔闻。你走遍天下，到处都可以遇到道貌岸然的伪君子，摆出一副坦诚相见的模样。然而，如果说坦诚得不加任何掩饰和渲染，不夹带一点个人目的，既承认别人的长处、夸奖他人的优点，又绝口不提他们的短处，这可唯有你能做得到。请问，难道你也喜欢那位贵人的姐妹吗？她们的风度可比不上他呀。”",
+          "en": "\"I certainly shall not. You know how I detest it, unless I am particularly acquainted with my partner. At such an assembly as this, it would be insupportable. Your sisters are engaged, and there is not another woman in the room whom it would not be a punishment to me to stand up with.\""
+        },
+        {
+          "zh": "“乍一瞧，当然比不上。可是和她们攀谈起来，就会觉得她们都是些可爱的女人。宾利小姐打算和她的哥哥一起生活，帮他料理家务。她要不是个称心如意的邻居，那才怪呢。”",
+          "en": "\"I would not be so fastidious as you are,\" cried Bingley, \"for a kingdom! Upon my honour I never met with so many pleasant girls in my life, as I have this evening; and there are several of them, you see, uncommonly pretty.\""
+        },
+        {
+          "zh": "伊丽莎白听着姐姐讲话，嘴上虽一声未吭，但心里却不信服，因为据她在舞会上观察，宾家姐妹并非总是那般可爱。她的目光比简犀利，脾气也不像简那样拖泥带水，而且她很有主见，绝不因为旁人的垂青而改变自己的观点。因此，她不会由于听了几句好话，就对宾家姐妹发生好感。应该承认，宾家姐妹都是出类拔萃的女士。她们并非不善于谈笑风生，这要取决于她们高兴不高兴；她们也并非不会待人和颜悦色，问题在于她们是否乐意这样做。遗憾的是，她们都是那样傲慢与骄横。她们长得非常漂亮，在城里的一流私人专科学校里受过教育，并且有两万镑的财产，历来挥霍无度，专喜结交有身份的人。正是这方方面面才造就了她们的性格，使她们自命清高，处处瞧不起旁人。她们出生于英格兰北部的一个体面家族。对于自己的高贵血统，她们牢记不忘，但却往往忽视掉这样一个事实——她们兄弟的财产以及她们自己的家业都是靠做生意赚来的。",
+          "en": "\"You are dancing with the only handsome girl in the room,\" said Mr. Darcy, looking at the eldest Miss Bennet."
+        },
+        {
+          "zh": "宾利先生的父亲曾经打算购置一座庄园，可惜没来得及了却心愿就与世长辞了。死后，他给儿子留下了一笔近十万镑的遗产。宾利先生继承父志，也打算买座庄园，并且一度在故乡的土地上转过念头。不过，现在他既然有了一幢漂亮的房子和些许田产，许多了解他性格的人就推断说，像他这样一个随遇而安的人，下半辈子恐怕要在尼瑟费德别墅度过，购置庄园的事将留给下一代人去做了。",
+          "en": "\"Oh! She is the most beautiful creature I ever beheld! But there is one of her sisters sitting down just behind you, who is very pretty, and I dare say very agreeable. Do let me ask my partner to introduce you.\""
+        },
+        {
+          "zh": "他的姐妹们暗中为他着急，希望他拥有自己的庄园。尽管他目前只是暂且租了座别墅，宾利小姐仍然十分乐意做饭桌旁的主人。就连那位嫁了个穷光蛋名流的赫斯特太太，也把这儿当做自己的家，想来就来，想走便走。想当年宾利先生是听人提起了尼瑟费德别墅，才决计来这儿瞧瞧。当时，他还差两个年头才刚刚成年。他在别墅里里外外看了半个钟点，觉得位置和几所大房间都十分中意。又听了房东的一通吹嘘，他愈加感到满意，于是当场就把别墅租了下来。",
+          "en": "\"Which do you mean?\" and turning round, he looked for a moment at Elizabeth, till catching her eye, he withdrew his own and coldly said, \"She is tolerable; but not handsome enough to tempt me; and I am in no humour at present to give consequence to young ladies who are slighted by other men. You had better return to your partner and enjoy her smiles, for you are wasting your time with me.\""
+        },
+        {
+          "zh": "他和达西在性格方面虽大相径庭，但彼此之间的友谊却始终如一。达西之所以喜欢他，是因为他极端随和及坦率，并且性情敦厚。这一切都与达西自己的个性形成了鲜明对照，尽管达西似乎从未对自身表现过不满。宾利对他言听计从，对他的见解佩服得五体投地。在智力方面，达西略胜一筹。这并不是说宾利就是个低能儿，而是说达西显得比较聪明些。达西虽然受过良好的教育，但他那傲慢、冷漠而刻薄的态度使得他极不合群。从这一方面讲，他的朋友可能比他高明得多了。宾利不管走到哪里，一定会讨人喜欢，而达西却处处得罪人。",
+          "en": "Mr. Bingley followed his advice. Mr. Darcy walked off; and Elizabeth remained with no very cordial feelings towards him. She told the story however with great spirit among her friends; for she had a lively, playful disposition, which delighted in anything ridiculous."
+        },
+        {
+          "zh": "从他们俩谈论麦里屯舞会的口气中，就能看到他们之间有着多么大的差异。宾利觉得舞会上的客人个个举止文雅，姑娘们人人面容姣美；在他看来，所有的人都是那般和善及彬彬有礼，都是那般无拘无束、开朗大方；他觉得自己一下子就和全场的人都处熟了；要论贝内特小姐，在他的心目中简直成了绝无仅有的美丽天使。而达西的看法就全然不同了。他认为他所看到的那些人既没有漂亮的外表，又缺乏潇洒的风度，没有一个人能引起他的丝毫兴趣，也没有一个人向他献殷勤和博取他的欢心。他承认贝内特小姐有几分姿色，只可惜她笑得太多。",
+          "en": "The evening altogether passed off pleasantly to the whole family. Mrs. Bennet had seen her eldest daughter much admired by the Netherfield party. Mr. Bingley had danced with her twice, and she had been distinguished by his sisters. Jane was as much gratified by this as her mother could be, though in a quieter way. Elizabeth felt Jane's pleasure. Mary had heard herself mentioned to Miss Bingley as the most accomplished girl in the neighbourhood; and Catherine and Lydia had been fortunate enough to be never without partners, which was all that they had yet learnt to care for at a ball. They returned therefore, in good spirits to Longbourn, the village where they lived, and of which they were the principal inhabitants. They found Mr. Bennet still up. With a book, he was regardless of time; and on the present occasion he had a good deal of curiosity as to the event of an evening which had raised such splendid expectations. He had rather hoped that all his wife's views on the stranger would be disappointed; but he soon found that he had a very different story to hear."
+        },
+        {
+          "zh": "赫斯特太太及其妹妹对他的观点持默认的态度——不过，她们仍然喜欢爱戴贝小姐，说她是个甜妞儿，明确表示愿和她深交下去。贝小姐就这样成了她们心目中的甜妞儿。宾利先生听到这样的夸奖，觉得正中下怀，因为他正是这般看待贝小姐的。",
+          "en": "\"Oh! my dear Mr. Bennet,\" as she entered the room, \"we have had a most delightful evening, a most excellent ball. I wish you had been there. Jane was so admired, nothing could be like it. Everybody said how well she looked; and Mr. Bingley thought her quite beautiful, and danced with her twice. Only think of that my dear; he actually danced with her twice; and she was the only creature in the room that he asked a second time. First of all, he asked Miss Lucas. I was so vexed to see him stand up with her; but, however, he did not admire her at all: indeed, nobody can, you know; and he seemed quite struck with Jane as she was going down the dance. So, he enquired who she was, and got introduced, and asked her for the two next. Then, the two third he danced with Miss King, and the two fourth with Maria Lucas, and the two fifth with Jane again, and the two sixth with Lizzy, and the Boulanger—\""
+        },
+        {
+          "zh": "",
+          "en": "\"If he had had any compassion for me,\" cried her husband impatiently, \"he would not have danced half so much! For God's sake, say no more of his partners. Oh! that he had sprained his ankle in the first dance!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Oh! my dear,\" continued Mrs. Bennet, \"I am quite delighted with him. He is so excessively handsome! And his sisters are charming women. I never in my life saw anything more elegant than their dresses. I dare say the lace upon Mrs. Hurst's gown—\""
+        },
+        {
+          "zh": "",
+          "en": "Here she was interrupted again. Mr. Bennet protested against any description of finery. She was therefore obliged to seek another branch of the subject, and related, with much bitterness of spirit and some exaggeration, the shocking rudeness of Mr. Darcy."
+        },
+        {
+          "zh": "",
+          "en": "\"But I can assure you,\" she added, \"that Lizzy does not lose much by not suiting his fancy; for he is a most disagreeable, horrid man, not at all worth pleasing. So high and so conceited that there was no enduring him! He walked here, and he walked there, fancying himself so very great! Not handsome enough to dance with! I wish you had been there, my dear, to have given him one of your set downs. I quite detest the man.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章",
+        "第四章",
+        "起初，简并不随口夸奖宾利先生，可是当她和伊丽莎白单独坐在一起时，便推心置腹地向自己的妹妹倾吐了她对宾利先生的爱慕之情。",
+        "“他是一个典型的出色青年，通情达理，风趣幽默，充满了朝气，”她说道，“我从未见过那样讨人喜欢的举止——既洒脱自如，又富于高深的教养！”",
+        "“他也很英俊，”伊丽莎白又补充了一句，“作为一位年轻男子就应该像他一样，潇洒文雅。他够得上一个完美无瑕的人喽。”",
+        "“他第二次请我跳舞时，我简直感到受宠若惊了。想不到他那样看得起我。”",
+        "“你真的没料到吗？我可是替你想到了。这正是我与你截然不同之处。遇到有人献个殷勤，你就手忙脚乱，而我却宠辱不惊。他第二次请你跳舞，这可是再自然不过的事情了。他怎能注意不到，你比舞厅里任何一位女士都要美丽得多。所以，你大可不必对他的热情感激涕零。说起来，他的确和蔼可亲，我也不反对你去喜欢他。但不要忘记，以前有许多蠢材也赢得过你的芳心。”",
+        "“别这样说，丽茨！”",
+        "“可不是么！你太容易对旁人产生好感，从来都看不到他们身上的缺点。在你的眼里，这个世界是美好的，天下净是善良人。我从未听你说过别人半句坏话。”",
+        "“虽然我的确不愿草率地对人横加挑剔，但我一向直抒己见，心里想什么嘴里就说什么。”",
+        "“我知道你的为人是这样的，可这也正是令我感到纳闷的地方。你是一个明白人。可你竟然对有些人的愚蠢行为和荒唐举动视而不见、置若罔闻。你走遍天下，到处都可以遇到道貌岸然的伪君子，摆出一副坦诚相见的模样。然而，如果说坦诚得不加任何掩饰和渲染，不夹带一点个人目的，既承认别人的长处、夸奖他人的优点，又绝口不提他们的短处，这可唯有你能做得到。请问，难道你也喜欢那位贵人的姐妹吗？她们的风度可比不上他呀。”",
+        "“乍一瞧，当然比不上。可是和她们攀谈起来，就会觉得她们都是些可爱的女人。宾利小姐打算和她的哥哥一起生活，帮他料理家务。她要不是个称心如意的邻居，那才怪呢。”",
+        "伊丽莎白听着姐姐讲话，嘴上虽一声未吭，但心里却不信服，因为据她在舞会上观察，宾家姐妹并非总是那般可爱。她的目光比简犀利，脾气也不像简那样拖泥带水，而且她很有主见，绝不因为旁人的垂青而改变自己的观点。因此，她不会由于听了几句好话，就对宾家姐妹发生好感。应该承认，宾家姐妹都是出类拔萃的女士。她们并非不善于谈笑风生，这要取决于她们高兴不高兴；她们也并非不会待人和颜悦色，问题在于她们是否乐意这样做。遗憾的是，她们都是那样傲慢与骄横。她们长得非常漂亮，在城里的一流私人专科学校里受过教育，并且有两万镑的财产，历来挥霍无度，专喜结交有身份的人。正是这方方面面才造就了她们的性格，使她们自命清高，处处瞧不起旁人。她们出生于英格兰北部的一个体面家族。对于自己的高贵血统，她们牢记不忘，但却往往忽视掉这样一个事实——她们兄弟的财产以及她们自己的家业都是靠做生意赚来的。",
+        "宾利先生的父亲曾经打算购置一座庄园，可惜没来得及了却心愿就与世长辞了。死后，他给儿子留下了一笔近十万镑的遗产。宾利先生继承父志，也打算买座庄园，并且一度在故乡的土地上转过念头。不过，现在他既然有了一幢漂亮的房子和些许田产，许多了解他性格的人就推断说，像他这样一个随遇而安的人，下半辈子恐怕要在尼瑟费德别墅度过，购置庄园的事将留给下一代人去做了。",
+        "他的姐妹们暗中为他着急，希望他拥有自己的庄园。尽管他目前只是暂且租了座别墅，宾利小姐仍然十分乐意做饭桌旁的主人。就连那位嫁了个穷光蛋名流的赫斯特太太，也把这儿当做自己的家，想来就来，想走便走。想当年宾利先生是听人提起了尼瑟费德别墅，才决计来这儿瞧瞧。当时，他还差两个年头才刚刚成年。他在别墅里里外外看了半个钟点，觉得位置和几所大房间都十分中意。又听了房东的一通吹嘘，他愈加感到满意，于是当场就把别墅租了下来。",
+        "他和达西在性格方面虽大相径庭，但彼此之间的友谊却始终如一。达西之所以喜欢他，是因为他极端随和及坦率，并且性情敦厚。这一切都与达西自己的个性形成了鲜明对照，尽管达西似乎从未对自身表现过不满。宾利对他言听计从，对他的见解佩服得五体投地。在智力方面，达西略胜一筹。这并不是说宾利就是个低能儿，而是说达西显得比较聪明些。达西虽然受过良好的教育，但他那傲慢、冷漠而刻薄的态度使得他极不合群。从这一方面讲，他的朋友可能比他高明得多了。宾利不管走到哪里，一定会讨人喜欢，而达西却处处得罪人。",
+        "从他们俩谈论麦里屯舞会的口气中，就能看到他们之间有着多么大的差异。宾利觉得舞会上的客人个个举止文雅，姑娘们人人面容姣美；在他看来，所有的人都是那般和善及彬彬有礼，都是那般无拘无束、开朗大方；他觉得自己一下子就和全场的人都处熟了；要论贝内特小姐，在他的心目中简直成了绝无仅有的美丽天使。而达西的看法就全然不同了。他认为他所看到的那些人既没有漂亮的外表，又缺乏潇洒的风度，没有一个人能引起他的丝毫兴趣，也没有一个人向他献殷勤和博取他的欢心。他承认贝内特小姐有几分姿色，只可惜她笑得太多。",
+        "赫斯特太太及其妹妹对他的观点持默认的态度——不过，她们仍然喜欢爱戴贝小姐，说她是个甜妞儿，明确表示愿和她深交下去。贝小姐就这样成了她们心目中的甜妞儿。宾利先生听到这样的夸奖，觉得正中下怀，因为他正是这般看待贝小姐的。"
+      ],
+      "en_paragraphs": [
+        "# Chapter III",
+        "Chapter III",
+        "Not all that Mrs. Bennet, however, with the assistance of her five daughters, could ask on the subject was sufficient to draw from her husband any satisfactory description of Mr. Bingley. They attacked him in various ways—with barefaced questions, ingenious suppositions, and distant surmises—but he eluded the skill of them all; and they were at last obliged to accept the second-hand intelligence of their neighbour Lady Lucas. Her report was highly favourable. Sir William had been delighted with him. He was quite young, wonderfully handsome, extremely agreeable, and, to crown the whole, he meant to be at the next assembly with a large party. Nothing could be more delightful! To be fond of dancing was a certain step towards falling in love; and very lively hopes of Mr. Bingley's heart were entertained.",
+        "\"If I can but see one of my daughters happily settled at Netherfield,\" said Mrs. Bennet to her husband, \"and all the others equally well married, I shall have nothing to wish for.\"",
+        "In a few days Mr. Bingley returned Mr. Bennet's visit, and sat about ten minutes with him in his library. He had entertained hopes of being admitted to a sight of the young ladies, of whose beauty he had heard much; but he saw only the father. The ladies were somewhat more fortunate, for they had the advantage of ascertaining, from an upper window, that he wore a blue coat and rode a black horse.",
+        "An invitation to dinner was soon afterwards dispatched; and already had Mrs. Bennet planned the courses that were to do credit to her housekeeping, when an answer arrived which deferred it all. Mr. Bingley was obliged to be in town the following day, and consequently unable to accept the honour of their invitation, etc. Mrs. Bennet was quite disconcerted. She could not imagine what business he could have in town so soon after his arrival in Hertfordshire; and she began to fear that he might be always flying about from one place to another, and never settled at Netherfield as he ought to be. Lady Lucas quieted her fears a little by starting the idea of his being gone to London only to get a large party for the ball; and a report soon followed that Mr. Bingley was to bring twelve ladies and seven gentlemen with him to the assembly. The girls grieved over such a large number of ladies; but were comforted the day before the ball by hearing that, instead of twelve, he had brought only six with him from London, his five sisters and a cousin. And when the party entered the assembly room, it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the oldest, and another young man.",
+        "Mr. Bingley was good looking and gentlemanlike; he had a pleasant countenance, and easy, unaffected manners. His brother-in-law, Mr. Hurst, merely looked the gentleman; but his friend Mr. Darcy soon drew the attention of the room by his fine, tall person, handsome features, noble mien; and the report which was in general circulation within five minutes after his entrance, of his having ten thousand a year. The gentlemen pronounced him to be a fine figure of a man, the ladies declared he was much handsomer than Mr. Bingley, and he was looked at with great admiration for about half the evening, till his manners gave a disgust which turned the tide of his popularity; for he was discovered to be proud, to be above his company, and above being pleased; and not all his large estate in Derbyshire could then save him from having a most forbidding, disagreeable countenance, and being unworthy to be compared with his friend.",
+        "Mr. Bingley had soon made himself acquainted with all the principal people in the room; he was lively and unreserved, danced every dance, was angry that the ball closed so early, and talked of giving one himself at Netherfield. Such amiable qualities must speak for themselves. What a contrast between him and his friend! Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley, declined being introduced to any other lady, and spent the rest of the evening in walking about the room, speaking occasionally to one of his own party. His character was decided. He was the proudest, most disagreeable man in the world, and everybody hoped that he would never come there again. Amongst the most violent against him was Mrs. Bennet, whose dislike of his general behaviour was sharpened into particular resentment by his having slighted one of her daughters.",
+        "Elizabeth Bennet had been obliged, by the scarcity of gentlemen, to sit down for two dances; and during part of that time, Mr. Darcy had been standing near enough for her to overhear a conversation between him and Mr. Bingley, who came from the dance for a few minutes to press his friend to join it.",
+        "\"Come, Darcy,\" said he, \"I must have you dance. I hate to see you standing about by yourself in this stupid manner. You had much better dance.\"",
+        "\"I certainly shall not. You know how I detest it, unless I am particularly acquainted with my partner. At such an assembly as this, it would be insupportable. Your sisters are engaged, and there is not another woman in the room whom it would not be a punishment to me to stand up with.\"",
+        "\"I would not be so fastidious as you are,\" cried Bingley, \"for a kingdom! Upon my honour I never met with so many pleasant girls in my life, as I have this evening; and there are several of them, you see, uncommonly pretty.\"",
+        "\"You are dancing with the only handsome girl in the room,\" said Mr. Darcy, looking at the eldest Miss Bennet.",
+        "\"Oh! She is the most beautiful creature I ever beheld! But there is one of her sisters sitting down just behind you, who is very pretty, and I dare say very agreeable. Do let me ask my partner to introduce you.\"",
+        "\"Which do you mean?\" and turning round, he looked for a moment at Elizabeth, till catching her eye, he withdrew his own and coldly said, \"She is tolerable; but not handsome enough to tempt me; and I am in no humour at present to give consequence to young ladies who are slighted by other men. You had better return to your partner and enjoy her smiles, for you are wasting your time with me.\"",
+        "Mr. Bingley followed his advice. Mr. Darcy walked off; and Elizabeth remained with no very cordial feelings towards him. She told the story however with great spirit among her friends; for she had a lively, playful disposition, which delighted in anything ridiculous.",
+        "The evening altogether passed off pleasantly to the whole family. Mrs. Bennet had seen her eldest daughter much admired by the Netherfield party. Mr. Bingley had danced with her twice, and she had been distinguished by his sisters. Jane was as much gratified by this as her mother could be, though in a quieter way. Elizabeth felt Jane's pleasure. Mary had heard herself mentioned to Miss Bingley as the most accomplished girl in the neighbourhood; and Catherine and Lydia had been fortunate enough to be never without partners, which was all that they had yet learnt to care for at a ball. They returned therefore, in good spirits to Longbourn, the village where they lived, and of which they were the principal inhabitants. They found Mr. Bennet still up. With a book, he was regardless of time; and on the present occasion he had a good deal of curiosity as to the event of an evening which had raised such splendid expectations. He had rather hoped that all his wife's views on the stranger would be disappointed; but he soon found that he had a very different story to hear.",
+        "\"Oh! my dear Mr. Bennet,\" as she entered the room, \"we have had a most delightful evening, a most excellent ball. I wish you had been there. Jane was so admired, nothing could be like it. Everybody said how well she looked; and Mr. Bingley thought her quite beautiful, and danced with her twice. Only think of that my dear; he actually danced with her twice; and she was the only creature in the room that he asked a second time. First of all, he asked Miss Lucas. I was so vexed to see him stand up with her; but, however, he did not admire her at all: indeed, nobody can, you know; and he seemed quite struck with Jane as she was going down the dance. So, he enquired who she was, and got introduced, and asked her for the two next. Then, the two third he danced with Miss King, and the two fourth with Maria Lucas, and the two fifth with Jane again, and the two sixth with Lizzy, and the Boulanger—\"",
+        "\"If he had had any compassion for me,\" cried her husband impatiently, \"he would not have danced half so much! For God's sake, say no more of his partners. Oh! that he had sprained his ankle in the first dance!\"",
+        "\"Oh! my dear,\" continued Mrs. Bennet, \"I am quite delighted with him. He is so excessively handsome! And his sisters are charming women. I never in my life saw anything more elegant than their dresses. I dare say the lace upon Mrs. Hurst's gown—\"",
+        "Here she was interrupted again. Mr. Bennet protested against any description of finery. She was therefore obliged to seek another branch of the subject, and related, with much bitterness of spirit and some exaggeration, the shocking rudeness of Mr. Darcy.",
+        "\"But I can assure you,\" she added, \"that Lizzy does not lose much by not suiting his fancy; for he is a most disagreeable, horrid man, not at all worth pleasing. So high and so conceited that there was no enduring him! He walked here, and he walked there, fancying himself so very great! Not handsome enough to dance with! I wish you had been there, my dear, to have given him one of your set downs. I quite detest the man.\""
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "总目录",
-    "PRIDE AND PREJUDICE",
-    "傲慢与偏见"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "PRIDE AND PREJUDICE",
-    "Jane Austen"
-  ],
-  "zh_text": "# 第01章\n\n总目录\n\nPRIDE AND PREJUDICE\n\n傲慢与偏见",
-  "en_text": "# Chapter_02\n\nPRIDE AND PREJUDICE\n\nJane Austen"
+  ]
 }

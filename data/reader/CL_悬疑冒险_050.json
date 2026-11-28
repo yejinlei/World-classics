@@ -4,140 +4,468 @@
   "title_en": "The Adventures of Tom Sawyer",
   "category": "悬疑冒险经典",
   "author": "外研社编译组&nbsp;译",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "Chapter 11 第十一章",
-      "en": "The Adventures of Tom Sawyer"
-    },
-    {
-      "zh": "Chapter 12 第十二章",
-      "en": "Mark Twain"
-    },
-    {
-      "zh": "Chapter 13 第十三章",
-      "en": "北京 Beijing"
-    },
-    {
-      "zh": "Chapter 14 第十四章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 15 第十五章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 16 第十六章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 17 第十七章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 18 第十八章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 19 第十九章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 20 第二十章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 21 第二十一章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 22 第二十二章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 23 第二十三章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 24 第二十四章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 25 第二十五章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 26 第二十六章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 27 第二十七章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 28 第二十八章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 29 第二十九章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 30 第三十章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 31 第三十一章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 32 第三十二章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 33 第三十三章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 34 第三十四章",
-      "en": ""
-    },
-    {
-      "zh": "Chapter 35 第三十五章",
-      "en": ""
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "Chapter 1",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Chapter 1"
+        },
+        {
+          "zh": "第一章",
+          "en": "\"TOM!\""
+        },
+        {
+          "zh": "“汤姆！”",
+          "en": "No answer."
+        },
+        {
+          "zh": "没人答应。",
+          "en": "\"What's gone with that boy, I wonder? You TOM!\""
+        },
+        {
+          "zh": "又没人答应。",
+          "en": "The old lady pulled her spectacles down and looked over them about the room; then she put them up and looked out under them. She seldom or never looked through them for so small a thing as a boy; they were her state pair, the pride of her heart, and were built for \"style,\" not service — she could have seen through a pair of stove lids just as well. She looked perplexed for a moment, and then said, not fiercely, but still loud enough for the furniture to hear:"
+        },
+        {
+          "zh": "“这孩子怎么啦，我说？你这个汤姆！”",
+          "en": "\"Well, I lay if I get hold of you I'll — \""
+        },
+        {
+          "zh": "还是没有人答应。",
+          "en": "She did not finish, for by this time she was bending down and punching under the bed with the broom, and so she needed breath to punctuate the punches with. She resurrected nothing but the cat."
+        },
+        {
+          "zh": "老太太拉低了眼镜，从镜片上方朝房间周围看了看，然后又抬高眼镜，从镜片底下张望着。她很少或者说从来没有戴正眼镜来看一个像小男孩儿这么微不足道的东西。这副眼镜相当考究，是她引以为豪的宝贝，可不是为了实用，而是为了“装饰”，她即使透过两片炉子盖儿也照样看得一清二楚。她不知所措地愣了会儿，然后虽然不是凶神恶煞地，但嗓门高得哪儿都能听得见，她说：",
+          "en": "\"I never did see the beat of that boy!\""
+        },
+        {
+          "zh": "“好，我发誓如果我抓到你，我就——”",
+          "en": "She went to the open door and stood in it and looked out among the tomato vines and \"jimpson\" weeds that constituted the garden. No Tom. So she lifted up her voice at an angle calculated for distance and shouted:"
+        },
+        {
+          "zh": "她话没说完，因为这时候她正弯腰拿扫把往床下面杵，每杵一下就需要停下来喘口气。结果她只杵出一只猫来。",
+          "en": "\"Y-o-u-u Tom!\""
+        },
+        {
+          "zh": "“我还从没见过这样的孩子！”",
+          "en": "There was a slight noise behind her and she turned just in time to seize a small boy by the slack of his roundabout and arrest his flight."
+        },
+        {
+          "zh": "她走到敞开的门口，站在那儿朝满园子的番茄藤和吉普逊草丛里望了望，想找到汤姆。还是没有。于是，她扯开嗓子朝远处高声喊道：",
+          "en": "\"There! I might 'a' thought of that closet. What you been doing in there?\""
+        },
+        {
+          "zh": "“汤姆啊，汤姆！”",
+          "en": "\"Nothing.\""
+        },
+        {
+          "zh": "这时候，她身后有阵轻微的响动，她一转身刚好抓住了一个小男孩儿的短外套衣角，他这下可跑不掉了。",
+          "en": "\"Nothing! Look at your hands. And look at your mouth. What is that truck?\""
+        },
+        {
+          "zh": "“嘿，在这儿呢！我早就该想到那个壁橱。你躲在那儿干什么呢？”",
+          "en": "\"I don't know, aunt.\""
+        },
+        {
+          "zh": "“没干什么。”",
+          "en": "\"Well, I know. It's jam — that's what it is. Forty times I've said if you didn't let that jam alone I'd skin you. Hand me that switch.\""
+        },
+        {
+          "zh": "“没干什么！瞧瞧你那双手。再看看你那张嘴。你浑身上下都是什么啊？”",
+          "en": "The switch hovered in the air — the peril was desperate —"
+        },
+        {
+          "zh": "“我不知道，姨妈。”",
+          "en": "\"My! Look behind you, aunt!\""
+        },
+        {
+          "zh": "“啊，我知道了。是果酱——对，没错，就是。我跟你说了得有四十遍了，不要动我的果酱，否则我就扒了你的皮。把鞭子给我。”",
+          "en": "The old lady whirled round, and snatched her skirts out of danger. The lad fled on the instant, scrambled up the high board fence, and disappeared over it."
+        },
+        {
+          "zh": "鞭子在空中晃晃悠悠，危险迫在眉睫。",
+          "en": "His aunt Polly stood surprised a moment, and then broke into a gentle laugh."
+        },
+        {
+          "zh": "“啊，天哪！瞧你身后，姨妈！”",
+          "en": "\"Hang the boy, can't I never learn anything? Ain't he played me tricks enough like that for me to be looking out for him by this time? But old fools is the biggest fools there is. Can't learn an old dog new tricks, as the saying is. But my goodness, he never plays them alike, two days, and how is a body to know what's coming? He 'pears to know just how long he can torment me before I get my dander up, and he knows if he can make out to put me off for a minute or make me laugh, it's all down again and I can't hit him a lick. I ain't doing my duty by that boy, and that's the Lord's truth, goodness knows. Spare the rod and spoil the child, as the Good Book says. I'm a-laying up sin and suffering for us both, I know. He's full of the Old Scratch, but laws-a-me! He's my own dead sister's boy, poor thing, and I ain't got the heart to lash him, somehow. Every time I let him off, my conscience does hurt me so, and every time I hit him my old heart most breaks. Well-a-well, man that is born of woman is of few days and full of trouble, as the Scripture says, and I reckon it's so. He'll play hooky this evening , and I'll just be obliged to make him work, to-morrow, to punish him. It's mighty hard to make him work Saturdays, when all the boys are having holiday, but he hates work more than he hates anything else, and I've got to do some of my duty by him, or I'll be the ruination of the child.\""
+        },
+        {
+          "zh": "老太太以为有危险，急忙撩起裙子转过身。汤姆这小家伙赶紧撒丫子就跑，爬上老高的木栅栏，一转眼就没影儿了。",
+          "en": "Tom did play hooky, and he had a very good time. He got back home barely in season to help Jim, the small colored boy, saw next day's wood and split the kindlings before supper — at least he was there in time to tell his adventures to Jim while Jim did three fourths of the work. Tom's younger brother (or rather half-brother) Sid was already through with his part of the work (picking up chips), for he was a quiet boy, and had no adventurous, troublesome ways."
+        },
+        {
+          "zh": "他的波莉姨妈站在那儿先是一愣，随后轻声笑了起来。",
+          "en": "While Tom was eating his supper, and stealing sugar as opportunity offered, Aunt Polly asked him questions that were full of guile, and very deep — for she wanted to trap him into damaging revealments. Like many other simple-hearted souls, it was her pet vanity to believe she was endowed with a talent for dark and mysterious diplomacy, and she loved to contemplate her most transparent devices as marvels of low cunning. Said she:"
+        },
+        {
+          "zh": "“这该死的，我怎么老是不吸取教训？到现在他跟我开这种玩笑也不少了，难道我还不该提防着点吗？老糊涂是最大的糊涂蛋。俗话说得好，老狗学不会新把戏。可是老天哪，他的鬼把戏从来没有两天一样的，谁知道他下回要耍什么花招？他好像对折磨我多长时间才会把我惹毛了如指掌，也知道只要能想个法子哄哄我，逗我笑笑，就会什么事也没有了，我也不会揍他。对那孩子我可是没尽到责任。上帝知道这千真万确。正如《圣经》里所言，孩子不打不成器。我犯了溺爱孩子的罪孽，让我俩都受罪，我知道。他一肚子坏水儿，哎呦！可他是我那死去姐姐的儿子，我总是不忍心揍他。每次我饶了他，我良心上过不去。可每次我打他，我这心都要碎了。哎，罢了罢了，就像《圣经》里说的，人为母生，光阴荏苒，多苦多难。我看这话说得没错。他今天下午要是再逃学，我明天就让他干活儿了，惩罚惩罚他。星期六让他干活恐怕是苛刻了点，所有孩子都放假呢。可他最痛恨的就是干活了。我必须对他尽点责任，要不我就把这孩子给毁了。”",
+          "en": "\"Tom, it was middling warm in school, warn't it?\""
+        },
+        {
+          "zh": "汤姆确实逃学了，而且痛痛快快玩儿了一场。他回家时正好赶上帮那小黑孩吉姆的忙，帮他在晚饭前锯第二天用的木头，劈引火用的柴——至少他及时赶到那儿，把他冒险所干的事讲给吉姆听，而活却是吉姆干了四分之三。汤姆的弟弟（确切地说是同母异父的弟弟）希德已干完了他那摊活（捡碎木块），因为他是个好静的孩子，从不干什么冒险的事，也不惹什么麻烦。",
+          "en": "\"Yes'm.\""
+        },
+        {
+          "zh": "汤姆吃晚饭的时候，只要有机会就偷糖吃，波莉姨妈这时开始问他话，话里充满诡计，深藏玄机——因为她要给他设点圈套，自己吐出真话来，给他致命性打击。跟其他很多头脑简单的人一样，她自负得很，相信自己天生有耍弄诡秘狡猾手腕的才能，认为自己极易被人识破的伎俩妙得令人惊叹。她说： “汤姆，学校里挺热的，是吧？”",
+          "en": "\"Powerful warm, warn't it?\""
+        },
+        {
+          "zh": "“汤姆，学校里挺热的，是吧？”",
+          "en": "\"Didn't you want to go in a-swimming, Tom?\""
+        },
+        {
+          "zh": "“对，姨妈。”",
+          "en": "A bit of a scare shot through Tom — a touch of uncomfortable suspicion. He searched Aunt Polly's face, but it told him nothing. So he said:"
+        },
+        {
+          "zh": "“热得厉害，对吧？”",
+          "en": "\"No'm — well, not very much.\""
+        },
+        {
+          "zh": "“是，姨妈。”",
+          "en": "The old lady reached out her hand and felt Tom's shirt, and said:"
+        },
+        {
+          "zh": "“你是不是想去游泳来着，汤姆？”",
+          "en": "\"But you ain't too warm now, though.\" And it flattered her to reflect that she had discovered that the shirt was dry without anybody knowing that that was what she had in her mind. But in spite of her, Tom knew where the wind lay, now. So he forestalled what might be the next move:"
+        },
+        {
+          "zh": "汤姆忽然觉得有点儿害怕——一丝不安的疑虑袭上心头。他偷看波莉姨妈的脸色，可是没看出个所以然来。于是他说：",
+          "en": "\"Some of us pumped on our heads — mine's damp yet. See?\""
+        },
+        {
+          "zh": "“没有啊，姨妈——呃，没怎么想去。”",
+          "en": "Aunt Polly was vexed to think she had overlooked that bit of circumstantial evidence, and missed a trick. Then she had a new inspiration:"
+        },
+        {
+          "zh": "老太太伸出手，摸了摸汤姆的衬衫，说道：",
+          "en": "\"Tom, you didn't have to undo your shirt collar where I sewed it, to pump on your head, did you? Unbutton your jacket!\""
+        },
+        {
+          "zh": "“可是你现在不怎么热吧。”想到她发现衬衣是干的而没人知道她的真正用意是什么，老太太得意洋洋。可不管老太太怎么样，汤姆现在猜透了她的心思。因此他先下手一步，防范老太太的下一招：",
+          "en": "The trouble vanished out of Tom's face. He opened his jacket. His shirt collar was securely sewed."
+        },
+        {
+          "zh": "“有些人往我们头上泼水——我的头发还是湿的呢。看见了吧？”",
+          "en": "\"Bother! Well, go 'long with you. I'd made sure you'd played hooky and been a-swimming. But I forgive ye, Tom. I reckon you're a kind of a singed cat, as the saying is — better'n you look. This time.\""
+        },
+        {
+          "zh": "波莉姨妈懊恼不已，她居然没注意到这个明摆着的事实，错过了一次施伎俩的机会。可接着她灵机一动，计上心来：",
+          "en": "She was half sorry her sagacity had miscarried, and half glad that Tom had stumbled into obedient conduct for once."
+        },
+        {
+          "zh": "“汤姆，你往头上浇水的时候，不必拆掉我给你衬衫上缝的领子吧？把上衣的纽扣解开！”",
+          "en": "But Sidney said:"
+        },
+        {
+          "zh": "不安马上从汤姆脸上消失了。他解开上衣，衬衣的领子还是缝得好好的。",
+          "en": "\"Well, now, if I didn't think you sewed his collar with white thread, but it's black.\""
+        },
+        {
+          "zh": "“怪了！得了，算了吧。我以为你逃课去游泳了。不过我饶了你，汤姆。我看你就是俗话里说的那种烧焦毛的猫——比外表看起来要好。下不为例。”",
+          "en": "\"Why, I did sew it with white! Tom!\""
+        },
+        {
+          "zh": "她既为自己的计谋落空而遗憾，又为汤姆能有一次如此温顺听话而高兴。",
+          "en": "But Tom did not wait for the rest. As he went out at the door he said:"
+        },
+        {
+          "zh": "可是希德却说：",
+          "en": "\"Siddy, I'll lick you for that.\""
+        },
+        {
+          "zh": "“呃，我记得你好像给他缝领子用的是白线，可现在却是黑线。”",
+          "en": "In a safe place Tom examined two large needles which were thrust into the lapels of his jacket, and had thread bound about them — one needle carried white thread and the other black. He said:"
+        },
+        {
+          "zh": "“哎呀，我的确用白线缝的！汤姆！”",
+          "en": "\"She'd never noticed if it hadn't been for Sid. Confound it! sometimes she sews it with white, and sometimes she sews it with black. I wish to geeminy she'd stick to one or t'other — I can't keep the run of 'em. But I bet you I'll lam Sid for that. I'll learn him!\""
+        },
+        {
+          "zh": "可汤姆没等听完话就走了。他走出门口的时候说：",
+          "en": "He was not the Model Boy of the village. He knew the model boy very well though — and loathed him."
+        },
+        {
+          "zh": "“希德，为这我可要狠狠揍你一顿。”",
+          "en": "Within two minutes, or even less, he had forgotten all his troubles. Not because his troubles were one whit less heavy and bitter to him than a man's are to a man, but because a new and powerful interest bore them down and drove them out of his mind for the time — just as men's misfortunes are forgotten in the excitement of new enterprises. This new interest was a valued novelty in whistling, which he had just acquired from a negro, and he was suffering to practise it undisturbed. It consisted in a peculiar birdlike turn, a sort of liquid warble, produced by touching the tongue to the roof of the mouth at short intervals in the midst of the music — the reader probably remembers how to do it, if he has ever been a boy. Diligence and attention soon gave him the knack of it, and he strode down the street with his mouth full of harmony and his soul full of gratitude. He felt much as an astronomer feels who has discovered a new planet — no doubt, as far as strong, deep, unalloyed pleasure is concerned, the advantage was with the boy, not the astronomer."
+        },
+        {
+          "zh": "在一个安全的地方，汤姆仔细看了看别在上衣翻领上的两根大的缝衣针，针上还绕着线，一根绕着白线，另一根绕着黑线。",
+          "en": "The summer evenings were long. It was not dark, yet. Presently Tom checked his whistle. A stranger was before him — a boy a shade larger than himself. A new-comer of any age or either sex was an impressive curiosity in the poor little shabby village of St. Petersburg. This boy was well dressed, too — well dressed on a weekday. This was simply astounding. His cap was a dainty thing, his close-buttoned blue cloth roundabout was new and natty, and so were his pantaloons. He had shoes on — and it was only Friday. He even wore a necktie, a bright bit of ribbon. He had a citified air about him that ate into Tom's vitals. The more Tom stared at the splendid marvel, the higher he turned up his nose at his finery and the shabbier his own outfit seemed to him to grow. Neither boy spoke. If one moved, the other moved — but only sidewise, in a circle; they kept face to face and eye to eye all the time. Finally Tom said:"
+        },
+        {
+          "zh": "他说： “如果不是希德，她是永远不会注意到的。真讨厌！有时候她用白线缝，有时候又用黑线。我真希望她总是用白线或者黑线——换来换去我实在记不住。不过，我发誓非揍希德一顿不可。我要好好教训教训他！”",
+          "en": "\"I can lick you!\""
+        },
+        {
+          "zh": "汤姆不是村里的模范男孩，但他熟知那位模范男孩——并且对他深恶痛绝。",
+          "en": "\"I'd like to see you try it.\""
+        },
+        {
+          "zh": "不到两分钟，甚至更短时间，他已经把所有烦恼抛到脑后了。并不是因为他的烦恼没有大人们的沉重和难受，而是因为一种更新鲜、更强烈的兴趣暂时压倒并且驱散了心中的烦恼——正如大人们为新奇之事而兴奋的时候，也会忘记自己的不幸一样。这种新鲜的兴趣就是颇有价值的口哨新式吹法，是他刚从一个黑人那儿学到的，现在他正想要不被打扰地专心练习。这口哨声就像某种特别的鸟叫声，一种流畅婉转的啼鸣。吹这个调子时候，舌头断断续续地碰上牙膛——读者如果曾经也是孩子的话，可能还记得怎么吹。孜孜不倦和一心一意使他迅速掌握了要领。他大步流星地沿着大街走着，口中吹着口哨，心里满是感激。那股乐劲儿就像天文学家发现了一颗新的行星一样——毫无疑问，就快乐的强烈、深切和纯粹程度而言，汤姆比天文学家更高兴。",
+          "en": "\"Well, I can do it.\""
+        },
+        {
+          "zh": "夏天的下午很漫长。现在天还没黑。汤姆的口哨声戛然而止。他面前出现了一个陌生人——一个个头比他大点的男孩。在圣彼德堡这个贫穷、破落的小村子里，不管是男的还是女的，老的还是少的，只要是新来的，就能引起人们的极大的好奇心。而且这个男孩穿得很讲究——在平日里还穿得这么讲究。仅这一点就足以让人震惊了。他的帽子很精致，蓝色的上衣扣得紧紧的，又新又整洁，他的裤子也是一样。他还穿着鞋——今天可只是星期五！他甚至还打了条领带，是条颜色鲜亮的丝质领带。他摆出一副城里人的架势，汤姆对此感到很不自在。汤姆越是盯着那身让人叹为观止的行头，对那男孩的漂亮衣服把鼻子翘得越高，越觉得自己的衣服寒酸破旧。两个人都一声不吭。一个挪动一步，另一个也挪一步——可都是斜着步子兜圈子。他俩面对面，眼对眼这样一直相持着。最后还是汤姆先开了腔：",
+          "en": "\"No you can't, either.\""
+        },
+        {
+          "zh": "“我能揍你一顿！”",
+          "en": "\"Yes I can.\""
+        },
+        {
+          "zh": "“我倒想见识见识。”",
+          "en": "\"No you can't.\""
+        },
+        {
+          "zh": "“好啊，我就打给你看。”",
+          "en": "\"I can.\""
+        },
+        {
+          "zh": "“得了，你不行。”",
+          "en": "\"You can't.\""
+        },
+        {
+          "zh": "“我行。”",
+          "en": "\"Can!\""
+        },
+        {
+          "zh": "“你就是不行。”",
+          "en": "\"Can't!\""
+        },
+        {
+          "zh": "“我就是行。”",
+          "en": "An uncomfortable pause. Then Tom said:"
+        },
+        {
+          "zh": "“不行！”",
+          "en": "\"What's your name?\""
+        },
+        {
+          "zh": "“行！”",
+          "en": "\" 'Tisn't any of your business, maybe.\""
+        },
+        {
+          "zh": "两个人都不自在地停了下来。接着汤姆问道：",
+          "en": "\"Well I 'low I'll make it my business.\""
+        },
+        {
+          "zh": "“你叫什么名字？”",
+          "en": "\"Well why don't you?\""
+        },
+        {
+          "zh": "“这也许你就管不着了。”",
+          "en": "\"If you say much, I will.\""
+        },
+        {
+          "zh": "“哼，我就管得着！”",
+          "en": "\"Much — much — MUCH. There now.\""
+        },
+        {
+          "zh": "“好啊，那你就管管看。”",
+          "en": "\"Oh, you think you're mighty smart, don't you? I could lick you with one hand tied behind me, if I wanted to.\""
+        },
+        {
+          "zh": "“要是你再啰嗦，我就管给你看。”",
+          "en": "\"Well why don't you do it? You say you can do it.\""
+        },
+        {
+          "zh": "“啰嗦——啰嗦——偏要啰嗦。我就啰嗦了，怎么着吧。”",
+          "en": "\"Well I will, if you fool with me.\""
+        },
+        {
+          "zh": "“哦，你认为你自己很了不起，是不是？如果我想打倒你的话，一只手背在后面都能打过你。”",
+          "en": "\"Oh yes — I've seen whole families in the same fix.\""
+        },
+        {
+          "zh": "“那你为什么不动手啊？你说你能揍我一顿。”",
+          "en": "\"Smarty! You think you're some, now, don't you? Oh, what a hat!\""
+        },
+        {
+          "zh": "“如果你老是戏弄我的话，我就打给你看。”",
+          "en": "\"You can lump that hat if you don't like it. I dare you to knock it off — and anybody that'll take a dare will suck eggs.\""
+        },
+        {
+          "zh": "“哈，你这种人我见得多了去了。”",
+          "en": "\"You're a liar!\""
+        },
+        {
+          "zh": "“得了吧！你自认为现在是号人物，是吧？哎呦，瞧你那帽子！”",
+          "en": "\"You're another.\""
+        },
+        {
+          "zh": "“你要是看不顺眼你就把它摘下来呀，如果你敢碰，我就揍扁你——谁敢谁就等着瞧吧。",
+          "en": "\"You're a fighting liar and dasn't take it up.\""
+        },
+        {
+          "zh": "“你吹牛。”",
+          "en": "\"Aw — take a walk!\""
+        },
+        {
+          "zh": "“你也吹牛。”",
+          "en": "\"Say — if you give me much more of your sass I'll take and bounce a rock off 'n your head.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章",
+        "“汤姆！”",
+        "没人答应。",
+        "又没人答应。",
+        "“这孩子怎么啦，我说？你这个汤姆！”",
+        "还是没有人答应。",
+        "老太太拉低了眼镜，从镜片上方朝房间周围看了看，然后又抬高眼镜，从镜片底下张望着。她很少或者说从来没有戴正眼镜来看一个像小男孩儿这么微不足道的东西。这副眼镜相当考究，是她引以为豪的宝贝，可不是为了实用，而是为了“装饰”，她即使透过两片炉子盖儿也照样看得一清二楚。她不知所措地愣了会儿，然后虽然不是凶神恶煞地，但嗓门高得哪儿都能听得见，她说：",
+        "“好，我发誓如果我抓到你，我就——”",
+        "她话没说完，因为这时候她正弯腰拿扫把往床下面杵，每杵一下就需要停下来喘口气。结果她只杵出一只猫来。",
+        "“我还从没见过这样的孩子！”",
+        "她走到敞开的门口，站在那儿朝满园子的番茄藤和吉普逊草丛里望了望，想找到汤姆。还是没有。于是，她扯开嗓子朝远处高声喊道：",
+        "“汤姆啊，汤姆！”",
+        "这时候，她身后有阵轻微的响动，她一转身刚好抓住了一个小男孩儿的短外套衣角，他这下可跑不掉了。",
+        "“嘿，在这儿呢！我早就该想到那个壁橱。你躲在那儿干什么呢？”",
+        "“没干什么。”",
+        "“没干什么！瞧瞧你那双手。再看看你那张嘴。你浑身上下都是什么啊？”",
+        "“我不知道，姨妈。”",
+        "“啊，我知道了。是果酱——对，没错，就是。我跟你说了得有四十遍了，不要动我的果酱，否则我就扒了你的皮。把鞭子给我。”",
+        "鞭子在空中晃晃悠悠，危险迫在眉睫。",
+        "“啊，天哪！瞧你身后，姨妈！”",
+        "老太太以为有危险，急忙撩起裙子转过身。汤姆这小家伙赶紧撒丫子就跑，爬上老高的木栅栏，一转眼就没影儿了。",
+        "他的波莉姨妈站在那儿先是一愣，随后轻声笑了起来。",
+        "“这该死的，我怎么老是不吸取教训？到现在他跟我开这种玩笑也不少了，难道我还不该提防着点吗？老糊涂是最大的糊涂蛋。俗话说得好，老狗学不会新把戏。可是老天哪，他的鬼把戏从来没有两天一样的，谁知道他下回要耍什么花招？他好像对折磨我多长时间才会把我惹毛了如指掌，也知道只要能想个法子哄哄我，逗我笑笑，就会什么事也没有了，我也不会揍他。对那孩子我可是没尽到责任。上帝知道这千真万确。正如《圣经》里所言，孩子不打不成器。我犯了溺爱孩子的罪孽，让我俩都受罪，我知道。他一肚子坏水儿，哎呦！可他是我那死去姐姐的儿子，我总是不忍心揍他。每次我饶了他，我良心上过不去。可每次我打他，我这心都要碎了。哎，罢了罢了，就像《圣经》里说的，人为母生，光阴荏苒，多苦多难。我看这话说得没错。他今天下午要是再逃学，我明天就让他干活儿了，惩罚惩罚他。星期六让他干活恐怕是苛刻了点，所有孩子都放假呢。可他最痛恨的就是干活了。我必须对他尽点责任，要不我就把这孩子给毁了。”",
+        "汤姆确实逃学了，而且痛痛快快玩儿了一场。他回家时正好赶上帮那小黑孩吉姆的忙，帮他在晚饭前锯第二天用的木头，劈引火用的柴——至少他及时赶到那儿，把他冒险所干的事讲给吉姆听，而活却是吉姆干了四分之三。汤姆的弟弟（确切地说是同母异父的弟弟）希德已干完了他那摊活（捡碎木块），因为他是个好静的孩子，从不干什么冒险的事，也不惹什么麻烦。",
+        "汤姆吃晚饭的时候，只要有机会就偷糖吃，波莉姨妈这时开始问他话，话里充满诡计，深藏玄机——因为她要给他设点圈套，自己吐出真话来，给他致命性打击。跟其他很多头脑简单的人一样，她自负得很，相信自己天生有耍弄诡秘狡猾手腕的才能，认为自己极易被人识破的伎俩妙得令人惊叹。她说： “汤姆，学校里挺热的，是吧？”",
+        "“汤姆，学校里挺热的，是吧？”",
+        "“对，姨妈。”",
+        "“热得厉害，对吧？”",
+        "“是，姨妈。”",
+        "“你是不是想去游泳来着，汤姆？”",
+        "汤姆忽然觉得有点儿害怕——一丝不安的疑虑袭上心头。他偷看波莉姨妈的脸色，可是没看出个所以然来。于是他说：",
+        "“没有啊，姨妈——呃，没怎么想去。”",
+        "老太太伸出手，摸了摸汤姆的衬衫，说道：",
+        "“可是你现在不怎么热吧。”想到她发现衬衣是干的而没人知道她的真正用意是什么，老太太得意洋洋。可不管老太太怎么样，汤姆现在猜透了她的心思。因此他先下手一步，防范老太太的下一招：",
+        "“有些人往我们头上泼水——我的头发还是湿的呢。看见了吧？”",
+        "波莉姨妈懊恼不已，她居然没注意到这个明摆着的事实，错过了一次施伎俩的机会。可接着她灵机一动，计上心来：",
+        "“汤姆，你往头上浇水的时候，不必拆掉我给你衬衫上缝的领子吧？把上衣的纽扣解开！”",
+        "不安马上从汤姆脸上消失了。他解开上衣，衬衣的领子还是缝得好好的。",
+        "“怪了！得了，算了吧。我以为你逃课去游泳了。不过我饶了你，汤姆。我看你就是俗话里说的那种烧焦毛的猫——比外表看起来要好。下不为例。”",
+        "她既为自己的计谋落空而遗憾，又为汤姆能有一次如此温顺听话而高兴。",
+        "可是希德却说：",
+        "“呃，我记得你好像给他缝领子用的是白线，可现在却是黑线。”",
+        "“哎呀，我的确用白线缝的！汤姆！”",
+        "可汤姆没等听完话就走了。他走出门口的时候说：",
+        "“希德，为这我可要狠狠揍你一顿。”",
+        "在一个安全的地方，汤姆仔细看了看别在上衣翻领上的两根大的缝衣针，针上还绕着线，一根绕着白线，另一根绕着黑线。",
+        "他说： “如果不是希德，她是永远不会注意到的。真讨厌！有时候她用白线缝，有时候又用黑线。我真希望她总是用白线或者黑线——换来换去我实在记不住。不过，我发誓非揍希德一顿不可。我要好好教训教训他！”",
+        "汤姆不是村里的模范男孩，但他熟知那位模范男孩——并且对他深恶痛绝。",
+        "不到两分钟，甚至更短时间，他已经把所有烦恼抛到脑后了。并不是因为他的烦恼没有大人们的沉重和难受，而是因为一种更新鲜、更强烈的兴趣暂时压倒并且驱散了心中的烦恼——正如大人们为新奇之事而兴奋的时候，也会忘记自己的不幸一样。这种新鲜的兴趣就是颇有价值的口哨新式吹法，是他刚从一个黑人那儿学到的，现在他正想要不被打扰地专心练习。这口哨声就像某种特别的鸟叫声，一种流畅婉转的啼鸣。吹这个调子时候，舌头断断续续地碰上牙膛——读者如果曾经也是孩子的话，可能还记得怎么吹。孜孜不倦和一心一意使他迅速掌握了要领。他大步流星地沿着大街走着，口中吹着口哨，心里满是感激。那股乐劲儿就像天文学家发现了一颗新的行星一样——毫无疑问，就快乐的强烈、深切和纯粹程度而言，汤姆比天文学家更高兴。",
+        "夏天的下午很漫长。现在天还没黑。汤姆的口哨声戛然而止。他面前出现了一个陌生人——一个个头比他大点的男孩。在圣彼德堡这个贫穷、破落的小村子里，不管是男的还是女的，老的还是少的，只要是新来的，就能引起人们的极大的好奇心。而且这个男孩穿得很讲究——在平日里还穿得这么讲究。仅这一点就足以让人震惊了。他的帽子很精致，蓝色的上衣扣得紧紧的，又新又整洁，他的裤子也是一样。他还穿着鞋——今天可只是星期五！他甚至还打了条领带，是条颜色鲜亮的丝质领带。他摆出一副城里人的架势，汤姆对此感到很不自在。汤姆越是盯着那身让人叹为观止的行头，对那男孩的漂亮衣服把鼻子翘得越高，越觉得自己的衣服寒酸破旧。两个人都一声不吭。一个挪动一步，另一个也挪一步——可都是斜着步子兜圈子。他俩面对面，眼对眼这样一直相持着。最后还是汤姆先开了腔：",
+        "“我能揍你一顿！”",
+        "“我倒想见识见识。”",
+        "“好啊，我就打给你看。”",
+        "“得了，你不行。”",
+        "“我行。”",
+        "“你就是不行。”",
+        "“我就是行。”",
+        "“不行！”",
+        "“行！”",
+        "两个人都不自在地停了下来。接着汤姆问道：",
+        "“你叫什么名字？”",
+        "“这也许你就管不着了。”",
+        "“哼，我就管得着！”",
+        "“好啊，那你就管管看。”",
+        "“要是你再啰嗦，我就管给你看。”",
+        "“啰嗦——啰嗦——偏要啰嗦。我就啰嗦了，怎么着吧。”",
+        "“哦，你认为你自己很了不起，是不是？如果我想打倒你的话，一只手背在后面都能打过你。”",
+        "“那你为什么不动手啊？你说你能揍我一顿。”",
+        "“如果你老是戏弄我的话，我就打给你看。”",
+        "“哈，你这种人我见得多了去了。”",
+        "“得了吧！你自认为现在是号人物，是吧？哎呦，瞧你那帽子！”",
+        "“你要是看不顺眼你就把它摘下来呀，如果你敢碰，我就揍扁你——谁敢谁就等着瞧吧。",
+        "“你吹牛。”",
+        "“你也吹牛。”"
+      ],
+      "en_paragraphs": [
+        "Chapter 1",
+        "\"TOM!\"",
+        "No answer.",
+        "\"What's gone with that boy, I wonder? You TOM!\"",
+        "The old lady pulled her spectacles down and looked over them about the room; then she put them up and looked out under them. She seldom or never looked through them for so small a thing as a boy; they were her state pair, the pride of her heart, and were built for \"style,\" not service — she could have seen through a pair of stove lids just as well. She looked perplexed for a moment, and then said, not fiercely, but still loud enough for the furniture to hear:",
+        "\"Well, I lay if I get hold of you I'll — \"",
+        "She did not finish, for by this time she was bending down and punching under the bed with the broom, and so she needed breath to punctuate the punches with. She resurrected nothing but the cat.",
+        "\"I never did see the beat of that boy!\"",
+        "She went to the open door and stood in it and looked out among the tomato vines and \"jimpson\" weeds that constituted the garden. No Tom. So she lifted up her voice at an angle calculated for distance and shouted:",
+        "\"Y-o-u-u Tom!\"",
+        "There was a slight noise behind her and she turned just in time to seize a small boy by the slack of his roundabout and arrest his flight.",
+        "\"There! I might 'a' thought of that closet. What you been doing in there?\"",
+        "\"Nothing.\"",
+        "\"Nothing! Look at your hands. And look at your mouth. What is that truck?\"",
+        "\"I don't know, aunt.\"",
+        "\"Well, I know. It's jam — that's what it is. Forty times I've said if you didn't let that jam alone I'd skin you. Hand me that switch.\"",
+        "The switch hovered in the air — the peril was desperate —",
+        "\"My! Look behind you, aunt!\"",
+        "The old lady whirled round, and snatched her skirts out of danger. The lad fled on the instant, scrambled up the high board fence, and disappeared over it.",
+        "His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
+        "\"Hang the boy, can't I never learn anything? Ain't he played me tricks enough like that for me to be looking out for him by this time? But old fools is the biggest fools there is. Can't learn an old dog new tricks, as the saying is. But my goodness, he never plays them alike, two days, and how is a body to know what's coming? He 'pears to know just how long he can torment me before I get my dander up, and he knows if he can make out to put me off for a minute or make me laugh, it's all down again and I can't hit him a lick. I ain't doing my duty by that boy, and that's the Lord's truth, goodness knows. Spare the rod and spoil the child, as the Good Book says. I'm a-laying up sin and suffering for us both, I know. He's full of the Old Scratch, but laws-a-me! He's my own dead sister's boy, poor thing, and I ain't got the heart to lash him, somehow. Every time I let him off, my conscience does hurt me so, and every time I hit him my old heart most breaks. Well-a-well, man that is born of woman is of few days and full of trouble, as the Scripture says, and I reckon it's so. He'll play hooky this evening , and I'll just be obliged to make him work, to-morrow, to punish him. It's mighty hard to make him work Saturdays, when all the boys are having holiday, but he hates work more than he hates anything else, and I've got to do some of my duty by him, or I'll be the ruination of the child.\"",
+        "Tom did play hooky, and he had a very good time. He got back home barely in season to help Jim, the small colored boy, saw next day's wood and split the kindlings before supper — at least he was there in time to tell his adventures to Jim while Jim did three fourths of the work. Tom's younger brother (or rather half-brother) Sid was already through with his part of the work (picking up chips), for he was a quiet boy, and had no adventurous, troublesome ways.",
+        "While Tom was eating his supper, and stealing sugar as opportunity offered, Aunt Polly asked him questions that were full of guile, and very deep — for she wanted to trap him into damaging revealments. Like many other simple-hearted souls, it was her pet vanity to believe she was endowed with a talent for dark and mysterious diplomacy, and she loved to contemplate her most transparent devices as marvels of low cunning. Said she:",
+        "\"Tom, it was middling warm in school, warn't it?\"",
+        "\"Yes'm.\"",
+        "\"Powerful warm, warn't it?\"",
+        "\"Didn't you want to go in a-swimming, Tom?\"",
+        "A bit of a scare shot through Tom — a touch of uncomfortable suspicion. He searched Aunt Polly's face, but it told him nothing. So he said:",
+        "\"No'm — well, not very much.\"",
+        "The old lady reached out her hand and felt Tom's shirt, and said:",
+        "\"But you ain't too warm now, though.\" And it flattered her to reflect that she had discovered that the shirt was dry without anybody knowing that that was what she had in her mind. But in spite of her, Tom knew where the wind lay, now. So he forestalled what might be the next move:",
+        "\"Some of us pumped on our heads — mine's damp yet. See?\"",
+        "Aunt Polly was vexed to think she had overlooked that bit of circumstantial evidence, and missed a trick. Then she had a new inspiration:",
+        "\"Tom, you didn't have to undo your shirt collar where I sewed it, to pump on your head, did you? Unbutton your jacket!\"",
+        "The trouble vanished out of Tom's face. He opened his jacket. His shirt collar was securely sewed.",
+        "\"Bother! Well, go 'long with you. I'd made sure you'd played hooky and been a-swimming. But I forgive ye, Tom. I reckon you're a kind of a singed cat, as the saying is — better'n you look. This time.\"",
+        "She was half sorry her sagacity had miscarried, and half glad that Tom had stumbled into obedient conduct for once.",
+        "But Sidney said:",
+        "\"Well, now, if I didn't think you sewed his collar with white thread, but it's black.\"",
+        "\"Why, I did sew it with white! Tom!\"",
+        "But Tom did not wait for the rest. As he went out at the door he said:",
+        "\"Siddy, I'll lick you for that.\"",
+        "In a safe place Tom examined two large needles which were thrust into the lapels of his jacket, and had thread bound about them — one needle carried white thread and the other black. He said:",
+        "\"She'd never noticed if it hadn't been for Sid. Confound it! sometimes she sews it with white, and sometimes she sews it with black. I wish to geeminy she'd stick to one or t'other — I can't keep the run of 'em. But I bet you I'll lam Sid for that. I'll learn him!\"",
+        "He was not the Model Boy of the village. He knew the model boy very well though — and loathed him.",
+        "Within two minutes, or even less, he had forgotten all his troubles. Not because his troubles were one whit less heavy and bitter to him than a man's are to a man, but because a new and powerful interest bore them down and drove them out of his mind for the time — just as men's misfortunes are forgotten in the excitement of new enterprises. This new interest was a valued novelty in whistling, which he had just acquired from a negro, and he was suffering to practise it undisturbed. It consisted in a peculiar birdlike turn, a sort of liquid warble, produced by touching the tongue to the roof of the mouth at short intervals in the midst of the music — the reader probably remembers how to do it, if he has ever been a boy. Diligence and attention soon gave him the knack of it, and he strode down the street with his mouth full of harmony and his soul full of gratitude. He felt much as an astronomer feels who has discovered a new planet — no doubt, as far as strong, deep, unalloyed pleasure is concerned, the advantage was with the boy, not the astronomer.",
+        "The summer evenings were long. It was not dark, yet. Presently Tom checked his whistle. A stranger was before him — a boy a shade larger than himself. A new-comer of any age or either sex was an impressive curiosity in the poor little shabby village of St. Petersburg. This boy was well dressed, too — well dressed on a weekday. This was simply astounding. His cap was a dainty thing, his close-buttoned blue cloth roundabout was new and natty, and so were his pantaloons. He had shoes on — and it was only Friday. He even wore a necktie, a bright bit of ribbon. He had a citified air about him that ate into Tom's vitals. The more Tom stared at the splendid marvel, the higher he turned up his nose at his finery and the shabbier his own outfit seemed to him to grow. Neither boy spoke. If one moved, the other moved — but only sidewise, in a circle; they kept face to face and eye to eye all the time. Finally Tom said:",
+        "\"I can lick you!\"",
+        "\"I'd like to see you try it.\"",
+        "\"Well, I can do it.\"",
+        "\"No you can't, either.\"",
+        "\"Yes I can.\"",
+        "\"No you can't.\"",
+        "\"I can.\"",
+        "\"You can't.\"",
+        "\"Can!\"",
+        "\"Can't!\"",
+        "An uncomfortable pause. Then Tom said:",
+        "\"What's your name?\"",
+        "\" 'Tisn't any of your business, maybe.\"",
+        "\"Well I 'low I'll make it my business.\"",
+        "\"Well why don't you?\"",
+        "\"If you say much, I will.\"",
+        "\"Much — much — MUCH. There now.\"",
+        "\"Oh, you think you're mighty smart, don't you? I could lick you with one hand tied behind me, if I wanted to.\"",
+        "\"Well why don't you do it? You say you can do it.\"",
+        "\"Well I will, if you fool with me.\"",
+        "\"Oh yes — I've seen whole families in the same fix.\"",
+        "\"Smarty! You think you're some, now, don't you? Oh, what a hat!\"",
+        "\"You can lump that hat if you don't like it. I dare you to knock it off — and anybody that'll take a dare will suck eggs.\"",
+        "\"You're a liar!\"",
+        "\"You're another.\"",
+        "\"You're a fighting liar and dasn't take it up.\"",
+        "\"Aw — take a walk!\"",
+        "\"Say — if you give me much more of your sass I'll take and bounce a rock off 'n your head.\""
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "Chapter 11 第十一章",
-    "Chapter 12 第十二章",
-    "Chapter 13 第十三章",
-    "Chapter 14 第十四章",
-    "Chapter 15 第十五章",
-    "Chapter 16 第十六章",
-    "Chapter 17 第十七章",
-    "Chapter 18 第十八章",
-    "Chapter 19 第十九章",
-    "Chapter 20 第二十章",
-    "Chapter 21 第二十一章",
-    "Chapter 22 第二十二章",
-    "Chapter 23 第二十三章",
-    "Chapter 24 第二十四章",
-    "Chapter 25 第二十五章",
-    "Chapter 26 第二十六章",
-    "Chapter 27 第二十七章",
-    "Chapter 28 第二十八章",
-    "Chapter 29 第二十九章",
-    "Chapter 30 第三十章",
-    "Chapter 31 第三十一章",
-    "Chapter 32 第三十二章",
-    "Chapter 33 第三十三章",
-    "Chapter 34 第三十四章",
-    "Chapter 35 第三十五章"
-  ],
-  "en_paragraphs": [
-    "The Adventures of Tom Sawyer",
-    "Mark Twain",
-    "北京 Beijing"
-  ],
-  "zh_text": "Chapter 11 第十一章\n\nChapter 12 第十二章\n\nChapter 13 第十三章\n\nChapter 14 第十四章\n\nChapter 15 第十五章\n\nChapter 16 第十六章\n\nChapter 17 第十七章\n\nChapter 18 第十八章\n\nChapter 19 第十九章\n\nChapter 20 第二十章\n\nChapter 21 第二十一章\n\nChapter 22 第二十二章\n\nChapter 23 第二十三章\n\nChapter 24 第二十四章\n\nChapter 25 第二十五章\n\nChapter 26 第二十六章\n\nChapter 27 第二十七章\n\nChapter 28 第二十八章\n\nChapter 29 第二十九章\n\nChapter 30 第三十章\n\nChapter 31 第三十一章\n\nChapter 32 第三十二章\n\nChapter 33 第三十三章\n\nChapter 34 第三十四章\n\nChapter 35 第三十五章",
-  "en_text": "The Adventures of Tom Sawyer\n\nMark Twain\n\n北京 Beijing"
+  ]
 }

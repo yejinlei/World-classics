@@ -4,130 +4,816 @@
   "title_en": "如何享受人生，享受工作",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第一章 是什么让你疲惫，如何应对疲惫",
-      "en": "# Chapter_01"
+      "chapter_idx": 1,
+      "title_zh": "第一章 是什么让你疲惫，如何应对疲惫",
+      "title_en": "Chapter 1 What Makes You Tired—and What You Can Do",
+      "pairs": [
+        {
+          "zh": "# 第一章 是什么让你疲惫，如何应对疲惫",
+          "en": "# Chapter 1 What Makes You Tired—and What You Can Do"
+        },
+        {
+          "zh": "第一章 是什么让你疲惫，如何应对疲惫",
+          "en": "Chapter 1 What Makes You Tired—and What You Can Do about It"
+        },
+        {
+          "zh": "这里有个重要而惊人的事实：单纯地进行脑力劳动并不会使你疲惫。这听起来似乎很荒唐，不过几年前科学家曾试图了解人类大脑工作多久后会“降低工作效率”——疲惫的定义。科学家们惊讶地发现，大脑在持续活动时，经过大脑的血液丝毫没有留下疲惫的痕迹！如果你从体力劳动者的动脉中抽取一滴血液，你会发现其中充满了“疲劳毒素”和其他因疲劳产生的物质。但如果你从爱因斯坦的动脉中抽取一滴血，则不会发现任何疲劳毒素。",
+          "en": "Here is an astounding and significant fact: Mental work alone can't make you tired. Sounds absurd. But a few years ago, scientists tried to find out how long the human brain could labour without reaching“a diminished capacity for work”, the scientific definition of fatigue. To the amazement of these scientists, they discovered that blood passing through the brain, when it is active, shows no fatigue at all! If you took blood from the veins of a day labourer while he was working, you would find it full of“fatigue toxins”and fatigue products. But if you took a drop of blood from the brain of an Albert Einstein, it would show no fatigue toxins whatever at the end of the day."
+        },
+        {
+          "zh": "目前看来，大脑在工作八小时甚至十二个小时后依然如新。大脑的耐疲劳性无与伦比……那么究竟是什么让你疲惫呢？",
+          "en": "So far as the brain is concerned, it can work“as well and as swiftly at the end of eight or even twelve hours of effort as at the beginning”. The brain is utterly tireless.... So what makes you tired? Psychiatrists declare that most of our fatigue derives from our mental and emotional attitudes. One of England's most distinguished psychiatrists, J. A. Hadfield, says in his book The Psychology of Power:“the greater part of the fatigue from which we suffer is of mental origin; in fact exhaustion of purely physical origin is rare.”"
+        },
+        {
+          "zh": "精神病学家宣称，大多数疲劳来自我们的精神状态和情绪。英国最显赫的精神病学家A．A．布里尔博士的观点更绝对：“百分之百脑力劳动者的疲劳都来自精神因素，也就是情绪。”",
+          "en": "One of America's most distinguished psychiatrists, Dr. A. A. Brill, goes even further. He declares:“One hundred percent of the fatigue of the sedentary worker in good health is due to psychological factors, by which we mean emotional factors.”"
+        },
+        {
+          "zh": "那么，何种情绪因素会使脑力劳动者感到疲惫呢？愉悦？满足？不！绝不是！感觉无聊、愤恨、不被赏识、徒劳、匆忙、焦虑才是使人感到疲惫的情绪因素，这些情绪还会使人易患感冒，效率降低，因头痛而不得不提早下班。没错，坏情绪使身体紧张，因此我们才会疲惫不堪。",
+          "en": "What kinds of emotional factors tire the sedentary (or sitting) worker? Joy? Contentment? No! Never! Boredom, resentment, a feeling of not being appreciated, a feeling of futility, hurry, anxiety, worry—those are the emotional factors that exhaust the sitting worker, make him susceptible to colds, reduce his output, and send him home with a nervous headache. Yes, we get tired because our emotions produce nervous tensions in the body."
+        },
+        {
+          "zh": "大都会人寿保险公司在一张宣传画上指出：“努力工作这件事本身所制造的疲惫，如果可以睡个好觉或是好好休息，就能得到大大的缓解。只有忧虑、紧张和不良情绪才是造成疲惫的三大原因。往往在人们归罪于体力和脑力劳动时，事实上，这些因素才是罪魁祸首。请记住，紧张的肌肉便是工作着的肌肉。学会放松些！把精力留给重要的任务。”",
+          "en": "The Metropolitan Life Insurance Company pointed that out in a leaflet on fatigue:“Hard work by itself,”says this great life-insurance company,“seldom causes fatigue which cannot be cured by a good sleep or rest. ...Worry, tenseness, and emotional upsets are three of the biggest causes of fatigue. Often they are to blame when physical or mental work seems to be the cause. ... Remember that a tense muscle is a working muscle. Ease up! Save energy for important duties.”"
+        },
+        {
+          "zh": "现在请停下来做一下自我检查。当你阅读这几行文字时，你是否皱着眉头？你的双目之间是否是紧绷的？你感觉自己的坐姿放松吗？你的肩膀是否耸起？你脸上的肌肉紧张吗？如果你的整个身体不像旧娃娃一样松弛，那么此时此刻你正在制造着神经和肌肉的紧张，也就意味着你制造着神经和肌肉的疲劳！",
+          "en": "Stop now, right where you are, and give yourself a check-up. As you read these lines, are you scowling at the book? Do you feel a strain between the eyes? Are you sitting relaxed in your chair? Or are you hunching up your shoulders? Are the muscles of your face tense? Unless your entire body is as limp and relaxed as an old rag doll, you are at this very moment producing nervous tensions and muscular tensions. You are producing nervous tensions and nervous fatigue!"
+        },
+        {
+          "zh": "为何在进行脑力工作时会产生不必要的紧张呢？丹尼尔·W．乔斯林说过：“我发现最主要的原因是一种几乎普遍存在的意识，即认为努力工作需要卖力，否则这件事就做不好。”所以我们在聚精会神时会不由自主地紧锁眉头、耸起肩膀。我们命令肌肉做出努力的姿态——而这并不会帮助大脑进行工作。",
+          "en": "Why do we produce these unnecessary tensions in doing mental work? Josselyn says:“I find that the chief obstacle ... is the almost universal belief that hard work requires a feeling of effort, else it is not well done.”So we scowl when we concentrate. We hunch up our shoulders. We call on our muscles to make the motion of effort, which in no way assists our brain in its work."
+        },
+        {
+          "zh": "精神疲劳的解药是什么？放松！放松！放松！一定要记住，学会在工作时放松！",
+          "en": "Here is an astonishing and tragic truth: millions of people who wouldn't dream of wasting dollars go right on wasting and squandering their energy with the recklessness of seven drunken sailors in Singapore."
+        },
+        {
+          "zh": "这听起来似乎很容易，但事实上很难。因为你可能需要改变一辈子养成的习惯，但努力是值得的——它有可能给你的人生带来一场革命！威廉·詹姆斯在《放松宝典》一文中说过：“美国人的过度紧张、躁动、急促以及表达方式的夸张和强烈，都只不过是坏习惯而已。”紧张是一种习惯，放松也是一种习惯。而我们可以改正坏习惯，养成好习惯。",
+          "en": "What is the answer to this nervous fatigue? Relax! Relax! Relax! Learn to relax while you are doing your work!"
+        },
+        {
+          "zh": "怎样才能放松呢？从心理开始还是从神经开始？都不是。要记住，永远先从肌肉开始！",
+          "en": "Easy? No. You will probably have to reverse the habits of a lifetime. But it is worth the effort, for it may revolutionise your life! William James said, in his essay The Gospel of Relaxation:“The American over-tension and jerkiness and breathlessness and intensity and agony of expression ... are bad habits, nothing more or less.”Tension is a habit. Relaxing is a habit. And bad habits can be broken, good habits formed."
+        },
+        {
+          "zh": "让我们来试试吧。让我们先从眼睛开始，展示如何放松。请通读此段，当你读到此段结尾时，后背向后倚，闭上眼睛，默默对自己说：放松，放松，不要紧张，不要皱眉……放松，放松……慢慢地重复一分钟。",
+          "en": "How do you relax? Do you start with your mind, or do you start with your nerves? You don't start with either. You always begin to relax with your muscles!"
+        },
+        {
+          "zh": "你是否察觉眼部的肌肉在几秒钟后开始听话了？是否感觉到有双无形的手抚走了紧张？就是如此神奇，你在一分钟内已经尝试了放松艺术的全部诀窍和秘密。你也可以用同样的方法放松你的下巴、脸颊、脖子、肩膀以及全身，但最关键的器官还是眼睛。芝加哥大学的埃德蒙·雅各布森博士甚至说过，如果能彻底放松眼部肌肉，你就能忘掉所有烦恼！眼睛之所以对于缓解神经紧张发挥着如此重要的作用，是因为它们占用了身体精神能量总消耗的四分之一。这也是为什么视力完美的人也会出现眼部疲劳的现象，都是眼部的紧张造成的。",
+          "en": "Let's give it a try. To show how it is done, suppose we start with your eyes. Read this paragraph through, and when you've reached the end, lean back, close your eyes, and say to your eyes silently:“Let go. Let go. Stop straining, stop frowning. Let go. Let go.”Repeat that over and over very slowly for a minute. ..."
+        },
+        {
+          "zh": "著名小说家维姬·鲍姆说，她小时候遇到了一位老人，并从他那里学到了最重要的一课。有一次，她摔倒了，膝盖和手腕都受了伤，这时老人过来把她扶了起来。这位老人曾经在马戏团演过小丑，他一边拍去她身上的尘土一边说：“你受伤是因为你不懂如何放松自己。你得想象着自己就像只软塌塌的袜子，又柔弱又软和。来吧，让我教给你如何做。”",
+          "en": "Didn't you notice that after a few seconds the muscles of the eyes began to obey? Didn't you feel as though some hand had wiped away the tension? Well, incredible as it seems, you have sampled in that one minute the whole key and secret to the art of relaxing. You can do the same thing with the jaw, with the muscles of the face, with the neck, with the shoulders, the whole of the body. But the most important organ of all is the eye. Dr. Edmund Jacobson of the University of Chicago has gone so far as to say that if you can completely relax the muscles of the eyes, you can forget all your troubles! The reason the eyes are so important in relieving nervous tension is that they burn up one-fourth of all the nervous energies consumed by the body. That is also why so many people with perfectly sound vision suffer from“eyestrain”. They are tensing the eyes."
+        },
+        {
+          "zh": "后来，那位老人还教给维姬·鲍姆和其他的小孩们如何奔跑、如何翻跟斗。他总是反复强调：“想象着自己柔软得像只皱巴巴的旧袜子，自然就可以放松了！”",
+          "en": "Vicki Baum, the famous novelist, says that when she was a child, she met an old man who taught her one of the most important lessons she ever learned. She had fallen down and cut her knees and hurt her wrist. The old man picked her up; he had once been a circus clown; and, as he brushed her off, he said:“The reason you injured yourself was because you don't know how to relax. You have to pretend you are as limp as a sock, as an old crumpled sock. Come, I'll show you how to do it.”"
+        },
+        {
+          "zh": "你可以在任何奇怪的场合进行放松，只要你不刻意地、夸张地去放松。放松意味着抹去一切紧张和压迫，感受从容与自在。从想象眼睛与脸部的肌肉开始学习放松。反复对自己说：放松……放松……放松……感受能量从脸部肌肉流向身体中心，想象着自己像婴儿一样没有丝毫的紧张感。",
+          "en": "That old man taught Vicki Baum and the other children how to fall, how to do flip-flops, and how to turn somersaults. And always he insisted:“Think of yourself as an old crumpled sock. Then you've got to relax!”"
+        },
+        {
+          "zh": "伟大的女高音歌唱家嘉丽·库契就是这样做的。海伦·杰普森告诉我，她常常看到嘉丽·库契在演出前坐在椅子里，慢慢放松脸部肌肉，她的下巴放松得简直就像要坠下来了一样。这是个很好的习惯，这样会使她在上台前避免过于紧张、防止疲劳。",
+          "en": "You can relax in odd moments, almost anywhere you are. Only don't make an effort to relax. Relaxation is the absence of all tension and effort. Think ease and relaxation. Begin by thinking relaxation of the muscles of your eyes and your face, saying over and over:“Let go... let go... let go and relax.”Feel the energy flowing out of your facial muscles to the centre of your body. Think of yourself as free from tension as a baby."
+        },
+        {
+          "zh": "下面是帮助你放松的四个建议：",
+          "en": "That is what Galli-Curci, the great soprano, used to do. Helen Jepson told me that she used to see Galli-Curci before a performance, sitting in a chair with all her muscles relaxed and her lower jaw so limp it actually sagged. An excellent practice—it kept her from becoming too nervous before her stage entrance; it prevented fatigue."
+        },
+        {
+          "zh": "1．随时随地放松。尽量让你的身体像旧袜子一样松弛。我在办公桌上放了一只褐红色的袜子，提醒着自己应该如此松弛。如果你没有袜子，一只猫也行。你是否曾经抱起过在阳光下睡觉的猫？放松就是猫那种像湿报纸一样耷下来、软绵绵的感觉。就连印度的瑜伽修行者都说过，若想掌握放松的艺术就要研究猫。我从来没见过疲惫、神经崩溃或者是失眠、忧虑、得胃溃疡的猫。你如果能学会像猫一样放松，那么或许也能避免被这些症状所困扰。",
+          "en": "Here are five suggestions that will help you learn to relax:"
+        },
+        {
+          "zh": "2．工作时尽可能地选用舒服的姿势。记住，身体上的紧张会导致肩膀疼痛和神经疲劳。",
+          "en": "1. Read one of the best books ever written on this subject: Release from Nervous Tension, by Dr. David Harold Fink."
+        },
+        {
+          "zh": "3．每天自我检查四五次，问自己：“我是否努力过头了？我是否在用与工作无关的肌肉？”这会帮助你养成放松的习惯。就如大卫·哈罗德·芬克博士所说：“最懂心理学的人都知道这是事半功倍的习惯。”",
+          "en": "2. Relax in odd moments. Let your body go limp like an old sock. I keep an old, maroon-coloured sock on my desk as I work— keep it there as a reminder of how limp I ought to be. If you haven't got a sock, a cat will do. Did you ever pick up a kitten sleeping in the sunshine? If so, both ends sagged like a wet newspaper. Even the yogis in India say that if you want to master the art of relaxation, study the cat. I never saw a tired cat, a cat with a nervous breakdown, or a cat suffering from insomnia, worry, or stomach ulcers. You will probably avoid these disasters if you learn to relax as the cat does."
+        },
+        {
+          "zh": "4．一天结束前再做一次自我检查，反省自己：“我究竟有多累？如果感觉累，那不是因为脑力劳动本身，而是我进行劳动的方式不对。”丹尼尔·W．乔斯林说：“我不以每天的疲劳程度来衡量自己的成就，而是以轻松的程度来衡量。一天下来如果我感觉特别疲劳，我便知道，这一天的工作在数量和质量上毫无疑问都是低效的。”如果美国的所有商业人士都懂得这个道理，那么高血压死亡率一定会一夜间骤减的，我们的疗养所和精神病院也不会出现因疲劳和焦虑而崩溃的病人们了。",
+          "en": "3. Work, as much as possible, in a comfortable position. Remember that tensions in the body produce aching shoulders and nervous fatigue."
+        },
+        {
+          "zh": "",
+          "en": "4. Check yourself four or five times a day, and say to yourself:“Am I making my work harder than it actually is? Am I using muscles that have nothing to do with the work I am doing?”This will help you form the habit of relaxing, and as Dr. David Harold Fink says:“Among those who know psychology best, it is habits two to one.”"
+        },
+        {
+          "zh": "",
+          "en": "5. Test yourself again at the end of the day, by asking yourself:“Just how tired am I? If I am tired, it is not because of the mental work I have done but because of the way I have done it.”“I measure my accomplishments,”says Daniel W. Josselyn,“not by how tired I am at the end of the day, but how tired I am not.”He says:“When I feel particularly tired at the end of the day, or when irritability proves that my nerves are tired, I know beyond question that it has been an inefficient day both as to quantity and quality.”If every business man would learn that same lesson, the death rate from“hypertension”diseases would drop overnight. And we would stop filling up our sanatoriums and asylums with men who have been broken by fatigue and worry."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章 是什么让你疲惫，如何应对疲惫",
+        "第一章 是什么让你疲惫，如何应对疲惫",
+        "这里有个重要而惊人的事实：单纯地进行脑力劳动并不会使你疲惫。这听起来似乎很荒唐，不过几年前科学家曾试图了解人类大脑工作多久后会“降低工作效率”——疲惫的定义。科学家们惊讶地发现，大脑在持续活动时，经过大脑的血液丝毫没有留下疲惫的痕迹！如果你从体力劳动者的动脉中抽取一滴血液，你会发现其中充满了“疲劳毒素”和其他因疲劳产生的物质。但如果你从爱因斯坦的动脉中抽取一滴血，则不会发现任何疲劳毒素。",
+        "目前看来，大脑在工作八小时甚至十二个小时后依然如新。大脑的耐疲劳性无与伦比……那么究竟是什么让你疲惫呢？",
+        "精神病学家宣称，大多数疲劳来自我们的精神状态和情绪。英国最显赫的精神病学家A．A．布里尔博士的观点更绝对：“百分之百脑力劳动者的疲劳都来自精神因素，也就是情绪。”",
+        "那么，何种情绪因素会使脑力劳动者感到疲惫呢？愉悦？满足？不！绝不是！感觉无聊、愤恨、不被赏识、徒劳、匆忙、焦虑才是使人感到疲惫的情绪因素，这些情绪还会使人易患感冒，效率降低，因头痛而不得不提早下班。没错，坏情绪使身体紧张，因此我们才会疲惫不堪。",
+        "大都会人寿保险公司在一张宣传画上指出：“努力工作这件事本身所制造的疲惫，如果可以睡个好觉或是好好休息，就能得到大大的缓解。只有忧虑、紧张和不良情绪才是造成疲惫的三大原因。往往在人们归罪于体力和脑力劳动时，事实上，这些因素才是罪魁祸首。请记住，紧张的肌肉便是工作着的肌肉。学会放松些！把精力留给重要的任务。”",
+        "现在请停下来做一下自我检查。当你阅读这几行文字时，你是否皱着眉头？你的双目之间是否是紧绷的？你感觉自己的坐姿放松吗？你的肩膀是否耸起？你脸上的肌肉紧张吗？如果你的整个身体不像旧娃娃一样松弛，那么此时此刻你正在制造着神经和肌肉的紧张，也就意味着你制造着神经和肌肉的疲劳！",
+        "为何在进行脑力工作时会产生不必要的紧张呢？丹尼尔·W．乔斯林说过：“我发现最主要的原因是一种几乎普遍存在的意识，即认为努力工作需要卖力，否则这件事就做不好。”所以我们在聚精会神时会不由自主地紧锁眉头、耸起肩膀。我们命令肌肉做出努力的姿态——而这并不会帮助大脑进行工作。",
+        "精神疲劳的解药是什么？放松！放松！放松！一定要记住，学会在工作时放松！",
+        "这听起来似乎很容易，但事实上很难。因为你可能需要改变一辈子养成的习惯，但努力是值得的——它有可能给你的人生带来一场革命！威廉·詹姆斯在《放松宝典》一文中说过：“美国人的过度紧张、躁动、急促以及表达方式的夸张和强烈，都只不过是坏习惯而已。”紧张是一种习惯，放松也是一种习惯。而我们可以改正坏习惯，养成好习惯。",
+        "怎样才能放松呢？从心理开始还是从神经开始？都不是。要记住，永远先从肌肉开始！",
+        "让我们来试试吧。让我们先从眼睛开始，展示如何放松。请通读此段，当你读到此段结尾时，后背向后倚，闭上眼睛，默默对自己说：放松，放松，不要紧张，不要皱眉……放松，放松……慢慢地重复一分钟。",
+        "你是否察觉眼部的肌肉在几秒钟后开始听话了？是否感觉到有双无形的手抚走了紧张？就是如此神奇，你在一分钟内已经尝试了放松艺术的全部诀窍和秘密。你也可以用同样的方法放松你的下巴、脸颊、脖子、肩膀以及全身，但最关键的器官还是眼睛。芝加哥大学的埃德蒙·雅各布森博士甚至说过，如果能彻底放松眼部肌肉，你就能忘掉所有烦恼！眼睛之所以对于缓解神经紧张发挥着如此重要的作用，是因为它们占用了身体精神能量总消耗的四分之一。这也是为什么视力完美的人也会出现眼部疲劳的现象，都是眼部的紧张造成的。",
+        "著名小说家维姬·鲍姆说，她小时候遇到了一位老人，并从他那里学到了最重要的一课。有一次，她摔倒了，膝盖和手腕都受了伤，这时老人过来把她扶了起来。这位老人曾经在马戏团演过小丑，他一边拍去她身上的尘土一边说：“你受伤是因为你不懂如何放松自己。你得想象着自己就像只软塌塌的袜子，又柔弱又软和。来吧，让我教给你如何做。”",
+        "后来，那位老人还教给维姬·鲍姆和其他的小孩们如何奔跑、如何翻跟斗。他总是反复强调：“想象着自己柔软得像只皱巴巴的旧袜子，自然就可以放松了！”",
+        "你可以在任何奇怪的场合进行放松，只要你不刻意地、夸张地去放松。放松意味着抹去一切紧张和压迫，感受从容与自在。从想象眼睛与脸部的肌肉开始学习放松。反复对自己说：放松……放松……放松……感受能量从脸部肌肉流向身体中心，想象着自己像婴儿一样没有丝毫的紧张感。",
+        "伟大的女高音歌唱家嘉丽·库契就是这样做的。海伦·杰普森告诉我，她常常看到嘉丽·库契在演出前坐在椅子里，慢慢放松脸部肌肉，她的下巴放松得简直就像要坠下来了一样。这是个很好的习惯，这样会使她在上台前避免过于紧张、防止疲劳。",
+        "下面是帮助你放松的四个建议：",
+        "1．随时随地放松。尽量让你的身体像旧袜子一样松弛。我在办公桌上放了一只褐红色的袜子，提醒着自己应该如此松弛。如果你没有袜子，一只猫也行。你是否曾经抱起过在阳光下睡觉的猫？放松就是猫那种像湿报纸一样耷下来、软绵绵的感觉。就连印度的瑜伽修行者都说过，若想掌握放松的艺术就要研究猫。我从来没见过疲惫、神经崩溃或者是失眠、忧虑、得胃溃疡的猫。你如果能学会像猫一样放松，那么或许也能避免被这些症状所困扰。",
+        "2．工作时尽可能地选用舒服的姿势。记住，身体上的紧张会导致肩膀疼痛和神经疲劳。",
+        "3．每天自我检查四五次，问自己：“我是否努力过头了？我是否在用与工作无关的肌肉？”这会帮助你养成放松的习惯。就如大卫·哈罗德·芬克博士所说：“最懂心理学的人都知道这是事半功倍的习惯。”",
+        "4．一天结束前再做一次自我检查，反省自己：“我究竟有多累？如果感觉累，那不是因为脑力劳动本身，而是我进行劳动的方式不对。”丹尼尔·W．乔斯林说：“我不以每天的疲劳程度来衡量自己的成就，而是以轻松的程度来衡量。一天下来如果我感觉特别疲劳，我便知道，这一天的工作在数量和质量上毫无疑问都是低效的。”如果美国的所有商业人士都懂得这个道理，那么高血压死亡率一定会一夜间骤减的，我们的疗养所和精神病院也不会出现因疲劳和焦虑而崩溃的病人们了。"
+      ],
+      "en_paragraphs": [
+        "# Chapter 1 What Makes You Tired—and What You Can Do",
+        "Chapter 1 What Makes You Tired—and What You Can Do about It",
+        "Here is an astounding and significant fact: Mental work alone can't make you tired. Sounds absurd. But a few years ago, scientists tried to find out how long the human brain could labour without reaching“a diminished capacity for work”, the scientific definition of fatigue. To the amazement of these scientists, they discovered that blood passing through the brain, when it is active, shows no fatigue at all! If you took blood from the veins of a day labourer while he was working, you would find it full of“fatigue toxins”and fatigue products. But if you took a drop of blood from the brain of an Albert Einstein, it would show no fatigue toxins whatever at the end of the day.",
+        "So far as the brain is concerned, it can work“as well and as swiftly at the end of eight or even twelve hours of effort as at the beginning”. The brain is utterly tireless.... So what makes you tired? Psychiatrists declare that most of our fatigue derives from our mental and emotional attitudes. One of England's most distinguished psychiatrists, J. A. Hadfield, says in his book The Psychology of Power:“the greater part of the fatigue from which we suffer is of mental origin; in fact exhaustion of purely physical origin is rare.”",
+        "One of America's most distinguished psychiatrists, Dr. A. A. Brill, goes even further. He declares:“One hundred percent of the fatigue of the sedentary worker in good health is due to psychological factors, by which we mean emotional factors.”",
+        "What kinds of emotional factors tire the sedentary (or sitting) worker? Joy? Contentment? No! Never! Boredom, resentment, a feeling of not being appreciated, a feeling of futility, hurry, anxiety, worry—those are the emotional factors that exhaust the sitting worker, make him susceptible to colds, reduce his output, and send him home with a nervous headache. Yes, we get tired because our emotions produce nervous tensions in the body.",
+        "The Metropolitan Life Insurance Company pointed that out in a leaflet on fatigue:“Hard work by itself,”says this great life-insurance company,“seldom causes fatigue which cannot be cured by a good sleep or rest. ...Worry, tenseness, and emotional upsets are three of the biggest causes of fatigue. Often they are to blame when physical or mental work seems to be the cause. ... Remember that a tense muscle is a working muscle. Ease up! Save energy for important duties.”",
+        "Stop now, right where you are, and give yourself a check-up. As you read these lines, are you scowling at the book? Do you feel a strain between the eyes? Are you sitting relaxed in your chair? Or are you hunching up your shoulders? Are the muscles of your face tense? Unless your entire body is as limp and relaxed as an old rag doll, you are at this very moment producing nervous tensions and muscular tensions. You are producing nervous tensions and nervous fatigue!",
+        "Why do we produce these unnecessary tensions in doing mental work? Josselyn says:“I find that the chief obstacle ... is the almost universal belief that hard work requires a feeling of effort, else it is not well done.”So we scowl when we concentrate. We hunch up our shoulders. We call on our muscles to make the motion of effort, which in no way assists our brain in its work.",
+        "Here is an astonishing and tragic truth: millions of people who wouldn't dream of wasting dollars go right on wasting and squandering their energy with the recklessness of seven drunken sailors in Singapore.",
+        "What is the answer to this nervous fatigue? Relax! Relax! Relax! Learn to relax while you are doing your work!",
+        "Easy? No. You will probably have to reverse the habits of a lifetime. But it is worth the effort, for it may revolutionise your life! William James said, in his essay The Gospel of Relaxation:“The American over-tension and jerkiness and breathlessness and intensity and agony of expression ... are bad habits, nothing more or less.”Tension is a habit. Relaxing is a habit. And bad habits can be broken, good habits formed.",
+        "How do you relax? Do you start with your mind, or do you start with your nerves? You don't start with either. You always begin to relax with your muscles!",
+        "Let's give it a try. To show how it is done, suppose we start with your eyes. Read this paragraph through, and when you've reached the end, lean back, close your eyes, and say to your eyes silently:“Let go. Let go. Stop straining, stop frowning. Let go. Let go.”Repeat that over and over very slowly for a minute. ...",
+        "Didn't you notice that after a few seconds the muscles of the eyes began to obey? Didn't you feel as though some hand had wiped away the tension? Well, incredible as it seems, you have sampled in that one minute the whole key and secret to the art of relaxing. You can do the same thing with the jaw, with the muscles of the face, with the neck, with the shoulders, the whole of the body. But the most important organ of all is the eye. Dr. Edmund Jacobson of the University of Chicago has gone so far as to say that if you can completely relax the muscles of the eyes, you can forget all your troubles! The reason the eyes are so important in relieving nervous tension is that they burn up one-fourth of all the nervous energies consumed by the body. That is also why so many people with perfectly sound vision suffer from“eyestrain”. They are tensing the eyes.",
+        "Vicki Baum, the famous novelist, says that when she was a child, she met an old man who taught her one of the most important lessons she ever learned. She had fallen down and cut her knees and hurt her wrist. The old man picked her up; he had once been a circus clown; and, as he brushed her off, he said:“The reason you injured yourself was because you don't know how to relax. You have to pretend you are as limp as a sock, as an old crumpled sock. Come, I'll show you how to do it.”",
+        "That old man taught Vicki Baum and the other children how to fall, how to do flip-flops, and how to turn somersaults. And always he insisted:“Think of yourself as an old crumpled sock. Then you've got to relax!”",
+        "You can relax in odd moments, almost anywhere you are. Only don't make an effort to relax. Relaxation is the absence of all tension and effort. Think ease and relaxation. Begin by thinking relaxation of the muscles of your eyes and your face, saying over and over:“Let go... let go... let go and relax.”Feel the energy flowing out of your facial muscles to the centre of your body. Think of yourself as free from tension as a baby.",
+        "That is what Galli-Curci, the great soprano, used to do. Helen Jepson told me that she used to see Galli-Curci before a performance, sitting in a chair with all her muscles relaxed and her lower jaw so limp it actually sagged. An excellent practice—it kept her from becoming too nervous before her stage entrance; it prevented fatigue.",
+        "Here are five suggestions that will help you learn to relax:",
+        "1. Read one of the best books ever written on this subject: Release from Nervous Tension, by Dr. David Harold Fink.",
+        "2. Relax in odd moments. Let your body go limp like an old sock. I keep an old, maroon-coloured sock on my desk as I work— keep it there as a reminder of how limp I ought to be. If you haven't got a sock, a cat will do. Did you ever pick up a kitten sleeping in the sunshine? If so, both ends sagged like a wet newspaper. Even the yogis in India say that if you want to master the art of relaxation, study the cat. I never saw a tired cat, a cat with a nervous breakdown, or a cat suffering from insomnia, worry, or stomach ulcers. You will probably avoid these disasters if you learn to relax as the cat does.",
+        "3. Work, as much as possible, in a comfortable position. Remember that tensions in the body produce aching shoulders and nervous fatigue.",
+        "4. Check yourself four or five times a day, and say to yourself:“Am I making my work harder than it actually is? Am I using muscles that have nothing to do with the work I am doing?”This will help you form the habit of relaxing, and as Dr. David Harold Fink says:“Among those who know psychology best, it is habits two to one.”",
+        "5. Test yourself again at the end of the day, by asking yourself:“Just how tired am I? If I am tired, it is not because of the mental work I have done but because of the way I have done it.”“I measure my accomplishments,”says Daniel W. Josselyn,“not by how tired I am at the end of the day, but how tired I am not.”He says:“When I feel particularly tired at the end of the day, or when irritability proves that my nerves are tired, I know beyond question that it has been an inefficient day both as to quantity and quality.”If every business man would learn that same lesson, the death rate from“hypertension”diseases would drop overnight. And we would stop filling up our sanatoriums and asylums with men who have been broken by fatigue and worry."
+      ]
     },
     {
-      "zh": "第一章 是什么让你疲惫，如何应对疲惫",
-      "en": "HOW TO ENJOY YOUR LIFE AND YOUR JOB"
+      "chapter_idx": 2,
+      "title_zh": "第二章 告别不良情绪，重返好心情",
+      "title_en": "Chapter 2 How to Banish the Boredom That Produces",
+      "pairs": [
+        {
+          "zh": "# 第二章 告别不良情绪，重返好心情",
+          "en": "# Chapter 2 How to Banish the Boredom That Produces"
+        },
+        {
+          "zh": "第二章 告别不良情绪，重返好心情",
+          "en": "Chapter 2 How to Banish the Boredom That Produces Fatigue, Worry, and Resentment"
+        },
+        {
+          "zh": "疲惫的首要原因便是厌烦。让我们用爱丽丝的故事来举例说明。爱丽丝是住在某一条街上的一个企业小职员。有一天她精疲力竭地回到家，她的一举一动中都显露出她很疲惫。她头痛，后背也痛，连晚饭都不想吃，只想直接去睡觉。她的母亲苦苦劝说她才坐到了饭桌边。这时电话铃响了，是男友打来的，邀请她去跳舞。她的眼睛里忽然有了光芒，精神也振奋了。她跑到楼上，换上了最适合她的蓝色长裙就跑去跳舞了，直到凌晨三点才回来。回来后她一点都不累。实际上她兴奋得一夜睡不着觉。",
+          "en": "One of the chief causes of fatigue is boredom. To illustrate, let's take the case of Alice, a stenographer who lives on your street. Alice came home one night utterly exhausted. She acted fatigued. She was fatigued. She had a headache. She had a backache. She was so exhausted she wanted to go to bed without waiting for dinner. Her mother pleaded. ... She sat down at the table. The telephone rang. The boy friend! An invitation to a dance! Her eyes sparkled. Her spirits soared. She rushed upstairs, put on her Alice-blue gown, and danced until three o'clock in the morning; and when she finally did get home, she was not the slightest bit exhausted. She was, in fact, so exhilarated she couldn't fall asleep."
+        },
+        {
+          "zh": "八小时前的爱丽丝看似十分疲惫，但她真的是累了吗？也许当时是真的。她很累，因为工作令她厌烦，或许生活也使她厌烦。世界上有无数个爱丽丝，你或许就是其中之一。",
+          "en": "Was Alice really and honestly tired eight hours earlier, when she looked and acted exhausted? Sure she was. She was exhausted because she was bored with her work, perhaps bored with life. There are millions of Alices. You may be one of them."
+        },
+        {
+          "zh": "众所周知，情绪因素比生理因素更会使人疲惫。几年前，约瑟夫·E．巴尔马克博士在《心理学档案》中发表了一篇实验报告，报告中论述了厌烦的情绪是如何导致疲劳的。巴尔马克博士让一组学生完成一系列他们不感兴趣的测试。结果，学生们不仅感到又疲劳又困乏，还抱怨感到头痛、眼睛不适、心情不好等症状。有些人甚至连胃都不舒服了。这些都是学生们幻想出来的吗？当然不是。他们还对这些学生做了新陈代谢的测试，结果显示当他们感觉厌烦时，体内血压和耗氧量都会降低。而一旦他们产生了兴趣和喜悦，整个新陈代谢的速度都会立刻加快！",
+          "en": "It is a well-known fact that your emotional attitude usually has far more to do with producing fatigue than has physical exertion. A few years ago, Joseph E. Barmack, Ph.D., published in the Archives of Psychology a report of some of his experiments showing how boredom produces fatigue. Dr. Barmack put a group of students through a series of tests in which, he knew, they could have little interest. The result? The students felt tired and sleepy, complained of headaches and eyestrain, felt irritable. In some cases, even their stomachs were upset. Was it all“imagination”? No. Metabolism tests were taken of these students. These tests showed that the blood pressure of the body and the consumption of oxygen actually decrease when a person is bored, and that the whole metabolism picks up immediately as soon as he begins to feel interest and pleasure in his work!"
+        },
+        {
+          "zh": "在做有趣、刺激的事时，我们很少会感到疲惫。比如说，最近我在加拿大洛基山脉的路易斯湖附近度假。我一连几天都在珊瑚溪边钓鳟鱼，试图越过比我还高的树丛、木桩、倒塌的树木，然而这样的八个小时过后我一点也不累。为什么？因为我很兴奋、激动不已。钓到六条凶猛的鳟鱼，让我很有成就感。但如果我在钓鱼的时候感到无聊，你觉得我又会有怎样的感受呢？我肯定会因在海拔七千尺的高度做着如此费劲的工作而感到精疲力竭。",
+          "en": "We rarely get tired when we are doing something interesting and exciting. For example, I recently took a vacation in the Canadian Rockies up around Lake Louise. I spent several days trout fishing along Corral Creek, fighting my way through brush higher than my head, stumbling over logs, struggling through fallen timber—yet after eight hours of this, I was not exhausted. Why? Because I was excited, exhilarated. I had a sense of high achievement: six cut-throat trout. But suppose I had been bored by fishing, then how do you think I would have felt? I would have been worn out by such strenuous work at an altitude of seven thousand feet."
+        },
+        {
+          "zh": "即便是在爬山这样令人劳累的活动中，厌烦的情绪依然比体力消耗本身更令人感到疲惫。明尼阿波利斯农业与机械储蓄银行总裁S．H．金曼先生曾跟我说起过一件事，这件事完美地证实了上述观点。1953年7月，加拿大政府要求加拿大登山俱乐部为威尔士亲王的皇家园林卫队提供登山培训，金曼先生就是被选中的培训者之一。他告诉我，他和其他指导员——几个四十二到五十九岁的男人，是如何带领这支年轻团队徒步穿过冰天雪地，以及依靠绳子越过了四十尺高的、几乎没有落手落脚之处的悬崖的。他们登上了迈克尔峰、副总统峰，以及加拿大洛基山脉小约赫山谷里的其他不知名山峰。经过十五个小时的攀岩后，这些身体素质处于顶峰的年轻人个个都已经精疲力竭了（在此之前，他们刚刚完成了六周艰苦的突击训练）。",
+          "en": "Even in such exhausting activities as mountain climbing, boredom may tire you far more than the strenuous work involved. For example, Mr. S. H. Kingman, president of the Farmers and Mechanics Savings Bank of Minneapolis, told me of an incident that is a perfect illustration of that statement. In July, 1943, the Canadian government asked the Canadian Alpine Club to furnish guides to train the members of the Prince of Wales Rangers in mountain climbing. Mr. Kingman was one of the guides chosen to train these soldiers. He told me how he and the other guides-men ranging from forty-two to fifty-nine years of age—took these young army men on long hikes across glaciers and snow fields and up a sheer cliff of forty feet, where they had to climb with ropes and tiny foot-holds and precarious hand-holds. They climbed Michael's Peak, the Vice-President Peak, and other unnamed peaks in the Little Yoho Valley in the Canadian Rockies. After fifteen hours of mountain climbing, these young men, who were in the pink of condition (they had just finished a six-week course in tough Commando training), were utterly exhausted."
+        },
+        {
+          "zh": "是攀岩用到了突击训练时未练结实的肌肉而导致了疲惫吗？任何经历过突击训练的人都会鄙视这个可笑的问题！不，他们之所以感到极度劳累是因为他们认为爬山非常无聊，他们疲惫到连饭都没吃就睡着了。但是那些指导员，年龄是年轻士兵两到三倍的人，他们难道就不感觉累吗？不，他们当然也很累，但还没到精疲力竭的程度。他们吃了晚饭，还继续聊了好几个小时的天，聊这一天的经历。他们并没有精疲力竭，因为他们对攀岩这件事感兴趣。",
+          "en": "Was their fatigue caused by using muscles that had not been hardened by Commando training? Any man who had ever been through Commando training would hoot at such a ridiculous question! No, they were utterly exhausted because they were bored by mountain climbing. They were so tarred, that many of them fell asleep without waiting to eat. But the guidesmen who were two and three times as old as the soldiers—were they tired? Yes, but not exhausted. The guides ate dinner and stayed up for hours, talking about the day's experiences. They were not exhausted because they were interested."
+        },
+        {
+          "zh": "哥伦比亚的爱德华·桑代克博士曾经进行过一项关于疲劳的实验，他调动年轻人的兴趣而使他们连续一周不睡觉。经过大量调查及实验后，桑代克博士得出结论：“厌倦是工作效率降低的唯一原因。”",
+          "en": "When Dr. Edward Thorndike of Columbia was conducting experiments in fatigue, he kept young men awake for almost a week by keeping them constantly interested. After much investigation, Dr. Thorndike is reported to have said:“Boredom is the only real cause of diminution of work.”"
+        },
+        {
+          "zh": "如果你是脑力工作者，使你疲劳的原因很少会是劳动本身，你或许是因为还剩多少没有做的工作而感觉疲劳的。比如上周某天你工作时总是受到干扰，该回的信一封都没有回；提前制定的日程都打乱了……你觉得处处都是麻烦。那天一切都不顺，你什么都没做成，却感觉疲惫不堪，头都快裂开了。",
+          "en": "If you are a mental worker, it is seldom the amount of work you do that makes you tired. You may be tired by the amount of work you do not do. For example, remember the day last week when you were constantly interrupted. No letters answered. Appointments broken. Trouble here and there. Everything went wrong that day. You accomplished nothing whatever, yet you went home exhausted—and with a splitting head."
+        },
+        {
+          "zh": "第二天却完全不一样，一切都进展得很顺利，你完成的工作是前一天的四十倍，然而一天下来你却神清气爽，到家时感觉就像一朵白色栀子花一样。你我肯定都有过那样的经历。",
+          "en": "The next day everything clicked at the office. You accomplished forty times more than you did the previous day. Yet you went home fresh as a snowy-white gardenia. You have had that experience. So have I."
+        },
+        {
+          "zh": "因此我们要学到的是：疲劳往往不是工作造成的，而是担心、焦虑和愤恨造成的。",
+          "en": "The lesson to be learned? Just this: our fatigue is often caused not by work, but by worry, frustration, and resentment."
+        },
+        {
+          "zh": "撰写此章时，我去看了一部重排的音乐戏剧，杰罗姆·科尔恩的《演艺船》。剧中的棉花号上的安迪船长说了一句充满哲理的台词：“幸运的人能做自己所爱的事。”这些人是幸运的，因为他们有更多的精力和欢乐，而极少有焦虑与疲劳。兴趣在哪儿，精力就在哪儿。和满腹怨言的妻子或丈夫走一个路口要比和甜蜜爱人走十个路口累多了。",
+          "en": "While writing this chapter, I went to see a revival of Jerome Kern's delightful musical comedy, Show Boat. Captain Andy, captain of the Cotton Blossom, says, in one of his philosophical interludes:“The lucky folks are the ones that get to do the things they enjoy doing.”Such folks are lucky because they have more energy, more happiness, less worry, and less fatigue. Where your interests are, there is your energy also. Walking ten blocks with a nagging wife can be more fatiguing than walking ten miles with an adoring sweetheart."
+        },
+        {
+          "zh": "所以呢？你能做些什么？一位速记员是这样做的：她在俄克拉何马州塔尔萨市的一家石油公司上班。每个月中总有几天她都要重复一项再无趣不过的工作——往石油租约表格里录入数据。这项任务太单调枯燥了，以至于她下定决心为了自己的身心健康也要把它变得有趣起来。她是怎样做到呢？她决定每天都和自己竞赛，每天上午都要数清填好的表格数量，下午试图超越上午的工作量。她每天都算出填表总数，争取下一天填得更多。结果，这样做以后，她填的表格总数是部门中最多的。这一切能带给她什么？赞美？没有。感谢？也没有。升职、提薪？更没有。但是这帮助她避免了厌倦所导致的疲惫，给了她精神上的刺激。由于她尽力使无聊的工作变得有趣，她拥有了更多精力和热情，在闲暇时也获得了更多快乐。",
+          "en": "And so what? What can you do about it? Well, here is what one stenographer did about it—a stenographer working for an oil company in Tulsa, Oklahoma. For several days each month, she had one of the dullest jobs imaginable: filling out printed forms for oil leases, inserting figures and statistics. This task was so boring that she resolved, in self-defence, to make it interesting. How? She had a daily contest with herself She counted the number of forms she filled out each morning, and then tried to excel that record in the afternoon. She counted each day's total and tried to better it the next day. Result? She was soon able to fill out more of these dull printed forms than any other stenographer in her division. And what did all this get her? Praise? No. ... Thanks? No. ... Promotion? No. ... Increased pay? No. ... But it did help to prevent the fatigue that is spawned by boredom. It did give her a mental stimulant. Because she had done her best to make a dull job interesting, she had more energy, more zest, and got far more happiness out of her leisure hours. I happen to know this story is true, because I married that girl."
+        },
+        {
+          "zh": "我保证这个故事是真的，因为我娶了这个女孩为妻。",
+          "en": "Here is the story of another stenographer who found it paid to act as if her work were interesting. She used to fight her work. But no more. Her name is Miss Vallie G. Golden, and she lives at 473 South Kenilworth Avenue, Elmhurst, Illinois. Here is her story, as she wrote it to me:"
+        },
+        {
+          "zh": "下面是另外一个速记女孩试图以工作为乐趣从而得到回报的故事。她曾经极度反感自己的工作，但现在不同了。她就是伊利诺伊州埃尔姆赫斯特市的瓦莉·G．格尔登小姐。她在信中讲到了自己的故事：",
+          "en": "“There are four stenographers in my office and each of us is assigned to take letters from several men. Once in a while we get jammed up in these assignments; and one day, when an assistant department head insisted that I do a long letter over, I started to rebel. I tried to point out to him that the letter could be corrected without being retyped—and he retorted that if I didn't do it over, he would find someone else who would! I was absolutely fuming! But as I started to retype this letter, it suddenly occurred to me that there were a lot of other people who would jump at the chance to do the work I was doing. Also, that I was being paid a salary to do just that work. I began to feel better. I suddenly made up my mind to do my work as if I actually enjoyed it—even though I despised it. Then I made this important discovery: if I do my work as if I really enjoy it, then I do enjoy it to some extent I also found I can work faster when I enjoy my work. So there is seldom any need now for me to work overtime. This new attitude of mine gained me the reputation of being a good worker. And when one of the department superintendents needed a private secretary, he asked for me for the job—because, he said, I was willing to do extra work without being sulky! This matter of the power of a changed mental attitude,”wrote Miss Golden,“has been a tremendously important discovery to me. It has worked wonders!”"
+        },
+        {
+          "zh": "“我们办公室里一共有四个速记员，每个人都要处理来自不同主管的信件，有时我们会忙得不可开交。有一天，当某一位部门副总坚持让我重写一封信时，我一开始很抗议。我试图指出不必全部重写也能在信件上做出改动。然而他坚决地说：如果你不重写，我可以找别人做这份工作！我气得直冒烟。不过当我开始重新打字时，我忽然意识到，的确有很多人会争先恐后地做我这份工作，而且在做这件事时，我不是也拿到了薪水吗？这样一想，我感觉好多了。所以我决定尝试着去爱这份工作，或假装很爱——尽管事实并非如此。后来我有了一个重要的发现，如果我在做事时假装很爱这个差事，我就真的有可能在某种程度上喜欢上它。我还发现，当我喜欢做一件事时，速度也会提高，因此我现在很少需要加班了。这种新态度帮我赢得了好员工的名声。因此，当一个部门的主管需要私人秘书时，他就想到了我，想请我做这份工作，他说我总是超额完成任务还毫无怨言。观念转变所带来的力量对我来说是难以想象的。它简直有创造奇迹的能量！”",
+          "en": "Without perhaps being conscious of it. Miss Vallie Golden was using the famous“as if”philosophy. William James counseled us to act“as if”we were brave, and we would be brave; and to act“as if”we were happy, and we would be happy, and so on."
+        },
+        {
+          "zh": "格尔登小姐的故事有力地印证了汉斯·费英格教授的“假设”哲学。他让我们在行动时假设自己是幸福的。",
+          "en": "Act“as if”you were interested in your job, and that bit of acting will tend to make your interest real. It will also tend to decrease your fatigue, your tensions, and your worries."
+        },
+        {
+          "zh": "如果你假装喜欢自己的工作，那份“佯装”真的会提升你的兴趣，也就会减少你疲劳、紧张和焦虑的感受。",
+          "en": "A few years ago, Harlan A. Howard made a decision that completely altered his life. He resolved to make a dull job interesting—and he certainly had a dull one: washing plates, scrubbing counters, and dishing out ice-cream in the high-school lunch-room while the other boys were playing ball or kidding the girls. Harlan Howard despised his job—but since he had to stick to it, he resolved to study ice-cream how it was made, what ingredients were used, why some ice-creams were better than others. He studied the chemistry of ice-cream, and became a whiz in the high-school chemistry course. He was so interested now in food chemistry that he entered the Massachusetts State College and majored in the field of“food technology”. When the New York Cocoa Exchange offered a hundred-dollar prize for the best paper on uses of cocoa and chocolate—a prize open to all college students—who do you suppose won it? ... That's right. Harlan Howard."
+        },
+        {
+          "zh": "几年前，哈伦·A．霍华德做了一个改变他一生的决定，他发誓要把枯燥的工作变得有趣。他的工作也的确很枯燥，在高中午餐室刷盘子、擦台子、盛冰淇淋，而其他男孩不是在玩球就是在逗女孩。哈伦·霍华德讨厌他的工作，但为了生存不得不做，所以他决心研究冰淇淋。他想了解冰淇淋该如何制作、需要哪些配料以及为何有些冰淇淋更好吃。他认真地学习了冰淇淋的化学组成，也慢慢成了高中化学课上的奇才。他对食物化学产生了浓厚的兴趣，后来考上了马萨诸塞州立学院的食品技术系。纽约可可交易所举办了一个关于可可和巧克力的使用的有奖征集论文活动，猜猜是谁获胜并得到了一百美金的奖励？没错，正是哈伦·霍华德。",
+          "en": "When he found it difficult to get a job, he opened a private laboratory in the basement of his home at 750 North Pleasant Street, Amherst, Massachusetts. Shortly after that, a new law was passed. The bacteria in milk had to be counted. Harlan A. Howard was soon counting bacteria for the fourteen milk companies in Amherst—and he had to hire two assistants."
+        },
+        {
+          "zh": "后来在找工作未果期间，霍华德把麻省阿默斯特市家中的地下室变成了他的私人实验室。不久后阿默斯特市通过了一项新的法律，要求牛奶上市前必须经过细菌量计算。霍华德很快便开始为十四家阿默斯特的牛奶公司计算细菌量，还雇了两名助手。",
+          "en": "Where will he be twenty-five years from now? Well, the men who are now running the business of food chemistry will be retired then, or dead; and their places will be taken by young lads who are now radiating initiative and enthusiasm. Twenty-five years from now, Harlan A. Howard will probably be one of the leaders in his profession, while some of his classmates to whom he used to sell ice-cream over the counter will be sour, unemployed, cursing the government, and complaining that they never had a chance. Harlan A. Howard might never have had a chance, either, if he hadn't resolved to make a dull job interesting."
+        },
+        {
+          "zh": "二十五年后他又会在做什么？这位经营食品化学技术公司的老板将退休或死去；那些积极、热情的年轻人会取代他的位置。二十五年后，哈伦·霍华德或许成了业界中的领袖，而与他一同卖冰淇淋的同学或许会失业，还会骂政府、抱怨自己从未得到过机会。霍华德若不是立志要使无聊的工作有趣起来，或许也不会得到任何机会。",
+          "en": "Years ago, there was another young man who was bored with his dull job of standing at a lathe, turning out bolts in a factory. His first name was Sam. Sam wanted to quit, but he was afraid he couldn't find another job. Since he had to do this dull work, Sam decided he would make it interesting. So he ran a race with the mechanic operating a machine beside him. One of them was to trim off the rough surfaces on his machine, and the other was to trim the bolts down to the proper diameter. They would switch machines occasionally and see who could turn out the most bolts. The foreman, impressed with Sam's speed and accuracy, soon gave him a better job. That was the start of a whole series of promotions. Thirty years later, Sam —Samuel Vauclain—was president of the Baldwin Locomotive Works. But he might have remained a mechanic all his life if he had not resolved to make a dull job interesting."
+        },
+        {
+          "zh": "几年前还有另外一个年轻人也在做着同样很枯燥的工作——在车床场生产螺丝钉，他叫山姆。山姆一直想辞职，但担心找不到其他工作。山姆告诉自己，既然他必须做这份工作，那么他要使工作变得有趣。所以他决定和旁边的技工比赛。一个人要把粗糙的一面抛光，而另一个人要把螺丝钉磨到合适的长度。他们偶尔交换机器，看谁能制造出最多的螺丝钉。组长对山姆工作的速度和精确度印象深刻，很快便给了他一份更好的工作。这仅仅是一系列晋升的开始。三十年后，山姆成了鲍尔温机车厂的厂长。但假如当初山姆没有立志把无聊的工作变得有趣，那或许他一辈子都将是一个普普通通的小技工。",
+          "en": "H. V. Kaltenborn—the famous radio news analyst—once told me how he made a dull job interesting. When he was twenty-two years old, he worked his way across the Atlantic on a cattle boat, feeding and watering the steers. After making a bicycle tour of England, he arrived in Paris, hungry and broke. Pawning his camera for five dollars, he put an ad. in the Paris edition of The New York Herald and got a job selling stereopticon machines. If you are forty years old, you may remember those old-fashioned stereoscopes that we used to hold up before our eyes to look at two pictures exactly alike. As we looked, a miracle happened. The two lenses in the stereoscope transformed the two pictures into a single scene with the effect of a third dimension. We saw distance. We got an astounding sense of perspective."
+        },
+        {
+          "zh": "著名广播分析家H．V．卡腾伯恩曾告诉我他是如何使无聊的工作变得有趣的。二十二岁时，他在一艘横渡大西洋的牲口船上喂牲口。后来，在骑自行车游览英国后，他饥肠辘辘、身无分文地来到了巴黎。他卖了相机，拿到五块钱，在巴黎版《纽约先锋报》上刊登了一则广告，找到了一份卖立体感幻灯机的工作。我还记得这种老式幻灯机，把它放在眼前看两幅一样的图片，看着看着，奇迹就发生了。幻灯机中的两个镜片把两张图片转换成了一张三维图片，我们看到了深度和惊人的立体感。",
+          "en": "Well, as I was saying, Kaltenborn started out selling these machines from door to door in Paris—and he couldn't speak French. But he earned five thousand dollars in commissions the first year, and made himself one of the highest-paid salesmen in France that year. H.V. Kaltenborn told me that this experience did as much to develop within him the qualities that make for success as did any single year of study at Harvard. Confidence? He told me himself that after that experience, he felt he could have sold The Congressional Record to French housewives."
+        },
+        {
+          "zh": "书归正传，卡腾伯恩开始在巴黎挨家挨户地推销这种幻灯机，而这个时候的他连法语都不会讲。不过他居然第一年就赚了五千美金的佣金，成了当年全法国薪水最高的销售人员之一。卡腾伯恩告诉我，这段经历给他带来的锻炼以及对成功特质的培养远远胜过在哈佛大学任何一年的教育。他十分自信地告诉我，这次经历后，他觉得自己有能力成功地向法国家庭主妇推销国会议事录。",
+          "en": "That experience gave him an intimate understanding of French life that later proved invaluable in interpreting, on the radio, European events."
+        },
+        {
+          "zh": "正因为这段经历让他深入了解了法国的生活，也对他今后在广播中诠释欧洲大事件做出了极大的贡献。",
+          "en": "How did he manage to become an expert salesman when he couldn't speak French? Well, he had his employer write out his sales talk in perfect French, and he memorised it. He would ring a door-bell, a housewife would answer, and Kaltenborn would begin repeating his memorised sales talk with an accent so terrible it was funny. He would show the housewife his pictures, and when she asked a question, he would shrug his shoulders and say:“An American... an American.”He would then take off his hat and point to a copy of the sales talk in perfect French that he had pasted in the top of his hat. The housewife would laugh, he would laugh—and show her more pictures. When H. V. Kaltenborn told me about this, he confessed that the job had been far from easy. He told me that there was only one quality that pulled him through: his determination to make the job interesting. Every morning before he started out, he looked into the mirror and gave himself a pep talk:“Kaltenborn, you have to do this if you want to eat. Since you have to do it—why not have a good time doing it? Why not imagine every time you ring a door-bell that you are an actor before the footlights and that there's an audience out there looking at you. After all, what you are doing is just as funny as something on the stage. So why not put a lot of zest and enthusiasm into it?”"
+        },
+        {
+          "zh": "那不会说法语的卡腾伯恩是如何成为销售专家的呢？他先让老板把推销时要说的话用纯正的法语写了下来，然后他全部都背下来。在推销前，他会按响某家的门铃，一位家庭主妇会来开门，然后他就开始背诵那一套推销词，他的发音又糟糕又滑稽。然后，他会给这位家庭主妇看图片。当她问任何问题时，他都回答：“一个美国人……一个……美国人。”然后摘下帽子指给对方看被他粘在帽子顶上的那段推销词。家庭主妇通常会被他逗得捧腹大笑，他也跟着哈哈笑——同时给对方看更多的图片。说到这些时，卡腾伯恩承认这项工作并不简单。他告诉我，让他挺下来的唯一原因只是：他想使工作变得有趣的决心。每天早晨他都要对着镜子给自己打气：“卡腾伯恩，如果你不想饿肚子就要做这份工作，既然你必须做这份工作，为何不享受它的过程呢？为何不在每次按铃时想象着自己是舞台角灯前的演员，面对的是观众？要是你正在做的事正如舞台上的表演一样滑稽，那么为何不投入热情去做好这件事呢？”",
+          "en": "Mr. Kaltenborn told me that these daily pep talks helped him transform a task that he had once hated and dreaded into an adventure that he liked and made highly profitable.When I asked Mr. Kaltenborn if he had any advice to give to the young men of America who are eager to succeed, he said:“Yes, go to bat with yourself every morning. We talk a lot about the importance of physical exercise to wake us up out of the half-sleep in which so many of us walk around. But we need, even more, some spiritual and mental exercises every morning to stir us into action. Give yourself a pep talk every day.”"
+        },
+        {
+          "zh": "卡腾伯恩先生告诉我，正是凭着这每日训话的帮助，他把曾经惧怕的工作转为了给他带来丰厚回报的有趣刺激的活动。",
+          "en": "Is giving yourself a pep talk every day silly, superficial, childish? No, on the contrary, it is the very essence of sound psychology.“Our life is what our thoughts make it.”Those words are just as true today as they were eighteen centuries ago when Marcus Aurelius first wrote them in his book of Meditations:“Our life is what our thoughts make it.”"
+        },
+        {
+          "zh": "我请他给渴望成功的美国年轻人提供一些建议。他说：“每天早晨激励自己。我们总会说起运动的重要性，运动能唤醒半梦半醒的人。然而我们更需要每天早晨进行精神与心灵的唤醒，让自己快速地投入行动。因此，每天都给自己打打气吧。”",
+          "en": "By talking to yourself every hour of the day, you can direct yourself to think thoughts of courage and happiness, thoughts of power and peace. By talking to yourself about the things you have to be grateful for, you can fill your mind with thoughts that soar and sing."
+        },
+        {
+          "zh": "这种每日自我训话的做法是愚蠢、肤浅而幼稚的吗？不，恰恰相反，这是心理健康的核心。“观念塑造生活。”这几个字在当今社会和在一千八百年前马可·奥勒留写下它们时同样是真理。",
+          "en": "By thinking the right thoughts, you can make any job less distasteful. Your boss wants you to be interested in your job so that he will make more money. But let's forget about what the boss wants. Think only of what getting interested in your job will do for you. Remind yourself that it may double the amount of happiness you get out of life, for you spend about one half of your waking hours at your work, and if you don't find happiness in your work, you may never find it anywhere. Keep reminding yourself that getting interested in your job will take your mind off your worries, and, in the long run, will probably bring promotion and increased pay. Even if it doesn't do that, it will reduce fatigue toa minimum and help you enjoy your hours of leisure."
+        },
+        {
+          "zh": "不断地给自己鼓舞士气，你便引导着自己拥有了勇气与幸福、力量与和平。时常告诉自己要感恩，心灵便会翱翔、会歌唱。",
+          "en": ""
+        },
+        {
+          "zh": "拥有了正确的思维，你便能使任何工作更加如意。你的老板当然希望你能对工作感兴趣，这样他才能赚更多的钱。但是让我们忘记老板们想要什么，只想想对工作感兴趣能带给自己什么。提醒自己，对一切充满兴趣能使生活中的快乐加倍。你醒着的一半时间都是在工作中度过的，如果你无法在工作中找到快乐，便也很难在其他地方找到了。一直提醒自己对工作产生兴趣，真的能让你忘掉焦虑。从长远角度讲，这很可能带来晋升和加薪。即便不能，也能使疲劳感降到最低，让你能更好地享受闲暇时光。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章 告别不良情绪，重返好心情",
+        "第二章 告别不良情绪，重返好心情",
+        "疲惫的首要原因便是厌烦。让我们用爱丽丝的故事来举例说明。爱丽丝是住在某一条街上的一个企业小职员。有一天她精疲力竭地回到家，她的一举一动中都显露出她很疲惫。她头痛，后背也痛，连晚饭都不想吃，只想直接去睡觉。她的母亲苦苦劝说她才坐到了饭桌边。这时电话铃响了，是男友打来的，邀请她去跳舞。她的眼睛里忽然有了光芒，精神也振奋了。她跑到楼上，换上了最适合她的蓝色长裙就跑去跳舞了，直到凌晨三点才回来。回来后她一点都不累。实际上她兴奋得一夜睡不着觉。",
+        "八小时前的爱丽丝看似十分疲惫，但她真的是累了吗？也许当时是真的。她很累，因为工作令她厌烦，或许生活也使她厌烦。世界上有无数个爱丽丝，你或许就是其中之一。",
+        "众所周知，情绪因素比生理因素更会使人疲惫。几年前，约瑟夫·E．巴尔马克博士在《心理学档案》中发表了一篇实验报告，报告中论述了厌烦的情绪是如何导致疲劳的。巴尔马克博士让一组学生完成一系列他们不感兴趣的测试。结果，学生们不仅感到又疲劳又困乏，还抱怨感到头痛、眼睛不适、心情不好等症状。有些人甚至连胃都不舒服了。这些都是学生们幻想出来的吗？当然不是。他们还对这些学生做了新陈代谢的测试，结果显示当他们感觉厌烦时，体内血压和耗氧量都会降低。而一旦他们产生了兴趣和喜悦，整个新陈代谢的速度都会立刻加快！",
+        "在做有趣、刺激的事时，我们很少会感到疲惫。比如说，最近我在加拿大洛基山脉的路易斯湖附近度假。我一连几天都在珊瑚溪边钓鳟鱼，试图越过比我还高的树丛、木桩、倒塌的树木，然而这样的八个小时过后我一点也不累。为什么？因为我很兴奋、激动不已。钓到六条凶猛的鳟鱼，让我很有成就感。但如果我在钓鱼的时候感到无聊，你觉得我又会有怎样的感受呢？我肯定会因在海拔七千尺的高度做着如此费劲的工作而感到精疲力竭。",
+        "即便是在爬山这样令人劳累的活动中，厌烦的情绪依然比体力消耗本身更令人感到疲惫。明尼阿波利斯农业与机械储蓄银行总裁S．H．金曼先生曾跟我说起过一件事，这件事完美地证实了上述观点。1953年7月，加拿大政府要求加拿大登山俱乐部为威尔士亲王的皇家园林卫队提供登山培训，金曼先生就是被选中的培训者之一。他告诉我，他和其他指导员——几个四十二到五十九岁的男人，是如何带领这支年轻团队徒步穿过冰天雪地，以及依靠绳子越过了四十尺高的、几乎没有落手落脚之处的悬崖的。他们登上了迈克尔峰、副总统峰，以及加拿大洛基山脉小约赫山谷里的其他不知名山峰。经过十五个小时的攀岩后，这些身体素质处于顶峰的年轻人个个都已经精疲力竭了（在此之前，他们刚刚完成了六周艰苦的突击训练）。",
+        "是攀岩用到了突击训练时未练结实的肌肉而导致了疲惫吗？任何经历过突击训练的人都会鄙视这个可笑的问题！不，他们之所以感到极度劳累是因为他们认为爬山非常无聊，他们疲惫到连饭都没吃就睡着了。但是那些指导员，年龄是年轻士兵两到三倍的人，他们难道就不感觉累吗？不，他们当然也很累，但还没到精疲力竭的程度。他们吃了晚饭，还继续聊了好几个小时的天，聊这一天的经历。他们并没有精疲力竭，因为他们对攀岩这件事感兴趣。",
+        "哥伦比亚的爱德华·桑代克博士曾经进行过一项关于疲劳的实验，他调动年轻人的兴趣而使他们连续一周不睡觉。经过大量调查及实验后，桑代克博士得出结论：“厌倦是工作效率降低的唯一原因。”",
+        "如果你是脑力工作者，使你疲劳的原因很少会是劳动本身，你或许是因为还剩多少没有做的工作而感觉疲劳的。比如上周某天你工作时总是受到干扰，该回的信一封都没有回；提前制定的日程都打乱了……你觉得处处都是麻烦。那天一切都不顺，你什么都没做成，却感觉疲惫不堪，头都快裂开了。",
+        "第二天却完全不一样，一切都进展得很顺利，你完成的工作是前一天的四十倍，然而一天下来你却神清气爽，到家时感觉就像一朵白色栀子花一样。你我肯定都有过那样的经历。",
+        "因此我们要学到的是：疲劳往往不是工作造成的，而是担心、焦虑和愤恨造成的。",
+        "撰写此章时，我去看了一部重排的音乐戏剧，杰罗姆·科尔恩的《演艺船》。剧中的棉花号上的安迪船长说了一句充满哲理的台词：“幸运的人能做自己所爱的事。”这些人是幸运的，因为他们有更多的精力和欢乐，而极少有焦虑与疲劳。兴趣在哪儿，精力就在哪儿。和满腹怨言的妻子或丈夫走一个路口要比和甜蜜爱人走十个路口累多了。",
+        "所以呢？你能做些什么？一位速记员是这样做的：她在俄克拉何马州塔尔萨市的一家石油公司上班。每个月中总有几天她都要重复一项再无趣不过的工作——往石油租约表格里录入数据。这项任务太单调枯燥了，以至于她下定决心为了自己的身心健康也要把它变得有趣起来。她是怎样做到呢？她决定每天都和自己竞赛，每天上午都要数清填好的表格数量，下午试图超越上午的工作量。她每天都算出填表总数，争取下一天填得更多。结果，这样做以后，她填的表格总数是部门中最多的。这一切能带给她什么？赞美？没有。感谢？也没有。升职、提薪？更没有。但是这帮助她避免了厌倦所导致的疲惫，给了她精神上的刺激。由于她尽力使无聊的工作变得有趣，她拥有了更多精力和热情，在闲暇时也获得了更多快乐。",
+        "我保证这个故事是真的，因为我娶了这个女孩为妻。",
+        "下面是另外一个速记女孩试图以工作为乐趣从而得到回报的故事。她曾经极度反感自己的工作，但现在不同了。她就是伊利诺伊州埃尔姆赫斯特市的瓦莉·G．格尔登小姐。她在信中讲到了自己的故事：",
+        "“我们办公室里一共有四个速记员，每个人都要处理来自不同主管的信件，有时我们会忙得不可开交。有一天，当某一位部门副总坚持让我重写一封信时，我一开始很抗议。我试图指出不必全部重写也能在信件上做出改动。然而他坚决地说：如果你不重写，我可以找别人做这份工作！我气得直冒烟。不过当我开始重新打字时，我忽然意识到，的确有很多人会争先恐后地做我这份工作，而且在做这件事时，我不是也拿到了薪水吗？这样一想，我感觉好多了。所以我决定尝试着去爱这份工作，或假装很爱——尽管事实并非如此。后来我有了一个重要的发现，如果我在做事时假装很爱这个差事，我就真的有可能在某种程度上喜欢上它。我还发现，当我喜欢做一件事时，速度也会提高，因此我现在很少需要加班了。这种新态度帮我赢得了好员工的名声。因此，当一个部门的主管需要私人秘书时，他就想到了我，想请我做这份工作，他说我总是超额完成任务还毫无怨言。观念转变所带来的力量对我来说是难以想象的。它简直有创造奇迹的能量！”",
+        "格尔登小姐的故事有力地印证了汉斯·费英格教授的“假设”哲学。他让我们在行动时假设自己是幸福的。",
+        "如果你假装喜欢自己的工作，那份“佯装”真的会提升你的兴趣，也就会减少你疲劳、紧张和焦虑的感受。",
+        "几年前，哈伦·A．霍华德做了一个改变他一生的决定，他发誓要把枯燥的工作变得有趣。他的工作也的确很枯燥，在高中午餐室刷盘子、擦台子、盛冰淇淋，而其他男孩不是在玩球就是在逗女孩。哈伦·霍华德讨厌他的工作，但为了生存不得不做，所以他决心研究冰淇淋。他想了解冰淇淋该如何制作、需要哪些配料以及为何有些冰淇淋更好吃。他认真地学习了冰淇淋的化学组成，也慢慢成了高中化学课上的奇才。他对食物化学产生了浓厚的兴趣，后来考上了马萨诸塞州立学院的食品技术系。纽约可可交易所举办了一个关于可可和巧克力的使用的有奖征集论文活动，猜猜是谁获胜并得到了一百美金的奖励？没错，正是哈伦·霍华德。",
+        "后来在找工作未果期间，霍华德把麻省阿默斯特市家中的地下室变成了他的私人实验室。不久后阿默斯特市通过了一项新的法律，要求牛奶上市前必须经过细菌量计算。霍华德很快便开始为十四家阿默斯特的牛奶公司计算细菌量，还雇了两名助手。",
+        "二十五年后他又会在做什么？这位经营食品化学技术公司的老板将退休或死去；那些积极、热情的年轻人会取代他的位置。二十五年后，哈伦·霍华德或许成了业界中的领袖，而与他一同卖冰淇淋的同学或许会失业，还会骂政府、抱怨自己从未得到过机会。霍华德若不是立志要使无聊的工作有趣起来，或许也不会得到任何机会。",
+        "几年前还有另外一个年轻人也在做着同样很枯燥的工作——在车床场生产螺丝钉，他叫山姆。山姆一直想辞职，但担心找不到其他工作。山姆告诉自己，既然他必须做这份工作，那么他要使工作变得有趣。所以他决定和旁边的技工比赛。一个人要把粗糙的一面抛光，而另一个人要把螺丝钉磨到合适的长度。他们偶尔交换机器，看谁能制造出最多的螺丝钉。组长对山姆工作的速度和精确度印象深刻，很快便给了他一份更好的工作。这仅仅是一系列晋升的开始。三十年后，山姆成了鲍尔温机车厂的厂长。但假如当初山姆没有立志把无聊的工作变得有趣，那或许他一辈子都将是一个普普通通的小技工。",
+        "著名广播分析家H．V．卡腾伯恩曾告诉我他是如何使无聊的工作变得有趣的。二十二岁时，他在一艘横渡大西洋的牲口船上喂牲口。后来，在骑自行车游览英国后，他饥肠辘辘、身无分文地来到了巴黎。他卖了相机，拿到五块钱，在巴黎版《纽约先锋报》上刊登了一则广告，找到了一份卖立体感幻灯机的工作。我还记得这种老式幻灯机，把它放在眼前看两幅一样的图片，看着看着，奇迹就发生了。幻灯机中的两个镜片把两张图片转换成了一张三维图片，我们看到了深度和惊人的立体感。",
+        "书归正传，卡腾伯恩开始在巴黎挨家挨户地推销这种幻灯机，而这个时候的他连法语都不会讲。不过他居然第一年就赚了五千美金的佣金，成了当年全法国薪水最高的销售人员之一。卡腾伯恩告诉我，这段经历给他带来的锻炼以及对成功特质的培养远远胜过在哈佛大学任何一年的教育。他十分自信地告诉我，这次经历后，他觉得自己有能力成功地向法国家庭主妇推销国会议事录。",
+        "正因为这段经历让他深入了解了法国的生活，也对他今后在广播中诠释欧洲大事件做出了极大的贡献。",
+        "那不会说法语的卡腾伯恩是如何成为销售专家的呢？他先让老板把推销时要说的话用纯正的法语写了下来，然后他全部都背下来。在推销前，他会按响某家的门铃，一位家庭主妇会来开门，然后他就开始背诵那一套推销词，他的发音又糟糕又滑稽。然后，他会给这位家庭主妇看图片。当她问任何问题时，他都回答：“一个美国人……一个……美国人。”然后摘下帽子指给对方看被他粘在帽子顶上的那段推销词。家庭主妇通常会被他逗得捧腹大笑，他也跟着哈哈笑——同时给对方看更多的图片。说到这些时，卡腾伯恩承认这项工作并不简单。他告诉我，让他挺下来的唯一原因只是：他想使工作变得有趣的决心。每天早晨他都要对着镜子给自己打气：“卡腾伯恩，如果你不想饿肚子就要做这份工作，既然你必须做这份工作，为何不享受它的过程呢？为何不在每次按铃时想象着自己是舞台角灯前的演员，面对的是观众？要是你正在做的事正如舞台上的表演一样滑稽，那么为何不投入热情去做好这件事呢？”",
+        "卡腾伯恩先生告诉我，正是凭着这每日训话的帮助，他把曾经惧怕的工作转为了给他带来丰厚回报的有趣刺激的活动。",
+        "我请他给渴望成功的美国年轻人提供一些建议。他说：“每天早晨激励自己。我们总会说起运动的重要性，运动能唤醒半梦半醒的人。然而我们更需要每天早晨进行精神与心灵的唤醒，让自己快速地投入行动。因此，每天都给自己打打气吧。”",
+        "这种每日自我训话的做法是愚蠢、肤浅而幼稚的吗？不，恰恰相反，这是心理健康的核心。“观念塑造生活。”这几个字在当今社会和在一千八百年前马可·奥勒留写下它们时同样是真理。",
+        "不断地给自己鼓舞士气，你便引导着自己拥有了勇气与幸福、力量与和平。时常告诉自己要感恩，心灵便会翱翔、会歌唱。",
+        "拥有了正确的思维，你便能使任何工作更加如意。你的老板当然希望你能对工作感兴趣，这样他才能赚更多的钱。但是让我们忘记老板们想要什么，只想想对工作感兴趣能带给自己什么。提醒自己，对一切充满兴趣能使生活中的快乐加倍。你醒着的一半时间都是在工作中度过的，如果你无法在工作中找到快乐，便也很难在其他地方找到了。一直提醒自己对工作产生兴趣，真的能让你忘掉焦虑。从长远角度讲，这很可能带来晋升和加薪。即便不能，也能使疲劳感降到最低，让你能更好地享受闲暇时光。"
+      ],
+      "en_paragraphs": [
+        "# Chapter 2 How to Banish the Boredom That Produces",
+        "Chapter 2 How to Banish the Boredom That Produces Fatigue, Worry, and Resentment",
+        "One of the chief causes of fatigue is boredom. To illustrate, let's take the case of Alice, a stenographer who lives on your street. Alice came home one night utterly exhausted. She acted fatigued. She was fatigued. She had a headache. She had a backache. She was so exhausted she wanted to go to bed without waiting for dinner. Her mother pleaded. ... She sat down at the table. The telephone rang. The boy friend! An invitation to a dance! Her eyes sparkled. Her spirits soared. She rushed upstairs, put on her Alice-blue gown, and danced until three o'clock in the morning; and when she finally did get home, she was not the slightest bit exhausted. She was, in fact, so exhilarated she couldn't fall asleep.",
+        "Was Alice really and honestly tired eight hours earlier, when she looked and acted exhausted? Sure she was. She was exhausted because she was bored with her work, perhaps bored with life. There are millions of Alices. You may be one of them.",
+        "It is a well-known fact that your emotional attitude usually has far more to do with producing fatigue than has physical exertion. A few years ago, Joseph E. Barmack, Ph.D., published in the Archives of Psychology a report of some of his experiments showing how boredom produces fatigue. Dr. Barmack put a group of students through a series of tests in which, he knew, they could have little interest. The result? The students felt tired and sleepy, complained of headaches and eyestrain, felt irritable. In some cases, even their stomachs were upset. Was it all“imagination”? No. Metabolism tests were taken of these students. These tests showed that the blood pressure of the body and the consumption of oxygen actually decrease when a person is bored, and that the whole metabolism picks up immediately as soon as he begins to feel interest and pleasure in his work!",
+        "We rarely get tired when we are doing something interesting and exciting. For example, I recently took a vacation in the Canadian Rockies up around Lake Louise. I spent several days trout fishing along Corral Creek, fighting my way through brush higher than my head, stumbling over logs, struggling through fallen timber—yet after eight hours of this, I was not exhausted. Why? Because I was excited, exhilarated. I had a sense of high achievement: six cut-throat trout. But suppose I had been bored by fishing, then how do you think I would have felt? I would have been worn out by such strenuous work at an altitude of seven thousand feet.",
+        "Even in such exhausting activities as mountain climbing, boredom may tire you far more than the strenuous work involved. For example, Mr. S. H. Kingman, president of the Farmers and Mechanics Savings Bank of Minneapolis, told me of an incident that is a perfect illustration of that statement. In July, 1943, the Canadian government asked the Canadian Alpine Club to furnish guides to train the members of the Prince of Wales Rangers in mountain climbing. Mr. Kingman was one of the guides chosen to train these soldiers. He told me how he and the other guides-men ranging from forty-two to fifty-nine years of age—took these young army men on long hikes across glaciers and snow fields and up a sheer cliff of forty feet, where they had to climb with ropes and tiny foot-holds and precarious hand-holds. They climbed Michael's Peak, the Vice-President Peak, and other unnamed peaks in the Little Yoho Valley in the Canadian Rockies. After fifteen hours of mountain climbing, these young men, who were in the pink of condition (they had just finished a six-week course in tough Commando training), were utterly exhausted.",
+        "Was their fatigue caused by using muscles that had not been hardened by Commando training? Any man who had ever been through Commando training would hoot at such a ridiculous question! No, they were utterly exhausted because they were bored by mountain climbing. They were so tarred, that many of them fell asleep without waiting to eat. But the guidesmen who were two and three times as old as the soldiers—were they tired? Yes, but not exhausted. The guides ate dinner and stayed up for hours, talking about the day's experiences. They were not exhausted because they were interested.",
+        "When Dr. Edward Thorndike of Columbia was conducting experiments in fatigue, he kept young men awake for almost a week by keeping them constantly interested. After much investigation, Dr. Thorndike is reported to have said:“Boredom is the only real cause of diminution of work.”",
+        "If you are a mental worker, it is seldom the amount of work you do that makes you tired. You may be tired by the amount of work you do not do. For example, remember the day last week when you were constantly interrupted. No letters answered. Appointments broken. Trouble here and there. Everything went wrong that day. You accomplished nothing whatever, yet you went home exhausted—and with a splitting head.",
+        "The next day everything clicked at the office. You accomplished forty times more than you did the previous day. Yet you went home fresh as a snowy-white gardenia. You have had that experience. So have I.",
+        "The lesson to be learned? Just this: our fatigue is often caused not by work, but by worry, frustration, and resentment.",
+        "While writing this chapter, I went to see a revival of Jerome Kern's delightful musical comedy, Show Boat. Captain Andy, captain of the Cotton Blossom, says, in one of his philosophical interludes:“The lucky folks are the ones that get to do the things they enjoy doing.”Such folks are lucky because they have more energy, more happiness, less worry, and less fatigue. Where your interests are, there is your energy also. Walking ten blocks with a nagging wife can be more fatiguing than walking ten miles with an adoring sweetheart.",
+        "And so what? What can you do about it? Well, here is what one stenographer did about it—a stenographer working for an oil company in Tulsa, Oklahoma. For several days each month, she had one of the dullest jobs imaginable: filling out printed forms for oil leases, inserting figures and statistics. This task was so boring that she resolved, in self-defence, to make it interesting. How? She had a daily contest with herself She counted the number of forms she filled out each morning, and then tried to excel that record in the afternoon. She counted each day's total and tried to better it the next day. Result? She was soon able to fill out more of these dull printed forms than any other stenographer in her division. And what did all this get her? Praise? No. ... Thanks? No. ... Promotion? No. ... Increased pay? No. ... But it did help to prevent the fatigue that is spawned by boredom. It did give her a mental stimulant. Because she had done her best to make a dull job interesting, she had more energy, more zest, and got far more happiness out of her leisure hours. I happen to know this story is true, because I married that girl.",
+        "Here is the story of another stenographer who found it paid to act as if her work were interesting. She used to fight her work. But no more. Her name is Miss Vallie G. Golden, and she lives at 473 South Kenilworth Avenue, Elmhurst, Illinois. Here is her story, as she wrote it to me:",
+        "“There are four stenographers in my office and each of us is assigned to take letters from several men. Once in a while we get jammed up in these assignments; and one day, when an assistant department head insisted that I do a long letter over, I started to rebel. I tried to point out to him that the letter could be corrected without being retyped—and he retorted that if I didn't do it over, he would find someone else who would! I was absolutely fuming! But as I started to retype this letter, it suddenly occurred to me that there were a lot of other people who would jump at the chance to do the work I was doing. Also, that I was being paid a salary to do just that work. I began to feel better. I suddenly made up my mind to do my work as if I actually enjoyed it—even though I despised it. Then I made this important discovery: if I do my work as if I really enjoy it, then I do enjoy it to some extent I also found I can work faster when I enjoy my work. So there is seldom any need now for me to work overtime. This new attitude of mine gained me the reputation of being a good worker. And when one of the department superintendents needed a private secretary, he asked for me for the job—because, he said, I was willing to do extra work without being sulky! This matter of the power of a changed mental attitude,”wrote Miss Golden,“has been a tremendously important discovery to me. It has worked wonders!”",
+        "Without perhaps being conscious of it. Miss Vallie Golden was using the famous“as if”philosophy. William James counseled us to act“as if”we were brave, and we would be brave; and to act“as if”we were happy, and we would be happy, and so on.",
+        "Act“as if”you were interested in your job, and that bit of acting will tend to make your interest real. It will also tend to decrease your fatigue, your tensions, and your worries.",
+        "A few years ago, Harlan A. Howard made a decision that completely altered his life. He resolved to make a dull job interesting—and he certainly had a dull one: washing plates, scrubbing counters, and dishing out ice-cream in the high-school lunch-room while the other boys were playing ball or kidding the girls. Harlan Howard despised his job—but since he had to stick to it, he resolved to study ice-cream how it was made, what ingredients were used, why some ice-creams were better than others. He studied the chemistry of ice-cream, and became a whiz in the high-school chemistry course. He was so interested now in food chemistry that he entered the Massachusetts State College and majored in the field of“food technology”. When the New York Cocoa Exchange offered a hundred-dollar prize for the best paper on uses of cocoa and chocolate—a prize open to all college students—who do you suppose won it? ... That's right. Harlan Howard.",
+        "When he found it difficult to get a job, he opened a private laboratory in the basement of his home at 750 North Pleasant Street, Amherst, Massachusetts. Shortly after that, a new law was passed. The bacteria in milk had to be counted. Harlan A. Howard was soon counting bacteria for the fourteen milk companies in Amherst—and he had to hire two assistants.",
+        "Where will he be twenty-five years from now? Well, the men who are now running the business of food chemistry will be retired then, or dead; and their places will be taken by young lads who are now radiating initiative and enthusiasm. Twenty-five years from now, Harlan A. Howard will probably be one of the leaders in his profession, while some of his classmates to whom he used to sell ice-cream over the counter will be sour, unemployed, cursing the government, and complaining that they never had a chance. Harlan A. Howard might never have had a chance, either, if he hadn't resolved to make a dull job interesting.",
+        "Years ago, there was another young man who was bored with his dull job of standing at a lathe, turning out bolts in a factory. His first name was Sam. Sam wanted to quit, but he was afraid he couldn't find another job. Since he had to do this dull work, Sam decided he would make it interesting. So he ran a race with the mechanic operating a machine beside him. One of them was to trim off the rough surfaces on his machine, and the other was to trim the bolts down to the proper diameter. They would switch machines occasionally and see who could turn out the most bolts. The foreman, impressed with Sam's speed and accuracy, soon gave him a better job. That was the start of a whole series of promotions. Thirty years later, Sam —Samuel Vauclain—was president of the Baldwin Locomotive Works. But he might have remained a mechanic all his life if he had not resolved to make a dull job interesting.",
+        "H. V. Kaltenborn—the famous radio news analyst—once told me how he made a dull job interesting. When he was twenty-two years old, he worked his way across the Atlantic on a cattle boat, feeding and watering the steers. After making a bicycle tour of England, he arrived in Paris, hungry and broke. Pawning his camera for five dollars, he put an ad. in the Paris edition of The New York Herald and got a job selling stereopticon machines. If you are forty years old, you may remember those old-fashioned stereoscopes that we used to hold up before our eyes to look at two pictures exactly alike. As we looked, a miracle happened. The two lenses in the stereoscope transformed the two pictures into a single scene with the effect of a third dimension. We saw distance. We got an astounding sense of perspective.",
+        "Well, as I was saying, Kaltenborn started out selling these machines from door to door in Paris—and he couldn't speak French. But he earned five thousand dollars in commissions the first year, and made himself one of the highest-paid salesmen in France that year. H.V. Kaltenborn told me that this experience did as much to develop within him the qualities that make for success as did any single year of study at Harvard. Confidence? He told me himself that after that experience, he felt he could have sold The Congressional Record to French housewives.",
+        "That experience gave him an intimate understanding of French life that later proved invaluable in interpreting, on the radio, European events.",
+        "How did he manage to become an expert salesman when he couldn't speak French? Well, he had his employer write out his sales talk in perfect French, and he memorised it. He would ring a door-bell, a housewife would answer, and Kaltenborn would begin repeating his memorised sales talk with an accent so terrible it was funny. He would show the housewife his pictures, and when she asked a question, he would shrug his shoulders and say:“An American... an American.”He would then take off his hat and point to a copy of the sales talk in perfect French that he had pasted in the top of his hat. The housewife would laugh, he would laugh—and show her more pictures. When H. V. Kaltenborn told me about this, he confessed that the job had been far from easy. He told me that there was only one quality that pulled him through: his determination to make the job interesting. Every morning before he started out, he looked into the mirror and gave himself a pep talk:“Kaltenborn, you have to do this if you want to eat. Since you have to do it—why not have a good time doing it? Why not imagine every time you ring a door-bell that you are an actor before the footlights and that there's an audience out there looking at you. After all, what you are doing is just as funny as something on the stage. So why not put a lot of zest and enthusiasm into it?”",
+        "Mr. Kaltenborn told me that these daily pep talks helped him transform a task that he had once hated and dreaded into an adventure that he liked and made highly profitable.When I asked Mr. Kaltenborn if he had any advice to give to the young men of America who are eager to succeed, he said:“Yes, go to bat with yourself every morning. We talk a lot about the importance of physical exercise to wake us up out of the half-sleep in which so many of us walk around. But we need, even more, some spiritual and mental exercises every morning to stir us into action. Give yourself a pep talk every day.”",
+        "Is giving yourself a pep talk every day silly, superficial, childish? No, on the contrary, it is the very essence of sound psychology.“Our life is what our thoughts make it.”Those words are just as true today as they were eighteen centuries ago when Marcus Aurelius first wrote them in his book of Meditations:“Our life is what our thoughts make it.”",
+        "By talking to yourself every hour of the day, you can direct yourself to think thoughts of courage and happiness, thoughts of power and peace. By talking to yourself about the things you have to be grateful for, you can fill your mind with thoughts that soar and sing.",
+        "By thinking the right thoughts, you can make any job less distasteful. Your boss wants you to be interested in your job so that he will make more money. But let's forget about what the boss wants. Think only of what getting interested in your job will do for you. Remind yourself that it may double the amount of happiness you get out of life, for you spend about one half of your waking hours at your work, and if you don't find happiness in your work, you may never find it anywhere. Keep reminding yourself that getting interested in your job will take your mind off your worries, and, in the long run, will probably bring promotion and increased pay. Even if it doesn't do that, it will reduce fatigue toa minimum and help you enjoy your hours of leisure."
+      ]
     },
     {
-      "zh": "这里有个重要而惊人的事实：单纯地进行脑力劳动并不会使你疲惫。这听起来似乎很荒唐，不过几年前科学家曾试图了解人类大脑工作多久后会“降低工作效率”——疲惫的定义。科学家们惊讶地发现，大脑在持续活动时，经过大脑的血液丝毫没有留下疲惫的痕迹！如果你从体力劳动者的动脉中抽取一滴血液，你会发现其中充满了“疲劳毒素”和其他因疲劳产生的物质。但如果你从爱因斯坦的动脉中抽取一滴血，则不会发现任何疲劳毒素。",
-      "en": "Dale Carnegie"
+      "chapter_idx": 3,
+      "title_zh": "第三章 预防疲劳的四种良好工作习惯良好工作习惯No．1 清除办公桌上除了手头需要的文件以外的所有纸张",
+      "title_en": "Chapter 3 Four Good Working Habits That Will Help",
+      "pairs": [
+        {
+          "zh": "# 第三章 预防疲劳的四种良好工作习惯良好工作习惯No．1 清除办公桌上除了手头需要的文件以外的所有纸张",
+          "en": "# Chapter 3 Four Good Working Habits That Will Help"
+        },
+        {
+          "zh": "第三章 预防疲劳的四种良好工作习惯",
+          "en": "Chapter 3 Four Good Working Habits That Will Help Prevent Fatigue and Worry"
+        },
+        {
+          "zh": "芝加哥与西北铁路公司总裁罗兰·L．威廉姆斯曾说过：“桌上各类纸张堆积成山的人一旦清理了桌子，只留下解决手头问题所需的文件，就会发现做事轻松多了，也高效多了。我把这称为持家好习惯。这是提高效率的第一步。”",
+          "en": "Roland L. Williams, President of Chicago and North-western Railway, says:“A person with his desk piled high with papers on various matters will find his work much easier and more accurate if he clears that desk of all but the immediate problem on hand. I call this good housekeeping, and it is the numberone step towards efficiency.”"
+        },
+        {
+          "zh": "如果你参观过华盛顿的国会图书馆，你会看到顶部有诗人蒲柏的一句名言：“秩序是天堂的第一定律。”",
+          "en": "If you visit the Library of Congress in Washington, D.C., you will find five words painted on the ceiling-five words written by the poet Pope:"
+        },
+        {
+          "zh": "秩序也应是商界的第一定律。不过现实中并非人人都遵守这个定律。人们的办公桌上常常堆积着几周都没碰过的文件。新奥尔良一家报社的出版人就告诉过我，有一次，秘书在收拾他的桌子时，竟然找到了丢失了两年的打字机！",
+          "en": "“Order is Heaven's first law.”"
+        },
+        {
+          "zh": "仅仅看着桌上堆放得满满的未回复的信件、报告和备忘录，就足以产生困惑、不安和焦虑，但这还不是全部，这些文件时刻提醒着你：还有无数件事要做但时间远远不够。这一切不仅会令人不安与疲惫，还有可能导致高血压、心脏病和胃溃疡。",
+          "en": "The mere sight of a desk littered with unanswered mail and reports and memos is enough to breed confusion, tension, and worries. It is much worse than that. The constant reminder of“a million things to do and no time to do them”can worry you not only into tension and fatigue, but it can also worry you into high blood pressure, heart trouble, and stomach ulcers."
+        },
+        {
+          "zh": "宾夕法尼亚大学医学院研究所的约翰·H．斯托克斯博士曾在美国医学会上宣读过他的论文，题目叫《与机体疾病并发的功能性神经症》。在论文中，斯托克斯博士提到了“从病人的精神状况中寻找什么”的主题并列出了十一个症状。第一个便是：",
+          "en": "Dr. John H. Stokes, professor, Graduate School of Medicine, University of Pennsylvania, read a paper before the National Convention of the American Medical Association—a paper entitled“Functional Neuroses as Complications of Organic Disease”. In that paper, Dr. Stokes listed eleven conditions under the title:“What to Look for in the Patient's State of Mind”. Here is the first item on that list:"
+        },
+        {
+          "zh": "一种绝对的义务感或负担感——前方有无穷尽的事必须被完成。",
+          "en": "“The sense of must or obligation; the unending stretch of things ahead that simply have to be done.”"
+        },
+        {
+          "zh": "但是收拾桌子、做决定这样的简单措施又怎么能帮你减压、减少负担感呢？知名精神病专家威廉·L．塞得勒博士提到过，他正是用这个简单办法治好了一个精神崩溃的患者。这个病人是芝加哥一家大公司的总裁，他刚找到塞得勒博士时紧张兮兮、满脸忧虑，充满了不安。他知道自己快挺不住了，但又不能离开工作，他只能寻求医生的帮助。",
+          "en": "But how can such an elementary procedure as clearing your desk and making decisions help you avoid this high pressure, this sense of must, this sense of an“unending stretch of things ahead that simply have to be done”? Dr. William L. Sadler, the famous psychiatrist, tells of a patient who, by using this simple device, avoided a nervous breakdown. The man was an executive in a big Chicago firm. When he came to Dr. Sadler's office, he was tense, nervous, worried. He knew he was heading for a tailspin, but he couldn't quit work. He had to have help."
+        },
+        {
+          "zh": "“就在病人给我讲他的故事时，我的电话响了。”塞得勒博士说，“电话是医院打来的。我一点儿也不拖延立刻就做出了决定，我尽可能地立即处理每一件事。刚挂电话不久，电话铃声又响起了，又是紧急事件，于是我花了些时间在电话里讨论问题。后来，第三次打扰出现了，我的同事进来咨询如何处理一个重病患者的情况。全部处理完之后我转向我的访客，为让他久等而道歉。然而他的心情却明快起来，脸上也露出了与进来时截然不同的神情。",
+          "en": "“While this man was telling me his story,”Dr. Sadler says,“my telephone rang. It was the hospital calling; and, instead of deferring the matter, I took time right then to come to a decision. I always settle questions, if possible, right on the spot. I had no sooner hung up than the phone rang again. Again an urgent matter, which I took time to discuss. The third interruption came when a colleague of mine came to my office for advice on a patient who was critically ill. When I had finished with him, I turned to my caller and began to apologise for keeping him waiting. But he had brightened up. He had a completely different look on his face.”"
+        },
+        {
+          "zh": "“‘医生，不必道歉！’他说，‘在刚才的十分钟里，我觉得我知道自己的问题出在哪里了。我要回我的办公室，我要改变我的工作习惯。但是在我离开前，您介意让我看看您的办公桌吗？’”",
+          "en": "“Don't apologise, doctor!”this man said to Sadler.“In the last ten minutes, I think I've got a hunch as to what is wrong with me. I'm going back to my offices and revise my working habits.... But before I go, do you mind if I take a look in your desk?”Dr. Sadler opened up the drawers of his desk. All empty—except for supplies.“Tell me,”said the patient,“where do you keep your unfinished business?”"
+        },
+        {
+          "zh": "于是，塞得勒博士打开了桌子的所有抽屉，里面除了办公用品以外没有其他的东西。病人问：“您没处理完的事项都放在哪呢？’”",
+          "en": "“Finished!”said Sadler."
+        },
+        {
+          "zh": "“都处理完了！”塞得勒说。",
+          "en": "“And where do you keep your unanswered mail?”"
+        },
+        {
+          "zh": "“那没回的信呢？”",
+          "en": "“Answered!”Sadler told him.“My rule is never to lay down a letter until I have answered it. I dictate the reply to my secretary at once.”"
+        },
+        {
+          "zh": "“都回了！”塞得勒告诉他，“我的规矩是：绝不拖延没回的信。我会在第一时间向秘书口述回信内容。”",
+          "en": "Six weeks later, this same executive invited Dr. Sadler to come to his office. He was changed—and so was his desk. He opened the desk drawers to show there was no unfinished business inside of the desk.“Six weeks ago,”this executive said,“I had three different desks in two different offices—and was snowed under by my work. I was never finished. After talking to you, I came back here and cleared out a wagon-load of reports and old papers. Now I work at one desk, settle things as they come up, and don't have a mountain of unfinished business nagging at me and making me tense and worried. But the most astonishing thing is I've recovered completely. There is nothing wrong any more with my health!”"
+        },
+        {
+          "zh": "六周后，这位总裁邀请塞得勒博士去他的办公室。他完全变了一个样，他的桌子也是。他打开办公桌抽屉，里面没有任何未处理的工作。“六周前，”这位总裁说，“我有两个办公室，三个办公桌，而且全都被各种文件盖得满满的。永远都有工作在等着我。与您见面之后，我一回来就清走了一车的旧文件。现在我只有一个办公桌，工作一来立马解决。我不再被堆积如山的工作所纠缠，也不再紧张、焦虑。然而最让我震惊的是——我痊愈了，所有的健康问题都消失了！”",
+          "en": "Charles Evans Hughes, former Chief Justice of the United States Supreme Court, said:“Men do not die from overwork. They die from dissipation and worry.”Yes, from dissipation of their energies—and worry because they never seem to get their work done."
+        },
+        {
+          "zh": "前美国最高法院首席法官查尔斯·埃文斯·休斯说过：“人不会死于过量的工作，却会死于消耗与焦虑。”是的，精力的消耗及焦虑来源于看似永远无法完成的工作。",
+          "en": "Henry L. Dougherty, founder of the nation-wide Cities Service Company, said that regardless of how much salary he paid, there were two abilities he found it almost impossible to find."
+        },
+        {
+          "zh": "全国城市服务公司的创始人亨利·L．多尔蒂说过，不论开出多高薪水，同时具备以下两种能力的人都是极难找到的。",
+          "en": "Those two priceless abilities are: first, the ability to think. Second, the ability to do things in the order of their importance."
+        },
+        {
+          "zh": "这两种无价的能力是：独立思考能力和按轻重缓急办事的能力。",
+          "en": "Charles Luckman, the lad who started from scratch and climbed in twelve years to president of the Pepsodent Company, got a salary of a hundred thousand dollars a year, and made a million dollars besides—that lad declares that he owes much of his success to developing the two abilities that Henry L. Dougherty said he found almost impossible to find. Charles Luckman said:“As far back as I can remember, I have got up at five o'clock in the morning because I can think better then than any other time—I can think better then and plan my day, plan to do things in the order of their importance.”Franklin Bettger, one of America's most successful insurance salesmen, doesn't wait until five o'clock in the morning to plan his day. He plans it the night before-sets a goal for himself—a goal to sell a certain amount of insurance that day. If he fails, that amount is added to the next day—and so on."
+        },
+        {
+          "zh": "查尔斯·拉克曼是一个白手起家，在十二年内攀升至白速得公司总裁，年薪十万美金并有百万其他收入的小伙子，他曾经说过，他的成功很大程度上源于亨利·L．多尔蒂推崇的极为难得的两个能力。查尔斯·拉克曼说：“从记事起我都是早晨五点起床，因为那是最适合我思考的时间。我在那时可以进行更好的思考，然后计划接下来的一天，安排做事的优先顺序。”",
+          "en": "I know from long experience that one is not always able to do things in the order of their importance, but I also know that some kind of plan to do first things first is infinitely better than extemporising as you go along. If George Bernard Shaw had not made it a rigid rule to do first things first, he would probably have failed as a writer and might have remained a bank cashier all his life. His plan called for writing five pages each day. That plan and his dogged determination to carry it through saved him. That plan inspired him to go right on writing five pages a day for nine heartbreaking years, even though he made a total of only thirty dollars in those nine years—about a penny a day."
+        },
+        {
+          "zh": "弗兰克·贝特格，美国最成功的保险销售人，他从不会等到早晨五点才起来制订计划。他会在前一个晚上为自己定下第二天的目标：要卖出的保险份额。倘若达不到，差额便会被加到下一天的销售额目标中，以此类推。",
+          "en": "One of my former students, the late H.P. Howell, told me that when he was a member of the board of directors of U.S. Steel, the meetings of the board were often long-drawn-out affairs—many problems were discussed, few decisions were made. The result: each member of the board had to carry home bundles of reports to study."
+        },
+        {
+          "zh": "丰富的经验告诉我们，人们永远无法总按轻重缓急的顺序做事，但是我们也知道，制订出做事顺序的计划的确比“即兴演绎”要好得多。",
+          "en": "Finally, Mr. Howell persuaded the board of directors to take up one problem at a time and come to a decision. No procrastination— no putting off. The decision might be to ask for additional facts; it might be to do something or do nothing. But a decision was reached on each problem before passing on to the next. Mr. Howell told me that the results were striking and salutary: the docket was cleared. The calendar was clean. No longer was it necessary for each member to carry home a bundle of reports. No longer was there a worried sense of unresolved problems."
+        },
+        {
+          "zh": "如果萧伯纳没有制订严格的规定来控制做事的优先顺序，那么他或许也不会成为作家，而是做一辈子的银行出纳。他在那令人心碎的九年中强制自己每天写五页作品，虽然在这九年中他一共只赚了三十美金——差不多每天收入一便士。就连小说中的鲁滨逊·克鲁索都会按每小时该做什么来制订一天的计划。",
+          "en": "A good rule, not only for the board of directors of U.S. Steel, but for you and me."
+        },
+        {
+          "zh": "已故的H．P．豪威尔——我以前的学生——曾经告诉我，他作为美国钢铁董事会成员参加董事会议时，发现会议总是拖拖拉拉的，讨论了很多问题却做不了几个决定，结果每个成员都要把很多报告带回家进一步研究。",
+          "en": "Many a business man is driving himself to a premature grave because he has never learned to delegate responsibility to others, insists on doing everything himself. Result: details and confusion overwhelm him. He is driven by a sense of hurry, worry, anxiety, and tension. It is hard to learn to delegate responsibilities. I know. It was hard for me, awfully hard. I also know from experience the disasters that can be caused by delegating authority to the wrong people. But difficult as it is to delegate authority, the executive must do it if he is to avoid worry, tension, and fatigue."
+        },
+        {
+          "zh": "最后，豪威尔先生说服了董事会，每次在会议上只着手解决一个问题、做一个决定，不拖延、不推迟。这个决定有可能是需要获取更多信息，有可能是做某事或不做某事，但不做出一个决定便不转移到下一个问题。豪威尔先生告诉我，这样子改变以后，效果是有效且惊人的：记事表清空了，日历干净了，董事会成员再也不用带一堆报告回家了。那种因问题永远解决不完而产生的焦虑完全消失了。",
+          "en": "The man who builds up a big business, and doesn't learn to organise, deputise, and supervise, usually pops off with heart trouble in his fifties or early sixties—heart trouble caused by tension and worries. Want a specific instance? Look at the death notices in your local paper."
+        },
+        {
+          "zh": "这条规矩不仅适用于美国钢铁董事会，对你我也会有所帮助。",
+          "en": ""
+        },
+        {
+          "zh": "很多商业人士正在过早地把自己送往坟墓，因为他们不懂得如何下放权责，总是包揽一切工作。结果呢？各种细节纠缠着他们。他们永远感觉不安、焦虑、紧张、匆忙。我知道，学会下放权责不容易。一开始对我来说也很不容易，困难重重。我也经历过把权责下放给错的人所造成的灾难。但不论如何，管理者必须学会下放权责，才能消除一些不安、紧张和疲惫。",
+          "en": ""
+        },
+        {
+          "zh": "很多不懂得整合、委派和监督的总裁五六十岁就患了心脏病——都是紧张和不安导致的。如果你认为这是危言耸听，那么看看报纸上的讣告便知真假。",
+          "en": ""
+        },
+        {
+          "zh": "若想减少不安和疲惫：",
+          "en": ""
+        },
+        {
+          "zh": "1．把桌子上与手头那项工作无关的纸张全部清理走。",
+          "en": ""
+        },
+        {
+          "zh": "2．按事情的轻重缓急排序。",
+          "en": ""
+        },
+        {
+          "zh": "3．必要信息齐全时，立刻做决定。",
+          "en": ""
+        },
+        {
+          "zh": "4．学会整合、委派和监督。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章 预防疲劳的四种良好工作习惯良好工作习惯No．1 清除办公桌上除了手头需要的文件以外的所有纸张",
+        "第三章 预防疲劳的四种良好工作习惯",
+        "芝加哥与西北铁路公司总裁罗兰·L．威廉姆斯曾说过：“桌上各类纸张堆积成山的人一旦清理了桌子，只留下解决手头问题所需的文件，就会发现做事轻松多了，也高效多了。我把这称为持家好习惯。这是提高效率的第一步。”",
+        "如果你参观过华盛顿的国会图书馆，你会看到顶部有诗人蒲柏的一句名言：“秩序是天堂的第一定律。”",
+        "秩序也应是商界的第一定律。不过现实中并非人人都遵守这个定律。人们的办公桌上常常堆积着几周都没碰过的文件。新奥尔良一家报社的出版人就告诉过我，有一次，秘书在收拾他的桌子时，竟然找到了丢失了两年的打字机！",
+        "仅仅看着桌上堆放得满满的未回复的信件、报告和备忘录，就足以产生困惑、不安和焦虑，但这还不是全部，这些文件时刻提醒着你：还有无数件事要做但时间远远不够。这一切不仅会令人不安与疲惫，还有可能导致高血压、心脏病和胃溃疡。",
+        "宾夕法尼亚大学医学院研究所的约翰·H．斯托克斯博士曾在美国医学会上宣读过他的论文，题目叫《与机体疾病并发的功能性神经症》。在论文中，斯托克斯博士提到了“从病人的精神状况中寻找什么”的主题并列出了十一个症状。第一个便是：",
+        "一种绝对的义务感或负担感——前方有无穷尽的事必须被完成。",
+        "但是收拾桌子、做决定这样的简单措施又怎么能帮你减压、减少负担感呢？知名精神病专家威廉·L．塞得勒博士提到过，他正是用这个简单办法治好了一个精神崩溃的患者。这个病人是芝加哥一家大公司的总裁，他刚找到塞得勒博士时紧张兮兮、满脸忧虑，充满了不安。他知道自己快挺不住了，但又不能离开工作，他只能寻求医生的帮助。",
+        "“就在病人给我讲他的故事时，我的电话响了。”塞得勒博士说，“电话是医院打来的。我一点儿也不拖延立刻就做出了决定，我尽可能地立即处理每一件事。刚挂电话不久，电话铃声又响起了，又是紧急事件，于是我花了些时间在电话里讨论问题。后来，第三次打扰出现了，我的同事进来咨询如何处理一个重病患者的情况。全部处理完之后我转向我的访客，为让他久等而道歉。然而他的心情却明快起来，脸上也露出了与进来时截然不同的神情。",
+        "“‘医生，不必道歉！’他说，‘在刚才的十分钟里，我觉得我知道自己的问题出在哪里了。我要回我的办公室，我要改变我的工作习惯。但是在我离开前，您介意让我看看您的办公桌吗？’”",
+        "于是，塞得勒博士打开了桌子的所有抽屉，里面除了办公用品以外没有其他的东西。病人问：“您没处理完的事项都放在哪呢？’”",
+        "“都处理完了！”塞得勒说。",
+        "“那没回的信呢？”",
+        "“都回了！”塞得勒告诉他，“我的规矩是：绝不拖延没回的信。我会在第一时间向秘书口述回信内容。”",
+        "六周后，这位总裁邀请塞得勒博士去他的办公室。他完全变了一个样，他的桌子也是。他打开办公桌抽屉，里面没有任何未处理的工作。“六周前，”这位总裁说，“我有两个办公室，三个办公桌，而且全都被各种文件盖得满满的。永远都有工作在等着我。与您见面之后，我一回来就清走了一车的旧文件。现在我只有一个办公桌，工作一来立马解决。我不再被堆积如山的工作所纠缠，也不再紧张、焦虑。然而最让我震惊的是——我痊愈了，所有的健康问题都消失了！”",
+        "前美国最高法院首席法官查尔斯·埃文斯·休斯说过：“人不会死于过量的工作，却会死于消耗与焦虑。”是的，精力的消耗及焦虑来源于看似永远无法完成的工作。",
+        "全国城市服务公司的创始人亨利·L．多尔蒂说过，不论开出多高薪水，同时具备以下两种能力的人都是极难找到的。",
+        "这两种无价的能力是：独立思考能力和按轻重缓急办事的能力。",
+        "查尔斯·拉克曼是一个白手起家，在十二年内攀升至白速得公司总裁，年薪十万美金并有百万其他收入的小伙子，他曾经说过，他的成功很大程度上源于亨利·L．多尔蒂推崇的极为难得的两个能力。查尔斯·拉克曼说：“从记事起我都是早晨五点起床，因为那是最适合我思考的时间。我在那时可以进行更好的思考，然后计划接下来的一天，安排做事的优先顺序。”",
+        "弗兰克·贝特格，美国最成功的保险销售人，他从不会等到早晨五点才起来制订计划。他会在前一个晚上为自己定下第二天的目标：要卖出的保险份额。倘若达不到，差额便会被加到下一天的销售额目标中，以此类推。",
+        "丰富的经验告诉我们，人们永远无法总按轻重缓急的顺序做事，但是我们也知道，制订出做事顺序的计划的确比“即兴演绎”要好得多。",
+        "如果萧伯纳没有制订严格的规定来控制做事的优先顺序，那么他或许也不会成为作家，而是做一辈子的银行出纳。他在那令人心碎的九年中强制自己每天写五页作品，虽然在这九年中他一共只赚了三十美金——差不多每天收入一便士。就连小说中的鲁滨逊·克鲁索都会按每小时该做什么来制订一天的计划。",
+        "已故的H．P．豪威尔——我以前的学生——曾经告诉我，他作为美国钢铁董事会成员参加董事会议时，发现会议总是拖拖拉拉的，讨论了很多问题却做不了几个决定，结果每个成员都要把很多报告带回家进一步研究。",
+        "最后，豪威尔先生说服了董事会，每次在会议上只着手解决一个问题、做一个决定，不拖延、不推迟。这个决定有可能是需要获取更多信息，有可能是做某事或不做某事，但不做出一个决定便不转移到下一个问题。豪威尔先生告诉我，这样子改变以后，效果是有效且惊人的：记事表清空了，日历干净了，董事会成员再也不用带一堆报告回家了。那种因问题永远解决不完而产生的焦虑完全消失了。",
+        "这条规矩不仅适用于美国钢铁董事会，对你我也会有所帮助。",
+        "很多商业人士正在过早地把自己送往坟墓，因为他们不懂得如何下放权责，总是包揽一切工作。结果呢？各种细节纠缠着他们。他们永远感觉不安、焦虑、紧张、匆忙。我知道，学会下放权责不容易。一开始对我来说也很不容易，困难重重。我也经历过把权责下放给错的人所造成的灾难。但不论如何，管理者必须学会下放权责，才能消除一些不安、紧张和疲惫。",
+        "很多不懂得整合、委派和监督的总裁五六十岁就患了心脏病——都是紧张和不安导致的。如果你认为这是危言耸听，那么看看报纸上的讣告便知真假。",
+        "若想减少不安和疲惫：",
+        "1．把桌子上与手头那项工作无关的纸张全部清理走。",
+        "2．按事情的轻重缓急排序。",
+        "3．必要信息齐全时，立刻做决定。",
+        "4．学会整合、委派和监督。"
+      ],
+      "en_paragraphs": [
+        "# Chapter 3 Four Good Working Habits That Will Help",
+        "Chapter 3 Four Good Working Habits That Will Help Prevent Fatigue and Worry",
+        "Roland L. Williams, President of Chicago and North-western Railway, says:“A person with his desk piled high with papers on various matters will find his work much easier and more accurate if he clears that desk of all but the immediate problem on hand. I call this good housekeeping, and it is the numberone step towards efficiency.”",
+        "If you visit the Library of Congress in Washington, D.C., you will find five words painted on the ceiling-five words written by the poet Pope:",
+        "“Order is Heaven's first law.”",
+        "The mere sight of a desk littered with unanswered mail and reports and memos is enough to breed confusion, tension, and worries. It is much worse than that. The constant reminder of“a million things to do and no time to do them”can worry you not only into tension and fatigue, but it can also worry you into high blood pressure, heart trouble, and stomach ulcers.",
+        "Dr. John H. Stokes, professor, Graduate School of Medicine, University of Pennsylvania, read a paper before the National Convention of the American Medical Association—a paper entitled“Functional Neuroses as Complications of Organic Disease”. In that paper, Dr. Stokes listed eleven conditions under the title:“What to Look for in the Patient's State of Mind”. Here is the first item on that list:",
+        "“The sense of must or obligation; the unending stretch of things ahead that simply have to be done.”",
+        "But how can such an elementary procedure as clearing your desk and making decisions help you avoid this high pressure, this sense of must, this sense of an“unending stretch of things ahead that simply have to be done”? Dr. William L. Sadler, the famous psychiatrist, tells of a patient who, by using this simple device, avoided a nervous breakdown. The man was an executive in a big Chicago firm. When he came to Dr. Sadler's office, he was tense, nervous, worried. He knew he was heading for a tailspin, but he couldn't quit work. He had to have help.",
+        "“While this man was telling me his story,”Dr. Sadler says,“my telephone rang. It was the hospital calling; and, instead of deferring the matter, I took time right then to come to a decision. I always settle questions, if possible, right on the spot. I had no sooner hung up than the phone rang again. Again an urgent matter, which I took time to discuss. The third interruption came when a colleague of mine came to my office for advice on a patient who was critically ill. When I had finished with him, I turned to my caller and began to apologise for keeping him waiting. But he had brightened up. He had a completely different look on his face.”",
+        "“Don't apologise, doctor!”this man said to Sadler.“In the last ten minutes, I think I've got a hunch as to what is wrong with me. I'm going back to my offices and revise my working habits.... But before I go, do you mind if I take a look in your desk?”Dr. Sadler opened up the drawers of his desk. All empty—except for supplies.“Tell me,”said the patient,“where do you keep your unfinished business?”",
+        "“Finished!”said Sadler.",
+        "“And where do you keep your unanswered mail?”",
+        "“Answered!”Sadler told him.“My rule is never to lay down a letter until I have answered it. I dictate the reply to my secretary at once.”",
+        "Six weeks later, this same executive invited Dr. Sadler to come to his office. He was changed—and so was his desk. He opened the desk drawers to show there was no unfinished business inside of the desk.“Six weeks ago,”this executive said,“I had three different desks in two different offices—and was snowed under by my work. I was never finished. After talking to you, I came back here and cleared out a wagon-load of reports and old papers. Now I work at one desk, settle things as they come up, and don't have a mountain of unfinished business nagging at me and making me tense and worried. But the most astonishing thing is I've recovered completely. There is nothing wrong any more with my health!”",
+        "Charles Evans Hughes, former Chief Justice of the United States Supreme Court, said:“Men do not die from overwork. They die from dissipation and worry.”Yes, from dissipation of their energies—and worry because they never seem to get their work done.",
+        "Henry L. Dougherty, founder of the nation-wide Cities Service Company, said that regardless of how much salary he paid, there were two abilities he found it almost impossible to find.",
+        "Those two priceless abilities are: first, the ability to think. Second, the ability to do things in the order of their importance.",
+        "Charles Luckman, the lad who started from scratch and climbed in twelve years to president of the Pepsodent Company, got a salary of a hundred thousand dollars a year, and made a million dollars besides—that lad declares that he owes much of his success to developing the two abilities that Henry L. Dougherty said he found almost impossible to find. Charles Luckman said:“As far back as I can remember, I have got up at five o'clock in the morning because I can think better then than any other time—I can think better then and plan my day, plan to do things in the order of their importance.”Franklin Bettger, one of America's most successful insurance salesmen, doesn't wait until five o'clock in the morning to plan his day. He plans it the night before-sets a goal for himself—a goal to sell a certain amount of insurance that day. If he fails, that amount is added to the next day—and so on.",
+        "I know from long experience that one is not always able to do things in the order of their importance, but I also know that some kind of plan to do first things first is infinitely better than extemporising as you go along. If George Bernard Shaw had not made it a rigid rule to do first things first, he would probably have failed as a writer and might have remained a bank cashier all his life. His plan called for writing five pages each day. That plan and his dogged determination to carry it through saved him. That plan inspired him to go right on writing five pages a day for nine heartbreaking years, even though he made a total of only thirty dollars in those nine years—about a penny a day.",
+        "One of my former students, the late H.P. Howell, told me that when he was a member of the board of directors of U.S. Steel, the meetings of the board were often long-drawn-out affairs—many problems were discussed, few decisions were made. The result: each member of the board had to carry home bundles of reports to study.",
+        "Finally, Mr. Howell persuaded the board of directors to take up one problem at a time and come to a decision. No procrastination— no putting off. The decision might be to ask for additional facts; it might be to do something or do nothing. But a decision was reached on each problem before passing on to the next. Mr. Howell told me that the results were striking and salutary: the docket was cleared. The calendar was clean. No longer was it necessary for each member to carry home a bundle of reports. No longer was there a worried sense of unresolved problems.",
+        "A good rule, not only for the board of directors of U.S. Steel, but for you and me.",
+        "Many a business man is driving himself to a premature grave because he has never learned to delegate responsibility to others, insists on doing everything himself. Result: details and confusion overwhelm him. He is driven by a sense of hurry, worry, anxiety, and tension. It is hard to learn to delegate responsibilities. I know. It was hard for me, awfully hard. I also know from experience the disasters that can be caused by delegating authority to the wrong people. But difficult as it is to delegate authority, the executive must do it if he is to avoid worry, tension, and fatigue.",
+        "The man who builds up a big business, and doesn't learn to organise, deputise, and supervise, usually pops off with heart trouble in his fifties or early sixties—heart trouble caused by tension and worries. Want a specific instance? Look at the death notices in your local paper."
+      ]
     },
     {
-      "zh": "目前看来，大脑在工作八小时甚至十二个小时后依然如新。大脑的耐疲劳性无与伦比……那么究竟是什么让你疲惫呢？",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "第四章 没人会去踢一条死狗",
+      "title_en": "Chapter 4 Remember That No One Ever Kicks a Dead D",
+      "pairs": [
+        {
+          "zh": "# 第四章 没人会去踢一条死狗",
+          "en": "# Chapter 4 Remember That No One Ever Kicks a Dead D"
+        },
+        {
+          "zh": "第四章 没人会去踢一条死狗",
+          "en": "Chapter 4 Remember That No One Ever Kicks a Dead Dog"
+        },
+        {
+          "zh": "1929年芝加哥发生了一件轰动全国教育界的事，全美的学者都赶赴芝加哥见证此事。几年前，一个名叫罗伯特·哈金斯的年轻男子用当餐厅服务员、伐木工、家教和服装销售员赚来的钱供自己读完了耶鲁大学。八年后的他成了芝加哥大学的校长，这是美国第四大资源丰富的名校，而他只有三十岁！这简直不可思议！年长的教育家们纷纷摇头。无数的批评声向这个“神奇男孩”排山倒海地涌来，纷纷说他这不对、那不好，认为他太年轻、缺乏经验，教育理念太荒唐。就连报纸都加入了批评大军。",
+          "en": "An event occurred in 1929 that created a national sensation in educational circles. Learned men from all over America rushed to Chicago to witness the affair. A few years earlier, a young man by the name of Robert Hutchins had worked his way through Yale, acting as a waiter, a lumberjack, a tutor, and a clothes-line salesman. Now, only eight years later, he was being inaugurated as president of the fourth richest university in America, the University of Chicago. His age? Thirty. Incredible! The older educators shook their heads. Criticism came roaring down upon the“boy wonder”like a rockslide. He was this and he was that—too young, inexperienced— his educational ideas were cockeyed. Even the newspapers joined in the attack."
+        },
+        {
+          "zh": "哈金斯就职那天，一个朋友对他的父亲说：“我很惊讶报纸竟然这样诋毁你的儿子。”",
+          "en": "The day he was inaugurated, a friend said to the father of Robert Maynard Hutchins:“I was shocked this morning to read that newspaper editorial denouncing your son.”"
+        },
+        {
+          "zh": "“是的，”老哈金斯回答，“这非常糟糕，但别忘了，没人会去踢一只死狗。”",
+          "en": "“Yes,”the elder Hutchins replied,“it was severe, but remember that no one ever kicks a dead dog.”"
+        },
+        {
+          "zh": "没错，这只狗越重要，别人踢它时就越有满足感。后来成为爱德华八世的威尔士亲王也受到过这样的“待遇”。那时他在位于德文郡的达特茅斯学院就读——那是相当于美国安纳波利斯海军学院的一所院校，当时亲王大概有十四岁。一天，一名海军军官发现他在哭，就问他发生了什么。一开始他不肯回答，后来终于承认，海军学员们踢了他。学院的指挥官把那些男孩召集起来，首先说明亲王并未告状，但希望知道为何大家孤立他并如此粗暴地对待他。",
+          "en": "Yes, and the more important a dog is, the more satisfaction people get in kicking him. The Prince of Wales who later became Edward VIII (now Duke of Windsor) had that forcibly brought home to him."
+        },
+        {
+          "zh": "男孩们支支吾吾，脚尖蹭来蹭去，很长时间后终于说了实话。他们希望有朝一日成为海军军官为国王效劳时就能跟别人说：我踢过国王！",
+          "en": "He was attending Dartmouth College in Devonshire at the time—a college that corresponds to the Naval Academy at Annapolis. The Prince was about fourteen. One day one of the naval officers found him crying, and asked him what was wrong. He refused to tell at first, but finally admitted the truth: he was being kicked by the naval cadets. The commodore of the college summoned the boys and explained to them that the Prince had not complained, but he wanted to find out why the Prince had been singled out for this rough treatment."
+        },
+        {
+          "zh": "所以当你被人踢、被人骂时请记住，那些人往往是想通过这种行为来感觉自己重要，这往往意味着你有所成就、值得被关注。很多人通过诋毁比自己学历高或更有成就的人来得到粗暴的满足感。比如说，我在撰写此章时收到了一位女士的来信，她在信中谴责了威廉·布斯将军——救世军组织的创始人。我曾经当众赞赏过布斯将军，但是这个女人写道，布斯将军挪用了八百万捐给穷人的款项。这种指控自然是莫须有的，但这个女人并不在意事实，她只想通过诋毁比她层次高的人来获取快感。我把这封可悲的信扔进了垃圾筐，并感谢上苍我没有娶这样一个女人。她的信中并没有提到多少有关布斯将军的信息，反倒让我看到她是怎样的人。叔本华数年前说过：“卑微的人总是从伟人的缺点和失误中得到极大的快感。”",
+          "en": "After much hemming and hawing and toe scraping, the cadets finally confessed that when they themselves became commanders and captains in the King's Navy, they wanted to be able to say that they had kicked the King!"
+        },
+        {
+          "zh": "很少有人认为耶鲁大学的校长会是卑微的人，然而耶鲁的一位前校长就曾把诋毁美国总统候选人作为极大的乐趣。这位耶鲁前校长警告大家，如果这个候选人当选总统，那么“我们的妻子和女儿或许会去卖淫，彻底地身败名裂，会虚荣肮脏、不知廉耻、没有道德、人神共愤”。",
+          "en": "So when you are kicked and criticised, remember that it is often done because it gives the kicker a feeling of importance. It often means that you are accomplishing something and are worthy of attention. Many people get a sense of savage satisfaction out of denouncing those who are better educated than they are or more successful. For example, while I was writing this chapter, I received a letter from a woman denouncing General William Booth, founder of the Salvation Army. I had given a laudatory broadcast about General Booth; so this woman wrote me, saying that General Booth had stolen eight million dollars of the money he had collected to help poor people. The charge, of course, was absurd. But this woman wasn't looking for truth. She was seeking the mean-spirited gratification that she got from tearing down someone far above her. I threw her bitter letter into the wastebasket, and thanked Almighty God that I wasn't married to her. Her letter didn't tell me anything at all about General Booth, but it did tell me a lot about her. Schopenhauer had said it years ago:“Vulgar people take huge delight in the faults and follies of great men.”"
+        },
+        {
+          "zh": "这听上去好像是在指责希特勒，不是吗？但并非如此。他骂的是托马斯·杰斐逊。哪个托马斯·杰斐逊？难道是那个千载扬名的托马斯·杰斐逊，《独立宣言》的起草者、民主的守护神？没错，就是他。",
+          "en": "One hardly thinks of the president of Yale as a vulgar man; yet a former president of Yale, Timothy Dwight, apparently took huge delight in denouncing a man who was running for President of the United States. The president of Yale warned that if this man were elected President,“we may see our wives and daughters the victims of legal prostitution, soberly dishonoured, speciously polluted; the outcasts of delicacy and virtue, the loathing of God and man.”"
+        },
+        {
+          "zh": "你猜猜还有哪位美国人被骂作“伪君子”“骗子”和“只比杀人犯好一点点”？而且在报纸上刊登的一幅漫画中，他趴在断头台上即将被斩首，游街示众时周围嘲笑声、嘘声一片。你猜这个人是谁？对，是乔治·华盛顿。",
+          "en": "Sounds almost like a denunciation of Hitler, doesn't it? But it wasn't. It was a denunciation of Thomas Jefferson. Which Thomas Jefferson? Surely not the immortal Thomas Jefferson, the author of the Declaration of Independence, the patron saint of democracy? Yes, verily, that was the man."
+        },
+        {
+          "zh": "当然这是很久远的事了，或许人性已经进化了。那让我们再看一看海军上将佩里的例子吧。他在1909年4月6日乘着狗拖的雪橇到达了北极，这震惊了全世界。这是几个世纪以来，勇敢的人不畏痛苦、饥饿与死亡而试图实现的目标。不过，佩里本人也差点死于寒冷和饥饿，他的八个脚趾也因严重冰冻而不得不被切除。路上的重重灾难使他不堪重负，他一度曾担心自己会疯掉。他的上司——身在华盛顿的海军军官——看不惯佩里受到的极大关注和赞赏，于是指控他打着科学探险的旗号赚钱，并且“在北极无所事事”。可悲的是绝大多数人相信了，因为他们本就希望听到这些，所以很难不去相信。他们羞辱并阻挠佩里的决心是如此坚定，若不是麦金莱总统直接下命令，佩里在北极的事业便无法继续了。",
+          "en": "What American do you suppose was denounced as a“hypocrite”,“an impostor”, and as“little better than a murderer”? A newspaper cartoon depicted him on a guillotine, the big knife read to cut off his head. Crowds jeered at him and hissed him as he rode through the street. Who was he? George Washington."
+        },
+        {
+          "zh": "如果佩里做的是坐在华盛顿海军部办公室里的工作，他还会被如此声讨吗？不会。那样的人不够重要，不足以引起嫉妒。",
+          "en": "But that occurred a long time ago. Maybe human nature has improved since then. Let's see. Let's take the case of Admiral Peary—the explorer who startled and thrilled the world by reaching the North Pole with dog sleds on April 6, 1909—a goal that brave men for centuries had suffered and died to attain. Peary himself almost died from cold and starvation; and eight of his toes were frozen so hard they had to be cut off. He was so overwhelmed with disasters that he feared he would go insane. His superior naval officers in Washington were burned up because Peary was getting so much publicity and acclaim. So they accused him of collecting money for scientific expeditions and then“lying around and loafing in the Arctic.”And they probably believed it, because it is almost impossible not to believe what you want to believe. Their determination to humiliate and block Peary was so violent that only a direct order from President McKinley enabled Peary to continued his career in the Arctic."
+        },
+        {
+          "zh": "格兰特将军的遭遇比佩里上将还要糟糕。1862年，格兰特将军为北方赢得了一场伟大的胜利。这是一个下午就得来的胜利，是使格兰特将军一夜成名的胜利，即便在遥远的欧洲也反响巨大。从缅因到密西西比河岸的教堂都鸣起了钟声、燃起了篝火。然而胜利后的六周里，格兰特这个北方英雄就被拘捕了，他的兵权也被剥夺了。他在羞辱和绝望中哭泣。",
+          "en": "Would Peary have been denounced if he had had a desk job in the Navy Department in Washington. No. He wouldn't have been important enough then to have aroused jealousy."
+        },
+        {
+          "zh": "为什么格兰特将军会在胜利高潮中被捕呢？很大程度上是因为他傲慢的上级心生妒忌。",
+          "en": "General Grant had an even worse experience than Admiral Peary. In 1862, General Grant won the first great decisive victory that the North had enjoyed—a victory that was achieved in one afternoon, a victory that made Grant a national idol overnight—a victory that had tremendous repercussions even in far-off Europe—a victory that set church bells ringing and bonfires blazing from Maine to the banks of the Mississippi. Yet within six weeks after achieving that great victory, Grant—hero of the North—was arrested and his army was taken from him. He wept with humiliation and despair."
+        },
+        {
+          "zh": "在受到不公的批评干扰时，请记住：",
+          "en": "Why was General U.S. Grant arrested at the flood tide of his victory? Largely because he had aroused the jealousy and envy of his arrogant superiors."
+        },
+        {
+          "zh": "不公的批评往往是变相的赞美。请记住，没人会去踢一条死狗。",
+          "en": "If we are tempted to be worried about unjust criticism here is Rule:"
+        },
+        {
+          "zh": "",
+          "en": "REMEMBER THAT UNJUST CRITICISM IS OFTEN A DISGUISED COMPLIMENT. REMEMBER THAT NO ONE EVER KICKS A DEAD DOG."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章 没人会去踢一条死狗",
+        "第四章 没人会去踢一条死狗",
+        "1929年芝加哥发生了一件轰动全国教育界的事，全美的学者都赶赴芝加哥见证此事。几年前，一个名叫罗伯特·哈金斯的年轻男子用当餐厅服务员、伐木工、家教和服装销售员赚来的钱供自己读完了耶鲁大学。八年后的他成了芝加哥大学的校长，这是美国第四大资源丰富的名校，而他只有三十岁！这简直不可思议！年长的教育家们纷纷摇头。无数的批评声向这个“神奇男孩”排山倒海地涌来，纷纷说他这不对、那不好，认为他太年轻、缺乏经验，教育理念太荒唐。就连报纸都加入了批评大军。",
+        "哈金斯就职那天，一个朋友对他的父亲说：“我很惊讶报纸竟然这样诋毁你的儿子。”",
+        "“是的，”老哈金斯回答，“这非常糟糕，但别忘了，没人会去踢一只死狗。”",
+        "没错，这只狗越重要，别人踢它时就越有满足感。后来成为爱德华八世的威尔士亲王也受到过这样的“待遇”。那时他在位于德文郡的达特茅斯学院就读——那是相当于美国安纳波利斯海军学院的一所院校，当时亲王大概有十四岁。一天，一名海军军官发现他在哭，就问他发生了什么。一开始他不肯回答，后来终于承认，海军学员们踢了他。学院的指挥官把那些男孩召集起来，首先说明亲王并未告状，但希望知道为何大家孤立他并如此粗暴地对待他。",
+        "男孩们支支吾吾，脚尖蹭来蹭去，很长时间后终于说了实话。他们希望有朝一日成为海军军官为国王效劳时就能跟别人说：我踢过国王！",
+        "所以当你被人踢、被人骂时请记住，那些人往往是想通过这种行为来感觉自己重要，这往往意味着你有所成就、值得被关注。很多人通过诋毁比自己学历高或更有成就的人来得到粗暴的满足感。比如说，我在撰写此章时收到了一位女士的来信，她在信中谴责了威廉·布斯将军——救世军组织的创始人。我曾经当众赞赏过布斯将军，但是这个女人写道，布斯将军挪用了八百万捐给穷人的款项。这种指控自然是莫须有的，但这个女人并不在意事实，她只想通过诋毁比她层次高的人来获取快感。我把这封可悲的信扔进了垃圾筐，并感谢上苍我没有娶这样一个女人。她的信中并没有提到多少有关布斯将军的信息，反倒让我看到她是怎样的人。叔本华数年前说过：“卑微的人总是从伟人的缺点和失误中得到极大的快感。”",
+        "很少有人认为耶鲁大学的校长会是卑微的人，然而耶鲁的一位前校长就曾把诋毁美国总统候选人作为极大的乐趣。这位耶鲁前校长警告大家，如果这个候选人当选总统，那么“我们的妻子和女儿或许会去卖淫，彻底地身败名裂，会虚荣肮脏、不知廉耻、没有道德、人神共愤”。",
+        "这听上去好像是在指责希特勒，不是吗？但并非如此。他骂的是托马斯·杰斐逊。哪个托马斯·杰斐逊？难道是那个千载扬名的托马斯·杰斐逊，《独立宣言》的起草者、民主的守护神？没错，就是他。",
+        "你猜猜还有哪位美国人被骂作“伪君子”“骗子”和“只比杀人犯好一点点”？而且在报纸上刊登的一幅漫画中，他趴在断头台上即将被斩首，游街示众时周围嘲笑声、嘘声一片。你猜这个人是谁？对，是乔治·华盛顿。",
+        "当然这是很久远的事了，或许人性已经进化了。那让我们再看一看海军上将佩里的例子吧。他在1909年4月6日乘着狗拖的雪橇到达了北极，这震惊了全世界。这是几个世纪以来，勇敢的人不畏痛苦、饥饿与死亡而试图实现的目标。不过，佩里本人也差点死于寒冷和饥饿，他的八个脚趾也因严重冰冻而不得不被切除。路上的重重灾难使他不堪重负，他一度曾担心自己会疯掉。他的上司——身在华盛顿的海军军官——看不惯佩里受到的极大关注和赞赏，于是指控他打着科学探险的旗号赚钱，并且“在北极无所事事”。可悲的是绝大多数人相信了，因为他们本就希望听到这些，所以很难不去相信。他们羞辱并阻挠佩里的决心是如此坚定，若不是麦金莱总统直接下命令，佩里在北极的事业便无法继续了。",
+        "如果佩里做的是坐在华盛顿海军部办公室里的工作，他还会被如此声讨吗？不会。那样的人不够重要，不足以引起嫉妒。",
+        "格兰特将军的遭遇比佩里上将还要糟糕。1862年，格兰特将军为北方赢得了一场伟大的胜利。这是一个下午就得来的胜利，是使格兰特将军一夜成名的胜利，即便在遥远的欧洲也反响巨大。从缅因到密西西比河岸的教堂都鸣起了钟声、燃起了篝火。然而胜利后的六周里，格兰特这个北方英雄就被拘捕了，他的兵权也被剥夺了。他在羞辱和绝望中哭泣。",
+        "为什么格兰特将军会在胜利高潮中被捕呢？很大程度上是因为他傲慢的上级心生妒忌。",
+        "在受到不公的批评干扰时，请记住：",
+        "不公的批评往往是变相的赞美。请记住，没人会去踢一条死狗。"
+      ],
+      "en_paragraphs": [
+        "# Chapter 4 Remember That No One Ever Kicks a Dead D",
+        "Chapter 4 Remember That No One Ever Kicks a Dead Dog",
+        "An event occurred in 1929 that created a national sensation in educational circles. Learned men from all over America rushed to Chicago to witness the affair. A few years earlier, a young man by the name of Robert Hutchins had worked his way through Yale, acting as a waiter, a lumberjack, a tutor, and a clothes-line salesman. Now, only eight years later, he was being inaugurated as president of the fourth richest university in America, the University of Chicago. His age? Thirty. Incredible! The older educators shook their heads. Criticism came roaring down upon the“boy wonder”like a rockslide. He was this and he was that—too young, inexperienced— his educational ideas were cockeyed. Even the newspapers joined in the attack.",
+        "The day he was inaugurated, a friend said to the father of Robert Maynard Hutchins:“I was shocked this morning to read that newspaper editorial denouncing your son.”",
+        "“Yes,”the elder Hutchins replied,“it was severe, but remember that no one ever kicks a dead dog.”",
+        "Yes, and the more important a dog is, the more satisfaction people get in kicking him. The Prince of Wales who later became Edward VIII (now Duke of Windsor) had that forcibly brought home to him.",
+        "He was attending Dartmouth College in Devonshire at the time—a college that corresponds to the Naval Academy at Annapolis. The Prince was about fourteen. One day one of the naval officers found him crying, and asked him what was wrong. He refused to tell at first, but finally admitted the truth: he was being kicked by the naval cadets. The commodore of the college summoned the boys and explained to them that the Prince had not complained, but he wanted to find out why the Prince had been singled out for this rough treatment.",
+        "After much hemming and hawing and toe scraping, the cadets finally confessed that when they themselves became commanders and captains in the King's Navy, they wanted to be able to say that they had kicked the King!",
+        "So when you are kicked and criticised, remember that it is often done because it gives the kicker a feeling of importance. It often means that you are accomplishing something and are worthy of attention. Many people get a sense of savage satisfaction out of denouncing those who are better educated than they are or more successful. For example, while I was writing this chapter, I received a letter from a woman denouncing General William Booth, founder of the Salvation Army. I had given a laudatory broadcast about General Booth; so this woman wrote me, saying that General Booth had stolen eight million dollars of the money he had collected to help poor people. The charge, of course, was absurd. But this woman wasn't looking for truth. She was seeking the mean-spirited gratification that she got from tearing down someone far above her. I threw her bitter letter into the wastebasket, and thanked Almighty God that I wasn't married to her. Her letter didn't tell me anything at all about General Booth, but it did tell me a lot about her. Schopenhauer had said it years ago:“Vulgar people take huge delight in the faults and follies of great men.”",
+        "One hardly thinks of the president of Yale as a vulgar man; yet a former president of Yale, Timothy Dwight, apparently took huge delight in denouncing a man who was running for President of the United States. The president of Yale warned that if this man were elected President,“we may see our wives and daughters the victims of legal prostitution, soberly dishonoured, speciously polluted; the outcasts of delicacy and virtue, the loathing of God and man.”",
+        "Sounds almost like a denunciation of Hitler, doesn't it? But it wasn't. It was a denunciation of Thomas Jefferson. Which Thomas Jefferson? Surely not the immortal Thomas Jefferson, the author of the Declaration of Independence, the patron saint of democracy? Yes, verily, that was the man.",
+        "What American do you suppose was denounced as a“hypocrite”,“an impostor”, and as“little better than a murderer”? A newspaper cartoon depicted him on a guillotine, the big knife read to cut off his head. Crowds jeered at him and hissed him as he rode through the street. Who was he? George Washington.",
+        "But that occurred a long time ago. Maybe human nature has improved since then. Let's see. Let's take the case of Admiral Peary—the explorer who startled and thrilled the world by reaching the North Pole with dog sleds on April 6, 1909—a goal that brave men for centuries had suffered and died to attain. Peary himself almost died from cold and starvation; and eight of his toes were frozen so hard they had to be cut off. He was so overwhelmed with disasters that he feared he would go insane. His superior naval officers in Washington were burned up because Peary was getting so much publicity and acclaim. So they accused him of collecting money for scientific expeditions and then“lying around and loafing in the Arctic.”And they probably believed it, because it is almost impossible not to believe what you want to believe. Their determination to humiliate and block Peary was so violent that only a direct order from President McKinley enabled Peary to continued his career in the Arctic.",
+        "Would Peary have been denounced if he had had a desk job in the Navy Department in Washington. No. He wouldn't have been important enough then to have aroused jealousy.",
+        "General Grant had an even worse experience than Admiral Peary. In 1862, General Grant won the first great decisive victory that the North had enjoyed—a victory that was achieved in one afternoon, a victory that made Grant a national idol overnight—a victory that had tremendous repercussions even in far-off Europe—a victory that set church bells ringing and bonfires blazing from Maine to the banks of the Mississippi. Yet within six weeks after achieving that great victory, Grant—hero of the North—was arrested and his army was taken from him. He wept with humiliation and despair.",
+        "Why was General U.S. Grant arrested at the flood tide of his victory? Largely because he had aroused the jealousy and envy of his arrogant superiors.",
+        "If we are tempted to be worried about unjust criticism here is Rule:",
+        "REMEMBER THAT UNJUST CRITICISM IS OFTEN A DISGUISED COMPLIMENT. REMEMBER THAT NO ONE EVER KICKS A DEAD DOG."
+      ]
     },
     {
-      "zh": "精神病学家宣称，大多数疲劳来自我们的精神状态和情绪。英国最显赫的精神病学家A．A．布里尔博士的观点更绝对：“百分之百脑力劳动者的疲劳都来自精神因素，也就是情绪。”",
-      "en": ""
-    },
-    {
-      "zh": "那么，何种情绪因素会使脑力劳动者感到疲惫呢？愉悦？满足？不！绝不是！感觉无聊、愤恨、不被赏识、徒劳、匆忙、焦虑才是使人感到疲惫的情绪因素，这些情绪还会使人易患感冒，效率降低，因头痛而不得不提早下班。没错，坏情绪使身体紧张，因此我们才会疲惫不堪。",
-      "en": ""
-    },
-    {
-      "zh": "大都会人寿保险公司在一张宣传画上指出：“努力工作这件事本身所制造的疲惫，如果可以睡个好觉或是好好休息，就能得到大大的缓解。只有忧虑、紧张和不良情绪才是造成疲惫的三大原因。往往在人们归罪于体力和脑力劳动时，事实上，这些因素才是罪魁祸首。请记住，紧张的肌肉便是工作着的肌肉。学会放松些！把精力留给重要的任务。”",
-      "en": ""
-    },
-    {
-      "zh": "现在请停下来做一下自我检查。当你阅读这几行文字时，你是否皱着眉头？你的双目之间是否是紧绷的？你感觉自己的坐姿放松吗？你的肩膀是否耸起？你脸上的肌肉紧张吗？如果你的整个身体不像旧娃娃一样松弛，那么此时此刻你正在制造着神经和肌肉的紧张，也就意味着你制造着神经和肌肉的疲劳！",
-      "en": ""
-    },
-    {
-      "zh": "为何在进行脑力工作时会产生不必要的紧张呢？丹尼尔·W．乔斯林说过：“我发现最主要的原因是一种几乎普遍存在的意识，即认为努力工作需要卖力，否则这件事就做不好。”所以我们在聚精会神时会不由自主地紧锁眉头、耸起肩膀。我们命令肌肉做出努力的姿态——而这并不会帮助大脑进行工作。",
-      "en": ""
-    },
-    {
-      "zh": "精神疲劳的解药是什么？放松！放松！放松！一定要记住，学会在工作时放松！",
-      "en": ""
-    },
-    {
-      "zh": "这听起来似乎很容易，但事实上很难。因为你可能需要改变一辈子养成的习惯，但努力是值得的——它有可能给你的人生带来一场革命！威廉·詹姆斯在《放松宝典》一文中说过：“美国人的过度紧张、躁动、急促以及表达方式的夸张和强烈，都只不过是坏习惯而已。”紧张是一种习惯，放松也是一种习惯。而我们可以改正坏习惯，养成好习惯。",
-      "en": ""
-    },
-    {
-      "zh": "怎样才能放松呢？从心理开始还是从神经开始？都不是。要记住，永远先从肌肉开始！",
-      "en": ""
-    },
-    {
-      "zh": "让我们来试试吧。让我们先从眼睛开始，展示如何放松。请通读此段，当你读到此段结尾时，后背向后倚，闭上眼睛，默默对自己说：放松，放松，不要紧张，不要皱眉……放松，放松……慢慢地重复一分钟。",
-      "en": ""
-    },
-    {
-      "zh": "你是否察觉眼部的肌肉在几秒钟后开始听话了？是否感觉到有双无形的手抚走了紧张？就是如此神奇，你在一分钟内已经尝试了放松艺术的全部诀窍和秘密。你也可以用同样的方法放松你的下巴、脸颊、脖子、肩膀以及全身，但最关键的器官还是眼睛。芝加哥大学的埃德蒙·雅各布森博士甚至说过，如果能彻底放松眼部肌肉，你就能忘掉所有烦恼！眼睛之所以对于缓解神经紧张发挥着如此重要的作用，是因为它们占用了身体精神能量总消耗的四分之一。这也是为什么视力完美的人也会出现眼部疲劳的现象，都是眼部的紧张造成的。",
-      "en": ""
-    },
-    {
-      "zh": "著名小说家维姬·鲍姆说，她小时候遇到了一位老人，并从他那里学到了最重要的一课。有一次，她摔倒了，膝盖和手腕都受了伤，这时老人过来把她扶了起来。这位老人曾经在马戏团演过小丑，他一边拍去她身上的尘土一边说：“你受伤是因为你不懂如何放松自己。你得想象着自己就像只软塌塌的袜子，又柔弱又软和。来吧，让我教给你如何做。”",
-      "en": ""
-    },
-    {
-      "zh": "后来，那位老人还教给维姬·鲍姆和其他的小孩们如何奔跑、如何翻跟斗。他总是反复强调：“想象着自己柔软得像只皱巴巴的旧袜子，自然就可以放松了！”",
-      "en": ""
-    },
-    {
-      "zh": "你可以在任何奇怪的场合进行放松，只要你不刻意地、夸张地去放松。放松意味着抹去一切紧张和压迫，感受从容与自在。从想象眼睛与脸部的肌肉开始学习放松。反复对自己说：放松……放松……放松……感受能量从脸部肌肉流向身体中心，想象着自己像婴儿一样没有丝毫的紧张感。",
-      "en": ""
-    },
-    {
-      "zh": "伟大的女高音歌唱家嘉丽·库契就是这样做的。海伦·杰普森告诉我，她常常看到嘉丽·库契在演出前坐在椅子里，慢慢放松脸部肌肉，她的下巴放松得简直就像要坠下来了一样。这是个很好的习惯，这样会使她在上台前避免过于紧张、防止疲劳。",
-      "en": ""
-    },
-    {
-      "zh": "下面是帮助你放松的四个建议：",
-      "en": ""
-    },
-    {
-      "zh": "1．随时随地放松。尽量让你的身体像旧袜子一样松弛。我在办公桌上放了一只褐红色的袜子，提醒着自己应该如此松弛。如果你没有袜子，一只猫也行。你是否曾经抱起过在阳光下睡觉的猫？放松就是猫那种像湿报纸一样耷下来、软绵绵的感觉。就连印度的瑜伽修行者都说过，若想掌握放松的艺术就要研究猫。我从来没见过疲惫、神经崩溃或者是失眠、忧虑、得胃溃疡的猫。你如果能学会像猫一样放松，那么或许也能避免被这些症状所困扰。",
-      "en": ""
-    },
-    {
-      "zh": "2．工作时尽可能地选用舒服的姿势。记住，身体上的紧张会导致肩膀疼痛和神经疲劳。",
-      "en": ""
-    },
-    {
-      "zh": "3．每天自我检查四五次，问自己：“我是否努力过头了？我是否在用与工作无关的肌肉？”这会帮助你养成放松的习惯。就如大卫·哈罗德·芬克博士所说：“最懂心理学的人都知道这是事半功倍的习惯。”",
-      "en": ""
-    },
-    {
-      "zh": "4．一天结束前再做一次自我检查，反省自己：“我究竟有多累？如果感觉累，那不是因为脑力劳动本身，而是我进行劳动的方式不对。”丹尼尔·W．乔斯林说：“我不以每天的疲劳程度来衡量自己的成就，而是以轻松的程度来衡量。一天下来如果我感觉特别疲劳，我便知道，这一天的工作在数量和质量上毫无疑问都是低效的。”如果美国的所有商业人士都懂得这个道理，那么高血压死亡率一定会一夜间骤减的，我们的疗养所和精神病院也不会出现因疲劳和焦虑而崩溃的病人们了。",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第五章 不被批评所伤害",
+      "title_en": "Chapter 5 Do This—and Criticism Can't Hurt You",
+      "pairs": [
+        {
+          "zh": "# 第五章 不被批评所伤害",
+          "en": "# Chapter 5 Do This—and Criticism Can't Hurt You"
+        },
+        {
+          "zh": "第五章 不被批评所伤害",
+          "en": "Chapter 5 Do This—and Criticism Can't Hurt You"
+        },
+        {
+          "zh": "我曾经采访过斯梅德利·巴特勒少将，就是那个号称老“犀利眼”、老“地狱魔鬼”的巴特勒！还记得他吗？他是统帅过美国海军的将军中最多姿多彩、神气活现的一个。",
+          "en": "I once interviewed Major-General Smedley Butler—old“Gimlet- Eye”. Old“Hell-Devil”Butler! Remember him? The most colourful, swashbuckling general who ever commanded the United States Marines."
+        },
+        {
+          "zh": "他告诉我，他年轻时急切地渴望成为受欢迎的人，想给每个人留下好印象，所以在那段日子里，任何微小的批评都会刺痛他。不过他承认加入海军的三十年磨炼了他。“我曾经被责难、被侮辱。”他说，“我被骂成卑鄙懦弱、心如蛇蝎、臭名昭著的人，也曾被专家辱骂。所有不登大雅之堂的英文诅咒词汇都在我身上用过。哈！现在当我听到别人骂我时，我甚至不屑于回头看看那人是谁。”",
+          "en": "He told me that when he was young, he was desperately eager to be popular, wanted to make a good impression on everyone. In those days the slightest criticism smarted and stung. But he confessed that thirty years in the Marines had toughened his hide.“I have been berated and insulted,”he said,“and denounced as a yellow dog, a snake, and a skunk. I have been cursed by the experts. I have been called every possible combination of unprintable cuss words in the English language. Bother me? Huh! When I hear someone cussing me now, I never turn my head to see who is talking.”"
+        },
+        {
+          "zh": "或许老“犀利眼”巴特勒对于批评过于无动于衷了，但是有一件事是肯定的：我们大多数人把小小的嘲讽看得太过认真了。我记得几年前《纽约太阳报》有一名记者，他在参加我的成人教育班讲座后当众嘲讽了我和我的工作，当时我气坏了。我把它看作针对我本人的侮辱，我给《太阳报》执行委员会主席吉尔·霍吉斯致电，命令他发表一篇澄清文章，必须陈述事实而非嘲讽。我决心一定要讨个公道。",
+          "en": "Maybe old“Gimlet-Eye”Butler was too indifferent to criticism; but one thing is sure: most of us take the little jibes and javelins that are hurled at us far too seriously. I remember the time, years ago, when a reporter from the New York Sun attended a demonstration meeting of my adult-education classes and lampooned me and my work. Was I burned up? I took it as a personal insult. I telephoned Gill Hodges, the Chairman of the Executive Committee of the Sun, and practically demanded that he print an article stating the facts— instead of ridicule. I was determined to make the punishment fit the crime."
+        },
+        {
+          "zh": "现在我为当时的举动感到羞愧。我知道买那份报纸的一半读者可能根本没有看到那篇文章，而看到的人中有一半只不过把它当作无足轻重的消遣而已，另一半幸灾乐祸的人不出几周便会把它忘得一干二净。",
+          "en": "I am ashamed now of the way I acted. I realise now that half the people who bought the paper never saw that article. Half of those who read it regarded it as a source of innocent merriment. Half of those who gloated over it forgot all about it in a few weeks."
+        },
+        {
+          "zh": "我现在明白了别人并不在意你和我，也不在意关于我们的舆论，他们只在乎自己的问题。在早饭前、早饭后、直到午夜过后的十分钟，他们关心自己轻微的头疼脑热要比你和我的死活多一千倍。",
+          "en": "I realise now that people are not thinking about you and me or caring what is said about us. They are thinking about themselves— before breakfast, after breakfast, and right on until ten minutes past midnight. They would be a thousand times more concerned about a slight headache of their own than they would about the news of your death or mine."
+        },
+        {
+          "zh": "即便我们被骗、被嘲弄、被背叛、被暗算或者被最亲密的朋友出卖，也不该纵容自怜。相反，我们要提醒自己，这正是耶稣的遭遇。在耶稣最亲密的十二个朋友中，一个为了相当于今天十九美金的钱财而背叛了他，另一个在他受难时公然背弃了他，还三次宣称并发誓自己不认识耶稣。这是六分之一的比例！这就是耶稣的遭遇。那么你和我又凭什么期待更好的待遇呢？",
+          "en": "Even if you and I are lied about, ridiculed, double-crossed, knifed in the back, and sold down the river by one out of every six of our most intimate friends—let's not indulge in an orgy of self-pity. Instead, let's remind ourselves that that's precisely what happened to Jesus. One of His twelve most intimate friends turned traitor for a bribe that would amount, in our modern money, to about nineteen dollars. Another one of His twelve most intimate friends openly deserted Jesus the moment He got into trouble, and declared three times that he didn't even know Jesus—and he swore as he said it. One out of six! That is what happened to Jesus. Why should you and I expect a better score?"
+        },
+        {
+          "zh": "几年前我发现虽然我不能阻止别人对我进行不公地批判，但我可以做更加重要的事：我可以决定是否允许自己被不公的指责所打扰。",
+          "en": "I discovered years ago that although I couldn't keep people from criticising me unjustly, I could do something infinitely more important: I could determine whether I would let the unjust condemnation disturb me."
+        },
+        {
+          "zh": "当然，我并不是说要忽视所有批评的声音，我完全不是这个意思。我是说要忽视不公的批评。有一次我问艾莉诺·罗斯福，她是如何应付不公批评的——天知道她承受过多少不公平指责。她拥有的热忱朋友和残暴敌人的数量或许比在白宫生活过的任何一个女人都要多。",
+          "en": "Let's be clear about this: I am not advocating ignoring all criticism. Far from it. I am talking about ignoring only unjust criticism. I once asked Eleanor Roosevelt how she handled unjust criticism—and Allah knows she's had a lot of it. She probably has more ardent friends and more violent enemies than any other woman who ever lived in the White House."
+        },
+        {
+          "zh": "她告诉我，小的时候她很害羞，几近病态的害羞，惧怕人们的议论。她是如此害怕被批评以至于有一次她跑去向她的姑妈——西奥多·罗斯福的姐姐征求意见。她说：“百伊姑妈，我想做某某事，但是我怕被人议论。”",
+          "en": "She told me that as a young girl she was almost morbidly shy, afraid of what people might say. She was so afraid of criticism that one day she asked her aunt, Theodore Roosevelt's sister for advice. She said:“Auntie Bye, I want to do so-and-so. But I'm afraid of being criticised.”"
+        },
+        {
+          "zh": "姑妈看着她的眼睛说：“只要你内心认为自己是正确的，就永远不要因别人的话而感到困扰。”艾莉诺·罗斯福告诉我，这条建议日后就像一块坚石一样守护着她在白宫的日子。她对我说，唯一避免评论的方法就是像德累斯顿瓷雕一样待在柜子里。“既然不论如何别人都会评判你，所以去做你内心觉得正确的事吧。因为做了会被谴责，不做也会被谴责。”这就是她的建议。",
+          "en": "Teddy Roosevelt's sister looked her in the eye and said:“Never be bothered by what people say, as long as you know in your heart you are right.”Eleanor Roosevelt told me that that bit of advice proved to be her Rock of Gibraltar years later, when she was in the White House. She told me that the only way we can avoid all criticism is to be like a Dresden-china figure and stay on a shelf.“Do what you feel in your heart to be right—for you'll be criticised, anyway. You'll be damned if you do, and damned if you don't.”That is her advice."
+        },
+        {
+          "zh": "已故的马修·布拉在担任美国国际公司总裁一职时，我问他是否曾经对别人的评论敏感。他回答：“是的，早年非常敏感，那时我迫切地希望全公司的员工都认为我是完美的。我会首先试图讨好反对我的人，而这种举动又会激怒另一个人；当我处理与第二个人的问题时又捅了其他的马蜂窝。最后我终于意识到，我越是想安抚受伤的情绪从而逃避批评便树立了越多的敌人。所以最终我告诉自己：‘枪打出头鸟。习惯了就好。’这给了我极大的帮助。从那时起，我立下规矩：我会尽最大努力做事，然后撑起我那把旧雨伞，让议论之雨顺伞滑落，而不是灌入领口。”",
+          "en": "When the late Matthew C. Brush, was president of the American International Corporation at 40 Wall Street, I asked him if he was ever sensitive to criticism; and he replied:“Yes, I was very sensitive to it in my early days. I was eager then to have all the employees in the organization think I was perfect. If they didn't, it worried me. I would try to please first one person who had been sounding off against me; but the very thing I did to patch it up with him would make someone else mad. Then when I tried to fix it up with this person, I would stir up a couple of other bumblebees. I finally discovered that the more I tried to pacify and to smooth over injured feelings in order to escape personal criticism, the more certain I was to increase my enemies. So finally I said to myself:‘If you get your head above the crowd, you're going to be criticised. So get used to the idea.’That helped me tremendously. From that time on I made it a rule to do the very best I could and then put up my old umbrella and let the rain of criticism drain off me instead of running down my neck.”"
+        },
+        {
+          "zh": "蒂姆斯·泰勒做得更彻底。他让议论之雨灌入领口，然后大方地一笑而过。他在为每周日下午的纽约爱乐乐团的电台直播音乐会做中场休息讲解时，曾收到过一位女士的来信，信中称他为“骗子、背叛者、蛇蝎、恶魔”。后来泰勒先生在他的《人与音乐》一书中写道：“我怀疑她根本不关心谈论的内容。”然后在接下来一周的广播里他为千百万听众读了那封信。于是他再次收到那个女人的信，表达了她不变的观点。泰勒先生说：“在她的信中我依然是骗子、背叛者、蛇蝎、恶魔。”我们无法不敬仰能以这样的姿态面对批评的人，他平和、处事不惊，还颇具幽默感。",
+          "en": "Deems Taylor went a bit further: he let the rain of criticism run down his neck and had a good laugh over it—in public. When he was giving his comments during the intermission of the Sunday afternoon radio concerts of the New York Philharmonic-Symphony Orchestra, one woman wrote him a letter calling him“a liar, a traitor, a snake and a moron”."
+        },
+        {
+          "zh": "查尔斯·施瓦布在普林斯顿大学演讲时说到，他学到的最重要的一课是在施瓦布钢铁厂工作的一位德国老人给他上的。这位德国老人和其他工人陷入了激烈的争论中，被人扔进了河里。施瓦布先生说：“他走进我办公室时满身都是泥和水。我问他到底跟那些把他扔到河里的人们说了什么，他说：‘我只是一笑而过。’”",
+          "en": "On the following week's broadcast, Mr. Taylor read this letter over the radio to millions of listeners. In his book, Of Men & Music, he tells us that a few days later he received another letter from the same lady,“expressing her unaltered opinion that I was still a liar, a traitor, a snake and a moron. I have a suspicion,”adds Mr. Taylor,“that she didn't care for that talk.”We can't keep from admiring a man who takes criticism like that. We admire his serenity, his unshaken poise, and his sense of humour."
+        },
+        {
+          "zh": "施瓦布强调他把德国老人的这句话当成了座右铭：“一笑而过。”当你是不公的批评的受害者时，这几个字尤其受用。你说的任何话别人都能反驳，但是人们能对“一笑而过”说什么呢？",
+          "en": "When Charles Schwab was addressing the student body at Princeton, he confessed that one of the most important lessons he had ever learned was taught to him by an old German who worked in Schwab's steel mill. The old German got involved in a hot wartime argument with the other steelworkers, and they tossed him into the river.“When he came into my office,”Mr. Schwab said,“covered with mud and water, I asked him what he had said to the men who had thrown him into the river, and he replied:‘I just laughed.’”"
+        },
+        {
+          "zh": "如果林肯没有意识到扑面而来的刻薄谴责是多么的荒唐，或许他会垮在南北战争的重压下。他对如何应对此类谴责的描述也成了经典。麦克阿瑟将军在战争时期里把这些话打印出来挂在了指挥部办公桌的上方，丘吉尔把它镶在镜框中挂在了乡间别墅的书房里。林肯是这样说的：“如果我试图读完所有对我的攻击，那我就不用做其他事了，更别说一一回复。我只能竭尽所能把每件事做到最好，而且会一直做到底。如果结果是好的，对我的评价便无关紧要。如果结果是糟糕的，那么即便十个天使发誓说我是正确的也无济于事。”",
+          "en": "Mr. Schwab declared that he had adopted that old German's words as his motto:“Just laugh.”That motto is especially good when you are the victim of unjust criticism. You can answer the man who answers you back, but what can you say to the man who“just laughs”?"
+        },
+        {
+          "zh": "当我们面对不公批评时，让我们记住：",
+          "en": "Lincoln might have broken under the strain of the Civil War if he hadn't learned the folly of trying to answer all his savage critics. He finally said:“If I were to try to read, much less to answer, all the attacks made on me, this shop might as well be closed for any other business. I do the very best I know how—the very best I can; and I mean to keep on doing so until the end. If the end brings me out all right, then what is said against me won't matter. If the end brings me out wrong, then ten angels swearing I was right would make no difference.”"
+        },
+        {
+          "zh": "竭尽全力地做事，然后撑开你的旧雨伞，不要让雨水灌入领口中。",
+          "en": "When you and I are unjustly criticised, let's remember:"
+        },
+        {
+          "zh": "",
+          "en": "DO THE VERY BEST YON CAN: AND THEN PUT UP YOUR OLD UMBRELLA AND KEEP THE RAIN OF CRITICISM FROM RUNNING DOWN THE BACK OF YOUR NECK."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章 不被批评所伤害",
+        "第五章 不被批评所伤害",
+        "我曾经采访过斯梅德利·巴特勒少将，就是那个号称老“犀利眼”、老“地狱魔鬼”的巴特勒！还记得他吗？他是统帅过美国海军的将军中最多姿多彩、神气活现的一个。",
+        "他告诉我，他年轻时急切地渴望成为受欢迎的人，想给每个人留下好印象，所以在那段日子里，任何微小的批评都会刺痛他。不过他承认加入海军的三十年磨炼了他。“我曾经被责难、被侮辱。”他说，“我被骂成卑鄙懦弱、心如蛇蝎、臭名昭著的人，也曾被专家辱骂。所有不登大雅之堂的英文诅咒词汇都在我身上用过。哈！现在当我听到别人骂我时，我甚至不屑于回头看看那人是谁。”",
+        "或许老“犀利眼”巴特勒对于批评过于无动于衷了，但是有一件事是肯定的：我们大多数人把小小的嘲讽看得太过认真了。我记得几年前《纽约太阳报》有一名记者，他在参加我的成人教育班讲座后当众嘲讽了我和我的工作，当时我气坏了。我把它看作针对我本人的侮辱，我给《太阳报》执行委员会主席吉尔·霍吉斯致电，命令他发表一篇澄清文章，必须陈述事实而非嘲讽。我决心一定要讨个公道。",
+        "现在我为当时的举动感到羞愧。我知道买那份报纸的一半读者可能根本没有看到那篇文章，而看到的人中有一半只不过把它当作无足轻重的消遣而已，另一半幸灾乐祸的人不出几周便会把它忘得一干二净。",
+        "我现在明白了别人并不在意你和我，也不在意关于我们的舆论，他们只在乎自己的问题。在早饭前、早饭后、直到午夜过后的十分钟，他们关心自己轻微的头疼脑热要比你和我的死活多一千倍。",
+        "即便我们被骗、被嘲弄、被背叛、被暗算或者被最亲密的朋友出卖，也不该纵容自怜。相反，我们要提醒自己，这正是耶稣的遭遇。在耶稣最亲密的十二个朋友中，一个为了相当于今天十九美金的钱财而背叛了他，另一个在他受难时公然背弃了他，还三次宣称并发誓自己不认识耶稣。这是六分之一的比例！这就是耶稣的遭遇。那么你和我又凭什么期待更好的待遇呢？",
+        "几年前我发现虽然我不能阻止别人对我进行不公地批判，但我可以做更加重要的事：我可以决定是否允许自己被不公的指责所打扰。",
+        "当然，我并不是说要忽视所有批评的声音，我完全不是这个意思。我是说要忽视不公的批评。有一次我问艾莉诺·罗斯福，她是如何应付不公批评的——天知道她承受过多少不公平指责。她拥有的热忱朋友和残暴敌人的数量或许比在白宫生活过的任何一个女人都要多。",
+        "她告诉我，小的时候她很害羞，几近病态的害羞，惧怕人们的议论。她是如此害怕被批评以至于有一次她跑去向她的姑妈——西奥多·罗斯福的姐姐征求意见。她说：“百伊姑妈，我想做某某事，但是我怕被人议论。”",
+        "姑妈看着她的眼睛说：“只要你内心认为自己是正确的，就永远不要因别人的话而感到困扰。”艾莉诺·罗斯福告诉我，这条建议日后就像一块坚石一样守护着她在白宫的日子。她对我说，唯一避免评论的方法就是像德累斯顿瓷雕一样待在柜子里。“既然不论如何别人都会评判你，所以去做你内心觉得正确的事吧。因为做了会被谴责，不做也会被谴责。”这就是她的建议。",
+        "已故的马修·布拉在担任美国国际公司总裁一职时，我问他是否曾经对别人的评论敏感。他回答：“是的，早年非常敏感，那时我迫切地希望全公司的员工都认为我是完美的。我会首先试图讨好反对我的人，而这种举动又会激怒另一个人；当我处理与第二个人的问题时又捅了其他的马蜂窝。最后我终于意识到，我越是想安抚受伤的情绪从而逃避批评便树立了越多的敌人。所以最终我告诉自己：‘枪打出头鸟。习惯了就好。’这给了我极大的帮助。从那时起，我立下规矩：我会尽最大努力做事，然后撑起我那把旧雨伞，让议论之雨顺伞滑落，而不是灌入领口。”",
+        "蒂姆斯·泰勒做得更彻底。他让议论之雨灌入领口，然后大方地一笑而过。他在为每周日下午的纽约爱乐乐团的电台直播音乐会做中场休息讲解时，曾收到过一位女士的来信，信中称他为“骗子、背叛者、蛇蝎、恶魔”。后来泰勒先生在他的《人与音乐》一书中写道：“我怀疑她根本不关心谈论的内容。”然后在接下来一周的广播里他为千百万听众读了那封信。于是他再次收到那个女人的信，表达了她不变的观点。泰勒先生说：“在她的信中我依然是骗子、背叛者、蛇蝎、恶魔。”我们无法不敬仰能以这样的姿态面对批评的人，他平和、处事不惊，还颇具幽默感。",
+        "查尔斯·施瓦布在普林斯顿大学演讲时说到，他学到的最重要的一课是在施瓦布钢铁厂工作的一位德国老人给他上的。这位德国老人和其他工人陷入了激烈的争论中，被人扔进了河里。施瓦布先生说：“他走进我办公室时满身都是泥和水。我问他到底跟那些把他扔到河里的人们说了什么，他说：‘我只是一笑而过。’”",
+        "施瓦布强调他把德国老人的这句话当成了座右铭：“一笑而过。”当你是不公的批评的受害者时，这几个字尤其受用。你说的任何话别人都能反驳，但是人们能对“一笑而过”说什么呢？",
+        "如果林肯没有意识到扑面而来的刻薄谴责是多么的荒唐，或许他会垮在南北战争的重压下。他对如何应对此类谴责的描述也成了经典。麦克阿瑟将军在战争时期里把这些话打印出来挂在了指挥部办公桌的上方，丘吉尔把它镶在镜框中挂在了乡间别墅的书房里。林肯是这样说的：“如果我试图读完所有对我的攻击，那我就不用做其他事了，更别说一一回复。我只能竭尽所能把每件事做到最好，而且会一直做到底。如果结果是好的，对我的评价便无关紧要。如果结果是糟糕的，那么即便十个天使发誓说我是正确的也无济于事。”",
+        "当我们面对不公批评时，让我们记住：",
+        "竭尽全力地做事，然后撑开你的旧雨伞，不要让雨水灌入领口中。"
+      ],
+      "en_paragraphs": [
+        "# Chapter 5 Do This—and Criticism Can't Hurt You",
+        "Chapter 5 Do This—and Criticism Can't Hurt You",
+        "I once interviewed Major-General Smedley Butler—old“Gimlet- Eye”. Old“Hell-Devil”Butler! Remember him? The most colourful, swashbuckling general who ever commanded the United States Marines.",
+        "He told me that when he was young, he was desperately eager to be popular, wanted to make a good impression on everyone. In those days the slightest criticism smarted and stung. But he confessed that thirty years in the Marines had toughened his hide.“I have been berated and insulted,”he said,“and denounced as a yellow dog, a snake, and a skunk. I have been cursed by the experts. I have been called every possible combination of unprintable cuss words in the English language. Bother me? Huh! When I hear someone cussing me now, I never turn my head to see who is talking.”",
+        "Maybe old“Gimlet-Eye”Butler was too indifferent to criticism; but one thing is sure: most of us take the little jibes and javelins that are hurled at us far too seriously. I remember the time, years ago, when a reporter from the New York Sun attended a demonstration meeting of my adult-education classes and lampooned me and my work. Was I burned up? I took it as a personal insult. I telephoned Gill Hodges, the Chairman of the Executive Committee of the Sun, and practically demanded that he print an article stating the facts— instead of ridicule. I was determined to make the punishment fit the crime.",
+        "I am ashamed now of the way I acted. I realise now that half the people who bought the paper never saw that article. Half of those who read it regarded it as a source of innocent merriment. Half of those who gloated over it forgot all about it in a few weeks.",
+        "I realise now that people are not thinking about you and me or caring what is said about us. They are thinking about themselves— before breakfast, after breakfast, and right on until ten minutes past midnight. They would be a thousand times more concerned about a slight headache of their own than they would about the news of your death or mine.",
+        "Even if you and I are lied about, ridiculed, double-crossed, knifed in the back, and sold down the river by one out of every six of our most intimate friends—let's not indulge in an orgy of self-pity. Instead, let's remind ourselves that that's precisely what happened to Jesus. One of His twelve most intimate friends turned traitor for a bribe that would amount, in our modern money, to about nineteen dollars. Another one of His twelve most intimate friends openly deserted Jesus the moment He got into trouble, and declared three times that he didn't even know Jesus—and he swore as he said it. One out of six! That is what happened to Jesus. Why should you and I expect a better score?",
+        "I discovered years ago that although I couldn't keep people from criticising me unjustly, I could do something infinitely more important: I could determine whether I would let the unjust condemnation disturb me.",
+        "Let's be clear about this: I am not advocating ignoring all criticism. Far from it. I am talking about ignoring only unjust criticism. I once asked Eleanor Roosevelt how she handled unjust criticism—and Allah knows she's had a lot of it. She probably has more ardent friends and more violent enemies than any other woman who ever lived in the White House.",
+        "She told me that as a young girl she was almost morbidly shy, afraid of what people might say. She was so afraid of criticism that one day she asked her aunt, Theodore Roosevelt's sister for advice. She said:“Auntie Bye, I want to do so-and-so. But I'm afraid of being criticised.”",
+        "Teddy Roosevelt's sister looked her in the eye and said:“Never be bothered by what people say, as long as you know in your heart you are right.”Eleanor Roosevelt told me that that bit of advice proved to be her Rock of Gibraltar years later, when she was in the White House. She told me that the only way we can avoid all criticism is to be like a Dresden-china figure and stay on a shelf.“Do what you feel in your heart to be right—for you'll be criticised, anyway. You'll be damned if you do, and damned if you don't.”That is her advice.",
+        "When the late Matthew C. Brush, was president of the American International Corporation at 40 Wall Street, I asked him if he was ever sensitive to criticism; and he replied:“Yes, I was very sensitive to it in my early days. I was eager then to have all the employees in the organization think I was perfect. If they didn't, it worried me. I would try to please first one person who had been sounding off against me; but the very thing I did to patch it up with him would make someone else mad. Then when I tried to fix it up with this person, I would stir up a couple of other bumblebees. I finally discovered that the more I tried to pacify and to smooth over injured feelings in order to escape personal criticism, the more certain I was to increase my enemies. So finally I said to myself:‘If you get your head above the crowd, you're going to be criticised. So get used to the idea.’That helped me tremendously. From that time on I made it a rule to do the very best I could and then put up my old umbrella and let the rain of criticism drain off me instead of running down my neck.”",
+        "Deems Taylor went a bit further: he let the rain of criticism run down his neck and had a good laugh over it—in public. When he was giving his comments during the intermission of the Sunday afternoon radio concerts of the New York Philharmonic-Symphony Orchestra, one woman wrote him a letter calling him“a liar, a traitor, a snake and a moron”.",
+        "On the following week's broadcast, Mr. Taylor read this letter over the radio to millions of listeners. In his book, Of Men & Music, he tells us that a few days later he received another letter from the same lady,“expressing her unaltered opinion that I was still a liar, a traitor, a snake and a moron. I have a suspicion,”adds Mr. Taylor,“that she didn't care for that talk.”We can't keep from admiring a man who takes criticism like that. We admire his serenity, his unshaken poise, and his sense of humour.",
+        "When Charles Schwab was addressing the student body at Princeton, he confessed that one of the most important lessons he had ever learned was taught to him by an old German who worked in Schwab's steel mill. The old German got involved in a hot wartime argument with the other steelworkers, and they tossed him into the river.“When he came into my office,”Mr. Schwab said,“covered with mud and water, I asked him what he had said to the men who had thrown him into the river, and he replied:‘I just laughed.’”",
+        "Mr. Schwab declared that he had adopted that old German's words as his motto:“Just laugh.”That motto is especially good when you are the victim of unjust criticism. You can answer the man who answers you back, but what can you say to the man who“just laughs”?",
+        "Lincoln might have broken under the strain of the Civil War if he hadn't learned the folly of trying to answer all his savage critics. He finally said:“If I were to try to read, much less to answer, all the attacks made on me, this shop might as well be closed for any other business. I do the very best I know how—the very best I can; and I mean to keep on doing so until the end. If the end brings me out all right, then what is said against me won't matter. If the end brings me out wrong, then ten angels swearing I was right would make no difference.”",
+        "When you and I are unjustly criticised, let's remember:",
+        "DO THE VERY BEST YON CAN: AND THEN PUT UP YOUR OLD UMBRELLA AND KEEP THE RAIN OF CRITICISM FROM RUNNING DOWN THE BACK OF YOUR NECK."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第一章 是什么让你疲惫，如何应对疲惫",
-    "第一章 是什么让你疲惫，如何应对疲惫",
-    "这里有个重要而惊人的事实：单纯地进行脑力劳动并不会使你疲惫。这听起来似乎很荒唐，不过几年前科学家曾试图了解人类大脑工作多久后会“降低工作效率”——疲惫的定义。科学家们惊讶地发现，大脑在持续活动时，经过大脑的血液丝毫没有留下疲惫的痕迹！如果你从体力劳动者的动脉中抽取一滴血液，你会发现其中充满了“疲劳毒素”和其他因疲劳产生的物质。但如果你从爱因斯坦的动脉中抽取一滴血，则不会发现任何疲劳毒素。",
-    "目前看来，大脑在工作八小时甚至十二个小时后依然如新。大脑的耐疲劳性无与伦比……那么究竟是什么让你疲惫呢？",
-    "精神病学家宣称，大多数疲劳来自我们的精神状态和情绪。英国最显赫的精神病学家A．A．布里尔博士的观点更绝对：“百分之百脑力劳动者的疲劳都来自精神因素，也就是情绪。”",
-    "那么，何种情绪因素会使脑力劳动者感到疲惫呢？愉悦？满足？不！绝不是！感觉无聊、愤恨、不被赏识、徒劳、匆忙、焦虑才是使人感到疲惫的情绪因素，这些情绪还会使人易患感冒，效率降低，因头痛而不得不提早下班。没错，坏情绪使身体紧张，因此我们才会疲惫不堪。",
-    "大都会人寿保险公司在一张宣传画上指出：“努力工作这件事本身所制造的疲惫，如果可以睡个好觉或是好好休息，就能得到大大的缓解。只有忧虑、紧张和不良情绪才是造成疲惫的三大原因。往往在人们归罪于体力和脑力劳动时，事实上，这些因素才是罪魁祸首。请记住，紧张的肌肉便是工作着的肌肉。学会放松些！把精力留给重要的任务。”",
-    "现在请停下来做一下自我检查。当你阅读这几行文字时，你是否皱着眉头？你的双目之间是否是紧绷的？你感觉自己的坐姿放松吗？你的肩膀是否耸起？你脸上的肌肉紧张吗？如果你的整个身体不像旧娃娃一样松弛，那么此时此刻你正在制造着神经和肌肉的紧张，也就意味着你制造着神经和肌肉的疲劳！",
-    "为何在进行脑力工作时会产生不必要的紧张呢？丹尼尔·W．乔斯林说过：“我发现最主要的原因是一种几乎普遍存在的意识，即认为努力工作需要卖力，否则这件事就做不好。”所以我们在聚精会神时会不由自主地紧锁眉头、耸起肩膀。我们命令肌肉做出努力的姿态——而这并不会帮助大脑进行工作。",
-    "精神疲劳的解药是什么？放松！放松！放松！一定要记住，学会在工作时放松！",
-    "这听起来似乎很容易，但事实上很难。因为你可能需要改变一辈子养成的习惯，但努力是值得的——它有可能给你的人生带来一场革命！威廉·詹姆斯在《放松宝典》一文中说过：“美国人的过度紧张、躁动、急促以及表达方式的夸张和强烈，都只不过是坏习惯而已。”紧张是一种习惯，放松也是一种习惯。而我们可以改正坏习惯，养成好习惯。",
-    "怎样才能放松呢？从心理开始还是从神经开始？都不是。要记住，永远先从肌肉开始！",
-    "让我们来试试吧。让我们先从眼睛开始，展示如何放松。请通读此段，当你读到此段结尾时，后背向后倚，闭上眼睛，默默对自己说：放松，放松，不要紧张，不要皱眉……放松，放松……慢慢地重复一分钟。",
-    "你是否察觉眼部的肌肉在几秒钟后开始听话了？是否感觉到有双无形的手抚走了紧张？就是如此神奇，你在一分钟内已经尝试了放松艺术的全部诀窍和秘密。你也可以用同样的方法放松你的下巴、脸颊、脖子、肩膀以及全身，但最关键的器官还是眼睛。芝加哥大学的埃德蒙·雅各布森博士甚至说过，如果能彻底放松眼部肌肉，你就能忘掉所有烦恼！眼睛之所以对于缓解神经紧张发挥着如此重要的作用，是因为它们占用了身体精神能量总消耗的四分之一。这也是为什么视力完美的人也会出现眼部疲劳的现象，都是眼部的紧张造成的。",
-    "著名小说家维姬·鲍姆说，她小时候遇到了一位老人，并从他那里学到了最重要的一课。有一次，她摔倒了，膝盖和手腕都受了伤，这时老人过来把她扶了起来。这位老人曾经在马戏团演过小丑，他一边拍去她身上的尘土一边说：“你受伤是因为你不懂如何放松自己。你得想象着自己就像只软塌塌的袜子，又柔弱又软和。来吧，让我教给你如何做。”",
-    "后来，那位老人还教给维姬·鲍姆和其他的小孩们如何奔跑、如何翻跟斗。他总是反复强调：“想象着自己柔软得像只皱巴巴的旧袜子，自然就可以放松了！”",
-    "你可以在任何奇怪的场合进行放松，只要你不刻意地、夸张地去放松。放松意味着抹去一切紧张和压迫，感受从容与自在。从想象眼睛与脸部的肌肉开始学习放松。反复对自己说：放松……放松……放松……感受能量从脸部肌肉流向身体中心，想象着自己像婴儿一样没有丝毫的紧张感。",
-    "伟大的女高音歌唱家嘉丽·库契就是这样做的。海伦·杰普森告诉我，她常常看到嘉丽·库契在演出前坐在椅子里，慢慢放松脸部肌肉，她的下巴放松得简直就像要坠下来了一样。这是个很好的习惯，这样会使她在上台前避免过于紧张、防止疲劳。",
-    "下面是帮助你放松的四个建议：",
-    "1．随时随地放松。尽量让你的身体像旧袜子一样松弛。我在办公桌上放了一只褐红色的袜子，提醒着自己应该如此松弛。如果你没有袜子，一只猫也行。你是否曾经抱起过在阳光下睡觉的猫？放松就是猫那种像湿报纸一样耷下来、软绵绵的感觉。就连印度的瑜伽修行者都说过，若想掌握放松的艺术就要研究猫。我从来没见过疲惫、神经崩溃或者是失眠、忧虑、得胃溃疡的猫。你如果能学会像猫一样放松，那么或许也能避免被这些症状所困扰。",
-    "2．工作时尽可能地选用舒服的姿势。记住，身体上的紧张会导致肩膀疼痛和神经疲劳。",
-    "3．每天自我检查四五次，问自己：“我是否努力过头了？我是否在用与工作无关的肌肉？”这会帮助你养成放松的习惯。就如大卫·哈罗德·芬克博士所说：“最懂心理学的人都知道这是事半功倍的习惯。”",
-    "4．一天结束前再做一次自我检查，反省自己：“我究竟有多累？如果感觉累，那不是因为脑力劳动本身，而是我进行劳动的方式不对。”丹尼尔·W．乔斯林说：“我不以每天的疲劳程度来衡量自己的成就，而是以轻松的程度来衡量。一天下来如果我感觉特别疲劳，我便知道，这一天的工作在数量和质量上毫无疑问都是低效的。”如果美国的所有商业人士都懂得这个道理，那么高血压死亡率一定会一夜间骤减的，我们的疗养所和精神病院也不会出现因疲劳和焦虑而崩溃的病人们了。"
-  ],
-  "en_paragraphs": [
-    "# Chapter_01",
-    "HOW TO ENJOY YOUR LIFE AND YOUR JOB",
-    "Dale Carnegie"
-  ],
-  "zh_text": "# 第一章 是什么让你疲惫，如何应对疲惫\n\n第一章 是什么让你疲惫，如何应对疲惫\n\n这里有个重要而惊人的事实：单纯地进行脑力劳动并不会使你疲惫。这听起来似乎很荒唐，不过几年前科学家曾试图了解人类大脑工作多久后会“降低工作效率”——疲惫的定义。科学家们惊讶地发现，大脑在持续活动时，经过大脑的血液丝毫没有留下疲惫的痕迹！如果你从体力劳动者的动脉中抽取一滴血液，你会发现其中充满了“疲劳毒素”和其他因疲劳产生的物质。但如果你从爱因斯坦的动脉中抽取一滴血，则不会发现任何疲劳毒素。\n\n目前看来，大脑在工作八小时甚至十二个小时后依然如新。大脑的耐疲劳性无与伦比……那么究竟是什么让你疲惫呢？\n\n精神病学家宣称，大多数疲劳来自我们的精神状态和情绪。英国最显赫的精神病学家A．A．布里尔博士的观点更绝对：“百分之百脑力劳动者的疲劳都来自精神因素，也就是情绪。”\n\n那么，何种情绪因素会使脑力劳动者感到疲惫呢？愉悦？满足？不！绝不是！感觉无聊、愤恨、不被赏识、徒劳、匆忙、焦虑才是使人感到疲惫的情绪因素，这些情绪还会使人易患感冒，效率降低，因头痛而不得不提早下班。没错，坏情绪使身体紧张，因此我们才会疲惫不堪。\n\n大都会人寿保险公司在一张宣传画上指出：“努力工作这件事本身所制造的疲惫，如果可以睡个好觉或是好好休息，就能得到大大的缓解。只有忧虑、紧张和不良情绪才是造成疲惫的三大原因。往往在人们归罪于体力和脑力劳动时，事实上，这些因素才是罪魁祸首。请记住，紧张的肌肉便是工作着的肌肉。学会放松些！把精力留给重要的任务。”\n\n现在请停下来做一下自我检查。当你阅读这几行文字时，你是否皱着眉头？你的双目之间是否是紧绷的？你感觉自己的坐姿放松吗？你的肩膀是否耸起？你脸上的肌肉紧张吗？如果你的整个身体不像旧娃娃一样松弛，那么此时此刻你正在制造着神经和肌肉的紧张，也就意味着你制造着神经和肌肉的疲劳！\n\n为何在进行脑力工作时会产生不必要的紧张呢？丹尼尔·W．乔斯林说过：“我发现最主要的原因是一种几乎普遍存在的意识，即认为努力工作需要卖力，否则这件事就做不好。”所以我们在聚精会神时会不由自主地紧锁眉头、耸起肩膀。我们命令肌肉做出努力的姿态——而这并不会帮助大脑进行工作。\n\n精神疲劳的解药是什么？放松！放松！放松！一定要记住，学会在工作时放松！\n\n这听起来似乎很容易，但事实上很难。因为你可能需要改变一辈子养成的习惯，但努力是值得的——它有可能给你的人生带来一场革命！威廉·詹姆斯在《放松宝典》一文中说过：“美国人的过度紧张、躁动、急促以及表达方式的夸张和强烈，都只不过是坏习惯而已。”紧张是一种习惯，放松也是一种习惯。而我们可以改正坏习惯，养成好习惯。\n\n怎样才能放松呢？从心理开始还是从神经开始？都不是。要记住，永远先从肌肉开始！\n\n让我们来试试吧。让我们先从眼睛开始，展示如何放松。请通读此段，当你读到此段结尾时，后背向后倚，闭上眼睛，默默对自己说：放松，放松，不要紧张，不要皱眉……放松，放松……慢慢地重复一分钟。\n\n你是否察觉眼部的肌肉在几秒钟后开始听话了？是否感觉到有双无形的手抚走了紧张？就是如此神奇，你在一分钟内已经尝试了放松艺术的全部诀窍和秘密。你也可以用同样的方法放松你的下巴、脸颊、脖子、肩膀以及全身，但最关键的器官还是眼睛。芝加哥大学的埃德蒙·雅各布森博士甚至说过，如果能彻底放松眼部肌肉，你就能忘掉所有烦恼！眼睛之所以对于缓解神经紧张发挥着如此重要的作用，是因为它们占用了身体精神能量总消耗的四分之一。这也是为什么视力完美的人也会出现眼部疲劳的现象，都是眼部的紧张造成的。\n\n著名小说家维姬·鲍姆说，她小时候遇到了一位老人，并从他那里学到了最重要的一课。有一次，她摔倒了，膝盖和手腕都受了伤，这时老人过来把她扶了起来。这位老人曾经在马戏团演过小丑，他一边拍去她身上的尘土一边说：“你受伤是因为你不懂如何放松自己。你得想象着自己就像只软塌塌的袜子，又柔弱又软和。来吧，让我教给你如何做。”\n\n后来，那位老人还教给维姬·鲍姆和其他的小孩们如何奔跑、如何翻跟斗。他总是反复强调：“想象着自己柔软得像只皱巴巴的旧袜子，自然就可以放松了！”\n\n你可以在任何奇怪的场合进行放松，只要你不刻意地、夸张地去放松。放松意味着抹去一切紧张和压迫，感受从容与自在。从想象眼睛与脸部的肌肉开始学习放松。反复对自己说：放松……放松……放松……感受能量从脸部肌肉流向身体中心，想象着自己像婴儿一样没有丝毫的紧张感。\n\n伟大的女高音歌唱家嘉丽·库契就是这样做的。海伦·杰普森告诉我，她常常看到嘉丽·库契在演出前坐在椅子里，慢慢放松脸部肌肉，她的下巴放松得简直就像要坠下来了一样。这是个很好的习惯，这样会使她在上台前避免过于紧张、防止疲劳。\n\n下面是帮助你放松的四个建议：\n\n1．随时随地放松。尽量让你的身体像旧袜子一样松弛。我在办公桌上放了一只褐红色的袜子，提醒着自己应该如此松弛。如果你没有袜子，一只猫也行。你是否曾经抱起过在阳光下睡觉的猫？放松就是猫那种像湿报纸一样耷下来、软绵绵的感觉。就连印度的瑜伽修行者都说过，若想掌握放松的艺术就要研究猫。我从来没见过疲惫、神经崩溃或者是失眠、忧虑、得胃溃疡的猫。你如果能学会像猫一样放松，那么或许也能避免被这些症状所困扰。\n\n2．工作时尽可能地选用舒服的姿势。记住，身体上的紧张会导致肩膀疼痛和神经疲劳。\n\n3．每天自我检查四五次，问自己：“我是否努力过头了？我是否在用与工作无关的肌肉？”这会帮助你养成放松的习惯。就如大卫·哈罗德·芬克博士所说：“最懂心理学的人都知道这是事半功倍的习惯。”\n\n4．一天结束前再做一次自我检查，反省自己：“我究竟有多累？如果感觉累，那不是因为脑力劳动本身，而是我进行劳动的方式不对。”丹尼尔·W．乔斯林说：“我不以每天的疲劳程度来衡量自己的成就，而是以轻松的程度来衡量。一天下来如果我感觉特别疲劳，我便知道，这一天的工作在数量和质量上毫无疑问都是低效的。”如果美国的所有商业人士都懂得这个道理，那么高血压死亡率一定会一夜间骤减的，我们的疗养所和精神病院也不会出现因疲劳和焦虑而崩溃的病人们了。",
-  "en_text": "# Chapter_01\n\nHOW TO ENJOY YOUR LIFE AND YOUR JOB\n\nDale Carnegie"
+  ]
 }

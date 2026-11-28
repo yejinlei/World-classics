@@ -4,245 +4,911 @@
   "title_en": "涡堤孩",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 引子",
-      "en": "# Chapter_02"
+      "chapter_idx": 1,
+      "title_zh": "引子",
+      "title_en": "CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN",
+      "pairs": [
+        {
+          "zh": "# 引子",
+          "en": "# CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN"
+        },
+        {
+          "zh": "引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
+          "en": "There was once, it may be now many hundred years ago, a good old fisherman, who was sitting one fine evening before his door, mending his nets. The part of the country in which he lived was extremely pretty.The greensward, on which his cottage stood, ran far into the lake, and it seemed as if it was from love for the blue clear waters that the tongue of land had stretched itself out into them, while with an equally fond embrace the lake had encircled the green pasture rich with waving grass and fowers, and the refreshing shade of trees.The one welcomed the other, and it was just this that made each so beautiful.There were indeed few human beings, or rather none at all, to be met with on this pleasant spot, except the fsherman and his family.For at the back of this little promontory there lay a very wild forest, which, both from its gloom and pathless solitude as well as from the wonderful creatures and illusions with which it was said to abound, was avoided by most people except in cases of necessity.The pious old fisherman, however, passed through it many a time undisturbed, when he was taking the choice fsh, which he had caught at his beautiful home, to a large town situated not far from the confnes of the forest.The principal reason why it was so easy for him to pass through this forest was because the tone of his thoughts was almost entirely of a religious character, and besides this, whenever he set foot upon the evil reputed shades, he was wont to sing some holy song, with a clear voice and a sincere heart."
+        },
+        {
+          "zh": "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
+          "en": "While sitting over his nets this evening, unsuspicious of any evil, a sudden fear came upon him, at the sound of a rustling in the gloom of the forest, as of a horse and rider, the noise approaching nearer and nearer to the little promontory. All that he had dreamed, in many a stormy night, of the mysteries of the forest, now fashed at once through his mind；foremost of all, the image of a gigantic snow-white man, who kept unceasingly nodding his head in a portentous manner.Indeed, when he raised his eyes toward the wood it seemed to him as if he actually saw the nodding man approaching through the dense foliage.He soon, however, reassured himself, reflecting that nothing serious had ever befallen him even in the forest itself, and that upon this open tongue of land the evil spirit would be still less daring in the exercise of his power.At the same time he repeated aloud a text from the Bible with all his heart, and this so inspired him with courage that he almost smiled at the illusion he had allowed to possess him."
+        },
+        {
+          "zh": "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
+          "en": "The white nodding man was suddenly transformed into a brook long familiar to him, which ran foaming from the forest and discharged itself into the lake. The noise, however, which he had heard, was caused by a knight beautifully apparelled, who, emerging from the deep shadows of the wood, came riding toward the cottage.A scarlet mantle was thrown over his purple gold-embroidered doublet；a red and violet plume waved from his golden-colored head-gear；and a beautifully and richly ornamented sword fashed from his shoulder-belt.The white steed that bore the knight was more slenderly formed than war-horses generally are, and he stepped so lightly over the turf that this green and flowery carpet seemed scarcely to receive the slightest injury from his tread.The old fisherman did not, however, feel perfectly secure in his mind, although he tried to convince himself that no evil was to be feared from so graceful an apparition；and therefore he politely took off his hat as the knight approached, and remained quietly with his nets.Presently the stranger drew up, and inquired whether he and his horse could have shelter and care for the night."
+        },
+        {
+          "zh": "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
+          "en": "“As regards your horse, good sir，”replied the fisherman.“I can assign him no better stable than this shady pasture, and no better provender than the grass growing on it. Yourself, however, I will gladly welcome to my small cottage, and give you supper and lodging as good as we have.”"
+        },
+        {
+          "zh": "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
+          "en": "The knight was well satisfied with this；he alighted from his horse, and, with the assistance of the fsherman, he relieved it from saddle and bridle, and turned it loose upon the fowery green. Then addressing his host, he said：“Even had I found you less hospitable and kindly disposed, my worthy old fisherman, you would nevertheless scarcely have got rid of me to-day, for, as I see, a broad lake lies before us, and to ride back into that mysterious wood, with the shades of evening coming on, heaven keep me from it！”"
+        },
+        {
+          "zh": "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
+          "en": "“We will not talk too much of that，”said the fsherman, and he led his guest into the cottage."
+        },
+        {
+          "zh": "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
+          "en": "There, beside the hearth, from which a scanty fre shed a dimlight through the cleanly-kept room, sat the fsherman's aged wife in a capacious chair. At the entrance of the noble guest she rose to give him a kindly welcome, but resumed her seat of honor without offering it to the stranger.Upon this the fsherman said with a smile：“You must not take it amiss of her, young sir, that she has not given up to you the most comfortable seat in the house；it is a custom among poor people, that it should belong exclusively to the aged.”"
+        },
+        {
+          "zh": "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
+          "en": "“Why, husband，”said the wife, with a quiet smile，“what can you be thinking of?Our guest belongs no doubt to Christian men, and how could it come into the head of the good young blood to drive old people from their chairs?Take a seat, my young master，”she continued, turning toward the knight；“over there, there is a right pretty little chair, only you must not move about on it too roughly, for one of its legs is no longer of the frmest.”"
+        },
+        {
+          "zh": "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
+          "en": "The knight fetched the chair carefully, sat down upon it good-humoredly, and it seemed to him as if he were related to this little household, and had just returned from abroad."
+        },
+        {
+          "zh": "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
+          "en": "The three worthy people now began to talk together in the most friendly and familiar manner. With regard to the forest, about which the knight made some inquiries, the old man was not inclined to be communicative；he felt it was not a subject suited to approaching night, but the aged couple spoke freely of their home and former life, and listened also gladly when the knight recounted to them his travels, and told them that he had a castle near the source of the Danube, and that his name was Sir Huldbrand of Ringstetten."
+        },
+        {
+          "zh": "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
+          "en": "During the conversation, the stranger had already occasionally heard a splash against the little low window, as if some one weresprinkling water against it. Every time the noise occurred, the old man knit his brow with displeasure；but when at last a whole shower was dashed against the panes, and bubbled into the room through the decayed casement, he rose angrily, and called threateningly from the window：“Undine！will you for once leave off these childish tricks?and to-day, besides, there is a stranger knight with us in the cottage.”"
+        },
+        {
+          "zh": "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。",
+          "en": "All was silent without, only a suppressed laugh was audible, and the fsherman said as he returned：“You must pardon it in her, my honored guest, and perhaps many a naughty trick besides；but she means no harm by it. It is our foster-child, Undine, and she will not wean herself from this childishness, although she has already entered her eighteenth year.But, as I said, at heart she is thoroughly good.”"
+        },
+        {
+          "zh": "",
+          "en": "“You may well talk，”replied the old woman, shaking her head；“when you come home from fshing or from a journey, her frolics may then be very delightful, but to have her about one the whole day long, and never to hear a sensible word, and instead of fnding her a help in the housekeeping as she grows older, always to be obliged to be taking care that her follies do not completely ruin us, that is quite another thing, and the patience of a saint would be worn out at last.”"
+        },
+        {
+          "zh": "",
+          "en": "“Well, well，”said her husband with a smile，“you have your troubles with Undine, and I have mine with the lake. It often breaks away my dams, and tears my nets to pieces, but for all that, I have an affection for it, and so have you for the pretty child, in spite of all your crosses and vexations.Isn't it so?”"
+        },
+        {
+          "zh": "",
+          "en": "“One can't be very angry with her, certainly，”said the old woman, and she smiled approvingly."
+        },
+        {
+          "zh": "",
+          "en": "Just then the door flew open, and a beautiful, fair girl glided laughing into the room, and said“You have only been jesting, father, for where is your guest?”"
+        },
+        {
+          "zh": "",
+          "en": "At the same moment, however, she perceived the knight, and stood fixed with astonishment before the handsome youth, Huldbrand was struck with her charming appearance, and dwelt the more earnestly on her lovely features, as he imagined it was only her surprise that gave him this brief enjoyment, and that she would presently turn from his gaze with increased bashfulness. It was, however, quite otherwise；for after having looked at him for some time, she drew near him confidingly, knelt down before him, and said, as she played with a gold medal which he wore on his breast, suspended from a rich chain：“Why, you handsome, kind guest, how have you come to our poor cottage at last?Have you been obliged then to wander through the world for years, before you could fnd your way to us?Do you come out of that wild forest, my beautiful knight?”The old woman's reproof allowed him no time for reply.She admonished the girl to stand up and behave herself and to go to her work.Undine, however, without making any answer drew a little footstool close to Huldbrand's chair, sat down upon it with her spinning, and said pleasantly：“I will work here.”The old man did as parents are wont to do with spoiled children.He affected to observe nothing of Undine's naughtiness and was beginning to talk of something else.But this the girl would not let him do；she said：“I have asked our charming guest whence he comes, and he has not yet answered me.”"
+        },
+        {
+          "zh": "",
+          "en": "“I come from the forest, you beautiful little vision，”returnedHuldbrand；and she went on to say：—"
+        },
+        {
+          "zh": "",
+          "en": "“Then you must tell me how you came there, for it is usually so feared, and what marvellous adventures you met with in it, for it is impossible to escape without something of the sort.”"
+        },
+        {
+          "zh": "",
+          "en": "Huldbrand felt a slight shudder at this remembrance, and looked involuntarily toward the window, for it seemed to him as if one of the strange figures he had encountered in the forest were grinning in there；but he saw nothing but the deep dark night, which had now shrouded everything without. Upon this he composed himself and was on the point of beginning his little history, when the old man interrupted him by saying：“Not so, sir knight！this is no ft hour for such things.”Undine, however, sprang angrily from her little stool, and standing straight before the fsherman with her fair arms fxed in her sides, she exclaimed：“He shall not tell his story, father?He shall not?but it is my will.He shall！He shall in spite of you！”and thus saying she stamped her pretty little foot vehemently on the foor, but she did it all with such a comically graceful air that Huldbrand now felt his gaze almost more riveted upon her in her anger than before in her gentleness."
+        },
+        {
+          "zh": "",
+          "en": "The restrained wrath of the old man, on the contrary, burst forth violently. He severely reproved Undine's disobedience and unbecoming behavior to the stranger, and his good old wife joined with him heartily.Undine quickly retorted：“If you want to chide me, and won't do what I wish, then sleep alone in your old smoky hut！”and swift as an arrow she few from the room, and fed into the dark night."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 引子",
+        "引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
+        "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
+        "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
+        "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
+        "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
+        "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
+        "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
+        "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
+        "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
+        "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
+        "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
+        "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN",
+        "There was once, it may be now many hundred years ago, a good old fisherman, who was sitting one fine evening before his door, mending his nets. The part of the country in which he lived was extremely pretty.The greensward, on which his cottage stood, ran far into the lake, and it seemed as if it was from love for the blue clear waters that the tongue of land had stretched itself out into them, while with an equally fond embrace the lake had encircled the green pasture rich with waving grass and fowers, and the refreshing shade of trees.The one welcomed the other, and it was just this that made each so beautiful.There were indeed few human beings, or rather none at all, to be met with on this pleasant spot, except the fsherman and his family.For at the back of this little promontory there lay a very wild forest, which, both from its gloom and pathless solitude as well as from the wonderful creatures and illusions with which it was said to abound, was avoided by most people except in cases of necessity.The pious old fisherman, however, passed through it many a time undisturbed, when he was taking the choice fsh, which he had caught at his beautiful home, to a large town situated not far from the confnes of the forest.The principal reason why it was so easy for him to pass through this forest was because the tone of his thoughts was almost entirely of a religious character, and besides this, whenever he set foot upon the evil reputed shades, he was wont to sing some holy song, with a clear voice and a sincere heart.",
+        "While sitting over his nets this evening, unsuspicious of any evil, a sudden fear came upon him, at the sound of a rustling in the gloom of the forest, as of a horse and rider, the noise approaching nearer and nearer to the little promontory. All that he had dreamed, in many a stormy night, of the mysteries of the forest, now fashed at once through his mind；foremost of all, the image of a gigantic snow-white man, who kept unceasingly nodding his head in a portentous manner.Indeed, when he raised his eyes toward the wood it seemed to him as if he actually saw the nodding man approaching through the dense foliage.He soon, however, reassured himself, reflecting that nothing serious had ever befallen him even in the forest itself, and that upon this open tongue of land the evil spirit would be still less daring in the exercise of his power.At the same time he repeated aloud a text from the Bible with all his heart, and this so inspired him with courage that he almost smiled at the illusion he had allowed to possess him.",
+        "The white nodding man was suddenly transformed into a brook long familiar to him, which ran foaming from the forest and discharged itself into the lake. The noise, however, which he had heard, was caused by a knight beautifully apparelled, who, emerging from the deep shadows of the wood, came riding toward the cottage.A scarlet mantle was thrown over his purple gold-embroidered doublet；a red and violet plume waved from his golden-colored head-gear；and a beautifully and richly ornamented sword fashed from his shoulder-belt.The white steed that bore the knight was more slenderly formed than war-horses generally are, and he stepped so lightly over the turf that this green and flowery carpet seemed scarcely to receive the slightest injury from his tread.The old fisherman did not, however, feel perfectly secure in his mind, although he tried to convince himself that no evil was to be feared from so graceful an apparition；and therefore he politely took off his hat as the knight approached, and remained quietly with his nets.Presently the stranger drew up, and inquired whether he and his horse could have shelter and care for the night.",
+        "“As regards your horse, good sir，”replied the fisherman.“I can assign him no better stable than this shady pasture, and no better provender than the grass growing on it. Yourself, however, I will gladly welcome to my small cottage, and give you supper and lodging as good as we have.”",
+        "The knight was well satisfied with this；he alighted from his horse, and, with the assistance of the fsherman, he relieved it from saddle and bridle, and turned it loose upon the fowery green. Then addressing his host, he said：“Even had I found you less hospitable and kindly disposed, my worthy old fisherman, you would nevertheless scarcely have got rid of me to-day, for, as I see, a broad lake lies before us, and to ride back into that mysterious wood, with the shades of evening coming on, heaven keep me from it！”",
+        "“We will not talk too much of that，”said the fsherman, and he led his guest into the cottage.",
+        "There, beside the hearth, from which a scanty fre shed a dimlight through the cleanly-kept room, sat the fsherman's aged wife in a capacious chair. At the entrance of the noble guest she rose to give him a kindly welcome, but resumed her seat of honor without offering it to the stranger.Upon this the fsherman said with a smile：“You must not take it amiss of her, young sir, that she has not given up to you the most comfortable seat in the house；it is a custom among poor people, that it should belong exclusively to the aged.”",
+        "“Why, husband，”said the wife, with a quiet smile，“what can you be thinking of?Our guest belongs no doubt to Christian men, and how could it come into the head of the good young blood to drive old people from their chairs?Take a seat, my young master，”she continued, turning toward the knight；“over there, there is a right pretty little chair, only you must not move about on it too roughly, for one of its legs is no longer of the frmest.”",
+        "The knight fetched the chair carefully, sat down upon it good-humoredly, and it seemed to him as if he were related to this little household, and had just returned from abroad.",
+        "The three worthy people now began to talk together in the most friendly and familiar manner. With regard to the forest, about which the knight made some inquiries, the old man was not inclined to be communicative；he felt it was not a subject suited to approaching night, but the aged couple spoke freely of their home and former life, and listened also gladly when the knight recounted to them his travels, and told them that he had a castle near the source of the Danube, and that his name was Sir Huldbrand of Ringstetten.",
+        "During the conversation, the stranger had already occasionally heard a splash against the little low window, as if some one weresprinkling water against it. Every time the noise occurred, the old man knit his brow with displeasure；but when at last a whole shower was dashed against the panes, and bubbled into the room through the decayed casement, he rose angrily, and called threateningly from the window：“Undine！will you for once leave off these childish tricks?and to-day, besides, there is a stranger knight with us in the cottage.”",
+        "All was silent without, only a suppressed laugh was audible, and the fsherman said as he returned：“You must pardon it in her, my honored guest, and perhaps many a naughty trick besides；but she means no harm by it. It is our foster-child, Undine, and she will not wean herself from this childishness, although she has already entered her eighteenth year.But, as I said, at heart she is thoroughly good.”",
+        "“You may well talk，”replied the old woman, shaking her head；“when you come home from fshing or from a journey, her frolics may then be very delightful, but to have her about one the whole day long, and never to hear a sensible word, and instead of fnding her a help in the housekeeping as she grows older, always to be obliged to be taking care that her follies do not completely ruin us, that is quite another thing, and the patience of a saint would be worn out at last.”",
+        "“Well, well，”said her husband with a smile，“you have your troubles with Undine, and I have mine with the lake. It often breaks away my dams, and tears my nets to pieces, but for all that, I have an affection for it, and so have you for the pretty child, in spite of all your crosses and vexations.Isn't it so?”",
+        "“One can't be very angry with her, certainly，”said the old woman, and she smiled approvingly.",
+        "Just then the door flew open, and a beautiful, fair girl glided laughing into the room, and said“You have only been jesting, father, for where is your guest?”",
+        "At the same moment, however, she perceived the knight, and stood fixed with astonishment before the handsome youth, Huldbrand was struck with her charming appearance, and dwelt the more earnestly on her lovely features, as he imagined it was only her surprise that gave him this brief enjoyment, and that she would presently turn from his gaze with increased bashfulness. It was, however, quite otherwise；for after having looked at him for some time, she drew near him confidingly, knelt down before him, and said, as she played with a gold medal which he wore on his breast, suspended from a rich chain：“Why, you handsome, kind guest, how have you come to our poor cottage at last?Have you been obliged then to wander through the world for years, before you could fnd your way to us?Do you come out of that wild forest, my beautiful knight?”The old woman's reproof allowed him no time for reply.She admonished the girl to stand up and behave herself and to go to her work.Undine, however, without making any answer drew a little footstool close to Huldbrand's chair, sat down upon it with her spinning, and said pleasantly：“I will work here.”The old man did as parents are wont to do with spoiled children.He affected to observe nothing of Undine's naughtiness and was beginning to talk of something else.But this the girl would not let him do；she said：“I have asked our charming guest whence he comes, and he has not yet answered me.”",
+        "“I come from the forest, you beautiful little vision，”returnedHuldbrand；and she went on to say：—",
+        "“Then you must tell me how you came there, for it is usually so feared, and what marvellous adventures you met with in it, for it is impossible to escape without something of the sort.”",
+        "Huldbrand felt a slight shudder at this remembrance, and looked involuntarily toward the window, for it seemed to him as if one of the strange figures he had encountered in the forest were grinning in there；but he saw nothing but the deep dark night, which had now shrouded everything without. Upon this he composed himself and was on the point of beginning his little history, when the old man interrupted him by saying：“Not so, sir knight！this is no ft hour for such things.”Undine, however, sprang angrily from her little stool, and standing straight before the fsherman with her fair arms fxed in her sides, she exclaimed：“He shall not tell his story, father?He shall not?but it is my will.He shall！He shall in spite of you！”and thus saying she stamped her pretty little foot vehemently on the foor, but she did it all with such a comically graceful air that Huldbrand now felt his gaze almost more riveted upon her in her anger than before in her gentleness.",
+        "The restrained wrath of the old man, on the contrary, burst forth violently. He severely reproved Undine's disobedience and unbecoming behavior to the stranger, and his good old wife joined with him heartily.Undine quickly retorted：“If you want to chide me, and won't do what I wish, then sleep alone in your old smoky hut！”and swift as an arrow she few from the room, and fed into the dark night."
+      ]
     },
     {
-      "zh": "引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
-      "en": "Contents"
+      "chapter_idx": 2,
+      "title_zh": "第一章 骑士来渔翁家的情形",
+      "title_en": "CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISH",
+      "pairs": [
+        {
+          "zh": "# 第一章 骑士来渔翁家的情形",
+          "en": "# CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISH"
+        },
+        {
+          "zh": "数百年以前一个美丽的黄昏，有一个仁善的老人，他是个渔翁，坐在他的门口缝补他的网。他住在一极妩媚的地点。他的村舍是筑在绿草上，那草一直伸展到一大湖里；这块舌形的地，好像看了那清明澄碧的湖水可爱不过，所以情不自禁地伸了出去，那湖似乎也很喜欢那草地，她伸着可爱的手臂，轻轻抱住那临风招展的高梗草和恬静怡快的树荫。彼此都像互相做客一般，穿戴得美丽齐整。在这块可爱的地点，除了那渔翁和他的家族以外，差不多永远不见人面。因为在这块舌形地的背后，是一座很荒野的树林，又暗又没有途径，又有种种的妖魔鬼怪，所以除非逼不得已时，没有人敢进去冒险。但是那年高敬神的渔翁，时常漫不经心地穿来穿去，因为在树林背后不远处有一座大城，是他卖鱼的地方。况且他老人家志心朝礼，胸中没有杂念，就是经过最可怕的去处，他也觉得坦坦荡荡，有时他也看见黑影子，但是他赶快拉起他清脆的嗓子，正心诚意地唱圣诗。",
+          "en": "Huldbrand and the fsherman sprang from their seats and were on the point of following the angry girl. Before they reached the cottage door, however, Undine had long vanished in the shadowy darkness without, and not even the sound of her light footstep betrayed the direction of her fight.Huldbrand looked inquiringly at his host；it almost seemed to him as if the whole sweet apparition, which had suddenly merged again into the night, were nothing else than one of that band of the wonderful forms which had, but a short time since, carried on their pranks with him in the forest.But the old man murmured between his teeth：“This is not the first time that she has treated us in this way.Now we have aching hearts and sleepless eyes the whole night through；for who knows, that she may not some day come to harm, if she is thus out alone in the dark until daylight.”"
+        },
+        {
+          "zh": "所以他那天晚上坐在门口很自在地补网，平空吃了一吓，因为他忽然听见黑暗的树林里有窸窣之声，似乎是有人骑马，而且觉得那声浪愈来愈近这块舌地。因此所有他从前在大风雨晚上所梦见的树林里的神秘，如今他都重新想起来，最可怕的是一个其大无比、雪白的人的影像，不住地点着他很奇怪的头。呀！他抬起头来，向树林里一望，他似乎看见那点头的巨人从深密的林叶里走上前来。但是他立刻振作精神，提醒自己说，一则他从来也没有碰到过什么鬼怪，二则就是树林里有鬼怪，也不见得会到他舌地上来作祟。同时他又使用他的老办法，提起嗓音，正心诚意，背了一段圣经，这一下他的勇气就回复，非但不怕而且觉察他方才的恐慌原来上了一个大当。",
+          "en": "“Then let us for God's sake follow her，”cried Huldbrand, anxiously."
+        },
+        {
+          "zh": "在这块舌形地的背后，是一座很阴森可怕的森林，所以没有人敢进去冒险。",
+          "en": "“What would be the good of it?”replied the old man.“It would be a sin were I to allow you, all alone, to follow the foolish girl in the solitary night, and my old limbs would not overtake the wildrunaway, even if we knew in what direction she had gone.”"
+        },
+        {
+          "zh": "那点头的白巨人，忽然变成他原来很熟悉的一条涧水，从树林里一直倾泻到湖里。但是窸窣声的原因却是一个华美的骑士，穿得很漂亮，如今从树荫里骑着马向他的村舍这边来了，一件大红的披肩罩在他紫罗兰色紧身衣外面，周围都是金线绣花；他的金色头盔上装着血红和紫罗兰色的羽毛；在他黄金的腰带上，挂着一把光彩夺目镶嵌富丽的宝剑。他胯下的白马比平常的战马小些，在轻软的青茵上跑来，那马蹄似乎一点不留痕迹。但是老渔翁还是有些不放心，虽然他想那样天神似的风采，决计不会有可疑的地方，所以他站在他的网边很拘谨地招呼那来客。于是骑士勒住马缰，问渔翁能否容他和他的马过宿。",
+          "en": "“We had better at any rate call after her, and beg her to come back，”said Huldbrand；and he began to call in the most earnest manner：“Undine！Undine！Pray come back！”"
+        },
+        {
+          "zh": "渔翁回答说：“这荫盖的草地不是很好的马房，鲜嫩的青草不是很好的喂料吗？但是我非常愿意招待贵客。预备晚餐和歇处，不过怠慢就是了。”",
+          "en": "The old man shook his head, saying, that all that shouting would help but little, for the knight had no idea how self-willed the little truant was. But still he could not forbear often calling out with him in the dark night：“Undine！Ah！dear Undine, I beg you to come back—only this once！”"
+        },
+        {
+          "zh": "骑士听了非常满意。他从马上下来，渔翁帮着他解开肚带，取下鞍座，然后让马自由溜去。骑士向主人说：“即使老翁没有如此殷勤招待，我今天晚上总是要扰你的，因为你看前面是大湖，天又晚了，我如何能够再穿过你们生疏的树林回去呢？”",
+          "en": "It turned out, however, as the fisherman had said. No Undine was to be heard or seen, and as the old man would on no account consent that Huldbrand should go in search of the fugitive, they were at last both obliged to return to the cottage.Here they found the fre on the hearth almost gone out, and the old wife, who took Undine's flight and danger far less to heart than her husband, had already retired to rest.The old man blew up the fre, laid some dry wood on it, and by the light of the fame sought out a tankard of wine, which he placed between himself and his guest.“You, sir knight，”said he，“are also anxious about that silly girl, and we would both rather chatter and drink away a part of the night than keep turning round on our rush mats trying in vain to sleep.Is it not so?”"
+        },
+        {
+          "zh": "渔翁说：“我们不必客气了。”他于是领了客人进屋子去。",
+          "en": "Huldbrand was well satisfied with the plan；the fisherman obliged him to take the seat of honor vacated by the good old housewife, and both drank and talked together in a manner becoming two honest and trusting men. It is true, as often as the slightest thing moved before the windows, or even at times when nothing was moving, one of the two would look up and say：“She is coming！”"
+        },
+        {
+          "zh": "这屋子里面有一壁炉，炉里烧着一些小火，照出一间清洁的房间，渔翁的妻子坐在一把大椅子里。客人进来的时候她站起来很和悦地表示欢迎，但是她仍旧坐了下去，没有将她的上座让客。渔翁见了，就笑着说：“年轻的贵客请勿介意，她没有将屋子里最舒服的椅子让客；这是我们穷民的习惯——只有年高的人可以享用最好的座位。”",
+          "en": "Then they would be silent for a moment or two, and as nothing appeared, they would shake their heads and sigh and go on with their talk."
+        },
+        {
+          "zh": "他妻子接着笑道：“唉，丈夫，你说笑话了。我们的客是高明的圣徒，哪里会想我们老人家的座位。”她一面对骑士说：“请坐吧，青年的先生，那边有很好的一把小椅子。不过你不要摇摆得太厉害，因为有一只椅脚已经不甚牢靠。”",
+          "en": "As, however, neither could think of anything but of Undine, they knew of nothing better to do than that the old fsherman should tell the story, and the knight should hear, in what manner Undine had frst come to the cottage. He therefore began as follows：—"
+        },
+        {
+          "zh": "骑士就很谨慎地取过那椅子，很高兴地坐了下去。他觉得他好像变成了他们小家庭的一分子，简直好像出了一会儿远门刚回家似的。",
+          "en": "“It is now about ffteen years ago that I was one day crossing the wild forest with my goods, on my way to the city. My wife had stayed at home, as her wont is, and at this particular time for a very good reason, for God had given us, in our tolerably advanced age, a wonderfully beautiful child.It was a little girl；and a question already arose between us, whether for the sake of the new-comer, we would not leave our lovely home that we might better bring up this dear gift of heaven in some more habitable place.Poor people indeed cannot do in such cases as you may think they ought, sir knight, but, with God's blessing, every one must do what he can.Well, the matter was tolerably in my head as I went along.This slip of land was so dear to me, and I shuddered when, amid the noise and brawls of the city, I thought to myself，‘In such scenes as these, or in one not much more quiet, thou wilt also soon make thy abode！'But at the same time I did not murmur against the good God；on the contrary, I thanked him in secret for the new-born babe；I should be telling a lie, too, were I to say, that on my journey through the wood, going or returning, anything befell me out of the common way, and at that time I had never seen any of its fearful wonders.The Lord was ever with me in those mysterious shades.”"
+        },
+        {
+          "zh": "他们三人于是就开始谈笑，彼此一点也不觉生疏。骑士时常提到那森林，但是老人总说他也不是很熟悉。他以为在晚上那可怕的森林总不是一个相宜的谈料。但是一讲到他们如何管家和一应琐碎的事情，那一对的老夫妻就精神抖擞地应答。他们也很高兴听骑士讲他旅行的经验，又说他在但牛勃河发源的地方有一座城堡，他的名字是林斯推顿的黑尔勃郎公爵。",
+          "en": "As he spoke he took his little cap from his bald head, and remained for a time occupied with prayerful thoughts；he then covered himself again, and continued：—"
+        },
+        {
+          "zh": "他们一面谈天，骑士时常觉察小窗下面有些声响，好像有人在那里泼水。老翁每次听得那声音就把眉毛皱紧。但是后来竟是许多水泼上窗板，因为窗格很松，连房子里都是水，老翁气哄哄地站了起来，使着威吓的声音向窗外喊道——",
+          "en": "“On this side the forest, alas！a sorrow awaited me. My wife came to meet me with tearful eyes and clad in mourning.‘Oh！Good God！'I groaned，‘where is our dear child?speak！'—‘With him on whom you have called, dear husband，'she replied；and we now entered the cottage together weeping silently.I looked around for the little corpse, and it was then only that I learned how it had all happened."
+        },
+        {
+          "zh": "“涡堤孩，不许瞎闹！屋子里有贵客，你不知道吗？”",
+          "en": "“My wife had been sitting with the child on the edge of the lake, and as she was playing with it, free of all fear and full of happiness, the little one suddenly bent forward, as if attracted by something very beautiful in the water. My wife saw her laugh, the dear angel, and stretch out her little hands；but in a moment she had sprung out of her mother's arms, and had sunk beneath the watery mirror.I sought long for our little lost one；but it was all in vain；there was no trace of her to be found."
+        },
+        {
+          "zh": "外面就静了下去，只听见嗤嗤的笑声，老翁转身来说道：",
+          "en": "“The same evening we, childless parents, were sitting silently together in the cottage；neither of us had any desire to talk, even had our tears allowed us. We sat gazing into the fre on the hearth.Presently, we heard something rustling outside the door：it flew open, and a beautiful little girl three or four years old, richly dressed, stood on the threshold smiling at us.We were quite dumb with astonishment, and I knew not at frst whether it were a vision or a reality.But I saw the water dripping from her golden hair and rich garments, and I perceived that the pretty child had been lying inthe water, and needed help.‘Wife，'said I，‘no one has been able to save our dear child；yet let us at any rate do for others what would have made us so blessed.'We undressed the little one, put her to bed, and gave her something warm；at all this she spoke not a word, and only fixed her eyes, that reflected the blue of the lake and of the sky, smilingly upon us.Next morning we quickly perceived that she had taken no harm from her wetting, and I now inquired about her parents, and how she had come here.But she gave a confused and strange account.She must have been born far from here, not only because for these ffteen years I have not been able to fnd out anything of her parentage, but because she then spoke, and at times still speaks, of such singular things that such as we are cannot tell but that she may have dropped upon us from the moon.She talks of golden castles, of crystal domes, and heaven knows what besides.The story that she told with most distinctness was, that she was out in a boat with her mother on the great lake, and fell into the water, and that she only recovered her senses here under the trees where she felt herself quite happy on the merry shore.We had still a great misgiving and perplexity weighing on our heart.We had, indeed, soon decided to keep the child we had found and to bring her up in the place of our lost darling；but who could tell us whether she had been baptized or not?She herself could give us no information on the matter.She generally answered our questions by saying that she well knew she was created for Gods praise and glory, and that she was ready to let us do with her whatever would tend to His honor and glory."
+        },
+        {
+          "zh": "“我的尊贵的客人，对不起，请你容恕，她小孩子的顽皮习惯，但是她无非作耍而已。她是我们的养女涡堤孩，她虽然年纪已快十八，总改不了她的顽皮，可是她是心里很仁善的一个女孩。”",
+          "en": "“My wife and I thought that if she were not baptized, therewas no time for delay, and that if she were, a good thing could not be repeated too often. And in pursuance of this idea, we reflected upon a good name for the child, for we now were often at a loss to know what to call her.We agreed at last that Dorothea would be the most suitable for her, for I once heard that it meant a gift of God, and she had surely been sent to us by God as a gift and comfort in our misery.She, on the other hand, would not hear of this, and told us that she thought she had been called Undine by her parents, and that Undine she wished still to be called.Now this appeared to me a heathenish name, not to be found in any calendar, and I took counsel therefore of a priest in the city.He also would not hear of the name of Undine, but at my earnest request he came with me through the mysterious forest in order to perform the rite of baptism here in my cottage.The little one stood before us so prettily arrayed and looked so charming that the priest's heart was at once moved within him, and she fattered him so prettily, and braved him so merrily, that at last he could no longer remember the objections he had had ready against the name of Undine.She was therefore baptized‘Undine，'and during the sacred ceremony she behaved with great propriety and sweetness, wild and restless as she invariably was at other times.For my wife was quite right when she said that it has been hard to put up with her.If I were to tell you”—"
+        },
+        {
+          "zh": "老妇人摇着头插嘴说：“呀！你倒说得好听，若然你捕鱼或者出门归家的时候，她偶然跳跳舞舞，自然是不讨厌。但是她整天到晚地胡耍，也不说一句像样的话，她年纪又不小，照例应得管管家事，帮帮忙，如今你整天去管住她，防她闯祸都来不及，你倒还容宠她咧！——唉！就是圣人都要生气的。”",
+          "en": "The knight interrupted the fisherman to draw his attention to a noise, as of a rushing flood of waters, which had caught his ear during the old man's talk, and which now burst against the cottage-window with redoubled fury. Both sprang to the door.There they saw, by the light of the now risen moon, the brook which issuedfrom the wood, widely overflowing its banks, and whirling away stones and branches of trees in its sweeping course.The storm, as if awakened by the tumult, burst forth from the mighty clouds which passed rapidly across the moon；the lake roared under the furious lashing of the wind；the trees of the little peninsula groaned from root to topmost bough, and bent, as if reeling, over the surging waters."
+        },
+        {
+          "zh": "“好，好！”老翁笑着说，“你的事情是一个涡堤孩，我的是这一道湖。虽然那湖水有时冲破我的网，我还是爱她，你也照样地耐心忍气爱我们的小宝贝。你看对不对？”",
+          "en": "“Undine！for Heaven's sake, Undine.”cried the two men in alarm. No answer was returned, and regardless of every other consideration, they ran out of the cottage, one in this direction, and the other in that, searching and calling."
+        },
+        {
+          "zh": "他妻子也笑了，点点头说，“的确有点舍不得十分责备她哩。”",
+          "en": ""
+        },
+        {
+          "zh": "门嘭的一声开了，一个绝色的女郎溜了进来，笑着说道：",
+          "en": ""
+        },
+        {
+          "zh": "“父亲，你只在那里说笑话哩，你的客人在哪里？”但是她一头说一头早已看见了那丰神奕奕的少年，她不觉站定了呆着，黑尔勃郎趁此时机，也将他面前安琪似的美人的影像，一口气吸了进去，领起精神赏鉴这天生的尤物，因为他恐怕过一会儿她也许害臊躲了开去，他再不能一饱眼福了。但是不然，她对准他看上好一会儿，她就款款地走近他，跪在他面前，一双嫩玉的手抚弄着他胸前挂着的金链上面一个金坠，说道：",
+          "en": ""
+        },
+        {
+          "zh": "“你美丽，温柔的客人呀！你怎样会到我们这穷家里来呢？你在找到我们之先，必定在世界漫游过几年！美丽的朋友呀，你是不是从那荒野的森林里来的？”",
+          "en": ""
+        },
+        {
+          "zh": "窗外的涡堤孩",
+          "en": ""
+        },
+        {
+          "zh": "老妇人就呵她，没有让他回答，要她站起来，像一个知礼数的女孩，叫她顾手里的工作。但是涡堤孩没有理会，她倒搬过一张搁脚凳来放在黑尔勃郎的身边，手里拿着缝纫的活计，就坐了下去，一面使着很和美的声音说道：",
+          "en": ""
+        },
+        {
+          "zh": "“我愿意去此地做工。”",
+          "en": ""
+        },
+        {
+          "zh": "老翁明明容宠她，只装没有觉察她的顽皮，把话岔了开去。但是女孩子可不答应。她说：",
+          "en": ""
+        },
+        {
+          "zh": "“我方才问客人是从哪里来的，他还没有回答我哩。”",
+          "en": ""
+        },
+        {
+          "zh": "黑尔勃郎说：“我是从森林里来的，我可爱的小影。”她说：“既然如此，你必须告诉我你为什么跑进这森林，因为许多人都怕进去。你必须讲出来，你在里面碰到多少异事，因为凡是进去的人总是会碰到的。”",
+          "en": ""
+        },
+        {
+          "zh": "黑尔勃郎经她一提醒，觉得发了一个寒噤，因为他们想着他在林中所碰见的可怕形象似乎对着他狞笑。但是他除了黑夜之外没有看见什么，现在窗外一点儿光都没有了。于是他将身子耸动一下，预备讲他冒险的情形，可是老翁的话岔住了他。",
+          "en": ""
+        },
+        {
+          "zh": "“骑士先生，不要如此！现在不是讲那种故事的辰光。”",
+          "en": ""
+        },
+        {
+          "zh": "但是涡堤孩，气哄哄地跳将起来，两只美丽的手臂叉在腰间，站在渔翁的面前大声叫道：",
+          "en": ""
+        },
+        {
+          "zh": "“他不讲他的故事，父亲，是不是？他不讲吗？但是我一定要他讲！而且他一定讲！”",
+          "en": ""
+        },
+        {
+          "zh": "她一面说，一面用她可爱的小脚顿着地，但是她虽然生气，她的身段表情，又灵动，又温柔，害得黑尔勃郎的一双眼，像中了催眠一般再也离不开她，方才温和的时候固然可爱，如今发了怒，亦是可爱。但是老头儿再也忍耐不住，大声地呵她，责她不听话，在客人前没有礼貌；那仁善的老妇也加了进来。",
+          "en": ""
+        },
+        {
+          "zh": "涡堤孩说道：“如今你们要骂我，我要怎样你们又不肯依我，好，我就离开你们去了。”",
+          "en": ""
+        },
+        {
+          "zh": "她就像支箭一般射出了门，投入黑暗里不见了。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章 骑士来渔翁家的情形",
+        "数百年以前一个美丽的黄昏，有一个仁善的老人，他是个渔翁，坐在他的门口缝补他的网。他住在一极妩媚的地点。他的村舍是筑在绿草上，那草一直伸展到一大湖里；这块舌形的地，好像看了那清明澄碧的湖水可爱不过，所以情不自禁地伸了出去，那湖似乎也很喜欢那草地，她伸着可爱的手臂，轻轻抱住那临风招展的高梗草和恬静怡快的树荫。彼此都像互相做客一般，穿戴得美丽齐整。在这块可爱的地点，除了那渔翁和他的家族以外，差不多永远不见人面。因为在这块舌形地的背后，是一座很荒野的树林，又暗又没有途径，又有种种的妖魔鬼怪，所以除非逼不得已时，没有人敢进去冒险。但是那年高敬神的渔翁，时常漫不经心地穿来穿去，因为在树林背后不远处有一座大城，是他卖鱼的地方。况且他老人家志心朝礼，胸中没有杂念，就是经过最可怕的去处，他也觉得坦坦荡荡，有时他也看见黑影子，但是他赶快拉起他清脆的嗓子，正心诚意地唱圣诗。",
+        "所以他那天晚上坐在门口很自在地补网，平空吃了一吓，因为他忽然听见黑暗的树林里有窸窣之声，似乎是有人骑马，而且觉得那声浪愈来愈近这块舌地。因此所有他从前在大风雨晚上所梦见的树林里的神秘，如今他都重新想起来，最可怕的是一个其大无比、雪白的人的影像，不住地点着他很奇怪的头。呀！他抬起头来，向树林里一望，他似乎看见那点头的巨人从深密的林叶里走上前来。但是他立刻振作精神，提醒自己说，一则他从来也没有碰到过什么鬼怪，二则就是树林里有鬼怪，也不见得会到他舌地上来作祟。同时他又使用他的老办法，提起嗓音，正心诚意，背了一段圣经，这一下他的勇气就回复，非但不怕而且觉察他方才的恐慌原来上了一个大当。",
+        "在这块舌形地的背后，是一座很阴森可怕的森林，所以没有人敢进去冒险。",
+        "那点头的白巨人，忽然变成他原来很熟悉的一条涧水，从树林里一直倾泻到湖里。但是窸窣声的原因却是一个华美的骑士，穿得很漂亮，如今从树荫里骑着马向他的村舍这边来了，一件大红的披肩罩在他紫罗兰色紧身衣外面，周围都是金线绣花；他的金色头盔上装着血红和紫罗兰色的羽毛；在他黄金的腰带上，挂着一把光彩夺目镶嵌富丽的宝剑。他胯下的白马比平常的战马小些，在轻软的青茵上跑来，那马蹄似乎一点不留痕迹。但是老渔翁还是有些不放心，虽然他想那样天神似的风采，决计不会有可疑的地方，所以他站在他的网边很拘谨地招呼那来客。于是骑士勒住马缰，问渔翁能否容他和他的马过宿。",
+        "渔翁回答说：“这荫盖的草地不是很好的马房，鲜嫩的青草不是很好的喂料吗？但是我非常愿意招待贵客。预备晚餐和歇处，不过怠慢就是了。”",
+        "骑士听了非常满意。他从马上下来，渔翁帮着他解开肚带，取下鞍座，然后让马自由溜去。骑士向主人说：“即使老翁没有如此殷勤招待，我今天晚上总是要扰你的，因为你看前面是大湖，天又晚了，我如何能够再穿过你们生疏的树林回去呢？”",
+        "渔翁说：“我们不必客气了。”他于是领了客人进屋子去。",
+        "这屋子里面有一壁炉，炉里烧着一些小火，照出一间清洁的房间，渔翁的妻子坐在一把大椅子里。客人进来的时候她站起来很和悦地表示欢迎，但是她仍旧坐了下去，没有将她的上座让客。渔翁见了，就笑着说：“年轻的贵客请勿介意，她没有将屋子里最舒服的椅子让客；这是我们穷民的习惯——只有年高的人可以享用最好的座位。”",
+        "他妻子接着笑道：“唉，丈夫，你说笑话了。我们的客是高明的圣徒，哪里会想我们老人家的座位。”她一面对骑士说：“请坐吧，青年的先生，那边有很好的一把小椅子。不过你不要摇摆得太厉害，因为有一只椅脚已经不甚牢靠。”",
+        "骑士就很谨慎地取过那椅子，很高兴地坐了下去。他觉得他好像变成了他们小家庭的一分子，简直好像出了一会儿远门刚回家似的。",
+        "他们三人于是就开始谈笑，彼此一点也不觉生疏。骑士时常提到那森林，但是老人总说他也不是很熟悉。他以为在晚上那可怕的森林总不是一个相宜的谈料。但是一讲到他们如何管家和一应琐碎的事情，那一对的老夫妻就精神抖擞地应答。他们也很高兴听骑士讲他旅行的经验，又说他在但牛勃河发源的地方有一座城堡，他的名字是林斯推顿的黑尔勃郎公爵。",
+        "他们一面谈天，骑士时常觉察小窗下面有些声响，好像有人在那里泼水。老翁每次听得那声音就把眉毛皱紧。但是后来竟是许多水泼上窗板，因为窗格很松，连房子里都是水，老翁气哄哄地站了起来，使着威吓的声音向窗外喊道——",
+        "“涡堤孩，不许瞎闹！屋子里有贵客，你不知道吗？”",
+        "外面就静了下去，只听见嗤嗤的笑声，老翁转身来说道：",
+        "“我的尊贵的客人，对不起，请你容恕，她小孩子的顽皮习惯，但是她无非作耍而已。她是我们的养女涡堤孩，她虽然年纪已快十八，总改不了她的顽皮，可是她是心里很仁善的一个女孩。”",
+        "老妇人摇着头插嘴说：“呀！你倒说得好听，若然你捕鱼或者出门归家的时候，她偶然跳跳舞舞，自然是不讨厌。但是她整天到晚地胡耍，也不说一句像样的话，她年纪又不小，照例应得管管家事，帮帮忙，如今你整天去管住她，防她闯祸都来不及，你倒还容宠她咧！——唉！就是圣人都要生气的。”",
+        "“好，好！”老翁笑着说，“你的事情是一个涡堤孩，我的是这一道湖。虽然那湖水有时冲破我的网，我还是爱她，你也照样地耐心忍气爱我们的小宝贝。你看对不对？”",
+        "他妻子也笑了，点点头说，“的确有点舍不得十分责备她哩。”",
+        "门嘭的一声开了，一个绝色的女郎溜了进来，笑着说道：",
+        "“父亲，你只在那里说笑话哩，你的客人在哪里？”但是她一头说一头早已看见了那丰神奕奕的少年，她不觉站定了呆着，黑尔勃郎趁此时机，也将他面前安琪似的美人的影像，一口气吸了进去，领起精神赏鉴这天生的尤物，因为他恐怕过一会儿她也许害臊躲了开去，他再不能一饱眼福了。但是不然，她对准他看上好一会儿，她就款款地走近他，跪在他面前，一双嫩玉的手抚弄着他胸前挂着的金链上面一个金坠，说道：",
+        "“你美丽，温柔的客人呀！你怎样会到我们这穷家里来呢？你在找到我们之先，必定在世界漫游过几年！美丽的朋友呀，你是不是从那荒野的森林里来的？”",
+        "窗外的涡堤孩",
+        "老妇人就呵她，没有让他回答，要她站起来，像一个知礼数的女孩，叫她顾手里的工作。但是涡堤孩没有理会，她倒搬过一张搁脚凳来放在黑尔勃郎的身边，手里拿着缝纫的活计，就坐了下去，一面使着很和美的声音说道：",
+        "“我愿意去此地做工。”",
+        "老翁明明容宠她，只装没有觉察她的顽皮，把话岔了开去。但是女孩子可不答应。她说：",
+        "“我方才问客人是从哪里来的，他还没有回答我哩。”",
+        "黑尔勃郎说：“我是从森林里来的，我可爱的小影。”她说：“既然如此，你必须告诉我你为什么跑进这森林，因为许多人都怕进去。你必须讲出来，你在里面碰到多少异事，因为凡是进去的人总是会碰到的。”",
+        "黑尔勃郎经她一提醒，觉得发了一个寒噤，因为他们想着他在林中所碰见的可怕形象似乎对着他狞笑。但是他除了黑夜之外没有看见什么，现在窗外一点儿光都没有了。于是他将身子耸动一下，预备讲他冒险的情形，可是老翁的话岔住了他。",
+        "“骑士先生，不要如此！现在不是讲那种故事的辰光。”",
+        "但是涡堤孩，气哄哄地跳将起来，两只美丽的手臂叉在腰间，站在渔翁的面前大声叫道：",
+        "“他不讲他的故事，父亲，是不是？他不讲吗？但是我一定要他讲！而且他一定讲！”",
+        "她一面说，一面用她可爱的小脚顿着地，但是她虽然生气，她的身段表情，又灵动，又温柔，害得黑尔勃郎的一双眼，像中了催眠一般再也离不开她，方才温和的时候固然可爱，如今发了怒，亦是可爱。但是老头儿再也忍耐不住，大声地呵她，责她不听话，在客人前没有礼貌；那仁善的老妇也加了进来。",
+        "涡堤孩说道：“如今你们要骂我，我要怎样你们又不肯依我，好，我就离开你们去了。”",
+        "她就像支箭一般射出了门，投入黑暗里不见了。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISH",
+        "Huldbrand and the fsherman sprang from their seats and were on the point of following the angry girl. Before they reached the cottage door, however, Undine had long vanished in the shadowy darkness without, and not even the sound of her light footstep betrayed the direction of her fight.Huldbrand looked inquiringly at his host；it almost seemed to him as if the whole sweet apparition, which had suddenly merged again into the night, were nothing else than one of that band of the wonderful forms which had, but a short time since, carried on their pranks with him in the forest.But the old man murmured between his teeth：“This is not the first time that she has treated us in this way.Now we have aching hearts and sleepless eyes the whole night through；for who knows, that she may not some day come to harm, if she is thus out alone in the dark until daylight.”",
+        "“Then let us for God's sake follow her，”cried Huldbrand, anxiously.",
+        "“What would be the good of it?”replied the old man.“It would be a sin were I to allow you, all alone, to follow the foolish girl in the solitary night, and my old limbs would not overtake the wildrunaway, even if we knew in what direction she had gone.”",
+        "“We had better at any rate call after her, and beg her to come back，”said Huldbrand；and he began to call in the most earnest manner：“Undine！Undine！Pray come back！”",
+        "The old man shook his head, saying, that all that shouting would help but little, for the knight had no idea how self-willed the little truant was. But still he could not forbear often calling out with him in the dark night：“Undine！Ah！dear Undine, I beg you to come back—only this once！”",
+        "It turned out, however, as the fisherman had said. No Undine was to be heard or seen, and as the old man would on no account consent that Huldbrand should go in search of the fugitive, they were at last both obliged to return to the cottage.Here they found the fre on the hearth almost gone out, and the old wife, who took Undine's flight and danger far less to heart than her husband, had already retired to rest.The old man blew up the fre, laid some dry wood on it, and by the light of the fame sought out a tankard of wine, which he placed between himself and his guest.“You, sir knight，”said he，“are also anxious about that silly girl, and we would both rather chatter and drink away a part of the night than keep turning round on our rush mats trying in vain to sleep.Is it not so?”",
+        "Huldbrand was well satisfied with the plan；the fisherman obliged him to take the seat of honor vacated by the good old housewife, and both drank and talked together in a manner becoming two honest and trusting men. It is true, as often as the slightest thing moved before the windows, or even at times when nothing was moving, one of the two would look up and say：“She is coming！”",
+        "Then they would be silent for a moment or two, and as nothing appeared, they would shake their heads and sigh and go on with their talk.",
+        "As, however, neither could think of anything but of Undine, they knew of nothing better to do than that the old fsherman should tell the story, and the knight should hear, in what manner Undine had frst come to the cottage. He therefore began as follows：—",
+        "“It is now about ffteen years ago that I was one day crossing the wild forest with my goods, on my way to the city. My wife had stayed at home, as her wont is, and at this particular time for a very good reason, for God had given us, in our tolerably advanced age, a wonderfully beautiful child.It was a little girl；and a question already arose between us, whether for the sake of the new-comer, we would not leave our lovely home that we might better bring up this dear gift of heaven in some more habitable place.Poor people indeed cannot do in such cases as you may think they ought, sir knight, but, with God's blessing, every one must do what he can.Well, the matter was tolerably in my head as I went along.This slip of land was so dear to me, and I shuddered when, amid the noise and brawls of the city, I thought to myself，‘In such scenes as these, or in one not much more quiet, thou wilt also soon make thy abode！'But at the same time I did not murmur against the good God；on the contrary, I thanked him in secret for the new-born babe；I should be telling a lie, too, were I to say, that on my journey through the wood, going or returning, anything befell me out of the common way, and at that time I had never seen any of its fearful wonders.The Lord was ever with me in those mysterious shades.”",
+        "As he spoke he took his little cap from his bald head, and remained for a time occupied with prayerful thoughts；he then covered himself again, and continued：—",
+        "“On this side the forest, alas！a sorrow awaited me. My wife came to meet me with tearful eyes and clad in mourning.‘Oh！Good God！'I groaned，‘where is our dear child?speak！'—‘With him on whom you have called, dear husband，'she replied；and we now entered the cottage together weeping silently.I looked around for the little corpse, and it was then only that I learned how it had all happened.",
+        "“My wife had been sitting with the child on the edge of the lake, and as she was playing with it, free of all fear and full of happiness, the little one suddenly bent forward, as if attracted by something very beautiful in the water. My wife saw her laugh, the dear angel, and stretch out her little hands；but in a moment she had sprung out of her mother's arms, and had sunk beneath the watery mirror.I sought long for our little lost one；but it was all in vain；there was no trace of her to be found.",
+        "“The same evening we, childless parents, were sitting silently together in the cottage；neither of us had any desire to talk, even had our tears allowed us. We sat gazing into the fre on the hearth.Presently, we heard something rustling outside the door：it flew open, and a beautiful little girl three or four years old, richly dressed, stood on the threshold smiling at us.We were quite dumb with astonishment, and I knew not at frst whether it were a vision or a reality.But I saw the water dripping from her golden hair and rich garments, and I perceived that the pretty child had been lying inthe water, and needed help.‘Wife，'said I，‘no one has been able to save our dear child；yet let us at any rate do for others what would have made us so blessed.'We undressed the little one, put her to bed, and gave her something warm；at all this she spoke not a word, and only fixed her eyes, that reflected the blue of the lake and of the sky, smilingly upon us.Next morning we quickly perceived that she had taken no harm from her wetting, and I now inquired about her parents, and how she had come here.But she gave a confused and strange account.She must have been born far from here, not only because for these ffteen years I have not been able to fnd out anything of her parentage, but because she then spoke, and at times still speaks, of such singular things that such as we are cannot tell but that she may have dropped upon us from the moon.She talks of golden castles, of crystal domes, and heaven knows what besides.The story that she told with most distinctness was, that she was out in a boat with her mother on the great lake, and fell into the water, and that she only recovered her senses here under the trees where she felt herself quite happy on the merry shore.We had still a great misgiving and perplexity weighing on our heart.We had, indeed, soon decided to keep the child we had found and to bring her up in the place of our lost darling；but who could tell us whether she had been baptized or not?She herself could give us no information on the matter.She generally answered our questions by saying that she well knew she was created for Gods praise and glory, and that she was ready to let us do with her whatever would tend to His honor and glory.",
+        "“My wife and I thought that if she were not baptized, therewas no time for delay, and that if she were, a good thing could not be repeated too often. And in pursuance of this idea, we reflected upon a good name for the child, for we now were often at a loss to know what to call her.We agreed at last that Dorothea would be the most suitable for her, for I once heard that it meant a gift of God, and she had surely been sent to us by God as a gift and comfort in our misery.She, on the other hand, would not hear of this, and told us that she thought she had been called Undine by her parents, and that Undine she wished still to be called.Now this appeared to me a heathenish name, not to be found in any calendar, and I took counsel therefore of a priest in the city.He also would not hear of the name of Undine, but at my earnest request he came with me through the mysterious forest in order to perform the rite of baptism here in my cottage.The little one stood before us so prettily arrayed and looked so charming that the priest's heart was at once moved within him, and she fattered him so prettily, and braved him so merrily, that at last he could no longer remember the objections he had had ready against the name of Undine.She was therefore baptized‘Undine，'and during the sacred ceremony she behaved with great propriety and sweetness, wild and restless as she invariably was at other times.For my wife was quite right when she said that it has been hard to put up with her.If I were to tell you”—",
+        "The knight interrupted the fisherman to draw his attention to a noise, as of a rushing flood of waters, which had caught his ear during the old man's talk, and which now burst against the cottage-window with redoubled fury. Both sprang to the door.There they saw, by the light of the now risen moon, the brook which issuedfrom the wood, widely overflowing its banks, and whirling away stones and branches of trees in its sweeping course.The storm, as if awakened by the tumult, burst forth from the mighty clouds which passed rapidly across the moon；the lake roared under the furious lashing of the wind；the trees of the little peninsula groaned from root to topmost bough, and bent, as if reeling, over the surging waters.",
+        "“Undine！for Heaven's sake, Undine.”cried the two men in alarm. No answer was returned, and regardless of every other consideration, they ran out of the cottage, one in this direction, and the other in that, searching and calling."
+      ]
     },
     {
-      "zh": "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
-      "en": "目录"
+      "chapter_idx": 3,
+      "title_zh": "第二章 涡堤孩到渔人家里的情形",
+      "title_en": "CHAPTER III HOW THEY FOUND UNDINE AGAIN",
+      "pairs": [
+        {
+          "zh": "# 第二章 涡堤孩到渔人家里的情形",
+          "en": "# CHAPTER III HOW THEY FOUND UNDINE AGAIN"
+        },
+        {
+          "zh": "黑尔勃郎和渔人都从座位里跳了起来预备追这生气的女孩。但是他们还没有奔到村舍门口，涡堤孩早已隐伏在外边雾结的黑暗深处，也听不出那小脚的声音是向哪里去。黑尔勃郎一肚子疑惑看着渔人等他解释。他差不多相信这秀美的影像，如今忽然入荒野，一定是和日间在林中作弄他的异迹同一性质；一面老人在他胡子里含糊抱怨，意思是她这样的怪僻行径并不是初次。但是她一跑不要紧，家里人如何能放心安歇，在这荒深的所在，又是深夜，谁料得到她不会遭逢灾难呢？",
+          "en": "The longer Huldbrand sought Undine beneath the shades of night, and failed to find her, the more anxious and confused did he become. The idea that Undine had been only a mere apparition of the forest, again gained ascendancy over him；indeed, amid the howling of the waves and the tempest, the cracking of the trees, and the complete transformation of a scene lately so calmly beautiful, he could almost have considered the whole peninsula with its cottage and its inhabitants as a mocking illusive vision；but from afar he still ever heard through the tumult the fsherman's anxious call for Undine, and the loud praying and singing of his aged wife.At length he came close to the brink of the swollen stream, and saw in the moonlight how it had taken its wild course directly in front of the haunted forest, so as to change the peninsula into an island."
+        },
+        {
+          "zh": "“然则，我的老翁，让我们去寻她吧。”黑尔勃郎说着，心里很难过。",
+          "en": "“Oh God！”he thought to himself，“if Undine has ventured a step into that fearful forest, perhaps in her charming wilfulness, just because I was not allowed to tell her about it；and now the stream may be rolling between us, and she may be weeping on the other side alone, among phantoms and spectres！”A cry of horror escaped him, and he clambered down some rocks and overthrownpine-stems, in order to reach the rushing stream and by wading or swimming to seek the fugitive on the other side. He remembered all the awful and wonderful things which he had encountered, even by day, under the now rustling and roaring branches of the forest.Above all it seemed to him as if a tall man in white, whom he knew but too well, was grinning and nodding on the opposite shore；but it was just these monstrous forms which forcibly impelled him to cross the flood, as the thought seized him that Undine might be among them in the agonies of death and alone."
+        },
+        {
+          "zh": "老人答道：“不过上哪里去寻呢？我要让你在昏夜里独自去追那疯子，我如何过得去，我的老骨头哪里又赶得上她，就是我们知道她在哪儿都没有法子。”",
+          "en": "He had already grasped the strong branch of a pine, and was standing supported by it, in the whirling current, against which he could with difficulty maintain himself；though with a courageous spirit he advanced deeper into it. Just then a gentle voice exclaimed near him：“Venture not, venture not, the old man, the stream, is full of tricks！”"
+        },
+        {
+          "zh": "黑尔勃郎说：“但是无论如何我们总得叫着她，求她回来。”他立刻就提高声音喊着：“涡堤孩，涡堤孩呀！快回来吧！”",
+          "en": "He knew the sweet tones；he stood as if entranced beneath the shadows that duskily shrouded the moon, and his head swam with the swelling of the waves, which he now saw rapidly rising to his waist. Still he would not desist.“If thou art not really there, if thou art only foating about me like a mist, then may I too cease to live and become a shadow like thee, dear, dear Undine！”"
+        },
+        {
+          "zh": "老人摇摇头，他对骑士说叫是不中用的，并且他不知道那娃娃已经跑得多远。虽然这样说，他也忍不住向黑暗里大声喊着：“涡堤孩呀！亲爱的涡堤孩！我求你回来吧！”",
+          "en": "Thus exclaiming aloud, he again stepped deeper into the stream."
+        },
+        {
+          "zh": "但是果然不中用，涡堤孩是不知去向，没有影踪也没有声音。老人又决计不让黑尔勃郎去盲追，所以他们上门回进屋子。此时炉火差不多已经烧完结，那老太太好像并没有十二分注意那女孩的逃走，早已进房睡去了。老人把余烬拨在一起，放上一些干柴，火焰又慢慢回复过来。他取出一瓶村醪，放在他自己和客人中间。",
+          "en": "“Look round thee, oh！look round thee, beautiful but infatuated youth！”cried a voice again close beside him, and looking aside, he saw by the momentarily unveiled moon, a little island formed by the food, on which he perceived under the interweaved branches of the overhanging trees, Undine smiling and happy, nestling in the fowery grass."
+        },
+        {
+          "zh": "他说道：“骑士先生，你依旧很替那淘气的孩子着急，我们也睡不着。反不如喝着酒随便谈谈，你看如何？”",
+          "en": "Oh！how much more gladly than before did the young man now use the aid of his pine-branch！With a few steps he had crossed the flood which was rushing between him and the maiden, and he was standing beside her on a little spot of turf, safely guarded and screened by the good old trees. Undine had half-raised herself, and now under the green leafy tent she threw her arms round his neck, and drew him down beside her on her soft seat."
+        },
+        {
+          "zh": "黑尔勃郎不表示反对，现在老太太已经归寝，老人就请他坐那张空椅。他们喝喝谈谈露出他们勇敢诚实的本色。但是窗外偶然有一些声响，或者竟是绝无声响，二人不期而会地惊起说：“她来了！”",
+          "en": "“You shall tell me your story here, beautiful friend，”said she, in a low whisper；“the cross old people cannot hear us here：and our roof of leaves is just as good a shelter as their poor cottage.”"
+        },
+        {
+          "zh": "然后他们静上一两分钟，但是她始终不来，他们摇摇头叹口气，重新继续谈天。",
+          "en": "“It is heaven itself！”said Huldbrand, embracing the beautiful girl and kissing her fervently."
+        },
+        {
+          "zh": "但是实际上两个人的思想总离不了涡堤孩，于是渔翁就开头讲当初她怎样来法，黑尔勃郎当然很愿意听。以下就是他讲那段故事：",
+          "en": "The old fisherman meanwhile had come to the edge of the stream, and shouted across to the two young people；“Why, sir knight, I have received you as one honest-hearted man is wont to receive another, and now here you are caressing my foster-child in secret, and letting me run hither and thither through the night in anxious search of her.”"
+        },
+        {
+          "zh": "“距今十五年前，我有一次带着货经过森林，预备上大城去做买卖，我的妻子照例留在家里。那天幸而她没有离家，因为上帝可怜我们年纪大了，赏给我们一个异样美丽的小孩。这是一小女孩，其时我们就商量我们要不要为这小宝贝利益起见，离开这块舌地另外搬到一处与她更相宜的地方。但是骑士先生，你知道我们穷人的行动，不是容易的事体，上帝知道我们到哪里是哪里。这桩心事一经在我胸中盘旋，有时我经过喧阗的城市，我想起我自己这块亲爱的舌地，我总向自己说：‘我下次的家总得在这样热闹所在。’但是我总不抱怨上帝，我总是感激他，因为他赐我们这小孩。况且我在森林里来来往往，总是天平地静，从来也没有经历过异常的情形。上帝总是跟着我呢。”",
+          "en": "“I have only just found her myself, old father，”returned the knight."
+        },
+        {
+          "zh": "讲到此地，他举起他的小帽子，露出他光光的头，恭恭敬敬地默视一会子，然后他重新将帽子戴上，接着讲：",
+          "en": "“So much the better，”said the fisherman；“but now bring her across to me without delay upon frm ground.”"
+        },
+        {
+          "zh": "倒是在森林这一边，唉，这一边，祸星来寻到了我。我妻子走到我跟前来两眼好像两条瀑布似的流泪，她已经穿上了丧服。",
+          "en": "Undine, however, would not hear of this；she declared she would rather go with the beautiful stranger, into the wild forest itself, than return to the cottage, where no one did as she wished, and from which the beautiful knight would himself depart sooneror later. Then, throwing her arms round Huldbrand, she sang with indescribable grace：—"
+        },
+        {
+          "zh": "我哭着说：‘亲爱的上帝呀！我们钟爱的孩子哪里去了？告诉我！’",
+          "en": "A stream ran out of the misty vale"
+        },
+        {
+          "zh": "我妻说：‘亲爱的丈夫，我们的血肉已经到上帝那里去了。’于是一路悄悄地哭着，我们一起走进了屋子。我寻那小孩的身体，方才知道是怎么一回事。我的妻子同她一起在湖边坐着，引她玩笑，没有十分当心，忽然这小东西倾向前去，似乎她在水里见了什么可爱的物件。我的妻子看见她笑，这甜蜜的小安琪儿，拉住她的小手。但是过了一会儿，不知道怎样一转身，她从我妻的臂圈里溜了出来，扑通一声沉了下去。我费尽心机寻那小尸体，但是总没有找到，一点影踪都没有。",
+          "en": "Its fortunes to obtain，"
+        },
+        {
+          "zh": "那天晚上我们这一对孤单的老夫妇安静地坐在屋子里，我们无心说话，我们尽流泪。我们呆对着炉里的火焰。忽然门上剥啄一声响，门自己开了，一个三四岁最甜美不过的小女孩，穿扮得齐齐整整，站在门口，对着我们笑。我们当时吓得话都说不出来，我起初没有拿准那究竟是真的小生命呢，还是我们泪眼昏花里的幻象呢。我定一定神，看出那小孩黄金的发上和华美的衣服上都在那里滴水，我想那小孩一定是失足落水。现在要我们帮助哩。",
+          "en": "the ocean’s depths it found a home"
+        },
+        {
+          "zh": "一个非常漂亮甜美的小女孩，穿着华美的服装，站在门口，对着我们笑。",
+          "en": "And ne’er returned again."
+        },
+        {
+          "zh": "‘妻呀，’我说，‘我们自己的孩子是没有人会救的了，但是我们至少应该帮助人家，只要人家也能一样地帮助我们，我们就是地上享福的人了。’",
+          "en": "The old fisherman wept bitterly at her song, but this did not seem to affect her particularly. She kissed and caressed her new friend, who at last said to her：“Undine, if the old man's distress does not touch your heart, it touches mine—let us go back to him.”"
+        },
+        {
+          "zh": "我们就抱了那小孩进来，放她在床上，给她热水喝。这一阵子她没有说一句话，她只张着她海水一样蓝的一对眼睛，不住地向我们望。到了第二天早上，她并没有受寒，我于是问她父母是谁，她怎样会到这里来。但是她讲了一个奇怪荒唐的故事。她一定是从远地方来的，因为，自从她来到现在已经十五年多，我们始终没有寻出她本来的一点痕迹。并且她有时讲话离奇得厉害，你差不多要猜她是月宫里跌下来的。她形容黄金的宫殿，水晶的屋顶，以及一切古怪的东西。但是她所讲最明了那一段是她母亲领了她在湖上经过，她不小心失足落水，以后她就不记得了，一直等到她醒转来，她已经在岸上树底下，她觉得很快活。",
+          "en": "She opened her large blue eyes in amazement at him, and spoke at last, slowly and hesitatingly：“If you think so—well, whatever you think is right to me. But the old man yonder must frst promise me that he will let you, without objection, relate to me what you saw in the wood, and—well, other things will settle themselves.”"
+        },
+        {
+          "zh": "“但是现在我们心里发生了大大的疑虑和焦急。我们自己的孩子不见了，找到了她，我们就养育她同自己的一样，那是很容易决定的。不过谁知道这小东西有没有经过洗礼呢？她自己又不知道。固然她明晓她生命的产生是仰仗着上帝的灵光和幸福，她也常常告诉我们，我们若然要用上帝光荣的名义来怎样她，她也很愿意。这是我们夫妇私下的讨论。假使她从没有受过洗礼，我们岂不是就应该赶快举行，就是她从前经过洗礼，横竖是好事，少做不如多做。我们就商量替她取个名字，因为一直到现在我们实在不知怎样叫她。结果我们决定叫她多萝西娅，因为人家告诉我那个字的意义是‘上帝的赠品’，实际上的确是上帝送她来安慰我们暮年光景的。但是她不愿意要那个名字，她说涡堤孩是她父母给她的名字，她再也不乐意人家用别的名字叫她。我可是疑心那名字是异教的，我们圣书上从没有见过这样的名字，所以我上城里去与一牧师商量。他亦说涡堤孩的名字，靠不住，后来经我再三求他才替她题名，他才答应特别穿过森林到我们村舍来专办那桩事。但是她那天穿着得那样美丽，她的表情又蜜糖似的，弄得那牧师心不由自主，她又想法去恭维他，回时又挑激他，结果他将所有反对涡堤孩那名字的种种理由，全忘记干净。所以结果她洗礼的名字，依旧是涡堤孩。她虽然平时又野又轻躁，行礼那天，说也奇怪，她自始至终异常规矩温和。我妻子说的不错，我们还有可怕的事体对付。只要我告诉你——”",
+          "en": "“Come, only come，”cried the fsherman to her, unable to utter another word：and at the same time he stretched out his arms far over the rushing stream toward her, and nodded his head as if to promise the fulflment of her request, and as he did this, his white hair fell strangely over his face, and reminded Huldbrand of the nodding white man in the forest. Without allowing himself, however, to grow confused by such an idea the young knight took the beautiful girl in his arms, and bore her over the narrow passage which the stream had forced between her little island and the shore.The old man fell upon Undine's neck and could not satisfy the exuberance of his joy；his good wife also came up and caressed the newly-found in the heartiest manner.Not a word of reproach passed their lips；nor was it thought of, for Undine, forgetting all her waywardness, almost overwhelmed her foster-parents with affection and fond expressions."
+        },
+        {
+          "zh": "涡堤孩的幼年生活",
+          "en": "When at last they had recovered from the excess of their joy, day had already dawned, and had shed its purple hue over the lake；stillness had followed the storm, and the little birds were singing merrily on the wet branches. As Undine now insisted upon hearing the knight's promised story, the aged couple smilingly and readily acceded to her desire.Breakfast was brought out under the trees which screened the cottage from the lake, and they sat down to it with contented hearts—Undine on the grass at the knight's feet, the place chosen by herself."
+        },
+        {
+          "zh": "但是他讲到此，骑士打断了他话头，叫他注意外边声响，好像哪里发水似的，那声响他觉得已经好久，现在愈听愈近，差不多到了窗外。二人跳到门口。他们借着刚升起来的月光，看见从树林里流出来那条小涧，两岸涨水都平泻开来，水又来得急，一路卷着石块木条，呼呼向旋涡里滚去。同时大风雨又发作，好像被那水吼惊醒了似的，转瞬一大片黑云将月光一齐吞没；这湖也在暴风翅儿底下汹涌起来；舌地上的树从根到枝叶尖儿一齐呜呜悲鸣，并且不住地摇着，好像那回旋的风吹得他们头都昏了。",
+          "en": "Huldbrand then proceeded with his story."
+        },
+        {
+          "zh": "两个人一齐着了慌，都拼命地喊着：“涡堤孩！涡堤孩！上帝保佑，涡堤孩！”但是一无回响，两人这时也顾不得三七二十一就离开村舍各取一个方向，朝前直冲。",
+          "en": ""
+        },
+        {
+          "zh": "“涡堤孩！涡堤孩！回来！涡堤孩！”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章 涡堤孩到渔人家里的情形",
+        "黑尔勃郎和渔人都从座位里跳了起来预备追这生气的女孩。但是他们还没有奔到村舍门口，涡堤孩早已隐伏在外边雾结的黑暗深处，也听不出那小脚的声音是向哪里去。黑尔勃郎一肚子疑惑看着渔人等他解释。他差不多相信这秀美的影像，如今忽然入荒野，一定是和日间在林中作弄他的异迹同一性质；一面老人在他胡子里含糊抱怨，意思是她这样的怪僻行径并不是初次。但是她一跑不要紧，家里人如何能放心安歇，在这荒深的所在，又是深夜，谁料得到她不会遭逢灾难呢？",
+        "“然则，我的老翁，让我们去寻她吧。”黑尔勃郎说着，心里很难过。",
+        "老人答道：“不过上哪里去寻呢？我要让你在昏夜里独自去追那疯子，我如何过得去，我的老骨头哪里又赶得上她，就是我们知道她在哪儿都没有法子。”",
+        "黑尔勃郎说：“但是无论如何我们总得叫着她，求她回来。”他立刻就提高声音喊着：“涡堤孩，涡堤孩呀！快回来吧！”",
+        "老人摇摇头，他对骑士说叫是不中用的，并且他不知道那娃娃已经跑得多远。虽然这样说，他也忍不住向黑暗里大声喊着：“涡堤孩呀！亲爱的涡堤孩！我求你回来吧！”",
+        "但是果然不中用，涡堤孩是不知去向，没有影踪也没有声音。老人又决计不让黑尔勃郎去盲追，所以他们上门回进屋子。此时炉火差不多已经烧完结，那老太太好像并没有十二分注意那女孩的逃走，早已进房睡去了。老人把余烬拨在一起，放上一些干柴，火焰又慢慢回复过来。他取出一瓶村醪，放在他自己和客人中间。",
+        "他说道：“骑士先生，你依旧很替那淘气的孩子着急，我们也睡不着。反不如喝着酒随便谈谈，你看如何？”",
+        "黑尔勃郎不表示反对，现在老太太已经归寝，老人就请他坐那张空椅。他们喝喝谈谈露出他们勇敢诚实的本色。但是窗外偶然有一些声响，或者竟是绝无声响，二人不期而会地惊起说：“她来了！”",
+        "然后他们静上一两分钟，但是她始终不来，他们摇摇头叹口气，重新继续谈天。",
+        "但是实际上两个人的思想总离不了涡堤孩，于是渔翁就开头讲当初她怎样来法，黑尔勃郎当然很愿意听。以下就是他讲那段故事：",
+        "“距今十五年前，我有一次带着货经过森林，预备上大城去做买卖，我的妻子照例留在家里。那天幸而她没有离家，因为上帝可怜我们年纪大了，赏给我们一个异样美丽的小孩。这是一小女孩，其时我们就商量我们要不要为这小宝贝利益起见，离开这块舌地另外搬到一处与她更相宜的地方。但是骑士先生，你知道我们穷人的行动，不是容易的事体，上帝知道我们到哪里是哪里。这桩心事一经在我胸中盘旋，有时我经过喧阗的城市，我想起我自己这块亲爱的舌地，我总向自己说：‘我下次的家总得在这样热闹所在。’但是我总不抱怨上帝，我总是感激他，因为他赐我们这小孩。况且我在森林里来来往往，总是天平地静，从来也没有经历过异常的情形。上帝总是跟着我呢。”",
+        "讲到此地，他举起他的小帽子，露出他光光的头，恭恭敬敬地默视一会子，然后他重新将帽子戴上，接着讲：",
+        "倒是在森林这一边，唉，这一边，祸星来寻到了我。我妻子走到我跟前来两眼好像两条瀑布似的流泪，她已经穿上了丧服。",
+        "我哭着说：‘亲爱的上帝呀！我们钟爱的孩子哪里去了？告诉我！’",
+        "我妻说：‘亲爱的丈夫，我们的血肉已经到上帝那里去了。’于是一路悄悄地哭着，我们一起走进了屋子。我寻那小孩的身体，方才知道是怎么一回事。我的妻子同她一起在湖边坐着，引她玩笑，没有十分当心，忽然这小东西倾向前去，似乎她在水里见了什么可爱的物件。我的妻子看见她笑，这甜蜜的小安琪儿，拉住她的小手。但是过了一会儿，不知道怎样一转身，她从我妻的臂圈里溜了出来，扑通一声沉了下去。我费尽心机寻那小尸体，但是总没有找到，一点影踪都没有。",
+        "那天晚上我们这一对孤单的老夫妇安静地坐在屋子里，我们无心说话，我们尽流泪。我们呆对着炉里的火焰。忽然门上剥啄一声响，门自己开了，一个三四岁最甜美不过的小女孩，穿扮得齐齐整整，站在门口，对着我们笑。我们当时吓得话都说不出来，我起初没有拿准那究竟是真的小生命呢，还是我们泪眼昏花里的幻象呢。我定一定神，看出那小孩黄金的发上和华美的衣服上都在那里滴水，我想那小孩一定是失足落水。现在要我们帮助哩。",
+        "一个非常漂亮甜美的小女孩，穿着华美的服装，站在门口，对着我们笑。",
+        "‘妻呀，’我说，‘我们自己的孩子是没有人会救的了，但是我们至少应该帮助人家，只要人家也能一样地帮助我们，我们就是地上享福的人了。’",
+        "我们就抱了那小孩进来，放她在床上，给她热水喝。这一阵子她没有说一句话，她只张着她海水一样蓝的一对眼睛，不住地向我们望。到了第二天早上，她并没有受寒，我于是问她父母是谁，她怎样会到这里来。但是她讲了一个奇怪荒唐的故事。她一定是从远地方来的，因为，自从她来到现在已经十五年多，我们始终没有寻出她本来的一点痕迹。并且她有时讲话离奇得厉害，你差不多要猜她是月宫里跌下来的。她形容黄金的宫殿，水晶的屋顶，以及一切古怪的东西。但是她所讲最明了那一段是她母亲领了她在湖上经过，她不小心失足落水，以后她就不记得了，一直等到她醒转来，她已经在岸上树底下，她觉得很快活。",
+        "“但是现在我们心里发生了大大的疑虑和焦急。我们自己的孩子不见了，找到了她，我们就养育她同自己的一样，那是很容易决定的。不过谁知道这小东西有没有经过洗礼呢？她自己又不知道。固然她明晓她生命的产生是仰仗着上帝的灵光和幸福，她也常常告诉我们，我们若然要用上帝光荣的名义来怎样她，她也很愿意。这是我们夫妇私下的讨论。假使她从没有受过洗礼，我们岂不是就应该赶快举行，就是她从前经过洗礼，横竖是好事，少做不如多做。我们就商量替她取个名字，因为一直到现在我们实在不知怎样叫她。结果我们决定叫她多萝西娅，因为人家告诉我那个字的意义是‘上帝的赠品’，实际上的确是上帝送她来安慰我们暮年光景的。但是她不愿意要那个名字，她说涡堤孩是她父母给她的名字，她再也不乐意人家用别的名字叫她。我可是疑心那名字是异教的，我们圣书上从没有见过这样的名字，所以我上城里去与一牧师商量。他亦说涡堤孩的名字，靠不住，后来经我再三求他才替她题名，他才答应特别穿过森林到我们村舍来专办那桩事。但是她那天穿着得那样美丽，她的表情又蜜糖似的，弄得那牧师心不由自主，她又想法去恭维他，回时又挑激他，结果他将所有反对涡堤孩那名字的种种理由，全忘记干净。所以结果她洗礼的名字，依旧是涡堤孩。她虽然平时又野又轻躁，行礼那天，说也奇怪，她自始至终异常规矩温和。我妻子说的不错，我们还有可怕的事体对付。只要我告诉你——”",
+        "涡堤孩的幼年生活",
+        "但是他讲到此，骑士打断了他话头，叫他注意外边声响，好像哪里发水似的，那声响他觉得已经好久，现在愈听愈近，差不多到了窗外。二人跳到门口。他们借着刚升起来的月光，看见从树林里流出来那条小涧，两岸涨水都平泻开来，水又来得急，一路卷着石块木条，呼呼向旋涡里滚去。同时大风雨又发作，好像被那水吼惊醒了似的，转瞬一大片黑云将月光一齐吞没；这湖也在暴风翅儿底下汹涌起来；舌地上的树从根到枝叶尖儿一齐呜呜悲鸣，并且不住地摇着，好像那回旋的风吹得他们头都昏了。",
+        "两个人一齐着了慌，都拼命地喊着：“涡堤孩！涡堤孩！上帝保佑，涡堤孩！”但是一无回响，两人这时也顾不得三七二十一就离开村舍各取一个方向，朝前直冲。",
+        "“涡堤孩！涡堤孩！回来！涡堤孩！”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER III HOW THEY FOUND UNDINE AGAIN",
+        "The longer Huldbrand sought Undine beneath the shades of night, and failed to find her, the more anxious and confused did he become. The idea that Undine had been only a mere apparition of the forest, again gained ascendancy over him；indeed, amid the howling of the waves and the tempest, the cracking of the trees, and the complete transformation of a scene lately so calmly beautiful, he could almost have considered the whole peninsula with its cottage and its inhabitants as a mocking illusive vision；but from afar he still ever heard through the tumult the fsherman's anxious call for Undine, and the loud praying and singing of his aged wife.At length he came close to the brink of the swollen stream, and saw in the moonlight how it had taken its wild course directly in front of the haunted forest, so as to change the peninsula into an island.",
+        "“Oh God！”he thought to himself，“if Undine has ventured a step into that fearful forest, perhaps in her charming wilfulness, just because I was not allowed to tell her about it；and now the stream may be rolling between us, and she may be weeping on the other side alone, among phantoms and spectres！”A cry of horror escaped him, and he clambered down some rocks and overthrownpine-stems, in order to reach the rushing stream and by wading or swimming to seek the fugitive on the other side. He remembered all the awful and wonderful things which he had encountered, even by day, under the now rustling and roaring branches of the forest.Above all it seemed to him as if a tall man in white, whom he knew but too well, was grinning and nodding on the opposite shore；but it was just these monstrous forms which forcibly impelled him to cross the flood, as the thought seized him that Undine might be among them in the agonies of death and alone.",
+        "He had already grasped the strong branch of a pine, and was standing supported by it, in the whirling current, against which he could with difficulty maintain himself；though with a courageous spirit he advanced deeper into it. Just then a gentle voice exclaimed near him：“Venture not, venture not, the old man, the stream, is full of tricks！”",
+        "He knew the sweet tones；he stood as if entranced beneath the shadows that duskily shrouded the moon, and his head swam with the swelling of the waves, which he now saw rapidly rising to his waist. Still he would not desist.“If thou art not really there, if thou art only foating about me like a mist, then may I too cease to live and become a shadow like thee, dear, dear Undine！”",
+        "Thus exclaiming aloud, he again stepped deeper into the stream.",
+        "“Look round thee, oh！look round thee, beautiful but infatuated youth！”cried a voice again close beside him, and looking aside, he saw by the momentarily unveiled moon, a little island formed by the food, on which he perceived under the interweaved branches of the overhanging trees, Undine smiling and happy, nestling in the fowery grass.",
+        "Oh！how much more gladly than before did the young man now use the aid of his pine-branch！With a few steps he had crossed the flood which was rushing between him and the maiden, and he was standing beside her on a little spot of turf, safely guarded and screened by the good old trees. Undine had half-raised herself, and now under the green leafy tent she threw her arms round his neck, and drew him down beside her on her soft seat.",
+        "“You shall tell me your story here, beautiful friend，”said she, in a low whisper；“the cross old people cannot hear us here：and our roof of leaves is just as good a shelter as their poor cottage.”",
+        "“It is heaven itself！”said Huldbrand, embracing the beautiful girl and kissing her fervently.",
+        "The old fisherman meanwhile had come to the edge of the stream, and shouted across to the two young people；“Why, sir knight, I have received you as one honest-hearted man is wont to receive another, and now here you are caressing my foster-child in secret, and letting me run hither and thither through the night in anxious search of her.”",
+        "“I have only just found her myself, old father，”returned the knight.",
+        "“So much the better，”said the fisherman；“but now bring her across to me without delay upon frm ground.”",
+        "Undine, however, would not hear of this；she declared she would rather go with the beautiful stranger, into the wild forest itself, than return to the cottage, where no one did as she wished, and from which the beautiful knight would himself depart sooneror later. Then, throwing her arms round Huldbrand, she sang with indescribable grace：—",
+        "A stream ran out of the misty vale",
+        "Its fortunes to obtain，",
+        "the ocean’s depths it found a home",
+        "And ne’er returned again.",
+        "The old fisherman wept bitterly at her song, but this did not seem to affect her particularly. She kissed and caressed her new friend, who at last said to her：“Undine, if the old man's distress does not touch your heart, it touches mine—let us go back to him.”",
+        "She opened her large blue eyes in amazement at him, and spoke at last, slowly and hesitatingly：“If you think so—well, whatever you think is right to me. But the old man yonder must frst promise me that he will let you, without objection, relate to me what you saw in the wood, and—well, other things will settle themselves.”",
+        "“Come, only come，”cried the fsherman to her, unable to utter another word：and at the same time he stretched out his arms far over the rushing stream toward her, and nodded his head as if to promise the fulflment of her request, and as he did this, his white hair fell strangely over his face, and reminded Huldbrand of the nodding white man in the forest. Without allowing himself, however, to grow confused by such an idea the young knight took the beautiful girl in his arms, and bore her over the narrow passage which the stream had forced between her little island and the shore.The old man fell upon Undine's neck and could not satisfy the exuberance of his joy；his good wife also came up and caressed the newly-found in the heartiest manner.Not a word of reproach passed their lips；nor was it thought of, for Undine, forgetting all her waywardness, almost overwhelmed her foster-parents with affection and fond expressions.",
+        "When at last they had recovered from the excess of their joy, day had already dawned, and had shed its purple hue over the lake；stillness had followed the storm, and the little birds were singing merrily on the wet branches. As Undine now insisted upon hearing the knight's promised story, the aged couple smilingly and readily acceded to her desire.Breakfast was brought out under the trees which screened the cottage from the lake, and they sat down to it with contented hearts—Undine on the grass at the knight's feet, the place chosen by herself.",
+        "Huldbrand then proceeded with his story."
+      ]
     },
     {
-      "zh": "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
-      "en": "CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN"
+      "chapter_idx": 4,
+      "title_zh": "第三章 他们找到涡堤孩的情形",
+      "title_en": "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN",
+      "pairs": [
+        {
+          "zh": "# 第三章 他们找到涡堤孩的情形",
+          "en": "# CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN"
+        },
+        {
+          "zh": "他们在黑夜的影子里乱冲乱喊，再也找不到，黑尔勃郎尤其着急。他方才所想涡堤孩终究不知是人非人的问题，重新回到他心里；一面浪呀风呀水呀愈闹愈凶，树枝的声响更来得可怕，这整块长形的地，不久还是平静可爱，这村舍和居住的人，一起都好像荒唐的幻影。但是，远远的，他依旧听得见那渔人慌张的声浪，叫着涡堤孩，还有屋子里老妇人高声的祷告和唱圣诗，和万窍的号声参差相间。后来他走近那泛滥的涧流，在微芒中看见这猖獗的一条水，一直横扫森林的边儿下来，差不多将这条长形的地切成一个岛。",
+          "en": "“It is now about eight days ago since I rode into the free imperial city, which lies on the other side of the forest. Soon after my arrival, there was a splendid tournament and running at the ring, and I spared neither my horse nor my lance.Once when I was pausing at the lists, to rest after my merry toil, and was handing back my helmet to one of my squires, my attention was attracted by a female fgure of great beauty, who was standing richly attired on one of the galleries allotted to spectators.I asked my neighbor, and learned from him, that the name of the fair lady was Bertalda, and that she was the foster-daughter of one of the powerful dukes living in the country.I remarked that she also was looking at me, and, as it is wont to be with us young knights, I had already ridden bravely, and now pursued my course with renovated confdence and courage.In the dance that evening I was Bertalda's partner, and I remained so throughout the festival.”"
+        },
+        {
+          "zh": "“亲爱的上帝，”他自己想着，“要是涡堤孩竟是穿过此地，闯入这不可思议的森林——或者就为我没有告诉她我在里面的经验激怒了她可爱的犟脾气——如今这莽流将我们截成两段，她也许在那边进退两难，在种种鬼影中间饮泣哩！”一阵恐怖盖住了他。他跨过许多石块和打下的枯枝，打算走到那涧边，然后或泳或想法渡过那边去找她。同时他又记起白天在森林里所见的骇人奇异的影像。他似乎觉得那最可怕硕大无比的白人在水的那边向他点头狞笑；但是种种幻像幻想无非使他益发奋勇向前，因为那方面愈诡秘，涡堤孩不测的机会亦愈大，他如何能让这可怜的小孩独自在死的影子里放着呢？",
+          "en": "A sharp pain in his left hand, which hung down by his side, here interrupted Huldbrand's narrative, and drew his attention to the aching part. Undine had fastened her pearly teeth upon one of his fingers, appearing at the same time very gloomy and angry.Suddenly, however, she looked up in his eyes with an expression of tender melancholy, and whispered in a soft voice：“It is your own fault.”Then she hid her face, and the knight, strangely confused and thoughtful, continued his narrative."
+        },
+        {
+          "zh": "他已经找到一块很结实的枯梗，将身跨进水里撑着那条新式行杖，狼狈不堪地想和紧旋的急流奋斗。正在这个尴尬辰光，他忽然听见一个甜美的声音在他旁边喊道：“小心小心，这条河是很险的！”",
+          "en": "“This Bertalda was a haughty, wayward girl. Even on the second day she pleased me no longer as she had done on the frst, and on the third day still less.Still I continued about her, because she was more pleasant to me than to any other knight, and thus it was that I begged her in jest to give me one of her gloves.‘I will give it you when you have quite alone explored the ill-famed forest，'said she，‘and can bring me tidings of its wonders.'It was not that her glove was of such importance to me, but the word had been said, and an honorable knight would not allow himself to be urged a second time to such a proof of valor.”"
+        },
+        {
+          "zh": "他认识这可爱的声音，他踌躇了一会儿，因为他在重荫下差不多没有一些光亮，同时水已经没上他膝盖。但是他不转身。“假使你果真不在那边，假使只要你的幽灵是在我旁边舞着，我也不情愿再活，只要和你一样变一个鬼——喂，我爱，我亲爱的涡堤孩！”",
+          "en": "“I think she loved you，”said Undine, interrupting him."
+        },
+        {
+          "zh": "这几句话他使劲喊着，一面尽望急流里冲。",
+          "en": "“It seemed so，”replied Huldbrand."
+        },
+        {
+          "zh": "“看仔细，啊唷！小心，你漂亮，情昏的少年呀。”一个声音在他旁边叫，他于是往旁边一看，刚巧月光又出来了照得很亮，他见在几棵高而交叉的树枝下，一座为水泥造成的小岛上，可不是坐着那涡堤孩，她笑嘻嘻地蹲踞在花草里。",
+          "en": "“Well，”exclaimed the girl, laughing，“she must be stupid indeed. To drive away any one dear to her.And moreover, into an ill-omened wood.The forest and its mysteries might have waited long enough for me！”"
+        },
+        {
+          "zh": "她这一出现，黑尔勃郎立刻精神百倍，使劲地撑着枯枝，向她进发。不上几步他居然出了头，渡过这条猖狂的小“银河”，到了他“织女”的跟前，足下是密软青葱的细草，头顶是虬舞龙盘的树幕。涡堤孩将身子略为站起，伸出她臂膀来，搂住他的项颈，将他拉下来一起蹲着。",
+          "en": "“Yesterday morning.”continued the knight, smiling kindly at Undine，“I set out on my enterprise. The stems of the trees caught the red tints of the morning light which lay brightly on the green turf, the leaves seemed whispering merrily with each other, and in my heart I could have laughed at the people who could have expected anything to terrify them in this pleasant spot.‘I shall soon have trotted through the forest there and back again，'I said to myself, with a feeling of easy gayety, and before I had even thought of it I was deep within the green shades, and could no longer perceive the plain which lay behind me.Then for the frst time it struck me that I might easily lose my way in the mighty forest, and that this perhaps was the only danger which the wanderer had to fear.I therefore paused and looked round in the direction of the sun, which in the mean while had risen somewhat higher above the horizon.While I was thus looking up I saw something black in the branches of a lofty oak.I thought it was a bear and I grasped my sword；but with a human voice, that sounded harsh and ugly, it called to me from above：‘If I do not nibble away the branches up here, Sir Malapert, what shall we have to roast you with at midnight?'And so saying it grinned and made the branches rustle, so that my horse grew furious and rushed forward with me before I had time to see what sort of a devil it really was.”"
+        },
+        {
+          "zh": "“我可爱的朋友，现在在此地你可以讲你的故事了。”她轻轻地吹在他耳边，“此地我们可以自由谈话，那些讨厌的老人家再也不会听见。你看我们这叶织的篷帐不是比那可怜的村舍好些吗？”",
+          "en": "“You must not call it so，”said the old fsherman as he crossed himself；his wife did the same silently. Undine looked at the knight with sparkling eyes and said：“The best of the story is that they certainly have not roasted him yet；go on now, you beautiful youth！”"
+        },
+        {
+          "zh": "在明亮的月光照耀下，他看见在几支高而交叉的树枝下，一座为水泥造成的小岛上，坐着那涡堤孩，她笑嘻嘻地蹲在花草里。",
+          "en": "The knight continued his narration：“My horse was so wild that he almost rushed with me against the stems and branches of trees；he was dripping with sweat, and yet would not suffer himself to be held in. At last he went straight in the direction of a rocky precipice；then it suddenly seemed to me as if a tall white man threw himself across the path of my wild steed；the horse trembled with fear and stopped：I recovered my hold of him, and for the first time perceived that my deliverer was no white man, but a brook of silvery brightness, rushing down from a hill by my side and crossing and impeding my horse's course.”"
+        },
+        {
+          "zh": "黑尔勃郎说：“这是真正天堂！”一面将她紧紧搂在怀里，接着蜜甜的吻。",
+          "en": "“Thanks, dear Brook，”exclaimed Undine, clapping her little hands. The old man, however, shook his head and looked down in deep thought."
+        },
+        {
+          "zh": "但是刚巧这个时光那老渔人也已经赶到涧边，隔着水向这对密切的青年喊道：",
+          "en": "“I had scarcely settled myself in the saddle，”continued Huldbrand，“and seized the reins firmly, when a wonderful little man stood at my side, diminutive, and ugly beyond conception. His complexion was of a yellowish brown, and his nose not much smaller than the rest of his entire person.At the same time he kept grinning with stupid courtesy, exhibiting his huge mouth, and making a thousand scrapes and bows to me.As this farce was now becoming inconvenient to me, I thanked him briefy and turned about my still trembling steed, thinking either to seek another adventure, or in case I met with none, to fnd my way back, for during my wild chase the sun had already passed the meridian；but the little fellow sprang round with the speed of lightning and stood again before my horse.‘Room！'I cried, angrily；‘the animal is wild and may easily run over you.'—‘Ay, ay！'snarled the imp, with a grin still more horribly stupid.‘Give me frst some drink-money, for I have stopped your horse；without me you and your horse would be now both lying in the stony ravine；ugh！'—‘Don't make any more faces，’said I，‘and take your money, even if you are telling lies；for see, it was the good brook there that saved me, and not you, you miserable wight！And at the same time I dropped a piece of gold into his grotesque cap, which he had taken off in his begging.I then trotted on；but he screamed after me, and suddenly with inconceivable quickness wasat my side.I urged my horse into a gallop；the imp ran too, making at the same time strange contortions with his body, half-ridiculous, half-horrible, and holding up the gold-piece, he cried, at every leap，‘False money！false coin！false coin！false money！’—and this he uttered with such a hollow sound that one would have supposed that after every scream he would have fallen dead to the ground."
+        },
+        {
+          "zh": "“喂，先生！我没有待亏你，你倒在那里与我养女寻开心，让我一个人着忙在黑暗里乱撞。”",
+          "en": "“His horrid red tongue moreover hung far out of his mouth. I stopped, perplexed, and asked：‘What do you mean by this screaming?take another piece of gold, take two, but leave me.'He then began again his hideous burlesque of politeness, and snarled out：‘Not gold, not gold, my young gentleman.I have too much of that trash myself, as I will show you at once?'"
+        },
+        {
+          "zh": "“仁善的老人，我刚刚才寻到她哩。”骑士也喊过去。",
+          "en": "“Suddenly it seemed to me as if I could see through the solid soil as though it were green glass and the smooth earth were as round as a ball；and within, a multitude of goblins were ranking sport with silver and gold；head over heels they were rolling about, pelting each other in jest with the precious metals, and provokingly blowing the gold-dust in each other's eyes. My hideous companion stood partly within and partly without；he ordered the others to reach him up heaps of gold, and showing it to me with a laugh, he then fung it back again with a ringing noise into the immeasurable abyss."
+        },
+        {
+          "zh": "渔人说：“那还说得过去。但是现在请你再不要延宕，赶快将她带过到平地上来。”",
+          "en": "“He then showed the piece of gold I had given him to the goblins below, and they laughed themselves half-dead over it and hissed at me. At last they all pointed at me with their metal-stained fngers, and more and more wildly, and more and more densely, and more and more madly, the swarm of spirits came clambering up to me.I was seized with terror as my horse had been before：I put spursto him, and I know not how far I galloped for the second time wildly into the forest."
+        },
+        {
+          "zh": "但是涡堤孩不愿意听那话，她想就在这荒天野地和这美丽的客人谈天，比回到老家有趣得多，况且一到家里又不许她自由，客人迟早也要离开。她索性将两臂箍住了黑尔勃郎，口里唱着异样好听的歌：",
+          "en": "“At length, when I again halted, the coolness of evening was around me. Through the branches of the trees I saw a white foot-path gleaming, which I fancied must lead from the forest toward the city.I was anxious to work my way in that direction；but a face perfectly white and indistinct, with features ever changing, kept peering at me between the leaves；I tried to avoid it, but wherever I went it appeared also.Enraged at this, I determined at last to ride at it, when it gushed forth volumes of foam upon me and my horse, obliging us half-blinded to make a rapid retreat.Thus it drove us step by step ever away from the foot-path, leaving the way open to us only in one direction.When we advanced in this direction, it kept indeed close behind us, but did not do us the slightest harm."
+        },
+        {
+          "zh": "泉水出山兮，",
+          "en": "“Looking around at it occasionally, I perceived that the white face that had besprinkled us with foam belonged to a form equally white and of gigantic stature. Many a time I thought that it was a moving stream, but I could never convince myself on the subject.Wearied out, the horse and his rider yielded to the impelling power of the white man, who kept nodding his head, as if he would say，‘Quite right, quite right！'And thus at last we came out here to the end of the forest, where I saw the turf, and the lake, and your little cottage, and where the tall white man disappeared.”"
+        },
+        {
+          "zh": "幽歌复款舞，",
+          "en": "“It's well that he's gone，”said the old fsherman；and now he began to talk of the best way by which his guest could return to his friends in the city. Upon this Undine began to laugh slyly to herself；Huldbrand observed it, and said：“I thought you were glad to see mehere；why then do you now rejoice when my departure is talked of?”"
+        },
+        {
+          "zh": "逶延青林兮，",
+          "en": "“Because you cannot go away，”replied Undine.“Just try it once, to cross that overfowed forest stream with a boat, with your horse, or alone, as you may fancy. Or rather don't try it, for you would be dashed to pieces by the stones and trunks of trees which are carried down by it with the speed of lightning.And as to the lake, I know it well；father dare not venture out far enough with his boat.”"
+        },
+        {
+          "zh": "言求桃花渚；",
+          "en": "Huldbrand rose, smiling, in order to see whether things were as Undine had said；the old man accompanied him, and the girl danced merrily along by their side. They found every thing, indeed, as Undine had described, and the knight was obliged to submit to remain on the little tongue of land, that had become an island, till the food should subside.As the three were returning to the cottage after their ramble, the knight whispered in the ear of the little maiden“Well, how is it, my pretty Undine—are you angry at my remaining?”"
+        },
+        {
+          "zh": "款舞复幽歌，",
+          "en": "“Ah！”she replied, peevishly，“let me alone. If I had not bitten you, who knows how much of Bertalda would have appeared in your story?”"
+        },
+        {
+          "zh": "忽遘万顷湖，",
+          "en": ""
+        },
+        {
+          "zh": "欣欣合流兮，",
+          "en": ""
+        },
+        {
+          "zh": "止舞不复歌。",
+          "en": ""
+        },
+        {
+          "zh": "老渔人听了她的歌，由不得伤心起来，涕泪淋漓，但是她依旧漠然不动。一面她抱紧她情人吻之不已。后来黑尔勃郎倒不自在起来，向她说：",
+          "en": ""
+        },
+        {
+          "zh": "涡堤孩不愿意听那话，她想就在这荒天野地和这美丽的客人谈天，她索性将两臂箍住了黑尔勃郎，口里唱着异样好听的歌。",
+          "en": ""
+        },
+        {
+          "zh": "“涡堤孩，那老人悲伤得可怜，你不动心，我倒不忍心，让我们回去吧。”",
+          "en": ""
+        },
+        {
+          "zh": "她张开她碧蓝的妙眼很惊异地看着他，过了一歇，才慢吞吞含糊说道：",
+          "en": ""
+        },
+        {
+          "zh": "“果然你想我们一定要回去——也好！你说对就是我的对。不过那边老儿，一定要答应回去以后他再也不许拦住你告诉我森林里的故事，其余我倒不管。”",
+          "en": ""
+        },
+        {
+          "zh": "老人喊道：“好了，来吧！再不要说废话，来吧！”同时他伸出他的手臂，隔着水预备接她。一面点着头，似乎说“依你依你”。他的几卷白发乱糟糟一齐挂在他脸上，这副情形，又提起了黑尔勃郎森林里那颠头大白人。但是此时不管他，黑尔勃郎轻轻将涡堤孩抱在手里，涉过水来。老儿一见涡堤孩便搂住她的颈项接吻，很怜惜她。夹忙里老太太也赶了过来，也搂抱住她。老夫妻再也不呵她，尤其因为涡堤孩也是甜言蜜语哄得老人心花怒放，一场淘气就此了结。",
+          "en": ""
+        },
+        {
+          "zh": "但是宝贝找回来了，湖面上已经渐渐发亮；风雨也止了，小鸟在湿透的树枝上噪个不停。涡堤孩到了家，也不要旁的，只要黑尔勃郎讲他的冒险，老夫妻再也无法，也只好笑着由她。老太太把早餐端出来，放在村背湖边的树下，大家一齐高高兴兴坐了下来——涡堤孩坐在黑尔勃郎足边的草上，因为她只肯坐在这里。",
+          "en": ""
+        },
+        {
+          "zh": "于是黑尔勃郎开始讲他的故事。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章 他们找到涡堤孩的情形",
+        "他们在黑夜的影子里乱冲乱喊，再也找不到，黑尔勃郎尤其着急。他方才所想涡堤孩终究不知是人非人的问题，重新回到他心里；一面浪呀风呀水呀愈闹愈凶，树枝的声响更来得可怕，这整块长形的地，不久还是平静可爱，这村舍和居住的人，一起都好像荒唐的幻影。但是，远远的，他依旧听得见那渔人慌张的声浪，叫着涡堤孩，还有屋子里老妇人高声的祷告和唱圣诗，和万窍的号声参差相间。后来他走近那泛滥的涧流，在微芒中看见这猖獗的一条水，一直横扫森林的边儿下来，差不多将这条长形的地切成一个岛。",
+        "“亲爱的上帝，”他自己想着，“要是涡堤孩竟是穿过此地，闯入这不可思议的森林——或者就为我没有告诉她我在里面的经验激怒了她可爱的犟脾气——如今这莽流将我们截成两段，她也许在那边进退两难，在种种鬼影中间饮泣哩！”一阵恐怖盖住了他。他跨过许多石块和打下的枯枝，打算走到那涧边，然后或泳或想法渡过那边去找她。同时他又记起白天在森林里所见的骇人奇异的影像。他似乎觉得那最可怕硕大无比的白人在水的那边向他点头狞笑；但是种种幻像幻想无非使他益发奋勇向前，因为那方面愈诡秘，涡堤孩不测的机会亦愈大，他如何能让这可怜的小孩独自在死的影子里放着呢？",
+        "他已经找到一块很结实的枯梗，将身跨进水里撑着那条新式行杖，狼狈不堪地想和紧旋的急流奋斗。正在这个尴尬辰光，他忽然听见一个甜美的声音在他旁边喊道：“小心小心，这条河是很险的！”",
+        "他认识这可爱的声音，他踌躇了一会儿，因为他在重荫下差不多没有一些光亮，同时水已经没上他膝盖。但是他不转身。“假使你果真不在那边，假使只要你的幽灵是在我旁边舞着，我也不情愿再活，只要和你一样变一个鬼——喂，我爱，我亲爱的涡堤孩！”",
+        "这几句话他使劲喊着，一面尽望急流里冲。",
+        "“看仔细，啊唷！小心，你漂亮，情昏的少年呀。”一个声音在他旁边叫，他于是往旁边一看，刚巧月光又出来了照得很亮，他见在几棵高而交叉的树枝下，一座为水泥造成的小岛上，可不是坐着那涡堤孩，她笑嘻嘻地蹲踞在花草里。",
+        "她这一出现，黑尔勃郎立刻精神百倍，使劲地撑着枯枝，向她进发。不上几步他居然出了头，渡过这条猖狂的小“银河”，到了他“织女”的跟前，足下是密软青葱的细草，头顶是虬舞龙盘的树幕。涡堤孩将身子略为站起，伸出她臂膀来，搂住他的项颈，将他拉下来一起蹲着。",
+        "“我可爱的朋友，现在在此地你可以讲你的故事了。”她轻轻地吹在他耳边，“此地我们可以自由谈话，那些讨厌的老人家再也不会听见。你看我们这叶织的篷帐不是比那可怜的村舍好些吗？”",
+        "在明亮的月光照耀下，他看见在几支高而交叉的树枝下，一座为水泥造成的小岛上，坐着那涡堤孩，她笑嘻嘻地蹲在花草里。",
+        "黑尔勃郎说：“这是真正天堂！”一面将她紧紧搂在怀里，接着蜜甜的吻。",
+        "但是刚巧这个时光那老渔人也已经赶到涧边，隔着水向这对密切的青年喊道：",
+        "“喂，先生！我没有待亏你，你倒在那里与我养女寻开心，让我一个人着忙在黑暗里乱撞。”",
+        "“仁善的老人，我刚刚才寻到她哩。”骑士也喊过去。",
+        "渔人说：“那还说得过去。但是现在请你再不要延宕，赶快将她带过到平地上来。”",
+        "但是涡堤孩不愿意听那话，她想就在这荒天野地和这美丽的客人谈天，比回到老家有趣得多，况且一到家里又不许她自由，客人迟早也要离开。她索性将两臂箍住了黑尔勃郎，口里唱着异样好听的歌：",
+        "泉水出山兮，",
+        "幽歌复款舞，",
+        "逶延青林兮，",
+        "言求桃花渚；",
+        "款舞复幽歌，",
+        "忽遘万顷湖，",
+        "欣欣合流兮，",
+        "止舞不复歌。",
+        "老渔人听了她的歌，由不得伤心起来，涕泪淋漓，但是她依旧漠然不动。一面她抱紧她情人吻之不已。后来黑尔勃郎倒不自在起来，向她说：",
+        "涡堤孩不愿意听那话，她想就在这荒天野地和这美丽的客人谈天，她索性将两臂箍住了黑尔勃郎，口里唱着异样好听的歌。",
+        "“涡堤孩，那老人悲伤得可怜，你不动心，我倒不忍心，让我们回去吧。”",
+        "她张开她碧蓝的妙眼很惊异地看着他，过了一歇，才慢吞吞含糊说道：",
+        "“果然你想我们一定要回去——也好！你说对就是我的对。不过那边老儿，一定要答应回去以后他再也不许拦住你告诉我森林里的故事，其余我倒不管。”",
+        "老人喊道：“好了，来吧！再不要说废话，来吧！”同时他伸出他的手臂，隔着水预备接她。一面点着头，似乎说“依你依你”。他的几卷白发乱糟糟一齐挂在他脸上，这副情形，又提起了黑尔勃郎森林里那颠头大白人。但是此时不管他，黑尔勃郎轻轻将涡堤孩抱在手里，涉过水来。老儿一见涡堤孩便搂住她的颈项接吻，很怜惜她。夹忙里老太太也赶了过来，也搂抱住她。老夫妻再也不呵她，尤其因为涡堤孩也是甜言蜜语哄得老人心花怒放，一场淘气就此了结。",
+        "但是宝贝找回来了，湖面上已经渐渐发亮；风雨也止了，小鸟在湿透的树枝上噪个不停。涡堤孩到了家，也不要旁的，只要黑尔勃郎讲他的冒险，老夫妻再也无法，也只好笑着由她。老太太把早餐端出来，放在村背湖边的树下，大家一齐高高兴兴坐了下来——涡堤孩坐在黑尔勃郎足边的草上，因为她只肯坐在这里。",
+        "于是黑尔勃郎开始讲他的故事。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN",
+        "“It is now about eight days ago since I rode into the free imperial city, which lies on the other side of the forest. Soon after my arrival, there was a splendid tournament and running at the ring, and I spared neither my horse nor my lance.Once when I was pausing at the lists, to rest after my merry toil, and was handing back my helmet to one of my squires, my attention was attracted by a female fgure of great beauty, who was standing richly attired on one of the galleries allotted to spectators.I asked my neighbor, and learned from him, that the name of the fair lady was Bertalda, and that she was the foster-daughter of one of the powerful dukes living in the country.I remarked that she also was looking at me, and, as it is wont to be with us young knights, I had already ridden bravely, and now pursued my course with renovated confdence and courage.In the dance that evening I was Bertalda's partner, and I remained so throughout the festival.”",
+        "A sharp pain in his left hand, which hung down by his side, here interrupted Huldbrand's narrative, and drew his attention to the aching part. Undine had fastened her pearly teeth upon one of his fingers, appearing at the same time very gloomy and angry.Suddenly, however, she looked up in his eyes with an expression of tender melancholy, and whispered in a soft voice：“It is your own fault.”Then she hid her face, and the knight, strangely confused and thoughtful, continued his narrative.",
+        "“This Bertalda was a haughty, wayward girl. Even on the second day she pleased me no longer as she had done on the frst, and on the third day still less.Still I continued about her, because she was more pleasant to me than to any other knight, and thus it was that I begged her in jest to give me one of her gloves.‘I will give it you when you have quite alone explored the ill-famed forest，'said she，‘and can bring me tidings of its wonders.'It was not that her glove was of such importance to me, but the word had been said, and an honorable knight would not allow himself to be urged a second time to such a proof of valor.”",
+        "“I think she loved you，”said Undine, interrupting him.",
+        "“It seemed so，”replied Huldbrand.",
+        "“Well，”exclaimed the girl, laughing，“she must be stupid indeed. To drive away any one dear to her.And moreover, into an ill-omened wood.The forest and its mysteries might have waited long enough for me！”",
+        "“Yesterday morning.”continued the knight, smiling kindly at Undine，“I set out on my enterprise. The stems of the trees caught the red tints of the morning light which lay brightly on the green turf, the leaves seemed whispering merrily with each other, and in my heart I could have laughed at the people who could have expected anything to terrify them in this pleasant spot.‘I shall soon have trotted through the forest there and back again，'I said to myself, with a feeling of easy gayety, and before I had even thought of it I was deep within the green shades, and could no longer perceive the plain which lay behind me.Then for the frst time it struck me that I might easily lose my way in the mighty forest, and that this perhaps was the only danger which the wanderer had to fear.I therefore paused and looked round in the direction of the sun, which in the mean while had risen somewhat higher above the horizon.While I was thus looking up I saw something black in the branches of a lofty oak.I thought it was a bear and I grasped my sword；but with a human voice, that sounded harsh and ugly, it called to me from above：‘If I do not nibble away the branches up here, Sir Malapert, what shall we have to roast you with at midnight?'And so saying it grinned and made the branches rustle, so that my horse grew furious and rushed forward with me before I had time to see what sort of a devil it really was.”",
+        "“You must not call it so，”said the old fsherman as he crossed himself；his wife did the same silently. Undine looked at the knight with sparkling eyes and said：“The best of the story is that they certainly have not roasted him yet；go on now, you beautiful youth！”",
+        "The knight continued his narration：“My horse was so wild that he almost rushed with me against the stems and branches of trees；he was dripping with sweat, and yet would not suffer himself to be held in. At last he went straight in the direction of a rocky precipice；then it suddenly seemed to me as if a tall white man threw himself across the path of my wild steed；the horse trembled with fear and stopped：I recovered my hold of him, and for the first time perceived that my deliverer was no white man, but a brook of silvery brightness, rushing down from a hill by my side and crossing and impeding my horse's course.”",
+        "“Thanks, dear Brook，”exclaimed Undine, clapping her little hands. The old man, however, shook his head and looked down in deep thought.",
+        "“I had scarcely settled myself in the saddle，”continued Huldbrand，“and seized the reins firmly, when a wonderful little man stood at my side, diminutive, and ugly beyond conception. His complexion was of a yellowish brown, and his nose not much smaller than the rest of his entire person.At the same time he kept grinning with stupid courtesy, exhibiting his huge mouth, and making a thousand scrapes and bows to me.As this farce was now becoming inconvenient to me, I thanked him briefy and turned about my still trembling steed, thinking either to seek another adventure, or in case I met with none, to fnd my way back, for during my wild chase the sun had already passed the meridian；but the little fellow sprang round with the speed of lightning and stood again before my horse.‘Room！'I cried, angrily；‘the animal is wild and may easily run over you.'—‘Ay, ay！'snarled the imp, with a grin still more horribly stupid.‘Give me frst some drink-money, for I have stopped your horse；without me you and your horse would be now both lying in the stony ravine；ugh！'—‘Don't make any more faces，’said I，‘and take your money, even if you are telling lies；for see, it was the good brook there that saved me, and not you, you miserable wight！And at the same time I dropped a piece of gold into his grotesque cap, which he had taken off in his begging.I then trotted on；but he screamed after me, and suddenly with inconceivable quickness wasat my side.I urged my horse into a gallop；the imp ran too, making at the same time strange contortions with his body, half-ridiculous, half-horrible, and holding up the gold-piece, he cried, at every leap，‘False money！false coin！false coin！false money！’—and this he uttered with such a hollow sound that one would have supposed that after every scream he would have fallen dead to the ground.",
+        "“His horrid red tongue moreover hung far out of his mouth. I stopped, perplexed, and asked：‘What do you mean by this screaming?take another piece of gold, take two, but leave me.'He then began again his hideous burlesque of politeness, and snarled out：‘Not gold, not gold, my young gentleman.I have too much of that trash myself, as I will show you at once?'",
+        "“Suddenly it seemed to me as if I could see through the solid soil as though it were green glass and the smooth earth were as round as a ball；and within, a multitude of goblins were ranking sport with silver and gold；head over heels they were rolling about, pelting each other in jest with the precious metals, and provokingly blowing the gold-dust in each other's eyes. My hideous companion stood partly within and partly without；he ordered the others to reach him up heaps of gold, and showing it to me with a laugh, he then fung it back again with a ringing noise into the immeasurable abyss.",
+        "“He then showed the piece of gold I had given him to the goblins below, and they laughed themselves half-dead over it and hissed at me. At last they all pointed at me with their metal-stained fngers, and more and more wildly, and more and more densely, and more and more madly, the swarm of spirits came clambering up to me.I was seized with terror as my horse had been before：I put spursto him, and I know not how far I galloped for the second time wildly into the forest.",
+        "“At length, when I again halted, the coolness of evening was around me. Through the branches of the trees I saw a white foot-path gleaming, which I fancied must lead from the forest toward the city.I was anxious to work my way in that direction；but a face perfectly white and indistinct, with features ever changing, kept peering at me between the leaves；I tried to avoid it, but wherever I went it appeared also.Enraged at this, I determined at last to ride at it, when it gushed forth volumes of foam upon me and my horse, obliging us half-blinded to make a rapid retreat.Thus it drove us step by step ever away from the foot-path, leaving the way open to us only in one direction.When we advanced in this direction, it kept indeed close behind us, but did not do us the slightest harm.",
+        "“Looking around at it occasionally, I perceived that the white face that had besprinkled us with foam belonged to a form equally white and of gigantic stature. Many a time I thought that it was a moving stream, but I could never convince myself on the subject.Wearied out, the horse and his rider yielded to the impelling power of the white man, who kept nodding his head, as if he would say，‘Quite right, quite right！'And thus at last we came out here to the end of the forest, where I saw the turf, and the lake, and your little cottage, and where the tall white man disappeared.”",
+        "“It's well that he's gone，”said the old fsherman；and now he began to talk of the best way by which his guest could return to his friends in the city. Upon this Undine began to laugh slyly to herself；Huldbrand observed it, and said：“I thought you were glad to see mehere；why then do you now rejoice when my departure is talked of?”",
+        "“Because you cannot go away，”replied Undine.“Just try it once, to cross that overfowed forest stream with a boat, with your horse, or alone, as you may fancy. Or rather don't try it, for you would be dashed to pieces by the stones and trunks of trees which are carried down by it with the speed of lightning.And as to the lake, I know it well；father dare not venture out far enough with his boat.”",
+        "Huldbrand rose, smiling, in order to see whether things were as Undine had said；the old man accompanied him, and the girl danced merrily along by their side. They found every thing, indeed, as Undine had described, and the knight was obliged to submit to remain on the little tongue of land, that had become an island, till the food should subside.As the three were returning to the cottage after their ramble, the knight whispered in the ear of the little maiden“Well, how is it, my pretty Undine—are you angry at my remaining?”",
+        "“Ah！”she replied, peevishly，“let me alone. If I had not bitten you, who knows how much of Bertalda would have appeared in your story?”"
+      ]
     },
     {
-      "zh": "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
-      "en": "CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMAN"
-    },
-    {
-      "zh": "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
-      "en": "CHAPTER III HOW THEY FOUND UNDINE AGAIN"
-    },
-    {
-      "zh": "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
-      "en": "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOOD"
-    },
-    {
-      "zh": "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
-      "en": "CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORY"
-    },
-    {
-      "zh": "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
-      "en": "CHAPTER VI OF A NUPTIAL CEREMONY"
-    },
-    {
-      "zh": "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
-      "en": "CHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING"
-    },
-    {
-      "zh": "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
-      "en": "CHAPTER VIII THE DAY AFTER THE WEDDING"
-    },
-    {
-      "zh": "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
-      "en": "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM"
-    },
-    {
-      "zh": "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。",
-      "en": "CHAPTER X HOW THEY LIVED IN THE CITY"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITY"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTEN"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHT"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XV THE JOURNEY TO VIENNA"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XVII THE KNIGHT’S DREAM"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED"
-    },
-    {
-      "zh": "",
-      "en": "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED"
-    },
-    {
-      "zh": "",
-      "en": "引子"
-    },
-    {
-      "zh": "",
-      "en": "涡堤孩新婚歌"
-    },
-    {
-      "zh": "",
-      "en": "快来吧，涡堤孩！"
-    },
-    {
-      "zh": "",
-      "en": "第一章 骑士来渔翁家的情形"
-    },
-    {
-      "zh": "",
-      "en": "第二章 涡堤孩到渔人家里的情形"
-    },
-    {
-      "zh": "",
-      "en": "第三章 他们找到涡堤孩的情形"
-    },
-    {
-      "zh": "",
-      "en": "第四章 骑士在林中经过的情形"
-    },
-    {
-      "zh": "",
-      "en": "第五章 骑士住在湖边的情形"
-    },
-    {
-      "zh": "",
-      "en": "第六章 结婚"
-    },
-    {
-      "zh": "",
-      "en": "第七章 结婚以后当晚的情形"
-    },
-    {
-      "zh": "",
-      "en": "第八章 结婚次日"
-    },
-    {
-      "zh": "",
-      "en": "第九章 骑士偕其妻同归"
-    },
-    {
-      "zh": "",
-      "en": "第十章 他们在城中居住的情形"
-    },
-    {
-      "zh": "",
-      "en": "第十一章 培儿托达的生日"
-    },
-    {
-      "zh": "",
-      "en": "第十二章 他们从皇城动身旅行"
-    },
-    {
-      "zh": "",
-      "en": "第十三章 他们居住在林斯推顿城堡时的情形"
-    },
-    {
-      "zh": "",
-      "en": "第十四章 培儿托达偕骑士回家的情形"
-    },
-    {
-      "zh": "",
-      "en": "第十五章 维也纳旅行"
-    },
-    {
-      "zh": "",
-      "en": "第十六章 黑尔勃朗此后所遭逢的情形"
-    },
-    {
-      "zh": "",
-      "en": "第十七章 骑士的梦"
-    },
-    {
-      "zh": "",
-      "en": "第十八章 黑尔勃郎举行婚礼的情形"
-    },
-    {
-      "zh": "",
-      "en": "第十九章 骑士黑尔勃郎埋葬的情形"
+      "chapter_idx": 5,
+      "title_zh": "第四章 骑士在林中经过的情形",
+      "title_en": "CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMO",
+      "pairs": [
+        {
+          "zh": "# 第四章 骑士在林中经过的情形",
+          "en": "# CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMO"
+        },
+        {
+          "zh": "“八天以前，我骑马到那森林背后的自由城市。我一到刚巧那边举行大赛武会，一大群人围着。我就闯入围去，报名与赛。一天我正站在比武场中休息，除下头盔来交给我从人，我忽然觉察一个绝美的妇人，站在厢楼上一瞬不转地对我望着。我就问旁人她是谁。他们说那美貌女郎的名字叫培儿托达，是本地一贵族的养女。她已经注意我，我自然也回答她的青睐，下面较赛的时候，我也特别卖力，无往不利。那天晚上跳舞会恰巧我又是她的舞伴，从此到赛会完结我们常在一起。”",
+          "en": "After having been much driven to and fro in the world, you have perhaps, my dear reader, reached at length some spot where all was well with thee；where the love for home and its calm peace, innate to all, has again sprung up within thee；where thou hast thought that this home was rich with all the flowers of childhood and of the purest, deepest love that rests upon the graves of those that are gone, and thou hast felt it must be good to dwell here and to build habitations. Even if thou hast erred in this, and hast had afterward bitterly to atone for the error, that is nothing to the purpose now, and thou wouldst not, indeed, voluntarily sadden thyself with the unpleasant recollection.But recall that inexpressibly sweet foreboding, that angelic sense of peace, and thou wilt know somewhat of the knight Huldbrand's feelings during his abode on the little promontory."
+        },
+        {
+          "zh": "讲到此，他本来垂着的左手上忽觉得奇痛，打断了他的话头。他转身去看那痛的所在。原来是涡堤孩一口珠牙使劲啮住他的手指，她的神气又怒又恨。但是一下子她又转过她钟爱的秋波，倾入他眼内，口里柔声说道——",
+          "en": "He often perceived with hearty satisfaction that the forest stream rolled along every day more wildly, making its bed ever broader and broader, and prolonging his sojourn on the island to an indefnite period. Part of the day he rambled about with an old cross-bow, which he had found in a corner of the cottage and had repaired；and, watching for the water-fowl, he killed all that he could for the cottage kitchen.When he brought his booty home, Undine rarely neglected to upbraid him with having so cruelly deprived the happy birds of life；indeed she often wept bitterly at the sight he placed before her.But if he came home another time without having shot anything she scolded him no less seriously, since now, from his carelessness and want of skill, they had to be satisfied with living on fsh.He always delighted heartily in her graceful little scoldings, all the more as she generally strove to compensate for her ill-humor by the sweetest caresses.The old people took pleasure in the intimacy of the young pair；they regarded them as betrothed, or even as already united in marriage, and living on this isolated spot, as a succor and support to them in their old age.It was this same sense of seclusion that suggested the idea also to Huldbrand's mind that he was already Undine's accepted one.He felt as if there were no world beyond these surrounding waters, or as if he could never recross them to mingle with other men；and when at times his grazing horse would neigh as if inquiringly to remind him of knightly deeds, or when the coat of arms on his embroidered saddle and horse-gear shone sternly upon him, or when his beautiful sword would suddenly fall from the nail on which it was hanging in the cottage, gliding from the scabbard as it fell, he would quiet the doubts of his mind by saving：“Undine is no fisherman's daughter；she belongs in all probability to some illustrious family abroad.”"
+        },
+        {
+          "zh": "“这是你自己不好！”",
+          "en": "There was only one thing to which he had a strong aversion, and this was, when the old dame reproved Undine in his presence. The wayward girl, it is true, laughed at it for the most part, withoutattempting to conceal her mirth；but it seemed to him as if his honor were concerned, and yet he could not blame the old fisherman's wife, for Undine always deserved at least ten times as many reproofs as she received；so, in his heart he felt the balance in favor of the old woman, and his whole life fowed onward in calm enjoyment."
+        },
+        {
+          "zh": "说过她将头别转了去。黑尔勃郎经她出其不意一咬一嗔，又惊又窘，却也无可奈何，仍旧继续讲他的故事——",
+          "en": "There came, however, an interruption at last. The fsherman and the knight had been accustomed at their mid-day meal, and also in the evening when the wind roared without, as it was always wont to do toward night, to enjoy together a fask of wine.But now the store which the fsherman had from time to time brought with him from the town, was exhausted, and the two men were quite out of humor in consequence."
+        },
+        {
+          "zh": "这培儿托达是又骄傲又乖僻的一个女郎。第二日她就没有第一日可爱，第三日更差了。但是我还是与她周旋，因为她在许多骑士内算和我最亲近些。有一天我和她开玩笑，求她给我一只手套。",
+          "en": "Undine laughed at them excessively all day, but they were neither of them merry enough to join in her jests as usual. Toward evening she went out of the cottage to avoid, as she said, two such long and tiresome faces.As twilight advanced, there were again tokens of a storm, and the water rushed and roared.Full of alarm, the knight and the fsherman sprang to the door, to bring home the girl, remembering the anxiety of that night when Huldbrand had frst come to the cottage.Undine, however, met them, clapping her little hands with delight."
+        },
+        {
+          "zh": "她倒庄严说道：‘要我手套不难，只要你单身敢进那森林去随后来报告我那里面究竟如何情形。’",
+          "en": "“What will you give me，”she said，“to provide you with wine?”or rather，“you need not give me anything，”she continued，“for I am satisfied if you will look merrier and be in better spirits than you have been throughout this whole wearisome day. Only come with me；the forest stream has driven ashore a cask, and I will be condemned to sleep through a whole week if it is not a wine-cask.”The men followed her, and in a sheltered creek on the shore, they actually found a cask, which inspired them with the hope that it contained the generous drink for which they were thirsting.They at once rolled it as quickly as possible toward the cottage, for the western sky was overcast with heavy storm-clouds, and they could observe in the twilight the waves of the lake raising their white, foaming heads, as if looking out for the rain which was presently to pour down upon them.Undine helped the men as much as she was able, and when the storm of rain suddenly burst over them, she said, with a merry threat to the heavy clouds：“Come, come, take care that you don't wet us；we are still some way from shelter.”The old man reproved her for this, as simple presumption, but she laughed softly to herself, and no mischief befell any one in consequence of her levity.Nay, more：contrary to all expectation, they reached the comfortable hearth with their booty perfectly dry, and it was not till they had opened the cask, and had proved that it contained some wonderfully excellent wine, that the rain burst forth from the dark cloud, and the storm raged among the tops of the trees, and over the agitated billows of the lake."
+        },
+        {
+          "zh": "“我其实并不稀罕她的手套，但是我们骑士的习惯，说一句是一句，既然惹了出来，唯有向前去。”",
+          "en": "Several bottles were soon filled from the great cask, which promised a supply for many days, and they were sitting drinking and jesting round the glowing fre, feeling comfortably secured from the raging storm without. Suddenly the old fsherman became very grave and said：“Ah, great God！here we are rejoicing over this rich treasure, and he to whom it once belonged, and of whom the foods have robbed it, has probably lost this precious life in their waters.”"
+        },
+        {
+          "zh": "“我想她爱你。”涡堤孩插进来说。",
+          "en": "“That he has not，”declared Undine, as she smilingly flled theknight's cup to the brim."
+        },
+        {
+          "zh": "黑尔勃郎说：“是有点儿意思。”",
+          "en": "But Huldbrand replied：“By my honor, old father, if I knew where to fnd and to rescue him, no knightly errand and no danger would I shirk. So much, however, I can promise you, that if ever again I reach more inhabited lands, I will fnd out the owner of this wine or his heirs, and requite it twofold, nay, threefold.”"
+        },
+        {
+          "zh": "“哼！”她冷笑着叫道，“她不是呆子，来遣开她爱的人。况且遣他到危险的森林里！要是我，情愿不知道森林里的秘密，也决不会让他去冒险。”",
+          "en": "This delighted the old man；he nodded approvingly to the knight, and drained his cup with a better conscience and greater pleasure."
+        },
+        {
+          "zh": "黑尔勃郎很和气地对她笑笑，接着讲：",
+          "en": "Undine, however, said to Huldbrand：“Do as you will with your gold and your reimbursement；but you spoke foolishly about the venturing out in search；I should cry my eyes out, if you were lost in the attempt, and isn't it true, that you would yourself rather stay with me and the good wine.”"
+        },
+        {
+          "zh": "我是昨天早上动身的。我一进森林，只见那树梗经朝阳照着鲜红绝嫩，地下绿草同绒毯一般光软，树叶微微颤动，好像彼此在那里私语，一路绝好的景致，我心里不觉暗笑那城里人诬空造谣，说这样蜜甜的所在有什么奇情异迹。我想用不了多少时候，就可以对穿树林回来。但是我正在欣欣得意时，我的马已走入绿荫深处，回过头来已经看不见背后的城市。心里想走迷路倒说不定的，大概他们所以怕者就是为此。我所以停了下来，四面看转来想找出太阳的方向，太阳那时已升得很高。刚在那个当儿我觉得前面一棵高大橡树上有一个东西。我猜是熊，我就摸刀，但见那件东西忽然发出粗而可厌的人声说道——",
+          "en": "“Yes, indeed，”answered Huldbrand, smiling."
+        },
+        {
+          "zh": "‘喂，厚颜先生，假使我不把这些树枝咬了，今晚半夜你到哪里受烧烤去呢？’",
+          "en": "“Then，”said Undine，“you spoke unwisely. For charity begins at home, and what do other people concern us?”"
+        },
+        {
+          "zh": "“那东西一面狞笑，一面将树枝搅得怪响，我胯下的马一吓立刻放开蹄子狂奔，所以我始终没有看清楚那魔鬼究竟是什么。”",
+          "en": "The old woman turned away sighing and shaking her head；the fsherman forgot his wonted affection for the pretty girl and scolded her."
+        },
+        {
+          "zh": "老渔人道：“不要这样说。”他将两臂叉成十字形；老妇人也照样一做，一声不发。涡堤孩张着明星似的眼向他望，说道：“这一段最好的地方，是他们究竟没有烧烤他。再讲，可爱的少年！”",
+          "en": "“It sounds exactly，”said he, as he finished his reproof，“as if Turks and heathens had brought you up；may God forgive both me and you, you spoiled child.”"
+        },
+        {
+          "zh": "骑士接着说——",
+          "en": "“Well，”replied Undine，“for all that, it is what I feel, let who will hate brought me up, and all your words can't help that.”"
+        },
+        {
+          "zh": "“我的被惊吓的马背着我往树枝丛里瞎闯，他浑身是汗，也不听勒束。后来他差不多对准一石罅里冲去。其时我猛然看出我马前出现了一个顶高的白人，我的马也见了，吓得停了下来。我乘机扣住了它，我又定神一看，原来方才以为大白人者是一条瀑布的一片银光，从一山脚上一直泻下来，拦断了我马的路。”",
+          "en": "“Silence！”exclaimed the fsherman, and Undine, who, in spite of her pertness, was exceedingly fearful, shrank from him, and moving tremblingly toward Huldbrand, asked him in a soft tone：“Areyou also angry, dear friend?”"
+        },
+        {
+          "zh": "“多谢多谢，瀑布！”涡堤孩喊道，她两只手拍在一起。但是那老人却摇摇头，呆顿顿地注视他面前。",
+          "en": "The knight pressed her tender hand and stroked her hair. He could say nothing, for vexation at the old man's severity toward Undine closed his lips：and thus the two couples sat opposite to each other, with angry feelings and embarrassed silence."
+        },
+        {
+          "zh": "黑尔勃郎又讲——",
+          "en": ""
+        },
+        {
+          "zh": "我刚正整理好鞍缰，我旁边突然发现一个小人，矮而丑得不可以言语形容，浑身棕黄，一个鼻子大得与他其余全体放在一起不相上下。他那横阔的口缝一咧，露出怪样的蠢笑，向我鞠上无数的躬。我不愿意和这丑东西胡闹，我就简括地谢了他，旋转我那余惊未已的马，想换一头走走，要是再碰不见什么，想就回去，那时候太阳早过了子午线，渐渐地西沉。但是忽然像电光似的一闪，那小东西又站在我马前。",
+          "en": ""
+        },
+        {
+          "zh": "我恨恨地说道：‘闪开去！我的牲口很野，小心它撞倒你。’",
+          "en": ""
+        },
+        {
+          "zh": "‘喀！’那矮子也发出怒声，这会儿笑得尤其蠢相。",
+          "en": ""
+        },
+        {
+          "zh": "他说：‘给我些钱，因为我拦住你的马。要是没有我，你同你的马不是早滚入那石罅里去了。哼！’",
+          "en": ""
+        },
+        {
+          "zh": "‘不要装出那许多鬼脸，拿钱去吧，你这谎徒，方才救我的是那瀑布，哪里是你可厌的小鬼！’说着我摸出一块金币，投在他双手张着像叫花似的那怪样的小帽。我就向前，但是他在背后怪叫，忽然他又并着我的马跑得异样地快。我放开缰绳飞跑；但是他也跟着飞跑，跑得那矮鬼浑身都像脱节似的，看了又可笑又可厌。他手里举起我的金币，一路跳一路叫：‘坏钱！坏币！坏币！坏钱！’他放开重浊的嗓子，狠命地喊，每次好像喊断了气。他可怕的红舌头也伸了出来。我倒慌了，只好停了下来，我问他为什么吵得这样凶。‘再拿一块去，’我说，‘拿两块去吧，给我滚开。’",
+          "en": ""
+        },
+        {
+          "zh": "他又重新还他奇丑的敬礼，口里狺狺说道：",
+          "en": ""
+        },
+        {
+          "zh": "‘但是我的小先生，不是金子，这不会是金子，这类的废物我自己就有不少，等一等，我给你看。’",
+          "en": ""
+        },
+        {
+          "zh": "其时忽然地皮变成玻璃似透明，地皮也变成球形，我望进去只见一大群矿工玩着金子银子。他们翻筋斗，豁虎跳，滚在一起，互以金银相击，彼此以金屑吹到面上。我那丑的伴侣，一半在里面，一半在外面；他叫他们把一堆堆金子推给他，他拿出来给我看，哈哈笑着，然后又抛进地里去。他又将我给他的金币递给下面那些人看，他们笑得半死，大家都伸长了脖子发尖声嘲笑我。后来他们爽性伸出涂满矿屑的指头点着我，愈吵愈凶，愈喊愈响，愈跳愈疯，他们一大群都爬出来向我直奔。那时我可真吓了。我的马也大起恐慌。我两腿拼命一夹，它就电掣似的飞跑，这是第二次我在林中瞎闯。",
+          "en": ""
+        },
+        {
+          "zh": "“等到我顿了下来，我觉得一股晚凉。我从树林里望见一条白色的足径，我心里一慰，想那一定是通城里的路。我就往那道上走，但是一个暗洞洞的面貌，完全白色，形状尽在那里变，从树叶里向我看。我想避了他，但是随你怎样避，他总挡着我。后来我益发很想冲他过去，但是他抛下一个大白水泡打在我同马身上，一阵昏转，连方向都认不清楚。那东西一步步赶着我们，只让我们看清楚一个方向。等到我们走上那条路，他紧跟在背后，但是似乎没有恶意的样子。过了一会儿我们四面一看，我看出那白水泡的脸是长在一个一样白的奇大无比的一个身体上。我疑心那一定是游行的水柱，但是终究不知道是什么一回事。那时马和人都倦得很，只好听那白人的指挥，他跟着一路点头，似乎说：‘很对！很对！’所以直到晚来我们到了林边，我望见菜园和湖里的水，你的小村舍，那时候白人也就不知去向。”",
+          "en": ""
+        },
+        {
+          "zh": "那矮鬼手里举着骑士给的金币，一路跳一路叫：“坏钱！坏币！坏币！坏钱！”",
+          "en": ""
+        },
+        {
+          "zh": "最后他们都伸出污迹斑斑的指头指着我。",
+          "en": ""
+        },
+        {
+          "zh": "“好容易出来了！”渔人说。他于是商量他转去的时候最好走哪一条路。但是涡堤孩一个人在那里傻笑。黑尔勃郎觉得了说道：",
+          "en": ""
+        },
+        {
+          "zh": "“我以为你昨天很欢喜见我？为什么我们讲起我要离去，你这样开心？”",
+          "en": ""
+        },
+        {
+          "zh": "涡堤孩说：“因为你不会成功，随你想法去渡那泛滥的涧。其实你还是不试为佳，因为那急水里下来的树枝石片，很容易将你冲得粉碎。至于这条湖，我知道父亲也不能很远地撑你出去。”",
+          "en": ""
+        },
+        {
+          "zh": "黑尔勃郎站起来，笑着，看看究竟她讲的是否事实。老人伴着他，涡堤孩在他们旁边跳。他们一看情形，她的话是对的，骑士心里打算既然如此，只好暂时在这岛上等着，水退了再走。他们走了一转，三人一齐回到屋子里，黑尔勃郎在女孩耳边轻轻说道——",
+          "en": ""
+        },
+        {
+          "zh": "“如此便怎么样呢，小涡堤孩呀？我现在要住下来你讨厌不讨厌？”",
+          "en": ""
+        },
+        {
+          "zh": "“哼，”她悻悻地答道，“算了，不要假惺惺！要不是我咬你那一口，谁知道你那故事里还有多少培儿托达哩！”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章 骑士在林中经过的情形",
+        "“八天以前，我骑马到那森林背后的自由城市。我一到刚巧那边举行大赛武会，一大群人围着。我就闯入围去，报名与赛。一天我正站在比武场中休息，除下头盔来交给我从人，我忽然觉察一个绝美的妇人，站在厢楼上一瞬不转地对我望着。我就问旁人她是谁。他们说那美貌女郎的名字叫培儿托达，是本地一贵族的养女。她已经注意我，我自然也回答她的青睐，下面较赛的时候，我也特别卖力，无往不利。那天晚上跳舞会恰巧我又是她的舞伴，从此到赛会完结我们常在一起。”",
+        "讲到此，他本来垂着的左手上忽觉得奇痛，打断了他的话头。他转身去看那痛的所在。原来是涡堤孩一口珠牙使劲啮住他的手指，她的神气又怒又恨。但是一下子她又转过她钟爱的秋波，倾入他眼内，口里柔声说道——",
+        "“这是你自己不好！”",
+        "说过她将头别转了去。黑尔勃郎经她出其不意一咬一嗔，又惊又窘，却也无可奈何，仍旧继续讲他的故事——",
+        "这培儿托达是又骄傲又乖僻的一个女郎。第二日她就没有第一日可爱，第三日更差了。但是我还是与她周旋，因为她在许多骑士内算和我最亲近些。有一天我和她开玩笑，求她给我一只手套。",
+        "她倒庄严说道：‘要我手套不难，只要你单身敢进那森林去随后来报告我那里面究竟如何情形。’",
+        "“我其实并不稀罕她的手套，但是我们骑士的习惯，说一句是一句，既然惹了出来，唯有向前去。”",
+        "“我想她爱你。”涡堤孩插进来说。",
+        "黑尔勃郎说：“是有点儿意思。”",
+        "“哼！”她冷笑着叫道，“她不是呆子，来遣开她爱的人。况且遣他到危险的森林里！要是我，情愿不知道森林里的秘密，也决不会让他去冒险。”",
+        "黑尔勃郎很和气地对她笑笑，接着讲：",
+        "我是昨天早上动身的。我一进森林，只见那树梗经朝阳照着鲜红绝嫩，地下绿草同绒毯一般光软，树叶微微颤动，好像彼此在那里私语，一路绝好的景致，我心里不觉暗笑那城里人诬空造谣，说这样蜜甜的所在有什么奇情异迹。我想用不了多少时候，就可以对穿树林回来。但是我正在欣欣得意时，我的马已走入绿荫深处，回过头来已经看不见背后的城市。心里想走迷路倒说不定的，大概他们所以怕者就是为此。我所以停了下来，四面看转来想找出太阳的方向，太阳那时已升得很高。刚在那个当儿我觉得前面一棵高大橡树上有一个东西。我猜是熊，我就摸刀，但见那件东西忽然发出粗而可厌的人声说道——",
+        "‘喂，厚颜先生，假使我不把这些树枝咬了，今晚半夜你到哪里受烧烤去呢？’",
+        "“那东西一面狞笑，一面将树枝搅得怪响，我胯下的马一吓立刻放开蹄子狂奔，所以我始终没有看清楚那魔鬼究竟是什么。”",
+        "老渔人道：“不要这样说。”他将两臂叉成十字形；老妇人也照样一做，一声不发。涡堤孩张着明星似的眼向他望，说道：“这一段最好的地方，是他们究竟没有烧烤他。再讲，可爱的少年！”",
+        "骑士接着说——",
+        "“我的被惊吓的马背着我往树枝丛里瞎闯，他浑身是汗，也不听勒束。后来他差不多对准一石罅里冲去。其时我猛然看出我马前出现了一个顶高的白人，我的马也见了，吓得停了下来。我乘机扣住了它，我又定神一看，原来方才以为大白人者是一条瀑布的一片银光，从一山脚上一直泻下来，拦断了我马的路。”",
+        "“多谢多谢，瀑布！”涡堤孩喊道，她两只手拍在一起。但是那老人却摇摇头，呆顿顿地注视他面前。",
+        "黑尔勃郎又讲——",
+        "我刚正整理好鞍缰，我旁边突然发现一个小人，矮而丑得不可以言语形容，浑身棕黄，一个鼻子大得与他其余全体放在一起不相上下。他那横阔的口缝一咧，露出怪样的蠢笑，向我鞠上无数的躬。我不愿意和这丑东西胡闹，我就简括地谢了他，旋转我那余惊未已的马，想换一头走走，要是再碰不见什么，想就回去，那时候太阳早过了子午线，渐渐地西沉。但是忽然像电光似的一闪，那小东西又站在我马前。",
+        "我恨恨地说道：‘闪开去！我的牲口很野，小心它撞倒你。’",
+        "‘喀！’那矮子也发出怒声，这会儿笑得尤其蠢相。",
+        "他说：‘给我些钱，因为我拦住你的马。要是没有我，你同你的马不是早滚入那石罅里去了。哼！’",
+        "‘不要装出那许多鬼脸，拿钱去吧，你这谎徒，方才救我的是那瀑布，哪里是你可厌的小鬼！’说着我摸出一块金币，投在他双手张着像叫花似的那怪样的小帽。我就向前，但是他在背后怪叫，忽然他又并着我的马跑得异样地快。我放开缰绳飞跑；但是他也跟着飞跑，跑得那矮鬼浑身都像脱节似的，看了又可笑又可厌。他手里举起我的金币，一路跳一路叫：‘坏钱！坏币！坏币！坏钱！’他放开重浊的嗓子，狠命地喊，每次好像喊断了气。他可怕的红舌头也伸了出来。我倒慌了，只好停了下来，我问他为什么吵得这样凶。‘再拿一块去，’我说，‘拿两块去吧，给我滚开。’",
+        "他又重新还他奇丑的敬礼，口里狺狺说道：",
+        "‘但是我的小先生，不是金子，这不会是金子，这类的废物我自己就有不少，等一等，我给你看。’",
+        "其时忽然地皮变成玻璃似透明，地皮也变成球形，我望进去只见一大群矿工玩着金子银子。他们翻筋斗，豁虎跳，滚在一起，互以金银相击，彼此以金屑吹到面上。我那丑的伴侣，一半在里面，一半在外面；他叫他们把一堆堆金子推给他，他拿出来给我看，哈哈笑着，然后又抛进地里去。他又将我给他的金币递给下面那些人看，他们笑得半死，大家都伸长了脖子发尖声嘲笑我。后来他们爽性伸出涂满矿屑的指头点着我，愈吵愈凶，愈喊愈响，愈跳愈疯，他们一大群都爬出来向我直奔。那时我可真吓了。我的马也大起恐慌。我两腿拼命一夹，它就电掣似的飞跑，这是第二次我在林中瞎闯。",
+        "“等到我顿了下来，我觉得一股晚凉。我从树林里望见一条白色的足径，我心里一慰，想那一定是通城里的路。我就往那道上走，但是一个暗洞洞的面貌，完全白色，形状尽在那里变，从树叶里向我看。我想避了他，但是随你怎样避，他总挡着我。后来我益发很想冲他过去，但是他抛下一个大白水泡打在我同马身上，一阵昏转，连方向都认不清楚。那东西一步步赶着我们，只让我们看清楚一个方向。等到我们走上那条路，他紧跟在背后，但是似乎没有恶意的样子。过了一会儿我们四面一看，我看出那白水泡的脸是长在一个一样白的奇大无比的一个身体上。我疑心那一定是游行的水柱，但是终究不知道是什么一回事。那时马和人都倦得很，只好听那白人的指挥，他跟着一路点头，似乎说：‘很对！很对！’所以直到晚来我们到了林边，我望见菜园和湖里的水，你的小村舍，那时候白人也就不知去向。”",
+        "那矮鬼手里举着骑士给的金币，一路跳一路叫：“坏钱！坏币！坏币！坏钱！”",
+        "最后他们都伸出污迹斑斑的指头指着我。",
+        "“好容易出来了！”渔人说。他于是商量他转去的时候最好走哪一条路。但是涡堤孩一个人在那里傻笑。黑尔勃郎觉得了说道：",
+        "“我以为你昨天很欢喜见我？为什么我们讲起我要离去，你这样开心？”",
+        "涡堤孩说：“因为你不会成功，随你想法去渡那泛滥的涧。其实你还是不试为佳，因为那急水里下来的树枝石片，很容易将你冲得粉碎。至于这条湖，我知道父亲也不能很远地撑你出去。”",
+        "黑尔勃郎站起来，笑着，看看究竟她讲的是否事实。老人伴着他，涡堤孩在他们旁边跳。他们一看情形，她的话是对的，骑士心里打算既然如此，只好暂时在这岛上等着，水退了再走。他们走了一转，三人一齐回到屋子里，黑尔勃郎在女孩耳边轻轻说道——",
+        "“如此便怎么样呢，小涡堤孩呀？我现在要住下来你讨厌不讨厌？”",
+        "“哼，”她悻悻地答道，“算了，不要假惺惺！要不是我咬你那一口，谁知道你那故事里还有多少培儿托达哩！”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMO",
+        "After having been much driven to and fro in the world, you have perhaps, my dear reader, reached at length some spot where all was well with thee；where the love for home and its calm peace, innate to all, has again sprung up within thee；where thou hast thought that this home was rich with all the flowers of childhood and of the purest, deepest love that rests upon the graves of those that are gone, and thou hast felt it must be good to dwell here and to build habitations. Even if thou hast erred in this, and hast had afterward bitterly to atone for the error, that is nothing to the purpose now, and thou wouldst not, indeed, voluntarily sadden thyself with the unpleasant recollection.But recall that inexpressibly sweet foreboding, that angelic sense of peace, and thou wilt know somewhat of the knight Huldbrand's feelings during his abode on the little promontory.",
+        "He often perceived with hearty satisfaction that the forest stream rolled along every day more wildly, making its bed ever broader and broader, and prolonging his sojourn on the island to an indefnite period. Part of the day he rambled about with an old cross-bow, which he had found in a corner of the cottage and had repaired；and, watching for the water-fowl, he killed all that he could for the cottage kitchen.When he brought his booty home, Undine rarely neglected to upbraid him with having so cruelly deprived the happy birds of life；indeed she often wept bitterly at the sight he placed before her.But if he came home another time without having shot anything she scolded him no less seriously, since now, from his carelessness and want of skill, they had to be satisfied with living on fsh.He always delighted heartily in her graceful little scoldings, all the more as she generally strove to compensate for her ill-humor by the sweetest caresses.The old people took pleasure in the intimacy of the young pair；they regarded them as betrothed, or even as already united in marriage, and living on this isolated spot, as a succor and support to them in their old age.It was this same sense of seclusion that suggested the idea also to Huldbrand's mind that he was already Undine's accepted one.He felt as if there were no world beyond these surrounding waters, or as if he could never recross them to mingle with other men；and when at times his grazing horse would neigh as if inquiringly to remind him of knightly deeds, or when the coat of arms on his embroidered saddle and horse-gear shone sternly upon him, or when his beautiful sword would suddenly fall from the nail on which it was hanging in the cottage, gliding from the scabbard as it fell, he would quiet the doubts of his mind by saving：“Undine is no fisherman's daughter；she belongs in all probability to some illustrious family abroad.”",
+        "There was only one thing to which he had a strong aversion, and this was, when the old dame reproved Undine in his presence. The wayward girl, it is true, laughed at it for the most part, withoutattempting to conceal her mirth；but it seemed to him as if his honor were concerned, and yet he could not blame the old fisherman's wife, for Undine always deserved at least ten times as many reproofs as she received；so, in his heart he felt the balance in favor of the old woman, and his whole life fowed onward in calm enjoyment.",
+        "There came, however, an interruption at last. The fsherman and the knight had been accustomed at their mid-day meal, and also in the evening when the wind roared without, as it was always wont to do toward night, to enjoy together a fask of wine.But now the store which the fsherman had from time to time brought with him from the town, was exhausted, and the two men were quite out of humor in consequence.",
+        "Undine laughed at them excessively all day, but they were neither of them merry enough to join in her jests as usual. Toward evening she went out of the cottage to avoid, as she said, two such long and tiresome faces.As twilight advanced, there were again tokens of a storm, and the water rushed and roared.Full of alarm, the knight and the fsherman sprang to the door, to bring home the girl, remembering the anxiety of that night when Huldbrand had frst come to the cottage.Undine, however, met them, clapping her little hands with delight.",
+        "“What will you give me，”she said，“to provide you with wine?”or rather，“you need not give me anything，”she continued，“for I am satisfied if you will look merrier and be in better spirits than you have been throughout this whole wearisome day. Only come with me；the forest stream has driven ashore a cask, and I will be condemned to sleep through a whole week if it is not a wine-cask.”The men followed her, and in a sheltered creek on the shore, they actually found a cask, which inspired them with the hope that it contained the generous drink for which they were thirsting.They at once rolled it as quickly as possible toward the cottage, for the western sky was overcast with heavy storm-clouds, and they could observe in the twilight the waves of the lake raising their white, foaming heads, as if looking out for the rain which was presently to pour down upon them.Undine helped the men as much as she was able, and when the storm of rain suddenly burst over them, she said, with a merry threat to the heavy clouds：“Come, come, take care that you don't wet us；we are still some way from shelter.”The old man reproved her for this, as simple presumption, but she laughed softly to herself, and no mischief befell any one in consequence of her levity.Nay, more：contrary to all expectation, they reached the comfortable hearth with their booty perfectly dry, and it was not till they had opened the cask, and had proved that it contained some wonderfully excellent wine, that the rain burst forth from the dark cloud, and the storm raged among the tops of the trees, and over the agitated billows of the lake.",
+        "Several bottles were soon filled from the great cask, which promised a supply for many days, and they were sitting drinking and jesting round the glowing fre, feeling comfortably secured from the raging storm without. Suddenly the old fsherman became very grave and said：“Ah, great God！here we are rejoicing over this rich treasure, and he to whom it once belonged, and of whom the foods have robbed it, has probably lost this precious life in their waters.”",
+        "“That he has not，”declared Undine, as she smilingly flled theknight's cup to the brim.",
+        "But Huldbrand replied：“By my honor, old father, if I knew where to fnd and to rescue him, no knightly errand and no danger would I shirk. So much, however, I can promise you, that if ever again I reach more inhabited lands, I will fnd out the owner of this wine or his heirs, and requite it twofold, nay, threefold.”",
+        "This delighted the old man；he nodded approvingly to the knight, and drained his cup with a better conscience and greater pleasure.",
+        "Undine, however, said to Huldbrand：“Do as you will with your gold and your reimbursement；but you spoke foolishly about the venturing out in search；I should cry my eyes out, if you were lost in the attempt, and isn't it true, that you would yourself rather stay with me and the good wine.”",
+        "“Yes, indeed，”answered Huldbrand, smiling.",
+        "“Then，”said Undine，“you spoke unwisely. For charity begins at home, and what do other people concern us?”",
+        "The old woman turned away sighing and shaking her head；the fsherman forgot his wonted affection for the pretty girl and scolded her.",
+        "“It sounds exactly，”said he, as he finished his reproof，“as if Turks and heathens had brought you up；may God forgive both me and you, you spoiled child.”",
+        "“Well，”replied Undine，“for all that, it is what I feel, let who will hate brought me up, and all your words can't help that.”",
+        "“Silence！”exclaimed the fsherman, and Undine, who, in spite of her pertness, was exceedingly fearful, shrank from him, and moving tremblingly toward Huldbrand, asked him in a soft tone：“Areyou also angry, dear friend?”",
+        "The knight pressed her tender hand and stroked her hair. He could say nothing, for vexation at the old man's severity toward Undine closed his lips：and thus the two couples sat opposite to each other, with angry feelings and embarrassed silence."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 引子",
-    "引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
-    "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
-    "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
-    "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
-    "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
-    "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
-    "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
-    "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
-    "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
-    "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
-    "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
-    "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "Contents",
-    "目录",
-    "CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN",
-    "CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMAN",
-    "CHAPTER III HOW THEY FOUND UNDINE AGAIN",
-    "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOOD",
-    "CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORY",
-    "CHAPTER VI OF A NUPTIAL CEREMONY",
-    "CHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING",
-    "CHAPTER VIII THE DAY AFTER THE WEDDING",
-    "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM",
-    "CHAPTER X HOW THEY LIVED IN THE CITY",
-    "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY",
-    "CHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITY",
-    "CHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTEN",
-    "CHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHT",
-    "CHAPTER XV THE JOURNEY TO VIENNA",
-    "CHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND",
-    "CHAPTER XVII THE KNIGHT’S DREAM",
-    "CHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED",
-    "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED",
-    "引子",
-    "涡堤孩新婚歌",
-    "快来吧，涡堤孩！",
-    "第一章 骑士来渔翁家的情形",
-    "第二章 涡堤孩到渔人家里的情形",
-    "第三章 他们找到涡堤孩的情形",
-    "第四章 骑士在林中经过的情形",
-    "第五章 骑士住在湖边的情形",
-    "第六章 结婚",
-    "第七章 结婚以后当晚的情形",
-    "第八章 结婚次日",
-    "第九章 骑士偕其妻同归",
-    "第十章 他们在城中居住的情形",
-    "第十一章 培儿托达的生日",
-    "第十二章 他们从皇城动身旅行",
-    "第十三章 他们居住在林斯推顿城堡时的情形",
-    "第十四章 培儿托达偕骑士回家的情形",
-    "第十五章 维也纳旅行",
-    "第十六章 黑尔勃朗此后所遭逢的情形",
-    "第十七章 骑士的梦",
-    "第十八章 黑尔勃郎举行婚礼的情形",
-    "第十九章 骑士黑尔勃郎埋葬的情形"
-  ],
-  "zh_text": "# 引子\n\n引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。\n\n我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。\n\n这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。\n\n高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。\n\n这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。\n\n他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。\n\n他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。\n\n福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？\n\n他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。\n\n福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”\n\n所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。\n\n现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。",
-  "en_text": "# Chapter_02\n\nContents\n\n目录\n\nCHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN\n\nCHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMAN\n\nCHAPTER III HOW THEY FOUND UNDINE AGAIN\n\nCHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOOD\n\nCHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORY\n\nCHAPTER VI OF A NUPTIAL CEREMONY\n\nCHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING\n\nCHAPTER VIII THE DAY AFTER THE WEDDING\n\nCHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM\n\nCHAPTER X HOW THEY LIVED IN THE CITY\n\nCHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY\n\nCHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITY\n\nCHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTEN\n\nCHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHT\n\nCHAPTER XV THE JOURNEY TO VIENNA\n\nCHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND\n\nCHAPTER XVII THE KNIGHT’S DREAM\n\nCHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED\n\nCHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED\n\n引子\n\n涡堤孩新婚歌\n\n快来吧，涡堤孩！\n\n第一章 骑士来渔翁家的情形\n\n第二章 涡堤孩到渔人家里的情形\n\n第三章 他们找到涡堤孩的情形\n\n第四章 骑士在林中经过的情形\n\n第五章 骑士住在湖边的情形\n\n第六章 结婚\n\n第七章 结婚以后当晚的情形\n\n第八章 结婚次日\n\n第九章 骑士偕其妻同归\n\n第十章 他们在城中居住的情形\n\n第十一章 培儿托达的生日\n\n第十二章 他们从皇城动身旅行\n\n第十三章 他们居住在林斯推顿城堡时的情形\n\n第十四章 培儿托达偕骑士回家的情形\n\n第十五章 维也纳旅行\n\n第十六章 黑尔勃朗此后所遭逢的情形\n\n第十七章 骑士的梦\n\n第十八章 黑尔勃郎举行婚礼的情形\n\n第十九章 骑士黑尔勃郎埋葬的情形"
+  ]
 }

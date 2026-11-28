@@ -4,30 +4,543 @@
   "title_en": "The Celtic Twilight",
   "category": "社会文化经典",
   "author": "外研社编译组  译",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "William Butler Yeats"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "The Celtic Twilight 凯尔特的薄暮",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "The Celtic Twilight 凯尔特的薄暮"
+        },
+        {
+          "zh": "讲故事者",
+          "en": "The Hosting Of The Sidhe 仙军出征"
+        },
+        {
+          "zh": "一个叫帕迪.弗林的老人为我讲述了书中的大部分故事。他个子矮小，眼睛明亮，住在巴利索代尔村一间透风的陋室中。他老说“这儿是斯莱戈郡最神奇的地方”——这里，他指的是精灵们。其他人则认为，这里比不上鼓岩和鼓发。我与他初次见面时，他正在煮蘑菇；再次见面时，他在树篱下睡觉，睡梦中犹带微笑。他的确总是很快活，除了他的眼睛——当这双眼睛在爬满皱纹的眼窝中往外打量时，如兔子的眼睛一般灵活——我想我能察觉到他快乐的眼里也流露出一丝忧郁；这种对未来的忧郁纯粹与生俱来，而且是所有动物都有的。",
+          "en": "A Teller Of Tales 讲故事者"
+        },
+        {
+          "zh": "其实，他生活中有太多的沮丧，年老、性格古怪和耳背使他越发孤独，顽童们又总来烦扰他。也许正因如此，他才如此钟情于欢乐与希望。比如，他喜欢讲述圣科隆巴如何安慰母亲的故事。“母亲，您今天怎么样了？”圣人问道。“更糟糕了。”母亲答道。“愿您明天更糟糕。”圣人说道。第二天，圣科隆巴又来了，两人完全重复了前一天的对话。然而第三天，母亲则说：“感谢上帝，我好些了。”圣人回答她说：“愿您明天更好些。”他也喜欢讲审判之神如何在末日微笑着，嘉赏善行，将堕落者抛入永不熄灭的烈火之中。他看到太多稀奇古怪的景象，有的让他欢喜，有的则让他忧愁。我问他是否见过精灵，他反问：“我还没被他们烦够吗？”我又问他见过报丧女妖没有，“见过，”他说，“就在水边，她用手在河中拍水呢。”",
+          "en": "Belief And Unbelief 相信与怀疑"
+        },
+        {
+          "zh": "拜访帕迪.弗林后不久，我的笔记本几乎记满了他讲的故事和他的话语，现在，我只是稍作文字上的调整，又誊抄了一遍。看着笔记，想着最后几页那将永远无缘填补的空白，心里有些懊恼。帕迪去世了。我有个朋友送他一大瓶威士忌，素有节制的他，见到这么多酒竟然兴奋不已，大醉几日之后，便再也没有醒过来。年事已高，加上生活艰辛，他的身体已不如年轻时那样能扛得住酒精的考验。弗林很会讲故事，和一般讲传奇故事的人不同，他知道如何向人们道尽天堂、地狱、炼狱、精灵王国和人间的故事。他生活的世界并不小，了解的也丝毫不逊于荷马。也许，正由于这类人的存在，盖尔人方能唤回古朴而丰富的想象。如果没有以象征和事件为载体而作的情绪表达，文学将是什么样？如果没有天堂、地狱、炼狱、精灵王国，而仅仅依赖于荒芜的人间，情感该如何表述？不但如此，如果没有勇者敢于将天堂、地狱、炼狱、精灵之地糅合，乃至将兽头安在人身，将人的灵魂置入顽石，那么情怀将如何言表？讲故事的人哪，让我们前进吧，抓住心灵向往的所有猎物，勿要惧怕。万物皆存，所言皆实，人间不过是我们脚下的些许微尘。",
+          "en": "Mortal Help 凡人的帮助"
+        },
+        {
+          "zh": "(1) 巴利索代尔村，斯莱戈郡的一个村庄。",
+          "en": "A Visionary 幻视者"
+        },
+        {
+          "zh": "(2) 斯莱戈郡，属于康诺特省，位于爱尔兰西部。",
+          "en": "Village Ghosts 乡村幽魂"
+        },
+        {
+          "zh": "(3) 鼓岩，也可音译为特拉姆克力夫，爱尔兰斯莱戈郡北部的一个村庄，为叶芝墓地所在地。",
+          "en": "\"Dust Hath Closed Helen's Eye\" “灰尘蒙上海伦的眼睛”"
+        },
+        {
+          "zh": "(4) 鼓发，也可音译为特拉姆海，村庄名。",
+          "en": "A Knight Of The Sheep 羊骑士"
+        },
+        {
+          "zh": "(5) 圣科隆巴（521—597），6世纪爱尔兰著名的基督教传教士。",
+          "en": "An Enduring Heart 忍耐的心"
+        },
+        {
+          "zh": "(6) 女妖，爱尔兰神话中代表死亡、冥世。她常披裹尸布或灰色外袍，或者化身为洗衣妇，在河边洗将死之人的血衣。",
+          "en": "The Sorcerers 巫师"
+        },
+        {
+          "zh": "",
+          "en": "The Devil 魔鬼"
+        },
+        {
+          "zh": "",
+          "en": "Happy And Unhappy Theologians 快乐与不快乐的神学家们"
+        },
+        {
+          "zh": "",
+          "en": "The Last Gleeman 最后的吟游诗人"
+        },
+        {
+          "zh": "",
+          "en": "Regina, Regina Pigmeorum, Veni 女王，精灵女王，来吧"
+        },
+        {
+          "zh": "",
+          "en": "Enchanted Woods 着魔的树林"
+        },
+        {
+          "zh": "",
+          "en": "Miraculous Creatures 神奇物种"
+        },
+        {
+          "zh": "",
+          "en": "Aristotle Of The Books 书虫亚里士多德"
+        },
+        {
+          "zh": "",
+          "en": "The Swine Of The Gods 仙猪"
+        },
+        {
+          "zh": "",
+          "en": "Kidnappers 掳人的精灵"
+        },
+        {
+          "zh": "",
+          "en": "The Untiring Ones 不知疲倦者"
+        },
+        {
+          "zh": "",
+          "en": "Earth, Fire And Water 大地、火和水"
+        },
+        {
+          "zh": "",
+          "en": "The Old Town 古镇"
+        },
+        {
+          "zh": "",
+          "en": "The Man And His Boots 男人和他的靴子"
+        },
+        {
+          "zh": "",
+          "en": "A Coward 胆小鬼"
+        },
+        {
+          "zh": "",
+          "en": "The Three O'Byrnes And The Evil Faeries 三个奥伯尼和邪恶精灵"
+        },
+        {
+          "zh": "",
+          "en": "Drumcliff And Rosses 鼓崖和罗西斯"
+        },
+        {
+          "zh": "",
+          "en": "The Thick Skull Of The Fortunate 幸运者的硬头骨"
+        },
+        {
+          "zh": "",
+          "en": "The Religion Of A Sailor 一个水手的信仰"
+        },
+        {
+          "zh": "",
+          "en": "Concerning The Nearness Together Of Heaven, Earth, And Purgatory 天堂、人间和炼狱的密切关系"
+        },
+        {
+          "zh": "",
+          "en": "The Eaters Of Precious Stones 食宝石者"
+        },
+        {
+          "zh": "",
+          "en": "Our Lady Of The Hills 山中圣母"
+        },
+        {
+          "zh": "",
+          "en": "The Golden Age 黄金时代"
+        },
+        {
+          "zh": "",
+          "en": "A Remonstrance With Scotsmen For Having Soured The Disposition Of Their Ghosts And Faeries 抗议苏格兰人对精灵鬼怪之本性的摧残"
+        },
+        {
+          "zh": "",
+          "en": "The Queen And The Fool 女王与愚人"
+        },
+        {
+          "zh": "",
+          "en": "The Friends Of The People Of Faery 精灵的朋友们"
+        },
+        {
+          "zh": "",
+          "en": "Dreams That Have No Moral 荒诞的梦"
+        },
+        {
+          "zh": "",
+          "en": "By The Roadside 在路边"
+        },
+        {
+          "zh": "",
+          "en": "Into The Twilight 走进薄暮"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "讲故事者",
+        "一个叫帕迪.弗林的老人为我讲述了书中的大部分故事。他个子矮小，眼睛明亮，住在巴利索代尔村一间透风的陋室中。他老说“这儿是斯莱戈郡最神奇的地方”——这里，他指的是精灵们。其他人则认为，这里比不上鼓岩和鼓发。我与他初次见面时，他正在煮蘑菇；再次见面时，他在树篱下睡觉，睡梦中犹带微笑。他的确总是很快活，除了他的眼睛——当这双眼睛在爬满皱纹的眼窝中往外打量时，如兔子的眼睛一般灵活——我想我能察觉到他快乐的眼里也流露出一丝忧郁；这种对未来的忧郁纯粹与生俱来，而且是所有动物都有的。",
+        "其实，他生活中有太多的沮丧，年老、性格古怪和耳背使他越发孤独，顽童们又总来烦扰他。也许正因如此，他才如此钟情于欢乐与希望。比如，他喜欢讲述圣科隆巴如何安慰母亲的故事。“母亲，您今天怎么样了？”圣人问道。“更糟糕了。”母亲答道。“愿您明天更糟糕。”圣人说道。第二天，圣科隆巴又来了，两人完全重复了前一天的对话。然而第三天，母亲则说：“感谢上帝，我好些了。”圣人回答她说：“愿您明天更好些。”他也喜欢讲审判之神如何在末日微笑着，嘉赏善行，将堕落者抛入永不熄灭的烈火之中。他看到太多稀奇古怪的景象，有的让他欢喜，有的则让他忧愁。我问他是否见过精灵，他反问：“我还没被他们烦够吗？”我又问他见过报丧女妖没有，“见过，”他说，“就在水边，她用手在河中拍水呢。”",
+        "拜访帕迪.弗林后不久，我的笔记本几乎记满了他讲的故事和他的话语，现在，我只是稍作文字上的调整，又誊抄了一遍。看着笔记，想着最后几页那将永远无缘填补的空白，心里有些懊恼。帕迪去世了。我有个朋友送他一大瓶威士忌，素有节制的他，见到这么多酒竟然兴奋不已，大醉几日之后，便再也没有醒过来。年事已高，加上生活艰辛，他的身体已不如年轻时那样能扛得住酒精的考验。弗林很会讲故事，和一般讲传奇故事的人不同，他知道如何向人们道尽天堂、地狱、炼狱、精灵王国和人间的故事。他生活的世界并不小，了解的也丝毫不逊于荷马。也许，正由于这类人的存在，盖尔人方能唤回古朴而丰富的想象。如果没有以象征和事件为载体而作的情绪表达，文学将是什么样？如果没有天堂、地狱、炼狱、精灵王国，而仅仅依赖于荒芜的人间，情感该如何表述？不但如此，如果没有勇者敢于将天堂、地狱、炼狱、精灵之地糅合，乃至将兽头安在人身，将人的灵魂置入顽石，那么情怀将如何言表？讲故事的人哪，让我们前进吧，抓住心灵向往的所有猎物，勿要惧怕。万物皆存，所言皆实，人间不过是我们脚下的些许微尘。",
+        "(1) 巴利索代尔村，斯莱戈郡的一个村庄。",
+        "(2) 斯莱戈郡，属于康诺特省，位于爱尔兰西部。",
+        "(3) 鼓岩，也可音译为特拉姆克力夫，爱尔兰斯莱戈郡北部的一个村庄，为叶芝墓地所在地。",
+        "(4) 鼓发，也可音译为特拉姆海，村庄名。",
+        "(5) 圣科隆巴（521—597），6世纪爱尔兰著名的基督教传教士。",
+        "(6) 女妖，爱尔兰神话中代表死亡、冥世。她常披裹尸布或灰色外袍，或者化身为洗衣妇，在河边洗将死之人的血衣。"
+      ],
+      "en_paragraphs": [
+        "The Celtic Twilight 凯尔特的薄暮",
+        "The Hosting Of The Sidhe 仙军出征",
+        "A Teller Of Tales 讲故事者",
+        "Belief And Unbelief 相信与怀疑",
+        "Mortal Help 凡人的帮助",
+        "A Visionary 幻视者",
+        "Village Ghosts 乡村幽魂",
+        "\"Dust Hath Closed Helen's Eye\" “灰尘蒙上海伦的眼睛”",
+        "A Knight Of The Sheep 羊骑士",
+        "An Enduring Heart 忍耐的心",
+        "The Sorcerers 巫师",
+        "The Devil 魔鬼",
+        "Happy And Unhappy Theologians 快乐与不快乐的神学家们",
+        "The Last Gleeman 最后的吟游诗人",
+        "Regina, Regina Pigmeorum, Veni 女王，精灵女王，来吧",
+        "Enchanted Woods 着魔的树林",
+        "Miraculous Creatures 神奇物种",
+        "Aristotle Of The Books 书虫亚里士多德",
+        "The Swine Of The Gods 仙猪",
+        "Kidnappers 掳人的精灵",
+        "The Untiring Ones 不知疲倦者",
+        "Earth, Fire And Water 大地、火和水",
+        "The Old Town 古镇",
+        "The Man And His Boots 男人和他的靴子",
+        "A Coward 胆小鬼",
+        "The Three O'Byrnes And The Evil Faeries 三个奥伯尼和邪恶精灵",
+        "Drumcliff And Rosses 鼓崖和罗西斯",
+        "The Thick Skull Of The Fortunate 幸运者的硬头骨",
+        "The Religion Of A Sailor 一个水手的信仰",
+        "Concerning The Nearness Together Of Heaven, Earth, And Purgatory 天堂、人间和炼狱的密切关系",
+        "The Eaters Of Precious Stones 食宝石者",
+        "Our Lady Of The Hills 山中圣母",
+        "The Golden Age 黄金时代",
+        "A Remonstrance With Scotsmen For Having Soured The Disposition Of Their Ghosts And Faeries 抗议苏格兰人对精灵鬼怪之本性的摧残",
+        "The Queen And The Fool 女王与愚人",
+        "The Friends Of The People Of Faery 精灵的朋友们",
+        "Dreams That Have No Moral 荒诞的梦",
+        "By The Roadside 在路边",
+        "Into The Twilight 走进薄暮"
+      ]
     },
     {
-      "zh": "凯尔特的薄暮",
-      "en": "The Celtic Twilight"
+      "chapter_idx": 2,
+      "title_zh": "正文",
+      "title_en": "The Hosting Of The Sidhe",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "The Hosting Of The Sidhe"
+        },
+        {
+          "zh": "相信与怀疑",
+          "en": "The host is riding from Knocknarea1,"
+        },
+        {
+          "zh": "即便是在西部村庄，也有不少怀疑论者。上次过圣诞，有个女人对我说她不相信地狱和鬼魂。她觉得地狱不过是牧师希望人心向善而编造出来的，鬼魂也不可能被允许随意“在人间到处旅行”。“但是，精灵是有的，”她又说，“小矮人啊，水马啦，还有坠落人间的天使都是存在的。”我还遇到一个胳膊上刺有莫霍克印第安人图案的男人，他的想法与那个女人惊人地相似。不管人们怀疑什么，却从不怀疑精灵的存在，因为，就像那个胳膊上刺有莫霍克印第安人图案的男人对我说的：“它们的存在合情合理嘛。”即使官方也对此深信不疑。",
+          "en": "And over the grave of Clooth-na-bare2;"
+        },
+        {
+          "zh": "大概三年前，在本布尔本山朝海山坡附近的格兰奇村里，有个做佣人的小女孩，一天晚上突然失踪了。附近地区顿时骚动起来，因为据传这个小女孩是被精灵们掳走的。听说，当时有个村民拼命想保住这个女孩子，但最终没能斗过它们，手中只捞到一根扫帚柄。当地治安官参与调查此事，立即下令挨家挨户进行搜查，与此同时，奉劝人们烧掉女孩失踪的那片地里的全部豚草，因为精灵们视豚草为神物。人们花了一个通宵烧掉所有的豚草，治安官也彻夜不停地念着咒语。故事还说，这个小女孩是在第二天的早晨被找到的，她当时正在田地里游荡。女孩说，精灵们带她骑着仙马走了很远，后来，她看到一条大河，那个拼命想救她的人在一只小船上，正顺流而下——精灵们的魔力总是令人异想天开。一路上，精灵们还提到了村子里几个不久将去世的人的名字。",
+          "en": "Caolte3 tossing his burning hair,"
+        },
+        {
+          "zh": "也许治安官是对的。宁可信其有，不可信其无。对于那些非理性的事物或者具有一点真实性的事物，最好还是持相信的态度吧，这要比为了否定而去将真理和谬误一并否定要好；因为当我们这样做时，我们没有灯芯草烛光引路，甚至没有微弱的鬼火在沼泽之地迎面起舞，我们只能在居住着形形色色鬼魂的荒芜之地摸索前行。此外，如果我们在壁炉中和灵魂里燃起长明之火，张开双臂欢迎所有前来取暖的美好生灵，无论对人或幽灵，甚至魔鬼本身，也不忍心呵斥“你走开”，我们真会因此而招致莫大的不幸吗？到头来，我们怎么会知道自己所相信的非理性的事物就不比别人所相信的真理更好呢？毕竟，这些生灵已经在我们的壁炉前与灵魂中取暖了，且随时准备迎接真理的野蜂前来筑巢，酿蜜。野蜂啊，野蜂，请再度临驾我们的世界吧！",
+          "en": "And Niamh4 calling, \"Away, come away;"
+        },
+        {
+          "zh": "(1) 妖精，爱尔兰神话中的男性精灵，个子矮小，常化身为喜欢搞恶作剧的老年男子。",
+          "en": "Empty your heart of its mortal dream."
+        },
+        {
+          "zh": "(2) 莫霍克，北美印第安人的一个分支。",
+          "en": "The winds awaken, the leaves whirl round,"
+        },
+        {
+          "zh": "(3) 本布尔本山，爱尔兰有名的石山，位于斯莱戈郡。",
+          "en": "Our cheeks are pale, our hair is unbound,"
+        },
+        {
+          "zh": "(4) 扫帚柄，传说中女巫乘之飞行于空中。",
+          "en": "Our breasts are heaving, our eyes are a-gleam,"
+        },
+        {
+          "zh": "",
+          "en": "Our arms are waving, our lips are apart,"
+        },
+        {
+          "zh": "",
+          "en": "And if any gaze on our rushing band,"
+        },
+        {
+          "zh": "",
+          "en": "We come between him and the deed of his hand,"
+        },
+        {
+          "zh": "",
+          "en": "We come between him and the hope of his heart.\""
+        },
+        {
+          "zh": "",
+          "en": "The host is rushing 'twixt night and day;"
+        },
+        {
+          "zh": "",
+          "en": "And where is there hope or deed as fair?"
+        },
+        {
+          "zh": "",
+          "en": "Caolte tossing his burning hair,"
+        },
+        {
+          "zh": "",
+          "en": "And Niamh calling, \"Away, come away.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "相信与怀疑",
+        "即便是在西部村庄，也有不少怀疑论者。上次过圣诞，有个女人对我说她不相信地狱和鬼魂。她觉得地狱不过是牧师希望人心向善而编造出来的，鬼魂也不可能被允许随意“在人间到处旅行”。“但是，精灵是有的，”她又说，“小矮人啊，水马啦，还有坠落人间的天使都是存在的。”我还遇到一个胳膊上刺有莫霍克印第安人图案的男人，他的想法与那个女人惊人地相似。不管人们怀疑什么，却从不怀疑精灵的存在，因为，就像那个胳膊上刺有莫霍克印第安人图案的男人对我说的：“它们的存在合情合理嘛。”即使官方也对此深信不疑。",
+        "大概三年前，在本布尔本山朝海山坡附近的格兰奇村里，有个做佣人的小女孩，一天晚上突然失踪了。附近地区顿时骚动起来，因为据传这个小女孩是被精灵们掳走的。听说，当时有个村民拼命想保住这个女孩子，但最终没能斗过它们，手中只捞到一根扫帚柄。当地治安官参与调查此事，立即下令挨家挨户进行搜查，与此同时，奉劝人们烧掉女孩失踪的那片地里的全部豚草，因为精灵们视豚草为神物。人们花了一个通宵烧掉所有的豚草，治安官也彻夜不停地念着咒语。故事还说，这个小女孩是在第二天的早晨被找到的，她当时正在田地里游荡。女孩说，精灵们带她骑着仙马走了很远，后来，她看到一条大河，那个拼命想救她的人在一只小船上，正顺流而下——精灵们的魔力总是令人异想天开。一路上，精灵们还提到了村子里几个不久将去世的人的名字。",
+        "也许治安官是对的。宁可信其有，不可信其无。对于那些非理性的事物或者具有一点真实性的事物，最好还是持相信的态度吧，这要比为了否定而去将真理和谬误一并否定要好；因为当我们这样做时，我们没有灯芯草烛光引路，甚至没有微弱的鬼火在沼泽之地迎面起舞，我们只能在居住着形形色色鬼魂的荒芜之地摸索前行。此外，如果我们在壁炉中和灵魂里燃起长明之火，张开双臂欢迎所有前来取暖的美好生灵，无论对人或幽灵，甚至魔鬼本身，也不忍心呵斥“你走开”，我们真会因此而招致莫大的不幸吗？到头来，我们怎么会知道自己所相信的非理性的事物就不比别人所相信的真理更好呢？毕竟，这些生灵已经在我们的壁炉前与灵魂中取暖了，且随时准备迎接真理的野蜂前来筑巢，酿蜜。野蜂啊，野蜂，请再度临驾我们的世界吧！",
+        "(1) 妖精，爱尔兰神话中的男性精灵，个子矮小，常化身为喜欢搞恶作剧的老年男子。",
+        "(2) 莫霍克，北美印第安人的一个分支。",
+        "(3) 本布尔本山，爱尔兰有名的石山，位于斯莱戈郡。",
+        "(4) 扫帚柄，传说中女巫乘之飞行于空中。"
+      ],
+      "en_paragraphs": [
+        "The Hosting Of The Sidhe",
+        "The host is riding from Knocknarea1,",
+        "And over the grave of Clooth-na-bare2;",
+        "Caolte3 tossing his burning hair,",
+        "And Niamh4 calling, \"Away, come away;",
+        "Empty your heart of its mortal dream.",
+        "The winds awaken, the leaves whirl round,",
+        "Our cheeks are pale, our hair is unbound,",
+        "Our breasts are heaving, our eyes are a-gleam,",
+        "Our arms are waving, our lips are apart,",
+        "And if any gaze on our rushing band,",
+        "We come between him and the deed of his hand,",
+        "We come between him and the hope of his heart.\"",
+        "The host is rushing 'twixt night and day;",
+        "And where is there hope or deed as fair?",
+        "Caolte tossing his burning hair,",
+        "And Niamh calling, \"Away, come away.\""
+      ]
     },
     {
-      "zh": "威廉·巴特勒·叶芝（爱尔兰） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 3,
+      "title_zh": "正文",
+      "title_en": "A Teller Of Tales",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "A Teller Of Tales"
+        },
+        {
+          "zh": "凡人的帮助",
+          "en": "Many of the tales in this book were told me by one Paddy Flynn, a little bright-eyed old man, who lived in a leaky and one-roomed cabin in the village of Ballisodare1, which is, he was wont to say, \"the most gentle\"— whereby he meant faery—“place in the whole of County Sligo2.\" Others hold it, however, but second to Drumcliff3 and Drumahair4. The first time I saw him he was cooking mushrooms for himself; the next time he was asleep under a hedge, smiling in his sleep. He was indeed always cheerful, though I thought I could see in his eyes (swift as the eyes of a rabbit, when they peered out of their wrinkled holes) a melancholy which was well-nigh a portion of their joy; the visionary melancholy of purely instinctive natures and of all animals."
+        },
+        {
+          "zh": "古诗中常记载凡人被掳去助神作战之事。库丘林帮助女神芳德的妹妹和妹夫战胜了福地的另一个种族，从而一度赢得女神的芳心。我也听说，精灵们如果不依靠凡人的帮助，便连曲棍球都没法打，而那些被借助的肉身或者取代它的东西则在家中酣然大睡——讲故事的人这么说。若没有凡人的帮助，精灵们就只是影子，甚至都没办法击球。那天，我和一个朋友在戈尔韦郡的湿地散步时，看到一个面容严峻的老头在挖沟渠。朋友听说此人见过某种异象。最后，我们终于让老人道出了整个故事。那时，他还是个孩子。有一天，他们三十来个大人（男女都有）小孩在一起干活。他们所在的地方已经过了蒂厄姆镇，离诺科纳格不远。开工不久，大家都看到约摸半英里外出现了大约150个精灵。他说其中两个和当时的人们一样穿着深色衣服，相距约100码站着。其他的则穿得花花绿绿，有穿弧形花纹的，有穿格子样式的，还有一些穿着红色马甲。",
+          "en": "And yet there was much in his life to depress him, for in the triple solitude of age, eccentricity, and deafness, he went about much pestered by children. It was for this very reason perhaps that he ever recommended mirth and hopefulness. He was fond, for instance, of telling how Collumcille5 cheered up his mother. \"How are you to-day, mother?\" said the saint. \"Worse,\" replied the mother. \"May you be worse to-morrow,\" said the saint. The next day Collumcille came again, and exactly the same conversation took place, but the third day the mother said, \"Better, thank God.\" And the saint replied, \"May you be better to-morrow.\" He was fond too of telling how the Judge smiles at the last day alike when he rewards the good and condemns the lost to unceasing f lames. He had many strange sights to keep him cheerful or to make him sad. I asked him had he ever seen the faeries, and got the reply, \"Am I not annoyed with them?\" I asked too if he had ever seen the banshee6. \"I have seen it,\" he said, \"down there by the water, batting the river with its hands.\""
+        },
+        {
+          "zh": "他看不清这些精灵在做什么，也许都在打曲棍球吧，因为“看起来像是那样”。他几乎可以赌誓，说他确实看到精灵们时而消失不见，时而又从那两个穿深色衣服的精灵的身体中出来。那两个人身高和常人差不多，其他的要矮小些。看了大约半小时后，他和同伴为之工作的那老头挥着鞭子，叫喊着：“干活，干活，要不完不成了！”我问他，雇主是否也看到了精灵。“哦，是的。但他可不希望付了我们工钱，活却没干完。”雇主催着大伙使劲干活，以至于谁也没看到精灵们最后怎么样了。",
+          "en": "I have copied this account of Paddy Flynn, with a few verbal alterations, from a note-book which I almost filled with his tales and sayings, shortly after seeing him. I look now at the note-book regretfully, for the blank pages at the end will never be filled up. Paddy Flynn is dead; a friend of mine gave him a large bottle of whiskey, and though a sober man at most times, the sight of so much liquor filled him with a great enthusiasm, and he lived upon it for some days and then died. His body, worn out with old age and hard times, could not bear the drink as in his young days. He was a great teller of tales, and unlike our common romancers, knew how to empty heaven, hell, and purgatory, faeryland and earth, to people his stories. He did not live in a shrunken world, but knew of no less ample circumstance than did Homer himself. Perhaps the Gaelic people shall by his like bring back again the ancient simplicity and amplitude of imagination. What is literature but the expression of moods by the vehicle of symbol and incident? And are there not moods which need heaven, hell, purgatory, and faeryland for their expression, no less than this dilapidated earth? Nay, are there not moods which shall find no expression unless there be men who dare to mix heaven, hell, purgatory, and faeryland together, or even to set the heads of beasts to the bodies of men, or to thrust the souls of men into the heart of rocks? Let us go forth, the tellers of tales, and seize whatever prey the heart long for, and have no fear. Everything exists, everything is true, and the earth is only a little dust under our feet."
+        },
+        {
+          "zh": "(1) 库丘林，爱尔兰神话中独身保卫祖国抵抗侵略的英雄。",
+          "en": ""
+        },
+        {
+          "zh": "(2) 芳德，爱尔兰神话中的美貌女神。与库丘林相爱，但遭到库丘林之凡妻的攻击，海神将长袍隔于库丘林与芳德之间，使他们失去对彼此的记忆，回归平静。",
+          "en": ""
+        },
+        {
+          "zh": "(3) 戈尔韦郡，位于爱尔兰西部海岸，属于康诺特省。",
+          "en": ""
+        },
+        {
+          "zh": "(4) 蒂厄姆镇，戈尔韦郡的一个镇。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "凡人的帮助",
+        "古诗中常记载凡人被掳去助神作战之事。库丘林帮助女神芳德的妹妹和妹夫战胜了福地的另一个种族，从而一度赢得女神的芳心。我也听说，精灵们如果不依靠凡人的帮助，便连曲棍球都没法打，而那些被借助的肉身或者取代它的东西则在家中酣然大睡——讲故事的人这么说。若没有凡人的帮助，精灵们就只是影子，甚至都没办法击球。那天，我和一个朋友在戈尔韦郡的湿地散步时，看到一个面容严峻的老头在挖沟渠。朋友听说此人见过某种异象。最后，我们终于让老人道出了整个故事。那时，他还是个孩子。有一天，他们三十来个大人（男女都有）小孩在一起干活。他们所在的地方已经过了蒂厄姆镇，离诺科纳格不远。开工不久，大家都看到约摸半英里外出现了大约150个精灵。他说其中两个和当时的人们一样穿着深色衣服，相距约100码站着。其他的则穿得花花绿绿，有穿弧形花纹的，有穿格子样式的，还有一些穿着红色马甲。",
+        "他看不清这些精灵在做什么，也许都在打曲棍球吧，因为“看起来像是那样”。他几乎可以赌誓，说他确实看到精灵们时而消失不见，时而又从那两个穿深色衣服的精灵的身体中出来。那两个人身高和常人差不多，其他的要矮小些。看了大约半小时后，他和同伴为之工作的那老头挥着鞭子，叫喊着：“干活，干活，要不完不成了！”我问他，雇主是否也看到了精灵。“哦，是的。但他可不希望付了我们工钱，活却没干完。”雇主催着大伙使劲干活，以至于谁也没看到精灵们最后怎么样了。",
+        "(1) 库丘林，爱尔兰神话中独身保卫祖国抵抗侵略的英雄。",
+        "(2) 芳德，爱尔兰神话中的美貌女神。与库丘林相爱，但遭到库丘林之凡妻的攻击，海神将长袍隔于库丘林与芳德之间，使他们失去对彼此的记忆，回归平静。",
+        "(3) 戈尔韦郡，位于爱尔兰西部海岸，属于康诺特省。",
+        "(4) 蒂厄姆镇，戈尔韦郡的一个镇。"
+      ],
+      "en_paragraphs": [
+        "A Teller Of Tales",
+        "Many of the tales in this book were told me by one Paddy Flynn, a little bright-eyed old man, who lived in a leaky and one-roomed cabin in the village of Ballisodare1, which is, he was wont to say, \"the most gentle\"— whereby he meant faery—“place in the whole of County Sligo2.\" Others hold it, however, but second to Drumcliff3 and Drumahair4. The first time I saw him he was cooking mushrooms for himself; the next time he was asleep under a hedge, smiling in his sleep. He was indeed always cheerful, though I thought I could see in his eyes (swift as the eyes of a rabbit, when they peered out of their wrinkled holes) a melancholy which was well-nigh a portion of their joy; the visionary melancholy of purely instinctive natures and of all animals.",
+        "And yet there was much in his life to depress him, for in the triple solitude of age, eccentricity, and deafness, he went about much pestered by children. It was for this very reason perhaps that he ever recommended mirth and hopefulness. He was fond, for instance, of telling how Collumcille5 cheered up his mother. \"How are you to-day, mother?\" said the saint. \"Worse,\" replied the mother. \"May you be worse to-morrow,\" said the saint. The next day Collumcille came again, and exactly the same conversation took place, but the third day the mother said, \"Better, thank God.\" And the saint replied, \"May you be better to-morrow.\" He was fond too of telling how the Judge smiles at the last day alike when he rewards the good and condemns the lost to unceasing f lames. He had many strange sights to keep him cheerful or to make him sad. I asked him had he ever seen the faeries, and got the reply, \"Am I not annoyed with them?\" I asked too if he had ever seen the banshee6. \"I have seen it,\" he said, \"down there by the water, batting the river with its hands.\"",
+        "I have copied this account of Paddy Flynn, with a few verbal alterations, from a note-book which I almost filled with his tales and sayings, shortly after seeing him. I look now at the note-book regretfully, for the blank pages at the end will never be filled up. Paddy Flynn is dead; a friend of mine gave him a large bottle of whiskey, and though a sober man at most times, the sight of so much liquor filled him with a great enthusiasm, and he lived upon it for some days and then died. His body, worn out with old age and hard times, could not bear the drink as in his young days. He was a great teller of tales, and unlike our common romancers, knew how to empty heaven, hell, and purgatory, faeryland and earth, to people his stories. He did not live in a shrunken world, but knew of no less ample circumstance than did Homer himself. Perhaps the Gaelic people shall by his like bring back again the ancient simplicity and amplitude of imagination. What is literature but the expression of moods by the vehicle of symbol and incident? And are there not moods which need heaven, hell, purgatory, and faeryland for their expression, no less than this dilapidated earth? Nay, are there not moods which shall find no expression unless there be men who dare to mix heaven, hell, purgatory, and faeryland together, or even to set the heads of beasts to the bodies of men, or to thrust the souls of men into the heart of rocks? Let us go forth, the tellers of tales, and seize whatever prey the heart long for, and have no fear. Everything exists, everything is true, and the earth is only a little dust under our feet."
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "正文",
+      "title_en": "Belief And Unbelief",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Belief And Unbelief"
+        },
+        {
+          "zh": "幻视者",
+          "en": "There are some doubters even in the western villages. One woman told me last Christmas that she did not believe either in hell or in ghosts. Hell she thought was merely an invention got up by the priest to keep people good; and ghosts would not be permitted, she held, to go \"trapsin about the earth\" at their own free will; \"but there are faeries,\" she added, \"and little leprechauns1, and water-horses and fallen angels.\" I have met also a man with a mohawk2 Indian tattooed upon his arm, who held exactly similar beliefs and unbeliefs. No matter what one doubts one never doubts the faeries, for, as the man with the mohawk Indian on his arm said to me, \"they stand to reason.\" Even the official mind does not escape this faith."
+        },
+        {
+          "zh": "有天晚上，一个年轻人跑到住处来看我，就人间和天堂的创造以及其他话题和我聊开了。我问了他的生活和工作近况。自上次我们见面后，他写了不少诗，画了许多神秘的图案，可最近却既没写诗也没画画。他把心思都放在让自己变得意志顽强，充满活力，且冷静沉着上了，担心情绪化的艺术家生活对自己不利。但他还是很乐意吟诵自己的诗篇，这些都刻在他的脑海中，实际上，有些诗还从未被记录下来。在我听来，这些诗有着狂野的韵律，如狂风吹过芦苇一般（很久前我就写下了这个句子。现在，我以为，这种悲伤似乎属于所有继承了世界上远古人类气质的民族。我不再像以往那样专注于种族神话，但还是原封不动地留下这句话，以及诸如此类的话。我们曾相信它们，也许并没有变得更聪明）。正如一种内心最深处的声音，倾诉着凯尔特的忧伤，倾诉着凯尔特人对在这个世界上从未见过的无数事物的向往。猛然间，我察觉他似乎正有些热切地盯着他的周围。“你看到什么了，X？”我问他。“一位闪闪发光的长着翅膀的女子，长发盖住她的身子，正站在门口附近，”他回答道，差不多是这样的话吧。“这是不是某些活着的人想到我们所带来的影响呢，他们的思想便以那种象征的形式出现在我们面前？”我说道。因为我对通灵的方法以及通灵的交流方式都很了解。“不，”他回答说，“如果真是某个活人的思想，我鲜活的身体应该能感觉到那种生命的气息，我的心跳会加速，我也会屏住呼吸。这是一个灵魂，也许属于某个死去的人，也许属于从来就不曾活过的人。”",
+          "en": "A little girl who was at service in the village of Grange, close under the seaward slopes of Ben Bulben3, suddenly disappeared one night about three years ago. There was at once great excitement in the neighbourhood, because it was rumoured that the faeries had taken her. A villager was said to have long struggled to hold her from them, but at last they prevailed, and he found nothing in his hands but a broomstick4. The local constable was applied to, and he at once instituted a houseto-house search, and at the same time advised the people to burn all the bucalauns (ragweed) on the field she vanished from, because bucalauns are sacred to the faeries. They spent the whole night burning them, the constable repeating spells the while. In the morning the little girl was found, the story goes, wandering in the field. She said the faeries had taken her away a great distance, riding on a faery horse. At last she saw a big river, and the man who had tried to keep her from being carried off was drifting down it—such are the topsy-turvydoms of faery glamour— in a cockleshell. On the way her companions had mentioned the names of several people who were about to die shortly in the village."
+        },
+        {
+          "zh": "我问起他的工作，得知他在一家大商铺做店员。他的兴趣却在于山间漫步，与那些半疯狂、喜好幻想的农夫交谈，或者说服那些怪异的、受良心谴责的人向他敞开心扉，倾诉烦恼。又一个晚上，我去他家，来了几个人谈论他们所信仰的和疑惑的，而他则以自己敏锐的思想之光照耀他们。当他与他们交谈时，幻象有时会光顾他。谣传称，他能说出各人往日的真实经历及其远方的友人。面对这位古怪的老师，人们心怀畏惧，噤若寒蝉。他看似年少，却连最长者也不及他敏锐。",
+          "en": "Perhaps the constable was right. It is better doubtless to believe much unreason and a little truth than to deny for denial's sake truth and unreason alike, for when we do this we have not even a rush candle to guide our steps, not even a poor sowlth to dance before us on the marsh, and must needs fumble our way into the great emptiness where dwell the mis-shapen dhouls. And after all, can we come to so great evil if we keep a little fire on our hearths and in our souls, and welcome with open hand whatever of excellent come to warm itself, whether it be man or phantom, and do not say too fiercely, even to the dhouls themselves, \"Be ye gone\"? When all is said and done, how do we not know but that our own unreason may be better than another's truth? For it has been warmed on our hearths and in our souls, and is ready for the wild bees of truth to hive in it, and make their sweet honey. Come into the world again, wild bees, wild bees!"
+        },
+        {
+          "zh": "他给我吟诵的诗歌中充满了他的天性和梦幻。时而，讲述他前几世的生活（他相信自己有前世）；时而，讲述那些与他交谈过的人，展现出他们的内心世界。我告诉他，我想就他和这首诗歌写一篇文章。他答复我说，可以这么做，只要不提他的名字，因为他希望自己永远都“无名，平凡，超然”。次日，我收到他寄来的一大捆诗，还有一张这样的便条：“这些都是你说过喜欢的诗篇。我想我将不再作诗或画画了，我准备去经历另一种人生的生命轮回。我将使自己的根须和枝条坚硬起来，而现在并非是我吐露新叶与繁花之时。”",
+          "en": ""
+        },
+        {
+          "zh": "那些诗歌都竭力通过种种朦胧的幻象来捕捉某种强烈而飘忽的情绪。整体说来，每一篇都有精彩的段落，但往往都植入了他的思想。这些思想显然都具有他独特的价值观念；而对他人而言，这些思想却像某种无名的铸币。在这些人眼中，这些仅仅是黄铜、紫铜，顶多是褪去光泽的银子。有时，思想之美却又被粗心的书写所遮掩，似乎他突然间怀疑书写不过是一种愚蠢的苦力。他不时在诗篇中画上插图，这些并不完美的注解丝毫也掩盖不了他情感的极致之美。他所信仰的精灵们给他提供了许多题材，特别是：厄尔塞尔多恩的托马斯静坐在暮霭之中，年轻而美丽的精灵从暗处轻柔地斜探出身来，朝他低声耳语。他最喜欢色彩带来的强烈效果：精灵们头上长的并非头发，而是孔雀的羽毛；幽灵从火焰旋涡中朝星星伸手；一个精灵手捧一个斑斓如虹的水晶球——灵魂的象征——经过。然而，在这绚烂色彩的慷慨背后，始终隐藏着他对人类脆弱希望的温柔布道。他这种精神上的热望吸引了那些像他一样寻求启示或悼念已逝欢乐的人们向他靠近。其中一个人给人印象尤其深刻。一两年前的冬天，他大半个晚上都在山中来来回回游荡，与一位老农进行对话。老人对大多人都保持沉默，却向他倾吐心声。两人都郁郁寡欢：X是因为开始那会儿刚发现美术和诗歌不适合自己；老农则因为年迈无所成，希望不复存在。他们都是如此典型的凯尔特人，都奋力追逐着某些言语或行为永远无法彻底表述的某种东西。老农带着深沉的忧伤沉浸在自己的思绪中。他时而喟叹“上帝拥有天堂——上帝拥有天堂——但他还思慕着人间”，时而又哀悼自己的老邻居们都撒手人寰，所有人都已经遗忘了他：过去每走进一户人家，邻居们都为他拉上一把椅子；而现在，人们说：“那边那个老头是谁啊？”“我的末日就要到了。”他重复着，接着又说起上帝和天堂。他不止一次朝大山挥舞手臂，说：“只有我自己知道40年前那颗荆棘树下所发生的事情。”每次说这句话时，他的泪珠就在月光下闪闪发光。",
+          "en": ""
+        },
+        {
+          "zh": "想起X时，我脑海中总会浮现出这位老人的样子。他们都在追寻着——一个用散漫的语言，一个凭借具有象征意义的图画和敏感富有寓意的诗歌——来表达某种难以形容的东西；他们——愿X能原谅我——都拥有凯尔特人心底那无边且朦胧的张狂。所有的主人公大抵都是这样：农夫幻想者们，地主决斗者们，所有纷纷扰扰的传说——库丘林与大海作战两日，直到海浪将他淹没，吞噬掉他的生命；克伍特袭击众神宫邸；奥辛贪心不足，欲得精灵王国所有的欢乐，苦寻300年，徒劳无功；这两个神秘人物在群山间上下游走，以呓语般的词句吐露出灵魂深处最炙热的梦想；以及我这个认为他们如此有趣的人——如此种种，都属于包罗万象的伟大的凯尔特文化的一部分，其间深意无人发觉，也不曾有天使揭示。",
+          "en": ""
+        },
+        {
+          "zh": "(1) 厄尔塞尔多恩的托马斯（1220—1298），13世纪苏格兰著名的预言大师。",
+          "en": ""
+        },
+        {
+          "zh": "(2) 奥辛，爱尔兰神话中的勇士。被尼尔芙带到不老国，并与之育有一子一女。浑然中在不老国度过300年，奥辛决定回到爱尔兰。因未能遵照尼尔芙使之不老的嘱托而变为一个300多岁的老人，不久即死去。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "幻视者",
+        "有天晚上，一个年轻人跑到住处来看我，就人间和天堂的创造以及其他话题和我聊开了。我问了他的生活和工作近况。自上次我们见面后，他写了不少诗，画了许多神秘的图案，可最近却既没写诗也没画画。他把心思都放在让自己变得意志顽强，充满活力，且冷静沉着上了，担心情绪化的艺术家生活对自己不利。但他还是很乐意吟诵自己的诗篇，这些都刻在他的脑海中，实际上，有些诗还从未被记录下来。在我听来，这些诗有着狂野的韵律，如狂风吹过芦苇一般（很久前我就写下了这个句子。现在，我以为，这种悲伤似乎属于所有继承了世界上远古人类气质的民族。我不再像以往那样专注于种族神话，但还是原封不动地留下这句话，以及诸如此类的话。我们曾相信它们，也许并没有变得更聪明）。正如一种内心最深处的声音，倾诉着凯尔特的忧伤，倾诉着凯尔特人对在这个世界上从未见过的无数事物的向往。猛然间，我察觉他似乎正有些热切地盯着他的周围。“你看到什么了，X？”我问他。“一位闪闪发光的长着翅膀的女子，长发盖住她的身子，正站在门口附近，”他回答道，差不多是这样的话吧。“这是不是某些活着的人想到我们所带来的影响呢，他们的思想便以那种象征的形式出现在我们面前？”我说道。因为我对通灵的方法以及通灵的交流方式都很了解。“不，”他回答说，“如果真是某个活人的思想，我鲜活的身体应该能感觉到那种生命的气息，我的心跳会加速，我也会屏住呼吸。这是一个灵魂，也许属于某个死去的人，也许属于从来就不曾活过的人。”",
+        "我问起他的工作，得知他在一家大商铺做店员。他的兴趣却在于山间漫步，与那些半疯狂、喜好幻想的农夫交谈，或者说服那些怪异的、受良心谴责的人向他敞开心扉，倾诉烦恼。又一个晚上，我去他家，来了几个人谈论他们所信仰的和疑惑的，而他则以自己敏锐的思想之光照耀他们。当他与他们交谈时，幻象有时会光顾他。谣传称，他能说出各人往日的真实经历及其远方的友人。面对这位古怪的老师，人们心怀畏惧，噤若寒蝉。他看似年少，却连最长者也不及他敏锐。",
+        "他给我吟诵的诗歌中充满了他的天性和梦幻。时而，讲述他前几世的生活（他相信自己有前世）；时而，讲述那些与他交谈过的人，展现出他们的内心世界。我告诉他，我想就他和这首诗歌写一篇文章。他答复我说，可以这么做，只要不提他的名字，因为他希望自己永远都“无名，平凡，超然”。次日，我收到他寄来的一大捆诗，还有一张这样的便条：“这些都是你说过喜欢的诗篇。我想我将不再作诗或画画了，我准备去经历另一种人生的生命轮回。我将使自己的根须和枝条坚硬起来，而现在并非是我吐露新叶与繁花之时。”",
+        "那些诗歌都竭力通过种种朦胧的幻象来捕捉某种强烈而飘忽的情绪。整体说来，每一篇都有精彩的段落，但往往都植入了他的思想。这些思想显然都具有他独特的价值观念；而对他人而言，这些思想却像某种无名的铸币。在这些人眼中，这些仅仅是黄铜、紫铜，顶多是褪去光泽的银子。有时，思想之美却又被粗心的书写所遮掩，似乎他突然间怀疑书写不过是一种愚蠢的苦力。他不时在诗篇中画上插图，这些并不完美的注解丝毫也掩盖不了他情感的极致之美。他所信仰的精灵们给他提供了许多题材，特别是：厄尔塞尔多恩的托马斯静坐在暮霭之中，年轻而美丽的精灵从暗处轻柔地斜探出身来，朝他低声耳语。他最喜欢色彩带来的强烈效果：精灵们头上长的并非头发，而是孔雀的羽毛；幽灵从火焰旋涡中朝星星伸手；一个精灵手捧一个斑斓如虹的水晶球——灵魂的象征——经过。然而，在这绚烂色彩的慷慨背后，始终隐藏着他对人类脆弱希望的温柔布道。他这种精神上的热望吸引了那些像他一样寻求启示或悼念已逝欢乐的人们向他靠近。其中一个人给人印象尤其深刻。一两年前的冬天，他大半个晚上都在山中来来回回游荡，与一位老农进行对话。老人对大多人都保持沉默，却向他倾吐心声。两人都郁郁寡欢：X是因为开始那会儿刚发现美术和诗歌不适合自己；老农则因为年迈无所成，希望不复存在。他们都是如此典型的凯尔特人，都奋力追逐着某些言语或行为永远无法彻底表述的某种东西。老农带着深沉的忧伤沉浸在自己的思绪中。他时而喟叹“上帝拥有天堂——上帝拥有天堂——但他还思慕着人间”，时而又哀悼自己的老邻居们都撒手人寰，所有人都已经遗忘了他：过去每走进一户人家，邻居们都为他拉上一把椅子；而现在，人们说：“那边那个老头是谁啊？”“我的末日就要到了。”他重复着，接着又说起上帝和天堂。他不止一次朝大山挥舞手臂，说：“只有我自己知道40年前那颗荆棘树下所发生的事情。”每次说这句话时，他的泪珠就在月光下闪闪发光。",
+        "想起X时，我脑海中总会浮现出这位老人的样子。他们都在追寻着——一个用散漫的语言，一个凭借具有象征意义的图画和敏感富有寓意的诗歌——来表达某种难以形容的东西；他们——愿X能原谅我——都拥有凯尔特人心底那无边且朦胧的张狂。所有的主人公大抵都是这样：农夫幻想者们，地主决斗者们，所有纷纷扰扰的传说——库丘林与大海作战两日，直到海浪将他淹没，吞噬掉他的生命；克伍特袭击众神宫邸；奥辛贪心不足，欲得精灵王国所有的欢乐，苦寻300年，徒劳无功；这两个神秘人物在群山间上下游走，以呓语般的词句吐露出灵魂深处最炙热的梦想；以及我这个认为他们如此有趣的人——如此种种，都属于包罗万象的伟大的凯尔特文化的一部分，其间深意无人发觉，也不曾有天使揭示。",
+        "(1) 厄尔塞尔多恩的托马斯（1220—1298），13世纪苏格兰著名的预言大师。",
+        "(2) 奥辛，爱尔兰神话中的勇士。被尼尔芙带到不老国，并与之育有一子一女。浑然中在不老国度过300年，奥辛决定回到爱尔兰。因未能遵照尼尔芙使之不老的嘱托而变为一个300多岁的老人，不久即死去。"
+      ],
+      "en_paragraphs": [
+        "Belief And Unbelief",
+        "There are some doubters even in the western villages. One woman told me last Christmas that she did not believe either in hell or in ghosts. Hell she thought was merely an invention got up by the priest to keep people good; and ghosts would not be permitted, she held, to go \"trapsin about the earth\" at their own free will; \"but there are faeries,\" she added, \"and little leprechauns1, and water-horses and fallen angels.\" I have met also a man with a mohawk2 Indian tattooed upon his arm, who held exactly similar beliefs and unbeliefs. No matter what one doubts one never doubts the faeries, for, as the man with the mohawk Indian on his arm said to me, \"they stand to reason.\" Even the official mind does not escape this faith.",
+        "A little girl who was at service in the village of Grange, close under the seaward slopes of Ben Bulben3, suddenly disappeared one night about three years ago. There was at once great excitement in the neighbourhood, because it was rumoured that the faeries had taken her. A villager was said to have long struggled to hold her from them, but at last they prevailed, and he found nothing in his hands but a broomstick4. The local constable was applied to, and he at once instituted a houseto-house search, and at the same time advised the people to burn all the bucalauns (ragweed) on the field she vanished from, because bucalauns are sacred to the faeries. They spent the whole night burning them, the constable repeating spells the while. In the morning the little girl was found, the story goes, wandering in the field. She said the faeries had taken her away a great distance, riding on a faery horse. At last she saw a big river, and the man who had tried to keep her from being carried off was drifting down it—such are the topsy-turvydoms of faery glamour— in a cockleshell. On the way her companions had mentioned the names of several people who were about to die shortly in the village.",
+        "Perhaps the constable was right. It is better doubtless to believe much unreason and a little truth than to deny for denial's sake truth and unreason alike, for when we do this we have not even a rush candle to guide our steps, not even a poor sowlth to dance before us on the marsh, and must needs fumble our way into the great emptiness where dwell the mis-shapen dhouls. And after all, can we come to so great evil if we keep a little fire on our hearths and in our souls, and welcome with open hand whatever of excellent come to warm itself, whether it be man or phantom, and do not say too fiercely, even to the dhouls themselves, \"Be ye gone\"? When all is said and done, how do we not know but that our own unreason may be better than another's truth? For it has been warmed on our hearths and in our souls, and is ready for the wild bees of truth to hive in it, and make their sweet honey. Come into the world again, wild bees, wild bees!"
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "正文",
+      "title_en": "Mortal Help",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Mortal Help"
+        },
+        {
+          "zh": "乡村幽魂",
+          "en": "One hears in the old poems of men taken away to help the gods in a battle, and Cuchullain1 won the goddess Fand2 for a while, by helping her married sister and her sister's husband to overthrow another nation of the Land of Promise. I have been told, too, that the people of faery cannot even play at hurley unless they have on either side some mortal, whose body, or whatever has been put in its place, as the story-teller would say, is asleep at home. Without mortal help they are shadowy and cannot even strike the balls. One day I was walking over some marshy land in Galway3 with a friend when we found an old, hard-featured man digging a ditch. My friend had heard that this man had seen a wonderful sight of some kind, and at last we got the story out of him. When he was a boy he was working one day with about thirty men and women and boys. They were beyond Tuam4 and not far from Knock-na-gur. Presently they saw, all thirty of them, and at a distance of about half-a-mile, some hundred and fifty of the people of faery. There were two of them, he said, in dark clothes like people of our own time, who stood about a hundred yards from one another, but the others wore clothes of all colours, \"bracket\" or chequered, and some with red waistcoats."
+        },
+        {
+          "zh": "在大城市中，我们不知不觉沉浸于自己的小圈子中，对世界知之甚少。小镇和乡间生活却没有什么小圈子，因为那里的人不够多。在那里，你定能了解到整个世界。每个人自成一个阶级，每个时辰都有新的挑战。走过村尾的小酒馆时，你会将自己偏爱的念头抛在脑后，因为你无法遇到能和你共享的人。我们聆听雄辩滔滔的演说，读书写书，处理世间的所有事务。乡间静默寡言的人们则过着一成不变的生活；不管我们说些什么，但他们铁锹握在手中的感觉从未改变：好年景和坏年景循环往复，一如既往。沉默的村民对我们，就如村庄马厩里的老马透过生锈的栅栏向外凝视时那般淡漠。古时候，地图绘制者在未经勘测的地域写上“此处有狮群出没”。渔夫和农夫的村子和我们的世界大不一样，对于它们，我们也只能写上唯一确定的话，“此处有幽灵出没”。",
+          "en": "He could not see what they were doing, but all might have been playing hurley, for \"they looked as if it was that.\" Sometimes they would vanish, and then he would almost swear they came back out of the bodies of the two men in dark clothes. These two men were of the size of living men, but the others were small. He saw them for about half-an-hour, and then the old man he and those about him were working for took up a whip and said, \"Get on, get on, or we will have no work done!\" I asked if he saw the faeries too, \"Oh, yes, but he did not want work he was paying wages for to be neglected.\" He made everybody work so hard that nobody saw what happened to the faeries."
+        },
+        {
+          "zh": "我说的鬼魂住在伦斯特省的H村。在这个古老的村庄里，小路弯弯曲曲，陈旧的修道院墓地长满了高大的荒草，村里种满了绿油油的矮小的冷杉树，码头上横着几条渔船。小村在历史上名不见经传，在昆虫编年史上倒是颇有名气。稍微往西走，有个小海湾，若你在那里连续观察几个晚上，可能会看到一种极其罕见的蛾子，在黑夜结束或黎明开始时，沿着潮水的边缘振翅飞行。100年前，这种蛾子随着运输丝绸和缎带的走私货船从意大利来到这里。捕蛾者们若是扔掉网兜，转而猎取鬼魂、精灵或像莉莉斯的孩子们之类的故事，他们就远不必费捕蛾那么大的耐心了。",
+          "en": ""
+        },
+        {
+          "zh": "晚上，胆怯者若要走这个村庄，往往需要有周详的对策。曾听到有人抱怨：“主啊，我该怎么走？如果走邓巴尔山，老船长伯尼说不准会发现我。如果沿河边走吧，上台阶的时候无头鬼在等着，码头边也有一个呢。老墓地围墙根么，有个新鬼。如果干脆绕着走另外一条路，斯图尔特夫人会在山坡大门出没，而魔鬼自己正守着医院路呢。”",
+          "en": ""
+        },
+        {
+          "zh": "我始终没有听说他毅然走向了哪个幽灵，但我觉得肯定不是医院路的那个。霍乱时期，人们在那里搭了个棚子接收病人。后来不需要了，棚子也就被推倒了。此后，那里突然冒出许多鬼魂、恶魔和精灵。H村有个叫帕迪.贝某某的农夫，力大无穷，滴酒不沾。他的妻子和妻妹经常好奇地想，他那么大力气，要是喝醉了酒会做出什么事情来呢。有天晚上，这个农夫从医院路经过，看到个什么东西，开始以为是只温顺的兔子，过了会儿发现是只白猫。当他走近的时候，那个畜生开始膨胀，越变越大，与此同时，他感到自己的力量正在一点点消失，似乎被吸走了。他转身逃跑了。",
+          "en": ""
+        },
+        {
+          "zh": "医院路旁边是“精灵路”，每天晚上，精灵们都在山间和海边往返。在海边精灵路的尽头有间小屋。阿布纳西夫人住在里边。有天晚上，她敞着门等儿子回家，她丈夫在炉火边打盹。一个高个子男人走了进来，坐在她丈夫旁边。等他坐了一会儿，女人问他：“看在上帝的份上，你到底是谁？”那人起身走了，留下了一句话：“千万不要在这个时候敞开门，否则可能会招致不幸。”她叫醒丈夫，说了这件事。“有个好人和我们在一起呢，”丈夫说。",
+          "en": ""
+        },
+        {
+          "zh": "那个胆怯的人选择的可能是山坡大门边斯图尔特夫人的那个方向。她生前是新教牧师的妻子。“还没听说过她的灵魂伤害过谁。”村民们说，“她只是在世间赎罪罢了。”然而，在她出没的山坡大门附近，一度曾出现过一个更为离奇的鬼魂。她经常出没于村庄西头一条叫博根的草丛遍布的巷子。我详细记下了她的故事：一个典型的乡村悲剧。村头那个巷子里有一座小房子，里面住着一个漆匠，名叫吉姆.蒙哥马利，家里还有妻子和几个孩子。男人比邻居们出身略微高贵一点，带点纨绔子弟习气。他的妻子身材高大，但有一天，男人因酗酒被村里的唱诗班开除了，回家后将她揍了一顿。妻子有个妹妹，个子和姐姐一般高大，气力也不在话下。她闻讯赶来，取下一扇百叶窗揍了姐夫一顿（蒙哥马利做什么都很在行，将家中每扇窗户外都安了百叶窗）。男人威胁说去起诉她，妻妹说，他要是敢那样做，就敲碎他每一根骨头。她不再和姐姐说话，气她竟然让这么个小个子男人给打了。吉姆.蒙哥马利日子过得愈来愈糟糕，不久妻子便开始吃不饱了，但她很要强，也没告诉别人。在寒冷的晚上，她常常没火烤。要是有邻居来串门，她就说正打算睡觉才灭了火。周围的人老听到丈夫打她，但她从未向谁说过，身子也瘦到了极点。最后，在一个周六，她和孩子们都没吃的了。她再也受不了了，就跑到牧师那去借钱，借到30先令。丈夫碰到她，拿走钱，还打了她一顿。到了周一，女人变得很虚弱，叫人请来凯莉夫人。凯莉夫人一见到她，就说，“天哪，快要死的人了啊。”于是她派人去请牧师和医生。女人不到一个钟头就死了。女人死后，蒙哥马利对孩子们疏于照料，房东便将他们送到救济院。之后没几天，凯莉夫人晚上从那条巷子回家时，蒙哥马利夫人的灵魂出现了，跟着她，直到她抵达家门才离去。凯莉夫人将这件事告诉了牧师R神父，他是当地一位非常有名的文物专家，却怎么也不相信有这种事。几天后的一个夜里，凯莉夫人又在同一个地方遇到那个鬼魂。她恐惧极了，不敢走回家，半道上在一个邻居的小屋前停下来，请求进屋，屋里的人回答说要上床睡觉了。她大喊道：“看在上帝的份上，让我进去吧，要不我就砸开门。”门开了，她这才摆脱了鬼魂。次日，她又向牧师说了此事。这回他信了，并说如果她不开口和鬼魂说话，就会一直被缠着。",
+          "en": ""
+        },
+        {
+          "zh": "第三次在那条巷子遇到鬼魂，凯莉夫人问它是什么让她不能安息。鬼魂说，必须把孩子们带出救济院，因为她从没有亲戚去过那里面。此外，若要使她的灵魂安息，需要做三次弥撒。“我丈夫若不信你，”她说，“让他看这个。”说着，用三个指头碰了一下凯莉夫人的手腕，手腕被碰之处便肿胀变黑了。鬼魂随即消失了。蒙哥马利起初不相信妻子显形了。“她应该是不会让凯莉夫人看到自己的，”他说，“她只在尊贵的人面前现身。”但三个指印说服了他，孩子们也被带出了救济院。牧师做了三次弥撒，自此鬼魂再也没出现过，想必是获得安宁了吧。后来，蒙哥马利一直酗酒，家境愈加窘迫，最后死在救济院。",
+          "en": ""
+        },
+        {
+          "zh": "我认识一些人，他们觉得自己在码头上见过无头鬼魂。有人说，自己有一次晚上路过老墓地的围墙，看见一个带着白色饰边帽子的女人（我在想她的帽子上为什么有白色饰边。梅奥郡的老妇人给我讲过许多故事，她曾经就说过她丈夫的兄弟看到“一个带着白色饰边帽子的女人在地里绕着垛子走，没多久他就受了伤，六个月后去世了”）爬出来，一路跟着他到家门口。村民猜测女人跟着他可能想伺机报复。很多人喜欢用“我死了也要缠着你”来威胁别人。这个男人的妻子有次被吓得半死，她认为自己遇到了一个化作狗形的魔鬼。",
+          "en": ""
+        },
+        {
+          "zh": "以上说的只是户外的一些幽魂，那些更恋家的幽灵则聚集在屋内，多得像向阳屋檐下的燕子。",
+          "en": ""
+        },
+        {
+          "zh": "一天晚上，弗拉迪巷的一位诺兰夫人正守着将要咽气的孩子，突然听到一阵敲门声。她担心那敲门的不是人，就没有去开。敲门声停了。没多久，后门和前门相继猛地开了，随即又关了。她丈夫出去看是怎么回事，发现两扇门都闩着。孩子断气了。门又像先前那样开了又关。诺兰夫人想起来，照习俗应该打开门或窗让灵魂离去，但自己忘了这事。这些奇怪的开门、关门和敲门声都是那些照料垂死者的神灵发出的警告和提醒吧。",
+          "en": ""
+        },
+        {
+          "zh": "家中的鬼魂通常不会伤人且怀有善意，我们应当尽量包容它们的存在，它能为同它一起住的人带来好运。记得有两个孩子和母亲以及兄弟姐妹们同睡一间小屋，屋里还有个幽灵。这家人在都柏林街头卖鲱鱼，并不是很介意和鬼魂同住，因为他们知道住在这间“闹鬼”的屋里，往往毫不费劲就把鱼卖掉了。",
+          "en": ""
+        },
+        {
+          "zh": "我认识西边村庄里的一些幽灵预言者。康诺特省的故事和伦斯特省的差别很大。H村庄的幽灵们都忧郁且实在，它们出来宣告死亡，履行一些义务，为冤屈复仇，甚至偿付账单——就如某天一个渔夫的女儿做的——然后，匆忙赶去安息。它们做的一切都光明正大，有条不紊。只有魔鬼才会把自己变成白猫或黑狗，鬼魂不会。讲这些故事的都是些贫穷、认真的渔民，他们从幽灵的行为中发现了恐惧的魅力。而西边村子的故事，高雅中透着精灵古怪，荒诞不经而又引人入胜。讲故事的人们住在最原始而美丽的地方，那里的天空永远布满奇幻的浮云。他们都是些农夫和劳工，偶尔打点鱼，他们并不太害怕幽灵，也能感受到幽灵行为中的艺术和幽默气息，从而获得快乐。幽灵们也会分享他们那古怪的乐趣。有一个西部小镇，废弃的码头上荒草丛生，那里的幽灵充满活力，据说有哪个无鬼神论者胆敢在鬼屋里睡觉的话，幽灵们会将他扔出窗户，把床也丢出去。周边的村子里，幽灵们则采用最奇怪的化身。一个老绅士死后变成了一只巨大的兔子，在自家园子里偷卷心菜。还有个坏心眼的船长，死后变成鹬，在屋墙的泥灰中呆了数年，发出极为凄厉的叫声，墙倒后才离开。墙倒的时候，这只鹬从坚固的泥灰中跑出来，尖叫着飞走了。",
+          "en": ""
+        },
+        {
+          "zh": "(1) 伦斯特省，爱尔兰东部的一个省，下设12郡，包括都柏林等地。",
+          "en": ""
+        },
+        {
+          "zh": "(2) 莉莉斯，神话人物，据载为夜之魔女，也是法力高强的女巫，掌管疾病、罪恶和死亡。",
+          "en": ""
+        },
+        {
+          "zh": "(3) 康诺特省（现称Connacht），爱尔兰西部的一个省，下设五郡，主要城区有南部的戈尔韦和北部的斯莱戈。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "乡村幽魂",
+        "在大城市中，我们不知不觉沉浸于自己的小圈子中，对世界知之甚少。小镇和乡间生活却没有什么小圈子，因为那里的人不够多。在那里，你定能了解到整个世界。每个人自成一个阶级，每个时辰都有新的挑战。走过村尾的小酒馆时，你会将自己偏爱的念头抛在脑后，因为你无法遇到能和你共享的人。我们聆听雄辩滔滔的演说，读书写书，处理世间的所有事务。乡间静默寡言的人们则过着一成不变的生活；不管我们说些什么，但他们铁锹握在手中的感觉从未改变：好年景和坏年景循环往复，一如既往。沉默的村民对我们，就如村庄马厩里的老马透过生锈的栅栏向外凝视时那般淡漠。古时候，地图绘制者在未经勘测的地域写上“此处有狮群出没”。渔夫和农夫的村子和我们的世界大不一样，对于它们，我们也只能写上唯一确定的话，“此处有幽灵出没”。",
+        "我说的鬼魂住在伦斯特省的H村。在这个古老的村庄里，小路弯弯曲曲，陈旧的修道院墓地长满了高大的荒草，村里种满了绿油油的矮小的冷杉树，码头上横着几条渔船。小村在历史上名不见经传，在昆虫编年史上倒是颇有名气。稍微往西走，有个小海湾，若你在那里连续观察几个晚上，可能会看到一种极其罕见的蛾子，在黑夜结束或黎明开始时，沿着潮水的边缘振翅飞行。100年前，这种蛾子随着运输丝绸和缎带的走私货船从意大利来到这里。捕蛾者们若是扔掉网兜，转而猎取鬼魂、精灵或像莉莉斯的孩子们之类的故事，他们就远不必费捕蛾那么大的耐心了。",
+        "晚上，胆怯者若要走这个村庄，往往需要有周详的对策。曾听到有人抱怨：“主啊，我该怎么走？如果走邓巴尔山，老船长伯尼说不准会发现我。如果沿河边走吧，上台阶的时候无头鬼在等着，码头边也有一个呢。老墓地围墙根么，有个新鬼。如果干脆绕着走另外一条路，斯图尔特夫人会在山坡大门出没，而魔鬼自己正守着医院路呢。”",
+        "我始终没有听说他毅然走向了哪个幽灵，但我觉得肯定不是医院路的那个。霍乱时期，人们在那里搭了个棚子接收病人。后来不需要了，棚子也就被推倒了。此后，那里突然冒出许多鬼魂、恶魔和精灵。H村有个叫帕迪.贝某某的农夫，力大无穷，滴酒不沾。他的妻子和妻妹经常好奇地想，他那么大力气，要是喝醉了酒会做出什么事情来呢。有天晚上，这个农夫从医院路经过，看到个什么东西，开始以为是只温顺的兔子，过了会儿发现是只白猫。当他走近的时候，那个畜生开始膨胀，越变越大，与此同时，他感到自己的力量正在一点点消失，似乎被吸走了。他转身逃跑了。",
+        "医院路旁边是“精灵路”，每天晚上，精灵们都在山间和海边往返。在海边精灵路的尽头有间小屋。阿布纳西夫人住在里边。有天晚上，她敞着门等儿子回家，她丈夫在炉火边打盹。一个高个子男人走了进来，坐在她丈夫旁边。等他坐了一会儿，女人问他：“看在上帝的份上，你到底是谁？”那人起身走了，留下了一句话：“千万不要在这个时候敞开门，否则可能会招致不幸。”她叫醒丈夫，说了这件事。“有个好人和我们在一起呢，”丈夫说。",
+        "那个胆怯的人选择的可能是山坡大门边斯图尔特夫人的那个方向。她生前是新教牧师的妻子。“还没听说过她的灵魂伤害过谁。”村民们说，“她只是在世间赎罪罢了。”然而，在她出没的山坡大门附近，一度曾出现过一个更为离奇的鬼魂。她经常出没于村庄西头一条叫博根的草丛遍布的巷子。我详细记下了她的故事：一个典型的乡村悲剧。村头那个巷子里有一座小房子，里面住着一个漆匠，名叫吉姆.蒙哥马利，家里还有妻子和几个孩子。男人比邻居们出身略微高贵一点，带点纨绔子弟习气。他的妻子身材高大，但有一天，男人因酗酒被村里的唱诗班开除了，回家后将她揍了一顿。妻子有个妹妹，个子和姐姐一般高大，气力也不在话下。她闻讯赶来，取下一扇百叶窗揍了姐夫一顿（蒙哥马利做什么都很在行，将家中每扇窗户外都安了百叶窗）。男人威胁说去起诉她，妻妹说，他要是敢那样做，就敲碎他每一根骨头。她不再和姐姐说话，气她竟然让这么个小个子男人给打了。吉姆.蒙哥马利日子过得愈来愈糟糕，不久妻子便开始吃不饱了，但她很要强，也没告诉别人。在寒冷的晚上，她常常没火烤。要是有邻居来串门，她就说正打算睡觉才灭了火。周围的人老听到丈夫打她，但她从未向谁说过，身子也瘦到了极点。最后，在一个周六，她和孩子们都没吃的了。她再也受不了了，就跑到牧师那去借钱，借到30先令。丈夫碰到她，拿走钱，还打了她一顿。到了周一，女人变得很虚弱，叫人请来凯莉夫人。凯莉夫人一见到她，就说，“天哪，快要死的人了啊。”于是她派人去请牧师和医生。女人不到一个钟头就死了。女人死后，蒙哥马利对孩子们疏于照料，房东便将他们送到救济院。之后没几天，凯莉夫人晚上从那条巷子回家时，蒙哥马利夫人的灵魂出现了，跟着她，直到她抵达家门才离去。凯莉夫人将这件事告诉了牧师R神父，他是当地一位非常有名的文物专家，却怎么也不相信有这种事。几天后的一个夜里，凯莉夫人又在同一个地方遇到那个鬼魂。她恐惧极了，不敢走回家，半道上在一个邻居的小屋前停下来，请求进屋，屋里的人回答说要上床睡觉了。她大喊道：“看在上帝的份上，让我进去吧，要不我就砸开门。”门开了，她这才摆脱了鬼魂。次日，她又向牧师说了此事。这回他信了，并说如果她不开口和鬼魂说话，就会一直被缠着。",
+        "第三次在那条巷子遇到鬼魂，凯莉夫人问它是什么让她不能安息。鬼魂说，必须把孩子们带出救济院，因为她从没有亲戚去过那里面。此外，若要使她的灵魂安息，需要做三次弥撒。“我丈夫若不信你，”她说，“让他看这个。”说着，用三个指头碰了一下凯莉夫人的手腕，手腕被碰之处便肿胀变黑了。鬼魂随即消失了。蒙哥马利起初不相信妻子显形了。“她应该是不会让凯莉夫人看到自己的，”他说，“她只在尊贵的人面前现身。”但三个指印说服了他，孩子们也被带出了救济院。牧师做了三次弥撒，自此鬼魂再也没出现过，想必是获得安宁了吧。后来，蒙哥马利一直酗酒，家境愈加窘迫，最后死在救济院。",
+        "我认识一些人，他们觉得自己在码头上见过无头鬼魂。有人说，自己有一次晚上路过老墓地的围墙，看见一个带着白色饰边帽子的女人（我在想她的帽子上为什么有白色饰边。梅奥郡的老妇人给我讲过许多故事，她曾经就说过她丈夫的兄弟看到“一个带着白色饰边帽子的女人在地里绕着垛子走，没多久他就受了伤，六个月后去世了”）爬出来，一路跟着他到家门口。村民猜测女人跟着他可能想伺机报复。很多人喜欢用“我死了也要缠着你”来威胁别人。这个男人的妻子有次被吓得半死，她认为自己遇到了一个化作狗形的魔鬼。",
+        "以上说的只是户外的一些幽魂，那些更恋家的幽灵则聚集在屋内，多得像向阳屋檐下的燕子。",
+        "一天晚上，弗拉迪巷的一位诺兰夫人正守着将要咽气的孩子，突然听到一阵敲门声。她担心那敲门的不是人，就没有去开。敲门声停了。没多久，后门和前门相继猛地开了，随即又关了。她丈夫出去看是怎么回事，发现两扇门都闩着。孩子断气了。门又像先前那样开了又关。诺兰夫人想起来，照习俗应该打开门或窗让灵魂离去，但自己忘了这事。这些奇怪的开门、关门和敲门声都是那些照料垂死者的神灵发出的警告和提醒吧。",
+        "家中的鬼魂通常不会伤人且怀有善意，我们应当尽量包容它们的存在，它能为同它一起住的人带来好运。记得有两个孩子和母亲以及兄弟姐妹们同睡一间小屋，屋里还有个幽灵。这家人在都柏林街头卖鲱鱼，并不是很介意和鬼魂同住，因为他们知道住在这间“闹鬼”的屋里，往往毫不费劲就把鱼卖掉了。",
+        "我认识西边村庄里的一些幽灵预言者。康诺特省的故事和伦斯特省的差别很大。H村庄的幽灵们都忧郁且实在，它们出来宣告死亡，履行一些义务，为冤屈复仇，甚至偿付账单——就如某天一个渔夫的女儿做的——然后，匆忙赶去安息。它们做的一切都光明正大，有条不紊。只有魔鬼才会把自己变成白猫或黑狗，鬼魂不会。讲这些故事的都是些贫穷、认真的渔民，他们从幽灵的行为中发现了恐惧的魅力。而西边村子的故事，高雅中透着精灵古怪，荒诞不经而又引人入胜。讲故事的人们住在最原始而美丽的地方，那里的天空永远布满奇幻的浮云。他们都是些农夫和劳工，偶尔打点鱼，他们并不太害怕幽灵，也能感受到幽灵行为中的艺术和幽默气息，从而获得快乐。幽灵们也会分享他们那古怪的乐趣。有一个西部小镇，废弃的码头上荒草丛生，那里的幽灵充满活力，据说有哪个无鬼神论者胆敢在鬼屋里睡觉的话，幽灵们会将他扔出窗户，把床也丢出去。周边的村子里，幽灵们则采用最奇怪的化身。一个老绅士死后变成了一只巨大的兔子，在自家园子里偷卷心菜。还有个坏心眼的船长，死后变成鹬，在屋墙的泥灰中呆了数年，发出极为凄厉的叫声，墙倒后才离开。墙倒的时候，这只鹬从坚固的泥灰中跑出来，尖叫着飞走了。",
+        "(1) 伦斯特省，爱尔兰东部的一个省，下设12郡，包括都柏林等地。",
+        "(2) 莉莉斯，神话人物，据载为夜之魔女，也是法力高强的女巫，掌管疾病、罪恶和死亡。",
+        "(3) 康诺特省（现称Connacht），爱尔兰西部的一个省，下设五郡，主要城区有南部的戈尔韦和北部的斯莱戈。"
+      ],
+      "en_paragraphs": [
+        "Mortal Help",
+        "One hears in the old poems of men taken away to help the gods in a battle, and Cuchullain1 won the goddess Fand2 for a while, by helping her married sister and her sister's husband to overthrow another nation of the Land of Promise. I have been told, too, that the people of faery cannot even play at hurley unless they have on either side some mortal, whose body, or whatever has been put in its place, as the story-teller would say, is asleep at home. Without mortal help they are shadowy and cannot even strike the balls. One day I was walking over some marshy land in Galway3 with a friend when we found an old, hard-featured man digging a ditch. My friend had heard that this man had seen a wonderful sight of some kind, and at last we got the story out of him. When he was a boy he was working one day with about thirty men and women and boys. They were beyond Tuam4 and not far from Knock-na-gur. Presently they saw, all thirty of them, and at a distance of about half-a-mile, some hundred and fifty of the people of faery. There were two of them, he said, in dark clothes like people of our own time, who stood about a hundred yards from one another, but the others wore clothes of all colours, \"bracket\" or chequered, and some with red waistcoats.",
+        "He could not see what they were doing, but all might have been playing hurley, for \"they looked as if it was that.\" Sometimes they would vanish, and then he would almost swear they came back out of the bodies of the two men in dark clothes. These two men were of the size of living men, but the others were small. He saw them for about half-an-hour, and then the old man he and those about him were working for took up a whip and said, \"Get on, get on, or we will have no work done!\" I asked if he saw the faeries too, \"Oh, yes, but he did not want work he was paying wages for to be neglected.\" He made everybody work so hard that nobody saw what happened to the faeries."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "凯尔特的薄暮",
-    "威廉·巴特勒·叶芝（爱尔兰） 著"
-  ],
-  "en_paragraphs": [
-    "William Butler Yeats",
-    "The Celtic Twilight",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n凯尔特的薄暮\n\n威廉·巴特勒·叶芝（爱尔兰） 著",
-  "en_text": "William Butler Yeats\n\nThe Celtic Twilight\n\n北京 Beijing"
+  ]
 }

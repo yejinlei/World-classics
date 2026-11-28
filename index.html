@@ -13,7 +13,7 @@
   <!-- ECharts CDN -->
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
   <!-- Custom CSS with cache buster -->
-  <link rel="stylesheet" href="style.css?v=20261129_05">
+  <link rel="stylesheet" href="style.css?v=20261129_08">
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -201,11 +201,18 @@
           <p class="text-sm text-slate-400 mt-0.5">段落级中英双语对齐，感受文学原著与跨语种文本之美。</p>
         </div>
 
-        <div class="flex items-center gap-3 w-full md:w-auto">
-          <select id="reader-book-select" class="flex-1 md:w-80 py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 truncate">
+        <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+          <!-- Book Selector -->
+          <select id="reader-book-select" class="w-full sm:w-64 py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 truncate">
             <option value="CL_001">小妇人 (奥尔科特)</option>
           </select>
 
+          <!-- Chapter Selector -->
+          <select id="reader-chapter-select" class="w-full sm:w-44 py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-amber-300 font-medium focus:outline-none focus:border-amber-400 truncate">
+            <option value="1">第 1 章</option>
+          </select>
+
+          <!-- Reading Mode Buttons -->
           <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-700 shrink-0">
             <button onclick="setReaderMode('bilingual')" id="btn-mode-bilingual" class="reader-mode-btn px-3 py-1 rounded text-xs font-semibold bg-amber-500 text-slate-950 transition">双语对照</button>
             <button onclick="setReaderMode('zh')" id="btn-mode-zh" class="reader-mode-btn px-3 py-1 rounded text-xs font-semibold bg-slate-800 text-slate-300 transition">中文纯读</button>
@@ -216,6 +223,17 @@
 
       <div class="glass-panel p-6 rounded-2xl min-h-[500px]" id="reader-content-body">
         <!-- Rendered by JS -->
+      </div>
+
+      <!-- Chapter Navigation Bar -->
+      <div id="reader-nav-footer" class="glass-panel p-4 rounded-xl flex items-center justify-between">
+        <button onclick="navigateChapter(-1)" id="btn-prev-chapter" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition flex items-center">
+          <i class="fa-solid fa-arrow-left mr-2 text-amber-400"></i>上一章
+        </button>
+        <span id="reader-chapter-progress" class="text-xs text-slate-300 font-mono">第 1 章</span>
+        <button onclick="navigateChapter(1)" id="btn-next-chapter" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition flex items-center">
+          下一章<i class="fa-solid fa-arrow-right ml-2 text-amber-400"></i>
+        </button>
       </div>
     </div>
 
@@ -310,6 +328,6 @@ wco:alludesTo a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wc
     </div>
   </footer>
 
-  <script src="app.js?v=20261129_05"></script>
+  <script src="app.js?v=20261129_08"></script>
 </body>
 </html>

@@ -4,252 +4,573 @@
   "title_en": "莎士比亚十四行诗集",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# Chapter_02"
+      "chapter_idx": 1,
+      "title_zh": "译后记",
+      "title_en": "I",
+      "pairs": [
+        {
+          "zh": "# 译后记",
+          "en": "# I"
+        },
+        {
+          "zh": "十四行诗滥觞于十三世纪的意大利，最初采用这种诗体写诗的是西西里的宫廷诗人，后来流传到佛罗伦萨，在彼特拉克的笔下获得完美的表现，后人因此称意大利十四行诗为“彼特拉克体”。彼特拉克喜欢将这种诗写成两部分：前八行用来陈述问题，或表现某种情感的张力；后六行对问题做出解答，或消解前述的张力。前八行的押韵格式是abba abba，后六行是cde cde，也可以是cdc cdc，或cde dce。",
+          "en": "From fairest creatures we desire increase,"
+        },
+        {
+          "zh": "十四行诗于十六世纪初从欧洲大陆传入英国，最初采用这种诗体写诗的英国诗人是托马斯·怀亚特（1503—1542）和亨利·霍华德（1517？—1547）。后来，莎士比亚写出一百五十四首十四行诗，将这一诗体的诗歌创作推向一个艺术的新高峰。他的十四行诗由三个四行体和一个对句组成，押韵格式为abab cdcd efef gg。内容上，前十二行用来陈述事物，最后的对句是结语，具有点题的作用。莎士比亚的十四行诗具备高超的语言艺术，后人称之为“莎士比亚体”。",
+          "en": "That thereby beauty's rose might never die,"
+        },
+        {
+          "zh": "负责印行莎士比亚十四行诗的出版商是托马斯·索普。他的本子即现在所谓的“第一四开本”，印行时莎士比亚自己显然没有校阅过，因为里面印刷的错误很多。卷首也没有诗人自己写的题献，取而代之的是出版商写的一句含义模糊的献词。献词中的“T. T.”是托马斯·索普（Thomas Thorpe）的起首字母，这已为莎士比亚研究者所认同。但“W. H. 先生”是谁，一直没有定论。有人说“W. H.”是南安普顿伯爵亨利·赖奥思利（Henry Wriothesley）名字的缩写颠倒。此人即接受作者题献《维纳斯与阿多尼斯》和《鲁克丽丝受辱记》的那个人，他是莎士比亚的庇护人，从情理上说是讲得过去的。但赖奥思利的身份是伯爵，何以称为“先生”（Mr.）？他的名字的缩写为什么不是“H. W.”，而是“W. H.”？于是有人怀疑这“W. H.”是莎士比亚的另一位庇护人彭布罗克伯爵威廉·赫伯特（William Herbert）。莎士比亚于1589年至1592年间写的戏剧就是由“彭布罗克剧团”演出的，而他的第一对开本所题献的也正是此人。但同样令人迷惑的是“先生”这个不相称的称呼。因此，有人干脆认为这“W. H.”就是莎士比亚本人（William Himself）。此外还有说“W. H.”是“T. T.”的一位助手，有说是莎士比亚的外甥或同事，等等，不一而足。",
+          "en": "But as the riper should by time decease,"
+        },
+        {
+          "zh": "对“W. H.”做一些必要的考证并非没有意义，因为大多数研究者认为，莎士比亚的一百五十四首十四行诗可分为前后两部分：前面一百二十六首是写给诗人的一位少年朋友的；后面部分写给一位黑肤女郎。如果确定了“W. H.”的身份，就等于确定了这位朋友的身份，这对理解十四行诗的思想内容是有好处的。",
+          "en": "His tender heir might bear his memory."
+        },
+        {
+          "zh": "另一位诗中人物黑肤女郎的情况与“W. H.”的情况差不多，她的身份也一样是个谜。根据诗人的描述，我们只知道她皮肤黝黑，性情放荡，但具有极大的魅力。她是诗人的情人，同时又与诗人的朋友有染。这位女性是实有其人，还是作者的虚构？种种迹象表明，前者的可能性很大，诗人至少是有感而发。如果可以肯定“W. H.”是彭布罗克伯爵，那么，这个女子可能是伯爵的情妇玛丽·菲顿（Mary Fitton）。她十七岁那年（1595）来到伦敦宫中，第二年奉女王命成为宫女。此人与彭布罗克的恋情曾在宫中闹得沸沸扬扬，彭布罗克还因此触怒了女王而被下狱。首先提出黑肤女郎即玛丽·菲顿的是莎学研究专家托马斯·泰勒（Thomas Tyler），附和这一主张的有弗兰克·哈里斯（Frank Harris）和剧作家萧伯纳等人。萧伯纳还为此写过一个剧本《十四行诗中的黑肤女郎》。",
+          "en": "But thou, contracted to thine own bright eyes,"
+        },
+        {
+          "zh": "除了诗人的朋友和黑肤女郎，十四行诗中还提到了诗人的几位竞争对手（参见第七十六至第八十六首）。他们也写诗颂扬诗人的朋友，企图取代诗人在他心目中的地位。早期的一种看法认为这几位竞争对手是固定的一位诗人，后来的看法倾向于若干不同的诗人。候选人中包括本·琼生、多恩、甘平、马洛、斯宾塞等人。至于具体确定哪一首针对哪一位，没有人说得准。",
+          "en": "Feed'st thy light's flame with self-substantial fuel,"
+        },
+        {
+          "zh": "尽管上述几个人物的原型是模糊的，学界始终没有统一的认识，但有一点可以肯定：莎士比亚的十四行诗比他的戏剧更具个人色彩。形式上是抒情诗，但这里所抒之“情”是作者自己的“情”，不像戏剧创作中一言一行都为剧中人物设计。因此，要了解莎士比亚的思想观点和人生态度，这些十四行诗无疑更有参考价值。",
+          "en": "Making a famine where abundance lies,"
+        },
+        {
+          "zh": "从表面上看，十四行诗描写的主题是友谊和爱情。具体地说，前面一百二十六首主要写友谊，余下二十八首写爱情。但这只是外部的情节构架，实际上，在这一表层下面，还有一个贯穿全诗的真正的主题，即“真善美”。",
+          "en": "Thyself thy foe, to thy sweet self too cruel."
+        },
+        {
+          "zh": "诗人并没有故弄玄虚为读者设置障碍，他甚至还担心别人不明白他的意思，干脆自己点破天机：",
+          "en": "Thou that art now the world's fresh ornament,"
+        },
+        {
+          "zh": "“真善美”，就是我全部的主题，",
+          "en": "And only herald to the gaudy spring,"
+        },
+        {
+          "zh": "“真善美”，由此写出不同的诗，",
+          "en": "Within thine own bud buriest thy content,"
+        },
+        {
+          "zh": "我的创造力就运用在这里，",
+          "en": "And tender churl mak'st waste in niggarding."
+        },
+        {
+          "zh": "三者合一，描出风景的瑰奇。",
+          "en": "Pity the world, or else this glutton be,"
+        },
+        {
+          "zh": "真善美，通常都是各自为政，",
+          "en": "To eat the world's due, by the grave and thee."
+        },
+        {
+          "zh": "我这里，三者同体，共存共生。（第一百〇五首）",
+          "en": ""
+        },
+        {
+          "zh": "这个“真善美”的主题具体表现在诗篇里常常是以礼赞朋友的美来实现的，这“美”的内涵已从单纯的美扩大到“真善美”三者的统一。诗人把他的朋友称为“我的太阳”（第三十三首）、“君主”（第五十七首），并时时祈求他充当自己的“缪斯”：",
+          "en": ""
+        },
+        {
+          "zh": "我常常召唤你做我的缪斯，",
+          "en": ""
+        },
+        {
+          "zh": "在我的诗里得到你的惠顾，",
+          "en": ""
+        },
+        {
+          "zh": "别的文人也从我获得启示，",
+          "en": ""
+        },
+        {
+          "zh": "受你的庇护发表他的诗赋。（第七十八首）",
+          "en": ""
+        },
+        {
+          "zh": "一个具体的人物形象在此已被概念化为一个理想、一个目标，供诗人向往和追求，只是在表现这种思想感情时，诗人又从抽象的、无形的概念返回具体的、有形的物象：",
+          "en": ""
+        },
+        {
+          "zh": "我是否可把你与夏天媲美？",
+          "en": ""
+        },
+        {
+          "zh": "你比夏天更可爱亦更温和：（第十八首）",
+          "en": ""
+        },
+        {
+          "zh": "又：",
+          "en": ""
+        },
+        {
+          "zh": "当一切画技用来描绘海伦，",
+          "en": ""
+        },
+        {
+          "zh": "那张脸又是你，着希腊衣装。（第五十三首）",
+          "en": ""
+        },
+        {
+          "zh": "少年男子的美超过了风光明媚的夏天，甚至可比希腊美女海伦，这“美”超凡脱俗，显然不能就事论事认为诗人只是夸张地形容了朋友的形体美。这里的“美”更多地在于精神的层面，伦理和道德的层面。",
+          "en": ""
+        },
+        {
+          "zh": "如果说诗人的朋友代表了“真善美”，那么，黑肤女郎则代表着它的反面：现实生活中不真不善不美的一个典型。她“不守婚约”（第一百五十二首），此为不真；“对你的新欢表示新的厌弃”（第一百五十二首），此为不善；皮肤黝黑，“缺点太多”（第一百四十一首），此为不美。诗人从自己的情感经历创造出这个性情放荡的女性形象，是以爱情为幌子深化真善美的主题，不同的是前面是正面的歌颂，后面是反衬。",
+          "en": ""
+        },
+        {
+          "zh": "这样一位具有许多缺陷的女子，一个“坏精灵”（第一百四十四首），诗人为什么还要神魂颠倒地爱上她呢？诗人自己也知道这种爱是一种“罪”（第一百四十二首），为什么仍自甘堕落，深陷其中而不能自拔？这是因为性爱的力量不可抗拒。在人文主义者的思想观念里，爱情具有伟大的力量，青年男女追求爱情的幸福是天经地义的事。莎士比亚大胆地披露自己的“隐私”，拿看似不道德的爱情经历说事，为的是弘扬有悖于传统的新的伦理观和爱情观，这正表现了他作为一位人文主义鼓吹者的非凡的魄力与勇气！",
+          "en": ""
+        },
+        {
+          "zh": "莎士比亚从没有写过专题性的文艺理论文章，但在十四行诗中却表达了一些很有价值的文艺观点，这也值得我们注意。他认为人的生命是有限的，而艺术是永恒的；诗歌能战胜死神，与时间同在：",
+          "en": ""
+        },
+        {
+          "zh": "但你永恒的夏天永不沉沦，",
+          "en": ""
+        },
+        {
+          "zh": "你拥有的美决不与你分开。",
+          "en": ""
+        },
+        {
+          "zh": "死神不能夸你身陷其阴影，",
+          "en": ""
+        },
+        {
+          "zh": "永恒的诗行使你与时同在。",
+          "en": ""
+        },
+        {
+          "zh": "只要人在呼吸，眼睛看得清，",
+          "en": ""
+        },
+        {
+          "zh": "这诗便活着，并赋予你生命。（第十八首）",
+          "en": ""
+        },
+        {
+          "zh": "莎士比亚认为诗要写得真实，应该写出“你就是你”，诗人应照抄“你身上的文句”（第八十四首）。在他看来，自然的美胜过艺术的美，但自然的美会消亡，补救的办法是生育繁衍，让美在子嗣身上得到继承（第十一首），或者用诗来装饰，在诗中实现永恒（第五十五首）。这些观点构成了莎士比亚的文学观。",
+          "en": ""
+        },
+        {
+          "zh": "陈才宇",
+          "en": ""
+        },
+        {
+          "zh": "于杭州寓所",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 译后记",
+        "十四行诗滥觞于十三世纪的意大利，最初采用这种诗体写诗的是西西里的宫廷诗人，后来流传到佛罗伦萨，在彼特拉克的笔下获得完美的表现，后人因此称意大利十四行诗为“彼特拉克体”。彼特拉克喜欢将这种诗写成两部分：前八行用来陈述问题，或表现某种情感的张力；后六行对问题做出解答，或消解前述的张力。前八行的押韵格式是abba abba，后六行是cde cde，也可以是cdc cdc，或cde dce。",
+        "十四行诗于十六世纪初从欧洲大陆传入英国，最初采用这种诗体写诗的英国诗人是托马斯·怀亚特（1503—1542）和亨利·霍华德（1517？—1547）。后来，莎士比亚写出一百五十四首十四行诗，将这一诗体的诗歌创作推向一个艺术的新高峰。他的十四行诗由三个四行体和一个对句组成，押韵格式为abab cdcd efef gg。内容上，前十二行用来陈述事物，最后的对句是结语，具有点题的作用。莎士比亚的十四行诗具备高超的语言艺术，后人称之为“莎士比亚体”。",
+        "负责印行莎士比亚十四行诗的出版商是托马斯·索普。他的本子即现在所谓的“第一四开本”，印行时莎士比亚自己显然没有校阅过，因为里面印刷的错误很多。卷首也没有诗人自己写的题献，取而代之的是出版商写的一句含义模糊的献词。献词中的“T. T.”是托马斯·索普（Thomas Thorpe）的起首字母，这已为莎士比亚研究者所认同。但“W. H. 先生”是谁，一直没有定论。有人说“W. H.”是南安普顿伯爵亨利·赖奥思利（Henry Wriothesley）名字的缩写颠倒。此人即接受作者题献《维纳斯与阿多尼斯》和《鲁克丽丝受辱记》的那个人，他是莎士比亚的庇护人，从情理上说是讲得过去的。但赖奥思利的身份是伯爵，何以称为“先生”（Mr.）？他的名字的缩写为什么不是“H. W.”，而是“W. H.”？于是有人怀疑这“W. H.”是莎士比亚的另一位庇护人彭布罗克伯爵威廉·赫伯特（William Herbert）。莎士比亚于1589年至1592年间写的戏剧就是由“彭布罗克剧团”演出的，而他的第一对开本所题献的也正是此人。但同样令人迷惑的是“先生”这个不相称的称呼。因此，有人干脆认为这“W. H.”就是莎士比亚本人（William Himself）。此外还有说“W. H.”是“T. T.”的一位助手，有说是莎士比亚的外甥或同事，等等，不一而足。",
+        "对“W. H.”做一些必要的考证并非没有意义，因为大多数研究者认为，莎士比亚的一百五十四首十四行诗可分为前后两部分：前面一百二十六首是写给诗人的一位少年朋友的；后面部分写给一位黑肤女郎。如果确定了“W. H.”的身份，就等于确定了这位朋友的身份，这对理解十四行诗的思想内容是有好处的。",
+        "另一位诗中人物黑肤女郎的情况与“W. H.”的情况差不多，她的身份也一样是个谜。根据诗人的描述，我们只知道她皮肤黝黑，性情放荡，但具有极大的魅力。她是诗人的情人，同时又与诗人的朋友有染。这位女性是实有其人，还是作者的虚构？种种迹象表明，前者的可能性很大，诗人至少是有感而发。如果可以肯定“W. H.”是彭布罗克伯爵，那么，这个女子可能是伯爵的情妇玛丽·菲顿（Mary Fitton）。她十七岁那年（1595）来到伦敦宫中，第二年奉女王命成为宫女。此人与彭布罗克的恋情曾在宫中闹得沸沸扬扬，彭布罗克还因此触怒了女王而被下狱。首先提出黑肤女郎即玛丽·菲顿的是莎学研究专家托马斯·泰勒（Thomas Tyler），附和这一主张的有弗兰克·哈里斯（Frank Harris）和剧作家萧伯纳等人。萧伯纳还为此写过一个剧本《十四行诗中的黑肤女郎》。",
+        "除了诗人的朋友和黑肤女郎，十四行诗中还提到了诗人的几位竞争对手（参见第七十六至第八十六首）。他们也写诗颂扬诗人的朋友，企图取代诗人在他心目中的地位。早期的一种看法认为这几位竞争对手是固定的一位诗人，后来的看法倾向于若干不同的诗人。候选人中包括本·琼生、多恩、甘平、马洛、斯宾塞等人。至于具体确定哪一首针对哪一位，没有人说得准。",
+        "尽管上述几个人物的原型是模糊的，学界始终没有统一的认识，但有一点可以肯定：莎士比亚的十四行诗比他的戏剧更具个人色彩。形式上是抒情诗，但这里所抒之“情”是作者自己的“情”，不像戏剧创作中一言一行都为剧中人物设计。因此，要了解莎士比亚的思想观点和人生态度，这些十四行诗无疑更有参考价值。",
+        "从表面上看，十四行诗描写的主题是友谊和爱情。具体地说，前面一百二十六首主要写友谊，余下二十八首写爱情。但这只是外部的情节构架，实际上，在这一表层下面，还有一个贯穿全诗的真正的主题，即“真善美”。",
+        "诗人并没有故弄玄虚为读者设置障碍，他甚至还担心别人不明白他的意思，干脆自己点破天机：",
+        "“真善美”，就是我全部的主题，",
+        "“真善美”，由此写出不同的诗，",
+        "我的创造力就运用在这里，",
+        "三者合一，描出风景的瑰奇。",
+        "真善美，通常都是各自为政，",
+        "我这里，三者同体，共存共生。（第一百〇五首）",
+        "这个“真善美”的主题具体表现在诗篇里常常是以礼赞朋友的美来实现的，这“美”的内涵已从单纯的美扩大到“真善美”三者的统一。诗人把他的朋友称为“我的太阳”（第三十三首）、“君主”（第五十七首），并时时祈求他充当自己的“缪斯”：",
+        "我常常召唤你做我的缪斯，",
+        "在我的诗里得到你的惠顾，",
+        "别的文人也从我获得启示，",
+        "受你的庇护发表他的诗赋。（第七十八首）",
+        "一个具体的人物形象在此已被概念化为一个理想、一个目标，供诗人向往和追求，只是在表现这种思想感情时，诗人又从抽象的、无形的概念返回具体的、有形的物象：",
+        "我是否可把你与夏天媲美？",
+        "你比夏天更可爱亦更温和：（第十八首）",
+        "又：",
+        "当一切画技用来描绘海伦，",
+        "那张脸又是你，着希腊衣装。（第五十三首）",
+        "少年男子的美超过了风光明媚的夏天，甚至可比希腊美女海伦，这“美”超凡脱俗，显然不能就事论事认为诗人只是夸张地形容了朋友的形体美。这里的“美”更多地在于精神的层面，伦理和道德的层面。",
+        "如果说诗人的朋友代表了“真善美”，那么，黑肤女郎则代表着它的反面：现实生活中不真不善不美的一个典型。她“不守婚约”（第一百五十二首），此为不真；“对你的新欢表示新的厌弃”（第一百五十二首），此为不善；皮肤黝黑，“缺点太多”（第一百四十一首），此为不美。诗人从自己的情感经历创造出这个性情放荡的女性形象，是以爱情为幌子深化真善美的主题，不同的是前面是正面的歌颂，后面是反衬。",
+        "这样一位具有许多缺陷的女子，一个“坏精灵”（第一百四十四首），诗人为什么还要神魂颠倒地爱上她呢？诗人自己也知道这种爱是一种“罪”（第一百四十二首），为什么仍自甘堕落，深陷其中而不能自拔？这是因为性爱的力量不可抗拒。在人文主义者的思想观念里，爱情具有伟大的力量，青年男女追求爱情的幸福是天经地义的事。莎士比亚大胆地披露自己的“隐私”，拿看似不道德的爱情经历说事，为的是弘扬有悖于传统的新的伦理观和爱情观，这正表现了他作为一位人文主义鼓吹者的非凡的魄力与勇气！",
+        "莎士比亚从没有写过专题性的文艺理论文章，但在十四行诗中却表达了一些很有价值的文艺观点，这也值得我们注意。他认为人的生命是有限的，而艺术是永恒的；诗歌能战胜死神，与时间同在：",
+        "但你永恒的夏天永不沉沦，",
+        "你拥有的美决不与你分开。",
+        "死神不能夸你身陷其阴影，",
+        "永恒的诗行使你与时同在。",
+        "只要人在呼吸，眼睛看得清，",
+        "这诗便活着，并赋予你生命。（第十八首）",
+        "莎士比亚认为诗要写得真实，应该写出“你就是你”，诗人应照抄“你身上的文句”（第八十四首）。在他看来，自然的美胜过艺术的美，但自然的美会消亡，补救的办法是生育繁衍，让美在子嗣身上得到继承（第十一首），或者用诗来装饰，在诗中实现永恒（第五十五首）。这些观点构成了莎士比亚的文学观。",
+        "陈才宇",
+        "于杭州寓所"
+      ],
+      "en_paragraphs": [
+        "# I",
+        "From fairest creatures we desire increase,",
+        "That thereby beauty's rose might never die,",
+        "But as the riper should by time decease,",
+        "His tender heir might bear his memory.",
+        "But thou, contracted to thine own bright eyes,",
+        "Feed'st thy light's flame with self-substantial fuel,",
+        "Making a famine where abundance lies,",
+        "Thyself thy foe, to thy sweet self too cruel.",
+        "Thou that art now the world's fresh ornament,",
+        "And only herald to the gaudy spring,",
+        "Within thine own bud buriest thy content,",
+        "And tender churl mak'st waste in niggarding.",
+        "Pity the world, or else this glutton be,",
+        "To eat the world's due, by the grave and thee."
+      ]
     },
     {
-      "zh": "Contents",
-      "en": "TO. THE. ONLY. BEGETTER. OF."
+      "chapter_idx": 2,
+      "title_zh": "第 2 章",
+      "title_en": "II",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# II"
+        },
+        {
+          "zh": "",
+          "en": "When forty winters shall besiege thy brow,"
+        },
+        {
+          "zh": "",
+          "en": "And dig deep trenches in thy beauty's field,"
+        },
+        {
+          "zh": "",
+          "en": "Thy youth's proud livery so gazed on now,"
+        },
+        {
+          "zh": "",
+          "en": "Will be a tattered weed of small worth held."
+        },
+        {
+          "zh": "",
+          "en": "Then being asked where all thy beauty lies,"
+        },
+        {
+          "zh": "",
+          "en": "Where all the treasure of thy lusty days,"
+        },
+        {
+          "zh": "",
+          "en": "To say within thine own deep-sunken eyes,"
+        },
+        {
+          "zh": "",
+          "en": "Were an all-eating shame and thriftless praise."
+        },
+        {
+          "zh": "",
+          "en": "How much more praise deserved thy beauty's use,"
+        },
+        {
+          "zh": "",
+          "en": "If thou couldst answer“This fair child of mine"
+        },
+        {
+          "zh": "",
+          "en": "Shall sum my count and make my old excuse,”"
+        },
+        {
+          "zh": "",
+          "en": "Proving his beauty by succession thine."
+        },
+        {
+          "zh": "",
+          "en": "This were to be new made when thou art old,"
+        },
+        {
+          "zh": "",
+          "en": "And see thy blood warm when thou feel'st it cold."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# II",
+        "When forty winters shall besiege thy brow,",
+        "And dig deep trenches in thy beauty's field,",
+        "Thy youth's proud livery so gazed on now,",
+        "Will be a tattered weed of small worth held.",
+        "Then being asked where all thy beauty lies,",
+        "Where all the treasure of thy lusty days,",
+        "To say within thine own deep-sunken eyes,",
+        "Were an all-eating shame and thriftless praise.",
+        "How much more praise deserved thy beauty's use,",
+        "If thou couldst answer“This fair child of mine",
+        "Shall sum my count and make my old excuse,”",
+        "Proving his beauty by succession thine.",
+        "This were to be new made when thou art old,",
+        "And see thy blood warm when thou feel'st it cold."
+      ]
     },
     {
-      "zh": "目录",
-      "en": "THESE. ENSUING. SONNETS."
+      "chapter_idx": 3,
+      "title_zh": "第 3 章",
+      "title_en": "III",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# III"
+        },
+        {
+          "zh": "",
+          "en": "Look in thy glass and tell the face thou viewest,"
+        },
+        {
+          "zh": "",
+          "en": "Now is the time that face should form another,"
+        },
+        {
+          "zh": "",
+          "en": "Whose fresh repair if now thou not renewest,"
+        },
+        {
+          "zh": "",
+          "en": "Thou dost beguile the world, unbless some mother."
+        },
+        {
+          "zh": "",
+          "en": "For where is she so fair whose uneared womb"
+        },
+        {
+          "zh": "",
+          "en": "Disdains the tillage of thy husbandry?"
+        },
+        {
+          "zh": "",
+          "en": "Or who is he so fond will be the tomb"
+        },
+        {
+          "zh": "",
+          "en": "Of his self-love, to stop posterity?"
+        },
+        {
+          "zh": "",
+          "en": "Thou art thy mother's glass and she in thee"
+        },
+        {
+          "zh": "",
+          "en": "Calls back the lovely April of her prime;"
+        },
+        {
+          "zh": "",
+          "en": "So thou through windows of thine age shalt see,"
+        },
+        {
+          "zh": "",
+          "en": "Despite of wrinkles this thy golden time."
+        },
+        {
+          "zh": "",
+          "en": "But if thou live, remembered not to be,"
+        },
+        {
+          "zh": "",
+          "en": "Die single and thine image dies with thee."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# III",
+        "Look in thy glass and tell the face thou viewest,",
+        "Now is the time that face should form another,",
+        "Whose fresh repair if now thou not renewest,",
+        "Thou dost beguile the world, unbless some mother.",
+        "For where is she so fair whose uneared womb",
+        "Disdains the tillage of thy husbandry?",
+        "Or who is he so fond will be the tomb",
+        "Of his self-love, to stop posterity?",
+        "Thou art thy mother's glass and she in thee",
+        "Calls back the lovely April of her prime;",
+        "So thou through windows of thine age shalt see,",
+        "Despite of wrinkles this thy golden time.",
+        "But if thou live, remembered not to be,",
+        "Die single and thine image dies with thee."
+      ]
     },
     {
-      "zh": "莎士比亚十四行诗集-中文",
-      "en": "Mr. W. H."
+      "chapter_idx": 4,
+      "title_zh": "第 4 章",
+      "title_en": "IV",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# IV"
+        },
+        {
+          "zh": "",
+          "en": "Unthrifty loveliness, why dost thou spend"
+        },
+        {
+          "zh": "",
+          "en": "Upon thyself thy beauty's legacy?"
+        },
+        {
+          "zh": "",
+          "en": "Nature's bequest gives nothing, but doth lend,"
+        },
+        {
+          "zh": "",
+          "en": "And being frank, she lends to those are free."
+        },
+        {
+          "zh": "",
+          "en": "Then, beauteous niggard, why dost thou abuse"
+        },
+        {
+          "zh": "",
+          "en": "The bounteous largess given thee to give?"
+        },
+        {
+          "zh": "",
+          "en": "Profitless usurer, why dost thou use"
+        },
+        {
+          "zh": "",
+          "en": "So great a sum of sums, yet canst not live?"
+        },
+        {
+          "zh": "",
+          "en": "For having traffic with thyself alone,"
+        },
+        {
+          "zh": "",
+          "en": "Thou of thyself thy sweet self dost deceive:"
+        },
+        {
+          "zh": "",
+          "en": "Then how, when nature calls thee to be gone,"
+        },
+        {
+          "zh": "",
+          "en": "What acceptable audit canst thou leave?"
+        },
+        {
+          "zh": "",
+          "en": "Thy unused beauty must be tombed with thee,"
+        },
+        {
+          "zh": "",
+          "en": "Which used, lives th' executor to be."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# IV",
+        "Unthrifty loveliness, why dost thou spend",
+        "Upon thyself thy beauty's legacy?",
+        "Nature's bequest gives nothing, but doth lend,",
+        "And being frank, she lends to those are free.",
+        "Then, beauteous niggard, why dost thou abuse",
+        "The bounteous largess given thee to give?",
+        "Profitless usurer, why dost thou use",
+        "So great a sum of sums, yet canst not live?",
+        "For having traffic with thyself alone,",
+        "Thou of thyself thy sweet self dost deceive:",
+        "Then how, when nature calls thee to be gone,",
+        "What acceptable audit canst thou leave?",
+        "Thy unused beauty must be tombed with thee,",
+        "Which used, lives th' executor to be."
+      ]
     },
     {
-      "zh": "1",
-      "en": "ALL. HAPPINESSE."
-    },
-    {
-      "zh": "2",
-      "en": "AND. THAT. ETERNITY."
-    },
-    {
-      "zh": "3",
-      "en": "PROMISED."
-    },
-    {
-      "zh": "4",
-      "en": "BY."
-    },
-    {
-      "zh": "5",
-      "en": "FOR. EVER-LIVING. POET."
-    },
-    {
-      "zh": "6",
-      "en": "WISHES."
-    },
-    {
-      "zh": "7",
-      "en": "THE. WELL-WISHING."
-    },
-    {
-      "zh": "8",
-      "en": "ADVENTURER. IN."
-    },
-    {
-      "zh": "9",
-      "en": "SETTING."
-    },
-    {
-      "zh": "10",
-      "en": "FORTH."
-    },
-    {
-      "zh": "11",
-      "en": "T. T."
-    },
-    {
-      "zh": "12",
-      "en": ""
-    },
-    {
-      "zh": "13",
-      "en": ""
-    },
-    {
-      "zh": "14",
-      "en": ""
-    },
-    {
-      "zh": "15",
-      "en": ""
-    },
-    {
-      "zh": "16",
-      "en": ""
-    },
-    {
-      "zh": "17",
-      "en": ""
-    },
-    {
-      "zh": "18",
-      "en": ""
-    },
-    {
-      "zh": "19",
-      "en": ""
-    },
-    {
-      "zh": "20",
-      "en": ""
-    },
-    {
-      "zh": "21",
-      "en": ""
-    },
-    {
-      "zh": "22",
-      "en": ""
-    },
-    {
-      "zh": "23",
-      "en": ""
-    },
-    {
-      "zh": "24",
-      "en": ""
-    },
-    {
-      "zh": "25",
-      "en": ""
-    },
-    {
-      "zh": "26",
-      "en": ""
-    },
-    {
-      "zh": "27",
-      "en": ""
-    },
-    {
-      "zh": "28",
-      "en": ""
-    },
-    {
-      "zh": "29",
-      "en": ""
-    },
-    {
-      "zh": "30",
-      "en": ""
-    },
-    {
-      "zh": "31",
-      "en": ""
-    },
-    {
-      "zh": "32",
-      "en": ""
-    },
-    {
-      "zh": "33",
-      "en": ""
-    },
-    {
-      "zh": "34",
-      "en": ""
-    },
-    {
-      "zh": "35",
-      "en": ""
-    },
-    {
-      "zh": "36",
-      "en": ""
-    },
-    {
-      "zh": "37",
-      "en": ""
-    },
-    {
-      "zh": "38",
-      "en": ""
-    },
-    {
-      "zh": "39",
-      "en": ""
-    },
-    {
-      "zh": "40",
-      "en": ""
-    },
-    {
-      "zh": "41",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第 5 章",
+      "title_en": "V",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# V"
+        },
+        {
+          "zh": "",
+          "en": "Those hours that with gentle work did frame"
+        },
+        {
+          "zh": "",
+          "en": "The lovely gaze where every eye doth dwell,"
+        },
+        {
+          "zh": "",
+          "en": "Will play the tyrants to the very same"
+        },
+        {
+          "zh": "",
+          "en": "And that unfair which fairly doth excel;"
+        },
+        {
+          "zh": "",
+          "en": "For never-resting time leads summer on"
+        },
+        {
+          "zh": "",
+          "en": "To hideous winter and confounds him there,"
+        },
+        {
+          "zh": "",
+          "en": "Sap checked with frost, and lusty leaves quite gone,"
+        },
+        {
+          "zh": "",
+          "en": "Beauty o'er-snowed and bareness everywhere."
+        },
+        {
+          "zh": "",
+          "en": "Then, were not summer's distillation left"
+        },
+        {
+          "zh": "",
+          "en": "A liquid prisoner pent in walls of glass,"
+        },
+        {
+          "zh": "",
+          "en": "Beauty's effect with beauty were bereft,"
+        },
+        {
+          "zh": "",
+          "en": "Nor it nor no remembrance what it was."
+        },
+        {
+          "zh": "",
+          "en": "But flowers distilled, though they with winter meet,"
+        },
+        {
+          "zh": "",
+          "en": "Leese but their show; their substance still lives sweet."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# V",
+        "Those hours that with gentle work did frame",
+        "The lovely gaze where every eye doth dwell,",
+        "Will play the tyrants to the very same",
+        "And that unfair which fairly doth excel;",
+        "For never-resting time leads summer on",
+        "To hideous winter and confounds him there,",
+        "Sap checked with frost, and lusty leaves quite gone,",
+        "Beauty o'er-snowed and bareness everywhere.",
+        "Then, were not summer's distillation left",
+        "A liquid prisoner pent in walls of glass,",
+        "Beauty's effect with beauty were bereft,",
+        "Nor it nor no remembrance what it was.",
+        "But flowers distilled, though they with winter meet,",
+        "Leese but their show; their substance still lives sweet."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "Contents",
-    "目录",
-    "莎士比亚十四行诗集-中文",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "9",
-    "10",
-    "11",
-    "12",
-    "13",
-    "14",
-    "15",
-    "16",
-    "17",
-    "18",
-    "19",
-    "20",
-    "21",
-    "22",
-    "23",
-    "24",
-    "25",
-    "26",
-    "27",
-    "28",
-    "29",
-    "30",
-    "31",
-    "32",
-    "33",
-    "34",
-    "35",
-    "36",
-    "37",
-    "38",
-    "39",
-    "40",
-    "41"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "TO. THE. ONLY. BEGETTER. OF.",
-    "THESE. ENSUING. SONNETS.",
-    "Mr. W. H.",
-    "ALL. HAPPINESSE.",
-    "AND. THAT. ETERNITY.",
-    "PROMISED.",
-    "BY.",
-    "FOR. EVER-LIVING. POET.",
-    "WISHES.",
-    "THE. WELL-WISHING.",
-    "ADVENTURER. IN.",
-    "SETTING.",
-    "FORTH.",
-    "T. T."
-  ],
-  "zh_text": "# 第01章\n\nContents\n\n目录\n\n莎士比亚十四行诗集-中文\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\n\n7\n\n8\n\n9\n\n10\n\n11\n\n12\n\n13\n\n14\n\n15\n\n16\n\n17\n\n18\n\n19\n\n20\n\n21\n\n22\n\n23\n\n24\n\n25\n\n26\n\n27\n\n28\n\n29\n\n30\n\n31\n\n32\n\n33\n\n34\n\n35\n\n36\n\n37\n\n38\n\n39\n\n40\n\n41",
-  "en_text": "# Chapter_02\n\nTO. THE. ONLY. BEGETTER. OF.\n\nTHESE. ENSUING. SONNETS.\n\nMr. W. H.\n\nALL. HAPPINESSE.\n\nAND. THAT. ETERNITY.\n\nPROMISED.\n\nBY.\n\nFOR. EVER-LIVING. POET.\n\nWISHES.\n\nTHE. WELL-WISHING.\n\nADVENTURER. IN.\n\nSETTING.\n\nFORTH.\n\nT. T."
+  ]
 }

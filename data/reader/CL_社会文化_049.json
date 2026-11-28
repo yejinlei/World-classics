@@ -4,30 +4,825 @@
   "title_en": "Winesburg,Ohio",
   "category": "社会文化经典",
   "author": "舍伍德·安德森 (美)  著",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Sherwood Anderson"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "Chapter 1 Hands 第一章 一双手",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Chapter 1 Hands 第一章 一双手"
+        },
+        {
+          "zh": "第一章 一双手",
+          "en": "Chapter 2 Paper Pills 第二章 纸球"
+        },
+        {
+          "zh": "在俄亥俄州温斯堡镇旁的山谷边缘附近有一座小木屋。一个矮胖的老头儿正焦急地在半旧的走廊上来回踱步。小木屋前是一片开阔的田野，种的是苜蓿，却只开出了浓密的黄色芥末草。穿过田野，他看到一辆货车正在公路上行驶，车上坐满了刚从地里采完浆果回来的人。采浆果的那些年轻的小伙子和姑娘们大笑着、高声喊叫着。一个穿着蓝色衬衣的小伙子跳下货车，并试图把他身后的一个姑娘拽下来，那女孩尖叫着大声抗议。小伙子的脚踩在地上，扬起一片尘土，漂浮在落日的余晖中。田野那头传来了一个尖细的少女似的声音。“噢，温·彼得波姆，你梳梳头发吧，都快掉进眼睛里了！”声音所指的那个老头儿，头上光秃秃的，一双小手紧张地摸了摸白净的脑门，就好像在整理一大团凌乱的头发似的。",
+          "en": "Chapter 3 Mother 第三章 母亲"
+        },
+        {
+          "zh": "这就是温·彼得波姆，一个总是惊惶不安、疑虑重重的老头儿。他在这个镇上住了二十年，却从来不认为自己是镇上生活的一份子。温斯堡镇里只有一个人和他有交情。那个人叫乔治•威拉德，是新威拉德旅社老板汤姆•威拉德的儿子。乔治和温之间建立了一种类似友谊的感情。乔治·威拉德在《温斯堡鹰报》当记者，有时他会在夜晚沿着公路步行到温·彼得波姆的家里。现在，老头儿就在山谷里来回踱步，双手紧张地四处动着，一心希望乔治能来和他共度这个夜晚。载着采浆果的少男少女的货车过去后，彼得波姆就从那片高高的芥末草地中间穿过田野，爬上铁路的围栏，沿着通向镇上的公路急切地眺望着。他在那里站了一会儿，不停地搓着手，来来回回地向公路张望着。接着，恐惧袭向他，他又跑回房子，重新在自家的门廊上踱步。",
+          "en": "Chapter 4 The Philosopher 第四章 哲学家"
+        },
+        {
+          "zh": "二十年来，温·彼得波姆一直是小镇上的一个谜。但是，在乔治•威拉德面前，他却没那么怯懦了，而他那淹没于疑虑之海里的若隐若现的个性也得以展现出来。当那位年轻的记者站在他身边时，彼得波姆敢在大白天走上大街，也敢在自己家歪斜的门廊里大步徜徉，兴奋地讲话了。以往低沉而颤抖的声音也变得尖锐而响亮。驼着的背也挺得笔直。就像一尾鱼从渔夫的手中一扭身重又潜入小溪，沉默的彼得波姆一旦开始谈话，那股劲头像是要把漫长沉寂岁月里积攒在他脑袋里的思想全部化作语言一般。",
+          "en": "Chapter 5 Nobody Knows 第五章 无人知晓"
+        },
+        {
+          "zh": "温·彼得波姆很善于用手势语言。他十指纤长，富于表现力，尽管非常活跃，却总是被竭力隐藏在口袋里或是背后。可是，现在这双手变成了他传情达意的生力军。",
+          "en": "Chapter 6 Godliness 第六章 虔诚"
+        },
+        {
+          "zh": "温·彼得波姆的故事就是这双手的故事。这双手无休止的动作就好像是囚鸟在扑扇着双翼，温·彼得波姆也因此而得名（“温”在英文中和“翼”同音）。——这是镇上的一位无名诗人想出来的。可是，这双手却吓坏了它们的主人。他想要将它们藏起来，同时，他又惊奇地注视着其他人的手——那些手的主人和他并肩在田地里劳作，或者在乡村大路上赶着瞌睡的牲畜经过——他们的手安静而毫无表现力。",
+          "en": "Chapter 8 Adventure 第八章 冒险"
+        },
+        {
+          "zh": "彼得波姆对乔治说话的时候，紧握着拳头，敲打着桌子或者是他房子的墙。这种行为让他更舒服。当他们在田野里散步，彼得波姆想要谈话的时候，他会设法找到一截树桩或者是一块栅栏顶板，然后用手不停地、重重地敲打着，这样，他就能重新从容自在地交谈了。",
+          "en": "Chapter 9 Respectability 第九章 可敬之处"
+        },
+        {
+          "zh": "温·彼得波姆这双手的故事真值得大写特写。如果感性地写，那将会探及无名小卒的诸多奇异美好的品质。可这是诗人的工作。在温斯堡，这双手之所以引人注目仅仅是因为它们的动作而已。凭着这双手，温·彼得波姆曾在一天内摘过多达一百四十夸脱的草莓。这双手成了他的显著特征，使他出了名。它们同样使得这个原本怪异而不可捉摸的人变得更加离奇。温斯堡对温·彼得波姆的双手引以为傲，就好像为班克·怀特的新石头房子感到自豪，或者是因为威斯利·摩耶的的栗色雄马托尼·蒂普在克利夫兰秋季赛马中创下二分十五秒的记录而感到骄傲一样。",
+          "en": "Chapter 10 The Thinker 第十章 思考者"
+        },
+        {
+          "zh": "至于乔治·威拉德，他也曾经很多次地想要问问有关这双手的事。",
+          "en": "Chapter 11 Tandy 第十一章 坦迪"
+        },
+        {
+          "zh": "有时，他被一种几乎无法抗拒的好奇心所控制。他感到其中必定有什么原因使得这双手行为奇特却总是深藏不露。但是，他对这双手的主人的尊敬与日俱增，这使得他没能把这萦绕心头的问题脱口说出。",
+          "en": "Chapter 12 The Strength Of God 第十二章 上帝的力量"
+        },
+        {
+          "zh": "有一次，他几乎话到嘴边了。那正是个夏日的午后，他们两人在田野里散步，停下来，坐在草堤边。整个下午，彼得波姆说个不停，情绪高昂。他在篱笆边上停下来，对着乔治·威拉德大声叫嚷着，像只巨型啄木鸟似的，一下一下敲打着顶上的木板。他谴责他太易受旁人左右：“你在毁灭自我，”他大声喊道，“你容易孤独，又喜好做梦，可你又害怕这些梦。你希望和镇上其他的人一样。你听见他们谈话，还试图去模仿。”",
+          "en": "Chapter 13 The Teacher 第十三章 女教师"
+        },
+        {
+          "zh": "坐在草堤边上的时候，温·彼得波姆又尽力阐明观点。他声音变得柔和，充满了怀旧情绪。他心满意足地叹了口气，像个迷失在梦境里的人一样开始了漫无边际的长谈。",
+          "en": "Chapter 14 Loneliness 第十四章 孤独"
+        },
+        {
+          "zh": "他为乔治·维拉德描绘了这个梦。在梦境中，人们重又生活在一种田园牧歌式的黄金时代。越过一片苍翠开阔的乡村，一群手足匀称的年轻小伙子走了过来，有的步行，有的骑马。他们走过去，聚集在一位老人的周围。这位老人坐在小花园的一棵树下，正对着他们侃侃而谈。",
+          "en": "Chapter 15 An Awakening 第十五章 一次觉醒"
+        },
+        {
+          "zh": "彼得波姆整个人变得亢奋起来。就这一次，他忘记了自己的那双手。慢慢地，这双手滑了出来，停在了乔治·威拉德的肩膀上。彼得波姆说话的声音听起来有些不同，透着勇敢。“你必须尽力忘掉所有你学过的东西，”他说道，“你必须开始做梦。从此刻起，你万不可再听信旁人的高谈阔论。”",
+          "en": "Chapter 16 \"Queer\" 第十六章 “古怪”"
+        },
+        {
+          "zh": "他停顿下来，热切而长久地注视着乔治。他的眼睛里闪闪发光。接下来，他抬起手轻抚着年轻人。而一瞥惊惧之色随即划过了他的脸庞。",
+          "en": "Chapter 18 DRINK 第十八章 一醉"
+        },
+        {
+          "zh": "彼得波姆浑身一震，跳了起来，然后将手深深地插进了自己的裤袋里。泪水随即涌入了他的眼眶。“我得回家了。我不能再和你多谈了。”他神色慌张地说。",
+          "en": "CHAPTER 19 DEATH 第十九章 死亡"
+        },
+        {
+          "zh": "老头儿头也不回地急急忙忙冲下山坡，穿过一片草地，留下乔治困惑又惶恐地坐在绿草如茵的山坡上。年轻人吓得哆嗦了一下，随后站了起来，沿着通向镇上的公路走去。“我不想再问他有关那双手的事了。 ”乔治想着，记起他在老人眼中看到的恐惧，不禁动容。“肯定有什么隐情，可我也不想弄明白。他对我和其他人的惧怕一定和他的那双手有关。”",
+          "en": "CHAPTER 20 SOPHISTICATION 第二十章 成熟"
+        },
+        {
+          "zh": "乔治·威拉德是对的。我们不妨简单地说说这双手的故事吧。也许我们的故事会引起某些诗人的注意。那些诗人愿意谈及感化的隐匿奇迹，对他们而言，这双手也不过是两面感化成功的旌旗罢了。",
+          "en": "CHAPTER 21 DEPARTURE 第二十一章 离乡"
+        },
+        {
+          "zh": "温·彼得波姆年轻时曾经在宾夕法尼亚的一个小镇上当过学校老师。那时他并不叫这个名字，而以音调欠佳的阿道夫·迈尔斯为名。作为教师的阿道夫·迈尔斯深受学校男孩子们的喜爱。",
+          "en": ""
+        },
+        {
+          "zh": "阿道夫·迈尔斯生来就是给年轻人当老师的。有些人世上少有，世人难解，性格过分温柔，以至于被当成一种可爱的缺点。他便是其中之一。这类人对于被管教的男孩子们的感情类似于性情温和的女子对于男子的爱情。",
+          "en": ""
+        },
+        {
+          "zh": "可这还不过是粗略的表述。这里需要诗人来解释。阿道夫·迈尔斯曾经同他学校的男孩子们在傍晚散步，或者坐在校舍的台阶上谈天说地直到黄昏，全然迷失在一种梦境中。他的手四处游走，抚摩男孩子们的肩膀，把玩他们蓬蓬乱发的脑袋。当他说话的时候，声音变得轻柔又富于音律。声音也在爱抚着。在某种意义上，这声音和这双手，轻抚肩膀以及抚摸头发，都是这个老师在以某种方式努力将一个梦灌入那些年轻的头脑中。通过手指的爱抚，他也表达了自己的内心。有些人创造生活的力量是发散而不集中的，他亦是其中之一。在他双手的爱抚下，孩子们内心的疑虑被驱散了，于是也开始做梦。",
+          "en": ""
+        },
+        {
+          "zh": "可这便是悲剧的开始。学校里一个懵懂的男孩子迷恋上了这位年轻的老师。他夜里躺在床上时幻想些不可名状的东西，清晨又将梦境当作事实讲了出来。从他那没有遮拦的嘴里说出了奇怪而可怕的控诉。整个宾夕法尼亚小镇为之不寒而栗。那些曾经隐藏在人们心里的对阿道夫·迈尔斯朦朦胧胧的怀疑，如今一下子激变成了让人坚信不移的事实。",
+          "en": ""
+        },
+        {
+          "zh": "悲剧的势头急转直下。颤栗着的少年们从床上被拽起来问话。“他用胳膊搂过我。”一个孩子说。“他总是用手指抚摸我的头发。”另一个说。",
+          "en": ""
+        },
+        {
+          "zh": "一个下午，镇上的酒吧店主亨利·布莱德福德来到了学校的大门口。他将阿道夫·迈尔斯叫到学校后院，开始用拳头揍他。他坚硬的拳头落在了老师惊恐的脸上，可他的怒火却愈发不可遏止。惶恐不安的孩子们惊声尖叫，四处乱跑，像被惊扰的小虫子。“你竟敢把你的脏手伸到我孩子身上，你这个畜生，我得好好教训教训你。”酒吧店主咆哮着，打得不解气，就开始蛮院子地又踢又踹。",
+          "en": ""
+        },
+        {
+          "zh": "夜里，阿道夫·迈尔斯被从宾西尼亚的小镇赶了出去。一群男人，手里拿着灯笼，聚集到他独居的房子门前，命令他穿好衣服出来。天正下着雨，其中一个人手里还拿着一根绳子。他们本打算将他吊死，但是，这个老师看起来瘦小、苍白、可怜兮兮的，他们动了恻隐之心，于是，就让他逃走了。当他逃进黑暗中的时候，他们又懊悔自己心软，便在后面追赶他，一边咒骂着，一边用木棍和大块的软泥砸向他。老师尖声叫着，越跑越快，终于消失在了夜色里。阿道夫·迈尔斯在温斯堡住了二十年，孑然一身。不过四十来岁的人看上去倒有六十五岁。彼得波姆这个名字也是他在慌忙中经过俄亥俄东部的一个小镇时，在货站的一个货物箱上看到而得来的。他有个姑妈住在温斯堡，是个养鸡的老太太，长了一口黑牙，他一直和她住在一起，直到她去世。在经历了宾夕法尼亚的事情之后，他病了一年。身体康复后，他白天便在田里干活，四处走动时也畏畏缩缩地，总是尽力把手藏起来。尽管他不明白那究竟是怎么一回事，可他感到这双手是罪魁祸首。因为那些男孩的父亲们一次次地提到过这双手。“管好你的脏手。”那个酒吧店主就曾在校园的院子里暴跳如雷地这样咆哮过。",
+          "en": ""
+        },
+        {
+          "zh": "在山谷边，小木屋的回廊上，温·彼得波姆又开始来来回回地踱步。他一直徘徊到夕阳西下，直到田野那头的公路也消失在灰色的阴影里。他进了屋，切了几片面包，涂上蜂蜜。当晚间快车载着一天收获的浆果隆隆驶去，夏夜重新恢复寂静时，他又走到前门廊上。在黑夜中，他看不见那双手，手也一动不动。他仍然热切地盼望乔治能够出现。通过这位年轻人，他向人类表达了自己的亲近之情。但是，这种盼望最终也变成了他孤独的一部分，使得他总在等待。他点亮一盏灯，洗了洗那顿简单的晚餐弄脏的几个盘子，在通向门廊的纱门边支起一张折叠床，准备脱衣服睡觉。一些零星的白面包屑掉在桌旁洗涮干净的地板上；他把灯放在一张矮凳上，开始捡面包屑。然后，把它们一个接一个地放进嘴里，速度惊人。在桌子下浓密的阴影里，他跪着的身影看上去像是一个忙于教堂事务的牧师。他那些紧张而充满表现力的手指，在光影里闪现，人们很可能将它们误认为是信徒的手，在快速地、十个十个地数着念珠。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章 一双手",
+        "在俄亥俄州温斯堡镇旁的山谷边缘附近有一座小木屋。一个矮胖的老头儿正焦急地在半旧的走廊上来回踱步。小木屋前是一片开阔的田野，种的是苜蓿，却只开出了浓密的黄色芥末草。穿过田野，他看到一辆货车正在公路上行驶，车上坐满了刚从地里采完浆果回来的人。采浆果的那些年轻的小伙子和姑娘们大笑着、高声喊叫着。一个穿着蓝色衬衣的小伙子跳下货车，并试图把他身后的一个姑娘拽下来，那女孩尖叫着大声抗议。小伙子的脚踩在地上，扬起一片尘土，漂浮在落日的余晖中。田野那头传来了一个尖细的少女似的声音。“噢，温·彼得波姆，你梳梳头发吧，都快掉进眼睛里了！”声音所指的那个老头儿，头上光秃秃的，一双小手紧张地摸了摸白净的脑门，就好像在整理一大团凌乱的头发似的。",
+        "这就是温·彼得波姆，一个总是惊惶不安、疑虑重重的老头儿。他在这个镇上住了二十年，却从来不认为自己是镇上生活的一份子。温斯堡镇里只有一个人和他有交情。那个人叫乔治•威拉德，是新威拉德旅社老板汤姆•威拉德的儿子。乔治和温之间建立了一种类似友谊的感情。乔治·威拉德在《温斯堡鹰报》当记者，有时他会在夜晚沿着公路步行到温·彼得波姆的家里。现在，老头儿就在山谷里来回踱步，双手紧张地四处动着，一心希望乔治能来和他共度这个夜晚。载着采浆果的少男少女的货车过去后，彼得波姆就从那片高高的芥末草地中间穿过田野，爬上铁路的围栏，沿着通向镇上的公路急切地眺望着。他在那里站了一会儿，不停地搓着手，来来回回地向公路张望着。接着，恐惧袭向他，他又跑回房子，重新在自家的门廊上踱步。",
+        "二十年来，温·彼得波姆一直是小镇上的一个谜。但是，在乔治•威拉德面前，他却没那么怯懦了，而他那淹没于疑虑之海里的若隐若现的个性也得以展现出来。当那位年轻的记者站在他身边时，彼得波姆敢在大白天走上大街，也敢在自己家歪斜的门廊里大步徜徉，兴奋地讲话了。以往低沉而颤抖的声音也变得尖锐而响亮。驼着的背也挺得笔直。就像一尾鱼从渔夫的手中一扭身重又潜入小溪，沉默的彼得波姆一旦开始谈话，那股劲头像是要把漫长沉寂岁月里积攒在他脑袋里的思想全部化作语言一般。",
+        "温·彼得波姆很善于用手势语言。他十指纤长，富于表现力，尽管非常活跃，却总是被竭力隐藏在口袋里或是背后。可是，现在这双手变成了他传情达意的生力军。",
+        "温·彼得波姆的故事就是这双手的故事。这双手无休止的动作就好像是囚鸟在扑扇着双翼，温·彼得波姆也因此而得名（“温”在英文中和“翼”同音）。——这是镇上的一位无名诗人想出来的。可是，这双手却吓坏了它们的主人。他想要将它们藏起来，同时，他又惊奇地注视着其他人的手——那些手的主人和他并肩在田地里劳作，或者在乡村大路上赶着瞌睡的牲畜经过——他们的手安静而毫无表现力。",
+        "彼得波姆对乔治说话的时候，紧握着拳头，敲打着桌子或者是他房子的墙。这种行为让他更舒服。当他们在田野里散步，彼得波姆想要谈话的时候，他会设法找到一截树桩或者是一块栅栏顶板，然后用手不停地、重重地敲打着，这样，他就能重新从容自在地交谈了。",
+        "温·彼得波姆这双手的故事真值得大写特写。如果感性地写，那将会探及无名小卒的诸多奇异美好的品质。可这是诗人的工作。在温斯堡，这双手之所以引人注目仅仅是因为它们的动作而已。凭着这双手，温·彼得波姆曾在一天内摘过多达一百四十夸脱的草莓。这双手成了他的显著特征，使他出了名。它们同样使得这个原本怪异而不可捉摸的人变得更加离奇。温斯堡对温·彼得波姆的双手引以为傲，就好像为班克·怀特的新石头房子感到自豪，或者是因为威斯利·摩耶的的栗色雄马托尼·蒂普在克利夫兰秋季赛马中创下二分十五秒的记录而感到骄傲一样。",
+        "至于乔治·威拉德，他也曾经很多次地想要问问有关这双手的事。",
+        "有时，他被一种几乎无法抗拒的好奇心所控制。他感到其中必定有什么原因使得这双手行为奇特却总是深藏不露。但是，他对这双手的主人的尊敬与日俱增，这使得他没能把这萦绕心头的问题脱口说出。",
+        "有一次，他几乎话到嘴边了。那正是个夏日的午后，他们两人在田野里散步，停下来，坐在草堤边。整个下午，彼得波姆说个不停，情绪高昂。他在篱笆边上停下来，对着乔治·威拉德大声叫嚷着，像只巨型啄木鸟似的，一下一下敲打着顶上的木板。他谴责他太易受旁人左右：“你在毁灭自我，”他大声喊道，“你容易孤独，又喜好做梦，可你又害怕这些梦。你希望和镇上其他的人一样。你听见他们谈话，还试图去模仿。”",
+        "坐在草堤边上的时候，温·彼得波姆又尽力阐明观点。他声音变得柔和，充满了怀旧情绪。他心满意足地叹了口气，像个迷失在梦境里的人一样开始了漫无边际的长谈。",
+        "他为乔治·维拉德描绘了这个梦。在梦境中，人们重又生活在一种田园牧歌式的黄金时代。越过一片苍翠开阔的乡村，一群手足匀称的年轻小伙子走了过来，有的步行，有的骑马。他们走过去，聚集在一位老人的周围。这位老人坐在小花园的一棵树下，正对着他们侃侃而谈。",
+        "彼得波姆整个人变得亢奋起来。就这一次，他忘记了自己的那双手。慢慢地，这双手滑了出来，停在了乔治·威拉德的肩膀上。彼得波姆说话的声音听起来有些不同，透着勇敢。“你必须尽力忘掉所有你学过的东西，”他说道，“你必须开始做梦。从此刻起，你万不可再听信旁人的高谈阔论。”",
+        "他停顿下来，热切而长久地注视着乔治。他的眼睛里闪闪发光。接下来，他抬起手轻抚着年轻人。而一瞥惊惧之色随即划过了他的脸庞。",
+        "彼得波姆浑身一震，跳了起来，然后将手深深地插进了自己的裤袋里。泪水随即涌入了他的眼眶。“我得回家了。我不能再和你多谈了。”他神色慌张地说。",
+        "老头儿头也不回地急急忙忙冲下山坡，穿过一片草地，留下乔治困惑又惶恐地坐在绿草如茵的山坡上。年轻人吓得哆嗦了一下，随后站了起来，沿着通向镇上的公路走去。“我不想再问他有关那双手的事了。 ”乔治想着，记起他在老人眼中看到的恐惧，不禁动容。“肯定有什么隐情，可我也不想弄明白。他对我和其他人的惧怕一定和他的那双手有关。”",
+        "乔治·威拉德是对的。我们不妨简单地说说这双手的故事吧。也许我们的故事会引起某些诗人的注意。那些诗人愿意谈及感化的隐匿奇迹，对他们而言，这双手也不过是两面感化成功的旌旗罢了。",
+        "温·彼得波姆年轻时曾经在宾夕法尼亚的一个小镇上当过学校老师。那时他并不叫这个名字，而以音调欠佳的阿道夫·迈尔斯为名。作为教师的阿道夫·迈尔斯深受学校男孩子们的喜爱。",
+        "阿道夫·迈尔斯生来就是给年轻人当老师的。有些人世上少有，世人难解，性格过分温柔，以至于被当成一种可爱的缺点。他便是其中之一。这类人对于被管教的男孩子们的感情类似于性情温和的女子对于男子的爱情。",
+        "可这还不过是粗略的表述。这里需要诗人来解释。阿道夫·迈尔斯曾经同他学校的男孩子们在傍晚散步，或者坐在校舍的台阶上谈天说地直到黄昏，全然迷失在一种梦境中。他的手四处游走，抚摩男孩子们的肩膀，把玩他们蓬蓬乱发的脑袋。当他说话的时候，声音变得轻柔又富于音律。声音也在爱抚着。在某种意义上，这声音和这双手，轻抚肩膀以及抚摸头发，都是这个老师在以某种方式努力将一个梦灌入那些年轻的头脑中。通过手指的爱抚，他也表达了自己的内心。有些人创造生活的力量是发散而不集中的，他亦是其中之一。在他双手的爱抚下，孩子们内心的疑虑被驱散了，于是也开始做梦。",
+        "可这便是悲剧的开始。学校里一个懵懂的男孩子迷恋上了这位年轻的老师。他夜里躺在床上时幻想些不可名状的东西，清晨又将梦境当作事实讲了出来。从他那没有遮拦的嘴里说出了奇怪而可怕的控诉。整个宾夕法尼亚小镇为之不寒而栗。那些曾经隐藏在人们心里的对阿道夫·迈尔斯朦朦胧胧的怀疑，如今一下子激变成了让人坚信不移的事实。",
+        "悲剧的势头急转直下。颤栗着的少年们从床上被拽起来问话。“他用胳膊搂过我。”一个孩子说。“他总是用手指抚摸我的头发。”另一个说。",
+        "一个下午，镇上的酒吧店主亨利·布莱德福德来到了学校的大门口。他将阿道夫·迈尔斯叫到学校后院，开始用拳头揍他。他坚硬的拳头落在了老师惊恐的脸上，可他的怒火却愈发不可遏止。惶恐不安的孩子们惊声尖叫，四处乱跑，像被惊扰的小虫子。“你竟敢把你的脏手伸到我孩子身上，你这个畜生，我得好好教训教训你。”酒吧店主咆哮着，打得不解气，就开始蛮院子地又踢又踹。",
+        "夜里，阿道夫·迈尔斯被从宾西尼亚的小镇赶了出去。一群男人，手里拿着灯笼，聚集到他独居的房子门前，命令他穿好衣服出来。天正下着雨，其中一个人手里还拿着一根绳子。他们本打算将他吊死，但是，这个老师看起来瘦小、苍白、可怜兮兮的，他们动了恻隐之心，于是，就让他逃走了。当他逃进黑暗中的时候，他们又懊悔自己心软，便在后面追赶他，一边咒骂着，一边用木棍和大块的软泥砸向他。老师尖声叫着，越跑越快，终于消失在了夜色里。阿道夫·迈尔斯在温斯堡住了二十年，孑然一身。不过四十来岁的人看上去倒有六十五岁。彼得波姆这个名字也是他在慌忙中经过俄亥俄东部的一个小镇时，在货站的一个货物箱上看到而得来的。他有个姑妈住在温斯堡，是个养鸡的老太太，长了一口黑牙，他一直和她住在一起，直到她去世。在经历了宾夕法尼亚的事情之后，他病了一年。身体康复后，他白天便在田里干活，四处走动时也畏畏缩缩地，总是尽力把手藏起来。尽管他不明白那究竟是怎么一回事，可他感到这双手是罪魁祸首。因为那些男孩的父亲们一次次地提到过这双手。“管好你的脏手。”那个酒吧店主就曾在校园的院子里暴跳如雷地这样咆哮过。",
+        "在山谷边，小木屋的回廊上，温·彼得波姆又开始来来回回地踱步。他一直徘徊到夕阳西下，直到田野那头的公路也消失在灰色的阴影里。他进了屋，切了几片面包，涂上蜂蜜。当晚间快车载着一天收获的浆果隆隆驶去，夏夜重新恢复寂静时，他又走到前门廊上。在黑夜中，他看不见那双手，手也一动不动。他仍然热切地盼望乔治能够出现。通过这位年轻人，他向人类表达了自己的亲近之情。但是，这种盼望最终也变成了他孤独的一部分，使得他总在等待。他点亮一盏灯，洗了洗那顿简单的晚餐弄脏的几个盘子，在通向门廊的纱门边支起一张折叠床，准备脱衣服睡觉。一些零星的白面包屑掉在桌旁洗涮干净的地板上；他把灯放在一张矮凳上，开始捡面包屑。然后，把它们一个接一个地放进嘴里，速度惊人。在桌子下浓密的阴影里，他跪着的身影看上去像是一个忙于教堂事务的牧师。他那些紧张而充满表现力的手指，在光影里闪现，人们很可能将它们误认为是信徒的手，在快速地、十个十个地数着念珠。"
+      ],
+      "en_paragraphs": [
+        "Chapter 1 Hands 第一章 一双手",
+        "Chapter 2 Paper Pills 第二章 纸球",
+        "Chapter 3 Mother 第三章 母亲",
+        "Chapter 4 The Philosopher 第四章 哲学家",
+        "Chapter 5 Nobody Knows 第五章 无人知晓",
+        "Chapter 6 Godliness 第六章 虔诚",
+        "Chapter 8 Adventure 第八章 冒险",
+        "Chapter 9 Respectability 第九章 可敬之处",
+        "Chapter 10 The Thinker 第十章 思考者",
+        "Chapter 11 Tandy 第十一章 坦迪",
+        "Chapter 12 The Strength Of God 第十二章 上帝的力量",
+        "Chapter 13 The Teacher 第十三章 女教师",
+        "Chapter 14 Loneliness 第十四章 孤独",
+        "Chapter 15 An Awakening 第十五章 一次觉醒",
+        "Chapter 16 \"Queer\" 第十六章 “古怪”",
+        "Chapter 18 DRINK 第十八章 一醉",
+        "CHAPTER 19 DEATH 第十九章 死亡",
+        "CHAPTER 20 SOPHISTICATION 第二十章 成熟",
+        "CHAPTER 21 DEPARTURE 第二十一章 离乡"
+      ]
     },
     {
-      "zh": "小城畸人",
-      "en": "Winesburg,Ohio"
+      "chapter_idx": 2,
+      "title_zh": "正文",
+      "title_en": "CHAPTER 1 Hands",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER 1 Hands"
+        },
+        {
+          "zh": "第二章 纸球",
+          "en": "Upon the half decayed veranda of a small frame house that stood near the edge of a ravine near the town of Winesburg, Ohio, a fat little old man walked nervously up and down. Across a long field that had been seeded for clover but that had produced only a dense crop of yellow mustard weeds, he could see the public highway along which went a wagon filled with berry pickers returning from the fields. The berry pickers, youths and maidens, laughed and shouted boisterously. A boy clad in a blue shirt leaped from the wagon and attempted to drag after him one of the maidens, who screamed and protested shrilly. The feet of the boy in the road kicked up a cloud of dust that floated across the face of the departing sun. Over the long field came a thin girlish voice. \"Oh, you Wing Biddlebaum, comb your hair, it's falling into your eyes,\" commanded the voice to the man, who was bald and whose nervous little hands fiddled about the bare white fore-head as though arranging a mass of tangled locks."
+        },
+        {
+          "zh": "他是一个大鼻子、大手的白胡子老头。很久以前，早在我们认识他以前，他曾是一个医生，赶着匹疲倦的白马穿过温斯堡的街道，从这个房子到下个房子。后来，他娶了个有钱的姑娘。他的岳父在死后给女儿留下了一大片肥沃的农场。这个姑娘文静、高挑，肤色偏黑。在很多人看来，她十分漂亮。温斯堡的人都很好奇，为什么她最后嫁给了这个医生。婚后不到一年，她就死了。",
+          "en": "Wing Biddlebaum, forever frightened and beset by a ghostly band of doubts, did not think of himself as in any way a part of the life of the town where he had lived for twenty years. Among all the people of Winesburg but one had come close to him. With George Willard, son of Tom Willard, the proprietor of the New Willard House, he had formed something like a friendship. George Willard was the reporter on the Winesburg Eagle and sometimes in the evenings he walked out along the highway to Wing Biddlebaum's house. Now as the old man walked up and down on the veranda, his hands moving nervously about, he was hoping that George Willard would come and spend the evening with him. After the wagon containing the berry pickers had passed, he went across the field through the tall mustard weeds and climbing a rail fence peered anxiously along the road to the town. For a moment he stood thus, rubbing his hands together and looking up and down the road, and then, fear overcoming him, ran back to walk again upon the porch on his own house."
+        },
+        {
+          "zh": "这个医生的手指关节特别粗大。当他双手紧握的时候，看上去就像两个未经涂漆的木制大球，还是用钢针串在一起的、胡桃般大的那种。他用科波烟斗抽烟。在妻子死后，他成天坐在空荡荡的办公室里，挨着一扇结满了蜘蛛网的窗户。他从不打开这扇窗户。他也曾在八月的一个热天试着开窗，却发现窗子已经卡死了。此后，他也完全忘记了这件事。",
+          "en": "In the presence of George Willard, Wing Biddlebaum, who for twenty years had been the town mystery, lost something of his timidity, and his shadowy personality, submerged in a sea of doubts, came forth to look at the world. With the young reporter at his side, he ventured in the light of day into Main Street or strode up and down on the rickety front porch of his own house, talking excitedly. The voice that had been low and trembling became shrill and loud. The bent figure straightened. With a kind of wriggle, like a fish returned to the brook by the fisherman, Biddlebaum the silent began to talk, striving to put into words the ideas that had been accumulated by his mind during long years of silence."
+        },
+        {
+          "zh": "温斯堡已经忘记了这个老人，但是，瑞非医生这个人身上有些非常优秀的品质。他的办公室在海夫纳街区的巴黎干货公司大楼上。他独自一人在发霉的办公室里无休止地工作，试图把他亲手毁掉的东西重新建立起来。他建起一座座小型真理金字塔，然后再将它们敲碎，这样，他或许就有理由去建立其他的金字塔。",
+          "en": "Wing Biddlebaum talked much with his hands. The slender expressive fingers, forever active, forever striving to conceal themselves in his pockets or behind his back, came forth and became the piston rods of his machinery of expression."
+        },
+        {
+          "zh": "瑞非医生是个高个子，一套衣服穿了十年。衣服的袖子磨损了，膝盖和手肘的地方都有小的破洞。他在办公室里也穿着一件亚麻的防尘服，衣服上有大大的口袋，里面总是被他塞满了纸片。数周后，这些纸片就会变成坚硬的、圆圆的小纸球。当口袋被装满的时候，他就把它们倒在地板上。十年来，他只有一个朋友。那是另一个老头，名叫约翰·斯帕尼亚德；他有一间苗圃。有时，老瑞非医生会开玩笑似的从口袋里掏出一把纸球，朝着苗圃的主人扔过去。“那是用来砸晕你的，你这个唠唠叨叨的老感伤派。”他大声地叫道，然后笑得全身直抖。",
+          "en": "The story of Wing Biddlebaum is a story of hands. Their restless activity, like unto the beating of the wings of an imprisoned bird, had given him his name. Some obscure poet of the town had thought of it. The hands alarmed their owner. He wanted to keep them hidden away and looked with amazement at the quiet inexpressive hands of other men who worked beside him in the fields, or passed, driving sleepy teams on country roads."
+        },
+        {
+          "zh": "瑞非医生的故事，还有他向他的妻子——那个高挑的、黑皮肤的姑娘——求爱、结婚，然后获得一大笔遗产的故事非常具有传奇色彩。这个故事很有趣，就像温斯堡果园里长的那种不够圆溜的小苹果一样很美味。秋天里，人们在果园里散步，脚下的土地因结了霜，变得十分坚硬。苹果被工人从树上摘下来。苹果被放进桶里并装船运往各个城市，然后被人们吃掉。被吃掉的地点是在挤满了人，放满了书籍、杂志和家具的公寓里。树上只剩下一些结疤的苹果，工人们一般不会把它们摘下来。它们看起来就像瑞非医生的指关节。咬上一口，真是美味无比。苹果的甜味都集中在边上一个小小的、圆圆的地方。有人会从这棵树跑到那棵树，踩在结了霜的地面上，采摘那些结疤的歪苹果，把口袋装得满满的。只有少数几个人知道这种苹果是甜的。",
+          "en": "When he talked to George Willard, Wing Biddlebaum closed his fists and beat with them upon a table or on the walls of his house. The action made him more comfortable. If the desire to talk came to him when the two were walking in the fields, he sought out a stump or the top board of a fence and with his hands pounding busily talked with renewed ease."
+        },
+        {
+          "zh": "瑞非医生和那个姑娘的爱情故事开始于一个夏日的下午。那时他已四十五岁，已经开始养成把口袋装满纸片，把纸片变成硬硬的纸球，然后扔掉的习惯。当他坐着马车，由一匹疲倦的白马拉着在乡村公路上慢慢行进的时候，这种习惯就养成了。他把所思所想都写在纸上，有的是结尾，有的是开头。",
+          "en": "The story of Wing Biddlebaum's hands is worth a book in itself. Sympathetically set forth it would tap many strange, beautiful qualities in obscure men. It is a job for a poet. In Winesburg the hands had attracted attention merely because of their activity. With them Wing Biddlebaum had picked as high as a hundred and forty quarts of strawberries in a day. They became his distinguishing feature, the source of his fame. Also they made more grotesque an already grotesque and elusive individuality. Winesburg was proud of the hands of Wing Biddlebaum in the same spirit in which it was proud of Banker White's new stone house and Wesley Moyer's bay stallion, Tony Tip, that had won the two-fifteen trot at the fall races in Cleveland."
+        },
+        {
+          "zh": "瑞非医生的念头一个个渐渐变成了思想。众多的思想汇集在一起变成了真理，在他脑海里变成了庞然大物。这个真理遮蔽了整个世界。它先是变得可怕，然后渐渐淡去，但随即那些琐碎的思绪又重新冒了出来。",
+          "en": "As for George Willard, he had many times wanted to ask about the hands."
+        },
+        {
+          "zh": "那个高个子的黑皮肤姑娘来找瑞非医生，是因为她怀了孕，心中惊惶不安。她之所以会沦落到这步田地也是因为一系列奇妙的际遇。",
+          "en": "At times an almost overwhelming curiosity had taken hold of him. He felt that there must be a reason for their strange activity and their inclination to keep hidden away and only a growing respect for Wing Biddlebaum kept him from blurting out the questions that were often in his mind."
+        },
+        {
+          "zh": "她的父母双亡，一大片富饶的土地落到了她手里，这就招致了一大群求婚者尾追不舍。两年内，她几乎每晚都有求婚者。除了两个人以外，其他求婚者都大同小异。他们同她谈论激情，望着她的时候，声音和眼睛里有种压抑的渴望。而这与众不同的两个人，彼此也是截然不同的。其中一位身材颀长的年轻人有着白净的手，是温斯堡一个珠宝商的儿子。他总是不停地同她谈及贞洁。每当他同她相处时，总是提到这个话题。而另一个黑发的男子，长着大耳朵，什么也不说，可总是想方设法地将她拉到暗处，然后开始亲吻她。",
+          "en": "Once he had been on the point of asking. The two were walking in the fields on a summer afternoon and had stopped to sit upon a grassy bank. All afternoon Wing Biddlebaum had talked as one inspired. By a fence he had stopped and beating like a giant woodpecker upon the top board had shouted at George Willard, condemning his tendency to be too much influenced by the people about him, \"You are destroying yourself,\" he cried. \"You have the inclination to be alone and to dream and you are afraid of dreams. You want to be like others in town here. You hear them talk and you try to imitate them.\""
+        },
+        {
+          "zh": "这个高个的黑姑娘一度曾考虑着应该嫁给珠宝商的儿子。她一言不发地坐上几个小时听他说话，接着她开始感到有些害怕。她觉得，在他关于贞洁的言论表象之下，隐藏着比其他人更加强烈的欲望。有时，在她看来，他说话时是将她的身体抱在手里的。她想象着他用那白净的双手慢慢转动自己的身体，定睛凝视着。夜晚，她梦到他咬了她身上，他的嘴里还滴着血。这样的梦她重复做了三次，然后，她就怀上了那位沉默的求婚者的孩子。他在激情迸发的时刻切切实实地咬在她的肩上，以至于那些牙印多日后还清晰可见。这位姑娘结识了瑞非医生后，似乎不想再离开他。一个清晨，她走进他的办公室，什么都没说，医生却似乎知道她发生了什么事。",
+          "en": "On the grassy bank Wing Biddlebaum had tried again to drive his point home. His voice became soft and reminiscent, and with a sigh of contentment he launched into a long rambling talk, speaking as one lost in a dream."
+        },
+        {
+          "zh": "他的办公室里有个女人，是温斯堡书店的老板娘。像所有老式的乡村医师一样，瑞非医生也拔牙。候诊的这个女人用块手帕捂住牙齿在呻吟着。书店老板陪着妻子。当那颗牙被拔出来的时候，他们都尖叫起来，血流到了女人的白色裙子上。可那个高挑的黑姑娘丝毫没有注意。书店老板夫妇离开后，医生笑了起来。“我开车带你去乡下吧。”他说。",
+          "en": "Out of the dream Wing Biddlebaum made a picture for George Willard. In the picture men lived again in a kind of pastoral golden age. Across a green open country came clean-limbed young men, some afoot, some mounted upon horses. In crowds the young men came to gather about the feet of an old man who sat beneath a tree in a tiny garden and who talked to them."
+        },
+        {
+          "zh": "姑娘和医生好几个星期来几乎天天呆在一起。使姑娘结识医生的那件事经过一场病痛后过去了。但是，她就像那些发现了歪苹果的甜蜜秘密的人一样，对于坐在城市的公寓里吃那些圆溜溜的苹果再也喜欢不起来。在他们结识后的那个秋天，姑娘嫁给了瑞非医生，第二年的春天，她就死了。整个冬天，他把自己写在纸片上的那些零零碎碎的思想都念给她听了。念过之后，他便哈哈大笑，重新把纸片塞进衣袋里，让它们变成又圆又硬的纸球。",
+          "en": "Wing Biddlebaum became wholly inspired. For once he forgot the hands. Slowly they stole forth and lay upon George Willard's shoulders. Something new and bold came into the voice that talked. \"You must try to forget all you have learned,\" said the old man. \"You must begin to dream. From this time on you must shut your ears to the roaring of the voices.\""
+        },
+        {
+          "zh": "",
+          "en": "Pausing in his speech, Wing Biddlebaum looked long and earnestly at George Willard. His eyes glowed. Again he raised the hands to caress the boy and then a look of horror swept over his face."
+        },
+        {
+          "zh": "",
+          "en": "With a convulsive movement of his body, Wing Biddlebaum sprang to his feet and thrust his hands deep into his trousers pockets. Tears came to his eyes. \"I must be getting along home. I can talk no more with you,\" he said nervously."
+        },
+        {
+          "zh": "",
+          "en": "Without looking back, the old man had hurried down the hillside and across a meadow, leaving George Willard perplexed and frightened upon the grassy slope. With a shiver of dread the boy arose and went along the road toward town. \"I'll not ask him about his hands,\" he thought, touched by the memory of the terror he had seen in the man's eyes. \"There's something wrong, but I don't want to know what it is. His hands have something to do with his fear of me and of everyone.”"
+        },
+        {
+          "zh": "",
+          "en": "And George Willard was right. Let us look briefly into the story of the hands. Perhaps our talking of them will arouse the poet who will tell the hidden wonder story of the influence for which the hands were but fluttering pennants of promise."
+        },
+        {
+          "zh": "",
+          "en": "In his youth Wing Biddlebaum had been a school teacher in a town in Pennsylvania. He was not then known as Wing Biddlebaum, but went by the less euphonic name of Adolph Myers. As Adolph Myers he was much loved by the boys of his school."
+        },
+        {
+          "zh": "",
+          "en": "Adolph Myers was meant by nature to be a teacher of youth. He was one of those rare, little-understood men who rule by a power so gentle that it passes as a lovable weakness. In their feeling for the boys under their charge such men are not unlike the finer sort of women in their love of men."
+        },
+        {
+          "zh": "",
+          "en": "And yet that is but crudely stated. It needs the poet there. With the boys of his school, Adolph Myers had walked in the evening or had sat talking until dusk upon the schoolhouse steps lost in a kind of dream. Here and there went his hands, caressing the shoulders of the boys, playing about the tousled heads. As he talked his voice became soft and musical. There was a caress in that also. In a way the voice and the hands, the stroking of the shoulders and the touching of the hair were a part of the schoolmaster's effort to carry a dream into the young minds. By the caress that was in his fingers he expressed himself. He was one of those men in whom the force that creates life is diffused, not centralized. Under the caress of his hands doubt and disbelief went out of the minds of the boys and they began also to dream."
+        },
+        {
+          "zh": "",
+          "en": "And then the tragedy. A half-witted boy of the school became enamored of the young master. In his bed at night he imagined unspeakable things and in the morning went forth to tell his dreams as facts. Strange, hideous accusations fell from his loose-hung lips. Through the Pennsylvania town went a shiver. Hidden, shadowy doubts that had been in men's minds concerning Adolph Myers were galvanized into beliefs."
+        },
+        {
+          "zh": "",
+          "en": "The tragedy did not linger. Trembling lads were jerked out of bed and questioned. \"He put his arms about me,\" said one. \"His fingers were always playing in my hair,\" said another."
+        },
+        {
+          "zh": "",
+          "en": "One afternoon a man of the town, Henry Bradford, who kept a saloon, came to the schoolhouse door. Calling Adolph Myers into the school yard he began to beat him with his fists. As his hard knuckles beat down into the frightened face of the school-master, his wrath became more and more terrible. Screaming with dismay, the children ran here and there like disturbed insects. \"I'll teach you to put your hands on my boy, you beast,\" roared the saloon keeper, who, tired of beating the master, had begun to kick him about the yard."
+        },
+        {
+          "zh": "",
+          "en": "Adolph Myers was driven from the Pennsylvania town in the night. With lanterns in their hands a dozen men came to the door of the house where he lived alone and commanded that he dress and come forth. It was raining and one of the men had a rope in his hands. They had intended to hang the school-master, but something in his figure, so small, white, and pitiful, touched their hearts and they let him escape. As he ran away into the darkness they repented of their weakness and ran after him, swearing and throwing sticks and great balls of soft mud at the figure that screamed and ran faster and faster into the darkness. For twenty years Adolph Myers had lived alone in Winesburg. He was but forty but looked sixty-five. The name of Biddlebaum he got from a box of goods seen at a freight station as he hurried through an eastern Ohio town. He had an aunt in Winesburg, a black-toothed old woman who raised chickens, and with her he lived until she died. He had been ill for a year after the experience in Pennsylvania, and after his recovery worked as a day laborer in the fields, going timidly about and striving to conceal his hands. Although he did not understand what had happened he felt that the hands must be to blame. Again and again the fathers of the boys had talked of the hands. \"Keep your hands to yourself,\" the saloon keeper had roared, dancing, with fury in the schoolhouse yard."
+        },
+        {
+          "zh": "",
+          "en": "Upon the veranda of his house by the ravine, Wing Biddlebaum continued to walk up and down until the sun had disappeared and the road beyond the field was lost in the grey shadows. Going into his house he cut slices of bread and spread honey upon them. When the rumble of the evening train that took away the express cars loaded with the day's harvest of berries had passed and restored the silence of the summer night, he went again to walk upon the veranda. In the darkness he could not see the hands and they became quiet. Although he still hungered for the presence of the boy, who was the medium through which he expressed his love of man, the hunger became again a part of his loneliness and his waiting. Lighting a lamp, Wing Biddlebaum washed the few dishes soiled by his simple meal and, setting up a folding cot by the screen door that led to the porch, prepared to undress for the night. A few stray white bread crumbs lay on the cleanly washed floor by the table; putting the lamp upon a low stool he began to pick up the crumbs, carrying them to his mouth one by one with unbelievable rapidity. In the dense blotch of light beneath the table, the kneeling figure looked like a priest engaged in some service of his church. The nervous expressive fingers, flashing in and out of the light, might well have been mistaken for the fingers of the devotee going swiftly through decade after decade of his rosary."
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第二章 纸球",
+        "他是一个大鼻子、大手的白胡子老头。很久以前，早在我们认识他以前，他曾是一个医生，赶着匹疲倦的白马穿过温斯堡的街道，从这个房子到下个房子。后来，他娶了个有钱的姑娘。他的岳父在死后给女儿留下了一大片肥沃的农场。这个姑娘文静、高挑，肤色偏黑。在很多人看来，她十分漂亮。温斯堡的人都很好奇，为什么她最后嫁给了这个医生。婚后不到一年，她就死了。",
+        "这个医生的手指关节特别粗大。当他双手紧握的时候，看上去就像两个未经涂漆的木制大球，还是用钢针串在一起的、胡桃般大的那种。他用科波烟斗抽烟。在妻子死后，他成天坐在空荡荡的办公室里，挨着一扇结满了蜘蛛网的窗户。他从不打开这扇窗户。他也曾在八月的一个热天试着开窗，却发现窗子已经卡死了。此后，他也完全忘记了这件事。",
+        "温斯堡已经忘记了这个老人，但是，瑞非医生这个人身上有些非常优秀的品质。他的办公室在海夫纳街区的巴黎干货公司大楼上。他独自一人在发霉的办公室里无休止地工作，试图把他亲手毁掉的东西重新建立起来。他建起一座座小型真理金字塔，然后再将它们敲碎，这样，他或许就有理由去建立其他的金字塔。",
+        "瑞非医生是个高个子，一套衣服穿了十年。衣服的袖子磨损了，膝盖和手肘的地方都有小的破洞。他在办公室里也穿着一件亚麻的防尘服，衣服上有大大的口袋，里面总是被他塞满了纸片。数周后，这些纸片就会变成坚硬的、圆圆的小纸球。当口袋被装满的时候，他就把它们倒在地板上。十年来，他只有一个朋友。那是另一个老头，名叫约翰·斯帕尼亚德；他有一间苗圃。有时，老瑞非医生会开玩笑似的从口袋里掏出一把纸球，朝着苗圃的主人扔过去。“那是用来砸晕你的，你这个唠唠叨叨的老感伤派。”他大声地叫道，然后笑得全身直抖。",
+        "瑞非医生的故事，还有他向他的妻子——那个高挑的、黑皮肤的姑娘——求爱、结婚，然后获得一大笔遗产的故事非常具有传奇色彩。这个故事很有趣，就像温斯堡果园里长的那种不够圆溜的小苹果一样很美味。秋天里，人们在果园里散步，脚下的土地因结了霜，变得十分坚硬。苹果被工人从树上摘下来。苹果被放进桶里并装船运往各个城市，然后被人们吃掉。被吃掉的地点是在挤满了人，放满了书籍、杂志和家具的公寓里。树上只剩下一些结疤的苹果，工人们一般不会把它们摘下来。它们看起来就像瑞非医生的指关节。咬上一口，真是美味无比。苹果的甜味都集中在边上一个小小的、圆圆的地方。有人会从这棵树跑到那棵树，踩在结了霜的地面上，采摘那些结疤的歪苹果，把口袋装得满满的。只有少数几个人知道这种苹果是甜的。",
+        "瑞非医生和那个姑娘的爱情故事开始于一个夏日的下午。那时他已四十五岁，已经开始养成把口袋装满纸片，把纸片变成硬硬的纸球，然后扔掉的习惯。当他坐着马车，由一匹疲倦的白马拉着在乡村公路上慢慢行进的时候，这种习惯就养成了。他把所思所想都写在纸上，有的是结尾，有的是开头。",
+        "瑞非医生的念头一个个渐渐变成了思想。众多的思想汇集在一起变成了真理，在他脑海里变成了庞然大物。这个真理遮蔽了整个世界。它先是变得可怕，然后渐渐淡去，但随即那些琐碎的思绪又重新冒了出来。",
+        "那个高个子的黑皮肤姑娘来找瑞非医生，是因为她怀了孕，心中惊惶不安。她之所以会沦落到这步田地也是因为一系列奇妙的际遇。",
+        "她的父母双亡，一大片富饶的土地落到了她手里，这就招致了一大群求婚者尾追不舍。两年内，她几乎每晚都有求婚者。除了两个人以外，其他求婚者都大同小异。他们同她谈论激情，望着她的时候，声音和眼睛里有种压抑的渴望。而这与众不同的两个人，彼此也是截然不同的。其中一位身材颀长的年轻人有着白净的手，是温斯堡一个珠宝商的儿子。他总是不停地同她谈及贞洁。每当他同她相处时，总是提到这个话题。而另一个黑发的男子，长着大耳朵，什么也不说，可总是想方设法地将她拉到暗处，然后开始亲吻她。",
+        "这个高个的黑姑娘一度曾考虑着应该嫁给珠宝商的儿子。她一言不发地坐上几个小时听他说话，接着她开始感到有些害怕。她觉得，在他关于贞洁的言论表象之下，隐藏着比其他人更加强烈的欲望。有时，在她看来，他说话时是将她的身体抱在手里的。她想象着他用那白净的双手慢慢转动自己的身体，定睛凝视着。夜晚，她梦到他咬了她身上，他的嘴里还滴着血。这样的梦她重复做了三次，然后，她就怀上了那位沉默的求婚者的孩子。他在激情迸发的时刻切切实实地咬在她的肩上，以至于那些牙印多日后还清晰可见。这位姑娘结识了瑞非医生后，似乎不想再离开他。一个清晨，她走进他的办公室，什么都没说，医生却似乎知道她发生了什么事。",
+        "他的办公室里有个女人，是温斯堡书店的老板娘。像所有老式的乡村医师一样，瑞非医生也拔牙。候诊的这个女人用块手帕捂住牙齿在呻吟着。书店老板陪着妻子。当那颗牙被拔出来的时候，他们都尖叫起来，血流到了女人的白色裙子上。可那个高挑的黑姑娘丝毫没有注意。书店老板夫妇离开后，医生笑了起来。“我开车带你去乡下吧。”他说。",
+        "姑娘和医生好几个星期来几乎天天呆在一起。使姑娘结识医生的那件事经过一场病痛后过去了。但是，她就像那些发现了歪苹果的甜蜜秘密的人一样，对于坐在城市的公寓里吃那些圆溜溜的苹果再也喜欢不起来。在他们结识后的那个秋天，姑娘嫁给了瑞非医生，第二年的春天，她就死了。整个冬天，他把自己写在纸片上的那些零零碎碎的思想都念给她听了。念过之后，他便哈哈大笑，重新把纸片塞进衣袋里，让它们变成又圆又硬的纸球。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 1 Hands",
+        "Upon the half decayed veranda of a small frame house that stood near the edge of a ravine near the town of Winesburg, Ohio, a fat little old man walked nervously up and down. Across a long field that had been seeded for clover but that had produced only a dense crop of yellow mustard weeds, he could see the public highway along which went a wagon filled with berry pickers returning from the fields. The berry pickers, youths and maidens, laughed and shouted boisterously. A boy clad in a blue shirt leaped from the wagon and attempted to drag after him one of the maidens, who screamed and protested shrilly. The feet of the boy in the road kicked up a cloud of dust that floated across the face of the departing sun. Over the long field came a thin girlish voice. \"Oh, you Wing Biddlebaum, comb your hair, it's falling into your eyes,\" commanded the voice to the man, who was bald and whose nervous little hands fiddled about the bare white fore-head as though arranging a mass of tangled locks.",
+        "Wing Biddlebaum, forever frightened and beset by a ghostly band of doubts, did not think of himself as in any way a part of the life of the town where he had lived for twenty years. Among all the people of Winesburg but one had come close to him. With George Willard, son of Tom Willard, the proprietor of the New Willard House, he had formed something like a friendship. George Willard was the reporter on the Winesburg Eagle and sometimes in the evenings he walked out along the highway to Wing Biddlebaum's house. Now as the old man walked up and down on the veranda, his hands moving nervously about, he was hoping that George Willard would come and spend the evening with him. After the wagon containing the berry pickers had passed, he went across the field through the tall mustard weeds and climbing a rail fence peered anxiously along the road to the town. For a moment he stood thus, rubbing his hands together and looking up and down the road, and then, fear overcoming him, ran back to walk again upon the porch on his own house.",
+        "In the presence of George Willard, Wing Biddlebaum, who for twenty years had been the town mystery, lost something of his timidity, and his shadowy personality, submerged in a sea of doubts, came forth to look at the world. With the young reporter at his side, he ventured in the light of day into Main Street or strode up and down on the rickety front porch of his own house, talking excitedly. The voice that had been low and trembling became shrill and loud. The bent figure straightened. With a kind of wriggle, like a fish returned to the brook by the fisherman, Biddlebaum the silent began to talk, striving to put into words the ideas that had been accumulated by his mind during long years of silence.",
+        "Wing Biddlebaum talked much with his hands. The slender expressive fingers, forever active, forever striving to conceal themselves in his pockets or behind his back, came forth and became the piston rods of his machinery of expression.",
+        "The story of Wing Biddlebaum is a story of hands. Their restless activity, like unto the beating of the wings of an imprisoned bird, had given him his name. Some obscure poet of the town had thought of it. The hands alarmed their owner. He wanted to keep them hidden away and looked with amazement at the quiet inexpressive hands of other men who worked beside him in the fields, or passed, driving sleepy teams on country roads.",
+        "When he talked to George Willard, Wing Biddlebaum closed his fists and beat with them upon a table or on the walls of his house. The action made him more comfortable. If the desire to talk came to him when the two were walking in the fields, he sought out a stump or the top board of a fence and with his hands pounding busily talked with renewed ease.",
+        "The story of Wing Biddlebaum's hands is worth a book in itself. Sympathetically set forth it would tap many strange, beautiful qualities in obscure men. It is a job for a poet. In Winesburg the hands had attracted attention merely because of their activity. With them Wing Biddlebaum had picked as high as a hundred and forty quarts of strawberries in a day. They became his distinguishing feature, the source of his fame. Also they made more grotesque an already grotesque and elusive individuality. Winesburg was proud of the hands of Wing Biddlebaum in the same spirit in which it was proud of Banker White's new stone house and Wesley Moyer's bay stallion, Tony Tip, that had won the two-fifteen trot at the fall races in Cleveland.",
+        "As for George Willard, he had many times wanted to ask about the hands.",
+        "At times an almost overwhelming curiosity had taken hold of him. He felt that there must be a reason for their strange activity and their inclination to keep hidden away and only a growing respect for Wing Biddlebaum kept him from blurting out the questions that were often in his mind.",
+        "Once he had been on the point of asking. The two were walking in the fields on a summer afternoon and had stopped to sit upon a grassy bank. All afternoon Wing Biddlebaum had talked as one inspired. By a fence he had stopped and beating like a giant woodpecker upon the top board had shouted at George Willard, condemning his tendency to be too much influenced by the people about him, \"You are destroying yourself,\" he cried. \"You have the inclination to be alone and to dream and you are afraid of dreams. You want to be like others in town here. You hear them talk and you try to imitate them.\"",
+        "On the grassy bank Wing Biddlebaum had tried again to drive his point home. His voice became soft and reminiscent, and with a sigh of contentment he launched into a long rambling talk, speaking as one lost in a dream.",
+        "Out of the dream Wing Biddlebaum made a picture for George Willard. In the picture men lived again in a kind of pastoral golden age. Across a green open country came clean-limbed young men, some afoot, some mounted upon horses. In crowds the young men came to gather about the feet of an old man who sat beneath a tree in a tiny garden and who talked to them.",
+        "Wing Biddlebaum became wholly inspired. For once he forgot the hands. Slowly they stole forth and lay upon George Willard's shoulders. Something new and bold came into the voice that talked. \"You must try to forget all you have learned,\" said the old man. \"You must begin to dream. From this time on you must shut your ears to the roaring of the voices.\"",
+        "Pausing in his speech, Wing Biddlebaum looked long and earnestly at George Willard. His eyes glowed. Again he raised the hands to caress the boy and then a look of horror swept over his face.",
+        "With a convulsive movement of his body, Wing Biddlebaum sprang to his feet and thrust his hands deep into his trousers pockets. Tears came to his eyes. \"I must be getting along home. I can talk no more with you,\" he said nervously.",
+        "Without looking back, the old man had hurried down the hillside and across a meadow, leaving George Willard perplexed and frightened upon the grassy slope. With a shiver of dread the boy arose and went along the road toward town. \"I'll not ask him about his hands,\" he thought, touched by the memory of the terror he had seen in the man's eyes. \"There's something wrong, but I don't want to know what it is. His hands have something to do with his fear of me and of everyone.”",
+        "And George Willard was right. Let us look briefly into the story of the hands. Perhaps our talking of them will arouse the poet who will tell the hidden wonder story of the influence for which the hands were but fluttering pennants of promise.",
+        "In his youth Wing Biddlebaum had been a school teacher in a town in Pennsylvania. He was not then known as Wing Biddlebaum, but went by the less euphonic name of Adolph Myers. As Adolph Myers he was much loved by the boys of his school.",
+        "Adolph Myers was meant by nature to be a teacher of youth. He was one of those rare, little-understood men who rule by a power so gentle that it passes as a lovable weakness. In their feeling for the boys under their charge such men are not unlike the finer sort of women in their love of men.",
+        "And yet that is but crudely stated. It needs the poet there. With the boys of his school, Adolph Myers had walked in the evening or had sat talking until dusk upon the schoolhouse steps lost in a kind of dream. Here and there went his hands, caressing the shoulders of the boys, playing about the tousled heads. As he talked his voice became soft and musical. There was a caress in that also. In a way the voice and the hands, the stroking of the shoulders and the touching of the hair were a part of the schoolmaster's effort to carry a dream into the young minds. By the caress that was in his fingers he expressed himself. He was one of those men in whom the force that creates life is diffused, not centralized. Under the caress of his hands doubt and disbelief went out of the minds of the boys and they began also to dream.",
+        "And then the tragedy. A half-witted boy of the school became enamored of the young master. In his bed at night he imagined unspeakable things and in the morning went forth to tell his dreams as facts. Strange, hideous accusations fell from his loose-hung lips. Through the Pennsylvania town went a shiver. Hidden, shadowy doubts that had been in men's minds concerning Adolph Myers were galvanized into beliefs.",
+        "The tragedy did not linger. Trembling lads were jerked out of bed and questioned. \"He put his arms about me,\" said one. \"His fingers were always playing in my hair,\" said another.",
+        "One afternoon a man of the town, Henry Bradford, who kept a saloon, came to the schoolhouse door. Calling Adolph Myers into the school yard he began to beat him with his fists. As his hard knuckles beat down into the frightened face of the school-master, his wrath became more and more terrible. Screaming with dismay, the children ran here and there like disturbed insects. \"I'll teach you to put your hands on my boy, you beast,\" roared the saloon keeper, who, tired of beating the master, had begun to kick him about the yard.",
+        "Adolph Myers was driven from the Pennsylvania town in the night. With lanterns in their hands a dozen men came to the door of the house where he lived alone and commanded that he dress and come forth. It was raining and one of the men had a rope in his hands. They had intended to hang the school-master, but something in his figure, so small, white, and pitiful, touched their hearts and they let him escape. As he ran away into the darkness they repented of their weakness and ran after him, swearing and throwing sticks and great balls of soft mud at the figure that screamed and ran faster and faster into the darkness. For twenty years Adolph Myers had lived alone in Winesburg. He was but forty but looked sixty-five. The name of Biddlebaum he got from a box of goods seen at a freight station as he hurried through an eastern Ohio town. He had an aunt in Winesburg, a black-toothed old woman who raised chickens, and with her he lived until she died. He had been ill for a year after the experience in Pennsylvania, and after his recovery worked as a day laborer in the fields, going timidly about and striving to conceal his hands. Although he did not understand what had happened he felt that the hands must be to blame. Again and again the fathers of the boys had talked of the hands. \"Keep your hands to yourself,\" the saloon keeper had roared, dancing, with fury in the schoolhouse yard.",
+        "Upon the veranda of his house by the ravine, Wing Biddlebaum continued to walk up and down until the sun had disappeared and the road beyond the field was lost in the grey shadows. Going into his house he cut slices of bread and spread honey upon them. When the rumble of the evening train that took away the express cars loaded with the day's harvest of berries had passed and restored the silence of the summer night, he went again to walk upon the veranda. In the darkness he could not see the hands and they became quiet. Although he still hungered for the presence of the boy, who was the medium through which he expressed his love of man, the hunger became again a part of his loneliness and his waiting. Lighting a lamp, Wing Biddlebaum washed the few dishes soiled by his simple meal and, setting up a folding cot by the screen door that led to the porch, prepared to undress for the night. A few stray white bread crumbs lay on the cleanly washed floor by the table; putting the lamp upon a low stool he began to pick up the crumbs, carrying them to his mouth one by one with unbelievable rapidity. In the dense blotch of light beneath the table, the kneeling figure looked like a priest engaged in some service of his church. The nervous expressive fingers, flashing in and out of the light, might well have been mistaken for the fingers of the devotee going swiftly through decade after decade of his rosary."
+      ]
     },
     {
-      "zh": "舍伍德·安德森 (美) 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 3,
+      "title_zh": "正文",
+      "title_en": "CHAPTER 2 Paper Pills",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER 2 Paper Pills"
+        },
+        {
+          "zh": "第三章 母亲",
+          "en": "He was an old man with a white beard and huge nose and hands. Long before the time during which we will know him, he was a doctor and drove a jaded white horse from house to house through the streets of Winesburg. Later he married a girl who had money. She had been left a large fertile farm when her father died. The girl was quiet, tall, and dark, and to many people she seemed very beautiful. Everyone in Winesburg wondered why she married the doctor. Within a year after the marriage she died."
+        },
+        {
+          "zh": "伊丽莎白·威拉德是乔治·威拉德的母亲。她个子很高，看上去十分憔悴，脸上布满着天花留下的伤疤。虽然才四十五岁，可某种不知名的疾病已经熄灭了她的生命之火。她无精打采地在这个杂乱无章、又老又旧的旅馆里转悠，看着那些褪了色的墙纸和残破的地毯；而且，当她能够活动时，她会做些清扫女工干的活儿——收拾那些被肥胖的旅客们睡觉时弄脏的床。可她的丈夫，汤姆·威拉德，身材颀长、气质文雅，有着宽宽的肩膀；走路像军人似的迈着大步，黑色的胡子两头梳得翘了起来；他一心想要把妻子置诸脑后。当他看见她那高高的、幽灵似的身影慢慢地穿过大厅时，总是引以为耻。他一想到她，就会怒火攻心，开始咒骂。旅店也不赚钱，总是在破产的边缘挣扎。他一心想自己能摆脱这个负担。他把这座老房子以及和他一起生活的这个女人看成是否中失败的、没救的东西。他曾经满怀希望地想在这个旅馆里开始新生活，可现如今，这个旅馆形同幽灵。当他衣冠楚楚、煞有介事地在温斯堡大街上穿行的时候，他时常会停下来，迅速地转个身，就好像害怕那旅店和他妻子的幽灵会跟着他跑到街上来似的。“这该死的日子，真该死！”他漫无目的、气急败坏地说。",
+          "en": "The knuckles of the doctor's hands were extraordinarily large. When the hands were closed they looked like clusters of unpainted wooden balls as large as walnuts fastened together by steel rods. He smoked a cob pipe and after his wife's death sat all day in his empty office close by a window that was covered with cobwebs. He never opened the window. Once on a hot day in August he tried but found it stuck fast and after that he forgot all about it."
+        },
+        {
+          "zh": "汤姆·威拉德对乡村政治怀有极大的热情。多年来，在这个共和党占主导地位的社区，他一直是一名民主党的领军人物。他跟自己说，有朝一日，政治形势会变得有利于我；这么些年来毫无功效的努力，在论功行赏的时候必然会有巨大的回报。他还梦想着进入国会，甚至当上州长。一次，党内一个比他年轻的成员在一次政治会议上站出来，吹嘘自己忠贞不二的表现，汤姆·威拉德为此气得脸色发白，怒火中烧。“你给我闭嘴！”他咆哮着，怒目圆睁，“你懂什么效劳？你不过是个毛头小子？瞧瞧我都做了什么！在温斯堡还没人敢做个民主党人的时候，我就是个民主党人了。过去，他们竟还用枪抓捕过民主党。”",
+          "en": "Winesburg had forgotten the old man, but in Doctor Reefy there were the seeds of something very fine. Alone in his musty office in the Heffner Block above the Paris Dry Goods Company's store, he worked ceaselessly, building up something that he himself destroyed. Little pyramids of truth he erected and after erecting knocked them down again that he might have the truths to erect other pyramids."
+        },
+        {
+          "zh": "伊丽莎白同她唯一的儿子乔治之间联结着一条深切的、难以言说的感情纽带——惺惺相惜之情，源于她少女时候的一个梦，那梦很久以前就泯灭了。同儿子在一起的时候，伊丽莎白是胆怯而保守的。可是，有时乔治在镇上忙忙碌碌、执行记者的公务的时候，她就会来到他的房间，关上门，跪在窗户旁一张小小的、用厨房餐桌改成的书桌旁。就在这个房间的书桌旁，她进行着某种仪式，对着天空念念有词，半是祷告，半是要求。在她儿子身上，她渴望见到某种东西再现，那东西曾经是她的一部分，却已经快被淡忘了。祈祷的内容就是如此。“即使我死去，我也要使你远离失败，”她叫道。她的决心非常强烈，以至于她全身颤抖。她的眼睛灼灼闪光，双拳紧握。“假如我死了，看到我的儿子变成了一个像我一样的无用之辈，我就会回来。”她发誓道，“我恳请上帝现在给予我这种权利。我要求这个特权。我愿意为此付出代价。上帝可以予我以痛击。我情愿承受可能降临的任何打击，只要允许我的儿子能代表我们两个人而有所作为。”她迟疑地停顿了一会儿，开始环顾儿子的房间。“但也不要让他变得精明或者成功。”她模模糊糊地加了一句。",
+          "en": "Doctor Reefy was a tall man who had worn one suit of clothes for ten years. It was frayed at the sleeves and little holes had appeared at the knees and elbows. In the office he wore also a linen duster with huge pockets into which he continually stuffed scraps of paper. After some weeks the scraps of paper became little hard round balls, and when the pockets were filled he dumped them out upon the floor. For ten years he had but one friend, anothe old man named John Spaniard who owned a tree nursery. Sometimes, in a playful mood, old Doctor Reefy took from his pockets a handful of the paper balls and threw them at the nursery man. \"That is to confound you, you blathering old sentimentalist,\" he cried, shaking with laughter."
+        },
+        {
+          "zh": "乔治·威拉德同他母亲的感情交流从表面上来看中规中矩、别无他意。当她生病，坐在自己房间的窗边时，他有时会在晚上去看望她。他们会靠着窗户坐着，从窗户望出去，目光可越过窗外一户低矮楼房的屋顶看到大街。转过头，他们可以从另一扇窗户看出去，沿着大街店面后的一条巷道，看到阿布纳·格罗夫面包店的后门。有的时候，他们就那么坐着，一副乡村生活的场景就会展现在他们眼前。阿布纳·格罗夫会手拿一根手杖或一个空牛奶瓶从店的后门出来。这位面包店老板同一只灰猫在很长一段时间里势同水火；那只猫的主人是药剂师西尔维斯特·韦斯特。母子俩看见猫偷偷溜进面包店的后门，又马上出来了，猫后面紧跟着面包店老板；他挥舞着胳膊，大声咒骂着。他小小的眼睛充着血，黑色的头发和胡子上都沾满了面粉。有时，他大发雷霆，尽管猫都跑得不见踪影了，他还在到处猛扔木棍、玻璃碎片，甚至是他做生意用的家伙。有一次，他甚至砸碎了思宁五金店的一扇后窗。那只灰猫经常蹲伏在小巷里的几个木桶后；桶里装满了碎纸片和破酒瓶，一大群黑压压的苍蝇在上面飞来飞去。有一次，伊丽莎白独自坐在那里，看到面包店老板徒劳地发了很久的脾气之后，她把头俯在自己纤长而白皙的手上，哭了起来。从那以后，她再也不往小巷里张望了，而且极力忘记这场面包师和灰猫之间的战争。那就像她自己生活的一场预演，活灵活现得可怕。",
+          "en": "The story of Doctor Reefy and his courtship of the tall dark girl who became his wife and left her money to him is a very curious story. It is delicious, like the twisted little apples that grow in the orchards of Winesburg. In the fall one walks in the orchards and the ground is hard with frost under-foot. The apples have been taken from the trees by the pickers. They have been put in barrels and shipped to the cities where they will be eaten in apartments that are filled with books, magazines, furniture, and people. On the trees are only a few gnarled apples that the pickers have rejected. They look like the knuckles of Doctor Reefy's hands. One nibbles at them and they are delicious. Into a little round place at the side of the apple has been gathered all of its sweetness. One runs from tree to tree over the frosted ground picking the gnarled, twisted apples and filling his pockets with them. Only the few know the sweetness of the twisted apples."
+        },
+        {
+          "zh": "晚上，母子俩坐在房间里时，沉默的气氛让他们都感到尴尬难堪。夜幕降临，晚班车驶进车站。楼下街道上，沉重的脚步声在木板人行道上来来往往。夜班车开走后，车站里一片寂静。也许此时列车代理人斯金纳·利生正在移动一辆卡车，足有整个车站月台那么长。前面的大街上传来了一个男人的大笑声。列车办公室的门被人敲得砰砰响。乔治站起身来，穿过房间，在黑暗里摸索着找门把。有时他会撞在椅子上，椅子在地板上摩擦发出声响。母亲靠窗坐着，一动不动，无精打采。她那双纤长的、苍白而毫无血色的手，无力地垂在扶手的两边。“我想你最好出门去找你的年轻朋友们。你呆在屋里的时间太多了。”她说，竭力消除分别时的尴尬。“我想我该去散会儿步。”乔治回答，心里觉得尴尬又心烦。",
+          "en": "The girl and Doctor Reefy began their courtship on a summer afternoon. He was forty-five then and already he had begun the practice of filling his pockets with the scraps of paper that became hard balls and were thrown away. The habit had been formed as he sat in his buggy behind the jaded white horse and went slowly along country roads. On the papers were written thoughts, ends of thoughts, beginnings of thoughts."
+        },
+        {
+          "zh": "七月，在新威拉德旅店投宿的短期旅客数量减少了。一个夜晚，只点着煤油灯的走廊昏暗不明，显得低矮。伊丽莎白进行了一次难忘的探险。她已卧病在床了好几天，可乔治没有来看望她。她忧虑不安。因为焦虑，她体内微弱的生命余烬被煽动起来，变成了熊熊火焰。她爬下床，穿上衣服，沿着走廊急忙往儿子的房间走去，全身因为被放大的恐惧而簌簌发抖。她用手支撑自己走着，沿着大厅的墙纸悄然疾行，呼吸困难。气流从她的牙齿缝间呼呼吹过。就在她往前赶的时候，她又觉得自己非常愚蠢。“他在忙男孩子该干的事情呢，”她暗自想，“也许他现在已经开始和姑娘们一起在夜里散步呢。”",
+          "en": "One by one the mind of Doctor Reefy had made the thoughts. Out of many of them he formed a truth that arose gigantic in his mind. The truth clouded the world. It became terrible and then faded away and the little thoughts began again."
+        },
+        {
+          "zh": "伊丽莎白害怕在旅店里被客人看见。这家旅店过去是她父亲的产业，现在在乡公所的记录里归在她的名下。旅店简陋，不断地失去主顾。现在，她觉得自己也是破旧不堪的了。她的房间在一个不起眼的角落里。当她觉得还能干些事情的时候，她会主动去整理床铺。客人们外出同温斯堡的商户做生意的时候，她愿意做些力所能及的事。",
+          "en": "The tall dark girl came to see Doctor Reefy because she was in the family way and had become frightened. She was in that condition because of a series of circumstances also curious."
+        },
+        {
+          "zh": "母亲跪在儿子房门外的地板上，听着屋里面传出来的响声。等她听见儿子走动和低声说话的时候，唇角浮现出了微笑。乔治有高声自言自语的习惯。每当听见他这样说话的时候，伊丽莎白都会感到特别愉快。在母亲看来，他的这个习惯强化了母子间的那层神秘的关系。她无数次跟自己悄声谈及这个问题。“他正在努力探寻，发掘自我。”她想道，“他不是个迟钝的孩子，能言善道，而且机灵。他身上有种神秘的东西在努力壮大。那正是我曾拥有却被扼杀了的东西。”生病的母亲从走廊门前的地板上直起身来，在黑暗里重新朝着自己的房间走回去。她怕儿子会打开门撞见她。当她到了一个安全的距离，马上要转个弯到另一条走廊上的时候，她才停下来。她用手撑着自己，等了一会儿，想着撑过这一阵因身体虚弱而引起的颤抖。儿子呆在房间里，这让她十分高兴。在她独自躺在床上的漫长时光里，拜访她的那些小小的担忧曾经变成了巨人。可现在都烟消云散了。“回到房间我就该睡了。”她心怀感激地喃喃说道。",
+          "en": "The death of her father and mother and the rich acres of land that had come down to her had set a train of suitors on her heels. For two years she saw suitors almost every evening. Except two they were all alike. They talked to her of passion and there was a strained eager quality in their voices and in their eyes when they looked at her. The two who were different were much unlike each other. One of them, a slender young man with white hands, the son of a jeweler in Winesburg, talked continually of virginity. When he was with her he was never off the subject. The other, a black-haired boy with large ears, said nothing at all but always managed to get her into the darkness, where he began to kiss her."
+        },
+        {
+          "zh": "但是，她不能回到床上睡觉了。当她在黑暗中颤抖着站起来的时候，儿子的门打开了，走出来的却是她的丈夫汤姆·威拉德。他站在门开着的亮光中，手扶着门把，说着话。他的话立刻激怒了这位母亲。",
+          "en": "For a time the tall dark girl thought she would marry the jeweler's son. For hours she sat in silence listening as he talked to her and then she began to be afraid of something. Beneath his talk of virginity she began to think there was a lust greater than in all the others. At times it seemed to her that as he talked he was holding her body in his hands. She imagined him turning it slowly about in the white hands and staring at it. At night she dreamed that he had bitten into her body and that his jaws were dripping. She had the dream three times, then she became in the family way to the one who said nothing at all but who in the moment of his passion actually did bite her shoulder so that for days the marks of his teeth showed. After the tall dark girl came to know Doctor Reefy it seemed to her that she never wanted to leave him again. She went into his office one morning and without her saying anything he seemed to know what had happened to her."
+        },
+        {
+          "zh": "汤姆·威拉德对儿子有很高的期望。他一直自认为是个成功的男人，尽管他从没做成过一件成功的事。但是，一旦他离开新威拉德旅店，而且不用担心会碰见自己的妻子的时候，他便大摇大摆地开始扮演这个城镇上的大人物。他想要他的儿子成功。是他为儿子在《温斯堡鹰报》谋得了一个职位。此时，他正用一种恳切的语气就为人之道对儿子进行说教。“我告诉你，乔治，你得醒醒了。”他严厉地说，“就这个问题，威尔·亨德森已经对我说过三次了。他说你很长一段时间都对他说的话充耳不闻，行动起来像个傻里傻气的姑娘。你有什么烦心事吗？”汤姆·威拉德和善地笑了起来。“我想你会改掉这个毛病的。”他说，“我是这样告诉威尔的。你既不傻也不是个娘娘腔。你是我汤姆·威拉德的儿子，你会打起精神来的。我一点儿都不担心。你所说的证明了这一点。即使当记者使你产生了当作家的念头，那也是可以的。只不过我想你总得振作起来努把力吧，嗯？”",
+          "en": "In the office of the doctor there was a woman, the wife of the man who kept the bookstore in Winesburg. Like all old-fashioned country practitioners, Doctor Reefy pulled teeth, and the woman who waited held a handkerchief to her teeth and groaned. Her husband was with her and when the tooth was taken out they both screamed and blood ran down on the woman's white dress. The tall dark girl did not pay any attention. When the woman and the man had gone the doctor smiled. \"I will take you driving into the country with me,\" he said."
+        },
+        {
+          "zh": "汤姆步履轻快地沿着走廊下了一段楼梯，进了自己的办公室。伊丽莎白在黑暗里能听见他大笑的声音，还有他同一个顾客的谈话声。那位客人坐在靠近办公室门边的椅子上，打着瞌睡，试图以此来消磨枯燥的夜晚。她返身往儿子的房门走去。身体虚弱奇迹般地消失了，她大胆自信地向前走着。她脑袋里飞快地闪过无数念头。当听到椅子摩擦地面的声音和笔落在纸上的沙沙声时，她重又转过身，沿着来时的走廊往自己的房间走去。",
+          "en": "For several weeks the tall dark girl and the doctor were together almost every day. The condition that had brought her to him passed in an illness, but she was like one who has discovered the sweetness of the twisted apples, she could not get her mind fixed again upon the round perfect fruit that is eaten in the city apartments. In the fall after the beginning of her acquaintanceship with him she married Doctor Reefy and in the following spring she died. During the winter he read to her all of the odds and ends of thoughts he had scribbled on the bits of paper. After he had read them he laughed and stuffed them away in his pockets to become round hard balls."
+        },
+        {
+          "zh": "这位失败的妻子——温斯堡旅店的老板娘——在心里做了一个不可动摇的决定。这个决定是长年累月思考的结果，尽管这种思考是无声而且毫无成效的。“现在，” 她对自己说，“我得做点什么了。有件事情正在威胁着我的孩子，我不能让它发生。”父子间刚才的谈话平静而自然，就好像他们之间相互理解一样。这样的事实使她抓狂。多年以来，尽管伊丽莎白恨自己的丈夫，她的憎恨之前一直是以一种置身事外的形式存在着。他不过是她所恨着的某件不相干的东西的一部分。可是现在，他在门边说的那几句话，使他变成了一个活生生的可恨之人。她站在自己黑暗的房间里，紧握着拳头，愤怒地环顾四周。她走到墙边，从挂在钉子上的布袋里取出一把长长的缝纫剪刀，像把匕首似的握在手里。“我要捅死他。”她大声地说,“他自己选择了当魔鬼的代言人，我要杀了他。一旦我杀了他，我的生命也会中止，我也会死掉。这样我们就都解脱了。”",
+          "en": ""
+        },
+        {
+          "zh": "在她的少女时代，在嫁给汤姆·威拉德之前，伊丽莎白在温斯堡的名声就不大好。多年来，她一直想做演员，曾经穿着花哨的衣服，跟她父亲旅店里的客人一起在街上招摇过市。那些人来自不同的城市，她总追着他们给她讲述那里的生活。有一次，她穿着男人的衣服，在大街上骑自行车，把全镇的人都吓了一跳。",
+          "en": ""
+        },
+        {
+          "zh": "在那段日子里，这个高个子、黑皮肤的姑娘心里很混乱。内心巨大的躁动通过两个途径被释放了出来。首先，她渴望变化，渴望生活能发生大而明确的变化，尽管这种渴望会使她感到焦虑不安。正是这种情感使得她将注意力转向了舞台。她梦想能加入某个剧团，然后周游世界，不停地结识新的人，将自己的某些东西展现给所有人看。有时，她在夜晚想得如痴如醉，不能自已。但是，当她试着同一些来温斯堡住在她父亲旅店的剧团谈这个问题的时候，她却一无所获。他们似乎弄不明白她在说什么，或者，当她确实表达出了自己强烈的感情时，他们却只是哈哈大笑。“事情并非你想的样子。”他们说，“哪里都一样，和这里一样地乏味无趣。没什么结果的。”",
+          "en": ""
+        },
+        {
+          "zh": "同那些旅行的人一起四处散步及后来同汤姆·威拉德在一起，却是极为不同的。他们似乎总能理解她，并赞同她。在乡村的小路上，在树下的阴影里，他们握住她的手，她觉得体内某种未表达出的东西释放了出来，并化作了他们身上未表现出的某种东西的一部分。",
+          "en": ""
+        },
+        {
+          "zh": "这便是她释放躁动的第二种方式。每当那时，她都会一度感到放松和快乐。她既没有责备那些同她散步的人，后来，她也没有责备汤姆·威拉德。事情总是这样，从亲吻开始，经历了奇怪的激情之后，归于平静，最后是哭泣着忏悔。当她哭泣时，会把手放在那个男人的脸上，心里总有相同的想法。即使对方身材高大、满脸胡子，她也觉得他突然变成了小男孩。她奇怪为什么他不和她一样哭泣。",
+          "en": ""
+        },
+        {
+          "zh": "她的房间位于这间旅店的一个角落里。伊丽莎白·威拉德在她房里点了盏灯，并将灯放在门边的梳妆台上。她忽然想到了什么，走到壁橱前，拿出一个小的方盒子，放在桌子上。盒子里装着化妆用的材料，是一个剧团滞留在温斯堡镇的时候留下来的；他们还留了其他东西。伊丽莎白觉得她该弄得漂亮些。她的头发依旧乌黑，厚厚的头发编成发辫盘在头上。接下来在楼下办公室将要发生的情景开始在她脑海里预演。一个像幽灵一样憔悴的人影是无法同汤姆·威拉德对抗的，除非是某种很出人意料、令人吃惊的东西。一个高高的人影，双颊灰白，头发大片地垂过肩膀，会大步地走下楼梯，来到旅店办公室，站在目瞪口呆的闲人面前。这个人影将是沉默的——行动迅猛而可怕。她将会像护卫受到威胁的幼仔的母虎一样，无声无息地从阴暗的地方出现，潜行，手里紧握着长长的凶器。",
+          "en": ""
+        },
+        {
+          "zh": "伊丽莎白低低地发出一声伤心的呜咽，吹灭了桌上的灯，虚弱地站在黑暗中发抖。身体里那股奇迹般的力量已经消失，她几乎是踉踉跄跄地穿过地板，紧紧抓住椅背。在这张椅子上，她曾度过了漫长的岁月——坐在上面越过锡制的屋顶，望着温斯堡的大街。走廊里响起了脚步声，接着，乔治从门外走了进来。他坐在母亲身边的椅子上，开始说话。“我打算离开这儿。”他说，“我不知道该去哪儿，也不知道该做什么，但我要离开了。”",
+          "en": ""
+        },
+        {
+          "zh": "这位母亲坐在椅子上，等着，颤抖不已。她感到一阵冲动。“我想你该醒醒了。”她说，“你在想什么？跑到城市里，然后赚些钱，是吗？你可能认为这对你比较适合——做个商人，自信、干练、精明，然后就这么活着？”她等了等，不停地颤抖。",
+          "en": ""
+        },
+        {
+          "zh": "儿子摇了摇头。“我想我无法让您明白，但是，我真希望我能做到啊。”他恳切地说，“我甚至不能和爸爸谈这个。我不会去试的。没什么意义。我真不知道该做什么。我只不过想出去走走，看看其他人，思考一下。”",
+          "en": ""
+        },
+        {
+          "zh": "母子俩一起坐在那里，又一次沉默相对。于是，像无数个夜晚那样，他们感到尴尬。过了一会儿，儿子试着重新开口。“我想这用不了一两年，可我一直想这么做。”他站起来，向门走去，说道，“爸爸说的话让我更加确信，是时候出去走走了。”他摸索着门把。房间里，沉默变得让这位母亲难以忍受。儿子刚才所说的话使她欢喜得想要大叫出来，可是对她而言，欢乐的表情已变得不可能。“我想你最好出去找伙伴们。你呆在屋里的时间太多了。”她说。“我想，我该出去走走。”儿子回答，同时极不自然地大步走出了房间，关上了门。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第三章 母亲",
+        "伊丽莎白·威拉德是乔治·威拉德的母亲。她个子很高，看上去十分憔悴，脸上布满着天花留下的伤疤。虽然才四十五岁，可某种不知名的疾病已经熄灭了她的生命之火。她无精打采地在这个杂乱无章、又老又旧的旅馆里转悠，看着那些褪了色的墙纸和残破的地毯；而且，当她能够活动时，她会做些清扫女工干的活儿——收拾那些被肥胖的旅客们睡觉时弄脏的床。可她的丈夫，汤姆·威拉德，身材颀长、气质文雅，有着宽宽的肩膀；走路像军人似的迈着大步，黑色的胡子两头梳得翘了起来；他一心想要把妻子置诸脑后。当他看见她那高高的、幽灵似的身影慢慢地穿过大厅时，总是引以为耻。他一想到她，就会怒火攻心，开始咒骂。旅店也不赚钱，总是在破产的边缘挣扎。他一心想自己能摆脱这个负担。他把这座老房子以及和他一起生活的这个女人看成是否中失败的、没救的东西。他曾经满怀希望地想在这个旅馆里开始新生活，可现如今，这个旅馆形同幽灵。当他衣冠楚楚、煞有介事地在温斯堡大街上穿行的时候，他时常会停下来，迅速地转个身，就好像害怕那旅店和他妻子的幽灵会跟着他跑到街上来似的。“这该死的日子，真该死！”他漫无目的、气急败坏地说。",
+        "汤姆·威拉德对乡村政治怀有极大的热情。多年来，在这个共和党占主导地位的社区，他一直是一名民主党的领军人物。他跟自己说，有朝一日，政治形势会变得有利于我；这么些年来毫无功效的努力，在论功行赏的时候必然会有巨大的回报。他还梦想着进入国会，甚至当上州长。一次，党内一个比他年轻的成员在一次政治会议上站出来，吹嘘自己忠贞不二的表现，汤姆·威拉德为此气得脸色发白，怒火中烧。“你给我闭嘴！”他咆哮着，怒目圆睁，“你懂什么效劳？你不过是个毛头小子？瞧瞧我都做了什么！在温斯堡还没人敢做个民主党人的时候，我就是个民主党人了。过去，他们竟还用枪抓捕过民主党。”",
+        "伊丽莎白同她唯一的儿子乔治之间联结着一条深切的、难以言说的感情纽带——惺惺相惜之情，源于她少女时候的一个梦，那梦很久以前就泯灭了。同儿子在一起的时候，伊丽莎白是胆怯而保守的。可是，有时乔治在镇上忙忙碌碌、执行记者的公务的时候，她就会来到他的房间，关上门，跪在窗户旁一张小小的、用厨房餐桌改成的书桌旁。就在这个房间的书桌旁，她进行着某种仪式，对着天空念念有词，半是祷告，半是要求。在她儿子身上，她渴望见到某种东西再现，那东西曾经是她的一部分，却已经快被淡忘了。祈祷的内容就是如此。“即使我死去，我也要使你远离失败，”她叫道。她的决心非常强烈，以至于她全身颤抖。她的眼睛灼灼闪光，双拳紧握。“假如我死了，看到我的儿子变成了一个像我一样的无用之辈，我就会回来。”她发誓道，“我恳请上帝现在给予我这种权利。我要求这个特权。我愿意为此付出代价。上帝可以予我以痛击。我情愿承受可能降临的任何打击，只要允许我的儿子能代表我们两个人而有所作为。”她迟疑地停顿了一会儿，开始环顾儿子的房间。“但也不要让他变得精明或者成功。”她模模糊糊地加了一句。",
+        "乔治·威拉德同他母亲的感情交流从表面上来看中规中矩、别无他意。当她生病，坐在自己房间的窗边时，他有时会在晚上去看望她。他们会靠着窗户坐着，从窗户望出去，目光可越过窗外一户低矮楼房的屋顶看到大街。转过头，他们可以从另一扇窗户看出去，沿着大街店面后的一条巷道，看到阿布纳·格罗夫面包店的后门。有的时候，他们就那么坐着，一副乡村生活的场景就会展现在他们眼前。阿布纳·格罗夫会手拿一根手杖或一个空牛奶瓶从店的后门出来。这位面包店老板同一只灰猫在很长一段时间里势同水火；那只猫的主人是药剂师西尔维斯特·韦斯特。母子俩看见猫偷偷溜进面包店的后门，又马上出来了，猫后面紧跟着面包店老板；他挥舞着胳膊，大声咒骂着。他小小的眼睛充着血，黑色的头发和胡子上都沾满了面粉。有时，他大发雷霆，尽管猫都跑得不见踪影了，他还在到处猛扔木棍、玻璃碎片，甚至是他做生意用的家伙。有一次，他甚至砸碎了思宁五金店的一扇后窗。那只灰猫经常蹲伏在小巷里的几个木桶后；桶里装满了碎纸片和破酒瓶，一大群黑压压的苍蝇在上面飞来飞去。有一次，伊丽莎白独自坐在那里，看到面包店老板徒劳地发了很久的脾气之后，她把头俯在自己纤长而白皙的手上，哭了起来。从那以后，她再也不往小巷里张望了，而且极力忘记这场面包师和灰猫之间的战争。那就像她自己生活的一场预演，活灵活现得可怕。",
+        "晚上，母子俩坐在房间里时，沉默的气氛让他们都感到尴尬难堪。夜幕降临，晚班车驶进车站。楼下街道上，沉重的脚步声在木板人行道上来来往往。夜班车开走后，车站里一片寂静。也许此时列车代理人斯金纳·利生正在移动一辆卡车，足有整个车站月台那么长。前面的大街上传来了一个男人的大笑声。列车办公室的门被人敲得砰砰响。乔治站起身来，穿过房间，在黑暗里摸索着找门把。有时他会撞在椅子上，椅子在地板上摩擦发出声响。母亲靠窗坐着，一动不动，无精打采。她那双纤长的、苍白而毫无血色的手，无力地垂在扶手的两边。“我想你最好出门去找你的年轻朋友们。你呆在屋里的时间太多了。”她说，竭力消除分别时的尴尬。“我想我该去散会儿步。”乔治回答，心里觉得尴尬又心烦。",
+        "七月，在新威拉德旅店投宿的短期旅客数量减少了。一个夜晚，只点着煤油灯的走廊昏暗不明，显得低矮。伊丽莎白进行了一次难忘的探险。她已卧病在床了好几天，可乔治没有来看望她。她忧虑不安。因为焦虑，她体内微弱的生命余烬被煽动起来，变成了熊熊火焰。她爬下床，穿上衣服，沿着走廊急忙往儿子的房间走去，全身因为被放大的恐惧而簌簌发抖。她用手支撑自己走着，沿着大厅的墙纸悄然疾行，呼吸困难。气流从她的牙齿缝间呼呼吹过。就在她往前赶的时候，她又觉得自己非常愚蠢。“他在忙男孩子该干的事情呢，”她暗自想，“也许他现在已经开始和姑娘们一起在夜里散步呢。”",
+        "伊丽莎白害怕在旅店里被客人看见。这家旅店过去是她父亲的产业，现在在乡公所的记录里归在她的名下。旅店简陋，不断地失去主顾。现在，她觉得自己也是破旧不堪的了。她的房间在一个不起眼的角落里。当她觉得还能干些事情的时候，她会主动去整理床铺。客人们外出同温斯堡的商户做生意的时候，她愿意做些力所能及的事。",
+        "母亲跪在儿子房门外的地板上，听着屋里面传出来的响声。等她听见儿子走动和低声说话的时候，唇角浮现出了微笑。乔治有高声自言自语的习惯。每当听见他这样说话的时候，伊丽莎白都会感到特别愉快。在母亲看来，他的这个习惯强化了母子间的那层神秘的关系。她无数次跟自己悄声谈及这个问题。“他正在努力探寻，发掘自我。”她想道，“他不是个迟钝的孩子，能言善道，而且机灵。他身上有种神秘的东西在努力壮大。那正是我曾拥有却被扼杀了的东西。”生病的母亲从走廊门前的地板上直起身来，在黑暗里重新朝着自己的房间走回去。她怕儿子会打开门撞见她。当她到了一个安全的距离，马上要转个弯到另一条走廊上的时候，她才停下来。她用手撑着自己，等了一会儿，想着撑过这一阵因身体虚弱而引起的颤抖。儿子呆在房间里，这让她十分高兴。在她独自躺在床上的漫长时光里，拜访她的那些小小的担忧曾经变成了巨人。可现在都烟消云散了。“回到房间我就该睡了。”她心怀感激地喃喃说道。",
+        "但是，她不能回到床上睡觉了。当她在黑暗中颤抖着站起来的时候，儿子的门打开了，走出来的却是她的丈夫汤姆·威拉德。他站在门开着的亮光中，手扶着门把，说着话。他的话立刻激怒了这位母亲。",
+        "汤姆·威拉德对儿子有很高的期望。他一直自认为是个成功的男人，尽管他从没做成过一件成功的事。但是，一旦他离开新威拉德旅店，而且不用担心会碰见自己的妻子的时候，他便大摇大摆地开始扮演这个城镇上的大人物。他想要他的儿子成功。是他为儿子在《温斯堡鹰报》谋得了一个职位。此时，他正用一种恳切的语气就为人之道对儿子进行说教。“我告诉你，乔治，你得醒醒了。”他严厉地说，“就这个问题，威尔·亨德森已经对我说过三次了。他说你很长一段时间都对他说的话充耳不闻，行动起来像个傻里傻气的姑娘。你有什么烦心事吗？”汤姆·威拉德和善地笑了起来。“我想你会改掉这个毛病的。”他说，“我是这样告诉威尔的。你既不傻也不是个娘娘腔。你是我汤姆·威拉德的儿子，你会打起精神来的。我一点儿都不担心。你所说的证明了这一点。即使当记者使你产生了当作家的念头，那也是可以的。只不过我想你总得振作起来努把力吧，嗯？”",
+        "汤姆步履轻快地沿着走廊下了一段楼梯，进了自己的办公室。伊丽莎白在黑暗里能听见他大笑的声音，还有他同一个顾客的谈话声。那位客人坐在靠近办公室门边的椅子上，打着瞌睡，试图以此来消磨枯燥的夜晚。她返身往儿子的房门走去。身体虚弱奇迹般地消失了，她大胆自信地向前走着。她脑袋里飞快地闪过无数念头。当听到椅子摩擦地面的声音和笔落在纸上的沙沙声时，她重又转过身，沿着来时的走廊往自己的房间走去。",
+        "这位失败的妻子——温斯堡旅店的老板娘——在心里做了一个不可动摇的决定。这个决定是长年累月思考的结果，尽管这种思考是无声而且毫无成效的。“现在，” 她对自己说，“我得做点什么了。有件事情正在威胁着我的孩子，我不能让它发生。”父子间刚才的谈话平静而自然，就好像他们之间相互理解一样。这样的事实使她抓狂。多年以来，尽管伊丽莎白恨自己的丈夫，她的憎恨之前一直是以一种置身事外的形式存在着。他不过是她所恨着的某件不相干的东西的一部分。可是现在，他在门边说的那几句话，使他变成了一个活生生的可恨之人。她站在自己黑暗的房间里，紧握着拳头，愤怒地环顾四周。她走到墙边，从挂在钉子上的布袋里取出一把长长的缝纫剪刀，像把匕首似的握在手里。“我要捅死他。”她大声地说,“他自己选择了当魔鬼的代言人，我要杀了他。一旦我杀了他，我的生命也会中止，我也会死掉。这样我们就都解脱了。”",
+        "在她的少女时代，在嫁给汤姆·威拉德之前，伊丽莎白在温斯堡的名声就不大好。多年来，她一直想做演员，曾经穿着花哨的衣服，跟她父亲旅店里的客人一起在街上招摇过市。那些人来自不同的城市，她总追着他们给她讲述那里的生活。有一次，她穿着男人的衣服，在大街上骑自行车，把全镇的人都吓了一跳。",
+        "在那段日子里，这个高个子、黑皮肤的姑娘心里很混乱。内心巨大的躁动通过两个途径被释放了出来。首先，她渴望变化，渴望生活能发生大而明确的变化，尽管这种渴望会使她感到焦虑不安。正是这种情感使得她将注意力转向了舞台。她梦想能加入某个剧团，然后周游世界，不停地结识新的人，将自己的某些东西展现给所有人看。有时，她在夜晚想得如痴如醉，不能自已。但是，当她试着同一些来温斯堡住在她父亲旅店的剧团谈这个问题的时候，她却一无所获。他们似乎弄不明白她在说什么，或者，当她确实表达出了自己强烈的感情时，他们却只是哈哈大笑。“事情并非你想的样子。”他们说，“哪里都一样，和这里一样地乏味无趣。没什么结果的。”",
+        "同那些旅行的人一起四处散步及后来同汤姆·威拉德在一起，却是极为不同的。他们似乎总能理解她，并赞同她。在乡村的小路上，在树下的阴影里，他们握住她的手，她觉得体内某种未表达出的东西释放了出来，并化作了他们身上未表现出的某种东西的一部分。",
+        "这便是她释放躁动的第二种方式。每当那时，她都会一度感到放松和快乐。她既没有责备那些同她散步的人，后来，她也没有责备汤姆·威拉德。事情总是这样，从亲吻开始，经历了奇怪的激情之后，归于平静，最后是哭泣着忏悔。当她哭泣时，会把手放在那个男人的脸上，心里总有相同的想法。即使对方身材高大、满脸胡子，她也觉得他突然变成了小男孩。她奇怪为什么他不和她一样哭泣。",
+        "她的房间位于这间旅店的一个角落里。伊丽莎白·威拉德在她房里点了盏灯，并将灯放在门边的梳妆台上。她忽然想到了什么，走到壁橱前，拿出一个小的方盒子，放在桌子上。盒子里装着化妆用的材料，是一个剧团滞留在温斯堡镇的时候留下来的；他们还留了其他东西。伊丽莎白觉得她该弄得漂亮些。她的头发依旧乌黑，厚厚的头发编成发辫盘在头上。接下来在楼下办公室将要发生的情景开始在她脑海里预演。一个像幽灵一样憔悴的人影是无法同汤姆·威拉德对抗的，除非是某种很出人意料、令人吃惊的东西。一个高高的人影，双颊灰白，头发大片地垂过肩膀，会大步地走下楼梯，来到旅店办公室，站在目瞪口呆的闲人面前。这个人影将是沉默的——行动迅猛而可怕。她将会像护卫受到威胁的幼仔的母虎一样，无声无息地从阴暗的地方出现，潜行，手里紧握着长长的凶器。",
+        "伊丽莎白低低地发出一声伤心的呜咽，吹灭了桌上的灯，虚弱地站在黑暗中发抖。身体里那股奇迹般的力量已经消失，她几乎是踉踉跄跄地穿过地板，紧紧抓住椅背。在这张椅子上，她曾度过了漫长的岁月——坐在上面越过锡制的屋顶，望着温斯堡的大街。走廊里响起了脚步声，接着，乔治从门外走了进来。他坐在母亲身边的椅子上，开始说话。“我打算离开这儿。”他说，“我不知道该去哪儿，也不知道该做什么，但我要离开了。”",
+        "这位母亲坐在椅子上，等着，颤抖不已。她感到一阵冲动。“我想你该醒醒了。”她说，“你在想什么？跑到城市里，然后赚些钱，是吗？你可能认为这对你比较适合——做个商人，自信、干练、精明，然后就这么活着？”她等了等，不停地颤抖。",
+        "儿子摇了摇头。“我想我无法让您明白，但是，我真希望我能做到啊。”他恳切地说，“我甚至不能和爸爸谈这个。我不会去试的。没什么意义。我真不知道该做什么。我只不过想出去走走，看看其他人，思考一下。”",
+        "母子俩一起坐在那里，又一次沉默相对。于是，像无数个夜晚那样，他们感到尴尬。过了一会儿，儿子试着重新开口。“我想这用不了一两年，可我一直想这么做。”他站起来，向门走去，说道，“爸爸说的话让我更加确信，是时候出去走走了。”他摸索着门把。房间里，沉默变得让这位母亲难以忍受。儿子刚才所说的话使她欢喜得想要大叫出来，可是对她而言，欢乐的表情已变得不可能。“我想你最好出去找伙伴们。你呆在屋里的时间太多了。”她说。“我想，我该出去走走。”儿子回答，同时极不自然地大步走出了房间，关上了门。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 2 Paper Pills",
+        "He was an old man with a white beard and huge nose and hands. Long before the time during which we will know him, he was a doctor and drove a jaded white horse from house to house through the streets of Winesburg. Later he married a girl who had money. She had been left a large fertile farm when her father died. The girl was quiet, tall, and dark, and to many people she seemed very beautiful. Everyone in Winesburg wondered why she married the doctor. Within a year after the marriage she died.",
+        "The knuckles of the doctor's hands were extraordinarily large. When the hands were closed they looked like clusters of unpainted wooden balls as large as walnuts fastened together by steel rods. He smoked a cob pipe and after his wife's death sat all day in his empty office close by a window that was covered with cobwebs. He never opened the window. Once on a hot day in August he tried but found it stuck fast and after that he forgot all about it.",
+        "Winesburg had forgotten the old man, but in Doctor Reefy there were the seeds of something very fine. Alone in his musty office in the Heffner Block above the Paris Dry Goods Company's store, he worked ceaselessly, building up something that he himself destroyed. Little pyramids of truth he erected and after erecting knocked them down again that he might have the truths to erect other pyramids.",
+        "Doctor Reefy was a tall man who had worn one suit of clothes for ten years. It was frayed at the sleeves and little holes had appeared at the knees and elbows. In the office he wore also a linen duster with huge pockets into which he continually stuffed scraps of paper. After some weeks the scraps of paper became little hard round balls, and when the pockets were filled he dumped them out upon the floor. For ten years he had but one friend, anothe old man named John Spaniard who owned a tree nursery. Sometimes, in a playful mood, old Doctor Reefy took from his pockets a handful of the paper balls and threw them at the nursery man. \"That is to confound you, you blathering old sentimentalist,\" he cried, shaking with laughter.",
+        "The story of Doctor Reefy and his courtship of the tall dark girl who became his wife and left her money to him is a very curious story. It is delicious, like the twisted little apples that grow in the orchards of Winesburg. In the fall one walks in the orchards and the ground is hard with frost under-foot. The apples have been taken from the trees by the pickers. They have been put in barrels and shipped to the cities where they will be eaten in apartments that are filled with books, magazines, furniture, and people. On the trees are only a few gnarled apples that the pickers have rejected. They look like the knuckles of Doctor Reefy's hands. One nibbles at them and they are delicious. Into a little round place at the side of the apple has been gathered all of its sweetness. One runs from tree to tree over the frosted ground picking the gnarled, twisted apples and filling his pockets with them. Only the few know the sweetness of the twisted apples.",
+        "The girl and Doctor Reefy began their courtship on a summer afternoon. He was forty-five then and already he had begun the practice of filling his pockets with the scraps of paper that became hard balls and were thrown away. The habit had been formed as he sat in his buggy behind the jaded white horse and went slowly along country roads. On the papers were written thoughts, ends of thoughts, beginnings of thoughts.",
+        "One by one the mind of Doctor Reefy had made the thoughts. Out of many of them he formed a truth that arose gigantic in his mind. The truth clouded the world. It became terrible and then faded away and the little thoughts began again.",
+        "The tall dark girl came to see Doctor Reefy because she was in the family way and had become frightened. She was in that condition because of a series of circumstances also curious.",
+        "The death of her father and mother and the rich acres of land that had come down to her had set a train of suitors on her heels. For two years she saw suitors almost every evening. Except two they were all alike. They talked to her of passion and there was a strained eager quality in their voices and in their eyes when they looked at her. The two who were different were much unlike each other. One of them, a slender young man with white hands, the son of a jeweler in Winesburg, talked continually of virginity. When he was with her he was never off the subject. The other, a black-haired boy with large ears, said nothing at all but always managed to get her into the darkness, where he began to kiss her.",
+        "For a time the tall dark girl thought she would marry the jeweler's son. For hours she sat in silence listening as he talked to her and then she began to be afraid of something. Beneath his talk of virginity she began to think there was a lust greater than in all the others. At times it seemed to her that as he talked he was holding her body in his hands. She imagined him turning it slowly about in the white hands and staring at it. At night she dreamed that he had bitten into her body and that his jaws were dripping. She had the dream three times, then she became in the family way to the one who said nothing at all but who in the moment of his passion actually did bite her shoulder so that for days the marks of his teeth showed. After the tall dark girl came to know Doctor Reefy it seemed to her that she never wanted to leave him again. She went into his office one morning and without her saying anything he seemed to know what had happened to her.",
+        "In the office of the doctor there was a woman, the wife of the man who kept the bookstore in Winesburg. Like all old-fashioned country practitioners, Doctor Reefy pulled teeth, and the woman who waited held a handkerchief to her teeth and groaned. Her husband was with her and when the tooth was taken out they both screamed and blood ran down on the woman's white dress. The tall dark girl did not pay any attention. When the woman and the man had gone the doctor smiled. \"I will take you driving into the country with me,\" he said.",
+        "For several weeks the tall dark girl and the doctor were together almost every day. The condition that had brought her to him passed in an illness, but she was like one who has discovered the sweetness of the twisted apples, she could not get her mind fixed again upon the round perfect fruit that is eaten in the city apartments. In the fall after the beginning of her acquaintanceship with him she married Doctor Reefy and in the following spring she died. During the winter he read to her all of the odds and ends of thoughts he had scribbled on the bits of paper. After he had read them he laughed and stuffed them away in his pockets to become round hard balls."
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "正文",
+      "title_en": "CHAPTER 3 Mother",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER 3 Mother"
+        },
+        {
+          "zh": "第四章 哲学家",
+          "en": "Elizabeth Willard the mother of George Willard, was tall and gaunt and her face was marked with smallpox scars. Although she was but forty-five, some obscure disease had taken the fire out of her figure. Listlessly she went about the disorderly old hotel looking at the faded wallpaper and the ragged carpets and, when she was able to be about, doing the work of a chambermaid among beds soiled by the slumbers of fat traveling men. Her husband, Tom Willard, a slender, graceful man with square shoulders, a quick military step, and a black mustache trained to turn sharply up at the ends, tried to put the wife out of his mind. The presence of the tall ghostly figure, moving slowly through the halls, he took as a reproach to himself. When he thought of her he grew angry and swore. The hotel was unprofitable and forever on the edge of failure and he wished himself out of it. He thought of the old house and the woman who lived there with him as things defeated and done for. The hotel in which he had begun life so hopefully was now a mere ghost of what a hotel should be. As he went spruce and business-like through the streets of Winesburg, he sometimes stopped and turned quickly about as though fearing that the spirit of the hotel and of the woman would follow him even into the streets. \"Damn such a life, damn it!\" he sputtered aimlessly."
+        },
+        {
+          "zh": "帕斯瓦尔医生身材高大，嘴角下垂，留着一撇黄色的小胡子。他总穿着一件脏兮兮的白马甲，口袋里鼓鼓囊囊地塞满了廉价细长的黑雪茄。他的牙齿发黑、十分不整齐，眼睛也有些奇怪。左眼皮总在抽搐，落下去又猛地睁开，活像一扇百叶窗，并且有人站在他脑袋里面，把玩着那根窗绳。",
+          "en": "Tom Willard had a passion for village politics and for years had been the leading Democrat in a strongly Republican community. Some day, he told himself, the fide of things political will turn in my favor and the years of ineffectual service count big in the bestowal of rewards. He dreamed of going to Congress and even of becoming governor. Once when a younger member of the party arose at a political conference and began to boast of his faithful service, Tom Willard grew white with fury. \"Shut up, you,\" he roared, glaring about. \"What do you know of service? What are you but a boy? Look at what I've done here! I was a Democrat here in Winesburg when it was a crime to be a Democrat. In the old days they fairly hunted us with guns.”"
+        },
+        {
+          "zh": "帕斯瓦尔医生特别喜欢一个年轻人——乔治·威拉德。事情开始于乔治在《温斯堡鹰报》工作的一年后。他们的交情全是医生的一厢情愿。",
+          "en": "Between Elizabeth and her one son George there was a deep unexpressed bond of sympathy, based on a girlhood dream that had long ago died. In the son's presence she was timid and reserved, but sometimes while he hurried about town intent upon his duties as a reporter, she went into his room and closing the door knelt by a little desk, made of a kitchen table, that sat near a window. In the room by the desk she went through a ceremony that was half a prayer, half a demand, addressed to the skies. In the boyish figure she yearned to see something half forgotten that had once been a part of herself recreated. The prayer concerned that. \"Even though I die, I will in some way keep defeat from you,\" she cried, and so deep was her determination that her whole body shook. Her eyes glowed and she clenched her fists. \"If I am dead and see him becoming a meaningless drab figure like myself, I will come back,\" she declared. \"I ask God now to give me that privilege. I demand it. I will pay for it. God may beat me with his fists. I will take any blow that may befall if but this my boy be allowed to express something for us both.\" Pausing uncertainly, the woman stared about the boy's room. \"And do not let him become smart and successful either,\" she added vaguely."
+        },
+        {
+          "zh": "某个傍晚，《鹰报》的老板兼主编——威尔·亨德森前往汤姆·威利的酒吧。他沿着小巷走，悄悄从酒吧的后门进去,然后喝一种掺苏打水的黑刺李杜松子酒。威尔·亨德森是个好色之徒，已经四十五岁了。他觉着杜松子酒能让他青春焕发。同大多数酒色之徒一样，他也喜欢谈论女人。他在那里逗留了一个小时，同汤姆·威利闲谈风月。酒吧的老板是个矮个子的男人，肩膀很宽，手上有种特殊的记号。那是一种胎记。人们有时会在男人或女人的脸上见到，红红的，就像火焰。汤姆·威利的手指和手背上就有这种红色的胎记。他站在吧台边上同威利·亨德森聊天的时候，不停地搓着手。随着他变得越来越兴奋，手指上的红色也变深了。这情景就好像是之前手曾被浸入血中，只不过血已经变干、变淡了。",
+          "en": "The communion between George Willard and his mother was outwardly a formal thing without meaning. When she was ill and sat by the window in her room he sometimes went in the evening to make her a visit. They sat by a window that looked over the roof of a small frame building into Main Street. By turning their heads they could see through another window, along an alleyway that ran behind the Main Street stores and into the back door of Abner Groff's bakery. Sometimes as they sat thus a picture of village life presented itself to them. At the back door of his shop appeared Abner Groff with a stick or an empty milk bottle in his hand. For a long time there was a feud between the baker and a grey cat that belonged to Sylvester West, the druggist. The boy and his mother saw the cat creep into the door of the bakery and presently emerge followed by the baker, who swore and waved his arms about. The baker's eyes were small and red and his black hair and beard were filled with flour dust. Sometimes he was so angry that, although the cat had disappeared, he hurled sticks, bits of broken glass, and even some of the tools of his trade about. Once he broke a window at the back of Sinning's Hardware Store. In the alley the grey cat crouched behind barrels filled with torn paper and broken bottles above which flew a black swarm of flies. Once when she was alone, and after watching a prolonged and ineffectual outburst on the part of the baker, Elizabeth Willard put her head down on her long white hands and wept. After that she did not look along the alleyway any more, but tried to forget the contest between the bearded man and the cat. It seemed like a rehearsal of her own life, terrible in its vividness."
+        },
+        {
+          "zh": "当威利·亨德森在酒吧看着这双红色的手闲谈风月的时候，他的助手乔治·威拉德正坐在《温斯堡鹰报》的办公室里，聆听帕斯瓦尔医生的高见。",
+          "en": "In the evening when the son sat in the room with his mother, the silence made them both feel awkward. Darkness came on and the evening train came in at the station. In the street below feet tramped up and down upon a board sidewalk. In the station yard, after the evening train had gone, there was a heavy silence. Perhaps Skinner Leason, the express agent, moved a truck the length of the station platform. Over on Main Street sounded a man's voice, laughing. The door of the express office banged. George Willard arose and crossing the room fumbled for the doorknob. Sometimes he knocked against a chair, making it scrape along the floor. By the window sat the sick woman, perfectly still, listless. Her long hands, white and bloodless, could be seen drooping over the ends of the arms of the chair. \"I think you had better be out among the boys. You are too much indoors,\" she said, striving to relieve the embarrassment of the departure. \"I thought I would take a walk,\" replied George Willard, who felt awkward and confused."
+        },
+        {
+          "zh": "威尔·亨德森刚离开报社，这位医生就来了。这让人不禁怀疑，这位医生是否一直在从他办公室的窗户里监视这里，并且看到主编大人拐进了那条小巷。他从前门一进来，就给自己找了把椅子坐下，然后点了根廉价细长的雪茄，跷起二郎腿，聊了起来。看起来，他是打算说服这个年轻人采纳某种连他自己都无法界定的做人之道。",
+          "en": "One evening in July, when the transient guests who made the New Willard House their temporary home had become scarce, and the hallways, lighted only by kerosene lamps turned low, were plunged in gloom, Elizabeth Willard had an adventure. She had been ill in bed for several days and her son had not come to visit her. She was alarmed. The feeble blaze of life that remained in her body was blown into a flame by her anxiety and she crept out of bed, dressed and hurried along the hallway toward her son's room, shaking with exaggerated fears. As she went along she steadied herself with her hand, slipped along the papered walls of the hall and breathed with difficulty. The air whistled through her teeth. As she hurried forward she thought how foolish she was. \"He is concerned with boyish affairs,\" she told herself. \"Perhaps he has now begun to walk about in the evening with girls.\""
+        },
+        {
+          "zh": "“如果你留意过的话，你会发现，虽然我自称医生，其实并没有几个病人。”他开口说道，“这是有原因的。这不是种偶然，也不是因为我比这儿的任何人都学艺不精。我不想给人看病。你该明白，这个原因不是浮在表面上的。它是由于我的性格。如果你仔细想想，就会发现我性格里有很多奇怪的地方。我也不明白为什么我想把这件事告诉你。我可以保持沉默，然后获得你更多的信任。事实上，我倒很希望你能仰慕我。我也不知道这是怎么回事。所以想同你谈谈。这很有趣，不是吗？”",
+          "en": "Elizabeth Willard had a dread of being seen by guests in the hotel that had once belonged to her father and the ownership of which still stood recorded in her name in the county courthouse. The hotel was continually losing patronage because of its shabbiness and she thought of herself as also shabby. Her own room was in an obscure corner and when she felt able to work she voluntarily worked among the beds, preferring the labor that could be done when the guests were abroad seeking trade among the merchants of Winesburg."
+        },
+        {
+          "zh": "时不时地，这位医生会对他自己的经历大谈特谈一番。在年轻人听来，那些故事是非常真实、意味深长的。他开始对这位胖胖的、看上去很邋遢的人心生敬仰。每当威尔·亨德森下午离开时，他就很期待那位医生的光临。",
+          "en": "By the door of her son's room the mother knelt upon the floor and listened for some sound from within. When she heard the boy moving about and talking in low tones a smile came to her lips. George Willard had a habit of talking aloud to himself and to hear him doing so had always given his mother a peculiar pleasure. The habit in him, she felt, strengthened the secret bond that existed between them. A thousand times she had whispered to herself of the matter. \"He is groping about, trying to find himself,\" she thought. \"He is not a dull clod, all words and smartness. Within him there is a secret something that is striving to grow. It is the thing I let be killed in myself.\" In the darkness in the hallway by the door the sick woman arose and started again toward her own room. She was afraid that the door would open and the boy come upon her. When she had reached a safe distance and was about to turn a corner into a second hallway she stopped and bracing herself with her hands waited, thinking to shake off a trembling fit of weakness that had come upon her. The presence of the boy in the room had made her happy. In her bed, during the long hours alone, the little fears that had visited her had become giants. Now they were all gone. \"When I get back to my room I shall sleep,\" she murmured gratefully."
+        },
+        {
+          "zh": "帕斯瓦尔医生来温斯堡镇有五年了。他来自芝加哥。到这儿的时候酩酊大醉，还同脚夫阿尔伯特·朗沃思打了一架。打架的起因源于一个行李箱，结果是医生被押往村拘留所。等到他被释放后，他就在大街街尾的一家修鞋店的楼上租了个房间，挂牌行医了。尽管他没几个病人，有也是穷得付不了诊费的，可他看起来生活阔绰，足以满足自己的所需。他睡在脏得没法形容的诊室里，在火车站对面一间名叫比夫·卡特午餐厅的小木屋里吃饭。夏天的时候，午餐厅里飞满了苍蝇；老板身上的围裙比地板还要脏。可帕斯瓦尔医生一点也不介意。他满不在乎地走进午餐厅，扔了二十美分在柜台上。“随便给我弄些吃的。”他笑着说，“用你卖不出去的菜就行了。我无所谓的。我是个有身份的人，你知道的。我不会在乎吃的东西。”",
+          "en": "But Elizabeth Willard was not to return to her bed and to sleep. As she stood trembling in the darkness the door of her son's room opened and the boy's father, Tom Willard, stepped out. In the light that steamed out at the door he stood with the knob in his hand and talked. What he said infuriated the woman."
+        },
+        {
+          "zh": "医生说给乔治听的故事都是没头没尾的。有时候，乔治觉得那都是他杜撰的，一派胡言。可接下来，他又坚信故事里包含了真谛。",
+          "en": "Tom Willard was ambitious for his son. He had always thought of himself as a successful man, although nothing he had ever done had turned out successfully. However, when he was out of sight of the New Willard House and had no fear of coming upon his wife, he swaggered and began to dramatize himself as one of the chief men of the town. He wanted his son to succeed. He it was who had secured for the boy the position on the Winesburg Eagle. Now, with a ring of earnestness in his voice, he was advising concerning some course of conduct. \"I tell you what, George, you've got to wake up,\" he said sharply. \"Will Henderson has spoken to me three times concerning the matter. He says you go along for hours not hearing when you are spoken to and acting like a gawky girl. What ails you?\" Tom Willard laughed good-naturedly. \"Well, I guess you'll get over it,\" he said. \"I told Will that. You're not a fool and you're not a woman. You're Tom Willard's son and you'll wake up. I'm not afraid. What you say clears things up. If being a newspaper man had put the notion of becoming a writer into your mind that's all right. Only I guess you'll have to wake up to do that too, eh?”"
+        },
+        {
+          "zh": "“我做过记者，和你在这儿一样。”帕斯瓦尔医生开口说，“是在艾奥瓦州或是伊利诺伊州的一个小镇？我记不清了，反正这不重要。或许我正在试图隐瞒我的身份，不想被人看穿。你是不是也觉得奇怪？我虽然无所事事，可还衣食无忧。也许在来这里之前，我偷过一大笔钱，又或者，涉及过一场谋杀案。这些都能让人浮想联翩，不是吗？你要真是个机灵点儿的记者，你就该调查调查我。芝加哥有个名叫克罗宁的医生被人谋杀。你听说了吗？有些人杀了他，然后把尸体装进一个箱子。清晨，他们把箱子从城市一头拖到另一头。他们把它放在一辆高速货车后面，然后，若无其事地坐在座位上。他们静悄悄地穿过城市的大街小巷，那时人们还在睡觉呢。太阳刚从湖面上升起来。有趣吧——想想看，他们抽着烟斗，赶着车，若无其事地聊着天，就像我现在这个样子。或许我就是其中之一。现在事情就会出现奇怪的变化了，你说是吗？”医生又开始往下讲：“嗯，无论如何我都在那儿做过报社记者，就像你现在这样。四处跑跑，找点小新闻，登在报纸上。我妈妈是个穷人。她靠给人洗衣服谋生。她的梦想是让我当个长老会的牧师，我就为这个读的书。",
+          "en": "Tom Willard went briskly along the hallway and down a flight of stairs to the office. The woman in the darkness could hear him laughing and talking with a guest who was striving to wear away a dull evening by dozing in a chair by the office door. She returned to the door of her son's room. The weakness had passed from her body as by a miracle and she stepped boldly along. A thousand ideas raced through her head. When she heard the scraping of a chair and the sound of a pen scratching upon paper, she again turned and went back along the hallway to her own room."
+        },
+        {
+          "zh": "“我爸疯了很多年。 他呆在俄亥俄州代顿的一家精神病院里。你看，我不小心说漏嘴了！所有一切都发生在这里，就在俄亥俄州。如果你有心要调查我，这就是个线索。”",
+          "en": "A definite determination had come into the mind of the defeated wife of the Winesburg hotel keeper. The determination was the result of long years of quiet and rather ineffectual thinking. \"Now,\" she told herself, \"I will act. There is something threatening my boy and I will ward it off.\" The fact that the conversation between Tom Willard and his son had been rather quiet and natural, as though an understanding existed between them, maddened her. Although for years she had hated her husband, her hatred had always before been a quite impersonal thing. He had been merely a part of something else that she hated. Now, and by the few words at the door, he had become the thing personified. In the darkness of her own room she clenched her fists and glared about. Going to a cloth bag that hung on a nail by the wall she took out a long pair of sewing scissors and held them in her hand like a dagger. \"I will stab him,\" she said aloud. \"He has chosen to be the voice of evil and I will kill him. When I have killed him something will snap within myself and I will die also. It will be a release for all of us.\""
+        },
+        {
+          "zh": "“我打算跟你说说我的兄弟。这才是我的真正意图。我马上要讲到正题了。他是个铁路油漆工，在四大铁路公司工作。你知道铁路穿过俄亥俄州。他和其他工人一起住在货柜车厢里，往返于各个城镇间，给铁路设施涂漆——开关、闸门、桥梁和车站。”",
+          "en": "In her girlhood and before her marriage with Tom Willard, Elizabeth had borne a somewhat shaky reputation in Winesburg. For years she had been what is called \"stage-struck\" and had paraded through the streets with traveling men guests at her father's hotel, wearing loud clothes and urging them to tell her of life in the cities out of which they had come. Once she startled the town by putting on men's clothes and riding a bicycle down Main Street."
+        },
+        {
+          "zh": "“四大铁路公司的车站涂的是那种令人恶心的橘红色油漆。我真讨厌这种颜色！我的兄弟身上总有这种颜色。发薪水的时候，他常喝得烂醉，回家时穿着那件满是油漆的衣服，身上带着钱。他从不把钱给母亲，就那么摞成一摞堆在厨房的桌上。”",
+          "en": "In her own mind the tall dark girl had been in those days much confused. A great restlessness was in her and it expressed itself in two ways. First there was an uneasy desire for change, for some big definite movement to her life. It was this feeling that had turned her mind to the stage. She dreamed of joining some company and wandering over the world, seeing always new faces and giving something out of herself to all people. Sometimes at night she was quite beside herself with the thought, but when she tried to talk of the matter to the members of the theatrical companies that came to Winesburg and stopped at her father's hotel, she got nowhere. They did not seem to know what she meant, or if she did get something of her passion expressed, they only laughed. \"It's not like that,\" they said. \"It's as dull and uninteresting as this here. Nothing comes of it.”"
+        },
+        {
+          "zh": "“他总穿着那件满是橘红色油漆的恶心衣服在房里走动。我现在还能回忆起那个场景。我的母亲很瘦小，眼睛红红的，表情悲伤，总是从后门的一个小棚子走进房子里。那是她洗衣服的地方，她每天趴在洗衣盆上刷洗别人的脏衣服。她会走进来站在桌子边上，用围裙揉揉眼睛，围裙上满是肥皂沫。”",
+          "en": "With the traveling men when she walked about with them, and later with Tom Willard, it was quite different. Always they seemed to understand and sympathize with her. On the side streets of the village, in the darkness under the trees, they took hold of her hand and she thought that something unexpressed in herself came forth and became a part of an unexpressed something in them."
+        },
+        {
+          "zh": "“‘别碰！看谁敢动那钱！’我的兄弟咆哮着说。接着，他就拿着五或十美元，踏着沉重的脚步往酒吧去了。 等他花光了拿去的钱，他就回家来再拿。他从不给母亲一分钱。每次都呆在外面直到把钱花光，一次花一点儿。之后，他就和别的油漆工回铁路上去上班了。他走之后，蔬菜和一些生活用品就源源不断地被送到家里来。有时，会带回给妈妈的裙子，或是给我的鞋。”",
+          "en": "And then there was the second expression of her restlessness. When that came she felt for a time released and happy. She did not blame the men who walked with her and later she did not blame Tom Willard. It was always the same, beginning with kisses and ending, after strange wild emotions, with peace and then sobbing repentance. When she sobbed she put her hand upon the face of the man and had always the same thought. Even though he were large and bearded she thought he had become suddenly a little boy. She wondered why he did not sob also."
+        },
+        {
+          "zh": "“很奇特，对不对？虽然他没对我们说过一句好话，还总是暴跳如雷地威胁我们不准动他放在桌上的钱——哪怕那钱会放上三天，可我母亲还是更偏爱他些。”",
+          "en": "In her room, tucked away in a corner of the old Willard House, Elizabeth Willard lighted a lamp and put it on a dressing table that stood by the door. A thought had come into her mind and she went to a closet and brought out a small square box and set it on the table. The box contained material for make-up and had been left with other things by a theatrical company that had once been stranded in Winesburg. Elizabeth Willard had decided that she would be beautiful. Her hair was still black and there was a great mass of it braided and coiled about her head. The scene that was to take place in the office below began to grow in her mind. No ghostly worn-out figure should confront Tom Willard, but something quite unexpected and startling. figure Tall and with dusky cheeks and hair that fell in a mass from her shoulders, a figure should come striding down the stairway before the startled loungers in the hotel office. The figure would be silent—it would be swift and terrible. As a tigress whose cub had been threatened would she appear, coming out of the shadows, stealing noiselessly along and holding the long wicked scissors in her hand."
+        },
+        {
+          "zh": "“我们关系很好。我为了做牧师读书，还祈祷。我祷告时就是个不折不扣的蠢蛋。你真该听听。我爸死的时候，我祈祷了一整晚。我兄弟在镇上喝酒、忙着给我们买东西的时候，我也时常这样为大家祈祷。晚饭过后，我会跪在放钱的桌子旁，祈祷好几个小时。趁着没人注意，从桌上偷一两块，放进自己的口袋。现在我说起来觉得好笑，可在那时，真是胆战心惊。我一直都记得这件事。我在报社工作，每周能挣六块钱，我总是直接拿回家给母亲。可从桌上那一摞钱里偷的几块我都花在了自己身上。你知道，都用来买了些小东西，糖、香烟什么的。”",
+          "en": "With a little broken sob in her throat, Elizabeth Willard blew out the light that stood upon the table and stood weak and trembling in the darkness. The strength that had been as a miracle in her body left and she half reeled across the floor, clutching at the back of the chair in which she had spent so many long days staring out over the tin roofs into the main street of Winesburg. half reeled across the floor In the hallway there was the sound of footsteps and George Willard came in at the door. Sitting in a chair beside his mother he began to talk. \"I'm going to get out of here,\" he said. \"I don't know where I shall go or what I shall do but I am going away.”"
+        },
+        {
+          "zh": "“父亲在代顿的精神病院里过世的时候，我曾去过。我向我的老板借了一些钱，晚上乘火车去的。那时下着雨。在精神病院，他们款待我的样子就好像我是个国王。”",
+          "en": "The woman in the chair waited and trembled. An impulse came to her. \"I suppose you had better wake up,\" she said. \"You think that? You will go to the city and make money, eh? It will be better for you, you think, to be a business man, to be brisk and smart and alive?\" She waited and trembled."
+        },
+        {
+          "zh": "“在那家精神病院工作的人发现我是个报社记者。这让他们很害怕。要知道，当我父亲病重的时候，他们有些疏忽大意。他们觉得我可能会小题大作地在报纸上报道一番。可我从没这么想过。”",
+          "en": "The son shook his head. \"I suppose I can't make you understand, but oh, I wish I could,\" he said earnestly. \"I can't even talk to father about it. I don't try. There isn't any use. I don't know what I shall do. I just want to go away and look at people and think.”"
+        },
+        {
+          "zh": "“总之，我走进父亲停灵的房间，对着他的尸体开始祷告。我弄不清为什么我会那么做。即便这样，我那当油漆工的兄弟也不会笑话我。我站在尸体身旁，伸出双手。精神病院的院长和他的助手们走了进来，站在旁边，看着很窘迫。那场面很滑稽。我伸出双手说道：‘愿这具畜体安息。’我就是这么说的。”他一下站了起来，中断了讲述，开始在报社的办公室里来回地踱步，乔治·威拉德就坐在那里听着。他动作笨拙，办公室很小，所以总磕磕碰碰。“我说这些真像个傻瓜。”他说，“我来这儿可不是因为想强迫你同我交朋友。我有别的打算。你是个记者，我曾经也是。所以，你引起了我的注意。你有可能最后也变成另一个像我一样的傻瓜。我想给你提个醒，并一直想给你敲敲警钟。我就是为这个找你的。”",
+          "en": "Silence fell upon the room where the boy and woman sat together. Again, as on the other evenings, they were embarrassed. After a time the boy tried again to talk. \"I suppose it won't be for a year or two but I've been thinking about it,\" he said, rising and going toward the door. \"Something father said makes it sure that I shall have to go away.\" He fumbled with the doorknob. In the room the silence became unbearable to the woman. She wanted to cry out with joy because of the words that had come from the lips of her son, but the expression of joy had become impossible to her. \"I think you had better go out among the boys. You are too much indoors,\" she said. \"I thought I would go for a little walk,\" replied the son stepping awkwardly out of the room and closing the door."
+        },
+        {
+          "zh": "于是，帕斯瓦尔医生开始和乔治谈起了处世之道。可在乔治看来，他只有一个目的——让人人都看起来卑鄙。“我想让你充满憎恨和藐视，这样，你才能成为人上人。”他郑重地说，“你看我的兄弟，他就是个例子，不是吗？要知道，他谁也瞧不起。你压根儿想不到他有多瞧不起我和母亲。他难道不比我们强吗？你知道的，他确实如此。你没见过他，可我已经让你感觉到了。我已经让你有了这种感觉。他死了。有一次他喝醉了，躺在铁轨上。他同其他油漆工住的那节车厢从他身上碾了过去。”",
+          "en": ""
+        },
+        {
+          "zh": "八月的一天，帕斯瓦尔医生在温斯堡有过一次难忘的经历。那个月，乔治每天早上都会到医生的办公室呆上一个小时。因为医生想给乔治读读他在写的一本书。医生声称，他正是为了写这本书才住到温斯堡来的。",
+          "en": ""
+        },
+        {
+          "zh": "八月的一个早上，乔治还没来。医生的诊室里发生了一个小插曲。大街上发生了一起事故。一群马被火车惊了，跑掉了。一个农夫的女儿——一个小姑娘，从马车上被甩下来，摔死了。",
+          "en": ""
+        },
+        {
+          "zh": "大街上的人都惊动了，都叫着要找医生来。镇上三位积极的医生迅速赶了过去，却发现孩子已经死了。人群里有人跑到帕斯瓦尔医生的办公室，但医生却断然拒绝去救那个死去的孩子。当事人并没有注意到他的冷酷拒绝。事实上，奔上楼来叫他的人，没听见他拒绝就匆匆忙忙地走掉了。",
+          "en": ""
+        },
+        {
+          "zh": "帕斯瓦尔医生显然对此也一无所知。乔治·威拉德走进他的办公室的时候，发现医生害怕得浑身发抖。“我的所作所为肯定会激起公愤的。”他大声喊起来，“我还不了解人类的本性吗？我还不知道会发生些什么吗？人们肯定会私下传播我拒绝的消息。不久，他们就会聚集起来，议论纷纷。他们会到这儿来。我们会争论一番，然后提到绞刑。接着，再来时，他们就会手里拿着根绳子。”",
+          "en": ""
+        },
+        {
+          "zh": "医生害怕得一直抖。“我有预感，”他郑重其事地宣布，“我刚才说的一切估计不会在今天早上发生。可最迟拖到晚上，我就会被吊死。他们会群情激愤。我将会被吊死在大街的灯柱上。”",
+          "en": ""
+        },
+        {
+          "zh": "他走到他那脏兮兮的办公室的门边，畏畏缩缩地看着通往街道的楼梯。等他转回身来的时候，眼里的恐惧开始变成了怀疑。他轻手轻脚地穿过房间走过来，拍了拍乔治的肩膀。“如果不是现在，有朝一日也会，”他低声地说道，摇摇头，“最后，我也会被钉死的，毫无意义地钉死。”",
+          "en": ""
+        },
+        {
+          "zh": "医生又开始恳求乔治。“你必须对我留点心。”他催促道，“如果有事发生，或许你能把我没写完的书完成。这本书的主题很简单，简单到稍不留心就会忘记。那就是——世上人人都是基督，都被钉在十字架上。这就是我想说的。你千万别忘了。无论发生什么，你千万别忘记。”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第四章 哲学家",
+        "帕斯瓦尔医生身材高大，嘴角下垂，留着一撇黄色的小胡子。他总穿着一件脏兮兮的白马甲，口袋里鼓鼓囊囊地塞满了廉价细长的黑雪茄。他的牙齿发黑、十分不整齐，眼睛也有些奇怪。左眼皮总在抽搐，落下去又猛地睁开，活像一扇百叶窗，并且有人站在他脑袋里面，把玩着那根窗绳。",
+        "帕斯瓦尔医生特别喜欢一个年轻人——乔治·威拉德。事情开始于乔治在《温斯堡鹰报》工作的一年后。他们的交情全是医生的一厢情愿。",
+        "某个傍晚，《鹰报》的老板兼主编——威尔·亨德森前往汤姆·威利的酒吧。他沿着小巷走，悄悄从酒吧的后门进去,然后喝一种掺苏打水的黑刺李杜松子酒。威尔·亨德森是个好色之徒，已经四十五岁了。他觉着杜松子酒能让他青春焕发。同大多数酒色之徒一样，他也喜欢谈论女人。他在那里逗留了一个小时，同汤姆·威利闲谈风月。酒吧的老板是个矮个子的男人，肩膀很宽，手上有种特殊的记号。那是一种胎记。人们有时会在男人或女人的脸上见到，红红的，就像火焰。汤姆·威利的手指和手背上就有这种红色的胎记。他站在吧台边上同威利·亨德森聊天的时候，不停地搓着手。随着他变得越来越兴奋，手指上的红色也变深了。这情景就好像是之前手曾被浸入血中，只不过血已经变干、变淡了。",
+        "当威利·亨德森在酒吧看着这双红色的手闲谈风月的时候，他的助手乔治·威拉德正坐在《温斯堡鹰报》的办公室里，聆听帕斯瓦尔医生的高见。",
+        "威尔·亨德森刚离开报社，这位医生就来了。这让人不禁怀疑，这位医生是否一直在从他办公室的窗户里监视这里，并且看到主编大人拐进了那条小巷。他从前门一进来，就给自己找了把椅子坐下，然后点了根廉价细长的雪茄，跷起二郎腿，聊了起来。看起来，他是打算说服这个年轻人采纳某种连他自己都无法界定的做人之道。",
+        "“如果你留意过的话，你会发现，虽然我自称医生，其实并没有几个病人。”他开口说道，“这是有原因的。这不是种偶然，也不是因为我比这儿的任何人都学艺不精。我不想给人看病。你该明白，这个原因不是浮在表面上的。它是由于我的性格。如果你仔细想想，就会发现我性格里有很多奇怪的地方。我也不明白为什么我想把这件事告诉你。我可以保持沉默，然后获得你更多的信任。事实上，我倒很希望你能仰慕我。我也不知道这是怎么回事。所以想同你谈谈。这很有趣，不是吗？”",
+        "时不时地，这位医生会对他自己的经历大谈特谈一番。在年轻人听来，那些故事是非常真实、意味深长的。他开始对这位胖胖的、看上去很邋遢的人心生敬仰。每当威尔·亨德森下午离开时，他就很期待那位医生的光临。",
+        "帕斯瓦尔医生来温斯堡镇有五年了。他来自芝加哥。到这儿的时候酩酊大醉，还同脚夫阿尔伯特·朗沃思打了一架。打架的起因源于一个行李箱，结果是医生被押往村拘留所。等到他被释放后，他就在大街街尾的一家修鞋店的楼上租了个房间，挂牌行医了。尽管他没几个病人，有也是穷得付不了诊费的，可他看起来生活阔绰，足以满足自己的所需。他睡在脏得没法形容的诊室里，在火车站对面一间名叫比夫·卡特午餐厅的小木屋里吃饭。夏天的时候，午餐厅里飞满了苍蝇；老板身上的围裙比地板还要脏。可帕斯瓦尔医生一点也不介意。他满不在乎地走进午餐厅，扔了二十美分在柜台上。“随便给我弄些吃的。”他笑着说，“用你卖不出去的菜就行了。我无所谓的。我是个有身份的人，你知道的。我不会在乎吃的东西。”",
+        "医生说给乔治听的故事都是没头没尾的。有时候，乔治觉得那都是他杜撰的，一派胡言。可接下来，他又坚信故事里包含了真谛。",
+        "“我做过记者，和你在这儿一样。”帕斯瓦尔医生开口说，“是在艾奥瓦州或是伊利诺伊州的一个小镇？我记不清了，反正这不重要。或许我正在试图隐瞒我的身份，不想被人看穿。你是不是也觉得奇怪？我虽然无所事事，可还衣食无忧。也许在来这里之前，我偷过一大笔钱，又或者，涉及过一场谋杀案。这些都能让人浮想联翩，不是吗？你要真是个机灵点儿的记者，你就该调查调查我。芝加哥有个名叫克罗宁的医生被人谋杀。你听说了吗？有些人杀了他，然后把尸体装进一个箱子。清晨，他们把箱子从城市一头拖到另一头。他们把它放在一辆高速货车后面，然后，若无其事地坐在座位上。他们静悄悄地穿过城市的大街小巷，那时人们还在睡觉呢。太阳刚从湖面上升起来。有趣吧——想想看，他们抽着烟斗，赶着车，若无其事地聊着天，就像我现在这个样子。或许我就是其中之一。现在事情就会出现奇怪的变化了，你说是吗？”医生又开始往下讲：“嗯，无论如何我都在那儿做过报社记者，就像你现在这样。四处跑跑，找点小新闻，登在报纸上。我妈妈是个穷人。她靠给人洗衣服谋生。她的梦想是让我当个长老会的牧师，我就为这个读的书。",
+        "“我爸疯了很多年。 他呆在俄亥俄州代顿的一家精神病院里。你看，我不小心说漏嘴了！所有一切都发生在这里，就在俄亥俄州。如果你有心要调查我，这就是个线索。”",
+        "“我打算跟你说说我的兄弟。这才是我的真正意图。我马上要讲到正题了。他是个铁路油漆工，在四大铁路公司工作。你知道铁路穿过俄亥俄州。他和其他工人一起住在货柜车厢里，往返于各个城镇间，给铁路设施涂漆——开关、闸门、桥梁和车站。”",
+        "“四大铁路公司的车站涂的是那种令人恶心的橘红色油漆。我真讨厌这种颜色！我的兄弟身上总有这种颜色。发薪水的时候，他常喝得烂醉，回家时穿着那件满是油漆的衣服，身上带着钱。他从不把钱给母亲，就那么摞成一摞堆在厨房的桌上。”",
+        "“他总穿着那件满是橘红色油漆的恶心衣服在房里走动。我现在还能回忆起那个场景。我的母亲很瘦小，眼睛红红的，表情悲伤，总是从后门的一个小棚子走进房子里。那是她洗衣服的地方，她每天趴在洗衣盆上刷洗别人的脏衣服。她会走进来站在桌子边上，用围裙揉揉眼睛，围裙上满是肥皂沫。”",
+        "“‘别碰！看谁敢动那钱！’我的兄弟咆哮着说。接着，他就拿着五或十美元，踏着沉重的脚步往酒吧去了。 等他花光了拿去的钱，他就回家来再拿。他从不给母亲一分钱。每次都呆在外面直到把钱花光，一次花一点儿。之后，他就和别的油漆工回铁路上去上班了。他走之后，蔬菜和一些生活用品就源源不断地被送到家里来。有时，会带回给妈妈的裙子，或是给我的鞋。”",
+        "“很奇特，对不对？虽然他没对我们说过一句好话，还总是暴跳如雷地威胁我们不准动他放在桌上的钱——哪怕那钱会放上三天，可我母亲还是更偏爱他些。”",
+        "“我们关系很好。我为了做牧师读书，还祈祷。我祷告时就是个不折不扣的蠢蛋。你真该听听。我爸死的时候，我祈祷了一整晚。我兄弟在镇上喝酒、忙着给我们买东西的时候，我也时常这样为大家祈祷。晚饭过后，我会跪在放钱的桌子旁，祈祷好几个小时。趁着没人注意，从桌上偷一两块，放进自己的口袋。现在我说起来觉得好笑，可在那时，真是胆战心惊。我一直都记得这件事。我在报社工作，每周能挣六块钱，我总是直接拿回家给母亲。可从桌上那一摞钱里偷的几块我都花在了自己身上。你知道，都用来买了些小东西，糖、香烟什么的。”",
+        "“父亲在代顿的精神病院里过世的时候，我曾去过。我向我的老板借了一些钱，晚上乘火车去的。那时下着雨。在精神病院，他们款待我的样子就好像我是个国王。”",
+        "“在那家精神病院工作的人发现我是个报社记者。这让他们很害怕。要知道，当我父亲病重的时候，他们有些疏忽大意。他们觉得我可能会小题大作地在报纸上报道一番。可我从没这么想过。”",
+        "“总之，我走进父亲停灵的房间，对着他的尸体开始祷告。我弄不清为什么我会那么做。即便这样，我那当油漆工的兄弟也不会笑话我。我站在尸体身旁，伸出双手。精神病院的院长和他的助手们走了进来，站在旁边，看着很窘迫。那场面很滑稽。我伸出双手说道：‘愿这具畜体安息。’我就是这么说的。”他一下站了起来，中断了讲述，开始在报社的办公室里来回地踱步，乔治·威拉德就坐在那里听着。他动作笨拙，办公室很小，所以总磕磕碰碰。“我说这些真像个傻瓜。”他说，“我来这儿可不是因为想强迫你同我交朋友。我有别的打算。你是个记者，我曾经也是。所以，你引起了我的注意。你有可能最后也变成另一个像我一样的傻瓜。我想给你提个醒，并一直想给你敲敲警钟。我就是为这个找你的。”",
+        "于是，帕斯瓦尔医生开始和乔治谈起了处世之道。可在乔治看来，他只有一个目的——让人人都看起来卑鄙。“我想让你充满憎恨和藐视，这样，你才能成为人上人。”他郑重地说，“你看我的兄弟，他就是个例子，不是吗？要知道，他谁也瞧不起。你压根儿想不到他有多瞧不起我和母亲。他难道不比我们强吗？你知道的，他确实如此。你没见过他，可我已经让你感觉到了。我已经让你有了这种感觉。他死了。有一次他喝醉了，躺在铁轨上。他同其他油漆工住的那节车厢从他身上碾了过去。”",
+        "八月的一天，帕斯瓦尔医生在温斯堡有过一次难忘的经历。那个月，乔治每天早上都会到医生的办公室呆上一个小时。因为医生想给乔治读读他在写的一本书。医生声称，他正是为了写这本书才住到温斯堡来的。",
+        "八月的一个早上，乔治还没来。医生的诊室里发生了一个小插曲。大街上发生了一起事故。一群马被火车惊了，跑掉了。一个农夫的女儿——一个小姑娘，从马车上被甩下来，摔死了。",
+        "大街上的人都惊动了，都叫着要找医生来。镇上三位积极的医生迅速赶了过去，却发现孩子已经死了。人群里有人跑到帕斯瓦尔医生的办公室，但医生却断然拒绝去救那个死去的孩子。当事人并没有注意到他的冷酷拒绝。事实上，奔上楼来叫他的人，没听见他拒绝就匆匆忙忙地走掉了。",
+        "帕斯瓦尔医生显然对此也一无所知。乔治·威拉德走进他的办公室的时候，发现医生害怕得浑身发抖。“我的所作所为肯定会激起公愤的。”他大声喊起来，“我还不了解人类的本性吗？我还不知道会发生些什么吗？人们肯定会私下传播我拒绝的消息。不久，他们就会聚集起来，议论纷纷。他们会到这儿来。我们会争论一番，然后提到绞刑。接着，再来时，他们就会手里拿着根绳子。”",
+        "医生害怕得一直抖。“我有预感，”他郑重其事地宣布，“我刚才说的一切估计不会在今天早上发生。可最迟拖到晚上，我就会被吊死。他们会群情激愤。我将会被吊死在大街的灯柱上。”",
+        "他走到他那脏兮兮的办公室的门边，畏畏缩缩地看着通往街道的楼梯。等他转回身来的时候，眼里的恐惧开始变成了怀疑。他轻手轻脚地穿过房间走过来，拍了拍乔治的肩膀。“如果不是现在，有朝一日也会，”他低声地说道，摇摇头，“最后，我也会被钉死的，毫无意义地钉死。”",
+        "医生又开始恳求乔治。“你必须对我留点心。”他催促道，“如果有事发生，或许你能把我没写完的书完成。这本书的主题很简单，简单到稍不留心就会忘记。那就是——世上人人都是基督，都被钉在十字架上。这就是我想说的。你千万别忘了。无论发生什么，你千万别忘记。”"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 3 Mother",
+        "Elizabeth Willard the mother of George Willard, was tall and gaunt and her face was marked with smallpox scars. Although she was but forty-five, some obscure disease had taken the fire out of her figure. Listlessly she went about the disorderly old hotel looking at the faded wallpaper and the ragged carpets and, when she was able to be about, doing the work of a chambermaid among beds soiled by the slumbers of fat traveling men. Her husband, Tom Willard, a slender, graceful man with square shoulders, a quick military step, and a black mustache trained to turn sharply up at the ends, tried to put the wife out of his mind. The presence of the tall ghostly figure, moving slowly through the halls, he took as a reproach to himself. When he thought of her he grew angry and swore. The hotel was unprofitable and forever on the edge of failure and he wished himself out of it. He thought of the old house and the woman who lived there with him as things defeated and done for. The hotel in which he had begun life so hopefully was now a mere ghost of what a hotel should be. As he went spruce and business-like through the streets of Winesburg, he sometimes stopped and turned quickly about as though fearing that the spirit of the hotel and of the woman would follow him even into the streets. \"Damn such a life, damn it!\" he sputtered aimlessly.",
+        "Tom Willard had a passion for village politics and for years had been the leading Democrat in a strongly Republican community. Some day, he told himself, the fide of things political will turn in my favor and the years of ineffectual service count big in the bestowal of rewards. He dreamed of going to Congress and even of becoming governor. Once when a younger member of the party arose at a political conference and began to boast of his faithful service, Tom Willard grew white with fury. \"Shut up, you,\" he roared, glaring about. \"What do you know of service? What are you but a boy? Look at what I've done here! I was a Democrat here in Winesburg when it was a crime to be a Democrat. In the old days they fairly hunted us with guns.”",
+        "Between Elizabeth and her one son George there was a deep unexpressed bond of sympathy, based on a girlhood dream that had long ago died. In the son's presence she was timid and reserved, but sometimes while he hurried about town intent upon his duties as a reporter, she went into his room and closing the door knelt by a little desk, made of a kitchen table, that sat near a window. In the room by the desk she went through a ceremony that was half a prayer, half a demand, addressed to the skies. In the boyish figure she yearned to see something half forgotten that had once been a part of herself recreated. The prayer concerned that. \"Even though I die, I will in some way keep defeat from you,\" she cried, and so deep was her determination that her whole body shook. Her eyes glowed and she clenched her fists. \"If I am dead and see him becoming a meaningless drab figure like myself, I will come back,\" she declared. \"I ask God now to give me that privilege. I demand it. I will pay for it. God may beat me with his fists. I will take any blow that may befall if but this my boy be allowed to express something for us both.\" Pausing uncertainly, the woman stared about the boy's room. \"And do not let him become smart and successful either,\" she added vaguely.",
+        "The communion between George Willard and his mother was outwardly a formal thing without meaning. When she was ill and sat by the window in her room he sometimes went in the evening to make her a visit. They sat by a window that looked over the roof of a small frame building into Main Street. By turning their heads they could see through another window, along an alleyway that ran behind the Main Street stores and into the back door of Abner Groff's bakery. Sometimes as they sat thus a picture of village life presented itself to them. At the back door of his shop appeared Abner Groff with a stick or an empty milk bottle in his hand. For a long time there was a feud between the baker and a grey cat that belonged to Sylvester West, the druggist. The boy and his mother saw the cat creep into the door of the bakery and presently emerge followed by the baker, who swore and waved his arms about. The baker's eyes were small and red and his black hair and beard were filled with flour dust. Sometimes he was so angry that, although the cat had disappeared, he hurled sticks, bits of broken glass, and even some of the tools of his trade about. Once he broke a window at the back of Sinning's Hardware Store. In the alley the grey cat crouched behind barrels filled with torn paper and broken bottles above which flew a black swarm of flies. Once when she was alone, and after watching a prolonged and ineffectual outburst on the part of the baker, Elizabeth Willard put her head down on her long white hands and wept. After that she did not look along the alleyway any more, but tried to forget the contest between the bearded man and the cat. It seemed like a rehearsal of her own life, terrible in its vividness.",
+        "In the evening when the son sat in the room with his mother, the silence made them both feel awkward. Darkness came on and the evening train came in at the station. In the street below feet tramped up and down upon a board sidewalk. In the station yard, after the evening train had gone, there was a heavy silence. Perhaps Skinner Leason, the express agent, moved a truck the length of the station platform. Over on Main Street sounded a man's voice, laughing. The door of the express office banged. George Willard arose and crossing the room fumbled for the doorknob. Sometimes he knocked against a chair, making it scrape along the floor. By the window sat the sick woman, perfectly still, listless. Her long hands, white and bloodless, could be seen drooping over the ends of the arms of the chair. \"I think you had better be out among the boys. You are too much indoors,\" she said, striving to relieve the embarrassment of the departure. \"I thought I would take a walk,\" replied George Willard, who felt awkward and confused.",
+        "One evening in July, when the transient guests who made the New Willard House their temporary home had become scarce, and the hallways, lighted only by kerosene lamps turned low, were plunged in gloom, Elizabeth Willard had an adventure. She had been ill in bed for several days and her son had not come to visit her. She was alarmed. The feeble blaze of life that remained in her body was blown into a flame by her anxiety and she crept out of bed, dressed and hurried along the hallway toward her son's room, shaking with exaggerated fears. As she went along she steadied herself with her hand, slipped along the papered walls of the hall and breathed with difficulty. The air whistled through her teeth. As she hurried forward she thought how foolish she was. \"He is concerned with boyish affairs,\" she told herself. \"Perhaps he has now begun to walk about in the evening with girls.\"",
+        "Elizabeth Willard had a dread of being seen by guests in the hotel that had once belonged to her father and the ownership of which still stood recorded in her name in the county courthouse. The hotel was continually losing patronage because of its shabbiness and she thought of herself as also shabby. Her own room was in an obscure corner and when she felt able to work she voluntarily worked among the beds, preferring the labor that could be done when the guests were abroad seeking trade among the merchants of Winesburg.",
+        "By the door of her son's room the mother knelt upon the floor and listened for some sound from within. When she heard the boy moving about and talking in low tones a smile came to her lips. George Willard had a habit of talking aloud to himself and to hear him doing so had always given his mother a peculiar pleasure. The habit in him, she felt, strengthened the secret bond that existed between them. A thousand times she had whispered to herself of the matter. \"He is groping about, trying to find himself,\" she thought. \"He is not a dull clod, all words and smartness. Within him there is a secret something that is striving to grow. It is the thing I let be killed in myself.\" In the darkness in the hallway by the door the sick woman arose and started again toward her own room. She was afraid that the door would open and the boy come upon her. When she had reached a safe distance and was about to turn a corner into a second hallway she stopped and bracing herself with her hands waited, thinking to shake off a trembling fit of weakness that had come upon her. The presence of the boy in the room had made her happy. In her bed, during the long hours alone, the little fears that had visited her had become giants. Now they were all gone. \"When I get back to my room I shall sleep,\" she murmured gratefully.",
+        "But Elizabeth Willard was not to return to her bed and to sleep. As she stood trembling in the darkness the door of her son's room opened and the boy's father, Tom Willard, stepped out. In the light that steamed out at the door he stood with the knob in his hand and talked. What he said infuriated the woman.",
+        "Tom Willard was ambitious for his son. He had always thought of himself as a successful man, although nothing he had ever done had turned out successfully. However, when he was out of sight of the New Willard House and had no fear of coming upon his wife, he swaggered and began to dramatize himself as one of the chief men of the town. He wanted his son to succeed. He it was who had secured for the boy the position on the Winesburg Eagle. Now, with a ring of earnestness in his voice, he was advising concerning some course of conduct. \"I tell you what, George, you've got to wake up,\" he said sharply. \"Will Henderson has spoken to me three times concerning the matter. He says you go along for hours not hearing when you are spoken to and acting like a gawky girl. What ails you?\" Tom Willard laughed good-naturedly. \"Well, I guess you'll get over it,\" he said. \"I told Will that. You're not a fool and you're not a woman. You're Tom Willard's son and you'll wake up. I'm not afraid. What you say clears things up. If being a newspaper man had put the notion of becoming a writer into your mind that's all right. Only I guess you'll have to wake up to do that too, eh?”",
+        "Tom Willard went briskly along the hallway and down a flight of stairs to the office. The woman in the darkness could hear him laughing and talking with a guest who was striving to wear away a dull evening by dozing in a chair by the office door. She returned to the door of her son's room. The weakness had passed from her body as by a miracle and she stepped boldly along. A thousand ideas raced through her head. When she heard the scraping of a chair and the sound of a pen scratching upon paper, she again turned and went back along the hallway to her own room.",
+        "A definite determination had come into the mind of the defeated wife of the Winesburg hotel keeper. The determination was the result of long years of quiet and rather ineffectual thinking. \"Now,\" she told herself, \"I will act. There is something threatening my boy and I will ward it off.\" The fact that the conversation between Tom Willard and his son had been rather quiet and natural, as though an understanding existed between them, maddened her. Although for years she had hated her husband, her hatred had always before been a quite impersonal thing. He had been merely a part of something else that she hated. Now, and by the few words at the door, he had become the thing personified. In the darkness of her own room she clenched her fists and glared about. Going to a cloth bag that hung on a nail by the wall she took out a long pair of sewing scissors and held them in her hand like a dagger. \"I will stab him,\" she said aloud. \"He has chosen to be the voice of evil and I will kill him. When I have killed him something will snap within myself and I will die also. It will be a release for all of us.\"",
+        "In her girlhood and before her marriage with Tom Willard, Elizabeth had borne a somewhat shaky reputation in Winesburg. For years she had been what is called \"stage-struck\" and had paraded through the streets with traveling men guests at her father's hotel, wearing loud clothes and urging them to tell her of life in the cities out of which they had come. Once she startled the town by putting on men's clothes and riding a bicycle down Main Street.",
+        "In her own mind the tall dark girl had been in those days much confused. A great restlessness was in her and it expressed itself in two ways. First there was an uneasy desire for change, for some big definite movement to her life. It was this feeling that had turned her mind to the stage. She dreamed of joining some company and wandering over the world, seeing always new faces and giving something out of herself to all people. Sometimes at night she was quite beside herself with the thought, but when she tried to talk of the matter to the members of the theatrical companies that came to Winesburg and stopped at her father's hotel, she got nowhere. They did not seem to know what she meant, or if she did get something of her passion expressed, they only laughed. \"It's not like that,\" they said. \"It's as dull and uninteresting as this here. Nothing comes of it.”",
+        "With the traveling men when she walked about with them, and later with Tom Willard, it was quite different. Always they seemed to understand and sympathize with her. On the side streets of the village, in the darkness under the trees, they took hold of her hand and she thought that something unexpressed in herself came forth and became a part of an unexpressed something in them.",
+        "And then there was the second expression of her restlessness. When that came she felt for a time released and happy. She did not blame the men who walked with her and later she did not blame Tom Willard. It was always the same, beginning with kisses and ending, after strange wild emotions, with peace and then sobbing repentance. When she sobbed she put her hand upon the face of the man and had always the same thought. Even though he were large and bearded she thought he had become suddenly a little boy. She wondered why he did not sob also.",
+        "In her room, tucked away in a corner of the old Willard House, Elizabeth Willard lighted a lamp and put it on a dressing table that stood by the door. A thought had come into her mind and she went to a closet and brought out a small square box and set it on the table. The box contained material for make-up and had been left with other things by a theatrical company that had once been stranded in Winesburg. Elizabeth Willard had decided that she would be beautiful. Her hair was still black and there was a great mass of it braided and coiled about her head. The scene that was to take place in the office below began to grow in her mind. No ghostly worn-out figure should confront Tom Willard, but something quite unexpected and startling. figure Tall and with dusky cheeks and hair that fell in a mass from her shoulders, a figure should come striding down the stairway before the startled loungers in the hotel office. The figure would be silent—it would be swift and terrible. As a tigress whose cub had been threatened would she appear, coming out of the shadows, stealing noiselessly along and holding the long wicked scissors in her hand.",
+        "With a little broken sob in her throat, Elizabeth Willard blew out the light that stood upon the table and stood weak and trembling in the darkness. The strength that had been as a miracle in her body left and she half reeled across the floor, clutching at the back of the chair in which she had spent so many long days staring out over the tin roofs into the main street of Winesburg. half reeled across the floor In the hallway there was the sound of footsteps and George Willard came in at the door. Sitting in a chair beside his mother he began to talk. \"I'm going to get out of here,\" he said. \"I don't know where I shall go or what I shall do but I am going away.”",
+        "The woman in the chair waited and trembled. An impulse came to her. \"I suppose you had better wake up,\" she said. \"You think that? You will go to the city and make money, eh? It will be better for you, you think, to be a business man, to be brisk and smart and alive?\" She waited and trembled.",
+        "The son shook his head. \"I suppose I can't make you understand, but oh, I wish I could,\" he said earnestly. \"I can't even talk to father about it. I don't try. There isn't any use. I don't know what I shall do. I just want to go away and look at people and think.”",
+        "Silence fell upon the room where the boy and woman sat together. Again, as on the other evenings, they were embarrassed. After a time the boy tried again to talk. \"I suppose it won't be for a year or two but I've been thinking about it,\" he said, rising and going toward the door. \"Something father said makes it sure that I shall have to go away.\" He fumbled with the doorknob. In the room the silence became unbearable to the woman. She wanted to cry out with joy because of the words that had come from the lips of her son, but the expression of joy had become impossible to her. \"I think you had better go out among the boys. You are too much indoors,\" she said. \"I thought I would go for a little walk,\" replied the son stepping awkwardly out of the room and closing the door."
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "正文",
+      "title_en": "CHAPTER 4 The Philosopher",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER 4 The Philosopher"
+        },
+        {
+          "zh": "第五章 无人知晓",
+          "en": "Doctor Parcival was a large man with a drooping mouth covered by a yellow mustache. He always wore a dirty white waistcoat out of the pockets of which protruded a number of the kind of black cigars known as stogies. His teeth were black and irregular and there was something strange about his eyes. The lid of the left eye twitched; it fell down and snapped up; it was exactly as though the lid of the eye were a window shade and someone stood inside the doctor's head playing with the cord."
+        },
+        {
+          "zh": "乔治·威拉德先四处小心地望了望，然后从《温斯堡鹰报》办公室的书桌后站起身，急急忙忙地从后门出去了。这是个温暖而阴沉的夜晚，尽管不到八点，《鹰报》办公楼后的小巷内已经一片漆黑。黑暗中，一群马被拴在一根柱子上，踢着腿，蹬在烤得发硬的地面上。一只猫从乔治·威拉德脚下跳了过去，消失在黑夜里。年轻人有些紧张。一整天，他都像个被打昏了的人似的忙着工作。在巷子里，他就好像是被惊吓了似的颤抖着。",
+          "en": "Doctor Parcival had a liking for the boy, George Willard. It began when George had been working for a year on the Winesburg Eagle and the acquaintanceship was entirely a matter of the doctor's own making."
+        },
+        {
+          "zh": "乔治·威拉德在黑暗里小心翼翼地沿着小巷走着。温斯堡各个商店的后门都开着，他可以看见人们在店里的灯下闲坐着。在梅尔波姆杂货店里，酒吧店的老板娘威利太太站在柜台边，胳膊上挽着一个篮子。店员锡德·格林陪在她旁边。他斜靠在柜台上面，郑重其事地说着话。",
+          "en": "In the late afternoon Will Henderson, owner and editor of the Eagle, went over to Tom Willy's saloon. Along an alleyway he went and slipping in at the back door of the saloon began drinking a drink made of a combination of sloe gin and soda water. Will Henderson was a sensualist and had reached the age of forty-five. He imagined the gin renewed the youth in him. Like most sensualists he enjoyed talking of women, and for an hour he lingered about gossiping with Tom Willy. The saloon keeper was a short, broad-shouldered man with peculiarly marked hands. That flaming kind of birthmark that sometimes paints with red the faces of men and women had touched with red Tom Willy's fingers and the backs of his hands. As he stood by the bar talking to Will Henderson he rubbed the hands together. As he grew more and more excited the red of his fingers deepened. It was as though the hands had been dipped in blood that had dried and faded."
+        },
+        {
+          "zh": "乔治·威拉德蹲下身子，随即一跃，跳过了从门口照出来的一片亮光。他开始在黑暗里向前奔跑。在埃德·格里菲思酒吧店的后面，老酒鬼杰里·伯德躺在地上睡着了。乔治绊在他伸出来的腿上。他笑得喘不过气。",
+          "en": "As Will Henderson stood at the bar looking at the red hands and talking of women, his assistant, George Willard, sat in the office of the Winesburg Eagle and listened to the talk of Doctor Parcival."
+        },
+        {
+          "zh": "乔治·威拉德在做件冒险的事。这一整天，他都在竭力下定决心要将这件事做到底。现在，他就在付诸实践。在《鹰报》的办公室里，他从六点钟开始就一直坐着，努力思考着。",
+          "en": "Doctor Parcival appeared immediately after Will Henderson had disappeared. One might have supposed that the doctor had been watching from his office window and had seen the editor going along the alleyway. Coming in at the front door and finding himself a chair, he lighted one of the stogies and crossing his legs began to talk. He seemed intent upon convincing the boy of the advisability of adopting a line of conduct that he was himself unable to define."
+        },
+        {
+          "zh": "他并没有做出什么决定。他于是跳起来，匆忙越过在印刷室里校样的威尔·亨德森，开始沿着小巷奔跑起来。",
+          "en": "\"If you have your eyes open you will see that although I call myself a doctor I have mighty few patients,\" he began. \"There is a reason for that. It is not an accident and it is not because I do not know as much of medicine as anyone here. I do not want patients. The reason, you see, does not appear on the surface. It lies in fact in my character, which has, if you think about it, many strange turns. Why I want to talk to you of the matter I don't know. I might keep still and get more credit in your eyes. I have a desire to make you admire me, that's a fact. I don't know why. That's why I talk. It's very amusing, eh?”"
+        },
+        {
+          "zh": "乔治·威拉德跑过一条又一条街道，躲过沿路的行人。他穿过马路，再穿回来。当穿过一盏街灯的时候，他把帽子拉下来盖住脸。他不敢想。他心里有种恐惧，可这是种新的恐惧。他害怕正在进行的这个冒险被破坏，那他将会失去勇气，无功而返。",
+          "en": "Sometimes the doctor launched into long tales concerning himself. To the boy the tales were very real and full of meaning. He began to admire the fat unclean-looking man and, in the afternoon when Will Henderson had gone, looked forward with keen interest to the doctor's coming."
+        },
+        {
+          "zh": "乔治·威拉德看见路易丝·特鲁宁在她父亲的厨房里。她在一盏煤油灯下洗着盘子。厨房在房子的后面，像个小棚屋似的。她就站在纱门后面。乔治·威拉德停在一道尖尖的篱笆旁，竭力控制他颤抖的身体。隔开他同这次冒险行为的只有一片窄小的土豆地。五分钟后，他才觉得有足够的信心开口叫她。“路易丝！哦，路易丝！”他叫道。叫声卡在了他的喉咙里。他的声音变成了嘶哑的低语。",
+          "en": "Doctor Parcival had been in Winesburg about five years. He came from Chicago and when he arrived was drunk and got into a fight with Albert Longworth, the baggageman. The fight concerned a trunk and ended by the doctor's being escorted to the village lockup. When he was released he rented a room above a shoe-repairing shop at the lower end of Main Street and put out the sign that announced himself as a doctor. Although he had but few patients and these of the poorer sort who were unable to pay, he seemed to have plenty of money for his needs. He slept in the office that was unspeakably dirty and dined at Biff Carter's lunch room in a small frame building opposite the railroad station. In the summer the lunch room was filled with flies and Biff Carter's white apron was more dirty than his floor. Doctor Parcival did not mind. Into the lunch room he stalked and deposited twenty cents upon the counter. \"Feed me what you wish for that,\" he said laughing. \"Use up food that you wouldn't otherwise sell. It makes no difference to me. I am a man of distinction, you see. Why should I concern myself with what I eat.”"
+        },
+        {
+          "zh": "路易丝·特鲁宁穿过那片土豆地走出来，手里还拿着洗碗布。“你怎么知道我想同你一起出去？”她闷闷不乐地说，“你凭什么这么自信？”",
+          "en": "The tales that Doctor Parcival told George Willard began nowhere and ended nowhere. Sometimes the boy thought they must all be inventions, a pack of lies. And then again he was convinced that they contained the very essence of truth."
+        },
+        {
+          "zh": "乔治·威拉德没有答话。两个人隔着篱笆默默地站在黑暗里。",
+          "en": "\"I was a reporter like you here,\" Doctor Parcival began. \"It was in a town in Iowa—or was it in Illinois? I don't remember and anyway it makes no difference. Perhaps I am trying to conceal my identity and don't want to be very definite. Have you ever thought it strange that I have money for my needs although I do nothing? I may have stolen a great sum of money or been involved in a murder before I came here. There is food for thought in that, eh? If you were a really smart newspaper reporter you would look me up. In Chicago there was a Doctor Cronin who was murdered. Have you heard of that? Some men murdered him and put him in a trunk. In the early morning they hauled the trunk across the city. It sat on the back of an express wagon and they were on the seat as unconcerned as anything. Along they went through quiet streets where everyone was asleep. The sun was just coming up over the lake. Funny, eh—just to think of them smoking pipes and chattering as they drove along as unconcerned as I am now. Perhaps I was one of those men. That would be a strange turn of things, now wouldn't it, eh?” Again Doctor Parcival began his tale: \"Well, anyway there I was, a reporter on a paper just as you are here, running about and getting little items to print. My mother was poor. She took in washing. Her dream was to make me a Presbyterian minister and I was studying with that end in view."
+        },
+        {
+          "zh": "“你先走吧。”她说，“我爸爸在那儿，我就来。你在威廉斯的谷仓旁等我。”",
+          "en": "\"My father had been insane for a number of years. He was in an asylum over at Dayton, Ohio. There you see I have let it slip out! All of this took place in Ohio, right here in Ohio. There is a clew if you ever get the notion of looking me up.\""
+        },
+        {
+          "zh": "年轻的记者收到过路易丝·特鲁宁的一封信。信是早上送到《鹰报》办公室的。内容很简洁。上面写的是：“如果你愿意，我就是你的。”可是，刚才在黑漆漆的篱笆边上她装作两人之间毫无关系的样子让他觉得气恼。“她真放肆！嘿，老天，她真放肆！”他低声嘟囔着，顺着街道走过一排种着玉米的空地。玉米长到人的肩膀那么高，一直种到了人行道上。路易丝从家里的前门出来，仍旧穿着洗碗时的格子布裙。她没有戴帽子。乔治看见她握着门把站在那里，同门里的人说话，毫无疑问，是同她的父亲，老杰克·特鲁宁。老杰克有些耳聋，她大声地嚷着。门关上了，小巷里一片漆黑寂静。乔治·威拉德比以往抖得更厉害了。",
+          "en": "\"I was going to tell you of my brother. That's the object of all this. That's what I'm getting at. My brother was a railroad painter and had a job on the Big Four. You know that road runs through Ohio here. With other men he lived in a box car and away they went from town to town painting the railroad property—switches, crossing gates, bridges, and stations.”"
+        },
+        {
+          "zh": "乔治和路易丝站在谷仓旁的阴影里，谁也不敢开口。她并不是很漂亮，鼻子旁还有块黒印。乔治想，她一定是在拿过厨房的锅后拿手指檫过鼻子。",
+          "en": "\"The Big Four paints its stations a nasty orange color. How I hated that color! My brother was always covered with it. On pay days he used to get drunk and come home wearing his paint-covered clothes and bringing his money with him. He did not give it to mother but laid it in a pile on our kitchen table.”"
+        },
+        {
+          "zh": "这个年轻人开始神经质地大笑起来。“天气很暖和啊，”他说。他想用手碰碰她。“我不要太冒失。”他想。他打定主意，就去摸摸她那条弄脏了的格子棉裙的花边，那应该也很美妙。她开始找茬了。“你觉得你比我强。别告诉我，我想我知道。”她说着，向他靠近了些。",
+          "en": "\"About the house he went in the clothes covered with the nasty orange colored paint. I can see the picture. My mother, who was small and had red, sad-looking eyes, would come into the house from a little shed at the back. That's where she spent her time over the washtub scrubbing people's dirty clothes. In she would come and stand by the table, rubbing her eyes with her apron that was covered with soap-suds.”"
+        },
+        {
+          "zh": "乔治·威拉德突然滔滔不绝地开始说话了。他记起在街上遇见的时候，这姑娘的眼睛里曾隐藏着的神情，然后他想起她写的那封信。他不再怀疑了。小镇里流传的那些关于她的事情给了他信心。他变得雄性十足，放肆大胆、勇往直前。在他的内心，他并不同情她。“啊，过来，没关系的。没人会知道。他们怎么可能知道呢？”他怂恿道。",
+          "en": "“'Don't touch it! Don't you dare touch that money,' my brother roared, and then he himself took five or ten dollars and went tramping off to the saloons. When he had spent what he had taken he came back for more. He never gave my mother any money at all but stayed about until he had spent it all, a little at a time. Then he went back to his job with the painting crew on the railroad. After he had gone things began to arrive at our house, groceries and such things. Sometimes there would be a dress for mother or a pair of shoes for me.”"
+        },
+        {
+          "zh": "他们开始沿着一条狭窄的砖块铺成的人行道往前走；砖头缝里长着长长的杂草。有的地方砖头都没了，路面凹凸不平。他握住她的手。那只手也十分粗糙，可他觉得小得可爱。“我不能走远。”她说，声音安静而镇定。",
+          "en": "\"Strange, eh? My mother loved my brother much more than she did me, although he never said a kind word to either of us and always raved up and down threatening us if we dared so much as touch the money that sometimes lay on the table three days.\""
+        },
+        {
+          "zh": "他们穿过一座小溪上的桥，然后经过了另一片长着玉米的空地。到了街道的尽头。在马路旁的小道上，他们只能一前一后地走。威尔·奥佛顿的浆果地就在马路边，那里有堆木板。“威尔打算在这里搭个棚子来放浆果箱。”乔治说，然后他们就在木板上坐了下来。",
+          "en": "\"We got along pretty well. I studied to be a minister and prayed. I was a regular ass about saying prayers. You should have heard me. When my father died I prayed all night, just as I did sometimes when my brother was in town drinking and going about buying the things for us. In the evening after supper I knelt by the table where the money lay and prayed for hours. When no one was looking I stole a dollar or two and put it in my pocket. That makes me laugh now but then it was terrible. It was on my mind all the time. I got six dollars a week from my job on the paper and always took it straight home to mother. The few dollars I stole from my brother's pile I spent on myself, you know, for trifles, candy and cigarettes and such things.”"
+        },
+        {
+          "zh": "当乔治·威拉德回到大街上的时候，已经十点多了，而且开始下雨了。他在大街上来回走了整整三趟。西尔维斯特·韦斯特的杂货店还在营业，他进去买了支雪茄。店员肖提·克兰德尔送他出门的时候，他心情愉快。两个人站在店门的避雨蓬下聊了五分钟。乔治·威拉德感到心满意足。他特别想找个人聊聊。他轻轻地吹着口哨，往街转角的新威拉德旅店走去。",
+          "en": "\"When my father died at the asylum over at Dayton, I went over there. I borrowed some money from the man for whom I worked and went on the train at night. It was raining. In the asylum they treated me as though I were a king.\""
+        },
+        {
+          "zh": "他停在温尼的干货店旁的人行道上，那里有一块高高的木栅栏，上面贴满了马戏团的照片。他一动不动地站在黑暗中，停止了吹口哨，开始聚精会神地聆听，就好像有个声音在叫他的名字似的。接着，他又神经兮兮地笑起来。“她什么也没从我这儿得到。没人知道。”他固执地喃喃自语，然后继续走他的路。",
+          "en": "\"The men who had jobs in the asylum had found out I was a newspaper reporter. That made them afraid. There had been some negligence, some carelessness, you see, when father was ill. They thought perhaps I would write it up in the paper and make a fuss. I never intended to do anything of the kind.\""
+        },
+        {
+          "zh": "",
+          "en": "Anyway, in I went to the room where my father lay dead and blessed the dead body. I wonder what put that notion into my head. Wouldn't my brother, the painter, have laughed, though. There I stood over the dead body and spread out my hands. The superintendent of the asylum and some of his helpers came in and stood about looking sheepish. It was very amusing. I spread out my hands and said, 'Let peace brood over this carcass.' That's what I said.” Jumping to his feet and breaking off the tale, Doctor Parcival began to walk up and down in the office of the Winesburg Eagle where George Willard sat listening. He was awkward and, as the office was small, continually knocked against things. \"What a fool I am to be talking,\" he said. \"That is not my object in coming here and forcing my acquaintanceship upon you. I have something else in mind. You are a reporter just as I was once and you have attracted my attention. You may end by becoming just such another fool. I want to warn you and keep on warning you. That's why I seek you out.”"
+        },
+        {
+          "zh": "",
+          "en": "Doctor Parcival began talking of George Willard's attitude toward men. It seemed to the boy that the man had but one object in view, to make everyone seem despicable. \"I want to fill you with hatred and contempt so that you will be a superior being,\" he declared. \"Look at my brother. There was a fellow, eh? He despised everyone, you see. You have no idea with what contempt he looked upon mother and me. And was he not our superior? You know he was. You have not seen him and yet I have made you feel that. I have given you a sense of it. He is dead. Once when he was drunk he lay down on the tracks and the car in which he lived with the other painters ran over him.\""
+        },
+        {
+          "zh": "",
+          "en": "One day in August Doctor Parcival had an adventure in Winesburg. For a month George Willard had been going each morning to spend an hour in the doctor's office. The visits came about through a desire on the part of the doctor to read to the boy from the pages of a book he was in the process of writing. To write the book Doctor Parcival declared was the object of his coming to Winesburg to live."
+        },
+        {
+          "zh": "",
+          "en": "On the morning in August before the coming of the boy, an incident had happened in the doctor's office. There had been an accident on Main Street. A team of horses had been frightened by a train and had run away. A little girl, the daughter of a farmer, had been thrown from a buggy and killed."
+        },
+        {
+          "zh": "",
+          "en": "On Main Street everyone had become excited and a cry for doctors had gone up. All three of the active practitioners of the town had come quickly but had found the child dead. From the crowd someone had run to the office of Doctor Parcival who had bluntly refused to go down out of his office to the dead child. The useless cruelty of his refusal had passed unnoticed. Indeed, the man who had come up the stairway to summon him had hurried away without hearing the refusal."
+        },
+        {
+          "zh": "",
+          "en": "All of this, Doctor Parcival did not know and when George Willard came to his office he found the man shaking with terror. \"What I have done will arouse the people of this town,\" he declared excitedly. \"Do I not know human nature? Do I not know what will happen? Word of my refusal will be whispered about. Presently men will get together in groups and talk of it. They will come here. We will quarrel and there will be talk of hanging. Then they will come again bearing a rope in their hands.\""
+        },
+        {
+          "zh": "",
+          "en": "Doctor Parcival shook with fright. \"I have a presentiment,\" he declared emphatically. \"It may be that what I am talking about will not occur this morning. It may be put off until tonight but I will be hanged. Everyone will get excited. I will be hanged to a lamp post on Main Street.\""
+        },
+        {
+          "zh": "",
+          "en": "Going to the door of his dirty office, Doctor Parcival looked timidly down the stairway leading to the street. When he returned the fright that had been in his eyes was beginning to be replaced by doubt. Coming on tiptoe across the room he tapped George Willard on the shoulder. \"If not now, sometime,\" he whispered, shaking his head. \"In the end I will be crucified, uselessly crucified.\""
+        },
+        {
+          "zh": "",
+          "en": "Doctor Parcival began to plead with George Willard. \"You must pay attention to me,\" he urged. \"If something happens perhaps you will be able to write the book that I may never get written. The idea is very simple, so simple that if you are not careful you will forget it. It is this—that everyone in the world is Christ and they are all crucified. That's what I want to say. Don't you forget that. Whatever happens, don't you dare let yourself forget.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第五章 无人知晓",
+        "乔治·威拉德先四处小心地望了望，然后从《温斯堡鹰报》办公室的书桌后站起身，急急忙忙地从后门出去了。这是个温暖而阴沉的夜晚，尽管不到八点，《鹰报》办公楼后的小巷内已经一片漆黑。黑暗中，一群马被拴在一根柱子上，踢着腿，蹬在烤得发硬的地面上。一只猫从乔治·威拉德脚下跳了过去，消失在黑夜里。年轻人有些紧张。一整天，他都像个被打昏了的人似的忙着工作。在巷子里，他就好像是被惊吓了似的颤抖着。",
+        "乔治·威拉德在黑暗里小心翼翼地沿着小巷走着。温斯堡各个商店的后门都开着，他可以看见人们在店里的灯下闲坐着。在梅尔波姆杂货店里，酒吧店的老板娘威利太太站在柜台边，胳膊上挽着一个篮子。店员锡德·格林陪在她旁边。他斜靠在柜台上面，郑重其事地说着话。",
+        "乔治·威拉德蹲下身子，随即一跃，跳过了从门口照出来的一片亮光。他开始在黑暗里向前奔跑。在埃德·格里菲思酒吧店的后面，老酒鬼杰里·伯德躺在地上睡着了。乔治绊在他伸出来的腿上。他笑得喘不过气。",
+        "乔治·威拉德在做件冒险的事。这一整天，他都在竭力下定决心要将这件事做到底。现在，他就在付诸实践。在《鹰报》的办公室里，他从六点钟开始就一直坐着，努力思考着。",
+        "他并没有做出什么决定。他于是跳起来，匆忙越过在印刷室里校样的威尔·亨德森，开始沿着小巷奔跑起来。",
+        "乔治·威拉德跑过一条又一条街道，躲过沿路的行人。他穿过马路，再穿回来。当穿过一盏街灯的时候，他把帽子拉下来盖住脸。他不敢想。他心里有种恐惧，可这是种新的恐惧。他害怕正在进行的这个冒险被破坏，那他将会失去勇气，无功而返。",
+        "乔治·威拉德看见路易丝·特鲁宁在她父亲的厨房里。她在一盏煤油灯下洗着盘子。厨房在房子的后面，像个小棚屋似的。她就站在纱门后面。乔治·威拉德停在一道尖尖的篱笆旁，竭力控制他颤抖的身体。隔开他同这次冒险行为的只有一片窄小的土豆地。五分钟后，他才觉得有足够的信心开口叫她。“路易丝！哦，路易丝！”他叫道。叫声卡在了他的喉咙里。他的声音变成了嘶哑的低语。",
+        "路易丝·特鲁宁穿过那片土豆地走出来，手里还拿着洗碗布。“你怎么知道我想同你一起出去？”她闷闷不乐地说，“你凭什么这么自信？”",
+        "乔治·威拉德没有答话。两个人隔着篱笆默默地站在黑暗里。",
+        "“你先走吧。”她说，“我爸爸在那儿，我就来。你在威廉斯的谷仓旁等我。”",
+        "年轻的记者收到过路易丝·特鲁宁的一封信。信是早上送到《鹰报》办公室的。内容很简洁。上面写的是：“如果你愿意，我就是你的。”可是，刚才在黑漆漆的篱笆边上她装作两人之间毫无关系的样子让他觉得气恼。“她真放肆！嘿，老天，她真放肆！”他低声嘟囔着，顺着街道走过一排种着玉米的空地。玉米长到人的肩膀那么高，一直种到了人行道上。路易丝从家里的前门出来，仍旧穿着洗碗时的格子布裙。她没有戴帽子。乔治看见她握着门把站在那里，同门里的人说话，毫无疑问，是同她的父亲，老杰克·特鲁宁。老杰克有些耳聋，她大声地嚷着。门关上了，小巷里一片漆黑寂静。乔治·威拉德比以往抖得更厉害了。",
+        "乔治和路易丝站在谷仓旁的阴影里，谁也不敢开口。她并不是很漂亮，鼻子旁还有块黒印。乔治想，她一定是在拿过厨房的锅后拿手指檫过鼻子。",
+        "这个年轻人开始神经质地大笑起来。“天气很暖和啊，”他说。他想用手碰碰她。“我不要太冒失。”他想。他打定主意，就去摸摸她那条弄脏了的格子棉裙的花边，那应该也很美妙。她开始找茬了。“你觉得你比我强。别告诉我，我想我知道。”她说着，向他靠近了些。",
+        "乔治·威拉德突然滔滔不绝地开始说话了。他记起在街上遇见的时候，这姑娘的眼睛里曾隐藏着的神情，然后他想起她写的那封信。他不再怀疑了。小镇里流传的那些关于她的事情给了他信心。他变得雄性十足，放肆大胆、勇往直前。在他的内心，他并不同情她。“啊，过来，没关系的。没人会知道。他们怎么可能知道呢？”他怂恿道。",
+        "他们开始沿着一条狭窄的砖块铺成的人行道往前走；砖头缝里长着长长的杂草。有的地方砖头都没了，路面凹凸不平。他握住她的手。那只手也十分粗糙，可他觉得小得可爱。“我不能走远。”她说，声音安静而镇定。",
+        "他们穿过一座小溪上的桥，然后经过了另一片长着玉米的空地。到了街道的尽头。在马路旁的小道上，他们只能一前一后地走。威尔·奥佛顿的浆果地就在马路边，那里有堆木板。“威尔打算在这里搭个棚子来放浆果箱。”乔治说，然后他们就在木板上坐了下来。",
+        "当乔治·威拉德回到大街上的时候，已经十点多了，而且开始下雨了。他在大街上来回走了整整三趟。西尔维斯特·韦斯特的杂货店还在营业，他进去买了支雪茄。店员肖提·克兰德尔送他出门的时候，他心情愉快。两个人站在店门的避雨蓬下聊了五分钟。乔治·威拉德感到心满意足。他特别想找个人聊聊。他轻轻地吹着口哨，往街转角的新威拉德旅店走去。",
+        "他停在温尼的干货店旁的人行道上，那里有一块高高的木栅栏，上面贴满了马戏团的照片。他一动不动地站在黑暗中，停止了吹口哨，开始聚精会神地聆听，就好像有个声音在叫他的名字似的。接着，他又神经兮兮地笑起来。“她什么也没从我这儿得到。没人知道。”他固执地喃喃自语，然后继续走他的路。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER 4 The Philosopher",
+        "Doctor Parcival was a large man with a drooping mouth covered by a yellow mustache. He always wore a dirty white waistcoat out of the pockets of which protruded a number of the kind of black cigars known as stogies. His teeth were black and irregular and there was something strange about his eyes. The lid of the left eye twitched; it fell down and snapped up; it was exactly as though the lid of the eye were a window shade and someone stood inside the doctor's head playing with the cord.",
+        "Doctor Parcival had a liking for the boy, George Willard. It began when George had been working for a year on the Winesburg Eagle and the acquaintanceship was entirely a matter of the doctor's own making.",
+        "In the late afternoon Will Henderson, owner and editor of the Eagle, went over to Tom Willy's saloon. Along an alleyway he went and slipping in at the back door of the saloon began drinking a drink made of a combination of sloe gin and soda water. Will Henderson was a sensualist and had reached the age of forty-five. He imagined the gin renewed the youth in him. Like most sensualists he enjoyed talking of women, and for an hour he lingered about gossiping with Tom Willy. The saloon keeper was a short, broad-shouldered man with peculiarly marked hands. That flaming kind of birthmark that sometimes paints with red the faces of men and women had touched with red Tom Willy's fingers and the backs of his hands. As he stood by the bar talking to Will Henderson he rubbed the hands together. As he grew more and more excited the red of his fingers deepened. It was as though the hands had been dipped in blood that had dried and faded.",
+        "As Will Henderson stood at the bar looking at the red hands and talking of women, his assistant, George Willard, sat in the office of the Winesburg Eagle and listened to the talk of Doctor Parcival.",
+        "Doctor Parcival appeared immediately after Will Henderson had disappeared. One might have supposed that the doctor had been watching from his office window and had seen the editor going along the alleyway. Coming in at the front door and finding himself a chair, he lighted one of the stogies and crossing his legs began to talk. He seemed intent upon convincing the boy of the advisability of adopting a line of conduct that he was himself unable to define.",
+        "\"If you have your eyes open you will see that although I call myself a doctor I have mighty few patients,\" he began. \"There is a reason for that. It is not an accident and it is not because I do not know as much of medicine as anyone here. I do not want patients. The reason, you see, does not appear on the surface. It lies in fact in my character, which has, if you think about it, many strange turns. Why I want to talk to you of the matter I don't know. I might keep still and get more credit in your eyes. I have a desire to make you admire me, that's a fact. I don't know why. That's why I talk. It's very amusing, eh?”",
+        "Sometimes the doctor launched into long tales concerning himself. To the boy the tales were very real and full of meaning. He began to admire the fat unclean-looking man and, in the afternoon when Will Henderson had gone, looked forward with keen interest to the doctor's coming.",
+        "Doctor Parcival had been in Winesburg about five years. He came from Chicago and when he arrived was drunk and got into a fight with Albert Longworth, the baggageman. The fight concerned a trunk and ended by the doctor's being escorted to the village lockup. When he was released he rented a room above a shoe-repairing shop at the lower end of Main Street and put out the sign that announced himself as a doctor. Although he had but few patients and these of the poorer sort who were unable to pay, he seemed to have plenty of money for his needs. He slept in the office that was unspeakably dirty and dined at Biff Carter's lunch room in a small frame building opposite the railroad station. In the summer the lunch room was filled with flies and Biff Carter's white apron was more dirty than his floor. Doctor Parcival did not mind. Into the lunch room he stalked and deposited twenty cents upon the counter. \"Feed me what you wish for that,\" he said laughing. \"Use up food that you wouldn't otherwise sell. It makes no difference to me. I am a man of distinction, you see. Why should I concern myself with what I eat.”",
+        "The tales that Doctor Parcival told George Willard began nowhere and ended nowhere. Sometimes the boy thought they must all be inventions, a pack of lies. And then again he was convinced that they contained the very essence of truth.",
+        "\"I was a reporter like you here,\" Doctor Parcival began. \"It was in a town in Iowa—or was it in Illinois? I don't remember and anyway it makes no difference. Perhaps I am trying to conceal my identity and don't want to be very definite. Have you ever thought it strange that I have money for my needs although I do nothing? I may have stolen a great sum of money or been involved in a murder before I came here. There is food for thought in that, eh? If you were a really smart newspaper reporter you would look me up. In Chicago there was a Doctor Cronin who was murdered. Have you heard of that? Some men murdered him and put him in a trunk. In the early morning they hauled the trunk across the city. It sat on the back of an express wagon and they were on the seat as unconcerned as anything. Along they went through quiet streets where everyone was asleep. The sun was just coming up over the lake. Funny, eh—just to think of them smoking pipes and chattering as they drove along as unconcerned as I am now. Perhaps I was one of those men. That would be a strange turn of things, now wouldn't it, eh?” Again Doctor Parcival began his tale: \"Well, anyway there I was, a reporter on a paper just as you are here, running about and getting little items to print. My mother was poor. She took in washing. Her dream was to make me a Presbyterian minister and I was studying with that end in view.",
+        "\"My father had been insane for a number of years. He was in an asylum over at Dayton, Ohio. There you see I have let it slip out! All of this took place in Ohio, right here in Ohio. There is a clew if you ever get the notion of looking me up.\"",
+        "\"I was going to tell you of my brother. That's the object of all this. That's what I'm getting at. My brother was a railroad painter and had a job on the Big Four. You know that road runs through Ohio here. With other men he lived in a box car and away they went from town to town painting the railroad property—switches, crossing gates, bridges, and stations.”",
+        "\"The Big Four paints its stations a nasty orange color. How I hated that color! My brother was always covered with it. On pay days he used to get drunk and come home wearing his paint-covered clothes and bringing his money with him. He did not give it to mother but laid it in a pile on our kitchen table.”",
+        "\"About the house he went in the clothes covered with the nasty orange colored paint. I can see the picture. My mother, who was small and had red, sad-looking eyes, would come into the house from a little shed at the back. That's where she spent her time over the washtub scrubbing people's dirty clothes. In she would come and stand by the table, rubbing her eyes with her apron that was covered with soap-suds.”",
+        "“'Don't touch it! Don't you dare touch that money,' my brother roared, and then he himself took five or ten dollars and went tramping off to the saloons. When he had spent what he had taken he came back for more. He never gave my mother any money at all but stayed about until he had spent it all, a little at a time. Then he went back to his job with the painting crew on the railroad. After he had gone things began to arrive at our house, groceries and such things. Sometimes there would be a dress for mother or a pair of shoes for me.”",
+        "\"Strange, eh? My mother loved my brother much more than she did me, although he never said a kind word to either of us and always raved up and down threatening us if we dared so much as touch the money that sometimes lay on the table three days.\"",
+        "\"We got along pretty well. I studied to be a minister and prayed. I was a regular ass about saying prayers. You should have heard me. When my father died I prayed all night, just as I did sometimes when my brother was in town drinking and going about buying the things for us. In the evening after supper I knelt by the table where the money lay and prayed for hours. When no one was looking I stole a dollar or two and put it in my pocket. That makes me laugh now but then it was terrible. It was on my mind all the time. I got six dollars a week from my job on the paper and always took it straight home to mother. The few dollars I stole from my brother's pile I spent on myself, you know, for trifles, candy and cigarettes and such things.”",
+        "\"When my father died at the asylum over at Dayton, I went over there. I borrowed some money from the man for whom I worked and went on the train at night. It was raining. In the asylum they treated me as though I were a king.\"",
+        "\"The men who had jobs in the asylum had found out I was a newspaper reporter. That made them afraid. There had been some negligence, some carelessness, you see, when father was ill. They thought perhaps I would write it up in the paper and make a fuss. I never intended to do anything of the kind.\"",
+        "Anyway, in I went to the room where my father lay dead and blessed the dead body. I wonder what put that notion into my head. Wouldn't my brother, the painter, have laughed, though. There I stood over the dead body and spread out my hands. The superintendent of the asylum and some of his helpers came in and stood about looking sheepish. It was very amusing. I spread out my hands and said, 'Let peace brood over this carcass.' That's what I said.” Jumping to his feet and breaking off the tale, Doctor Parcival began to walk up and down in the office of the Winesburg Eagle where George Willard sat listening. He was awkward and, as the office was small, continually knocked against things. \"What a fool I am to be talking,\" he said. \"That is not my object in coming here and forcing my acquaintanceship upon you. I have something else in mind. You are a reporter just as I was once and you have attracted my attention. You may end by becoming just such another fool. I want to warn you and keep on warning you. That's why I seek you out.”",
+        "Doctor Parcival began talking of George Willard's attitude toward men. It seemed to the boy that the man had but one object in view, to make everyone seem despicable. \"I want to fill you with hatred and contempt so that you will be a superior being,\" he declared. \"Look at my brother. There was a fellow, eh? He despised everyone, you see. You have no idea with what contempt he looked upon mother and me. And was he not our superior? You know he was. You have not seen him and yet I have made you feel that. I have given you a sense of it. He is dead. Once when he was drunk he lay down on the tracks and the car in which he lived with the other painters ran over him.\"",
+        "One day in August Doctor Parcival had an adventure in Winesburg. For a month George Willard had been going each morning to spend an hour in the doctor's office. The visits came about through a desire on the part of the doctor to read to the boy from the pages of a book he was in the process of writing. To write the book Doctor Parcival declared was the object of his coming to Winesburg to live.",
+        "On the morning in August before the coming of the boy, an incident had happened in the doctor's office. There had been an accident on Main Street. A team of horses had been frightened by a train and had run away. A little girl, the daughter of a farmer, had been thrown from a buggy and killed.",
+        "On Main Street everyone had become excited and a cry for doctors had gone up. All three of the active practitioners of the town had come quickly but had found the child dead. From the crowd someone had run to the office of Doctor Parcival who had bluntly refused to go down out of his office to the dead child. The useless cruelty of his refusal had passed unnoticed. Indeed, the man who had come up the stairway to summon him had hurried away without hearing the refusal.",
+        "All of this, Doctor Parcival did not know and when George Willard came to his office he found the man shaking with terror. \"What I have done will arouse the people of this town,\" he declared excitedly. \"Do I not know human nature? Do I not know what will happen? Word of my refusal will be whispered about. Presently men will get together in groups and talk of it. They will come here. We will quarrel and there will be talk of hanging. Then they will come again bearing a rope in their hands.\"",
+        "Doctor Parcival shook with fright. \"I have a presentiment,\" he declared emphatically. \"It may be that what I am talking about will not occur this morning. It may be put off until tonight but I will be hanged. Everyone will get excited. I will be hanged to a lamp post on Main Street.\"",
+        "Going to the door of his dirty office, Doctor Parcival looked timidly down the stairway leading to the street. When he returned the fright that had been in his eyes was beginning to be replaced by doubt. Coming on tiptoe across the room he tapped George Willard on the shoulder. \"If not now, sometime,\" he whispered, shaking his head. \"In the end I will be crucified, uselessly crucified.\"",
+        "Doctor Parcival began to plead with George Willard. \"You must pay attention to me,\" he urged. \"If something happens perhaps you will be able to write the book that I may never get written. The idea is very simple, so simple that if you are not careful you will forget it. It is this—that everyone in the world is Christ and they are all crucified. That's what I want to say. Don't you forget that. Whatever happens, don't you dare let yourself forget.”"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "小城畸人",
-    "舍伍德·安德森 (美) 著"
-  ],
-  "en_paragraphs": [
-    "Sherwood Anderson",
-    "Winesburg,Ohio",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n小城畸人\n\n舍伍德·安德森 (美) 著",
-  "en_text": "Sherwood Anderson\n\nWinesburg,Ohio\n\n北京 Beijing"
+  ]
 }

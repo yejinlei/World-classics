@@ -4,52 +4,312 @@
   "title_en": "列那狐",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 译序",
-      "en": "# CHAPTER I"
+      "chapter_idx": 1,
+      "title_zh": "译序",
+      "title_en": "CHAPTER I",
+      "pairs": [
+        {
+          "zh": "# 译序",
+          "en": "# CHAPTER I"
+        },
+        {
+          "zh": "译序",
+          "en": "CHAPTER I"
+        },
+        {
+          "zh": "中世纪的欧洲，出了一部伟大的禽兽史诗，这就是《列那狐》（Reynard the Fox）。我读了这部书，觉得异常的可爱，故费了一二月的工夫把它介绍给读者。",
+          "en": "IT was about the time of Pentecost or Whitsuntide, that the woods commonly be lusty and gladsome, and the trees clad with leaves and blossoms, and the ground with herbs and flowers sweet smelling, and also the fowls and birds singing melodiously in their harmony, that the Lion, the noble King of all Beasts, would in the holy days of this feast hold an open Court at state; which he did to know(1) over all in his land, and commanded by straight commissions and commandments that every Beast should come thither, in such wise that all the Beasts great and small came to the Court save Reynart the Fox: for he knew himself faulty and guilty in many things against many Beasts that thither should come, that he durst not adventure to go thither. When the King of all Beasts had assembled all his Court, there was none of them all but that he had complained sore on Reynart the Fox."
+        },
+        {
+          "zh": "关于《列那狐》，学者间的争论颇不少，第一是它的作者问题，第二是它的产生地的问题。关于它的作者，有的主张是由民间传说发展而成的，有的主张是“僧侣诗人”们的创作。关于它的产地，有的主张是德国，有的主张是法国。但不管那许多纷纭莫决的主张，我们现在却有了一种概念：这部《列那狐》原有一个民间传说的来源，这来源是在法国。然在十世纪与十一世纪时，经了“僧侣诗人”与法国“宫廷诗人”的润饰，加上了时代的色彩与讽刺的意味。当时宫廷诗人大约必以此诗与那些古代史诗、骑士传奇，同样地读诵于听者之前，以娱悦他们。到了十二世纪时，有了一种德文本，又有了拉丁文本，变异的同源作品有数种，后来又有了散文本。到了十八世纪之末，大诗人歌德又著了Rainecke Fuchs，在文辞方面，是加上了不少的美漆，然它的原来的朴质可爱的风趣，却丧失了一些。",
+          "en": "————————————————————"
+        },
+        {
+          "zh": "《列那狐》最可爱最特异的一点，便是善于描写禽兽的行动及性格，使之如真的一般，还有它引进了许多古代的寓言，如熊被骗，被紧夹在树缝中；狐低头看马蹄，被马所踢等，而能够自由地运用，使之十分的生动，也是极可使我们赞美的。",
+          "en": "(1) Did to know, caused to be made known."
+        },
+        {
+          "zh": "在歌德所述的Rainecke Fuchs里，会附有大画家Kaulbach所绘插图三十余幅，极为有趣。评论者都谓这给本书以新的生命。现在把它们转插于本书中。",
+          "en": ""
+        },
+        {
+          "zh": "为取便于中国的儿童计，此书采用“重述”法，但所删节的地方并不多见。另一英译本，删节了三分之二，只叙到第十四节为止。原书的结局是列那狐终于得释，这个英译本，却不欲使狡者得志，竟把它的结果改作：列那被处死刑，大快人心了！编译儿童书而处处要顾全“道德”，是要失掉许多文学的趣味的。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 译序",
+        "译序",
+        "中世纪的欧洲，出了一部伟大的禽兽史诗，这就是《列那狐》（Reynard the Fox）。我读了这部书，觉得异常的可爱，故费了一二月的工夫把它介绍给读者。",
+        "关于《列那狐》，学者间的争论颇不少，第一是它的作者问题，第二是它的产生地的问题。关于它的作者，有的主张是由民间传说发展而成的，有的主张是“僧侣诗人”们的创作。关于它的产地，有的主张是德国，有的主张是法国。但不管那许多纷纭莫决的主张，我们现在却有了一种概念：这部《列那狐》原有一个民间传说的来源，这来源是在法国。然在十世纪与十一世纪时，经了“僧侣诗人”与法国“宫廷诗人”的润饰，加上了时代的色彩与讽刺的意味。当时宫廷诗人大约必以此诗与那些古代史诗、骑士传奇，同样地读诵于听者之前，以娱悦他们。到了十二世纪时，有了一种德文本，又有了拉丁文本，变异的同源作品有数种，后来又有了散文本。到了十八世纪之末，大诗人歌德又著了Rainecke Fuchs，在文辞方面，是加上了不少的美漆，然它的原来的朴质可爱的风趣，却丧失了一些。",
+        "《列那狐》最可爱最特异的一点，便是善于描写禽兽的行动及性格，使之如真的一般，还有它引进了许多古代的寓言，如熊被骗，被紧夹在树缝中；狐低头看马蹄，被马所踢等，而能够自由地运用，使之十分的生动，也是极可使我们赞美的。",
+        "在歌德所述的Rainecke Fuchs里，会附有大画家Kaulbach所绘插图三十余幅，极为有趣。评论者都谓这给本书以新的生命。现在把它们转插于本书中。",
+        "为取便于中国的儿童计，此书采用“重述”法，但所删节的地方并不多见。另一英译本，删节了三分之二，只叙到第十四节为止。原书的结局是列那狐终于得释，这个英译本，却不欲使狡者得志，竟把它的结果改作：列那被处死刑，大快人心了！编译儿童书而处处要顾全“道德”，是要失掉许多文学的趣味的。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER I",
+        "CHAPTER I",
+        "IT was about the time of Pentecost or Whitsuntide, that the woods commonly be lusty and gladsome, and the trees clad with leaves and blossoms, and the ground with herbs and flowers sweet smelling, and also the fowls and birds singing melodiously in their harmony, that the Lion, the noble King of all Beasts, would in the holy days of this feast hold an open Court at state; which he did to know(1) over all in his land, and commanded by straight commissions and commandments that every Beast should come thither, in such wise that all the Beasts great and small came to the Court save Reynart the Fox: for he knew himself faulty and guilty in many things against many Beasts that thither should come, that he durst not adventure to go thither. When the King of all Beasts had assembled all his Court, there was none of them all but that he had complained sore on Reynart the Fox.",
+        "————————————————————",
+        "(1) Did to know, caused to be made known."
+      ]
     },
     {
-      "zh": "译序",
-      "en": "CHAPTER I"
+      "chapter_idx": 2,
+      "title_zh": "3",
+      "title_en": "CHAPTER II",
+      "pairs": [
+        {
+          "zh": "# 3",
+          "en": "# CHAPTER II"
+        },
+        {
+          "zh": "3",
+          "en": "CHAPTER II"
+        },
+        {
+          "zh": "狼说完了话，小猎狗考托士（Courtoys）又立起来向国王控诉说，怎样的在寒冷的冬天，霜雪满地，他为严冬所苦，什么食物都没有了，只存一个布丁，而列那狐却把这个布丁从他那里偷走了。",
+          "en": "ESEGRIM the Wolf, with his lineage and friends, came and stood before the King, and said,“High and Mighty Prince, my Lord the King, I beseech you that through your great might, right, and mercy, that you will have pity on the great trespass and the unreasonable misdeeds that Reynart the Fox has done to me and to my wife: that is to wit, he is come in to my house against the will of my wife, and there he has bepissed my children whereas they lay, in such wise as they thereof are waxen blind. Whereupon was a day set, and was judged that Reynart should come and have excused him hereof, and have sworn on the holy saints that he was not guilty thereof. And when the book with the saints was brought forth, tho(1) had Reynart bethought him otherwise, and went his way again into his hole, as he had naught set thereby. And, dear King, this known well many of the Beasts that now be come hither to your Court. And yet has he trespassed to me in many other things. He is not living that could tell all that I now leave untold. But the shame and villainy that he has done my wife, that shall I never hide nor suffer it unavenged, but that he shall make to me large amends.”"
+        },
+        {
+          "zh": "他说了这些话，特保（Tybert）猫愤怒地跳到他们中间，说道：“国王，吾主。我在这里听见列那狐被人苛刻地控告，没有别人，只有他自己，才能洗清他。但考托士在这里控告的，却是许多年前的事——那个布丁是我的，而我却不控告，因为我在夜间从一个磨坊里把它得来。磨坊主人躲在那里睡着了。如果考托士有什么份，那也是由我那里得来的。”",
+          "en": "————————————————————"
+        },
+        {
+          "zh": "于是潘莎海狸说道：“你想一想看，特保，列那被人控告是不应该的么？他简直是一个谋杀者，一个海盗，一个贼，他不爱任何一个人，就是这里我们的王，我们的主，他也不爱。他只要能取得一只肥鸡的腿，即便失去善德与名誉也愿意。我要告诉你，我昨天看见他对于克瓦Cuwart兔所做的事，克瓦现在是站在这里，受着国王的和平而安全的保护。列那答应克瓦说，他要教克瓦他的‘克里独’（Credo），使他成一个好牧师。他叫他去坐他的两腿之中，唱着而且高声叫道：‘克里独，克里独！’我刚由那里经过，听见这个歌声。后来我走近了，却看见这位列那先生已放下他方才的教读与教歌的事而又在演他的旧戏了。因为，他这时已把克瓦的咽喉捉住，如果我这时不来，他已把克瓦的生命取去了。你们在这里还可以看出克瓦兔的新创痕。我的主，我的王，如果你对于这事没有刑罚，让那个破坏你的和平者安安静静地走掉，你便要没有权力审判你的部下，即你的子孙们在许多年之后也要受骂的。”",
+          "en": "(1) Tho, then."
+        },
+        {
+          "zh": "“的确如此，潘莎。”依赛格林说道，“你说的不错。实行正义与公理，是正当的，如此，弱者才能生存于和平之中。”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 3",
+        "3",
+        "狼说完了话，小猎狗考托士（Courtoys）又立起来向国王控诉说，怎样的在寒冷的冬天，霜雪满地，他为严冬所苦，什么食物都没有了，只存一个布丁，而列那狐却把这个布丁从他那里偷走了。",
+        "他说了这些话，特保（Tybert）猫愤怒地跳到他们中间，说道：“国王，吾主。我在这里听见列那狐被人苛刻地控告，没有别人，只有他自己，才能洗清他。但考托士在这里控告的，却是许多年前的事——那个布丁是我的，而我却不控告，因为我在夜间从一个磨坊里把它得来。磨坊主人躲在那里睡着了。如果考托士有什么份，那也是由我那里得来的。”",
+        "于是潘莎海狸说道：“你想一想看，特保，列那被人控告是不应该的么？他简直是一个谋杀者，一个海盗，一个贼，他不爱任何一个人，就是这里我们的王，我们的主，他也不爱。他只要能取得一只肥鸡的腿，即便失去善德与名誉也愿意。我要告诉你，我昨天看见他对于克瓦Cuwart兔所做的事，克瓦现在是站在这里，受着国王的和平而安全的保护。列那答应克瓦说，他要教克瓦他的‘克里独’（Credo），使他成一个好牧师。他叫他去坐他的两腿之中，唱着而且高声叫道：‘克里独，克里独！’我刚由那里经过，听见这个歌声。后来我走近了，却看见这位列那先生已放下他方才的教读与教歌的事而又在演他的旧戏了。因为，他这时已把克瓦的咽喉捉住，如果我这时不来，他已把克瓦的生命取去了。你们在这里还可以看出克瓦兔的新创痕。我的主，我的王，如果你对于这事没有刑罚，让那个破坏你的和平者安安静静地走掉，你便要没有权力审判你的部下，即你的子孙们在许多年之后也要受骂的。”",
+        "“的确如此，潘莎。”依赛格林说道，“你说的不错。实行正义与公理，是正当的，如此，弱者才能生存于和平之中。”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER II",
+        "CHAPTER II",
+        "ESEGRIM the Wolf, with his lineage and friends, came and stood before the King, and said,“High and Mighty Prince, my Lord the King, I beseech you that through your great might, right, and mercy, that you will have pity on the great trespass and the unreasonable misdeeds that Reynart the Fox has done to me and to my wife: that is to wit, he is come in to my house against the will of my wife, and there he has bepissed my children whereas they lay, in such wise as they thereof are waxen blind. Whereupon was a day set, and was judged that Reynart should come and have excused him hereof, and have sworn on the holy saints that he was not guilty thereof. And when the book with the saints was brought forth, tho(1) had Reynart bethought him otherwise, and went his way again into his hole, as he had naught set thereby. And, dear King, this known well many of the Beasts that now be come hither to your Court. And yet has he trespassed to me in many other things. He is not living that could tell all that I now leave untold. But the shame and villainy that he has done my wife, that shall I never hide nor suffer it unavenged, but that he shall make to me large amends.”",
+        "————————————————————",
+        "(1) Tho, then."
+      ]
     },
     {
-      "zh": "中世纪的欧洲，出了一部伟大的禽兽史诗，这就是《列那狐》（Reynard the Fox）。我读了这部书，觉得异常的可爱，故费了一二月的工夫把它介绍给读者。",
-      "en": "IT was about the time of Pentecost or Whitsuntide, that the woods commonly be lusty and gladsome, and the trees clad with leaves and blossoms, and the ground with herbs and flowers sweet smelling, and also the fowls and birds singing melodiously in their harmony, that the Lion, the noble King of all Beasts, would in the holy days of this feast hold an open Court at state; which he did to know(1) over all in his land, and commanded by straight commissions and commandments that every Beast should come thither, in such wise that all the Beasts great and small came to the Court save Reynart the Fox: for he knew himself faulty and guilty in many things against many Beasts that thither should come, that he durst not adventure to go thither. When the King of all Beasts had assembled all his Court, there was none of them all but that he had complained sore on Reynart the Fox."
+      "chapter_idx": 3,
+      "title_zh": "4",
+      "title_en": "CHAPTER III",
+      "pairs": [
+        {
+          "zh": "# 4",
+          "en": "# CHAPTER III"
+        },
+        {
+          "zh": "4",
+          "en": "CHAPTER III"
+        },
+        {
+          "zh": "于是猎猪格令巴（Grymbart）出来说话了，他是列那的姊姊的儿子，说话时带着怒气。",
+          "en": "WHEN these words were spoken, so stood there a little Hound and was named Courtoys, and complained to the King, how that in the cold winter in the hard frost he had been sore forwintered, in such wise as he had kept no more meat than a pudding, which pudding Reynart the Fox had taken away from him."
+        },
+        {
+          "zh": "“依赛格林勋爵，你的话是不对的。俗谚有之，‘一个仇敌的口中，说不出好话来。’你说的都是谎话，你责备我舅父列那的话又是对的么？我可以说，你不敢确定地说，你们二人中，列那侵害你比你侵害他更甚些，应该用绳把头颈挂在树上，如一个贼一样。但是他如果像你一样现在也在这宫廷上，在国王身边，他心里要不要想道，你所做的事已够叫你去向他谢罪。——你曾许多次用你的凶残尖利的牙齿咬我的舅父，至于究竟多少次，我简直算也算不清楚了。但我可以说出我所熟知的几件事：你不记得你怎样地处置他从车上抛下来的比目鱼，当你远远地跟在车后面，自己独自吃掉了好的比目鱼，只剩下鱼骨或你自己所不吃的骨头给他么？同这一样，你对于肥猪肋肉也不肯给他，这猪肋肉气味非常好，你独自吃在嘴里了，当我舅父向你要他的一份时，你却侮蔑地答他道：‘列那，好孩子，我很高兴把你的一份给你。’——但我的舅父却什么也没有得到——实则这块猪肋肉乃是他冒大险而得来的，因为人来了，把他抛到一个袋中，他好容易才得逃命出来。如此同样的事，列那曾从依赛格林那里受到许多次。唉，诸位先生，你们想想，这是对的么？然而还有呢。他控告我舅父列那怎样的侵害他，因为侮辱到他的妻子。我舅父确曾躺在她身边，但那是七年之前的事了——那时他还没有娶她呢，如果列那为了恋爱与敬礼对她表示他的意志，那有什么要紧？她不久是被恕了。所以依赛格林如果聪明些，便没有控告的权利。他要相信他自己没有权利如此的诬谤他的妻子。现在还要对于兔子克瓦的事说明一下。我想这事是一种猜想。如果他读书时，功课读得不对，他的先生列那还不应该打他么？如果不打学生们，不叱责他们的懒惰，他们要永不肯用功的。再说考托士控告说他很苦地在冬天得到一块布丁，在这时候，食物正是很不易找寻。但他最好不要开口控诉，因为他的布丁是偷来的。古谚说道，‘悖得者亦悖失’，是应该的。如果列那从一个贼那里取去所偷的东西，谁会去责备他？这是正理。他懂得法律，能够明白正义。我的舅父是一个和爱真实的人，他不能忍受虚伪的事。他做事都与他的牧师讨论。他永不曾害过什么人，因为他一天不过吃一顿，他过着隐士的生活，他有一年多不曾吃肉了。我昨天听见从他那里来的几个人说，他已经离开他的马里卜台（Maleperdays）堡，建筑了一个土穴。他住在那里，不再去打猎，只靠着人家的施济，除了大家施济给他的东西外，什么也不取。他十分忏悔他的罪恶，终日祷着上帝。”",
+          "en": "With this so came Tybert the Cat, with an irous(1) mood, and sprang in among them, and said:“My Lord the King, I here hear that Reynart is sore complained on, and here is none but that he has enough to do to clear himself. That Courtoys here complaines of, that is passed many years gone, howbeit, that I complain not; that pudding was mine, for I had won it by night in a mill. The miller lay and slept. If Courtoys had any part hereon, that came by me too.”"
+        },
+        {
+          "zh": "“把克瓦的咽喉捉住。”",
+          "en": "Tho spake Panther,“Think you, Tybert, that it were good that Reynart should not be complained on? He is a very murderer, a rover, and a thief, he loves no man so well, not our Lord the King here, but that he well would that he should lose good and worship, so that he might win as much as a leg of a fat hen. I shall tell you what I saw him do yesterday to Cuwart the Hare, that here stands in the King's peace and safeguard. He promised to Cuwart and said he would teach him his Credo, and make him a good chaplain. He made him go sit between his legs, and sang and cried loud,‘Credo, Credo!’My way lay thereby there that I heard this song. Tho went I near and found Master Reynart that had left that he first read and sang, and began to play his old play. For he had caught Cuwart by the throat, and had I not that time come he should have taken his life from him, like as you here may see on Cuwart the Hare the fresh wound yet. Forsooth, my Lord the King, if you suffer this unpunished, and let him go quit that has thus broken your peace, and will do no right after the sentence and judgment of your men, your children many years hereafter shall be misprised and blamed therefor.”"
+        },
+        {
+          "zh": "如此，格令巴代他舅父辩护了许多话，正当这时，他们看见山上走下了雄鸡张的克劳（Chanticleer），抬了一个尸架，躺在架上的，是一只死鸡，列那狐曾把她的头咬去，这必须抬来给国王看，使他知道。",
+          "en": "“Sikerly, Panther,”said Esegrim,“you say truth. It were good that right and justice were done, for them that would fain live in peace.”"
+        },
+        {
+          "zh": "",
+          "en": "————————————————————"
+        },
+        {
+          "zh": "",
+          "en": "(1) Irous, angry."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 4",
+        "4",
+        "于是猎猪格令巴（Grymbart）出来说话了，他是列那的姊姊的儿子，说话时带着怒气。",
+        "“依赛格林勋爵，你的话是不对的。俗谚有之，‘一个仇敌的口中，说不出好话来。’你说的都是谎话，你责备我舅父列那的话又是对的么？我可以说，你不敢确定地说，你们二人中，列那侵害你比你侵害他更甚些，应该用绳把头颈挂在树上，如一个贼一样。但是他如果像你一样现在也在这宫廷上，在国王身边，他心里要不要想道，你所做的事已够叫你去向他谢罪。——你曾许多次用你的凶残尖利的牙齿咬我的舅父，至于究竟多少次，我简直算也算不清楚了。但我可以说出我所熟知的几件事：你不记得你怎样地处置他从车上抛下来的比目鱼，当你远远地跟在车后面，自己独自吃掉了好的比目鱼，只剩下鱼骨或你自己所不吃的骨头给他么？同这一样，你对于肥猪肋肉也不肯给他，这猪肋肉气味非常好，你独自吃在嘴里了，当我舅父向你要他的一份时，你却侮蔑地答他道：‘列那，好孩子，我很高兴把你的一份给你。’——但我的舅父却什么也没有得到——实则这块猪肋肉乃是他冒大险而得来的，因为人来了，把他抛到一个袋中，他好容易才得逃命出来。如此同样的事，列那曾从依赛格林那里受到许多次。唉，诸位先生，你们想想，这是对的么？然而还有呢。他控告我舅父列那怎样的侵害他，因为侮辱到他的妻子。我舅父确曾躺在她身边，但那是七年之前的事了——那时他还没有娶她呢，如果列那为了恋爱与敬礼对她表示他的意志，那有什么要紧？她不久是被恕了。所以依赛格林如果聪明些，便没有控告的权利。他要相信他自己没有权利如此的诬谤他的妻子。现在还要对于兔子克瓦的事说明一下。我想这事是一种猜想。如果他读书时，功课读得不对，他的先生列那还不应该打他么？如果不打学生们，不叱责他们的懒惰，他们要永不肯用功的。再说考托士控告说他很苦地在冬天得到一块布丁，在这时候，食物正是很不易找寻。但他最好不要开口控诉，因为他的布丁是偷来的。古谚说道，‘悖得者亦悖失’，是应该的。如果列那从一个贼那里取去所偷的东西，谁会去责备他？这是正理。他懂得法律，能够明白正义。我的舅父是一个和爱真实的人，他不能忍受虚伪的事。他做事都与他的牧师讨论。他永不曾害过什么人，因为他一天不过吃一顿，他过着隐士的生活，他有一年多不曾吃肉了。我昨天听见从他那里来的几个人说，他已经离开他的马里卜台（Maleperdays）堡，建筑了一个土穴。他住在那里，不再去打猎，只靠着人家的施济，除了大家施济给他的东西外，什么也不取。他十分忏悔他的罪恶，终日祷着上帝。”",
+        "“把克瓦的咽喉捉住。”",
+        "如此，格令巴代他舅父辩护了许多话，正当这时，他们看见山上走下了雄鸡张的克劳（Chanticleer），抬了一个尸架，躺在架上的，是一只死鸡，列那狐曾把她的头咬去，这必须抬来给国王看，使他知道。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER III",
+        "CHAPTER III",
+        "WHEN these words were spoken, so stood there a little Hound and was named Courtoys, and complained to the King, how that in the cold winter in the hard frost he had been sore forwintered, in such wise as he had kept no more meat than a pudding, which pudding Reynart the Fox had taken away from him.",
+        "With this so came Tybert the Cat, with an irous(1) mood, and sprang in among them, and said:“My Lord the King, I here hear that Reynart is sore complained on, and here is none but that he has enough to do to clear himself. That Courtoys here complaines of, that is passed many years gone, howbeit, that I complain not; that pudding was mine, for I had won it by night in a mill. The miller lay and slept. If Courtoys had any part hereon, that came by me too.”",
+        "Tho spake Panther,“Think you, Tybert, that it were good that Reynart should not be complained on? He is a very murderer, a rover, and a thief, he loves no man so well, not our Lord the King here, but that he well would that he should lose good and worship, so that he might win as much as a leg of a fat hen. I shall tell you what I saw him do yesterday to Cuwart the Hare, that here stands in the King's peace and safeguard. He promised to Cuwart and said he would teach him his Credo, and make him a good chaplain. He made him go sit between his legs, and sang and cried loud,‘Credo, Credo!’My way lay thereby there that I heard this song. Tho went I near and found Master Reynart that had left that he first read and sang, and began to play his old play. For he had caught Cuwart by the throat, and had I not that time come he should have taken his life from him, like as you here may see on Cuwart the Hare the fresh wound yet. Forsooth, my Lord the King, if you suffer this unpunished, and let him go quit that has thus broken your peace, and will do no right after the sentence and judgment of your men, your children many years hereafter shall be misprised and blamed therefor.”",
+        "“Sikerly, Panther,”said Esegrim,“you say truth. It were good that right and justice were done, for them that would fain live in peace.”",
+        "————————————————————",
+        "(1) Irous, angry."
+      ]
     },
     {
-      "zh": "关于《列那狐》，学者间的争论颇不少，第一是它的作者问题，第二是它的产生地的问题。关于它的作者，有的主张是由民间传说发展而成的，有的主张是“僧侣诗人”们的创作。关于它的产地，有的主张是德国，有的主张是法国。但不管那许多纷纭莫决的主张，我们现在却有了一种概念：这部《列那狐》原有一个民间传说的来源，这来源是在法国。然在十世纪与十一世纪时，经了“僧侣诗人”与法国“宫廷诗人”的润饰，加上了时代的色彩与讽刺的意味。当时宫廷诗人大约必以此诗与那些古代史诗、骑士传奇，同样地读诵于听者之前，以娱悦他们。到了十二世纪时，有了一种德文本，又有了拉丁文本，变异的同源作品有数种，后来又有了散文本。到了十八世纪之末，大诗人歌德又著了Rainecke Fuchs，在文辞方面，是加上了不少的美漆，然它的原来的朴质可爱的风趣，却丧失了一些。",
-      "en": "————————————————————"
+      "chapter_idx": 4,
+      "title_zh": "5",
+      "title_en": "CHAPTER IV",
+      "pairs": [
+        {
+          "zh": "# 5",
+          "en": "# CHAPTER IV"
+        },
+        {
+          "zh": "5",
+          "en": "CHAPTER IV"
+        },
+        {
+          "zh": "张的克劳走上前来，悲悯地扑打着他的双手与他的翼膀。在尸架的两边，有两个悲戚的小雌鸡抬着，一个叫作康太，一个叫作克拉耶，死的是她们的姊姊，小雌鸡柯平。她们哭她们死去的姊姊，哭得十分悲切，她们母亲的哭声尤高，远远的便可听见了。这样的，他们这一大队伍走到狮王的面前。",
+          "en": "THEN spake Grymbart the Dasse, and was Reynart's sister's son, with an angry mood."
+        },
+        {
+          "zh": "于是张的克劳说道：“悲慈的主，我的王，请你垂听我的控告，我告的是列那狐，他大大地伤害我及这里立着的我的孩子们。四月的初旬，天气很好，我是很高兴，很骄傲，因为我的孩子很多。我有八个好看的儿子，七个好看的女儿，他们都是我妻子孵出来的，他们都很强壮而且肥胖，常到园中去走走，园的四周都有墙，还有六只大狗看守着，所以我的孩子们并不害怕。列那这贼，看着他们眼红，但又不能得到——这个残暴的贼常常在墙上走着，大狗们便扑过去，把他赶走了。有一次，他几乎被他们捉住了。",
+          "en": "“Sir Esegrim that is evil said. It is a common proverb an enemy's mouth says seldom well. What lie you and wite(1) you my Eme(2) Reynart? I would that you would adventure that who of you two had most trespassed to other should hang by the neck as a thief on a tree. But and if he were as well in this court and as well with the King as you be, it should not be thought in him that it were enough that you should come and ask him forgiveness; you have bitten and nipped my uncle with your fell and sharp teeth many more times than I can tell. Yet will I tell some points that I well know. Know not you how you misdealed on the plaice which he threw down from the car, when you followed after from afar, and you ate the good plaice alone, and gave him no more than the grate or bones which you might not eat yourself. In like wise did you to him also of the fat flitch of bacon which savoured so well that you alone ate it in your belly, and when my Eme asked his part tho answered you him again in scorn,‘Reynart, fair youngling, I shall gladly give you your part’—but my Eme got nor had nought, nor was not the better. Notwithstanding he had won the flitch of bacon with great dread, for the man came and threw him in a sack that he scarcely came out with his life. Such manner things has Reynart many times suffered through Esegrim. O you lordes, think you that this is good? Yet is there more. He complaines how that Reynart my Eme has much trespassed to him by cause of his wife. My Eme has lain by her, but that is well seven years before, ere he wedded her; and if Reynart for love and courtesy did with her his will, what was that? She was soon healed thereof. Hereof by right should be no complaint, were Esegrim wise. He should have believed that he does to himself no worship thus to slander his wife. She plaines not. Now makes Cuwart the Hare a complaint also. That thinks me a vyseuase.(3) If he read nor learned aright his lesson, should not Reynart his master beat him therefor? If the scholars were not beaten nor smitten and reprised(4) of their truantry, they should never learn. Now complaines Courtoys that he with pain had gotten a pudding in the winter, at such time as the cost(5) is evil to find. Thereof him had be better to have held his peace, for he had stolen it. Male quæsisti et male perdidisti. It is right that it be evil lost that is evil won. Who shall blame Reynart if he have taken from a thief stolen good. It is reason. Who that understands the law, and can discern the right, and that he be of high birth as my Eme Reynart is, knows well how he shall reserve stolen good. Yet all had he Courtoys hanged when he found him with the menour(6) he had not much misdone nor trespassed, save against the Crown, that he had done justice without leave. Wherefore for the honour of the King he did it not, all has he but little thanks. What scathed it him that he is thus complained on? My Eme is a gentle and true man. He may suffer no falsehood. He does nothing but by his priest's counsel. And I say you, since that my lord the King has do proclaim(7) his peace, he never thought to hurt any man; for he eats no more than once a day; he lives as a recluse; he chastises his body, and wears a shirt of hair; it is more than a year that he has eaten no flesh. As I yesterday heard say of them that came from him he has left and given over his Castle Maleperdays and has builded a cluse; therein dwells he and hunts no more nor desires no winning, but he lives by alms and takes nothing but such as men give him for charity, and does great penance for his sins, and he is waxen much pale and lean of praying and waking, for he would be fain with God.”"
+        },
+        {
+          "zh": "“张的克劳走上前来。”",
+          "en": "Thus as Grymbart his Eme stood and preached these words, so saw they coming down the hill to them Chanticleer the Cock and brought on a bier a dead hen of whom Reynart had bitten the head off, and that must be showed to the King for to have knowledge thereof."
+        },
+        {
+          "zh": "“于是我们不见了列那好一会。后来他来了，装成一个隐士一样，带来一封信给我读，信上盖有国王的印，说道，国王要使国内人民全部平安乐业，各种的兽类、禽类，都不准侵害别的禽兽。他还对我说道，他现在是一个出家人了，他要大大地忏悔他的罪过。他还给我看他的隐士的衣服。于是他说道：‘张的克劳勋爵，此后你可以不用惧怕我，注意我了，因为我现在不再吃肉了。我现在要走了，要去唱祷歌了。上帝保佑你。’于是列那走了，说着‘克里独’，躺在一株山楂树下。那时我是又快活又高兴，并不去注意他了。我叫了我的孩子们集拢来，同到墙外去散步，然而我们却自此受下许多害，因为列那躺在密林中，轻轻地偷走到我们与门的中间，捉去了我的一个孩子，放到他背袋中。从此，他日夜等待着，偷去了我的许多孩子。我的十五个孩子现在只剩下四个了。其余的都被他吃掉了。昨天我的女儿柯平——就是现在躺在尸架上的，又被他捉去了，亏得被大狗救了回来。高贵的王，我向你恳求，请你可怜我所受的无理的大损害及我的好看的孩子们的失去！”",
+          "en": "————————————————————"
+        },
+        {
+          "zh": "",
+          "en": "(1) Wite, blame."
+        },
+        {
+          "zh": "",
+          "en": "(2) Eme, uncle."
+        },
+        {
+          "zh": "",
+          "en": "(3) Vyseuase, wish-wash."
+        },
+        {
+          "zh": "",
+          "en": "(4) Reprised, reprehended."
+        },
+        {
+          "zh": "",
+          "en": "(5) Cost, food (kost)."
+        },
+        {
+          "zh": "",
+          "en": "(6) With the menour, in the very act, i.e., with the thing stolen in his hands."
+        },
+        {
+          "zh": "",
+          "en": "(7) Has do proclaim, has caused to be proclaimed."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 5",
+        "5",
+        "张的克劳走上前来，悲悯地扑打着他的双手与他的翼膀。在尸架的两边，有两个悲戚的小雌鸡抬着，一个叫作康太，一个叫作克拉耶，死的是她们的姊姊，小雌鸡柯平。她们哭她们死去的姊姊，哭得十分悲切，她们母亲的哭声尤高，远远的便可听见了。这样的，他们这一大队伍走到狮王的面前。",
+        "于是张的克劳说道：“悲慈的主，我的王，请你垂听我的控告，我告的是列那狐，他大大地伤害我及这里立着的我的孩子们。四月的初旬，天气很好，我是很高兴，很骄傲，因为我的孩子很多。我有八个好看的儿子，七个好看的女儿，他们都是我妻子孵出来的，他们都很强壮而且肥胖，常到园中去走走，园的四周都有墙，还有六只大狗看守着，所以我的孩子们并不害怕。列那这贼，看着他们眼红，但又不能得到——这个残暴的贼常常在墙上走着，大狗们便扑过去，把他赶走了。有一次，他几乎被他们捉住了。",
+        "“张的克劳走上前来。”",
+        "“于是我们不见了列那好一会。后来他来了，装成一个隐士一样，带来一封信给我读，信上盖有国王的印，说道，国王要使国内人民全部平安乐业，各种的兽类、禽类，都不准侵害别的禽兽。他还对我说道，他现在是一个出家人了，他要大大地忏悔他的罪过。他还给我看他的隐士的衣服。于是他说道：‘张的克劳勋爵，此后你可以不用惧怕我，注意我了，因为我现在不再吃肉了。我现在要走了，要去唱祷歌了。上帝保佑你。’于是列那走了，说着‘克里独’，躺在一株山楂树下。那时我是又快活又高兴，并不去注意他了。我叫了我的孩子们集拢来，同到墙外去散步，然而我们却自此受下许多害，因为列那躺在密林中，轻轻地偷走到我们与门的中间，捉去了我的一个孩子，放到他背袋中。从此，他日夜等待着，偷去了我的许多孩子。我的十五个孩子现在只剩下四个了。其余的都被他吃掉了。昨天我的女儿柯平——就是现在躺在尸架上的，又被他捉去了，亏得被大狗救了回来。高贵的王，我向你恳求，请你可怜我所受的无理的大损害及我的好看的孩子们的失去！”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER IV",
+        "CHAPTER IV",
+        "THEN spake Grymbart the Dasse, and was Reynart's sister's son, with an angry mood.",
+        "“Sir Esegrim that is evil said. It is a common proverb an enemy's mouth says seldom well. What lie you and wite(1) you my Eme(2) Reynart? I would that you would adventure that who of you two had most trespassed to other should hang by the neck as a thief on a tree. But and if he were as well in this court and as well with the King as you be, it should not be thought in him that it were enough that you should come and ask him forgiveness; you have bitten and nipped my uncle with your fell and sharp teeth many more times than I can tell. Yet will I tell some points that I well know. Know not you how you misdealed on the plaice which he threw down from the car, when you followed after from afar, and you ate the good plaice alone, and gave him no more than the grate or bones which you might not eat yourself. In like wise did you to him also of the fat flitch of bacon which savoured so well that you alone ate it in your belly, and when my Eme asked his part tho answered you him again in scorn,‘Reynart, fair youngling, I shall gladly give you your part’—but my Eme got nor had nought, nor was not the better. Notwithstanding he had won the flitch of bacon with great dread, for the man came and threw him in a sack that he scarcely came out with his life. Such manner things has Reynart many times suffered through Esegrim. O you lordes, think you that this is good? Yet is there more. He complaines how that Reynart my Eme has much trespassed to him by cause of his wife. My Eme has lain by her, but that is well seven years before, ere he wedded her; and if Reynart for love and courtesy did with her his will, what was that? She was soon healed thereof. Hereof by right should be no complaint, were Esegrim wise. He should have believed that he does to himself no worship thus to slander his wife. She plaines not. Now makes Cuwart the Hare a complaint also. That thinks me a vyseuase.(3) If he read nor learned aright his lesson, should not Reynart his master beat him therefor? If the scholars were not beaten nor smitten and reprised(4) of their truantry, they should never learn. Now complaines Courtoys that he with pain had gotten a pudding in the winter, at such time as the cost(5) is evil to find. Thereof him had be better to have held his peace, for he had stolen it. Male quæsisti et male perdidisti. It is right that it be evil lost that is evil won. Who shall blame Reynart if he have taken from a thief stolen good. It is reason. Who that understands the law, and can discern the right, and that he be of high birth as my Eme Reynart is, knows well how he shall reserve stolen good. Yet all had he Courtoys hanged when he found him with the menour(6) he had not much misdone nor trespassed, save against the Crown, that he had done justice without leave. Wherefore for the honour of the King he did it not, all has he but little thanks. What scathed it him that he is thus complained on? My Eme is a gentle and true man. He may suffer no falsehood. He does nothing but by his priest's counsel. And I say you, since that my lord the King has do proclaim(7) his peace, he never thought to hurt any man; for he eats no more than once a day; he lives as a recluse; he chastises his body, and wears a shirt of hair; it is more than a year that he has eaten no flesh. As I yesterday heard say of them that came from him he has left and given over his Castle Maleperdays and has builded a cluse; therein dwells he and hunts no more nor desires no winning, but he lives by alms and takes nothing but such as men give him for charity, and does great penance for his sins, and he is waxen much pale and lean of praying and waking, for he would be fain with God.”",
+        "Thus as Grymbart his Eme stood and preached these words, so saw they coming down the hill to them Chanticleer the Cock and brought on a bier a dead hen of whom Reynart had bitten the head off, and that must be showed to the King for to have knowledge thereof.",
+        "————————————————————",
+        "(1) Wite, blame.",
+        "(2) Eme, uncle.",
+        "(3) Vyseuase, wish-wash.",
+        "(4) Reprised, reprehended.",
+        "(5) Cost, food (kost).",
+        "(6) With the menour, in the very act, i.e., with the thing stolen in his hands.",
+        "(7) Has do proclaim, has caused to be proclaimed."
+      ]
     },
     {
-      "zh": "《列那狐》最可爱最特异的一点，便是善于描写禽兽的行动及性格，使之如真的一般，还有它引进了许多古代的寓言，如熊被骗，被紧夹在树缝中；狐低头看马蹄，被马所踢等，而能够自由地运用，使之十分的生动，也是极可使我们赞美的。",
-      "en": "(1) Did to know, caused to be made known."
-    },
-    {
-      "zh": "在歌德所述的Rainecke Fuchs里，会附有大画家Kaulbach所绘插图三十余幅，极为有趣。评论者都谓这给本书以新的生命。现在把它们转插于本书中。",
-      "en": ""
-    },
-    {
-      "zh": "为取便于中国的儿童计，此书采用“重述”法，但所删节的地方并不多见。另一英译本，删节了三分之二，只叙到第十四节为止。原书的结局是列那狐终于得释，这个英译本，却不欲使狡者得志，竟把它的结果改作：列那被处死刑，大快人心了！编译儿童书而处处要顾全“道德”，是要失掉许多文学的趣味的。",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "6",
+      "title_en": "CHAPTER V",
+      "pairs": [
+        {
+          "zh": "# 6",
+          "en": "# CHAPTER V"
+        },
+        {
+          "zh": "6",
+          "en": "CHAPTER V"
+        },
+        {
+          "zh": "于是狮王说道：“猎猪勋爵，你听见你舅父，那位隐士所做的事了么？他又斋戒，又祷告，然而做出了什么事！现在，静下来，张的克劳，你的控告够了。你的女儿死了躺在这里，我们要为她举行葬礼。先把她光荣地葬了，然后再同诸位大臣商量怎样以正义与公理处置这个大谋杀者，叫这个虚伪的贼受法律的制裁。”",
+          "en": "CHANTICLEER came forth and smote piteously his hands and his feathers; and on each side of the bier went two sorrowful hens, that one was called Cantart and that other good hen Crayant, they were two the fairest hens that were between Holland and Arderne. These hens bare each of them a burning taper which was long and straight. These two hens were Coppen's sisters, and they cried so piteously“Alas and weleaway”for the death of their dear sister Coppen. Two young hens bare the bier, which cackled so heavily and wept so loud for the death of Coppen their mother, that it was very hard. Thus came they together before the King."
+        },
+        {
+          "zh": "“后来他来了，装成一个隐士一样。”",
+          "en": "And Chanticleer tho said,“Merciful lord, my lord the King, please it you to hear our complaint and abhor the great scathe that Reynart has done to me and my children that here stand. It was so that in the beginning of April, when the weather is fair, as that I, as hardy and proud because of the great lineage that I am come of and also had, for I had eight fair sons and seven fair daughters which my wife had hatched, and they were all strong and fat, and went in a yard which was walled round about, in which was a shed wherein were six great dogs which had tore and plucked many a beast's skin in such wise as my children were not afraid. On whom Reynart the thief had great envy because they were so sure that he could none get of them; how well often has this fell thief gone round about this wall and has laid for us in such wise that the dogs have be set on him and have hunted him away; and once they leapt on him upon the bank, and that cost him somewhat for his theft, I saw that his skin smoked. Nevertheless he went his way. God amend it!"
+        },
+        {
+          "zh": "葬礼举行后，狮王召集了他的大臣与最有智谋的咨议，商议怎样责罚列那狐。他们决定先差一个人去叫列那狐来对案，不要躲避着不来。白鲁因熊得了这个差使。",
+          "en": "“Thus were we quit of Reynart a long while. At last came he in likeness of an hermit, and brought to me a letter for to read, sealed with the King's seal, in which stood written that the King had made peace over all in his realm, and that all manner beasts and fowls should do none harm nor scathe to any other. Yet said he to me more that he was a cloisterer or a closed recluse become, and that he would receive great penance for his sins. He showed me his slavyne and pylche(1) and an haired shirt thereunder, and then said he,‘sir Chanticleer after this time be no more afraid of me, nor take no heed, for I now will eat no more flesh. I am further so old that I would fain remember my soul. I will now go forth, for I have yet to say my sixth, none, and my evensong. To God I betake(2) you.’Tho went Reynart thence, saying his Credo, and laid him under an hawthorn. Then I was glad and merry, and also took none heed, and went to my children and clucked them together, and went without the wall for to walk; whereof is much harm come to us, for Reynart lay under a bush and came creeping between us and the gate, so that he caught one of my children and laid him in his male.(3) Whereof we have great harm, for since he has tasted of him there might never hunter nor hound save nor keep him from us. He has waited by night and day in such wise that he has stolen so many of my children that of fifteen I have but four, in such wise has this thief forslongen(4) them. And yet yesterday was Coppen my daughter, that here lies upon the bier, with the hounds rescued. This complain I to you, gracious King, have pity on my great and unreasonable damage and loss of my fair children!”"
+        },
+        {
+          "zh": "狮王对白鲁因熊道：“白鲁因勋爵，我派你做这个差使，但你自己要小心，因为列那是一个奸猾的、残暴的东西，他还晓得许多的诡计，会说谎，又会造谣；他竟要欺骗你，而且给你些当上呢。”",
+          "en": "————————————————————"
+        },
+        {
+          "zh": "白鲁因道：“什么，我的主，不要说起这事！列那狐想欺骗我！我决不会上他的当的。”",
+          "en": "(1) Slavyne and pylche, old shoes (Dutch, sloffen) and skincoat."
+        },
+        {
+          "zh": "于是白鲁因快活地从这里动身走了，但是恐怕他将不会再这样的快活了！",
+          "en": "(2) Betake, commend, entrust."
+        },
+        {
+          "zh": "",
+          "en": "(3) Male, bag, wallet."
+        },
+        {
+          "zh": "",
+          "en": "(4) Forslongen (verschlungen), swallowed."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 6",
+        "6",
+        "于是狮王说道：“猎猪勋爵，你听见你舅父，那位隐士所做的事了么？他又斋戒，又祷告，然而做出了什么事！现在，静下来，张的克劳，你的控告够了。你的女儿死了躺在这里，我们要为她举行葬礼。先把她光荣地葬了，然后再同诸位大臣商量怎样以正义与公理处置这个大谋杀者，叫这个虚伪的贼受法律的制裁。”",
+        "“后来他来了，装成一个隐士一样。”",
+        "葬礼举行后，狮王召集了他的大臣与最有智谋的咨议，商议怎样责罚列那狐。他们决定先差一个人去叫列那狐来对案，不要躲避着不来。白鲁因熊得了这个差使。",
+        "狮王对白鲁因熊道：“白鲁因勋爵，我派你做这个差使，但你自己要小心，因为列那是一个奸猾的、残暴的东西，他还晓得许多的诡计，会说谎，又会造谣；他竟要欺骗你，而且给你些当上呢。”",
+        "白鲁因道：“什么，我的主，不要说起这事！列那狐想欺骗我！我决不会上他的当的。”",
+        "于是白鲁因快活地从这里动身走了，但是恐怕他将不会再这样的快活了！"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER V",
+        "CHAPTER V",
+        "CHANTICLEER came forth and smote piteously his hands and his feathers; and on each side of the bier went two sorrowful hens, that one was called Cantart and that other good hen Crayant, they were two the fairest hens that were between Holland and Arderne. These hens bare each of them a burning taper which was long and straight. These two hens were Coppen's sisters, and they cried so piteously“Alas and weleaway”for the death of their dear sister Coppen. Two young hens bare the bier, which cackled so heavily and wept so loud for the death of Coppen their mother, that it was very hard. Thus came they together before the King.",
+        "And Chanticleer tho said,“Merciful lord, my lord the King, please it you to hear our complaint and abhor the great scathe that Reynart has done to me and my children that here stand. It was so that in the beginning of April, when the weather is fair, as that I, as hardy and proud because of the great lineage that I am come of and also had, for I had eight fair sons and seven fair daughters which my wife had hatched, and they were all strong and fat, and went in a yard which was walled round about, in which was a shed wherein were six great dogs which had tore and plucked many a beast's skin in such wise as my children were not afraid. On whom Reynart the thief had great envy because they were so sure that he could none get of them; how well often has this fell thief gone round about this wall and has laid for us in such wise that the dogs have be set on him and have hunted him away; and once they leapt on him upon the bank, and that cost him somewhat for his theft, I saw that his skin smoked. Nevertheless he went his way. God amend it!",
+        "“Thus were we quit of Reynart a long while. At last came he in likeness of an hermit, and brought to me a letter for to read, sealed with the King's seal, in which stood written that the King had made peace over all in his realm, and that all manner beasts and fowls should do none harm nor scathe to any other. Yet said he to me more that he was a cloisterer or a closed recluse become, and that he would receive great penance for his sins. He showed me his slavyne and pylche(1) and an haired shirt thereunder, and then said he,‘sir Chanticleer after this time be no more afraid of me, nor take no heed, for I now will eat no more flesh. I am further so old that I would fain remember my soul. I will now go forth, for I have yet to say my sixth, none, and my evensong. To God I betake(2) you.’Tho went Reynart thence, saying his Credo, and laid him under an hawthorn. Then I was glad and merry, and also took none heed, and went to my children and clucked them together, and went without the wall for to walk; whereof is much harm come to us, for Reynart lay under a bush and came creeping between us and the gate, so that he caught one of my children and laid him in his male.(3) Whereof we have great harm, for since he has tasted of him there might never hunter nor hound save nor keep him from us. He has waited by night and day in such wise that he has stolen so many of my children that of fifteen I have but four, in such wise has this thief forslongen(4) them. And yet yesterday was Coppen my daughter, that here lies upon the bier, with the hounds rescued. This complain I to you, gracious King, have pity on my great and unreasonable damage and loss of my fair children!”",
+        "————————————————————",
+        "(1) Slavyne and pylche, old shoes (Dutch, sloffen) and skincoat.",
+        "(2) Betake, commend, entrust.",
+        "(3) Male, bag, wallet.",
+        "(4) Forslongen (verschlungen), swallowed."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 译序",
-    "译序",
-    "中世纪的欧洲，出了一部伟大的禽兽史诗，这就是《列那狐》（Reynard the Fox）。我读了这部书，觉得异常的可爱，故费了一二月的工夫把它介绍给读者。",
-    "关于《列那狐》，学者间的争论颇不少，第一是它的作者问题，第二是它的产生地的问题。关于它的作者，有的主张是由民间传说发展而成的，有的主张是“僧侣诗人”们的创作。关于它的产地，有的主张是德国，有的主张是法国。但不管那许多纷纭莫决的主张，我们现在却有了一种概念：这部《列那狐》原有一个民间传说的来源，这来源是在法国。然在十世纪与十一世纪时，经了“僧侣诗人”与法国“宫廷诗人”的润饰，加上了时代的色彩与讽刺的意味。当时宫廷诗人大约必以此诗与那些古代史诗、骑士传奇，同样地读诵于听者之前，以娱悦他们。到了十二世纪时，有了一种德文本，又有了拉丁文本，变异的同源作品有数种，后来又有了散文本。到了十八世纪之末，大诗人歌德又著了Rainecke Fuchs，在文辞方面，是加上了不少的美漆，然它的原来的朴质可爱的风趣，却丧失了一些。",
-    "《列那狐》最可爱最特异的一点，便是善于描写禽兽的行动及性格，使之如真的一般，还有它引进了许多古代的寓言，如熊被骗，被紧夹在树缝中；狐低头看马蹄，被马所踢等，而能够自由地运用，使之十分的生动，也是极可使我们赞美的。",
-    "在歌德所述的Rainecke Fuchs里，会附有大画家Kaulbach所绘插图三十余幅，极为有趣。评论者都谓这给本书以新的生命。现在把它们转插于本书中。",
-    "为取便于中国的儿童计，此书采用“重述”法，但所删节的地方并不多见。另一英译本，删节了三分之二，只叙到第十四节为止。原书的结局是列那狐终于得释，这个英译本，却不欲使狡者得志，竟把它的结果改作：列那被处死刑，大快人心了！编译儿童书而处处要顾全“道德”，是要失掉许多文学的趣味的。"
-  ],
-  "en_paragraphs": [
-    "# CHAPTER I",
-    "CHAPTER I",
-    "IT was about the time of Pentecost or Whitsuntide, that the woods commonly be lusty and gladsome, and the trees clad with leaves and blossoms, and the ground with herbs and flowers sweet smelling, and also the fowls and birds singing melodiously in their harmony, that the Lion, the noble King of all Beasts, would in the holy days of this feast hold an open Court at state; which he did to know(1) over all in his land, and commanded by straight commissions and commandments that every Beast should come thither, in such wise that all the Beasts great and small came to the Court save Reynart the Fox: for he knew himself faulty and guilty in many things against many Beasts that thither should come, that he durst not adventure to go thither. When the King of all Beasts had assembled all his Court, there was none of them all but that he had complained sore on Reynart the Fox.",
-    "————————————————————",
-    "(1) Did to know, caused to be made known."
-  ],
-  "zh_text": "# 译序\n\n译序\n\n中世纪的欧洲，出了一部伟大的禽兽史诗，这就是《列那狐》（Reynard the Fox）。我读了这部书，觉得异常的可爱，故费了一二月的工夫把它介绍给读者。\n\n关于《列那狐》，学者间的争论颇不少，第一是它的作者问题，第二是它的产生地的问题。关于它的作者，有的主张是由民间传说发展而成的，有的主张是“僧侣诗人”们的创作。关于它的产地，有的主张是德国，有的主张是法国。但不管那许多纷纭莫决的主张，我们现在却有了一种概念：这部《列那狐》原有一个民间传说的来源，这来源是在法国。然在十世纪与十一世纪时，经了“僧侣诗人”与法国“宫廷诗人”的润饰，加上了时代的色彩与讽刺的意味。当时宫廷诗人大约必以此诗与那些古代史诗、骑士传奇，同样地读诵于听者之前，以娱悦他们。到了十二世纪时，有了一种德文本，又有了拉丁文本，变异的同源作品有数种，后来又有了散文本。到了十八世纪之末，大诗人歌德又著了Rainecke Fuchs，在文辞方面，是加上了不少的美漆，然它的原来的朴质可爱的风趣，却丧失了一些。\n\n《列那狐》最可爱最特异的一点，便是善于描写禽兽的行动及性格，使之如真的一般，还有它引进了许多古代的寓言，如熊被骗，被紧夹在树缝中；狐低头看马蹄，被马所踢等，而能够自由地运用，使之十分的生动，也是极可使我们赞美的。\n\n在歌德所述的Rainecke Fuchs里，会附有大画家Kaulbach所绘插图三十余幅，极为有趣。评论者都谓这给本书以新的生命。现在把它们转插于本书中。\n\n为取便于中国的儿童计，此书采用“重述”法，但所删节的地方并不多见。另一英译本，删节了三分之二，只叙到第十四节为止。原书的结局是列那狐终于得释，这个英译本，却不欲使狡者得志，竟把它的结果改作：列那被处死刑，大快人心了！编译儿童书而处处要顾全“道德”，是要失掉许多文学的趣味的。",
-  "en_text": "# CHAPTER I\n\nCHAPTER I\n\nIT was about the time of Pentecost or Whitsuntide, that the woods commonly be lusty and gladsome, and the trees clad with leaves and blossoms, and the ground with herbs and flowers sweet smelling, and also the fowls and birds singing melodiously in their harmony, that the Lion, the noble King of all Beasts, would in the holy days of this feast hold an open Court at state; which he did to know(1) over all in his land, and commanded by straight commissions and commandments that every Beast should come thither, in such wise that all the Beasts great and small came to the Court save Reynart the Fox: for he knew himself faulty and guilty in many things against many Beasts that thither should come, that he durst not adventure to go thither. When the King of all Beasts had assembled all his Court, there was none of them all but that he had complained sore on Reynart the Fox.\n\n————————————————————\n\n(1) Did to know, caused to be made known."
+  ]
 }

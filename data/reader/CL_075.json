@@ -4,282 +4,787 @@
   "title_en": "泪与笑",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第02章",
-      "en": "# The Life of LoveSpringSummerAutumnWinter"
+      "chapter_idx": 1,
+      "title_zh": "爱的生命春夏秋冬",
+      "title_en": "The Life of LoveSpringSummerAutumnWinter",
+      "pairs": [
+        {
+          "zh": "# 爱的生命春夏秋冬",
+          "en": "# The Life of LoveSpringSummerAutumnWinter"
+        },
+        {
+          "zh": "爱的生命",
+          "en": "The Life of Love"
+        },
+        {
+          "zh": "亲爱的，让我们一起到丘山中走一走！冰雪已消融，生命已从沉睡中苏醒，正在山谷里和坡地上信步蹒跚。快和我一道走吧！让我们跟上春姑娘的脚步，走向遥远的田野。来吧，让我们登上山顶，尽情观赏四周平原上那起伏连绵的绿色波浪。",
+          "en": "Come, my beloved; let us walk amidst the knolls,"
+        },
+        {
+          "zh": "看，春的黎明已舒展开寒冬之夜折叠起来的衣裳，桃树、苹果树将之穿在身上，艳美绝伦，颇似“吉庆之夜”(1)的新娘；葡萄园醒来了，葡萄藤相互拥抱，就像互相依偎的情侣；溪水流淌，在岩石间翩翩起舞，唱着欢乐的歌；百花在大自然心上绽放，就像海浪涌起的泡沫。",
+          "en": "For the snow is water, and Life is alive from its"
+        },
+        {
+          "zh": "来吧，让我们饮下水仙花神杯中剩余的泪雨；让我们用鸟雀的欢歌充满我们的心灵；让我们尽情饱闻惠风送来的馨香。",
+          "en": "Slumber and is roaming the hills and valleys."
+        },
+        {
+          "zh": "让我们坐在紫罗兰藏身的那块岩石后相亲互吻。",
+          "en": "Let us follow the footprints of Spring into the"
+        },
+        {
+          "zh": "亲爱的，我们一起到田间去吧！收获的日子已经到来，太阳对大自然的炽烈之爱已使五谷成熟。快走吧，我们要赶在前头，以免鸟雀和群蚁趁我们疲惫之时，将我们田地里的成熟谷物夺走。快快采摘大地上的果实，那是心灵采摘爱情，播在我们心灵深处的种子所结出的幸福籽粒。让我们用收获的粮食堆满粮库，就像生活充满我们的情感谷仓。",
+          "en": "Distant fields, and mount the hilltops to draw"
+        },
+        {
+          "zh": "快快走，我的侣伴！让我们铺青草，盖蓝天，枕上一捆柔软禾秆，消除一日疲劳，静静听赏山涧溪水夜下的低声细语畅谈。",
+          "en": "Inspiration high above the cool green plains."
+        },
+        {
+          "zh": "亲爱的，让我们一同走进葡萄园，榨葡萄汁，将之储入池里，就像心灵记取世代先人智慧。让我们采集干果，提取百花香精；果与花之名虽亡，种子与花香之实犹存。",
+          "en": "Dawn of Spring has unfolded her winter-kept garment"
+        },
+        {
+          "zh": "让我们回住处，因为树叶已黄，随风飘飞，仿佛风神想用黄叶为夏天告别时满腹怨言而离去的花儿来做敛衣。百鸟已飞向海岸，带走了花园的生气，把寂寞孤独留给了茉莉和野菊，花园只有将剩余的泪水洒在大地。",
+          "en": "And placed it on the peach and citrus trees; and"
+        },
+        {
+          "zh": "让我们打道回府！溪水已停止流淌，泉眼已揩干欢乐的泪痕，丘山也已脱掉艳丽衣裳。亲爱的，快来看，大自然已被困神纠缠，行将用奈哈温德歌声告别人间。",
+          "en": "They appear as brides in the ceremonial custom of"
+        },
+        {
+          "zh": "我的生活伴侣，靠近我些，再靠近我一些，莫让冰雪的寒气把我俩的肉体分开。火炉前，你坐在我的身边吧！火炉是冬令最可口的果实，它会给我们讲述来者的前途，因为我的双耳已听厌了风神的呻吟和人类的哭声。关好门和窗户，因为苍天的怒容会使我的精神感到痛苦，看到像失子母亲似的坐在冰层下的城市会使我的心淌血……我的终生伴侣，给灯添些油，因为它快要灭了；把灯放得靠近你一些，以便让我看到夜色写在你脸上的字迹……拿来酒壶，让我们一起畅饮，一道回忆往昔岁月。",
+          "en": "the Night of Kedre."
+        },
+        {
+          "zh": "靠近我些！心爱的，再靠近我一些！炉火已熄灭，灰烬将火遮掩……紧紧抱住我吧！油灯已熄灭，黑暗笼罩了一切……啊，陈年佳酿已使我们的眼皮沉重不堪……困倦抹过眼睑的眼睛在盯着我……趁困神还未拥抱我，你要紧紧搂住我……亲亲我！冰雪已经征服了一切，只剩下你的热吻……啊，亲爱的，沉睡的大海多么痴呆！啊，在这个世界上，清晨又是何其遥远……",
+          "en": "The sprigs of grapevine embrace each other like"
+        },
+        {
+          "zh": "————————————————————",
+          "en": "Sweethearts, and the brooks burst out in dance"
+        },
+        {
+          "zh": "(1) “吉庆之夜”，伊斯兰教对《古兰经》始降之夜的敬称。“盖德尔”系阿拉伯语音译，意为“前定”“定命”“高贵”，译作“高贵的夜晚”“珍贵之夜”“高贵之夜”，又称“前定之夜”或“权力之夜”。关于“盖德尔之夜”的具体日期，教法学家说法不一。以布哈里、穆斯林所辑圣训为根据的3种说法是：⑴在莱麦丹月下旬的单日之中；⑵在该月的后七天之内；⑶该月的第29夜。另外还有4种说法，其中最后一种说法是：“盖德尔之夜”一词由9个阿拉伯文字母组成，在《古兰经》第97章共出现3次，合起来为27个字母，故应为莱麦丹月的第27夜。因这一说法符合圣训精神，故被世界穆斯林所公认。伊斯兰历以日落为一天之始，而中国穆斯林习惯上沿用公历或中国的农历计日法，故常把莱麦丹月的第28夜误认为“盖德尔之夜”。",
+          "en": "Between the rocks, repeating the song of joy;"
+        },
+        {
+          "zh": "",
+          "en": "And the flowers bud suddenly from the heart of"
+        },
+        {
+          "zh": "",
+          "en": "Nature, like foam from the rich heart of the sea."
+        },
+        {
+          "zh": "",
+          "en": "Come, my beloved; let us drink the last of Winter's"
+        },
+        {
+          "zh": "",
+          "en": "Tears from the cupped lilies, and soothe our spirits"
+        },
+        {
+          "zh": "",
+          "en": "With the shower of notes from the birds, and wander"
+        },
+        {
+          "zh": "",
+          "en": "In exhilaration through the intoxicating breeze."
+        },
+        {
+          "zh": "",
+          "en": "Let us sit by that rock, where violets hide; let us"
+        },
+        {
+          "zh": "",
+          "en": "Pursue their exchange of the sweetness of kisses."
+        },
+        {
+          "zh": "",
+          "en": "Let us go into the fields, my beloved, for the"
+        },
+        {
+          "zh": "",
+          "en": "Time of harvest approaches, and the sun's eyes"
+        },
+        {
+          "zh": "",
+          "en": "Are ripening the grain."
+        },
+        {
+          "zh": "",
+          "en": "Let us tend the fruit of the earth, as the"
+        },
+        {
+          "zh": "",
+          "en": "Spirit nourishes the grains of Joy from the"
+        },
+        {
+          "zh": "",
+          "en": "Seeds of Love, sowed deep in our hearts."
+        },
+        {
+          "zh": "",
+          "en": "Let us fill our bins with the products of"
+        },
+        {
+          "zh": "",
+          "en": "Nature, as life fills so abundantly the"
+        },
+        {
+          "zh": "",
+          "en": "Domain of our hearts with her endless bounty."
+        },
+        {
+          "zh": "",
+          "en": "Let us make the flowers our bed, and the"
+        },
+        {
+          "zh": "",
+          "en": "Sky our blanket, and rest our heads together"
+        },
+        {
+          "zh": "",
+          "en": "Upon pillows of soft hay."
+        },
+        {
+          "zh": "",
+          "en": "Let us relax after the day's toil, and listen"
+        },
+        {
+          "zh": "",
+          "en": "To the provoking murmur of the brook."
+        },
+        {
+          "zh": "",
+          "en": "Let us go and gather grapes in the vineyard"
+        },
+        {
+          "zh": "",
+          "en": "For the winepress, and keep the wine in old"
+        },
+        {
+          "zh": "",
+          "en": "Vases, as the spirit keeps Knowledge of the"
+        },
+        {
+          "zh": "",
+          "en": "Ages in eternal vessels."
+        },
+        {
+          "zh": "",
+          "en": "Let us return to our dwelling, for the wind has"
+        },
+        {
+          "zh": "",
+          "en": "Caused the yellow leaves to fall and shroud the"
+        },
+        {
+          "zh": "",
+          "en": "Withering flowers that whisper elegy to Summer."
+        },
+        {
+          "zh": "",
+          "en": "Come home, my eternal sweetheart, for the birds"
+        },
+        {
+          "zh": "",
+          "en": "Have made pilgrimage to warmth and lest the chilled"
+        },
+        {
+          "zh": "",
+          "en": "Prairies suffering pangs of solitude. The jasmine"
+        },
+        {
+          "zh": "",
+          "en": "And myrtle have no more tears."
+        },
+        {
+          "zh": "",
+          "en": "Let us retreat, for the tired brook has"
+        },
+        {
+          "zh": "",
+          "en": "Ceased its song; and the bubblesome springs"
+        },
+        {
+          "zh": "",
+          "en": "Are drained of their copious weeping; and"
+        },
+        {
+          "zh": "",
+          "en": "Their cautious old hills have stored away"
+        },
+        {
+          "zh": "",
+          "en": "Their colourful garments."
+        },
+        {
+          "zh": "",
+          "en": "Come, my beloved; Nature is justly weary"
+        },
+        {
+          "zh": "",
+          "en": "And is bidding her enthusiasm farewell"
+        },
+        {
+          "zh": "",
+          "en": "With quiet and contented melody."
+        },
+        {
+          "zh": "",
+          "en": "Come close to me, oh companion of my full life;"
+        },
+        {
+          "zh": "",
+          "en": "Come close to me and let not Winter's touch"
+        },
+        {
+          "zh": "",
+          "en": "Enter between us. Sit by me before the hearth,"
+        },
+        {
+          "zh": "",
+          "en": "For fire is the only fruit of Winter."
+        },
+        {
+          "zh": "",
+          "en": "Speak to me of the glory of your heart, for"
+        },
+        {
+          "zh": "",
+          "en": "That is greater than the shrieking elements"
+        },
+        {
+          "zh": "",
+          "en": "Beyond our door"
+        },
+        {
+          "zh": "",
+          "en": "Bind the door and seal the transoms, for the"
+        },
+        {
+          "zh": "",
+          "en": "Angry countenance of the heaven depresses my"
+        },
+        {
+          "zh": "",
+          "en": "Spirit, and the face of our snow-laden fields"
+        },
+        {
+          "zh": "",
+          "en": "Makes my soul cry."
+        },
+        {
+          "zh": "",
+          "en": "Feed the lamp with oil and let it not dim, and"
+        },
+        {
+          "zh": "",
+          "en": "Place it by you, So I can read with tears what"
+        },
+        {
+          "zh": "",
+          "en": "Your life with me has written upon your face."
+        },
+        {
+          "zh": "",
+          "en": "Bring Autumn's wine. Let us drink and sing the"
+        },
+        {
+          "zh": "",
+          "en": "Song of remembrance to Spring's carefree sowing,"
+        },
+        {
+          "zh": "",
+          "en": "And Summer's watchful tending, and Autumn's"
+        },
+        {
+          "zh": "",
+          "en": "Reward in harvest."
+        },
+        {
+          "zh": "",
+          "en": "Come close to me, oh beloved of my soul; the"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 爱的生命春夏秋冬",
+        "爱的生命",
+        "亲爱的，让我们一起到丘山中走一走！冰雪已消融，生命已从沉睡中苏醒，正在山谷里和坡地上信步蹒跚。快和我一道走吧！让我们跟上春姑娘的脚步，走向遥远的田野。来吧，让我们登上山顶，尽情观赏四周平原上那起伏连绵的绿色波浪。",
+        "看，春的黎明已舒展开寒冬之夜折叠起来的衣裳，桃树、苹果树将之穿在身上，艳美绝伦，颇似“吉庆之夜”(1)的新娘；葡萄园醒来了，葡萄藤相互拥抱，就像互相依偎的情侣；溪水流淌，在岩石间翩翩起舞，唱着欢乐的歌；百花在大自然心上绽放，就像海浪涌起的泡沫。",
+        "来吧，让我们饮下水仙花神杯中剩余的泪雨；让我们用鸟雀的欢歌充满我们的心灵；让我们尽情饱闻惠风送来的馨香。",
+        "让我们坐在紫罗兰藏身的那块岩石后相亲互吻。",
+        "亲爱的，我们一起到田间去吧！收获的日子已经到来，太阳对大自然的炽烈之爱已使五谷成熟。快走吧，我们要赶在前头，以免鸟雀和群蚁趁我们疲惫之时，将我们田地里的成熟谷物夺走。快快采摘大地上的果实，那是心灵采摘爱情，播在我们心灵深处的种子所结出的幸福籽粒。让我们用收获的粮食堆满粮库，就像生活充满我们的情感谷仓。",
+        "快快走，我的侣伴！让我们铺青草，盖蓝天，枕上一捆柔软禾秆，消除一日疲劳，静静听赏山涧溪水夜下的低声细语畅谈。",
+        "亲爱的，让我们一同走进葡萄园，榨葡萄汁，将之储入池里，就像心灵记取世代先人智慧。让我们采集干果，提取百花香精；果与花之名虽亡，种子与花香之实犹存。",
+        "让我们回住处，因为树叶已黄，随风飘飞，仿佛风神想用黄叶为夏天告别时满腹怨言而离去的花儿来做敛衣。百鸟已飞向海岸，带走了花园的生气，把寂寞孤独留给了茉莉和野菊，花园只有将剩余的泪水洒在大地。",
+        "让我们打道回府！溪水已停止流淌，泉眼已揩干欢乐的泪痕，丘山也已脱掉艳丽衣裳。亲爱的，快来看，大自然已被困神纠缠，行将用奈哈温德歌声告别人间。",
+        "我的生活伴侣，靠近我些，再靠近我一些，莫让冰雪的寒气把我俩的肉体分开。火炉前，你坐在我的身边吧！火炉是冬令最可口的果实，它会给我们讲述来者的前途，因为我的双耳已听厌了风神的呻吟和人类的哭声。关好门和窗户，因为苍天的怒容会使我的精神感到痛苦，看到像失子母亲似的坐在冰层下的城市会使我的心淌血……我的终生伴侣，给灯添些油，因为它快要灭了；把灯放得靠近你一些，以便让我看到夜色写在你脸上的字迹……拿来酒壶，让我们一起畅饮，一道回忆往昔岁月。",
+        "靠近我些！心爱的，再靠近我一些！炉火已熄灭，灰烬将火遮掩……紧紧抱住我吧！油灯已熄灭，黑暗笼罩了一切……啊，陈年佳酿已使我们的眼皮沉重不堪……困倦抹过眼睑的眼睛在盯着我……趁困神还未拥抱我，你要紧紧搂住我……亲亲我！冰雪已经征服了一切，只剩下你的热吻……啊，亲爱的，沉睡的大海多么痴呆！啊，在这个世界上，清晨又是何其遥远……",
+        "————————————————————",
+        "(1) “吉庆之夜”，伊斯兰教对《古兰经》始降之夜的敬称。“盖德尔”系阿拉伯语音译，意为“前定”“定命”“高贵”，译作“高贵的夜晚”“珍贵之夜”“高贵之夜”，又称“前定之夜”或“权力之夜”。关于“盖德尔之夜”的具体日期，教法学家说法不一。以布哈里、穆斯林所辑圣训为根据的3种说法是：⑴在莱麦丹月下旬的单日之中；⑵在该月的后七天之内；⑶该月的第29夜。另外还有4种说法，其中最后一种说法是：“盖德尔之夜”一词由9个阿拉伯文字母组成，在《古兰经》第97章共出现3次，合起来为27个字母，故应为莱麦丹月的第27夜。因这一说法符合圣训精神，故被世界穆斯林所公认。伊斯兰历以日落为一天之始，而中国穆斯林习惯上沿用公历或中国的农历计日法，故常把莱麦丹月的第28夜误认为“盖德尔之夜”。"
+      ],
+      "en_paragraphs": [
+        "# The Life of LoveSpringSummerAutumnWinter",
+        "The Life of Love",
+        "Come, my beloved; let us walk amidst the knolls,",
+        "For the snow is water, and Life is alive from its",
+        "Slumber and is roaming the hills and valleys.",
+        "Let us follow the footprints of Spring into the",
+        "Distant fields, and mount the hilltops to draw",
+        "Inspiration high above the cool green plains.",
+        "Dawn of Spring has unfolded her winter-kept garment",
+        "And placed it on the peach and citrus trees; and",
+        "They appear as brides in the ceremonial custom of",
+        "the Night of Kedre.",
+        "The sprigs of grapevine embrace each other like",
+        "Sweethearts, and the brooks burst out in dance",
+        "Between the rocks, repeating the song of joy;",
+        "And the flowers bud suddenly from the heart of",
+        "Nature, like foam from the rich heart of the sea.",
+        "Come, my beloved; let us drink the last of Winter's",
+        "Tears from the cupped lilies, and soothe our spirits",
+        "With the shower of notes from the birds, and wander",
+        "In exhilaration through the intoxicating breeze.",
+        "Let us sit by that rock, where violets hide; let us",
+        "Pursue their exchange of the sweetness of kisses.",
+        "Let us go into the fields, my beloved, for the",
+        "Time of harvest approaches, and the sun's eyes",
+        "Are ripening the grain.",
+        "Let us tend the fruit of the earth, as the",
+        "Spirit nourishes the grains of Joy from the",
+        "Seeds of Love, sowed deep in our hearts.",
+        "Let us fill our bins with the products of",
+        "Nature, as life fills so abundantly the",
+        "Domain of our hearts with her endless bounty.",
+        "Let us make the flowers our bed, and the",
+        "Sky our blanket, and rest our heads together",
+        "Upon pillows of soft hay.",
+        "Let us relax after the day's toil, and listen",
+        "To the provoking murmur of the brook.",
+        "Let us go and gather grapes in the vineyard",
+        "For the winepress, and keep the wine in old",
+        "Vases, as the spirit keeps Knowledge of the",
+        "Ages in eternal vessels.",
+        "Let us return to our dwelling, for the wind has",
+        "Caused the yellow leaves to fall and shroud the",
+        "Withering flowers that whisper elegy to Summer.",
+        "Come home, my eternal sweetheart, for the birds",
+        "Have made pilgrimage to warmth and lest the chilled",
+        "Prairies suffering pangs of solitude. The jasmine",
+        "And myrtle have no more tears.",
+        "Let us retreat, for the tired brook has",
+        "Ceased its song; and the bubblesome springs",
+        "Are drained of their copious weeping; and",
+        "Their cautious old hills have stored away",
+        "Their colourful garments.",
+        "Come, my beloved; Nature is justly weary",
+        "And is bidding her enthusiasm farewell",
+        "With quiet and contented melody.",
+        "Come close to me, oh companion of my full life;",
+        "Come close to me and let not Winter's touch",
+        "Enter between us. Sit by me before the hearth,",
+        "For fire is the only fruit of Winter.",
+        "Speak to me of the glory of your heart, for",
+        "That is greater than the shrieking elements",
+        "Beyond our door",
+        "Bind the door and seal the transoms, for the",
+        "Angry countenance of the heaven depresses my",
+        "Spirit, and the face of our snow-laden fields",
+        "Makes my soul cry.",
+        "Feed the lamp with oil and let it not dim, and",
+        "Place it by you, So I can read with tears what",
+        "Your life with me has written upon your face.",
+        "Bring Autumn's wine. Let us drink and sing the",
+        "Song of remembrance to Spring's carefree sowing,",
+        "And Summer's watchful tending, and Autumn's",
+        "Reward in harvest.",
+        "Come close to me, oh beloved of my soul; the"
+      ]
     },
     {
-      "zh": "Contents",
-      "en": "The Life of Love"
+      "chapter_idx": 2,
+      "title_zh": "死人城里",
+      "title_en": "The City of the Dead",
+      "pairs": [
+        {
+          "zh": "# 死人城里",
+          "en": "# The City of the Dead"
+        },
+        {
+          "zh": "死人城里",
+          "en": "The City of the Dead"
+        },
+        {
+          "zh": "昨天，我摆脱城市的喧嚣，出门漫步在静悄悄的原野，终于登上一座山丘，但见大自然为它穿上了至华至美的盛装。我站在丘山上，极目望去，工厂排出的烟雾凝聚而成的浓密云彩下，整座城市连同高大建筑和宏伟宫殿一览无余，尽收眼底。",
+          "en": "Yesterday I drew myself from the noisome throngs and proceeded into the field until I reached a knoll upon which Nature had spread her comely garments. Now I could breathe."
+        },
+        {
+          "zh": "我坐在那里，远远地观看人们劳作，发现他们大多是辛苦的。我试图不用心去思考人的作为，而将目光转向主的光荣宝座——原野，看见当中有一墓地，那里排列着许多大理石坟墓，周围满是苍松翠柏。",
+          "en": "I looked back, and the city appeared with its magnificent mosques and stately residences veiled by the smoke of the shops."
+        },
+        {
+          "zh": "在那里，我坐在活人城与死人城之间沉思，思考着在这里进行的持续不断的斗争和永不休止的活动，而那里却是无限的沉寂与永恒的安静。这一面，充满希望与失望，而且有爱有憎，有富有穷，有信神的有不信神的；另一面，却是除了土，还是土，大自然将之翻过来，再埋下去，从中创造出植物、动物，一切都是在寂静的夜里完成的。",
+          "en": "I commenced analyzing man's mission, but could conclude only that most of his life was identified with struggle and hardship. Then I tried not to ponder over what the sons of Adam had done, and centred my eyes on the field which is the throne of God's glory. In one secluded corner of the field I observed a burying ground surrounded by poplar trees."
+        },
+        {
+          "zh": "当我正沉湎于冥想遐思之时，忽见一群人缓步走来，走在前面的是乐队，哀乐响彻天空。那支队伍规模宏大，富贵威严，队伍里什么样的人都有，气势雄壮，浩浩荡荡。原来那是一支为一位富豪送葬的队伍。一口棺木后面跟着大队活人，哭声惊天动地，直上云霄。",
+          "en": "There, between the city of the dead and the city of the living, I meditated. I thought of the eternal silence in the first and the endless sorrow in the second."
+        },
+        {
+          "zh": "队伍到达墓地，祭司们聚在一起，祈祷焚香，乐师们吹起喇叭。片刻后，演说家们争相显示口才，用最精美的言辞为死者歌功颂德。接着是诗人们朗诵诗歌，用最华丽的诗句悼念死者。所有这些仪式都在令人厌烦的冗长过程中完成。过了一会儿，众人散去，那里留下一座新墓，乃是雕刻工匠和工程师们的精心之作，四周摆放着工艺匠人们用巧手扎成的花圈。",
+          "en": "In the city of the living I found hope and despair, love and hatred, joy and sorrow, wealth and poverty, faith and infidelity."
+        },
+        {
+          "zh": "队伍返回城里，我远远望着，依旧沉思。",
+          "en": "In the city of the dead there is buried earth in earth that Nature converts, in the night's silence, into vegetation, and then into animal, and then into man. As my mind wandered in this fashion, I saw a procession moving slowly and reverently, accompanied by pieces of music that filled the sky with sad melody. It was an elaborate funeral. The dead was followed by the living who wept and lamented his going. As the cortege reached the place of interment the priests commenced praying and burning incense, and musicians blowing and plucking their instruments, mourning the departed. Then the leaders came forward one after the other and recited their eulogies with fine choice of words."
+        },
+        {
+          "zh": "夕阳西下，山岩、树木的影子渐渐变长，大自然开始脱下用光编织、剪裁的衣衫。",
+          "en": "At last the multitude departed, leaving the dead resting in a most spacious and beautiful vault, expertly designed in stone and iron, and surrounded by the most expensively-entwined wreaths of flowers."
+        },
+        {
+          "zh": "那时，我又看见两个男子抬着一口木棺，后面跟着一个衣衫褴褛的女人，怀里还抱着一个吃奶的婴儿，身边跟着一条狗。那条狗时而望望女人，时而瞧瞧棺材。这是一个贫苦人的葬礼：跟在后面的妻子淌着悲泪，婴儿随着母亲哭泣不止，忠实的狗紧紧跟着，与孤儿寡母一样悲伤痛苦。",
+          "en": "The farewell-bidders returned to the city and I remained, watching them from a distance and speaking softly to myself while the sun was descending to the horizon and Nature was making her many preparations for slumber."
+        },
+        {
+          "zh": "这些人来到墓地，将棺材埋在墓地的一个角落里，远远离开那座大理石墓，然后带着伤心的肃静返回。那条狗却不住回头望望主人的下葬之处。我一直望着那条狗，直到人们的身影消失在树林之后。",
+          "en": "Then I saw two men labouring under the weight of a wooden casket, and behind them a shabby-appearing woman carrying an infant on her arms. Following last was a dog who, with heartbreaking eyes, stared first at the woman and then at the casket."
+        },
+        {
+          "zh": "此时，我回头朝活人城望去，心想：“那座城市属于富贵豪强。”而后又朝死人城望了望，说道：“这座城市也属于富贵豪强！主啊，穷贫弱者的安身之地又在何方？”",
+          "en": "It was a poor funeral. This guest of Death left to cold society a miserable wife and an infant to share her sorrows and a faithful dog whose heart knew of his companion's departure."
+        },
+        {
+          "zh": "我说着，朝镶着金色夕阳光边的浓密彩霞望去，只听我的内心发出一种声音，说：“就在那里！”",
+          "en": "As they reached the burial place they deposited the casket into a ditch away from the tended shrubs and marble stones, and retreated after a few simple words to God. The dog made one last turn to look at his friend's grave as the small group disappeared behind the trees."
+        },
+        {
+          "zh": "",
+          "en": "I looked at the city of the living and said to myself, “That place belongs to the few.” Then I looked upon the trim city of the dead and said, “That place, too, belongs to the few. Oh Lord, where is the haven of all the people?”"
+        },
+        {
+          "zh": "",
+          "en": "As I said this, I looked toward the clouds, mingled with the sun's longest and most beautiful golden rays. And I heard a voice within me saying, “Over there！”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 死人城里",
+        "死人城里",
+        "昨天，我摆脱城市的喧嚣，出门漫步在静悄悄的原野，终于登上一座山丘，但见大自然为它穿上了至华至美的盛装。我站在丘山上，极目望去，工厂排出的烟雾凝聚而成的浓密云彩下，整座城市连同高大建筑和宏伟宫殿一览无余，尽收眼底。",
+        "我坐在那里，远远地观看人们劳作，发现他们大多是辛苦的。我试图不用心去思考人的作为，而将目光转向主的光荣宝座——原野，看见当中有一墓地，那里排列着许多大理石坟墓，周围满是苍松翠柏。",
+        "在那里，我坐在活人城与死人城之间沉思，思考着在这里进行的持续不断的斗争和永不休止的活动，而那里却是无限的沉寂与永恒的安静。这一面，充满希望与失望，而且有爱有憎，有富有穷，有信神的有不信神的；另一面，却是除了土，还是土，大自然将之翻过来，再埋下去，从中创造出植物、动物，一切都是在寂静的夜里完成的。",
+        "当我正沉湎于冥想遐思之时，忽见一群人缓步走来，走在前面的是乐队，哀乐响彻天空。那支队伍规模宏大，富贵威严，队伍里什么样的人都有，气势雄壮，浩浩荡荡。原来那是一支为一位富豪送葬的队伍。一口棺木后面跟着大队活人，哭声惊天动地，直上云霄。",
+        "队伍到达墓地，祭司们聚在一起，祈祷焚香，乐师们吹起喇叭。片刻后，演说家们争相显示口才，用最精美的言辞为死者歌功颂德。接着是诗人们朗诵诗歌，用最华丽的诗句悼念死者。所有这些仪式都在令人厌烦的冗长过程中完成。过了一会儿，众人散去，那里留下一座新墓，乃是雕刻工匠和工程师们的精心之作，四周摆放着工艺匠人们用巧手扎成的花圈。",
+        "队伍返回城里，我远远望着，依旧沉思。",
+        "夕阳西下，山岩、树木的影子渐渐变长，大自然开始脱下用光编织、剪裁的衣衫。",
+        "那时，我又看见两个男子抬着一口木棺，后面跟着一个衣衫褴褛的女人，怀里还抱着一个吃奶的婴儿，身边跟着一条狗。那条狗时而望望女人，时而瞧瞧棺材。这是一个贫苦人的葬礼：跟在后面的妻子淌着悲泪，婴儿随着母亲哭泣不止，忠实的狗紧紧跟着，与孤儿寡母一样悲伤痛苦。",
+        "这些人来到墓地，将棺材埋在墓地的一个角落里，远远离开那座大理石墓，然后带着伤心的肃静返回。那条狗却不住回头望望主人的下葬之处。我一直望着那条狗，直到人们的身影消失在树林之后。",
+        "此时，我回头朝活人城望去，心想：“那座城市属于富贵豪强。”而后又朝死人城望了望，说道：“这座城市也属于富贵豪强！主啊，穷贫弱者的安身之地又在何方？”",
+        "我说着，朝镶着金色夕阳光边的浓密彩霞望去，只听我的内心发出一种声音，说：“就在那里！”"
+      ],
+      "en_paragraphs": [
+        "# The City of the Dead",
+        "The City of the Dead",
+        "Yesterday I drew myself from the noisome throngs and proceeded into the field until I reached a knoll upon which Nature had spread her comely garments. Now I could breathe.",
+        "I looked back, and the city appeared with its magnificent mosques and stately residences veiled by the smoke of the shops.",
+        "I commenced analyzing man's mission, but could conclude only that most of his life was identified with struggle and hardship. Then I tried not to ponder over what the sons of Adam had done, and centred my eyes on the field which is the throne of God's glory. In one secluded corner of the field I observed a burying ground surrounded by poplar trees.",
+        "There, between the city of the dead and the city of the living, I meditated. I thought of the eternal silence in the first and the endless sorrow in the second.",
+        "In the city of the living I found hope and despair, love and hatred, joy and sorrow, wealth and poverty, faith and infidelity.",
+        "In the city of the dead there is buried earth in earth that Nature converts, in the night's silence, into vegetation, and then into animal, and then into man. As my mind wandered in this fashion, I saw a procession moving slowly and reverently, accompanied by pieces of music that filled the sky with sad melody. It was an elaborate funeral. The dead was followed by the living who wept and lamented his going. As the cortege reached the place of interment the priests commenced praying and burning incense, and musicians blowing and plucking their instruments, mourning the departed. Then the leaders came forward one after the other and recited their eulogies with fine choice of words.",
+        "At last the multitude departed, leaving the dead resting in a most spacious and beautiful vault, expertly designed in stone and iron, and surrounded by the most expensively-entwined wreaths of flowers.",
+        "The farewell-bidders returned to the city and I remained, watching them from a distance and speaking softly to myself while the sun was descending to the horizon and Nature was making her many preparations for slumber.",
+        "Then I saw two men labouring under the weight of a wooden casket, and behind them a shabby-appearing woman carrying an infant on her arms. Following last was a dog who, with heartbreaking eyes, stared first at the woman and then at the casket.",
+        "It was a poor funeral. This guest of Death left to cold society a miserable wife and an infant to share her sorrows and a faithful dog whose heart knew of his companion's departure.",
+        "As they reached the burial place they deposited the casket into a ditch away from the tended shrubs and marble stones, and retreated after a few simple words to God. The dog made one last turn to look at his friend's grave as the small group disappeared behind the trees.",
+        "I looked at the city of the living and said to myself, “That place belongs to the few.” Then I looked upon the trim city of the dead and said, “That place, too, belongs to the few. Oh Lord, where is the haven of all the people?”",
+        "As I said this, I looked toward the clouds, mingled with the sun's longest and most beautiful golden rays. And I heard a voice within me saying, “Over there！”"
+      ]
     },
     {
-      "zh": "目录",
-      "en": "Come, my beloved; let us walk amidst the knolls,"
+      "chapter_idx": 3,
+      "title_zh": "诗人之死是生",
+      "title_en": "A Poet's Death is His Life",
+      "pairs": [
+        {
+          "zh": "# 诗人之死是生",
+          "en": "# A Poet's Death is His Life"
+        },
+        {
+          "zh": "诗人之死是生",
+          "en": "A Poet's Death is His Life"
+        },
+        {
+          "zh": "夜幕笼罩城市上空，冰雪为城市穿上冬装，严寒迫使人们退出市场，躲藏在自己的安乐巢窝里。狂风在房舍之间呼啸悲叹，就像吊丧者站在大理石墓间哀悼死神的猎物。",
+          "en": "The dark wings of night enfolded the city upon which Nature had spread a pure white garment of snow; and men deserted the streets for their houses in search of warmth, while the north wind probed in contemplation of laying waste the gardens. There in the suburb stood an old hut heavily laden with snow and on the verge of falling. In a dark recess of that hovel was a poor bed in which a dying youth was lying, staring at the dim light of his oil lamp, made to flicker by the entering winds. He a man in the spring of life who foresaw fully that the peaceful hour of freeing himself from the clutches of life was fast nearing. He was awaiting Death's visit gratefully, and upon his pale face appeared the dawn of hope; and on his lops a sorrowful smile; and in his eyes forgiveness."
+        },
+        {
+          "zh": "在城边上，有一座简陋茅舍，柱斜梁倾，在厚厚的冰雪重压下，行将坍塌。小屋的一角，放着一张破床，床上躺着一个奄奄一息、行将就木之人。他望着那微弱的灯光，那灯头似在竭尽全力挣扎，试图征服黑暗，但终于被黑暗压倒。那还是一个正值青春妙龄的少年郎，却知道自己大限即至，就要永远地摆脱生活桎梏，等待着死神降临。他那蜡黄色的脸上闪烁着求生渴望之光，而双唇上溢出的仍是凄楚的微笑。那是一位诗人：来到世上，以用纯美言辞给人送去欢乐为本；如今，就要饿死在这富贵活人城中了。那是一个高尚的灵魂：蒙主之恩而降生，以便使生活变得更甜美；如今，人类还未报之以微笑，它就要告别我们这个世界了。他已进入人生的弥留之际，行将断气，身旁只有油灯一盏，那是他孤独寂寞之中的伙伴；还有一页页诗稿，满载着他那颗高尚灵魂的梦幻。",
+          "en": "He was poet perishing from hunger in the city of living rich. He was placed in the earthly world to enliven the heart of man with his beautiful and profound sayings. He as noble soul, sent by the Goddess of Understanding to soothe and make gentle the human spirit. But alas！He gladly bade the cold earth farewell without receiving a smile from its strange occupants."
+        },
+        {
+          "zh": "那位生命垂危的青年，竭尽余力，把双手举上空中，睁开疲倦的眼皮，仿佛想用最后一丝目光穿透那破烂茅舍的屋顶，观看隐藏在乌云之后的繁星，然后说：",
+          "en": "He was breathing his last and had no one at his bedside save the oil lamp, his only companion, and some parchments upon which he had inscribed his heart's feeling. As he salvaged the remnants of his withering strength he lifted his hands heavenward; he moved his eyes hopelessly, as if wanting to penetrate the ceiling in order to see the stars from behind the veil clouds."
+        },
+        {
+          "zh": "“美丽的死神，你来吧！我的神魂想念你呀！走近我，解去我身上的物质枷锁吧！因为我拖着它已感疲惫不堪。来吧，美妙的死神，快把我从人群中解救出来吧！只因我把从天使那里听来的话翻译成了人的语言，他们便说我是异己分子。快朝我走来吧！人已经抛弃了我，把我丢入被遗忘的角落，只因为我不像人一样贪图钱财，也不使用不如我的人。甜美的死神，快到我这里来，带我走吧！我的同胞们已不需要我。让我投入你那充满爱的怀抱吧！求你吻吻我的双唇。我这双唇既未尝过母亲亲吻的滋味，也没有接触过姐妹的前额，更未亲过意中情人的嘴。亲爱的死神，快来拥抱我吧！”",
+          "en": "And he said, “Come, oh beautiful Death; my soul is longing for you. Come close to me and unfasten the irons life, for I am weary of dragging them. Come, oh sweet Death, and deliver me from my neighbours who looked upon me as a stranger because I interpret to them the language of the angels. Hurry, oh peaceful Death, and carry me from these multitudes who left me in the dark corner of oblivion because I do not bleed the weak as they do. Come, oh gentle Death, and enfold me under your white wings, for my fellowmen are not in want of me. Embrace me, oh Death, full of love and mercy; let your lips touch my lips which never tasted a mother's kiss, not touched a sister's cheeks, not caresses a sweetheart's fingertips. Come and take me, by beloved Death.”"
+        },
+        {
+          "zh": "这时，诗人的病榻旁边突然闪出一位女子的身影，其美远非凡人所具有，只见她身穿雪白晶莹的衣裙，手持采自天园的百合花环。她走近诗人，热情拥抱他，伸手合上他的眼帘，以便让他借灵魂的目光看着她。她吻了吻他的双唇，那充满深爱的一吻留给诗人双唇的是心满意足的微笑。",
+          "en": "Then, at the bedside of the dying poet appeared an angel who possessed a supernatural and divine beauty, holding in her hand a wreath of lilies. She embraced him and closed his eyes so he could see no more, except with the eye of his spirit. She impressed a deep and long and gently withdrawn kiss that left and eternal smile of fulfilment upon his lips. Then the hovel became empty and nothing was lest save parchments and papers which the poet had strewn with bitter futility."
+        },
+        {
+          "zh": "刹那之间，茅屋变得空余尘土，只有一些诗稿散落在黑暗角落。",
+          "en": "Hundreds of years later, when the people of the city arose from the diseases slumber of ignorance and saw the dawn of knowledge, they erected a monument in the most beautiful garden of the city and celebrated a feast every year in honour of that poet, whose writings had freed them. Oh, how cruel is man's ignorance！"
+        },
+        {
+          "zh": "岁月不居，时节如流，数世代飞闪而过。那座城中的居民一直沉湎于昏睡之中。当他们苏醒过来，眼睛看到知识的曙光时，他们在公共广场的中心为那位诗人建造了一座巨大塑像，并为他确定了每年的纪念日……啊，人是多么愚昧！",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 诗人之死是生",
+        "诗人之死是生",
+        "夜幕笼罩城市上空，冰雪为城市穿上冬装，严寒迫使人们退出市场，躲藏在自己的安乐巢窝里。狂风在房舍之间呼啸悲叹，就像吊丧者站在大理石墓间哀悼死神的猎物。",
+        "在城边上，有一座简陋茅舍，柱斜梁倾，在厚厚的冰雪重压下，行将坍塌。小屋的一角，放着一张破床，床上躺着一个奄奄一息、行将就木之人。他望着那微弱的灯光，那灯头似在竭尽全力挣扎，试图征服黑暗，但终于被黑暗压倒。那还是一个正值青春妙龄的少年郎，却知道自己大限即至，就要永远地摆脱生活桎梏，等待着死神降临。他那蜡黄色的脸上闪烁着求生渴望之光，而双唇上溢出的仍是凄楚的微笑。那是一位诗人：来到世上，以用纯美言辞给人送去欢乐为本；如今，就要饿死在这富贵活人城中了。那是一个高尚的灵魂：蒙主之恩而降生，以便使生活变得更甜美；如今，人类还未报之以微笑，它就要告别我们这个世界了。他已进入人生的弥留之际，行将断气，身旁只有油灯一盏，那是他孤独寂寞之中的伙伴；还有一页页诗稿，满载着他那颗高尚灵魂的梦幻。",
+        "那位生命垂危的青年，竭尽余力，把双手举上空中，睁开疲倦的眼皮，仿佛想用最后一丝目光穿透那破烂茅舍的屋顶，观看隐藏在乌云之后的繁星，然后说：",
+        "“美丽的死神，你来吧！我的神魂想念你呀！走近我，解去我身上的物质枷锁吧！因为我拖着它已感疲惫不堪。来吧，美妙的死神，快把我从人群中解救出来吧！只因我把从天使那里听来的话翻译成了人的语言，他们便说我是异己分子。快朝我走来吧！人已经抛弃了我，把我丢入被遗忘的角落，只因为我不像人一样贪图钱财，也不使用不如我的人。甜美的死神，快到我这里来，带我走吧！我的同胞们已不需要我。让我投入你那充满爱的怀抱吧！求你吻吻我的双唇。我这双唇既未尝过母亲亲吻的滋味，也没有接触过姐妹的前额，更未亲过意中情人的嘴。亲爱的死神，快来拥抱我吧！”",
+        "这时，诗人的病榻旁边突然闪出一位女子的身影，其美远非凡人所具有，只见她身穿雪白晶莹的衣裙，手持采自天园的百合花环。她走近诗人，热情拥抱他，伸手合上他的眼帘，以便让他借灵魂的目光看着她。她吻了吻他的双唇，那充满深爱的一吻留给诗人双唇的是心满意足的微笑。",
+        "刹那之间，茅屋变得空余尘土，只有一些诗稿散落在黑暗角落。",
+        "岁月不居，时节如流，数世代飞闪而过。那座城中的居民一直沉湎于昏睡之中。当他们苏醒过来，眼睛看到知识的曙光时，他们在公共广场的中心为那位诗人建造了一座巨大塑像，并为他确定了每年的纪念日……啊，人是多么愚昧！"
+      ],
+      "en_paragraphs": [
+        "# A Poet's Death is His Life",
+        "A Poet's Death is His Life",
+        "The dark wings of night enfolded the city upon which Nature had spread a pure white garment of snow; and men deserted the streets for their houses in search of warmth, while the north wind probed in contemplation of laying waste the gardens. There in the suburb stood an old hut heavily laden with snow and on the verge of falling. In a dark recess of that hovel was a poor bed in which a dying youth was lying, staring at the dim light of his oil lamp, made to flicker by the entering winds. He a man in the spring of life who foresaw fully that the peaceful hour of freeing himself from the clutches of life was fast nearing. He was awaiting Death's visit gratefully, and upon his pale face appeared the dawn of hope; and on his lops a sorrowful smile; and in his eyes forgiveness.",
+        "He was poet perishing from hunger in the city of living rich. He was placed in the earthly world to enliven the heart of man with his beautiful and profound sayings. He as noble soul, sent by the Goddess of Understanding to soothe and make gentle the human spirit. But alas！He gladly bade the cold earth farewell without receiving a smile from its strange occupants.",
+        "He was breathing his last and had no one at his bedside save the oil lamp, his only companion, and some parchments upon which he had inscribed his heart's feeling. As he salvaged the remnants of his withering strength he lifted his hands heavenward; he moved his eyes hopelessly, as if wanting to penetrate the ceiling in order to see the stars from behind the veil clouds.",
+        "And he said, “Come, oh beautiful Death; my soul is longing for you. Come close to me and unfasten the irons life, for I am weary of dragging them. Come, oh sweet Death, and deliver me from my neighbours who looked upon me as a stranger because I interpret to them the language of the angels. Hurry, oh peaceful Death, and carry me from these multitudes who left me in the dark corner of oblivion because I do not bleed the weak as they do. Come, oh gentle Death, and enfold me under your white wings, for my fellowmen are not in want of me. Embrace me, oh Death, full of love and mercy; let your lips touch my lips which never tasted a mother's kiss, not touched a sister's cheeks, not caresses a sweetheart's fingertips. Come and take me, by beloved Death.”",
+        "Then, at the bedside of the dying poet appeared an angel who possessed a supernatural and divine beauty, holding in her hand a wreath of lilies. She embraced him and closed his eyes so he could see no more, except with the eye of his spirit. She impressed a deep and long and gently withdrawn kiss that left and eternal smile of fulfilment upon his lips. Then the hovel became empty and nothing was lest save parchments and papers which the poet had strewn with bitter futility.",
+        "Hundreds of years later, when the people of the city arose from the diseases slumber of ignorance and saw the dawn of knowledge, they erected a monument in the most beautiful garden of the city and celebrated a feast every year in honour of that poet, whose writings had freed them. Oh, how cruel is man's ignorance！"
+      ]
     },
     {
-      "zh": "泪与笑",
-      "en": "For the snow is water, and Life is alive from its"
+      "chapter_idx": 4,
+      "title_zh": "灵魂",
+      "title_en": "The Creation",
+      "pairs": [
+        {
+          "zh": "# 灵魂",
+          "en": "# The Creation"
+        },
+        {
+          "zh": "灵魂",
+          "en": "The Creation"
+        },
+        {
+          "zh": "……众神之主神从自身分离出一颗灵魂，且在其中创造了美。",
+          "en": "The God separated a spirit from Himself and fashioned it into Beauty. He showered upon her all the blessings of gracefulness and kindness. He gave her the cup of happiness and said, “Drink not from this cup unless you forget the past and the future, for happiness is naught but the moment.” And He also gave her a cup of sorrow and said, “Drink from this cup and you will understand the meaning of the fleeting instants of the joy of life, for sorrow ever abounds.”"
+        },
+        {
+          "zh": "主神给予灵魂黎明微风的清雅、田野鲜花的馨香与月光的柔和。",
+          "en": "And the God bestowed upon her a love that would desert he forever upon her first sigh of earthly satisfaction, and a sweetness that would vanish with her first awareness of flattery."
+        },
+        {
+          "zh": "主神赐予灵魂欢乐一杯，并叮嘱说：“你只有当忘记过去、忽视未来之时，才能饮用它。”",
+          "en": "And He gave her wisdom from heaven to lead to the all-righteous path, and placed in the depth of her heart and eye that sees the unseen, and created in he an affection and goodness toward all things. He dressed her with raiment of hopes spun by the angels of heaven from the sinews of the rainbow. And He cloaked her in the shadow of confusion, which is the dawn of life and light."
+        },
+        {
+          "zh": "主神赐予灵魂痛苦一杯，并叮嘱说：“你喝下它，才能领会生活欢快的本质。”",
+          "en": "Then the God took consuming fire from the furnace of anger, and searing wind from the desert of ignorance, and sharp-cutting sands from the shore of selfishness, and coarse earth from under the feet of ages, and combined them all and fashioned Man. He gave to Man a blind power that rages and drives him into a madness which extinguishes only before gratification of desire, and placed life in him which is the spectre of death."
+        },
+        {
+          "zh": "主神向灵魂中播撒慈爱，只要灵魂发出第一声贪得无厌的叹声，慈爱就会离开。",
+          "en": "And the god laughed and cried. He felt an overwhelming love and pity for Man, and sheltered him beneath His guidance."
+        },
+        {
+          "zh": "主神向灵魂中播撒甜美，只要灵魂吐出第一句自高自大的言语，甜美便会出走。",
+          "en": ""
+        },
+        {
+          "zh": "主神由天上降给灵魂以学识，以便引导灵魂步上真理之路。",
+          "en": ""
+        },
+        {
+          "zh": "主神注入灵魂深处以洞察力，足以看见不可见之物。",
+          "en": ""
+        },
+        {
+          "zh": "主神在灵魂深处创造一种情感，既可随幻想流动，又能与幻影同行。",
+          "en": ""
+        },
+        {
+          "zh": "主神给灵魂穿上思念之衣，那思念之衣由天使用彩虹之波编织而成。",
+          "en": ""
+        },
+        {
+          "zh": "主神又将疑惑之黑暗置入灵魂里，那疑惑之黑暗本是光明的阴影。",
+          "en": ""
+        },
+        {
+          "zh": "主神从愤怒熔炉里取火，采集起于愚昧沙漠上的风，从自私海岸上弄来沙子，又从时光脚下取来土，然后塑造成人。",
+          "en": ""
+        },
+        {
+          "zh": "主神给自己塑造的人以盲目力量：疯狂之时，大发雷霆；面对欲望，火熄烟消。",
+          "en": ""
+        },
+        {
+          "zh": "主神微笑、哭泣，感受无边无际的慈爱，将人与其灵魂结合在一起。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 灵魂",
+        "灵魂",
+        "……众神之主神从自身分离出一颗灵魂，且在其中创造了美。",
+        "主神给予灵魂黎明微风的清雅、田野鲜花的馨香与月光的柔和。",
+        "主神赐予灵魂欢乐一杯，并叮嘱说：“你只有当忘记过去、忽视未来之时，才能饮用它。”",
+        "主神赐予灵魂痛苦一杯，并叮嘱说：“你喝下它，才能领会生活欢快的本质。”",
+        "主神向灵魂中播撒慈爱，只要灵魂发出第一声贪得无厌的叹声，慈爱就会离开。",
+        "主神向灵魂中播撒甜美，只要灵魂吐出第一句自高自大的言语，甜美便会出走。",
+        "主神由天上降给灵魂以学识，以便引导灵魂步上真理之路。",
+        "主神注入灵魂深处以洞察力，足以看见不可见之物。",
+        "主神在灵魂深处创造一种情感，既可随幻想流动，又能与幻影同行。",
+        "主神给灵魂穿上思念之衣，那思念之衣由天使用彩虹之波编织而成。",
+        "主神又将疑惑之黑暗置入灵魂里，那疑惑之黑暗本是光明的阴影。",
+        "主神从愤怒熔炉里取火，采集起于愚昧沙漠上的风，从自私海岸上弄来沙子，又从时光脚下取来土，然后塑造成人。",
+        "主神给自己塑造的人以盲目力量：疯狂之时，大发雷霆；面对欲望，火熄烟消。",
+        "主神微笑、哭泣，感受无边无际的慈爱，将人与其灵魂结合在一起。"
+      ],
+      "en_paragraphs": [
+        "# The Creation",
+        "The Creation",
+        "The God separated a spirit from Himself and fashioned it into Beauty. He showered upon her all the blessings of gracefulness and kindness. He gave her the cup of happiness and said, “Drink not from this cup unless you forget the past and the future, for happiness is naught but the moment.” And He also gave her a cup of sorrow and said, “Drink from this cup and you will understand the meaning of the fleeting instants of the joy of life, for sorrow ever abounds.”",
+        "And the God bestowed upon her a love that would desert he forever upon her first sigh of earthly satisfaction, and a sweetness that would vanish with her first awareness of flattery.",
+        "And He gave her wisdom from heaven to lead to the all-righteous path, and placed in the depth of her heart and eye that sees the unseen, and created in he an affection and goodness toward all things. He dressed her with raiment of hopes spun by the angels of heaven from the sinews of the rainbow. And He cloaked her in the shadow of confusion, which is the dawn of life and light.",
+        "Then the God took consuming fire from the furnace of anger, and searing wind from the desert of ignorance, and sharp-cutting sands from the shore of selfishness, and coarse earth from under the feet of ages, and combined them all and fashioned Man. He gave to Man a blind power that rages and drives him into a madness which extinguishes only before gratification of desire, and placed life in him which is the spectre of death.",
+        "And the god laughed and cried. He felt an overwhelming love and pity for Man, and sheltered him beneath His guidance."
+      ]
     },
     {
-      "zh": "爱的生命",
-      "en": "Slumber and is roaming the hills and valleys."
-    },
-    {
-      "zh": "死人城里",
-      "en": "Let us follow the footprints of Spring into the"
-    },
-    {
-      "zh": "诗人之死是生",
-      "en": "Distant fields, and mount the hilltops to draw"
-    },
-    {
-      "zh": "灵魂",
-      "en": "Inspiration high above the cool green plains."
-    },
-    {
-      "zh": "笑与泪",
-      "en": "Dawn of Spring has unfolded her winter-kept garment"
-    },
-    {
-      "zh": "幻梦",
-      "en": "And placed it on the peach and citrus trees; and"
-    },
-    {
-      "zh": "昔与今",
-      "en": "They appear as brides in the ceremonial custom of"
-    },
-    {
-      "zh": "孤儿寡母",
-      "en": "the Night of Kedre."
-    },
-    {
-      "zh": "美神宝座前",
-      "en": "The sprigs of grapevine embrace each other like"
-    },
-    {
-      "zh": "茅屋与宫殿",
-      "en": "Sweethearts, and the brooks burst out in dance"
-    },
-    {
-      "zh": "两个婴儿",
-      "en": "Between the rocks, repeating the song of joy;"
-    },
-    {
-      "zh": "致非难者",
-      "en": "And the flowers bud suddenly from the heart of"
-    },
-    {
-      "zh": "爱情秘语",
-      "en": "Nature, like foam from the rich heart of the sea."
-    },
-    {
-      "zh": "罪犯",
-      "en": "Come, my beloved; let us drink the last of Winter's"
-    },
-    {
-      "zh": "幸福之家",
-      "en": "Tears from the cupped lilies, and soothe our spirits"
-    },
-    {
-      "zh": "两种死",
-      "en": "With the shower of notes from the birds, and wander"
-    },
-    {
-      "zh": "岁月游戏场",
-      "en": "In exhilaration through the intoxicating breeze."
-    },
-    {
-      "zh": "和平",
-      "en": "Let us sit by that rock, where violets hide; let us"
-    },
-    {
-      "zh": "诗人",
-      "en": "Pursue their exchange of the sweetness of kisses."
-    },
-    {
-      "zh": "死之美献给M.E.H.",
-      "en": "Let us go into the fields, my beloved, for the"
-    },
-    {
-      "zh": "组歌",
-      "en": "Time of harvest approaches, and the sun's eyes"
-    },
-    {
-      "zh": "花之歌",
-      "en": "Are ripening the grain."
-    },
-    {
-      "zh": "人之歌",
-      "en": "Let us tend the fruit of the earth, as the"
-    },
-    {
-      "zh": "诗人之声",
-      "en": "Spirit nourishes the grains of Joy from the"
-    },
-    {
-      "zh": "流浪者",
-      "en": "Seeds of Love, sowed deep in our hearts."
-    },
-    {
-      "zh": "衣服",
-      "en": "Let us fill our bins with the products of"
-    },
-    {
-      "zh": "兀鹰与云雀",
-      "en": "Nature, as life fills so abundantly the"
-    },
-    {
-      "zh": "情歌",
-      "en": "Domain of our hearts with her endless bounty."
-    },
-    {
-      "zh": "集市上",
-      "en": "Let us make the flowers our bed, and the"
-    },
-    {
-      "zh": "两位储妃",
-      "en": "Sky our blanket, and rest our heads together"
-    },
-    {
-      "zh": "闪电",
-      "en": "Upon pillows of soft hay."
-    },
-    {
-      "zh": "修士和禽兽",
-      "en": "Let us relax after the day's toil, and listen"
-    },
-    {
-      "zh": "先知和少年",
-      "en": "To the provoking murmur of the brook."
-    },
-    {
-      "zh": "珍珠",
-      "en": "Let us go and gather grapes in the vineyard"
-    },
-    {
-      "zh": "肉体与灵魂",
-      "en": "For the winepress, and keep the wine in old"
-    },
-    {
-      "zh": "国王",
-      "en": "Vases, as the spirit keeps Knowledge of the"
-    },
-    {
-      "zh": "沙滩上",
-      "en": "Ages in eternal vessels."
-    },
-    {
-      "zh": "三件礼物",
-      "en": "Let us return to our dwelling, for the wind has"
-    },
-    {
-      "zh": "和平与战争",
-      "en": "Caused the yellow leaves to fall and shroud the"
-    },
-    {
-      "zh": "舞女",
-      "en": "Withering flowers that whisper elegy to Summer."
-    },
-    {
-      "zh": "两个守护神",
-      "en": "Come home, my eternal sweetheart, for the birds"
+      "chapter_idx": 5,
+      "title_zh": "笑与泪",
+      "title_en": "Laughter and Tears",
+      "pairs": [
+        {
+          "zh": "# 笑与泪",
+          "en": "# Laughter and Tears"
+        },
+        {
+          "zh": "笑与泪",
+          "en": "Laughter and Tears"
+        },
+        {
+          "zh": "夕阳从花木繁茂的花园收起金黄色的长尾，明月升起在遥远天际，将柔和的月华洒在花园里。我坐在树下，静静观赏着天色的变化，透过树木枝条间仰望挂在瓦蓝色的天毯上的银圆似的星斗，耳里聆听着从远处山谷传来的溪水的淙淙流淌声。",
+          "en": "As the Sun withdrew his rays from the garden, and the moon threw cushioned beams upon the flowers, I sat under the trees pondering upon the phenomena of the atmosphere, looking through the branches at the strewn stars which glittered like chips of silver upon a blue carpet; and I could hear from a distance the agitated murmur of the rivulet singing its way briskly into the valley."
+        },
+        {
+          "zh": "鸟儿藏身在叶子浓密的树枝间，花儿合上了眼，大自然一片寂静。这时，忽然听到踏着青草的沙沙脚步声，我调转视线望去，只见一对少年男女正朝我走来。片刻后，二人坐在一棵枝繁叶茂的树下；我能看见他俩，而他俩看不见我。",
+          "en": "When the birds took shelter among the boughs, and the flowers folded their petals, and tremendous silence descended, I heard a rustle of feet though the grass. I took heed and saw a young couple approaching my arbour. The say under a tree where I could see them without being seen."
+        },
+        {
+          "zh": "那小伙子朝四周环视了一下，我听他说：“亲爱的，你就坐在我的身边，听我说吧！你微笑吧！因为你的微笑是我们未来的标志。你欢乐吧！因为岁月已在为我们而欢乐。我的心灵告诉我，你的心中有疑虑；亲爱的，对爱情心怀疑虑是一种罪过。这大片银白色月光映照下的地产很快就要归你所有，你也将成为这足以与王宫媲美宫殿的女主人。我的宝马将供你四处游览时乘骑，我的花车将载着你出入舞场、筵席。亲爱的，你就像我的宝库中的黄金那样笑吧！亲爱的，你就像我父亲的珠宝那样望着我吧！亲爱的，你听，我的心只会在你的面前倾诉衷情。等待我们的是甜蜜华年。我们将带着大量金钱，到瑞士湖畔、意大利旅游胜地、尼罗河上的宫殿附近和黎巴嫩的雪杉下，度过我们的甜蜜华年。你将见到公主和贵妇人，她们也会嫉妒你的周身华丽服饰、珠光宝气。那一切都由我提供给你，难道你不喜欢？你的微笑多么甜美！你的微笑与我命运的微笑是何其相似！”",
+          "en": "After he looked about in every direction, I heard the young man saying, “Sit by me, my beloved, and listen to my heart; smile, for your happiness is a symbol of our future; be merry, for the sparkling days rejoice with us."
+        },
+        {
+          "zh": "过了一会儿，我看见他俩缓步走去，脚下踏着鲜花，就像富人的脚踏着穷人的心。",
+          "en": "“My soul is warning me of the doubt in your heart, for doubt in love is a sin."
+        },
+        {
+          "zh": "二人消失在我的视野里，而我还在思考着金钱在爱情中的地位。我想：金钱乃人为恶之本，而爱情则是幸福与光明源泉。",
+          "en": "“Soon you will be the owner of this vast land, lighted by this beautiful moon; soon you will be the mistress of my palace, and all the servants and maids will obey your commands."
+        },
+        {
+          "zh": "我一直沉浸于这种思考之中，直至看见两个人影从我面前走过，然后坐在草地上。一个是小伙子，另一个是姑娘，都来自田间农家茅舍。一阵发人沉思的寂静过后，我听到那个患肺病小伙子的谈话中夹带着沉重叹息声。他说：“亲爱的，擦擦泪！爱神想打开我们的眼界，使我们成为她的崇拜者。爱神赋予我们以忍耐品性和吃苦精神。亲爱的，擦擦眼泪！你要忍耐，因为我们早已结成崇拜爱神的同盟。为了甜蜜生活，我们宁可忍受穷困折磨、不幸苦涩和分离熬煎。我一定要与岁月搏斗，以便挣到一笔堪放你手中的金钱，足以帮助我们度过此生各个阶段。亲爱的，爱就是我们的主，会像笑纳香火那样接受我们这叹息泪水，同样也把我们应得的奖赏赠予我们。亲爱的，我要和你告别，月落乌啼之前我将离去。”",
+          "en": "“Smile, my beloved, like the gold smiles from my father's coffers."
+        },
+        {
+          "zh": "继之，我听到一种低微柔和的声音，且不住被炽热的长吁短叹声打断。那是一位温柔少女的声音，其中饱含发自少女周身的爱情之火热、分离之痛苦和忍耐之甘甜。她说：“亲爱的，再见！”",
+          "en": "“My heart refuses to deny you its secret. Twelve months of comfort and travel await us; for a year we will spend my father's gold at the blue lakes of Switzerland, and viewing the edifices of Italy and Egypt, and resting under the Holy Cedars of Lebanon; you will meet the princesses who will envy you for your jewels and clothes."
+        },
+        {
+          "zh": "二人分手，我仍坐在那棵树下，只觉得无数只怜悯之手争相拉我，这奇妙宇宙的种种奥秘争相涌入我的脑海。",
+          "en": "“All these things I will do for you; will you be satisfied?”"
+        },
+        {
+          "zh": "那时，我朝着沉睡的大自然望去，久久凝视，发现那里有一种横无际涯的东西：那种东西，用金钱买不到；那种东西，秋天的眼泪抹不去，冬季的痛苦折磨不死；那种东西，在瑞士的湖泊、意大利的旅游胜地找不到；那种东西，忍耐到春天复生，夏令结果。",
+          "en": "In a little while I saw them walking and stepping on flowers as the rich step upon the hearts of the poor. As they disappeared from my sight, I commenced to make comparison between love and money, and to analyze their position in the heart."
+        },
+        {
+          "zh": "我在那里所发现的原本就是爱情。",
+          "en": "Money！The source of insincere love; the spring of false light and fortune; the well of poisoned water; the desperation of old age！"
+        },
+        {
+          "zh": "",
+          "en": "I was still wandering in the vast desert of contemplation when a forlorn and spectre-like couple passed by me and sat on the grass; a young man and a young woman who had left their farming shacks in the nearby fields for this cool and solitary place."
+        },
+        {
+          "zh": "",
+          "en": "After a few moments of complete silence, I heard the following words uttered with sighs from weather-bitten lips, “Shed not tears, my beloved; love that opens our eyes and enslaves our hearts can give us the blessing of patience. Be consoled in our delay, for we have taken an oath and entered Love's shrine; for our love will ever grow in adversity; for it is in Love's name that we are suffering the obstacles of poverty and the sharpness of misery and the emptiness of separation. I shall attack these hardships until I triumph and place in your hands a strength that will help over all things to complete the journey of life."
+        },
+        {
+          "zh": "",
+          "en": "“Love—which is God—will consider our sighs and tears as incense burned at His altar and He will reward us with fortitude. Good-bye, my beloved; I must leave before the heartening moon vanishes.”"
+        },
+        {
+          "zh": "",
+          "en": "A pure voice, combined of the consuming flame of love, and the hopeless bitterness of longing and the resolved sweetness of patience, said, “Good-bye, my beloved.”"
+        },
+        {
+          "zh": "",
+          "en": "They separated, and the elegy to their union was smothered by the wails of my crying heart."
+        },
+        {
+          "zh": "",
+          "en": "I looked upon slumbering Nature, and with deep reflection discovered the reality of a vast and infinite thing—something no power could demand, influence acquire, nor riches purchase. Nor could it be effaced by the tears of time or deadened by sorrow; a thing which cannot be discovered by the blue lakes of Switzerland or the beautiful edifices of Italy."
+        },
+        {
+          "zh": "",
+          "en": "It is something that gathers strength with patience, grows despite obstacles, warms in winter, flourishes in spring, casts a breeze in summer, and bears fruit in autumn—I found Love."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 笑与泪",
+        "笑与泪",
+        "夕阳从花木繁茂的花园收起金黄色的长尾，明月升起在遥远天际，将柔和的月华洒在花园里。我坐在树下，静静观赏着天色的变化，透过树木枝条间仰望挂在瓦蓝色的天毯上的银圆似的星斗，耳里聆听着从远处山谷传来的溪水的淙淙流淌声。",
+        "鸟儿藏身在叶子浓密的树枝间，花儿合上了眼，大自然一片寂静。这时，忽然听到踏着青草的沙沙脚步声，我调转视线望去，只见一对少年男女正朝我走来。片刻后，二人坐在一棵枝繁叶茂的树下；我能看见他俩，而他俩看不见我。",
+        "那小伙子朝四周环视了一下，我听他说：“亲爱的，你就坐在我的身边，听我说吧！你微笑吧！因为你的微笑是我们未来的标志。你欢乐吧！因为岁月已在为我们而欢乐。我的心灵告诉我，你的心中有疑虑；亲爱的，对爱情心怀疑虑是一种罪过。这大片银白色月光映照下的地产很快就要归你所有，你也将成为这足以与王宫媲美宫殿的女主人。我的宝马将供你四处游览时乘骑，我的花车将载着你出入舞场、筵席。亲爱的，你就像我的宝库中的黄金那样笑吧！亲爱的，你就像我父亲的珠宝那样望着我吧！亲爱的，你听，我的心只会在你的面前倾诉衷情。等待我们的是甜蜜华年。我们将带着大量金钱，到瑞士湖畔、意大利旅游胜地、尼罗河上的宫殿附近和黎巴嫩的雪杉下，度过我们的甜蜜华年。你将见到公主和贵妇人，她们也会嫉妒你的周身华丽服饰、珠光宝气。那一切都由我提供给你，难道你不喜欢？你的微笑多么甜美！你的微笑与我命运的微笑是何其相似！”",
+        "过了一会儿，我看见他俩缓步走去，脚下踏着鲜花，就像富人的脚踏着穷人的心。",
+        "二人消失在我的视野里，而我还在思考着金钱在爱情中的地位。我想：金钱乃人为恶之本，而爱情则是幸福与光明源泉。",
+        "我一直沉浸于这种思考之中，直至看见两个人影从我面前走过，然后坐在草地上。一个是小伙子，另一个是姑娘，都来自田间农家茅舍。一阵发人沉思的寂静过后，我听到那个患肺病小伙子的谈话中夹带着沉重叹息声。他说：“亲爱的，擦擦泪！爱神想打开我们的眼界，使我们成为她的崇拜者。爱神赋予我们以忍耐品性和吃苦精神。亲爱的，擦擦眼泪！你要忍耐，因为我们早已结成崇拜爱神的同盟。为了甜蜜生活，我们宁可忍受穷困折磨、不幸苦涩和分离熬煎。我一定要与岁月搏斗，以便挣到一笔堪放你手中的金钱，足以帮助我们度过此生各个阶段。亲爱的，爱就是我们的主，会像笑纳香火那样接受我们这叹息泪水，同样也把我们应得的奖赏赠予我们。亲爱的，我要和你告别，月落乌啼之前我将离去。”",
+        "继之，我听到一种低微柔和的声音，且不住被炽热的长吁短叹声打断。那是一位温柔少女的声音，其中饱含发自少女周身的爱情之火热、分离之痛苦和忍耐之甘甜。她说：“亲爱的，再见！”",
+        "二人分手，我仍坐在那棵树下，只觉得无数只怜悯之手争相拉我，这奇妙宇宙的种种奥秘争相涌入我的脑海。",
+        "那时，我朝着沉睡的大自然望去，久久凝视，发现那里有一种横无际涯的东西：那种东西，用金钱买不到；那种东西，秋天的眼泪抹不去，冬季的痛苦折磨不死；那种东西，在瑞士的湖泊、意大利的旅游胜地找不到；那种东西，忍耐到春天复生，夏令结果。",
+        "我在那里所发现的原本就是爱情。"
+      ],
+      "en_paragraphs": [
+        "# Laughter and Tears",
+        "Laughter and Tears",
+        "As the Sun withdrew his rays from the garden, and the moon threw cushioned beams upon the flowers, I sat under the trees pondering upon the phenomena of the atmosphere, looking through the branches at the strewn stars which glittered like chips of silver upon a blue carpet; and I could hear from a distance the agitated murmur of the rivulet singing its way briskly into the valley.",
+        "When the birds took shelter among the boughs, and the flowers folded their petals, and tremendous silence descended, I heard a rustle of feet though the grass. I took heed and saw a young couple approaching my arbour. The say under a tree where I could see them without being seen.",
+        "After he looked about in every direction, I heard the young man saying, “Sit by me, my beloved, and listen to my heart; smile, for your happiness is a symbol of our future; be merry, for the sparkling days rejoice with us.",
+        "“My soul is warning me of the doubt in your heart, for doubt in love is a sin.",
+        "“Soon you will be the owner of this vast land, lighted by this beautiful moon; soon you will be the mistress of my palace, and all the servants and maids will obey your commands.",
+        "“Smile, my beloved, like the gold smiles from my father's coffers.",
+        "“My heart refuses to deny you its secret. Twelve months of comfort and travel await us; for a year we will spend my father's gold at the blue lakes of Switzerland, and viewing the edifices of Italy and Egypt, and resting under the Holy Cedars of Lebanon; you will meet the princesses who will envy you for your jewels and clothes.",
+        "“All these things I will do for you; will you be satisfied?”",
+        "In a little while I saw them walking and stepping on flowers as the rich step upon the hearts of the poor. As they disappeared from my sight, I commenced to make comparison between love and money, and to analyze their position in the heart.",
+        "Money！The source of insincere love; the spring of false light and fortune; the well of poisoned water; the desperation of old age！",
+        "I was still wandering in the vast desert of contemplation when a forlorn and spectre-like couple passed by me and sat on the grass; a young man and a young woman who had left their farming shacks in the nearby fields for this cool and solitary place.",
+        "After a few moments of complete silence, I heard the following words uttered with sighs from weather-bitten lips, “Shed not tears, my beloved; love that opens our eyes and enslaves our hearts can give us the blessing of patience. Be consoled in our delay, for we have taken an oath and entered Love's shrine; for our love will ever grow in adversity; for it is in Love's name that we are suffering the obstacles of poverty and the sharpness of misery and the emptiness of separation. I shall attack these hardships until I triumph and place in your hands a strength that will help over all things to complete the journey of life.",
+        "“Love—which is God—will consider our sighs and tears as incense burned at His altar and He will reward us with fortitude. Good-bye, my beloved; I must leave before the heartening moon vanishes.”",
+        "A pure voice, combined of the consuming flame of love, and the hopeless bitterness of longing and the resolved sweetness of patience, said, “Good-bye, my beloved.”",
+        "They separated, and the elegy to their union was smothered by the wails of my crying heart.",
+        "I looked upon slumbering Nature, and with deep reflection discovered the reality of a vast and infinite thing—something no power could demand, influence acquire, nor riches purchase. Nor could it be effaced by the tears of time or deadened by sorrow; a thing which cannot be discovered by the blue lakes of Switzerland or the beautiful edifices of Italy.",
+        "It is something that gathers strength with patience, grows despite obstacles, warms in winter, flourishes in spring, casts a breeze in summer, and bears fruit in autumn—I found Love."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第02章",
-    "Contents",
-    "目录",
-    "泪与笑",
-    "爱的生命",
-    "死人城里",
-    "诗人之死是生",
-    "灵魂",
-    "笑与泪",
-    "幻梦",
-    "昔与今",
-    "孤儿寡母",
-    "美神宝座前",
-    "茅屋与宫殿",
-    "两个婴儿",
-    "致非难者",
-    "爱情秘语",
-    "罪犯",
-    "幸福之家",
-    "两种死",
-    "岁月游戏场",
-    "和平",
-    "诗人",
-    "死之美献给M.E.H.",
-    "组歌",
-    "花之歌",
-    "人之歌",
-    "诗人之声",
-    "流浪者",
-    "衣服",
-    "兀鹰与云雀",
-    "情歌",
-    "集市上",
-    "两位储妃",
-    "闪电",
-    "修士和禽兽",
-    "先知和少年",
-    "珍珠",
-    "肉体与灵魂",
-    "国王",
-    "沙滩上",
-    "三件礼物",
-    "和平与战争",
-    "舞女",
-    "两个守护神"
-  ],
-  "en_paragraphs": [
-    "# The Life of LoveSpringSummerAutumnWinter",
-    "The Life of Love",
-    "Come, my beloved; let us walk amidst the knolls,",
-    "For the snow is water, and Life is alive from its",
-    "Slumber and is roaming the hills and valleys.",
-    "Let us follow the footprints of Spring into the",
-    "Distant fields, and mount the hilltops to draw",
-    "Inspiration high above the cool green plains.",
-    "Dawn of Spring has unfolded her winter-kept garment",
-    "And placed it on the peach and citrus trees; and",
-    "They appear as brides in the ceremonial custom of",
-    "the Night of Kedre.",
-    "The sprigs of grapevine embrace each other like",
-    "Sweethearts, and the brooks burst out in dance",
-    "Between the rocks, repeating the song of joy;",
-    "And the flowers bud suddenly from the heart of",
-    "Nature, like foam from the rich heart of the sea.",
-    "Come, my beloved; let us drink the last of Winter's",
-    "Tears from the cupped lilies, and soothe our spirits",
-    "With the shower of notes from the birds, and wander",
-    "In exhilaration through the intoxicating breeze.",
-    "Let us sit by that rock, where violets hide; let us",
-    "Pursue their exchange of the sweetness of kisses.",
-    "Let us go into the fields, my beloved, for the",
-    "Time of harvest approaches, and the sun's eyes",
-    "Are ripening the grain.",
-    "Let us tend the fruit of the earth, as the",
-    "Spirit nourishes the grains of Joy from the",
-    "Seeds of Love, sowed deep in our hearts.",
-    "Let us fill our bins with the products of",
-    "Nature, as life fills so abundantly the",
-    "Domain of our hearts with her endless bounty.",
-    "Let us make the flowers our bed, and the",
-    "Sky our blanket, and rest our heads together",
-    "Upon pillows of soft hay.",
-    "Let us relax after the day's toil, and listen",
-    "To the provoking murmur of the brook.",
-    "Let us go and gather grapes in the vineyard",
-    "For the winepress, and keep the wine in old",
-    "Vases, as the spirit keeps Knowledge of the",
-    "Ages in eternal vessels.",
-    "Let us return to our dwelling, for the wind has",
-    "Caused the yellow leaves to fall and shroud the",
-    "Withering flowers that whisper elegy to Summer.",
-    "Come home, my eternal sweetheart, for the birds"
-  ],
-  "zh_text": "# 第02章\n\nContents\n\n目录\n\n泪与笑\n\n爱的生命\n\n死人城里\n\n诗人之死是生\n\n灵魂\n\n笑与泪\n\n幻梦\n\n昔与今\n\n孤儿寡母\n\n美神宝座前\n\n茅屋与宫殿\n\n两个婴儿\n\n致非难者\n\n爱情秘语\n\n罪犯\n\n幸福之家\n\n两种死\n\n岁月游戏场\n\n和平\n\n诗人\n\n死之美献给M.E.H.\n\n组歌\n\n花之歌\n\n人之歌\n\n诗人之声\n\n流浪者\n\n衣服\n\n兀鹰与云雀\n\n情歌\n\n集市上\n\n两位储妃\n\n闪电\n\n修士和禽兽\n\n先知和少年\n\n珍珠\n\n肉体与灵魂\n\n国王\n\n沙滩上\n\n三件礼物\n\n和平与战争\n\n舞女\n\n两个守护神",
-  "en_text": "# The Life of LoveSpringSummerAutumnWinter\n\nThe Life of Love\n\nCome, my beloved; let us walk amidst the knolls,\n\nFor the snow is water, and Life is alive from its\n\nSlumber and is roaming the hills and valleys.\n\nLet us follow the footprints of Spring into the\n\nDistant fields, and mount the hilltops to draw\n\nInspiration high above the cool green plains.\n\nDawn of Spring has unfolded her winter-kept garment\n\nAnd placed it on the peach and citrus trees; and\n\nThey appear as brides in the ceremonial custom of\n\nthe Night of Kedre.\n\nThe sprigs of grapevine embrace each other like\n\nSweethearts, and the brooks burst out in dance\n\nBetween the rocks, repeating the song of joy;\n\nAnd the flowers bud suddenly from the heart of\n\nNature, like foam from the rich heart of the sea.\n\nCome, my beloved; let us drink the last of Winter's\n\nTears from the cupped lilies, and soothe our spirits\n\nWith the shower of notes from the birds, and wander\n\nIn exhilaration through the intoxicating breeze.\n\nLet us sit by that rock, where violets hide; let us\n\nPursue their exchange of the sweetness of kisses.\n\nLet us go into the fields, my beloved, for the\n\nTime of harvest approaches, and the sun's eyes\n\nAre ripening the grain.\n\nLet us tend the fruit of the earth, as the\n\nSpirit nourishes the grains of Joy from the\n\nSeeds of Love, sowed deep in our hearts.\n\nLet us fill our bins with the products of\n\nNature, as life fills so abundantly the\n\nDomain of our hearts with her endless bounty.\n\nLet us make the flowers our bed, and the\n\nSky our blanket, and rest our heads together\n\nUpon pillows of soft hay.\n\nLet us relax after the day's toil, and listen\n\nTo the provoking murmur of the brook.\n\nLet us go and gather grapes in the vineyard\n\nFor the winepress, and keep the wine in old\n\nVases, as the spirit keeps Knowledge of the\n\nAges in eternal vessels.\n\nLet us return to our dwelling, for the wind has\n\nCaused the yellow leaves to fall and shroud the\n\nWithering flowers that whisper elegy to Summer.\n\nCome home, my eternal sweetheart, for the birds"
+  ]
 }

@@ -4,30 +4,468 @@
   "title_en": "All God's Childern Got Wings",
   "category": "情感故事经典",
   "author": "福建农林大学编译组 &nbsp;译",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Eugene O'Neill"
-    },
-    {
-      "zh": "上帝的儿女都有翅膀",
-      "en": "All God's Childern Got Wings"
-    },
-    {
-      "zh": "尤金·奥尼尔（美） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "ACT ONE",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "ACT ONE"
+        },
+        {
+          "zh": "第一幕",
+          "en": "SCENE ONE"
+        },
+        {
+          "zh": "第一场",
+          "en": "A corner in lower New York, at the edge of a colored district. Three narrow streets converge. A triangular building in the rear, red brick, four-storied, its ground floor a grocery. Four-story tenements stretch away down the skyline of the two streets. The fire escapes are crowded with people. In the street leading left, the faces are all white; in the street leading right, all black. It is hot Spring. On the sidewalk are eight children, four boys and four girls. Two of each sex are white, two black. They are playing marbles. One of the black boys is Jim Harris. The little blonde girl, her complexion rose and white, who sits behind his elbow and holds his marbles is Ella Downey. She is eight. They play the game with concentrated attention for a while. People pass, black and white, the Negroes frankly participants in the spirit of Spring, the whites laughing constrainedly, awkward in natural emotion. Their words are lost. One hears only their laughter. It expresses the difference in race. There are street noises—the clattering roar of the Elevated, the puff of its locomotives, the ruminative lazy sound of a horse-car, the hooves of its team clacking on the cobbles. From the street of the whites a high-pitched, nasal tenor sings the chorus of \"Only a Bird in a Gilded Cage.\" On the street of the blacks a Negro strikes up the chorus of \"I Guess I'll Have to Telegraph My Baby.\" As this singing ends, there is laughter, distinctive in quality, from both streets. Then silence. The light in the street begins to grow brilliant with the glow of the setting sun. The game of marbles goes on."
+        },
+        {
+          "zh": "纽约下城，黑人区边缘的一个街角。三条狭窄的街道汇聚在一起。街道后面是一座三角形建筑，红色砖墙，共有四层，底层是家杂货店。一幢幢四层公寓沿着两条街道的轮廓线向两边延伸。太平梯上都挤满了人。通往左边的那条街上全是白人，而通向右边的街道上则皆为黑人。这是个炎热的春日。人行道上有八个孩子，四男四女。男孩和女孩中各有两个白人两个黑人。他们正在玩弹珠。黑人男孩中有个名叫吉姆·哈里斯。坐在他身后帮他拿着弹珠的金发白人小女孩叫埃拉·唐尼，皮肤粉嫩而白皙。她今年八岁。他们全神贯注地玩了一会儿弹珠。穿梭而过的行人中有黑人也有白人，黑人自在地享受着美好的春光，白人们则强作欢笑，表情显得不自然。人们听不清他们在说什么。只能听见他们的笑声。通过笑声可以区分出他们的种族。街道上满是嘈杂声——高架铁路的轰隆声，火车头的噗噗声，沉闷缓慢的马车声，以及马蹄踏在大卵石地面上发出的嘚嘚声。从白人街区传来高亢且带有鼻音的男高音，唱着《金丝笼中的孤鸟》的副歌部分。黑人街区则有一个黑人开始唱《我想我得给我的宝贝发个电报》的副歌部分。曲子终了时，从两个街区传来迥然不同的笑声。接着又安静下来。街道旁的路灯逐渐亮了起来，与夕阳的余晖交相辉映。孩子们继续着弹珠游戏。",
+          "en": "WHITE GIRL—(tugging at the elbow of her brother) Come on, Mickey!"
+        },
+        {
+          "zh": "白人女孩——（拽着她哥哥的手臂）米基，快些！",
+          "en": "HER BROTHER—(roughly) Aw, gwan, youse!"
+        },
+        {
+          "zh": "她的哥哥——（凶狠地）你给我滚开！",
+          "en": "WHITE GIRL—Aw right, den. You kin git a lickin' if you wanter. (gets up to move off)"
+        },
+        {
+          "zh": "你想挨打就随你吧。（起身离开。）",
+          "en": "HER BROTHER—Aw, git off de eart'!"
+        },
+        {
+          "zh": "她的哥哥——哎呀，一边呆着去！",
+          "en": "WHITE GIRL—De old woman'll be madder'n hell!"
+        },
+        {
+          "zh": "白人女孩——再不回去老妈会气疯的。",
+          "en": "HER BROTHER—(worried now) I'm comin’, ain't I? Hold your horses."
+        },
+        {
+          "zh": "她的哥哥——（现在有些担心了）我这不是来了吗？慢点走。",
+          "en": "BLACK GIRL—(to a black boy) Come on, you Joe. We gwine git frailed too, you don't hurry."
+        },
+        {
+          "zh": "黑人女孩——（对着一个黑人男孩说）乔，走吧。再不走的话我们也要挨揍了。",
+          "en": "JOE—Go long!"
+        },
+        {
+          "zh": "乔——走吧。",
+          "en": "MICKEY—Bust up de game, huh? I gotta run! (jumps to his feet)"
+        },
+        {
+          "zh": "米基——今天就玩到这儿吧？我要走喽！（他从地上跳起。）",
+          "en": "OTHER WHITE BOY—Me, too! (jumps up)"
+        },
+        {
+          "zh": "另一个白人男孩——我也要走喽！（跳起身来）",
+          "en": "OTHER BLACK GIRL—Lawdy, it's late!"
+        },
+        {
+          "zh": "另一个黑人女孩——上帝啊，已经很晚了。",
+          "en": "JOE—Me for grub!"
+        },
+        {
+          "zh": "乔——我该回去吃饭了。",
+          "en": "MICKEY—(to Jim Harris) You's de winner, Jim Crow. Yeh gotta play tomorrer."
+        },
+        {
+          "zh": "米基——（对吉姆·哈里斯）你赢了，黑乌鸦吉姆。明天再玩吧。",
+          "en": "JIM—(readily) Sure t'ing, Mick. Come one, come all! (He laughs.)"
+        },
+        {
+          "zh": "吉姆——（满心欢喜地）一言为定啊，米基。大家都要来噢！（他笑了起来。）",
+          "en": "OTHER WHITE BOY—Me, too! I gotta git back at yuh."
+        },
+        {
+          "zh": "另一个白人男孩——明天我也来！我要把珠子都赢回来。",
+          "en": "JIM—Aw right, Shorty."
+        },
+        {
+          "zh": "吉姆——好哇，矮个子。",
+          "en": "LITTLE GIRLS—Hurry! Come on, come on! (The six start off together. Then they notice that Jim and Ella are hesitating, standing awkwardly and shyly together. They turn to mock.)"
+        },
+        {
+          "zh": "女孩们——快点啦！走吧，快走！（六个孩子们正要一起回家。但他们注意到吉姆和埃拉犹豫着，局促而羞涩地站在一起。大家开始窃笑。）",
+          "en": "JOE—Look at dat Jim Crow! Land sakes, he got a gal! (He laughs. They all laugh.)"
+        },
+        {
+          "zh": "乔——大家快看黑乌鸦吉姆。看在上帝的份上，他有女朋友了！（他笑了起来。大家全都笑了。）",
+          "en": "JIM—(ashamed) Ne'er mind, you Chocolate!"
+        },
+        {
+          "zh": "吉姆——（害羞地）随便你说，你这黑鬼！",
+          "en": "MICKEY—Look at de two softies, will yeh! Mush! Mush! (He and the two other boys take this up.)"
+        },
+        {
+          "zh": "米基——快看这两个胆小鬼哟！亲一口！亲一口！（他和其他两个男孩开始起哄。）",
+          "en": "LITTLE GIRLS—(pointing their fingers at Ella) Shame! Shame! Everybody knows your name! Painty Face! Painty Face!"
+        },
+        {
+          "zh": "小女孩们——（一同指着埃拉）不要脸！不要脸！大家都知道你的名字了！花脸蛋！花脸蛋！",
+          "en": "ELLA—(hanging her head) Shut up!"
+        },
+        {
+          "zh": "埃拉——（低着头）别叫了！",
+          "en": "LITTLE WHITE GIRL—He's been carrying her books!"
+        },
+        {
+          "zh": "白人小女孩——他一直帮她拿书呢！",
+          "en": "COLORED GIRL—Can't you find nuffin' better'n him, Ella? Look at de big feet he got! (She laughs. They all laugh. Jim puts one foot on top of the other, looking at Ella.)"
+        },
+        {
+          "zh": "黑人女孩——埃拉，你就不能找个比他好点的男孩么？看看他的大脚！（她笑了起来。大家也都笑了。吉姆一只脚搭在另一只脚上，看着埃拉。）",
+          "en": "ELLA—Mind yer own business, see! (She strides toward them angrily. They jump up and dance in an ecstasy, screaming and laughing.)"
+        },
+        {
+          "zh": "埃拉——不用你管！（她生气地朝他们大步走去。他们兴奋地跳跃着，手舞足蹈，大笑大叫。）",
+          "en": "ALL—Found yeh out! Found yeh out!"
+        },
+        {
+          "zh": "所有人——发现你们的秘密喽！发现你们的秘密喽！",
+          "en": "MICKEY—Mush-head! Jim Crow de Sissy! Stuck on Painty Face!"
+        },
+        {
+          "zh": "米基——大笨蛋！黑乌鸦吉姆胆小鬼！爱上了花脸蛋！",
+          "en": "JOE—Will Painty Face let you hold her doll, boy?"
+        },
+        {
+          "zh": "乔——花脸蛋会让你碰她的娃娃吗，哥们？",
+          "en": "SHORTY—Sissy! Softy! (Ella suddenly begins to cry. At this they all howl.)"
+        },
+        {
+          "zh": "矮个子——娘娘腔！胆小鬼！（埃拉突然哭了起来。大家看见她哭了便都开始起哄。）",
+          "en": "ALL—Cry-baby! Cry-baby! Look at her! Painty Face!"
+        },
+        {
+          "zh": "所有人——爱哭鬼！爱哭鬼！瞧瞧她！花脸蛋！",
+          "en": "JIM—(suddenly rushing at them, with clenched fists, furiously) Shut yo' moufs! I kin lick de hull of you!"
+        },
+        {
+          "zh": "吉姆——（猛然冲向他们，紧握拳头，愤怒地）都给我闭嘴！我一脚就能把你们踢飞！",
+          "en": "(They all run away, laughing, shouting, and jeering, quite triumphant now that they have made him, too, lose his temper. He comes back to Ella, and stands beside her sheepishly, stepping on one foot after the other. Suddenly he blurts out) Don't bawl no more. I done chased 'em."
+        },
+        {
+          "zh": "（大家一哄而散，大笑着，叫嚷着，嘲笑着，变得得意洋洋，因为此刻吉姆也被他们激怒了。他回到埃拉身边，羞怯地站着，轮番用一只脚蹭着另一只。突然他蹦出一句）别哭了。我已经把他们赶跑了。",
+          "en": "ELLA—(comforted, politely) Tanks."
+        },
+        {
+          "zh": "埃拉——（感到欣慰，礼貌地）谢谢。",
+          "en": "JIM—(swelling out) It was a cinch. I kin wipe up de street wid any one of dem. (He stretches out his arms, trying to bulge out his biceps. ) Feel dat muscle!"
+        },
+        {
+          "zh": "吉姆——（得意洋洋地）没什么。这条街上任何一个人我都能修理。（他伸出臂膀，想要展示他的肌肉。）来摸摸我那肌肉！",
+          "en": "ELLA—(does so gingerly—then with admiration) My!"
+        },
+        {
+          "zh": "埃拉——（小心翼翼——接着无比崇拜地）我的天哪！",
+          "en": "JIM—(protectingly) You mustn't never be scared when I'm hanging round, Painty Face."
+        },
+        {
+          "zh": "吉姆——（想要保护人的样子）花脸蛋，只要我在，你就永远都不用害怕。",
+          "en": "ELLA—Don't call me that, Jim—please!"
+        },
+        {
+          "zh": "埃拉——拜托了，吉姆，请别叫我那个名字！",
+          "en": "JIM—(contritely) I didn't mean nuffin’. I didn't know you'd mind."
+        },
+        {
+          "zh": "吉姆——（懊悔地）我不是故意的。我没意识到你不喜欢这称呼。",
+          "en": "ELLA—I do—more'n anything."
+        },
+        {
+          "zh": "埃拉——确实不喜欢——我最不喜欢别人这么叫我了。",
+          "en": "JIM—You oughtn't to mind. Dey's jealous, dat's what."
+        },
+        {
+          "zh": "吉姆——你不必介意。他们只是嫉妒你，仅此而已。",
+          "en": "ELLA—Jealous? Of what?"
+        },
+        {
+          "zh": "埃拉——嫉妒？嫉妒我什么？",
+          "en": "JIM—(pointing to her face) Of dat. Red 'n' white. It's purty."
+        },
+        {
+          "zh": "吉姆——（指着她的脸蛋）嫉妒这个。白里透红。美丽动人。",
+          "en": "ELLA—I hate it!"
+        },
+        {
+          "zh": "埃拉——我恨我的脸蛋。",
+          "en": "JIM—It's purty."
+        },
+        {
+          "zh": "吉姆——你的脸蛋很美。",
+          "en": "Yes, it's—it's purty. It's—outa sight!"
+        },
+        {
+          "zh": "是的，它——它真的很美。简直——无与伦比！",
+          "en": "ELLA—I hate it. I wish I was black like you."
+        },
+        {
+          "zh": "埃拉——我恨它。我希望自己跟你一样是黑皮肤。",
+          "en": "JIM—(sort of shrinking) No you don't. Dey'd call you Crow, den—or Chocolate—or Smoke."
+        },
+        {
+          "zh": "吉姆——（退缩了一下）不，你不会喜欢的。他们会叫你黑乌鸦，还有——巧克力——或是小黑炭。",
+          "en": "ELLA—I wouldn't mind."
+        },
+        {
+          "zh": "埃拉——我不会介意的。",
+          "en": "JIM—(somberly) Dey'd call you nigger sometimes, too."
+        },
+        {
+          "zh": "吉姆——（闷闷不乐地）他们偶尔也会叫你黑鬼。",
+          "en": "JIM—(humbly) You wouldn't mind?"
+        },
+        {
+          "zh": "埃拉——我也不会介意的。",
+          "en": "ELLA—No, I wouldn't mind. (an awkward pause)"
+        },
+        {
+          "zh": "吉姆——（谦卑地）你真的不介意？",
+          "en": "JIM—(suddenly) You know what, Ella? Since I been tuckin' yo' books to school and back, I been drinkin' lots o' chalk 'n' water tree times a day. Dat Tom, de barber, he tole me dat make me white, if I drink enough. (pleadingly) Does I look whiter?"
+        },
+        {
+          "zh": "埃拉——当然了。（尴尬的停顿）",
+          "en": "ELLA—(comfortingly) Yes—maybe—a little bit—"
+        },
+        {
+          "zh": "吉姆——（突然说）你知道吗，埃拉？自打我上学放学路上帮你拿书起，我每天都喝三次白灰水。汤姆，那个理发师，他跟我说只要我喝得够多，我就能变白。（恳求地）我看上去白点了吗？",
+          "en": "JIM—(trying a careless tone) Reckon dat Tom's a liar, an' de joke's on me! Dat chalk only makes me feel kinder sick inside."
+        },
+        {
+          "zh": "埃拉——（安慰地）有吧——好像——白了一丁点儿——",
+          "en": "ELLA—(wonderingly) Why do you want to be white?"
+        },
+        {
+          "zh": "吉姆——（尝试用一种无所谓的口吻）那就当汤姆是个骗子，只是拿我开心罢了！那些白灰只能让我的肚子不舒服而已。",
+          "en": "JIM—Because—just because—I lak dat better."
+        },
+        {
+          "zh": "埃拉——（疑惑地）你为什么想要变白？",
+          "en": "ELLA—I wouldn't."
+        },
+        {
+          "zh": "吉姆——因为——只是因为——我更喜欢白色吧。",
+          "en": "I like black. Let's you and me swap. I'd like to be black. (clapping her hands) Gee, that'd be fun, if we only could!"
+        },
+        {
+          "zh": "埃拉——我不喜欢白色。",
+          "en": "JIM—(hesitatingly) Yes—maybe—"
+        },
+        {
+          "zh": "我喜欢黑色。咱们交换吧。我想要变成黑皮肤。（双手合十）哎呀，如果能那样的话，该多有意思呀。",
+          "en": "ELLA—Then they'd call me Crow, and you'd be Painty Face!"
+        },
+        {
+          "zh": "吉姆——（犹豫地）也许——是吧——",
+          "en": "JIM—They wouldn't never dast call you nigger, you bet! I'd kill 'em! (A long pause. Finally she takes his hand shyly. They both keep looking as far away from each other as possible. )"
+        },
+        {
+          "zh": "埃拉——那样他们都会叫我黑乌鸦，叫你花脸蛋了！",
+          "en": "ELLA—I like you."
+        },
+        {
+          "zh": "吉姆——他们一定会叫你黑鬼的，一定会！我会杀了他们！（长时间的停顿。最后她羞涩地牵起他的手。他们都尽力回避对方的眼神。）",
+          "en": "JIM—I like you."
+        },
+        {
+          "zh": "埃拉——我喜欢你。",
+          "en": "ELLA—Do you want to be my feller?"
+        },
+        {
+          "zh": "吉姆——我也喜欢你。",
+          "en": "JIM—Yes."
+        },
+        {
+          "zh": "埃拉——你愿意成为我的男朋友么？",
+          "en": "ELLA—Then I'm your girl."
+        },
+        {
+          "zh": "吉姆——我愿意。",
+          "en": "JIM—Yes. (then grandly) You kin bet none o' de gang gwine call you Painty Face from dis out! I lam' ’em good! (The sun has set. Twilight has fallen on the street. An organ grinder comes up to the corner and plays \"Annie Rooney.\" They stand hand-in-hand and listen. He goes away. It is growing dark.)"
+        },
+        {
+          "zh": "埃拉——那我就是你女朋友了。",
+          "en": "ELLA—(suddenly) Golly, it's late! I'll git a lickin'!"
+        },
+        {
+          "zh": "吉姆——是的。（然后郑重其事地）再不会有人敢叫你花脸蛋了！否则我会好好揍他们一顿！（太阳已经下山。夕阳余晖洒满街道。一位手摇风琴艺人来到街角开始演奏《安妮·鲁尼》。他们俩站在一起，手牵着走，聆听这首曲子。手摇风琴艺人渐渐走远。夜幕也开始降临。）",
+          "en": "JIM—Me, too."
+        },
+        {
+          "zh": "埃拉——（突然地）天哪，已经很晚了。我要挨打了！",
+          "en": "ELLA—I won't mind it much."
+        },
+        {
+          "zh": "吉姆——我也是。",
+          "en": "JIM—Me nuther."
+        },
+        {
+          "zh": "埃拉——但我不怕。",
+          "en": "ELLA—See you going to school tomorrow?"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一幕",
+        "第一场",
+        "纽约下城，黑人区边缘的一个街角。三条狭窄的街道汇聚在一起。街道后面是一座三角形建筑，红色砖墙，共有四层，底层是家杂货店。一幢幢四层公寓沿着两条街道的轮廓线向两边延伸。太平梯上都挤满了人。通往左边的那条街上全是白人，而通向右边的街道上则皆为黑人。这是个炎热的春日。人行道上有八个孩子，四男四女。男孩和女孩中各有两个白人两个黑人。他们正在玩弹珠。黑人男孩中有个名叫吉姆·哈里斯。坐在他身后帮他拿着弹珠的金发白人小女孩叫埃拉·唐尼，皮肤粉嫩而白皙。她今年八岁。他们全神贯注地玩了一会儿弹珠。穿梭而过的行人中有黑人也有白人，黑人自在地享受着美好的春光，白人们则强作欢笑，表情显得不自然。人们听不清他们在说什么。只能听见他们的笑声。通过笑声可以区分出他们的种族。街道上满是嘈杂声——高架铁路的轰隆声，火车头的噗噗声，沉闷缓慢的马车声，以及马蹄踏在大卵石地面上发出的嘚嘚声。从白人街区传来高亢且带有鼻音的男高音，唱着《金丝笼中的孤鸟》的副歌部分。黑人街区则有一个黑人开始唱《我想我得给我的宝贝发个电报》的副歌部分。曲子终了时，从两个街区传来迥然不同的笑声。接着又安静下来。街道旁的路灯逐渐亮了起来，与夕阳的余晖交相辉映。孩子们继续着弹珠游戏。",
+        "白人女孩——（拽着她哥哥的手臂）米基，快些！",
+        "她的哥哥——（凶狠地）你给我滚开！",
+        "你想挨打就随你吧。（起身离开。）",
+        "她的哥哥——哎呀，一边呆着去！",
+        "白人女孩——再不回去老妈会气疯的。",
+        "她的哥哥——（现在有些担心了）我这不是来了吗？慢点走。",
+        "黑人女孩——（对着一个黑人男孩说）乔，走吧。再不走的话我们也要挨揍了。",
+        "乔——走吧。",
+        "米基——今天就玩到这儿吧？我要走喽！（他从地上跳起。）",
+        "另一个白人男孩——我也要走喽！（跳起身来）",
+        "另一个黑人女孩——上帝啊，已经很晚了。",
+        "乔——我该回去吃饭了。",
+        "米基——（对吉姆·哈里斯）你赢了，黑乌鸦吉姆。明天再玩吧。",
+        "吉姆——（满心欢喜地）一言为定啊，米基。大家都要来噢！（他笑了起来。）",
+        "另一个白人男孩——明天我也来！我要把珠子都赢回来。",
+        "吉姆——好哇，矮个子。",
+        "女孩们——快点啦！走吧，快走！（六个孩子们正要一起回家。但他们注意到吉姆和埃拉犹豫着，局促而羞涩地站在一起。大家开始窃笑。）",
+        "乔——大家快看黑乌鸦吉姆。看在上帝的份上，他有女朋友了！（他笑了起来。大家全都笑了。）",
+        "吉姆——（害羞地）随便你说，你这黑鬼！",
+        "米基——快看这两个胆小鬼哟！亲一口！亲一口！（他和其他两个男孩开始起哄。）",
+        "小女孩们——（一同指着埃拉）不要脸！不要脸！大家都知道你的名字了！花脸蛋！花脸蛋！",
+        "埃拉——（低着头）别叫了！",
+        "白人小女孩——他一直帮她拿书呢！",
+        "黑人女孩——埃拉，你就不能找个比他好点的男孩么？看看他的大脚！（她笑了起来。大家也都笑了。吉姆一只脚搭在另一只脚上，看着埃拉。）",
+        "埃拉——不用你管！（她生气地朝他们大步走去。他们兴奋地跳跃着，手舞足蹈，大笑大叫。）",
+        "所有人——发现你们的秘密喽！发现你们的秘密喽！",
+        "米基——大笨蛋！黑乌鸦吉姆胆小鬼！爱上了花脸蛋！",
+        "乔——花脸蛋会让你碰她的娃娃吗，哥们？",
+        "矮个子——娘娘腔！胆小鬼！（埃拉突然哭了起来。大家看见她哭了便都开始起哄。）",
+        "所有人——爱哭鬼！爱哭鬼！瞧瞧她！花脸蛋！",
+        "吉姆——（猛然冲向他们，紧握拳头，愤怒地）都给我闭嘴！我一脚就能把你们踢飞！",
+        "（大家一哄而散，大笑着，叫嚷着，嘲笑着，变得得意洋洋，因为此刻吉姆也被他们激怒了。他回到埃拉身边，羞怯地站着，轮番用一只脚蹭着另一只。突然他蹦出一句）别哭了。我已经把他们赶跑了。",
+        "埃拉——（感到欣慰，礼貌地）谢谢。",
+        "吉姆——（得意洋洋地）没什么。这条街上任何一个人我都能修理。（他伸出臂膀，想要展示他的肌肉。）来摸摸我那肌肉！",
+        "埃拉——（小心翼翼——接着无比崇拜地）我的天哪！",
+        "吉姆——（想要保护人的样子）花脸蛋，只要我在，你就永远都不用害怕。",
+        "埃拉——拜托了，吉姆，请别叫我那个名字！",
+        "吉姆——（懊悔地）我不是故意的。我没意识到你不喜欢这称呼。",
+        "埃拉——确实不喜欢——我最不喜欢别人这么叫我了。",
+        "吉姆——你不必介意。他们只是嫉妒你，仅此而已。",
+        "埃拉——嫉妒？嫉妒我什么？",
+        "吉姆——（指着她的脸蛋）嫉妒这个。白里透红。美丽动人。",
+        "埃拉——我恨我的脸蛋。",
+        "吉姆——你的脸蛋很美。",
+        "是的，它——它真的很美。简直——无与伦比！",
+        "埃拉——我恨它。我希望自己跟你一样是黑皮肤。",
+        "吉姆——（退缩了一下）不，你不会喜欢的。他们会叫你黑乌鸦，还有——巧克力——或是小黑炭。",
+        "埃拉——我不会介意的。",
+        "吉姆——（闷闷不乐地）他们偶尔也会叫你黑鬼。",
+        "埃拉——我也不会介意的。",
+        "吉姆——（谦卑地）你真的不介意？",
+        "埃拉——当然了。（尴尬的停顿）",
+        "吉姆——（突然说）你知道吗，埃拉？自打我上学放学路上帮你拿书起，我每天都喝三次白灰水。汤姆，那个理发师，他跟我说只要我喝得够多，我就能变白。（恳求地）我看上去白点了吗？",
+        "埃拉——（安慰地）有吧——好像——白了一丁点儿——",
+        "吉姆——（尝试用一种无所谓的口吻）那就当汤姆是个骗子，只是拿我开心罢了！那些白灰只能让我的肚子不舒服而已。",
+        "埃拉——（疑惑地）你为什么想要变白？",
+        "吉姆——因为——只是因为——我更喜欢白色吧。",
+        "埃拉——我不喜欢白色。",
+        "我喜欢黑色。咱们交换吧。我想要变成黑皮肤。（双手合十）哎呀，如果能那样的话，该多有意思呀。",
+        "吉姆——（犹豫地）也许——是吧——",
+        "埃拉——那样他们都会叫我黑乌鸦，叫你花脸蛋了！",
+        "吉姆——他们一定会叫你黑鬼的，一定会！我会杀了他们！（长时间的停顿。最后她羞涩地牵起他的手。他们都尽力回避对方的眼神。）",
+        "埃拉——我喜欢你。",
+        "吉姆——我也喜欢你。",
+        "埃拉——你愿意成为我的男朋友么？",
+        "吉姆——我愿意。",
+        "埃拉——那我就是你女朋友了。",
+        "吉姆——是的。（然后郑重其事地）再不会有人敢叫你花脸蛋了！否则我会好好揍他们一顿！（太阳已经下山。夕阳余晖洒满街道。一位手摇风琴艺人来到街角开始演奏《安妮·鲁尼》。他们俩站在一起，手牵着走，聆听这首曲子。手摇风琴艺人渐渐走远。夜幕也开始降临。）",
+        "埃拉——（突然地）天哪，已经很晚了。我要挨打了！",
+        "吉姆——我也是。",
+        "埃拉——但我不怕。"
+      ],
+      "en_paragraphs": [
+        "ACT ONE",
+        "SCENE ONE",
+        "A corner in lower New York, at the edge of a colored district. Three narrow streets converge. A triangular building in the rear, red brick, four-storied, its ground floor a grocery. Four-story tenements stretch away down the skyline of the two streets. The fire escapes are crowded with people. In the street leading left, the faces are all white; in the street leading right, all black. It is hot Spring. On the sidewalk are eight children, four boys and four girls. Two of each sex are white, two black. They are playing marbles. One of the black boys is Jim Harris. The little blonde girl, her complexion rose and white, who sits behind his elbow and holds his marbles is Ella Downey. She is eight. They play the game with concentrated attention for a while. People pass, black and white, the Negroes frankly participants in the spirit of Spring, the whites laughing constrainedly, awkward in natural emotion. Their words are lost. One hears only their laughter. It expresses the difference in race. There are street noises—the clattering roar of the Elevated, the puff of its locomotives, the ruminative lazy sound of a horse-car, the hooves of its team clacking on the cobbles. From the street of the whites a high-pitched, nasal tenor sings the chorus of \"Only a Bird in a Gilded Cage.\" On the street of the blacks a Negro strikes up the chorus of \"I Guess I'll Have to Telegraph My Baby.\" As this singing ends, there is laughter, distinctive in quality, from both streets. Then silence. The light in the street begins to grow brilliant with the glow of the setting sun. The game of marbles goes on.",
+        "WHITE GIRL—(tugging at the elbow of her brother) Come on, Mickey!",
+        "HER BROTHER—(roughly) Aw, gwan, youse!",
+        "WHITE GIRL—Aw right, den. You kin git a lickin' if you wanter. (gets up to move off)",
+        "HER BROTHER—Aw, git off de eart'!",
+        "WHITE GIRL—De old woman'll be madder'n hell!",
+        "HER BROTHER—(worried now) I'm comin’, ain't I? Hold your horses.",
+        "BLACK GIRL—(to a black boy) Come on, you Joe. We gwine git frailed too, you don't hurry.",
+        "JOE—Go long!",
+        "MICKEY—Bust up de game, huh? I gotta run! (jumps to his feet)",
+        "OTHER WHITE BOY—Me, too! (jumps up)",
+        "OTHER BLACK GIRL—Lawdy, it's late!",
+        "JOE—Me for grub!",
+        "MICKEY—(to Jim Harris) You's de winner, Jim Crow. Yeh gotta play tomorrer.",
+        "JIM—(readily) Sure t'ing, Mick. Come one, come all! (He laughs.)",
+        "OTHER WHITE BOY—Me, too! I gotta git back at yuh.",
+        "JIM—Aw right, Shorty.",
+        "LITTLE GIRLS—Hurry! Come on, come on! (The six start off together. Then they notice that Jim and Ella are hesitating, standing awkwardly and shyly together. They turn to mock.)",
+        "JOE—Look at dat Jim Crow! Land sakes, he got a gal! (He laughs. They all laugh.)",
+        "JIM—(ashamed) Ne'er mind, you Chocolate!",
+        "MICKEY—Look at de two softies, will yeh! Mush! Mush! (He and the two other boys take this up.)",
+        "LITTLE GIRLS—(pointing their fingers at Ella) Shame! Shame! Everybody knows your name! Painty Face! Painty Face!",
+        "ELLA—(hanging her head) Shut up!",
+        "LITTLE WHITE GIRL—He's been carrying her books!",
+        "COLORED GIRL—Can't you find nuffin' better'n him, Ella? Look at de big feet he got! (She laughs. They all laugh. Jim puts one foot on top of the other, looking at Ella.)",
+        "ELLA—Mind yer own business, see! (She strides toward them angrily. They jump up and dance in an ecstasy, screaming and laughing.)",
+        "ALL—Found yeh out! Found yeh out!",
+        "MICKEY—Mush-head! Jim Crow de Sissy! Stuck on Painty Face!",
+        "JOE—Will Painty Face let you hold her doll, boy?",
+        "SHORTY—Sissy! Softy! (Ella suddenly begins to cry. At this they all howl.)",
+        "ALL—Cry-baby! Cry-baby! Look at her! Painty Face!",
+        "JIM—(suddenly rushing at them, with clenched fists, furiously) Shut yo' moufs! I kin lick de hull of you!",
+        "(They all run away, laughing, shouting, and jeering, quite triumphant now that they have made him, too, lose his temper. He comes back to Ella, and stands beside her sheepishly, stepping on one foot after the other. Suddenly he blurts out) Don't bawl no more. I done chased 'em.",
+        "ELLA—(comforted, politely) Tanks.",
+        "JIM—(swelling out) It was a cinch. I kin wipe up de street wid any one of dem. (He stretches out his arms, trying to bulge out his biceps. ) Feel dat muscle!",
+        "ELLA—(does so gingerly—then with admiration) My!",
+        "JIM—(protectingly) You mustn't never be scared when I'm hanging round, Painty Face.",
+        "ELLA—Don't call me that, Jim—please!",
+        "JIM—(contritely) I didn't mean nuffin’. I didn't know you'd mind.",
+        "ELLA—I do—more'n anything.",
+        "JIM—You oughtn't to mind. Dey's jealous, dat's what.",
+        "ELLA—Jealous? Of what?",
+        "JIM—(pointing to her face) Of dat. Red 'n' white. It's purty.",
+        "ELLA—I hate it!",
+        "JIM—It's purty.",
+        "Yes, it's—it's purty. It's—outa sight!",
+        "ELLA—I hate it. I wish I was black like you.",
+        "JIM—(sort of shrinking) No you don't. Dey'd call you Crow, den—or Chocolate—or Smoke.",
+        "ELLA—I wouldn't mind.",
+        "JIM—(somberly) Dey'd call you nigger sometimes, too.",
+        "JIM—(humbly) You wouldn't mind?",
+        "ELLA—No, I wouldn't mind. (an awkward pause)",
+        "JIM—(suddenly) You know what, Ella? Since I been tuckin' yo' books to school and back, I been drinkin' lots o' chalk 'n' water tree times a day. Dat Tom, de barber, he tole me dat make me white, if I drink enough. (pleadingly) Does I look whiter?",
+        "ELLA—(comfortingly) Yes—maybe—a little bit—",
+        "JIM—(trying a careless tone) Reckon dat Tom's a liar, an' de joke's on me! Dat chalk only makes me feel kinder sick inside.",
+        "ELLA—(wonderingly) Why do you want to be white?",
+        "JIM—Because—just because—I lak dat better.",
+        "ELLA—I wouldn't.",
+        "I like black. Let's you and me swap. I'd like to be black. (clapping her hands) Gee, that'd be fun, if we only could!",
+        "JIM—(hesitatingly) Yes—maybe—",
+        "ELLA—Then they'd call me Crow, and you'd be Painty Face!",
+        "JIM—They wouldn't never dast call you nigger, you bet! I'd kill 'em! (A long pause. Finally she takes his hand shyly. They both keep looking as far away from each other as possible. )",
+        "ELLA—I like you.",
+        "JIM—I like you.",
+        "ELLA—Do you want to be my feller?",
+        "JIM—Yes.",
+        "ELLA—Then I'm your girl.",
+        "JIM—Yes. (then grandly) You kin bet none o' de gang gwine call you Painty Face from dis out! I lam' ’em good! (The sun has set. Twilight has fallen on the street. An organ grinder comes up to the corner and plays \"Annie Rooney.\" They stand hand-in-hand and listen. He goes away. It is growing dark.)",
+        "ELLA—(suddenly) Golly, it's late! I'll git a lickin'!",
+        "JIM—Me, too.",
+        "ELLA—I won't mind it much.",
+        "JIM—Me nuther.",
+        "ELLA—See you going to school tomorrow?"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "上帝的儿女都有翅膀",
-    "尤金·奥尼尔（美） 著"
-  ],
-  "en_paragraphs": [
-    "Eugene O'Neill",
-    "All God's Childern Got Wings",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n上帝的儿女都有翅膀\n\n尤金·奥尼尔（美） 著",
-  "en_text": "Eugene O'Neill\n\nAll God's Childern Got Wings\n\n北京 Beijing"
+  ]
 }

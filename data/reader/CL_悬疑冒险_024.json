@@ -4,30 +4,468 @@
   "title_en": "The Old Man and the Sea",
   "category": "悬疑冒险经典",
   "author": "欧内斯特·海明威（美） &nbsp;著",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Ernest Hemingway"
-    },
-    {
-      "zh": "老人与海",
-      "en": "The Old Man and the Sea"
-    },
-    {
-      "zh": "欧内斯特·海明威（美） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "part0120",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "To Charlie Shribner And To Max Perkins"
+        },
+        {
+          "zh": "献给查利·施里布纳和马克斯·珀金斯",
+          "en": "The Old Man and the Sea"
+        },
+        {
+          "zh": "老人与海",
+          "en": "He was an old man who fished alone in a skiff in the Gulf Stream and he had gone eighty-four days now without taking a fish. In the first forty days a boy had been with him. But after forty days without a fish the boy's parents had told him that the old man was now definitely and finally salao, which is the worst form of unlucky, and the boy had gone at their orders in another boat which caught three good fish the first week. It made the boy sad to see the old man come in each day with his skiff empty and he always went down to help him carry either the coiled lines or the gaff and harpoon and the sail that was furled around the mast. The sail was patched with flour sacks and, furled, it looked like the flag of permanent defeat."
+        },
+        {
+          "zh": "他是一位在湾流中的一条小船上独自垂钓的老人，至今他已去了八十四天，却未钓到一条鱼。开始的四十天，有个男孩和他在一起。但是，四十天后还没钓到一条鱼，男孩的父母告诉他，这个老头是彻头彻尾地走了霉运，也就是说倒霉透顶了。于是，在父母的吩咐下，男孩上了另一条船，第一周就捕到了三条好鱼。看到老人每天总是空船归来，男孩心里很难过，他总是下岸去帮老人拿卷起的钓线，或是手钩、鱼叉和缠在桅杆上的帆。这帆用面粉袋打着补丁，收起时，就像一面象征着永远失败的旗子。",
+          "en": "The old man was thin and gaunt with deep wrinkles in the back of his neck. The brown blotches of the benevolent skin cancer the sun brings from its reflection on the tropic sea were on his cheeks. The blotches ran well down the sides of his face and his hands had the deep-creased scars from handling heavy fish on the cords. But none of these scars were fresh. They were as old as erosions in a fishless desert."
+        },
+        {
+          "zh": "老人瘦削而憔悴，脖子后面有着深深的皱纹。他的脸颊上有些棕色的斑点，那是一种良性皮肤癌，是由于太阳在热带海面上的反射光线的照射而形成的。这些斑点从他面容的两侧蔓延下去，他的双手有些很深的疤痕，是在对付钓线上的大鱼时留下的。但这些疤痕没有一块是刚刚留下的。它们老得就像无鱼的沙漠上的侵蚀地一样。",
+          "en": "Everything about him was old except his eyes and they were the same color as the sea and were cheerful and undefeated."
+        },
+        {
+          "zh": "他的一切都很老，只有那双眼睛，它们与海水同色，充满欢乐，不可战胜。",
+          "en": "\"Santiago,\" the boy said to him as they climbed the bank from where the skiff was hauled up. \"I could go with you again. We've made some money.\""
+        },
+        {
+          "zh": "“圣地亚哥，”他们从小船停泊的地方爬上岸时，男孩对他说，“我又能和你一起出海了。我们赚了点钱。”",
+          "en": "The old man had taught the boy to fish and the boy loved him."
+        },
+        {
+          "zh": "老人曾教过男孩捕鱼，男孩爱他。",
+          "en": "\"No,\" the old man said. \"You're with a lucky boat. Stay with them.\""
+        },
+        {
+          "zh": "“不行。”老人说，“你遇上了一条幸运的船。跟着他们吧。”",
+          "en": "\"But remember how you went eighty-seven days without fish and then we caught big ones every day for three weeks.”"
+        },
+        {
+          "zh": "“可是，还记得吗，您有一次一连八十七天没捕到一条鱼，然后接下来的三个礼拜，我们每天都捕到大鱼。”",
+          "en": "\"I remember,\" the old man said. \"I know you did not leave me because you doubted.\""
+        },
+        {
+          "zh": "“我记得。”老人说，“我知道你不是因为怀疑才离开我的。”",
+          "en": "\"It was papa made me leave. I am a boy and I must obey him.\""
+        },
+        {
+          "zh": "“是爸爸叫我离开的。我还是个孩子，必须得听他的。”",
+          "en": "\"I know,\" the old man said. \"It is quite normal.\""
+        },
+        {
+          "zh": "“我知道，”老人说，“这是人之常情。”",
+          "en": "\"He hasn't much faith.\""
+        },
+        {
+          "zh": "“他信心不足。”",
+          "en": "\"No,\" the old man said. \"But we have. Haven't we?\""
+        },
+        {
+          "zh": "“是的，”老人说，“但我们有信心。不是吗？”",
+          "en": "\"Yes,\" the boy said. \"Can I offer you a beer on the Terrace and then we'll take the stuff home.\""
+        },
+        {
+          "zh": "“没错。”男孩说，“我可以请您去露台饭店喝杯啤酒吗，然后咱们再把这些渔具带回家。”",
+          "en": "\"Why not?\" the old man said. \"Between fishermen.\""
+        },
+        {
+          "zh": "“那好啊！”老人说，“都是渔人嘛！”",
+          "en": "They sat on the Terrace and many of the fishermen made fun of the old man and he was not angry. Others, of the older fishermen, looked at him and were sad. But they did not show it and they spoke politely about the current and the depths they had drifted their lines at and the steady good weather and of what they had seen. The successful fishermen of that day were already in and had butchered their marlin out and carried them laid full length across two planks, with two men staggering at the end of each plank, to the fish house where they waited for the ice truck to carry them to the market in Havana. Those who had caught sharks had taken them to the shark factory on the other side of the cove where they were hoisted on a block and tackle, their livers removed, their fins cut off and their hides skinned out and their flesh cut into strips for salting."
+        },
+        {
+          "zh": "他们坐在露台上，许多渔夫都取笑老人，老人并不生气。其他一些年长的渔夫看着他，感到难过。但他们并没有表现出来，他们礼貌地谈论着水流，谈着他们把钓线放到海下的深度和一贯的好天气，还谈到他们的见闻。当天打到鱼的渔夫们都已经来了，已把他们捕到的枪鱼剖开，整片地放在两块木板上，有两个人摇摇晃晃地分别抬着木板的两端，把鱼送往鱼站，在那儿等待冷冻车把它们运往哈瓦那的市场。那些捉到鲨鱼的人已把它们送到了河湾另一边的鲨鱼厂，在那儿，鲨鱼被滑轮组吊起，除去肝脏，切掉鱼鳍，剥去外皮，鱼肉被切成条状，供腌制之用。",
+          "en": "When the wind was in the east a smell came across the harbour from the shark factory; but today there was only the faint edge of the odour because the wind had backed into the north and then dropped off and it was pleasant and sunny on the Terrace."
+        },
+        {
+          "zh": "当东风刮起时，会有一股气味从鲨鱼加工厂越过海湾传出来；但今天，仅有微微的一丝气味，因为风已经退回了北方，后来又渐渐停息了。露台上天气宜人、阳光灿烂。",
+          "en": "\"Santiago,\" the boy said."
+        },
+        {
+          "zh": "“圣地亚哥。”男孩说。",
+          "en": "\"Yes,\" the old man said. He was holding his glass and thinking of many years ago."
+        },
+        {
+          "zh": "“嗯。”老人说。他手握酒杯，想着许多年前的事。",
+          "en": "\"Can I go out to get sardines for you for tomorrow?\""
+        },
+        {
+          "zh": "“我出去弄点沙丁鱼来给你明天用好吗？”",
+          "en": "\"No. Go and play baseball. I can still row and Rogelio will throw the net.\""
+        },
+        {
+          "zh": "“不用。去打棒球吧。我还能划船，罗杰利奥会撒网的。”",
+          "en": "\"I would like to go. If I cannot fish with you, I would like to serve in some way.\""
+        },
+        {
+          "zh": "“我想去。即使不能和您一起钓鱼，我也想帮您做点什么。”",
+          "en": "\"You bought me a beer,\" the old man said. \"You are already a man.\""
+        },
+        {
+          "zh": "“你请我喝过啤酒了，”老人说,“你已经是个大人了。”",
+          "en": "\"How old was I when you first took me in a boat?\""
+        },
+        {
+          "zh": "“您第一次带我上船时，我有多大？”",
+          "en": "\"Five and you nearly were killed when I brought the fish in too green and he nearly tore the boat to pieces. Can you remember?\""
+        },
+        {
+          "zh": "“五岁，那天我捞上来一条活蹦乱跳的鱼，它差点把船撞成碎片，你也险些丧命啊。你还记得吗？”",
+          "en": "\"I can remember the tail slapping and banging and the thwart breaking and the noise of the clubbing. I can remember you throwing me into the bow where the wet coiled lines were and feeling the whole boat shiver and the noise of you clubbing him like chopping a tree down and the sweet blood smell all over me.\""
+        },
+        {
+          "zh": "“我记得那鱼的尾巴东拍西撞，打断了船上的横坐板，还记得棍棒打鱼的声音。我记得您把我推向船头，那儿放着湿湿的卷着的钓线，我感觉整条船都在颤抖，还听到您用棍子打它的啪啪声，就像在砍一棵树，我还记得我浑身上下那甜甜的血腥味。”",
+          "en": "\"Can you really remember that or did I just tell it to you?\""
+        },
+        {
+          "zh": "“你真的记得那些事吗，还是我前不久给你讲过？”",
+          "en": "\"I remember everything from when we first went together.\""
+        },
+        {
+          "zh": "“从我们第一次一块儿出海开始，所有的事我都记得。”",
+          "en": "The old man looked at him with his sun-burned, confident loving eyes."
+        },
+        {
+          "zh": "老人用他那饱经日晒而又自信坚定、充满爱意的眼睛望着他。",
+          "en": "\"If you were my boy I'd take you out and gamble,\" he said. \"But you are your father's and your mother's and you are in a lucky boat.\""
+        },
+        {
+          "zh": "“你要是我儿子，我肯定会带你出去闯荡一番。”他说，“可你是你爸爸妈妈的孩子，而且你又搭上了一条幸运的船。”",
+          "en": "\"May I get the sardines? I know where I can get four baits too.\""
+        },
+        {
+          "zh": "“我去弄些沙丁鱼来可以吗？我知道从哪可以弄来四个鱼饵。”",
+          "en": "\"I have mine left from today. I put them in salt in the box.\""
+        },
+        {
+          "zh": "“今天我自己还剩了点儿。我把它们放在盒子里用盐腌上了。”",
+          "en": "\"Let me get four fresh ones.\""
+        },
+        {
+          "zh": "“我去弄四条新鲜的吧！”",
+          "en": "\"One,\" the old man said. His hope and his confidence had never gone. But now they were freshening as when the breeze rises."
+        },
+        {
+          "zh": "“一条就行了。”老人说。他从来没有失去过希望和信心。但现在，它们又像微风拂起时那样清新了。",
+          "en": "\"Two,\" the boy said."
+        },
+        {
+          "zh": "“两条吧。”男孩说。",
+          "en": "\"Two,\" the old man agreed. \"You didn't steal them?\""
+        },
+        {
+          "zh": "“两条就两条。”老人答应了。“你不是去偷吧？”",
+          "en": "\"I would,\" the boy said. \"But I bought these.\""
+        },
+        {
+          "zh": "“我倒想去偷，”男孩说，“但这些是我买来的。”",
+          "en": "\"Thank you,\" the old man said. He was too simple to wonder when he had attained humility. But he knew he had attained it and he knew it was not disgraceful and it carried no loss of true pride."
+        },
+        {
+          "zh": "“谢谢你。”老人说。他太纯朴了，不会去想自己何时变得这样谦卑。但他知道，自己已经变得谦卑了，也知道这没什么不光彩的，不会伤害到真正的自尊。",
+          "en": "\"Tomorrow is going to be a good day with this current,\" he said."
+        },
+        {
+          "zh": "“瞧这水流，明天会是个好日子。”他说。",
+          "en": "\"Where are you going?\" the boy asked."
+        },
+        {
+          "zh": "“您要去哪儿？”男孩问。",
+          "en": "\"Far out to come in when the wind shifts. I want to be out before it is light.\""
+        },
+        {
+          "zh": "“去远方，风向变了才回来。我想在天亮前就动身。”",
+          "en": "\"I'll try to get him to work far out,\" the boy said. \"Then if you hook something truly big we can come to your aid.\""
+        },
+        {
+          "zh": "“我会想办法让我的船主也往远开。”男孩说，“那样，您要是钓到大家伙，我们就能去帮您了。”",
+          "en": "\"He does not like to work too far out.\""
+        },
+        {
+          "zh": "“他不想开太远的。”",
+          "en": "\"No,\" the boy said. \"But I will see something that he cannot see such as a bird working and get him to come out after dolphin.\""
+        },
+        {
+          "zh": "“是这样。”男孩说，“但我会看见一些他看不见的东西，比如说空中飞的鸟，我还会告诉他去赶追鲯鳅。”",
+          "en": "\"Are his eyes that bad?\""
+        },
+        {
+          "zh": "“他眼神那么差吗？”",
+          "en": "\"He is almost blind.\""
+        },
+        {
+          "zh": "“他几乎是个瞎子。”",
+          "en": "\"It is strange,\" the old man said. \"He never went turtle-ing. That is what kills the eyes.”"
+        },
+        {
+          "zh": "“真怪了,”老人说,“他从没捉过海龟。那才会伤眼睛呢。”",
+          "en": "\"But you went turtle-ing for years off the Mosquito Coast and your eyes are good.”"
+        },
+        {
+          "zh": "“可您在莫斯基托海岸捕了好多年海龟，您的眼睛还是很好啊。”",
+          "en": "\"I am a strange old man.\""
+        },
+        {
+          "zh": "“我是个怪老头。”",
+          "en": "\"But are you strong enough now for a truly big fish?\""
+        },
+        {
+          "zh": "“不过，您现在还能有足够的力气对付真正的大鱼吗？”",
+          "en": "\"I think so. And there are many tricks.\""
+        },
+        {
+          "zh": "“有啊。而且有好多诀窍呢。”",
+          "en": "\"Let us take the stuff home,\" the boy said. \"So I can get the cast net and go after the sardines.\""
+        },
+        {
+          "zh": "“咱们把这些东西拿回家吧，”男孩说，“这样我就能拿上鱼网去捉沙丁鱼了。”",
+          "en": "They picked up the gear from the boat. The old man carried the mast on his shoulder and the boy carried the wooden box with the coiled, hard-braided brown lines, the gaff and the harpoon with its shaft. The box with the baits was under the stern of the skiff along with the club that was used to subdue the big fish when they were brought alongside. No one would steal from the old man but it was better to take the sail and the heavy lines home as the dew was bad for them and, though he was quite sure no local people would steal from him, the old man thought that a gaff and a harpoon were needless temptations to leave in a boat."
+        },
+        {
+          "zh": "他们从船上拿起渔具。老人把桅杆扛在肩上，男孩抱着一个木箱，里面装着卷起来的结实的棕色钓线，还有手钩和带杆子的鱼叉。装鱼饵的盒子和一根棍子一起，都放在了小船的船尾下面，这棍子是用来制服被拖到船边的大鱼的。没人会偷老人的东西，但最好还是把帆和沉重的钓线拿回家，因为露水会对这些东西没有好处，而且，虽说老人深信当地人不会偷他的东西，但他还是觉得，把手钩和鱼叉放在船上是不必要的诱惑。",
+          "en": "They walked up the road together to the old man's shack and went in through its open door. The old man leaned the mast with its wrapped sail against the wall and the boy put the box and the other gear beside it. The mast was nearly as long as the one room of the shack. The shack was made of the tough bud-shields of the royal palm which are called guano and in it there was a bed, a table, one chair, and a place on the dirt floor to cook with charcoal. On the brown walls of the flattened, overlapping leaves of the sturdy fibered guano there was a picture in color of the Sacred Heart of Jesus and another of the Virgin of Cobre. These were relics of his wife. Once there had been a tinted photograph of his wife on the wall but he had taken it down because it made him too lonely to see it and it was on the shelf in the corner under his clean shirt."
+        },
+        {
+          "zh": "他们沿着马路走到了老人的棚屋，门开着，他们走了进去。老人把缠着帆的桅杆靠在墙上，男孩把盒子和其他渔具放在它旁边。桅杆几乎和棚屋的单间屋子一样长。这棚屋是用王棕树上被称为“鸟粪”的坚硬的芽壳搭造而成的，里面有一张床、一张桌子、一把椅子，泥地上还有一处用炭烧饭的地方。棕色的墙是用有着坚韧纤维的“鸟粪”压平后紧密相叠而成，墙上挂着一幅彩色的耶稣圣心图，还有一幅科伯圣母图。这些是他妻子的遗物。墙上也曾挂着他妻子的彩照，但他把它摘下来了，因为看到它会令他感到很孤独。那照片如今被放在了屋角的架子上，他的一件干净衬衫的下面。",
+          "en": "\"What do you have to eat?\" the boy asked."
+        },
+        {
+          "zh": "“您吃什么啊？”男孩问。",
+          "en": "\"A pot of yellow rice with fish. Do you want some?\""
+        },
+        {
+          "zh": "“一锅黄米饭煮鱼。想来点吗？”",
+          "en": "\"No. I will eat at home. Do you want me to make the fire?\""
+        },
+        {
+          "zh": "“不了。我回家吃。您需要我生火吗？”",
+          "en": "\"No. I will make it later on. Or I may eat the rice cold.\""
+        },
+        {
+          "zh": "“不用。一会儿我生吧。或者，兴许我就凉着吃了。”",
+          "en": "\"May I take the cast net?\""
+        },
+        {
+          "zh": "“我可以拿走鱼网吗？”",
+          "en": "\"Of course.\""
+        },
+        {
+          "zh": "“当然可以啦。”",
+          "en": "There was no cast net and the boy remembered when they had sold it. But they went through this fiction every day."
+        },
+        {
+          "zh": "其实并没有鱼网，男孩还记得他们是什么时候卖掉它的。但他们每天都要编这样的谎话。",
+          "en": "There was no pot of yellow rice and fish and the boy knew this too."
+        },
+        {
+          "zh": "而且根本就没有黄米饭煮鱼，这个男孩也知道。",
+          "en": "\"Eighty-five is a lucky number,\" the old man said. \"How would you like to see me bring one in that dressed out over a thousand pounds?\""
+        },
+        {
+          "zh": "“八十五是个吉利数字。”老人说，“你想不想看到我捉回一条去掉内脏净重一千多磅的鱼呢？”",
+          "en": "\"I'll get the cast net and go for sardines. Will you sit in the sun in the doorway?\""
+        },
+        {
+          "zh": "“我去拿鱼网捉沙丁鱼去。您坐在门口晒晒太阳好吗？”",
+          "en": "\"Yes. I have yesterday's paper and I will read the baseball.\""
+        },
+        {
+          "zh": "“好。我有昨天的报纸，我要看下棒球信息。”",
+          "en": "The boy did not know whether yesterday's paper was a fiction too. But the old man brought it out from under the bed."
+        },
+        {
+          "zh": "男孩不知道昨天的报纸是不是也是谎话。可老人把它从床底下拿出来了。",
+          "en": "\"Perico gave it to me at the bodega,\" he explained."
+        },
+        {
+          "zh": "“佩里科在杂货店给我的。”他解释道。",
+          "en": "\"I'll be back when I have the sardines. I'll keep yours and mine together on ice and we can share them in the morning. When I come back you can tell me about the baseball.\""
+        },
+        {
+          "zh": "“我捉到沙丁鱼就回来。我会把您的鱼和我的一块搁在冰上，明天早上我们就能分着用了。我回来时，您告诉我棒球赛的情况。”",
+          "en": "\"The Yankees cannot lose.\""
+        },
+        {
+          "zh": "“扬基队一定不会输的。”",
+          "en": "\"But I fear the Indians of Cleveland.\""
+        },
+        {
+          "zh": "“可我怕克利夫兰印第安人队会赢。”",
+          "en": "\"Have faith in the Yankees my son. Think of the great DiMaggio.\""
+        },
+        {
+          "zh": "“要对扬基队有信心，孩子。想想迪马乔有多棒。”",
+          "en": "\"I fear both the Tigers of Detroit and the Indians of Cleveland.\""
+        },
+        {
+          "zh": "“底特律老虎队和克利夫兰印第安人队，这两个队我都怕。”",
+          "en": "\"Be careful or you will fear even the Reds of Cincinnati and the White Sax of Chicago.\""
+        },
+        {
+          "zh": "“当心，不然你连辛辛那提红队和芝加哥白短袜队都要怕了。”",
+          "en": "\"You study it and tell me when I come back.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "献给查利·施里布纳和马克斯·珀金斯",
+        "老人与海",
+        "他是一位在湾流中的一条小船上独自垂钓的老人，至今他已去了八十四天，却未钓到一条鱼。开始的四十天，有个男孩和他在一起。但是，四十天后还没钓到一条鱼，男孩的父母告诉他，这个老头是彻头彻尾地走了霉运，也就是说倒霉透顶了。于是，在父母的吩咐下，男孩上了另一条船，第一周就捕到了三条好鱼。看到老人每天总是空船归来，男孩心里很难过，他总是下岸去帮老人拿卷起的钓线，或是手钩、鱼叉和缠在桅杆上的帆。这帆用面粉袋打着补丁，收起时，就像一面象征着永远失败的旗子。",
+        "老人瘦削而憔悴，脖子后面有着深深的皱纹。他的脸颊上有些棕色的斑点，那是一种良性皮肤癌，是由于太阳在热带海面上的反射光线的照射而形成的。这些斑点从他面容的两侧蔓延下去，他的双手有些很深的疤痕，是在对付钓线上的大鱼时留下的。但这些疤痕没有一块是刚刚留下的。它们老得就像无鱼的沙漠上的侵蚀地一样。",
+        "他的一切都很老，只有那双眼睛，它们与海水同色，充满欢乐，不可战胜。",
+        "“圣地亚哥，”他们从小船停泊的地方爬上岸时，男孩对他说，“我又能和你一起出海了。我们赚了点钱。”",
+        "老人曾教过男孩捕鱼，男孩爱他。",
+        "“不行。”老人说，“你遇上了一条幸运的船。跟着他们吧。”",
+        "“可是，还记得吗，您有一次一连八十七天没捕到一条鱼，然后接下来的三个礼拜，我们每天都捕到大鱼。”",
+        "“我记得。”老人说，“我知道你不是因为怀疑才离开我的。”",
+        "“是爸爸叫我离开的。我还是个孩子，必须得听他的。”",
+        "“我知道，”老人说，“这是人之常情。”",
+        "“他信心不足。”",
+        "“是的，”老人说，“但我们有信心。不是吗？”",
+        "“没错。”男孩说，“我可以请您去露台饭店喝杯啤酒吗，然后咱们再把这些渔具带回家。”",
+        "“那好啊！”老人说，“都是渔人嘛！”",
+        "他们坐在露台上，许多渔夫都取笑老人，老人并不生气。其他一些年长的渔夫看着他，感到难过。但他们并没有表现出来，他们礼貌地谈论着水流，谈着他们把钓线放到海下的深度和一贯的好天气，还谈到他们的见闻。当天打到鱼的渔夫们都已经来了，已把他们捕到的枪鱼剖开，整片地放在两块木板上，有两个人摇摇晃晃地分别抬着木板的两端，把鱼送往鱼站，在那儿等待冷冻车把它们运往哈瓦那的市场。那些捉到鲨鱼的人已把它们送到了河湾另一边的鲨鱼厂，在那儿，鲨鱼被滑轮组吊起，除去肝脏，切掉鱼鳍，剥去外皮，鱼肉被切成条状，供腌制之用。",
+        "当东风刮起时，会有一股气味从鲨鱼加工厂越过海湾传出来；但今天，仅有微微的一丝气味，因为风已经退回了北方，后来又渐渐停息了。露台上天气宜人、阳光灿烂。",
+        "“圣地亚哥。”男孩说。",
+        "“嗯。”老人说。他手握酒杯，想着许多年前的事。",
+        "“我出去弄点沙丁鱼来给你明天用好吗？”",
+        "“不用。去打棒球吧。我还能划船，罗杰利奥会撒网的。”",
+        "“我想去。即使不能和您一起钓鱼，我也想帮您做点什么。”",
+        "“你请我喝过啤酒了，”老人说,“你已经是个大人了。”",
+        "“您第一次带我上船时，我有多大？”",
+        "“五岁，那天我捞上来一条活蹦乱跳的鱼，它差点把船撞成碎片，你也险些丧命啊。你还记得吗？”",
+        "“我记得那鱼的尾巴东拍西撞，打断了船上的横坐板，还记得棍棒打鱼的声音。我记得您把我推向船头，那儿放着湿湿的卷着的钓线，我感觉整条船都在颤抖，还听到您用棍子打它的啪啪声，就像在砍一棵树，我还记得我浑身上下那甜甜的血腥味。”",
+        "“你真的记得那些事吗，还是我前不久给你讲过？”",
+        "“从我们第一次一块儿出海开始，所有的事我都记得。”",
+        "老人用他那饱经日晒而又自信坚定、充满爱意的眼睛望着他。",
+        "“你要是我儿子，我肯定会带你出去闯荡一番。”他说，“可你是你爸爸妈妈的孩子，而且你又搭上了一条幸运的船。”",
+        "“我去弄些沙丁鱼来可以吗？我知道从哪可以弄来四个鱼饵。”",
+        "“今天我自己还剩了点儿。我把它们放在盒子里用盐腌上了。”",
+        "“我去弄四条新鲜的吧！”",
+        "“一条就行了。”老人说。他从来没有失去过希望和信心。但现在，它们又像微风拂起时那样清新了。",
+        "“两条吧。”男孩说。",
+        "“两条就两条。”老人答应了。“你不是去偷吧？”",
+        "“我倒想去偷，”男孩说，“但这些是我买来的。”",
+        "“谢谢你。”老人说。他太纯朴了，不会去想自己何时变得这样谦卑。但他知道，自己已经变得谦卑了，也知道这没什么不光彩的，不会伤害到真正的自尊。",
+        "“瞧这水流，明天会是个好日子。”他说。",
+        "“您要去哪儿？”男孩问。",
+        "“去远方，风向变了才回来。我想在天亮前就动身。”",
+        "“我会想办法让我的船主也往远开。”男孩说，“那样，您要是钓到大家伙，我们就能去帮您了。”",
+        "“他不想开太远的。”",
+        "“是这样。”男孩说，“但我会看见一些他看不见的东西，比如说空中飞的鸟，我还会告诉他去赶追鲯鳅。”",
+        "“他眼神那么差吗？”",
+        "“他几乎是个瞎子。”",
+        "“真怪了,”老人说,“他从没捉过海龟。那才会伤眼睛呢。”",
+        "“可您在莫斯基托海岸捕了好多年海龟，您的眼睛还是很好啊。”",
+        "“我是个怪老头。”",
+        "“不过，您现在还能有足够的力气对付真正的大鱼吗？”",
+        "“有啊。而且有好多诀窍呢。”",
+        "“咱们把这些东西拿回家吧，”男孩说，“这样我就能拿上鱼网去捉沙丁鱼了。”",
+        "他们从船上拿起渔具。老人把桅杆扛在肩上，男孩抱着一个木箱，里面装着卷起来的结实的棕色钓线，还有手钩和带杆子的鱼叉。装鱼饵的盒子和一根棍子一起，都放在了小船的船尾下面，这棍子是用来制服被拖到船边的大鱼的。没人会偷老人的东西，但最好还是把帆和沉重的钓线拿回家，因为露水会对这些东西没有好处，而且，虽说老人深信当地人不会偷他的东西，但他还是觉得，把手钩和鱼叉放在船上是不必要的诱惑。",
+        "他们沿着马路走到了老人的棚屋，门开着，他们走了进去。老人把缠着帆的桅杆靠在墙上，男孩把盒子和其他渔具放在它旁边。桅杆几乎和棚屋的单间屋子一样长。这棚屋是用王棕树上被称为“鸟粪”的坚硬的芽壳搭造而成的，里面有一张床、一张桌子、一把椅子，泥地上还有一处用炭烧饭的地方。棕色的墙是用有着坚韧纤维的“鸟粪”压平后紧密相叠而成，墙上挂着一幅彩色的耶稣圣心图，还有一幅科伯圣母图。这些是他妻子的遗物。墙上也曾挂着他妻子的彩照，但他把它摘下来了，因为看到它会令他感到很孤独。那照片如今被放在了屋角的架子上，他的一件干净衬衫的下面。",
+        "“您吃什么啊？”男孩问。",
+        "“一锅黄米饭煮鱼。想来点吗？”",
+        "“不了。我回家吃。您需要我生火吗？”",
+        "“不用。一会儿我生吧。或者，兴许我就凉着吃了。”",
+        "“我可以拿走鱼网吗？”",
+        "“当然可以啦。”",
+        "其实并没有鱼网，男孩还记得他们是什么时候卖掉它的。但他们每天都要编这样的谎话。",
+        "而且根本就没有黄米饭煮鱼，这个男孩也知道。",
+        "“八十五是个吉利数字。”老人说，“你想不想看到我捉回一条去掉内脏净重一千多磅的鱼呢？”",
+        "“我去拿鱼网捉沙丁鱼去。您坐在门口晒晒太阳好吗？”",
+        "“好。我有昨天的报纸，我要看下棒球信息。”",
+        "男孩不知道昨天的报纸是不是也是谎话。可老人把它从床底下拿出来了。",
+        "“佩里科在杂货店给我的。”他解释道。",
+        "“我捉到沙丁鱼就回来。我会把您的鱼和我的一块搁在冰上，明天早上我们就能分着用了。我回来时，您告诉我棒球赛的情况。”",
+        "“扬基队一定不会输的。”",
+        "“可我怕克利夫兰印第安人队会赢。”",
+        "“要对扬基队有信心，孩子。想想迪马乔有多棒。”",
+        "“底特律老虎队和克利夫兰印第安人队，这两个队我都怕。”",
+        "“当心，不然你连辛辛那提红队和芝加哥白短袜队都要怕了。”"
+      ],
+      "en_paragraphs": [
+        "To Charlie Shribner And To Max Perkins",
+        "The Old Man and the Sea",
+        "He was an old man who fished alone in a skiff in the Gulf Stream and he had gone eighty-four days now without taking a fish. In the first forty days a boy had been with him. But after forty days without a fish the boy's parents had told him that the old man was now definitely and finally salao, which is the worst form of unlucky, and the boy had gone at their orders in another boat which caught three good fish the first week. It made the boy sad to see the old man come in each day with his skiff empty and he always went down to help him carry either the coiled lines or the gaff and harpoon and the sail that was furled around the mast. The sail was patched with flour sacks and, furled, it looked like the flag of permanent defeat.",
+        "The old man was thin and gaunt with deep wrinkles in the back of his neck. The brown blotches of the benevolent skin cancer the sun brings from its reflection on the tropic sea were on his cheeks. The blotches ran well down the sides of his face and his hands had the deep-creased scars from handling heavy fish on the cords. But none of these scars were fresh. They were as old as erosions in a fishless desert.",
+        "Everything about him was old except his eyes and they were the same color as the sea and were cheerful and undefeated.",
+        "\"Santiago,\" the boy said to him as they climbed the bank from where the skiff was hauled up. \"I could go with you again. We've made some money.\"",
+        "The old man had taught the boy to fish and the boy loved him.",
+        "\"No,\" the old man said. \"You're with a lucky boat. Stay with them.\"",
+        "\"But remember how you went eighty-seven days without fish and then we caught big ones every day for three weeks.”",
+        "\"I remember,\" the old man said. \"I know you did not leave me because you doubted.\"",
+        "\"It was papa made me leave. I am a boy and I must obey him.\"",
+        "\"I know,\" the old man said. \"It is quite normal.\"",
+        "\"He hasn't much faith.\"",
+        "\"No,\" the old man said. \"But we have. Haven't we?\"",
+        "\"Yes,\" the boy said. \"Can I offer you a beer on the Terrace and then we'll take the stuff home.\"",
+        "\"Why not?\" the old man said. \"Between fishermen.\"",
+        "They sat on the Terrace and many of the fishermen made fun of the old man and he was not angry. Others, of the older fishermen, looked at him and were sad. But they did not show it and they spoke politely about the current and the depths they had drifted their lines at and the steady good weather and of what they had seen. The successful fishermen of that day were already in and had butchered their marlin out and carried them laid full length across two planks, with two men staggering at the end of each plank, to the fish house where they waited for the ice truck to carry them to the market in Havana. Those who had caught sharks had taken them to the shark factory on the other side of the cove where they were hoisted on a block and tackle, their livers removed, their fins cut off and their hides skinned out and their flesh cut into strips for salting.",
+        "When the wind was in the east a smell came across the harbour from the shark factory; but today there was only the faint edge of the odour because the wind had backed into the north and then dropped off and it was pleasant and sunny on the Terrace.",
+        "\"Santiago,\" the boy said.",
+        "\"Yes,\" the old man said. He was holding his glass and thinking of many years ago.",
+        "\"Can I go out to get sardines for you for tomorrow?\"",
+        "\"No. Go and play baseball. I can still row and Rogelio will throw the net.\"",
+        "\"I would like to go. If I cannot fish with you, I would like to serve in some way.\"",
+        "\"You bought me a beer,\" the old man said. \"You are already a man.\"",
+        "\"How old was I when you first took me in a boat?\"",
+        "\"Five and you nearly were killed when I brought the fish in too green and he nearly tore the boat to pieces. Can you remember?\"",
+        "\"I can remember the tail slapping and banging and the thwart breaking and the noise of the clubbing. I can remember you throwing me into the bow where the wet coiled lines were and feeling the whole boat shiver and the noise of you clubbing him like chopping a tree down and the sweet blood smell all over me.\"",
+        "\"Can you really remember that or did I just tell it to you?\"",
+        "\"I remember everything from when we first went together.\"",
+        "The old man looked at him with his sun-burned, confident loving eyes.",
+        "\"If you were my boy I'd take you out and gamble,\" he said. \"But you are your father's and your mother's and you are in a lucky boat.\"",
+        "\"May I get the sardines? I know where I can get four baits too.\"",
+        "\"I have mine left from today. I put them in salt in the box.\"",
+        "\"Let me get four fresh ones.\"",
+        "\"One,\" the old man said. His hope and his confidence had never gone. But now they were freshening as when the breeze rises.",
+        "\"Two,\" the boy said.",
+        "\"Two,\" the old man agreed. \"You didn't steal them?\"",
+        "\"I would,\" the boy said. \"But I bought these.\"",
+        "\"Thank you,\" the old man said. He was too simple to wonder when he had attained humility. But he knew he had attained it and he knew it was not disgraceful and it carried no loss of true pride.",
+        "\"Tomorrow is going to be a good day with this current,\" he said.",
+        "\"Where are you going?\" the boy asked.",
+        "\"Far out to come in when the wind shifts. I want to be out before it is light.\"",
+        "\"I'll try to get him to work far out,\" the boy said. \"Then if you hook something truly big we can come to your aid.\"",
+        "\"He does not like to work too far out.\"",
+        "\"No,\" the boy said. \"But I will see something that he cannot see such as a bird working and get him to come out after dolphin.\"",
+        "\"Are his eyes that bad?\"",
+        "\"He is almost blind.\"",
+        "\"It is strange,\" the old man said. \"He never went turtle-ing. That is what kills the eyes.”",
+        "\"But you went turtle-ing for years off the Mosquito Coast and your eyes are good.”",
+        "\"I am a strange old man.\"",
+        "\"But are you strong enough now for a truly big fish?\"",
+        "\"I think so. And there are many tricks.\"",
+        "\"Let us take the stuff home,\" the boy said. \"So I can get the cast net and go after the sardines.\"",
+        "They picked up the gear from the boat. The old man carried the mast on his shoulder and the boy carried the wooden box with the coiled, hard-braided brown lines, the gaff and the harpoon with its shaft. The box with the baits was under the stern of the skiff along with the club that was used to subdue the big fish when they were brought alongside. No one would steal from the old man but it was better to take the sail and the heavy lines home as the dew was bad for them and, though he was quite sure no local people would steal from him, the old man thought that a gaff and a harpoon were needless temptations to leave in a boat.",
+        "They walked up the road together to the old man's shack and went in through its open door. The old man leaned the mast with its wrapped sail against the wall and the boy put the box and the other gear beside it. The mast was nearly as long as the one room of the shack. The shack was made of the tough bud-shields of the royal palm which are called guano and in it there was a bed, a table, one chair, and a place on the dirt floor to cook with charcoal. On the brown walls of the flattened, overlapping leaves of the sturdy fibered guano there was a picture in color of the Sacred Heart of Jesus and another of the Virgin of Cobre. These were relics of his wife. Once there had been a tinted photograph of his wife on the wall but he had taken it down because it made him too lonely to see it and it was on the shelf in the corner under his clean shirt.",
+        "\"What do you have to eat?\" the boy asked.",
+        "\"A pot of yellow rice with fish. Do you want some?\"",
+        "\"No. I will eat at home. Do you want me to make the fire?\"",
+        "\"No. I will make it later on. Or I may eat the rice cold.\"",
+        "\"May I take the cast net?\"",
+        "\"Of course.\"",
+        "There was no cast net and the boy remembered when they had sold it. But they went through this fiction every day.",
+        "There was no pot of yellow rice and fish and the boy knew this too.",
+        "\"Eighty-five is a lucky number,\" the old man said. \"How would you like to see me bring one in that dressed out over a thousand pounds?\"",
+        "\"I'll get the cast net and go for sardines. Will you sit in the sun in the doorway?\"",
+        "\"Yes. I have yesterday's paper and I will read the baseball.\"",
+        "The boy did not know whether yesterday's paper was a fiction too. But the old man brought it out from under the bed.",
+        "\"Perico gave it to me at the bodega,\" he explained.",
+        "\"I'll be back when I have the sardines. I'll keep yours and mine together on ice and we can share them in the morning. When I come back you can tell me about the baseball.\"",
+        "\"The Yankees cannot lose.\"",
+        "\"But I fear the Indians of Cleveland.\"",
+        "\"Have faith in the Yankees my son. Think of the great DiMaggio.\"",
+        "\"I fear both the Tigers of Detroit and the Indians of Cleveland.\"",
+        "\"Be careful or you will fear even the Reds of Cincinnati and the White Sax of Chicago.\"",
+        "\"You study it and tell me when I come back.\""
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "老人与海",
-    "欧内斯特·海明威（美） 著"
-  ],
-  "en_paragraphs": [
-    "Ernest Hemingway",
-    "The Old Man and the Sea",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n老人与海\n\n欧内斯特·海明威（美） 著",
-  "en_text": "Ernest Hemingway\n\nThe Old Man and the Sea\n\n北京 Beijing"
+  ]
 }

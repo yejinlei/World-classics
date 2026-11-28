@@ -4,30 +4,791 @@
   "title_en": "Tom Sawyer Abroad",
   "category": "悬疑冒险经典",
   "author": "外研社编译组 &nbsp;译",
-  "pairs": [
+  "total_chapters": 2,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Mark Twain"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "part0257",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER I. TOM SEEKS NEW ADVENTURES 第一章 汤姆寻求新冒险"
+        },
+        {
+          "zh": "第一章 汤姆寻求新冒险",
+          "en": "CHAPTER II. THE BALLOON ASCENSION 第二章 热气球升空"
+        },
+        {
+          "zh": "你是否认为汤姆·索耶在经历了之前的种种冒险之后会感到心满意足呢？我是指我们沿河经历的冒险，我们让黑人吉姆获得自由而汤姆腿部还中弹的那次。不，他尚未满足。那只能让他越陷越深。这就是之前那些冒险产生的全部效应。你知道，当我们三人经历了可以说是漫长的旅行并满载荣耀回到河流上游时，村民们擎着火炬、列队成行迎接我们时，他们议论纷纷，每个人都欢呼雀跃，这令我们成为英雄人物，而这也是汤姆·索耶一直梦寐以求的。",
+          "en": "CHAPTER III. TOM EXPLAINS 第三章 汤姆的解说"
+        },
+        {
+          "zh": "有那么一阵子，他确实是心满意足的。每个人都很关注他，而他则扬着头，在镇上四处闲逛，好像他拥有这镇子一般。有人称呼他“旅行者汤姆·索耶”，而这恰好令他的虚荣心膨胀到快要爆炸了。如你所知，他远胜于我和吉姆，因为我们只不过是乘筏顺流而下再乘汽船回来，而汤姆往返都是乘坐汽船。男孩儿们非常羡慕我和吉姆，但是天哪！他们却直接拜倒在汤姆脚下。",
+          "en": "CHAPTER IV. STORM 第四章 暴风雨"
+        },
+        {
+          "zh": "好吧，我说不好；要不是因为老纳特·帕森斯——那个身体健壮、身材修长、还算心地善良，但因为年纪大了也会犯糊涂的秃头邮政局长——这个我所见过最能说会道的老家伙，汤姆也许会感到满足的。在长达三十年的时间里，他是村里唯一一个享有名望的人——我是指身为旅行者而享有的名望，他自然对此颇为自豪，据估算，在那三十年间，他谈论他自己的旅行超过一百万次，并且每次都乐在其中。而现在，冒出一个不足十五岁的小男孩，他的旅行令所有人都瞠目结舌又羡慕不已，这恰好给这可怜的老人造成极大的打击。这使得他讨厌听汤姆说话，也讨厌听到人们感慨“我的天哪”、“不会吧”、“看在老天爷的份上！”等等诸如此类的话；但他就像后腿被牢牢黏在糖浆上的苍蝇一样，无法摆脱这一切。每当汤姆的故事告一段落，那可怜的老人就会趁机讲起他那些老套的旅行故事，并且尽可能把它们讲得精彩纷呈；但它们已全无新意，起不了什么作用，那场景看起来真叫人同情。接着又会轮到汤姆，然后又是那老人家——如此这般反复，要花上一个多小时，两人都试图击败对方。",
+          "en": "CHAPTER V. LAND 第五章 着陆"
+        },
+        {
+          "zh": "你听听，帕森斯的旅行是这样的：当他初为邮政局长时，他对这一行很陌生，那时来了一封信，寄给一个他不知道的人，而村里也没有这个人。好吧，他不知该如何是好，也不知道如何采取措施，于是那封信就一直搁着，一周又一周，直到他只要看一眼那封信就会变得歇斯底里。信件的邮费尚未支付，这是另一件叫人担忧的事。那十美分无处收取，他想着政府可能让他对此负责，当他们发现他没有收取那些钱时，他可能会丢掉工作。好吧，最后他再也忍受不了了。他睡不着觉，也吃不下饭，消瘦不堪，然而他没有征求别人的建议，因为给他建议的那个人可能会背叛他，让政府知道那封信的事。他把那封信埋在地板下，但那样也无济于事；要是碰巧看见有人站在埋信的地方，他就会直打寒颤，心中充满怀疑，晚上不睡觉，等到镇上夜深人静时，他便会悄悄溜到那儿把信取出来，再埋到另一个地方。当然了，因为他观望的样子和做事的方式，人们逐渐开始回避他，摇头低语，他们判断他杀了人，或是做了什么他们不知道的可怕的事，如果他是个陌生人，他们早就动用私刑绞死他了。",
+          "en": "CHAPTER VI. IT'S A CARAVAN 第六章 旅行队伍"
+        },
+        {
+          "zh": "好吧，如我刚才所说，事情变得令他再也无法忍受了，于是他下定决心离开镇子去华盛顿找美国总统将整件事和盘托出，然后他要交出那封信，把它放在政府官员面前说，“现在，信在这里了——我任凭你们处置，尽管天可以为我作证，我是无辜的，不应受到法律的制裁，丢下我那与此事毫无关系的一家老小，忍饥受饿，这就是全部真相，我可以发誓。”",
+          "en": "CHAPTER VII. TOM RESPECTS THE FLEA 第七章 汤姆敬重虱子"
+        },
+        {
+          "zh": "于是他这么做了。",
+          "en": "CHAPTER VIII. THE DISAPPEARING LAKE 第八章 消失的湖泊"
+        },
+        {
+          "zh": "他先是乘坐小型汽船，又坐了一段驿站马车，然后骑马走完剩下的路程，花了三周时间抵达华盛顿。他看到了广袤的土地、许多村庄，还有四座城市。他离开了将近八个星期，而当他回来的时候，那股骄傲劲是村里其他人都不曾有过的。他的旅行使他成为整个地区最伟大、也最为人们津津乐道的人物，人们从远在三十英里以外的乡村和伊利诺伊州低地来，仅仅为了见见他——他们站在那里呆呆地看着，而他则叽里咕噜地说个不停。你从未见过这样的场面。",
+          "en": "CHAPTER IX. TOM DISCOURSES ON THE DESERT 第九章 汤姆的沙漠演说"
+        },
+        {
+          "zh": "唉，现在还没有任何办法能确定谁是最伟大的旅行者，有人说是纳特，也有人说是汤姆。人人都承认纳特的旅行经度跨度最大，但他们又不得不妥协于，汤姆的旅行纬度和气候区的跨度弥补了其经度跨度较小的不足。双方几乎处于僵持状态，于是他们都不得不渲染其旅途的惊险，并试图以这种方式取得优势。应对汤姆腿上中弹留下的伤口对纳特·帕森斯而言，是件非常棘手的事情，但是他还是竭尽全力应对；然而也有对汤姆不利的情况，说句公道话，他不像料想中那样坐得住，而总是起来四处闲逛，每当纳特描绘他在华盛顿的冒险时，他就故意瘸着腿走过，因此，即使汤姆的腿已经痊愈，他也绝不正常地走路，他晚上在家练习，始终保持着受伤时走路的样子。",
+          "en": "CHAPTER X. THE TREASURE-HILL 第十章 宝藏山"
+        },
+        {
+          "zh": "纳特的冒险就是如此；我不知道它的可信度有多高，也许他是从报纸上或是其它什么地方看来的，但我要为他说句话，那就是他确实知道如何来讲他的故事。当他讲故事时，他会脸色煞白，屏住呼吸，让所有的人都毛骨悚然，有时候，妇人和姑娘们听得发虚，甚至无法坚持把故事听完。嗯，我记得最近一次，他是这样说的。",
+          "en": "CHAPTER XI. THE SAND-STORM 第十一章 沙尘暴"
+        },
+        {
+          "zh": "他骑着马大步跑向华盛顿，拴好马，带着信推推搡搡地来到总统府，人们告诉他总统在国会大厦，而且正准备前往费城——如果他想赶上总统，就一刻也不能耽搁。纳特几乎精疲力竭了，非常难受。他的马被拴起来了，他不知该如何是好。但就在此时，沿路来了个黑人，驾着一辆破旧的马车，他发现机会来了。他冲过去，喊道：“如果你在半小时之内把我送到国会大厦，我就给你50美分，如果你能在20分钟内送到，再加25美分！”",
+          "en": "CHAPTER XII. JIM STANDING SIEGE 第十二章 吉姆被围困"
+        },
+        {
+          "zh": "“成交！”那黑人说道。",
+          "en": "CHAPTER XIII. GOING FOR TOM'S PIPE 第十三章 取回汤姆的烟斗"
+        },
+        {
+          "zh": "纳特跳上车，使劲关上车门，马车便在那条人们见过的最凹凸不平的路上横冲直撞地开走了，还发出吓人的声响。纳特将手臂穿过车把手，死死抓住，但一转眼，马车撞到了一块石头，飞到空中，车的底部脱落了，当车子着地后，纳特的脚也碰到了地面，他发现如果他跟不上马车，他就命悬一线了。他大吃一惊，拼命地跑，双手紧紧抓着把手，双脚都要飞起来了。他大声吼叫让车夫停下来，沿路的人们也喊着让车夫停下来，因为他们看到他的腿在马车下疾驰，透过车窗还能看见他的头和肩膀在车内乱晃，他的处境十分危险，但人们越是喊，那黑人就越是快马加鞭，嚷着：“别担心，我会让你赶到的，老板，我正这么做呢，驾！”你知道了吧，他以为大家都在催他快一点，当然了，马车的嘈杂声也让他什么都听不到。于是他们全速前进，所有人都看得目瞪口呆；当他们最终到达国会大厦时，所有人都说这是有史以来最快的旅行。马倒下了，纳特也精疲力尽地瘫倒在地，他满身尘土、衣衫褴褛，还光着脚；但他赶到了，刚刚好赶到，他追上总统，把信给他，一切都进展顺利，总统当场赦免了他，纳特额外给了那黑人50美分，而不是25美分，因为他知道要不是他搭上了这辆马车，他不可能及时赶到这里，怕是连离这里不远的地方都到不了。",
+          "en": ""
+        },
+        {
+          "zh": "这的确是精彩纷呈的冒险，汤姆·索耶必须把他中弹受伤的故事讲得栩栩如生，才能与之抗衡。",
+          "en": ""
+        },
+        {
+          "zh": "可是，没过多久汤姆的荣光渐渐黯淡了，因为另外发生的事成了人们的谈资——先是一场赛马，然后是一处房子着了火，再然后有马戏表演和蚀；这一切如同往常一般再度流行起来，到那时，可以说人们已经不再谈论汤姆了，而你也从未见过谁像他这样难过与不快。",
+          "en": ""
+        },
+        {
+          "zh": "很快，他开始日复一日地担忧与焦虑起来，当我问起他此时是什么心情时，他说想到时光飞逝，自己日渐衰老，却没有战争爆发，也不能让自己在有生之年声名鹊起，他就心碎不已。男孩们总是这么想的，但他是第一个我亲耳听见的把这个想法说出来的人。",
+          "en": ""
+        },
+        {
+          "zh": "因此他开始制定一个能让他美名远扬的计划；很快他有了主意，并邀请我和吉姆参与。汤姆·索亚总是这样随性与慷慨。当你有什么好事时，许多男孩都对你极其和善友好，可当好事发生在他们身上时，他们就对你只字不提，想全部霸占。汤姆·索耶从不这样，我可以为他这么说。当你得到一个苹果时，许多男孩都会满心渴望地来找你，对你卑躬屈膝，求你给他个核；可当他们自己有苹果了，若你向他们讨个核，并提醒他们你曾给过他们一个时，他们会感激涕零，但还是不会给你。但我发现他们总是答应会给；而你能做的只有干等着。",
+          "en": ""
+        },
+        {
+          "zh": "好了，我们来到山上的林子里，然后汤姆告诉我们计划是什么。计划是一次新的十字军东征。",
+          "en": ""
+        },
+        {
+          "zh": "“什么是十字军东征？”我问道。",
+          "en": ""
+        },
+        {
+          "zh": "他表情轻蔑,当他为谁感到羞愧时，他就是这副表情，他说：“赫克·芬恩，你是要告诉我你不知道什么是十字军东征吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“赫克·芬恩，你是要告诉我你不知道什么是十字军东征吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“是的，”我说道，“我不知道。再说我也不在乎。我不知道这件事也好好地活到现在，而且身体健康。不过你一告诉我，我就会知道了，一点儿也不晚。如果我可能没什么机会用到这些事情，那么我不觉得查明它们，用它们塞满我的大脑有什么价值。兰斯·威廉斯，他学习怎么和这里的乔克托族人说话，直到一个乔克托人来为他掘了坟墓。唉，好了，什么是十字军东征呢？不过在你说之前，我得先让告诉你；如果这是一项专利的话，可赚不到什么钱。比尔·汤普森,他——”",
+          "en": ""
+        },
+        {
+          "zh": "“专利！”他说道。“我从没见过这么蠢的人。哎，十字军东征是场战争。”",
+          "en": ""
+        },
+        {
+          "zh": "我认为他一定是失去了理智。但并非如此，他相当认真，非常冷静，继续解释道。",
+          "en": ""
+        },
+        {
+          "zh": "“十字军东征是一场从异教徒手中收复圣地的战争。”",
+          "en": ""
+        },
+        {
+          "zh": "“哪个圣地？”",
+          "en": ""
+        },
+        {
+          "zh": "“唉，圣地——只有一个。”",
+          "en": ""
+        },
+        {
+          "zh": "“我们要它做什么？”",
+          "en": ""
+        },
+        {
+          "zh": "“唉，你不明白吗？它在异教徒手中，而把它夺回来是我们的职责。”",
+          "en": ""
+        },
+        {
+          "zh": "“我们怎么会让他们得到了圣地呢？”",
+          "en": ""
+        },
+        {
+          "zh": "“我们并没有让他们得到圣地。他们一直拥有那地方。”",
+          "en": ""
+        },
+        {
+          "zh": "“嗯，汤姆，那圣地应该是属于他们的，不是吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“它当然是了。谁说它不是了？”",
+          "en": ""
+        },
+        {
+          "zh": "我想了想，但无论如何无法明白其中的道理。我说：",
+          "en": ""
+        },
+        {
+          "zh": "“这对我来说太难了，汤姆·索耶。我说：“这对我来说太难了，汤姆·索耶。如果我有一个农场，是我自己的，而别人想要它，那他对吗，如果他——”",
+          "en": ""
+        },
+        {
+          "zh": "“哦，真糟糕！赫克·芬恩，下雨了，你也不懂躲进来。它不是个农场，这截然不同。你看看，是这样的。他们拥有那片土地，仅仅是土地而已，他们拥有的只有土地；可我们的人，我们的犹太教徒和基督徒使那地方变得神圣，因此他们无权在那里亵渎它。这是个耻辱，我们连一分钟都不应该忍耐。我们应该向他们进军，把圣地从他们那里夺回来。”",
+          "en": ""
+        },
+        {
+          "zh": "“好吧，在我看来，这是我见过最混乱的事情了!那么，如果我有一个农场，而有人——”",
+          "en": ""
+        },
+        {
+          "zh": "“我不是告诉你这件事和种地毫无关系吗？种地这种事，只是件普通且卑微的事，仅此而已，对于它，你只能说这些；但这件事却完全不同，它与宗教有关，更加高尚。”",
+          "en": ""
+        },
+        {
+          "zh": "“信宗教的人从拥有土地的人们那里抢走他们的土地？”",
+          "en": ""
+        },
+        {
+          "zh": "“当然；人们一直是这样认为的。”",
+          "en": ""
+        },
+        {
+          "zh": "吉姆摇摇头，说道：",
+          "en": ""
+        },
+        {
+          "zh": "“汤姆少爷，我觉得有个地方不对——人的虔诚。我自己很虔诚，而且我也认识很多虔诚的人，但我还没遇到哪个人这么做。”",
+          "en": ""
+        },
+        {
+          "zh": "这让汤姆很生气，他说：",
+          "en": ""
+        },
+        {
+          "zh": "“好了，这足以叫人恼火了，这么个榆木脑袋！要是你们俩有谁读过一点历史的话，你们就会知道狮心王理查、罗马教皇、布永的戈弗雷等等那些这世上最高尚，最虔诚的人了，他们打压异教徒超过两百年，试图从异教徒那里夺走土地，他们一直在浴血奋战——可现在在密苏里州的这个边远落后的地方，却有两个愚蠢的乡下人，以为自己比那些人更加了解其中的是非曲直。真是狂妄！”",
+          "en": ""
+        },
+        {
+          "zh": "嗯，当然，这么一来事情就变得不同了，我和吉姆感到自己很卑微、很无知，于是我们真希望自己要没这么浅薄就好了。我说不出话来，吉姆也沉默了片刻；然后他说：",
+          "en": ""
+        },
+        {
+          "zh": "“哦，好吧，我想是这么回事；因为他们不知道，像我们这样贫穷无知的人试图了解这事是毫无用处的，因此，如果这是我们的职责，我们会竭尽全力去办的。同时，我和汤姆少爷一样，为那些异教徒感到难过。最难的就是要杀死那些素不相识也不曾伤害过自己的人。就是这样，你知道的。如果我们加入他们，就我们三个人，就说我们饿了，向他们讨口吃的，嘿，他们或许喜欢年轻人。你不觉得他们就是这样的吗？嘿，他们会给吃的，我知道他们会的，然后——”",
+          "en": ""
+        },
+        {
+          "zh": "“然后什么？”",
+          "en": ""
+        },
+        {
+          "zh": "“好吧，汤姆少爷，我的想法是这样的。这样没用的，除非我们亲自尝试，否则很难想象亲手杀死那些没有伤害过我们的可怜陌生人——我很明白这一点，汤姆少爷——对此我真的很了解。不过要是我们带上一两把斧头，就你和我，还有赫克，等今晚月亮下山后就悄悄过河，然后杀了对岸那令人讨厌的一家子，再烧毁他们的房子，接着——”",
+          "en": ""
+        },
+        {
+          "zh": "“哦，你让我很烦！”汤姆说。“我不想再和像你和赫克·芬恩这样的人争论了，你们总是偏离主题，比试图用保护房地产的法律来论证纯神学的东西更没有意义！”",
+          "en": ""
+        },
+        {
+          "zh": "这就是汤姆·索耶不公正的地方。吉姆不是故意惹他生气的，我也不是。我们深深知道他是对的，而我们错了，我们无非就想弄明白要怎么做，仅此而已；他无法说清而我们也无法理解的唯一原因就是我们的无知——是的，我们还很无趣，我不否认这些，但是，天哪！我应该觉得那不是什么罪过。",
+          "en": ""
+        },
+        {
+          "zh": "但关于此事，他不愿再听下去了——只是说如果我们以正确的态度对待此事，他就会召集几千名骑士，让他们从头到脚用钢盔武装，然后封我为中将，封吉姆为随军小贩，自己统领全军，像赶苍蝇一样将异教徒的所有装备都丢进海里，然后像落日回归地平线一般满载荣耀凯旋而归。可当他说给我们机会时，我们所知甚少而没能好好把握，现在他不会再提供这机会了。他是不会。一旦他打定主意，你就无法动摇他。",
+          "en": ""
+        },
+        {
+          "zh": "但我并不怎么在意。我很温和，不会和没有伤害我的人起争端。如果那些异教徒和我一样满足，我允许他们呆在那里。",
+          "en": ""
+        },
+        {
+          "zh": "汤姆的这些想法都是从他常读的沃尔特·斯科特的书里得到的。这是个疯狂的想法，因为在我看来，他绝不可能召集来那些骑士，即便他办到了，他很可能也会被打倒。我拿来那本书，通读了一遍，根据我所能领悟的，大部分放弃耕种参加十字军东征的人们是因为他们的日子过得太艰难了。",
+          "en": ""
+        },
+        {
+          "zh": "第二章 热气球升空",
+          "en": ""
+        },
+        {
+          "zh": "嗯，汤姆想出了一个又一个主意，但都存在问题，他不得不把它们都放到一边。所以到最后他都快绝望了。这时，圣路易斯的报纸开始大谈那个要飞往欧洲的热气球，汤姆有点儿想去看看那热气球的样子，但他下不定决心。不过报纸的连续报道使他觉得，如果不去的话，他可能再也没有机会看到热气球了，接着，他得知纳特·帕森斯也打算去看那热气球，这样一来他便下定了决心。他可不想让纳特·帕森斯回来后炫耀自己看到了热气球，而他却只能听着，无话可说。所以他想让我和吉姆也一起去，我们也真去了。",
+          "en": ""
+        },
+        {
+          "zh": "那是个巨大而壮丽的热气球，有侧翼和风扇等各种物件，和你在照片上见过的任何热气球都不同。它停落在镇子边上第12大街街角的一块空地上，一大群人在那里围观，并拿这气球和气球里那清瘦苍白，眼神如月光般柔和的人开着玩笑，你知道，——他们坚持说气球是飞不走的。这使他感到愤怒，他真想教训这些家伙，向他们挥舞拳头说他们如禽兽般无知，因为终有一天他们会意识到他们曾面对着一个飞越各国上空，并创造文明的人，而他们当时却太过愚笨未能察觉；同时就是在这个地方，他们的子孙将为他建造一座能保存千年之久的纪念碑，而他的名字将比那纪念碑更耐久。到那时人们便会再度爆发出笑声，对他欢呼，问他婚前的名字是什么，问他如果没做此事的话会做什么，还会问他姐姐那只猫的祖母叫什么名字，只要他们逮到一个可以刨根问底的人他们就绝不放过任何一件事。嗯，有时人们问的事还真是有趣，——真的，而且妙趣横生，我不否认这一点——但同样，这并不公平也不是勇敢，所有人的矛头都指向一个人，而且还油腔滑调、尖酸刻薄，而那个人口才不好无可辩驳。但是，天哪！他为什么要辩驳呢？你看，这对他没好处，对那些人一点作用也不起。他们抓着他不放，你知道的。但那就是他的方式。我猜他也不知如何是好；依我看，他也是不得已。他人挺好，没有恶意，正如报纸上所说的，他只是个天才，而这并不是他的错。我们不可能都那么聪明；我们生来是什么样就是什么样。据我了解，天才们认为自己无所不知，所以他们总是走自己的路，不愿意接受别人的建议，于是人们避开他们，鄙视他们，这再正常不过了。如果他们能谦逊些，听听别人的意见，并试着学习，情况就会好一些。",
+          "en": ""
+        },
+        {
+          "zh": "那天才教授所在的地方就像一艘船，大而宽敞，里面四周放着水密的柜子，装着各种各样的东西，人能坐在上面，还能在上面铺床。我们登上热气球，里面有二十个人，大家四处窥探，仔细查看，老纳特·帕森斯也在那里。教授在做准备工作，忙得不可开交，人们下了气球，每次都只有一个人乘热气球飞行，老纳特排在最后。我们当然不会让他在我们之后乘热气球。在他走开之前，我们不会挪动一下，这样我们就是最后乘气球的。",
+          "en": ""
+        },
+        {
+          "zh": "他现在离开了，因此是我们登上热气球的时候了。我听到一声大叫，扭头一看——城市在我们下方如子弹般迅速下降。整个过程都让我感到晕眩，我害怕极了。吉姆变得脸色煞白，说不出一句话，汤姆也是一言不发，但看起来很是兴奋。城市继续下降，不停地向下，向下；但我们看起来什么都没做，只是悬在空中，一动不动地站着。房子变得越来越小，城市渐渐集中到了一起，靠得越来越近，越来越近，人和马车开始变得像蚂蚁和小虫子一样四处爬行，街道像细线与裂纹一般，然后这一切又像融到一块儿似的，于是整座城市不见了，只成为地面上的一块疤痕，在我看来，人们可以看到河流上下游约千里远的地方，尽管不可能真看那么远。渐渐地，地球变成球形了，——恰似一个圆球，颜色暗淡，有一条条闪闪发光的带子蜿蜒缠绕在表面，那些带子就是一条条河流。威德·道格拉斯总是告诉我说地球是圆形的，就像一个球一样，但我从未听信她那些迷信思想，当然也不会理睬这一说法，因为我亲眼看到世界的形状像盘子，是平的。我常常爬到山上，向四周眺望，从而亲自证实，因为我觉得确定事情真相的最好办法是亲自去查看，而不是道听途说。现在看来既然威德是对的，那我就必须做出让步了。也就是说，对于世界的其它地方而言，她是对的，但对于我们所住的村子而言，她是错的，那部分是盘子的形状，是平的，我发誓。",
+          "en": ""
+        },
+        {
+          "zh": "教授之前一直沉默不语，就像睡着了一样；但他现在兴奋起来了，有点愤愤不平。他说了些话，大致是这样的：",
+          "en": ""
+        },
+        {
+          "zh": "“一群白痴！他们说它飞不起来；可他们又想检查，窥探，甚至想从我这里得到其中的秘密。但我打败了他们。没有人知道其中的秘密，除了我。没人知道是什么让它飞翔的，除了我；那是一种新型能源——比地面上最强大的能源还要强上一千倍的新能源！蒸汽和它一比就相形见绌了！他们说我无法到达欧洲。到欧洲！嗨，气球上储存的能量能用五年，食物也够吃三个月。他们真是傻子！他们对热气球有什么了解？对了，他们说我的飞船容易损坏。哦，它能保持良好的机能长达五十年之久。如果我愿意，我可以一辈子在空中飞行，想到哪儿就到哪儿，尽管他们嘲笑我，说我办不到。飞不起来！过来，孩子；让我们来看看。你照我说的按下这些按钮。”",
+          "en": ""
+        },
+        {
+          "zh": "他让汤姆驾驶飞船朝各个方向飞，还在极短的时间内教会他全部操作技能，汤姆说这易如反掌。他让汤姆驾驶飞船向下飞行，就要撞上地面时才让他转向，紧贴着伊利诺伊州大草原飞行，飞船和草原挨得那么近，船上的人甚至能和草原上的农民交谈，还能非常清楚地听见他们说话，他把介绍这热气球的海报丢给他们，还说这热气球要飞往欧洲。汤姆的技术已经好到可以驾驶飞船径直飞向一棵树，直到快要撞上时，再向上猛冲，从树顶上擦过。啊，他还向汤姆示范怎样着陆；他也表现得很好，飞船轻轻地在大草原上着陆，就像是落在毛线上一样。可就在我们想要跳下飞船的那一刻，教授却说，“不行，你们不能走！”，说着就又迅速把它升到空中。这太糟糕了。我开始恳求他，吉姆也开始求他；但这反而激怒了他，他开始大发脾气，眼中迸发出怒火，我被他吓到了。",
+          "en": ""
+        },
+        {
+          "zh": "于是，他再次陷入苦恼，痛心并抱怨人们对待他的方式，看起来他无法克服这一切，尤其是大家说他的飞船不堪一击。他嘲笑这些，嘲笑人们说他的气球不易驾驶，并且常常会出故障。出故障！这让他恼羞成怒；他说它是不会出故障的，就像太阳系不会出现差错一样。",
+          "en": ""
+        },
+        {
+          "zh": "他变得越来越失控，我从未见过一个人如此激动。看着他，我不禁打起了寒颤，吉姆也一样。渐渐地他开始呼喊尖叫，然后发誓世人将永远无法得到他现在的秘密，他们对他太恶劣了。他说他要乘着热气球环行世界，为的就是要展示他的能力，然后他会将它沉入海里，而我们也将与它一起沉入海里。好了，这是最危险的处境了，而夜幕就要降临。",
+          "en": ""
+        },
+        {
+          "zh": "他给了我们一些东西吃，让我们到船的另一边去，而他则躺在一个柜子上，在那里他能指挥一切，他将那把老旧的胡椒箱子左轮手枪枕在头下面，说要是有谁做傻事想让气球着陆，他就杀了他。",
+          "en": ""
+        },
+        {
+          "zh": "我们挤作一团，想了很多，但没说多少——只是当有谁不得不说点儿什么，或者受不了的时候，才吐出一个词，我们都吓坏了，忧心忡忡。这夜晚漫长而孤独。我们飞得很低，月光令一切都变得柔和而美丽，那些农舍看起来很舒适，充满家的感觉，我们能听到农场里的动静，并希望能在那里着陆；但是，天哪！我们只能像鬼魂一样从它们头上掠过，不留下任何痕迹。",
+          "en": ""
+        },
+        {
+          "zh": "夜深了，所有的声音都远去了，空气中弥漫着深夜的气息——据我推测，像是两点左右的光景——汤姆说那教授这会儿很安静，该是睡着了，我们最好——",
+          "en": ""
+        },
+        {
+          "zh": "“最好怎样？”我低声问，感到很晕，因为我知道他在想什么。",
+          "en": ""
+        },
+        {
+          "zh": "“最好悄悄溜回那边，将他绑起来，然后让飞船着陆。”他说。",
+          "en": ""
+        },
+        {
+          "zh": "我说道：“不行！你别动，汤姆·索耶。”",
+          "en": ""
+        },
+        {
+          "zh": "而吉姆呢——好吧，吉姆不停地喘着气，他被吓坏了。他说：",
+          "en": ""
+        },
+        {
+          "zh": "“哦，汤姆少爷，不要！如果你动了他，我们就完了——我们就完蛋了！无论如何，我都不要靠近他。汤姆少爷，他彻底疯了。”",
+          "en": ""
+        },
+        {
+          "zh": "汤姆低声说——“这就是为什么我们必须做点儿什么。如果他没疯，我哪儿都不会去，就待在这里；给我钱我都不走——因为我已经习惯了这气球，并且克服了双脚离地的恐惧——如果他神志清醒的话。但像这样和一个已经失去理智，并且声称要环游世界，再把我们统统淹死的人一起四处飞行，可不是什么好主意。我们必须做点儿什么，我跟你们说，要在他醒来之前行动，否则我们可能再也逮不到其它机会了。来吧！”",
+          "en": ""
+        },
+        {
+          "zh": "光想想这事就令我们毛骨悚然，我们说我们不要动。于是汤姆打算自己溜回那里，看看能不能够到操纵装置，让飞船着陆。我们再三请求他不要那么做，但都无济于事；他手膝贴地趴了下来，开始一点一点地爬，我们都屏住呼吸看着。当爬到飞船中央后，他放慢了速度，而那对我来说漫长地像过了好几年。但终于我们看见他爬到了教授头部一侧，他轻轻地抬起头，往教授脸上看了好一会儿，听听有什么动静。然后我们见他又开始一点一点地往教授的脚边爬去，操纵按钮在那里。啊，他安全抵达了，缓慢而稳健地向按钮靠近，但他碰倒了什么东西，那东西发出了声响，我们看见他轻轻地趴在地上，一动不动。那教授轻微动了动，说道：“什么声音？”但所有人都一动不动，保持沉默，他开始咕哝起来，渐渐地又安静下来，好像快要醒来了，我想到自己就要死了，感到忐忑不安、惊恐万分。",
+          "en": ""
+        },
+        {
+          "zh": "接着一片云遮住了月亮，我高兴得几乎要喊出来了。月亮藏到云里面，越藏越深，越藏越深，天空变得很暗，我们看不见汤姆了。接着开始淅淅沥沥地下起小雨，我们听见教授边咒骂这天气，边鼓捣绳子还有其他东西。我们无时无刻不在担心他会碰到汤姆，那我们就死定了，没救了；但汤姆已经在往回爬了，当我们感觉到他的双手放在我们膝盖上时，我突然停住呼吸，心往下一沉，因为我无法在黑暗中作出判断，那也可能是教授的手！我甚至觉得那就是。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章 汤姆寻求新冒险",
+        "你是否认为汤姆·索耶在经历了之前的种种冒险之后会感到心满意足呢？我是指我们沿河经历的冒险，我们让黑人吉姆获得自由而汤姆腿部还中弹的那次。不，他尚未满足。那只能让他越陷越深。这就是之前那些冒险产生的全部效应。你知道，当我们三人经历了可以说是漫长的旅行并满载荣耀回到河流上游时，村民们擎着火炬、列队成行迎接我们时，他们议论纷纷，每个人都欢呼雀跃，这令我们成为英雄人物，而这也是汤姆·索耶一直梦寐以求的。",
+        "有那么一阵子，他确实是心满意足的。每个人都很关注他，而他则扬着头，在镇上四处闲逛，好像他拥有这镇子一般。有人称呼他“旅行者汤姆·索耶”，而这恰好令他的虚荣心膨胀到快要爆炸了。如你所知，他远胜于我和吉姆，因为我们只不过是乘筏顺流而下再乘汽船回来，而汤姆往返都是乘坐汽船。男孩儿们非常羡慕我和吉姆，但是天哪！他们却直接拜倒在汤姆脚下。",
+        "好吧，我说不好；要不是因为老纳特·帕森斯——那个身体健壮、身材修长、还算心地善良，但因为年纪大了也会犯糊涂的秃头邮政局长——这个我所见过最能说会道的老家伙，汤姆也许会感到满足的。在长达三十年的时间里，他是村里唯一一个享有名望的人——我是指身为旅行者而享有的名望，他自然对此颇为自豪，据估算，在那三十年间，他谈论他自己的旅行超过一百万次，并且每次都乐在其中。而现在，冒出一个不足十五岁的小男孩，他的旅行令所有人都瞠目结舌又羡慕不已，这恰好给这可怜的老人造成极大的打击。这使得他讨厌听汤姆说话，也讨厌听到人们感慨“我的天哪”、“不会吧”、“看在老天爷的份上！”等等诸如此类的话；但他就像后腿被牢牢黏在糖浆上的苍蝇一样，无法摆脱这一切。每当汤姆的故事告一段落，那可怜的老人就会趁机讲起他那些老套的旅行故事，并且尽可能把它们讲得精彩纷呈；但它们已全无新意，起不了什么作用，那场景看起来真叫人同情。接着又会轮到汤姆，然后又是那老人家——如此这般反复，要花上一个多小时，两人都试图击败对方。",
+        "你听听，帕森斯的旅行是这样的：当他初为邮政局长时，他对这一行很陌生，那时来了一封信，寄给一个他不知道的人，而村里也没有这个人。好吧，他不知该如何是好，也不知道如何采取措施，于是那封信就一直搁着，一周又一周，直到他只要看一眼那封信就会变得歇斯底里。信件的邮费尚未支付，这是另一件叫人担忧的事。那十美分无处收取，他想着政府可能让他对此负责，当他们发现他没有收取那些钱时，他可能会丢掉工作。好吧，最后他再也忍受不了了。他睡不着觉，也吃不下饭，消瘦不堪，然而他没有征求别人的建议，因为给他建议的那个人可能会背叛他，让政府知道那封信的事。他把那封信埋在地板下，但那样也无济于事；要是碰巧看见有人站在埋信的地方，他就会直打寒颤，心中充满怀疑，晚上不睡觉，等到镇上夜深人静时，他便会悄悄溜到那儿把信取出来，再埋到另一个地方。当然了，因为他观望的样子和做事的方式，人们逐渐开始回避他，摇头低语，他们判断他杀了人，或是做了什么他们不知道的可怕的事，如果他是个陌生人，他们早就动用私刑绞死他了。",
+        "好吧，如我刚才所说，事情变得令他再也无法忍受了，于是他下定决心离开镇子去华盛顿找美国总统将整件事和盘托出，然后他要交出那封信，把它放在政府官员面前说，“现在，信在这里了——我任凭你们处置，尽管天可以为我作证，我是无辜的，不应受到法律的制裁，丢下我那与此事毫无关系的一家老小，忍饥受饿，这就是全部真相，我可以发誓。”",
+        "于是他这么做了。",
+        "他先是乘坐小型汽船，又坐了一段驿站马车，然后骑马走完剩下的路程，花了三周时间抵达华盛顿。他看到了广袤的土地、许多村庄，还有四座城市。他离开了将近八个星期，而当他回来的时候，那股骄傲劲是村里其他人都不曾有过的。他的旅行使他成为整个地区最伟大、也最为人们津津乐道的人物，人们从远在三十英里以外的乡村和伊利诺伊州低地来，仅仅为了见见他——他们站在那里呆呆地看着，而他则叽里咕噜地说个不停。你从未见过这样的场面。",
+        "唉，现在还没有任何办法能确定谁是最伟大的旅行者，有人说是纳特，也有人说是汤姆。人人都承认纳特的旅行经度跨度最大，但他们又不得不妥协于，汤姆的旅行纬度和气候区的跨度弥补了其经度跨度较小的不足。双方几乎处于僵持状态，于是他们都不得不渲染其旅途的惊险，并试图以这种方式取得优势。应对汤姆腿上中弹留下的伤口对纳特·帕森斯而言，是件非常棘手的事情，但是他还是竭尽全力应对；然而也有对汤姆不利的情况，说句公道话，他不像料想中那样坐得住，而总是起来四处闲逛，每当纳特描绘他在华盛顿的冒险时，他就故意瘸着腿走过，因此，即使汤姆的腿已经痊愈，他也绝不正常地走路，他晚上在家练习，始终保持着受伤时走路的样子。",
+        "纳特的冒险就是如此；我不知道它的可信度有多高，也许他是从报纸上或是其它什么地方看来的，但我要为他说句话，那就是他确实知道如何来讲他的故事。当他讲故事时，他会脸色煞白，屏住呼吸，让所有的人都毛骨悚然，有时候，妇人和姑娘们听得发虚，甚至无法坚持把故事听完。嗯，我记得最近一次，他是这样说的。",
+        "他骑着马大步跑向华盛顿，拴好马，带着信推推搡搡地来到总统府，人们告诉他总统在国会大厦，而且正准备前往费城——如果他想赶上总统，就一刻也不能耽搁。纳特几乎精疲力竭了，非常难受。他的马被拴起来了，他不知该如何是好。但就在此时，沿路来了个黑人，驾着一辆破旧的马车，他发现机会来了。他冲过去，喊道：“如果你在半小时之内把我送到国会大厦，我就给你50美分，如果你能在20分钟内送到，再加25美分！”",
+        "“成交！”那黑人说道。",
+        "纳特跳上车，使劲关上车门，马车便在那条人们见过的最凹凸不平的路上横冲直撞地开走了，还发出吓人的声响。纳特将手臂穿过车把手，死死抓住，但一转眼，马车撞到了一块石头，飞到空中，车的底部脱落了，当车子着地后，纳特的脚也碰到了地面，他发现如果他跟不上马车，他就命悬一线了。他大吃一惊，拼命地跑，双手紧紧抓着把手，双脚都要飞起来了。他大声吼叫让车夫停下来，沿路的人们也喊着让车夫停下来，因为他们看到他的腿在马车下疾驰，透过车窗还能看见他的头和肩膀在车内乱晃，他的处境十分危险，但人们越是喊，那黑人就越是快马加鞭，嚷着：“别担心，我会让你赶到的，老板，我正这么做呢，驾！”你知道了吧，他以为大家都在催他快一点，当然了，马车的嘈杂声也让他什么都听不到。于是他们全速前进，所有人都看得目瞪口呆；当他们最终到达国会大厦时，所有人都说这是有史以来最快的旅行。马倒下了，纳特也精疲力尽地瘫倒在地，他满身尘土、衣衫褴褛，还光着脚；但他赶到了，刚刚好赶到，他追上总统，把信给他，一切都进展顺利，总统当场赦免了他，纳特额外给了那黑人50美分，而不是25美分，因为他知道要不是他搭上了这辆马车，他不可能及时赶到这里，怕是连离这里不远的地方都到不了。",
+        "这的确是精彩纷呈的冒险，汤姆·索耶必须把他中弹受伤的故事讲得栩栩如生，才能与之抗衡。",
+        "可是，没过多久汤姆的荣光渐渐黯淡了，因为另外发生的事成了人们的谈资——先是一场赛马，然后是一处房子着了火，再然后有马戏表演和蚀；这一切如同往常一般再度流行起来，到那时，可以说人们已经不再谈论汤姆了，而你也从未见过谁像他这样难过与不快。",
+        "很快，他开始日复一日地担忧与焦虑起来，当我问起他此时是什么心情时，他说想到时光飞逝，自己日渐衰老，却没有战争爆发，也不能让自己在有生之年声名鹊起，他就心碎不已。男孩们总是这么想的，但他是第一个我亲耳听见的把这个想法说出来的人。",
+        "因此他开始制定一个能让他美名远扬的计划；很快他有了主意，并邀请我和吉姆参与。汤姆·索亚总是这样随性与慷慨。当你有什么好事时，许多男孩都对你极其和善友好，可当好事发生在他们身上时，他们就对你只字不提，想全部霸占。汤姆·索耶从不这样，我可以为他这么说。当你得到一个苹果时，许多男孩都会满心渴望地来找你，对你卑躬屈膝，求你给他个核；可当他们自己有苹果了，若你向他们讨个核，并提醒他们你曾给过他们一个时，他们会感激涕零，但还是不会给你。但我发现他们总是答应会给；而你能做的只有干等着。",
+        "好了，我们来到山上的林子里，然后汤姆告诉我们计划是什么。计划是一次新的十字军东征。",
+        "“什么是十字军东征？”我问道。",
+        "他表情轻蔑,当他为谁感到羞愧时，他就是这副表情，他说：“赫克·芬恩，你是要告诉我你不知道什么是十字军东征吗？”",
+        "“赫克·芬恩，你是要告诉我你不知道什么是十字军东征吗？”",
+        "“是的，”我说道，“我不知道。再说我也不在乎。我不知道这件事也好好地活到现在，而且身体健康。不过你一告诉我，我就会知道了，一点儿也不晚。如果我可能没什么机会用到这些事情，那么我不觉得查明它们，用它们塞满我的大脑有什么价值。兰斯·威廉斯，他学习怎么和这里的乔克托族人说话，直到一个乔克托人来为他掘了坟墓。唉，好了，什么是十字军东征呢？不过在你说之前，我得先让告诉你；如果这是一项专利的话，可赚不到什么钱。比尔·汤普森,他——”",
+        "“专利！”他说道。“我从没见过这么蠢的人。哎，十字军东征是场战争。”",
+        "我认为他一定是失去了理智。但并非如此，他相当认真，非常冷静，继续解释道。",
+        "“十字军东征是一场从异教徒手中收复圣地的战争。”",
+        "“哪个圣地？”",
+        "“唉，圣地——只有一个。”",
+        "“我们要它做什么？”",
+        "“唉，你不明白吗？它在异教徒手中，而把它夺回来是我们的职责。”",
+        "“我们怎么会让他们得到了圣地呢？”",
+        "“我们并没有让他们得到圣地。他们一直拥有那地方。”",
+        "“嗯，汤姆，那圣地应该是属于他们的，不是吗？”",
+        "“它当然是了。谁说它不是了？”",
+        "我想了想，但无论如何无法明白其中的道理。我说：",
+        "“这对我来说太难了，汤姆·索耶。我说：“这对我来说太难了，汤姆·索耶。如果我有一个农场，是我自己的，而别人想要它，那他对吗，如果他——”",
+        "“哦，真糟糕！赫克·芬恩，下雨了，你也不懂躲进来。它不是个农场，这截然不同。你看看，是这样的。他们拥有那片土地，仅仅是土地而已，他们拥有的只有土地；可我们的人，我们的犹太教徒和基督徒使那地方变得神圣，因此他们无权在那里亵渎它。这是个耻辱，我们连一分钟都不应该忍耐。我们应该向他们进军，把圣地从他们那里夺回来。”",
+        "“好吧，在我看来，这是我见过最混乱的事情了!那么，如果我有一个农场，而有人——”",
+        "“我不是告诉你这件事和种地毫无关系吗？种地这种事，只是件普通且卑微的事，仅此而已，对于它，你只能说这些；但这件事却完全不同，它与宗教有关，更加高尚。”",
+        "“信宗教的人从拥有土地的人们那里抢走他们的土地？”",
+        "“当然；人们一直是这样认为的。”",
+        "吉姆摇摇头，说道：",
+        "“汤姆少爷，我觉得有个地方不对——人的虔诚。我自己很虔诚，而且我也认识很多虔诚的人，但我还没遇到哪个人这么做。”",
+        "这让汤姆很生气，他说：",
+        "“好了，这足以叫人恼火了，这么个榆木脑袋！要是你们俩有谁读过一点历史的话，你们就会知道狮心王理查、罗马教皇、布永的戈弗雷等等那些这世上最高尚，最虔诚的人了，他们打压异教徒超过两百年，试图从异教徒那里夺走土地，他们一直在浴血奋战——可现在在密苏里州的这个边远落后的地方，却有两个愚蠢的乡下人，以为自己比那些人更加了解其中的是非曲直。真是狂妄！”",
+        "嗯，当然，这么一来事情就变得不同了，我和吉姆感到自己很卑微、很无知，于是我们真希望自己要没这么浅薄就好了。我说不出话来，吉姆也沉默了片刻；然后他说：",
+        "“哦，好吧，我想是这么回事；因为他们不知道，像我们这样贫穷无知的人试图了解这事是毫无用处的，因此，如果这是我们的职责，我们会竭尽全力去办的。同时，我和汤姆少爷一样，为那些异教徒感到难过。最难的就是要杀死那些素不相识也不曾伤害过自己的人。就是这样，你知道的。如果我们加入他们，就我们三个人，就说我们饿了，向他们讨口吃的，嘿，他们或许喜欢年轻人。你不觉得他们就是这样的吗？嘿，他们会给吃的，我知道他们会的，然后——”",
+        "“然后什么？”",
+        "“好吧，汤姆少爷，我的想法是这样的。这样没用的，除非我们亲自尝试，否则很难想象亲手杀死那些没有伤害过我们的可怜陌生人——我很明白这一点，汤姆少爷——对此我真的很了解。不过要是我们带上一两把斧头，就你和我，还有赫克，等今晚月亮下山后就悄悄过河，然后杀了对岸那令人讨厌的一家子，再烧毁他们的房子，接着——”",
+        "“哦，你让我很烦！”汤姆说。“我不想再和像你和赫克·芬恩这样的人争论了，你们总是偏离主题，比试图用保护房地产的法律来论证纯神学的东西更没有意义！”",
+        "这就是汤姆·索耶不公正的地方。吉姆不是故意惹他生气的，我也不是。我们深深知道他是对的，而我们错了，我们无非就想弄明白要怎么做，仅此而已；他无法说清而我们也无法理解的唯一原因就是我们的无知——是的，我们还很无趣，我不否认这些，但是，天哪！我应该觉得那不是什么罪过。",
+        "但关于此事，他不愿再听下去了——只是说如果我们以正确的态度对待此事，他就会召集几千名骑士，让他们从头到脚用钢盔武装，然后封我为中将，封吉姆为随军小贩，自己统领全军，像赶苍蝇一样将异教徒的所有装备都丢进海里，然后像落日回归地平线一般满载荣耀凯旋而归。可当他说给我们机会时，我们所知甚少而没能好好把握，现在他不会再提供这机会了。他是不会。一旦他打定主意，你就无法动摇他。",
+        "但我并不怎么在意。我很温和，不会和没有伤害我的人起争端。如果那些异教徒和我一样满足，我允许他们呆在那里。",
+        "汤姆的这些想法都是从他常读的沃尔特·斯科特的书里得到的。这是个疯狂的想法，因为在我看来，他绝不可能召集来那些骑士，即便他办到了，他很可能也会被打倒。我拿来那本书，通读了一遍，根据我所能领悟的，大部分放弃耕种参加十字军东征的人们是因为他们的日子过得太艰难了。",
+        "第二章 热气球升空",
+        "嗯，汤姆想出了一个又一个主意，但都存在问题，他不得不把它们都放到一边。所以到最后他都快绝望了。这时，圣路易斯的报纸开始大谈那个要飞往欧洲的热气球，汤姆有点儿想去看看那热气球的样子，但他下不定决心。不过报纸的连续报道使他觉得，如果不去的话，他可能再也没有机会看到热气球了，接着，他得知纳特·帕森斯也打算去看那热气球，这样一来他便下定了决心。他可不想让纳特·帕森斯回来后炫耀自己看到了热气球，而他却只能听着，无话可说。所以他想让我和吉姆也一起去，我们也真去了。",
+        "那是个巨大而壮丽的热气球，有侧翼和风扇等各种物件，和你在照片上见过的任何热气球都不同。它停落在镇子边上第12大街街角的一块空地上，一大群人在那里围观，并拿这气球和气球里那清瘦苍白，眼神如月光般柔和的人开着玩笑，你知道，——他们坚持说气球是飞不走的。这使他感到愤怒，他真想教训这些家伙，向他们挥舞拳头说他们如禽兽般无知，因为终有一天他们会意识到他们曾面对着一个飞越各国上空，并创造文明的人，而他们当时却太过愚笨未能察觉；同时就是在这个地方，他们的子孙将为他建造一座能保存千年之久的纪念碑，而他的名字将比那纪念碑更耐久。到那时人们便会再度爆发出笑声，对他欢呼，问他婚前的名字是什么，问他如果没做此事的话会做什么，还会问他姐姐那只猫的祖母叫什么名字，只要他们逮到一个可以刨根问底的人他们就绝不放过任何一件事。嗯，有时人们问的事还真是有趣，——真的，而且妙趣横生，我不否认这一点——但同样，这并不公平也不是勇敢，所有人的矛头都指向一个人，而且还油腔滑调、尖酸刻薄，而那个人口才不好无可辩驳。但是，天哪！他为什么要辩驳呢？你看，这对他没好处，对那些人一点作用也不起。他们抓着他不放，你知道的。但那就是他的方式。我猜他也不知如何是好；依我看，他也是不得已。他人挺好，没有恶意，正如报纸上所说的，他只是个天才，而这并不是他的错。我们不可能都那么聪明；我们生来是什么样就是什么样。据我了解，天才们认为自己无所不知，所以他们总是走自己的路，不愿意接受别人的建议，于是人们避开他们，鄙视他们，这再正常不过了。如果他们能谦逊些，听听别人的意见，并试着学习，情况就会好一些。",
+        "那天才教授所在的地方就像一艘船，大而宽敞，里面四周放着水密的柜子，装着各种各样的东西，人能坐在上面，还能在上面铺床。我们登上热气球，里面有二十个人，大家四处窥探，仔细查看，老纳特·帕森斯也在那里。教授在做准备工作，忙得不可开交，人们下了气球，每次都只有一个人乘热气球飞行，老纳特排在最后。我们当然不会让他在我们之后乘热气球。在他走开之前，我们不会挪动一下，这样我们就是最后乘气球的。",
+        "他现在离开了，因此是我们登上热气球的时候了。我听到一声大叫，扭头一看——城市在我们下方如子弹般迅速下降。整个过程都让我感到晕眩，我害怕极了。吉姆变得脸色煞白，说不出一句话，汤姆也是一言不发，但看起来很是兴奋。城市继续下降，不停地向下，向下；但我们看起来什么都没做，只是悬在空中，一动不动地站着。房子变得越来越小，城市渐渐集中到了一起，靠得越来越近，越来越近，人和马车开始变得像蚂蚁和小虫子一样四处爬行，街道像细线与裂纹一般，然后这一切又像融到一块儿似的，于是整座城市不见了，只成为地面上的一块疤痕，在我看来，人们可以看到河流上下游约千里远的地方，尽管不可能真看那么远。渐渐地，地球变成球形了，——恰似一个圆球，颜色暗淡，有一条条闪闪发光的带子蜿蜒缠绕在表面，那些带子就是一条条河流。威德·道格拉斯总是告诉我说地球是圆形的，就像一个球一样，但我从未听信她那些迷信思想，当然也不会理睬这一说法，因为我亲眼看到世界的形状像盘子，是平的。我常常爬到山上，向四周眺望，从而亲自证实，因为我觉得确定事情真相的最好办法是亲自去查看，而不是道听途说。现在看来既然威德是对的，那我就必须做出让步了。也就是说，对于世界的其它地方而言，她是对的，但对于我们所住的村子而言，她是错的，那部分是盘子的形状，是平的，我发誓。",
+        "教授之前一直沉默不语，就像睡着了一样；但他现在兴奋起来了，有点愤愤不平。他说了些话，大致是这样的：",
+        "“一群白痴！他们说它飞不起来；可他们又想检查，窥探，甚至想从我这里得到其中的秘密。但我打败了他们。没有人知道其中的秘密，除了我。没人知道是什么让它飞翔的，除了我；那是一种新型能源——比地面上最强大的能源还要强上一千倍的新能源！蒸汽和它一比就相形见绌了！他们说我无法到达欧洲。到欧洲！嗨，气球上储存的能量能用五年，食物也够吃三个月。他们真是傻子！他们对热气球有什么了解？对了，他们说我的飞船容易损坏。哦，它能保持良好的机能长达五十年之久。如果我愿意，我可以一辈子在空中飞行，想到哪儿就到哪儿，尽管他们嘲笑我，说我办不到。飞不起来！过来，孩子；让我们来看看。你照我说的按下这些按钮。”",
+        "他让汤姆驾驶飞船朝各个方向飞，还在极短的时间内教会他全部操作技能，汤姆说这易如反掌。他让汤姆驾驶飞船向下飞行，就要撞上地面时才让他转向，紧贴着伊利诺伊州大草原飞行，飞船和草原挨得那么近，船上的人甚至能和草原上的农民交谈，还能非常清楚地听见他们说话，他把介绍这热气球的海报丢给他们，还说这热气球要飞往欧洲。汤姆的技术已经好到可以驾驶飞船径直飞向一棵树，直到快要撞上时，再向上猛冲，从树顶上擦过。啊，他还向汤姆示范怎样着陆；他也表现得很好，飞船轻轻地在大草原上着陆，就像是落在毛线上一样。可就在我们想要跳下飞船的那一刻，教授却说，“不行，你们不能走！”，说着就又迅速把它升到空中。这太糟糕了。我开始恳求他，吉姆也开始求他；但这反而激怒了他，他开始大发脾气，眼中迸发出怒火，我被他吓到了。",
+        "于是，他再次陷入苦恼，痛心并抱怨人们对待他的方式，看起来他无法克服这一切，尤其是大家说他的飞船不堪一击。他嘲笑这些，嘲笑人们说他的气球不易驾驶，并且常常会出故障。出故障！这让他恼羞成怒；他说它是不会出故障的，就像太阳系不会出现差错一样。",
+        "他变得越来越失控，我从未见过一个人如此激动。看着他，我不禁打起了寒颤，吉姆也一样。渐渐地他开始呼喊尖叫，然后发誓世人将永远无法得到他现在的秘密，他们对他太恶劣了。他说他要乘着热气球环行世界，为的就是要展示他的能力，然后他会将它沉入海里，而我们也将与它一起沉入海里。好了，这是最危险的处境了，而夜幕就要降临。",
+        "他给了我们一些东西吃，让我们到船的另一边去，而他则躺在一个柜子上，在那里他能指挥一切，他将那把老旧的胡椒箱子左轮手枪枕在头下面，说要是有谁做傻事想让气球着陆，他就杀了他。",
+        "我们挤作一团，想了很多，但没说多少——只是当有谁不得不说点儿什么，或者受不了的时候，才吐出一个词，我们都吓坏了，忧心忡忡。这夜晚漫长而孤独。我们飞得很低，月光令一切都变得柔和而美丽，那些农舍看起来很舒适，充满家的感觉，我们能听到农场里的动静，并希望能在那里着陆；但是，天哪！我们只能像鬼魂一样从它们头上掠过，不留下任何痕迹。",
+        "夜深了，所有的声音都远去了，空气中弥漫着深夜的气息——据我推测，像是两点左右的光景——汤姆说那教授这会儿很安静，该是睡着了，我们最好——",
+        "“最好怎样？”我低声问，感到很晕，因为我知道他在想什么。",
+        "“最好悄悄溜回那边，将他绑起来，然后让飞船着陆。”他说。",
+        "我说道：“不行！你别动，汤姆·索耶。”",
+        "而吉姆呢——好吧，吉姆不停地喘着气，他被吓坏了。他说：",
+        "“哦，汤姆少爷，不要！如果你动了他，我们就完了——我们就完蛋了！无论如何，我都不要靠近他。汤姆少爷，他彻底疯了。”",
+        "汤姆低声说——“这就是为什么我们必须做点儿什么。如果他没疯，我哪儿都不会去，就待在这里；给我钱我都不走——因为我已经习惯了这气球，并且克服了双脚离地的恐惧——如果他神志清醒的话。但像这样和一个已经失去理智，并且声称要环游世界，再把我们统统淹死的人一起四处飞行，可不是什么好主意。我们必须做点儿什么，我跟你们说，要在他醒来之前行动，否则我们可能再也逮不到其它机会了。来吧！”",
+        "光想想这事就令我们毛骨悚然，我们说我们不要动。于是汤姆打算自己溜回那里，看看能不能够到操纵装置，让飞船着陆。我们再三请求他不要那么做，但都无济于事；他手膝贴地趴了下来，开始一点一点地爬，我们都屏住呼吸看着。当爬到飞船中央后，他放慢了速度，而那对我来说漫长地像过了好几年。但终于我们看见他爬到了教授头部一侧，他轻轻地抬起头，往教授脸上看了好一会儿，听听有什么动静。然后我们见他又开始一点一点地往教授的脚边爬去，操纵按钮在那里。啊，他安全抵达了，缓慢而稳健地向按钮靠近，但他碰倒了什么东西，那东西发出了声响，我们看见他轻轻地趴在地上，一动不动。那教授轻微动了动，说道：“什么声音？”但所有人都一动不动，保持沉默，他开始咕哝起来，渐渐地又安静下来，好像快要醒来了，我想到自己就要死了，感到忐忑不安、惊恐万分。",
+        "接着一片云遮住了月亮，我高兴得几乎要喊出来了。月亮藏到云里面，越藏越深，越藏越深，天空变得很暗，我们看不见汤姆了。接着开始淅淅沥沥地下起小雨，我们听见教授边咒骂这天气，边鼓捣绳子还有其他东西。我们无时无刻不在担心他会碰到汤姆，那我们就死定了，没救了；但汤姆已经在往回爬了，当我们感觉到他的双手放在我们膝盖上时，我突然停住呼吸，心往下一沉，因为我无法在黑暗中作出判断，那也可能是教授的手！我甚至觉得那就是。"
+      ],
+      "en_paragraphs": [
+        "CHAPTER I. TOM SEEKS NEW ADVENTURES 第一章 汤姆寻求新冒险",
+        "CHAPTER II. THE BALLOON ASCENSION 第二章 热气球升空",
+        "CHAPTER III. TOM EXPLAINS 第三章 汤姆的解说",
+        "CHAPTER IV. STORM 第四章 暴风雨",
+        "CHAPTER V. LAND 第五章 着陆",
+        "CHAPTER VI. IT'S A CARAVAN 第六章 旅行队伍",
+        "CHAPTER VII. TOM RESPECTS THE FLEA 第七章 汤姆敬重虱子",
+        "CHAPTER VIII. THE DISAPPEARING LAKE 第八章 消失的湖泊",
+        "CHAPTER IX. TOM DISCOURSES ON THE DESERT 第九章 汤姆的沙漠演说",
+        "CHAPTER X. THE TREASURE-HILL 第十章 宝藏山",
+        "CHAPTER XI. THE SAND-STORM 第十一章 沙尘暴",
+        "CHAPTER XII. JIM STANDING SIEGE 第十二章 吉姆被围困",
+        "CHAPTER XIII. GOING FOR TOM'S PIPE 第十三章 取回汤姆的烟斗"
+      ]
     },
     {
-      "zh": "汤姆·索耶在国外",
-      "en": "Tom Sawyer Abroad"
-    },
-    {
-      "zh": "马克·吐温（美） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 2,
+      "title_zh": "第 2 章",
+      "title_en": "part0258",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "CHAPTER I. TOM SEEKS NEW ADVENTURES"
+        },
+        {
+          "zh": "",
+          "en": "Do you reckon Tom Sawyer was satisfied after all them adventures? I mean the adventures we had down the river, and the time we set the darky Jim free and Tom got shot in the leg. No, he wasn't. It only just p'isoned him for more. That was all the effect it had. You see, when we three came back up the river in glory, as you may say, from that long travel, and the village received us with a torchlight procession and speeches, and everybody hurrah'd and shouted, it made us heroes, and that was what Tom Sawyer had always been hankering to be."
+        },
+        {
+          "zh": "",
+          "en": "For a while he WAS satisfied. Everybody made much of him, and he tilted up his nose and stepped around the town as though he owned it. Some called him Tom Sawyer the Traveler, and that just swelled him up fit to bust. You see he laid over me and Jim considerable, because we only went down the river on a raft and came back by the steamboat, but Tom went by the steamboat both ways. The boys envied me and Jim a good deal, but land!They just knuckled to the dirt before TOM."
+        },
+        {
+          "zh": "",
+          "en": "Well, I don't know; maybe he might have been satisfied if it hadn't been for old Nat Parsons, which was postmaster, and powerful long and slim, and kind o' good-hearted and silly, and bald-headed, on account of his age, and about the talkiest old cretur I ever see. For as much as thirty years he'd been the only man in the village that had a reputation—I mean a reputation for being a traveler, and of course he was mortal proud of it, and it was reckoned that in the course of that thirty years he had told about that journey over a million times and enjoyed it every time. And now comes along a boy not quite fifteen, and sets everybody admiring and gawking over HIS travels, and it just give the poor old man the high strikes. It made him sick to listen to Tom, and to hear the people say \"My land\" \"Did you ever!\" \"My goodness sakes alive!\" and all such things; but he couldn't pull away from it, any more than a fly that's got its hind leg fast in the molasses. And always when Tom come to a rest, the poor old cretur would chip in on HIS same old travels and work them for all they were worth; but they were pretty faded, and didn't go for much, and it was pitiful to see. And then Tom would take another innings, and then the old man again—and so on, and so on, for an hour and more, each trying to beat out the other."
+        },
+        {
+          "zh": "",
+          "en": "You see, Parsons' travels happened like this: When he first got to be postmaster and was green in the business, there come a letter for somebody he didn't know, and there wasn't any such person in the village. Well, he didn't know what to do, nor how to act, and there the letter stayed and stayed, week in and week out, till the bare sight of it gave him a conniption. The postage wasn't paid on it, and that was another thing to worry about. There wasn't any way to collect that ten cents, and he reckon'd the gov'ment would hold him responsible for it and maybe turn him out besides, when they found he hadn't collected it. Well, at last he couldn't stand it any longer. He couldn't sleep nights, he couldn't eat, he was thinned down to a shadder, yet he da'sn't ask anybody's advice, for the very person he asked for advice might go back on him and let the gov'ment know about the letter. He had the letter buried under the floor, but that did no good; if he happened to see a person standing over the place it'd give him the cold shivers, and loaded him up with suspicions, and he would sit up that night till the town was still and dark, and then he would sneak there and get it out and bury it in another place. Of course, people got to avoiding him and shaking their heads and whispering, because, the way he was looking and acting, they judged he had killed somebody or done something terrible, they didn't know what, and if he had been a stranger they would've lynched him."
+        },
+        {
+          "zh": "",
+          "en": "Well, as I was saying, it got so he couldn't stand it any longer; so he made up his mind to pull out for Washington, and just go to the President of the United States and make a clean breast of the whole thing, not keeping back an atom, and then fetch the letter out and lay it before the whole gov'ment, and say, \"Now, there she is—do with me what you're a mind to; though as heaven is my judge I am an innocent man and not deserving of the full penalties of the law and leaving behind me a family that must starve and yet hadn't had a thing to do with it, which is the whole truth and I can swear to it.\""
+        },
+        {
+          "zh": "",
+          "en": "So he did it."
+        },
+        {
+          "zh": "",
+          "en": "He had a little wee bit of steamboating, and some stage-coaching, but all the rest of the way was horseback, and it took him three weeks to get to Washington. He saw lots of land and lots of villages and four cities. He was gone 'most eight weeks, and there never was such a proud man in the village as he when he got back. His travels made him the greatest man in all that region, and the most talked about; and people come from as much as thirty miles back in the country, and from over in the Illinois bottoms, too, just to look at him—and there they'd stand and gawk, and he'd gabble. You never see anything like it."
+        },
+        {
+          "zh": "",
+          "en": "Well, there wasn't any way now to settle which was the greatest traveler; some said it was Nat, some said it was Tom. Everybody allowed that Nat had seen the most longitude, but they had to give in that whatever Tom was short in longitude he had made up in latitude and climate. It was about a stand-off; so both of them had to whoop up their dangerous adventures, and try to get ahead THAT way. That bullet-wound in Tom's leg was a tough thing for Nat Parsons to buck against, but he bucked the best he could; and at a disadvantage, too, for Tom didn't set still as he'd orter done, to be fair, but always got up and sauntered around and worked his limp while Nat was painting up the adventure that HE had in Washington; for Tom never let go that limp when his leg got well, but practiced it nights at home, and kept it good as new right along."
+        },
+        {
+          "zh": "",
+          "en": "Nat's adventure was like this; I don't know how true it is; maybe he got it out of a paper, or somewhere, but I will say this for him, that he DID know how to tell it. He could make anybody's flesh crawl, and he'd turn pale and hold his breath when he told it, and sometimes women and girls got so faint they couldn't stick it out. Well, it was this way, as near as I can remember:"
+        },
+        {
+          "zh": "",
+          "en": "He come a-loping into Washington, and put up his horse and shoved out to the President's house with his letter, and they told him the President was up to the Capitol, and just going to start for Philadelphia—not a minute to lose if he wanted to catch him. Nat 'most dropped, it made him so sick. His horse was put up, and he didn't know what to do. But just then along comes a darky driving an old ramshackly hack, and he see his chance. He rushes out and shouts: \"A half a dollar if you git me to the Capitol in half an hour, and a quarter extra if you do it in twenty minutes!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Done!\" says the darky."
+        },
+        {
+          "zh": "",
+          "en": "Nat he jumped in and slammed the door, and away they went a-ripping and a-tearing over the roughest road a body ever see, and the racket of it was something awful. Nat passed his arms through the loops and hung on for life and death, but pretty soon the hack hit a rock and flew up in the air, and the bottom fell out, and when it come down Nat's feet was on the ground, and he see he was in the most desperate danger if he couldn't keep up with the hack. He was horrible scared, but he laid into his work for all he was worth, and hung tight to the arm-loops and made his legs fairly fly. He yelled and shouted to the driver to stop, and so did the crowds along the street, for they could see his legs spinning along under the coach, and his head and shoulders bobbing inside through the windows, and he was in awful danger; but the more they all shouted the more the nigger whooped and yelled and lashed the horses and shouted, \"Don't you fret, I'se gwine to git you dah in time, boss; I's gwine to do it, sho'!\" for you see he thought they were all hurrying him up, and, of course, he couldn't hear anything for the racket he was making. And so they went ripping along, and everybody just petrified to see it; and when they got to the Capitol at last it was the quickest trip that ever was made, and everybody said so. The horses laid down, and Nat dropped, all tuckered out, and he was all dust and rags and barefooted; but he was in time and just in time, and caught the President and give him the letter, and everything was all right, and the President give him a free pardon on the spot, and Nat give the nigger two extra quarters instead of one, because he could see that if he hadn't had the hack he wouldn't'a' got there in time, nor anywhere near it."
+        },
+        {
+          "zh": "",
+          "en": "It WAS a powerful good adventure, and Tom Sawyer had to work his bullet-wound mighty lively to hold his own against it."
+        },
+        {
+          "zh": "",
+          "en": "Well, by and by Tom's glory got to paling down gradu'ly, on account of other things turning up for the people to talk about—first a horse-race, and on top of that a house afire, and on top of that the circus, and on top of that the eclipse; and that started a revival, same as it always does, and by that time there wasn't any more talk about Tom, so to speak, and you never see a person so sick and disgusted."
+        },
+        {
+          "zh": "",
+          "en": "Pretty soon he got to worrying and fretting right along day in and day out, and when I asked him what WAS he in such a state about, he said it 'most broke his heart to think how time was slipping away, and him getting older and older, and no wars breaking out and no way of making a name for himself that he could see. Now that is the way boys is always thinking, but he was the first one I ever heard come out and say it."
+        },
+        {
+          "zh": "",
+          "en": "So then he set to work to get up a plan to make him celebrated; and pretty soon he struck it, and offered to take me and Jim in. Tom Sawyer was always free and generous that way. There's a-plenty of boys that's mighty good and friendly when YOU'VE got a good thing, but when a good thing happens to come their way they don't say a word to you, and try to hog it all. That warn't ever Tom Sawyer's way, I can say that for him. There's plenty of boys that will come hankering and groveling around you when you've got an apple and beg the core off of you; but when they've got one, and you beg for the core and remind them how you give them a core one time, they say thank you 'most to death, but there ain't a-going to be no core. But I notice they always git come up with; all you got to do is to wait."
+        },
+        {
+          "zh": "",
+          "en": "Well, we went out in the woods on the hill, and Tom told us what it was. It was a crusade."
+        },
+        {
+          "zh": "",
+          "en": "\"What's a crusade?\" I says."
+        },
+        {
+          "zh": "",
+          "en": "He looked scornful, the way he's always done when he was ashamed of a person, and says:"
+        },
+        {
+          "zh": "",
+          "en": "\"Huck Finn, do you mean to tell me you don't know what a crusade is?\""
+        },
+        {
+          "zh": "",
+          "en": "\"No,\" says I, \"I don't. And I don't care to, nuther. I've lived till now and done without it, and had my health, too. But as soon as you tell me, I'll know, and that's soon enough. I don't see any use in finding out things and clogging up my head with them when I mayn't ever have any occasion to use 'em. There was Lance Williams, he learned how to talk Choctaw here till one come and dug his grave for him. Now, then, what's a crusade? But I can tell you one thing before you begin; if it's a patent-right, there's no money in it. Bill Thompson he—”"
+        },
+        {
+          "zh": "",
+          "en": "\"Patent-right!\" says he. \"I never see such an idiot. Why, a crusade is a kind of war.\""
+        },
+        {
+          "zh": "",
+          "en": "I thought he must be losing his mind. But no, he was in real earnest, and went right on, perfectly ca'm."
+        },
+        {
+          "zh": "",
+          "en": "\"A crusade is a war to recover the Holy Land from the paynim.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Which Holy Land?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why, the Holy Land—there ain't but one.\""
+        },
+        {
+          "zh": "",
+          "en": "\"What do we want of it?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why, can't you understand? It's in the hands of the paynim, and it's our duty to take it away from them.\""
+        },
+        {
+          "zh": "",
+          "en": "\"How did we come to let them git hold of it?\""
+        },
+        {
+          "zh": "",
+          "en": "\"We didn't come to let them git hold of it. They always had it.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why, Tom, then it must belong to them, don't it?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why of course it does. Who said it didn't?\""
+        },
+        {
+          "zh": "",
+          "en": "I studied over it, but couldn't seem to git at the right of it, no way. I says:"
+        },
+        {
+          "zh": "",
+          "en": "\"It's too many for me, Tom Sawyer. If I had a farm and it was mine, and another person wanted it, would it be right for him to—”"
+        },
+        {
+          "zh": "",
+          "en": "\"Oh, shucks! you don't know enough to come in when it rains, Huck Finn. It ain't a farm, it's entirely different. You see, it's like this. \"Oh, shucks! you don't know enough to come in when it rains, Huck Finn. It ain't a farm, it's entirely different. You see, it's like this. They own the land, just the mere land, and that's all they DO own; but it was our folks, our Jews and Christians, that made it holy, and so they haven't any business to be there defiling it. It's a shame, and we ought not to stand it a minute. We ought to march against them and take it away from them.\" It's a shame, and we ought not to stand it a minute. We ought to march against them and take it away from them.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why, it does seem to me it's the most mixed-up thing I ever see! Now, if I had a farm and another person—”"
+        },
+        {
+          "zh": "",
+          "en": "\"Don't I tell you it hasn't got anything to do with farming? Farming is business, just common low-down business: that's all it is, it's all you can say for it; but this is higher, this is religious, and totally different.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Religious to go and take the land away from people that owns it?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Certainly; it's always been considered so.\""
+        },
+        {
+          "zh": "",
+          "en": "Jim he shook his head, and says:"
+        },
+        {
+          "zh": "",
+          "en": "\"Mars Tom, I reckon dey's a mistake about it somers—dey mos' sholy is. I's religious myself, en I knows plenty religious people, but I hain't run across none dat acts like dat.\""
+        },
+        {
+          "zh": "",
+          "en": "It made Tom hot, and he says:"
+        },
+        {
+          "zh": "",
+          "en": "\"Well, it's enough to make a body sick, such mullet-headed ignorance! If either of you'd read anything about history, you'd know that Richard Cur de Loon, and the Pope, and Godfrey de Bulleyn, and lots more of the most noble-hearted and pious people in the world, hacked and hammered at the paynims for more than two hundred years trying to take their land away from them, and swum neck-deep in blood the whole time—and yet here's a couple of sap-headed country yahoos out in the backwoods of Missouri setting themselves up to know more about the rights and wrongs of it than they did! Talk about cheek!”"
+        },
+        {
+          "zh": "",
+          "en": "Well, of course, that put a more different light on it, and me and Jim felt pretty cheap and ignorant, and wished we hadn't been quite so chipper. I couldn't say nothing, and Jim he couldn't for a while; then he says:"
+        },
+        {
+          "zh": "",
+          "en": "\"Well, den, I reckon it's all right; beca'se ef dey didn't know, dey ain't no use for po' ignorant folks like us to be trying to know; en so, ef it's our duty, we got to go en tackle it en do de bes' we can. Same time, I feel as sorry for dem paynims as Mars Tom. De hard part gwine to be to kill folks dat a body hain't been 'quainted wid and dat hain't done him no harm. Dat's it, you see. Ef we wuz to go 'mongst 'em, jist we three, en say we's hungry, en ast 'em for a bite to eat, why, maybe dey's jist like yuther people. Don't you reckon dey is? Why, DEY'D give it, I know dey would, en den—”"
+        },
+        {
+          "zh": "",
+          "en": "\"Then what?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Well, Mars Tom, my idea is like dis. It ain't no use, we CAN'T kill dem po' strangers dat ain't doin' us no harm, till we've had practice—I knows it perfectly well, Mars Tom—'deed I knows it perfectly well. But ef we takes a' axe or two, jist you en me en Huck, en slips acrost de river to-night arter de moon's gone down, en kills dat sick fam'ly dat's over on the Sny, en burns dey house down, en—”"
+        },
+        {
+          "zh": "",
+          "en": "\"Oh, you make me tired!\" says Tom. \"I don't want to argue any more with people like you and Huck Finn, that's always wandering from the subject, and ain't got any more sense than to try to reason out a thing that's pure theology by the laws that protect real estate!\""
+        },
+        {
+          "zh": "",
+          "en": "Now that's just where Tom Sawyer warn't fair. Jim didn't mean no harm, and I didn't mean no harm. We knowed well enough that he was right and we was wrong, and all we was after was to get at the HOW of it, and that was all; and the only reason he couldn't explain it so we could understand it was because we was ignorant—yes, and pretty dull, too, I ain't denying that; but, land!That ain't no crime, I should think."
+        },
+        {
+          "zh": "",
+          "en": "But he wouldn't hear no more about it—just said if we had tackled the thing in the proper spirit, he would 'a' raised a couple of thousand knights and put them in steel armor from head to heel, and made me a lieutenant and Jim a sutler, and took the command himself and brushed the whole paynim outfit into the sea like flies and come back across the world in a glory like sunset. But he said we didn't know enough to take the chance when we had it, and he wouldn't ever offer it again. And he didn't. When he once got set, you couldn't budge him."
+        },
+        {
+          "zh": "",
+          "en": "But I didn't care much. I am peaceable, and don't get up rows with people that ain't doing nothing to me. I allowed if the paynim was satisfied I was, and we would let it stand at that."
+        },
+        {
+          "zh": "",
+          "en": "Now Tom he got all that notion out of Walter Scott's book, which he was always reading. And it WAS a wild notion, because in my opinion he never could've raised the men, and if he did, as like as not he would've got licked. I took the book and read all about it, and as near as I could make it out, most of the folks that shook farming to go crusading had a mighty rocky time of it."
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER II. THE BALLOON ASCENSION"
+        },
+        {
+          "zh": "",
+          "en": "Well, Tom got up one thing after another, but they all had tender spots about 'em somewheres, and he had to shove 'em aside. So at last he was about in despair. Then the St. Louis papers begun to talk a good deal about the balloon that was going to sail to Europe, and Tom sort of thought he wanted to go down and see what it looked like, but couldn't make up his mind. But the papers went on talking, and so he allowed that maybe if he didn't go he mightn't ever have another chance to see a balloon; and next, he found out that Nat Parsons was going down to see it, and that decided him, of course. He wasn't going to have Nat Parsons coming back bragging about seeing the balloon, and him having to listen to it and keep quiet. So he wanted me and Jim to go too, and we went."
+        },
+        {
+          "zh": "",
+          "en": "It was a noble big balloon, and had wings and fans and all sorts of things, and wasn't like any balloon you see in pictures. It was away out toward the edge of town, in a vacant lot, corner of Twelfth street; and there was a big crowd around it, making fun of it, and making fun of the man,—a lean pale feller with that soft kind of moonlight in his eyes, you know,—and they kept saying it wouldn't go. It made him hot to hear them, and he would turn on them and shake his fist and say they was animals and blind, but some day they would find they had stood face to face with one of the men that lifts up nations and makes civilizations, and was too dull to know it; and right here on this spot their own children and grandchildren would build a monument to him that would outlast a thousand years, but his name would outlast the monument. And then the crowd would burst out in a laugh again, and yell at him, and ask him what was his name before he was married, and what he would take to not do it, and what was his sister's cat's grandmother's name, and all the things that a crowd says when they've got hold of a feller that they see they can plague. Well, some things they said WAS funny,—yes, and mighty witty too, I ain't denying that,—but all the same it warn't fair nor brave, all them people pitching on one, and they so glib and sharp, and him without any gift of talk to answer back with. But, good land! What did he want to sass back for? You see, it couldn't do him no good, and it was just nuts for them. They HAD him, you know. But that was his way. I reckon he couldn't help it; he was made so, I judge. He was a good enough sort of cretur, and hadn't no harm in him, and was just a genius, as the papers said, which wasn't his fault. We can't all be sound; we've got to be the way we're made. As near as I can make out, geniuses think they know it all, and so they won't take people's advice, but always go their own way, which makes everybody forsake them and despise them, and that is perfectly natural. If they was humbler, and listened and tried to learn, it would be better for them."
+        },
+        {
+          "zh": "",
+          "en": "The part the professor was in was like a boat, and was big and roomy, and had water-tight lockers around the inside to keep all sorts of things in, and a body could sit on them, and make beds on them, too. We went aboard, and there was twenty people there, snooping around and examining, and old Nat Parsons was there, too. The professor kept fussing around getting ready, and the people went ashore, drifting out one at a time, and old Nat he was the last. Of course it wouldn't do to let him go out behind US. We mustn't budge till he was gone, so we could be last ourselves."
+        },
+        {
+          "zh": "",
+          "en": "But he was gone now, so it was time for us to follow. I heard a big shout, and turned around—the city was dropping from under us like a shot! It made me sick all through, I was so scared. Jim turned gray and couldn't say a word, and Tom didn't say nothing, but looked excited. The city went on dropping down, and down, and down; but we didn't seem to be doing nothing but just hang in the air and stand still. The houses got smaller and smaller, and the city pulled itself together, closer and closer, and the men and wagons got to looking like ants and bugs crawling around, and the streets like threads and cracks; and then it all kind of melted together, and there wasn't any city any more it was only a big scar on the earth, and it seemed to me a body could see up the river and down the river about a thousand miles, though of course it wasn't so much. By and by the earth was a ball—just a round ball, of a dull color, with shiny stripes wriggling and winding around over it, which was rivers. The Widder Douglas always told me the earth was round like a ball, but I never took any stock in a lot of them superstitions o' hers, and of course I paid no attention to that one, because I could see myself that the world was the shape of a plate, and flat. I used to go up on the hill, and take a look around and prove it for myself, because I reckon the best way to get a sure thing on a fact is to go and examine for yourself, and not take anybody's say-so. But I had to give in now that the Widder was right. That is, she was right as to the rest of the world, but she warn't right about the part our village is in; that part is the shape of a plate, and flat, I take my oath!"
+        },
+        {
+          "zh": "",
+          "en": "The professor had been quiet all this time, as if he was asleep; but he broke loose now, and he was mighty bitter. He says something like this:"
+        },
+        {
+          "zh": "",
+          "en": "\"Idiots! They said it wouldn't go; and they wanted to examine it, and spy around and get the secret of it out of me. But I beat them. Nobody knows the secret but me. Nobody knows what makes it move but me; and it's a new power—a new power, and a thousand times the strongest in the earth! Steam's foolishness to it! They said I couldn't go to Europe. To Europe! Why, there's power aboard to last five years, and feed for three months. They are fools! What do they know about it? Yes, and they said my air-ship was flimsy. Why, she's good for fifty years! I can sail the skies all my life if I want to, and steer where I please, though they laughed at that, and said I couldn't. Couldn't steer! Come here, boy; we'll see. You press these buttons as I tell you.\""
+        },
+        {
+          "zh": "",
+          "en": "He made Tom steer the ship all about and every which way, and learnt him the whole thing in nearly no time; and Tom said it was perfectly easy. He made him fetch the ship down 'most to the earth, and had him spin her along so close to the Illinois prairies that a body could talk to the farmers, and hear everything they said perfectly plain; and he flung out printed bills to them that told about the balloon, and said it was going to Europe. Tom got so he could steer straight for a tree till he got nearly to it, and then dart up and skin right along over the top of it. Yes, and he showed Tom how to land her; and he done it first-rate, too, and set her down in the prairies as soft as wool. But the minute we started to skip out the professor says, \"No, you don't!\" and shot her up in the air again. It was awful. I begun to beg, and so did Jim; but it only give his temper a rise, and he begun to rage around and look wild out of his eyes, and I was scared of him."
+        },
+        {
+          "zh": "",
+          "en": "Well, then he got on to his troubles again, and mourned and grumbled about the way he was treated, and couldn't seem to git over it, and especially people's saying his ship was flimsy. He scoffed at that, and at their saying she warn't simple and would be always getting out of order. Get out of order! That graveled him; he said that she couldn't any more get out of order than the solar sister."
+        },
+        {
+          "zh": "",
+          "en": "He got worse and worse, and I never see a person take on so. It give me the cold shivers to see him, and so it did Jim. By and by he got to yelling and screaming, and then he swore the world shouldn't ever have his secret at all now, it had treated him so mean. He said he would sail his balloon around the globe just to show what he could do, and then he would sink it in the sea, and sink us all along with it, too. Well, it was the awfulest fix to be in, and here was night coming on!"
+        },
+        {
+          "zh": "",
+          "en": "He give us something to eat, and made us go to the other end of the boat, and he laid down on a locker, where he could boss all the works, and put his old pepper-box revolver under his head, and said if anybody come fooling around there trying to land her, he would kill him."
+        },
+        {
+          "zh": "",
+          "en": "We set scrunched up together, and thought considerable, but didn't say much—only just a word once in a while when a body had to say something or bust, we was so scared and worried. The night dragged along slow and lonesome. We was pretty low down, and the moonshine made everything soft and pretty, and the farmhouses looked snug and homeful, and we could hear the farm sounds, and wished we could be down there; but, laws! we just slipped along over them like a ghost, and never left a track."
+        },
+        {
+          "zh": "",
+          "en": "Away in the night, when all the sounds was late sounds, and the air had a late feel, and a late smell, too—about a two-o'clock feel, as near as I could make out—Tom said the professor was so quiet this time he must be asleep, and we'd better—"
+        },
+        {
+          "zh": "",
+          "en": "\"Better what?\" I says in a whisper, and feeling sick all over, because I knowed what he was thinking about."
+        },
+        {
+          "zh": "",
+          "en": "\"Better slip back there and tie him, and land the ship,\" he says."
+        },
+        {
+          "zh": "",
+          "en": "I says: \"No, sir! Don' you budge, Tom Sawyer.\""
+        },
+        {
+          "zh": "",
+          "en": "And Jim—well, Jim was kind o' gasping, he was so scared. He says:"
+        },
+        {
+          "zh": "",
+          "en": "\"Oh, Mars Tom, DON'T! Ef you teches him, we's gone—we's gone sho'! I ain't gwine anear him, not for nothin' in dis worl'. Mars Tom, he's plumb crazy.\""
+        },
+        {
+          "zh": "",
+          "en": "Tom whispers and says— \"That's WHY we've got to do something. If he wasn't crazy I wouldn't give shucks to be anywhere but here; you couldn't hire me to get out—now that I've got used to this balloon and over the scare of being cut loose from the solid ground—if he was in his right mind. But it's no good politics, sailing around like this with a person that's out of his head, and says he's going round the world and then drown us all. We've GOT to do something, I tell you, and do it before he wakes up, too, or we mayn't ever get another chance. Come!\""
+        },
+        {
+          "zh": "",
+          "en": "But it made us turn cold and creepy just to think of it, and we said we wouldn't budge. So Tom was for slipping back there by himself to see if he couldn't get at the steering-gear and land the ship. We begged and begged him not to, but it warn't no use; so he got down on his hands and knees, and begun to crawl an inch at a time, we a-holding our breath and watching. After he got to the middle of the boat he crept slower than ever, and it did seem like years to me. But at last we see him get to the professor's head, and sort of raise up soft and look a good spell in his face and listen. Then we see him begin to inch along again toward the professor's feet where the steering-buttons was. Well, he got there all safe, and was reaching slow and steady toward the buttons, but he knocked down something that made a noise, and we see him slump down flat an' soft in the bottom, and lay still. The professor stirred, and says, \"What's that?\" But everybody kept dead still and quiet, and he begun to mutter and mumble and nestle, like a person that's going to wake up, and I thought I was going to die, I was so worried and scared."
+        },
+        {
+          "zh": "",
+          "en": "Then a cloud slid over the moon, and I 'most cried, I was so glad. She buried herself deeper and deeper into the cloud, and it got so dark we couldn't see Tom. Then it began to sprinkle rain, and we could hear the professor fussing at his ropes and things and abusing the weather. We was afraid every minute he would touch Tom, and then we would be goners, and no help; but Tom was already on his way back, and when we felt his hands on our knees my breath stopped sudden, and my heart fell down 'mongst my other works, because I couldn't tell in the dark but it might be the professor! which I thought it WAS."
+        },
+        {
+          "zh": "",
+          "en": "Dear! I was so glad to have him back that I was just as near happy as a person could be that was up in the air that way with a deranged man. You can't land a balloon in the dark, and so I hoped it would keep on raining, for I didn't want Tom to go meddling any more and make us so awful uncomfortable. Well, I got my wish. It drizzled and drizzled along the rest of the night, which wasn't long, though it did seem so; and at daybreak it cleared, and the world looked mighty soft and gray and pretty, and the forests and fields so good to see again, and the horses and cattle standing sober and thinking. Next, the sun come a-blazing up gay and splendid, and then we began to feel rusty and stretchy, and first we knowed we was all asleep."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "CHAPTER I. TOM SEEKS NEW ADVENTURES",
+        "Do you reckon Tom Sawyer was satisfied after all them adventures? I mean the adventures we had down the river, and the time we set the darky Jim free and Tom got shot in the leg. No, he wasn't. It only just p'isoned him for more. That was all the effect it had. You see, when we three came back up the river in glory, as you may say, from that long travel, and the village received us with a torchlight procession and speeches, and everybody hurrah'd and shouted, it made us heroes, and that was what Tom Sawyer had always been hankering to be.",
+        "For a while he WAS satisfied. Everybody made much of him, and he tilted up his nose and stepped around the town as though he owned it. Some called him Tom Sawyer the Traveler, and that just swelled him up fit to bust. You see he laid over me and Jim considerable, because we only went down the river on a raft and came back by the steamboat, but Tom went by the steamboat both ways. The boys envied me and Jim a good deal, but land!They just knuckled to the dirt before TOM.",
+        "Well, I don't know; maybe he might have been satisfied if it hadn't been for old Nat Parsons, which was postmaster, and powerful long and slim, and kind o' good-hearted and silly, and bald-headed, on account of his age, and about the talkiest old cretur I ever see. For as much as thirty years he'd been the only man in the village that had a reputation—I mean a reputation for being a traveler, and of course he was mortal proud of it, and it was reckoned that in the course of that thirty years he had told about that journey over a million times and enjoyed it every time. And now comes along a boy not quite fifteen, and sets everybody admiring and gawking over HIS travels, and it just give the poor old man the high strikes. It made him sick to listen to Tom, and to hear the people say \"My land\" \"Did you ever!\" \"My goodness sakes alive!\" and all such things; but he couldn't pull away from it, any more than a fly that's got its hind leg fast in the molasses. And always when Tom come to a rest, the poor old cretur would chip in on HIS same old travels and work them for all they were worth; but they were pretty faded, and didn't go for much, and it was pitiful to see. And then Tom would take another innings, and then the old man again—and so on, and so on, for an hour and more, each trying to beat out the other.",
+        "You see, Parsons' travels happened like this: When he first got to be postmaster and was green in the business, there come a letter for somebody he didn't know, and there wasn't any such person in the village. Well, he didn't know what to do, nor how to act, and there the letter stayed and stayed, week in and week out, till the bare sight of it gave him a conniption. The postage wasn't paid on it, and that was another thing to worry about. There wasn't any way to collect that ten cents, and he reckon'd the gov'ment would hold him responsible for it and maybe turn him out besides, when they found he hadn't collected it. Well, at last he couldn't stand it any longer. He couldn't sleep nights, he couldn't eat, he was thinned down to a shadder, yet he da'sn't ask anybody's advice, for the very person he asked for advice might go back on him and let the gov'ment know about the letter. He had the letter buried under the floor, but that did no good; if he happened to see a person standing over the place it'd give him the cold shivers, and loaded him up with suspicions, and he would sit up that night till the town was still and dark, and then he would sneak there and get it out and bury it in another place. Of course, people got to avoiding him and shaking their heads and whispering, because, the way he was looking and acting, they judged he had killed somebody or done something terrible, they didn't know what, and if he had been a stranger they would've lynched him.",
+        "Well, as I was saying, it got so he couldn't stand it any longer; so he made up his mind to pull out for Washington, and just go to the President of the United States and make a clean breast of the whole thing, not keeping back an atom, and then fetch the letter out and lay it before the whole gov'ment, and say, \"Now, there she is—do with me what you're a mind to; though as heaven is my judge I am an innocent man and not deserving of the full penalties of the law and leaving behind me a family that must starve and yet hadn't had a thing to do with it, which is the whole truth and I can swear to it.\"",
+        "So he did it.",
+        "He had a little wee bit of steamboating, and some stage-coaching, but all the rest of the way was horseback, and it took him three weeks to get to Washington. He saw lots of land and lots of villages and four cities. He was gone 'most eight weeks, and there never was such a proud man in the village as he when he got back. His travels made him the greatest man in all that region, and the most talked about; and people come from as much as thirty miles back in the country, and from over in the Illinois bottoms, too, just to look at him—and there they'd stand and gawk, and he'd gabble. You never see anything like it.",
+        "Well, there wasn't any way now to settle which was the greatest traveler; some said it was Nat, some said it was Tom. Everybody allowed that Nat had seen the most longitude, but they had to give in that whatever Tom was short in longitude he had made up in latitude and climate. It was about a stand-off; so both of them had to whoop up their dangerous adventures, and try to get ahead THAT way. That bullet-wound in Tom's leg was a tough thing for Nat Parsons to buck against, but he bucked the best he could; and at a disadvantage, too, for Tom didn't set still as he'd orter done, to be fair, but always got up and sauntered around and worked his limp while Nat was painting up the adventure that HE had in Washington; for Tom never let go that limp when his leg got well, but practiced it nights at home, and kept it good as new right along.",
+        "Nat's adventure was like this; I don't know how true it is; maybe he got it out of a paper, or somewhere, but I will say this for him, that he DID know how to tell it. He could make anybody's flesh crawl, and he'd turn pale and hold his breath when he told it, and sometimes women and girls got so faint they couldn't stick it out. Well, it was this way, as near as I can remember:",
+        "He come a-loping into Washington, and put up his horse and shoved out to the President's house with his letter, and they told him the President was up to the Capitol, and just going to start for Philadelphia—not a minute to lose if he wanted to catch him. Nat 'most dropped, it made him so sick. His horse was put up, and he didn't know what to do. But just then along comes a darky driving an old ramshackly hack, and he see his chance. He rushes out and shouts: \"A half a dollar if you git me to the Capitol in half an hour, and a quarter extra if you do it in twenty minutes!\"",
+        "\"Done!\" says the darky.",
+        "Nat he jumped in and slammed the door, and away they went a-ripping and a-tearing over the roughest road a body ever see, and the racket of it was something awful. Nat passed his arms through the loops and hung on for life and death, but pretty soon the hack hit a rock and flew up in the air, and the bottom fell out, and when it come down Nat's feet was on the ground, and he see he was in the most desperate danger if he couldn't keep up with the hack. He was horrible scared, but he laid into his work for all he was worth, and hung tight to the arm-loops and made his legs fairly fly. He yelled and shouted to the driver to stop, and so did the crowds along the street, for they could see his legs spinning along under the coach, and his head and shoulders bobbing inside through the windows, and he was in awful danger; but the more they all shouted the more the nigger whooped and yelled and lashed the horses and shouted, \"Don't you fret, I'se gwine to git you dah in time, boss; I's gwine to do it, sho'!\" for you see he thought they were all hurrying him up, and, of course, he couldn't hear anything for the racket he was making. And so they went ripping along, and everybody just petrified to see it; and when they got to the Capitol at last it was the quickest trip that ever was made, and everybody said so. The horses laid down, and Nat dropped, all tuckered out, and he was all dust and rags and barefooted; but he was in time and just in time, and caught the President and give him the letter, and everything was all right, and the President give him a free pardon on the spot, and Nat give the nigger two extra quarters instead of one, because he could see that if he hadn't had the hack he wouldn't'a' got there in time, nor anywhere near it.",
+        "It WAS a powerful good adventure, and Tom Sawyer had to work his bullet-wound mighty lively to hold his own against it.",
+        "Well, by and by Tom's glory got to paling down gradu'ly, on account of other things turning up for the people to talk about—first a horse-race, and on top of that a house afire, and on top of that the circus, and on top of that the eclipse; and that started a revival, same as it always does, and by that time there wasn't any more talk about Tom, so to speak, and you never see a person so sick and disgusted.",
+        "Pretty soon he got to worrying and fretting right along day in and day out, and when I asked him what WAS he in such a state about, he said it 'most broke his heart to think how time was slipping away, and him getting older and older, and no wars breaking out and no way of making a name for himself that he could see. Now that is the way boys is always thinking, but he was the first one I ever heard come out and say it.",
+        "So then he set to work to get up a plan to make him celebrated; and pretty soon he struck it, and offered to take me and Jim in. Tom Sawyer was always free and generous that way. There's a-plenty of boys that's mighty good and friendly when YOU'VE got a good thing, but when a good thing happens to come their way they don't say a word to you, and try to hog it all. That warn't ever Tom Sawyer's way, I can say that for him. There's plenty of boys that will come hankering and groveling around you when you've got an apple and beg the core off of you; but when they've got one, and you beg for the core and remind them how you give them a core one time, they say thank you 'most to death, but there ain't a-going to be no core. But I notice they always git come up with; all you got to do is to wait.",
+        "Well, we went out in the woods on the hill, and Tom told us what it was. It was a crusade.",
+        "\"What's a crusade?\" I says.",
+        "He looked scornful, the way he's always done when he was ashamed of a person, and says:",
+        "\"Huck Finn, do you mean to tell me you don't know what a crusade is?\"",
+        "\"No,\" says I, \"I don't. And I don't care to, nuther. I've lived till now and done without it, and had my health, too. But as soon as you tell me, I'll know, and that's soon enough. I don't see any use in finding out things and clogging up my head with them when I mayn't ever have any occasion to use 'em. There was Lance Williams, he learned how to talk Choctaw here till one come and dug his grave for him. Now, then, what's a crusade? But I can tell you one thing before you begin; if it's a patent-right, there's no money in it. Bill Thompson he—”",
+        "\"Patent-right!\" says he. \"I never see such an idiot. Why, a crusade is a kind of war.\"",
+        "I thought he must be losing his mind. But no, he was in real earnest, and went right on, perfectly ca'm.",
+        "\"A crusade is a war to recover the Holy Land from the paynim.\"",
+        "\"Which Holy Land?\"",
+        "\"Why, the Holy Land—there ain't but one.\"",
+        "\"What do we want of it?\"",
+        "\"Why, can't you understand? It's in the hands of the paynim, and it's our duty to take it away from them.\"",
+        "\"How did we come to let them git hold of it?\"",
+        "\"We didn't come to let them git hold of it. They always had it.\"",
+        "\"Why, Tom, then it must belong to them, don't it?\"",
+        "\"Why of course it does. Who said it didn't?\"",
+        "I studied over it, but couldn't seem to git at the right of it, no way. I says:",
+        "\"It's too many for me, Tom Sawyer. If I had a farm and it was mine, and another person wanted it, would it be right for him to—”",
+        "\"Oh, shucks! you don't know enough to come in when it rains, Huck Finn. It ain't a farm, it's entirely different. You see, it's like this. \"Oh, shucks! you don't know enough to come in when it rains, Huck Finn. It ain't a farm, it's entirely different. You see, it's like this. They own the land, just the mere land, and that's all they DO own; but it was our folks, our Jews and Christians, that made it holy, and so they haven't any business to be there defiling it. It's a shame, and we ought not to stand it a minute. We ought to march against them and take it away from them.\" It's a shame, and we ought not to stand it a minute. We ought to march against them and take it away from them.\"",
+        "\"Why, it does seem to me it's the most mixed-up thing I ever see! Now, if I had a farm and another person—”",
+        "\"Don't I tell you it hasn't got anything to do with farming? Farming is business, just common low-down business: that's all it is, it's all you can say for it; but this is higher, this is religious, and totally different.\"",
+        "\"Religious to go and take the land away from people that owns it?\"",
+        "\"Certainly; it's always been considered so.\"",
+        "Jim he shook his head, and says:",
+        "\"Mars Tom, I reckon dey's a mistake about it somers—dey mos' sholy is. I's religious myself, en I knows plenty religious people, but I hain't run across none dat acts like dat.\"",
+        "It made Tom hot, and he says:",
+        "\"Well, it's enough to make a body sick, such mullet-headed ignorance! If either of you'd read anything about history, you'd know that Richard Cur de Loon, and the Pope, and Godfrey de Bulleyn, and lots more of the most noble-hearted and pious people in the world, hacked and hammered at the paynims for more than two hundred years trying to take their land away from them, and swum neck-deep in blood the whole time—and yet here's a couple of sap-headed country yahoos out in the backwoods of Missouri setting themselves up to know more about the rights and wrongs of it than they did! Talk about cheek!”",
+        "Well, of course, that put a more different light on it, and me and Jim felt pretty cheap and ignorant, and wished we hadn't been quite so chipper. I couldn't say nothing, and Jim he couldn't for a while; then he says:",
+        "\"Well, den, I reckon it's all right; beca'se ef dey didn't know, dey ain't no use for po' ignorant folks like us to be trying to know; en so, ef it's our duty, we got to go en tackle it en do de bes' we can. Same time, I feel as sorry for dem paynims as Mars Tom. De hard part gwine to be to kill folks dat a body hain't been 'quainted wid and dat hain't done him no harm. Dat's it, you see. Ef we wuz to go 'mongst 'em, jist we three, en say we's hungry, en ast 'em for a bite to eat, why, maybe dey's jist like yuther people. Don't you reckon dey is? Why, DEY'D give it, I know dey would, en den—”",
+        "\"Then what?\"",
+        "\"Well, Mars Tom, my idea is like dis. It ain't no use, we CAN'T kill dem po' strangers dat ain't doin' us no harm, till we've had practice—I knows it perfectly well, Mars Tom—'deed I knows it perfectly well. But ef we takes a' axe or two, jist you en me en Huck, en slips acrost de river to-night arter de moon's gone down, en kills dat sick fam'ly dat's over on the Sny, en burns dey house down, en—”",
+        "\"Oh, you make me tired!\" says Tom. \"I don't want to argue any more with people like you and Huck Finn, that's always wandering from the subject, and ain't got any more sense than to try to reason out a thing that's pure theology by the laws that protect real estate!\"",
+        "Now that's just where Tom Sawyer warn't fair. Jim didn't mean no harm, and I didn't mean no harm. We knowed well enough that he was right and we was wrong, and all we was after was to get at the HOW of it, and that was all; and the only reason he couldn't explain it so we could understand it was because we was ignorant—yes, and pretty dull, too, I ain't denying that; but, land!That ain't no crime, I should think.",
+        "But he wouldn't hear no more about it—just said if we had tackled the thing in the proper spirit, he would 'a' raised a couple of thousand knights and put them in steel armor from head to heel, and made me a lieutenant and Jim a sutler, and took the command himself and brushed the whole paynim outfit into the sea like flies and come back across the world in a glory like sunset. But he said we didn't know enough to take the chance when we had it, and he wouldn't ever offer it again. And he didn't. When he once got set, you couldn't budge him.",
+        "But I didn't care much. I am peaceable, and don't get up rows with people that ain't doing nothing to me. I allowed if the paynim was satisfied I was, and we would let it stand at that.",
+        "Now Tom he got all that notion out of Walter Scott's book, which he was always reading. And it WAS a wild notion, because in my opinion he never could've raised the men, and if he did, as like as not he would've got licked. I took the book and read all about it, and as near as I could make it out, most of the folks that shook farming to go crusading had a mighty rocky time of it.",
+        "CHAPTER II. THE BALLOON ASCENSION",
+        "Well, Tom got up one thing after another, but they all had tender spots about 'em somewheres, and he had to shove 'em aside. So at last he was about in despair. Then the St. Louis papers begun to talk a good deal about the balloon that was going to sail to Europe, and Tom sort of thought he wanted to go down and see what it looked like, but couldn't make up his mind. But the papers went on talking, and so he allowed that maybe if he didn't go he mightn't ever have another chance to see a balloon; and next, he found out that Nat Parsons was going down to see it, and that decided him, of course. He wasn't going to have Nat Parsons coming back bragging about seeing the balloon, and him having to listen to it and keep quiet. So he wanted me and Jim to go too, and we went.",
+        "It was a noble big balloon, and had wings and fans and all sorts of things, and wasn't like any balloon you see in pictures. It was away out toward the edge of town, in a vacant lot, corner of Twelfth street; and there was a big crowd around it, making fun of it, and making fun of the man,—a lean pale feller with that soft kind of moonlight in his eyes, you know,—and they kept saying it wouldn't go. It made him hot to hear them, and he would turn on them and shake his fist and say they was animals and blind, but some day they would find they had stood face to face with one of the men that lifts up nations and makes civilizations, and was too dull to know it; and right here on this spot their own children and grandchildren would build a monument to him that would outlast a thousand years, but his name would outlast the monument. And then the crowd would burst out in a laugh again, and yell at him, and ask him what was his name before he was married, and what he would take to not do it, and what was his sister's cat's grandmother's name, and all the things that a crowd says when they've got hold of a feller that they see they can plague. Well, some things they said WAS funny,—yes, and mighty witty too, I ain't denying that,—but all the same it warn't fair nor brave, all them people pitching on one, and they so glib and sharp, and him without any gift of talk to answer back with. But, good land! What did he want to sass back for? You see, it couldn't do him no good, and it was just nuts for them. They HAD him, you know. But that was his way. I reckon he couldn't help it; he was made so, I judge. He was a good enough sort of cretur, and hadn't no harm in him, and was just a genius, as the papers said, which wasn't his fault. We can't all be sound; we've got to be the way we're made. As near as I can make out, geniuses think they know it all, and so they won't take people's advice, but always go their own way, which makes everybody forsake them and despise them, and that is perfectly natural. If they was humbler, and listened and tried to learn, it would be better for them.",
+        "The part the professor was in was like a boat, and was big and roomy, and had water-tight lockers around the inside to keep all sorts of things in, and a body could sit on them, and make beds on them, too. We went aboard, and there was twenty people there, snooping around and examining, and old Nat Parsons was there, too. The professor kept fussing around getting ready, and the people went ashore, drifting out one at a time, and old Nat he was the last. Of course it wouldn't do to let him go out behind US. We mustn't budge till he was gone, so we could be last ourselves.",
+        "But he was gone now, so it was time for us to follow. I heard a big shout, and turned around—the city was dropping from under us like a shot! It made me sick all through, I was so scared. Jim turned gray and couldn't say a word, and Tom didn't say nothing, but looked excited. The city went on dropping down, and down, and down; but we didn't seem to be doing nothing but just hang in the air and stand still. The houses got smaller and smaller, and the city pulled itself together, closer and closer, and the men and wagons got to looking like ants and bugs crawling around, and the streets like threads and cracks; and then it all kind of melted together, and there wasn't any city any more it was only a big scar on the earth, and it seemed to me a body could see up the river and down the river about a thousand miles, though of course it wasn't so much. By and by the earth was a ball—just a round ball, of a dull color, with shiny stripes wriggling and winding around over it, which was rivers. The Widder Douglas always told me the earth was round like a ball, but I never took any stock in a lot of them superstitions o' hers, and of course I paid no attention to that one, because I could see myself that the world was the shape of a plate, and flat. I used to go up on the hill, and take a look around and prove it for myself, because I reckon the best way to get a sure thing on a fact is to go and examine for yourself, and not take anybody's say-so. But I had to give in now that the Widder was right. That is, she was right as to the rest of the world, but she warn't right about the part our village is in; that part is the shape of a plate, and flat, I take my oath!",
+        "The professor had been quiet all this time, as if he was asleep; but he broke loose now, and he was mighty bitter. He says something like this:",
+        "\"Idiots! They said it wouldn't go; and they wanted to examine it, and spy around and get the secret of it out of me. But I beat them. Nobody knows the secret but me. Nobody knows what makes it move but me; and it's a new power—a new power, and a thousand times the strongest in the earth! Steam's foolishness to it! They said I couldn't go to Europe. To Europe! Why, there's power aboard to last five years, and feed for three months. They are fools! What do they know about it? Yes, and they said my air-ship was flimsy. Why, she's good for fifty years! I can sail the skies all my life if I want to, and steer where I please, though they laughed at that, and said I couldn't. Couldn't steer! Come here, boy; we'll see. You press these buttons as I tell you.\"",
+        "He made Tom steer the ship all about and every which way, and learnt him the whole thing in nearly no time; and Tom said it was perfectly easy. He made him fetch the ship down 'most to the earth, and had him spin her along so close to the Illinois prairies that a body could talk to the farmers, and hear everything they said perfectly plain; and he flung out printed bills to them that told about the balloon, and said it was going to Europe. Tom got so he could steer straight for a tree till he got nearly to it, and then dart up and skin right along over the top of it. Yes, and he showed Tom how to land her; and he done it first-rate, too, and set her down in the prairies as soft as wool. But the minute we started to skip out the professor says, \"No, you don't!\" and shot her up in the air again. It was awful. I begun to beg, and so did Jim; but it only give his temper a rise, and he begun to rage around and look wild out of his eyes, and I was scared of him.",
+        "Well, then he got on to his troubles again, and mourned and grumbled about the way he was treated, and couldn't seem to git over it, and especially people's saying his ship was flimsy. He scoffed at that, and at their saying she warn't simple and would be always getting out of order. Get out of order! That graveled him; he said that she couldn't any more get out of order than the solar sister.",
+        "He got worse and worse, and I never see a person take on so. It give me the cold shivers to see him, and so it did Jim. By and by he got to yelling and screaming, and then he swore the world shouldn't ever have his secret at all now, it had treated him so mean. He said he would sail his balloon around the globe just to show what he could do, and then he would sink it in the sea, and sink us all along with it, too. Well, it was the awfulest fix to be in, and here was night coming on!",
+        "He give us something to eat, and made us go to the other end of the boat, and he laid down on a locker, where he could boss all the works, and put his old pepper-box revolver under his head, and said if anybody come fooling around there trying to land her, he would kill him.",
+        "We set scrunched up together, and thought considerable, but didn't say much—only just a word once in a while when a body had to say something or bust, we was so scared and worried. The night dragged along slow and lonesome. We was pretty low down, and the moonshine made everything soft and pretty, and the farmhouses looked snug and homeful, and we could hear the farm sounds, and wished we could be down there; but, laws! we just slipped along over them like a ghost, and never left a track.",
+        "Away in the night, when all the sounds was late sounds, and the air had a late feel, and a late smell, too—about a two-o'clock feel, as near as I could make out—Tom said the professor was so quiet this time he must be asleep, and we'd better—",
+        "\"Better what?\" I says in a whisper, and feeling sick all over, because I knowed what he was thinking about.",
+        "\"Better slip back there and tie him, and land the ship,\" he says.",
+        "I says: \"No, sir! Don' you budge, Tom Sawyer.\"",
+        "And Jim—well, Jim was kind o' gasping, he was so scared. He says:",
+        "\"Oh, Mars Tom, DON'T! Ef you teches him, we's gone—we's gone sho'! I ain't gwine anear him, not for nothin' in dis worl'. Mars Tom, he's plumb crazy.\"",
+        "Tom whispers and says— \"That's WHY we've got to do something. If he wasn't crazy I wouldn't give shucks to be anywhere but here; you couldn't hire me to get out—now that I've got used to this balloon and over the scare of being cut loose from the solid ground—if he was in his right mind. But it's no good politics, sailing around like this with a person that's out of his head, and says he's going round the world and then drown us all. We've GOT to do something, I tell you, and do it before he wakes up, too, or we mayn't ever get another chance. Come!\"",
+        "But it made us turn cold and creepy just to think of it, and we said we wouldn't budge. So Tom was for slipping back there by himself to see if he couldn't get at the steering-gear and land the ship. We begged and begged him not to, but it warn't no use; so he got down on his hands and knees, and begun to crawl an inch at a time, we a-holding our breath and watching. After he got to the middle of the boat he crept slower than ever, and it did seem like years to me. But at last we see him get to the professor's head, and sort of raise up soft and look a good spell in his face and listen. Then we see him begin to inch along again toward the professor's feet where the steering-buttons was. Well, he got there all safe, and was reaching slow and steady toward the buttons, but he knocked down something that made a noise, and we see him slump down flat an' soft in the bottom, and lay still. The professor stirred, and says, \"What's that?\" But everybody kept dead still and quiet, and he begun to mutter and mumble and nestle, like a person that's going to wake up, and I thought I was going to die, I was so worried and scared.",
+        "Then a cloud slid over the moon, and I 'most cried, I was so glad. She buried herself deeper and deeper into the cloud, and it got so dark we couldn't see Tom. Then it began to sprinkle rain, and we could hear the professor fussing at his ropes and things and abusing the weather. We was afraid every minute he would touch Tom, and then we would be goners, and no help; but Tom was already on his way back, and when we felt his hands on our knees my breath stopped sudden, and my heart fell down 'mongst my other works, because I couldn't tell in the dark but it might be the professor! which I thought it WAS.",
+        "Dear! I was so glad to have him back that I was just as near happy as a person could be that was up in the air that way with a deranged man. You can't land a balloon in the dark, and so I hoped it would keep on raining, for I didn't want Tom to go meddling any more and make us so awful uncomfortable. Well, I got my wish. It drizzled and drizzled along the rest of the night, which wasn't long, though it did seem so; and at daybreak it cleared, and the world looked mighty soft and gray and pretty, and the forests and fields so good to see again, and the horses and cattle standing sober and thinking. Next, the sun come a-blazing up gay and splendid, and then we began to feel rusty and stretchy, and first we knowed we was all asleep."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "汤姆·索耶在国外",
-    "马克·吐温（美） 著"
-  ],
-  "en_paragraphs": [
-    "Mark Twain",
-    "Tom Sawyer Abroad",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n汤姆·索耶在国外\n\n马克·吐温（美） 著",
-  "en_text": "Mark Twain\n\nTom Sawyer Abroad\n\n北京 Beijing"
+  ]
 }

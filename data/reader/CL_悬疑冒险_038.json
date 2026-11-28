@@ -4,30 +4,814 @@
   "title_en": "The Adventures of Pinocchi",
   "category": "悬疑冒险经典",
   "author": "卡洛•克洛迪（意） &nbsp;著",
-  "pairs": [
+  "total_chapters": 2,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Carlo Collodi"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "part0192",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "CHAPTER 1 How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child. 第一章 木匠樱桃师傅是如何发现一块像小孩一样能哭会笑的木头的呢？"
+        },
+        {
+          "zh": "第一章 木匠樱桃师傅是如何发现一块像小孩一样能哭会笑的木头的呢？",
+          "en": "CHAPTER 2 Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults. 第二章 樱桃师傅把这块木头送给了他的朋友杰佩托；杰佩托就用这块木头给自己制作了一个会跳舞、会耍剑，还会翻筋斗的木偶。"
+        },
+        {
+          "zh": "几百年以前有——",
+          "en": "CHAPTER 3 As soon as he gets home, Geppetto fashions the Marionette and calls it Pinocchio. The first pranks of the Marionette. 第三章 杰佩托一到家就立马做了一个木偶并给他取名叫匹诺曹。 从此匹诺曹的恶作剧就拉开了序幕。"
+        },
+        {
+          "zh": "“一位国王！”我的小读者们会马上说道。",
+          "en": "CHAPTER 4 The story of Pinocchio and the Talking Cricket, in which one sees that bad children do not like to be corrected by those who know more than they do. 第四章 匹诺曹和能言善辩的蟋蟀的故事，大家从这个故事里可以看到坏孩子们是不喜欢被比他们有见识的人们指正的。"
+        },
+        {
+          "zh": "不，孩子们，你们弄错了。从前啊，有一块木头。这并不是一块贵重的木头。相反，它只是一块普通的木柴，和其他又粗又硬的木柴没有不同。在冬天的时候，这些木头会被投进火里，这样，寒冷的房间就会变得温暖而舒适。",
+          "en": "CHAPTER 5 Pinocchio is hungry and looks for an egg to cook himself an omelet; but, to his surprise, the omelet flies out of the window. 第五章 匹诺曹很饿，他找到一个鸡蛋打算给自己做个煎蛋；但让他吃惊的是,煎蛋居然从窗户飞了出去。"
+        },
+        {
+          "zh": "我真的不知道这是怎么回事，但实际情况就是，有一天这块木头发现自己在一位老木匠的铺子里。这位老木匠本名叫安东尼奥师傅，但是大家却都叫他樱桃师傅，因为他的鼻头又圆又大，还光亮亮的，看起来像一个熟透了的樱桃。",
+          "en": "CHAPTER 6 Pinocchio falls asleep with his feet on a foot warmer, and awakens the next day with his feet all burned off. 第六章 匹诺曹把双脚放在脚炉上睡着了；第二天醒来，他的脚就被烧没了。"
+        },
+        {
+          "zh": "当樱桃师傅看见了这块木头时，他高兴极了。他开心得一边搓手，还一边自言自语嘟囔道：",
+          "en": "CHAPTER 7 Geppetto returns home and gives his own breakfast to the Marionette. 第七章 杰佩托回到家，把自己的早饭给了匹诺曹。"
+        },
+        {
+          "zh": "“这段木头来得正是时候。我要用它来做一条桌子腿。”",
+          "en": "CHAPTER 8 Geppetto makes Pinocchio a new pair of feet, and sells his coat to buy him an A-B-C book. 第八章 杰佩托重新给匹诺曹做了一双脚，还卖了自己的外套给匹诺曹买了识字课本。"
+        },
+        {
+          "zh": "他立马抓起一把小斧头，准备削掉这块木头的皮，造出桌子腿的形状。可是，就在他要砍下第一斧的时候，手却举在头顶一下子不动了，因为他听见一个极小的声音哀求他说：“请您小心一点！别把我砍得太狠啦！”",
+          "en": "CHAPTER 9 Pinocchio sells his A-B-C book to pay his way into the Marionette Theater. 第九章 匹诺曹为了去木偶剧场而卖掉了他的识字课本。"
+        },
+        {
+          "zh": "樱桃师傅脸上的表情是多么惊讶啊！他本来就滑稽的脸变得更可笑了。",
+          "en": "CHAPTER 10 The Marionettes recognize their brother Pinocchio, and greet him with loud cheers; but the Director, Fire Eater, happens along and poor Pinocchio almost loses his life. 第十章 木偶们认出了他们的兄弟匹诺曹，他们大声欢呼着向他问好；但团主兼吞火魔术师碰巧进来，匹诺曹差点就没命了。"
+        },
+        {
+          "zh": "他睁大了惊恐的眼睛在房子里四下张望，想找到这个细小的声音是从哪里来的，可是他压根就没看见一个人！他低头看了看木工台下面——没人！",
+          "en": "CHAPTER 11 Fire Eater sneezes and forgives Pinocchio, who saves his friend, Harlequin, from death. 第十一章 吞火师打了个喷嚏，原谅了匹诺曹；匹诺曹救了他的朋友花衣小丑一命。"
+        },
+        {
+          "zh": "他瞄了一眼橱柜里面——没人！他在刨花里搜来搜去——也没有人！他打开了铺门，朝街上到处望了望——还是没有人！“哦，我知道了！”樱桃师傅挠挠头上的假发，笑着说，“显然是我想象到自己听见了这么细小的声音在说话呢！那么，好吧——接着干活吧！”",
+          "en": "CHAPTER 12 Fire Eater gives Pinocchio five gold pieces for his father, Geppetto; but the Marionette meets a Fox and a Cat and follows them. 第十二章 吞火师给了匹诺曹五个金币，让他带给他的爸爸杰佩托；但匹诺曹遇到一只狐狸和一只猫，跟着它们走了。"
+        },
+        {
+          "zh": "他重新拿起斧子，在那段木头上狠狠地砍了下去。",
+          "en": "CHAPTER 13 The Inn of the Red Lobster 第十三章 红虾客栈"
+        },
+        {
+          "zh": "“哦！哦！你把我砍疼了！”还是那远远的微弱的声音叫道。",
+          "en": "CHAPTER 14 Pinocchio, not having listened to the good advice of the Talking Cricket, falls into the hands of the Assassins. 第十四章 匹诺曹没有听能言善辩的蟋蟀的忠告，落到了强盗的手里。"
+        },
+        {
+          "zh": "樱桃师傅吓愣了，眼睛都快从眼眶里跳出来了，嘴巴张得老大，舌头都伸到了下巴上。",
+          "en": "CHAPTER 15 The Assassins chase Pinocchio, catch him, and hang him to the branch of a giant oak tree. 第十五章 那两个强盗追上匹诺曹，把他抓住，然后把他吊到一棵高大的橡树树枝上。"
+        },
+        {
+          "zh": "等到他回过神来，吓得哆哆嗦嗦，结结巴巴地说道：",
+          "en": "CHAPTER 16 The Lovely Maiden with Azure Hair sends for the poor Marionette, puts him to bed, and calls three Doctors to tell her if Pinocchio is dead or alive. 第十六章 那个长着天蓝色头发的女孩派人救下了可怜的匹诺曹，然后把他放到床上，她又叫来三个医生，让医生们告诉她匹诺曹是死是活。"
+        },
+        {
+          "zh": "“屋子里一个人也没有，这个声音到底是哪里来的呢？难道是这块木头像小孩子一样又哭又叫吗？我真是不敢相信。看嘛——这就是一块普通的木柴，跟别的木柴一样，只适合扔到炉子里面生火。难道——有人藏到木头里了吗？要真是藏着个人，那他就倒霉了。我得好好修理他！”",
+          "en": "CHAPTER 17 Pinocchio eats sugar, but refuses to take medicine. When the undertakers come for him, he drinks the medicine and feels better. Afterwards he tells a lie and, in punishment, his nose grows longer and longer. 第十七章 匹诺曹吃了糖，但就是不肯吃药。 当殡仪员来带他走的时候，他吃了药，感觉好多了。后来他撒谎了，作为对他的惩罚，他的鼻子越来越长。"
+        },
+        {
+          "zh": "说完，他双手抓起这块可怜的木头，毫不留情地敲打了起来。他把它扔到地板上，砸到屋子的墙上，甚至抛到天花板上。",
+          "en": "CHAPTER 18 Pinocchio finds the Fox and the Cat again, and goes with them to sow the gold pieces in the Field of Wonders. 第十八章 匹诺曹又遇到狐狸和猫，和它们一起去奇迹宝地种金币了。"
+        },
+        {
+          "zh": "他竖着耳朵听，看那细小的声音有没有呻吟哭泣。他等了两分钟——没声；等了五分钟——没声；等了十分钟——依然没声。",
+          "en": "CHAPTER 19 Pinocchio is robbed of his gold pieces and, in punishment, is sentenced to four months in prison. 第十九章 匹诺曹的金币被抢走了；作为惩罚，他被关进牢里呆了四个月。"
+        },
+        {
+          "zh": "“哦，我明白了。”他说着，鼓足勇气笑了笑，把自己的假发抓得凌乱。“很明显，一定是我幻想自己听到了那个细小的声音！好吧，好吧——接着干活吧！”",
+          "en": "CHAPTER 20 Freed from prison, Pinocchio sets out to return to the Fairy; but on the way he meets a Serpent and later is caught in a trap. 第二十章 从监狱出来，匹诺曹打算回到仙女那里；但他在路上遇见一条蛇，后来又被捕兽夹夹住了。"
+        },
+        {
+          "zh": "这个可怜的老木匠真的是被吓得半死，于是，他试着唱一首欢快的歌来给自己打打气。",
+          "en": "CHAPTER 21 Pinocchio is caught by a Farmer, who uses him as a watchdog for his chicken coop. 第二十一章 匹诺曹被一个农夫逮到了，他让匹诺曹像看家狗一样帮他守鸡舍。"
+        },
+        {
+          "zh": "他放下了小斧子，拿起了刨子，想把这块木头刨得光滑而平整，但他刚来回刨了刨，就又听见了那个细小的声音。这次，还是那个声音咯咯咯地笑着说：",
+          "en": "CHAPTER 22 Pinocchio discovers the thieves and, as a reward for faithfulness, he regains his liberty. 第二十二章 匹诺曹发现了偷鸡贼，作为对忠诚的奖励，他重获自由。"
+        },
+        {
+          "zh": "“快停下！哦，快停下！哈哈哈！你弄得我肚子好痒痒呀。”",
+          "en": "CHAPTER 23 Pinocchio weeps upon learning that the Lovely Maiden with Azure Hair is dead. He meets a Pigeon, who carries him to the seashore. He throws himself into the sea to go to the aid of his father. 第二十三章 匹诺曹哭了，因为他得知那个可爱的、长着天蓝色头发的仙女死了。 他见到一只鸽子，那只鸽子把他带到海岸。他自己跳进海里去救爸爸。"
+        },
+        {
+          "zh": "这次可怜的樱桃师傅好像给人打了一枪一样倒在了地上。等到他睁开眼睛，他发现自己坐在了地上。",
+          "en": "CHAPTER 24 Pinocchio reaches the Island of the Busy Bees and finds the Fairy once more. 第二十四章 匹诺曹到了勤劳蜜蜂岛，又一次找到了仙女。"
+        },
+        {
+          "zh": "他的脸色都变了，红色的鼻头给吓成了深紫色。",
+          "en": "CHAPTER 25 Pinocchio promises the Fairy to be good and to study, as he is growing tired of being a Marionette, and wishes to become a real boy. 第二十五章 匹诺曹答应仙女做个好孩子，好好学习，因为他厌烦了做木偶，希望变成一个真正的男孩。"
+        },
+        {
+          "zh": "第二章 樱桃师傅把这块木头送给了他的朋友杰佩托；杰佩托就用这块木头给自己制作了一个会跳舞、会耍剑，还会翻筋斗的木偶。",
+          "en": "CHAPTER 26 Pinocchio goes to the seashore with his friends to see the Terrible Shark. 第二十六章 匹诺曹和他的朋友到海边去看恐怖鲨鱼。"
+        },
+        {
+          "zh": "就在这时，传来了响亮的敲门声。“进来。”老木匠说，他连一丝站起来的力气都没有了。",
+          "en": "CHAPTER 27 The great battle between Pinocchio and his playmates. One is wounded. Pinocchio is arrested. He glanced all about him, but there was no sign of a Shark. The sea was as smooth as glass. 第二十七章 匹诺曹和他的伙伴们大斗。 一个伙伴受伤了。匹诺曹被抓。他看了看自己周围，并没有鲨鱼出没的迹象。海面平滑得像块玻璃。"
+        },
+        {
+          "zh": "说话间，门打开了，进来了一个精神矍铄的小老头。他的名字是杰佩托，可街坊邻居的孩子都叫他老玉米糊，因为他戴的假发正好和黄玉米一个颜色。",
+          "en": "CHAPTER 28 Pinocchio runs the danger of being fried in a pan like a fish. 第二十八章 匹诺曹遇到了危险，差点被下到油锅里像鱼一样炸了。"
+        },
+        {
+          "zh": "杰佩托的脾气很坏。谁要是叫他老玉米糊，就得倒大霉啦！他会变得像只野兽一样凶，谁也没办法让他平静下来。",
+          "en": "CHAPTER 29 Pinocchio returns to the Fairy's house and she promises him that, on the morrow, he will cease to be a Marionette and become a boy. A wonderful party of coffee-and-milk to celebrate the great event. Mindful of what the Fisherman had said, Pinocchio knew that all hope of being saved had gone. He closed his eyes and waited for the final moment. 第二十九章 匹诺曹回到仙女家，仙女答应，从第二天起，他就不再是木偶了，而会变成一个男孩。 他们要办一个盛大的咖啡牛奶聚会来庆祝这件大事。想着渔夫先前说的话，匹诺曹知道根本没有获救的希望了。他闭上眼睛，等待最后一刻的到来。"
+        },
+        {
+          "zh": "“你好呀，安东尼奥师傅。”杰佩托说，“你坐在地上干吗呀？”",
+          "en": "CHAPTER 30 Pinocchio, instead of becoming a boy, runs away to the Land of Toys with his friend, Lamp-Wick. 第三十章 匹诺曹没变成真正的男孩，他和他的朋友小灯芯跑去了玩具王国。"
+        },
+        {
+          "zh": "“我在教蚂蚁识字呢。”",
+          "en": "CHAPTER 31 After five months of play, Pinocchio wakes up one fine morning and finds a great surprise awaiting him. 第三十一章 匹诺曹玩了五个月以后，在一个晴朗的早晨，他醒来后发现有件大吃一惊的事在等着他。"
+        },
+        {
+          "zh": "“祝你好运啦！”",
+          "en": "CHAPTER 32 Pinocchio's ears become like those of a Donkey. In a little while he changes into a real Donkey and begins to bray. 第三十二章 匹诺曹的耳朵变得和驴子的一样了。 一小会儿后，他就变成一头真正的驴子，开始叫唤了。"
+        },
+        {
+          "zh": "“是啥把你给带过来了，我的朋友杰佩托？”",
+          "en": "CHAPTER 33 Pinocchio, having become a Donkey, is bought by the owner of a Circus, who wants to teach him to do tricks. The Donkey becomes lame and is sold to a man who wants to use his skin for a drumhead. Very sad and downcast were the two poor little fellows as they stood and looked at each other. Outside the room, the Little Man grew more and more impatient, and finally gave the door such a violent kick that it flew open. With his usual sweet smile on his lips, he looked at Pinocchio and Lamp-Wick and said to them: 第三十三章 匹诺曹变成了一头驴子，一个马戏团团主把他买下，想教他一些小把戏。 驴子瘸了，被卖给了一个想用驴皮做鼓面的人。这两个可怜的小家伙站在那里，你看看我，我看看你，又悲伤，又难过。屋子外面，小矮人变得越来越不耐烦，他最后狠狠地踹了门一脚，把门踹开了。他还像往常那样甜甜地笑着，他看了看匹诺曹和小灯芯，对他们说："
+        },
+        {
+          "zh": "“我的两条腿。安东尼奥师傅，你知道了可能会很高兴，我来是想求你给帮个忙的。”",
+          "en": "CHAPTER 34 Pinocchio is thrown into the sea, eaten by fishes, and becomes a Marionette once more. As he swims to land, he is swallowed by the Terrible Shark. 第三十四章 匹诺曹被扔进海里让鱼吃了，他又变回了木偶。 他游到岸边的时候，被恐怖鲨鱼吞掉了。"
+        },
+        {
+          "zh": "“我就在这里，任你差遣。”老木匠一边说一边跪了起来。",
+          "en": "CHAPTER 35 In the Shark's body Pinocchio finds whom? Read this Chapter, my children, and you will know. 第三十五章 匹诺曹在鲨鱼的肚子里发现谁了呢？ 我亲爱的小读者们,你们读完这章就知道了。"
+        },
+        {
+          "zh": "“今天早上我想到了一个好主意。”",
+          "en": "CHAPTER 36 Pinocchio finally ceases to be a Marionette and becomes a boy. 第三十六章 匹诺曹最后终于由一个木偶变成了一个真正的男孩。"
+        },
+        {
+          "zh": "“说来听听吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“我想给自己做一个漂亮的木偶。要是有一个会跳舞、会耍剑，还会翻筋斗的木偶，那肯定棒极了。我要带着这个木偶周游世界，可以赚点面包吃，挣点小酒喝。你觉得这主意怎么样？”",
+          "en": ""
+        },
+        {
+          "zh": "“棒极了，老玉米糊！”又是那个不知道从哪里冒出来的细小的声音说道。",
+          "en": ""
+        },
+        {
+          "zh": "听到有人叫他老玉米糊，杰佩托师傅的脸涨得像红辣椒一样红，他对着老木匠愤怒地吼道：",
+          "en": ""
+        },
+        {
+          "zh": "“你干吗侮辱我？”",
+          "en": ""
+        },
+        {
+          "zh": "“谁侮辱你了？”",
+          "en": ""
+        },
+        {
+          "zh": "“你叫我老玉米糊！”",
+          "en": ""
+        },
+        {
+          "zh": "“我没叫！”",
+          "en": ""
+        },
+        {
+          "zh": "“我猜你认为是我自己叫的！但我知道就是你。”",
+          "en": ""
+        },
+        {
+          "zh": "“不是我！”",
+          "en": ""
+        },
+        {
+          "zh": "“就是你！”",
+          "en": ""
+        },
+        {
+          "zh": "他们两个人变得地越来越激动，从争执发展到了扭打，最后互相挠着，咬着，还掌掴了起来。",
+          "en": ""
+        },
+        {
+          "zh": "等厮打结束后，杰佩托的黄色假发被安东尼奥抓在了手里，而老木匠的假卷发却被杰佩托咬在了嘴里。",
+          "en": ""
+        },
+        {
+          "zh": "“把我的假发还给我！”安东尼奥咆哮着说。",
+          "en": ""
+        },
+        {
+          "zh": "“你把我的假发还给我，我们就重归于好。”",
+          "en": ""
+        },
+        {
+          "zh": "这两位小老头分别戴上了自己的假发，然后握了握手，发誓以后做一辈子的好朋友。",
+          "en": ""
+        },
+        {
+          "zh": "“那么，亲爱的杰佩托，”老木匠为表达他的善意说, “你要我帮你什么忙呢？”",
+          "en": ""
+        },
+        {
+          "zh": "“我想要一块木头来做个木偶。你会给我吧？”",
+          "en": ""
+        },
+        {
+          "zh": "安东尼奥师傅听了高兴极了，立马到他的工作台那里将那块把他吓的半死的木头取来。但是，正当他准备把这块木头交给他的朋友的时候，这木头猛地一扭，从他的手里滑了出来，正巧砸在了可怜的杰佩托那细细的腿上。",
+          "en": ""
+        },
+        {
+          "zh": "“啊！这就是你安东尼奥送人礼物时的礼节吗？你差点就把我弄瘸啦！”",
+          "en": ""
+        },
+        {
+          "zh": "“我发誓不是我干的！”",
+          "en": ""
+        },
+        {
+          "zh": "“对，当然又是我自己干的喽！”",
+          "en": ""
+        },
+        {
+          "zh": "“都是这木头的错。”",
+          "en": ""
+        },
+        {
+          "zh": "“你说的没错，但记住把它扔到我的腿上的人是你。”",
+          "en": ""
+        },
+        {
+          "zh": "“我没扔！”",
+          "en": ""
+        },
+        {
+          "zh": "“你撒谎！”",
+          "en": ""
+        },
+        {
+          "zh": "“杰佩托，别骂我，否则我就叫你老玉米糊了！”",
+          "en": ""
+        },
+        {
+          "zh": "“笨蛋。”",
+          "en": ""
+        },
+        {
+          "zh": "“老玉米糊！”",
+          "en": ""
+        },
+        {
+          "zh": "“蠢驴！”",
+          "en": ""
+        },
+        {
+          "zh": "“丑猴！”",
+          "en": ""
+        },
+        {
+          "zh": "杰佩托听到自己第三次被叫做老玉米糊的时候，怒火冲昏了他的头脑，他朝老木匠猛扑了过去。于是，他们又大打了一架。",
+          "en": ""
+        },
+        {
+          "zh": "等到打架结束了，安东尼奥的鼻子上多了两道抓伤，而杰佩托的衣服上则少了两颗扣子。两人算清了帐后又握了握手，发誓说以后要做一辈子的好朋友。",
+          "en": ""
+        },
+        {
+          "zh": "随后杰佩托拿起了那块木头，谢过了安东尼奥就一瘸一拐地回家去了。",
+          "en": ""
+        },
+        {
+          "zh": "第三章 杰佩托一到家就立马做了一个木偶并给他取名叫匹诺曹。 从此匹诺曹的恶作剧就拉开了序幕。",
+          "en": ""
+        },
+        {
+          "zh": "杰佩托的房子尽管很小，却整洁舒适。这是一楼的一个小房间，楼梯下面有一扇小窗户。家具是再简单不过了：一把破旧的椅子、一张不结实的旧床，还有一个摇摇晃晃的小桌子。正对着门的墙壁上有一幅画，画着一个壁炉，里面堆满了正在燃烧的原木。有一个装满水的水壶架在火上，里面的水欢快得沸腾着，还冒着热气，这热气看起来就跟真的一样。",
+          "en": ""
+        },
+        {
+          "zh": "杰佩托一到家，就立马拿出工具开始用这块木头雕刻他的木偶了。",
+          "en": ""
+        },
+        {
+          "zh": "“我应该给他取个什么名字呢？”他自言自语道,“我想就叫他匹诺曹吧。这个名字会带给他幸运的。我曾经认识一个匹诺曹家庭——匹诺曹爸爸、匹诺曹妈妈和匹诺曹孩子们——他们都是很幸运的人。其中最富有的那个就是靠讨饭来生活的。”",
+          "en": ""
+        },
+        {
+          "zh": "杰佩托给他的木偶取好了名字后，就开始认真地雕刻这个木偶的头发、脑门和眼睛了。他发现匹诺曹的眼睛转了转后就直直地盯着他时，大家想象一下他是多么惊奇。杰佩托看见这般景象，感觉受到了侮辱，就悲叹道：",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章 木匠樱桃师傅是如何发现一块像小孩一样能哭会笑的木头的呢？",
+        "几百年以前有——",
+        "“一位国王！”我的小读者们会马上说道。",
+        "不，孩子们，你们弄错了。从前啊，有一块木头。这并不是一块贵重的木头。相反，它只是一块普通的木柴，和其他又粗又硬的木柴没有不同。在冬天的时候，这些木头会被投进火里，这样，寒冷的房间就会变得温暖而舒适。",
+        "我真的不知道这是怎么回事，但实际情况就是，有一天这块木头发现自己在一位老木匠的铺子里。这位老木匠本名叫安东尼奥师傅，但是大家却都叫他樱桃师傅，因为他的鼻头又圆又大，还光亮亮的，看起来像一个熟透了的樱桃。",
+        "当樱桃师傅看见了这块木头时，他高兴极了。他开心得一边搓手，还一边自言自语嘟囔道：",
+        "“这段木头来得正是时候。我要用它来做一条桌子腿。”",
+        "他立马抓起一把小斧头，准备削掉这块木头的皮，造出桌子腿的形状。可是，就在他要砍下第一斧的时候，手却举在头顶一下子不动了，因为他听见一个极小的声音哀求他说：“请您小心一点！别把我砍得太狠啦！”",
+        "樱桃师傅脸上的表情是多么惊讶啊！他本来就滑稽的脸变得更可笑了。",
+        "他睁大了惊恐的眼睛在房子里四下张望，想找到这个细小的声音是从哪里来的，可是他压根就没看见一个人！他低头看了看木工台下面——没人！",
+        "他瞄了一眼橱柜里面——没人！他在刨花里搜来搜去——也没有人！他打开了铺门，朝街上到处望了望——还是没有人！“哦，我知道了！”樱桃师傅挠挠头上的假发，笑着说，“显然是我想象到自己听见了这么细小的声音在说话呢！那么，好吧——接着干活吧！”",
+        "他重新拿起斧子，在那段木头上狠狠地砍了下去。",
+        "“哦！哦！你把我砍疼了！”还是那远远的微弱的声音叫道。",
+        "樱桃师傅吓愣了，眼睛都快从眼眶里跳出来了，嘴巴张得老大，舌头都伸到了下巴上。",
+        "等到他回过神来，吓得哆哆嗦嗦，结结巴巴地说道：",
+        "“屋子里一个人也没有，这个声音到底是哪里来的呢？难道是这块木头像小孩子一样又哭又叫吗？我真是不敢相信。看嘛——这就是一块普通的木柴，跟别的木柴一样，只适合扔到炉子里面生火。难道——有人藏到木头里了吗？要真是藏着个人，那他就倒霉了。我得好好修理他！”",
+        "说完，他双手抓起这块可怜的木头，毫不留情地敲打了起来。他把它扔到地板上，砸到屋子的墙上，甚至抛到天花板上。",
+        "他竖着耳朵听，看那细小的声音有没有呻吟哭泣。他等了两分钟——没声；等了五分钟——没声；等了十分钟——依然没声。",
+        "“哦，我明白了。”他说着，鼓足勇气笑了笑，把自己的假发抓得凌乱。“很明显，一定是我幻想自己听到了那个细小的声音！好吧，好吧——接着干活吧！”",
+        "这个可怜的老木匠真的是被吓得半死，于是，他试着唱一首欢快的歌来给自己打打气。",
+        "他放下了小斧子，拿起了刨子，想把这块木头刨得光滑而平整，但他刚来回刨了刨，就又听见了那个细小的声音。这次，还是那个声音咯咯咯地笑着说：",
+        "“快停下！哦，快停下！哈哈哈！你弄得我肚子好痒痒呀。”",
+        "这次可怜的樱桃师傅好像给人打了一枪一样倒在了地上。等到他睁开眼睛，他发现自己坐在了地上。",
+        "他的脸色都变了，红色的鼻头给吓成了深紫色。",
+        "第二章 樱桃师傅把这块木头送给了他的朋友杰佩托；杰佩托就用这块木头给自己制作了一个会跳舞、会耍剑，还会翻筋斗的木偶。",
+        "就在这时，传来了响亮的敲门声。“进来。”老木匠说，他连一丝站起来的力气都没有了。",
+        "说话间，门打开了，进来了一个精神矍铄的小老头。他的名字是杰佩托，可街坊邻居的孩子都叫他老玉米糊，因为他戴的假发正好和黄玉米一个颜色。",
+        "杰佩托的脾气很坏。谁要是叫他老玉米糊，就得倒大霉啦！他会变得像只野兽一样凶，谁也没办法让他平静下来。",
+        "“你好呀，安东尼奥师傅。”杰佩托说，“你坐在地上干吗呀？”",
+        "“我在教蚂蚁识字呢。”",
+        "“祝你好运啦！”",
+        "“是啥把你给带过来了，我的朋友杰佩托？”",
+        "“我的两条腿。安东尼奥师傅，你知道了可能会很高兴，我来是想求你给帮个忙的。”",
+        "“我就在这里，任你差遣。”老木匠一边说一边跪了起来。",
+        "“今天早上我想到了一个好主意。”",
+        "“说来听听吧。”",
+        "“我想给自己做一个漂亮的木偶。要是有一个会跳舞、会耍剑，还会翻筋斗的木偶，那肯定棒极了。我要带着这个木偶周游世界，可以赚点面包吃，挣点小酒喝。你觉得这主意怎么样？”",
+        "“棒极了，老玉米糊！”又是那个不知道从哪里冒出来的细小的声音说道。",
+        "听到有人叫他老玉米糊，杰佩托师傅的脸涨得像红辣椒一样红，他对着老木匠愤怒地吼道：",
+        "“你干吗侮辱我？”",
+        "“谁侮辱你了？”",
+        "“你叫我老玉米糊！”",
+        "“我没叫！”",
+        "“我猜你认为是我自己叫的！但我知道就是你。”",
+        "“不是我！”",
+        "“就是你！”",
+        "他们两个人变得地越来越激动，从争执发展到了扭打，最后互相挠着，咬着，还掌掴了起来。",
+        "等厮打结束后，杰佩托的黄色假发被安东尼奥抓在了手里，而老木匠的假卷发却被杰佩托咬在了嘴里。",
+        "“把我的假发还给我！”安东尼奥咆哮着说。",
+        "“你把我的假发还给我，我们就重归于好。”",
+        "这两位小老头分别戴上了自己的假发，然后握了握手，发誓以后做一辈子的好朋友。",
+        "“那么，亲爱的杰佩托，”老木匠为表达他的善意说, “你要我帮你什么忙呢？”",
+        "“我想要一块木头来做个木偶。你会给我吧？”",
+        "安东尼奥师傅听了高兴极了，立马到他的工作台那里将那块把他吓的半死的木头取来。但是，正当他准备把这块木头交给他的朋友的时候，这木头猛地一扭，从他的手里滑了出来，正巧砸在了可怜的杰佩托那细细的腿上。",
+        "“啊！这就是你安东尼奥送人礼物时的礼节吗？你差点就把我弄瘸啦！”",
+        "“我发誓不是我干的！”",
+        "“对，当然又是我自己干的喽！”",
+        "“都是这木头的错。”",
+        "“你说的没错，但记住把它扔到我的腿上的人是你。”",
+        "“我没扔！”",
+        "“你撒谎！”",
+        "“杰佩托，别骂我，否则我就叫你老玉米糊了！”",
+        "“笨蛋。”",
+        "“老玉米糊！”",
+        "“蠢驴！”",
+        "“丑猴！”",
+        "杰佩托听到自己第三次被叫做老玉米糊的时候，怒火冲昏了他的头脑，他朝老木匠猛扑了过去。于是，他们又大打了一架。",
+        "等到打架结束了，安东尼奥的鼻子上多了两道抓伤，而杰佩托的衣服上则少了两颗扣子。两人算清了帐后又握了握手，发誓说以后要做一辈子的好朋友。",
+        "随后杰佩托拿起了那块木头，谢过了安东尼奥就一瘸一拐地回家去了。",
+        "第三章 杰佩托一到家就立马做了一个木偶并给他取名叫匹诺曹。 从此匹诺曹的恶作剧就拉开了序幕。",
+        "杰佩托的房子尽管很小，却整洁舒适。这是一楼的一个小房间，楼梯下面有一扇小窗户。家具是再简单不过了：一把破旧的椅子、一张不结实的旧床，还有一个摇摇晃晃的小桌子。正对着门的墙壁上有一幅画，画着一个壁炉，里面堆满了正在燃烧的原木。有一个装满水的水壶架在火上，里面的水欢快得沸腾着，还冒着热气，这热气看起来就跟真的一样。",
+        "杰佩托一到家，就立马拿出工具开始用这块木头雕刻他的木偶了。",
+        "“我应该给他取个什么名字呢？”他自言自语道,“我想就叫他匹诺曹吧。这个名字会带给他幸运的。我曾经认识一个匹诺曹家庭——匹诺曹爸爸、匹诺曹妈妈和匹诺曹孩子们——他们都是很幸运的人。其中最富有的那个就是靠讨饭来生活的。”",
+        "杰佩托给他的木偶取好了名字后，就开始认真地雕刻这个木偶的头发、脑门和眼睛了。他发现匹诺曹的眼睛转了转后就直直地盯着他时，大家想象一下他是多么惊奇。杰佩托看见这般景象，感觉受到了侮辱，就悲叹道："
+      ],
+      "en_paragraphs": [
+        "CHAPTER 1 How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child. 第一章 木匠樱桃师傅是如何发现一块像小孩一样能哭会笑的木头的呢？",
+        "CHAPTER 2 Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults. 第二章 樱桃师傅把这块木头送给了他的朋友杰佩托；杰佩托就用这块木头给自己制作了一个会跳舞、会耍剑，还会翻筋斗的木偶。",
+        "CHAPTER 3 As soon as he gets home, Geppetto fashions the Marionette and calls it Pinocchio. The first pranks of the Marionette. 第三章 杰佩托一到家就立马做了一个木偶并给他取名叫匹诺曹。 从此匹诺曹的恶作剧就拉开了序幕。",
+        "CHAPTER 4 The story of Pinocchio and the Talking Cricket, in which one sees that bad children do not like to be corrected by those who know more than they do. 第四章 匹诺曹和能言善辩的蟋蟀的故事，大家从这个故事里可以看到坏孩子们是不喜欢被比他们有见识的人们指正的。",
+        "CHAPTER 5 Pinocchio is hungry and looks for an egg to cook himself an omelet; but, to his surprise, the omelet flies out of the window. 第五章 匹诺曹很饿，他找到一个鸡蛋打算给自己做个煎蛋；但让他吃惊的是,煎蛋居然从窗户飞了出去。",
+        "CHAPTER 6 Pinocchio falls asleep with his feet on a foot warmer, and awakens the next day with his feet all burned off. 第六章 匹诺曹把双脚放在脚炉上睡着了；第二天醒来，他的脚就被烧没了。",
+        "CHAPTER 7 Geppetto returns home and gives his own breakfast to the Marionette. 第七章 杰佩托回到家，把自己的早饭给了匹诺曹。",
+        "CHAPTER 8 Geppetto makes Pinocchio a new pair of feet, and sells his coat to buy him an A-B-C book. 第八章 杰佩托重新给匹诺曹做了一双脚，还卖了自己的外套给匹诺曹买了识字课本。",
+        "CHAPTER 9 Pinocchio sells his A-B-C book to pay his way into the Marionette Theater. 第九章 匹诺曹为了去木偶剧场而卖掉了他的识字课本。",
+        "CHAPTER 10 The Marionettes recognize their brother Pinocchio, and greet him with loud cheers; but the Director, Fire Eater, happens along and poor Pinocchio almost loses his life. 第十章 木偶们认出了他们的兄弟匹诺曹，他们大声欢呼着向他问好；但团主兼吞火魔术师碰巧进来，匹诺曹差点就没命了。",
+        "CHAPTER 11 Fire Eater sneezes and forgives Pinocchio, who saves his friend, Harlequin, from death. 第十一章 吞火师打了个喷嚏，原谅了匹诺曹；匹诺曹救了他的朋友花衣小丑一命。",
+        "CHAPTER 12 Fire Eater gives Pinocchio five gold pieces for his father, Geppetto; but the Marionette meets a Fox and a Cat and follows them. 第十二章 吞火师给了匹诺曹五个金币，让他带给他的爸爸杰佩托；但匹诺曹遇到一只狐狸和一只猫，跟着它们走了。",
+        "CHAPTER 13 The Inn of the Red Lobster 第十三章 红虾客栈",
+        "CHAPTER 14 Pinocchio, not having listened to the good advice of the Talking Cricket, falls into the hands of the Assassins. 第十四章 匹诺曹没有听能言善辩的蟋蟀的忠告，落到了强盗的手里。",
+        "CHAPTER 15 The Assassins chase Pinocchio, catch him, and hang him to the branch of a giant oak tree. 第十五章 那两个强盗追上匹诺曹，把他抓住，然后把他吊到一棵高大的橡树树枝上。",
+        "CHAPTER 16 The Lovely Maiden with Azure Hair sends for the poor Marionette, puts him to bed, and calls three Doctors to tell her if Pinocchio is dead or alive. 第十六章 那个长着天蓝色头发的女孩派人救下了可怜的匹诺曹，然后把他放到床上，她又叫来三个医生，让医生们告诉她匹诺曹是死是活。",
+        "CHAPTER 17 Pinocchio eats sugar, but refuses to take medicine. When the undertakers come for him, he drinks the medicine and feels better. Afterwards he tells a lie and, in punishment, his nose grows longer and longer. 第十七章 匹诺曹吃了糖，但就是不肯吃药。 当殡仪员来带他走的时候，他吃了药，感觉好多了。后来他撒谎了，作为对他的惩罚，他的鼻子越来越长。",
+        "CHAPTER 18 Pinocchio finds the Fox and the Cat again, and goes with them to sow the gold pieces in the Field of Wonders. 第十八章 匹诺曹又遇到狐狸和猫，和它们一起去奇迹宝地种金币了。",
+        "CHAPTER 19 Pinocchio is robbed of his gold pieces and, in punishment, is sentenced to four months in prison. 第十九章 匹诺曹的金币被抢走了；作为惩罚，他被关进牢里呆了四个月。",
+        "CHAPTER 20 Freed from prison, Pinocchio sets out to return to the Fairy; but on the way he meets a Serpent and later is caught in a trap. 第二十章 从监狱出来，匹诺曹打算回到仙女那里；但他在路上遇见一条蛇，后来又被捕兽夹夹住了。",
+        "CHAPTER 21 Pinocchio is caught by a Farmer, who uses him as a watchdog for his chicken coop. 第二十一章 匹诺曹被一个农夫逮到了，他让匹诺曹像看家狗一样帮他守鸡舍。",
+        "CHAPTER 22 Pinocchio discovers the thieves and, as a reward for faithfulness, he regains his liberty. 第二十二章 匹诺曹发现了偷鸡贼，作为对忠诚的奖励，他重获自由。",
+        "CHAPTER 23 Pinocchio weeps upon learning that the Lovely Maiden with Azure Hair is dead. He meets a Pigeon, who carries him to the seashore. He throws himself into the sea to go to the aid of his father. 第二十三章 匹诺曹哭了，因为他得知那个可爱的、长着天蓝色头发的仙女死了。 他见到一只鸽子，那只鸽子把他带到海岸。他自己跳进海里去救爸爸。",
+        "CHAPTER 24 Pinocchio reaches the Island of the Busy Bees and finds the Fairy once more. 第二十四章 匹诺曹到了勤劳蜜蜂岛，又一次找到了仙女。",
+        "CHAPTER 25 Pinocchio promises the Fairy to be good and to study, as he is growing tired of being a Marionette, and wishes to become a real boy. 第二十五章 匹诺曹答应仙女做个好孩子，好好学习，因为他厌烦了做木偶，希望变成一个真正的男孩。",
+        "CHAPTER 26 Pinocchio goes to the seashore with his friends to see the Terrible Shark. 第二十六章 匹诺曹和他的朋友到海边去看恐怖鲨鱼。",
+        "CHAPTER 27 The great battle between Pinocchio and his playmates. One is wounded. Pinocchio is arrested. He glanced all about him, but there was no sign of a Shark. The sea was as smooth as glass. 第二十七章 匹诺曹和他的伙伴们大斗。 一个伙伴受伤了。匹诺曹被抓。他看了看自己周围，并没有鲨鱼出没的迹象。海面平滑得像块玻璃。",
+        "CHAPTER 28 Pinocchio runs the danger of being fried in a pan like a fish. 第二十八章 匹诺曹遇到了危险，差点被下到油锅里像鱼一样炸了。",
+        "CHAPTER 29 Pinocchio returns to the Fairy's house and she promises him that, on the morrow, he will cease to be a Marionette and become a boy. A wonderful party of coffee-and-milk to celebrate the great event. Mindful of what the Fisherman had said, Pinocchio knew that all hope of being saved had gone. He closed his eyes and waited for the final moment. 第二十九章 匹诺曹回到仙女家，仙女答应，从第二天起，他就不再是木偶了，而会变成一个男孩。 他们要办一个盛大的咖啡牛奶聚会来庆祝这件大事。想着渔夫先前说的话，匹诺曹知道根本没有获救的希望了。他闭上眼睛，等待最后一刻的到来。",
+        "CHAPTER 30 Pinocchio, instead of becoming a boy, runs away to the Land of Toys with his friend, Lamp-Wick. 第三十章 匹诺曹没变成真正的男孩，他和他的朋友小灯芯跑去了玩具王国。",
+        "CHAPTER 31 After five months of play, Pinocchio wakes up one fine morning and finds a great surprise awaiting him. 第三十一章 匹诺曹玩了五个月以后，在一个晴朗的早晨，他醒来后发现有件大吃一惊的事在等着他。",
+        "CHAPTER 32 Pinocchio's ears become like those of a Donkey. In a little while he changes into a real Donkey and begins to bray. 第三十二章 匹诺曹的耳朵变得和驴子的一样了。 一小会儿后，他就变成一头真正的驴子，开始叫唤了。",
+        "CHAPTER 33 Pinocchio, having become a Donkey, is bought by the owner of a Circus, who wants to teach him to do tricks. The Donkey becomes lame and is sold to a man who wants to use his skin for a drumhead. Very sad and downcast were the two poor little fellows as they stood and looked at each other. Outside the room, the Little Man grew more and more impatient, and finally gave the door such a violent kick that it flew open. With his usual sweet smile on his lips, he looked at Pinocchio and Lamp-Wick and said to them: 第三十三章 匹诺曹变成了一头驴子，一个马戏团团主把他买下，想教他一些小把戏。 驴子瘸了，被卖给了一个想用驴皮做鼓面的人。这两个可怜的小家伙站在那里，你看看我，我看看你，又悲伤，又难过。屋子外面，小矮人变得越来越不耐烦，他最后狠狠地踹了门一脚，把门踹开了。他还像往常那样甜甜地笑着，他看了看匹诺曹和小灯芯，对他们说：",
+        "CHAPTER 34 Pinocchio is thrown into the sea, eaten by fishes, and becomes a Marionette once more. As he swims to land, he is swallowed by the Terrible Shark. 第三十四章 匹诺曹被扔进海里让鱼吃了，他又变回了木偶。 他游到岸边的时候，被恐怖鲨鱼吞掉了。",
+        "CHAPTER 35 In the Shark's body Pinocchio finds whom? Read this Chapter, my children, and you will know. 第三十五章 匹诺曹在鲨鱼的肚子里发现谁了呢？ 我亲爱的小读者们,你们读完这章就知道了。",
+        "CHAPTER 36 Pinocchio finally ceases to be a Marionette and becomes a boy. 第三十六章 匹诺曹最后终于由一个木偶变成了一个真正的男孩。"
+      ]
     },
     {
-      "zh": "匹诺曹历险记",
-      "en": "The Adventures of Pinocchi"
-    },
-    {
-      "zh": "卡洛•克洛迪（意） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 2,
+      "title_zh": "第 2 章",
+      "title_en": "part0193",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "CHAPTER 1 How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child."
+        },
+        {
+          "zh": "",
+          "en": "Centuries ago there lived—"
+        },
+        {
+          "zh": "",
+          "en": "\"A king!\" my little readers will say immediately."
+        },
+        {
+          "zh": "",
+          "en": "No, children, you are mistaken. Once upon a time there was a piece of wood. It was not an expensive piece of wood. Far from it. Just a common block of firewood, one of those thick, solid logs that are put on the fire in winter to make cold rooms cozy and warm."
+        },
+        {
+          "zh": "",
+          "en": "I do not know how this really happened, yet the fact remains that one fine day this piece of wood found itself in the shop of an old carpenter. His real name was Mastro Antonio, but everyone called him Mastro Cherry, for the tip of his nose was so round and red and shiny that it looked like a ripe cherry."
+        },
+        {
+          "zh": "",
+          "en": "As soon as he saw that piece of wood, Mastro Cherry was filled with joy. Rubbing his hands together happily, he mumbled half to himself:"
+        },
+        {
+          "zh": "",
+          "en": "\"This has come in the nick of time. I shall use it to make the leg of a table.\""
+        },
+        {
+          "zh": "",
+          "en": "He grasped the hatchet quickly to peel off the bark and shape the wood. But as he was about to give it the first blow, he stood still with arm uplifted, for he had heard a wee, little voice say in a beseeching tone: \"Please be careful! Do not hit me so hard!\""
+        },
+        {
+          "zh": "",
+          "en": "What a look of surprise shone on Mastro Cherry's face! His funny face became still funnier."
+        },
+        {
+          "zh": "",
+          "en": "He turned frightened eyes about the room to find out where that wee, little voice had come from and he saw no one! He looked under the bench—no one!"
+        },
+        {
+          "zh": "",
+          "en": "He peeped inside the closet—no one! He searched among the shavings—no one! He opened the door to look up and down the street—and still no one! \"Oh, I see!\" he then said, laughing and scratching his Wig. \"It can easily be seen that I only thought I heard the tiny voice say the words! Well, well—to work once more.”"
+        },
+        {
+          "zh": "",
+          "en": "He struck a most solemn blow upon the piece of wood."
+        },
+        {
+          "zh": "",
+          "en": "\"Oh, oh! You hurt!\" cried the same far-away little voice."
+        },
+        {
+          "zh": "",
+          "en": "Mastro Cherry grew dumb, his eyes popped out of his head, his mouth opened wide, and his tongue hung down on his chin."
+        },
+        {
+          "zh": "",
+          "en": "As soon as he regained the use of his senses, he said, trembling and stuttering from fright:"
+        },
+        {
+          "zh": "",
+          "en": "\"Where did that voice come from, when there is no one around? Might it be that this piece of wood has learned to weep and cry like a child? I can hardly believe it. Here it is—a piece of common firewood, good only to burn in the stove, the same as any other. Yet—might someone be hidden in it? If so, the worse for him. I'll fix him!\""
+        },
+        {
+          "zh": "",
+          "en": "With these words, he grabbed the log with both hands and started to knock it about unmercifully. He threw it to the floor, against the walls of the room, and even up to the ceiling."
+        },
+        {
+          "zh": "",
+          "en": "He listened for the tiny voice to moan and cry. He waited two minutes—nothing; five minutes—nothing; ten minutes—nothing."
+        },
+        {
+          "zh": "",
+          "en": "\"Oh, I see,\" he said, trying bravely to laugh and ruffling up his wig with his hand. \"It can easily be seen I only imagined I heard the tiny voice! Well, well—to work once more!”"
+        },
+        {
+          "zh": "",
+          "en": "The poor fellow was scared half to death, so he tried to sing a gay song in order to gain courage."
+        },
+        {
+          "zh": "",
+          "en": "He set aside the hatchet and picked up the plane to make the wood smooth and even, but as he drew it to and fro, he heard the same tiny voice. This time it giggled as it spoke:"
+        },
+        {
+          "zh": "",
+          "en": "\"Stop it!\" Oh, stop it! Ha, ha, ha! You tickle my stomach.”"
+        },
+        {
+          "zh": "",
+          "en": "This time poor Mastro Cherry fell as if shot. When he opened his eyes, he found himself sitting on the floor."
+        },
+        {
+          "zh": "",
+          "en": "His face had changed; fright had turned even the tip of his nose from red to deepest purple."
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER 2 Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults."
+        },
+        {
+          "zh": "",
+          "en": "In that very instant, a loud knock sounded on the door. \"Come in,\" said the carpenter, not having an atom of strength left with which to stand up."
+        },
+        {
+          "zh": "",
+          "en": "At the words, the door opened and a dapper little old man came in. His name was Geppetto, but to the boys of the neighborhood he was Polendina, on account of the wig he always wore which was just the color of yellow corn."
+        },
+        {
+          "zh": "",
+          "en": "Geppetto had a very bad temper. Woe to the one who called him Polendina! He became as wild as a beast and no one could soothe him."
+        },
+        {
+          "zh": "",
+          "en": "\"Good day, Mastro Antonio,\" said Geppetto. \"What are you doing on the floor?\""
+        },
+        {
+          "zh": "",
+          "en": "\"I am teaching the ants their A B C's.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Good luck to you!\""
+        },
+        {
+          "zh": "",
+          "en": "\"What brought you here, friend Geppetto?\""
+        },
+        {
+          "zh": "",
+          "en": "\"My legs. And it may flatter you to know, Mastro Antonio, that I have come to you to beg for a favor.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Here I am, at your service,\" answered the carpenter, raising himself on to his knees."
+        },
+        {
+          "zh": "",
+          "en": "\"This morning a fine idea came to me.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Let's hear it.\""
+        },
+        {
+          "zh": "",
+          "en": "\"I thought of making myself a beautiful wooden Marionette. It must be wonderful, one that will be able to dance, fence, and turn somersaults. With it I intend to go around the world, to earn my crust of bread and cup of wine. What do you think of it?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Bravo, Polendina!\" cried the same tiny voice which came from no one knew where."
+        },
+        {
+          "zh": "",
+          "en": "On hearing himself called Polendina, Mastro Geppetto turned the color of a red pepper and, facing the carpenter, said to him angrily:"
+        },
+        {
+          "zh": "",
+          "en": "\"Why do you insult me?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Who is insulting you?\""
+        },
+        {
+          "zh": "",
+          "en": "\"You called me Polendina.\""
+        },
+        {
+          "zh": "",
+          "en": "\"I did not.\""
+        },
+        {
+          "zh": "",
+          "en": "\"I suppose you think I did! Yet I know it was you.\""
+        },
+        {
+          "zh": "",
+          "en": "\"No!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Yes!\""
+        },
+        {
+          "zh": "",
+          "en": "And growing angrier each moment, they went from words to blows, and finally began to scratch and bite and slap each other."
+        },
+        {
+          "zh": "",
+          "en": "When the fight was over, Mastro Antonio had Geppetto's yellow wig in his hands and Geppetto found the carpenter's curly wig in his mouth."
+        },
+        {
+          "zh": "",
+          "en": "\"Give me back my wig!\" shouted Mastro Antonio in a surly voice."
+        },
+        {
+          "zh": "",
+          "en": "\"You return mine and we'll be friends.\""
+        },
+        {
+          "zh": "",
+          "en": "The two little old men, each with his own wig back on his own head, shook hands and swore to be good friends for the rest of their lives."
+        },
+        {
+          "zh": "",
+          "en": "\"Well then, Mastro Geppetto,\" said the carpenter, to show he bore him no ill will, \"what is it you want?\""
+        },
+        {
+          "zh": "",
+          "en": "\"I want a piece of wood to make a Marionette. Will you give it to me?\""
+        },
+        {
+          "zh": "",
+          "en": "Mastro Antonio, very glad indeed, went immediately to his bench to get the piece of wood which had frightened him so much. But as he was about to give it to his friend, with a violent jerk it slipped out of his hands and hit against poor Geppetto's thin legs."
+        },
+        {
+          "zh": "",
+          "en": "\"Ah! Is this the gentle way, Mastro Antonio, in which you make your gifts? You have made me almost lame!\""
+        },
+        {
+          "zh": "",
+          "en": "\"I swear to you I did not do it!\""
+        },
+        {
+          "zh": "",
+          "en": "\"It was I, of course!\""
+        },
+        {
+          "zh": "",
+          "en": "\"It's the fault of this piece of wood.\""
+        },
+        {
+          "zh": "",
+          "en": "\"You're right; but remember you were the one to throw it at my legs.\""
+        },
+        {
+          "zh": "",
+          "en": "\"I did not throw it!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Liar!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Geppetto, do not insult me or I shall call you Polendina.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Idiot.\""
+        },
+        {
+          "zh": "",
+          "en": "\"Polendina!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Donkey!\""
+        },
+        {
+          "zh": "",
+          "en": "\"Ugly monkey!\""
+        },
+        {
+          "zh": "",
+          "en": "On hearing himself called Polendina for the third time, Geppetto lost his head with rage and threw himself upon the carpenter. Then and there they gave each other a sound thrashing."
+        },
+        {
+          "zh": "",
+          "en": "After this fight, Mastro Antonio had two more scratches on his nose, and Geppetto had two buttons missing from his coat. Thus having settled their accounts, they shook hands and swore to be good friends for the rest of their lives."
+        },
+        {
+          "zh": "",
+          "en": "Then Geppetto took the fine piece of wood, thanked Mastro Antonio, and limped away toward home."
+        },
+        {
+          "zh": "",
+          "en": "CHAPTER 3 As soon as he gets home, Geppetto fashions the Marionette and calls it Pinocchio. The first pranks of the Marionette."
+        },
+        {
+          "zh": "",
+          "en": "Little as Geppetto's house was, it was neat and comfortable. It was a small room on the ground floor, with a tiny window under the stairway. The furniture could not have been much simpler: a very old chair, a rickety old bed, and a tumble-down table. A fireplace full of burning logs was painted on the wall opposite the door. Over the fire, there was painted a pot full of something which kept boiling happily away and sending up clouds of what looked like real steam."
+        },
+        {
+          "zh": "",
+          "en": "As soon as he reached home, Geppetto took his tools and began to cut and shape the wood into a Marionette."
+        },
+        {
+          "zh": "",
+          "en": "\"What shall I call him?\" he said to himself. \"I think I'll call him PINOCCHIO. This name will make his fortune. I knew a whole family of Pinocchi once—Pinocchio the father, Pinocchia the mother, and Pinocchi the children—and they were all lucky. The richest of them begged for his living.”"
+        },
+        {
+          "zh": "",
+          "en": "After choosing the name for his Marionette, Geppetto set seriously to work to make the hair, the forehead, the eyes. Fancy his surprise when he noticed that these eyes moved and then stared fixedly at him. Geppetto, seeing this, felt insulted and said in a grieved tone:"
+        },
+        {
+          "zh": "",
+          "en": "\"Ugly wooden eyes, why do you stare so?\""
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "CHAPTER 1 How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child.",
+        "Centuries ago there lived—",
+        "\"A king!\" my little readers will say immediately.",
+        "No, children, you are mistaken. Once upon a time there was a piece of wood. It was not an expensive piece of wood. Far from it. Just a common block of firewood, one of those thick, solid logs that are put on the fire in winter to make cold rooms cozy and warm.",
+        "I do not know how this really happened, yet the fact remains that one fine day this piece of wood found itself in the shop of an old carpenter. His real name was Mastro Antonio, but everyone called him Mastro Cherry, for the tip of his nose was so round and red and shiny that it looked like a ripe cherry.",
+        "As soon as he saw that piece of wood, Mastro Cherry was filled with joy. Rubbing his hands together happily, he mumbled half to himself:",
+        "\"This has come in the nick of time. I shall use it to make the leg of a table.\"",
+        "He grasped the hatchet quickly to peel off the bark and shape the wood. But as he was about to give it the first blow, he stood still with arm uplifted, for he had heard a wee, little voice say in a beseeching tone: \"Please be careful! Do not hit me so hard!\"",
+        "What a look of surprise shone on Mastro Cherry's face! His funny face became still funnier.",
+        "He turned frightened eyes about the room to find out where that wee, little voice had come from and he saw no one! He looked under the bench—no one!",
+        "He peeped inside the closet—no one! He searched among the shavings—no one! He opened the door to look up and down the street—and still no one! \"Oh, I see!\" he then said, laughing and scratching his Wig. \"It can easily be seen that I only thought I heard the tiny voice say the words! Well, well—to work once more.”",
+        "He struck a most solemn blow upon the piece of wood.",
+        "\"Oh, oh! You hurt!\" cried the same far-away little voice.",
+        "Mastro Cherry grew dumb, his eyes popped out of his head, his mouth opened wide, and his tongue hung down on his chin.",
+        "As soon as he regained the use of his senses, he said, trembling and stuttering from fright:",
+        "\"Where did that voice come from, when there is no one around? Might it be that this piece of wood has learned to weep and cry like a child? I can hardly believe it. Here it is—a piece of common firewood, good only to burn in the stove, the same as any other. Yet—might someone be hidden in it? If so, the worse for him. I'll fix him!\"",
+        "With these words, he grabbed the log with both hands and started to knock it about unmercifully. He threw it to the floor, against the walls of the room, and even up to the ceiling.",
+        "He listened for the tiny voice to moan and cry. He waited two minutes—nothing; five minutes—nothing; ten minutes—nothing.",
+        "\"Oh, I see,\" he said, trying bravely to laugh and ruffling up his wig with his hand. \"It can easily be seen I only imagined I heard the tiny voice! Well, well—to work once more!”",
+        "The poor fellow was scared half to death, so he tried to sing a gay song in order to gain courage.",
+        "He set aside the hatchet and picked up the plane to make the wood smooth and even, but as he drew it to and fro, he heard the same tiny voice. This time it giggled as it spoke:",
+        "\"Stop it!\" Oh, stop it! Ha, ha, ha! You tickle my stomach.”",
+        "This time poor Mastro Cherry fell as if shot. When he opened his eyes, he found himself sitting on the floor.",
+        "His face had changed; fright had turned even the tip of his nose from red to deepest purple.",
+        "CHAPTER 2 Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults.",
+        "In that very instant, a loud knock sounded on the door. \"Come in,\" said the carpenter, not having an atom of strength left with which to stand up.",
+        "At the words, the door opened and a dapper little old man came in. His name was Geppetto, but to the boys of the neighborhood he was Polendina, on account of the wig he always wore which was just the color of yellow corn.",
+        "Geppetto had a very bad temper. Woe to the one who called him Polendina! He became as wild as a beast and no one could soothe him.",
+        "\"Good day, Mastro Antonio,\" said Geppetto. \"What are you doing on the floor?\"",
+        "\"I am teaching the ants their A B C's.\"",
+        "\"Good luck to you!\"",
+        "\"What brought you here, friend Geppetto?\"",
+        "\"My legs. And it may flatter you to know, Mastro Antonio, that I have come to you to beg for a favor.\"",
+        "\"Here I am, at your service,\" answered the carpenter, raising himself on to his knees.",
+        "\"This morning a fine idea came to me.\"",
+        "\"Let's hear it.\"",
+        "\"I thought of making myself a beautiful wooden Marionette. It must be wonderful, one that will be able to dance, fence, and turn somersaults. With it I intend to go around the world, to earn my crust of bread and cup of wine. What do you think of it?\"",
+        "\"Bravo, Polendina!\" cried the same tiny voice which came from no one knew where.",
+        "On hearing himself called Polendina, Mastro Geppetto turned the color of a red pepper and, facing the carpenter, said to him angrily:",
+        "\"Why do you insult me?\"",
+        "\"Who is insulting you?\"",
+        "\"You called me Polendina.\"",
+        "\"I did not.\"",
+        "\"I suppose you think I did! Yet I know it was you.\"",
+        "\"No!\"",
+        "\"Yes!\"",
+        "And growing angrier each moment, they went from words to blows, and finally began to scratch and bite and slap each other.",
+        "When the fight was over, Mastro Antonio had Geppetto's yellow wig in his hands and Geppetto found the carpenter's curly wig in his mouth.",
+        "\"Give me back my wig!\" shouted Mastro Antonio in a surly voice.",
+        "\"You return mine and we'll be friends.\"",
+        "The two little old men, each with his own wig back on his own head, shook hands and swore to be good friends for the rest of their lives.",
+        "\"Well then, Mastro Geppetto,\" said the carpenter, to show he bore him no ill will, \"what is it you want?\"",
+        "\"I want a piece of wood to make a Marionette. Will you give it to me?\"",
+        "Mastro Antonio, very glad indeed, went immediately to his bench to get the piece of wood which had frightened him so much. But as he was about to give it to his friend, with a violent jerk it slipped out of his hands and hit against poor Geppetto's thin legs.",
+        "\"Ah! Is this the gentle way, Mastro Antonio, in which you make your gifts? You have made me almost lame!\"",
+        "\"I swear to you I did not do it!\"",
+        "\"It was I, of course!\"",
+        "\"It's the fault of this piece of wood.\"",
+        "\"You're right; but remember you were the one to throw it at my legs.\"",
+        "\"I did not throw it!\"",
+        "\"Liar!\"",
+        "\"Geppetto, do not insult me or I shall call you Polendina.\"",
+        "\"Idiot.\"",
+        "\"Polendina!\"",
+        "\"Donkey!\"",
+        "\"Ugly monkey!\"",
+        "On hearing himself called Polendina for the third time, Geppetto lost his head with rage and threw himself upon the carpenter. Then and there they gave each other a sound thrashing.",
+        "After this fight, Mastro Antonio had two more scratches on his nose, and Geppetto had two buttons missing from his coat. Thus having settled their accounts, they shook hands and swore to be good friends for the rest of their lives.",
+        "Then Geppetto took the fine piece of wood, thanked Mastro Antonio, and limped away toward home.",
+        "CHAPTER 3 As soon as he gets home, Geppetto fashions the Marionette and calls it Pinocchio. The first pranks of the Marionette.",
+        "Little as Geppetto's house was, it was neat and comfortable. It was a small room on the ground floor, with a tiny window under the stairway. The furniture could not have been much simpler: a very old chair, a rickety old bed, and a tumble-down table. A fireplace full of burning logs was painted on the wall opposite the door. Over the fire, there was painted a pot full of something which kept boiling happily away and sending up clouds of what looked like real steam.",
+        "As soon as he reached home, Geppetto took his tools and began to cut and shape the wood into a Marionette.",
+        "\"What shall I call him?\" he said to himself. \"I think I'll call him PINOCCHIO. This name will make his fortune. I knew a whole family of Pinocchi once—Pinocchio the father, Pinocchia the mother, and Pinocchi the children—and they were all lucky. The richest of them begged for his living.”",
+        "After choosing the name for his Marionette, Geppetto set seriously to work to make the hair, the forehead, the eyes. Fancy his surprise when he noticed that these eyes moved and then stared fixedly at him. Geppetto, seeing this, felt insulted and said in a grieved tone:",
+        "\"Ugly wooden eyes, why do you stare so?\""
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "匹诺曹历险记",
-    "卡洛•克洛迪（意） 著"
-  ],
-  "en_paragraphs": [
-    "Carlo Collodi",
-    "The Adventures of Pinocchi",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n匹诺曹历险记\n\n卡洛•克洛迪（意） 著",
-  "en_text": "Carlo Collodi\n\nThe Adventures of Pinocchi\n\n北京 Beijing"
+  ]
 }

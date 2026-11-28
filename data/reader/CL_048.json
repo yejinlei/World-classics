@@ -4,54 +4,1059 @@
   "title_en": "居里夫人的故事",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 作者序",
-      "en": "# Author's Foreword"
+      "chapter_idx": 1,
+      "title_zh": "第一章 玛妮雅唱歌",
+      "title_en": "Author's Foreword",
+      "pairs": [
+        {
+          "zh": "# 第一章 玛妮雅唱歌",
+          "en": "# Author's Foreword"
+        },
+        {
+          "zh": "第一章 玛妮雅唱歌",
+          "en": "Author's Foreword"
+        },
+        {
+          "zh": "怎么不行？如何不行？到底为什么不行？为什么不让玛妮雅读书？她最终还是把问题埋在了心里。她不愿意去问自己温柔美丽的母亲；她只会撑着自己倔强的小脑袋，百思不得其解，一缕金发后那双明亮的灰蓝色眼睛透出锐利的目光。",
+          "en": "THE life of Madame Curie has been written by her daughter with a charm and beauty never surpassed. It is therefore with the deepest humility that I have ventured to make out of that lovely book a shorter tale for young people."
+        },
+        {
+          "zh": "总是这样！她自顾自地说：“我就不能读书吗？”一摸书，就肯定有人会说，“玛妮雅乖孩子，快去花园里玩玩吧”。或者“你可是一整天都没玩布娃娃了呢”。又或者“快用那些漂亮的新积木搭幢房子吧”。玛妮雅对他们这些小把戏早已了如指掌。她要是读书那就是淘气——但这只针对她一人而言，要换作是布朗尼娅那就完全不同了；然而事实上，布朗尼娅根本看不懂书，只有玛妮雅才能读懂。不过，她但凡从布朗尼娅手里抢来本书，那就是大错特错，尽管她并没有任何恶意，这可真让人摸不着头脑。有时候她们待在叔叔的果园里无事可做，布朗尼娅就会叫她一起玩字母卡片，于是两个人就躺在草地上，摆弄着卡片将字母拼成单词。从叔叔家回来后的某一天，爸爸问起了功课，对布朗尼娅说：“来看看你最近读书有没有长进。”布朗尼娅摊开书，开始拼单词，但却读得结结巴巴、磕磕绊绊。玛妮雅一把夺过书来放声朗读。“玛妮雅！”妈妈厉声喊道，又急又气，而爸爸则是一脸严肃，布朗尼娅也气鼓鼓的。玛妮雅别无选择，只能啜泣道：“对不起……玛妮雅不是故意的。”",
+          "en": "People ought not to wait till they are over sixteen to make the acquaintance of the greatest and most delightful human beings and to hear of the world's greatest deeds. Yet complete biographies are necessarily lengthy and are often written in words familiar only to those of much experience and many years."
+        },
+        {
+          "zh": "自从那天起，家里就彻底不让玛妮雅读书了，她站在妈妈的房间门前不知所措。布朗尼娅与约瑟夫和海拉一起玩堡垒对峙的游戏，于是整个早上玛妮雅都要不停地穿过长长的走廊给布朗尼娅运送“军备物资”。堡垒是用新积木块堆成的，这运送的“物资”中自然也包括积木块了，不一会儿玛妮雅就又热又累，游戏也就暂告一段落。休息时，玛妮雅看到了姐姐便跑去花园里。“若莎！若莎！”她边跑边叫道，然后两个人手牵着手一同走。若莎已经十二岁了，在他们四个小屁孩儿的眼里那就是大人了，四个孩子中约瑟夫、海拉、布朗尼娅已经年满八岁，而玛妮雅当时只有五岁，不过她四岁便开始读书识字了。正是因此才不让她读书，斯克沃多夫斯基夫妇不想让他们天资聪颖的小女儿过早承受压力，但夫妻俩却没想着要给玛妮雅解释这个原因。",
+          "en": "I hope therefore that The Radium Woman and Robert Gibbings's beautiful woodcuts may help the younger members of a family to share the keen delight that their elders are taking in the life of Madame Curie and that it will promptthem to vow: “We will not let ourselves be deprived of a word or a hint concerning that wonderful woman. We will also read Eve Curie's Madame Curie.”"
+        },
+        {
+          "zh": "花园又大又平整，四周围墙环绕，草坪被踩得有些破败，但周围树木茂盛。花园里大部分地方都能让孩子们玩得尽兴，唯独出入花园时他们却要特别当心，因为要经过“怪人”叔叔家的窗户，这个花园坐落在男子中学里，斯克沃多夫斯基一家和怪人叔叔都住在学校里。即便是若莎，在经过怪人叔叔家的窗口时都是小心翼翼，放低声音悄悄告诉小妹妹要保持安静。",
+          "en": "ELEANOR DOORLY."
+        },
+        {
+          "zh": "尽管只有五岁，但玛妮雅懂得的事情可不少。她知道奥格尔是个怪人，因为有一群人将她的祖国一分为三并且出卖给外人，就像巨人与两个同类瓜分战利品一样，而奥格尔就是这群人中的一员。玛妮雅是波兰人，奥格尔是俄国人，是一所学校的校长，玛妮雅的爸爸就是那所学校的数学和物理老师。奥格尔要求学校里所有的波兰人，不分男女，举手投足都必须表现得和俄国人一样。玛妮雅知道和这样的人在一起必须时刻保持警惕、小心翼翼，不要被抓住把柄。",
+          "en": "Warwick. March, 1939."
+        },
+        {
+          "zh": "玛妮雅知道的还不止这些：尽管她生活在城市里，但她清楚地知道乡下是个景色秀丽、充满欢乐的地方。在乡下，人来人往、热闹非凡，有自己的叔叔婶婶、堂兄弟姐妹；在乡下，可以在溪流里划船涉水，可以捏泥巴然后在太阳光下烤干做成“美味的泥巴蛋糕”。乡下还有一株古老的椴树，他们七个堂兄弟姐妹可以坐在上面，尽情地嚼着从清爽绿叶下摘下的醋栗果。玛妮雅一来，他们便将她举上弯弯曲曲的树枝上乘凉，给她摘果子吃。七月里玛妮雅简直就是个玩疯了的小农夫。",
+          "en": ""
+        },
+        {
+          "zh": "她还很了解自己的妈妈。她知道妈妈爱她远胜一切。妈妈温柔美丽、歌声动人，玛妮雅对此深信不疑。每晚睡前，妈妈都会抚摸玛妮雅的秀发和额头，虽然不是亲吻脸庞，但玛妮雅很喜欢这种特殊的亲密方式。晚上，全家人都会围跪在圆桌旁祷告“保佑妈妈快点好起来”，玛妮雅却从未想过这样做是因为妈妈生病了，也没联想到这就是妈妈不能亲吻她的原因。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅出生于1867年11月7日，取名玛丽雅，不过大家都唤她玛妮雅或玛妮莎，或者更亲昵地称呼她一个特别的小名安丘佩秋，因为波兰人特别喜欢昵称。若莎有时候会坐在花园里给玛妮雅讲个关于安丘佩秋的长长的故事，若莎讲故事讲得比别人都好，还会经常编一些有趣的小短剧，自编自演给弟弟妹妹看，她一个人扮演所有角色。若莎演得惟妙惟肖，看得玛妮雅时而哈哈大笑，时而胆战心惊，都搞不清自己到底生活在哪个国家，周围的邻居是什么样的人，故事里的人物又是谁。",
+          "en": ""
+        },
+        {
+          "zh": "回到家，她们看见爸爸已经下了课，正坐在书房里，书房是家里面积最大且欢乐最多的地方。两个人轻手轻脚地走进书房，看见妈妈正坐在那里给玛妮雅缝鞋，剪刀咔嚓咔嚓作响，裁过硬硬的皮革。蜡线刺啦刺啦在皮革层间穿梭、拉紧，小锤头叮当叮当地敲在按扣上。斯克沃多夫斯卡夫人白皙纤瘦的双手灵巧敏捷，即便是做这样费劲儿的活儿也游刃有余——不过她也必须这样，因为五个孩子一年就能穿坏好多双皮鞋。",
+          "en": ""
+        },
+        {
+          "zh": "爸爸整晚都在谈论奥格尔，平常也经常会提起他。奥格尔对这个家庭影响很深，而且以后还会更深。奥格尔最近严厉地批评了一个波兰男孩，就因为他犯了一个俄语语法错误，但俄语可是世界上最难学的语言之一。斯克沃多夫斯基先生又没忍住，替学生解围道：“奥格尔先生，尽管您是土生土长的俄国人，但您也会犯语法错误呀。”奥格尔没有立刻反驳。他皱着眉，瞪着眼，但最终还是忍住了怒火，准备留着以后一起算账。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅在爸爸的书房里踱来踱去，挺着自己笔直的小鼻子，沉浸在自己的想法里，小心翼翼地摆弄着喜欢的小玩意儿，怕吵到哥哥姐姐，他们都在爸爸那张平整的大书桌上做作业呢。玛妮雅对挂在墙上的那幅精美的主教画像丝毫提不起兴趣；据说这幅画出自名家之手，但并不对玛妮雅的胃口。她喜欢桌子上那座钟表，能一直聚精会神地盯着表面，听着响亮的嘀嗒声。她的手指在色彩明丽的西西里桌子那光滑的大理石板上有节奏地划来划去；她也喜欢这张桌子，但不喜欢它上面的诸如蓝色塞勒夫杯子之类的东西。她格外留心地从一旁走过，以免碰到这个易碎的物件。而其他的宝贝就没有这么娇气；它们更结实也更神秘，有又长又难懂的可爱名字——这挂在墙上的气压计，爸爸每天都会在孩子们的注视下认真检查；玻璃橱柜里还摆着精致的天平、矿物质和金箔验电器。“那些……？”玛妮雅有天问道。",
+          "en": ""
+        },
+        {
+          "zh": "“那些是什么？”爸爸用一本正经却又略加调侃的语气打断了玛妮雅，“那些是物理仪器。”",
+          "en": ""
+        },
+        {
+          "zh": "爸爸并没有想到！玛妮雅自己也从没想过，日后她与物理仪器之间会结下怎样的不解之缘，但她当时确实喜欢上了这个发音独特的名词，边跑边唱道：",
+          "en": ""
+        },
+        {
+          "zh": "“物——理——仪——器，物——理——仪——器……”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章 玛妮雅唱歌",
+        "第一章 玛妮雅唱歌",
+        "怎么不行？如何不行？到底为什么不行？为什么不让玛妮雅读书？她最终还是把问题埋在了心里。她不愿意去问自己温柔美丽的母亲；她只会撑着自己倔强的小脑袋，百思不得其解，一缕金发后那双明亮的灰蓝色眼睛透出锐利的目光。",
+        "总是这样！她自顾自地说：“我就不能读书吗？”一摸书，就肯定有人会说，“玛妮雅乖孩子，快去花园里玩玩吧”。或者“你可是一整天都没玩布娃娃了呢”。又或者“快用那些漂亮的新积木搭幢房子吧”。玛妮雅对他们这些小把戏早已了如指掌。她要是读书那就是淘气——但这只针对她一人而言，要换作是布朗尼娅那就完全不同了；然而事实上，布朗尼娅根本看不懂书，只有玛妮雅才能读懂。不过，她但凡从布朗尼娅手里抢来本书，那就是大错特错，尽管她并没有任何恶意，这可真让人摸不着头脑。有时候她们待在叔叔的果园里无事可做，布朗尼娅就会叫她一起玩字母卡片，于是两个人就躺在草地上，摆弄着卡片将字母拼成单词。从叔叔家回来后的某一天，爸爸问起了功课，对布朗尼娅说：“来看看你最近读书有没有长进。”布朗尼娅摊开书，开始拼单词，但却读得结结巴巴、磕磕绊绊。玛妮雅一把夺过书来放声朗读。“玛妮雅！”妈妈厉声喊道，又急又气，而爸爸则是一脸严肃，布朗尼娅也气鼓鼓的。玛妮雅别无选择，只能啜泣道：“对不起……玛妮雅不是故意的。”",
+        "自从那天起，家里就彻底不让玛妮雅读书了，她站在妈妈的房间门前不知所措。布朗尼娅与约瑟夫和海拉一起玩堡垒对峙的游戏，于是整个早上玛妮雅都要不停地穿过长长的走廊给布朗尼娅运送“军备物资”。堡垒是用新积木块堆成的，这运送的“物资”中自然也包括积木块了，不一会儿玛妮雅就又热又累，游戏也就暂告一段落。休息时，玛妮雅看到了姐姐便跑去花园里。“若莎！若莎！”她边跑边叫道，然后两个人手牵着手一同走。若莎已经十二岁了，在他们四个小屁孩儿的眼里那就是大人了，四个孩子中约瑟夫、海拉、布朗尼娅已经年满八岁，而玛妮雅当时只有五岁，不过她四岁便开始读书识字了。正是因此才不让她读书，斯克沃多夫斯基夫妇不想让他们天资聪颖的小女儿过早承受压力，但夫妻俩却没想着要给玛妮雅解释这个原因。",
+        "花园又大又平整，四周围墙环绕，草坪被踩得有些破败，但周围树木茂盛。花园里大部分地方都能让孩子们玩得尽兴，唯独出入花园时他们却要特别当心，因为要经过“怪人”叔叔家的窗户，这个花园坐落在男子中学里，斯克沃多夫斯基一家和怪人叔叔都住在学校里。即便是若莎，在经过怪人叔叔家的窗口时都是小心翼翼，放低声音悄悄告诉小妹妹要保持安静。",
+        "尽管只有五岁，但玛妮雅懂得的事情可不少。她知道奥格尔是个怪人，因为有一群人将她的祖国一分为三并且出卖给外人，就像巨人与两个同类瓜分战利品一样，而奥格尔就是这群人中的一员。玛妮雅是波兰人，奥格尔是俄国人，是一所学校的校长，玛妮雅的爸爸就是那所学校的数学和物理老师。奥格尔要求学校里所有的波兰人，不分男女，举手投足都必须表现得和俄国人一样。玛妮雅知道和这样的人在一起必须时刻保持警惕、小心翼翼，不要被抓住把柄。",
+        "玛妮雅知道的还不止这些：尽管她生活在城市里，但她清楚地知道乡下是个景色秀丽、充满欢乐的地方。在乡下，人来人往、热闹非凡，有自己的叔叔婶婶、堂兄弟姐妹；在乡下，可以在溪流里划船涉水，可以捏泥巴然后在太阳光下烤干做成“美味的泥巴蛋糕”。乡下还有一株古老的椴树，他们七个堂兄弟姐妹可以坐在上面，尽情地嚼着从清爽绿叶下摘下的醋栗果。玛妮雅一来，他们便将她举上弯弯曲曲的树枝上乘凉，给她摘果子吃。七月里玛妮雅简直就是个玩疯了的小农夫。",
+        "她还很了解自己的妈妈。她知道妈妈爱她远胜一切。妈妈温柔美丽、歌声动人，玛妮雅对此深信不疑。每晚睡前，妈妈都会抚摸玛妮雅的秀发和额头，虽然不是亲吻脸庞，但玛妮雅很喜欢这种特殊的亲密方式。晚上，全家人都会围跪在圆桌旁祷告“保佑妈妈快点好起来”，玛妮雅却从未想过这样做是因为妈妈生病了，也没联想到这就是妈妈不能亲吻她的原因。",
+        "玛妮雅出生于1867年11月7日，取名玛丽雅，不过大家都唤她玛妮雅或玛妮莎，或者更亲昵地称呼她一个特别的小名安丘佩秋，因为波兰人特别喜欢昵称。若莎有时候会坐在花园里给玛妮雅讲个关于安丘佩秋的长长的故事，若莎讲故事讲得比别人都好，还会经常编一些有趣的小短剧，自编自演给弟弟妹妹看，她一个人扮演所有角色。若莎演得惟妙惟肖，看得玛妮雅时而哈哈大笑，时而胆战心惊，都搞不清自己到底生活在哪个国家，周围的邻居是什么样的人，故事里的人物又是谁。",
+        "回到家，她们看见爸爸已经下了课，正坐在书房里，书房是家里面积最大且欢乐最多的地方。两个人轻手轻脚地走进书房，看见妈妈正坐在那里给玛妮雅缝鞋，剪刀咔嚓咔嚓作响，裁过硬硬的皮革。蜡线刺啦刺啦在皮革层间穿梭、拉紧，小锤头叮当叮当地敲在按扣上。斯克沃多夫斯卡夫人白皙纤瘦的双手灵巧敏捷，即便是做这样费劲儿的活儿也游刃有余——不过她也必须这样，因为五个孩子一年就能穿坏好多双皮鞋。",
+        "爸爸整晚都在谈论奥格尔，平常也经常会提起他。奥格尔对这个家庭影响很深，而且以后还会更深。奥格尔最近严厉地批评了一个波兰男孩，就因为他犯了一个俄语语法错误，但俄语可是世界上最难学的语言之一。斯克沃多夫斯基先生又没忍住，替学生解围道：“奥格尔先生，尽管您是土生土长的俄国人，但您也会犯语法错误呀。”奥格尔没有立刻反驳。他皱着眉，瞪着眼，但最终还是忍住了怒火，准备留着以后一起算账。",
+        "玛妮雅在爸爸的书房里踱来踱去，挺着自己笔直的小鼻子，沉浸在自己的想法里，小心翼翼地摆弄着喜欢的小玩意儿，怕吵到哥哥姐姐，他们都在爸爸那张平整的大书桌上做作业呢。玛妮雅对挂在墙上的那幅精美的主教画像丝毫提不起兴趣；据说这幅画出自名家之手，但并不对玛妮雅的胃口。她喜欢桌子上那座钟表，能一直聚精会神地盯着表面，听着响亮的嘀嗒声。她的手指在色彩明丽的西西里桌子那光滑的大理石板上有节奏地划来划去；她也喜欢这张桌子，但不喜欢它上面的诸如蓝色塞勒夫杯子之类的东西。她格外留心地从一旁走过，以免碰到这个易碎的物件。而其他的宝贝就没有这么娇气；它们更结实也更神秘，有又长又难懂的可爱名字——这挂在墙上的气压计，爸爸每天都会在孩子们的注视下认真检查；玻璃橱柜里还摆着精致的天平、矿物质和金箔验电器。“那些……？”玛妮雅有天问道。",
+        "“那些是什么？”爸爸用一本正经却又略加调侃的语气打断了玛妮雅，“那些是物理仪器。”",
+        "爸爸并没有想到！玛妮雅自己也从没想过，日后她与物理仪器之间会结下怎样的不解之缘，但她当时确实喜欢上了这个发音独特的名词，边跑边唱道：",
+        "“物——理——仪——器，物——理——仪——器……”"
+      ],
+      "en_paragraphs": [
+        "# Author's Foreword",
+        "Author's Foreword",
+        "THE life of Madame Curie has been written by her daughter with a charm and beauty never surpassed. It is therefore with the deepest humility that I have ventured to make out of that lovely book a shorter tale for young people.",
+        "People ought not to wait till they are over sixteen to make the acquaintance of the greatest and most delightful human beings and to hear of the world's greatest deeds. Yet complete biographies are necessarily lengthy and are often written in words familiar only to those of much experience and many years.",
+        "I hope therefore that The Radium Woman and Robert Gibbings's beautiful woodcuts may help the younger members of a family to share the keen delight that their elders are taking in the life of Madame Curie and that it will promptthem to vow: “We will not let ourselves be deprived of a word or a hint concerning that wonderful woman. We will also read Eve Curie's Madame Curie.”",
+        "ELEANOR DOORLY.",
+        "Warwick. March, 1939."
+      ]
     },
     {
-      "zh": "作者序",
-      "en": "Author's Foreword"
+      "chapter_idx": 2,
+      "title_zh": "第二章 玛妮雅学习",
+      "title_en": "Chapter I Manya Singing",
+      "pairs": [
+        {
+          "zh": "# 第二章 玛妮雅学习",
+          "en": "# Chapter I Manya Singing"
+        },
+        {
+          "zh": "第二章 玛妮雅学习",
+          "en": "Chapter I Manya Singing"
+        },
+        {
+          "zh": "玛妮雅上的学校可真是个怪地方，她在那里学些不寻常的事。比如，如何打破禁条，做不允许做的事；如何快速掩饰自己不守纪律的小动作；如何假装在做自己并没做的事；如何蒙骗政府巡查员。因为玛妮雅比一般小孩都聪明，所以她很快就比别人做得都好。但学校里最奇怪的就是，无论班主任还是女校长都觉得玛妮雅是个温顺乖巧的好孩子，而不是个问题学生。",
+          "en": "WHY not? Why not? Why not? Why shouldn't Manya be allowed to read? She didn't ask the question. She would not think of asking her gentle, beautiful mother why not; she only puzzled her own little stubborn head where a pair of bright, grey-blue eyes looked penetratingly out from under a shock of yellow hair."
+        },
+        {
+          "zh": "一天，班里二十五名学生都在如饥似渴地听着历史课——历史课比英语课生动多了，因为这是一堂禁课。班里的二十五名学生和老师都知道这是违反纪律的。",
+          "en": "It was always like that! She had only to say: “Mayn't I read?” or to put out a hand towards a book and someone would be sure to say: “Manya dear, run into the garden” or “You haven't been to see your doll all day” or “Build me a house with those lovely new blocks.” Manya knew all their wiles. Reading was naughty—naughty for her, but not for Bronia; and yet she could read and Bronia couldn't. It was very puzzling and apparently all the fault of the day when she had snatched a book from Bronia. She hadn't meant anything wrong. Bronia had asked her to play with the cardboard letters when they had nothing to do in their uncle's orchard except lie on the grass and move the bits of cardboard into words. Then one day, after they came home, their father had said to Bronia: “Let's see how the reading has got on.” Bronia had stood with the open book, spelling the words and stumbling over them. So Manya had seized it from her and read! “Manya!” her mother had exclaimed, surprised and shocked and her father had looked solemn while Bronia had sulked. There had been nothing for Manya to do but to cry and sob out: “Beg pardon... Manya didn't mean it.”"
+        },
+        {
+          "zh": "孩子们端坐在教室，年龄大多十二岁左右。玛妮雅只有十岁，坐在第三排靠近窗户的位置，透过高高的窗户她能看到外面白雪皑皑的草地。班里所有孩子都身穿海军蓝的校服、系着钢扣、翻着白领子，头发编成整齐的辫子别在耳后，挺着笔直的腰杆。她们全都竖着耳朵，左耳朵费力地听着历史课上的每一个字，右耳朵警惕地准备捕捉随时可能响起的门铃叮当声——她们全部都参与了违禁活动！老师和学生们随时都可能被抓住！",
+          "en": "Since that day no reading had been allowed, so Manya stood hesitating at her mother's door wondering what she should do. All morning she had been carrying ammunition for Bronia across the long dormitory floor in the great war against Joseph's and Hela's fort. The fort was built of the new blocks and the ammunition consisted of blocks also and she had grown too hot and tired, so that game had been stopped as far as she was concerned. There was nothing for it but to find her elder sister and go into the garden. “Zosia!… Zosia!” she called through the house and the two went off hand in hand. Zosia was twelve and almost grown up in the eyes of the other four, who were Joseph, Hela, Bronia, aged eight, and Manya. Manya was four when she learned to read and five on the day we are talking about, which explains why she was not allowed to read. Monsieur and Madame Sklodovski did not want their clever little girl pressed. But it had not occurred to them to tell her the reason."
+        },
+        {
+          "zh": "玛妮雅正在回答问题——老师很喜欢叫她回答问题，因为她历史成绩总是名列前茅，在算术、文学、德语和法语课上也是数一数二。这会儿，她正在复述她学到的关于波兰国王斯坦尼斯拉斯·奥古斯特的相关内容。",
+          "en": "The garden was big, level and walled in, with a rather worn grass patch and lots of trees. In much of it they could play to their hearts' content, but they had to be careful what they did on their way out and in, because they had to pass the windows of an Ogre. The garden belonged to the boys' High School, and in the school both the Sklodovskis and the Ogre lived. Even Zosia was nervous when she had to pass those windows and lowered her voice to a whisper, telling her little sister to be quite silent while they tip-toed past."
+        },
+        {
+          "zh": "她说：“1764年，奥古斯特当选为波兰国王。他是一位睿智聪颖、文化造诣极高的国王，与诗人和艺术家为友。他深知波兰弱小的原因，努力让国家走向富强，但遗憾的是他缺乏勇气……”即便是玛妮雅这样的小姑娘也知道国王必须勇敢有魄力，因而她的语气满是惋惜，这是一个早谙世事的十岁孩子发出的沉重叹惜。当——当——丁，丁。所有人立马吓得一个激灵。大家快速行动，并且绝对安静。女教师杜佩莎收起波兰课本，所有的学生也都摞好他们的练习册和波兰历史书。五名值日生用围裙收好所有人的书，一个箭步冲到住校生的宿舍里放好。其余人拿出针线包，在棉布上缝着精美的纽扣，就好像从未做过其他事。",
+          "en": "Although she was only five, Manya already knew quite a number of things. She knew that the Ogre was an ogre because he belonged to the people who had cut her own country into three parts and shared them out, like a giant dividing his spoil with two other giants. She was a Polish child and the ogre was the Russian Director of the school in which her father taught Mathematics and Physics. He was there to see that all the Polish men, women and children pretended properly to be Russian and Manya knew that with such people you had to be on your guard, careful and quiet so as not to be caught."
+        },
+        {
+          "zh": "俄国巡查员走进来，旁边跟着女校长，她因为没能挡住巡查员快速的脚步而面色沉郁，并且有些惊慌失措，担心那两声长两声短的警铃没能给孩子们足够的时间来掩饰违禁行为。但事实上，孩子们并没露出任何马脚，好似一直在专心做针线活，别的什么也没有，唯一可疑的一点就是那五名值日生小姑娘热得两颊红扑扑的，气喘吁吁。不过男巡查员根本察觉不到这一点。",
+          "en": "There was another thing that Manya knew very well: the country was a lovely place, though she lived in the town. In the country there were crowds and crowds and uncles and aunts and cousins; there was a stream to paddle in and mud to make mud pies and plenty of sun to cook the delectable cakes. There was the old lime tree that seven cousins sat in, eating gooseberries from cool cabbage leaves. When she appeared they would hoist her up to their crooked perch and make a collection for her from each of the seven cabbage leaves. In July, Manya was a wild little peasant."
+        },
+        {
+          "zh": "巡查员霍恩贝格先生一屁股重重地坐在椅子上。他脑袋胖乎乎的，且剃了光头，但长得还算顺眼。他身上的制服也为他平添了几分帅气，他身穿黄色裤子，合身的蓝色皮夹克上扣着锃亮的银色金属扣。在一片寂静中，他透过金丝边眼镜眼神凌厉地扫视着每一名学生，并且快速瞥了一眼杜佩莎老师摊开在桌上的书。",
+          "en": "Then there was her mother. Manya knew that she loved her more than anything else in the world. She was very beautiful, so it was not surprising that Manya thought so, or that she loved her beautiful singing. She loved, too, her mother's odd little way of stroking her hair and her forehead when she went to bed, instead of kissing her and when, in the evening all the family knelt around the table and prayed “Pray God make our mother better,” Manya never supposed it was because her mother was ill or that that had anything to do with not being kissed."
+        },
+        {
+          "zh": "“学生们做手工的时候你还大声读书吗？”他审问道，“是什么书？”",
+          "en": "Manya had been born on November the 7th, 1867, and named Marya, but she was more often called Manya or Manyusia—or oftenest of all, a strange pet name, Anciupecio, for in Poland they love nicknames. Zosia had spent the time in the garden telling her a long story about Anciupecio, because Zosia told stories better than anybody else and often made up gay little plays which she acted for her brother and sisters, taking all the parts herself. So real were those plays that Manya used to laugh and shudder by turns and not be quite sure in which country she lived or who were the people next door or who the people in the story."
+        },
+        {
+          "zh": "“《克雷洛夫的寓言》。我们今天刚开始学。”",
+          "en": "When they reached the house, they found that their father had. just finished school and was sitting in his study, the largest, happiest room in the house. The two entered very quietly. There sat their mother making a pair of shoes for Manya. Creak, creak went the scissors, cutting through the hard leather. Snap, snap crackled the waxed thread as it tightened and grew taut between the layers, and clack, clack tapped the hammer on the nails. Madame Sklodovski's thin white hands were nimble and cunning even at such hard work as that—and they needed to be, because five children wear out a mighty deal of shoe leather in a year."
+        },
+        {
+          "zh": "霍恩贝格先生熟知这本俄语书，并且打心眼里认可。他随意打开一张课桌，发现里面净无一物。孩子们停下手中的活儿，礼貌性地等着巡查员训话。而他却一点儿也看不出孩子们那一张张平静的笑脸背后隐藏的恐惧和机灵，以及庄重严肃的眼神背后透露出的愤恨。",
+          "en": "That evening their father was talking about the Ogre. He often talked about him. The Ogre meant much to the family and was going to mean more. He had recently punished a Polish boy savagely for making a grammatical mistake in Russian, which is one of the hardest of foreign languages, and Monsieur Sklodovski had not been able to resist the temptation of saying: “But you too, sir, though you are a Russian by birth, sometimes make a grammatical mistake in that language.” The Ogre did not at once retort. He glowered and scowled, but he saved up his revenge for another year."
+        },
+        {
+          "zh": "“女士，请点一名学生起立。”",
+          "en": "Manya wandered round her father's room, straight little nose in the air, dreamily thinking her own thoughts, touching her pet ornaments, keeping carefully from disturbing her brother and sisters, who were doing their homework around their father's big, flat-topped desk. Manya was not at all interested in the splendid picture of a bishop which hung on the wall; it was said to be by a famous painter, but that was not the kind of thing she liked. She loved the clock on the desk and stayed a long time peering into its face and listening to its loud tick, tock. Then she ran her fingers daintily along the smooth marble top of the many-coloured Sicilian table; she liked that too, but not the whatnot with its blue Sèvres cup. She drew herself carefully away from that as the thing was breakable and something terrible might happen if she touched it. Not so the next treasures; they were more friendly and more mysterious with lovely, long, incomprehensible names—the barometer hanging on the wall which her father examined and tapped so seriously every day under the children's watchful eyes; the glass cupboard containing glass tubes and delicate balances and minerals and a goldleaf electroscope. “What... ?” Manya began one day."
+        },
+        {
+          "zh": "杜佩莎如释重负，她肯定会挑一名绝不会惹出麻烦的学生。然而，这名学生也在默默祈祷千万不要被点到，“老天爷，求求你，千万别是我……”她却没听到上天说，“玛妮雅·斯克沃多夫斯卡，全世界都在等着你学会去做那些令人不悦的事。”她确实听到杜佩莎老师叫到了玛妮雅·斯克沃多夫斯卡！",
+          "en": "“What are those?” interrupted her father in a solemn, teasing voice, “Those are physical apparatus.”"
+        },
+        {
+          "zh": "她站起来，脸上红一阵、白一阵，羞愧感如鲠在喉。",
+          "en": "Little did he think…! Little did Manya think what was going to happen to her and physical apparatus, but she liked the odd sounding words and ran off chanting:"
+        },
+        {
+          "zh": "“背诵主祷文。”霍恩贝格命令道。",
+          "en": "Phýs-ˇ-cˇal áp-pˇar-á-tús."
+        },
+        {
+          "zh": "玛妮雅听从吩咐，按照这个俄国巡查员的命令，用俄语而不是按照自己的民族习惯采用拉丁语，开始背诵。",
+          "en": ""
+        },
+        {
+          "zh": "“说出继叶卡捷琳娜二世之后，伟大俄国沙皇的名字。”",
+          "en": ""
+        },
+        {
+          "zh": "“叶卡捷琳娜二世，保罗一世，亚历山大一世，尼古拉一世，亚历山大二世。”玛妮雅用标准的俄语背诵道，就好像自己是土生土长的圣彼得堡人。",
+          "en": ""
+        },
+        {
+          "zh": "“还有沙皇家族成员的名字和头衔。”",
+          "en": ""
+        },
+        {
+          "zh": "“皇后陛下，皇太子亚历山大殿下，大公殿下……”",
+          "en": ""
+        },
+        {
+          "zh": "“很好！谁统治我们？”",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅犹豫了。",
+          "en": ""
+        },
+        {
+          "zh": "“谁统治我们？”巡查员重复道，有些恼怒。",
+          "en": ""
+        },
+        {
+          "zh": "“俄国沙皇陛下亚历山大二世。”玛妮雅吞吞吐吐道，脸色苍白。",
+          "en": ""
+        },
+        {
+          "zh": "讯问结束，巡查员走了，对他所见所闻甚是满意，感觉对自己的部门领导得十分成功。但玛妮雅却因此崩溃大哭，痛苦得仿若心碎。",
+          "en": ""
+        },
+        {
+          "zh": "放学了，走在外面的大街上，孩子们兴奋地向前来接她们的妈妈和保姆阿姨们讲述一天发生的事情；但一定都是低声耳语，因为他们清楚地知道，任何一个路人、闲逛的人都可能是间谍，甚至会将一个孩童说的话向政府报告。",
+          "en": ""
+        },
+        {
+          "zh": "海拉和玛妮雅一边一个牵着露西娅阿姨的手。“巡查员考问玛妮雅了，”海拉悄悄说道，“她对答如流，但事后又哭得像个孩子。不管怎样，巡查员什么刺儿也没挑到。”",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅绝口不提。她厌恶这一切——厌恶自己的恐惧，厌恶自己属于一个被奴役的国家，厌恶自己不得不撒谎，一直在撒谎。她紧抓着阿姨的胳膊，记起了自己厌恶的一切，首先是想尽办法让爸爸不能再教书的奥格尔。这件事迫使他们不得不接受学生借宿在自己家里。学生们调皮、令人讨厌，常常让家里人觉得不自在。但比起没有若莎陪伴，没有若莎给她讲故事，听她倾诉衷肠，这点不愉快根本不算什么。若莎不幸被家里借宿的一个学生传染上了伤寒症，永远离开了人世。",
+          "en": ""
+        },
+        {
+          "zh": "阳光和煦，三个人穿过白雪覆盖的公园向华沙老城走去。老城里街道狭窄，两边建筑物高斜的屋顶上环绕着一圈白雪。不时地探出奇形怪状的小雕塑，是圣女的脸庞或奇特的石兽。",
+          "en": ""
+        },
+        {
+          "zh": "突然，头顶上方传来古老教堂的钟声，在这冷冻结霜的空气中显得清脆而洪亮。这附近有很多类似的教堂，露西娅阿姨引着孩子们穿过其中一座黑漆漆的大门，多年前他们常来这里做礼拜。没有了若莎，玛妮雅现在怎么走进去？但她还是进去了，因为她现在心里比任何时候都感到冰冷和害怕，也想祈求上帝能让母亲身体渐好。“让妈妈好起来吧，”她祈祷道，“就让我替母亲去死吧，求求你，上帝。”",
+          "en": ""
+        },
+        {
+          "zh": "在冬季凛冽的寒风中，露西娅阿姨提出：她们要去维斯瓦河，从运输船上买些苹果。忘掉了忧伤，孩子们蹦蹦跳跳地走下长长的石阶，朝河边走去。伟大的维斯瓦河翻滚着沉郁的黄色巨流，绕过低平的沙洲，长长的、空荡荡的驳船缓缓地停靠在一起，有时因为撞到浮槽和岸边的洗衣房而发出沉重的砰砰声。只有在两只长长的、载满苹果的驳船边才显露出这冬季里的一丝生气，它们从河上游的远方而来，为华沙城的孩子们带来了红润明媚的欢乐。船主惬意地裹着羊皮袄，来回摆弄着货物，抱起货物上盖着的稻草，向客人们展示：尽管驳船在维斯瓦河上一行数日，但船上的苹果还是红彤彤有光泽，丝毫没有被霜冻坏。",
+          "en": ""
+        },
+        {
+          "zh": "先是海拉，而后是玛妮雅，她们脱掉了暖手筒，放下书包，兴奋地挑拣起苹果，整齐地码在大柳条筐里，将好不容易找到的坏苹果扔进河里，比比谁投得远。",
+          "en": ""
+        },
+        {
+          "zh": "露西娅阿姨找了个男孩将篮子提回家，并从船上把两个孩子赶下岸，那会儿她们俩还在大口大口地啃着红润的苹果。",
+          "en": ""
+        },
+        {
+          "zh": "她们五点钟才到家，用过家里的可口晚餐后就坐在大桌子旁开始写作业。很快在这些愤怒的小孩子中间便爆发出了喧杂的读书声，他们声音很大，这在波兰以外的国家肯定是种不礼貌的行为。孩子们要用俄语学习。而用俄语学数学对波兰孩子们来说更是难上加难。学法语和德语语法也是用俄语，有不认识的单词就查俄语字典。当然他们可以用波兰语描述难点，但第二天一上学就要用俄语，而且还要用俄语复习几何课。他们要用外语写作，并且直接用俄语来学习法文。学习真是件困难的事。",
+          "en": ""
+        },
+        {
+          "zh": "但玛妮雅可是个小小魔术师。她好像有魔力似的，不用刻意去学，就能知道很多事；俄语诗只要读两遍，就能毫无差错地完全掌握，小幸运星！她也是个好心肠的幸运儿，有时提前做完作业，她就会帮别人解决难题。当然这只是偶尔。如果有机会，她就会两肘支在桌上，中间放上一本书，双手捂着耳朵不去听海拉的背诵，只是专心阅读。玛妮雅读书的时候全神贯注，什么都无法打搅；她什么也听不见。全家人有时可能特意开玩笑，敲打着罐子，制造出像在动物园里一样的声响，而玛妮雅如果是在看书就什么都听不见。这就是聚精会神，上天赐予她的美妙礼物。",
+          "en": ""
+        },
+        {
+          "zh": "有一次玛妮雅看书时，其他人在她周围用椅子搭起了一个架子，左右各放一把椅子，后面一把，上面一把，头顶上方又搭了三把。她不仅听不到搭椅子的声音，连椅子或者搭建者的影子也看不到，更听不到别人兴奋的窃窃私语或捂嘴发出的咯咯笑声。玛妮雅看完书抬起头，“椅子大厦”轰然倒塌，躲在一旁的人群立即爆发出洪亮的笑声。这让玛妮雅有些不悦。她揉了揉青肿的肩膀，走进另一间房，顺便瞥了一眼哥哥姐姐们，说道：“真幼稚！”",
+          "en": ""
+        },
+        {
+          "zh": "晚上睡觉前，斯克沃多夫斯基家的女孩们在餐厅里打地铺，卧室让给了付费借宿的学生。睡到半夜，皮毯经常滑落，把人冻得瑟瑟发抖。而且他们早晨天不亮就要起床，把餐厅腾出来，再为学生们准备早餐。",
+          "en": ""
+        },
+        {
+          "zh": "但这些对于玛妮雅来说都不重要。她妈妈病得越来越重，就连她也看得出来。她经常向上帝祷告，但上帝好像并没有听到这个十岁小女孩的声音。春天，将近五月份时，玛妮雅还不满十一岁，妈妈就去世了，并在临终前对女儿说道：“妈妈爱你。”",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅自此学会了很多；认识到面对生活，不仅仅是一个国家的君王需要勇气，整个国家、成年人和孩子们都需要充满勇气。她对这一切也有了自己独到的看法。生活对她来说既残忍又不公平，更是无法完全理解的。她固执、愤怒，且绝不顺服。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章 玛妮雅学习",
+        "第二章 玛妮雅学习",
+        "玛妮雅上的学校可真是个怪地方，她在那里学些不寻常的事。比如，如何打破禁条，做不允许做的事；如何快速掩饰自己不守纪律的小动作；如何假装在做自己并没做的事；如何蒙骗政府巡查员。因为玛妮雅比一般小孩都聪明，所以她很快就比别人做得都好。但学校里最奇怪的就是，无论班主任还是女校长都觉得玛妮雅是个温顺乖巧的好孩子，而不是个问题学生。",
+        "一天，班里二十五名学生都在如饥似渴地听着历史课——历史课比英语课生动多了，因为这是一堂禁课。班里的二十五名学生和老师都知道这是违反纪律的。",
+        "孩子们端坐在教室，年龄大多十二岁左右。玛妮雅只有十岁，坐在第三排靠近窗户的位置，透过高高的窗户她能看到外面白雪皑皑的草地。班里所有孩子都身穿海军蓝的校服、系着钢扣、翻着白领子，头发编成整齐的辫子别在耳后，挺着笔直的腰杆。她们全都竖着耳朵，左耳朵费力地听着历史课上的每一个字，右耳朵警惕地准备捕捉随时可能响起的门铃叮当声——她们全部都参与了违禁活动！老师和学生们随时都可能被抓住！",
+        "玛妮雅正在回答问题——老师很喜欢叫她回答问题，因为她历史成绩总是名列前茅，在算术、文学、德语和法语课上也是数一数二。这会儿，她正在复述她学到的关于波兰国王斯坦尼斯拉斯·奥古斯特的相关内容。",
+        "她说：“1764年，奥古斯特当选为波兰国王。他是一位睿智聪颖、文化造诣极高的国王，与诗人和艺术家为友。他深知波兰弱小的原因，努力让国家走向富强，但遗憾的是他缺乏勇气……”即便是玛妮雅这样的小姑娘也知道国王必须勇敢有魄力，因而她的语气满是惋惜，这是一个早谙世事的十岁孩子发出的沉重叹惜。当——当——丁，丁。所有人立马吓得一个激灵。大家快速行动，并且绝对安静。女教师杜佩莎收起波兰课本，所有的学生也都摞好他们的练习册和波兰历史书。五名值日生用围裙收好所有人的书，一个箭步冲到住校生的宿舍里放好。其余人拿出针线包，在棉布上缝着精美的纽扣，就好像从未做过其他事。",
+        "俄国巡查员走进来，旁边跟着女校长，她因为没能挡住巡查员快速的脚步而面色沉郁，并且有些惊慌失措，担心那两声长两声短的警铃没能给孩子们足够的时间来掩饰违禁行为。但事实上，孩子们并没露出任何马脚，好似一直在专心做针线活，别的什么也没有，唯一可疑的一点就是那五名值日生小姑娘热得两颊红扑扑的，气喘吁吁。不过男巡查员根本察觉不到这一点。",
+        "巡查员霍恩贝格先生一屁股重重地坐在椅子上。他脑袋胖乎乎的，且剃了光头，但长得还算顺眼。他身上的制服也为他平添了几分帅气，他身穿黄色裤子，合身的蓝色皮夹克上扣着锃亮的银色金属扣。在一片寂静中，他透过金丝边眼镜眼神凌厉地扫视着每一名学生，并且快速瞥了一眼杜佩莎老师摊开在桌上的书。",
+        "“学生们做手工的时候你还大声读书吗？”他审问道，“是什么书？”",
+        "“《克雷洛夫的寓言》。我们今天刚开始学。”",
+        "霍恩贝格先生熟知这本俄语书，并且打心眼里认可。他随意打开一张课桌，发现里面净无一物。孩子们停下手中的活儿，礼貌性地等着巡查员训话。而他却一点儿也看不出孩子们那一张张平静的笑脸背后隐藏的恐惧和机灵，以及庄重严肃的眼神背后透露出的愤恨。",
+        "“女士，请点一名学生起立。”",
+        "杜佩莎如释重负，她肯定会挑一名绝不会惹出麻烦的学生。然而，这名学生也在默默祈祷千万不要被点到，“老天爷，求求你，千万别是我……”她却没听到上天说，“玛妮雅·斯克沃多夫斯卡，全世界都在等着你学会去做那些令人不悦的事。”她确实听到杜佩莎老师叫到了玛妮雅·斯克沃多夫斯卡！",
+        "她站起来，脸上红一阵、白一阵，羞愧感如鲠在喉。",
+        "“背诵主祷文。”霍恩贝格命令道。",
+        "玛妮雅听从吩咐，按照这个俄国巡查员的命令，用俄语而不是按照自己的民族习惯采用拉丁语，开始背诵。",
+        "“说出继叶卡捷琳娜二世之后，伟大俄国沙皇的名字。”",
+        "“叶卡捷琳娜二世，保罗一世，亚历山大一世，尼古拉一世，亚历山大二世。”玛妮雅用标准的俄语背诵道，就好像自己是土生土长的圣彼得堡人。",
+        "“还有沙皇家族成员的名字和头衔。”",
+        "“皇后陛下，皇太子亚历山大殿下，大公殿下……”",
+        "“很好！谁统治我们？”",
+        "玛妮雅犹豫了。",
+        "“谁统治我们？”巡查员重复道，有些恼怒。",
+        "“俄国沙皇陛下亚历山大二世。”玛妮雅吞吞吐吐道，脸色苍白。",
+        "讯问结束，巡查员走了，对他所见所闻甚是满意，感觉对自己的部门领导得十分成功。但玛妮雅却因此崩溃大哭，痛苦得仿若心碎。",
+        "放学了，走在外面的大街上，孩子们兴奋地向前来接她们的妈妈和保姆阿姨们讲述一天发生的事情；但一定都是低声耳语，因为他们清楚地知道，任何一个路人、闲逛的人都可能是间谍，甚至会将一个孩童说的话向政府报告。",
+        "海拉和玛妮雅一边一个牵着露西娅阿姨的手。“巡查员考问玛妮雅了，”海拉悄悄说道，“她对答如流，但事后又哭得像个孩子。不管怎样，巡查员什么刺儿也没挑到。”",
+        "玛妮雅绝口不提。她厌恶这一切——厌恶自己的恐惧，厌恶自己属于一个被奴役的国家，厌恶自己不得不撒谎，一直在撒谎。她紧抓着阿姨的胳膊，记起了自己厌恶的一切，首先是想尽办法让爸爸不能再教书的奥格尔。这件事迫使他们不得不接受学生借宿在自己家里。学生们调皮、令人讨厌，常常让家里人觉得不自在。但比起没有若莎陪伴，没有若莎给她讲故事，听她倾诉衷肠，这点不愉快根本不算什么。若莎不幸被家里借宿的一个学生传染上了伤寒症，永远离开了人世。",
+        "阳光和煦，三个人穿过白雪覆盖的公园向华沙老城走去。老城里街道狭窄，两边建筑物高斜的屋顶上环绕着一圈白雪。不时地探出奇形怪状的小雕塑，是圣女的脸庞或奇特的石兽。",
+        "突然，头顶上方传来古老教堂的钟声，在这冷冻结霜的空气中显得清脆而洪亮。这附近有很多类似的教堂，露西娅阿姨引着孩子们穿过其中一座黑漆漆的大门，多年前他们常来这里做礼拜。没有了若莎，玛妮雅现在怎么走进去？但她还是进去了，因为她现在心里比任何时候都感到冰冷和害怕，也想祈求上帝能让母亲身体渐好。“让妈妈好起来吧，”她祈祷道，“就让我替母亲去死吧，求求你，上帝。”",
+        "在冬季凛冽的寒风中，露西娅阿姨提出：她们要去维斯瓦河，从运输船上买些苹果。忘掉了忧伤，孩子们蹦蹦跳跳地走下长长的石阶，朝河边走去。伟大的维斯瓦河翻滚着沉郁的黄色巨流，绕过低平的沙洲，长长的、空荡荡的驳船缓缓地停靠在一起，有时因为撞到浮槽和岸边的洗衣房而发出沉重的砰砰声。只有在两只长长的、载满苹果的驳船边才显露出这冬季里的一丝生气，它们从河上游的远方而来，为华沙城的孩子们带来了红润明媚的欢乐。船主惬意地裹着羊皮袄，来回摆弄着货物，抱起货物上盖着的稻草，向客人们展示：尽管驳船在维斯瓦河上一行数日，但船上的苹果还是红彤彤有光泽，丝毫没有被霜冻坏。",
+        "先是海拉，而后是玛妮雅，她们脱掉了暖手筒，放下书包，兴奋地挑拣起苹果，整齐地码在大柳条筐里，将好不容易找到的坏苹果扔进河里，比比谁投得远。",
+        "露西娅阿姨找了个男孩将篮子提回家，并从船上把两个孩子赶下岸，那会儿她们俩还在大口大口地啃着红润的苹果。",
+        "她们五点钟才到家，用过家里的可口晚餐后就坐在大桌子旁开始写作业。很快在这些愤怒的小孩子中间便爆发出了喧杂的读书声，他们声音很大，这在波兰以外的国家肯定是种不礼貌的行为。孩子们要用俄语学习。而用俄语学数学对波兰孩子们来说更是难上加难。学法语和德语语法也是用俄语，有不认识的单词就查俄语字典。当然他们可以用波兰语描述难点，但第二天一上学就要用俄语，而且还要用俄语复习几何课。他们要用外语写作，并且直接用俄语来学习法文。学习真是件困难的事。",
+        "但玛妮雅可是个小小魔术师。她好像有魔力似的，不用刻意去学，就能知道很多事；俄语诗只要读两遍，就能毫无差错地完全掌握，小幸运星！她也是个好心肠的幸运儿，有时提前做完作业，她就会帮别人解决难题。当然这只是偶尔。如果有机会，她就会两肘支在桌上，中间放上一本书，双手捂着耳朵不去听海拉的背诵，只是专心阅读。玛妮雅读书的时候全神贯注，什么都无法打搅；她什么也听不见。全家人有时可能特意开玩笑，敲打着罐子，制造出像在动物园里一样的声响，而玛妮雅如果是在看书就什么都听不见。这就是聚精会神，上天赐予她的美妙礼物。",
+        "有一次玛妮雅看书时，其他人在她周围用椅子搭起了一个架子，左右各放一把椅子，后面一把，上面一把，头顶上方又搭了三把。她不仅听不到搭椅子的声音，连椅子或者搭建者的影子也看不到，更听不到别人兴奋的窃窃私语或捂嘴发出的咯咯笑声。玛妮雅看完书抬起头，“椅子大厦”轰然倒塌，躲在一旁的人群立即爆发出洪亮的笑声。这让玛妮雅有些不悦。她揉了揉青肿的肩膀，走进另一间房，顺便瞥了一眼哥哥姐姐们，说道：“真幼稚！”",
+        "晚上睡觉前，斯克沃多夫斯基家的女孩们在餐厅里打地铺，卧室让给了付费借宿的学生。睡到半夜，皮毯经常滑落，把人冻得瑟瑟发抖。而且他们早晨天不亮就要起床，把餐厅腾出来，再为学生们准备早餐。",
+        "但这些对于玛妮雅来说都不重要。她妈妈病得越来越重，就连她也看得出来。她经常向上帝祷告，但上帝好像并没有听到这个十岁小女孩的声音。春天，将近五月份时，玛妮雅还不满十一岁，妈妈就去世了，并在临终前对女儿说道：“妈妈爱你。”",
+        "玛妮雅自此学会了很多；认识到面对生活，不仅仅是一个国家的君王需要勇气，整个国家、成年人和孩子们都需要充满勇气。她对这一切也有了自己独到的看法。生活对她来说既残忍又不公平，更是无法完全理解的。她固执、愤怒，且绝不顺服。"
+      ],
+      "en_paragraphs": [
+        "# Chapter I Manya Singing",
+        "Chapter I Manya Singing",
+        "WHY not? Why not? Why not? Why shouldn't Manya be allowed to read? She didn't ask the question. She would not think of asking her gentle, beautiful mother why not; she only puzzled her own little stubborn head where a pair of bright, grey-blue eyes looked penetratingly out from under a shock of yellow hair.",
+        "It was always like that! She had only to say: “Mayn't I read?” or to put out a hand towards a book and someone would be sure to say: “Manya dear, run into the garden” or “You haven't been to see your doll all day” or “Build me a house with those lovely new blocks.” Manya knew all their wiles. Reading was naughty—naughty for her, but not for Bronia; and yet she could read and Bronia couldn't. It was very puzzling and apparently all the fault of the day when she had snatched a book from Bronia. She hadn't meant anything wrong. Bronia had asked her to play with the cardboard letters when they had nothing to do in their uncle's orchard except lie on the grass and move the bits of cardboard into words. Then one day, after they came home, their father had said to Bronia: “Let's see how the reading has got on.” Bronia had stood with the open book, spelling the words and stumbling over them. So Manya had seized it from her and read! “Manya!” her mother had exclaimed, surprised and shocked and her father had looked solemn while Bronia had sulked. There had been nothing for Manya to do but to cry and sob out: “Beg pardon... Manya didn't mean it.”",
+        "Since that day no reading had been allowed, so Manya stood hesitating at her mother's door wondering what she should do. All morning she had been carrying ammunition for Bronia across the long dormitory floor in the great war against Joseph's and Hela's fort. The fort was built of the new blocks and the ammunition consisted of blocks also and she had grown too hot and tired, so that game had been stopped as far as she was concerned. There was nothing for it but to find her elder sister and go into the garden. “Zosia!… Zosia!” she called through the house and the two went off hand in hand. Zosia was twelve and almost grown up in the eyes of the other four, who were Joseph, Hela, Bronia, aged eight, and Manya. Manya was four when she learned to read and five on the day we are talking about, which explains why she was not allowed to read. Monsieur and Madame Sklodovski did not want their clever little girl pressed. But it had not occurred to them to tell her the reason.",
+        "The garden was big, level and walled in, with a rather worn grass patch and lots of trees. In much of it they could play to their hearts' content, but they had to be careful what they did on their way out and in, because they had to pass the windows of an Ogre. The garden belonged to the boys' High School, and in the school both the Sklodovskis and the Ogre lived. Even Zosia was nervous when she had to pass those windows and lowered her voice to a whisper, telling her little sister to be quite silent while they tip-toed past.",
+        "Although she was only five, Manya already knew quite a number of things. She knew that the Ogre was an ogre because he belonged to the people who had cut her own country into three parts and shared them out, like a giant dividing his spoil with two other giants. She was a Polish child and the ogre was the Russian Director of the school in which her father taught Mathematics and Physics. He was there to see that all the Polish men, women and children pretended properly to be Russian and Manya knew that with such people you had to be on your guard, careful and quiet so as not to be caught.",
+        "There was another thing that Manya knew very well: the country was a lovely place, though she lived in the town. In the country there were crowds and crowds and uncles and aunts and cousins; there was a stream to paddle in and mud to make mud pies and plenty of sun to cook the delectable cakes. There was the old lime tree that seven cousins sat in, eating gooseberries from cool cabbage leaves. When she appeared they would hoist her up to their crooked perch and make a collection for her from each of the seven cabbage leaves. In July, Manya was a wild little peasant.",
+        "Then there was her mother. Manya knew that she loved her more than anything else in the world. She was very beautiful, so it was not surprising that Manya thought so, or that she loved her beautiful singing. She loved, too, her mother's odd little way of stroking her hair and her forehead when she went to bed, instead of kissing her and when, in the evening all the family knelt around the table and prayed “Pray God make our mother better,” Manya never supposed it was because her mother was ill or that that had anything to do with not being kissed.",
+        "Manya had been born on November the 7th, 1867, and named Marya, but she was more often called Manya or Manyusia—or oftenest of all, a strange pet name, Anciupecio, for in Poland they love nicknames. Zosia had spent the time in the garden telling her a long story about Anciupecio, because Zosia told stories better than anybody else and often made up gay little plays which she acted for her brother and sisters, taking all the parts herself. So real were those plays that Manya used to laugh and shudder by turns and not be quite sure in which country she lived or who were the people next door or who the people in the story.",
+        "When they reached the house, they found that their father had. just finished school and was sitting in his study, the largest, happiest room in the house. The two entered very quietly. There sat their mother making a pair of shoes for Manya. Creak, creak went the scissors, cutting through the hard leather. Snap, snap crackled the waxed thread as it tightened and grew taut between the layers, and clack, clack tapped the hammer on the nails. Madame Sklodovski's thin white hands were nimble and cunning even at such hard work as that—and they needed to be, because five children wear out a mighty deal of shoe leather in a year.",
+        "That evening their father was talking about the Ogre. He often talked about him. The Ogre meant much to the family and was going to mean more. He had recently punished a Polish boy savagely for making a grammatical mistake in Russian, which is one of the hardest of foreign languages, and Monsieur Sklodovski had not been able to resist the temptation of saying: “But you too, sir, though you are a Russian by birth, sometimes make a grammatical mistake in that language.” The Ogre did not at once retort. He glowered and scowled, but he saved up his revenge for another year.",
+        "Manya wandered round her father's room, straight little nose in the air, dreamily thinking her own thoughts, touching her pet ornaments, keeping carefully from disturbing her brother and sisters, who were doing their homework around their father's big, flat-topped desk. Manya was not at all interested in the splendid picture of a bishop which hung on the wall; it was said to be by a famous painter, but that was not the kind of thing she liked. She loved the clock on the desk and stayed a long time peering into its face and listening to its loud tick, tock. Then she ran her fingers daintily along the smooth marble top of the many-coloured Sicilian table; she liked that too, but not the whatnot with its blue Sèvres cup. She drew herself carefully away from that as the thing was breakable and something terrible might happen if she touched it. Not so the next treasures; they were more friendly and more mysterious with lovely, long, incomprehensible names—the barometer hanging on the wall which her father examined and tapped so seriously every day under the children's watchful eyes; the glass cupboard containing glass tubes and delicate balances and minerals and a goldleaf electroscope. “What... ?” Manya began one day.",
+        "“What are those?” interrupted her father in a solemn, teasing voice, “Those are physical apparatus.”",
+        "Little did he think…! Little did Manya think what was going to happen to her and physical apparatus, but she liked the odd sounding words and ran off chanting:",
+        "Phýs-ˇ-cˇal áp-pˇar-á-tús."
+      ]
     },
     {
-      "zh": "居里夫人的女儿曾为母亲的一生作传，文字生动流畅、言情并茂，其造诣难以超越。因此，本人秉持谦虚谨慎的态度，在《居里夫人传》的基础上，为青年读者编写了这本篇幅较短的书。",
-      "en": "THE life of Madame Curie has been written by her daughter with a charm and beauty never surpassed. It is therefore with the deepest humility that I have ventured to make out of that lovely book a shorter tale for young people."
+      "chapter_idx": 3,
+      "title_zh": "第三章 反叛",
+      "title_en": "Chapter II Manya Learning",
+      "pairs": [
+        {
+          "zh": "# 第三章 反叛",
+          "en": "# Chapter II Manya Learning"
+        },
+        {
+          "zh": "第三章 反叛",
+          "en": "Chapter II Manya Learning"
+        },
+        {
+          "zh": "十四岁的玛妮雅出落得还没有姐姐们漂亮。布朗尼娅已经日渐成熟，穿着拖地长裙，金黄的头发在脑后束成发髻。她接任了母亲在家的角色，照看家务和寄宿学生。海拉已经十六岁，出落成了一个美人，白皙高挑、光彩照人。约瑟夫也长得高大帅气，他已经上了大学，在学习医药专业。",
+          "en": "MANYA'S school was an odd place and she learned odd things: how, for instance, to do what one is forbidden to do; how to hide one's disobedience quickly; how to seem to be doing what one isn't; how to diddle government inspectors; and because Manya was cleverer than most children, she was soon doing all these things better than the others. But the queerest thing of all in that school was that her form mistress and the headmistress found her a great help and not, as you might have thought, a great nuisance."
+        },
+        {
+          "zh": "女孩们也憧憬着自己有朝一日能上大学，但在俄国统治下的波兰，女人是不能上大学的。如果她们想在中学的基础上再有所深造，便只能从书本中获得，或者去其他国家学习。",
+          "en": "One day her class of twenty-five were having a delicious history lesson—a much more delicious history lesson than English children have ever had because it was a forbidden lesson. All the twenty-five and their mistress knew it was forbidden."
+        },
+        {
+          "zh": "此时，玛妮雅对自己还比较满意。她上到了高中，就像小松鼠捡到了坚果一样快乐；但她有点儿担心布朗尼娅。上不了大学，布朗尼娅该怎么办？玛妮雅能不能想个办法把布朗尼娅送到某个国家，在那里女孩能学习她们想了解到的一切？她下定决心，要努力工作赚钱供养姐姐。然而，赚钱最快的方法就是顺利毕业！一天早晨，玛妮雅如果不快点吃完早饭，上学就会迟到，她切好午餐吃的三明治，最后正准备切做三明治用的羊肉时，朗斯特一个箭步跑来抢肉吃，这打断了玛妮雅的思绪，但她救出了——是的，她从朗斯特嘴里救出了羊肉。朗斯特是一条赤毛猎犬，是全家人的宠儿。它十分漂亮，淘气地做尽了一切不该做的事。它的耳朵、尾巴和四肢上长着金毛，本应做一条温顺的猎狗，但却丝毫未被驯化。玛妮雅还有兄弟姐妹们都十分宠溺它，经常亲吻它，把它宠得像条哈巴狗。它在椅子上呼呼大睡，尾巴一扫打碎了花瓶；偷吃别人的午餐；对来客张牙舞爪、惹人心烦，悄无声息地叼走客人的帽子和手套——等再找回来时，那帽子和手套几乎都戴不成了。",
+          "en": "There they sat, the twelve year olds. Manya, aged only ten, was in the third row, near the high window looking out on to the snowy lawn. All the twenty-five were in navy blue with steel buttons and white collars, their hair tightly plaited and tied behind their ears with a neat tight bow. Their ears were all stretched, left ear listening hard for every word of history, right ear quick to catch the first tinkle of a certain door bell—conspirators all! Mistress and pupils were waiting, working, waiting to be caught!"
+        },
+        {
+          "zh": "玛妮雅终于安全地包好午餐，把书包往背后一背，叫朗斯特乖乖待在家后，便连忙往学校跑去。",
+          "en": "Manya was in the middle of answering a question… Her mistress liked her to answer as she was always top in history, top too in arithmetic, literature, German and French. On this occasion she was telling what she had learned of the Polish king, Stanislas Auguste."
+        },
+        {
+          "zh": "经过扎莫伊斯基伯爵住过的蓝色宫殿时，玛妮雅停下脚步，在一座守护着古老石头庭院的大青铜狮子前驻足，用手将狮子嘴上挂着的重铜环推到鼻子上。",
+          "en": "“He was elected King of Poland,” said she, “in 1764. He was a clever, highly educated king, a friend of poets and artists. He understood the causes of Poland's weakness and tried to make her strong, but alas, he had no courage...” Even Manya knew that a king should have courage and her voice was full of fierce regret, the fierce regret of a ten year old, who understood quite a lot. Tang—, tang—, ting, ting. Everybody shivered once. Everybody moved quickly, absolutely silently. Tupcia, as they called their mistress, piled her Polish books, every child piled her exercise books and her Polish history. The five whose duty it was, gathered all the books into their aprons and carried them with all speed to the boarders' bedrooms. The rest got out their needlework and were making exquisite buttonholes in cotton squares as if they had never done anything else."
+        },
+        {
+          "zh": "“玛妮莎，先别走，”窗边传来一个声音，“卡西娅马上就来。”玛妮雅经常来接卡西娅一起上学，那是伯爵图书管理员的女儿；如果卡西娅来晚了，她就会把青铜环推上去，然后先走。这样卡西娅就能知道她是不是先走了。",
+          "en": "The Russian inspector came in, accompanied by the unhappy headmistress, who had not been able to prevent his walking fast, and was in a panic lest the warning bell, with its two long rings and two short, had not given the children time to hide their disobedience. But there was no sign of anything but needlework, except that perhaps five little girls looked rather hot and breathless. But a man would not notice that."
+        },
+        {
+          "zh": "“今天下午来喝茶，”卡西娅的妈妈说道，“还有你们最喜欢的冰可可。”",
+          "en": "Monsieur Hornberg, the inspector, sat down heavily. He was a fine looking man in spite of his fat and his shaved head. His uniform helped him with its yellow trousers and blue jacket fastened with well-polished silver buttons. In silence, he looked piercingly at the children through his gold-rimmed glasses and glanced swiftly at the book Tupcia had laid open on the desk with a bored air."
+        },
+        {
+          "zh": "“你一定要来喝茶哦，”卡西娅说道，“哦！我们是不是要迟到了？快走吧！”",
+          "en": "“You were reading aloud while they worked?” he questioned. “What is the book?”"
+        },
+        {
+          "zh": "于是，两个人沿着狭窄的街道一路狂奔，穿过公园，但都没能像路人一样观察到彼此之间的差别。卡西娅穿着精致得体，一看就是父母特别宠爱的小公主，而相比之下玛妮雅穿得就有些寒酸了。",
+          "en": "“Krylov's Fairy Tales. We have just begun it to-day.”"
+        },
+        {
+          "zh": "上学的路很长，她们有足够的时间闲聊，也有足够的时间玩点儿小游戏。在多雨的日子里，两个人穿着胶鞋踩过水洼最深处，拖出一道长长的水印；天气晴朗的时候，她们就玩“绿色”游戏。",
+          "en": "M. Hornberg knew that Russian book well and sincerely approved of it. He opened one of the desks and found it tidily empty. The button-holing had stopped and the children were politely waiting for his words of wisdom. It was not he who would have the eyes to see in their motionless faces the fear, the cleverness, the hatred that was there behind their solemn eyes."
+        },
+        {
+          "zh": "“咱们去商店买个新练习本吧，”玛妮雅说道，“我之前见到一些特别漂亮的练习本，绿色封皮的那种……”",
+          "en": "“Mademoiselle, call up one of those young people, please.”"
+        },
+        {
+          "zh": "但卡西娅并未上当。还没等玛妮雅把话说完，她一听到“绿色”这两个字就从兜里摸出早就准备好的一块绿色天鹅绒递给玛妮雅。卡西娅成功避开了惩罚，不过游戏没有继续下去。玛妮雅好像并不想玩游戏。她讲起了上次的历史课，课堂上老师一反常态地告诉学生波兰只是俄国的一个省，波兰语也只是一种方言。",
+          "en": "Tupcia was relieved; she couId choose one who would not make a hash of things. The one, however, was praying not to be called up. “Don't let it be me, God, please God…” She did not hear God say: “Marya Sklodovska, the world is waiting for you to learn to do disagreeable things greatly.” She did hear Tupcia call Marya Sklodovska!"
+        },
+        {
+          "zh": "“不过老师看上去有些不自在，”玛妮雅评论道，“你难道没注意到老师根本就不敢直视咱们，而且面色有些苍白吗？”",
+          "en": "She got up, turned hot, turned cold; shame clutched at her young throat."
+        },
+        {
+          "zh": "“没错！”卡西娅说道，“他几乎都脸色发绿了。”不消一瞬间，她就看见玛妮雅在她眼皮子底下捻动着嫩绿的栗子叶。",
+          "en": "“Say the Lord's Prayer,” ordered Hornberg."
+        },
+        {
+          "zh": "“我们都走过纪念碑了！”玛妮雅惊慌地叫道，“哎哟，天啊！我们得赶快往回走！”她们回过头时刚好就在萨克斯广场，看见四只石狮子上立着一根高柱子。柱子上面写着“献给忠君爱主的波兰人”。沙皇让人立起柱子，警示那些背叛国家的波兰人，他们为支持压迫者而奋斗至死。每次经过纪念碑，忠心爱国的波兰人都会向石碑吐唾沫，这已经成为他们的职责。玛妮雅和卡西娅每次都会尽心履职，哪怕是走路折返或是上学迟到。",
+          "en": "Manya obeyed, saying it in Russian as the foreign ruler bade, not in Latin, according to the custom of her own religion."
+        },
+        {
+          "zh": "“你今晚要来看跳舞吗？”玛妮雅问道。卡西娅当然会去。每周都会有几家人来斯克沃多夫斯基家里聚会跳舞；不过只有长大成人的女孩们才能跳舞。卡西娅和玛妮雅只能静静地坐在一旁看。然而，她们光是看也能学会一些技巧，研究舞步，探讨移动姿势，熟悉曲调；等大人们跳完舞，她俩就开始自己练习。",
+          "en": "“Mention the Czars of Holy Russia since Catherine II.”"
+        },
+        {
+          "zh": "她们穿过学校里的拱门走进庭院，边走边热切地聊着“长大成人”的趣事。女孩们从四面八方拥进庭院。她们一个挨着一个走到空地上，走进三层楼的建筑里；人群中充满了欢声笑语和兴高采烈的寒暄问候。但其中有一个女孩，独自一人行色匆匆，尽量避免惹人注意。玛妮雅和卡西娅迎面走向她，发现她双眼红肿，而且衣衫不整，好像匆忙穿上来不及收拾一样。",
+          "en": "“Catherine II, Paul I, Alexander I, Nicolas I, Alexander II,” recited Manya in perfect Russian as if she had been born in St. Petersburg."
+        },
+        {
+          "zh": "“库妮卡是怎么了？”她们互相问道，其中一人用胳膊搂住了她。",
+          "en": "“And the names and titles of the Czar's family.”"
+        },
+        {
+          "zh": "“库妮卡，你怎么啦？”",
+          "en": "“Her Majesty, the Empress, His Imperial Highness, the Czarevitch Alexander, His Imperial Highness, the Grand Duke...”"
+        },
+        {
+          "zh": "库妮卡几乎说不出话，她苍白的脸上满是痛苦。“我哥哥出事了，”她断断续续地说道，“他被秘密逮捕了……已经整整三天了，我们没有他任何消息……他们……他们明天黎明时分就要把他绞死。”",
+          "en": "“Good! Who governs us?”"
+        },
+        {
+          "zh": "这些话听完只会让人觉得大脑一片空白。两个人将库妮卡从人群中搀到一边；俯下身来，试图仔细理解她说的话，努力安慰她。但对于哥哥明天就要被绞死的人来说，任何安慰都无济于事！玛妮雅和卡西娅认识那个年轻活泼的男孩。他是她们的朋友。他什么也没做错。可他怎么就要死了呢？",
+          "en": "Manya hesitated."
+        },
+        {
+          "zh": "“快回去上课，同学们！也聊够了吧！”耳边传来德国督学迈尔小姐那恶狠狠的声音，三人不得不掩藏起痛苦，回去上课。",
+          "en": "“Who governs us?” repeated the inspector, irritated."
+        },
+        {
+          "zh": "这已经不再是玛妮雅孩童时期上学的那所私立学校了，如今变成了俄国政府统治下的公立学校。在这所学校里，除了学生，一切都是俄国的。波兰学生只能上这所学校，他们别无选择，因为只有这样才能获得一纸文凭、找到工作。他们还在上学，所以能比大人们更加反叛，并且可以更加自由地表达思想。玛妮雅和卡西娅喜欢编俏皮话来打趣她们的俄国老师、德国校长，尤其是迈尔小姐，并以此为乐。迈尔小姐讨厌玛妮雅，而玛妮雅对她的厌恶更是有过之而无不及。",
+          "en": "“His Majesty, Alexander II, Czar of all the Russias,” stammered Manya, turning pale."
+        },
+        {
+          "zh": "小个子、黑皮肤的迈尔小姐，为了不让人发觉，总是穿着软底鞋到处走，以便更好地监视女孩们。",
+          "en": "The inspection was over and the inspector gone, very well satisfied with what he had seen and heard and feeling that he was making a real success of his department. But Manya broke down and cried as if her heart would break."
+        },
+        {
+          "zh": "“没必要再和那个叫斯克沃多夫斯卡的女孩废什么话，”她说，“跟她讲话就是用青豆砸墙，丝毫不起作用！”",
+          "en": "At the end of school, outside in the street, the excited children had a tale to tell their aunts and mothers and nurses who had come to fetch them; but in whispers they told it, for they knew only too well that any passer-by, any lounger, might be a spy, who would repeat to the government what even a child said."
+        },
+        {
+          "zh": "“看看你那愚蠢可笑、任性妄为、曲曲拳拳的头发，玛妮雅·斯克沃多夫斯卡！你多长时间梳一次头？过来，我给你梳梳，最起码让你看上去像个大方得体的女学生。”“那才像德国版的玛格丽特呢！”玛妮雅在心里嘀咕道，但她嘴上什么也没说。于是，迈尔小姐拿着那把不知梳过多少人头发的梳子，蛮横生硬地梳着玛妮雅的头。不过无论她怎么用力，那些鬈发就像和她作对一般——那一头光亮精致且固执任性的鬈发仍旧原模原样地勾勒着玛妮雅那张叛逆的小圆脸。",
+          "en": "Hela and Manya took their Aunt Lucia by each arm. “The inspector questioned Manya,” whispered Hela. “She answered like a brick, but cried like a baby afterwards. Anyway, the inspector hadn't any fault to find with anybody.”"
+        },
+        {
+          "zh": "“别用那样的眼神盯着我！”迈尔小姐吼道，“你没有权力低头轻视我！”",
+          "en": "Manya held her tongue. She hated it all—hated being afraid, hated being made to feel that she belonged to an enslaved nation, hated having to lie, to lie all the time. As she clung to her aunt's arm, she remembered all the things she hated: the Ogre who had managed to turn her father out of his professorship. That had made them so that they were obliged to have students lodging in their house, which was horrid and often made them uncomfortable and unhappy. But that happiness was as nothing in comparison with not having Zosia any more, Zosia to tell her tales, Zosia to listen to all she had to say. Zosia had caught typhus from one of the students and had gone away for ever."
+        },
+        {
+          "zh": "“我也无能为力。”玛妮雅如实说道，她比迈尔小姐高出整整一个头。有些话能够一语双关，这无疑让玛妮雅一阵窃喜。",
+          "en": "Across the sunny, snowy park the three made their way to the old town of Warsaw with its narrow streets and high, sloping-roofed houses ringed with snow. From unexpected comers, odd little sculptures looked out, Virgins' faces or strange stone animals."
+        },
+        {
+          "zh": "不过，学校里的某些老师还是受人爱戴的，他们中有一些是波兰人。而在一些俄国老师身上，学生们也惊讶地发现存在着对波兰的同情之心。于是他们开始慢慢理解，即使在俄国，也存在反叛之人。一位俄国老师竟然将一本革命诗集作为奖励赠予学生。这一无声举动迅速成为校园里热议的话题，学生们也充满好奇与敬仰地打量起这位老师。波兰人与俄国人可以和平共处。是的，没错！学校里的学生本不就是有俄国人、波兰人、德国人、犹太人吗？在学校他们丝毫感觉不到种族的区分。而在校外，各国人彼此之间保持距离，以防间谍。",
+          "en": "Suddenly, the old church bells clanged out above their heads, clear and noisy in the frosty air. There were quite a crowd of churches just there and Aunt Lucia drew the children in through the dark door of one where they used to go to mass years before. How could Manya go in now, without Zosia? But she went in, because there was a colder fear than any other in her heart now and she wanted to persuade God to let her mother get better. “Let mother get better,” she prayed. “Let me die instead of mother, please, God.”"
+        },
+        {
+          "zh": "尽管这样，玛妮雅还是热爱自己的学校；带着一丝羞愧，她坦白了这一切。“卡西娅，你知道吗？”她有次放假写信时写道，“我喜欢学校。你会因此嘲笑我吗？我喜欢学校，甚至非常喜欢。我虽然没有极度渴望上学，肯定没有！但我也不会因为一个又一个的学期而苦恼，更不会因为还要上很多年学而感到害怕。”",
+          "en": "Out in the crisp winter air again Aunt Lucia had a treat to propose: they were to go down to the Vistula to buy the household apples from the market boats. Forgetting their sorrows, the children ran down the long steps that led to the river. The great Vistula rolled its yellowish, sombre vastness around low sandy islands, great empty barges slowly heaved against one another, sometimes thudding with a low sound into the floating baths and wash-houses at the bank. Only around the two long apple barges was there life in that winter season, for they had come from far up the river to bring red, rosy joy to children in Warsaw. The master, cosy in his sheepskin coat, swaying as he moved about the craft, lifted the straw here and there to show the purchasers how red and polished and free from frost his merchandise was in spite of its many days' journeying down the Vistula."
+        },
+        {
+          "zh": "但就在那一天，当迈尔小姐将学生们从庭院里叫回来时，玛妮雅却根本无心上学。在这个阳光明媚的早晨，她满脑子本来想的都是音乐、跳舞和玩乐。但忽然之间，世界天翻地覆。课堂上晦涩的内容全都左耳朵进右耳朵出，她什么也看不到，眼前只浮现出自己认识的那个热血少年……以及带有绞刑架的寒冷黎明。",
+          "en": "Hela first, then Manya threw down muff and satchel and began excitedly choosing their own apples, piling them in the great wicker basket that was to carry them home, throwing any bad ones they had the luck to find far far out into the river, seeing who could throw the furthest."
+        },
+        {
+          "zh": "当晚，斯克沃多夫斯基一家根本无心跳舞。玛妮雅、布朗尼娅、海拉、卡西娅和她姐姐乌拉都陪着库妮卡通宵坐到天明，守望着漫漫长夜，心念着那个即将失去生命的男孩。守夜是天主教的习俗，让人保持清醒以便思考。六个孩子包括库妮卡在内围坐在一起。我们旁观者根本无法体会她们当时的所思所感。这与亲人的自然死亡截然不同，即便是孩童也能领会自然死亡；但这种——只能坐等时间的静静流逝，等待昭显人类残酷冷漠的时刻步步逼近，等待人类用不义的行为污染黎明——的确令人毛骨悚然。这场守夜一定是沉默寂静的，因为无言可诉、无事可为，唯有思绪万千，唯有六颗年轻反叛的心所拥有的反抗思想。她们时不时竭尽所能地安慰库妮卡，也因为同情而心如刀绞。她们试图劝慰库妮卡喝些热水；轻柔地搂着她或帮她擦干泪水。忽然间，她们觉察到有烛火之外的亮光射进房间。天际绯红。红色的黎明已经到来。六人将充满恐惧的面庞深深埋藏在臂弯中，跪卧在地上，为那个逝去的男孩祈祷。",
+          "en": "Then Aunt Lucia engaged a boy to carry home the basket and marched her charges off the boat, each munching the reddest of all the apples."
+        },
+        {
+          "zh": "",
+          "en": "At home at five o'clock, there was a meal of something more substantial than apples and then homework round the big desk. Soon a loud murmur rose from those aggravating people who do lessons aloud, a trying custom in other lands besides Poland. Those children had to learn their lessons in Russian. Mathematics in Russian for Polish children were even harder than usual. French and German grammar was all in Russian and words they did not know had to be looked up in Russian dictionaries. They might, of course, explain their difficulties to themselves in Polish, but when the next morning came they had to say the lesson in Russian and to go through a geometrical problem in a foreign language. They had to write their essays in a tongue not their own and to read French directly into Russian. Learning was a hard matter."
+        },
+        {
+          "zh": "",
+          "en": "But Manya was a witch. She knew things by magic without learning them; she had to read her Russian verses only twice to know them without a mistake, lucky scrap! But she was also a kind-hearted scrap, for when her homework was done under time, she would help other people through their maze of difficulty. Not always, though. If she got a chance, she would put a book between her elbows on the table, her hands over her ears to keep out Hela's recitation, and… read! When Manya read, there was no waking her from her absorption; she heard nothing. A whole household might plan to tease and make a noise like all the zoos let loose with tin cans to play with and yet Manya wouldn't hear till her book was done. That was concentration and it was a joyful gift to have seized from the lucky-bag of life."
+        },
+        {
+          "zh": "",
+          "en": "Once the others built a scaffolding of chairs round her as she read, a chair on each side, a chair behind and on top, three more chairs and so on over her head. She didn't hear or see a shadow of a chair or builder. She didn't hear delighted whispering or stifled laughter. When she had finished, she raised her head and down came the whole edifice amid shouts of laughter from the others. That didn't please Manya. She rubbed a bruised shoulder and went into another room, flashing at her elders as she passed just: “That's silly!”"
+        },
+        {
+          "zh": "",
+          "en": "When bedtime came, the Sklodovski girls slept on skins in the dining-room because the bedrooms had to be given to the students who paid. In the night the skins used to slip off and leave them cold. In the morning they had to get up in the dark because the dining-room had to be ready for the students' breakfast."
+        },
+        {
+          "zh": "",
+          "en": "But such things as that were of no importance to Manya. Her mother was growing more and more ill, even she could see that. She prayed to God always, but He seemed not to listen to ten year old Manya. And in the spring, in May, before she was eleven, her mother slipped away, whispering to her little girl: “I love you.”"
+        },
+        {
+          "zh": "",
+          "en": "Manya was learning very much; was learning that life asks for courage from nations and men and children, not only from kings. She had thoughts of her own about it all. It seemed to her unjust and cruel and not at all to be understood. She was headstrong and angry and not at all submissive."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章 反叛",
+        "第三章 反叛",
+        "十四岁的玛妮雅出落得还没有姐姐们漂亮。布朗尼娅已经日渐成熟，穿着拖地长裙，金黄的头发在脑后束成发髻。她接任了母亲在家的角色，照看家务和寄宿学生。海拉已经十六岁，出落成了一个美人，白皙高挑、光彩照人。约瑟夫也长得高大帅气，他已经上了大学，在学习医药专业。",
+        "女孩们也憧憬着自己有朝一日能上大学，但在俄国统治下的波兰，女人是不能上大学的。如果她们想在中学的基础上再有所深造，便只能从书本中获得，或者去其他国家学习。",
+        "此时，玛妮雅对自己还比较满意。她上到了高中，就像小松鼠捡到了坚果一样快乐；但她有点儿担心布朗尼娅。上不了大学，布朗尼娅该怎么办？玛妮雅能不能想个办法把布朗尼娅送到某个国家，在那里女孩能学习她们想了解到的一切？她下定决心，要努力工作赚钱供养姐姐。然而，赚钱最快的方法就是顺利毕业！一天早晨，玛妮雅如果不快点吃完早饭，上学就会迟到，她切好午餐吃的三明治，最后正准备切做三明治用的羊肉时，朗斯特一个箭步跑来抢肉吃，这打断了玛妮雅的思绪，但她救出了——是的，她从朗斯特嘴里救出了羊肉。朗斯特是一条赤毛猎犬，是全家人的宠儿。它十分漂亮，淘气地做尽了一切不该做的事。它的耳朵、尾巴和四肢上长着金毛，本应做一条温顺的猎狗，但却丝毫未被驯化。玛妮雅还有兄弟姐妹们都十分宠溺它，经常亲吻它，把它宠得像条哈巴狗。它在椅子上呼呼大睡，尾巴一扫打碎了花瓶；偷吃别人的午餐；对来客张牙舞爪、惹人心烦，悄无声息地叼走客人的帽子和手套——等再找回来时，那帽子和手套几乎都戴不成了。",
+        "玛妮雅终于安全地包好午餐，把书包往背后一背，叫朗斯特乖乖待在家后，便连忙往学校跑去。",
+        "经过扎莫伊斯基伯爵住过的蓝色宫殿时，玛妮雅停下脚步，在一座守护着古老石头庭院的大青铜狮子前驻足，用手将狮子嘴上挂着的重铜环推到鼻子上。",
+        "“玛妮莎，先别走，”窗边传来一个声音，“卡西娅马上就来。”玛妮雅经常来接卡西娅一起上学，那是伯爵图书管理员的女儿；如果卡西娅来晚了，她就会把青铜环推上去，然后先走。这样卡西娅就能知道她是不是先走了。",
+        "“今天下午来喝茶，”卡西娅的妈妈说道，“还有你们最喜欢的冰可可。”",
+        "“你一定要来喝茶哦，”卡西娅说道，“哦！我们是不是要迟到了？快走吧！”",
+        "于是，两个人沿着狭窄的街道一路狂奔，穿过公园，但都没能像路人一样观察到彼此之间的差别。卡西娅穿着精致得体，一看就是父母特别宠爱的小公主，而相比之下玛妮雅穿得就有些寒酸了。",
+        "上学的路很长，她们有足够的时间闲聊，也有足够的时间玩点儿小游戏。在多雨的日子里，两个人穿着胶鞋踩过水洼最深处，拖出一道长长的水印；天气晴朗的时候，她们就玩“绿色”游戏。",
+        "“咱们去商店买个新练习本吧，”玛妮雅说道，“我之前见到一些特别漂亮的练习本，绿色封皮的那种……”",
+        "但卡西娅并未上当。还没等玛妮雅把话说完，她一听到“绿色”这两个字就从兜里摸出早就准备好的一块绿色天鹅绒递给玛妮雅。卡西娅成功避开了惩罚，不过游戏没有继续下去。玛妮雅好像并不想玩游戏。她讲起了上次的历史课，课堂上老师一反常态地告诉学生波兰只是俄国的一个省，波兰语也只是一种方言。",
+        "“不过老师看上去有些不自在，”玛妮雅评论道，“你难道没注意到老师根本就不敢直视咱们，而且面色有些苍白吗？”",
+        "“没错！”卡西娅说道，“他几乎都脸色发绿了。”不消一瞬间，她就看见玛妮雅在她眼皮子底下捻动着嫩绿的栗子叶。",
+        "“我们都走过纪念碑了！”玛妮雅惊慌地叫道，“哎哟，天啊！我们得赶快往回走！”她们回过头时刚好就在萨克斯广场，看见四只石狮子上立着一根高柱子。柱子上面写着“献给忠君爱主的波兰人”。沙皇让人立起柱子，警示那些背叛国家的波兰人，他们为支持压迫者而奋斗至死。每次经过纪念碑，忠心爱国的波兰人都会向石碑吐唾沫，这已经成为他们的职责。玛妮雅和卡西娅每次都会尽心履职，哪怕是走路折返或是上学迟到。",
+        "“你今晚要来看跳舞吗？”玛妮雅问道。卡西娅当然会去。每周都会有几家人来斯克沃多夫斯基家里聚会跳舞；不过只有长大成人的女孩们才能跳舞。卡西娅和玛妮雅只能静静地坐在一旁看。然而，她们光是看也能学会一些技巧，研究舞步，探讨移动姿势，熟悉曲调；等大人们跳完舞，她俩就开始自己练习。",
+        "她们穿过学校里的拱门走进庭院，边走边热切地聊着“长大成人”的趣事。女孩们从四面八方拥进庭院。她们一个挨着一个走到空地上，走进三层楼的建筑里；人群中充满了欢声笑语和兴高采烈的寒暄问候。但其中有一个女孩，独自一人行色匆匆，尽量避免惹人注意。玛妮雅和卡西娅迎面走向她，发现她双眼红肿，而且衣衫不整，好像匆忙穿上来不及收拾一样。",
+        "“库妮卡是怎么了？”她们互相问道，其中一人用胳膊搂住了她。",
+        "“库妮卡，你怎么啦？”",
+        "库妮卡几乎说不出话，她苍白的脸上满是痛苦。“我哥哥出事了，”她断断续续地说道，“他被秘密逮捕了……已经整整三天了，我们没有他任何消息……他们……他们明天黎明时分就要把他绞死。”",
+        "这些话听完只会让人觉得大脑一片空白。两个人将库妮卡从人群中搀到一边；俯下身来，试图仔细理解她说的话，努力安慰她。但对于哥哥明天就要被绞死的人来说，任何安慰都无济于事！玛妮雅和卡西娅认识那个年轻活泼的男孩。他是她们的朋友。他什么也没做错。可他怎么就要死了呢？",
+        "“快回去上课，同学们！也聊够了吧！”耳边传来德国督学迈尔小姐那恶狠狠的声音，三人不得不掩藏起痛苦，回去上课。",
+        "这已经不再是玛妮雅孩童时期上学的那所私立学校了，如今变成了俄国政府统治下的公立学校。在这所学校里，除了学生，一切都是俄国的。波兰学生只能上这所学校，他们别无选择，因为只有这样才能获得一纸文凭、找到工作。他们还在上学，所以能比大人们更加反叛，并且可以更加自由地表达思想。玛妮雅和卡西娅喜欢编俏皮话来打趣她们的俄国老师、德国校长，尤其是迈尔小姐，并以此为乐。迈尔小姐讨厌玛妮雅，而玛妮雅对她的厌恶更是有过之而无不及。",
+        "小个子、黑皮肤的迈尔小姐，为了不让人发觉，总是穿着软底鞋到处走，以便更好地监视女孩们。",
+        "“没必要再和那个叫斯克沃多夫斯卡的女孩废什么话，”她说，“跟她讲话就是用青豆砸墙，丝毫不起作用！”",
+        "“看看你那愚蠢可笑、任性妄为、曲曲拳拳的头发，玛妮雅·斯克沃多夫斯卡！你多长时间梳一次头？过来，我给你梳梳，最起码让你看上去像个大方得体的女学生。”“那才像德国版的玛格丽特呢！”玛妮雅在心里嘀咕道，但她嘴上什么也没说。于是，迈尔小姐拿着那把不知梳过多少人头发的梳子，蛮横生硬地梳着玛妮雅的头。不过无论她怎么用力，那些鬈发就像和她作对一般——那一头光亮精致且固执任性的鬈发仍旧原模原样地勾勒着玛妮雅那张叛逆的小圆脸。",
+        "“别用那样的眼神盯着我！”迈尔小姐吼道，“你没有权力低头轻视我！”",
+        "“我也无能为力。”玛妮雅如实说道，她比迈尔小姐高出整整一个头。有些话能够一语双关，这无疑让玛妮雅一阵窃喜。",
+        "不过，学校里的某些老师还是受人爱戴的，他们中有一些是波兰人。而在一些俄国老师身上，学生们也惊讶地发现存在着对波兰的同情之心。于是他们开始慢慢理解，即使在俄国，也存在反叛之人。一位俄国老师竟然将一本革命诗集作为奖励赠予学生。这一无声举动迅速成为校园里热议的话题，学生们也充满好奇与敬仰地打量起这位老师。波兰人与俄国人可以和平共处。是的，没错！学校里的学生本不就是有俄国人、波兰人、德国人、犹太人吗？在学校他们丝毫感觉不到种族的区分。而在校外，各国人彼此之间保持距离，以防间谍。",
+        "尽管这样，玛妮雅还是热爱自己的学校；带着一丝羞愧，她坦白了这一切。“卡西娅，你知道吗？”她有次放假写信时写道，“我喜欢学校。你会因此嘲笑我吗？我喜欢学校，甚至非常喜欢。我虽然没有极度渴望上学，肯定没有！但我也不会因为一个又一个的学期而苦恼，更不会因为还要上很多年学而感到害怕。”",
+        "但就在那一天，当迈尔小姐将学生们从庭院里叫回来时，玛妮雅却根本无心上学。在这个阳光明媚的早晨，她满脑子本来想的都是音乐、跳舞和玩乐。但忽然之间，世界天翻地覆。课堂上晦涩的内容全都左耳朵进右耳朵出，她什么也看不到，眼前只浮现出自己认识的那个热血少年……以及带有绞刑架的寒冷黎明。",
+        "当晚，斯克沃多夫斯基一家根本无心跳舞。玛妮雅、布朗尼娅、海拉、卡西娅和她姐姐乌拉都陪着库妮卡通宵坐到天明，守望着漫漫长夜，心念着那个即将失去生命的男孩。守夜是天主教的习俗，让人保持清醒以便思考。六个孩子包括库妮卡在内围坐在一起。我们旁观者根本无法体会她们当时的所思所感。这与亲人的自然死亡截然不同，即便是孩童也能领会自然死亡；但这种——只能坐等时间的静静流逝，等待昭显人类残酷冷漠的时刻步步逼近，等待人类用不义的行为污染黎明——的确令人毛骨悚然。这场守夜一定是沉默寂静的，因为无言可诉、无事可为，唯有思绪万千，唯有六颗年轻反叛的心所拥有的反抗思想。她们时不时竭尽所能地安慰库妮卡，也因为同情而心如刀绞。她们试图劝慰库妮卡喝些热水；轻柔地搂着她或帮她擦干泪水。忽然间，她们觉察到有烛火之外的亮光射进房间。天际绯红。红色的黎明已经到来。六人将充满恐惧的面庞深深埋藏在臂弯中，跪卧在地上，为那个逝去的男孩祈祷。"
+      ],
+      "en_paragraphs": [
+        "# Chapter II Manya Learning",
+        "Chapter II Manya Learning",
+        "MANYA'S school was an odd place and she learned odd things: how, for instance, to do what one is forbidden to do; how to hide one's disobedience quickly; how to seem to be doing what one isn't; how to diddle government inspectors; and because Manya was cleverer than most children, she was soon doing all these things better than the others. But the queerest thing of all in that school was that her form mistress and the headmistress found her a great help and not, as you might have thought, a great nuisance.",
+        "One day her class of twenty-five were having a delicious history lesson—a much more delicious history lesson than English children have ever had because it was a forbidden lesson. All the twenty-five and their mistress knew it was forbidden.",
+        "There they sat, the twelve year olds. Manya, aged only ten, was in the third row, near the high window looking out on to the snowy lawn. All the twenty-five were in navy blue with steel buttons and white collars, their hair tightly plaited and tied behind their ears with a neat tight bow. Their ears were all stretched, left ear listening hard for every word of history, right ear quick to catch the first tinkle of a certain door bell—conspirators all! Mistress and pupils were waiting, working, waiting to be caught!",
+        "Manya was in the middle of answering a question… Her mistress liked her to answer as she was always top in history, top too in arithmetic, literature, German and French. On this occasion she was telling what she had learned of the Polish king, Stanislas Auguste.",
+        "“He was elected King of Poland,” said she, “in 1764. He was a clever, highly educated king, a friend of poets and artists. He understood the causes of Poland's weakness and tried to make her strong, but alas, he had no courage...” Even Manya knew that a king should have courage and her voice was full of fierce regret, the fierce regret of a ten year old, who understood quite a lot. Tang—, tang—, ting, ting. Everybody shivered once. Everybody moved quickly, absolutely silently. Tupcia, as they called their mistress, piled her Polish books, every child piled her exercise books and her Polish history. The five whose duty it was, gathered all the books into their aprons and carried them with all speed to the boarders' bedrooms. The rest got out their needlework and were making exquisite buttonholes in cotton squares as if they had never done anything else.",
+        "The Russian inspector came in, accompanied by the unhappy headmistress, who had not been able to prevent his walking fast, and was in a panic lest the warning bell, with its two long rings and two short, had not given the children time to hide their disobedience. But there was no sign of anything but needlework, except that perhaps five little girls looked rather hot and breathless. But a man would not notice that.",
+        "Monsieur Hornberg, the inspector, sat down heavily. He was a fine looking man in spite of his fat and his shaved head. His uniform helped him with its yellow trousers and blue jacket fastened with well-polished silver buttons. In silence, he looked piercingly at the children through his gold-rimmed glasses and glanced swiftly at the book Tupcia had laid open on the desk with a bored air.",
+        "“You were reading aloud while they worked?” he questioned. “What is the book?”",
+        "“Krylov's Fairy Tales. We have just begun it to-day.”",
+        "M. Hornberg knew that Russian book well and sincerely approved of it. He opened one of the desks and found it tidily empty. The button-holing had stopped and the children were politely waiting for his words of wisdom. It was not he who would have the eyes to see in their motionless faces the fear, the cleverness, the hatred that was there behind their solemn eyes.",
+        "“Mademoiselle, call up one of those young people, please.”",
+        "Tupcia was relieved; she couId choose one who would not make a hash of things. The one, however, was praying not to be called up. “Don't let it be me, God, please God…” She did not hear God say: “Marya Sklodovska, the world is waiting for you to learn to do disagreeable things greatly.” She did hear Tupcia call Marya Sklodovska!",
+        "She got up, turned hot, turned cold; shame clutched at her young throat.",
+        "“Say the Lord's Prayer,” ordered Hornberg.",
+        "Manya obeyed, saying it in Russian as the foreign ruler bade, not in Latin, according to the custom of her own religion.",
+        "“Mention the Czars of Holy Russia since Catherine II.”",
+        "“Catherine II, Paul I, Alexander I, Nicolas I, Alexander II,” recited Manya in perfect Russian as if she had been born in St. Petersburg.",
+        "“And the names and titles of the Czar's family.”",
+        "“Her Majesty, the Empress, His Imperial Highness, the Czarevitch Alexander, His Imperial Highness, the Grand Duke...”",
+        "“Good! Who governs us?”",
+        "Manya hesitated.",
+        "“Who governs us?” repeated the inspector, irritated.",
+        "“His Majesty, Alexander II, Czar of all the Russias,” stammered Manya, turning pale.",
+        "The inspection was over and the inspector gone, very well satisfied with what he had seen and heard and feeling that he was making a real success of his department. But Manya broke down and cried as if her heart would break.",
+        "At the end of school, outside in the street, the excited children had a tale to tell their aunts and mothers and nurses who had come to fetch them; but in whispers they told it, for they knew only too well that any passer-by, any lounger, might be a spy, who would repeat to the government what even a child said.",
+        "Hela and Manya took their Aunt Lucia by each arm. “The inspector questioned Manya,” whispered Hela. “She answered like a brick, but cried like a baby afterwards. Anyway, the inspector hadn't any fault to find with anybody.”",
+        "Manya held her tongue. She hated it all—hated being afraid, hated being made to feel that she belonged to an enslaved nation, hated having to lie, to lie all the time. As she clung to her aunt's arm, she remembered all the things she hated: the Ogre who had managed to turn her father out of his professorship. That had made them so that they were obliged to have students lodging in their house, which was horrid and often made them uncomfortable and unhappy. But that happiness was as nothing in comparison with not having Zosia any more, Zosia to tell her tales, Zosia to listen to all she had to say. Zosia had caught typhus from one of the students and had gone away for ever.",
+        "Across the sunny, snowy park the three made their way to the old town of Warsaw with its narrow streets and high, sloping-roofed houses ringed with snow. From unexpected comers, odd little sculptures looked out, Virgins' faces or strange stone animals.",
+        "Suddenly, the old church bells clanged out above their heads, clear and noisy in the frosty air. There were quite a crowd of churches just there and Aunt Lucia drew the children in through the dark door of one where they used to go to mass years before. How could Manya go in now, without Zosia? But she went in, because there was a colder fear than any other in her heart now and she wanted to persuade God to let her mother get better. “Let mother get better,” she prayed. “Let me die instead of mother, please, God.”",
+        "Out in the crisp winter air again Aunt Lucia had a treat to propose: they were to go down to the Vistula to buy the household apples from the market boats. Forgetting their sorrows, the children ran down the long steps that led to the river. The great Vistula rolled its yellowish, sombre vastness around low sandy islands, great empty barges slowly heaved against one another, sometimes thudding with a low sound into the floating baths and wash-houses at the bank. Only around the two long apple barges was there life in that winter season, for they had come from far up the river to bring red, rosy joy to children in Warsaw. The master, cosy in his sheepskin coat, swaying as he moved about the craft, lifted the straw here and there to show the purchasers how red and polished and free from frost his merchandise was in spite of its many days' journeying down the Vistula.",
+        "Hela first, then Manya threw down muff and satchel and began excitedly choosing their own apples, piling them in the great wicker basket that was to carry them home, throwing any bad ones they had the luck to find far far out into the river, seeing who could throw the furthest.",
+        "Then Aunt Lucia engaged a boy to carry home the basket and marched her charges off the boat, each munching the reddest of all the apples.",
+        "At home at five o'clock, there was a meal of something more substantial than apples and then homework round the big desk. Soon a loud murmur rose from those aggravating people who do lessons aloud, a trying custom in other lands besides Poland. Those children had to learn their lessons in Russian. Mathematics in Russian for Polish children were even harder than usual. French and German grammar was all in Russian and words they did not know had to be looked up in Russian dictionaries. They might, of course, explain their difficulties to themselves in Polish, but when the next morning came they had to say the lesson in Russian and to go through a geometrical problem in a foreign language. They had to write their essays in a tongue not their own and to read French directly into Russian. Learning was a hard matter.",
+        "But Manya was a witch. She knew things by magic without learning them; she had to read her Russian verses only twice to know them without a mistake, lucky scrap! But she was also a kind-hearted scrap, for when her homework was done under time, she would help other people through their maze of difficulty. Not always, though. If she got a chance, she would put a book between her elbows on the table, her hands over her ears to keep out Hela's recitation, and… read! When Manya read, there was no waking her from her absorption; she heard nothing. A whole household might plan to tease and make a noise like all the zoos let loose with tin cans to play with and yet Manya wouldn't hear till her book was done. That was concentration and it was a joyful gift to have seized from the lucky-bag of life.",
+        "Once the others built a scaffolding of chairs round her as she read, a chair on each side, a chair behind and on top, three more chairs and so on over her head. She didn't hear or see a shadow of a chair or builder. She didn't hear delighted whispering or stifled laughter. When she had finished, she raised her head and down came the whole edifice amid shouts of laughter from the others. That didn't please Manya. She rubbed a bruised shoulder and went into another room, flashing at her elders as she passed just: “That's silly!”",
+        "When bedtime came, the Sklodovski girls slept on skins in the dining-room because the bedrooms had to be given to the students who paid. In the night the skins used to slip off and leave them cold. In the morning they had to get up in the dark because the dining-room had to be ready for the students' breakfast.",
+        "But such things as that were of no importance to Manya. Her mother was growing more and more ill, even she could see that. She prayed to God always, but He seemed not to listen to ten year old Manya. And in the spring, in May, before she was eleven, her mother slipped away, whispering to her little girl: “I love you.”",
+        "Manya was learning very much; was learning that life asks for courage from nations and men and children, not only from kings. She had thoughts of her own about it all. It seemed to her unjust and cruel and not at all to be understood. She was headstrong and angry and not at all submissive."
+      ]
     },
     {
-      "zh": "年过二八，再去了解人类历史上那些杰出非凡、坚毅热忱的伟人并聆听他们崇高光辉的事迹，就已为时太晚。然而，人物的生平传记却免不了要鸿篇巨制，且遣词用句也大多仅为那些阅历丰富的读者所熟知。",
-      "en": "People ought not to wait till they are over sixteen to make the acquaintance of the greatest and most delightful human beings and to hear of the world's greatest deeds. Yet complete biographies are necessarily lengthy and are often written in words familiar only to those of much experience and many years."
+      "chapter_idx": 4,
+      "title_zh": "第四章 整整一年的假期",
+      "title_en": "Chapter III Rebels",
+      "pairs": [
+        {
+          "zh": "# 第四章 整整一年的假期",
+          "en": "# Chapter III Rebels"
+        },
+        {
+          "zh": "第四章 整整一年的假期",
+          "en": "Chapter III Rebels"
+        },
+        {
+          "zh": "玛妮雅十六岁了。授予金质奖章的日子悄然来临，玛妮雅是家中第三个拿到金质奖章的孩子。颁奖的日子在六月份，正当炎炎酷暑。玛妮雅同其他获奖人一样，身穿黑裙，腰带上别着一束蔷薇花。周围熙熙攘攘的人们向她握手道贺。这一切的结束也就意味着玛妮雅永远告别了高中生活，她挽着自豪的父亲，手指紧紧地握着父亲的胳膊。",
+          "en": "MANYA at fourteen was not yet as pretty as her sisters. Bronia was quite grown up with long sweeping skirts and her golden hair done up into a bun at the back. She had taken her mother's place and looked after the housekeeping and the lodgers. Hela was sixteen and a beauty, fair and tall and graceful. Joseph was also fair and tall and handsome. He was at the university studying medicine."
+        },
+        {
+          "zh": "父亲亲口许诺要给她放整整一年的假。这的确是一份大礼，整整一年的毕业假！玛妮雅不知道为什么自己可以放这么久的假，但父亲认为玛妮雅一直以来十分勤奋，而且比同龄的其他女孩都早毕业，她可以尽情享受自己的努力成果，悠闲等待同龄人追赶上她的进度。于是玛妮雅一下子从一个勤奋上进的小姑娘变成了“小懒虫”，开始尽情享受这其中的乐趣。",
+          "en": "The girls would have liked to think of themselves as going to the university also, but in Russian Poland no woman was allowed to go to any university. If they wanted to learn more than they learned at school, they had to get their learning from books for themselves or in another country."
+        },
+        {
+          "zh": "“亲爱的小伙伴，”她在给卡西娅的信中写道，“我已然不知这世上竟然还有代数和几何这样的东西。我早把它们一股脑儿抛在脑后了。我甚至连手工也不做了。我什么都不做。我早上十点钟起床，有时六点，什么也不学，有空就看看故事书。我现在是笨蛋中的大笨蛋，我嘲笑自己的空虚无聊、无所事事。我们一群人在树林里闲逛，或是打打羽毛球，有时还玩躲猫猫或找头领等益智类游戏，在这方面我简直就是个傻瓜。这儿到处都是野生草莓，一个铜板就能买一堆，足够一顿饭吃的——能装满满一大盘，摞得高高的还止不住往下滚。哎呀呀！哎呀呀！这一大盘都快吃完了，我的胃好像无底洞，我都被自己的贪吃给吓到了。荡秋千……荡得高高的，直冲蓝天。然后下河游泳，举着火把捉虾。顺便告诉你，我们遇见了一个演员。他给我们唱歌、朗诵，还给我们摘好多好多的醋栗。作为回报，我们就用深红色的野生罂粟花、蓝色矢车菊和粉白色的鲜花给他编了一个花环，在他动身去华沙前送给了他。伙伴们说看见他戴上了花环，等火车进站时又把花环装进了行李箱，一路带去了华沙。”",
+          "en": "For the moment, Manya was content for herself. She had gone on to the High School and was as happy as a squirrel with all the nuts it needed; but she was worried about Bronia. What would Bronia do without a university? Couldn't she, Manya, invent a scheme to get Bronia to some country where girls could learn what they wanted to know? She made up her mind to work and earn money to keep her elder sister. Well, the high road to earning was to get through school successfully! Manya, that particular morning, would be late for school unless she finished breakfast quickly, cut up the sandwiches for school lunch, saved, yes saved, the meat from Lancet who had interrupted her thoughts by a quick grab at the last of the mutton which was waiting to be cut up for those sandwiches. Lancet was the red setter, the adored of the household. He was very beautiful and did everything he shouldn't. He had golden feathers on ears and tail and feet and should have been a most obedient shooting dog, but he had had no education. Manya, her brother and sisters spoilt him all day, kissed him, even made a lap dog of him. He slept in the chairs, brushed vases down with his tail, ate other people's lunch, upset visitors with his uproarious welcome, took their hats and gloves for them with the politest air—gloves and hats that looked sadly the worse for wear when they were returned to their owners."
+        },
+        {
+          "zh": "玛妮雅要在乡下度过她整整一年的假期。她热爱乡下的一点一滴。她将亲眼见证四季更迭，发现波兰这片土地角角落落的自然之美。她的叔叔赛维尔住在斯沃拉平原。在这里，她能望见平坦的大地绵延伸向远方，一望无际到天边地平线，绿油油的大地上遍布着一片片土黄色的耕地。叔叔家的马圈里养了许多匹马，于是玛妮雅也学会了骑马。她丝毫不必为骑马的装束而费心。从堂姐妹那里借来的衣服太大，她就用皮带把衣服扎起来，束出一片片衣褶，整装待发。左手拉着缰绳，拽着大马的鬃毛，左脚踩着马镫，右手扶着马鞍，她想像叔叔和堂姐妹那样一跃上马。但想骑到马背上可不是一件容易的事儿！无论她怎么又蹦又跳，就是上不去，那匹温顺的老马站在那里纹丝不动，她还是上不去。",
+          "en": "At last lunch having been safely wrapped up, her satchel slung on her back and Lancet persuaded to stay at home, Manya ran off to school."
+        },
+        {
+          "zh": "“动作还行！”叔叔说道，“使劲往上爬！”而堂姐妹们也不会对她置之不管。她们教她上马时后背要向着马头的方向，教她可以巧借小土堆上马，最后给她讲跳上马的不同方法，这样即便是最高的马，她也能顺利坐到马鞍上。在绵延不断的田野上骑马远行带给玛妮雅最大的快乐。很快，即便是马儿一路小跑，她也能从马鞍上站起身来；即便快马疾驰，她也能稳坐如山。她骑着马到访了许多新村庄，遇见不同的乡里人，也领略到了越来越多的波兰平原风情。",
+          "en": "At the blue palace where Count Zamoyski lived, she stopped, hesitated before the great bronze lion guarding one of its old stone courtyards and put her hand on the heavy ring in its mouth to turn it over its nose."
+        },
+        {
+          "zh": "其实还有更大的惊喜在等着她：玛妮雅后来又去了另一位叔叔家小住，那位叔叔的名字对英国人来说简直无法发音，他叫兹齐斯瓦夫，住在喀尔巴阡山区。这是玛妮雅第一次见到白雪皑皑的高山，它们闪烁着耀眼的白光，深色的松林带像一条条黑色的河流，将白雪衬得愈白……玛妮雅渴望近距离接触雪山；穿过树林走到白雪覆盖的山边。她长途跋涉，沿着蜿蜒的山路一路向上爬。有时候道路戛然而止，悬崖峭壁横在面前，她也就只能沿路折返。有时候，道路的尽头坐落着一间小木屋，玛妮雅和她的堂姐妹们就敲开木屋的门，想要看看屋主人的手艺活儿；所有在这片地区生活的山里人都是木匠，随便一件简单的家具就是一件艺术作品。山上的农民喜欢向人们展示自己的手艺，当孩子们对桌椅板凳、布谷鸟钟及挂在墙上的彩色木碗大加赞叹时，山民们就在橱柜里掏掏拣拣，拿出木刻的小人、酒杯、玩具，甚至还有木刻版画。",
+          "en": "“Don't run away, Manyusia,” called a voice from a window; “Kazia'll be there in a minute.” Manya always picked up Kazia, who was the daughter of the Count's librarian, on her way to school; but if her friend were late, she turned the bronze ring up and went on. Then Kazia could be in no doubt whether she had passed."
+        },
+        {
+          "zh": "一次，玛妮雅闲逛时在山里发现了一个小湖，一汪湖水静静地躺在山间，瓦蓝瓦蓝的，就像长了一大片水蔓菁，山里人也叫它“蓝海之眼”。这汪湖水落在白雪皑皑的山峰之间，显得格外明媚动人。玛妮雅想，这儿风景秀丽，定是整个国家的瑰宝。",
+          "en": "“Come to tea this afternoon,” called Kazia's mother; “there'll be your favourite iced chocolate.”"
+        },
+        {
+          "zh": "家里的生活也超乎寻常地令人感到轻松愉悦。叔叔爱热闹，美丽的婶婶和三个堂姐妹亦是如此，他们整日欢笑，玛妮雅也不觉加入其中。家里的宾客络绎不绝。叔叔婶婶有时候外出打猎，带回山野猎物款待客人。如果没出去打猎，便宰掉一只家禽，反正院子里养着上百只踱来踱去的家禽。女孩们就疾跑到厨房，匆忙地烤制些蛋糕。盛宴一切准备就绪。对于宴会穿的衣服，她们翻箱倒柜找出漂亮的裙子并缝制好，准备猜字谜的时候穿；如果是冬天，就准备好玩“库利格”时能穿的衣服，“库利格”可是严冬里的庆祝活动。",
+          "en": "“Of course you're coming to tea,” said Kazla. “Oh! Aren't we late? Come on!”"
+        },
+        {
+          "zh": "玛妮雅第一次参加“库利格”的经历总是让她记忆犹新。夜空漆黑，但却被北边的白雪映亮。玛妮雅和三个堂姐妹裹着厚厚的毛毯，穿着打扮就像克拉科夫的农民，分坐在两架雪橇上。她们的骑士是穿着朴实的乡下男孩，举着熊熊燃烧的火把照亮黑夜。穿行在漆黑的树林里，他们瞥见周围还有其他火光也在移动。寒冷的夜晚突然间响起了音乐声，原来是乐手来了，随行的还有四个犹太人。在接下来的两天两夜里，他们拉着小提琴，弹奏出扣人心弦的华美乐章。他们演奏华尔兹和玛祖卡舞曲，整个世界都跟着副歌一起欢唱，奏响夜晚的美妙乐章，叽叽喳喳好不热闹。",
+          "en": "So the two hurried along the narrow street and through the park, neither of them conscious of the difference everyone else could see in them. Kazia was so well dressed, so obviously the petted daughter of two devoted parents, while Manya was a little left to herself, a little shabby."
+        },
+        {
+          "zh": "伴随着犹太人的乐曲，其他雪橇也穿过黑暗加入队伍中，三架、五架、十架，雪橇数不断增多。尽管有些令人汗毛竖起的艰险弯道和草坡，但那些乐手一个音也没错，用音乐引领着队伍在朦胧的星空下一路前行。",
+          "en": "It was a long way to school and they had plenty of time for chatter, time too to play certain games. In the wet weather they made a point of trailing their goloshes through the deepest parts of the puddles; in the dry, they played the “green” game."
+        },
+        {
+          "zh": "系着响铃的雪橇在途中遇到的第一间农舍前停下来，人们卸下挽具，欢笑着，高喊着，大声敲着农舍的屋门，叫醒农舍主人，不过屋主人也只是在假睡。乐手一下子就被举到了桌子上，房间被火把照得通亮，舞会正式开始。",
+          "en": "“Do come to the shops and buy a new exercise book,” said Manya. I have seen some awfully jolly ones with green covers that will…”"
+        },
+        {
+          "zh": "热腾腾的晚餐端上了桌，随即一个手势，整个房子突然空无一人——不见了木桶，不见了欢闹的人群，不见了马匹，不见了雪橇，一切都不见了。一个更庞大的队伍，加上了农舍里的所有雪橇，穿过树林又赶往下一个农场。",
+          "en": "But Kazia wasn't caught. At the word green and before Manya could finish her sentence she handed her a piece of green velvet she was keeping ready for the purpose in her pocket. She escaped a forfeit and for the moment nothing more followed. Manya seemed to have given up the game. She began talking about their last history lesson in which the professor had gone out of his way to tell them that Poland was a mere province of Russia and the Polish language a Patois."
+        },
+        {
+          "zh": "几匹健马拉的雪橇在试图超车时，偏离了熟路，没法再返回原路，撞翻在了雪堆里。大部队停下来，火把在风中燃烧，众人围成半个圈，七手八脚地拍掉翻车人身上的雪，扶正他们的雪橇。疾驰的雪橇又响起了叮叮当当的铃声，打破了夜晚的沉寂。不过乐手去哪儿了呢？没有人知道。领头的雪橇滑得越来越快，希望能追赶上乐手；但很快就意识到他们走的并不是同一条路，也就不再继续追赶。队伍停下来，想起了刚才走过的岔路口。没办法只能折回去，去另一条路上看看能不能找到犹太乐手。大家都有点儿担心，找不到乐手可怎么去其他农场跳舞呢？突然这时，有人听到了响铃声中夹杂的那些欢快旋律，队伍终于完整了，而每到一处农场，队伍都会加长，越来越长。",
+          "en": "“Still he seemed uncomfortable,” she remarked. “Did you see that he dared not look at us and turned quite pale?”"
+        },
+        {
+          "zh": "日升……日落……太阳又一次升起。乐手几乎没有时间吃饭和睡觉。第二晚，庞大的雪橇队带着气喘吁吁的马儿和丁零当啷的响铃，在最大的农场门前停了下来，舞会正式开始。",
+          "en": "“Yes!” said Kazia; “he was almost green.” And immediately, she saw Manya twiddling a young green chestnut leaf under her nose."
+        },
+        {
+          "zh": "矮小的乐手演奏着响亮的乐曲。宾客们各就各位，准备跳那著名的交谊舞。领舞的男孩帅气优雅，穿着刺绣的白色礼服，向前一步牵住舞姿最优美的舞伴，那便是玛妮雅·斯克沃多夫斯卡。她穿着山林仙女般的梦幻裙子，披着天鹅绒外衣，连着蓬松的亚麻袖，头戴如星星般闪亮的王冠，缀着飘逸鲜艳的彩带。",
+          "en": "“We've passed the monument!” a cry of horror from Manya. “Oh, well! We've got to go back”; and back they went right to Saxe Square where there was a lofty column supported by four lions. On it was written “To the Poles faithful to their Monarch.” The Czars had erected the monument to those Poles who, traitors to their own country, had died fighting on the side of the oppressor. It had become the duty of all Poles who were faithful to Poland to spit at the monument every time they passed it and Manya and Kazia would not leave that duty undone even if it meant retracing their steps or being late for school."
+        },
+        {
+          "zh": "他们彻夜起舞，清晨八点钟还在跳玛祖卡舞。玛妮雅说她从没有过这样放松愉悦的感觉，婶婶说如果她真的这么喜欢库利格活动，将来结婚时可以采用这种方式来庆祝。",
+          "en": "“Are you coming to watch the dancing tonight?” asked Manya. Naturally Kazia was going. Every week a few families met to dance at the Sklodovskis; but only the girls who were “out” were allowed to dance. Kazia and Manya were obliged to sit still and watch. Nevertheless they were getting hints of how to do it, studying the steps, discussing the movements, learning the tunes; and when the grown-up dancing was over, they practised by themselves."
+        },
+        {
+          "zh": "假期带来的欢乐还远未结束。斯克沃多夫斯卡夫人以前的学生，现在已成为弗勒里伯爵夫人，她邀请海拉和玛妮雅同她小住几日。伯爵夫人的公馆坐落在两条河流之间的狭长地带。在玛妮雅住的房间里，刚好能看到河水交汇时的壮丽景象，这段日子也让她学会了划船。她在给家里的信中写道：“只有我们想不到的，没有我们不能玩的。我们每晚睡得安稳，有时候白天也能适当休息。我们跳舞，几乎玩疯了。现在看来只有疯人院能容得下我们啦！”",
+          "en": "They were eagerly discussing the joys of coming out as they walked under the school archway into the courtyard. Girls from every direction were trooping into the great bare, three-storied building; there were laughter and chatter and gaiety and many greetings. But one girl was hurrying in alone as if she wished to escape notice. As the two caught her up, they saw that her eyes were swollen and red and her clothes were untidy as if she had scrambled into them anyhow."
+        },
+        {
+          "zh": "她们除了睡觉、跳舞，还换着花样来骑马、采蘑菇、讲笑话。一次，玛妮雅写了个便条给伯爵夫人的弟弟，让他去镇上一趟。这个年轻人没起半点疑心，便赶赴镇上。往返小镇路途遥远。等回到家时天已经黑了，走进自己的房间，他才发现原来小伙伴们将他的被褥、桌椅、行李箱、衣服都挂在了屋子的横梁上。他的物品被挂得到处都是，多到在房间里走路随时都会打到脸。",
+          "en": "“What's the matter with Kunicka?” they asked one another and one of them slipped an arm round the girl."
+        },
+        {
+          "zh": "有一天，有尊贵的客人登门拜访，家里准备了丰盛的午宴，孩子们却并未获邀参加。他们在中午前便把那午餐都吃掉了，并在空桌子上放了一个稻草人装扮成一位心满意足、饱餐过的伯爵先生。这些恶作剧的小坏蛋们呢？跑哪儿去了？早都消失得无影无踪啦！",
+          "en": "“What's the matter, Kunicka?”"
+        },
+        {
+          "zh": "在伯爵先生和夫人的结婚纪念日上，这群淘气的小家伙们送给他们一顶用蔬菜做的巨形王冠。正当夫妻二人乐呵呵地坐在装饰华丽的宝座上时，小家伙们呈上了这个重达一百磅的王冠。最小的孩子背诵了一首诗，这首诗是玛妮雅为了庆典专门作的，结尾如下：",
+          "en": "Kunicka could scarcely answer, her pale face was drawn with pain. “It's my brother,” she stammered. “He's been caught in a plot… For three days we hadn't had any news of him…They're... they're going to hang him at dawn to-morrow.”"
+        },
+        {
+          "zh": "在这受人祝福的美好日子",
+          "en": "The words seemed to have no meaning. The two drew Kunicka out of the crowd; bending over her, they tried to understand, tried to comfort her. But there was no comfort for someone whose brother was going to be hanged to-morrow! Manya and Kazia knew the young, gay brother. He was their friend. He had done nothing wrong. How could he be going to die?"
+        },
+        {
+          "zh": "一顿美味代表我们的心意！",
+          "en": "“Make haste, children! Enough talking!” It was the hated voice of the German superintendent, Miss Mayer, and the three were obliged to bury their grief and go into school."
+        },
+        {
+          "zh": "愿每位少女都能觅得如意郎君",
+          "en": "It was no longer the private school to which Manya had gone as a little girl, but the government High School, run by the Russian government. In it, everything except the pupils were Russian. The Polish children were obliged to attend it, because only by so doing could they get a certificate of any sort which would enable them to get work. They attended, but they were rebels and freer to express their opinions than their elders. Manya and Kazia took delight in inventing witticisms against their Russian professors, their German master and especially against Miss Mayer who detested Manya only a little less than Manya detested her."
+        },
+        {
+          "zh": "如二位一般伉俪情深",
+          "en": "Little and dark Miss Mayer used to go about in soft slippers not to be heard and the better to spy on the girls."
+        },
+        {
+          "zh": "共同携手步入神圣殿堂",
+          "en": "“It's no more use speaking to that Sklodovska girl,” she said, “than throwing green peas at a wall!”"
+        },
+        {
+          "zh": "请赐予我们，赐予我们这欢乐时光",
+          "en": "“Look at your ridiculous, frizzy, disorderly head, Marya Sklodovska! How often have you been told to confine your curls? Come here and let me brush them down and make you look like a decent school girl.” “Like a German Gretchen!” thought Manya, but she said nothing. So with the brush that brushed everybody's hair, she set on Manya's head with good hard blows. But however hard she brushed, the curls were rebels still—those light, capricious, exquisite curls that framed Manya's round, rebellious face."
+        },
+        {
+          "zh": "伯爵先生和夫人用尽心思举办了一场舞会。玛妮雅和海拉想要尽情享受那个美好的夜晚。破洞的舞裙尽显二人的穷困。她们数了数钱，又翻来覆去仔细检查舞裙。扯掉褪色的薄纱，发现里衬还能继续穿。两个人决定买点蓝色的塔拉丹薄纱，两边再系上绸带，那就是件新裙子啦。干瘪的钱包和熟练的针线活儿能化腐朽为神奇，其他的地方就用鲜花来装点，剩下的钱能买两双新鞋子。买好了东西，缝好了裙子，也从花园里采好了鲜花，一切准备就绪，望着镜中的俏丽佳人，仿佛在说：“你们是最美的。”",
+          "en": "“I won't have you look at me like that!” Miss Mayer would shout. “You have no right to look down on me!”"
+        },
+        {
+          "zh": "玛妮雅穿着新鞋跳了一整晚，直到跳烂了鞋子，第二天早上便把鞋子扔掉，迎接新的一天。",
+          "en": "“I can't help it,” said Manya truthfully, for she was a head taller than Miss Mayer. No doubt she was glad that words sometimes have two meanings."
+        },
+        {
+          "zh": "",
+          "en": "But the girls liked some of their teachers, for some were Polish. In some of the Russians also, to their dumb surprise, they found Polish sympathies. They began to understand that even in Russia there were rebels. One Russian master had gone so far as to give as a prize a book of revolutionary poems. That silent act became the talk of the school and the pupils watched him with wondering, admiring eyes. Poles could live with Russians. Oh, yes! Were not the pupils in that city school Russians, Poles, Germans, Jews? And were they not all happy together? In school they found no difference in the races. Outside school each nation kept apart, for all feared spies."
+        },
+        {
+          "zh": "",
+          "en": "In spite of everything Manya loved her school; a little shamefacedly she confessed it. “Do you know, Kazia,” she wrote one holiday, “I like the school. Are you going to laugh at me? I like it. I even like it very much. I am not longing for it. No! But I am not sad at the thought of term and two years more of it is no horrible thought.”"
+        },
+        {
+          "zh": "",
+          "en": "But on that particular day, when Miss Mayer called the girls in from the courtyard, Manya had no thought for school. In the sunny morning, she had been dreaming of music and dance and jesting. Suddenly the world had changed. While the dim words of unheard lessons floated around her ears, she could see nothing but the young eager boy whom she knew… and a cold, pictured dawn with a gallows."
+        },
+        {
+          "zh": "",
+          "en": "There was no thought of dancing at the Sklodovskis that night. Manya, Bronia and Hela, Kazia and Ula, her sister, all went to sit up the night through with Kunicka, keeping watch in the long night, thinking of the boy who had to die. That keeping watch is a Catholic custom, it is just staying awake to think. The six children sat with Kunicka. We who are happier cannot imagine what they thought or felt. It is so different when someone we love dies naturally, even children understand that; but this other—to sit and wait while the minutes pass and the hour of man's exceeding cruelty comes nearer to stain the dawn with wrong—that was horror indeed. They must have watched in silence, for there was nothing to say, nothing to do, only plenty to think, rebel thoughts for the hearts of six young rebels. From time to time, they did what they could for Kunicka, their own hearts breaking with sympathy. They tried to get her to drink something warm; gently they put their arms around her or tried to dry her tears. Then suddenly they realised that the new light was no longer candlelight. There was a red line in the sky. The red dawn had come. The six buried their terrified faces in their hands and threw themselves on their knees to pray for the young rebel who was dead."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章 整整一年的假期",
+        "第四章 整整一年的假期",
+        "玛妮雅十六岁了。授予金质奖章的日子悄然来临，玛妮雅是家中第三个拿到金质奖章的孩子。颁奖的日子在六月份，正当炎炎酷暑。玛妮雅同其他获奖人一样，身穿黑裙，腰带上别着一束蔷薇花。周围熙熙攘攘的人们向她握手道贺。这一切的结束也就意味着玛妮雅永远告别了高中生活，她挽着自豪的父亲，手指紧紧地握着父亲的胳膊。",
+        "父亲亲口许诺要给她放整整一年的假。这的确是一份大礼，整整一年的毕业假！玛妮雅不知道为什么自己可以放这么久的假，但父亲认为玛妮雅一直以来十分勤奋，而且比同龄的其他女孩都早毕业，她可以尽情享受自己的努力成果，悠闲等待同龄人追赶上她的进度。于是玛妮雅一下子从一个勤奋上进的小姑娘变成了“小懒虫”，开始尽情享受这其中的乐趣。",
+        "“亲爱的小伙伴，”她在给卡西娅的信中写道，“我已然不知这世上竟然还有代数和几何这样的东西。我早把它们一股脑儿抛在脑后了。我甚至连手工也不做了。我什么都不做。我早上十点钟起床，有时六点，什么也不学，有空就看看故事书。我现在是笨蛋中的大笨蛋，我嘲笑自己的空虚无聊、无所事事。我们一群人在树林里闲逛，或是打打羽毛球，有时还玩躲猫猫或找头领等益智类游戏，在这方面我简直就是个傻瓜。这儿到处都是野生草莓，一个铜板就能买一堆，足够一顿饭吃的——能装满满一大盘，摞得高高的还止不住往下滚。哎呀呀！哎呀呀！这一大盘都快吃完了，我的胃好像无底洞，我都被自己的贪吃给吓到了。荡秋千……荡得高高的，直冲蓝天。然后下河游泳，举着火把捉虾。顺便告诉你，我们遇见了一个演员。他给我们唱歌、朗诵，还给我们摘好多好多的醋栗。作为回报，我们就用深红色的野生罂粟花、蓝色矢车菊和粉白色的鲜花给他编了一个花环，在他动身去华沙前送给了他。伙伴们说看见他戴上了花环，等火车进站时又把花环装进了行李箱，一路带去了华沙。”",
+        "玛妮雅要在乡下度过她整整一年的假期。她热爱乡下的一点一滴。她将亲眼见证四季更迭，发现波兰这片土地角角落落的自然之美。她的叔叔赛维尔住在斯沃拉平原。在这里，她能望见平坦的大地绵延伸向远方，一望无际到天边地平线，绿油油的大地上遍布着一片片土黄色的耕地。叔叔家的马圈里养了许多匹马，于是玛妮雅也学会了骑马。她丝毫不必为骑马的装束而费心。从堂姐妹那里借来的衣服太大，她就用皮带把衣服扎起来，束出一片片衣褶，整装待发。左手拉着缰绳，拽着大马的鬃毛，左脚踩着马镫，右手扶着马鞍，她想像叔叔和堂姐妹那样一跃上马。但想骑到马背上可不是一件容易的事儿！无论她怎么又蹦又跳，就是上不去，那匹温顺的老马站在那里纹丝不动，她还是上不去。",
+        "“动作还行！”叔叔说道，“使劲往上爬！”而堂姐妹们也不会对她置之不管。她们教她上马时后背要向着马头的方向，教她可以巧借小土堆上马，最后给她讲跳上马的不同方法，这样即便是最高的马，她也能顺利坐到马鞍上。在绵延不断的田野上骑马远行带给玛妮雅最大的快乐。很快，即便是马儿一路小跑，她也能从马鞍上站起身来；即便快马疾驰，她也能稳坐如山。她骑着马到访了许多新村庄，遇见不同的乡里人，也领略到了越来越多的波兰平原风情。",
+        "其实还有更大的惊喜在等着她：玛妮雅后来又去了另一位叔叔家小住，那位叔叔的名字对英国人来说简直无法发音，他叫兹齐斯瓦夫，住在喀尔巴阡山区。这是玛妮雅第一次见到白雪皑皑的高山，它们闪烁着耀眼的白光，深色的松林带像一条条黑色的河流，将白雪衬得愈白……玛妮雅渴望近距离接触雪山；穿过树林走到白雪覆盖的山边。她长途跋涉，沿着蜿蜒的山路一路向上爬。有时候道路戛然而止，悬崖峭壁横在面前，她也就只能沿路折返。有时候，道路的尽头坐落着一间小木屋，玛妮雅和她的堂姐妹们就敲开木屋的门，想要看看屋主人的手艺活儿；所有在这片地区生活的山里人都是木匠，随便一件简单的家具就是一件艺术作品。山上的农民喜欢向人们展示自己的手艺，当孩子们对桌椅板凳、布谷鸟钟及挂在墙上的彩色木碗大加赞叹时，山民们就在橱柜里掏掏拣拣，拿出木刻的小人、酒杯、玩具，甚至还有木刻版画。",
+        "一次，玛妮雅闲逛时在山里发现了一个小湖，一汪湖水静静地躺在山间，瓦蓝瓦蓝的，就像长了一大片水蔓菁，山里人也叫它“蓝海之眼”。这汪湖水落在白雪皑皑的山峰之间，显得格外明媚动人。玛妮雅想，这儿风景秀丽，定是整个国家的瑰宝。",
+        "家里的生活也超乎寻常地令人感到轻松愉悦。叔叔爱热闹，美丽的婶婶和三个堂姐妹亦是如此，他们整日欢笑，玛妮雅也不觉加入其中。家里的宾客络绎不绝。叔叔婶婶有时候外出打猎，带回山野猎物款待客人。如果没出去打猎，便宰掉一只家禽，反正院子里养着上百只踱来踱去的家禽。女孩们就疾跑到厨房，匆忙地烤制些蛋糕。盛宴一切准备就绪。对于宴会穿的衣服，她们翻箱倒柜找出漂亮的裙子并缝制好，准备猜字谜的时候穿；如果是冬天，就准备好玩“库利格”时能穿的衣服，“库利格”可是严冬里的庆祝活动。",
+        "玛妮雅第一次参加“库利格”的经历总是让她记忆犹新。夜空漆黑，但却被北边的白雪映亮。玛妮雅和三个堂姐妹裹着厚厚的毛毯，穿着打扮就像克拉科夫的农民，分坐在两架雪橇上。她们的骑士是穿着朴实的乡下男孩，举着熊熊燃烧的火把照亮黑夜。穿行在漆黑的树林里，他们瞥见周围还有其他火光也在移动。寒冷的夜晚突然间响起了音乐声，原来是乐手来了，随行的还有四个犹太人。在接下来的两天两夜里，他们拉着小提琴，弹奏出扣人心弦的华美乐章。他们演奏华尔兹和玛祖卡舞曲，整个世界都跟着副歌一起欢唱，奏响夜晚的美妙乐章，叽叽喳喳好不热闹。",
+        "伴随着犹太人的乐曲，其他雪橇也穿过黑暗加入队伍中，三架、五架、十架，雪橇数不断增多。尽管有些令人汗毛竖起的艰险弯道和草坡，但那些乐手一个音也没错，用音乐引领着队伍在朦胧的星空下一路前行。",
+        "系着响铃的雪橇在途中遇到的第一间农舍前停下来，人们卸下挽具，欢笑着，高喊着，大声敲着农舍的屋门，叫醒农舍主人，不过屋主人也只是在假睡。乐手一下子就被举到了桌子上，房间被火把照得通亮，舞会正式开始。",
+        "热腾腾的晚餐端上了桌，随即一个手势，整个房子突然空无一人——不见了木桶，不见了欢闹的人群，不见了马匹，不见了雪橇，一切都不见了。一个更庞大的队伍，加上了农舍里的所有雪橇，穿过树林又赶往下一个农场。",
+        "几匹健马拉的雪橇在试图超车时，偏离了熟路，没法再返回原路，撞翻在了雪堆里。大部队停下来，火把在风中燃烧，众人围成半个圈，七手八脚地拍掉翻车人身上的雪，扶正他们的雪橇。疾驰的雪橇又响起了叮叮当当的铃声，打破了夜晚的沉寂。不过乐手去哪儿了呢？没有人知道。领头的雪橇滑得越来越快，希望能追赶上乐手；但很快就意识到他们走的并不是同一条路，也就不再继续追赶。队伍停下来，想起了刚才走过的岔路口。没办法只能折回去，去另一条路上看看能不能找到犹太乐手。大家都有点儿担心，找不到乐手可怎么去其他农场跳舞呢？突然这时，有人听到了响铃声中夹杂的那些欢快旋律，队伍终于完整了，而每到一处农场，队伍都会加长，越来越长。",
+        "日升……日落……太阳又一次升起。乐手几乎没有时间吃饭和睡觉。第二晚，庞大的雪橇队带着气喘吁吁的马儿和丁零当啷的响铃，在最大的农场门前停了下来，舞会正式开始。",
+        "矮小的乐手演奏着响亮的乐曲。宾客们各就各位，准备跳那著名的交谊舞。领舞的男孩帅气优雅，穿着刺绣的白色礼服，向前一步牵住舞姿最优美的舞伴，那便是玛妮雅·斯克沃多夫斯卡。她穿着山林仙女般的梦幻裙子，披着天鹅绒外衣，连着蓬松的亚麻袖，头戴如星星般闪亮的王冠，缀着飘逸鲜艳的彩带。",
+        "他们彻夜起舞，清晨八点钟还在跳玛祖卡舞。玛妮雅说她从没有过这样放松愉悦的感觉，婶婶说如果她真的这么喜欢库利格活动，将来结婚时可以采用这种方式来庆祝。",
+        "假期带来的欢乐还远未结束。斯克沃多夫斯卡夫人以前的学生，现在已成为弗勒里伯爵夫人，她邀请海拉和玛妮雅同她小住几日。伯爵夫人的公馆坐落在两条河流之间的狭长地带。在玛妮雅住的房间里，刚好能看到河水交汇时的壮丽景象，这段日子也让她学会了划船。她在给家里的信中写道：“只有我们想不到的，没有我们不能玩的。我们每晚睡得安稳，有时候白天也能适当休息。我们跳舞，几乎玩疯了。现在看来只有疯人院能容得下我们啦！”",
+        "她们除了睡觉、跳舞，还换着花样来骑马、采蘑菇、讲笑话。一次，玛妮雅写了个便条给伯爵夫人的弟弟，让他去镇上一趟。这个年轻人没起半点疑心，便赶赴镇上。往返小镇路途遥远。等回到家时天已经黑了，走进自己的房间，他才发现原来小伙伴们将他的被褥、桌椅、行李箱、衣服都挂在了屋子的横梁上。他的物品被挂得到处都是，多到在房间里走路随时都会打到脸。",
+        "有一天，有尊贵的客人登门拜访，家里准备了丰盛的午宴，孩子们却并未获邀参加。他们在中午前便把那午餐都吃掉了，并在空桌子上放了一个稻草人装扮成一位心满意足、饱餐过的伯爵先生。这些恶作剧的小坏蛋们呢？跑哪儿去了？早都消失得无影无踪啦！",
+        "在伯爵先生和夫人的结婚纪念日上，这群淘气的小家伙们送给他们一顶用蔬菜做的巨形王冠。正当夫妻二人乐呵呵地坐在装饰华丽的宝座上时，小家伙们呈上了这个重达一百磅的王冠。最小的孩子背诵了一首诗，这首诗是玛妮雅为了庆典专门作的，结尾如下：",
+        "在这受人祝福的美好日子",
+        "一顿美味代表我们的心意！",
+        "愿每位少女都能觅得如意郎君",
+        "如二位一般伉俪情深",
+        "共同携手步入神圣殿堂",
+        "请赐予我们，赐予我们这欢乐时光",
+        "伯爵先生和夫人用尽心思举办了一场舞会。玛妮雅和海拉想要尽情享受那个美好的夜晚。破洞的舞裙尽显二人的穷困。她们数了数钱，又翻来覆去仔细检查舞裙。扯掉褪色的薄纱，发现里衬还能继续穿。两个人决定买点蓝色的塔拉丹薄纱，两边再系上绸带，那就是件新裙子啦。干瘪的钱包和熟练的针线活儿能化腐朽为神奇，其他的地方就用鲜花来装点，剩下的钱能买两双新鞋子。买好了东西，缝好了裙子，也从花园里采好了鲜花，一切准备就绪，望着镜中的俏丽佳人，仿佛在说：“你们是最美的。”",
+        "玛妮雅穿着新鞋跳了一整晚，直到跳烂了鞋子，第二天早上便把鞋子扔掉，迎接新的一天。"
+      ],
+      "en_paragraphs": [
+        "# Chapter III Rebels",
+        "Chapter III Rebels",
+        "MANYA at fourteen was not yet as pretty as her sisters. Bronia was quite grown up with long sweeping skirts and her golden hair done up into a bun at the back. She had taken her mother's place and looked after the housekeeping and the lodgers. Hela was sixteen and a beauty, fair and tall and graceful. Joseph was also fair and tall and handsome. He was at the university studying medicine.",
+        "The girls would have liked to think of themselves as going to the university also, but in Russian Poland no woman was allowed to go to any university. If they wanted to learn more than they learned at school, they had to get their learning from books for themselves or in another country.",
+        "For the moment, Manya was content for herself. She had gone on to the High School and was as happy as a squirrel with all the nuts it needed; but she was worried about Bronia. What would Bronia do without a university? Couldn't she, Manya, invent a scheme to get Bronia to some country where girls could learn what they wanted to know? She made up her mind to work and earn money to keep her elder sister. Well, the high road to earning was to get through school successfully! Manya, that particular morning, would be late for school unless she finished breakfast quickly, cut up the sandwiches for school lunch, saved, yes saved, the meat from Lancet who had interrupted her thoughts by a quick grab at the last of the mutton which was waiting to be cut up for those sandwiches. Lancet was the red setter, the adored of the household. He was very beautiful and did everything he shouldn't. He had golden feathers on ears and tail and feet and should have been a most obedient shooting dog, but he had had no education. Manya, her brother and sisters spoilt him all day, kissed him, even made a lap dog of him. He slept in the chairs, brushed vases down with his tail, ate other people's lunch, upset visitors with his uproarious welcome, took their hats and gloves for them with the politest air—gloves and hats that looked sadly the worse for wear when they were returned to their owners.",
+        "At last lunch having been safely wrapped up, her satchel slung on her back and Lancet persuaded to stay at home, Manya ran off to school.",
+        "At the blue palace where Count Zamoyski lived, she stopped, hesitated before the great bronze lion guarding one of its old stone courtyards and put her hand on the heavy ring in its mouth to turn it over its nose.",
+        "“Don't run away, Manyusia,” called a voice from a window; “Kazia'll be there in a minute.” Manya always picked up Kazia, who was the daughter of the Count's librarian, on her way to school; but if her friend were late, she turned the bronze ring up and went on. Then Kazia could be in no doubt whether she had passed.",
+        "“Come to tea this afternoon,” called Kazia's mother; “there'll be your favourite iced chocolate.”",
+        "“Of course you're coming to tea,” said Kazla. “Oh! Aren't we late? Come on!”",
+        "So the two hurried along the narrow street and through the park, neither of them conscious of the difference everyone else could see in them. Kazia was so well dressed, so obviously the petted daughter of two devoted parents, while Manya was a little left to herself, a little shabby.",
+        "It was a long way to school and they had plenty of time for chatter, time too to play certain games. In the wet weather they made a point of trailing their goloshes through the deepest parts of the puddles; in the dry, they played the “green” game.",
+        "“Do come to the shops and buy a new exercise book,” said Manya. I have seen some awfully jolly ones with green covers that will…”",
+        "But Kazia wasn't caught. At the word green and before Manya could finish her sentence she handed her a piece of green velvet she was keeping ready for the purpose in her pocket. She escaped a forfeit and for the moment nothing more followed. Manya seemed to have given up the game. She began talking about their last history lesson in which the professor had gone out of his way to tell them that Poland was a mere province of Russia and the Polish language a Patois.",
+        "“Still he seemed uncomfortable,” she remarked. “Did you see that he dared not look at us and turned quite pale?”",
+        "“Yes!” said Kazia; “he was almost green.” And immediately, she saw Manya twiddling a young green chestnut leaf under her nose.",
+        "“We've passed the monument!” a cry of horror from Manya. “Oh, well! We've got to go back”; and back they went right to Saxe Square where there was a lofty column supported by four lions. On it was written “To the Poles faithful to their Monarch.” The Czars had erected the monument to those Poles who, traitors to their own country, had died fighting on the side of the oppressor. It had become the duty of all Poles who were faithful to Poland to spit at the monument every time they passed it and Manya and Kazia would not leave that duty undone even if it meant retracing their steps or being late for school.",
+        "“Are you coming to watch the dancing tonight?” asked Manya. Naturally Kazia was going. Every week a few families met to dance at the Sklodovskis; but only the girls who were “out” were allowed to dance. Kazia and Manya were obliged to sit still and watch. Nevertheless they were getting hints of how to do it, studying the steps, discussing the movements, learning the tunes; and when the grown-up dancing was over, they practised by themselves.",
+        "They were eagerly discussing the joys of coming out as they walked under the school archway into the courtyard. Girls from every direction were trooping into the great bare, three-storied building; there were laughter and chatter and gaiety and many greetings. But one girl was hurrying in alone as if she wished to escape notice. As the two caught her up, they saw that her eyes were swollen and red and her clothes were untidy as if she had scrambled into them anyhow.",
+        "“What's the matter with Kunicka?” they asked one another and one of them slipped an arm round the girl.",
+        "“What's the matter, Kunicka?”",
+        "Kunicka could scarcely answer, her pale face was drawn with pain. “It's my brother,” she stammered. “He's been caught in a plot… For three days we hadn't had any news of him…They're... they're going to hang him at dawn to-morrow.”",
+        "The words seemed to have no meaning. The two drew Kunicka out of the crowd; bending over her, they tried to understand, tried to comfort her. But there was no comfort for someone whose brother was going to be hanged to-morrow! Manya and Kazia knew the young, gay brother. He was their friend. He had done nothing wrong. How could he be going to die?",
+        "“Make haste, children! Enough talking!” It was the hated voice of the German superintendent, Miss Mayer, and the three were obliged to bury their grief and go into school.",
+        "It was no longer the private school to which Manya had gone as a little girl, but the government High School, run by the Russian government. In it, everything except the pupils were Russian. The Polish children were obliged to attend it, because only by so doing could they get a certificate of any sort which would enable them to get work. They attended, but they were rebels and freer to express their opinions than their elders. Manya and Kazia took delight in inventing witticisms against their Russian professors, their German master and especially against Miss Mayer who detested Manya only a little less than Manya detested her.",
+        "Little and dark Miss Mayer used to go about in soft slippers not to be heard and the better to spy on the girls.",
+        "“It's no more use speaking to that Sklodovska girl,” she said, “than throwing green peas at a wall!”",
+        "“Look at your ridiculous, frizzy, disorderly head, Marya Sklodovska! How often have you been told to confine your curls? Come here and let me brush them down and make you look like a decent school girl.” “Like a German Gretchen!” thought Manya, but she said nothing. So with the brush that brushed everybody's hair, she set on Manya's head with good hard blows. But however hard she brushed, the curls were rebels still—those light, capricious, exquisite curls that framed Manya's round, rebellious face.",
+        "“I won't have you look at me like that!” Miss Mayer would shout. “You have no right to look down on me!”",
+        "“I can't help it,” said Manya truthfully, for she was a head taller than Miss Mayer. No doubt she was glad that words sometimes have two meanings.",
+        "But the girls liked some of their teachers, for some were Polish. In some of the Russians also, to their dumb surprise, they found Polish sympathies. They began to understand that even in Russia there were rebels. One Russian master had gone so far as to give as a prize a book of revolutionary poems. That silent act became the talk of the school and the pupils watched him with wondering, admiring eyes. Poles could live with Russians. Oh, yes! Were not the pupils in that city school Russians, Poles, Germans, Jews? And were they not all happy together? In school they found no difference in the races. Outside school each nation kept apart, for all feared spies.",
+        "In spite of everything Manya loved her school; a little shamefacedly she confessed it. “Do you know, Kazia,” she wrote one holiday, “I like the school. Are you going to laugh at me? I like it. I even like it very much. I am not longing for it. No! But I am not sad at the thought of term and two years more of it is no horrible thought.”",
+        "But on that particular day, when Miss Mayer called the girls in from the courtyard, Manya had no thought for school. In the sunny morning, she had been dreaming of music and dance and jesting. Suddenly the world had changed. While the dim words of unheard lessons floated around her ears, she could see nothing but the young eager boy whom she knew… and a cold, pictured dawn with a gallows.",
+        "There was no thought of dancing at the Sklodovskis that night. Manya, Bronia and Hela, Kazia and Ula, her sister, all went to sit up the night through with Kunicka, keeping watch in the long night, thinking of the boy who had to die. That keeping watch is a Catholic custom, it is just staying awake to think. The six children sat with Kunicka. We who are happier cannot imagine what they thought or felt. It is so different when someone we love dies naturally, even children understand that; but this other—to sit and wait while the minutes pass and the hour of man's exceeding cruelty comes nearer to stain the dawn with wrong—that was horror indeed. They must have watched in silence, for there was nothing to say, nothing to do, only plenty to think, rebel thoughts for the hearts of six young rebels. From time to time, they did what they could for Kunicka, their own hearts breaking with sympathy. They tried to get her to drink something warm; gently they put their arms around her or tried to dry her tears. Then suddenly they realised that the new light was no longer candlelight. There was a red line in the sky. The red dawn had come. The six buried their terrified faces in their hands and threw themselves on their knees to pray for the young rebel who was dead."
+      ]
     },
     {
-      "zh": "因而，我希望这本《居里夫人的故事》能让青年读者从居里夫人生平事迹中获得和长者们同样多的激励与鼓舞，并能让他们发出这样的感慨：“这位杰出女性的一言一行、一点一滴，都不容错过！还要再找来艾芙·居里写的《居里夫人传》好好品读一番。”",
-      "en": "I hope therefore that The Radium Woman and Robert Gibbings's beautiful woodcuts may help the younger members of a family to share the keen delight that their elders are taking in the life of Madame Curie and that it will promptthem to vow: “We will not let ourselves be deprived of a word or a hint concerning that wonderful woman. We will also read Eve Curie's Madame Curie.”"
-    },
-    {
-      "zh": "埃列娜·多丽",
-      "en": "ELEANOR DOORLY."
-    },
-    {
-      "zh": "1939年3月于华威",
-      "en": "Warwick. March, 1939."
+      "chapter_idx": 5,
+      "title_zh": "第五章 人物",
+      "title_en": "Chapter IV A Whole Year's Holiday",
+      "pairs": [
+        {
+          "zh": "# 第五章 人物",
+          "en": "# Chapter IV A Whole Year's Holiday"
+        },
+        {
+          "zh": "第五章 人物",
+          "en": "Chapter IV A Whole Year's Holiday"
+        },
+        {
+          "zh": "玛妮雅回到了华沙。她一双灰色的大眼睛带着笑意审视着这个截然不同的世界，厚实的上嘴唇常常因为欢乐的微笑而颤动，不过脸上仍然挂着严肃的神情。同世界上大多数父亲一样，斯克沃多夫斯基先生也会想方设法让孩子们明白要靠自己的双手养活自己。他不再接受学生寄宿，一家人又重新回到了自己的小房子生活。尽管父亲还在努力赚钱维持房租、女佣和日常开销，但生活已经举步维艰，他们还要考虑到父亲将来只能靠微薄的教师退休金度日。这一点一直困扰着父亲。像世界上大多数父亲一样，他也想赚足够多的钱让家人生活富足。晚上坐在油灯旁，父亲也会深深地叹息。四双明媚的眼睛，或是长春花般浅蓝或是灰亮，都会抬起头来看着父亲，揣测他的想法；四个孩子异口同声抗议道：“爸爸别担心，我们年轻力壮，难道还养活不了自己吗？” 尽管斯克沃多夫斯基先生对孩子们的热忱感到欣慰，但他心里也不免犯嘀咕，自己这辈子没什么建树，不知道孩子们是否能成功。他天资聪慧，勤奋努力，但从生活中得到的物质回报却极少。孩子们会像他一样吗？这个身材矮小、体态臃肿、谢了顶的男人穿着他精心整理却依然破旧的黑外衣坐在灯下。这位父亲的一切都是一丝不苟、整洁利落的：他的字，他的思想，他的言语，甚至是他的行为。他也用同样细腻无微不至的爱抚养孩子们长大。带孩子们出门短游，父亲会提前制定好出行路线，带孩子们领略自然的美景，发现常人不易觉察的美好，大多数人未能发现美是因为无人提及。如果看到著名的古老建筑，父亲会讲述它的历史背景。在玛妮雅的眼中，父亲是完美的。她从未质疑过父亲那一丝不苟、精益求精的态度。她觉得父亲无所不知。事实上，父亲确实学识渊博。他用自己挣来的辛苦钱买了内容丰富的书籍，实时了解物理和化学界的新发现。他精通希腊语、拉丁文和五门当代语言，自己却觉得不足为奇。每周六晚上，父亲都会自己写诗并声情并茂地朗诵给孩子们听，让他们逐步接触到博大的文学世界。有时想给孩子们读些外国名著，比如《大卫·科波菲尔》，他会用波兰语朗读，尽管手中握着的是英文版本。",
+          "en": "MANYA was sixteen. Gold medal day had come and Manya's gold medal was the third in the family. It was June and very hot. Manya, like all the prize winners, was dressed in black with a bunch of tea roses in her belt. The crowd pressed around her congratulating her and shaking hands. When it was all over, she left the High School for good, her fingers pressed tight on her proud father's arm."
+        },
+        {
+          "zh": "“家里没什么新变化，”玛妮雅在给朋友的信中写道，“植被真是生长得愈发茂盛！杜鹃开花了，朗斯特睡在毯子上！我把裙子染了，家里的女佣古茜娅正在竭力洗干净它。她已经把布朗尼娅的弄好了，很成功。我既没时间又没钱。有人介绍我们去给一位女士上课；但当布朗尼娅告诉她一小时一先令时，她夺门而出，好像房子着了火。”",
+          "en": "He had promised her a whole year's holiday. That was a gift indeed, a year's holiday! Manya hadn't an idea why she should have it, but her father thought that as she had been working very hard and as she had done her work in less time than other girls, it was only fair that she should take that delightful way of waiting for her age-fellows to catch her up. So Manya the industrious became a lazybones and entered into the full fun of the thing."
+        },
+        {
+          "zh": "然而，不管挣得多不多，玛妮雅都要做家教。那个年代，女孩能做的工作真是少之又少。但她此前从未想过，“我能招多少学生？能挣多少钱？”如果这样想，那就不是玛妮雅了！她有自己的梦想——不像女孩憧憬结婚，不像男孩渴望驾驶。她的梦想是波兰。她，玛妮雅·斯克沃多夫斯卡，必须拯救波兰。仅凭十六岁的青春年华，凭着父亲、学校和书本灌输到她脑袋里的那点东西，如何才能做到呢？玛妮雅知道还有人也怀揣着拯救波兰的梦想，谋划着炸死沙皇。还有人梦想着上帝能回应他们对波兰的祈祷。尽管玛妮雅为帮助一位革命党人而把护照借给了他，她却从没想过上述这些方法。她觉得最务实的方法就是最好的：做好眼前事；向俄国政府竭尽全力愚化的波兰人民传授知识；不断教学、教学、再教学，直到让华沙成为伟大思想的核心摇篮，直到让波兰强大到能引领欧洲。",
+          "en": "“My dear little Devil,” she wrote to Kazia, “I don't believe algebra and geometry exist. Anyway I have completely forgotten them. I don't even do my embroidery. I don't do anything. I get up at ten, or sometimes at six—in the morning, be it spoken—I read nothing or only tales. I am the stupidest of the stupid and I laugh all alone at my complete inanity. A crowd of us wander through the woods or play battledore and shuttlecock, at which I am a booby, or puss-in-the-corner or follow-my-leader or any such intellectual game. Wild strawberries are everywhere and for a penny-farthing we can buy enough for a meal—that's a soup-plate full, piled high and overflowing. Alas! Alas! they are almost over and my appetite is limitless so that I am quite scared at my greed. We swing… we swing right up into the sky. We bathe, we catch shrimps by torchlight. By-the-bye, we have met an actor. He sang to us and recited to us and gathered us so many gooseberries that in return we plaited him a crown of wild poppies and white pinks and blue cornflowers and threw it at him as he left for Warsaw. They say he put it on and then, when the train came in, packed it in his suitcase and took it all the way to the city.”"
+        },
+        {
+          "zh": "英法两国目前正在盛行一股新思潮。一位年长玛妮雅十岁的朋友得到了风声，创办了一个秘密社团，名为“双翼学社”，专门研究新思想。玛妮雅、布朗尼娅和海拉都加入了社团。小团体每次在不同的成员家里聚集学习，不是学什么“旁门左道”或稀奇古怪的东西，就是学习解剖、生物和自然历史。然而，突然的敲门声和壁板里老鼠的响动，都会让大家打个激灵。如果警察逮住了他们，那谁都逃不过坐牢的命运。成员们既要学习也要授课。玛妮雅收集了大量图书，建起了一个小小图书馆。她把这些书借给穷人，不过她要提前教会这些人认字和阅读，这样他们才能看懂书。",
+          "en": "Manya was to spend her year in the country, She loved every bit of it. She was to watch all the seasons go round and to discover at every turn fresh beauties in the land of Poland. Her uncle, Xavier, lived on the plains of Zwola. There she looked over level land to the furthest, furthest horizon of which one could dream, green land streaked with the brown colours of ploughed earth. Her uncle had many horses in stable and there she learned to ride. What she wore didn't matter to her. She borrowed trousers from her cousin which were too big for her, turned them up, belted them into gathers and was ready. Left hand on reins and holding the big horse's mane, left foot in the stirrup and right hand on the saddle, she stood for the first adventure as she had seen her uncle and cousins stand. But what a long way it was up! She would never get there however much she hopped or however still the good old horse stood."
+        },
+        {
+          "zh": "有些波兰商店愿意让自己的女工下了班后聚在一起，跟着玛妮雅看书学习，开动脑筋，成长为更有作为的波兰公民。压根不用担心有人会将秘密泄露出去。小玛妮雅虽然内心欣喜，但表面上表现得很矜持，面对这群年长且粗犷的女工，她要求她们一句粗话都不能讲，一支烟都不能抽。玛妮雅觉得自己的鬈发太引人注目便索性剪了去，却没意识到剪了头发的自己更显得稚气未脱。她一天到晚忙个不停，什么都想尝试：演讲、参会、画画、写诗、读六七个国家的文学作品——毕竟，要紧紧追随伟大作家的先进思想。",
+          "en": "“Good to try!” said her uncle, “scramble!” But her cousins did not leave her untaught. They showed her how to stand with her back to the horse's head before she sprang, how to help herself with a convenient mound and, finally, how to get just the right spring that could land her into the saddle of the tallest horse. It became her delight to go long expeditions on horseback over the spreading fields. Soon she could rise in the saddle at the trot or sit tight at the gallop. She explored new villages and met strange country folk and knew more and more of the Polish plain."
+        },
+        {
+          "zh": "但她思索最多的还是怎样处理布朗尼娅的问题。姐姐一天天长大，至少玛妮雅是这样认为的，如果她不上心根本没人会关注布朗尼娅的前途。每天早上，不论是晴空万里还是刮风下雨，玛妮雅都要去做家教。有钱人让她站在寒风凛凛的走廊里等候，对他们来说玛妮雅不过是名穷家教。“斯克沃多夫斯卡小姐，真不好意思，我女儿今早要晚点上课；不过你还是要上够课时，对吧？”到了月底，课时费又经常忘了给。“真抱歉，我丈夫会两个月一起结给你。”但是玛妮雅当时真的很需要钱。她迫切需要这笔钱来买生活必需品。",
+          "en": "But an even greater pleasure was in store for her: she went to stay with another uncle, whose name is quite unpronounceable to English ears, Uncle Zdzislaw, who lived among the Carpathian Mountains. For the first time she saw snowy heights, dazzling in their whiteness and dark pine forests like rivers of ink making the snow more white… She longed to get closer up; to make her way through the trees, perhaps to the edge of the snow itself. She went for long walks up winding mountain paths which sometimes ended unexpectedly in a precipice, so that she had to retrace her steps. Sometimes the path ended at a hut and Manya and her cousins would go in and ask to see the owner's work; for all the mountaineers of that district were wood carvers and their simplest piece of furniture was a work of art. The peasants loved to show the things that they had made and when the children had admired the chairs and table and cuckoo clock and the coloured wooden bowls against the wall, they delved into cupboards and brought out little carved men or drinking cups or toys or even pictures carved in wood."
+        },
+        {
+          "zh": "布朗尼娅当时面无血色，神情沮丧。玛妮雅不得不先将自己的梦想搁置一旁，暂时放弃自己上大学追求知识的迫切愿望。她必须先为布朗尼娅谋划好出路。",
+          "en": "Once, in her wanderings, Manya came to a little mountain lake, a patch of water lying in the hills as blue as massed speedwell, and men called it “The sea's eye.” It was so lovely lying among the snow peaks that Manya thought it the gem of the whole country."
+        },
+        {
+          "zh": "“布朗尼娅，我一直在心里盘算这件事，”某日，玛妮雅说道，“我也和爸爸谈过了。我已经找到了解决办法。”",
+          "en": "Within doors, life was quite riotously merry. Her uncle loved gaiety; so did his beautiful wife and as to his three daughters, they laughed all day and Manya with them. Guests arrived in plenty. Uncle and aunt would probably have been out shooting and have plenty of game to offer them. If they hadn't, there was nothing to do but slay a barn door chicken of which there were hundreds running about the yard. Then the girls flew to the kitchen and hastily baked the cakes. All was ready for the feast. For clothes, they hastily turned out cupboards and sewed together gay fancy dresses for charades, or if it was winter, for a “Kulig”—a winter fête."
+        },
+        {
+          "zh": "“解决什么的办法？”",
+          "en": "Manya's first Kulig was a tremendous experience. The night was dark, but lit by the strange northern snow-light. Manya and her three cousins, wrapped in thick rugs, masked and dressed as Cracovian peasants, took their places in two sledges. Their outriders were boys in rustic costumes who lit the darkness with fantastic torches. Through the dark forest, they caught glimpses of other torches approaching. The cold night was suddenly filled with music, for the musicians were coming up, bringing four little Jews, who for two whole nights and two whole days Were to wring heart-stirring airs from their violins. They would play waltzes and mazurkas and all the world would catch up the refrains and sing them in chorus, making the night tuneful and noisy."
+        },
+        {
+          "zh": "玛妮雅既谨慎又委婉地问道：“布朗尼娅，你现在攒的钱够你在巴黎生活多久？”",
+          "en": "As the Jews played, other sledges joined them out of the darkness, three, five, ten sledges. In spite of hair-raising bends and glassy slopes those little musicians never missed a note as they led the fantastic troop under the frosty stats."
+        },
+        {
+          "zh": "“够旅费和一年的生活费，不过学医要五年呢。”布朗尼娅立即回答道。",
+          "en": "At the first lone farmhouse the sledges stopped with jingling bells and harness and all the company, laughing, shouting, and knocking loudly on the door, awakened the inmates, who were only pretending to be asleep. In a few moments the musicians were hoisted on to a table and the ball began in a room lit by torches."
+        },
+        {
+          "zh": "“好吧，做家教一小时才一先令，根本实现不了咱俩的梦想。”",
+          "en": "Presently supper was brought and then, at a signal, suddenly the whole house was empty—empty of casks, of inhabitants, of horses, of sledges, of everything. A larger procession, with all the sledges of the new homestead, was wending its way through the forest to another farm."
+        },
+        {
+          "zh": "“那？”",
+          "en": "A sledge with fresh horses, trying to pass another, went out of the beaten road, failed to get back and overturned in the snowdrift. The procession halted, torches waving in the wind, and gathered into a semicircle while willing hands brushed the snow from the occupants and righted their sledge. Again the bells rang out a wild peal of jingling speed in the night. But what had become of the musicians? Nobody knew. The leading sledge went faster and faster, hoping to catch them up; but it was soon apparent that they were not on that road; they had not gone on! A halt was called, a fork in the road was remembered. There was nothing for it but to go back and look for the little Jews along the other road. Everyone was worried. How would the dance go at the other farms if the musicians could not be found? But presently someone caught the joyful cry of violins above the sound of bells and the procession was complete again and growing in length as they stopped to dance at yet another farmhouse, and yet another and another."
+        },
+        {
+          "zh": "“这样，如果咱俩分头为自己攒钱，谁都成功不了。不过要是按我的计划来，你今年秋天就能坐上前往巴黎的火车。”",
+          "en": "The sun rose… the sun went down… the sun rose. The fiddlers had scarcely any time to eat or sleep. On the second night the vast train of sledges stopped with snorting horses and jingling bells before the biggest homestead for the real ball."
+        },
+        {
+          "zh": "“玛妮雅！你不是痴人说梦吧！”",
+          "en": "The little fiddlers played louder. The guests took their places for the famous figure dances. The chief boy, handsome and elegant, in his embroidered white costume advanced to lead out the best dancer of all the company. It was Manya Sklodovska, in the dress of a mountain maiden with a velvet jacket, puffed linen sleeves and a star-like crown decked with long, brightly coloured streamers."
+        },
+        {
+          "zh": "“当然不是。开始你先花自己的钱，然后我会给你寄钱。爸爸也会寄钱给你。同时，我也会给自己攒点钱。等以后你成了医生，就该轮到我去上学，到那时你再帮助我。”",
+          "en": "They danced through the night. They danced a mazurka at eight in the morning. Manya said that never in her life had she enjoyed herself so much and her aunt said that if she enjoyed Kuligs so much, she should have one to celebrate her wedding."
+        },
+        {
+          "zh": "布朗尼娅的眼泪在眼眶里打转，她知道这个提议对玛妮雅意味着什么，不过她也觉得这个“如意算盘”并不好实现。“你怎么能又养活自己，又接济我，并同时给自己存钱呢？”布朗尼娅问道。",
+          "en": "But the joys of holidays were not over. An old pupil of Madame Sklodovska's, who had become Countess of Fleury, invited Hela and Manya to stay with her. The house stood on a tongue of land between two rivers. Manya had a lovely view from her room across the meeting waters and there she learned to row. “We do anything,” she wrote home, “that comes into our heads. We sleep all night and sometimes in the day. We dance. We are mad. In fact only a lunatic asylum would suit us!”"
+        },
+        {
+          "zh": "“嗨！我一直也在想办法。我想找一个寄宿家教的差事，这样生活就不太用自己花钱了！这个想法是不是很完美？”",
+          "en": "They varied their sleeping and dancing with riding and mushroom gathering and practical jokes. Once Manya asked the Countess's brother to go to town on a message. The unsuspecting young man went. The town was far. He came home in the dark and went to his room where all the young people of the house had slung his bed,his table, his chairs, his trunks, his clothes from the beams of the roof. His possessions had become entirely aerial and slapped him in the face as he moved among them."
+        },
+        {
+          "zh": "“不行，”布朗尼娅说，“我觉得没理由让我先上学。你比我聪明。如果你先上学，很快就能成功，之后我再去。”",
+          "en": "On another day, lunch had been prepared for distinguished guests and the children were not invited. They ate the whole lunch before lunch and placed, by the empty table, a scarecrow representing a most satisfied and well-fed count! The culprits? Where were they? Vanished into thin air!"
+        },
+        {
+          "zh": "“这怎么行？我的傻姐姐，布朗尼娅！你不是已经二十岁，而我才十七岁吗？你已经等待了太久，而我还有时间。年长的先去。等你在诊所谋得了差事，我就能跟着沾光啦！而且我已经下定决心了，就这样决定吧！”",
+          "en": "On the anniversary of the Count and Countess's wedding day, the gay company sent them, by two of their number, a huge crown made of vegetables. It weighed a hundred pounds and was presented to the happy couple as they sat on a decorated throne. Then the youngest member recited a poem which had been written by Manya for the occasion and ended thus:"
+        },
+        {
+          "zh": "于是九月份，就在她十八岁生日前的一个月，玛妮雅坐在了家庭女教师咨询机构的接待室里，按照自己想象中女教师的样子搭配了穿着。她新长长的头发服帖地顺在褪了色的帽子下面；她的裙子平整朴素；她心平气和、安静如常。",
+          "en": "For Louis' blessed day"
+        },
+        {
+          "zh": "她紧张地走向坐在办公桌后的女士，手里紧紧地握着自己的毕业证和推荐信。那位女士仔仔细细地看着推荐信，突然抬起头看着玛妮雅，甚至是盯着玛妮雅。“你真的会德语、俄语、法语、波兰语和英语吗？”她疑惑地问道。",
+          "en": "A picnic be our pay!"
+        },
+        {
+          "zh": "“是的，”玛妮雅回答道，“虽然英语没有其他语言讲得好，但是授课也能达到考试水平。我高中获得了金质奖章。”",
+          "en": "For every girl invite a boy"
+        },
+        {
+          "zh": "“哦。那你期望的薪水是多少？”",
+          "en": "In your example let us joy"
+        },
+        {
+          "zh": "“寄宿家教，一年四十镑。”",
+          "en": "And follow to the altar soon."
+        },
+        {
+          "zh": "“如果有合适的职位，我会联系你的。”带着这个听上去没什么希望的承诺，玛妮雅离开了咨询机构。",
+          "en": "Grant us, grant us now this boon!"
+        },
+        {
+          "zh": "不过没多久，玛妮雅就成了一名家庭女教师。那家人的姓名保密，因为他们可不想回忆起命运之神的捉弄。这家人为年仅十八岁的玛妮雅·斯克沃多夫斯卡开了一扇小门，玛妮雅后来告诉我们，如果当时穿过这扇门便可以隐隐预见日后悲惨的生活，她肯定不会进去。生活注定要让玛妮雅成为一位将天赋发挥到极致的英才，而不是郁郁寡欢、遭人白眼的小奴隶。这户B姓人家家境富裕，他们时刻提醒家庭教师自己的身份地位，对玛妮雅讲话更是冷若冰霜，唯恐暴露出自己内心的想法。他们在众人面前广施财富，却克扣了玛妮雅六个月的工资，又不让她在晚上读书，以免浪费灯油。他们人前讲话浓情蜜意，而一转脸背过身去便诽谤中伤，玛妮雅说这家人可是把朋友们也批驳得一无是处、体无完肤。",
+          "en": "The Count and Countess did their best with a ball instead of a picnic. Manya and Hela wanted to be especially ravishing that night. They were poor and their ball dresses well worn. They counted their money. They turned the dresses over and over. They ripped off the faded tulle and found the linings quite good. A little blue tarlatan would do, they decided, instead of the tulle, and a ribbon here, a ribbon there would create new dresses. Thin purses and a skilful needle would do wonders. Flowers would do the rest and there would be money enough for two new pairs of shoes. When the shopping was done and the needlework was done and the garden had done its share, the mirror said: “You'll do.”"
+        },
+        {
+          "zh": "“我从他们身上学到，”玛妮雅写道，“现实世界中还真有书本里说的那种人，不与利欲熏心的人为伍才是明智之举。”也许就是在十八岁的年纪懂得的道理，让玛妮雅·斯克沃多夫斯卡在日后面对任何财富的诱惑都能保持初心、不为所动！",
+          "en": "And Manya danced her new shoes through and fêted the morning by throwing them away."
+        },
+        {
+          "zh": "然而，玛妮雅的计划并没有奏效。住在镇上的B姓人家里，她发现自己每天都会产生一点儿花费。时不时能见到父亲，能与双翼学社的朋友们保持联系都很让人高兴，但一旦决定执行计划就必须坚持下去，无论付出什么代价。玛妮雅觉得自己必须彻底离开家，在偏远的乡下找份工作，这样就几乎不会有什么其他花费了。只有这样，已经远在巴黎的布朗尼娅才能达成自己的心愿。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅苦苦寻找的职位终于出现了。远在乡下，而且薪水更高一点——一年五十镑。当然，那个时代的五十镑可比现在值钱多了。然而，玛妮雅还是怀着沮丧的心情给了父亲自己的新地址，不过对父亲来说新地址听上去并没有那么偏远和奇怪。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅·斯克沃多夫斯卡",
+          "en": ""
+        },
+        {
+          "zh": "Z先生——",
+          "en": ""
+        },
+        {
+          "zh": "斯图集村",
+          "en": ""
+        },
+        {
+          "zh": "近普扎斯内什市",
+          "en": ""
+        },
+        {
+          "zh": "一月份，玛妮雅动身前往乡下，一月份的波兰已是一连积了好几个月的雪。当火车缓缓驶出车站，玛妮雅再也看不到向自己挥手的父亲了。这也是她人生中第一次独自一人，第一次感到迷茫害怕。遥远村庄里的那些陌生面孔很可能会像上一任雇主那样冰冷严酷，村庄偏僻更是让人逃脱不得。而父亲一天天变老，很可能会生病要人照顾。她留下父亲远赴乡下，这样做对吗？夜色渐浓，白雪覆盖的平原在夜幕下绵延至远方，但在玛妮雅的泪水中一切早已变得模糊。",
+          "en": ""
+        },
+        {
+          "zh": "坐了三个小时的火车后，玛妮雅还要再搭乘雪橇。她浑身裹着暖融融的毛毯，在漫天白雪的冬夜里一路前行，四周寂静，唯有雪橇铃叮当作响。",
+          "en": ""
+        },
+        {
+          "zh": "雪橇足足跑了四个小时。玛妮雅饥寒交迫，想着马儿到底什么时候才能把她送到。随后她看到了一小片光亮、一扇打开的门，全家人都出来迎接她——高大的屋主人、女主人，还有抓着妈妈衣裙有些害羞的孩子们，眼神里充满了好奇。女主人用热情友好的话语欢迎玛妮雅的到来，给她端来热腾腾的茶水，亲自将她领到准备好的房间，周到地留下玛妮雅一人暖和暖和身子，收拾一下随身带来的旧行李箱。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅身处偏远乡下。她环视四周，满意地打量着房间雪白的墙壁、简洁的装饰和壁橱里的热炉子。",
+          "en": ""
+        },
+        {
+          "zh": "第二天早晨，她拉开窗帘，本以为会看见白茫茫的田野和白雪覆盖的森林，但眼前看到的却是工厂冒着黑烟的烟囱。她向后退了几步并再度放眼望去——有好多烟囱，看不见一棵树、一丛灌木、一个树篱。原来她来到了甜菜生产区。目光所及之处全是开垦好的准备种植甜菜的耕地。整个乡村都在种植甜菜。农民们开垦、播种、丰收。那些工厂也都是甜菜精炼厂。村里部分屋舍就是炼厂的工人们在工厂围墙边搭建的。玛妮雅住的这家男主人是炼厂厂长。村边的河流里也都漂着甜菜根。",
+          "en": ""
+        },
+        {
+          "zh": "玛妮雅看到工厂有些失望。对于周围大户人家的年轻男女亦是如此。人们谈论的话题无非就是家长里短、穿衣打扮，谁家要办舞会以及上场舞会持续了多久。有次Z先生和太太跳完舞回到家都中午一点了，这让玛妮雅甚是吃惊，她可能早都忘了自己上次跳舞到清晨八点的欢乐愉悦。“赐我一支讽刺漫画家的神笔，”她说道，“可以让我把这里的某些人好好描绘描绘。女孩都是大笨蛋，连怎么开口说话都不会，唯有我的学生布兰卡，这家的大女儿，聪明理性、热爱生活，就像一颗闪闪发光的珍珠。”除了布兰卡，斯图集村另一个有趣的人便是她三岁的弟弟斯塔斯了。他可是这所大平房的活力之源。他迈着小步子啪嗒啪嗒地到处跑，走下长长的楼梯，跑到外面的玻璃阳台上，阳台上面的藤蔓叶子掉光了，略显破败。而他咿咿呀呀的话语更是逗乐了玛妮雅。一次保姆告诉他上帝无处不在。“斯塔斯不喜欢那样，”他回答道，“我担心他会抓到我！他会咬我吗？”",
+          "en": ""
+        },
+        {
+          "zh": "而十岁的安迪亚是玛妮雅的问题学生，喜欢乱跑乱动，家里一来客人她就跑得不见了踪影。玛妮雅一天本该给她上四个小时的课，但她不断逃课，好不容易被抓回来还要再从头上起，使得授课并没有什么大的进展。安迪亚还喜欢赖床，玛妮雅每天必须拽着她的胳膊把她拖下床，每次这个过程都让玛妮雅气不打一处来。某天早上，玛妮雅花了两个小时才渐渐平息怒火、恢复平静。 玛妮雅一天最快乐的时光便是和布兰卡一起读书的三小时，以及业余能写信回家的休闲时光。“复活节的时候，我就回到华沙啦，”她写道，“每每想起这件事，我的心就明朗起来，控制着自己不再像野人一般大喊大叫。”",
+          "en": ""
+        },
+        {
+          "zh": "走在泥泞的村庄小道，玛妮雅看见了村里脏兮兮的男孩女孩。乱蓬蓬的头发下，他们明亮的眼睛上下打量着她。“这不也是波兰人吗？”她自顾自地说道，“我发誓要教书育人，难道不该为这些孩子做些什么吗？” 这些穿着破烂的孩子要么一无所知，要么只知道俄国字母表。玛妮雅想，给这些孩子秘密开设一间波兰学校将是件值得做的事情。",
+          "en": ""
+        },
+        {
+          "zh": "布兰卡听到这个想法后为之一振。“别高兴得太早，”玛妮雅说，“如果我们被抓住了，等待我们的那可是西伯利亚，你知道的。”两个人都知道西伯利亚的寓意——流亡在万里冰川的恶劣平原。但布兰卡甘愿冒此风险。两个人征得了Z先生的同意——正式开课了。",
+          "en": ""
+        },
+        {
+          "zh": "幸运的是，有一条户外楼梯直通玛妮雅的房间。十到十八个脏兮兮的小孩子爬着楼梯来上课。玛妮雅借来一些桌椅板凳，又花了原本就弥足珍贵的不多的积蓄给孩子们买了练习本和钢笔。欢乐也随即而来。笨拙的小手们握着不熟悉的钢笔，在雪白的纸上歪歪扭扭地画着字母。慢慢地，这些小顽童们就意识到原来自己听到的话语都可以在白纸上用黑字表达出来。孩子们的父母并不识字，因而为此颇感骄傲，纷纷走上木楼梯，在教室后面兴奋地看着孩子们的“伟大举动”。但其实孩子们学写字并不那么轻松容易。他们表情纠结、眉头紧皱、嘟嘟囔囔，就好像写字跟把甜菜根搬上山一样艰难。玛妮雅和布兰卡围着孩子们转，帮助他们写字。这些学生们脏兮兮的，经常走神，并不十分聪明，但大多时候，他们明亮的大眼睛里闪现着对上课的兴奋和对知识的渴求。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章 人物",
+        "第五章 人物",
+        "玛妮雅回到了华沙。她一双灰色的大眼睛带着笑意审视着这个截然不同的世界，厚实的上嘴唇常常因为欢乐的微笑而颤动，不过脸上仍然挂着严肃的神情。同世界上大多数父亲一样，斯克沃多夫斯基先生也会想方设法让孩子们明白要靠自己的双手养活自己。他不再接受学生寄宿，一家人又重新回到了自己的小房子生活。尽管父亲还在努力赚钱维持房租、女佣和日常开销，但生活已经举步维艰，他们还要考虑到父亲将来只能靠微薄的教师退休金度日。这一点一直困扰着父亲。像世界上大多数父亲一样，他也想赚足够多的钱让家人生活富足。晚上坐在油灯旁，父亲也会深深地叹息。四双明媚的眼睛，或是长春花般浅蓝或是灰亮，都会抬起头来看着父亲，揣测他的想法；四个孩子异口同声抗议道：“爸爸别担心，我们年轻力壮，难道还养活不了自己吗？” 尽管斯克沃多夫斯基先生对孩子们的热忱感到欣慰，但他心里也不免犯嘀咕，自己这辈子没什么建树，不知道孩子们是否能成功。他天资聪慧，勤奋努力，但从生活中得到的物质回报却极少。孩子们会像他一样吗？这个身材矮小、体态臃肿、谢了顶的男人穿着他精心整理却依然破旧的黑外衣坐在灯下。这位父亲的一切都是一丝不苟、整洁利落的：他的字，他的思想，他的言语，甚至是他的行为。他也用同样细腻无微不至的爱抚养孩子们长大。带孩子们出门短游，父亲会提前制定好出行路线，带孩子们领略自然的美景，发现常人不易觉察的美好，大多数人未能发现美是因为无人提及。如果看到著名的古老建筑，父亲会讲述它的历史背景。在玛妮雅的眼中，父亲是完美的。她从未质疑过父亲那一丝不苟、精益求精的态度。她觉得父亲无所不知。事实上，父亲确实学识渊博。他用自己挣来的辛苦钱买了内容丰富的书籍，实时了解物理和化学界的新发现。他精通希腊语、拉丁文和五门当代语言，自己却觉得不足为奇。每周六晚上，父亲都会自己写诗并声情并茂地朗诵给孩子们听，让他们逐步接触到博大的文学世界。有时想给孩子们读些外国名著，比如《大卫·科波菲尔》，他会用波兰语朗读，尽管手中握着的是英文版本。",
+        "“家里没什么新变化，”玛妮雅在给朋友的信中写道，“植被真是生长得愈发茂盛！杜鹃开花了，朗斯特睡在毯子上！我把裙子染了，家里的女佣古茜娅正在竭力洗干净它。她已经把布朗尼娅的弄好了，很成功。我既没时间又没钱。有人介绍我们去给一位女士上课；但当布朗尼娅告诉她一小时一先令时，她夺门而出，好像房子着了火。”",
+        "然而，不管挣得多不多，玛妮雅都要做家教。那个年代，女孩能做的工作真是少之又少。但她此前从未想过，“我能招多少学生？能挣多少钱？”如果这样想，那就不是玛妮雅了！她有自己的梦想——不像女孩憧憬结婚，不像男孩渴望驾驶。她的梦想是波兰。她，玛妮雅·斯克沃多夫斯卡，必须拯救波兰。仅凭十六岁的青春年华，凭着父亲、学校和书本灌输到她脑袋里的那点东西，如何才能做到呢？玛妮雅知道还有人也怀揣着拯救波兰的梦想，谋划着炸死沙皇。还有人梦想着上帝能回应他们对波兰的祈祷。尽管玛妮雅为帮助一位革命党人而把护照借给了他，她却从没想过上述这些方法。她觉得最务实的方法就是最好的：做好眼前事；向俄国政府竭尽全力愚化的波兰人民传授知识；不断教学、教学、再教学，直到让华沙成为伟大思想的核心摇篮，直到让波兰强大到能引领欧洲。",
+        "英法两国目前正在盛行一股新思潮。一位年长玛妮雅十岁的朋友得到了风声，创办了一个秘密社团，名为“双翼学社”，专门研究新思想。玛妮雅、布朗尼娅和海拉都加入了社团。小团体每次在不同的成员家里聚集学习，不是学什么“旁门左道”或稀奇古怪的东西，就是学习解剖、生物和自然历史。然而，突然的敲门声和壁板里老鼠的响动，都会让大家打个激灵。如果警察逮住了他们，那谁都逃不过坐牢的命运。成员们既要学习也要授课。玛妮雅收集了大量图书，建起了一个小小图书馆。她把这些书借给穷人，不过她要提前教会这些人认字和阅读，这样他们才能看懂书。",
+        "有些波兰商店愿意让自己的女工下了班后聚在一起，跟着玛妮雅看书学习，开动脑筋，成长为更有作为的波兰公民。压根不用担心有人会将秘密泄露出去。小玛妮雅虽然内心欣喜，但表面上表现得很矜持，面对这群年长且粗犷的女工，她要求她们一句粗话都不能讲，一支烟都不能抽。玛妮雅觉得自己的鬈发太引人注目便索性剪了去，却没意识到剪了头发的自己更显得稚气未脱。她一天到晚忙个不停，什么都想尝试：演讲、参会、画画、写诗、读六七个国家的文学作品——毕竟，要紧紧追随伟大作家的先进思想。",
+        "但她思索最多的还是怎样处理布朗尼娅的问题。姐姐一天天长大，至少玛妮雅是这样认为的，如果她不上心根本没人会关注布朗尼娅的前途。每天早上，不论是晴空万里还是刮风下雨，玛妮雅都要去做家教。有钱人让她站在寒风凛凛的走廊里等候，对他们来说玛妮雅不过是名穷家教。“斯克沃多夫斯卡小姐，真不好意思，我女儿今早要晚点上课；不过你还是要上够课时，对吧？”到了月底，课时费又经常忘了给。“真抱歉，我丈夫会两个月一起结给你。”但是玛妮雅当时真的很需要钱。她迫切需要这笔钱来买生活必需品。",
+        "布朗尼娅当时面无血色，神情沮丧。玛妮雅不得不先将自己的梦想搁置一旁，暂时放弃自己上大学追求知识的迫切愿望。她必须先为布朗尼娅谋划好出路。",
+        "“布朗尼娅，我一直在心里盘算这件事，”某日，玛妮雅说道，“我也和爸爸谈过了。我已经找到了解决办法。”",
+        "“解决什么的办法？”",
+        "玛妮雅既谨慎又委婉地问道：“布朗尼娅，你现在攒的钱够你在巴黎生活多久？”",
+        "“够旅费和一年的生活费，不过学医要五年呢。”布朗尼娅立即回答道。",
+        "“好吧，做家教一小时才一先令，根本实现不了咱俩的梦想。”",
+        "“那？”",
+        "“这样，如果咱俩分头为自己攒钱，谁都成功不了。不过要是按我的计划来，你今年秋天就能坐上前往巴黎的火车。”",
+        "“玛妮雅！你不是痴人说梦吧！”",
+        "“当然不是。开始你先花自己的钱，然后我会给你寄钱。爸爸也会寄钱给你。同时，我也会给自己攒点钱。等以后你成了医生，就该轮到我去上学，到那时你再帮助我。”",
+        "布朗尼娅的眼泪在眼眶里打转，她知道这个提议对玛妮雅意味着什么，不过她也觉得这个“如意算盘”并不好实现。“你怎么能又养活自己，又接济我，并同时给自己存钱呢？”布朗尼娅问道。",
+        "“嗨！我一直也在想办法。我想找一个寄宿家教的差事，这样生活就不太用自己花钱了！这个想法是不是很完美？”",
+        "“不行，”布朗尼娅说，“我觉得没理由让我先上学。你比我聪明。如果你先上学，很快就能成功，之后我再去。”",
+        "“这怎么行？我的傻姐姐，布朗尼娅！你不是已经二十岁，而我才十七岁吗？你已经等待了太久，而我还有时间。年长的先去。等你在诊所谋得了差事，我就能跟着沾光啦！而且我已经下定决心了，就这样决定吧！”",
+        "于是九月份，就在她十八岁生日前的一个月，玛妮雅坐在了家庭女教师咨询机构的接待室里，按照自己想象中女教师的样子搭配了穿着。她新长长的头发服帖地顺在褪了色的帽子下面；她的裙子平整朴素；她心平气和、安静如常。",
+        "她紧张地走向坐在办公桌后的女士，手里紧紧地握着自己的毕业证和推荐信。那位女士仔仔细细地看着推荐信，突然抬起头看着玛妮雅，甚至是盯着玛妮雅。“你真的会德语、俄语、法语、波兰语和英语吗？”她疑惑地问道。",
+        "“是的，”玛妮雅回答道，“虽然英语没有其他语言讲得好，但是授课也能达到考试水平。我高中获得了金质奖章。”",
+        "“哦。那你期望的薪水是多少？”",
+        "“寄宿家教，一年四十镑。”",
+        "“如果有合适的职位，我会联系你的。”带着这个听上去没什么希望的承诺，玛妮雅离开了咨询机构。",
+        "不过没多久，玛妮雅就成了一名家庭女教师。那家人的姓名保密，因为他们可不想回忆起命运之神的捉弄。这家人为年仅十八岁的玛妮雅·斯克沃多夫斯卡开了一扇小门，玛妮雅后来告诉我们，如果当时穿过这扇门便可以隐隐预见日后悲惨的生活，她肯定不会进去。生活注定要让玛妮雅成为一位将天赋发挥到极致的英才，而不是郁郁寡欢、遭人白眼的小奴隶。这户B姓人家家境富裕，他们时刻提醒家庭教师自己的身份地位，对玛妮雅讲话更是冷若冰霜，唯恐暴露出自己内心的想法。他们在众人面前广施财富，却克扣了玛妮雅六个月的工资，又不让她在晚上读书，以免浪费灯油。他们人前讲话浓情蜜意，而一转脸背过身去便诽谤中伤，玛妮雅说这家人可是把朋友们也批驳得一无是处、体无完肤。",
+        "“我从他们身上学到，”玛妮雅写道，“现实世界中还真有书本里说的那种人，不与利欲熏心的人为伍才是明智之举。”也许就是在十八岁的年纪懂得的道理，让玛妮雅·斯克沃多夫斯卡在日后面对任何财富的诱惑都能保持初心、不为所动！",
+        "然而，玛妮雅的计划并没有奏效。住在镇上的B姓人家里，她发现自己每天都会产生一点儿花费。时不时能见到父亲，能与双翼学社的朋友们保持联系都很让人高兴，但一旦决定执行计划就必须坚持下去，无论付出什么代价。玛妮雅觉得自己必须彻底离开家，在偏远的乡下找份工作，这样就几乎不会有什么其他花费了。只有这样，已经远在巴黎的布朗尼娅才能达成自己的心愿。",
+        "玛妮雅苦苦寻找的职位终于出现了。远在乡下，而且薪水更高一点——一年五十镑。当然，那个时代的五十镑可比现在值钱多了。然而，玛妮雅还是怀着沮丧的心情给了父亲自己的新地址，不过对父亲来说新地址听上去并没有那么偏远和奇怪。",
+        "玛妮雅·斯克沃多夫斯卡",
+        "Z先生——",
+        "斯图集村",
+        "近普扎斯内什市",
+        "一月份，玛妮雅动身前往乡下，一月份的波兰已是一连积了好几个月的雪。当火车缓缓驶出车站，玛妮雅再也看不到向自己挥手的父亲了。这也是她人生中第一次独自一人，第一次感到迷茫害怕。遥远村庄里的那些陌生面孔很可能会像上一任雇主那样冰冷严酷，村庄偏僻更是让人逃脱不得。而父亲一天天变老，很可能会生病要人照顾。她留下父亲远赴乡下，这样做对吗？夜色渐浓，白雪覆盖的平原在夜幕下绵延至远方，但在玛妮雅的泪水中一切早已变得模糊。",
+        "坐了三个小时的火车后，玛妮雅还要再搭乘雪橇。她浑身裹着暖融融的毛毯，在漫天白雪的冬夜里一路前行，四周寂静，唯有雪橇铃叮当作响。",
+        "雪橇足足跑了四个小时。玛妮雅饥寒交迫，想着马儿到底什么时候才能把她送到。随后她看到了一小片光亮、一扇打开的门，全家人都出来迎接她——高大的屋主人、女主人，还有抓着妈妈衣裙有些害羞的孩子们，眼神里充满了好奇。女主人用热情友好的话语欢迎玛妮雅的到来，给她端来热腾腾的茶水，亲自将她领到准备好的房间，周到地留下玛妮雅一人暖和暖和身子，收拾一下随身带来的旧行李箱。",
+        "玛妮雅身处偏远乡下。她环视四周，满意地打量着房间雪白的墙壁、简洁的装饰和壁橱里的热炉子。",
+        "第二天早晨，她拉开窗帘，本以为会看见白茫茫的田野和白雪覆盖的森林，但眼前看到的却是工厂冒着黑烟的烟囱。她向后退了几步并再度放眼望去——有好多烟囱，看不见一棵树、一丛灌木、一个树篱。原来她来到了甜菜生产区。目光所及之处全是开垦好的准备种植甜菜的耕地。整个乡村都在种植甜菜。农民们开垦、播种、丰收。那些工厂也都是甜菜精炼厂。村里部分屋舍就是炼厂的工人们在工厂围墙边搭建的。玛妮雅住的这家男主人是炼厂厂长。村边的河流里也都漂着甜菜根。",
+        "玛妮雅看到工厂有些失望。对于周围大户人家的年轻男女亦是如此。人们谈论的话题无非就是家长里短、穿衣打扮，谁家要办舞会以及上场舞会持续了多久。有次Z先生和太太跳完舞回到家都中午一点了，这让玛妮雅甚是吃惊，她可能早都忘了自己上次跳舞到清晨八点的欢乐愉悦。“赐我一支讽刺漫画家的神笔，”她说道，“可以让我把这里的某些人好好描绘描绘。女孩都是大笨蛋，连怎么开口说话都不会，唯有我的学生布兰卡，这家的大女儿，聪明理性、热爱生活，就像一颗闪闪发光的珍珠。”除了布兰卡，斯图集村另一个有趣的人便是她三岁的弟弟斯塔斯了。他可是这所大平房的活力之源。他迈着小步子啪嗒啪嗒地到处跑，走下长长的楼梯，跑到外面的玻璃阳台上，阳台上面的藤蔓叶子掉光了，略显破败。而他咿咿呀呀的话语更是逗乐了玛妮雅。一次保姆告诉他上帝无处不在。“斯塔斯不喜欢那样，”他回答道，“我担心他会抓到我！他会咬我吗？”",
+        "而十岁的安迪亚是玛妮雅的问题学生，喜欢乱跑乱动，家里一来客人她就跑得不见了踪影。玛妮雅一天本该给她上四个小时的课，但她不断逃课，好不容易被抓回来还要再从头上起，使得授课并没有什么大的进展。安迪亚还喜欢赖床，玛妮雅每天必须拽着她的胳膊把她拖下床，每次这个过程都让玛妮雅气不打一处来。某天早上，玛妮雅花了两个小时才渐渐平息怒火、恢复平静。 玛妮雅一天最快乐的时光便是和布兰卡一起读书的三小时，以及业余能写信回家的休闲时光。“复活节的时候，我就回到华沙啦，”她写道，“每每想起这件事，我的心就明朗起来，控制着自己不再像野人一般大喊大叫。”",
+        "走在泥泞的村庄小道，玛妮雅看见了村里脏兮兮的男孩女孩。乱蓬蓬的头发下，他们明亮的眼睛上下打量着她。“这不也是波兰人吗？”她自顾自地说道，“我发誓要教书育人，难道不该为这些孩子做些什么吗？” 这些穿着破烂的孩子要么一无所知，要么只知道俄国字母表。玛妮雅想，给这些孩子秘密开设一间波兰学校将是件值得做的事情。",
+        "布兰卡听到这个想法后为之一振。“别高兴得太早，”玛妮雅说，“如果我们被抓住了，等待我们的那可是西伯利亚，你知道的。”两个人都知道西伯利亚的寓意——流亡在万里冰川的恶劣平原。但布兰卡甘愿冒此风险。两个人征得了Z先生的同意——正式开课了。",
+        "幸运的是，有一条户外楼梯直通玛妮雅的房间。十到十八个脏兮兮的小孩子爬着楼梯来上课。玛妮雅借来一些桌椅板凳，又花了原本就弥足珍贵的不多的积蓄给孩子们买了练习本和钢笔。欢乐也随即而来。笨拙的小手们握着不熟悉的钢笔，在雪白的纸上歪歪扭扭地画着字母。慢慢地，这些小顽童们就意识到原来自己听到的话语都可以在白纸上用黑字表达出来。孩子们的父母并不识字，因而为此颇感骄傲，纷纷走上木楼梯，在教室后面兴奋地看着孩子们的“伟大举动”。但其实孩子们学写字并不那么轻松容易。他们表情纠结、眉头紧皱、嘟嘟囔囔，就好像写字跟把甜菜根搬上山一样艰难。玛妮雅和布兰卡围着孩子们转，帮助他们写字。这些学生们脏兮兮的，经常走神，并不十分聪明，但大多时候，他们明亮的大眼睛里闪现着对上课的兴奋和对知识的渴求。"
+      ],
+      "en_paragraphs": [
+        "# Chapter IV A Whole Year's Holiday",
+        "Chapter IV A Whole Year's Holiday",
+        "MANYA was sixteen. Gold medal day had come and Manya's gold medal was the third in the family. It was June and very hot. Manya, like all the prize winners, was dressed in black with a bunch of tea roses in her belt. The crowd pressed around her congratulating her and shaking hands. When it was all over, she left the High School for good, her fingers pressed tight on her proud father's arm.",
+        "He had promised her a whole year's holiday. That was a gift indeed, a year's holiday! Manya hadn't an idea why she should have it, but her father thought that as she had been working very hard and as she had done her work in less time than other girls, it was only fair that she should take that delightful way of waiting for her age-fellows to catch her up. So Manya the industrious became a lazybones and entered into the full fun of the thing.",
+        "“My dear little Devil,” she wrote to Kazia, “I don't believe algebra and geometry exist. Anyway I have completely forgotten them. I don't even do my embroidery. I don't do anything. I get up at ten, or sometimes at six—in the morning, be it spoken—I read nothing or only tales. I am the stupidest of the stupid and I laugh all alone at my complete inanity. A crowd of us wander through the woods or play battledore and shuttlecock, at which I am a booby, or puss-in-the-corner or follow-my-leader or any such intellectual game. Wild strawberries are everywhere and for a penny-farthing we can buy enough for a meal—that's a soup-plate full, piled high and overflowing. Alas! Alas! they are almost over and my appetite is limitless so that I am quite scared at my greed. We swing… we swing right up into the sky. We bathe, we catch shrimps by torchlight. By-the-bye, we have met an actor. He sang to us and recited to us and gathered us so many gooseberries that in return we plaited him a crown of wild poppies and white pinks and blue cornflowers and threw it at him as he left for Warsaw. They say he put it on and then, when the train came in, packed it in his suitcase and took it all the way to the city.”",
+        "Manya was to spend her year in the country, She loved every bit of it. She was to watch all the seasons go round and to discover at every turn fresh beauties in the land of Poland. Her uncle, Xavier, lived on the plains of Zwola. There she looked over level land to the furthest, furthest horizon of which one could dream, green land streaked with the brown colours of ploughed earth. Her uncle had many horses in stable and there she learned to ride. What she wore didn't matter to her. She borrowed trousers from her cousin which were too big for her, turned them up, belted them into gathers and was ready. Left hand on reins and holding the big horse's mane, left foot in the stirrup and right hand on the saddle, she stood for the first adventure as she had seen her uncle and cousins stand. But what a long way it was up! She would never get there however much she hopped or however still the good old horse stood.",
+        "“Good to try!” said her uncle, “scramble!” But her cousins did not leave her untaught. They showed her how to stand with her back to the horse's head before she sprang, how to help herself with a convenient mound and, finally, how to get just the right spring that could land her into the saddle of the tallest horse. It became her delight to go long expeditions on horseback over the spreading fields. Soon she could rise in the saddle at the trot or sit tight at the gallop. She explored new villages and met strange country folk and knew more and more of the Polish plain.",
+        "But an even greater pleasure was in store for her: she went to stay with another uncle, whose name is quite unpronounceable to English ears, Uncle Zdzislaw, who lived among the Carpathian Mountains. For the first time she saw snowy heights, dazzling in their whiteness and dark pine forests like rivers of ink making the snow more white… She longed to get closer up; to make her way through the trees, perhaps to the edge of the snow itself. She went for long walks up winding mountain paths which sometimes ended unexpectedly in a precipice, so that she had to retrace her steps. Sometimes the path ended at a hut and Manya and her cousins would go in and ask to see the owner's work; for all the mountaineers of that district were wood carvers and their simplest piece of furniture was a work of art. The peasants loved to show the things that they had made and when the children had admired the chairs and table and cuckoo clock and the coloured wooden bowls against the wall, they delved into cupboards and brought out little carved men or drinking cups or toys or even pictures carved in wood.",
+        "Once, in her wanderings, Manya came to a little mountain lake, a patch of water lying in the hills as blue as massed speedwell, and men called it “The sea's eye.” It was so lovely lying among the snow peaks that Manya thought it the gem of the whole country.",
+        "Within doors, life was quite riotously merry. Her uncle loved gaiety; so did his beautiful wife and as to his three daughters, they laughed all day and Manya with them. Guests arrived in plenty. Uncle and aunt would probably have been out shooting and have plenty of game to offer them. If they hadn't, there was nothing to do but slay a barn door chicken of which there were hundreds running about the yard. Then the girls flew to the kitchen and hastily baked the cakes. All was ready for the feast. For clothes, they hastily turned out cupboards and sewed together gay fancy dresses for charades, or if it was winter, for a “Kulig”—a winter fête.",
+        "Manya's first Kulig was a tremendous experience. The night was dark, but lit by the strange northern snow-light. Manya and her three cousins, wrapped in thick rugs, masked and dressed as Cracovian peasants, took their places in two sledges. Their outriders were boys in rustic costumes who lit the darkness with fantastic torches. Through the dark forest, they caught glimpses of other torches approaching. The cold night was suddenly filled with music, for the musicians were coming up, bringing four little Jews, who for two whole nights and two whole days Were to wring heart-stirring airs from their violins. They would play waltzes and mazurkas and all the world would catch up the refrains and sing them in chorus, making the night tuneful and noisy.",
+        "As the Jews played, other sledges joined them out of the darkness, three, five, ten sledges. In spite of hair-raising bends and glassy slopes those little musicians never missed a note as they led the fantastic troop under the frosty stats.",
+        "At the first lone farmhouse the sledges stopped with jingling bells and harness and all the company, laughing, shouting, and knocking loudly on the door, awakened the inmates, who were only pretending to be asleep. In a few moments the musicians were hoisted on to a table and the ball began in a room lit by torches.",
+        "Presently supper was brought and then, at a signal, suddenly the whole house was empty—empty of casks, of inhabitants, of horses, of sledges, of everything. A larger procession, with all the sledges of the new homestead, was wending its way through the forest to another farm.",
+        "A sledge with fresh horses, trying to pass another, went out of the beaten road, failed to get back and overturned in the snowdrift. The procession halted, torches waving in the wind, and gathered into a semicircle while willing hands brushed the snow from the occupants and righted their sledge. Again the bells rang out a wild peal of jingling speed in the night. But what had become of the musicians? Nobody knew. The leading sledge went faster and faster, hoping to catch them up; but it was soon apparent that they were not on that road; they had not gone on! A halt was called, a fork in the road was remembered. There was nothing for it but to go back and look for the little Jews along the other road. Everyone was worried. How would the dance go at the other farms if the musicians could not be found? But presently someone caught the joyful cry of violins above the sound of bells and the procession was complete again and growing in length as they stopped to dance at yet another farmhouse, and yet another and another.",
+        "The sun rose… the sun went down… the sun rose. The fiddlers had scarcely any time to eat or sleep. On the second night the vast train of sledges stopped with snorting horses and jingling bells before the biggest homestead for the real ball.",
+        "The little fiddlers played louder. The guests took their places for the famous figure dances. The chief boy, handsome and elegant, in his embroidered white costume advanced to lead out the best dancer of all the company. It was Manya Sklodovska, in the dress of a mountain maiden with a velvet jacket, puffed linen sleeves and a star-like crown decked with long, brightly coloured streamers.",
+        "They danced through the night. They danced a mazurka at eight in the morning. Manya said that never in her life had she enjoyed herself so much and her aunt said that if she enjoyed Kuligs so much, she should have one to celebrate her wedding.",
+        "But the joys of holidays were not over. An old pupil of Madame Sklodovska's, who had become Countess of Fleury, invited Hela and Manya to stay with her. The house stood on a tongue of land between two rivers. Manya had a lovely view from her room across the meeting waters and there she learned to row. “We do anything,” she wrote home, “that comes into our heads. We sleep all night and sometimes in the day. We dance. We are mad. In fact only a lunatic asylum would suit us!”",
+        "They varied their sleeping and dancing with riding and mushroom gathering and practical jokes. Once Manya asked the Countess's brother to go to town on a message. The unsuspecting young man went. The town was far. He came home in the dark and went to his room where all the young people of the house had slung his bed,his table, his chairs, his trunks, his clothes from the beams of the roof. His possessions had become entirely aerial and slapped him in the face as he moved among them.",
+        "On another day, lunch had been prepared for distinguished guests and the children were not invited. They ate the whole lunch before lunch and placed, by the empty table, a scarecrow representing a most satisfied and well-fed count! The culprits? Where were they? Vanished into thin air!",
+        "On the anniversary of the Count and Countess's wedding day, the gay company sent them, by two of their number, a huge crown made of vegetables. It weighed a hundred pounds and was presented to the happy couple as they sat on a decorated throne. Then the youngest member recited a poem which had been written by Manya for the occasion and ended thus:",
+        "For Louis' blessed day",
+        "A picnic be our pay!",
+        "For every girl invite a boy",
+        "In your example let us joy",
+        "And follow to the altar soon.",
+        "Grant us, grant us now this boon!",
+        "The Count and Countess did their best with a ball instead of a picnic. Manya and Hela wanted to be especially ravishing that night. They were poor and their ball dresses well worn. They counted their money. They turned the dresses over and over. They ripped off the faded tulle and found the linings quite good. A little blue tarlatan would do, they decided, instead of the tulle, and a ribbon here, a ribbon there would create new dresses. Thin purses and a skilful needle would do wonders. Flowers would do the rest and there would be money enough for two new pairs of shoes. When the shopping was done and the needlework was done and the garden had done its share, the mirror said: “You'll do.”",
+        "And Manya danced her new shoes through and fêted the morning by throwing them away."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 作者序",
-    "作者序",
-    "居里夫人的女儿曾为母亲的一生作传，文字生动流畅、言情并茂，其造诣难以超越。因此，本人秉持谦虚谨慎的态度，在《居里夫人传》的基础上，为青年读者编写了这本篇幅较短的书。",
-    "年过二八，再去了解人类历史上那些杰出非凡、坚毅热忱的伟人并聆听他们崇高光辉的事迹，就已为时太晚。然而，人物的生平传记却免不了要鸿篇巨制，且遣词用句也大多仅为那些阅历丰富的读者所熟知。",
-    "因而，我希望这本《居里夫人的故事》能让青年读者从居里夫人生平事迹中获得和长者们同样多的激励与鼓舞，并能让他们发出这样的感慨：“这位杰出女性的一言一行、一点一滴，都不容错过！还要再找来艾芙·居里写的《居里夫人传》好好品读一番。”",
-    "埃列娜·多丽",
-    "1939年3月于华威"
-  ],
-  "en_paragraphs": [
-    "# Author's Foreword",
-    "Author's Foreword",
-    "THE life of Madame Curie has been written by her daughter with a charm and beauty never surpassed. It is therefore with the deepest humility that I have ventured to make out of that lovely book a shorter tale for young people.",
-    "People ought not to wait till they are over sixteen to make the acquaintance of the greatest and most delightful human beings and to hear of the world's greatest deeds. Yet complete biographies are necessarily lengthy and are often written in words familiar only to those of much experience and many years.",
-    "I hope therefore that The Radium Woman and Robert Gibbings's beautiful woodcuts may help the younger members of a family to share the keen delight that their elders are taking in the life of Madame Curie and that it will promptthem to vow: “We will not let ourselves be deprived of a word or a hint concerning that wonderful woman. We will also read Eve Curie's Madame Curie.”",
-    "ELEANOR DOORLY.",
-    "Warwick. March, 1939."
-  ],
-  "zh_text": "# 作者序\n\n作者序\n\n居里夫人的女儿曾为母亲的一生作传，文字生动流畅、言情并茂，其造诣难以超越。因此，本人秉持谦虚谨慎的态度，在《居里夫人传》的基础上，为青年读者编写了这本篇幅较短的书。\n\n年过二八，再去了解人类历史上那些杰出非凡、坚毅热忱的伟人并聆听他们崇高光辉的事迹，就已为时太晚。然而，人物的生平传记却免不了要鸿篇巨制，且遣词用句也大多仅为那些阅历丰富的读者所熟知。\n\n因而，我希望这本《居里夫人的故事》能让青年读者从居里夫人生平事迹中获得和长者们同样多的激励与鼓舞，并能让他们发出这样的感慨：“这位杰出女性的一言一行、一点一滴，都不容错过！还要再找来艾芙·居里写的《居里夫人传》好好品读一番。”\n\n埃列娜·多丽\n\n1939年3月于华威",
-  "en_text": "# Author's Foreword\n\nAuthor's Foreword\n\nTHE life of Madame Curie has been written by her daughter with a charm and beauty never surpassed. It is therefore with the deepest humility that I have ventured to make out of that lovely book a shorter tale for young people.\n\nPeople ought not to wait till they are over sixteen to make the acquaintance of the greatest and most delightful human beings and to hear of the world's greatest deeds. Yet complete biographies are necessarily lengthy and are often written in words familiar only to those of much experience and many years.\n\nI hope therefore that The Radium Woman and Robert Gibbings's beautiful woodcuts may help the younger members of a family to share the keen delight that their elders are taking in the life of Madame Curie and that it will promptthem to vow: “We will not let ourselves be deprived of a word or a hint concerning that wonderful woman. We will also read Eve Curie's Madame Curie.”\n\nELEANOR DOORLY.\n\nWarwick. March, 1939."
+  ]
 }

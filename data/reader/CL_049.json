@@ -4,156 +4,742 @@
   "title_en": "格林童话",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 青蛙王子",
-      "en": "# The Frog-King"
+      "chapter_idx": 1,
+      "title_zh": "青蛙王子",
+      "title_en": "The Frog-King",
+      "pairs": [
+        {
+          "zh": "# 青蛙王子",
+          "en": "# The Frog-King"
+        },
+        {
+          "zh": "青蛙王子",
+          "en": "The Frog-King"
+        },
+        {
+          "zh": "在愿望还能变成现实的古代，有一个国王，他的几个女儿一个个都很漂亮。国王的幼女尤其美丽，见多识广的太阳每次照着她的面庞，也感到惊奇异常。王宫附近有一座幽暗的大森林，森林里一株老菩提树下面有一口井。炎热的白天，公主常到森林里去，坐在清凉的水井旁边，觉得无聊时，就把一只金球抛到天上，再接住它，这金球是她心爱的玩具。",
+          "en": "In olden times when wishing still helped one, there lived a king whose daughters were all beautiful, but the youngest was so beautiful that the sun itself, which has seen so much, was astonished whenever it shone in her face. Close by the King's castle lay a great dark forest, and under an old lime-tree in the forest was a well, and when the day was very warm, the King's child went out into the forest and sat down by the side of the cool fountain, and when she was bored she took a golden ball, and threw it up on high and caught it, and this ball was her favorite plaything."
+        },
+        {
+          "zh": "有一次，公主的金球没有落在她高高举起的小手上，而是掉到了旁边的地上，然后滚到了水井里。公主眼睁睁地看着球掉下去不见了，水井很深，看不见底。公主哭了，哭声越来越大。就在她伤心哭泣的时候，有人问她：“出什么事了，公主？你这样难过，石头也会伤心的。”她扭头看声音传来的地方，只见一只青蛙从井里伸出又大又丑的脑袋。“哎呀，是你呀，划水的老家伙，”她说，“我哭我的金球，它掉到水里去了。”",
+          "en": "Now it so happened that on one occasion the princess's golden ball did not fall into the little hand which she was holding up for it, but on to the ground beyond, and rolled straight into the water. The King's daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen. At this she began to cry, and cried louder and louder, and could not be comforted. And as she thus lamented some one said to her,“What ails you, King's daughter? You weep so that even a stone would show pity.”She looked round to the side from whence the voice came, and saw a frog stretching forth its big, ugly head from the water.“Ah! old water-splasher, is it you?”said she;“I am weeping for my golden ball, which has fallen into the well.”"
+        },
+        {
+          "zh": "“安静点儿，别哭。”青蛙回答说，“我有办法，要是我把你的玩具捞上来，你给我什么？”",
+          "en": "“Be quiet, and do not weep,”answered the frog,“I can help you, but what will you give me if I bring your plaything up again?”"
+        },
+        {
+          "zh": "“你想要什么都行，亲爱的青蛙，”她说，“我的衣服、我的珍珠和宝石，还有我戴的金冠。”",
+          "en": "“Whatever you will have, dear frog,”said she—“My clothes, my pearls and jewels, and even the golden crown which I am wearing.”"
+        },
+        {
+          "zh": "青蛙回答：“你的衣服、你的珍珠和宝石、你的金冠，我都不要。但是，如果你能喜欢我，要我做你的伙伴，和你一起玩耍，让我坐在你的餐桌上，坐在你身边吃你小金盘里的东西，喝你酒杯里的酒，在你的床上睡觉——你要是答应我这些，我就下去给你把金球拿上来。”",
+          "en": "The frog answered,“I do not care for your clothes, your pearls and jewels, nor for your golden crown, but if you will love me and let me be your companion and play-fellow, and sit by you at your little table, and eat off your little golden plate, and drink out of your little cup, and sleep in your little bed—-if you will promise me this I will go down below, and bring you your golden ball up again.”"
+        },
+        {
+          "zh": "“好的，”她说，“只要你把金球给我拿上来，你要求什么我都答应。”她心里想：“这只傻乎乎的青蛙胡说什么呀，它和它的同类一起坐在水里呱呱乱叫，怎么能做人的伙伴呢？”",
+          "en": "“Oh yes,”said she,“I promise you all you wish, if you will but bring me my ball back again.”She, however, thought,“How the silly frog does talk! All he does is to sit in the water with the other frogs, and croak! He can be no companion to any human being!”"
+        },
+        {
+          "zh": "青蛙得到了许诺，脑袋伸进水里，沉下去一会儿，又游上来，嘴里噙着金球。它把球丢在草地上。公主又见到她心爱的玩具，高兴极了，捡起来就跑。“等一等，等一等，”青蛙叫喊着，“带上我，我跑不了你那么快。”它在公主后面拼命“呱呱！呱呱！”地叫，有什么用！她不听它叫，跑回家里，很快就把可怜的青蛙忘了，青蛙只得再跳回井里。",
+          "en": "But the frog when he had received this promise, put his head into the water and sank down, and in a short while came swimmming up again with the ball in his mouth, and threw it on the grass. The King's daughter was delighted to see her pretty plaything once more, and picked it up, and ran away with it.“Wait, wait,”said the frog.“Take me with you. I can't run as you can.”But what did it avail him to scream his croak, croak, after her, as loudly as he could? She did not listen to it, but ran home and soon forgot the poor frog, who was forced to go back into his well again."
+        },
+        {
+          "zh": "第二天，当公主同国王和大臣们在餐桌旁坐下，用她的小金盘吃饭的时候，大理石台阶上传来什么东西爬上来的啪嗒啪嗒的响声，它爬到了上面，一边敲门一边大喊大叫：“公主啊，小公主，快给我开门！”公主跑去看是谁在门外面，一开门，青蛙正蹲在门口。她赶紧关门，回到餐桌旁坐下，心里很害怕。国王看她心跳得很厉害，便说：“我的孩子，你害怕什么？门外有个巨人要把你抓走吗？”",
+          "en": "The next day when she had seated herself at table with the King and all the courtiers, and was eating from her little golden plate, something came creeping splish splash, splish splash, up the marble staircase, and when it had got to the top, it knocked at the door and cried,“Princess, youngest princess, open the door for me.”She ran to see who was outside, but when she opened the door, there sat the frog in front of it. Then she slammed the door to, in great haste, sat down to dinner again, and was quite frightened. The King saw plainly that her heart was beating violently, and said,“My child, what are you so afraid of? Is there perchance a giant outside who wants to carry you away?”"
+        },
+        {
+          "zh": "“不，”公主回答，“门外没有巨人，是一只可恶的青蛙。”",
+          "en": "“Ah, no,”replied she,“it is no giant, but a disgusting frog.”"
+        },
+        {
+          "zh": "“青蛙找你干什么？”",
+          "en": "“What does the frog want with you?”"
+        },
+        {
+          "zh": "“亲爱的爸爸，昨天我在森林里坐在水井边玩，我的金球掉井里了。青蛙看我哭得厉害，就把球给我拿上来，因为它要求非得这样，我就答应了它做我的伙伴。但没想到它真能从井里跳出来。现在它就在门口，要进来找我。”",
+          "en": "“Ah, dear father, yesterday as I was in the forest sitting by the well, playing, my golden ball fell into the water. And because I cried so, the frog brought it out again for me, and because he so insisted, I promised him he should be my companion, but I never thought he would be able to come out of his water! And now he is outside there, and wants to come in to me.”"
+        },
+        {
+          "zh": "这时，外面再次传来敲门声，青蛙大声叫道：",
+          "en": "In the meantime it knocked a second time, and cried,"
+        },
+        {
+          "zh": "公主啊，小公主，",
+          "en": "“Princess! youngest princess!"
+        },
+        {
+          "zh": "请你给我开门。",
+          "en": "Open the door for me!"
+        },
+        {
+          "zh": "你难道忘记昨天，",
+          "en": "Do you not know what you said to me"
+        },
+        {
+          "zh": "清凉的井水旁边，",
+          "en": "Yesterday by the cool waters of the well?"
+        },
+        {
+          "zh": "向我许下的诺言？",
+          "en": "Princess, youngest princess!"
+        },
+        {
+          "zh": "请你给我开开门。",
+          "en": "Open the door for me!”"
+        },
+        {
+          "zh": "国王听了说道：“你答应人家什么，就得照办。去开门吧。”公主只好去开门。青蛙跳进来，一直跟随着她来到椅子旁，它蹲在地上喊：“抱我上去！”公主犹犹豫豫，最后还是国王下令她才把它抱了上去。青蛙登上椅子，又要上桌子。到了桌子上，它说：“把你的金盘子往我这边挪点，我们一起吃。”公主虽然照它说的做了，但谁都看得出她很不情愿。青蛙吃得津津有味，可是公主几乎一口也咽不下去。青蛙最后又说：“我吃饱了，也累了，把我抱到你的卧室，铺好你的丝绸小床，我们一起躺下睡觉。”",
+          "en": "Then said the King,“That which you have promised must you perform. Go and let him in.”She went and opened the door, and the frog hopped in and followed her, step by step, to her chair. There he sat and cried,“Lift me up beside you.”She delayed, until at last the King commanded her to do it. Once the frog was on the chair he wanted to be on the table, and when he was on the table he said,“Now, push your little golden plate nearer to me that we may eat together.”She did this, but it was easy to see that she did not do it willingly. The frog enjoyed what he ate, but almost every mouthful she took choked her. At length he said,“I have eaten and am satisfied; now I am tired, carry me into your little room and make your little silken bed ready, and we will both lie down and go to sleep.”"
+        },
+        {
+          "zh": "公主哭开了，她怕冰凉的青蛙，不敢碰它，现在它却要上她那漂亮干净的小床睡觉。可是国王生气了，说：“在你困难时帮助过你的人，你过后不应该瞧不起他。”于是公主便用两根手指夹住青蛙，提起来把它放在墙角。她上床了，青蛙爬过去说：“我累了，我要和你一样好好睡一觉。抱我上床，不然，我就告诉你父亲。”公主生气极了，抓起它猛力往墙上摔去：“现在你该安静了，你这讨厌的青蛙！”",
+          "en": "The King's daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed. But the King grew angry and said,“He who helped you when you were in trouble ought not afterwards to be despised by you.”So she took hold of the frog with two fingers, carried him upstairs, and put him in a corner. But when she was in bed he crept to her and said,“I am tired, I want to sleep as well as you, lift me up or I will tell your father.”At this she was terribly angry, and took him up and threw him with all her might against the wall.“Now, you will be quiet, odious frog,”said she."
+        },
+        {
+          "zh": "它一落地，已不再是青蛙，而是一位王子，长着俊美而友善的眼睛。遵照国王的意愿，他成了公主亲爱的伴侣和丈夫。他对她说，他被一个恶毒的巫婆施了魔法，除了公主，任何人都无法把他从水井里解救出来，明天他们将一起前往他的王国。说完话，他们就睡着了。第二天早晨，太阳唤醒他们的时候，驶来了一辆八匹白马拉的马车，马头都插着洁白的鸵鸟羽毛，马身上挂着金链，车后立着一个人，这就是王子的侍从——忠诚的亨利。他的主人被巫婆变成一只青蛙后，忠诚的亨利非常痛苦忧伤，他让人在他胸部围上三道铁箍，以防心脏因痛苦悲伤而破裂。这辆马车来接王子回到他自己的王国。忠诚的亨利扶王子、公主上车，自己站在车后，为王子获救而欣喜万分。走了一程，王子听见他背后咔嚓一声响，好像什么东西折断了。他回过头去，大声说：“亨利，马车坏了？”",
+          "en": "But when he fell down he was no frog but a King's son with kind and beautiful eyes. He by her father's will was now her dear companion and husband. Then he told her how he had been bewitched by a wicked witch, and how no one could have delivered him from the well but herself, and that to-morrow they would go together into his kingdom. Then they went to sleep, and next morning when the sun awoke them, a carriage came driving up with eight white horses, which had white ostrich feathers on their heads, and were harnessed with golden chains, and behind stood the young King's servant, faithful Henry. Faithful Henry had been so unhappy when his master was changed into a frog, that he had caused three iron bands to be laid round his heart, lest it should burst with grief and sadness. The carriage was to conduct the young King into his Kingdom. Faithful Henry helped them both in, and placed himself behind again, and was full of joy because of this deliverance. And when they had driven a part of the way the King's son heard a cracking behind him as if something had broken. So he turned round and cried,“Henry, the carriage is breaking.”"
+        },
+        {
+          "zh": "亨利回答说：“不，主人，马车没坏，是我心口上的铁箍断了，当你被困在井里，当你被变成青蛙，我的心痛苦万分。”路上又有两次响起咔嚓声，王子总以为是马车坏了，其实是忠诚的亨利心口的铁箍崩裂了，因为他的主人已经得救，并且获得了幸福。",
+          "en": "“No, master, it is not the carriage. It is a band from my heart, which was put there in my great pain when you were a frog and imprisoned in the well.”Again and once again while they were on their way something cracked, and each time the King's son thought the carriage was breaking;but it was only the bands which were springing from the heart of faithful Henry because his master was set free and was happy."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 青蛙王子",
+        "青蛙王子",
+        "在愿望还能变成现实的古代，有一个国王，他的几个女儿一个个都很漂亮。国王的幼女尤其美丽，见多识广的太阳每次照着她的面庞，也感到惊奇异常。王宫附近有一座幽暗的大森林，森林里一株老菩提树下面有一口井。炎热的白天，公主常到森林里去，坐在清凉的水井旁边，觉得无聊时，就把一只金球抛到天上，再接住它，这金球是她心爱的玩具。",
+        "有一次，公主的金球没有落在她高高举起的小手上，而是掉到了旁边的地上，然后滚到了水井里。公主眼睁睁地看着球掉下去不见了，水井很深，看不见底。公主哭了，哭声越来越大。就在她伤心哭泣的时候，有人问她：“出什么事了，公主？你这样难过，石头也会伤心的。”她扭头看声音传来的地方，只见一只青蛙从井里伸出又大又丑的脑袋。“哎呀，是你呀，划水的老家伙，”她说，“我哭我的金球，它掉到水里去了。”",
+        "“安静点儿，别哭。”青蛙回答说，“我有办法，要是我把你的玩具捞上来，你给我什么？”",
+        "“你想要什么都行，亲爱的青蛙，”她说，“我的衣服、我的珍珠和宝石，还有我戴的金冠。”",
+        "青蛙回答：“你的衣服、你的珍珠和宝石、你的金冠，我都不要。但是，如果你能喜欢我，要我做你的伙伴，和你一起玩耍，让我坐在你的餐桌上，坐在你身边吃你小金盘里的东西，喝你酒杯里的酒，在你的床上睡觉——你要是答应我这些，我就下去给你把金球拿上来。”",
+        "“好的，”她说，“只要你把金球给我拿上来，你要求什么我都答应。”她心里想：“这只傻乎乎的青蛙胡说什么呀，它和它的同类一起坐在水里呱呱乱叫，怎么能做人的伙伴呢？”",
+        "青蛙得到了许诺，脑袋伸进水里，沉下去一会儿，又游上来，嘴里噙着金球。它把球丢在草地上。公主又见到她心爱的玩具，高兴极了，捡起来就跑。“等一等，等一等，”青蛙叫喊着，“带上我，我跑不了你那么快。”它在公主后面拼命“呱呱！呱呱！”地叫，有什么用！她不听它叫，跑回家里，很快就把可怜的青蛙忘了，青蛙只得再跳回井里。",
+        "第二天，当公主同国王和大臣们在餐桌旁坐下，用她的小金盘吃饭的时候，大理石台阶上传来什么东西爬上来的啪嗒啪嗒的响声，它爬到了上面，一边敲门一边大喊大叫：“公主啊，小公主，快给我开门！”公主跑去看是谁在门外面，一开门，青蛙正蹲在门口。她赶紧关门，回到餐桌旁坐下，心里很害怕。国王看她心跳得很厉害，便说：“我的孩子，你害怕什么？门外有个巨人要把你抓走吗？”",
+        "“不，”公主回答，“门外没有巨人，是一只可恶的青蛙。”",
+        "“青蛙找你干什么？”",
+        "“亲爱的爸爸，昨天我在森林里坐在水井边玩，我的金球掉井里了。青蛙看我哭得厉害，就把球给我拿上来，因为它要求非得这样，我就答应了它做我的伙伴。但没想到它真能从井里跳出来。现在它就在门口，要进来找我。”",
+        "这时，外面再次传来敲门声，青蛙大声叫道：",
+        "公主啊，小公主，",
+        "请你给我开门。",
+        "你难道忘记昨天，",
+        "清凉的井水旁边，",
+        "向我许下的诺言？",
+        "请你给我开开门。",
+        "国王听了说道：“你答应人家什么，就得照办。去开门吧。”公主只好去开门。青蛙跳进来，一直跟随着她来到椅子旁，它蹲在地上喊：“抱我上去！”公主犹犹豫豫，最后还是国王下令她才把它抱了上去。青蛙登上椅子，又要上桌子。到了桌子上，它说：“把你的金盘子往我这边挪点，我们一起吃。”公主虽然照它说的做了，但谁都看得出她很不情愿。青蛙吃得津津有味，可是公主几乎一口也咽不下去。青蛙最后又说：“我吃饱了，也累了，把我抱到你的卧室，铺好你的丝绸小床，我们一起躺下睡觉。”",
+        "公主哭开了，她怕冰凉的青蛙，不敢碰它，现在它却要上她那漂亮干净的小床睡觉。可是国王生气了，说：“在你困难时帮助过你的人，你过后不应该瞧不起他。”于是公主便用两根手指夹住青蛙，提起来把它放在墙角。她上床了，青蛙爬过去说：“我累了，我要和你一样好好睡一觉。抱我上床，不然，我就告诉你父亲。”公主生气极了，抓起它猛力往墙上摔去：“现在你该安静了，你这讨厌的青蛙！”",
+        "它一落地，已不再是青蛙，而是一位王子，长着俊美而友善的眼睛。遵照国王的意愿，他成了公主亲爱的伴侣和丈夫。他对她说，他被一个恶毒的巫婆施了魔法，除了公主，任何人都无法把他从水井里解救出来，明天他们将一起前往他的王国。说完话，他们就睡着了。第二天早晨，太阳唤醒他们的时候，驶来了一辆八匹白马拉的马车，马头都插着洁白的鸵鸟羽毛，马身上挂着金链，车后立着一个人，这就是王子的侍从——忠诚的亨利。他的主人被巫婆变成一只青蛙后，忠诚的亨利非常痛苦忧伤，他让人在他胸部围上三道铁箍，以防心脏因痛苦悲伤而破裂。这辆马车来接王子回到他自己的王国。忠诚的亨利扶王子、公主上车，自己站在车后，为王子获救而欣喜万分。走了一程，王子听见他背后咔嚓一声响，好像什么东西折断了。他回过头去，大声说：“亨利，马车坏了？”",
+        "亨利回答说：“不，主人，马车没坏，是我心口上的铁箍断了，当你被困在井里，当你被变成青蛙，我的心痛苦万分。”路上又有两次响起咔嚓声，王子总以为是马车坏了，其实是忠诚的亨利心口的铁箍崩裂了，因为他的主人已经得救，并且获得了幸福。"
+      ],
+      "en_paragraphs": [
+        "# The Frog-King",
+        "The Frog-King",
+        "In olden times when wishing still helped one, there lived a king whose daughters were all beautiful, but the youngest was so beautiful that the sun itself, which has seen so much, was astonished whenever it shone in her face. Close by the King's castle lay a great dark forest, and under an old lime-tree in the forest was a well, and when the day was very warm, the King's child went out into the forest and sat down by the side of the cool fountain, and when she was bored she took a golden ball, and threw it up on high and caught it, and this ball was her favorite plaything.",
+        "Now it so happened that on one occasion the princess's golden ball did not fall into the little hand which she was holding up for it, but on to the ground beyond, and rolled straight into the water. The King's daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen. At this she began to cry, and cried louder and louder, and could not be comforted. And as she thus lamented some one said to her,“What ails you, King's daughter? You weep so that even a stone would show pity.”She looked round to the side from whence the voice came, and saw a frog stretching forth its big, ugly head from the water.“Ah! old water-splasher, is it you?”said she;“I am weeping for my golden ball, which has fallen into the well.”",
+        "“Be quiet, and do not weep,”answered the frog,“I can help you, but what will you give me if I bring your plaything up again?”",
+        "“Whatever you will have, dear frog,”said she—“My clothes, my pearls and jewels, and even the golden crown which I am wearing.”",
+        "The frog answered,“I do not care for your clothes, your pearls and jewels, nor for your golden crown, but if you will love me and let me be your companion and play-fellow, and sit by you at your little table, and eat off your little golden plate, and drink out of your little cup, and sleep in your little bed—-if you will promise me this I will go down below, and bring you your golden ball up again.”",
+        "“Oh yes,”said she,“I promise you all you wish, if you will but bring me my ball back again.”She, however, thought,“How the silly frog does talk! All he does is to sit in the water with the other frogs, and croak! He can be no companion to any human being!”",
+        "But the frog when he had received this promise, put his head into the water and sank down, and in a short while came swimmming up again with the ball in his mouth, and threw it on the grass. The King's daughter was delighted to see her pretty plaything once more, and picked it up, and ran away with it.“Wait, wait,”said the frog.“Take me with you. I can't run as you can.”But what did it avail him to scream his croak, croak, after her, as loudly as he could? She did not listen to it, but ran home and soon forgot the poor frog, who was forced to go back into his well again.",
+        "The next day when she had seated herself at table with the King and all the courtiers, and was eating from her little golden plate, something came creeping splish splash, splish splash, up the marble staircase, and when it had got to the top, it knocked at the door and cried,“Princess, youngest princess, open the door for me.”She ran to see who was outside, but when she opened the door, there sat the frog in front of it. Then she slammed the door to, in great haste, sat down to dinner again, and was quite frightened. The King saw plainly that her heart was beating violently, and said,“My child, what are you so afraid of? Is there perchance a giant outside who wants to carry you away?”",
+        "“Ah, no,”replied she,“it is no giant, but a disgusting frog.”",
+        "“What does the frog want with you?”",
+        "“Ah, dear father, yesterday as I was in the forest sitting by the well, playing, my golden ball fell into the water. And because I cried so, the frog brought it out again for me, and because he so insisted, I promised him he should be my companion, but I never thought he would be able to come out of his water! And now he is outside there, and wants to come in to me.”",
+        "In the meantime it knocked a second time, and cried,",
+        "“Princess! youngest princess!",
+        "Open the door for me!",
+        "Do you not know what you said to me",
+        "Yesterday by the cool waters of the well?",
+        "Princess, youngest princess!",
+        "Open the door for me!”",
+        "Then said the King,“That which you have promised must you perform. Go and let him in.”She went and opened the door, and the frog hopped in and followed her, step by step, to her chair. There he sat and cried,“Lift me up beside you.”She delayed, until at last the King commanded her to do it. Once the frog was on the chair he wanted to be on the table, and when he was on the table he said,“Now, push your little golden plate nearer to me that we may eat together.”She did this, but it was easy to see that she did not do it willingly. The frog enjoyed what he ate, but almost every mouthful she took choked her. At length he said,“I have eaten and am satisfied; now I am tired, carry me into your little room and make your little silken bed ready, and we will both lie down and go to sleep.”",
+        "The King's daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed. But the King grew angry and said,“He who helped you when you were in trouble ought not afterwards to be despised by you.”So she took hold of the frog with two fingers, carried him upstairs, and put him in a corner. But when she was in bed he crept to her and said,“I am tired, I want to sleep as well as you, lift me up or I will tell your father.”At this she was terribly angry, and took him up and threw him with all her might against the wall.“Now, you will be quiet, odious frog,”said she.",
+        "But when he fell down he was no frog but a King's son with kind and beautiful eyes. He by her father's will was now her dear companion and husband. Then he told her how he had been bewitched by a wicked witch, and how no one could have delivered him from the well but herself, and that to-morrow they would go together into his kingdom. Then they went to sleep, and next morning when the sun awoke them, a carriage came driving up with eight white horses, which had white ostrich feathers on their heads, and were harnessed with golden chains, and behind stood the young King's servant, faithful Henry. Faithful Henry had been so unhappy when his master was changed into a frog, that he had caused three iron bands to be laid round his heart, lest it should burst with grief and sadness. The carriage was to conduct the young King into his Kingdom. Faithful Henry helped them both in, and placed himself behind again, and was full of joy because of this deliverance. And when they had driven a part of the way the King's son heard a cracking behind him as if something had broken. So he turned round and cried,“Henry, the carriage is breaking.”",
+        "“No, master, it is not the carriage. It is a band from my heart, which was put there in my great pain when you were a frog and imprisoned in the well.”Again and once again while they were on their way something cracked, and each time the King's son thought the carriage was breaking;but it was only the bands which were springing from the heart of faithful Henry because his master was set free and was happy."
+      ]
     },
     {
-      "zh": "青蛙王子",
-      "en": "The Frog-King"
+      "chapter_idx": 2,
+      "title_zh": "玛丽亚的孩子",
+      "title_en": "Our Lady's Child",
+      "pairs": [
+        {
+          "zh": "# 玛丽亚的孩子",
+          "en": "# Our Lady's Child"
+        },
+        {
+          "zh": "玛丽亚的孩子",
+          "en": "Our Lady's Child"
+        },
+        {
+          "zh": "有一个樵夫和他的妻子住在一座大森林前面，他们只有一个三岁的女儿。他们穷得连每天要吃的面包也没有了，不知道怎样才能养活自己的孩子。一天早晨，樵夫忧心忡忡地走出家门，到森林里干活。他正砍柴的时候，眼前忽然出现一个高大美丽的女子，头戴星光灿烂的冠冕，她对他说：“我是圣母玛丽亚，耶稣基督的母亲。你这么贫苦，把孩子给我吧，我要带走她，做她的母亲，照料她。”樵夫遵命，把孩子领来交给圣母玛丽亚，圣母玛丽亚就带着她到天上去了。在天堂里，小姑娘生活得很幸福，她吃糖面包，喝甜牛奶，穿的衣服是金子做的，小天使们和她一起玩。她长到了十四岁，有一天，圣母玛丽亚把她叫到跟前，对她说：“好孩子，我要做一次长途旅行，你要保管好开天堂十三扇门的钥匙。其中的十二扇门你都可以打开，进去看看里面的美妙景象，而唯独第十三扇门你不能打开！要当心，不要去开那扇门，不然就会大难临头。”小姑娘答应听她的话。圣母玛丽亚走后，她就开始看天国的住房：每天打开一处住所的房门，一直到十二所住房全看遍了。每一所住房里都坐着一个使徒，沐浴在一片灿烂的光辉里。看到所有这一切神奇美妙的景象后，小姑娘很高兴，一直陪伴她的小天使们也同她一样高兴。现在只剩下不许打开的那扇门了。她非常想知道那里面究竟藏着什么东西，她对小天使们说：“我不想把这扇门完全打开，也不进去，我只想把门开个小缝，往里面看上一眼。”",
+          "en": "Hard by a great forest dwelt a wood-cutter with his wife, who had an only child, a little girl three years old. They were so poor, however, that they no longer had daily bread, and did not know how to get food for her. One morning the wood-cutter went out sorrowfully to his work in the forest, and while he was cutting wood, suddenly there stood before him a tall and beautiful woman with a crown of shining stars on her head, who said to him,“I am the Virgin Mary, mother of the child Jesus. You are poor and needy, bring your child to me, I will take her with me and be her mother, and care for her.”The wood-cutter obeyed, brought his child, and gave her to the Virgin Mary, who took her up to heaven with her. There the child fared well, ate sugar-cakes, and drank sweet milk, and her clothes were of gold, and the little angels played with her. And when she was fourteen years of age, the Virgin Mary called her one day and said,“Dear child, I am about to make a long journey, so take into your keeping the keys of the thirteen doors of heaven. Twelve of these you may open, and behold the glory which is within them, but the thirteenth, to which this little key belongs, is forbidden you. Take care not to open it, or you will be unhappy.”The girl promised to be obedient, and when the Virgin Mary was gone, she began to examine the dwellings of the kingdom of heaven. Each day she opened one of them, until she had made the round of the twelve. In each of them sat one of the Apostles in the midst of a great light, and she rejoiced in all the magnificence and splendour, and the little angels who always accompanied her rejoiced with her. Then the forbidden door alone remained, and she felt a great desire to know what could be hidden behind it, and said to the angels,“I will not open it entirely, and I will not go inside, but I will unlock it so that we can just see a little through the opening.”"
+        },
+        {
+          "zh": "“啊，别开，别开！”小天使们说，“那是罪孽，圣母玛丽亚禁止你开这扇门，你开了会大难临头的。”小姑娘默不作声，她心中的好奇之火非但未熄灭，而且在啮噬着她的心，使她不得安宁。有一次，小天使们都到外面去了，她心想：“现在就我一个人在这里，可以进去看看，我进去看了谁也不会知道的。”她找出那把钥匙，一拿到手上，就把钥匙插进锁眼里，插进去后就转动钥匙。门一下子敞开，她看见烈火灵辉中坐着“三位一体”[1]。她站了一会儿，惊讶地打量着一切，随后用一根手指稍微接触一下火光，手指立刻变成了金色。她顿时惊恐万分，使劲关上门，拔腿就跑。她怎么也无法减轻心中的恐惧，一颗心怦怦直跳；无论她怎么擦洗，都无法去除手指上的黄金。",
+          "en": "“Oh no,”said the little angels,“that would be a sin. The Virgin Mary has forbidden it, and it might easily cause your unhappiness.”Then she was silent, but the desire in her heart was not stilled, but gnawed there and tormented her, and let her have no rest. And once when the angels had all gone out, she thought,“Now I am quite alone, and I could peep in. If I do, no one will ever know.”She sought out the key, and when she had got it in her hand, she put it in the lock, and when she had put it in, she turned it round as well. Then the door sprang open, and she saw there the Trinity sitting in fire and splendour. She stayed there awhile, and looked at everything in amazement; then she touched the light a little with her finger, and her finger became quite golden. Immediately a great fear fell on her. She shut the door violently, and ran away. But her terror would not quit her, let her do what she might, and her heart beat continually and would not be still; the gold too stayed on her finger, and would not go away, let her rub it and wash it never so much."
+        },
+        {
+          "zh": "没过多久，圣母玛丽亚旅行归来了。她把小姑娘叫来，要她交回天国的钥匙。她递给她那串钥匙，圣母注视着她的眼睛，说：“你也开了第十三扇门了？”",
+          "en": "It was not long before the Virgin Mary came back from her journey. She called the girl before her, and asked to have the keys of heaven back. When the maiden gave her the bunch, the Virgin looked into her eyes and said:“Have you not opened the thirteenth door also?”"
+        },
+        {
+          "zh": "“没有。”她回答说。圣母把手放在小姑娘心口上，感到她的心怦怦直跳，知道她违背她的戒律，开了那扇门，于是又问一遍：“你真的没打开过那扇门？”",
+          "en": "“No,”she replied. Then she laid her hand on the girl's heart, and felt how it beat and beat, and saw right well that she had disobeyed her order and had opened the door. Then she said once again,“Are you certain that you have not done it?”"
+        },
+        {
+          "zh": "“没有。”小姑娘再次回答。这时圣母玛丽亚看见她因为触到天火而变成金子的手指，知道她分明有罪过，便第三次问她：“真的没开过？”",
+          "en": "“Yes,”said the girl, for the second time. Then she perceived the finger which had become golden from touching the fire of heaven, and saw well that the child had sinned, and said for the third time,“Have you not done it?”"
+        },
+        {
+          "zh": "“没有。”小姑娘第三次这样回答。",
+          "en": "“No,”said the girl for the third time."
+        },
+        {
+          "zh": "于是圣母玛丽亚说：“你不听我的话，并且还撒谎；你不配继续留在天堂。”",
+          "en": "Then said the Virgin Mary,“You have not obeyed me, and besides that you have lied, you are no longer worthy to be in heaven.”"
+        },
+        {
+          "zh": "于是姑娘坠入了深沉的睡梦中，一觉醒来，发现自己已经躺在尘世荒野之中。她想喊，喊不出声音；想跑开，但无论向哪个方向跑，总被带刺的树篱拦住，无法穿越过去。她被困在荒野里，她站在一棵空心的古树下，只得把这棵树当作自己的住所。黑夜来临，她爬进树洞里面睡觉，暴风雨天气，她在里面躲避风雨。这是多么悲惨的生活！每当她想起在天堂里的时光，就觉得当时的生活多么美妙，想起天使们和她一同嬉戏，她就伤心痛苦。草根和森林里的野莓是她唯一的食物，还得费力去寻找。秋天，她收集树上掉下的坚果和树叶，把它们搬进树洞。坚果是她冬天的食物。下雪结冰，她就像可怜的小动物一样爬到树叶堆里，免得挨冻。不久她的衣服就破烂不堪，一块块地从身上掉下来。当太阳又温暖地照耀万物时，她爬出树洞，坐在古树前面，长长的头发遮蔽了她整个身子，如同一件长大衣。就这样过了一年又一年，她感受了人世的悲凉和苦难。",
+          "en": "Then the girl fell into a deep sleep, and when she awoke she lay on the earth below, and in the midst of a wilderness. She wanted to cry out, but she could bring forth no sound. She sprang up and wanted to run away, but whithersoever she turned herself, she was continually held back by thick hedges of thorns through which she could not break. In the desert, in which she was imprisoned, there stood an old hollow tree, and this had to be her dwelling-place. Into this she crept when night came, and here she slept. Here, too, she found a shelter from storm and rain, but it was a miserable life, and bitterly did she weep when she remembered how happy she had been in heaven, and how the angels had played with her. Roots and wild berries were her only food, and for these she sought as far as she could go. In the autumn she picked up the fallen nuts and leaves, and carried them into the hole. The nuts were her food in winter, and when snow and ice came, she crept amongst the leaves like a poor little animal that she might not freeze. Before long her clothes were all torn, and one bit of them after another fell off her. As soon, however, as the sun shone warm again, she went out and sat in front of the tree, and her long hair covered her on all sides like a mantle. Thus she sat year after year, and felt the pain and the misery of the world."
+        },
+        {
+          "zh": "春天，树木又披上了新绿。有一天，国王在森林里打猎，追逐一只小鹿，小鹿逃到包围着那一片林中荒野的灌木丛里。国王下马，披荆斩棘，开出一条路。他终于穿过了灌木丛，看见一位美丽绝伦的姑娘坐在树下，一头金发遮住她的全身。国王静静地站着，非常惊讶，把她打量一番，然后问她说：“你是谁？为什么坐在这荒凉的地方？”可是她没有回答，因为她张不开口。国王又说：“你愿意跟我去我的王宫里吗？”她微微点一点头。国王把她抱到马上，骑马带她回家。一到王宫，就让她穿上美丽的衣裳，什么东西都给她，而且给的很多。虽然她说不了话，但她美丽又温柔，国王由衷地爱她，不久便同她结婚了。",
+          "en": "One day, when the trees were once more clothed in fresh green, the King of the country was hunting in the forest, and followed a roe, and as it had fled into the thicket which shut in this part of the forest, he got off his horse, tore the bushes asunder, and cut himself a path with his sword. When he had at last forced his way through, he saw a wonderfully beautiful maiden sitting under the tree; and she sat there and was entirely covered with her golden hair down to her very feet. He stood still and looked at her full of surprise, then he spoke to her and said,“Who are you? Why are you sitting here in the wilderness?”But she gave no answer, for she could not open her mouth. The King continued,“Will you go with me to my castle?”Then she just nodded her head a little. The King took her in his arms, carried her to his horse, and rode home with her, and when he reached the royal castle he caused her to be dressed in beautiful garments, and gave her all things in abundance. Although she could not speak, she was still so beautiful and charming that he began to love her with all his heart, and it was not long before he married her."
+        },
+        {
+          "zh": "大约一年以后，王后生了一个儿子。当天夜里，她独自一人躺在床上，圣母玛丽亚出现在她面前，说：“如果你肯讲实话，承认开了那扇禁止打开的门，我就让你能张开口，还给你说话的能力。如果你不肯悔过，顽固抵赖，我就带走你新生的婴儿。”王后这时能开口说话，她说：“不，我没打开过那扇禁止打开的门。”于是圣母玛丽亚从她怀里抱走了初生的婴儿。第二天早晨，孩子不见了，人们窃窃私语，说王后是吃人的妖精，杀了自己的亲生儿子。这一切她都听到了，但她无法辩白，不过国王非常爱她，不相信这些话。",
+          "en": "After a year or so had passed, the Queen brought a son into the world. Thereupon the Virgin Mary appeared to her in the night when she lay in her bed alone, and said,“If you will tell the truth and confess that you did unlock the forbidden door, I will open your mouth and give you back your speech, but if you persever in your sin, and deniest obstinately, I will take your new-born child away with me.”Then the queen was permitted to answer, but she remained hard, and said,“No, I did not open the forbidden door”; and the Virgin Mary took the new-born child from her arms, and vanished with it. Next morning when the child was not to be found, it was whispered among the people that the Queen was a man-eater, and had put her own child to death. She heard all this and could say nothing to the contrary, but the King would not believe it, for he loved her so much."
+        },
+        {
+          "zh": "一年后，王后又生了一个儿子。夜里，圣母玛丽亚又来到宫中找她，说：“如果你肯承认开过那扇禁止打开的门，我就把孩子还给你，让你能开口说话。可是，如果你不悔改，继续否认，我就把这个初生的婴儿也带走。”王后仍然说：“不，我没有开过那扇禁止打开的门。”圣母从她怀里抱走婴儿，带他飞上了天。第二个孩子又失踪了，人们早晨纷纷大声议论，说孩子是被王后吞了，大臣们要求治她的罪。但国王非常爱她，不愿相信有这回事，并且下令要大臣们绝口不提此事，违令者要处以死刑。",
+          "en": "When a year had gone by the Queen again bore a son, and in the night the Virgin Mary again came to her, and said,“If you will confess that you opened the forbidden door, I will give you your child back and untie your tongue; but if you continue in sin and deny it, I will take away with me this new child also.”Then the Queen again said,“No, I did not open the forbidden door;”and the Virgin took the child out of her arms, and away with her to heaven. Next morning, when this child also had disappeared, the people declared quite loudly that the Queen had devoured it, and the King's councillors demanded that she should be brought to justice. The King, however, loved her so dearly that he would not believe it, and commanded the councillors under pain of death not to say any more about it."
+        },
+        {
+          "zh": "又过了一年，王后生了一个漂亮的女儿。圣母玛丽亚第三次夜里出现在她面前，说：“跟我走。”拉着她的手，领她上天堂看她那两个大孩子，他们正在玩地球仪，见了她都笑了。王后非常高兴，圣母玛利亚说：“你的心还那么硬吗？如果你承认开过那扇禁止打开的门，我就把这两个孩子还给你。”可是王后第三次的回答仍然是：“不，我没有开过那扇禁止打开的门。”于是圣母又让她落到尘世，并且带走了她的第三个孩子。",
+          "en": "The following year the Queen gave birth to a beautiful little daughter, and for the third time the Virgin Mary appeared to her in the night and said,“Follow me.”She took the Queen by the hand and led her to heaven, and showed her there her two eldest children, who smiled at her, and were playing with the ball of the world. When the Queen rejoiced thereat, the Virgin Mary said,“Is your heart not yet softened? If you will own that you opened the forbidden door, I will give you back your two little sons.”But for the third time the Queen answered,“No, I did not open the forbidden door.”Then the Virgin let her sink down to earth once more, and took from her likewise her third child."
+        },
+        {
+          "zh": "第二天早晨，事情传开了，所有的人们都大声呼喊：“王后是个吃人精，一定要将她判刑！”国王无法再拒绝大臣们的要求，于是对她进行审判。她既不能回答讯问，又不能为自己辩护，便被判处在火刑柱上烧死。木柴堆放好了，她被绑在火刑柱上，四周火焰开始熊熊地燃烧。这时，骄傲的坚冰融化了，悔恨震撼了她的心灵，她心里想道：“要是在临死前还能让我承认开过那扇禁止打开的门，那就好了！”就在这时，她忽然能开口说话了，于是她高声叫喊：“是的，玛丽亚，我开过那扇门！”霎时间，天上降雨浇灭了烈焰，在她的上方，射出一道光，圣母玛丽亚降临，怀里抱着初生的女婴，两个男孩站在她两边。她和蔼地对她说：“谁忏悔和承认自己的罪孽，谁就会得到宽恕。”她把三个孩子交给王后，让她又能开口说话了，并赐予她终生幸福。",
+          "en": "Next morning, when the loss was reported abroad, all the people cried loudly,“The Queen is a man-eater. She must be judged,”and the King was no longer able to restrain his councillors. Thereupon a trial was held, and as she could not answer, and defend herself, she was condemned to be burnt at the stake. The wood was got together, and when she was fast bound to the stake, and the fire began to burn round about her, the hard ice of pride melted, her heart was moved by repentance, and she thought,“If I could but confess before my death that I opened the door.”Then her voice came back to her, and she cried out loudly,“Yes, Mary, I did it;”and straight-way rain fell from the sky and extinguished the flames of fire, and a light broke forth above her, and the Virgin Mary descended with the two little sons by her side, and the new-born daughter in her arms. She spoke kindly to her, and said,“He who repents his sin and acknowledges it, is forgiven.”Then she gave her the three children, untied her tongue, and granted her happiness for her whole life."
+        },
+        {
+          "zh": "[1]在基督教中把圣父、圣子、圣灵称为三位一体。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 玛丽亚的孩子",
+        "玛丽亚的孩子",
+        "有一个樵夫和他的妻子住在一座大森林前面，他们只有一个三岁的女儿。他们穷得连每天要吃的面包也没有了，不知道怎样才能养活自己的孩子。一天早晨，樵夫忧心忡忡地走出家门，到森林里干活。他正砍柴的时候，眼前忽然出现一个高大美丽的女子，头戴星光灿烂的冠冕，她对他说：“我是圣母玛丽亚，耶稣基督的母亲。你这么贫苦，把孩子给我吧，我要带走她，做她的母亲，照料她。”樵夫遵命，把孩子领来交给圣母玛丽亚，圣母玛丽亚就带着她到天上去了。在天堂里，小姑娘生活得很幸福，她吃糖面包，喝甜牛奶，穿的衣服是金子做的，小天使们和她一起玩。她长到了十四岁，有一天，圣母玛丽亚把她叫到跟前，对她说：“好孩子，我要做一次长途旅行，你要保管好开天堂十三扇门的钥匙。其中的十二扇门你都可以打开，进去看看里面的美妙景象，而唯独第十三扇门你不能打开！要当心，不要去开那扇门，不然就会大难临头。”小姑娘答应听她的话。圣母玛丽亚走后，她就开始看天国的住房：每天打开一处住所的房门，一直到十二所住房全看遍了。每一所住房里都坐着一个使徒，沐浴在一片灿烂的光辉里。看到所有这一切神奇美妙的景象后，小姑娘很高兴，一直陪伴她的小天使们也同她一样高兴。现在只剩下不许打开的那扇门了。她非常想知道那里面究竟藏着什么东西，她对小天使们说：“我不想把这扇门完全打开，也不进去，我只想把门开个小缝，往里面看上一眼。”",
+        "“啊，别开，别开！”小天使们说，“那是罪孽，圣母玛丽亚禁止你开这扇门，你开了会大难临头的。”小姑娘默不作声，她心中的好奇之火非但未熄灭，而且在啮噬着她的心，使她不得安宁。有一次，小天使们都到外面去了，她心想：“现在就我一个人在这里，可以进去看看，我进去看了谁也不会知道的。”她找出那把钥匙，一拿到手上，就把钥匙插进锁眼里，插进去后就转动钥匙。门一下子敞开，她看见烈火灵辉中坐着“三位一体”[1]。她站了一会儿，惊讶地打量着一切，随后用一根手指稍微接触一下火光，手指立刻变成了金色。她顿时惊恐万分，使劲关上门，拔腿就跑。她怎么也无法减轻心中的恐惧，一颗心怦怦直跳；无论她怎么擦洗，都无法去除手指上的黄金。",
+        "没过多久，圣母玛丽亚旅行归来了。她把小姑娘叫来，要她交回天国的钥匙。她递给她那串钥匙，圣母注视着她的眼睛，说：“你也开了第十三扇门了？”",
+        "“没有。”她回答说。圣母把手放在小姑娘心口上，感到她的心怦怦直跳，知道她违背她的戒律，开了那扇门，于是又问一遍：“你真的没打开过那扇门？”",
+        "“没有。”小姑娘再次回答。这时圣母玛丽亚看见她因为触到天火而变成金子的手指，知道她分明有罪过，便第三次问她：“真的没开过？”",
+        "“没有。”小姑娘第三次这样回答。",
+        "于是圣母玛丽亚说：“你不听我的话，并且还撒谎；你不配继续留在天堂。”",
+        "于是姑娘坠入了深沉的睡梦中，一觉醒来，发现自己已经躺在尘世荒野之中。她想喊，喊不出声音；想跑开，但无论向哪个方向跑，总被带刺的树篱拦住，无法穿越过去。她被困在荒野里，她站在一棵空心的古树下，只得把这棵树当作自己的住所。黑夜来临，她爬进树洞里面睡觉，暴风雨天气，她在里面躲避风雨。这是多么悲惨的生活！每当她想起在天堂里的时光，就觉得当时的生活多么美妙，想起天使们和她一同嬉戏，她就伤心痛苦。草根和森林里的野莓是她唯一的食物，还得费力去寻找。秋天，她收集树上掉下的坚果和树叶，把它们搬进树洞。坚果是她冬天的食物。下雪结冰，她就像可怜的小动物一样爬到树叶堆里，免得挨冻。不久她的衣服就破烂不堪，一块块地从身上掉下来。当太阳又温暖地照耀万物时，她爬出树洞，坐在古树前面，长长的头发遮蔽了她整个身子，如同一件长大衣。就这样过了一年又一年，她感受了人世的悲凉和苦难。",
+        "春天，树木又披上了新绿。有一天，国王在森林里打猎，追逐一只小鹿，小鹿逃到包围着那一片林中荒野的灌木丛里。国王下马，披荆斩棘，开出一条路。他终于穿过了灌木丛，看见一位美丽绝伦的姑娘坐在树下，一头金发遮住她的全身。国王静静地站着，非常惊讶，把她打量一番，然后问她说：“你是谁？为什么坐在这荒凉的地方？”可是她没有回答，因为她张不开口。国王又说：“你愿意跟我去我的王宫里吗？”她微微点一点头。国王把她抱到马上，骑马带她回家。一到王宫，就让她穿上美丽的衣裳，什么东西都给她，而且给的很多。虽然她说不了话，但她美丽又温柔，国王由衷地爱她，不久便同她结婚了。",
+        "大约一年以后，王后生了一个儿子。当天夜里，她独自一人躺在床上，圣母玛丽亚出现在她面前，说：“如果你肯讲实话，承认开了那扇禁止打开的门，我就让你能张开口，还给你说话的能力。如果你不肯悔过，顽固抵赖，我就带走你新生的婴儿。”王后这时能开口说话，她说：“不，我没打开过那扇禁止打开的门。”于是圣母玛丽亚从她怀里抱走了初生的婴儿。第二天早晨，孩子不见了，人们窃窃私语，说王后是吃人的妖精，杀了自己的亲生儿子。这一切她都听到了，但她无法辩白，不过国王非常爱她，不相信这些话。",
+        "一年后，王后又生了一个儿子。夜里，圣母玛丽亚又来到宫中找她，说：“如果你肯承认开过那扇禁止打开的门，我就把孩子还给你，让你能开口说话。可是，如果你不悔改，继续否认，我就把这个初生的婴儿也带走。”王后仍然说：“不，我没有开过那扇禁止打开的门。”圣母从她怀里抱走婴儿，带他飞上了天。第二个孩子又失踪了，人们早晨纷纷大声议论，说孩子是被王后吞了，大臣们要求治她的罪。但国王非常爱她，不愿相信有这回事，并且下令要大臣们绝口不提此事，违令者要处以死刑。",
+        "又过了一年，王后生了一个漂亮的女儿。圣母玛丽亚第三次夜里出现在她面前，说：“跟我走。”拉着她的手，领她上天堂看她那两个大孩子，他们正在玩地球仪，见了她都笑了。王后非常高兴，圣母玛利亚说：“你的心还那么硬吗？如果你承认开过那扇禁止打开的门，我就把这两个孩子还给你。”可是王后第三次的回答仍然是：“不，我没有开过那扇禁止打开的门。”于是圣母又让她落到尘世，并且带走了她的第三个孩子。",
+        "第二天早晨，事情传开了，所有的人们都大声呼喊：“王后是个吃人精，一定要将她判刑！”国王无法再拒绝大臣们的要求，于是对她进行审判。她既不能回答讯问，又不能为自己辩护，便被判处在火刑柱上烧死。木柴堆放好了，她被绑在火刑柱上，四周火焰开始熊熊地燃烧。这时，骄傲的坚冰融化了，悔恨震撼了她的心灵，她心里想道：“要是在临死前还能让我承认开过那扇禁止打开的门，那就好了！”就在这时，她忽然能开口说话了，于是她高声叫喊：“是的，玛丽亚，我开过那扇门！”霎时间，天上降雨浇灭了烈焰，在她的上方，射出一道光，圣母玛丽亚降临，怀里抱着初生的女婴，两个男孩站在她两边。她和蔼地对她说：“谁忏悔和承认自己的罪孽，谁就会得到宽恕。”她把三个孩子交给王后，让她又能开口说话了，并赐予她终生幸福。",
+        "[1]在基督教中把圣父、圣子、圣灵称为三位一体。"
+      ],
+      "en_paragraphs": [
+        "# Our Lady's Child",
+        "Our Lady's Child",
+        "Hard by a great forest dwelt a wood-cutter with his wife, who had an only child, a little girl three years old. They were so poor, however, that they no longer had daily bread, and did not know how to get food for her. One morning the wood-cutter went out sorrowfully to his work in the forest, and while he was cutting wood, suddenly there stood before him a tall and beautiful woman with a crown of shining stars on her head, who said to him,“I am the Virgin Mary, mother of the child Jesus. You are poor and needy, bring your child to me, I will take her with me and be her mother, and care for her.”The wood-cutter obeyed, brought his child, and gave her to the Virgin Mary, who took her up to heaven with her. There the child fared well, ate sugar-cakes, and drank sweet milk, and her clothes were of gold, and the little angels played with her. And when she was fourteen years of age, the Virgin Mary called her one day and said,“Dear child, I am about to make a long journey, so take into your keeping the keys of the thirteen doors of heaven. Twelve of these you may open, and behold the glory which is within them, but the thirteenth, to which this little key belongs, is forbidden you. Take care not to open it, or you will be unhappy.”The girl promised to be obedient, and when the Virgin Mary was gone, she began to examine the dwellings of the kingdom of heaven. Each day she opened one of them, until she had made the round of the twelve. In each of them sat one of the Apostles in the midst of a great light, and she rejoiced in all the magnificence and splendour, and the little angels who always accompanied her rejoiced with her. Then the forbidden door alone remained, and she felt a great desire to know what could be hidden behind it, and said to the angels,“I will not open it entirely, and I will not go inside, but I will unlock it so that we can just see a little through the opening.”",
+        "“Oh no,”said the little angels,“that would be a sin. The Virgin Mary has forbidden it, and it might easily cause your unhappiness.”Then she was silent, but the desire in her heart was not stilled, but gnawed there and tormented her, and let her have no rest. And once when the angels had all gone out, she thought,“Now I am quite alone, and I could peep in. If I do, no one will ever know.”She sought out the key, and when she had got it in her hand, she put it in the lock, and when she had put it in, she turned it round as well. Then the door sprang open, and she saw there the Trinity sitting in fire and splendour. She stayed there awhile, and looked at everything in amazement; then she touched the light a little with her finger, and her finger became quite golden. Immediately a great fear fell on her. She shut the door violently, and ran away. But her terror would not quit her, let her do what she might, and her heart beat continually and would not be still; the gold too stayed on her finger, and would not go away, let her rub it and wash it never so much.",
+        "It was not long before the Virgin Mary came back from her journey. She called the girl before her, and asked to have the keys of heaven back. When the maiden gave her the bunch, the Virgin looked into her eyes and said:“Have you not opened the thirteenth door also?”",
+        "“No,”she replied. Then she laid her hand on the girl's heart, and felt how it beat and beat, and saw right well that she had disobeyed her order and had opened the door. Then she said once again,“Are you certain that you have not done it?”",
+        "“Yes,”said the girl, for the second time. Then she perceived the finger which had become golden from touching the fire of heaven, and saw well that the child had sinned, and said for the third time,“Have you not done it?”",
+        "“No,”said the girl for the third time.",
+        "Then said the Virgin Mary,“You have not obeyed me, and besides that you have lied, you are no longer worthy to be in heaven.”",
+        "Then the girl fell into a deep sleep, and when she awoke she lay on the earth below, and in the midst of a wilderness. She wanted to cry out, but she could bring forth no sound. She sprang up and wanted to run away, but whithersoever she turned herself, she was continually held back by thick hedges of thorns through which she could not break. In the desert, in which she was imprisoned, there stood an old hollow tree, and this had to be her dwelling-place. Into this she crept when night came, and here she slept. Here, too, she found a shelter from storm and rain, but it was a miserable life, and bitterly did she weep when she remembered how happy she had been in heaven, and how the angels had played with her. Roots and wild berries were her only food, and for these she sought as far as she could go. In the autumn she picked up the fallen nuts and leaves, and carried them into the hole. The nuts were her food in winter, and when snow and ice came, she crept amongst the leaves like a poor little animal that she might not freeze. Before long her clothes were all torn, and one bit of them after another fell off her. As soon, however, as the sun shone warm again, she went out and sat in front of the tree, and her long hair covered her on all sides like a mantle. Thus she sat year after year, and felt the pain and the misery of the world.",
+        "One day, when the trees were once more clothed in fresh green, the King of the country was hunting in the forest, and followed a roe, and as it had fled into the thicket which shut in this part of the forest, he got off his horse, tore the bushes asunder, and cut himself a path with his sword. When he had at last forced his way through, he saw a wonderfully beautiful maiden sitting under the tree; and she sat there and was entirely covered with her golden hair down to her very feet. He stood still and looked at her full of surprise, then he spoke to her and said,“Who are you? Why are you sitting here in the wilderness?”But she gave no answer, for she could not open her mouth. The King continued,“Will you go with me to my castle?”Then she just nodded her head a little. The King took her in his arms, carried her to his horse, and rode home with her, and when he reached the royal castle he caused her to be dressed in beautiful garments, and gave her all things in abundance. Although she could not speak, she was still so beautiful and charming that he began to love her with all his heart, and it was not long before he married her.",
+        "After a year or so had passed, the Queen brought a son into the world. Thereupon the Virgin Mary appeared to her in the night when she lay in her bed alone, and said,“If you will tell the truth and confess that you did unlock the forbidden door, I will open your mouth and give you back your speech, but if you persever in your sin, and deniest obstinately, I will take your new-born child away with me.”Then the queen was permitted to answer, but she remained hard, and said,“No, I did not open the forbidden door”; and the Virgin Mary took the new-born child from her arms, and vanished with it. Next morning when the child was not to be found, it was whispered among the people that the Queen was a man-eater, and had put her own child to death. She heard all this and could say nothing to the contrary, but the King would not believe it, for he loved her so much.",
+        "When a year had gone by the Queen again bore a son, and in the night the Virgin Mary again came to her, and said,“If you will confess that you opened the forbidden door, I will give you your child back and untie your tongue; but if you continue in sin and deny it, I will take away with me this new child also.”Then the Queen again said,“No, I did not open the forbidden door;”and the Virgin took the child out of her arms, and away with her to heaven. Next morning, when this child also had disappeared, the people declared quite loudly that the Queen had devoured it, and the King's councillors demanded that she should be brought to justice. The King, however, loved her so dearly that he would not believe it, and commanded the councillors under pain of death not to say any more about it.",
+        "The following year the Queen gave birth to a beautiful little daughter, and for the third time the Virgin Mary appeared to her in the night and said,“Follow me.”She took the Queen by the hand and led her to heaven, and showed her there her two eldest children, who smiled at her, and were playing with the ball of the world. When the Queen rejoiced thereat, the Virgin Mary said,“Is your heart not yet softened? If you will own that you opened the forbidden door, I will give you back your two little sons.”But for the third time the Queen answered,“No, I did not open the forbidden door.”Then the Virgin let her sink down to earth once more, and took from her likewise her third child.",
+        "Next morning, when the loss was reported abroad, all the people cried loudly,“The Queen is a man-eater. She must be judged,”and the King was no longer able to restrain his councillors. Thereupon a trial was held, and as she could not answer, and defend herself, she was condemned to be burnt at the stake. The wood was got together, and when she was fast bound to the stake, and the fire began to burn round about her, the hard ice of pride melted, her heart was moved by repentance, and she thought,“If I could but confess before my death that I opened the door.”Then her voice came back to her, and she cried out loudly,“Yes, Mary, I did it;”and straight-way rain fell from the sky and extinguished the flames of fire, and a light broke forth above her, and the Virgin Mary descended with the two little sons by her side, and the new-born daughter in her arms. She spoke kindly to her, and said,“He who repents his sin and acknowledges it, is forgiven.”Then she gave her the three children, untied her tongue, and granted her happiness for her whole life."
+      ]
     },
     {
-      "zh": "在愿望还能变成现实的古代，有一个国王，他的几个女儿一个个都很漂亮。国王的幼女尤其美丽，见多识广的太阳每次照着她的面庞，也感到惊奇异常。王宫附近有一座幽暗的大森林，森林里一株老菩提树下面有一口井。炎热的白天，公主常到森林里去，坐在清凉的水井旁边，觉得无聊时，就把一只金球抛到天上，再接住它，这金球是她心爱的玩具。",
-      "en": "In olden times when wishing still helped one, there lived a king whose daughters were all beautiful, but the youngest was so beautiful that the sun itself, which has seen so much, was astonished whenever it shone in her face. Close by the King's castle lay a great dark forest, and under an old lime-tree in the forest was a well, and when the day was very warm, the King's child went out into the forest and sat down by the side of the cool fountain, and when she was bored she took a golden ball, and threw it up on high and caught it, and this ball was her favorite plaything."
+      "chapter_idx": 3,
+      "title_zh": "忠诚的约翰内斯",
+      "title_en": "Faithful John",
+      "pairs": [
+        {
+          "zh": "# 忠诚的约翰内斯",
+          "en": "# Faithful John"
+        },
+        {
+          "zh": "忠诚的约翰内斯",
+          "en": "Faithful John"
+        },
+        {
+          "zh": "从前有一个老国王，得了重病，他想：“我看来好不了了。”便说：“叫忠诚的约翰内斯进来。”忠诚的约翰内斯是他最心爱的侍从，因为他一生对国王忠贞不渝，所以大家都这么叫他。约翰来到床前，国王对他说：“忠诚的约翰内斯，我觉得我快要死了，唯一不放心的是我的儿子，他还年轻，有时遇事缺乏主见。你要答应我，教给他必须知道的一切，当他的养父，否则我死不瞑目。”忠诚的约翰内斯回答说：“我决不离开他，一定忠诚地为他效劳，即使牺牲自己的生命也在所不辞。”老国王说：“那我死也放心了。”接着又说：“我死后你要带他看看这整座宫殿，看宫中所有房间、大厅、金库和金库里的全部珍宝，但是不要让他看长廊尽头的那个房间，因为房间里面藏有金屋公主的塑像，他要是看见她的塑像，会对她产生热烈的爱情，会晕过去，会因她而陷入极大的危险。你要保护他，不要让这种事情发生。”忠诚的约翰内斯听了国王的话，再次把手伸给他，国王不再说话，头往枕头上一靠就去世了。",
+          "en": "There was once on a time an old king who was ill, and thought to himself,“I am lying on what must be my death-bed.”Then said he,“Tell Faithful John to come to me.”Faithful John was his favourite servant, and was so called, because he had for his whole life long been so true to him. When therefore he came beside the bed, the King said to him,“Most faithful John, I feel my end approaching, and have no anxiety except about my son. He is still of tender age, and cannot always know how to guide himself. If you do not promise me to teach him everything that he ought to know, and to be his foster-father, I cannot close my eyes in peace.”Then answered Faithful John,“I will not forsake him, and will serve him with fidelity, even if it should cost me my life.”At this, the old King said,“Now I die in comfort and peace.”Then he added,“After my death, you shall show him the whole castle: all the chambers, halls, and vaults, and all the treasures which lie therein, but the last chamber in the long gallery, in which is the picture of the princess of the Golden Dwelling, shall you not show. If he sees that picture, he will fall violently in love with her, and will drop down in a swoon, and go through great danger for her sake, therefore you must protect him from that.”And when Faithful John had once more given his promise to the old King about this, the King said no more, but laid his head on his pillow, and died."
+        },
+        {
+          "zh": "将老国王安葬之后，忠诚的约翰内斯对年轻的国王讲了他向临终的老国王许下的诺言，他说：“我一定信守诺言，像对老国王一样对你忠诚，即使牺牲自己的生命。”服丧期结束了，忠诚的约翰内斯对年轻的国王说：“现在是你看一看你的遗产的时候了：我要领你看一看你父王的宫殿。”于是他领着年轻的国王上上下下转遍各处，让他看了所有的珍宝财富、豪华宫室，唯独没打开那间收藏着危险的塑像的房间。那塑像安放在一开门就能见到的地方，制作精美绝伦，令人感到那是真人、活人，世上再没有比她更美丽、更可爱的女子了。年轻的国王发现忠诚的约翰内斯总是从一扇门前径直走过，便说：“你为什么从不打开这扇门让我看？”",
+          "en": "When the old King had been carried to his grave, Faithful John told the young King all that he had promised his father on his deathbed, and said,“This will I assuredly keep, and will be faithful to you as I have been faithful to him, even if it should cost me my life.”When the mourning was over, Faithful John said to him,“It is now time that you shouldst see your inheritance. I will show you your father's palace.”Then he took him about everywhere, up and down, and let him see all the riches, and the magnificent apartments, only there was one room which he did not open, that in which hung the dangerous picture. The picture, however, was so placed that when the door was opened you looked straight on it, and it was so admirably painted that it seemed to breathe and live, and there was nothing more charming or more beautiful in the whole world. The young King noticed, however, that Faithful John always walked past this one door, and said,“Why do you never open this one for me?”"
+        },
+        {
+          "zh": "约翰内斯回答说：“这里面有些东西会吓着你。”",
+          "en": "“There is something within it,”he replied,“which would terrify you.”"
+        },
+        {
+          "zh": "国王答道：“这座宫殿我都看完了，我很想知道里面有什么东西。”说着走过去用力推门。",
+          "en": "But the King answered,“I have seen all the palace, and I want to know what is in this room also,”and he went and tried to break open the door by force."
+        },
+        {
+          "zh": "忠诚的约翰内斯劝阻他说：“你父王临终前我答应过他，不让你看这房间里的东西，因为它会给你和我带来灾难。”",
+          "en": "Then Faithful John held him back and said,“I promised your father before his death that you should not see that which is in this chamber, it might bring the greatest misfortune on you and on me.”"
+        },
+        {
+          "zh": "“啊，不！”年轻的国王回答，“我不进去，必遭毁灭，不亲眼见到它，我会日夜不得安宁。你不把门打开，我就不走。”",
+          "en": "“Ah, no,”replied the young King,“if I do not go in, it will be my certain destruction. I should have no rest day or night until I had seen it with my own eyes. I shall not leave the place now until you have unlocked the door.”"
+        },
+        {
+          "zh": "忠诚的约翰内斯见劝阻无效，便唉声叹气、心情沉重地从一大串钥匙里找出那把钥匙。他一打开门，就抢先跨进房间，想用自己的身体挡住国王的视线，让他看不见那尊塑像。可是有什么用呢？国王踮起脚尖，从他肩膀上方望去。当他瞥见那美艳绝伦、珠光宝气的少女塑像，一下子就晕倒在地上。忠诚的约翰内斯把他抱起来放在床上，满腹忧愁，他想：“大祸临头了，上帝啊，这该怎么办啊？”他给他灌葡萄酒，直至他恢复知觉。国王开口第一句话就是：“啊！那美丽的塑像是谁？”",
+          "en": "Then Faithful John saw that there was no help for it now, and with a heavy heart and many sighs, sought out the key from the great bunch. When he had opened the door, he went in first, and thought by standing before him he could hide the portrait so that the King should not see it in front of him, but what good was this? The King stood on tip-toe and saw it over his shoulder. And when he saw the portrait of the maiden, which was so magnificent and shone with gold and precious stones, he fell fainting to the ground. Faithful John took him up, carried him to his bed, and sorrowfully thought,“The misfortune has befallen us, Lord God, what will be the end of it?”Then he strengthened him with wine, until he came to himself again. The first words the King said were,“Ah, the beautiful portrait! whose it it?”"
+        },
+        {
+          "zh": "“是金屋公主。”忠诚的约翰内斯回答说。",
+          "en": "“That is the princess of the Golden Dwelling,”answered Faithful John."
+        },
+        {
+          "zh": "国王又说：“即便树上所有的树叶都是舌头，也说不尽我对她的挚爱，为了得到她，我愿付出我的生命。你是我最忠诚的约翰内斯，你必须帮助我。”",
+          "en": "Then the King continued,“My love for her is so great, that if all the leaves on all the trees were tongues, they could not declare it. I will give my life to win her. You are my most Faithful John, you must help me.”"
+        },
+        {
+          "zh": "忠诚的臣仆想了很久，不知如何是好，因为仅仅要见公主一面，就很不容易。最后，他终于想出个办法，便对国王说：“公主身边的一切，桌子、椅子、盘碗酒杯，所有家用器皿，都是金子做的。你的宝物中有五吨黄金，可以拿出一吨来，让国中的金匠制作成各式各样的器皿用具，各式各样的飞禽走兽、珍稀动物，她一定会喜欢这些物件，我们就带着这些东西去碰一碰运气。”",
+          "en": "The faithful servant considered within himself for a long time how to set about the matter, for it was difficult even to obtain a sight of the King's daughter. At length he thought of a way, and said to the King,“Everything which she has about her is of gold—-tables, chairs, dishes, glasses, bowls, and household furniture. Among your treasures are five tons of gold;let one of the goldsmiths of the kingdom fashion these into all manner of vessels and utensils, into all kinds of birds, wild beasts and strange animals, such as may please her, and we will go there with them and try our luck.”"
+        },
+        {
+          "zh": "于是国王召集全国金匠，命令他们日夜赶工，终于制成华美无比的精品。一切装船完毕，忠诚的约翰内斯换上商人的服装，国王同样乔装打扮，让人完全认不出他们。然后他们漂洋过海，航行了很久很久，终于来到金屋公主居住的城市。",
+          "en": "The King ordered all the goldsmiths to be brought to him, and they had to work night and day until at last the most splendid things were prepared. When everything was stowed on board a ship, Faithful John put on the dress of a merchant, and the King was forced to do the same in order to make himself quite unrecognizable. Then they sailed across the sea, and sailed on until they came to the town wherein dwelt the princess of the Golden Dwelling."
+        },
+        {
+          "zh": "忠诚的约翰内斯让国王在船上等他。他说：“说不定我会把金屋公主带来，因此你要把一切收拾得整整齐齐，把黄金器皿陈列起来，把整条船装饰得漂漂亮亮的。”说着，他把各种金器拣一些放在衣兜里，上岸直奔王宫。到了宫中庭院，只见一个美丽的姑娘站在井边，手提两只金桶打水。她提着晶亮晶亮的水要走的时候，一转身，看见一个陌生人，就问他是谁。他回答：“我是商人。”便打开衣兜让她看。她不禁叫起来：“啊，多美的金器啊！”她放下水桶，一件一件地仔细观赏。姑娘说：“我要让公主看看，她非常喜爱金器，会把您的金器全部都买下来的。”她拉着他的手，把他领进宫里，因为她是个侍女。公主见了这些金货，非常高兴，她说：“这些金器做得这么好，我要全都买下来。”但是忠诚的约翰内斯说：“我只是一个富商的仆人，我带到这儿来的珍宝，跟我主人的船上的比起来，算不了什么，他那些都是古往今来最考究、最贵重的金器。”她要他把所有的金器都拿出来，他说：“都搬出来要花好几天时间，东西太多了，要好几个大厅才能陈列得开，您宫里地方不够。”这番话更加激起了公主的好奇心和欲望，她终于说：“带我到船上去吧，我要亲自看看你家主人的珍宝。”",
+          "en": "Faithful John bade the King stay behind on the ship, and wait for him.“Perhaps I shall bring the princess with me,”said he,“therefore see that everything is in order; have the golden vessels set out and the whole ship decorated.”Then he gathered together in his apron all kinds of gold things, went on shore and walked straight to the royal palace. When he entered the courtyard of the palace, a beautiful girl was standing there by the well with two golden buckets in her hand, drawing water with them. And when she was just turning round to carry away the sparkling water she saw the stranger, and asked who he was. So he answered,“I am a merchant,”and opened his apron, and let her look in. Then she cried,“Oh, what beautiful gold things!”and put her pails down and looked at the golden wares one after the other. Then said the girl,“The princess must see these, she has such great pleasure in golden things, that she will buy all you have.”She took him by the hand and led him upstairs, for she was the waiting-maid. When the King's daughter saw the wares, she was quite delighted and said,“They are so beautifully worked, that I will buy them all from you.”But Faithful John said,“I am only the servant of a rich merchant. The things I have here are not to be compared with those my master has in his ship. They are the most beautiful and valuable things that have ever been made in gold.”When she wanted to have everything brought up to her there, he said,“There are so many of them that it would take a great many days to do that, and so many rooms would be required to exhibit them, that your house is not big enough.”Then her curiosity and longing were still more excited, until at last she said,“Conduct me to the ship, I will go there myself, and behold the treasures of your master.”"
+        },
+        {
+          "zh": "于是忠诚的约翰内斯领着公主向他们那条船走去，心里非常高兴。国王见她本人比那塑像还要美丽得多，乐得一颗心都快蹦出来了。她上了船，国王把她接进舱中；忠诚的约翰内斯留在舵手身边，下令开船离岸，他说：“把所有船帆都升起来，船要疾驶如飞，就像空中的鸟儿一样。”船舱里，国王向公主一件一件展示金器：金碗、金杯、金盆、金钵、黄金制作的飞禽走兽、珍稀动物。看完最后一件金器，她向商人道谢，准备回家，走到船舷，只见船已远离陆地，在大海上扬帆疾驶。“啊，”她失声惊呼，“我上当了，被人诱拐，落入商人手里，不如死了好！”国王握住她的手说：“我不是商人，我是个国王，出身高贵，不亚于你。我之所以设计诱骗你，是因为我太爱你了。当我初次见到你的塑像，我就晕倒在地。”金屋公主听了这话，感到宽慰，对国王渐渐起了爱慕之心，终于欣然同意做他的妻子。",
+          "en": "At this Faithful John was quite delighted, and led her to the ship, and when the King saw her, he perceived that her beauty was even greater than the picture had represented it to be, and thought no other than that his heart would burst in twain. Then she boarded the ship, and the King led her within. Faithful John, however, remained with the helmsman, and ordered the ship to be pushed off, saying,“Set all sail, till it fly like a bird in the air.”Within, however, the King showed her the golden vessels, every one of them, also the wild beasts and strange animals. Many hours went by whilst she was seeing everything, and in her delight she did not observe that the ship was sailing away. After she had looked at the last,she thanked the merchant and wanted to go home, but when she came to the side of the ship, she saw that it was on the high seas far from land, and hurrying onwards with all sail set.“Ah,”cried she in her alarm,“I am betrayed! I am carried away and have fallen into the power of a merchant—-I would rather die!”The King, however, seized her hand, and said,“I am not a merchant. I am a king, and of no meaner origin than you are, and if I have carried you away with subtlety, that has come to pass because of my exceeding great love for you. The first time that I looked on your portrait, I fell fainting to the ground.”When the princess of the Golden Dwelling heard this, she was comforted, and her heart was drawn to him, so that she willingly consented to be his wife."
+        },
+        {
+          "zh": "他们在大海上航行，有一天，忠诚的约翰内斯坐在船头奏乐，看见空中飞来三只乌鸦。他便不再弹奏，聚精会神听乌鸦谈话，因为他精通鸟语。一只乌鸦叫道：“哎，他带金屋公主回家了。”",
+          "en": "It so happened, while they were sailing onwards over the deep sea, that Faithful John, who was sitting on the fore part of the vessel, making music, saw three ravens in the air, which came flying towards them. On this he stopped playing and listened to what they were saying to each other, for that he well understood. One cried,“Oh, there he is carrying home the princess of the Golden Dwelling.”"
+        },
+        {
+          "zh": "“是的，”第二只乌鸦说，“他还没得到她。”",
+          "en": "“Yes,”replied the second,“but he has not got her yet.”"
+        },
+        {
+          "zh": "第三只说：“他得到她了，她在船上，坐在他身边。”",
+          "en": "Said the third,“But he has got her, she is sitting beside him in the ship.”"
+        },
+        {
+          "zh": "第一只乌鸦又叫起来：“那有什么用！他们上岸时，会有一匹枣红马向他迎面奔来，说不定他要跃上马背，他一骑上马背，这匹马就驮着他奔上天空，他就永远见不到自己的未婚妻了。”",
+          "en": "Then the first began again, and cried,“What good will that do him? When they reach land a chestnut horse will leap forward to meet him, and the prince will want to mount it, but if he does that, it will run away with him, and rise up into the air with him, and he will never see his maiden more.”"
+        },
+        {
+          "zh": "第三只乌鸦说：“那就没办法解救了？”",
+          "en": "Spoke the second,“But is there no escape?”"
+        },
+        {
+          "zh": "“啊，有办法，如果有另外一个人迅速骑上去，拔出马鞍上枪套里的火枪，射杀那匹马，年轻的国王就得救了。可是这法子谁知道！如果谁知道这法子，又告诉给国王，谁就会从脚趾头到膝盖变成石头。”",
+          "en": "“Oh, yes, if someone else mounts it swiftly, and takes out the pistol which he will find in its holster, and shoots the horse dead, the young King is saved. But who knows that? And whosoever does know it, and tells it to him, will be turned to stone from the toe to the knee.”"
+        },
+        {
+          "zh": "第二只乌鸦说：“我知道的还要多。杀了那匹马，并不等于年轻的国王就得到他的未婚妻了！他们一同走进王宫的时候，那里有一个大盆，里面放着一件做好了的结婚礼服，看上去像是金丝银线织成的，其实只不过是硫黄和沥青做成的，国王一穿上它，就会被烧成灰烬。”",
+          "en": "Then said the second,“I know more than that; even if the horse be killed, the young King will still not keep his bride. When they go into the castle together, a wrought bridal garment will be lying there in a dish, and looking as if it were woven of gold and silver; it is, however, nothing but sulphur and pitch, and if he put it on, it will burn him to the very bone and marrow.”"
+        },
+        {
+          "zh": "“啊，办法是有，”第二只乌鸦回答说，“如果有人戴上手套，抓起礼服，把它扔进火里烧掉，年轻的国王就得救了。没用！没用！这法子谁知道！如果谁知道这法子，又告诉给国王，谁就会从膝盖到心脏半个身子都变成石头。”",
+          "en": "Said the third,“Is there no escape at all?”"
+        },
+        {
+          "zh": "第三只乌鸦说：“我知道的还要多。烧了结婚礼服，也还不等于年轻的国王就得到他的未婚妻了。婚礼之后，舞会开始，年轻的王后突然倒下，面色煞白，像死了一般，这时得有个男子把她抱起来，从她的右胸脯吸三滴血，再喷出来，否则她就会死掉。但是，如果有人知道这法子又泄漏出去，他从头顶到脚趾头全身就都会变成石头。”",
+          "en": "“Oh, yes,”replied the second,“if any one with gloves on seizes the garment and throws it into the fire and burns it, the young King will be saved.“But what good will that do? Whosoever knows it and tells it to him, half his body will become stone from the knee to the heart.”"
+        },
+        {
+          "zh": "三只乌鸦交谈完就飞走了。忠诚的约翰内斯什么都听明白了，他从此变得沉默寡言，暗自忧伤，因为，如果他不把听到的话告诉给主人，主人将遭到不幸；如果告诉他，自己必将丧命。终于，他还是对自己说：“我要救我的主人，即使为此毁了我自己。”",
+          "en": "Then said the third,“I know still more; even if the bridal garment be burnt, the young King will still not have his bride. After the wedding, when the dancing begins and the young Queen is dancing, she will suddenly turn pale and fall down as if dead, and if some one does not lift her up and draw three drops of blood from her right breast and spit them out again, she will die. But if any one who knows that were to declare it, he would become stone from the crown of his head to the sole of his foot.”"
+        },
+        {
+          "zh": "他们上岸的时候，果然真像乌鸦所说的那样，迎面奔来一匹枣红马。“太好了！”国王说，“就骑它回宫。”说罢就要上马，但忠诚的约翰内斯抢在他前面飞身上马，拔出枪套里的枪，打死了那匹马。那些不满忠诚的约翰内斯的侍从一起大叫起来：“这么漂亮的马竟然给杀了，真可恶！国王还想骑它回宫呢！”但国王说：“安静！让他去吧，他是我最忠诚的约翰内斯，他这么做一定有他的道理，谁知道呢！”",
+          "en": "When the ravens had spoken of this together, they flew onwards, and Faithful John had well understood everything, but from that time forth he became quiet and sad, for if he concealed what he had heard from his master, the latter would be unfortunate, and if he disclosed it to him, he himself must sacrifice his life. At length, however, he said to himself,“I will save my master, even if it bring destruction on myself.”"
+        },
+        {
+          "zh": "他们进宫，殿堂上有一个大盆，里面放着一件做好了的结婚礼服，外表看上去是金丝银线织成的。年轻的国王径直朝它走去，正要伸手去取，忠诚的约翰内斯推开国王的手，戴上手套，一把抓起礼服扔进火里烧掉了。那些侍从又叫嚷开了：“你们看，他居然把国王的结婚礼服给烧了！”但年轻的国王说：“谁知道这有什么好处！让他去吧，他是我最忠诚的约翰内斯。”",
+          "en": "When therefore they came to shore, all happened as had been foretold by the ravens, and a magnificent chestnut horse sprang forward.“Good,”said the King,“he shall carry me to my palace,”and was about to mount it when Faithful John got before him, jumped quickly on it, drew the pistol out of the holster, and shot the horse. Then the other attendants of the King, who were not very fond of Faithful John, cried,“How shameful to kill the beautiful animal, that was to have carried the King to his palace.”But the King said,“Hold your peace and leave him alone, he is my most faithful John, who knows what good may come of this!”"
+        },
+        {
+          "zh": "婚礼之后开始跳舞。忠诚的约翰内斯注视着王后的面庞，忽然，她面容苍白，倒在地上，像死人一样。约翰内斯一跃而起，奔上前去，把她抱起来，抱进一间房间，让她躺下。他跪下，从她的右乳房吮吸了三滴血，又喷了出来。她随即又能呼吸，恢复了过来。国王目睹这一幕，他不明白忠诚的约翰内斯为什么这样做，勃然大怒，高声说：“把他关进监牢。”",
+          "en": "They went into the palace, and in the hall there stood a dish, and therein lay the bridal garment looking no otherwise than as if it were made of gold and silver. The young King went towards it and was about to take hold of it, but Faithful John pushed him away, seized it with gloves on, carried it quickly to the fire and burnt it. The other attendants again began to murmur, and said,“Behold, now he is even burning the King's bridal garment!”But the young King said,“Who knows what good he may have done, leave him alone, he is my most faithful John.”"
+        },
+        {
+          "zh": "第二天早晨，忠诚的约翰内斯被判处绞刑，押赴刑场。当他站在绞刑台上将被处决的时候，他说：“要被处死的人都被允许讲一次话，我也有这个权利吗？”",
+          "en": "And now the wedding was solemnized: the dance began, and the bride also took part in it; then Faithful John was watchful and looked into her face, and suddenly she turned pale and fell to the ground, as if she were dead. On this he ran hastily to her, lifted her up and bore her into a chamber—-then he laid her down, and knelt and sucked the three drops of blood from her right breast, and spat them out. Immediately she breathed again and recovered herself, but the young King had seen this, and being ignorant why Faithful John had done it, was angry and cried,“Throw him into a dungeon.”"
+        },
+        {
+          "zh": "“是的，”国王回答，“也给你这个权利。”",
+          "en": "Next morning Faithful John was condemned, and led to the gallows, and when he stood on high, and was about to be executed, he said,“Every one who has to die is permitted before his end to make one last speech;may I too claim the right?”"
+        },
+        {
+          "zh": "忠诚的约翰内斯说：“判我有罪是不公正的，我一贯对你忠心耿耿。”于是他讲了在海上听到的乌鸦的谈话，以及为了拯救主人，他必须做这一切。国王听了以后，大声喊道：“啊，我最忠诚的约翰内斯，赦免！赦免！快把他带下来。”可是忠诚的约翰内斯说完最后一句话，已经毫无生气，从台上摔下来，变成了石头人。",
+          "en": "“Yes,”answered the King,“it shall be granted unto you.”"
+        },
+        {
+          "zh": "国王和王后为这件事非常难过。国王说：“啊，他这样忠心耿耿，我竟然恩将仇报！”他派人扶起石像，把它竖立在自己卧室的床边。每当望着这尊石像，他就哭泣说：“啊，我最忠诚的约翰内斯，要是能让你起死回生那该多好啊！”",
+          "en": "Then said Faithful John,“I am unjustly condemned, and have always been true to you,”and he related how he had hearkened to the conversation of the ravens when on the sea, and how he had been obliged to do all these things in order to save his master. Then cried the King,“Oh, my most Faithful John. Pardon, pardon—-bring him down.”But as Faithful John spoke the last word he had fallen down lifeless and become a stone."
+        },
+        {
+          "zh": "过了一段时间，王后生了双胞胎，两个小男孩。小王子渐渐长大，他们是王后的开心果。有一次，王后上教堂去了，两个孩子坐在父亲身边玩儿，国王又满怀伤痛地望着石像叹息道：“啊，我最忠诚的约翰内斯，要是能让你起死回生那该多好啊！”",
+          "en": "Thereupon the King and the Queen suffered great anguish, and the King said,“Ah, how ill I have requited great fidelity!”and ordered the stone figure to be taken up and placed in his bedroom beside his bed. And as often as he looked on it he wept and said,“Ah, if I could bring you to life again, my most faithful John.”"
+        },
+        {
+          "zh": "这时石像开口了，它说：“能，你能让我起死回生，只要你肯为此舍弃你最心爱的东西。”",
+          "en": "Some time passed and the Queen bore twins, two sons who grew fast and were her delight. Once when the Queen was at church and the the father was sitting with his two shildren playing beside him, he looked at the stone figure, sighed, and full of grief again he said,“Ah, if I could but bring you to life again, my most faithful John.”"
+        },
+        {
+          "zh": "国王大声说：“为了你，我愿舍弃我在世上拥有的一切。”",
+          "en": "Then the stone began to speak and said,“You can bring me to life again if you will use for that purpose what is dearest to you.”"
+        },
+        {
+          "zh": "石像又说：“如果你亲手砍下你的两个孩子的头，把他们的血抹在我的身上，我就能重新获得生命。”",
+          "en": "Then cried the King,“I will give everything I have in the world for you.”"
+        },
+        {
+          "zh": "国王一听要他亲手杀死自己最心爱的孩子，惊骇异常，但他想到约翰内斯是为他而死的，便拔剑亲手砍下了两个孩子的头。当他用孩子的血涂抹了石像，石像立刻重获生机，忠诚的约翰内斯变成精神奕奕的活人，健康地站在他面前。他对国王说：“你的真诚应当获得报答。”他接上孩子们的头，用他们的血涂抹伤口，只一刹那，孩子就痊愈了，又活蹦乱跳，继续玩耍，好像什么事情都没有发生似的。国王心里非常高兴，他看见王后回来，让忠诚的约翰内斯和两个孩子躲在一个大柜橱里面。她一进门，国王就对她说：“你在教堂祈祷了吗？”",
+          "en": "The stone continued,“If you will cut off the heads of your two children with your own hand, and sprinkle me with their blood, I shall be restored to life.”"
+        },
+        {
+          "zh": "“祈祷了，”她回答，“可我心里总想着忠诚的约翰内斯，他为了我们，遭遇了这么大的不幸。”",
+          "en": "The King was terrified when he heard that he himself must kill his dearest children, but he thought of faithful John's great fidelity, and how he had died for him, drew his sword, and with his own hand cut off the children's heads. And when he had smeared the stone with their blood, life returned to it, and Faithful John stood once more safe and healthy before him. He said to the King,“Your truth shall not go unrewarded,”and took the heads of the children, put them on again, and rubbed the wounds with their blood, on which they became whole again immediately, and jumped about, and went on playing as if nothing had happened. Then the King was full of joy, and when he saw the Queen coming he hid Faithful John and the two children in a great cupboard. When she entered, he said to her,“Have you been praying in the church?”"
+        },
+        {
+          "zh": "国王说：“亲爱的妻子，我们可以使他重新获得生命，但要以我们的两个幼子为代价，我们必须牺牲他们。”",
+          "en": "“Yes,”answered she,“but I have constantly been thinking of Faithful John and what misfortune has befallen him through us.”"
+        },
+        {
+          "zh": "王后面色惨白，心中惊骇，但是她说：“我们应该这样做，为了报答他伟大的忠诚。”",
+          "en": "Then said he,“Dear wife, we can give him his life again, but it will cost us our two little sons, whom we must sacrifice.”"
+        },
+        {
+          "zh": "国王很高兴她的想法和自己一样，他跑去打开柜橱，叫孩子们和忠诚的约翰内斯出来，国王说：“赞美上帝，他得救了，我们也没有失去我们的两个孩子！”并对她讲了事情的经过。从此他们一起过着幸福美满的生活，一直到老。",
+          "en": "The Queen turned pale, and her heart was full of terror, but she said,“We owe it to him, for his great fidelity.”"
+        },
+        {
+          "zh": "",
+          "en": "Then the King was rejoiced that she thought as he had thought, and went and opened the cupboard, and brought forth Faithful John and the children, and said,“God be praised, he is delivered, and we have our little sons again also,”and told her how everything had occurred. Then they dwelt together in much happiness until their death."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 忠诚的约翰内斯",
+        "忠诚的约翰内斯",
+        "从前有一个老国王，得了重病，他想：“我看来好不了了。”便说：“叫忠诚的约翰内斯进来。”忠诚的约翰内斯是他最心爱的侍从，因为他一生对国王忠贞不渝，所以大家都这么叫他。约翰来到床前，国王对他说：“忠诚的约翰内斯，我觉得我快要死了，唯一不放心的是我的儿子，他还年轻，有时遇事缺乏主见。你要答应我，教给他必须知道的一切，当他的养父，否则我死不瞑目。”忠诚的约翰内斯回答说：“我决不离开他，一定忠诚地为他效劳，即使牺牲自己的生命也在所不辞。”老国王说：“那我死也放心了。”接着又说：“我死后你要带他看看这整座宫殿，看宫中所有房间、大厅、金库和金库里的全部珍宝，但是不要让他看长廊尽头的那个房间，因为房间里面藏有金屋公主的塑像，他要是看见她的塑像，会对她产生热烈的爱情，会晕过去，会因她而陷入极大的危险。你要保护他，不要让这种事情发生。”忠诚的约翰内斯听了国王的话，再次把手伸给他，国王不再说话，头往枕头上一靠就去世了。",
+        "将老国王安葬之后，忠诚的约翰内斯对年轻的国王讲了他向临终的老国王许下的诺言，他说：“我一定信守诺言，像对老国王一样对你忠诚，即使牺牲自己的生命。”服丧期结束了，忠诚的约翰内斯对年轻的国王说：“现在是你看一看你的遗产的时候了：我要领你看一看你父王的宫殿。”于是他领着年轻的国王上上下下转遍各处，让他看了所有的珍宝财富、豪华宫室，唯独没打开那间收藏着危险的塑像的房间。那塑像安放在一开门就能见到的地方，制作精美绝伦，令人感到那是真人、活人，世上再没有比她更美丽、更可爱的女子了。年轻的国王发现忠诚的约翰内斯总是从一扇门前径直走过，便说：“你为什么从不打开这扇门让我看？”",
+        "约翰内斯回答说：“这里面有些东西会吓着你。”",
+        "国王答道：“这座宫殿我都看完了，我很想知道里面有什么东西。”说着走过去用力推门。",
+        "忠诚的约翰内斯劝阻他说：“你父王临终前我答应过他，不让你看这房间里的东西，因为它会给你和我带来灾难。”",
+        "“啊，不！”年轻的国王回答，“我不进去，必遭毁灭，不亲眼见到它，我会日夜不得安宁。你不把门打开，我就不走。”",
+        "忠诚的约翰内斯见劝阻无效，便唉声叹气、心情沉重地从一大串钥匙里找出那把钥匙。他一打开门，就抢先跨进房间，想用自己的身体挡住国王的视线，让他看不见那尊塑像。可是有什么用呢？国王踮起脚尖，从他肩膀上方望去。当他瞥见那美艳绝伦、珠光宝气的少女塑像，一下子就晕倒在地上。忠诚的约翰内斯把他抱起来放在床上，满腹忧愁，他想：“大祸临头了，上帝啊，这该怎么办啊？”他给他灌葡萄酒，直至他恢复知觉。国王开口第一句话就是：“啊！那美丽的塑像是谁？”",
+        "“是金屋公主。”忠诚的约翰内斯回答说。",
+        "国王又说：“即便树上所有的树叶都是舌头，也说不尽我对她的挚爱，为了得到她，我愿付出我的生命。你是我最忠诚的约翰内斯，你必须帮助我。”",
+        "忠诚的臣仆想了很久，不知如何是好，因为仅仅要见公主一面，就很不容易。最后，他终于想出个办法，便对国王说：“公主身边的一切，桌子、椅子、盘碗酒杯，所有家用器皿，都是金子做的。你的宝物中有五吨黄金，可以拿出一吨来，让国中的金匠制作成各式各样的器皿用具，各式各样的飞禽走兽、珍稀动物，她一定会喜欢这些物件，我们就带着这些东西去碰一碰运气。”",
+        "于是国王召集全国金匠，命令他们日夜赶工，终于制成华美无比的精品。一切装船完毕，忠诚的约翰内斯换上商人的服装，国王同样乔装打扮，让人完全认不出他们。然后他们漂洋过海，航行了很久很久，终于来到金屋公主居住的城市。",
+        "忠诚的约翰内斯让国王在船上等他。他说：“说不定我会把金屋公主带来，因此你要把一切收拾得整整齐齐，把黄金器皿陈列起来，把整条船装饰得漂漂亮亮的。”说着，他把各种金器拣一些放在衣兜里，上岸直奔王宫。到了宫中庭院，只见一个美丽的姑娘站在井边，手提两只金桶打水。她提着晶亮晶亮的水要走的时候，一转身，看见一个陌生人，就问他是谁。他回答：“我是商人。”便打开衣兜让她看。她不禁叫起来：“啊，多美的金器啊！”她放下水桶，一件一件地仔细观赏。姑娘说：“我要让公主看看，她非常喜爱金器，会把您的金器全部都买下来的。”她拉着他的手，把他领进宫里，因为她是个侍女。公主见了这些金货，非常高兴，她说：“这些金器做得这么好，我要全都买下来。”但是忠诚的约翰内斯说：“我只是一个富商的仆人，我带到这儿来的珍宝，跟我主人的船上的比起来，算不了什么，他那些都是古往今来最考究、最贵重的金器。”她要他把所有的金器都拿出来，他说：“都搬出来要花好几天时间，东西太多了，要好几个大厅才能陈列得开，您宫里地方不够。”这番话更加激起了公主的好奇心和欲望，她终于说：“带我到船上去吧，我要亲自看看你家主人的珍宝。”",
+        "于是忠诚的约翰内斯领着公主向他们那条船走去，心里非常高兴。国王见她本人比那塑像还要美丽得多，乐得一颗心都快蹦出来了。她上了船，国王把她接进舱中；忠诚的约翰内斯留在舵手身边，下令开船离岸，他说：“把所有船帆都升起来，船要疾驶如飞，就像空中的鸟儿一样。”船舱里，国王向公主一件一件展示金器：金碗、金杯、金盆、金钵、黄金制作的飞禽走兽、珍稀动物。看完最后一件金器，她向商人道谢，准备回家，走到船舷，只见船已远离陆地，在大海上扬帆疾驶。“啊，”她失声惊呼，“我上当了，被人诱拐，落入商人手里，不如死了好！”国王握住她的手说：“我不是商人，我是个国王，出身高贵，不亚于你。我之所以设计诱骗你，是因为我太爱你了。当我初次见到你的塑像，我就晕倒在地。”金屋公主听了这话，感到宽慰，对国王渐渐起了爱慕之心，终于欣然同意做他的妻子。",
+        "他们在大海上航行，有一天，忠诚的约翰内斯坐在船头奏乐，看见空中飞来三只乌鸦。他便不再弹奏，聚精会神听乌鸦谈话，因为他精通鸟语。一只乌鸦叫道：“哎，他带金屋公主回家了。”",
+        "“是的，”第二只乌鸦说，“他还没得到她。”",
+        "第三只说：“他得到她了，她在船上，坐在他身边。”",
+        "第一只乌鸦又叫起来：“那有什么用！他们上岸时，会有一匹枣红马向他迎面奔来，说不定他要跃上马背，他一骑上马背，这匹马就驮着他奔上天空，他就永远见不到自己的未婚妻了。”",
+        "第三只乌鸦说：“那就没办法解救了？”",
+        "“啊，有办法，如果有另外一个人迅速骑上去，拔出马鞍上枪套里的火枪，射杀那匹马，年轻的国王就得救了。可是这法子谁知道！如果谁知道这法子，又告诉给国王，谁就会从脚趾头到膝盖变成石头。”",
+        "第二只乌鸦说：“我知道的还要多。杀了那匹马，并不等于年轻的国王就得到他的未婚妻了！他们一同走进王宫的时候，那里有一个大盆，里面放着一件做好了的结婚礼服，看上去像是金丝银线织成的，其实只不过是硫黄和沥青做成的，国王一穿上它，就会被烧成灰烬。”",
+        "“啊，办法是有，”第二只乌鸦回答说，“如果有人戴上手套，抓起礼服，把它扔进火里烧掉，年轻的国王就得救了。没用！没用！这法子谁知道！如果谁知道这法子，又告诉给国王，谁就会从膝盖到心脏半个身子都变成石头。”",
+        "第三只乌鸦说：“我知道的还要多。烧了结婚礼服，也还不等于年轻的国王就得到他的未婚妻了。婚礼之后，舞会开始，年轻的王后突然倒下，面色煞白，像死了一般，这时得有个男子把她抱起来，从她的右胸脯吸三滴血，再喷出来，否则她就会死掉。但是，如果有人知道这法子又泄漏出去，他从头顶到脚趾头全身就都会变成石头。”",
+        "三只乌鸦交谈完就飞走了。忠诚的约翰内斯什么都听明白了，他从此变得沉默寡言，暗自忧伤，因为，如果他不把听到的话告诉给主人，主人将遭到不幸；如果告诉他，自己必将丧命。终于，他还是对自己说：“我要救我的主人，即使为此毁了我自己。”",
+        "他们上岸的时候，果然真像乌鸦所说的那样，迎面奔来一匹枣红马。“太好了！”国王说，“就骑它回宫。”说罢就要上马，但忠诚的约翰内斯抢在他前面飞身上马，拔出枪套里的枪，打死了那匹马。那些不满忠诚的约翰内斯的侍从一起大叫起来：“这么漂亮的马竟然给杀了，真可恶！国王还想骑它回宫呢！”但国王说：“安静！让他去吧，他是我最忠诚的约翰内斯，他这么做一定有他的道理，谁知道呢！”",
+        "他们进宫，殿堂上有一个大盆，里面放着一件做好了的结婚礼服，外表看上去是金丝银线织成的。年轻的国王径直朝它走去，正要伸手去取，忠诚的约翰内斯推开国王的手，戴上手套，一把抓起礼服扔进火里烧掉了。那些侍从又叫嚷开了：“你们看，他居然把国王的结婚礼服给烧了！”但年轻的国王说：“谁知道这有什么好处！让他去吧，他是我最忠诚的约翰内斯。”",
+        "婚礼之后开始跳舞。忠诚的约翰内斯注视着王后的面庞，忽然，她面容苍白，倒在地上，像死人一样。约翰内斯一跃而起，奔上前去，把她抱起来，抱进一间房间，让她躺下。他跪下，从她的右乳房吮吸了三滴血，又喷了出来。她随即又能呼吸，恢复了过来。国王目睹这一幕，他不明白忠诚的约翰内斯为什么这样做，勃然大怒，高声说：“把他关进监牢。”",
+        "第二天早晨，忠诚的约翰内斯被判处绞刑，押赴刑场。当他站在绞刑台上将被处决的时候，他说：“要被处死的人都被允许讲一次话，我也有这个权利吗？”",
+        "“是的，”国王回答，“也给你这个权利。”",
+        "忠诚的约翰内斯说：“判我有罪是不公正的，我一贯对你忠心耿耿。”于是他讲了在海上听到的乌鸦的谈话，以及为了拯救主人，他必须做这一切。国王听了以后，大声喊道：“啊，我最忠诚的约翰内斯，赦免！赦免！快把他带下来。”可是忠诚的约翰内斯说完最后一句话，已经毫无生气，从台上摔下来，变成了石头人。",
+        "国王和王后为这件事非常难过。国王说：“啊，他这样忠心耿耿，我竟然恩将仇报！”他派人扶起石像，把它竖立在自己卧室的床边。每当望着这尊石像，他就哭泣说：“啊，我最忠诚的约翰内斯，要是能让你起死回生那该多好啊！”",
+        "过了一段时间，王后生了双胞胎，两个小男孩。小王子渐渐长大，他们是王后的开心果。有一次，王后上教堂去了，两个孩子坐在父亲身边玩儿，国王又满怀伤痛地望着石像叹息道：“啊，我最忠诚的约翰内斯，要是能让你起死回生那该多好啊！”",
+        "这时石像开口了，它说：“能，你能让我起死回生，只要你肯为此舍弃你最心爱的东西。”",
+        "国王大声说：“为了你，我愿舍弃我在世上拥有的一切。”",
+        "石像又说：“如果你亲手砍下你的两个孩子的头，把他们的血抹在我的身上，我就能重新获得生命。”",
+        "国王一听要他亲手杀死自己最心爱的孩子，惊骇异常，但他想到约翰内斯是为他而死的，便拔剑亲手砍下了两个孩子的头。当他用孩子的血涂抹了石像，石像立刻重获生机，忠诚的约翰内斯变成精神奕奕的活人，健康地站在他面前。他对国王说：“你的真诚应当获得报答。”他接上孩子们的头，用他们的血涂抹伤口，只一刹那，孩子就痊愈了，又活蹦乱跳，继续玩耍，好像什么事情都没有发生似的。国王心里非常高兴，他看见王后回来，让忠诚的约翰内斯和两个孩子躲在一个大柜橱里面。她一进门，国王就对她说：“你在教堂祈祷了吗？”",
+        "“祈祷了，”她回答，“可我心里总想着忠诚的约翰内斯，他为了我们，遭遇了这么大的不幸。”",
+        "国王说：“亲爱的妻子，我们可以使他重新获得生命，但要以我们的两个幼子为代价，我们必须牺牲他们。”",
+        "王后面色惨白，心中惊骇，但是她说：“我们应该这样做，为了报答他伟大的忠诚。”",
+        "国王很高兴她的想法和自己一样，他跑去打开柜橱，叫孩子们和忠诚的约翰内斯出来，国王说：“赞美上帝，他得救了，我们也没有失去我们的两个孩子！”并对她讲了事情的经过。从此他们一起过着幸福美满的生活，一直到老。"
+      ],
+      "en_paragraphs": [
+        "# Faithful John",
+        "Faithful John",
+        "There was once on a time an old king who was ill, and thought to himself,“I am lying on what must be my death-bed.”Then said he,“Tell Faithful John to come to me.”Faithful John was his favourite servant, and was so called, because he had for his whole life long been so true to him. When therefore he came beside the bed, the King said to him,“Most faithful John, I feel my end approaching, and have no anxiety except about my son. He is still of tender age, and cannot always know how to guide himself. If you do not promise me to teach him everything that he ought to know, and to be his foster-father, I cannot close my eyes in peace.”Then answered Faithful John,“I will not forsake him, and will serve him with fidelity, even if it should cost me my life.”At this, the old King said,“Now I die in comfort and peace.”Then he added,“After my death, you shall show him the whole castle: all the chambers, halls, and vaults, and all the treasures which lie therein, but the last chamber in the long gallery, in which is the picture of the princess of the Golden Dwelling, shall you not show. If he sees that picture, he will fall violently in love with her, and will drop down in a swoon, and go through great danger for her sake, therefore you must protect him from that.”And when Faithful John had once more given his promise to the old King about this, the King said no more, but laid his head on his pillow, and died.",
+        "When the old King had been carried to his grave, Faithful John told the young King all that he had promised his father on his deathbed, and said,“This will I assuredly keep, and will be faithful to you as I have been faithful to him, even if it should cost me my life.”When the mourning was over, Faithful John said to him,“It is now time that you shouldst see your inheritance. I will show you your father's palace.”Then he took him about everywhere, up and down, and let him see all the riches, and the magnificent apartments, only there was one room which he did not open, that in which hung the dangerous picture. The picture, however, was so placed that when the door was opened you looked straight on it, and it was so admirably painted that it seemed to breathe and live, and there was nothing more charming or more beautiful in the whole world. The young King noticed, however, that Faithful John always walked past this one door, and said,“Why do you never open this one for me?”",
+        "“There is something within it,”he replied,“which would terrify you.”",
+        "But the King answered,“I have seen all the palace, and I want to know what is in this room also,”and he went and tried to break open the door by force.",
+        "Then Faithful John held him back and said,“I promised your father before his death that you should not see that which is in this chamber, it might bring the greatest misfortune on you and on me.”",
+        "“Ah, no,”replied the young King,“if I do not go in, it will be my certain destruction. I should have no rest day or night until I had seen it with my own eyes. I shall not leave the place now until you have unlocked the door.”",
+        "Then Faithful John saw that there was no help for it now, and with a heavy heart and many sighs, sought out the key from the great bunch. When he had opened the door, he went in first, and thought by standing before him he could hide the portrait so that the King should not see it in front of him, but what good was this? The King stood on tip-toe and saw it over his shoulder. And when he saw the portrait of the maiden, which was so magnificent and shone with gold and precious stones, he fell fainting to the ground. Faithful John took him up, carried him to his bed, and sorrowfully thought,“The misfortune has befallen us, Lord God, what will be the end of it?”Then he strengthened him with wine, until he came to himself again. The first words the King said were,“Ah, the beautiful portrait! whose it it?”",
+        "“That is the princess of the Golden Dwelling,”answered Faithful John.",
+        "Then the King continued,“My love for her is so great, that if all the leaves on all the trees were tongues, they could not declare it. I will give my life to win her. You are my most Faithful John, you must help me.”",
+        "The faithful servant considered within himself for a long time how to set about the matter, for it was difficult even to obtain a sight of the King's daughter. At length he thought of a way, and said to the King,“Everything which she has about her is of gold—-tables, chairs, dishes, glasses, bowls, and household furniture. Among your treasures are five tons of gold;let one of the goldsmiths of the kingdom fashion these into all manner of vessels and utensils, into all kinds of birds, wild beasts and strange animals, such as may please her, and we will go there with them and try our luck.”",
+        "The King ordered all the goldsmiths to be brought to him, and they had to work night and day until at last the most splendid things were prepared. When everything was stowed on board a ship, Faithful John put on the dress of a merchant, and the King was forced to do the same in order to make himself quite unrecognizable. Then they sailed across the sea, and sailed on until they came to the town wherein dwelt the princess of the Golden Dwelling.",
+        "Faithful John bade the King stay behind on the ship, and wait for him.“Perhaps I shall bring the princess with me,”said he,“therefore see that everything is in order; have the golden vessels set out and the whole ship decorated.”Then he gathered together in his apron all kinds of gold things, went on shore and walked straight to the royal palace. When he entered the courtyard of the palace, a beautiful girl was standing there by the well with two golden buckets in her hand, drawing water with them. And when she was just turning round to carry away the sparkling water she saw the stranger, and asked who he was. So he answered,“I am a merchant,”and opened his apron, and let her look in. Then she cried,“Oh, what beautiful gold things!”and put her pails down and looked at the golden wares one after the other. Then said the girl,“The princess must see these, she has such great pleasure in golden things, that she will buy all you have.”She took him by the hand and led him upstairs, for she was the waiting-maid. When the King's daughter saw the wares, she was quite delighted and said,“They are so beautifully worked, that I will buy them all from you.”But Faithful John said,“I am only the servant of a rich merchant. The things I have here are not to be compared with those my master has in his ship. They are the most beautiful and valuable things that have ever been made in gold.”When she wanted to have everything brought up to her there, he said,“There are so many of them that it would take a great many days to do that, and so many rooms would be required to exhibit them, that your house is not big enough.”Then her curiosity and longing were still more excited, until at last she said,“Conduct me to the ship, I will go there myself, and behold the treasures of your master.”",
+        "At this Faithful John was quite delighted, and led her to the ship, and when the King saw her, he perceived that her beauty was even greater than the picture had represented it to be, and thought no other than that his heart would burst in twain. Then she boarded the ship, and the King led her within. Faithful John, however, remained with the helmsman, and ordered the ship to be pushed off, saying,“Set all sail, till it fly like a bird in the air.”Within, however, the King showed her the golden vessels, every one of them, also the wild beasts and strange animals. Many hours went by whilst she was seeing everything, and in her delight she did not observe that the ship was sailing away. After she had looked at the last,she thanked the merchant and wanted to go home, but when she came to the side of the ship, she saw that it was on the high seas far from land, and hurrying onwards with all sail set.“Ah,”cried she in her alarm,“I am betrayed! I am carried away and have fallen into the power of a merchant—-I would rather die!”The King, however, seized her hand, and said,“I am not a merchant. I am a king, and of no meaner origin than you are, and if I have carried you away with subtlety, that has come to pass because of my exceeding great love for you. The first time that I looked on your portrait, I fell fainting to the ground.”When the princess of the Golden Dwelling heard this, she was comforted, and her heart was drawn to him, so that she willingly consented to be his wife.",
+        "It so happened, while they were sailing onwards over the deep sea, that Faithful John, who was sitting on the fore part of the vessel, making music, saw three ravens in the air, which came flying towards them. On this he stopped playing and listened to what they were saying to each other, for that he well understood. One cried,“Oh, there he is carrying home the princess of the Golden Dwelling.”",
+        "“Yes,”replied the second,“but he has not got her yet.”",
+        "Said the third,“But he has got her, she is sitting beside him in the ship.”",
+        "Then the first began again, and cried,“What good will that do him? When they reach land a chestnut horse will leap forward to meet him, and the prince will want to mount it, but if he does that, it will run away with him, and rise up into the air with him, and he will never see his maiden more.”",
+        "Spoke the second,“But is there no escape?”",
+        "“Oh, yes, if someone else mounts it swiftly, and takes out the pistol which he will find in its holster, and shoots the horse dead, the young King is saved. But who knows that? And whosoever does know it, and tells it to him, will be turned to stone from the toe to the knee.”",
+        "Then said the second,“I know more than that; even if the horse be killed, the young King will still not keep his bride. When they go into the castle together, a wrought bridal garment will be lying there in a dish, and looking as if it were woven of gold and silver; it is, however, nothing but sulphur and pitch, and if he put it on, it will burn him to the very bone and marrow.”",
+        "Said the third,“Is there no escape at all?”",
+        "“Oh, yes,”replied the second,“if any one with gloves on seizes the garment and throws it into the fire and burns it, the young King will be saved.“But what good will that do? Whosoever knows it and tells it to him, half his body will become stone from the knee to the heart.”",
+        "Then said the third,“I know still more; even if the bridal garment be burnt, the young King will still not have his bride. After the wedding, when the dancing begins and the young Queen is dancing, she will suddenly turn pale and fall down as if dead, and if some one does not lift her up and draw three drops of blood from her right breast and spit them out again, she will die. But if any one who knows that were to declare it, he would become stone from the crown of his head to the sole of his foot.”",
+        "When the ravens had spoken of this together, they flew onwards, and Faithful John had well understood everything, but from that time forth he became quiet and sad, for if he concealed what he had heard from his master, the latter would be unfortunate, and if he disclosed it to him, he himself must sacrifice his life. At length, however, he said to himself,“I will save my master, even if it bring destruction on myself.”",
+        "When therefore they came to shore, all happened as had been foretold by the ravens, and a magnificent chestnut horse sprang forward.“Good,”said the King,“he shall carry me to my palace,”and was about to mount it when Faithful John got before him, jumped quickly on it, drew the pistol out of the holster, and shot the horse. Then the other attendants of the King, who were not very fond of Faithful John, cried,“How shameful to kill the beautiful animal, that was to have carried the King to his palace.”But the King said,“Hold your peace and leave him alone, he is my most faithful John, who knows what good may come of this!”",
+        "They went into the palace, and in the hall there stood a dish, and therein lay the bridal garment looking no otherwise than as if it were made of gold and silver. The young King went towards it and was about to take hold of it, but Faithful John pushed him away, seized it with gloves on, carried it quickly to the fire and burnt it. The other attendants again began to murmur, and said,“Behold, now he is even burning the King's bridal garment!”But the young King said,“Who knows what good he may have done, leave him alone, he is my most faithful John.”",
+        "And now the wedding was solemnized: the dance began, and the bride also took part in it; then Faithful John was watchful and looked into her face, and suddenly she turned pale and fell to the ground, as if she were dead. On this he ran hastily to her, lifted her up and bore her into a chamber—-then he laid her down, and knelt and sucked the three drops of blood from her right breast, and spat them out. Immediately she breathed again and recovered herself, but the young King had seen this, and being ignorant why Faithful John had done it, was angry and cried,“Throw him into a dungeon.”",
+        "Next morning Faithful John was condemned, and led to the gallows, and when he stood on high, and was about to be executed, he said,“Every one who has to die is permitted before his end to make one last speech;may I too claim the right?”",
+        "“Yes,”answered the King,“it shall be granted unto you.”",
+        "Then said Faithful John,“I am unjustly condemned, and have always been true to you,”and he related how he had hearkened to the conversation of the ravens when on the sea, and how he had been obliged to do all these things in order to save his master. Then cried the King,“Oh, my most Faithful John. Pardon, pardon—-bring him down.”But as Faithful John spoke the last word he had fallen down lifeless and become a stone.",
+        "Thereupon the King and the Queen suffered great anguish, and the King said,“Ah, how ill I have requited great fidelity!”and ordered the stone figure to be taken up and placed in his bedroom beside his bed. And as often as he looked on it he wept and said,“Ah, if I could bring you to life again, my most faithful John.”",
+        "Some time passed and the Queen bore twins, two sons who grew fast and were her delight. Once when the Queen was at church and the the father was sitting with his two shildren playing beside him, he looked at the stone figure, sighed, and full of grief again he said,“Ah, if I could but bring you to life again, my most faithful John.”",
+        "Then the stone began to speak and said,“You can bring me to life again if you will use for that purpose what is dearest to you.”",
+        "Then cried the King,“I will give everything I have in the world for you.”",
+        "The stone continued,“If you will cut off the heads of your two children with your own hand, and sprinkle me with their blood, I shall be restored to life.”",
+        "The King was terrified when he heard that he himself must kill his dearest children, but he thought of faithful John's great fidelity, and how he had died for him, drew his sword, and with his own hand cut off the children's heads. And when he had smeared the stone with their blood, life returned to it, and Faithful John stood once more safe and healthy before him. He said to the King,“Your truth shall not go unrewarded,”and took the heads of the children, put them on again, and rubbed the wounds with their blood, on which they became whole again immediately, and jumped about, and went on playing as if nothing had happened. Then the King was full of joy, and when he saw the Queen coming he hid Faithful John and the two children in a great cupboard. When she entered, he said to her,“Have you been praying in the church?”",
+        "“Yes,”answered she,“but I have constantly been thinking of Faithful John and what misfortune has befallen him through us.”",
+        "Then said he,“Dear wife, we can give him his life again, but it will cost us our two little sons, whom we must sacrifice.”",
+        "The Queen turned pale, and her heart was full of terror, but she said,“We owe it to him, for his great fidelity.”",
+        "Then the King was rejoiced that she thought as he had thought, and went and opened the cupboard, and brought forth Faithful John and the children, and said,“God be praised, he is delivered, and we have our little sons again also,”and told her how everything had occurred. Then they dwelt together in much happiness until their death."
+      ]
     },
     {
-      "zh": "有一次，公主的金球没有落在她高高举起的小手上，而是掉到了旁边的地上，然后滚到了水井里。公主眼睁睁地看着球掉下去不见了，水井很深，看不见底。公主哭了，哭声越来越大。就在她伤心哭泣的时候，有人问她：“出什么事了，公主？你这样难过，石头也会伤心的。”她扭头看声音传来的地方，只见一只青蛙从井里伸出又大又丑的脑袋。“哎呀，是你呀，划水的老家伙，”她说，“我哭我的金球，它掉到水里去了。”",
-      "en": "Now it so happened that on one occasion the princess's golden ball did not fall into the little hand which she was holding up for it, but on to the ground beyond, and rolled straight into the water. The King's daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen. At this she began to cry, and cried louder and louder, and could not be comforted. And as she thus lamented some one said to her,“What ails you, King's daughter? You weep so that even a stone would show pity.”She looked round to the side from whence the voice came, and saw a frog stretching forth its big, ugly head from the water.“Ah! old water-splasher, is it you?”said she;“I am weeping for my golden ball, which has fallen into the well.”"
+      "chapter_idx": 4,
+      "title_zh": "莴苣姑娘",
+      "title_en": "Rapunzel",
+      "pairs": [
+        {
+          "zh": "# 莴苣姑娘",
+          "en": "# Rapunzel"
+        },
+        {
+          "zh": "莴苣姑娘",
+          "en": "Rapunzel"
+        },
+        {
+          "zh": "从前有一个男人和一个女人，他们想要个孩子，可是很久都没有。后来，女人终于怀孕了，也许亲爱的上帝要让她如愿以偿了。他们家后面的房子有一扇小窗，从小窗往外看能看到一座豪华美丽的花园，芳草如茵，盛开着最美丽的花；但是这座一道高墙围着的花园，谁都不敢走进去，因为它属于一个法力广大的女巫，人人都惧怕她。有一天，女人站在那个小窗旁俯望花园，看见一圃非常美丽的莴苣，那么鲜嫩，青翠欲滴，引得她忽然产生想吃莴苣的强烈愿望。这渴望与日俱增，但她知道无法实现，因而日渐消瘦，面容苍白、憔悴。她丈夫吃惊地问道：“你怎么啦，亲爱的？”",
+          "en": "There were once a man and a woman who had long in vain wished for a child. At length the woman hoped that God was about to grant her desire. These people had a little window at the back of their house from which a splendid garden could be seen, which was full of the most beautiful flowers and herbs. It was, however, surrounded by a high wall, and no one dared to go into it because it belonged to an enchantress, who had great power and was dreaded by all the world. One day the woman was standing by this window and looking down into the garden, when she saw a bed which was planted with the most beautiful rampion (rapunzel), and it looked so fresh and green that she longed for it, and had the greatest desire to eat some. This desire increased every day, and as she knew that she could not get any of it, she quite pined away, and began to look pale and miserable. Then her husband was alarmed, and asked,“What ails you, dear wife?”"
+        },
+        {
+          "zh": "“啊，”她回答，“如果我不能吃到我们家后面花园里长的莴苣，我就要死了。”",
+          "en": "“Ah,”she replied,“if I can't cut some of the rampion, which is in the garden behind our house, I shall die.”"
+        },
+        {
+          "zh": "那个男人很爱她，心想：“无论付出什么代价，我也要给她弄点莴苣来。”他在暮色朦胧中翻过围墙，跳进巫婆的花园，匆匆忙忙拔了一个莴苣，带回来给妻子。她马上拿它做凉菜，吃得一干二净。她觉得莴苣味道好极了，第二天馋得更厉害。丈夫要让她安宁，还得再去一趟花园。于是他又在暮色朦胧的时候爬墙过去，这时，他看见老巫婆就站在自己面前，吓一大跳。",
+          "en": "The man, who loved her, thought,“Sooner than let your wife die, bring her some of the rampion yourself, let it cost what it will.”At twilight, he clambered down over the wall into the garden of the enchantress, hastily clutched a handful of rampion, and took it to his wife. She at once made herself a salad of it, and ate it greadily. It tasted so good to her—so very good, that the next day she longed for it three times as much as before. If he was to have any rest, her husband must once more descend into the garden. In the gloom of evening, therefore, he let himself down again; but when he had clambered down the wall he was terribly afraid, for he saw the enchantress standing before him."
+        },
+        {
+          "zh": "“你胆子不小啊！”她目露凶光，说：“敢做贼到我花园里偷我的莴苣，我得叫你知道我的厉害。”",
+          "en": "“How can you dare,”said she with angry look,“to descend into my garden and steal my rampion like a thief? You shall suffer for it!”"
+        },
+        {
+          "zh": "“啊！”他回答说，“请你宽恕我吧，我实在是迫不得已，我的妻子从窗口看到你的莴苣，她馋得厉害，不让她吃点儿，她真的会死的。”巫婆怒气渐消，对他说：“真是像你所说的那样，我就让你拿莴苣，要多少拿多少。只是我有个条件：你得把你妻子生的孩子给我。我会像妈妈一样照料他，孩子的生活差不了。”那男人心里害怕，一口答应了。他的妻子一分娩，老巫婆就去了，她给孩子取名叫莴苣，把孩子带走了。",
+          "en": "“Ah,”answered he,“let mercy take the place of justice, I only made up my mind to do it out of necessity. My wife saw your rampion from the window, and felt such a longing for it that she would have died if she had not got some to eat.”Then the enchantress allowed her anger to be softened, and said to him,“If the case be as you say, I will allow you to take away with you as much rampion as you will, only I make one condition, you must give me the child which your wife will bring into the world; it shall be well treated, and I will care for it like a mother.”The man in his terror consented to everything, and when the woman was brought to bed, the enchantress appeared at once, gave the child the name of Rapunzel, and took it away with her."
+        },
+        {
+          "zh": "莴苣长成了天底下最漂亮的女孩子。她十二岁那年，巫婆把她锁在森林中一座塔楼里。这塔既没有楼梯，也没有门，只塔顶上有一个很小很小的窗户。",
+          "en": "Rapunzel grew into the most beautiful child under the sun. When she was twelve years old, the enchantress shut her into a tower, which lay in a forest, and had neither stairs nor door, but quite at the top was a little window."
+        },
+        {
+          "zh": "巫婆要上塔楼，就往塔下一站，大声喊：",
+          "en": "When the enchantress wanted to go in, she placed herself beneath it and cried,"
+        },
+        {
+          "zh": "莴苣，莴苣，",
+          "en": "“Rapunzel, Rapunzel,"
+        },
+        {
+          "zh": "放下你的头发，我要上去。",
+          "en": "Let down your hair to me.”"
+        },
+        {
+          "zh": "莴苣有一头长长的细如金丝的美丽秀发，她听到巫婆的叫声，就解开辫子，缠绕在一个窗钩子上，把头发放下四米来长，让巫婆爬上去。",
+          "en": "Rapunzel had magnificent long hair, fine as spun gold, and when she heard the voice of the enchantress she unfastened her braided tresses, wound them round one of the hooks of the window above, and then the hair fell twenty ells down, and the enchantress climbed up by it."
+        },
+        {
+          "zh": "几年以后，一位王子骑马路过森林，从塔旁走过的时候，听见有人在唱歌，歌声是那么美妙动人，王子不由驻足倾听。这是莴苣姑娘在孤寂中为了打发时光，扬声歌唱。王子想上去找她，却找不到塔楼的门。这座塔没有门。他只好回家，但这歌声深深地打动了他的心，他天天到森林里去听莴苣姑娘唱歌。一天，他站在一棵树后面，看见一个巫婆走上前去，听见她叫喊：",
+          "en": "After a year or two, it came to pass that the King's son rode through the forest and passed by the tower. Then he heard a song, which was so charming that he stood still and listened. This was Rapunzel, who in her solitude passed her time in letting her sweet voice resound. The King's son wanted to climb up to her, and looked for the door of the tower, but none was to be found. He rode home, but the singing had so deeply touched his heart, that every day he went out into the forest and listened to it. Once when he was thus standing behind a tree, he saw that an enchantress came there, and he heard how she cried,"
+        },
+        {
+          "zh": "莴苣姑娘听了，放下发辫，巫婆爬了上去。“既然这是上塔的梯子，我也要碰碰运气。”第二天天快黑的时候，他走近塔，大声喊：",
+          "en": "Let down your hair.”"
+        },
+        {
+          "zh": "不一会儿，头发垂下来，王子登上了塔。",
+          "en": "Then Rapunzel let down the braids of her hair, and the enchantress climbed up to her.“If that is the ladder by which one mounts, I will for once try my fortune,”said he, and the next day when it began to grow dark, he went to the tower and cried,"
+        },
+        {
+          "zh": "莴苣姑娘看见一个男人进塔向她走来，起初非常害怕，因为她从来没有见过男人。但王子十分亲切地和她攀谈，向她诉说她的歌声如何使他深受感动，他如何寝食难安，非要亲自见她一面不可，莴苣姑娘的恐惧消失了，他问她愿不愿意嫁给他，她见他年少英俊，心想：“他会比戈特尔老太太还爱我。”便答应了，把自己的手放在他的手里。她说：“我愿意跟你一起走，但是我不知道怎样才能下去。你以后再来，都带一卷丝线吧，我要编个软梯，编好了，我就能下塔了，然后你再扶我上马。”他们约定直到出走之前，他每天晚上都来看她，因为老太婆白天来。这事巫婆丝毫也没有察觉，直到有一天，莴苣姑娘对她说：“请你告诉我，戈特尔太太，这是怎么回事，我觉得把你拉上来比把那位年轻的王子拉上来要费劲得多，他一眨眼就到我身边了。”",
+          "en": "Immediately the hair fell down and the King's son climbed up."
+        },
+        {
+          "zh": "“好啊！”巫婆叫嚷起来，“你这个坏孩子，说的什么话！我还以为已经使你与世隔绝了呢！原来你骗了我！”大怒之下，她抓住莴苣姑娘美丽的发辫，在左手腕缠绕几圈，右手抄起一把剪刀，咔嚓几下，剪断了头发，美丽的发辫落在地上。她还狠心地把可怜的莴苣姑娘带到一处荒野，迫使她在那里过着极其艰辛痛苦的生活。",
+          "en": "At first Rapunzel was terribly frightened when a man such as her eyes had never yet beheld, came to her; but the King's son began to talk to her quite like a friend, and told her that his heart had been so stirred that it had let him have no rest, and he had been forced to see her. Then Rapunzel lost her fear, and when he asked her if she would take him for her husband, and she saw that he was young and handsome, she thought,“He will love me more than old Dame Gothel does;”and she said yes,and laid her hand in his. She said,“I will willingly go away with you, but I do not know how to get down. Bring with you a skein of silk every time that you come, and I will weave a ladder with it, and when that is ready I will descend, and you will take me on your horse.”They agreed that until that time he should come to her every evening, for the old woman came by day. The enchantress remarked nothing of this, until once Rapunzel said to her,“Tell me, Dame Gothel, how it happens that you are so much heavier for me to draw up than the young King's son—-he is with me in a moment.”"
+        },
+        {
+          "zh": "莴苣姑娘被赶走的当天晚上，巫婆把剪下的发辫的一端牢牢系在塔里的窗钩上，王子一喊：",
+          "en": "“Ah! you wicked child,”cried the enchantress.“What do I hear you say! I thought I had separated you from all the world, and yet you have deceived me.”In her anger she clutched Rapunzel's beautiful tresses, wrapped them twice round her left hand, seized a pair of scissors with the right, and snip, snap, they were cut off, and the lovely braids lay on the ground. And she was so pitiless that she took poor Rapunzel into a desert where she had to live in great grief and misery."
+        },
+        {
+          "zh": "她就往塔下放发辫。王子登上塔发现他心爱的莴苣姑娘不在塔上，只见老巫婆一双恶毒的眼睛死死盯着他。“啊哈，”她讥笑王子，大声说，“你要找你的心上人，但美丽的小鸟儿已经不在窝里，也不歌唱了，猫把她叼走了，我还要挖掉你的两只眼睛，叫你永远休想再看见她！”王子心中痛楚万分，绝望之中跳下高塔。他落在荆棘丛中，虽然保住了性命，双眼却被刺瞎了。他盲目地在森林里流浪，吃的是树根、野莓，终日为失去他最心爱的女子而哭泣悲伤。他在愁苦困顿之中这样流浪了几年，终于来到莴苣姑娘和她生的孪生兄妹一起艰难度日的荒野。他听到有人说话，那声音是那么熟悉，他径直走过去，待他走近，莴苣姑娘认出他来，扑到他身上痛哭了起来。她的两行清泪湿润了他的眼睛，它们又变得清澈明亮，恢复了从前的视力。他带他们回到他的王国，受到热烈的欢迎，他们幸福愉快地一起生活了很久很久。",
+          "en": "On the same day, that she cast out Rapunzel, however, the enchantress fastened the braids of hair, which she had cut off, to the hook of the window, and when the King's son came and cried,"
+        },
+        {
+          "zh": "",
+          "en": "Let down your hair,”"
+        },
+        {
+          "zh": "",
+          "en": "she let the hair down. The King's son ascended, but instead of finding his dearest Rapunzel, he found the enchantress, who gazed at him with wicked and venomous looks.“Aha!”she cried mockingly,“You would fetch your dearest, but the beautiful bird sits no longer singing in the nest;the cat has got it, and will scratch out your eyes as well. Rapunzel is lost to you; you will never see her again.”The King's son was beside himself with pain, and in his despair he leapt down from the tower. He escaped with his life, but the thorns into which he fell, pierced his eyes. Then he wandered quite blind about the forest, ate nothing but roots and berries, and did nothing but lament and weep over the loss of his dearest wife. Thus he roamed about in misery for some years, and at length came to the desert where Rapunzel, with the twins to which she had given birth, a boy and a girl, lived in wretchedness. He heard a voice, and it seemed so familiar to him that he went towards it, and when he approached, Rapunzel knew him and fell on his neck and wept. Two of her tears wetted his eyes and they grew clear again, and he could see with them as before. He led her to his kingdom where he was joyfully received, and they lived for a long time afterwards, happy and contented."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 莴苣姑娘",
+        "莴苣姑娘",
+        "从前有一个男人和一个女人，他们想要个孩子，可是很久都没有。后来，女人终于怀孕了，也许亲爱的上帝要让她如愿以偿了。他们家后面的房子有一扇小窗，从小窗往外看能看到一座豪华美丽的花园，芳草如茵，盛开着最美丽的花；但是这座一道高墙围着的花园，谁都不敢走进去，因为它属于一个法力广大的女巫，人人都惧怕她。有一天，女人站在那个小窗旁俯望花园，看见一圃非常美丽的莴苣，那么鲜嫩，青翠欲滴，引得她忽然产生想吃莴苣的强烈愿望。这渴望与日俱增，但她知道无法实现，因而日渐消瘦，面容苍白、憔悴。她丈夫吃惊地问道：“你怎么啦，亲爱的？”",
+        "“啊，”她回答，“如果我不能吃到我们家后面花园里长的莴苣，我就要死了。”",
+        "那个男人很爱她，心想：“无论付出什么代价，我也要给她弄点莴苣来。”他在暮色朦胧中翻过围墙，跳进巫婆的花园，匆匆忙忙拔了一个莴苣，带回来给妻子。她马上拿它做凉菜，吃得一干二净。她觉得莴苣味道好极了，第二天馋得更厉害。丈夫要让她安宁，还得再去一趟花园。于是他又在暮色朦胧的时候爬墙过去，这时，他看见老巫婆就站在自己面前，吓一大跳。",
+        "“你胆子不小啊！”她目露凶光，说：“敢做贼到我花园里偷我的莴苣，我得叫你知道我的厉害。”",
+        "“啊！”他回答说，“请你宽恕我吧，我实在是迫不得已，我的妻子从窗口看到你的莴苣，她馋得厉害，不让她吃点儿，她真的会死的。”巫婆怒气渐消，对他说：“真是像你所说的那样，我就让你拿莴苣，要多少拿多少。只是我有个条件：你得把你妻子生的孩子给我。我会像妈妈一样照料他，孩子的生活差不了。”那男人心里害怕，一口答应了。他的妻子一分娩，老巫婆就去了，她给孩子取名叫莴苣，把孩子带走了。",
+        "莴苣长成了天底下最漂亮的女孩子。她十二岁那年，巫婆把她锁在森林中一座塔楼里。这塔既没有楼梯，也没有门，只塔顶上有一个很小很小的窗户。",
+        "巫婆要上塔楼，就往塔下一站，大声喊：",
+        "莴苣，莴苣，",
+        "放下你的头发，我要上去。",
+        "莴苣有一头长长的细如金丝的美丽秀发，她听到巫婆的叫声，就解开辫子，缠绕在一个窗钩子上，把头发放下四米来长，让巫婆爬上去。",
+        "几年以后，一位王子骑马路过森林，从塔旁走过的时候，听见有人在唱歌，歌声是那么美妙动人，王子不由驻足倾听。这是莴苣姑娘在孤寂中为了打发时光，扬声歌唱。王子想上去找她，却找不到塔楼的门。这座塔没有门。他只好回家，但这歌声深深地打动了他的心，他天天到森林里去听莴苣姑娘唱歌。一天，他站在一棵树后面，看见一个巫婆走上前去，听见她叫喊：",
+        "莴苣姑娘听了，放下发辫，巫婆爬了上去。“既然这是上塔的梯子，我也要碰碰运气。”第二天天快黑的时候，他走近塔，大声喊：",
+        "不一会儿，头发垂下来，王子登上了塔。",
+        "莴苣姑娘看见一个男人进塔向她走来，起初非常害怕，因为她从来没有见过男人。但王子十分亲切地和她攀谈，向她诉说她的歌声如何使他深受感动，他如何寝食难安，非要亲自见她一面不可，莴苣姑娘的恐惧消失了，他问她愿不愿意嫁给他，她见他年少英俊，心想：“他会比戈特尔老太太还爱我。”便答应了，把自己的手放在他的手里。她说：“我愿意跟你一起走，但是我不知道怎样才能下去。你以后再来，都带一卷丝线吧，我要编个软梯，编好了，我就能下塔了，然后你再扶我上马。”他们约定直到出走之前，他每天晚上都来看她，因为老太婆白天来。这事巫婆丝毫也没有察觉，直到有一天，莴苣姑娘对她说：“请你告诉我，戈特尔太太，这是怎么回事，我觉得把你拉上来比把那位年轻的王子拉上来要费劲得多，他一眨眼就到我身边了。”",
+        "“好啊！”巫婆叫嚷起来，“你这个坏孩子，说的什么话！我还以为已经使你与世隔绝了呢！原来你骗了我！”大怒之下，她抓住莴苣姑娘美丽的发辫，在左手腕缠绕几圈，右手抄起一把剪刀，咔嚓几下，剪断了头发，美丽的发辫落在地上。她还狠心地把可怜的莴苣姑娘带到一处荒野，迫使她在那里过着极其艰辛痛苦的生活。",
+        "莴苣姑娘被赶走的当天晚上，巫婆把剪下的发辫的一端牢牢系在塔里的窗钩上，王子一喊：",
+        "她就往塔下放发辫。王子登上塔发现他心爱的莴苣姑娘不在塔上，只见老巫婆一双恶毒的眼睛死死盯着他。“啊哈，”她讥笑王子，大声说，“你要找你的心上人，但美丽的小鸟儿已经不在窝里，也不歌唱了，猫把她叼走了，我还要挖掉你的两只眼睛，叫你永远休想再看见她！”王子心中痛楚万分，绝望之中跳下高塔。他落在荆棘丛中，虽然保住了性命，双眼却被刺瞎了。他盲目地在森林里流浪，吃的是树根、野莓，终日为失去他最心爱的女子而哭泣悲伤。他在愁苦困顿之中这样流浪了几年，终于来到莴苣姑娘和她生的孪生兄妹一起艰难度日的荒野。他听到有人说话，那声音是那么熟悉，他径直走过去，待他走近，莴苣姑娘认出他来，扑到他身上痛哭了起来。她的两行清泪湿润了他的眼睛，它们又变得清澈明亮，恢复了从前的视力。他带他们回到他的王国，受到热烈的欢迎，他们幸福愉快地一起生活了很久很久。"
+      ],
+      "en_paragraphs": [
+        "# Rapunzel",
+        "Rapunzel",
+        "There were once a man and a woman who had long in vain wished for a child. At length the woman hoped that God was about to grant her desire. These people had a little window at the back of their house from which a splendid garden could be seen, which was full of the most beautiful flowers and herbs. It was, however, surrounded by a high wall, and no one dared to go into it because it belonged to an enchantress, who had great power and was dreaded by all the world. One day the woman was standing by this window and looking down into the garden, when she saw a bed which was planted with the most beautiful rampion (rapunzel), and it looked so fresh and green that she longed for it, and had the greatest desire to eat some. This desire increased every day, and as she knew that she could not get any of it, she quite pined away, and began to look pale and miserable. Then her husband was alarmed, and asked,“What ails you, dear wife?”",
+        "“Ah,”she replied,“if I can't cut some of the rampion, which is in the garden behind our house, I shall die.”",
+        "The man, who loved her, thought,“Sooner than let your wife die, bring her some of the rampion yourself, let it cost what it will.”At twilight, he clambered down over the wall into the garden of the enchantress, hastily clutched a handful of rampion, and took it to his wife. She at once made herself a salad of it, and ate it greadily. It tasted so good to her—so very good, that the next day she longed for it three times as much as before. If he was to have any rest, her husband must once more descend into the garden. In the gloom of evening, therefore, he let himself down again; but when he had clambered down the wall he was terribly afraid, for he saw the enchantress standing before him.",
+        "“How can you dare,”said she with angry look,“to descend into my garden and steal my rampion like a thief? You shall suffer for it!”",
+        "“Ah,”answered he,“let mercy take the place of justice, I only made up my mind to do it out of necessity. My wife saw your rampion from the window, and felt such a longing for it that she would have died if she had not got some to eat.”Then the enchantress allowed her anger to be softened, and said to him,“If the case be as you say, I will allow you to take away with you as much rampion as you will, only I make one condition, you must give me the child which your wife will bring into the world; it shall be well treated, and I will care for it like a mother.”The man in his terror consented to everything, and when the woman was brought to bed, the enchantress appeared at once, gave the child the name of Rapunzel, and took it away with her.",
+        "Rapunzel grew into the most beautiful child under the sun. When she was twelve years old, the enchantress shut her into a tower, which lay in a forest, and had neither stairs nor door, but quite at the top was a little window.",
+        "When the enchantress wanted to go in, she placed herself beneath it and cried,",
+        "“Rapunzel, Rapunzel,",
+        "Let down your hair to me.”",
+        "Rapunzel had magnificent long hair, fine as spun gold, and when she heard the voice of the enchantress she unfastened her braided tresses, wound them round one of the hooks of the window above, and then the hair fell twenty ells down, and the enchantress climbed up by it.",
+        "After a year or two, it came to pass that the King's son rode through the forest and passed by the tower. Then he heard a song, which was so charming that he stood still and listened. This was Rapunzel, who in her solitude passed her time in letting her sweet voice resound. The King's son wanted to climb up to her, and looked for the door of the tower, but none was to be found. He rode home, but the singing had so deeply touched his heart, that every day he went out into the forest and listened to it. Once when he was thus standing behind a tree, he saw that an enchantress came there, and he heard how she cried,",
+        "Let down your hair.”",
+        "Then Rapunzel let down the braids of her hair, and the enchantress climbed up to her.“If that is the ladder by which one mounts, I will for once try my fortune,”said he, and the next day when it began to grow dark, he went to the tower and cried,",
+        "Immediately the hair fell down and the King's son climbed up.",
+        "At first Rapunzel was terribly frightened when a man such as her eyes had never yet beheld, came to her; but the King's son began to talk to her quite like a friend, and told her that his heart had been so stirred that it had let him have no rest, and he had been forced to see her. Then Rapunzel lost her fear, and when he asked her if she would take him for her husband, and she saw that he was young and handsome, she thought,“He will love me more than old Dame Gothel does;”and she said yes,and laid her hand in his. She said,“I will willingly go away with you, but I do not know how to get down. Bring with you a skein of silk every time that you come, and I will weave a ladder with it, and when that is ready I will descend, and you will take me on your horse.”They agreed that until that time he should come to her every evening, for the old woman came by day. The enchantress remarked nothing of this, until once Rapunzel said to her,“Tell me, Dame Gothel, how it happens that you are so much heavier for me to draw up than the young King's son—-he is with me in a moment.”",
+        "“Ah! you wicked child,”cried the enchantress.“What do I hear you say! I thought I had separated you from all the world, and yet you have deceived me.”In her anger she clutched Rapunzel's beautiful tresses, wrapped them twice round her left hand, seized a pair of scissors with the right, and snip, snap, they were cut off, and the lovely braids lay on the ground. And she was so pitiless that she took poor Rapunzel into a desert where she had to live in great grief and misery.",
+        "On the same day, that she cast out Rapunzel, however, the enchantress fastened the braids of hair, which she had cut off, to the hook of the window, and when the King's son came and cried,",
+        "Let down your hair,”",
+        "she let the hair down. The King's son ascended, but instead of finding his dearest Rapunzel, he found the enchantress, who gazed at him with wicked and venomous looks.“Aha!”she cried mockingly,“You would fetch your dearest, but the beautiful bird sits no longer singing in the nest;the cat has got it, and will scratch out your eyes as well. Rapunzel is lost to you; you will never see her again.”The King's son was beside himself with pain, and in his despair he leapt down from the tower. He escaped with his life, but the thorns into which he fell, pierced his eyes. Then he wandered quite blind about the forest, ate nothing but roots and berries, and did nothing but lament and weep over the loss of his dearest wife. Thus he roamed about in misery for some years, and at length came to the desert where Rapunzel, with the twins to which she had given birth, a boy and a girl, lived in wretchedness. He heard a voice, and it seemed so familiar to him that he went towards it, and when he approached, Rapunzel knew him and fell on his neck and wept. Two of her tears wetted his eyes and they grew clear again, and he could see with them as before. He led her to his kingdom where he was joyfully received, and they lived for a long time afterwards, happy and contented."
+      ]
     },
     {
-      "zh": "“安静点儿，别哭。”青蛙回答说，“我有办法，要是我把你的玩具捞上来，你给我什么？”",
-      "en": "“Be quiet, and do not weep,”answered the frog,“I can help you, but what will you give me if I bring your plaything up again?”"
-    },
-    {
-      "zh": "“你想要什么都行，亲爱的青蛙，”她说，“我的衣服、我的珍珠和宝石，还有我戴的金冠。”",
-      "en": "“Whatever you will have, dear frog,”said she—“My clothes, my pearls and jewels, and even the golden crown which I am wearing.”"
-    },
-    {
-      "zh": "青蛙回答：“你的衣服、你的珍珠和宝石、你的金冠，我都不要。但是，如果你能喜欢我，要我做你的伙伴，和你一起玩耍，让我坐在你的餐桌上，坐在你身边吃你小金盘里的东西，喝你酒杯里的酒，在你的床上睡觉——你要是答应我这些，我就下去给你把金球拿上来。”",
-      "en": "The frog answered,“I do not care for your clothes, your pearls and jewels, nor for your golden crown, but if you will love me and let me be your companion and play-fellow, and sit by you at your little table, and eat off your little golden plate, and drink out of your little cup, and sleep in your little bed—-if you will promise me this I will go down below, and bring you your golden ball up again.”"
-    },
-    {
-      "zh": "“好的，”她说，“只要你把金球给我拿上来，你要求什么我都答应。”她心里想：“这只傻乎乎的青蛙胡说什么呀，它和它的同类一起坐在水里呱呱乱叫，怎么能做人的伙伴呢？”",
-      "en": "“Oh yes,”said she,“I promise you all you wish, if you will but bring me my ball back again.”She, however, thought,“How the silly frog does talk! All he does is to sit in the water with the other frogs, and croak! He can be no companion to any human being!”"
-    },
-    {
-      "zh": "青蛙得到了许诺，脑袋伸进水里，沉下去一会儿，又游上来，嘴里噙着金球。它把球丢在草地上。公主又见到她心爱的玩具，高兴极了，捡起来就跑。“等一等，等一等，”青蛙叫喊着，“带上我，我跑不了你那么快。”它在公主后面拼命“呱呱！呱呱！”地叫，有什么用！她不听它叫，跑回家里，很快就把可怜的青蛙忘了，青蛙只得再跳回井里。",
-      "en": "But the frog when he had received this promise, put his head into the water and sank down, and in a short while came swimmming up again with the ball in his mouth, and threw it on the grass. The King's daughter was delighted to see her pretty plaything once more, and picked it up, and ran away with it.“Wait, wait,”said the frog.“Take me with you. I can't run as you can.”But what did it avail him to scream his croak, croak, after her, as loudly as he could? She did not listen to it, but ran home and soon forgot the poor frog, who was forced to go back into his well again."
-    },
-    {
-      "zh": "第二天，当公主同国王和大臣们在餐桌旁坐下，用她的小金盘吃饭的时候，大理石台阶上传来什么东西爬上来的啪嗒啪嗒的响声，它爬到了上面，一边敲门一边大喊大叫：“公主啊，小公主，快给我开门！”公主跑去看是谁在门外面，一开门，青蛙正蹲在门口。她赶紧关门，回到餐桌旁坐下，心里很害怕。国王看她心跳得很厉害，便说：“我的孩子，你害怕什么？门外有个巨人要把你抓走吗？”",
-      "en": "The next day when she had seated herself at table with the King and all the courtiers, and was eating from her little golden plate, something came creeping splish splash, splish splash, up the marble staircase, and when it had got to the top, it knocked at the door and cried,“Princess, youngest princess, open the door for me.”She ran to see who was outside, but when she opened the door, there sat the frog in front of it. Then she slammed the door to, in great haste, sat down to dinner again, and was quite frightened. The King saw plainly that her heart was beating violently, and said,“My child, what are you so afraid of? Is there perchance a giant outside who wants to carry you away?”"
-    },
-    {
-      "zh": "“不，”公主回答，“门外没有巨人，是一只可恶的青蛙。”",
-      "en": "“Ah, no,”replied she,“it is no giant, but a disgusting frog.”"
-    },
-    {
-      "zh": "“青蛙找你干什么？”",
-      "en": "“What does the frog want with you?”"
-    },
-    {
-      "zh": "“亲爱的爸爸，昨天我在森林里坐在水井边玩，我的金球掉井里了。青蛙看我哭得厉害，就把球给我拿上来，因为它要求非得这样，我就答应了它做我的伙伴。但没想到它真能从井里跳出来。现在它就在门口，要进来找我。”",
-      "en": "“Ah, dear father, yesterday as I was in the forest sitting by the well, playing, my golden ball fell into the water. And because I cried so, the frog brought it out again for me, and because he so insisted, I promised him he should be my companion, but I never thought he would be able to come out of his water! And now he is outside there, and wants to come in to me.”"
-    },
-    {
-      "zh": "这时，外面再次传来敲门声，青蛙大声叫道：",
-      "en": "In the meantime it knocked a second time, and cried,"
-    },
-    {
-      "zh": "公主啊，小公主，",
-      "en": "“Princess! youngest princess!"
-    },
-    {
-      "zh": "请你给我开门。",
-      "en": "Open the door for me!"
-    },
-    {
-      "zh": "你难道忘记昨天，",
-      "en": "Do you not know what you said to me"
-    },
-    {
-      "zh": "清凉的井水旁边，",
-      "en": "Yesterday by the cool waters of the well?"
-    },
-    {
-      "zh": "向我许下的诺言？",
-      "en": "Princess, youngest princess!"
-    },
-    {
-      "zh": "请你给我开开门。",
-      "en": "Open the door for me!”"
-    },
-    {
-      "zh": "国王听了说道：“你答应人家什么，就得照办。去开门吧。”公主只好去开门。青蛙跳进来，一直跟随着她来到椅子旁，它蹲在地上喊：“抱我上去！”公主犹犹豫豫，最后还是国王下令她才把它抱了上去。青蛙登上椅子，又要上桌子。到了桌子上，它说：“把你的金盘子往我这边挪点，我们一起吃。”公主虽然照它说的做了，但谁都看得出她很不情愿。青蛙吃得津津有味，可是公主几乎一口也咽不下去。青蛙最后又说：“我吃饱了，也累了，把我抱到你的卧室，铺好你的丝绸小床，我们一起躺下睡觉。”",
-      "en": "Then said the King,“That which you have promised must you perform. Go and let him in.”She went and opened the door, and the frog hopped in and followed her, step by step, to her chair. There he sat and cried,“Lift me up beside you.”She delayed, until at last the King commanded her to do it. Once the frog was on the chair he wanted to be on the table, and when he was on the table he said,“Now, push your little golden plate nearer to me that we may eat together.”She did this, but it was easy to see that she did not do it willingly. The frog enjoyed what he ate, but almost every mouthful she took choked her. At length he said,“I have eaten and am satisfied; now I am tired, carry me into your little room and make your little silken bed ready, and we will both lie down and go to sleep.”"
-    },
-    {
-      "zh": "公主哭开了，她怕冰凉的青蛙，不敢碰它，现在它却要上她那漂亮干净的小床睡觉。可是国王生气了，说：“在你困难时帮助过你的人，你过后不应该瞧不起他。”于是公主便用两根手指夹住青蛙，提起来把它放在墙角。她上床了，青蛙爬过去说：“我累了，我要和你一样好好睡一觉。抱我上床，不然，我就告诉你父亲。”公主生气极了，抓起它猛力往墙上摔去：“现在你该安静了，你这讨厌的青蛙！”",
-      "en": "The King's daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed. But the King grew angry and said,“He who helped you when you were in trouble ought not afterwards to be despised by you.”So she took hold of the frog with two fingers, carried him upstairs, and put him in a corner. But when she was in bed he crept to her and said,“I am tired, I want to sleep as well as you, lift me up or I will tell your father.”At this she was terribly angry, and took him up and threw him with all her might against the wall.“Now, you will be quiet, odious frog,”said she."
-    },
-    {
-      "zh": "它一落地，已不再是青蛙，而是一位王子，长着俊美而友善的眼睛。遵照国王的意愿，他成了公主亲爱的伴侣和丈夫。他对她说，他被一个恶毒的巫婆施了魔法，除了公主，任何人都无法把他从水井里解救出来，明天他们将一起前往他的王国。说完话，他们就睡着了。第二天早晨，太阳唤醒他们的时候，驶来了一辆八匹白马拉的马车，马头都插着洁白的鸵鸟羽毛，马身上挂着金链，车后立着一个人，这就是王子的侍从——忠诚的亨利。他的主人被巫婆变成一只青蛙后，忠诚的亨利非常痛苦忧伤，他让人在他胸部围上三道铁箍，以防心脏因痛苦悲伤而破裂。这辆马车来接王子回到他自己的王国。忠诚的亨利扶王子、公主上车，自己站在车后，为王子获救而欣喜万分。走了一程，王子听见他背后咔嚓一声响，好像什么东西折断了。他回过头去，大声说：“亨利，马车坏了？”",
-      "en": "But when he fell down he was no frog but a King's son with kind and beautiful eyes. He by her father's will was now her dear companion and husband. Then he told her how he had been bewitched by a wicked witch, and how no one could have delivered him from the well but herself, and that to-morrow they would go together into his kingdom. Then they went to sleep, and next morning when the sun awoke them, a carriage came driving up with eight white horses, which had white ostrich feathers on their heads, and were harnessed with golden chains, and behind stood the young King's servant, faithful Henry. Faithful Henry had been so unhappy when his master was changed into a frog, that he had caused three iron bands to be laid round his heart, lest it should burst with grief and sadness. The carriage was to conduct the young King into his Kingdom. Faithful Henry helped them both in, and placed himself behind again, and was full of joy because of this deliverance. And when they had driven a part of the way the King's son heard a cracking behind him as if something had broken. So he turned round and cried,“Henry, the carriage is breaking.”"
-    },
-    {
-      "zh": "亨利回答说：“不，主人，马车没坏，是我心口上的铁箍断了，当你被困在井里，当你被变成青蛙，我的心痛苦万分。”路上又有两次响起咔嚓声，王子总以为是马车坏了，其实是忠诚的亨利心口的铁箍崩裂了，因为他的主人已经得救，并且获得了幸福。",
-      "en": "“No, master, it is not the carriage. It is a band from my heart, which was put there in my great pain when you were a frog and imprisoned in the well.”Again and once again while they were on their way something cracked, and each time the King's son thought the carriage was breaking;but it was only the bands which were springing from the heart of faithful Henry because his master was set free and was happy."
+      "chapter_idx": 5,
+      "title_zh": "三片蛇叶",
+      "title_en": "The Three Snake-Leaves",
+      "pairs": [
+        {
+          "zh": "# 三片蛇叶",
+          "en": "# The Three Snake-Leaves"
+        },
+        {
+          "zh": "三片蛇叶",
+          "en": "The Three Snake-Leaves"
+        },
+        {
+          "zh": "从前有一个穷人，没有钱养活自己的独生子。儿子说：“亲爱的爸爸，你这么贫困，我还拖累你，我还是自己出去挣口饭吃为好。”父亲为他祝福，非常悲伤地和他告别。这时，一个强国的国王正在征战，年轻人去从军为国王效力。当他随部队开赴战场时，前线正在打仗，形势十分危急，他周围的战友纷纷在弹雨中倒下了。虽然指挥官还在，但剩下的人都想逃跑，这时年轻人挺身而出，激励他们，高呼道：“我们决不能让祖国沦亡！”战士们随他一同冲入敌阵，狠狠打击了敌人。国王听说由于他战争才取得了胜利，便提升他，使他位居所有人之上，并给他大批珍宝，使他成为了国中的首富。",
+          "en": "There was once on a time a poor man, who could no longer support his only son. Then said the son,“Dear father, things go so badly with us that I am a burden to you. I would rather go away and see how I can earn my bread.”So the father gave him his blessing, and with great sorrow took leave of him. At this time the King of a mighty empire was at war, and the youth took service with him, and went out to fight. And when he came before the enemy, there was a battle, and great danger, and it rained shot until his comrades fell on all sides, and when the leader also was killed, those left were about to take flight, but the youth stepped forth, spoke boldly to them, and cried,“We will not let our fatherland be ruined!”Then the others followed him, and he pressed on and conquered the enemy. When the King heard that he owed the victory to him alone, he raised him above all the others, gave him great treasures, and made him the first in the kingdom."
+        },
+        {
+          "zh": "国王有一个女儿，非常美丽，但是也很奇特。她立下誓言，要娶她的男人必须答应她，如果她先死，他便要陪她一同入葬。“如果他真心爱我，我死了他还活着干吗？”她这样说。反过来说，如果他先死，她也同样给他陪葬。这奇异的誓言把所有的求婚者都给吓跑了，但年轻人被她的美貌迷住了，不顾一切地向国王请求和她结婚。“你知道你得答应什么条件吗？”国王说。",
+          "en": "The King had a daughter who was very beautiful, but she was also very strange. She had made a vow to take no one as her lord and husband who did not promise to let himself be buried alive with her if she died first.“If he loves me with all his heart,”said she,“of what use will life be to him afterwards?”On her side she would do the same, and if he died first, would go down to the grave with him. This strange oath had up to this time frightened away all wooers, but the youth became so charmed with her beauty that he cared for nothing, but asked her father for her.“But do you know what you must promise?”said the King."
+        },
+        {
+          "zh": "“如果她死了我还活着，”他回答说，“我得同她一起被葬入坟墓。但我非常爱她，不在乎这点危险。”于是国王同意他们结婚，并为他们举行了隆重的婚礼。",
+          "en": "“I must be buried with her,”he replied,“if I outlive her, but my love is so great that I do not mind the danger.”Then the King consented, and the wedding was solemnized with great splendour."
+        },
+        {
+          "zh": "他们在一起过了一段幸福愉快的生活，后来，年轻的公主得了重病，没有一个医生能医好她的病。公主死了，年轻的驸马想起曾经许下的诺言，害怕自己被活埋在陵墓里面，但他已经没有退路：国王下令卫兵把守所有宫门，他已无法逃避等待着他的命运。到了公主的尸体被移进王室陵墓的那一天，他也被带了下去，随后墓门被锁上，还加了门闩。",
+          "en": "They lived now for a while happy and contented with each other, and then it befell that the young Queen was attacked by a severe illness, and no physician could save her. And as she lay there dead, the young King remembered what he had been obliged to promise, and was horrified at having to lie down alive in the grave, but there was no escape. The King had placed sentries at all the gates, and it was not possible to avoid his fate. As the day came when the corpse was to be buried, he was taken down with it into the royal vault and then the door was shut and bolted."
+        },
+        {
+          "zh": "墓室里，灵柩旁边有一张桌子，桌上有四盏灯、四个长面包、四瓶葡萄酒。这些食物吃完了，他就得饿死。他悲痛地坐在那里，每天只吃一点面包，喝一口酒，尽管如此，仍然感到死神日益逼近。他茫然地望着前面，忽然看见拱形墓室的墙角爬出一条蛇，越来越接近尸体。他想蛇是要去咬尸体的，便拔出剑来，说：“只要我还活着，就不许你碰她。”说着，挥剑把它斩为三段。不一会儿，从墙角又爬出一条蛇，看见那蛇死了，躺在那里，就往回跑，很快叼着三片绿叶爬过来。它把三段蛇身拼接在一起，在每处伤口贴上一片绿叶。死蛇动了，活了，两条蛇一起跑掉，撂下三片绿叶在地上。不幸的年轻人在一旁看到这整个过程，忽然想到，能使死蛇复活的叶子是否对人也能有所帮助呢？于是他捡起叶片，拿一片叶子放在公主嘴上，另外两片放在她的眼睛上。他刚放完，死者脉管里的血液便开始流动，苍白的面孔变得红润起来。她又能呼吸了，睁开眼睛问道：“上帝啊，这儿是什么地方？”",
+          "en": "Near the coffin stood a table on which were four candles, four loaves of bread, and four bottles of wine, and when this provision came to an end, he would have to die of hunger. And now he sat there full of pain and grief, ate every day only a little piece of bread, drank only a mouthful of wine, and nevertheless saw death daily drawing nearer. Whilst he thus gazed before him, he saw a snake creep out of a corner of the vault and approach the dead body. And as he thought it came to gnaw at it, he drew his sword and said,“As long as I live, you shall not touch her,”and hewed the snake in three pieces. After a time a second snake crept out of the hole, and when it saw the other lying dead and cut in pieces, it went back, but soon came again with three green leaves in its mouth. Then it took the three pieces of the snake, laid them together, as they fitted, and placed one of the leaves on each wound. Immediately the severed parts joined themselves together, the snake moved, and became alive again, and both of them hastened away together. The leaves were left lying on the ground, and a desire came into the mind of the unhappy man who had been watching all this, to know if the wondrous power of the leaves which had brought the snake to life again, could not likewise be of service to a human being. So he picked up the leaves and laid one of them on the mouth of his dead wife, and the two others on her eyes. And hardly had he done this than the blood stirred in her veins, rose into her pale face, and coloured it again. Then she drew breath, opened her eyes, and said,“Ah, God, where am I?”"
+        },
+        {
+          "zh": "“你和我在一起，”他回答，接着向她叙述了事情的经过，以及他如何又使她死而复生。他让她吃点面包，喝点酒，她又有力气了，便站起来，走到门口，使劲敲门，大声呼喊，让卫兵听见去报告国王。国王亲自下来开门，看见两人都神采奕奕、身体健康，为他们渡过难关感到欣慰。年轻的驸马拿了那三片蛇叶，把它交给一个侍从，说：“细心保存好它们，随时带在身边，说不定有什么灾难时还用得着它们。”",
+          "en": "“You are with me, dear wife,”he answered, and told her how everything had happened, and how he had brought her back again to life. Then he gave her some wine and bread, and when she had regained her strength, he raised her up and they went to the door and knocked, and called so loudly that the sentries heard it, and told the King. The King came down himself and opened the door, and there he found both strong and well, and rejoiced with them that now all sorrow was over. The young King, however, took the three snake-leaves with him, gave them to a servant and said,“Keep them for me carefully, and carry them constantly about you; who knows in what trouble they may yet be of service to us!”"
+        },
+        {
+          "zh": "那女人死而复生之后，心理却发生了变化，似乎她对她丈夫的情爱全都已从心中消失殆尽。过了一些时候，他要乘船渡海去探望父亲，他们登上了一条船，她全忘了她丈夫把她从死神手中救出来时所明示的伟大的爱和忠贞，竟然对船夫产生了恋情。一天，驸马躺着睡觉时，她把船夫叫来，自己抓住沉睡的丈夫的头，船夫抓住他的脚，把他抛下了大海。干完这无耻勾当，她对船夫说：“现在我们回去吧，就说他半路上死了。我一定要在我父亲面前夸奖你，让他同意我和你结婚，让你继承王位。”这一切，那个忠诚的侍从看在眼里，他悄悄地解开了系在大船上的一条小船，划船去寻找主人，和背信弃义者分道扬镳。他捞起死者，把随身携带的三片蛇叶分别贴在他的嘴唇和双眼上，凭着蛇叶神奇的力量，他复活了。",
+          "en": "But a change had taken place in his wife; after she had been restored to life, it seemed as if all love for her husband had gone out of her heart. After some time, when he wanted to make a voyage over the sea, to visit his old father, and they had gone on board a ship, she forgot the great love and fidelity which he had shown her, and which had been the means of rescuing her from death, and conceived a wicked inclination for the skipper. And once when the young King lay there asleep, she called in the skipper and seized the sleeper by the head, and the skipper took him by the feet, and thus they threw him down into the sea. When the shameful deed was done, she said,“Now let us return home, and say that he died on the way. I will extol and praise you so to my father that he will marry me to you, and make you the heir to his crown.”But the faithful servant who had seen all that they did, unseen by them, unfastened a little boat from the ship, got into it, sailed after his master, and let the traitors go on their way. He fished up the dead body, and by the help of the three snake leaves which he carried about with him, and laid on the eyes and mouth, he fortunately brought the young King back to life."
+        },
+        {
+          "zh": "他们俩竭尽全力日夜划船，小船疾驶如飞，比大船还先到老国王那里。国王看见他们独自回来，感到奇怪，问他们出了什么事。当他听到他女儿的罪恶行径，他说：“我不相信她会做出这样的坏事，不过事情很快就会真相大白。”他命令他们两人藏在密室，不许见任何人。不久大船到达，那个邪恶的女人带着忧伤的表情出现在国王面前。国王说：“你怎么自己一个人回来了？你的丈夫呢？”",
+          "en": "They both rowed with all their strength day and night, and their little boat sailed so swiftly that they reached the old King before the others. He was astonished when he saw them come alone, and asked what had happened to them. When he learnt the wickedness of his daughter he said,“I cannot believe that she has behaved so ill, but the truth will soon come to light,”and bade both go into a secret chamber and keep themselves hidden from every one. Soon afterwards the great ship came sailing in, and the godless woman appeared before her father with a troubled countenance. He said,“Why do you come back alone? Where is your husband?”"
+        },
+        {
+          "zh": "“啊，亲爱的爸爸，”她说，“我非常悲伤地回来，我丈夫在航行途中突然生病死了，多亏好心的船夫帮助，不然我就惨了。我丈夫去世时他也在场，他可以把一切讲给你听。”国王说：“我要叫死人再活过来。”他打开密室，唤两个人出来。那女人一见她丈夫还活着，像遭了雷击，跪下去求饶。国王说：“这是不能宽赦的！他甘愿与你同死，给你第二次生命，你却趁他熟睡害死他，你应该罪有应得。”于是公主和她的帮凶被送到一条凿穿孔的船上，推到了海里，他们很快就在波涛中沉没了。",
+          "en": "“Ah, dear father,”she replied,“I come home again in great grief;during the voyage, my husband became suddenly ill and died, and if the good skipper had not given me his help, it would have gone ill with me. He was present at his death, and can tell you all.”The King said,“I will make the dead alive again,”and opened the chamber, and bade the two come out. When the woman saw her husband, she was thunderstruck, and fell on her knees and begged for mercy. The King said,“There is no mercy. He was ready to die with you and restored you to life again, but you have murdered him in his sleep, and shall receive the reward that you deserve.”Then she was placed with her accomplice in a ship which had been pierced with holes, and sent out to sea, where they soon sank amid the waves."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 三片蛇叶",
+        "三片蛇叶",
+        "从前有一个穷人，没有钱养活自己的独生子。儿子说：“亲爱的爸爸，你这么贫困，我还拖累你，我还是自己出去挣口饭吃为好。”父亲为他祝福，非常悲伤地和他告别。这时，一个强国的国王正在征战，年轻人去从军为国王效力。当他随部队开赴战场时，前线正在打仗，形势十分危急，他周围的战友纷纷在弹雨中倒下了。虽然指挥官还在，但剩下的人都想逃跑，这时年轻人挺身而出，激励他们，高呼道：“我们决不能让祖国沦亡！”战士们随他一同冲入敌阵，狠狠打击了敌人。国王听说由于他战争才取得了胜利，便提升他，使他位居所有人之上，并给他大批珍宝，使他成为了国中的首富。",
+        "国王有一个女儿，非常美丽，但是也很奇特。她立下誓言，要娶她的男人必须答应她，如果她先死，他便要陪她一同入葬。“如果他真心爱我，我死了他还活着干吗？”她这样说。反过来说，如果他先死，她也同样给他陪葬。这奇异的誓言把所有的求婚者都给吓跑了，但年轻人被她的美貌迷住了，不顾一切地向国王请求和她结婚。“你知道你得答应什么条件吗？”国王说。",
+        "“如果她死了我还活着，”他回答说，“我得同她一起被葬入坟墓。但我非常爱她，不在乎这点危险。”于是国王同意他们结婚，并为他们举行了隆重的婚礼。",
+        "他们在一起过了一段幸福愉快的生活，后来，年轻的公主得了重病，没有一个医生能医好她的病。公主死了，年轻的驸马想起曾经许下的诺言，害怕自己被活埋在陵墓里面，但他已经没有退路：国王下令卫兵把守所有宫门，他已无法逃避等待着他的命运。到了公主的尸体被移进王室陵墓的那一天，他也被带了下去，随后墓门被锁上，还加了门闩。",
+        "墓室里，灵柩旁边有一张桌子，桌上有四盏灯、四个长面包、四瓶葡萄酒。这些食物吃完了，他就得饿死。他悲痛地坐在那里，每天只吃一点面包，喝一口酒，尽管如此，仍然感到死神日益逼近。他茫然地望着前面，忽然看见拱形墓室的墙角爬出一条蛇，越来越接近尸体。他想蛇是要去咬尸体的，便拔出剑来，说：“只要我还活着，就不许你碰她。”说着，挥剑把它斩为三段。不一会儿，从墙角又爬出一条蛇，看见那蛇死了，躺在那里，就往回跑，很快叼着三片绿叶爬过来。它把三段蛇身拼接在一起，在每处伤口贴上一片绿叶。死蛇动了，活了，两条蛇一起跑掉，撂下三片绿叶在地上。不幸的年轻人在一旁看到这整个过程，忽然想到，能使死蛇复活的叶子是否对人也能有所帮助呢？于是他捡起叶片，拿一片叶子放在公主嘴上，另外两片放在她的眼睛上。他刚放完，死者脉管里的血液便开始流动，苍白的面孔变得红润起来。她又能呼吸了，睁开眼睛问道：“上帝啊，这儿是什么地方？”",
+        "“你和我在一起，”他回答，接着向她叙述了事情的经过，以及他如何又使她死而复生。他让她吃点面包，喝点酒，她又有力气了，便站起来，走到门口，使劲敲门，大声呼喊，让卫兵听见去报告国王。国王亲自下来开门，看见两人都神采奕奕、身体健康，为他们渡过难关感到欣慰。年轻的驸马拿了那三片蛇叶，把它交给一个侍从，说：“细心保存好它们，随时带在身边，说不定有什么灾难时还用得着它们。”",
+        "那女人死而复生之后，心理却发生了变化，似乎她对她丈夫的情爱全都已从心中消失殆尽。过了一些时候，他要乘船渡海去探望父亲，他们登上了一条船，她全忘了她丈夫把她从死神手中救出来时所明示的伟大的爱和忠贞，竟然对船夫产生了恋情。一天，驸马躺着睡觉时，她把船夫叫来，自己抓住沉睡的丈夫的头，船夫抓住他的脚，把他抛下了大海。干完这无耻勾当，她对船夫说：“现在我们回去吧，就说他半路上死了。我一定要在我父亲面前夸奖你，让他同意我和你结婚，让你继承王位。”这一切，那个忠诚的侍从看在眼里，他悄悄地解开了系在大船上的一条小船，划船去寻找主人，和背信弃义者分道扬镳。他捞起死者，把随身携带的三片蛇叶分别贴在他的嘴唇和双眼上，凭着蛇叶神奇的力量，他复活了。",
+        "他们俩竭尽全力日夜划船，小船疾驶如飞，比大船还先到老国王那里。国王看见他们独自回来，感到奇怪，问他们出了什么事。当他听到他女儿的罪恶行径，他说：“我不相信她会做出这样的坏事，不过事情很快就会真相大白。”他命令他们两人藏在密室，不许见任何人。不久大船到达，那个邪恶的女人带着忧伤的表情出现在国王面前。国王说：“你怎么自己一个人回来了？你的丈夫呢？”",
+        "“啊，亲爱的爸爸，”她说，“我非常悲伤地回来，我丈夫在航行途中突然生病死了，多亏好心的船夫帮助，不然我就惨了。我丈夫去世时他也在场，他可以把一切讲给你听。”国王说：“我要叫死人再活过来。”他打开密室，唤两个人出来。那女人一见她丈夫还活着，像遭了雷击，跪下去求饶。国王说：“这是不能宽赦的！他甘愿与你同死，给你第二次生命，你却趁他熟睡害死他，你应该罪有应得。”于是公主和她的帮凶被送到一条凿穿孔的船上，推到了海里，他们很快就在波涛中沉没了。"
+      ],
+      "en_paragraphs": [
+        "# The Three Snake-Leaves",
+        "The Three Snake-Leaves",
+        "There was once on a time a poor man, who could no longer support his only son. Then said the son,“Dear father, things go so badly with us that I am a burden to you. I would rather go away and see how I can earn my bread.”So the father gave him his blessing, and with great sorrow took leave of him. At this time the King of a mighty empire was at war, and the youth took service with him, and went out to fight. And when he came before the enemy, there was a battle, and great danger, and it rained shot until his comrades fell on all sides, and when the leader also was killed, those left were about to take flight, but the youth stepped forth, spoke boldly to them, and cried,“We will not let our fatherland be ruined!”Then the others followed him, and he pressed on and conquered the enemy. When the King heard that he owed the victory to him alone, he raised him above all the others, gave him great treasures, and made him the first in the kingdom.",
+        "The King had a daughter who was very beautiful, but she was also very strange. She had made a vow to take no one as her lord and husband who did not promise to let himself be buried alive with her if she died first.“If he loves me with all his heart,”said she,“of what use will life be to him afterwards?”On her side she would do the same, and if he died first, would go down to the grave with him. This strange oath had up to this time frightened away all wooers, but the youth became so charmed with her beauty that he cared for nothing, but asked her father for her.“But do you know what you must promise?”said the King.",
+        "“I must be buried with her,”he replied,“if I outlive her, but my love is so great that I do not mind the danger.”Then the King consented, and the wedding was solemnized with great splendour.",
+        "They lived now for a while happy and contented with each other, and then it befell that the young Queen was attacked by a severe illness, and no physician could save her. And as she lay there dead, the young King remembered what he had been obliged to promise, and was horrified at having to lie down alive in the grave, but there was no escape. The King had placed sentries at all the gates, and it was not possible to avoid his fate. As the day came when the corpse was to be buried, he was taken down with it into the royal vault and then the door was shut and bolted.",
+        "Near the coffin stood a table on which were four candles, four loaves of bread, and four bottles of wine, and when this provision came to an end, he would have to die of hunger. And now he sat there full of pain and grief, ate every day only a little piece of bread, drank only a mouthful of wine, and nevertheless saw death daily drawing nearer. Whilst he thus gazed before him, he saw a snake creep out of a corner of the vault and approach the dead body. And as he thought it came to gnaw at it, he drew his sword and said,“As long as I live, you shall not touch her,”and hewed the snake in three pieces. After a time a second snake crept out of the hole, and when it saw the other lying dead and cut in pieces, it went back, but soon came again with three green leaves in its mouth. Then it took the three pieces of the snake, laid them together, as they fitted, and placed one of the leaves on each wound. Immediately the severed parts joined themselves together, the snake moved, and became alive again, and both of them hastened away together. The leaves were left lying on the ground, and a desire came into the mind of the unhappy man who had been watching all this, to know if the wondrous power of the leaves which had brought the snake to life again, could not likewise be of service to a human being. So he picked up the leaves and laid one of them on the mouth of his dead wife, and the two others on her eyes. And hardly had he done this than the blood stirred in her veins, rose into her pale face, and coloured it again. Then she drew breath, opened her eyes, and said,“Ah, God, where am I?”",
+        "“You are with me, dear wife,”he answered, and told her how everything had happened, and how he had brought her back again to life. Then he gave her some wine and bread, and when she had regained her strength, he raised her up and they went to the door and knocked, and called so loudly that the sentries heard it, and told the King. The King came down himself and opened the door, and there he found both strong and well, and rejoiced with them that now all sorrow was over. The young King, however, took the three snake-leaves with him, gave them to a servant and said,“Keep them for me carefully, and carry them constantly about you; who knows in what trouble they may yet be of service to us!”",
+        "But a change had taken place in his wife; after she had been restored to life, it seemed as if all love for her husband had gone out of her heart. After some time, when he wanted to make a voyage over the sea, to visit his old father, and they had gone on board a ship, she forgot the great love and fidelity which he had shown her, and which had been the means of rescuing her from death, and conceived a wicked inclination for the skipper. And once when the young King lay there asleep, she called in the skipper and seized the sleeper by the head, and the skipper took him by the feet, and thus they threw him down into the sea. When the shameful deed was done, she said,“Now let us return home, and say that he died on the way. I will extol and praise you so to my father that he will marry me to you, and make you the heir to his crown.”But the faithful servant who had seen all that they did, unseen by them, unfastened a little boat from the ship, got into it, sailed after his master, and let the traitors go on their way. He fished up the dead body, and by the help of the three snake leaves which he carried about with him, and laid on the eyes and mouth, he fortunately brought the young King back to life.",
+        "They both rowed with all their strength day and night, and their little boat sailed so swiftly that they reached the old King before the others. He was astonished when he saw them come alone, and asked what had happened to them. When he learnt the wickedness of his daughter he said,“I cannot believe that she has behaved so ill, but the truth will soon come to light,”and bade both go into a secret chamber and keep themselves hidden from every one. Soon afterwards the great ship came sailing in, and the godless woman appeared before her father with a troubled countenance. He said,“Why do you come back alone? Where is your husband?”",
+        "“Ah, dear father,”she replied,“I come home again in great grief;during the voyage, my husband became suddenly ill and died, and if the good skipper had not given me his help, it would have gone ill with me. He was present at his death, and can tell you all.”The King said,“I will make the dead alive again,”and opened the chamber, and bade the two come out. When the woman saw her husband, she was thunderstruck, and fell on her knees and begged for mercy. The King said,“There is no mercy. He was ready to die with you and restored you to life again, but you have murdered him in his sleep, and shall receive the reward that you deserve.”Then she was placed with her accomplice in a ship which had been pierced with holes, and sent out to sea, where they soon sank amid the waves."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 青蛙王子",
-    "青蛙王子",
-    "在愿望还能变成现实的古代，有一个国王，他的几个女儿一个个都很漂亮。国王的幼女尤其美丽，见多识广的太阳每次照着她的面庞，也感到惊奇异常。王宫附近有一座幽暗的大森林，森林里一株老菩提树下面有一口井。炎热的白天，公主常到森林里去，坐在清凉的水井旁边，觉得无聊时，就把一只金球抛到天上，再接住它，这金球是她心爱的玩具。",
-    "有一次，公主的金球没有落在她高高举起的小手上，而是掉到了旁边的地上，然后滚到了水井里。公主眼睁睁地看着球掉下去不见了，水井很深，看不见底。公主哭了，哭声越来越大。就在她伤心哭泣的时候，有人问她：“出什么事了，公主？你这样难过，石头也会伤心的。”她扭头看声音传来的地方，只见一只青蛙从井里伸出又大又丑的脑袋。“哎呀，是你呀，划水的老家伙，”她说，“我哭我的金球，它掉到水里去了。”",
-    "“安静点儿，别哭。”青蛙回答说，“我有办法，要是我把你的玩具捞上来，你给我什么？”",
-    "“你想要什么都行，亲爱的青蛙，”她说，“我的衣服、我的珍珠和宝石，还有我戴的金冠。”",
-    "青蛙回答：“你的衣服、你的珍珠和宝石、你的金冠，我都不要。但是，如果你能喜欢我，要我做你的伙伴，和你一起玩耍，让我坐在你的餐桌上，坐在你身边吃你小金盘里的东西，喝你酒杯里的酒，在你的床上睡觉——你要是答应我这些，我就下去给你把金球拿上来。”",
-    "“好的，”她说，“只要你把金球给我拿上来，你要求什么我都答应。”她心里想：“这只傻乎乎的青蛙胡说什么呀，它和它的同类一起坐在水里呱呱乱叫，怎么能做人的伙伴呢？”",
-    "青蛙得到了许诺，脑袋伸进水里，沉下去一会儿，又游上来，嘴里噙着金球。它把球丢在草地上。公主又见到她心爱的玩具，高兴极了，捡起来就跑。“等一等，等一等，”青蛙叫喊着，“带上我，我跑不了你那么快。”它在公主后面拼命“呱呱！呱呱！”地叫，有什么用！她不听它叫，跑回家里，很快就把可怜的青蛙忘了，青蛙只得再跳回井里。",
-    "第二天，当公主同国王和大臣们在餐桌旁坐下，用她的小金盘吃饭的时候，大理石台阶上传来什么东西爬上来的啪嗒啪嗒的响声，它爬到了上面，一边敲门一边大喊大叫：“公主啊，小公主，快给我开门！”公主跑去看是谁在门外面，一开门，青蛙正蹲在门口。她赶紧关门，回到餐桌旁坐下，心里很害怕。国王看她心跳得很厉害，便说：“我的孩子，你害怕什么？门外有个巨人要把你抓走吗？”",
-    "“不，”公主回答，“门外没有巨人，是一只可恶的青蛙。”",
-    "“青蛙找你干什么？”",
-    "“亲爱的爸爸，昨天我在森林里坐在水井边玩，我的金球掉井里了。青蛙看我哭得厉害，就把球给我拿上来，因为它要求非得这样，我就答应了它做我的伙伴。但没想到它真能从井里跳出来。现在它就在门口，要进来找我。”",
-    "这时，外面再次传来敲门声，青蛙大声叫道：",
-    "公主啊，小公主，",
-    "请你给我开门。",
-    "你难道忘记昨天，",
-    "清凉的井水旁边，",
-    "向我许下的诺言？",
-    "请你给我开开门。",
-    "国王听了说道：“你答应人家什么，就得照办。去开门吧。”公主只好去开门。青蛙跳进来，一直跟随着她来到椅子旁，它蹲在地上喊：“抱我上去！”公主犹犹豫豫，最后还是国王下令她才把它抱了上去。青蛙登上椅子，又要上桌子。到了桌子上，它说：“把你的金盘子往我这边挪点，我们一起吃。”公主虽然照它说的做了，但谁都看得出她很不情愿。青蛙吃得津津有味，可是公主几乎一口也咽不下去。青蛙最后又说：“我吃饱了，也累了，把我抱到你的卧室，铺好你的丝绸小床，我们一起躺下睡觉。”",
-    "公主哭开了，她怕冰凉的青蛙，不敢碰它，现在它却要上她那漂亮干净的小床睡觉。可是国王生气了，说：“在你困难时帮助过你的人，你过后不应该瞧不起他。”于是公主便用两根手指夹住青蛙，提起来把它放在墙角。她上床了，青蛙爬过去说：“我累了，我要和你一样好好睡一觉。抱我上床，不然，我就告诉你父亲。”公主生气极了，抓起它猛力往墙上摔去：“现在你该安静了，你这讨厌的青蛙！”",
-    "它一落地，已不再是青蛙，而是一位王子，长着俊美而友善的眼睛。遵照国王的意愿，他成了公主亲爱的伴侣和丈夫。他对她说，他被一个恶毒的巫婆施了魔法，除了公主，任何人都无法把他从水井里解救出来，明天他们将一起前往他的王国。说完话，他们就睡着了。第二天早晨，太阳唤醒他们的时候，驶来了一辆八匹白马拉的马车，马头都插着洁白的鸵鸟羽毛，马身上挂着金链，车后立着一个人，这就是王子的侍从——忠诚的亨利。他的主人被巫婆变成一只青蛙后，忠诚的亨利非常痛苦忧伤，他让人在他胸部围上三道铁箍，以防心脏因痛苦悲伤而破裂。这辆马车来接王子回到他自己的王国。忠诚的亨利扶王子、公主上车，自己站在车后，为王子获救而欣喜万分。走了一程，王子听见他背后咔嚓一声响，好像什么东西折断了。他回过头去，大声说：“亨利，马车坏了？”",
-    "亨利回答说：“不，主人，马车没坏，是我心口上的铁箍断了，当你被困在井里，当你被变成青蛙，我的心痛苦万分。”路上又有两次响起咔嚓声，王子总以为是马车坏了，其实是忠诚的亨利心口的铁箍崩裂了，因为他的主人已经得救，并且获得了幸福。"
-  ],
-  "en_paragraphs": [
-    "# The Frog-King",
-    "The Frog-King",
-    "In olden times when wishing still helped one, there lived a king whose daughters were all beautiful, but the youngest was so beautiful that the sun itself, which has seen so much, was astonished whenever it shone in her face. Close by the King's castle lay a great dark forest, and under an old lime-tree in the forest was a well, and when the day was very warm, the King's child went out into the forest and sat down by the side of the cool fountain, and when she was bored she took a golden ball, and threw it up on high and caught it, and this ball was her favorite plaything.",
-    "Now it so happened that on one occasion the princess's golden ball did not fall into the little hand which she was holding up for it, but on to the ground beyond, and rolled straight into the water. The King's daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen. At this she began to cry, and cried louder and louder, and could not be comforted. And as she thus lamented some one said to her,“What ails you, King's daughter? You weep so that even a stone would show pity.”She looked round to the side from whence the voice came, and saw a frog stretching forth its big, ugly head from the water.“Ah! old water-splasher, is it you?”said she;“I am weeping for my golden ball, which has fallen into the well.”",
-    "“Be quiet, and do not weep,”answered the frog,“I can help you, but what will you give me if I bring your plaything up again?”",
-    "“Whatever you will have, dear frog,”said she—“My clothes, my pearls and jewels, and even the golden crown which I am wearing.”",
-    "The frog answered,“I do not care for your clothes, your pearls and jewels, nor for your golden crown, but if you will love me and let me be your companion and play-fellow, and sit by you at your little table, and eat off your little golden plate, and drink out of your little cup, and sleep in your little bed—-if you will promise me this I will go down below, and bring you your golden ball up again.”",
-    "“Oh yes,”said she,“I promise you all you wish, if you will but bring me my ball back again.”She, however, thought,“How the silly frog does talk! All he does is to sit in the water with the other frogs, and croak! He can be no companion to any human being!”",
-    "But the frog when he had received this promise, put his head into the water and sank down, and in a short while came swimmming up again with the ball in his mouth, and threw it on the grass. The King's daughter was delighted to see her pretty plaything once more, and picked it up, and ran away with it.“Wait, wait,”said the frog.“Take me with you. I can't run as you can.”But what did it avail him to scream his croak, croak, after her, as loudly as he could? She did not listen to it, but ran home and soon forgot the poor frog, who was forced to go back into his well again.",
-    "The next day when she had seated herself at table with the King and all the courtiers, and was eating from her little golden plate, something came creeping splish splash, splish splash, up the marble staircase, and when it had got to the top, it knocked at the door and cried,“Princess, youngest princess, open the door for me.”She ran to see who was outside, but when she opened the door, there sat the frog in front of it. Then she slammed the door to, in great haste, sat down to dinner again, and was quite frightened. The King saw plainly that her heart was beating violently, and said,“My child, what are you so afraid of? Is there perchance a giant outside who wants to carry you away?”",
-    "“Ah, no,”replied she,“it is no giant, but a disgusting frog.”",
-    "“What does the frog want with you?”",
-    "“Ah, dear father, yesterday as I was in the forest sitting by the well, playing, my golden ball fell into the water. And because I cried so, the frog brought it out again for me, and because he so insisted, I promised him he should be my companion, but I never thought he would be able to come out of his water! And now he is outside there, and wants to come in to me.”",
-    "In the meantime it knocked a second time, and cried,",
-    "“Princess! youngest princess!",
-    "Open the door for me!",
-    "Do you not know what you said to me",
-    "Yesterday by the cool waters of the well?",
-    "Princess, youngest princess!",
-    "Open the door for me!”",
-    "Then said the King,“That which you have promised must you perform. Go and let him in.”She went and opened the door, and the frog hopped in and followed her, step by step, to her chair. There he sat and cried,“Lift me up beside you.”She delayed, until at last the King commanded her to do it. Once the frog was on the chair he wanted to be on the table, and when he was on the table he said,“Now, push your little golden plate nearer to me that we may eat together.”She did this, but it was easy to see that she did not do it willingly. The frog enjoyed what he ate, but almost every mouthful she took choked her. At length he said,“I have eaten and am satisfied; now I am tired, carry me into your little room and make your little silken bed ready, and we will both lie down and go to sleep.”",
-    "The King's daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed. But the King grew angry and said,“He who helped you when you were in trouble ought not afterwards to be despised by you.”So she took hold of the frog with two fingers, carried him upstairs, and put him in a corner. But when she was in bed he crept to her and said,“I am tired, I want to sleep as well as you, lift me up or I will tell your father.”At this she was terribly angry, and took him up and threw him with all her might against the wall.“Now, you will be quiet, odious frog,”said she.",
-    "But when he fell down he was no frog but a King's son with kind and beautiful eyes. He by her father's will was now her dear companion and husband. Then he told her how he had been bewitched by a wicked witch, and how no one could have delivered him from the well but herself, and that to-morrow they would go together into his kingdom. Then they went to sleep, and next morning when the sun awoke them, a carriage came driving up with eight white horses, which had white ostrich feathers on their heads, and were harnessed with golden chains, and behind stood the young King's servant, faithful Henry. Faithful Henry had been so unhappy when his master was changed into a frog, that he had caused three iron bands to be laid round his heart, lest it should burst with grief and sadness. The carriage was to conduct the young King into his Kingdom. Faithful Henry helped them both in, and placed himself behind again, and was full of joy because of this deliverance. And when they had driven a part of the way the King's son heard a cracking behind him as if something had broken. So he turned round and cried,“Henry, the carriage is breaking.”",
-    "“No, master, it is not the carriage. It is a band from my heart, which was put there in my great pain when you were a frog and imprisoned in the well.”Again and once again while they were on their way something cracked, and each time the King's son thought the carriage was breaking;but it was only the bands which were springing from the heart of faithful Henry because his master was set free and was happy."
-  ],
-  "zh_text": "# 青蛙王子\n\n青蛙王子\n\n在愿望还能变成现实的古代，有一个国王，他的几个女儿一个个都很漂亮。国王的幼女尤其美丽，见多识广的太阳每次照着她的面庞，也感到惊奇异常。王宫附近有一座幽暗的大森林，森林里一株老菩提树下面有一口井。炎热的白天，公主常到森林里去，坐在清凉的水井旁边，觉得无聊时，就把一只金球抛到天上，再接住它，这金球是她心爱的玩具。\n\n有一次，公主的金球没有落在她高高举起的小手上，而是掉到了旁边的地上，然后滚到了水井里。公主眼睁睁地看着球掉下去不见了，水井很深，看不见底。公主哭了，哭声越来越大。就在她伤心哭泣的时候，有人问她：“出什么事了，公主？你这样难过，石头也会伤心的。”她扭头看声音传来的地方，只见一只青蛙从井里伸出又大又丑的脑袋。“哎呀，是你呀，划水的老家伙，”她说，“我哭我的金球，它掉到水里去了。”\n\n“安静点儿，别哭。”青蛙回答说，“我有办法，要是我把你的玩具捞上来，你给我什么？”\n\n“你想要什么都行，亲爱的青蛙，”她说，“我的衣服、我的珍珠和宝石，还有我戴的金冠。”\n\n青蛙回答：“你的衣服、你的珍珠和宝石、你的金冠，我都不要。但是，如果你能喜欢我，要我做你的伙伴，和你一起玩耍，让我坐在你的餐桌上，坐在你身边吃你小金盘里的东西，喝你酒杯里的酒，在你的床上睡觉——你要是答应我这些，我就下去给你把金球拿上来。”\n\n“好的，”她说，“只要你把金球给我拿上来，你要求什么我都答应。”她心里想：“这只傻乎乎的青蛙胡说什么呀，它和它的同类一起坐在水里呱呱乱叫，怎么能做人的伙伴呢？”\n\n青蛙得到了许诺，脑袋伸进水里，沉下去一会儿，又游上来，嘴里噙着金球。它把球丢在草地上。公主又见到她心爱的玩具，高兴极了，捡起来就跑。“等一等，等一等，”青蛙叫喊着，“带上我，我跑不了你那么快。”它在公主后面拼命“呱呱！呱呱！”地叫，有什么用！她不听它叫，跑回家里，很快就把可怜的青蛙忘了，青蛙只得再跳回井里。\n\n第二天，当公主同国王和大臣们在餐桌旁坐下，用她的小金盘吃饭的时候，大理石台阶上传来什么东西爬上来的啪嗒啪嗒的响声，它爬到了上面，一边敲门一边大喊大叫：“公主啊，小公主，快给我开门！”公主跑去看是谁在门外面，一开门，青蛙正蹲在门口。她赶紧关门，回到餐桌旁坐下，心里很害怕。国王看她心跳得很厉害，便说：“我的孩子，你害怕什么？门外有个巨人要把你抓走吗？”\n\n“不，”公主回答，“门外没有巨人，是一只可恶的青蛙。”\n\n“青蛙找你干什么？”\n\n“亲爱的爸爸，昨天我在森林里坐在水井边玩，我的金球掉井里了。青蛙看我哭得厉害，就把球给我拿上来，因为它要求非得这样，我就答应了它做我的伙伴。但没想到它真能从井里跳出来。现在它就在门口，要进来找我。”\n\n这时，外面再次传来敲门声，青蛙大声叫道：\n\n公主啊，小公主，\n\n请你给我开门。\n\n你难道忘记昨天，\n\n清凉的井水旁边，\n\n向我许下的诺言？\n\n请你给我开开门。\n\n国王听了说道：“你答应人家什么，就得照办。去开门吧。”公主只好去开门。青蛙跳进来，一直跟随着她来到椅子旁，它蹲在地上喊：“抱我上去！”公主犹犹豫豫，最后还是国王下令她才把它抱了上去。青蛙登上椅子，又要上桌子。到了桌子上，它说：“把你的金盘子往我这边挪点，我们一起吃。”公主虽然照它说的做了，但谁都看得出她很不情愿。青蛙吃得津津有味，可是公主几乎一口也咽不下去。青蛙最后又说：“我吃饱了，也累了，把我抱到你的卧室，铺好你的丝绸小床，我们一起躺下睡觉。”\n\n公主哭开了，她怕冰凉的青蛙，不敢碰它，现在它却要上她那漂亮干净的小床睡觉。可是国王生气了，说：“在你困难时帮助过你的人，你过后不应该瞧不起他。”于是公主便用两根手指夹住青蛙，提起来把它放在墙角。她上床了，青蛙爬过去说：“我累了，我要和你一样好好睡一觉。抱我上床，不然，我就告诉你父亲。”公主生气极了，抓起它猛力往墙上摔去：“现在你该安静了，你这讨厌的青蛙！”\n\n它一落地，已不再是青蛙，而是一位王子，长着俊美而友善的眼睛。遵照国王的意愿，他成了公主亲爱的伴侣和丈夫。他对她说，他被一个恶毒的巫婆施了魔法，除了公主，任何人都无法把他从水井里解救出来，明天他们将一起前往他的王国。说完话，他们就睡着了。第二天早晨，太阳唤醒他们的时候，驶来了一辆八匹白马拉的马车，马头都插着洁白的鸵鸟羽毛，马身上挂着金链，车后立着一个人，这就是王子的侍从——忠诚的亨利。他的主人被巫婆变成一只青蛙后，忠诚的亨利非常痛苦忧伤，他让人在他胸部围上三道铁箍，以防心脏因痛苦悲伤而破裂。这辆马车来接王子回到他自己的王国。忠诚的亨利扶王子、公主上车，自己站在车后，为王子获救而欣喜万分。走了一程，王子听见他背后咔嚓一声响，好像什么东西折断了。他回过头去，大声说：“亨利，马车坏了？”\n\n亨利回答说：“不，主人，马车没坏，是我心口上的铁箍断了，当你被困在井里，当你被变成青蛙，我的心痛苦万分。”路上又有两次响起咔嚓声，王子总以为是马车坏了，其实是忠诚的亨利心口的铁箍崩裂了，因为他的主人已经得救，并且获得了幸福。",
-  "en_text": "# The Frog-King\n\nThe Frog-King\n\nIn olden times when wishing still helped one, there lived a king whose daughters were all beautiful, but the youngest was so beautiful that the sun itself, which has seen so much, was astonished whenever it shone in her face. Close by the King's castle lay a great dark forest, and under an old lime-tree in the forest was a well, and when the day was very warm, the King's child went out into the forest and sat down by the side of the cool fountain, and when she was bored she took a golden ball, and threw it up on high and caught it, and this ball was her favorite plaything.\n\nNow it so happened that on one occasion the princess's golden ball did not fall into the little hand which she was holding up for it, but on to the ground beyond, and rolled straight into the water. The King's daughter followed it with her eyes, but it vanished, and the well was deep, so deep that the bottom could not be seen. At this she began to cry, and cried louder and louder, and could not be comforted. And as she thus lamented some one said to her,“What ails you, King's daughter? You weep so that even a stone would show pity.”She looked round to the side from whence the voice came, and saw a frog stretching forth its big, ugly head from the water.“Ah! old water-splasher, is it you?”said she;“I am weeping for my golden ball, which has fallen into the well.”\n\n“Be quiet, and do not weep,”answered the frog,“I can help you, but what will you give me if I bring your plaything up again?”\n\n“Whatever you will have, dear frog,”said she—“My clothes, my pearls and jewels, and even the golden crown which I am wearing.”\n\nThe frog answered,“I do not care for your clothes, your pearls and jewels, nor for your golden crown, but if you will love me and let me be your companion and play-fellow, and sit by you at your little table, and eat off your little golden plate, and drink out of your little cup, and sleep in your little bed—-if you will promise me this I will go down below, and bring you your golden ball up again.”\n\n“Oh yes,”said she,“I promise you all you wish, if you will but bring me my ball back again.”She, however, thought,“How the silly frog does talk! All he does is to sit in the water with the other frogs, and croak! He can be no companion to any human being!”\n\nBut the frog when he had received this promise, put his head into the water and sank down, and in a short while came swimmming up again with the ball in his mouth, and threw it on the grass. The King's daughter was delighted to see her pretty plaything once more, and picked it up, and ran away with it.“Wait, wait,”said the frog.“Take me with you. I can't run as you can.”But what did it avail him to scream his croak, croak, after her, as loudly as he could? She did not listen to it, but ran home and soon forgot the poor frog, who was forced to go back into his well again.\n\nThe next day when she had seated herself at table with the King and all the courtiers, and was eating from her little golden plate, something came creeping splish splash, splish splash, up the marble staircase, and when it had got to the top, it knocked at the door and cried,“Princess, youngest princess, open the door for me.”She ran to see who was outside, but when she opened the door, there sat the frog in front of it. Then she slammed the door to, in great haste, sat down to dinner again, and was quite frightened. The King saw plainly that her heart was beating violently, and said,“My child, what are you so afraid of? Is there perchance a giant outside who wants to carry you away?”\n\n“Ah, no,”replied she,“it is no giant, but a disgusting frog.”\n\n“What does the frog want with you?”\n\n“Ah, dear father, yesterday as I was in the forest sitting by the well, playing, my golden ball fell into the water. And because I cried so, the frog brought it out again for me, and because he so insisted, I promised him he should be my companion, but I never thought he would be able to come out of his water! And now he is outside there, and wants to come in to me.”\n\nIn the meantime it knocked a second time, and cried,\n\n“Princess! youngest princess!\n\nOpen the door for me!\n\nDo you not know what you said to me\n\nYesterday by the cool waters of the well?\n\nPrincess, youngest princess!\n\nOpen the door for me!”\n\nThen said the King,“That which you have promised must you perform. Go and let him in.”She went and opened the door, and the frog hopped in and followed her, step by step, to her chair. There he sat and cried,“Lift me up beside you.”She delayed, until at last the King commanded her to do it. Once the frog was on the chair he wanted to be on the table, and when he was on the table he said,“Now, push your little golden plate nearer to me that we may eat together.”She did this, but it was easy to see that she did not do it willingly. The frog enjoyed what he ate, but almost every mouthful she took choked her. At length he said,“I have eaten and am satisfied; now I am tired, carry me into your little room and make your little silken bed ready, and we will both lie down and go to sleep.”\n\nThe King's daughter began to cry, for she was afraid of the cold frog which she did not like to touch, and which was now to sleep in her pretty, clean little bed. But the King grew angry and said,“He who helped you when you were in trouble ought not afterwards to be despised by you.”So she took hold of the frog with two fingers, carried him upstairs, and put him in a corner. But when she was in bed he crept to her and said,“I am tired, I want to sleep as well as you, lift me up or I will tell your father.”At this she was terribly angry, and took him up and threw him with all her might against the wall.“Now, you will be quiet, odious frog,”said she.\n\nBut when he fell down he was no frog but a King's son with kind and beautiful eyes. He by her father's will was now her dear companion and husband. Then he told her how he had been bewitched by a wicked witch, and how no one could have delivered him from the well but herself, and that to-morrow they would go together into his kingdom. Then they went to sleep, and next morning when the sun awoke them, a carriage came driving up with eight white horses, which had white ostrich feathers on their heads, and were harnessed with golden chains, and behind stood the young King's servant, faithful Henry. Faithful Henry had been so unhappy when his master was changed into a frog, that he had caused three iron bands to be laid round his heart, lest it should burst with grief and sadness. The carriage was to conduct the young King into his Kingdom. Faithful Henry helped them both in, and placed himself behind again, and was full of joy because of this deliverance. And when they had driven a part of the way the King's son heard a cracking behind him as if something had broken. So he turned round and cried,“Henry, the carriage is breaking.”\n\n“No, master, it is not the carriage. It is a band from my heart, which was put there in my great pain when you were a frog and imprisoned in the well.”Again and once again while they were on their way something cracked, and each time the King's son thought the carriage was breaking;but it was only the bands which were springing from the heart of faithful Henry because his master was set free and was happy."
+  ]
 }

@@ -4,217 +4,454 @@
   "title_en": "商业性质概论",
   "category": "社会文化经典",
   "author": "",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "版权页",
-      "en": "Contents"
+      "chapter_idx": 1,
+      "title_zh": "商业性质概论",
+      "title_en": "Contents",
+      "pairs": [
+        {
+          "zh": "商业性质概论",
+          "en": "Contents"
+        },
+        {
+          "zh": "总序",
+          "en": "Part I"
+        },
+        {
+          "zh": "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+          "en": "Chapter 1 Of wealth"
+        },
+        {
+          "zh": "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+          "en": "Chapter 2 Of human societies"
+        },
+        {
+          "zh": "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+          "en": "Chapter 3 Of villages"
+        },
+        {
+          "zh": "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+          "en": "Chapter 4 Of market towns"
+        },
+        {
+          "zh": "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+          "en": "Chapter 5 Of cities"
+        },
+        {
+          "zh": "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+          "en": "Chapter 6 Of capital cities"
+        },
+        {
+          "zh": "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。",
+          "en": "Chapter 7 The labour of the husbandman is of less value than that of the handicrafts-man"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 8 Some handicrafts-men earn more, others less, according to thedifferent cases and circumstances"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 9 The number of labourers, handicrafts-men and others, who work in a state is naturally proportioned to the demandfor them"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 10 The price and intrinsic value of a thing in general is the measure of the land and labour which enter into its production"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 11 Of the par or relation between the value of land and labour"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 12 All classes and individuals in a state subsist or are enriched at the expense of the proprietors of land"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 13 The circulation and exchange of goods and merchandise as well as their production are carried on in Europe by undertakers, and at a risk"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 14 The fancies, the fashions, and the modes of living of the prince, and especially of the landowners, determine the use to which land is put in a state and cause the variations in the market prices of all things"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 15 The increase and decrease of the number of people in a state chiefly depend on the taste, the fashions, and the modes of living of the proprietors of land"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 16 The more labour there is in a state the more naturally rich the state is esteemed"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 17 Of metals and money, and especially of gold and silver"
+        },
+        {
+          "zh": "",
+          "en": "Part II"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 1 Of barter"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 2 Of market prices"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 3 Of the circulation of money"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 4 Further reflection on the rapidity or slowness of the circulation of money in exchange"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 5 Of the inequality of the circulation of hard money in a state"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 6 Of the increase and decrease in the quantity of hard money in a state"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 7 Continuation of the same subject"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 8 Further reflection on the same subject"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 9 Of the interest of money and its causes"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 10 Of the causes of the increase and decrease of the interest of money in a state"
+        },
+        {
+          "zh": "",
+          "en": "Part III"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 1 Of foreign trade"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 2 Of the exchanges and their nature"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 3 Further explanations of the nature of the exchanges"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 4 Of the variations in the proportion of values with regard to the metals which serve as money"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 5 Of the augmentation anddiminution of coin in denomination"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 6 Of banks and their credit"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 7 Further explanations and enquiries as to the utility of a national bank"
+        },
+        {
+          "zh": "",
+          "en": "Chapter 8 Of the refinements of credit of general banks"
+        }
+      ],
+      "zh_paragraphs": [
+        "商业性质概论",
+        "总序",
+        "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+        "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+        "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+        "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+        "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+        "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+        "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。"
+      ],
+      "en_paragraphs": [
+        "Contents",
+        "Part I",
+        "Chapter 1 Of wealth",
+        "Chapter 2 Of human societies",
+        "Chapter 3 Of villages",
+        "Chapter 4 Of market towns",
+        "Chapter 5 Of cities",
+        "Chapter 6 Of capital cities",
+        "Chapter 7 The labour of the husbandman is of less value than that of the handicrafts-man",
+        "Chapter 8 Some handicrafts-men earn more, others less, according to thedifferent cases and circumstances",
+        "Chapter 9 The number of labourers, handicrafts-men and others, who work in a state is naturally proportioned to the demandfor them",
+        "Chapter 10 The price and intrinsic value of a thing in general is the measure of the land and labour which enter into its production",
+        "Chapter 11 Of the par or relation between the value of land and labour",
+        "Chapter 12 All classes and individuals in a state subsist or are enriched at the expense of the proprietors of land",
+        "Chapter 13 The circulation and exchange of goods and merchandise as well as their production are carried on in Europe by undertakers, and at a risk",
+        "Chapter 14 The fancies, the fashions, and the modes of living of the prince, and especially of the landowners, determine the use to which land is put in a state and cause the variations in the market prices of all things",
+        "Chapter 15 The increase and decrease of the number of people in a state chiefly depend on the taste, the fashions, and the modes of living of the proprietors of land",
+        "Chapter 16 The more labour there is in a state the more naturally rich the state is esteemed",
+        "Chapter 17 Of metals and money, and especially of gold and silver",
+        "Part II",
+        "Chapter 1 Of barter",
+        "Chapter 2 Of market prices",
+        "Chapter 3 Of the circulation of money",
+        "Chapter 4 Further reflection on the rapidity or slowness of the circulation of money in exchange",
+        "Chapter 5 Of the inequality of the circulation of hard money in a state",
+        "Chapter 6 Of the increase and decrease in the quantity of hard money in a state",
+        "Chapter 7 Continuation of the same subject",
+        "Chapter 8 Further reflection on the same subject",
+        "Chapter 9 Of the interest of money and its causes",
+        "Chapter 10 Of the causes of the increase and decrease of the interest of money in a state",
+        "Part III",
+        "Chapter 1 Of foreign trade",
+        "Chapter 2 Of the exchanges and their nature",
+        "Chapter 3 Further explanations of the nature of the exchanges",
+        "Chapter 4 Of the variations in the proportion of values with regard to the metals which serve as money",
+        "Chapter 5 Of the augmentation anddiminution of coin in denomination",
+        "Chapter 6 Of banks and their credit",
+        "Chapter 7 Further explanations and enquiries as to the utility of a national bank",
+        "Chapter 8 Of the refinements of credit of general banks"
+      ]
     },
     {
-      "zh": "（外研社双语读库. 学·书系）",
-      "en": "Part I"
+      "chapter_idx": 2,
+      "title_zh": "商业性质概论",
+      "title_en": "Chapter 1 Of wealth",
+      "pairs": [
+        {
+          "zh": "商业性质概论",
+          "en": "Chapter 1 Of wealth"
+        },
+        {
+          "zh": "译者 序",
+          "en": "The land is the source or matter from whence all wealth is produced. The labour of man is the form which produces it: and wealth in itself is nothing but the maintenance, conveniencies, and superfluities of life."
+        },
+        {
+          "zh": "理查德·坎蒂隆（1680—1734）是资产阶级古典政治经济学产生时期的经济学家。他出生于爱尔兰的一个贵族家庭，后移居法国，在巴黎从事银行和贸易业务。他的经济理论带有浓厚的重农主义色彩，是法国重农主义的先驱。坎蒂隆一生唯一的经济学著作就是《商业性质概论》。",
+          "en": "Land produces herbage, roots, corn, flax, cotton, hemp, shrubs and timber of several kinds, with divers sorts of fruits, bark, and foliage like that of the mulberry-tree for silkworms; it supplies mines and minerals. To all this the labour of man gives the form of wealth."
+        },
+        {
+          "zh": "坎蒂隆的《商业性质概论》在经济学说史上占有重要地位。首先，它是在政治经济学形成过程中，对该学科各种理论和实践问题进行的第一次系统而全面的论述；其次，它对法国重农学派和英国经济学家影响极大。这本书被称为威廉·配第以后到亚当·斯密之前最重要的经济学著作，英国经济学家威廉姆·杰文斯将这本书评为“政治经济学的摇篮”。",
+          "en": "Rivers and seas supply fish for the food of man, and many other things for his enjoyment. But these seas and rivers belong to the adjacent lands or are common to all, and the labour of man extracts from them the fish and other advantages."
+        },
+        {
+          "zh": "该书包括三大部分。第一部分（共17章）论述财富，论述经济活动在村庄、集镇、城市和都市条件下的社会背景，同时还涉及阶级和人口、价值与价格等内容；第二部分（共10章）讨论价格、货币和利息；第三部分（共8章）论述国际贸易、外汇、银行与信用。本书为之后的经济学论著勾画了一幅蓝图，也是对其之前各种论述的一个总汇，所以，本书定位为“概论”可谓恰如其分。",
+          "en": ""
+        },
+        {
+          "zh": "原著属于论述文体，特点是用词比较端重、典雅、规范、严谨，倾向于用大词、长词、抽象词、外来词、专有名词等。翻译过程中，在正确理解原文意思的基础上，我们也选用庄重、规范、严谨的词，最大限度地保留原文的文体风格。本书的另外一个特点是句子结构与逻辑关系比较复杂。在处理这类逻辑关系复杂的长句时，首先是准确理解原句所表达的意思，然后充分考虑原文与汉语表达习惯和方式的不同，将一个长句拆译成几个分句，并适当调整分句顺序，以保证译文的可读性。汉语行文力求既不过俗，又不刻意求雅，保持译文的连贯性。",
+          "en": ""
+        },
+        {
+          "zh": "在翻译过程中，我们也遇到了一些貌似简单却很难找到合适的汉语词汇进行表达的例子。例如，在第一部分第十四和十五章标题中都出现了\"fashions\"，反复阅读这两章的内容发现，该词应该是指“土地所有者经营土地的方法”，而不是指“时尚”的意思，因此我们选择把该词的确切含义翻译出来。本书中还包含大量的专有名词和术语，大都可以通过查阅词典等找到固定的表达方式，但有些却无法找到相应的翻译，例如\"muid\"，\"escalin\"，对这类词我们大都采用了音译的方法。",
+          "en": ""
+        },
+        {
+          "zh": "翻译过程有苦亦有乐。通过翻译这本书，我们对政治经济学这一领域有了更深入的了解，而这要归功于坎蒂隆对其理论通俗的论述。他通过大量通俗易懂的例子来将高深的道理讲得浅显易懂。例如，在第一部分第十章论述物品的价格和固有价值通常是衡量生产该物品所需的土地和劳动的尺度时，他说：“一壶塞纳河水的价格为零，因为河水的供应量极大，不会干涸。但在巴黎街头，一壶水要一个苏才能买到，这一个苏就是运水工劳动的价格或尺度。”从而让读者一目了然。有趣的是，坎蒂隆还在文中多次提到了中国，从客观的角度、全新的视角简要地评述了当时中国的农业状况，值得一读。",
+          "en": ""
+        },
+        {
+          "zh": "在整个翻译过程中，我们的翻译小组成员既有明确的分工，又有默契的合作。从前期的准备工作，包括对英文作品、作者的背景信息、译本信息等的考证，到初步制定供译者统一参考的人名表、地名表、其他专有名词表、术语表；从两名译者先试译第一和第二章，再互相审稿、统一风格，到具体分工，开始正式翻译；从每一章译稿的多轮校对到最后定稿，整个过程无不体现着团队的精诚合作。具体而言，李桂芝负责翻译第一部分第一至第三章、第六至第十二章、第十七章，第二部分第一至第六章，第三部分第一至第六章，并同时负责全书的审校和统稿；周莹负责翻译第一部分第四和第五章、第十三至第十六章，第二部分第七和第八章，第三部分第七和第八章；卢志宁负责全书校对工作。",
+          "en": ""
+        },
+        {
+          "zh": "虽然我们付出了百分之百的努力，但毕竟水平有限，译稿难免存在谬误，在此恳请读者指正。",
+          "en": ""
+        },
+        {
+          "zh": "2011年夏",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "商业性质概论",
+        "译者 序",
+        "理查德·坎蒂隆（1680—1734）是资产阶级古典政治经济学产生时期的经济学家。他出生于爱尔兰的一个贵族家庭，后移居法国，在巴黎从事银行和贸易业务。他的经济理论带有浓厚的重农主义色彩，是法国重农主义的先驱。坎蒂隆一生唯一的经济学著作就是《商业性质概论》。",
+        "坎蒂隆的《商业性质概论》在经济学说史上占有重要地位。首先，它是在政治经济学形成过程中，对该学科各种理论和实践问题进行的第一次系统而全面的论述；其次，它对法国重农学派和英国经济学家影响极大。这本书被称为威廉·配第以后到亚当·斯密之前最重要的经济学著作，英国经济学家威廉姆·杰文斯将这本书评为“政治经济学的摇篮”。",
+        "该书包括三大部分。第一部分（共17章）论述财富，论述经济活动在村庄、集镇、城市和都市条件下的社会背景，同时还涉及阶级和人口、价值与价格等内容；第二部分（共10章）讨论价格、货币和利息；第三部分（共8章）论述国际贸易、外汇、银行与信用。本书为之后的经济学论著勾画了一幅蓝图，也是对其之前各种论述的一个总汇，所以，本书定位为“概论”可谓恰如其分。",
+        "原著属于论述文体，特点是用词比较端重、典雅、规范、严谨，倾向于用大词、长词、抽象词、外来词、专有名词等。翻译过程中，在正确理解原文意思的基础上，我们也选用庄重、规范、严谨的词，最大限度地保留原文的文体风格。本书的另外一个特点是句子结构与逻辑关系比较复杂。在处理这类逻辑关系复杂的长句时，首先是准确理解原句所表达的意思，然后充分考虑原文与汉语表达习惯和方式的不同，将一个长句拆译成几个分句，并适当调整分句顺序，以保证译文的可读性。汉语行文力求既不过俗，又不刻意求雅，保持译文的连贯性。",
+        "在翻译过程中，我们也遇到了一些貌似简单却很难找到合适的汉语词汇进行表达的例子。例如，在第一部分第十四和十五章标题中都出现了\"fashions\"，反复阅读这两章的内容发现，该词应该是指“土地所有者经营土地的方法”，而不是指“时尚”的意思，因此我们选择把该词的确切含义翻译出来。本书中还包含大量的专有名词和术语，大都可以通过查阅词典等找到固定的表达方式，但有些却无法找到相应的翻译，例如\"muid\"，\"escalin\"，对这类词我们大都采用了音译的方法。",
+        "翻译过程有苦亦有乐。通过翻译这本书，我们对政治经济学这一领域有了更深入的了解，而这要归功于坎蒂隆对其理论通俗的论述。他通过大量通俗易懂的例子来将高深的道理讲得浅显易懂。例如，在第一部分第十章论述物品的价格和固有价值通常是衡量生产该物品所需的土地和劳动的尺度时，他说：“一壶塞纳河水的价格为零，因为河水的供应量极大，不会干涸。但在巴黎街头，一壶水要一个苏才能买到，这一个苏就是运水工劳动的价格或尺度。”从而让读者一目了然。有趣的是，坎蒂隆还在文中多次提到了中国，从客观的角度、全新的视角简要地评述了当时中国的农业状况，值得一读。",
+        "在整个翻译过程中，我们的翻译小组成员既有明确的分工，又有默契的合作。从前期的准备工作，包括对英文作品、作者的背景信息、译本信息等的考证，到初步制定供译者统一参考的人名表、地名表、其他专有名词表、术语表；从两名译者先试译第一和第二章，再互相审稿、统一风格，到具体分工，开始正式翻译；从每一章译稿的多轮校对到最后定稿，整个过程无不体现着团队的精诚合作。具体而言，李桂芝负责翻译第一部分第一至第三章、第六至第十二章、第十七章，第二部分第一至第六章，第三部分第一至第六章，并同时负责全书的审校和统稿；周莹负责翻译第一部分第四和第五章、第十三至第十六章，第二部分第七和第八章，第三部分第七和第八章；卢志宁负责全书校对工作。",
+        "虽然我们付出了百分之百的努力，但毕竟水平有限，译稿难免存在谬误，在此恳请读者指正。",
+        "2011年夏"
+      ],
+      "en_paragraphs": [
+        "Chapter 1 Of wealth",
+        "The land is the source or matter from whence all wealth is produced. The labour of man is the form which produces it: and wealth in itself is nothing but the maintenance, conveniencies, and superfluities of life.",
+        "Land produces herbage, roots, corn, flax, cotton, hemp, shrubs and timber of several kinds, with divers sorts of fruits, bark, and foliage like that of the mulberry-tree for silkworms; it supplies mines and minerals. To all this the labour of man gives the form of wealth.",
+        "Rivers and seas supply fish for the food of man, and many other things for his enjoyment. But these seas and rivers belong to the adjacent lands or are common to all, and the labour of man extracts from them the fish and other advantages."
+      ]
     },
     {
-      "zh": "Ⅰ. ①商… Ⅱ. ①坎… ②李… ③周… Ⅲ. ①英语—汉语—对照读物 ②古典资产阶级政治经济学 Ⅳ. ①H319.4：F",
-      "en": "Chapter 1 Of wealth"
+      "chapter_idx": 3,
+      "title_zh": "商业性质概论",
+      "title_en": "Chapter 2 Of human societies",
+      "pairs": [
+        {
+          "zh": "商业性质概论",
+          "en": "Chapter 2 Of human societies"
+        },
+        {
+          "zh": "第二章 论人类社会",
+          "en": "Which way soever a society of men is formed the ownership of the land they inhabit will necessarily belong to a small number among them."
+        },
+        {
+          "zh": "无论人类社会以何种形式组成，他们所居住土地的所有权必将属于其中的少数人。",
+          "en": "In wandering societies like hordes of Tartars and camps of Indians who go from one place to another with their animals and families, it is necessary that the captain or king who is their leader should fix the boundaries of each head of a family and the quarters of an individual around the camp. Otherwise there would always be disputes over the quarters or conveniencies, woods, herbage, water, etc. but when the quarters and boundaries of each man are settled it is as good as ownership while they stay in that place."
+        },
+        {
+          "zh": "在游牧社会，如携带牲畜举家游走于各处的鞑靼部落和印第安人营地，作为领袖的首领或国王必须划定每个一家之长的地界以及个体在营地附近的营房，否则就会因争夺营房或各种便利设施、树林、牧草、水源等而引发争端。但是，当每个人的营房和地界一经划定，就意味着赋予了他们在那个地方停留期间的所有权。",
+          "en": "In more settled societies: if a prince at the head of an army has conquered a country, he will distribute the lands among his officers or favourites according to their merit or his pleasure (as was originally the case in France): he will then establish laws to vest the property in them and their descendants: or he will reserve to himself the ownership of the land and employ his officers or favourites to cultivate it: or will grant the land to them on condition that they pay for it an annual quit rent or due: or he will grant it to them while reserving his freedom to tax them every year according to his needs and their capacity. In all these cases these officers or favourites, whether absolute owners or dependents, whether stewards or bailiffs of the produce of the land, will be few in number in proportion to all the inhabitants."
+        },
+        {
+          "zh": "在较为稳定的社会中，如果君主率领军队攻占了某个国家，他就会按照军官们的功绩或根据自己的喜好给自己的部下或宠信们分配土地（法国最初就是如此），然后再制定法律，将财产授予他们及他们的后代；或者他会自己保留土地的所有权，并雇佣部下或宠信去耕种；或者授予他们土地，条件是他们每年为此缴纳免役租或代役税；又或者授予他们土地，而保留按自己需要或他们的能力每年向他们征税的自由。在所有这些情形下，这些部下或宠信无论是作为绝对的主人还是扈从，是土地产物的管事还是管家，与所有居民的数量相比都只占少数。",
+          "en": "Even if the prince distributes the land equally among all the inhabitants it will ultimately be divided among a small number. One man will have several children and cannot leave to each of them a portion of land equal to his own; another will die without children, and will leave his portion to someone who has land already rather than to one who has none; a third will be lazy, prodigal, or sickly, and be obliged to sell his portion to another who is frugal and industrious, who will continually add to his estate by new purchases and will employ upon it the labour of those who having no land of their own are compelled to offer him their labour in order to live."
+        },
+        {
+          "zh": "即使君主将土地平均分配给所有居民，这些土地最终还是会被少数人分割。一个人会有好几个子女，也就无法留给每个子女与他自己所拥有的土地同样大小的土地；有的人死时根本没有子女，他会将土地留给已经拥有土地而不是没有土地的人；有的人懒惰无比、挥霍无度或体弱多病，于是被迫把自己那块土地卖给另一个勤俭又勤劳的人。后者又会购置别人的土地以不断扩大自己的土地，并雇佣那些没有土地的人为自己耕种，而这些人为了生存不得不为他劳动。",
+          "en": "At the first settlement of Rome each citizen had two journaux1 of land allotted to him. Yet there was soon after as great an inequality in the estates as that which we see today in all the countries of Europe. The land was divided among a few owners."
+        },
+        {
+          "zh": "罗马刚建立时，每个公民拥有分配给他的两朱纳尔土地，但不久就在地产方面出现了极大的不均等，正如我们在欧洲国家所看到的那样，土地被少数所有者瓜分。",
+          "en": "Supposing then that the land of a new country belongs to a small number of persons, each owner will manage his land himself or let it to one or more farmers: in this case it is essential that the farmers and labourers should have a living whether they cultivate the land for the owner or for the farmer. The overplus of the land is at the disposition of the owner: he pays part of it to the prince or the government, or else the farmer does so directly at the owner's expense."
+        },
+        {
+          "zh": "假定一个新国家的土地为一小部分人所有，每个所有者可能自己管理土地或把土地租给一个或几个农场主。在这种情况下，有一点是很重要的，即无论是为土地所有者耕种的租地农场主，还是为租地农场主耕种的劳动者，他们都需要维持生计。土地的剩余产品由土地所有者支配。他将一部分剩余产品缴纳给君主或政府，或由租地农场主直接上缴，费用由土地所有者承担。",
+          "en": "As for the use to which the land should be put, the first necessity is to employ part of it for the maintenance and food of those who work upon it and make it productive: the rest depends principally upon the humour and fashion of living of the prince, the lords, and the owner: if these are fond of drink, vines must be cultivated; if they are fond of silks, mulberry-trees must be planted and silkworms raised, and moreover part of the land must be employed to support those needed for these labours; if they delight in horses, pasture is needed, and so on."
+        },
+        {
+          "zh": "至于土地如何利用，首先是必须要用部分土地为耕种土地并使其具有生产力的劳动者提供食物和其他生活资料。土地的其他用途则主要取决于君主、王公贵族和土地所有者的性情和生活方式：如果这些人酷爱饮酒，那就必须种植葡萄；如果他们喜欢丝绸，就必须种桑养蚕；此外，一部分土地还必须用来养活从事这些劳动的人；如果他们爱好骑马，就要种植牧草，诸如此类。",
+          "en": "If however we suppose that the land belongs to no one in particular, it is not easy to conceive how a society of men can be formed there: we see, for example, in the village commons a limit fixed to the number of animals that each of the commoners may put upon them; and if the land were left to the first occupier in a new conquest or discovery of a country it would always be necessary to fall back upon a law to settle ownership in order to establish a society, whether the law rested upon force or upon policy."
+        },
+        {
+          "zh": "然而，如果我们假定土地并不属于某个特定的人，就很难设想那里的人类社会将以何种形式存在。例如，我们发现，在村庄公有地里，每个村民能够放养的牲畜数量都有明确的限定。如果在一次新的土地占领或新发现的一个国家中，土地落到了第一个占领者手里，为了建立一个社会，总是要依靠法律去解决土地的所有权问题，不管这法律是通过武力还是通过政策来施行。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "商业性质概论",
+        "第二章 论人类社会",
+        "无论人类社会以何种形式组成，他们所居住土地的所有权必将属于其中的少数人。",
+        "在游牧社会，如携带牲畜举家游走于各处的鞑靼部落和印第安人营地，作为领袖的首领或国王必须划定每个一家之长的地界以及个体在营地附近的营房，否则就会因争夺营房或各种便利设施、树林、牧草、水源等而引发争端。但是，当每个人的营房和地界一经划定，就意味着赋予了他们在那个地方停留期间的所有权。",
+        "在较为稳定的社会中，如果君主率领军队攻占了某个国家，他就会按照军官们的功绩或根据自己的喜好给自己的部下或宠信们分配土地（法国最初就是如此），然后再制定法律，将财产授予他们及他们的后代；或者他会自己保留土地的所有权，并雇佣部下或宠信去耕种；或者授予他们土地，条件是他们每年为此缴纳免役租或代役税；又或者授予他们土地，而保留按自己需要或他们的能力每年向他们征税的自由。在所有这些情形下，这些部下或宠信无论是作为绝对的主人还是扈从，是土地产物的管事还是管家，与所有居民的数量相比都只占少数。",
+        "即使君主将土地平均分配给所有居民，这些土地最终还是会被少数人分割。一个人会有好几个子女，也就无法留给每个子女与他自己所拥有的土地同样大小的土地；有的人死时根本没有子女，他会将土地留给已经拥有土地而不是没有土地的人；有的人懒惰无比、挥霍无度或体弱多病，于是被迫把自己那块土地卖给另一个勤俭又勤劳的人。后者又会购置别人的土地以不断扩大自己的土地，并雇佣那些没有土地的人为自己耕种，而这些人为了生存不得不为他劳动。",
+        "罗马刚建立时，每个公民拥有分配给他的两朱纳尔土地，但不久就在地产方面出现了极大的不均等，正如我们在欧洲国家所看到的那样，土地被少数所有者瓜分。",
+        "假定一个新国家的土地为一小部分人所有，每个所有者可能自己管理土地或把土地租给一个或几个农场主。在这种情况下，有一点是很重要的，即无论是为土地所有者耕种的租地农场主，还是为租地农场主耕种的劳动者，他们都需要维持生计。土地的剩余产品由土地所有者支配。他将一部分剩余产品缴纳给君主或政府，或由租地农场主直接上缴，费用由土地所有者承担。",
+        "至于土地如何利用，首先是必须要用部分土地为耕种土地并使其具有生产力的劳动者提供食物和其他生活资料。土地的其他用途则主要取决于君主、王公贵族和土地所有者的性情和生活方式：如果这些人酷爱饮酒，那就必须种植葡萄；如果他们喜欢丝绸，就必须种桑养蚕；此外，一部分土地还必须用来养活从事这些劳动的人；如果他们爱好骑马，就要种植牧草，诸如此类。",
+        "然而，如果我们假定土地并不属于某个特定的人，就很难设想那里的人类社会将以何种形式存在。例如，我们发现，在村庄公有地里，每个村民能够放养的牲畜数量都有明确的限定。如果在一次新的土地占领或新发现的一个国家中，土地落到了第一个占领者手里，为了建立一个社会，总是要依靠法律去解决土地的所有权问题，不管这法律是通过武力还是通过政策来施行。"
+      ],
+      "en_paragraphs": [
+        "Chapter 2 Of human societies",
+        "Which way soever a society of men is formed the ownership of the land they inhabit will necessarily belong to a small number among them.",
+        "In wandering societies like hordes of Tartars and camps of Indians who go from one place to another with their animals and families, it is necessary that the captain or king who is their leader should fix the boundaries of each head of a family and the quarters of an individual around the camp. Otherwise there would always be disputes over the quarters or conveniencies, woods, herbage, water, etc. but when the quarters and boundaries of each man are settled it is as good as ownership while they stay in that place.",
+        "In more settled societies: if a prince at the head of an army has conquered a country, he will distribute the lands among his officers or favourites according to their merit or his pleasure (as was originally the case in France): he will then establish laws to vest the property in them and their descendants: or he will reserve to himself the ownership of the land and employ his officers or favourites to cultivate it: or will grant the land to them on condition that they pay for it an annual quit rent or due: or he will grant it to them while reserving his freedom to tax them every year according to his needs and their capacity. In all these cases these officers or favourites, whether absolute owners or dependents, whether stewards or bailiffs of the produce of the land, will be few in number in proportion to all the inhabitants.",
+        "Even if the prince distributes the land equally among all the inhabitants it will ultimately be divided among a small number. One man will have several children and cannot leave to each of them a portion of land equal to his own; another will die without children, and will leave his portion to someone who has land already rather than to one who has none; a third will be lazy, prodigal, or sickly, and be obliged to sell his portion to another who is frugal and industrious, who will continually add to his estate by new purchases and will employ upon it the labour of those who having no land of their own are compelled to offer him their labour in order to live.",
+        "At the first settlement of Rome each citizen had two journaux1 of land allotted to him. Yet there was soon after as great an inequality in the estates as that which we see today in all the countries of Europe. The land was divided among a few owners.",
+        "Supposing then that the land of a new country belongs to a small number of persons, each owner will manage his land himself or let it to one or more farmers: in this case it is essential that the farmers and labourers should have a living whether they cultivate the land for the owner or for the farmer. The overplus of the land is at the disposition of the owner: he pays part of it to the prince or the government, or else the farmer does so directly at the owner's expense.",
+        "As for the use to which the land should be put, the first necessity is to employ part of it for the maintenance and food of those who work upon it and make it productive: the rest depends principally upon the humour and fashion of living of the prince, the lords, and the owner: if these are fond of drink, vines must be cultivated; if they are fond of silks, mulberry-trees must be planted and silkworms raised, and moreover part of the land must be employed to support those needed for these labours; if they delight in horses, pasture is needed, and so on.",
+        "If however we suppose that the land belongs to no one in particular, it is not easy to conceive how a society of men can be formed there: we see, for example, in the village commons a limit fixed to the number of animals that each of the commoners may put upon them; and if the land were left to the first occupier in a new conquest or discovery of a country it would always be necessary to fall back upon a law to settle ownership in order to establish a society, whether the law rested upon force or upon policy."
+      ]
     },
     {
-      "zh": "出版人： 蔡剑峰",
-      "en": "Chapter 2 Of human societies"
+      "chapter_idx": 4,
+      "title_zh": "商业性质概论",
+      "title_en": "Chapter 3 Of villages",
+      "pairs": [
+        {
+          "zh": "商业性质概论",
+          "en": "Chapter 3 Of villages"
+        },
+        {
+          "zh": "第三章 论村庄",
+          "en": "To whatever cultivation land is put, whether pasture, corn, vines, etc. the farmers or labourers who carry on the work must live near at hand; otherwise the time taken in going to their fields and returning to their houses would take up too much of the day. Hence the necessity for villages established in all the country and cultivated land, where there must also be enough farriers and wheelwrights for the instruments, ploughs, and carts which are needed; especially when the village is at a distance from the towns. The size of a village is naturally proportioned in number of inhabitants to what the land dependent on it requires for daily work, and to the artisans who find enough employment there in the service of the farmers and labourers: but these artisans are not quite so necessary in the neighbourhood of towns to which the labourers can resort without much loss of time."
+        },
+        {
+          "zh": "无论土地上种植什么，是牧草、谷物，还是葡萄等等，租地农场主或者劳动者必须住在附近，否则他们去地里干活和回家将占去白天中太多的时间。因此，在所有农村地区和耕地上必须建立村庄，这些地方还必须有足够的蹄铁匠和车匠以修造所需的各种工具、犁和马车，如果村庄距离城镇较远，则尤为如此。从居民数量来看，村庄的规模自然与土地日常耕种所需的人力，以及能在农场主和劳动者那里找到活计的工匠数目成比例。但城镇周围就不太需要这些工匠，因为那里的劳动者进城用不了太多时间。",
+          "en": "If one or more of the owners of the land dependent on the village reside there the number of inhabitants will be greater in proportion to the domestic servants and artisans drawn thither, and the inns which will be established there for the convenience of the domestic servants and workmen who are maintained by the landlords."
+        },
+        {
+          "zh": "如果依附村庄的一个或几个土地所有者住在那里，那么那里的居民人数会更多，与随同居住的家仆和工匠数量成比例，还与小客栈的数量成比例。在那里建客栈是为了方便那些土地所有者供养的家仆和劳力。",
+          "en": "If the lands are only proper for maintaining sheep, as in the sandy districts and moorlands, the villages will be fewer and smaller since only a few shepherds are required on the land."
+        },
+        {
+          "zh": "如果土地仅适合养羊，比如沙地和高沼地，那么村庄的数量会比较少，规模也比较小，因为那里只要有几个牧羊人就够了。",
+          "en": "If the lands only produce woods in sandy soils where there is no grass for beasts, and if they are distant from towns and rivers which makes the timber useless for consumption as one sees in many cases in Germany, there will be only so many houses and villages as are needed to gather acorns and feed pigs in season: but if the lands are altogether barren there will be neither villages nor inhabitants."
+        },
+        {
+          "zh": "如果土地上仅能生长适应沙性土质的树木，而不长可供牲畜食用的牧草，且又距离城镇和河流较远，致使木材无法运出供人使用（德国就有许多这样的例子），那里就只有为数不多的房舍和村庄，以供应季时节采集橡子和养猪之用，但是如果完全是不毛之地，那里就不会有村庄，也不会有居民。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "商业性质概论",
+        "第三章 论村庄",
+        "无论土地上种植什么，是牧草、谷物，还是葡萄等等，租地农场主或者劳动者必须住在附近，否则他们去地里干活和回家将占去白天中太多的时间。因此，在所有农村地区和耕地上必须建立村庄，这些地方还必须有足够的蹄铁匠和车匠以修造所需的各种工具、犁和马车，如果村庄距离城镇较远，则尤为如此。从居民数量来看，村庄的规模自然与土地日常耕种所需的人力，以及能在农场主和劳动者那里找到活计的工匠数目成比例。但城镇周围就不太需要这些工匠，因为那里的劳动者进城用不了太多时间。",
+        "如果依附村庄的一个或几个土地所有者住在那里，那么那里的居民人数会更多，与随同居住的家仆和工匠数量成比例，还与小客栈的数量成比例。在那里建客栈是为了方便那些土地所有者供养的家仆和劳力。",
+        "如果土地仅适合养羊，比如沙地和高沼地，那么村庄的数量会比较少，规模也比较小，因为那里只要有几个牧羊人就够了。",
+        "如果土地上仅能生长适应沙性土质的树木，而不长可供牲畜食用的牧草，且又距离城镇和河流较远，致使木材无法运出供人使用（德国就有许多这样的例子），那里就只有为数不多的房舍和村庄，以供应季时节采集橡子和养猪之用，但是如果完全是不毛之地，那里就不会有村庄，也不会有居民。"
+      ],
+      "en_paragraphs": [
+        "Chapter 3 Of villages",
+        "To whatever cultivation land is put, whether pasture, corn, vines, etc. the farmers or labourers who carry on the work must live near at hand; otherwise the time taken in going to their fields and returning to their houses would take up too much of the day. Hence the necessity for villages established in all the country and cultivated land, where there must also be enough farriers and wheelwrights for the instruments, ploughs, and carts which are needed; especially when the village is at a distance from the towns. The size of a village is naturally proportioned in number of inhabitants to what the land dependent on it requires for daily work, and to the artisans who find enough employment there in the service of the farmers and labourers: but these artisans are not quite so necessary in the neighbourhood of towns to which the labourers can resort without much loss of time.",
+        "If one or more of the owners of the land dependent on the village reside there the number of inhabitants will be greater in proportion to the domestic servants and artisans drawn thither, and the inns which will be established there for the convenience of the domestic servants and workmen who are maintained by the landlords.",
+        "If the lands are only proper for maintaining sheep, as in the sandy districts and moorlands, the villages will be fewer and smaller since only a few shepherds are required on the land.",
+        "If the lands only produce woods in sandy soils where there is no grass for beasts, and if they are distant from towns and rivers which makes the timber useless for consumption as one sees in many cases in Germany, there will be only so many houses and villages as are needed to gather acorns and feed pigs in season: but if the lands are altogether barren there will be neither villages nor inhabitants."
+      ]
     },
     {
-      "zh": "版式设计： 张苏梅",
-      "en": "Chapter 3 Of villages"
-    },
-    {
-      "zh": "封面设计： 袁 璐 刘 冬",
-      "en": "Chapter 4 Of market towns"
-    },
-    {
-      "zh": "社 址： 北京市西三环北路19号（100089）",
-      "en": "Chapter 5 Of cities"
-    },
-    {
-      "zh": "版 次： 2012年6月第1版 2012年6月第1次印刷",
-      "en": "Chapter 6 Of capital cities"
-    },
-    {
-      "zh": "制售盗版必究举报查实奖励",
-      "en": "Chapter 7 The labour of the husbandman is of less value than that of the handicrafts-man"
-    },
-    {
-      "zh": "版权保护办公室举报电话：(010) 88817519",
-      "en": "Chapter 8 Some handicrafts-men earn more, others less, according to thedifferent cases and circumstances"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 9 The number of labourers, handicrafts-men and others, who work in a state is naturally proportioned to the demandfor them"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 10 The price and intrinsic value of a thing in general is the measure of the land and labour which enter into its production"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 11 Of the par or relation between the value of land and labour"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 12 All classes and individuals in a state subsist or are enriched at the expense of the proprietors of land"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 13 The circulation and exchange of goods and merchandise as well as their production are carried on in Europe by undertakers, and at a risk"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 14 The fancies, the fashions, and the modes of living of the prince, and especially of the landowners, determine the use to which land is put in a state and cause the variations in the market prices of all things"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 15 The increase and decrease of the number of people in a state chiefly depend on the taste, the fashions, and the modes of living of the proprietors of land"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 16 The more labour there is in a state the more naturally rich the state is esteemed"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 17 Of metals and money, and especially of gold and silver"
-    },
-    {
-      "zh": "",
-      "en": "Part II"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 1 Of barter"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 2 Of market prices"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 3 Of the circulation of money"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 4 Further reflection on the rapidity or slowness of the circulation of money in exchange"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 5 Of the inequality of the circulation of hard money in a state"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 6 Of the increase and decrease in the quantity of hard money in a state"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 7 Continuation of the same subject"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 8 Further reflection on the same subject"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 9 Of the interest of money and its causes"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 10 Of the causes of the increase and decrease of the interest of money in a state"
-    },
-    {
-      "zh": "",
-      "en": "Part III"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 1 Of foreign trade"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 2 Of the exchanges and their nature"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 3 Further explanations of the nature of the exchanges"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 4 Of the variations in the proportion of values with regard to the metals which serve as money"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 5 Of the augmentation anddiminution of coin in denomination"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 6 Of banks and their credit"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 7 Further explanations and enquiries as to the utility of a national bank"
-    },
-    {
-      "zh": "",
-      "en": "Chapter 8 Of the refinements of credit of general banks"
+      "chapter_idx": 5,
+      "title_zh": "商业性质概论",
+      "title_en": "Chapter 4 Of market towns",
+      "pairs": [
+        {
+          "zh": "商业性质概论",
+          "en": "Chapter 4 Of market towns"
+        },
+        {
+          "zh": "第四章 论集镇",
+          "en": "There are some villages where markets have been established by the interest of some proprietor or gentleman at court. These markets, held once or twice a week, encourage several little undertakers and merchants to set themselves up there. They buy in the market the products brought from the surrounding villages in order to carry them to the large towns for sale. In the large towns they exchange them for iron, salt, sugar and other merchandise which they sell on market- days to the villagers. Many small artisans also, like locksmiths, cabinet makers and others, settle down for the service of the villagers who have none in their villages, and at length these villages become market towns. A market town being placed in the centre of the villages whose people come to market, it is more natural and easy that the villagers should bring their products thither for sale on market-days and buy the articles they need, than that the merchants and factors should transport them to the villages in exchange for their products. (1) For the merchants to go round the villages would unnecessarily increase the cost of carriage. (2) The merchants would perhaps be obliged to go to several villages before finding the quality and quantity of produce which they wished to buy. (3) The villagers would generally be in their fields when the merchants arrived and not knowing what produce these needed would have nothing prepared and fit for sale. (4) It would be almost impossible to fix the price of the produce and the merchandise in the villages, between the merchants and the villagers. In one village the merchant would refuse the price asked for produce, hoping to find it cheaper in another village, and the villager would refuse the price offered for his merchandise in the hope that another merchant would come along and take it on better terms."
+        },
+        {
+          "zh": "在一些村庄里面，建立集市是为了满足部分土地所有者和掌权的绅士的利益。这些集市每周开放一到两次，激励了许多小业主和商人前去经营。他们从集市上收购附近村庄的产品，然后再运到大的城镇售卖。在大的城镇中，他们把这些农产品换成铁器、盐、糖和其他商品，再在村庄的集市开放时卖给村民。许多小手工业者，诸如锁匠、细木工匠等，也会在那些尚无这类工匠的村庄里安顿下来，为村民干活，而这些村庄最终也便成了集镇。在几个村庄的中心区域出现一座集镇后，时间一长，这些村庄本身最终也成了集镇。由于集镇位于几个村庄的中心，村民都可以到镇上去，因此集市开放的时候，村民们把自家的产品带到集镇上出售，并买回所需的物品，这比等商人和代理商把货物运到各个村庄，再同他们交换产品更自然、更方便。这是因为：（1）商人奔走于各个村庄，将增加不必要的运输成本。（2）商人可能要被迫走过好几个村庄才能找到质量和数量都合意的产品购买。（3）商贩们到村庄的时候，村民们通常正在田地里劳作。由于不知道商贩需要什么样的农产品，他们也无法准备好适合出卖的产品。（4）在村庄里，村民和商人几乎不可能确定农产品和商品的价格。商人可能会拒绝该村村民对其农产品的要价，而希望能在另一个村庄买到价格更便宜的同类农产品；同样，村民们也可能拒绝商人对其商品的出价，而希望别的商人能给出更优惠的价格。",
+          "en": "All these difficulties are avoided when the villagers come to town on market-days to sell their produce and to buy the things they need. Prices are fixed by the proportion between the produce exposed for sale and the money offered for it; this takes place in the same spot, under the eyes of all the villagers of different villages and of the merchants or undertakers of the town. When the price has been settled between a few the others follow without difficulty and so the market-price of the day is determined. The peasant goes back to his village and resumes his work."
+        },
+        {
+          "zh": "如果村民在集市开放时去集镇出售农产品并购买所需物品，所有这些困难就都能避免了。农产品的价格是由待售的农产品和用于购买这些农产品的货币之间的比例决定的；定价过程在同一地点完成，由不同村庄的所有村民、城镇商人或小业主共同见证。价格一旦由一些村民和商贩商定，别人就会效仿而无需再费周折，这样整个市场当日的价格就确定了。交易结束后，村民回到各自的村庄继续劳作。",
+          "en": "The size of the market town is naturally proportioned to the number of farmers and labourers needed to cultivate the lands dependent on it, and to the number of artisans and small merchants that the villages bordering on the market town employ with their assistants and horses, and finally to the number of persons whom the landowners resident there support."
+        },
+        {
+          "zh": "集镇的大小自然与集镇周围所需的租地农场主以及耕种土地所需劳力的数量成正比，与集镇附近村庄里的工匠和小商人以及他们雇佣的伙计、使用的马匹数量成正比，最后还与居住在当地的土地所有者所供养的人的数量成正比。",
+          "en": "When the villages belonging to a market town (i.e. whose people ordinarily bring their produce to market there) are considerable and have a large output the market town will become considerable and large in proportion; but when the neighbouring villages have little produce the market town also is poor and insignificant."
+        },
+        {
+          "zh": "如果属于某个集镇的几个村庄（即这几个村的村民们通常都把农产品带到该集镇上出售）规模很大，而且农产品产量较大，那么集镇的规模也会相应变大，地位也会相应提升；而如果附近村庄的产量很少，那么这个集镇也就会很贫穷，无足轻重。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "商业性质概论",
+        "第四章 论集镇",
+        "在一些村庄里面，建立集市是为了满足部分土地所有者和掌权的绅士的利益。这些集市每周开放一到两次，激励了许多小业主和商人前去经营。他们从集市上收购附近村庄的产品，然后再运到大的城镇售卖。在大的城镇中，他们把这些农产品换成铁器、盐、糖和其他商品，再在村庄的集市开放时卖给村民。许多小手工业者，诸如锁匠、细木工匠等，也会在那些尚无这类工匠的村庄里安顿下来，为村民干活，而这些村庄最终也便成了集镇。在几个村庄的中心区域出现一座集镇后，时间一长，这些村庄本身最终也成了集镇。由于集镇位于几个村庄的中心，村民都可以到镇上去，因此集市开放的时候，村民们把自家的产品带到集镇上出售，并买回所需的物品，这比等商人和代理商把货物运到各个村庄，再同他们交换产品更自然、更方便。这是因为：（1）商人奔走于各个村庄，将增加不必要的运输成本。（2）商人可能要被迫走过好几个村庄才能找到质量和数量都合意的产品购买。（3）商贩们到村庄的时候，村民们通常正在田地里劳作。由于不知道商贩需要什么样的农产品，他们也无法准备好适合出卖的产品。（4）在村庄里，村民和商人几乎不可能确定农产品和商品的价格。商人可能会拒绝该村村民对其农产品的要价，而希望能在另一个村庄买到价格更便宜的同类农产品；同样，村民们也可能拒绝商人对其商品的出价，而希望别的商人能给出更优惠的价格。",
+        "如果村民在集市开放时去集镇出售农产品并购买所需物品，所有这些困难就都能避免了。农产品的价格是由待售的农产品和用于购买这些农产品的货币之间的比例决定的；定价过程在同一地点完成，由不同村庄的所有村民、城镇商人或小业主共同见证。价格一旦由一些村民和商贩商定，别人就会效仿而无需再费周折，这样整个市场当日的价格就确定了。交易结束后，村民回到各自的村庄继续劳作。",
+        "集镇的大小自然与集镇周围所需的租地农场主以及耕种土地所需劳力的数量成正比，与集镇附近村庄里的工匠和小商人以及他们雇佣的伙计、使用的马匹数量成正比，最后还与居住在当地的土地所有者所供养的人的数量成正比。",
+        "如果属于某个集镇的几个村庄（即这几个村的村民们通常都把农产品带到该集镇上出售）规模很大，而且农产品产量较大，那么集镇的规模也会相应变大，地位也会相应提升；而如果附近村庄的产量很少，那么这个集镇也就会很贫穷，无足轻重。"
+      ],
+      "en_paragraphs": [
+        "Chapter 4 Of market towns",
+        "There are some villages where markets have been established by the interest of some proprietor or gentleman at court. These markets, held once or twice a week, encourage several little undertakers and merchants to set themselves up there. They buy in the market the products brought from the surrounding villages in order to carry them to the large towns for sale. In the large towns they exchange them for iron, salt, sugar and other merchandise which they sell on market- days to the villagers. Many small artisans also, like locksmiths, cabinet makers and others, settle down for the service of the villagers who have none in their villages, and at length these villages become market towns. A market town being placed in the centre of the villages whose people come to market, it is more natural and easy that the villagers should bring their products thither for sale on market-days and buy the articles they need, than that the merchants and factors should transport them to the villages in exchange for their products. (1) For the merchants to go round the villages would unnecessarily increase the cost of carriage. (2) The merchants would perhaps be obliged to go to several villages before finding the quality and quantity of produce which they wished to buy. (3) The villagers would generally be in their fields when the merchants arrived and not knowing what produce these needed would have nothing prepared and fit for sale. (4) It would be almost impossible to fix the price of the produce and the merchandise in the villages, between the merchants and the villagers. In one village the merchant would refuse the price asked for produce, hoping to find it cheaper in another village, and the villager would refuse the price offered for his merchandise in the hope that another merchant would come along and take it on better terms.",
+        "All these difficulties are avoided when the villagers come to town on market-days to sell their produce and to buy the things they need. Prices are fixed by the proportion between the produce exposed for sale and the money offered for it; this takes place in the same spot, under the eyes of all the villagers of different villages and of the merchants or undertakers of the town. When the price has been settled between a few the others follow without difficulty and so the market-price of the day is determined. The peasant goes back to his village and resumes his work.",
+        "The size of the market town is naturally proportioned to the number of farmers and labourers needed to cultivate the lands dependent on it, and to the number of artisans and small merchants that the villages bordering on the market town employ with their assistants and horses, and finally to the number of persons whom the landowners resident there support.",
+        "When the villages belonging to a market town (i.e. whose people ordinarily bring their produce to market there) are considerable and have a large output the market town will become considerable and large in proportion; but when the neighbouring villages have little produce the market town also is poor and insignificant."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "版权页",
-    "（外研社双语读库. 学·书系）",
-    "Ⅰ. ①商… Ⅱ. ①坎… ②李… ③周… Ⅲ. ①英语—汉语—对照读物 ②古典资产阶级政治经济学 Ⅳ. ①H319.4：F",
-    "出版人： 蔡剑峰",
-    "版式设计： 张苏梅",
-    "封面设计： 袁 璐 刘 冬",
-    "社 址： 北京市西三环北路19号（100089）",
-    "版 次： 2012年6月第1版 2012年6月第1次印刷",
-    "制售盗版必究举报查实奖励",
-    "版权保护办公室举报电话：(010) 88817519"
-  ],
-  "en_paragraphs": [
-    "Contents",
-    "Part I",
-    "Chapter 1 Of wealth",
-    "Chapter 2 Of human societies",
-    "Chapter 3 Of villages",
-    "Chapter 4 Of market towns",
-    "Chapter 5 Of cities",
-    "Chapter 6 Of capital cities",
-    "Chapter 7 The labour of the husbandman is of less value than that of the handicrafts-man",
-    "Chapter 8 Some handicrafts-men earn more, others less, according to thedifferent cases and circumstances",
-    "Chapter 9 The number of labourers, handicrafts-men and others, who work in a state is naturally proportioned to the demandfor them",
-    "Chapter 10 The price and intrinsic value of a thing in general is the measure of the land and labour which enter into its production",
-    "Chapter 11 Of the par or relation between the value of land and labour",
-    "Chapter 12 All classes and individuals in a state subsist or are enriched at the expense of the proprietors of land",
-    "Chapter 13 The circulation and exchange of goods and merchandise as well as their production are carried on in Europe by undertakers, and at a risk",
-    "Chapter 14 The fancies, the fashions, and the modes of living of the prince, and especially of the landowners, determine the use to which land is put in a state and cause the variations in the market prices of all things",
-    "Chapter 15 The increase and decrease of the number of people in a state chiefly depend on the taste, the fashions, and the modes of living of the proprietors of land",
-    "Chapter 16 The more labour there is in a state the more naturally rich the state is esteemed",
-    "Chapter 17 Of metals and money, and especially of gold and silver",
-    "Part II",
-    "Chapter 1 Of barter",
-    "Chapter 2 Of market prices",
-    "Chapter 3 Of the circulation of money",
-    "Chapter 4 Further reflection on the rapidity or slowness of the circulation of money in exchange",
-    "Chapter 5 Of the inequality of the circulation of hard money in a state",
-    "Chapter 6 Of the increase and decrease in the quantity of hard money in a state",
-    "Chapter 7 Continuation of the same subject",
-    "Chapter 8 Further reflection on the same subject",
-    "Chapter 9 Of the interest of money and its causes",
-    "Chapter 10 Of the causes of the increase and decrease of the interest of money in a state",
-    "Part III",
-    "Chapter 1 Of foreign trade",
-    "Chapter 2 Of the exchanges and their nature",
-    "Chapter 3 Further explanations of the nature of the exchanges",
-    "Chapter 4 Of the variations in the proportion of values with regard to the metals which serve as money",
-    "Chapter 5 Of the augmentation anddiminution of coin in denomination",
-    "Chapter 6 Of banks and their credit",
-    "Chapter 7 Further explanations and enquiries as to the utility of a national bank",
-    "Chapter 8 Of the refinements of credit of general banks"
-  ],
-  "zh_text": "版权页\n\n（外研社双语读库. 学·书系）\n\nⅠ. ①商… Ⅱ. ①坎… ②李… ③周… Ⅲ. ①英语—汉语—对照读物 ②古典资产阶级政治经济学 Ⅳ. ①H319.4：F\n\n出版人： 蔡剑峰\n\n版式设计： 张苏梅\n\n封面设计： 袁 璐 刘 冬\n\n社 址： 北京市西三环北路19号（100089）\n\n版 次： 2012年6月第1版 2012年6月第1次印刷\n\n制售盗版必究举报查实奖励\n\n版权保护办公室举报电话：(010) 88817519",
-  "en_text": "Contents\n\nPart I\n\nChapter 1 Of wealth\n\nChapter 2 Of human societies\n\nChapter 3 Of villages\n\nChapter 4 Of market towns\n\nChapter 5 Of cities\n\nChapter 6 Of capital cities\n\nChapter 7 The labour of the husbandman is of less value than that of the handicrafts-man\n\nChapter 8 Some handicrafts-men earn more, others less, according to thedifferent cases and circumstances\n\nChapter 9 The number of labourers, handicrafts-men and others, who work in a state is naturally proportioned to the demandfor them\n\nChapter 10 The price and intrinsic value of a thing in general is the measure of the land and labour which enter into its production\n\nChapter 11 Of the par or relation between the value of land and labour\n\nChapter 12 All classes and individuals in a state subsist or are enriched at the expense of the proprietors of land\n\nChapter 13 The circulation and exchange of goods and merchandise as well as their production are carried on in Europe by undertakers, and at a risk\n\nChapter 14 The fancies, the fashions, and the modes of living of the prince, and especially of the landowners, determine the use to which land is put in a state and cause the variations in the market prices of all things\n\nChapter 15 The increase and decrease of the number of people in a state chiefly depend on the taste, the fashions, and the modes of living of the proprietors of land\n\nChapter 16 The more labour there is in a state the more naturally rich the state is esteemed\n\nChapter 17 Of metals and money, and especially of gold and silver\n\nPart II\n\nChapter 1 Of barter\n\nChapter 2 Of market prices\n\nChapter 3 Of the circulation of money\n\nChapter 4 Further reflection on the rapidity or slowness of the circulation of money in exchange\n\nChapter 5 Of the inequality of the circulation of hard money in a state\n\nChapter 6 Of the increase and decrease in the quantity of hard money in a state\n\nChapter 7 Continuation of the same subject\n\nChapter 8 Further reflection on the same subject\n\nChapter 9 Of the interest of money and its causes\n\nChapter 10 Of the causes of the increase and decrease of the interest of money in a state\n\nPart III\n\nChapter 1 Of foreign trade\n\nChapter 2 Of the exchanges and their nature\n\nChapter 3 Further explanations of the nature of the exchanges\n\nChapter 4 Of the variations in the proportion of values with regard to the metals which serve as money\n\nChapter 5 Of the augmentation anddiminution of coin in denomination\n\nChapter 6 Of banks and their credit\n\nChapter 7 Further explanations and enquiries as to the utility of a national bank\n\nChapter 8 Of the refinements of credit of general banks"
+  ]
 }

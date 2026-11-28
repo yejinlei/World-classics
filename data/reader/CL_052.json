@@ -4,121 +4,771 @@
   "title_en": "彩虹鸽",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 目 录",
-      "en": "# Chapter_02"
+      "chapter_idx": 1,
+      "title_zh": "第一章 彩虹鸽降生",
+      "title_en": "To Suresh Chandra Banerji, Esq.",
+      "pairs": [
+        {
+          "zh": "# 第一章 彩虹鸽降生",
+          "en": "# To Suresh Chandra Banerji, Esq."
+        },
+        {
+          "zh": "第一章 彩虹鸽降生",
+          "en": "To Suresh Chandra Banerji, Esq."
+        },
+        {
+          "zh": "以拥有上百万人而自豪的加尔各答城，肯定至少有两百万只鸽子。每三个印度男孩子大概就会拥有十二只信鸽，比如翻飞鸽[1]、扇尾鸽[2]和凸胸鸽。在印度，驯鸽的技艺可以追溯到几千年以前，这种技艺已经给鸟迷们献上了两个特殊的鸽子品种——扇尾鸽和凸胸鸽。几百年来，无论是大理石宫殿里的皇帝、亲王和皇后，还是寒碜窝棚里的穷苦百姓，都对鸽子关爱备至。无论是印度富人家的花园、洞窟、喷泉，还是普通百姓的花果小田地，各自都有装饰和音乐，那就是色彩缤纷的彩鸽和咕咕叫的有着红宝石般眼睛的白鸽。",
+          "en": "Dear Suresh:"
+        },
+        {
+          "zh": "即使到现在，任何一个冬天的早晨，访问我们大城市的外国人也可以看到无数男孩子站在平房的房顶上，挥舞着白色的旗帜，在清冷的空气中向飞起的爱鸽发出信号。鸽群翱翔着飞过蓝天，犹如大片大片的云朵一般。开始的时候，鸽子是一小群一小群的，在主人的房顶上空盘旋二十分钟左右。随后，他们慢慢地飞高，所有来自城里各家的单独鸽群合并为一大群，越飞越远，飞出人们的视野。他们是如何一如既往地返回自己家的，让人百思不得其解，因为尽管房顶颜色不同，有玫瑰色、黄色、紫罗兰色和白色，但所有的房顶形状看上去都很相似。",
+          "en": "Since Gay-Neck needs a protector, I thought of you for several reasons. First of all, being a poet, an observer of nature, and a traveller, you would be able to protect the book from being condemned. In fact, there is no one who can do it as well as yourself."
+        },
+        {
+          "zh": "然而，鸽子有一种惊人的方向感和对主人的爱。我见过的生物中最忠诚的莫过于鸽子和大象。我曾经跟鸽子和大象为伴，无论是乡村里的四足长牙动物，还是城市里的双翼飞鸟，无论他们漫游多远，几乎都能通过自己绝对可靠的本能回到他们的朋友和兄弟——人类——身边。",
+          "en": "You know the country where Gay-Neck grew. You are versed in the lore of birds. For a pigeon, life is a repetition of two incidents: namely, quest of food and avoidance of attacks by its enemies. If the hero of the present book repeats his escape from attacks by hawks, it is because that is the sort of mishap that becomes chronic in the case of pigeons."
+        },
+        {
+          "zh": "我的大象朋友名叫凯瑞，你们以前可能听说过他。我熟悉的另一个宠物是一只鸽子。他的名字叫齐特拉-格里瓦，“齐特拉”意思是“用鲜艳颜色画的”，“格里瓦”意思是“脖颈”，连起来说就是“长着彩虹脖颈的鸽子”。有时，他被称为“彩虹颈”。",
+          "en": "Now as to my sources, you well know that they are too numerous to be mentioned here. Many hunters, poets like yourself, and books in many languages have helped me to write Gay-Neck. And if you will permit it, I hope to discharge at least a part of my debt by dedicating this book to one of my sources—yourself."
+        },
+        {
+          "zh": "当然，彩虹鸽生出来的时候并没有彩虹颈，他必须得经过一星期又一星期，才能长出羽毛；直到他三个月大的时候，他会长出鲜亮颈羽的希望还微乎其微；但最后，当他真正获得鲜亮颈羽的时候，他就成了印度我那个城里最漂亮的鸽子了，我那个城里的男孩子们有四万只鸽子呢。",
+          "en": "I remain most faithfully yours,"
+        },
+        {
+          "zh": "不过，我还是从头开始讲述这个故事吧。我是说，从彩虹鸽的父母亲讲起。他的父亲是一只翻飞鸽，娶了当时最漂亮的一只母鸽，这只母鸽出自一个古老高贵的信鸽家族。因此，彩虹鸽后来才能够证明，无论是在战争年代还是在和平时期，他都是如此出色的信鸽。他继承了母亲的智慧和父亲的勇敢与机敏。彩虹鸽是那样机智灵敏，有时候在最后时刻会一个筋斗翻到敌人的头部正上方，逃脱魔爪。不过，这一点以后会在适当的时间和地点再说。",
+          "en": "Dhan Gopal"
+        },
+        {
+          "zh": "现在，让我来告诉你彩虹鸽还在蛋里时九死一生的经历。我永远都不会忘记那一天，当时母鸽生下了两只蛋，我一时失误，打破了其中一只。我真是笨到了家，甚至现在还感到后悔。谁知道呢？说不定打破那只蛋，世界上最出色的鸽子就灭亡了。是会有这样的事情的。我们的房子有四层楼高——房顶上盖有鸽巢。母鸽生下两只蛋的几天后，我决定清扫一下鸽巢。当时，母鸽正卧在那两只蛋上。我轻轻地抱起母鸽，把她放到我身边的房顶上。随后，我小心翼翼地拿起每只蛋，极其温柔地放到邻近的鸽巢里。然而，这个鸽巢没有在硬木地板上铺棉花或法兰绒。接下来，我就忙着清理鸽巢里的杂物。一清理完，我就拿着其中一只蛋放回原处。接着，我又伸手拿起另一只蛋，轻轻地而又牢牢地捧在手上。就在这时，有什么东西落在了我的脸上，就像风暴刮起房顶一般。原来是彩虹鸽的父亲正用翅膀怒气冲冲地扑打我的脸。更糟糕的是，他一只爪子抓在了我的鼻子上。疼痛万分，突如其来，我还不知道是怎么回事，就把手里的蛋掉在了地上。我全神贯注地打退公鸽，使他离开我的头和脸。最后，他终于飞走了。但是，来不及了：那只小小的鸽蛋落在我脚边，碎成了一摊。我对这只笨鸽，也对自己怒不可遏。我为什么对自己怒不可遏呢？因为我本该对公鸽的袭击做好准备。他以为我是偷蛋贼，就懵懂无知，冒着生命危险，阻止我抢劫他的窝。但愿我能给你留下深刻的印象，就是你在鸽子筑巢的季节清扫鸽巢的时候，应该预料到各种突然袭击。",
+          "en": ""
+        },
+        {
+          "zh": "不过，我们还是接着讲故事吧。母鸽知道应该在哪天用自己的嘴啄开蛋壳，以便让彩虹鸽来到这个世界。尽管公鸽几乎三分之一的时间都卧在鸽蛋上——因为他每天从早上到傍晚都卧在鸽蛋上——但他不知道雏鸽破壳的时刻什么时候到来。只有母鸽才确切知道那个神圣时刻。我们还不明白那种独特的无线电信号的特性，母鸽就是通过这种特性得知蛋壳内的蛋黄和蛋白已经变成了鸽宝宝。母鸽也知道如何轻击准确的地方，好让蛋壳破开，而不让鸽宝宝受到任何伤害。在我看来，这简直就像是奇迹。",
+          "en": ""
+        },
+        {
+          "zh": "彩虹鸽的出生完全像我描述过的那样。我注意到，大约从下蛋后的第二十天起，母鸽就不再伏在鸽蛋上了。每次公鸽从房顶上飞下来，主动要卧在蛋上的时候，母鸽就啄他，赶他走。这时候，公鸽咕咕直叫，意思是说：“你为什么赶我走啊？”",
+          "en": ""
+        },
+        {
+          "zh": "母鸽只是啄他啄得更凶了，意思是说：“请走吧。即将发生的事儿非常严肃。”",
+          "en": ""
+        },
+        {
+          "zh": "就这样，公鸽飞走了。这让我非常担心，因为我急切盼望这只蛋孵化，而且对它能不能孵出来感到怀疑。我越来越兴致勃勃、越来越充满渴望地观察鸽巢。一个小时过去了。什么都没有发生。又过了大约四十五分钟，母鸽把脑袋转向一边，倾听着什么——很可能是那只鸽蛋里的动静。随后，她微微地惊动了一下。我觉得她的整个身体都在震颤。随之，她下定了巨大的决心。只见她抬起头，对准目标。她两下就啄开了鸽蛋，露出了一只小小鸟，整个嘴，还有小小的颤抖的身体！且看母鸽，她非常惊讶。这就是她这么多天来期待的小宝宝吗？噢，他是多么弱小、多么无助啊！母鸽意识到鸽宝宝的无助的时候，就用胸前柔软的蓝色羽毛盖住了他。",
+          "en": ""
+        },
+        {
+          "zh": "[1]翻飞鸽，祖先是筋斗鸽，分东方翻飞鸽、伯明翰翻飞鸽和西方翻飞鸽。翻筋斗的方式与筋斗鸽不同，是在天空中做纵横或直线形翻滚。",
+          "en": ""
+        },
+        {
+          "zh": "[2]扇尾鸽，又名孔雀鸽、芭蕾鸽，头部后仰或贴后背，胸部突出，嗉囊圆大，两翅下垂，尾羽时常展开，好似孔雀开屏。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章 彩虹鸽降生",
+        "第一章 彩虹鸽降生",
+        "以拥有上百万人而自豪的加尔各答城，肯定至少有两百万只鸽子。每三个印度男孩子大概就会拥有十二只信鸽，比如翻飞鸽[1]、扇尾鸽[2]和凸胸鸽。在印度，驯鸽的技艺可以追溯到几千年以前，这种技艺已经给鸟迷们献上了两个特殊的鸽子品种——扇尾鸽和凸胸鸽。几百年来，无论是大理石宫殿里的皇帝、亲王和皇后，还是寒碜窝棚里的穷苦百姓，都对鸽子关爱备至。无论是印度富人家的花园、洞窟、喷泉，还是普通百姓的花果小田地，各自都有装饰和音乐，那就是色彩缤纷的彩鸽和咕咕叫的有着红宝石般眼睛的白鸽。",
+        "即使到现在，任何一个冬天的早晨，访问我们大城市的外国人也可以看到无数男孩子站在平房的房顶上，挥舞着白色的旗帜，在清冷的空气中向飞起的爱鸽发出信号。鸽群翱翔着飞过蓝天，犹如大片大片的云朵一般。开始的时候，鸽子是一小群一小群的，在主人的房顶上空盘旋二十分钟左右。随后，他们慢慢地飞高，所有来自城里各家的单独鸽群合并为一大群，越飞越远，飞出人们的视野。他们是如何一如既往地返回自己家的，让人百思不得其解，因为尽管房顶颜色不同，有玫瑰色、黄色、紫罗兰色和白色，但所有的房顶形状看上去都很相似。",
+        "然而，鸽子有一种惊人的方向感和对主人的爱。我见过的生物中最忠诚的莫过于鸽子和大象。我曾经跟鸽子和大象为伴，无论是乡村里的四足长牙动物，还是城市里的双翼飞鸟，无论他们漫游多远，几乎都能通过自己绝对可靠的本能回到他们的朋友和兄弟——人类——身边。",
+        "我的大象朋友名叫凯瑞，你们以前可能听说过他。我熟悉的另一个宠物是一只鸽子。他的名字叫齐特拉-格里瓦，“齐特拉”意思是“用鲜艳颜色画的”，“格里瓦”意思是“脖颈”，连起来说就是“长着彩虹脖颈的鸽子”。有时，他被称为“彩虹颈”。",
+        "当然，彩虹鸽生出来的时候并没有彩虹颈，他必须得经过一星期又一星期，才能长出羽毛；直到他三个月大的时候，他会长出鲜亮颈羽的希望还微乎其微；但最后，当他真正获得鲜亮颈羽的时候，他就成了印度我那个城里最漂亮的鸽子了，我那个城里的男孩子们有四万只鸽子呢。",
+        "不过，我还是从头开始讲述这个故事吧。我是说，从彩虹鸽的父母亲讲起。他的父亲是一只翻飞鸽，娶了当时最漂亮的一只母鸽，这只母鸽出自一个古老高贵的信鸽家族。因此，彩虹鸽后来才能够证明，无论是在战争年代还是在和平时期，他都是如此出色的信鸽。他继承了母亲的智慧和父亲的勇敢与机敏。彩虹鸽是那样机智灵敏，有时候在最后时刻会一个筋斗翻到敌人的头部正上方，逃脱魔爪。不过，这一点以后会在适当的时间和地点再说。",
+        "现在，让我来告诉你彩虹鸽还在蛋里时九死一生的经历。我永远都不会忘记那一天，当时母鸽生下了两只蛋，我一时失误，打破了其中一只。我真是笨到了家，甚至现在还感到后悔。谁知道呢？说不定打破那只蛋，世界上最出色的鸽子就灭亡了。是会有这样的事情的。我们的房子有四层楼高——房顶上盖有鸽巢。母鸽生下两只蛋的几天后，我决定清扫一下鸽巢。当时，母鸽正卧在那两只蛋上。我轻轻地抱起母鸽，把她放到我身边的房顶上。随后，我小心翼翼地拿起每只蛋，极其温柔地放到邻近的鸽巢里。然而，这个鸽巢没有在硬木地板上铺棉花或法兰绒。接下来，我就忙着清理鸽巢里的杂物。一清理完，我就拿着其中一只蛋放回原处。接着，我又伸手拿起另一只蛋，轻轻地而又牢牢地捧在手上。就在这时，有什么东西落在了我的脸上，就像风暴刮起房顶一般。原来是彩虹鸽的父亲正用翅膀怒气冲冲地扑打我的脸。更糟糕的是，他一只爪子抓在了我的鼻子上。疼痛万分，突如其来，我还不知道是怎么回事，就把手里的蛋掉在了地上。我全神贯注地打退公鸽，使他离开我的头和脸。最后，他终于飞走了。但是，来不及了：那只小小的鸽蛋落在我脚边，碎成了一摊。我对这只笨鸽，也对自己怒不可遏。我为什么对自己怒不可遏呢？因为我本该对公鸽的袭击做好准备。他以为我是偷蛋贼，就懵懂无知，冒着生命危险，阻止我抢劫他的窝。但愿我能给你留下深刻的印象，就是你在鸽子筑巢的季节清扫鸽巢的时候，应该预料到各种突然袭击。",
+        "不过，我们还是接着讲故事吧。母鸽知道应该在哪天用自己的嘴啄开蛋壳，以便让彩虹鸽来到这个世界。尽管公鸽几乎三分之一的时间都卧在鸽蛋上——因为他每天从早上到傍晚都卧在鸽蛋上——但他不知道雏鸽破壳的时刻什么时候到来。只有母鸽才确切知道那个神圣时刻。我们还不明白那种独特的无线电信号的特性，母鸽就是通过这种特性得知蛋壳内的蛋黄和蛋白已经变成了鸽宝宝。母鸽也知道如何轻击准确的地方，好让蛋壳破开，而不让鸽宝宝受到任何伤害。在我看来，这简直就像是奇迹。",
+        "彩虹鸽的出生完全像我描述过的那样。我注意到，大约从下蛋后的第二十天起，母鸽就不再伏在鸽蛋上了。每次公鸽从房顶上飞下来，主动要卧在蛋上的时候，母鸽就啄他，赶他走。这时候，公鸽咕咕直叫，意思是说：“你为什么赶我走啊？”",
+        "母鸽只是啄他啄得更凶了，意思是说：“请走吧。即将发生的事儿非常严肃。”",
+        "就这样，公鸽飞走了。这让我非常担心，因为我急切盼望这只蛋孵化，而且对它能不能孵出来感到怀疑。我越来越兴致勃勃、越来越充满渴望地观察鸽巢。一个小时过去了。什么都没有发生。又过了大约四十五分钟，母鸽把脑袋转向一边，倾听着什么——很可能是那只鸽蛋里的动静。随后，她微微地惊动了一下。我觉得她的整个身体都在震颤。随之，她下定了巨大的决心。只见她抬起头，对准目标。她两下就啄开了鸽蛋，露出了一只小小鸟，整个嘴，还有小小的颤抖的身体！且看母鸽，她非常惊讶。这就是她这么多天来期待的小宝宝吗？噢，他是多么弱小、多么无助啊！母鸽意识到鸽宝宝的无助的时候，就用胸前柔软的蓝色羽毛盖住了他。",
+        "[1]翻飞鸽，祖先是筋斗鸽，分东方翻飞鸽、伯明翰翻飞鸽和西方翻飞鸽。翻筋斗的方式与筋斗鸽不同，是在天空中做纵横或直线形翻滚。",
+        "[2]扇尾鸽，又名孔雀鸽、芭蕾鸽，头部后仰或贴后背，胸部突出，嗉囊圆大，两翅下垂，尾羽时常展开，好似孔雀开屏。"
+      ],
+      "en_paragraphs": [
+        "# To Suresh Chandra Banerji, Esq.",
+        "To Suresh Chandra Banerji, Esq.",
+        "Dear Suresh:",
+        "Since Gay-Neck needs a protector, I thought of you for several reasons. First of all, being a poet, an observer of nature, and a traveller, you would be able to protect the book from being condemned. In fact, there is no one who can do it as well as yourself.",
+        "You know the country where Gay-Neck grew. You are versed in the lore of birds. For a pigeon, life is a repetition of two incidents: namely, quest of food and avoidance of attacks by its enemies. If the hero of the present book repeats his escape from attacks by hawks, it is because that is the sort of mishap that becomes chronic in the case of pigeons.",
+        "Now as to my sources, you well know that they are too numerous to be mentioned here. Many hunters, poets like yourself, and books in many languages have helped me to write Gay-Neck. And if you will permit it, I hope to discharge at least a part of my debt by dedicating this book to one of my sources—yourself.",
+        "I remain most faithfully yours,",
+        "Dhan Gopal"
+      ]
     },
     {
-      "zh": "献给苏雷什·钱德拉·巴纳吉先生",
-      "en": "书名页"
+      "chapter_idx": 2,
+      "title_zh": "第二章 彩虹鸽接受教育",
+      "title_en": "Chapter One Birth of Gay-Neck",
+      "pairs": [
+        {
+          "zh": "# 第二章 彩虹鸽接受教育",
+          "en": "# Chapter One Birth of Gay-Neck"
+        },
+        {
+          "zh": "第二章 彩虹鸽接受教育",
+          "en": "Chapter One Birth of Gay-Neck"
+        },
+        {
+          "zh": "鸟类世界中有两种甜美可爱的情景：一种是母鸟啄开蛋壳迎接小宝宝出生的时刻，另一种是母鸟哺育小宝宝的时刻。彩虹鸽得到了鸽爸爸和鸽妈妈最精心的抚育。对他来说，这种抚育就像人类对子女的拥抱一样，会给无助者温暖和幸福。对小鸟来说，这就像食物一样必不可少。这个时候，鸽巢里就不应该塞太多的棉花或法兰绒，而应该塞得越来越少，以免鸽巢的温度过高。一些无知鸽迷不明白，随着小鸽子越长越大，他自己的体内会散发出越来越多的热量。我认为，这段时间频繁清扫鸽巢并不明智。鸽爸爸和鸽妈妈允许留在鸽巢里的一切，都有助于他们的宝宝感到舒适和快乐。",
+          "en": "The city of Calcutta, which boasts of a million people, must have at least two million pigeons. Every third Hindu boy has perhaps a dozen pet carriers, tumblers, fan-tails and pouters. The art of domesticating pigeons goes back thousands of years in India, and she has contributed two species of pigeons as a special product of her bird fanciers, the fan-tail and the pouter. Love and care have been showered on pigeons for centuries by emperors, princes and queens in their marble palaces, as well as by the poor, in their humble homes. The gardens, grottos and fountains of the Indian rich—the small field of flowers and fruits of the common folk, each has its ornament and music—many-coloured pigeons and cooing white doves with ruby eyes."
+        },
+        {
+          "zh": "我还清晰地记得，从出生的第二天起，每当鸽爸爸或鸽妈妈飞回鸽巢的时候，小彩虹鸽就自动张开嘴，像风箱似的展开肉红色的身体。鸽爸爸或鸽妈妈把自己的嘴伸进他大大张开的嘴里，送进他们吃过的小米粒在自己的器官里形成的乳状物。我注意到了这一点：送进他嘴里的这种食物很软。即便到鸽宝宝快一个月大的时候，鸽爸爸或鸽妈妈还是会把种粒在自己的嗉囊里留一段时间，让食物软化，然后再让它进入鸽宝宝柔弱的胃部。",
+          "en": "Even now, any winter morning, foreigners who visit our big cities may see on the flat-rooted houses innumerable boys waving white flags as signals to their pet pigeons flying up in the crisp cold air. Through the blue heavens flocks of the birds soar like vast clouds. They start in small flocks, and spend about twenty minutes circling over the roofs of their owners' homes. Then they slowly ascend, and all the separate groups from different houses of the town merge into one big flock, and float far out of sight. How they ever return to their own homes is a wonder, for all the house-tops look alike in shape in spite of their rose, yellow, violet and white colours."
+        },
+        {
+          "zh": "我们的彩虹鸽食量大得惊人。鸽爸爸和鸽妈妈分工协作，一个忙着去寻找食物，另一个伏窝守着他。我想，鸽爸爸伏窝为他辛劳，辛苦程度不亚于鸽妈妈。难怪彩虹鸽长得胖乎乎的。他从肉红色变成了黄白色——这是羽毛长出来的第一个迹象。随后，他的身上就出现了一些刺一般的白色羽毛，圆圆的，有些硬，像豪猪[1]毛似的。挂在嘴巴和眼睛周围的黄色胎记渐渐消失了。喙也慢慢地长出来了，牢牢的，尖尖的，长长的。多么有力的下颚啊！彩虹鸽大约三个星期大时，一只蚂蚁爬过彩虹鸽的身边，想爬进鸽巢，彩虹鸽就卧在鸽巢入口。谁也没有告诉他怎么做，他就用嘴去啄蚂蚁。原来完整的蚂蚁，现在变成了两半，躺在了那里。彩虹鸽低下头，凑近那只死蚂蚁，查看自己刚刚做了什么。毫无疑问，他把黑色的蚂蚁当成了种粒，啄死了一个无辜的过路者。蚂蚁对鸽类是友好的。让我们希望他为此惭愧吧。反正，他一生剩下的时间再也没有啄死过一只蚂蚁。",
+          "en": "But pigeons have an amazing sense of direction and love of their owners. I have yet to see creatures more loyal than pigeons and elephants. I have played with both, and the tusker on four feet in the country, or the bird on two wings in the city, no matter how far they wandered, were by their almost infallible instinct brought back to their friend and brother—Man."
+        },
+        {
+          "zh": "等长到五个星期大的时候，彩虹鸽就能跳出鸽巢，到那只留在鸽巢附近的盘子里去喝水了。虽说现在他还得让父母亲喂养，但他每天都在设法自己寻找食物。他有时会站在我的手腕上，从我的手掌里啄起一粒种粒。他像玩杂耍的人向空中抛球一样，把食物在喉咙里抛接两三次，然后才一口吞下。彩虹鸽每次这样做的时候，都会转过头，望着我的眼睛，好像在说：“我做得不好吗？等我的父母亲从房顶晒完太阳飞下来的时候，你一定要告诉他们我是多么聪明。”在我喂养的所有鸽子中，彩虹鸽在能力发展方面仍然是最慢的。",
+          "en": "My elephant friend was called Kari, of whom you have heard before, and the other pet that I knew well was a pigeon. His name was Chitra-griva; Chitra meaning \"painted in gay colours,\" and Griva, \"neck\"—in one phrase, pigeon Gay-Neck. Sometimes he was called \"Iridescence-throated.\""
+        },
+        {
+          "zh": "就在那段时间，我有了新的发现。我以前从来不知道鸽子如何能在沙尘暴中飞行而不会失明。但是，在我观察不断成长的彩虹鸽时，有一天我注意到他的眼睛上蒙着一层薄膜。我以为他要失明了。惊慌失措之中，我伸出一只手，想把他拉到我的面前，以便仔细察看他。我刚一伸手，他就睁开了金色的眼睛，退到了鸽巢的后部。不过，我照样抓住了他，把他带到房顶上，在五月火热的阳光下仔细观察他的眼睑。是的，我终于恍然大悟：彩虹鸽眼睑上附有一层绵纸般的纤细薄膜，每当我把他的脸对着太阳的时候，他就会把那层薄膜盖在金色的眼睑上面。于是，我知道了，正是这层保护膜才使得这只鸟可以在沙尘暴中飞行或径直飞向太阳。",
+          "en": "Of course, Gay-Neck did not come out of his egg with an iridescent throat; he had to grow the feathers week by week; and until he was three months old, there was very little hope that he would acquire the brilliant collar; but at last, when he did achieve it, he was the most beautiful pigeon in my town in India, and the boys of my town owned forty thousand pigeons."
+        },
+        {
+          "zh": "随后的两个星期，彩虹鸽要学习如何飞行。尽管彩虹鸽天生是鸟，但要学习飞行根本不容易。小孩子喜欢水，但在学习游泳技术的时候，都不得不犯错误，呛几口水。我的鸽子也类似。他张开翅膀的时候有些将信将疑，连续几个小时都站在房顶上，天空吹来的风没有加快他去飞行的进程。为了说清当时的情况，让我给你描述一下我的房顶。房顶四周有结实的水泥墙，有十四岁男孩子那样高。夏夜，我们大多数人都会睡在房顶上，那道墙甚至可以阻止梦游者从四楼顶上滑下来。",
+          "en": "But I must begin this story at the very beginning. I mean with Gay-Neck's parents. His father was a tumbler who married the most beautiful pigeon of his day; she came from a noble old stock of carriers. That is why Gay-Neck proved himself later such a worthy carrier pigeon in war as well as in peace. From his mother he inherited wisdom, from his father bravery and alertness. He was so quick-witted that sometimes he escaped the clutches of a hawk by tumbling at the last moment right over the enemy's head. But of that later, in its proper time and place."
+        },
+        {
+          "zh": "我每天都把彩虹鸽放在那道水泥墙上。他迎风站在那里，一站就是好几个小时，但仅此而已。有一天，我在房顶上放了一些花生，叫他跳下来啄。他用探询的目光看了我一会儿，然后从我身上转开目光，又低头看着那些花生。他把这个动作重复了好几次。当最后确信我不会把这美味可口的食物送上来给他吃的时候，他就开始在围栏上走来走去，不时地伸长脖子想去啄大约三英尺以下的那些花生。最终，过了伤心犹豫的十五分钟之后，他跳了下来。就在他的脚触地的时候，因为要在坚果上保持身体平衡，他就突然张开了迄今还没有张开过的翅膀，犹如鼓起了一面风帆。多么了不起的胜利啊！",
+          "en": "Now let me tell you what a narrow escape Gay-Neck had while still in the egg. I shall never forget the day when, through a mistake of mine, I broke one of the two eggs that his mother had laid. It was very stupid of me. I regret it even now. Who knows? Maybe with that broken egg perished the finest pigeon of the world. It happened in this way. Our house was four stories high—and on its roof was built our pigeon-house. A few days after the eggs were laid I decided to clean the pigeon-hole in which Gay-Neck's mother was sitting on them. I lifted her gently and put her on the roof beside me. Then I lifted each egg carefully and put it most softly in the next pigeon hole, which, however, had no cotton or flannel on its hard wooden floor. Then I busied myself with the task of removing the debris from the birth-nest. As soon as that was done, I brought one egg back and restored it to its proper place. Next I reached for the second one and laid a gentle but firm hand on it. Just then something fell upon my face like a roof blown by the storm. It was Gay-Neck's father furiously beating my face with his wings. Worse still, he had placed the claws of one of his feet on my nose. The pain and surprise of it was so great that ere I knew how, I had dropped the egg. I was engrossed in beating off the bird from my head and face, and at last he flew away. But too late: the little egg lay broken in a mess at my feet. I was furious with its clumsy father and also with myself. Why with myself? Because I should have been prepared for the father bird's attack. He took me for a stealer of his eggs, and in his ignorance was risking his life to prevent my robbing his nest. May I impress it upon you that you should anticipate all kinds of surprise attacks when cleaning a bird's home during nesting season."
+        },
+        {
+          "zh": "大约就在这个时候，我注意到了彩虹鸽羽毛颜色的变化。他的羽毛不是毫不起眼的灰蓝色，而是一种富有光泽的海蓝色，令他浑身上下绚丽夺目。突然，一天早晨，他的颈部在阳光下像彩珠一样闪耀。",
+          "en": "But to go on with our story. The mother bird knew the day when she was to break open the egg-shell with her own beak, in order to usher Gay-Neck into the world. Though the male sits on the egg pretty nearly one-third of the time—for he does that each day from morning till late afternoon—yet he does not know when the hour of his child's birth is at hand. No one save the mother bird arrives at that divine certainty. We do not yet understand the nature of the unique wireless message by which she learns that within the shell the yolk and the white of her egg have turned into a baby-bird. She also knows how to tap the right spot so that the shell will break open without injuring her child in the slightest. To me that is as good as a miracle."
+        },
+        {
+          "zh": "此刻就到了飞行这个最重要的问题了。我期待他的爸爸妈妈教他第一课。不过，我还是尽我所能，采取唯一的方式来帮助他。我每天都让他在我的手腕上站几分钟，然后我会多次上下晃动胳膊；为了在如此高难的位置上保持平衡，他不得不频繁地张合翅膀。这对他有好处，但我教的这部分到此为止。你也许会问，我为什么对这些事情如此着急。一是彩虹鸽学习飞行课已经落后了，二是印度六月份就开始下雨了，随着雨季来临，任何长途飞行都不可能了。我希望训练他能尽快学会辨别方向。",
+          "en": "Gay-Neck's birth happened exactly as I have described. About the twentieth day after the laying of the egg, I noticed that the mother was not sitting on it any more. She pecked the father and drove him away every time he flew down from the roof of the house and volunteered to sit on the egg. Then he cooed, which meant, \"Why do you send me away?\""
+        },
+        {
+          "zh": "然而，五月底的一天，鸽爸爸承担了这项任务。这个特别的日子，一直到处横扫、冷却城市空气的凛冽北风刚刚停息了。天空像透明的蓝宝石一般清澈。天空如此晴朗，你可以看到我们城市的一座座房顶和最远处的一块块田野和乡村的一处处凉亭。下午大约三点钟，彩虹鸽站在房顶的水泥墙上晒太阳。一直在空中飞来飞去的鸽爸爸这时飞下来，落在他的身边，用奇怪的目光看着儿子，好像在说：“嘿，懒骨头，你都快三个月大了，却还不敢飞行。你是鸽子还是蚯蚓啊？”但是，这个拥有高贵灵魂的彩虹鸽没有回答。这激怒了鸽爸爸。鸽爸爸开始用鸽语咕咕隆隆对他鸣叫起来。为了摆脱那种咕咕隆隆的鸽语，彩虹鸽挪动了一下，但是，鸽爸爸跟在他的后面，咕咕隆隆，猛击他的翅膀。彩虹鸽自己继续越挪越远；鸽爸爸没有心软，而是加倍咕咕隆隆，紧追不舍。最后，鸽爸爸将彩虹鸽推到了最边缘，他只有一个选择，那就是滑下房顶。突然，鸽爸爸将自己整个身体的重量都压在了彩虹鸽幼小的身体上。彩虹鸽滑了下去。彩虹鸽刚滑下半英尺，就张开翅膀，飞了起来。噢，对所有关心他的人来说，这是一个多么令人振奋的时刻！下午，鸽妈妈正在楼下，蘸着那里的水，进行午后的梳洗，这时候她穿过楼梯上来，飞过去，陪伴儿子。他们在房顶上盘旋了至少十分钟后，才飞下来栖息。当他们到达房顶的时候，鸽妈妈很自然地收拢翅膀，落在那里。她的儿子却不是这样：他惊慌失措，就像走进又冷又深的水里的小男孩一样。他浑身颤抖，拍打翅膀，拼命滑过，以便保持平衡，落下的时候两只脚小心翼翼地踩住房顶。最后，他胸脯碰在墙壁上，终于停了下来，像我们合拢扇子一样飞快地收拢翅膀。彩虹鸽因兴奋而气喘吁吁，这时鸽妈妈抚摩着他，用胸脯依偎着他，仿佛他仅仅是一个急需喂养的小宝宝。看到自己的任务圆满完成，鸽爸爸就飞到楼下洗澡去了。",
+          "en": "She, the mother, just pecked him the more, meaning, \"Please go. The business on hand is very serious.\""
+        },
+        {
+          "zh": "[1]豪猪，又称箭猪，是一类披有尖刺的啮齿目动物，其尖刺可用来防御掠食者，体色有褐色、灰色和白色。不同豪猪物种的刺有不同的形状。旧大陆豪猪（豪猪科）的刺是一束束的，而新大陆豪猪（美洲豪猪科）的刺则是与毛发夹杂在一起。其天敌是渔貂。",
+          "en": "At that, the father flew away. That worried me, for I was anxious for the egg to hatch, and was feeling suspicious about its doing it at all. With increased interest and anxiety I watched the pigeon-hole. An hour passed. Nothing happened. It was about the third quarter of the next hour that the mother turned her head one way and listened to something—probably a stirring inside that egg. Then she gave a slight start. I felt as if a tremor were running through her whole body. With it a great resolution came into her. Now she raised her head, and took aim. In two strokes she cracked the egg open, revealing a wee bird, all beak and a tiny shivering body! Now watch the mother. She is surprised. Was it this that she was expecting all these long days? Oh, how small, how helpless! The moment she realizes her child's helplessness, she covers him up with the soft blue feathers of her breast."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章 彩虹鸽接受教育",
+        "第二章 彩虹鸽接受教育",
+        "鸟类世界中有两种甜美可爱的情景：一种是母鸟啄开蛋壳迎接小宝宝出生的时刻，另一种是母鸟哺育小宝宝的时刻。彩虹鸽得到了鸽爸爸和鸽妈妈最精心的抚育。对他来说，这种抚育就像人类对子女的拥抱一样，会给无助者温暖和幸福。对小鸟来说，这就像食物一样必不可少。这个时候，鸽巢里就不应该塞太多的棉花或法兰绒，而应该塞得越来越少，以免鸽巢的温度过高。一些无知鸽迷不明白，随着小鸽子越长越大，他自己的体内会散发出越来越多的热量。我认为，这段时间频繁清扫鸽巢并不明智。鸽爸爸和鸽妈妈允许留在鸽巢里的一切，都有助于他们的宝宝感到舒适和快乐。",
+        "我还清晰地记得，从出生的第二天起，每当鸽爸爸或鸽妈妈飞回鸽巢的时候，小彩虹鸽就自动张开嘴，像风箱似的展开肉红色的身体。鸽爸爸或鸽妈妈把自己的嘴伸进他大大张开的嘴里，送进他们吃过的小米粒在自己的器官里形成的乳状物。我注意到了这一点：送进他嘴里的这种食物很软。即便到鸽宝宝快一个月大的时候，鸽爸爸或鸽妈妈还是会把种粒在自己的嗉囊里留一段时间，让食物软化，然后再让它进入鸽宝宝柔弱的胃部。",
+        "我们的彩虹鸽食量大得惊人。鸽爸爸和鸽妈妈分工协作，一个忙着去寻找食物，另一个伏窝守着他。我想，鸽爸爸伏窝为他辛劳，辛苦程度不亚于鸽妈妈。难怪彩虹鸽长得胖乎乎的。他从肉红色变成了黄白色——这是羽毛长出来的第一个迹象。随后，他的身上就出现了一些刺一般的白色羽毛，圆圆的，有些硬，像豪猪[1]毛似的。挂在嘴巴和眼睛周围的黄色胎记渐渐消失了。喙也慢慢地长出来了，牢牢的，尖尖的，长长的。多么有力的下颚啊！彩虹鸽大约三个星期大时，一只蚂蚁爬过彩虹鸽的身边，想爬进鸽巢，彩虹鸽就卧在鸽巢入口。谁也没有告诉他怎么做，他就用嘴去啄蚂蚁。原来完整的蚂蚁，现在变成了两半，躺在了那里。彩虹鸽低下头，凑近那只死蚂蚁，查看自己刚刚做了什么。毫无疑问，他把黑色的蚂蚁当成了种粒，啄死了一个无辜的过路者。蚂蚁对鸽类是友好的。让我们希望他为此惭愧吧。反正，他一生剩下的时间再也没有啄死过一只蚂蚁。",
+        "等长到五个星期大的时候，彩虹鸽就能跳出鸽巢，到那只留在鸽巢附近的盘子里去喝水了。虽说现在他还得让父母亲喂养，但他每天都在设法自己寻找食物。他有时会站在我的手腕上，从我的手掌里啄起一粒种粒。他像玩杂耍的人向空中抛球一样，把食物在喉咙里抛接两三次，然后才一口吞下。彩虹鸽每次这样做的时候，都会转过头，望着我的眼睛，好像在说：“我做得不好吗？等我的父母亲从房顶晒完太阳飞下来的时候，你一定要告诉他们我是多么聪明。”在我喂养的所有鸽子中，彩虹鸽在能力发展方面仍然是最慢的。",
+        "就在那段时间，我有了新的发现。我以前从来不知道鸽子如何能在沙尘暴中飞行而不会失明。但是，在我观察不断成长的彩虹鸽时，有一天我注意到他的眼睛上蒙着一层薄膜。我以为他要失明了。惊慌失措之中，我伸出一只手，想把他拉到我的面前，以便仔细察看他。我刚一伸手，他就睁开了金色的眼睛，退到了鸽巢的后部。不过，我照样抓住了他，把他带到房顶上，在五月火热的阳光下仔细观察他的眼睑。是的，我终于恍然大悟：彩虹鸽眼睑上附有一层绵纸般的纤细薄膜，每当我把他的脸对着太阳的时候，他就会把那层薄膜盖在金色的眼睑上面。于是，我知道了，正是这层保护膜才使得这只鸟可以在沙尘暴中飞行或径直飞向太阳。",
+        "随后的两个星期，彩虹鸽要学习如何飞行。尽管彩虹鸽天生是鸟，但要学习飞行根本不容易。小孩子喜欢水，但在学习游泳技术的时候，都不得不犯错误，呛几口水。我的鸽子也类似。他张开翅膀的时候有些将信将疑，连续几个小时都站在房顶上，天空吹来的风没有加快他去飞行的进程。为了说清当时的情况，让我给你描述一下我的房顶。房顶四周有结实的水泥墙，有十四岁男孩子那样高。夏夜，我们大多数人都会睡在房顶上，那道墙甚至可以阻止梦游者从四楼顶上滑下来。",
+        "我每天都把彩虹鸽放在那道水泥墙上。他迎风站在那里，一站就是好几个小时，但仅此而已。有一天，我在房顶上放了一些花生，叫他跳下来啄。他用探询的目光看了我一会儿，然后从我身上转开目光，又低头看着那些花生。他把这个动作重复了好几次。当最后确信我不会把这美味可口的食物送上来给他吃的时候，他就开始在围栏上走来走去，不时地伸长脖子想去啄大约三英尺以下的那些花生。最终，过了伤心犹豫的十五分钟之后，他跳了下来。就在他的脚触地的时候，因为要在坚果上保持身体平衡，他就突然张开了迄今还没有张开过的翅膀，犹如鼓起了一面风帆。多么了不起的胜利啊！",
+        "大约就在这个时候，我注意到了彩虹鸽羽毛颜色的变化。他的羽毛不是毫不起眼的灰蓝色，而是一种富有光泽的海蓝色，令他浑身上下绚丽夺目。突然，一天早晨，他的颈部在阳光下像彩珠一样闪耀。",
+        "此刻就到了飞行这个最重要的问题了。我期待他的爸爸妈妈教他第一课。不过，我还是尽我所能，采取唯一的方式来帮助他。我每天都让他在我的手腕上站几分钟，然后我会多次上下晃动胳膊；为了在如此高难的位置上保持平衡，他不得不频繁地张合翅膀。这对他有好处，但我教的这部分到此为止。你也许会问，我为什么对这些事情如此着急。一是彩虹鸽学习飞行课已经落后了，二是印度六月份就开始下雨了，随着雨季来临，任何长途飞行都不可能了。我希望训练他能尽快学会辨别方向。",
+        "然而，五月底的一天，鸽爸爸承担了这项任务。这个特别的日子，一直到处横扫、冷却城市空气的凛冽北风刚刚停息了。天空像透明的蓝宝石一般清澈。天空如此晴朗，你可以看到我们城市的一座座房顶和最远处的一块块田野和乡村的一处处凉亭。下午大约三点钟，彩虹鸽站在房顶的水泥墙上晒太阳。一直在空中飞来飞去的鸽爸爸这时飞下来，落在他的身边，用奇怪的目光看着儿子，好像在说：“嘿，懒骨头，你都快三个月大了，却还不敢飞行。你是鸽子还是蚯蚓啊？”但是，这个拥有高贵灵魂的彩虹鸽没有回答。这激怒了鸽爸爸。鸽爸爸开始用鸽语咕咕隆隆对他鸣叫起来。为了摆脱那种咕咕隆隆的鸽语，彩虹鸽挪动了一下，但是，鸽爸爸跟在他的后面，咕咕隆隆，猛击他的翅膀。彩虹鸽自己继续越挪越远；鸽爸爸没有心软，而是加倍咕咕隆隆，紧追不舍。最后，鸽爸爸将彩虹鸽推到了最边缘，他只有一个选择，那就是滑下房顶。突然，鸽爸爸将自己整个身体的重量都压在了彩虹鸽幼小的身体上。彩虹鸽滑了下去。彩虹鸽刚滑下半英尺，就张开翅膀，飞了起来。噢，对所有关心他的人来说，这是一个多么令人振奋的时刻！下午，鸽妈妈正在楼下，蘸着那里的水，进行午后的梳洗，这时候她穿过楼梯上来，飞过去，陪伴儿子。他们在房顶上盘旋了至少十分钟后，才飞下来栖息。当他们到达房顶的时候，鸽妈妈很自然地收拢翅膀，落在那里。她的儿子却不是这样：他惊慌失措，就像走进又冷又深的水里的小男孩一样。他浑身颤抖，拍打翅膀，拼命滑过，以便保持平衡，落下的时候两只脚小心翼翼地踩住房顶。最后，他胸脯碰在墙壁上，终于停了下来，像我们合拢扇子一样飞快地收拢翅膀。彩虹鸽因兴奋而气喘吁吁，这时鸽妈妈抚摩着他，用胸脯依偎着他，仿佛他仅仅是一个急需喂养的小宝宝。看到自己的任务圆满完成，鸽爸爸就飞到楼下洗澡去了。",
+        "[1]豪猪，又称箭猪，是一类披有尖刺的啮齿目动物，其尖刺可用来防御掠食者，体色有褐色、灰色和白色。不同豪猪物种的刺有不同的形状。旧大陆豪猪（豪猪科）的刺是一束束的，而新大陆豪猪（美洲豪猪科）的刺则是与毛发夹杂在一起。其天敌是渔貂。"
+      ],
+      "en_paragraphs": [
+        "# Chapter One Birth of Gay-Neck",
+        "Chapter One Birth of Gay-Neck",
+        "The city of Calcutta, which boasts of a million people, must have at least two million pigeons. Every third Hindu boy has perhaps a dozen pet carriers, tumblers, fan-tails and pouters. The art of domesticating pigeons goes back thousands of years in India, and she has contributed two species of pigeons as a special product of her bird fanciers, the fan-tail and the pouter. Love and care have been showered on pigeons for centuries by emperors, princes and queens in their marble palaces, as well as by the poor, in their humble homes. The gardens, grottos and fountains of the Indian rich—the small field of flowers and fruits of the common folk, each has its ornament and music—many-coloured pigeons and cooing white doves with ruby eyes.",
+        "Even now, any winter morning, foreigners who visit our big cities may see on the flat-rooted houses innumerable boys waving white flags as signals to their pet pigeons flying up in the crisp cold air. Through the blue heavens flocks of the birds soar like vast clouds. They start in small flocks, and spend about twenty minutes circling over the roofs of their owners' homes. Then they slowly ascend, and all the separate groups from different houses of the town merge into one big flock, and float far out of sight. How they ever return to their own homes is a wonder, for all the house-tops look alike in shape in spite of their rose, yellow, violet and white colours.",
+        "But pigeons have an amazing sense of direction and love of their owners. I have yet to see creatures more loyal than pigeons and elephants. I have played with both, and the tusker on four feet in the country, or the bird on two wings in the city, no matter how far they wandered, were by their almost infallible instinct brought back to their friend and brother—Man.",
+        "My elephant friend was called Kari, of whom you have heard before, and the other pet that I knew well was a pigeon. His name was Chitra-griva; Chitra meaning \"painted in gay colours,\" and Griva, \"neck\"—in one phrase, pigeon Gay-Neck. Sometimes he was called \"Iridescence-throated.\"",
+        "Of course, Gay-Neck did not come out of his egg with an iridescent throat; he had to grow the feathers week by week; and until he was three months old, there was very little hope that he would acquire the brilliant collar; but at last, when he did achieve it, he was the most beautiful pigeon in my town in India, and the boys of my town owned forty thousand pigeons.",
+        "But I must begin this story at the very beginning. I mean with Gay-Neck's parents. His father was a tumbler who married the most beautiful pigeon of his day; she came from a noble old stock of carriers. That is why Gay-Neck proved himself later such a worthy carrier pigeon in war as well as in peace. From his mother he inherited wisdom, from his father bravery and alertness. He was so quick-witted that sometimes he escaped the clutches of a hawk by tumbling at the last moment right over the enemy's head. But of that later, in its proper time and place.",
+        "Now let me tell you what a narrow escape Gay-Neck had while still in the egg. I shall never forget the day when, through a mistake of mine, I broke one of the two eggs that his mother had laid. It was very stupid of me. I regret it even now. Who knows? Maybe with that broken egg perished the finest pigeon of the world. It happened in this way. Our house was four stories high—and on its roof was built our pigeon-house. A few days after the eggs were laid I decided to clean the pigeon-hole in which Gay-Neck's mother was sitting on them. I lifted her gently and put her on the roof beside me. Then I lifted each egg carefully and put it most softly in the next pigeon hole, which, however, had no cotton or flannel on its hard wooden floor. Then I busied myself with the task of removing the debris from the birth-nest. As soon as that was done, I brought one egg back and restored it to its proper place. Next I reached for the second one and laid a gentle but firm hand on it. Just then something fell upon my face like a roof blown by the storm. It was Gay-Neck's father furiously beating my face with his wings. Worse still, he had placed the claws of one of his feet on my nose. The pain and surprise of it was so great that ere I knew how, I had dropped the egg. I was engrossed in beating off the bird from my head and face, and at last he flew away. But too late: the little egg lay broken in a mess at my feet. I was furious with its clumsy father and also with myself. Why with myself? Because I should have been prepared for the father bird's attack. He took me for a stealer of his eggs, and in his ignorance was risking his life to prevent my robbing his nest. May I impress it upon you that you should anticipate all kinds of surprise attacks when cleaning a bird's home during nesting season.",
+        "But to go on with our story. The mother bird knew the day when she was to break open the egg-shell with her own beak, in order to usher Gay-Neck into the world. Though the male sits on the egg pretty nearly one-third of the time—for he does that each day from morning till late afternoon—yet he does not know when the hour of his child's birth is at hand. No one save the mother bird arrives at that divine certainty. We do not yet understand the nature of the unique wireless message by which she learns that within the shell the yolk and the white of her egg have turned into a baby-bird. She also knows how to tap the right spot so that the shell will break open without injuring her child in the slightest. To me that is as good as a miracle.",
+        "Gay-Neck's birth happened exactly as I have described. About the twentieth day after the laying of the egg, I noticed that the mother was not sitting on it any more. She pecked the father and drove him away every time he flew down from the roof of the house and volunteered to sit on the egg. Then he cooed, which meant, \"Why do you send me away?\"",
+        "She, the mother, just pecked him the more, meaning, \"Please go. The business on hand is very serious.\"",
+        "At that, the father flew away. That worried me, for I was anxious for the egg to hatch, and was feeling suspicious about its doing it at all. With increased interest and anxiety I watched the pigeon-hole. An hour passed. Nothing happened. It was about the third quarter of the next hour that the mother turned her head one way and listened to something—probably a stirring inside that egg. Then she gave a slight start. I felt as if a tremor were running through her whole body. With it a great resolution came into her. Now she raised her head, and took aim. In two strokes she cracked the egg open, revealing a wee bird, all beak and a tiny shivering body! Now watch the mother. She is surprised. Was it this that she was expecting all these long days? Oh, how small, how helpless! The moment she realizes her child's helplessness, she covers him up with the soft blue feathers of her breast."
+      ]
     },
     {
-      "zh": "第一部",
-      "en": "GAY-NECK, THE STORY OF A PIGEON"
+      "chapter_idx": 3,
+      "title_zh": "第三章 训练方向感",
+      "title_en": "Chapter Two Education of Gay-Neck",
+      "pairs": [
+        {
+          "zh": "# 第三章 训练方向感",
+          "en": "# Chapter Two Education of Gay-Neck"
+        },
+        {
+          "zh": "第三章 训练方向感",
+          "en": "Chapter Two Education of Gay-Neck"
+        },
+        {
+          "zh": "就像一位刚刚受过训练的潜水员一样，彩虹鸽已经克服了纵身跳入空中的恐惧，他鼓起勇气飞得更久、更高。一个星期之后，他能稳定飞行半个小时了；而当落到房顶的时候，他像父母亲那样动作优雅地俯冲下来，双脚触到房顶的时候，不再惊慌失措地拍打翅膀以便保持平衡了。",
+          "en": "There are two sweet sights in the bird world: one when the mother breaks open her egg in order to bring to light her child, and the other when she broods and feeds him. Gay-Neck was brooded most affectionately by both his parents. This brooding did for him what cuddling does for human children. It gives the helpless ones warmth and happiness. It is as necessary to them as food. This is the time when a pigeon-hole should not be stuffed with too much cotton or flannel, which should be put there more and more sparingly so that the temperature of the nest does not get too hot. Ignorant pigeon fanciers do not realize that as the baby grows larger he puts forth more and more heat from his own body. And I think it is wise not to clean the nest frequently during this time. Everything that the parents allow to remain in the nest contributes to making their baby comfortable and happy."
+        },
+        {
+          "zh": "彩虹鸽刚开始飞行的时候，鸽爸爸、鸽妈妈陪伴着他，现在他们开始把他撇在后面，而且高高地飞在他的上方。有一阵子，我认为他们是想设法使他飞得更高，因为小鸽子总是努力想达到父母亲的水平。也许鸽爸爸、鸽妈妈是在给小家伙树立一个出色的榜样。但是，后来六月初的一天发生的重大事件，动摇了我的这种解释。彩虹鸽飞得高高的：他看上去只有平常的一半大。他的父母亲在他的上方飞行，几乎像人的拳头那样小。他们在他的上方盘旋，就像旋转木马一样有条不紊。这看起很简单乏味。我移开目光，不再看他们；毕竟久久地、定定地抬头仰望并不舒服。在我放低目光望着地平线的时候，他们被一个迅速移动的黑点锁定，那个黑点每一秒钟都在变大，我好奇能以如此速度直线飞行的鸟是哪种鸟，因为在印度，鸟类是以梵文[1]Turyak命名，意思是“曲线追踪者”。",
+          "en": "I remember distinctly how, from the second day of his birth, little Gay-Neck automatically opened his beak and expanded his carnation-coloured body like a bellows every time one of his parents flew back to their nest. The father or the mother put their beaks into his wide-open maw and poured into it the milk made in their own organs from millet seeds that they had eaten. I noticed this; the food that was poured into his mouth was very soft. No pigeon ever gives any seeds to its baby even when it is nearly a month old without first keeping them in its throat for some time, which softens the food before it enters the delicate stomach of the baby."
+        },
+        {
+          "zh": "但是，这只鸟就像一支箭一般直飞过来。又过了两分钟，我的种种疑虑都消失了。朝小彩虹鸽飞来的是一只隼[2]。我抬起头，看着这令人惊叹的景象。为了下到彩虹鸽的水平位置，他的父亲稳定翻滚，这时候他的母亲也同样一心一意飞快地曲线下落。还没等可怕的隼飞到距离天真的小家伙十码之内，彩虹鸽的两翼就被掩护起来。这时候，他们三个垂直向下飞行，避开敌人的飞行路线。隼没有被这种行动吓住，又发起了冲锋。三只鸽子同时下降，但隼进攻的时候用力太猛，把他带出去了好长一段距离，这又一次让他受挫。鸽子们继续在空中盘旋，不断下落。又过了一分钟，他们离我们的房顶近了一半。这时，隼改变了主意，他向着天空飞去，飞得越来越高：事实上，他飞得很高，鸽子们都听不到他扇动翅膀发出的嗖嗖风声了；他在他们的上方，他们看不到自己的敌人，会觉得自己安全，就放松下来。显然，他们飞得不像先前那样快了。正在这时，我看到，在他们的正上方，隼正在收拢翅膀：他正准备下降，刹那间，他像一块石头似的砸向他们。绝望之际，我把手指放在嘴里，发出一声尖厉的口哨，大声警告。鸽子们像落剑一样向下俯冲，但隼紧追不舍。每时每刻，他都在一寸寸地逼近他们。他落得越来越快：此刻，他和他的猎物之间几乎不到二十英尺了。毫无疑问，他是在瞄准彩虹鸽。我可以看到他的魔爪。“那些愚蠢的鸽子难道不想做些什么进行自救吗？”我在极度的痛苦中思考着。隼现在距离彩虹鸽如此之近——只要他们保持镇静就行了，而——就在这时，鸽子们兜了一个大圈，改为向上盘旋。隼紧追不放。随后，鸽子们在一个平稳而硕大的椭圆形路线上飞行。要是一只鸟在一个圆圈里飞行，他要么飞向那个圆圈中央，要么远离那个圆圈中央。此刻，隼没有明白鸽子们的意图，飞向了圆圈中央，在他们那个大圆圈里绕起了小圆圈。他的背一转向三只鸽子，他们就又一次俯冲，快要落到我们的房顶了，但那个阴险的家伙并没有放弃。他像一道黑色闪电随之而来。他的猎物以呈曲线的路线俯冲到房顶上，终于安全地躲藏在我张开的手臂之下！那个瞬间，我听到空中传来一阵尖锐的风声，大约在我头顶一英尺的地方，隼飞了过去，他的眼睛中燃烧着黄色的火焰，爪子像毒蛇的芯子一般抖动着。他飞过的时候，我能听到风声在他的羽毛中呼啸着。",
+          "en": "Our Gay-Neck was a tremendous eater. He kept one of his parents busy getting food while the other brooded or stayed with him. I think the father bird brooded and worked for him no less hard than the mother. No wonder his body grew very fat. His carnation colour changed into a yellowish-white—the first sign of feathers coming on. Then that gave way to prickly white feathers, round and somewhat stiff, like a porcupine needle. The yellow things that hung about his mouth and eyes fell away. Slowly the beak emerged, firm, sharp and long. What a powerful jaw! When he was about three weeks old, an ant was crawling past him into the pigeon hole at whose entrance he was sitting. Without any instruction from anybody he struck it with his beak. Where there had been a whole ant now lay its two halves. He brought his nose down to the dead ant and examined what he had done. There was no doubt that he had taken that black ant for a seed, and killed an innocent passer-by who was friendly to his race. Let us hope he was ashamed of it. Anyway, he never killed another ant the rest of his life."
+        },
+        {
+          "zh": "在我的爱鸟那次九死一生之后，我开始训练彩虹鸽的方向感。有一天，我用笼子装起三只鸽子，向城镇东边走去。上午九点整，我将他们放飞。他们安全回到家里。第二天，我带着他们向西边走出相同的距离。一个星期内，在半径至少十五英里内，他们在任何方向都知道回我们家的路线。",
+          "en": "By the time he was five weeks old he could hop out of his birth nest and take a drink from the pan of water left near the pigeon holes. Even now he had to be fed by his parents, though every day he tried to get food on his own account. He would sit on my wrist and dig up a seed at a time from the palm of my hand. He juggled it two or three times in his throat like a juggler throwing up balls in the air, and swallowed it. Every time Gay-neck did that, he turned his head and looked into my eyes as much as to say: \"Am I not doing it well? You must tell my parents how clever I am when they come down from sunning themselves on the roof.\" All the same, he was the slowest of my pigeons in developing his powers."
+        },
+        {
+          "zh": "在这个世界上，任何事情都不会一帆风顺，对彩虹鸽的训练最终遇到了阻碍。我曾经带着他和他的父母坐船顺恒河而下。我们出发时，大约是早晨六点钟。天空中飘着一些游云，一阵和风从南面吹来。我们坐的船上高高地堆着雪白的大米，大米顶上堆着一些红色和金黄色的杧果，看上去就像夕阳点燃的一座雪白的山峰一样。",
+          "en": "Just at this time I made a discovery. I never knew before how pigeons could fly in a dust-storm without going blind. But as I watched the ever-growing Gay-Neck, I noticed one day that a film was drawn over his eyes. I thought he was losing his sight. In my consternation I put forth my hand to draw him nearer to my face in order to examine him closely. No sooner had I made the gesture than he opened his golden eyes and receded into the rear of the hole. But just the same I caught him and took him up on the roof, and in the burning sunlight of May I scrutinized his eyelids. Yes, there it was: he had, attached to his eyelid, another thin lid as delicate as tissue paper, and every time I put his face toward the sun he drew that film over the two orbits of gold. And so I learned that it was a protective film for the eye that enabled the bird to fly in a dust-storm or straight toward the sun."
+        },
+        {
+          "zh": "我本来应该预测到，这样吉祥的天气也可能突然演变成一场可怕的暴风雨，毕竟，尽管我是一个男孩子，但我对六月雨季的反复无常有所了解。",
+          "en": "In another fortnight Gay-Neck was taught how to fly. It was not at all easy, bird though he was by birth. A human child may love the water, yet he has to make mistakes and swallow water while learning the art of swimming. Similarly with my pigeon. He had a mild distrust of opening his wings, and for hours he sat on our roof, where the winds of the sky blew without quickening him to flight. In order to make the situation clear, let me describe our roof to you. It was railed with a solid concrete wall as high as a boy of fourteen. That prevented even a sleep-walker from slipping off the height of four stories on summer nights, when most of us slept on the roof."
+        },
+        {
+          "zh": "我们刚走出二十英里，第一片季节雨云就飞快地掠过了天空。风速非常大，刮掉了我们船上的一面帆。看到机不可失，我就打开鸽笼，把三只鸽子放了出去。他们遇到了大风，拱身飞行，飞得很低，几乎落进了水里。他们这样贴着河面飞行了十五分钟，顶着强风，没有前进多少。但是，他们坚持不懈，又过了十分钟，只见他们安全地顶风转向，向陆地飞行。就在他们大约刚刚到达我们左侧的一溜村庄的时候，天空变得一片漆黑，倾盆大雨覆盖了一切，我们只看到一片片黑漆漆的水，闪电曲折，穿过黑水，跳着死亡的舞蹈。我放弃了再找到我的鸽子的所有希望。我们的船也差点儿失事，但幸运的是，我们的船搁浅在了一个村子的岸边。第二天早晨，我坐火车回到家里的时候，发现了两只湿漉漉的鸽子，而不是三只。彩虹鸽的父亲在暴风雨中遇难了。毫无疑问，这都是我的过错，在接下来的几天里，我们家陷入了哀痛之中。每当雨稍微停息，我和两只鸽子就上到房顶，目的是想细看天空，瞥见彩虹鸽的父亲。可叹的是，他再也没有回来。",
+          "en": "Gay-Neck I put on that concrete wall every day. There he sat for hours at a time, facing the wind, but that was all. One day I put some peanuts on the roof and called him to hop down and get them. He looked at me with an inquiring eye for a few moments. Turning from me, he looked down again at the peanuts. He repeated this process several times. When at last he was convinced that I was not going to bring these delicious morsels up for him to eat, he began to walk up and down the railing, craning his neck occasionally towards the peanuts about three feet below. At last, after fifteen minutes of heart-breaking hesitancy, he hopped down. Just as his feet struck the floor, his wings, hitherto unopened, suddenly spread themselves out full sail as he balanced himself over the nuts. What a triumph!"
+        },
+        {
+          "zh": "[1]梵文，印度雅利安语的早期名称。印度教经典《吠陀经》就是用梵文写成，其语法和发音均被当作一种宗教礼仪分毫不差地保存下来。十九世纪时梵语成为重构印欧诸语言的关键语种。",
+          "en": "About this time I noticed the change of colours on his feathers. Instead of a nondescript grey-blue, a glossy aquamarine glowed all over him. And suddenly one morning in the sunlight his throat glistened like iridescent beads."
+        },
+        {
+          "zh": "[2]隼，隼形目猛禽的统称。",
+          "en": "Now came the supreme question of flight. I waited for his parents to teach him the first lessons, though I helped the only way I could. Every day for a few minutes I made him perch on my wrist; then I would swing my arm up and down many times, and in order to balance himself on such a difficult perch he had to shut and open his wings frequently. That was good for him, but there ended my part of the teaching. You may ask me the reason of my hurrying matters so. He was already behind in his flying lessons, and in June the rains begin to fall in India; and with the approach of the rainy season any long flight becomes impossible. I wished to train him in learning his directions as soon as I could."
+        },
+        {
+          "zh": "",
+          "en": "However, one day long before the end of May, his father undertook the task. This particular day a brisk north wind, which had been sweeping about and cooling the atmosphere of the city, had just died down. The sky was as clear as a limpid sapphire. The spaces were so clear that you could see the house-tops of our town, then the fields and arbours of the country in the farthest distance. About three o'clock in the afternoon, Gay-Neck was sunning himself on the concrete wall of the roof. His father, who had been flying about in the air, came down and perched next to him. He looked at his son with a queer glance, as much as to say: \"Here, lazy-bones, you are nearly three months old, yet you do not dare to fly. Are you a pigeon or an earthworm?\" But Gay-Neck, the soul of dignity, made no answer. That exasperated his father, who began to coo and boom at him in pigeon-language. In order to get away from that volubility, Gay-Neck moved; but his father followed, cooing, booming and banging his wings. Gay-Neck went on removing himself farther and farther; and the old fellow, instead of relenting, redoubled his talk, and pursued. At last the father pushed him so close to the edge that Gay-Neck had only one alternative, that is, to slip off the roof. Suddenly his father thrust upon his young body all the weight of his old frame. Gay-Neck slipped. Hardly had he fallen half a foot when he opened his wings, and flew. Oh, what an exhilarating moment for all concerned! His mother, who was downstairs dipping herself in the water, and performing her afternoon toilet, came up through the staircase and flew to keep her son company. They circled above the roof for at least ten minutes before they came down to perch. When they reached the roof the mother folded her wings as a matter of course, and sat still. Not so the son: he was in a panic, like a boy walking into cold and deep water. His whole body shook, and his feet trod the roof gingerly as he alighted, skating over it furiously and flapping his wings in order to balance himself. At last he stopped, as his chest struck the side of the wall, and he folded his wings as swiftly as we shut a fan. Gay-Neck was panting with excitement, while his mother rubbed him and placed her chest against him as if he were a mere baby who badly needed brooding. Seeing that his task had been done successfully, Gay-Neck's father went down to take his bath."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章 训练方向感",
+        "第三章 训练方向感",
+        "就像一位刚刚受过训练的潜水员一样，彩虹鸽已经克服了纵身跳入空中的恐惧，他鼓起勇气飞得更久、更高。一个星期之后，他能稳定飞行半个小时了；而当落到房顶的时候，他像父母亲那样动作优雅地俯冲下来，双脚触到房顶的时候，不再惊慌失措地拍打翅膀以便保持平衡了。",
+        "彩虹鸽刚开始飞行的时候，鸽爸爸、鸽妈妈陪伴着他，现在他们开始把他撇在后面，而且高高地飞在他的上方。有一阵子，我认为他们是想设法使他飞得更高，因为小鸽子总是努力想达到父母亲的水平。也许鸽爸爸、鸽妈妈是在给小家伙树立一个出色的榜样。但是，后来六月初的一天发生的重大事件，动摇了我的这种解释。彩虹鸽飞得高高的：他看上去只有平常的一半大。他的父母亲在他的上方飞行，几乎像人的拳头那样小。他们在他的上方盘旋，就像旋转木马一样有条不紊。这看起很简单乏味。我移开目光，不再看他们；毕竟久久地、定定地抬头仰望并不舒服。在我放低目光望着地平线的时候，他们被一个迅速移动的黑点锁定，那个黑点每一秒钟都在变大，我好奇能以如此速度直线飞行的鸟是哪种鸟，因为在印度，鸟类是以梵文[1]Turyak命名，意思是“曲线追踪者”。",
+        "但是，这只鸟就像一支箭一般直飞过来。又过了两分钟，我的种种疑虑都消失了。朝小彩虹鸽飞来的是一只隼[2]。我抬起头，看着这令人惊叹的景象。为了下到彩虹鸽的水平位置，他的父亲稳定翻滚，这时候他的母亲也同样一心一意飞快地曲线下落。还没等可怕的隼飞到距离天真的小家伙十码之内，彩虹鸽的两翼就被掩护起来。这时候，他们三个垂直向下飞行，避开敌人的飞行路线。隼没有被这种行动吓住，又发起了冲锋。三只鸽子同时下降，但隼进攻的时候用力太猛，把他带出去了好长一段距离，这又一次让他受挫。鸽子们继续在空中盘旋，不断下落。又过了一分钟，他们离我们的房顶近了一半。这时，隼改变了主意，他向着天空飞去，飞得越来越高：事实上，他飞得很高，鸽子们都听不到他扇动翅膀发出的嗖嗖风声了；他在他们的上方，他们看不到自己的敌人，会觉得自己安全，就放松下来。显然，他们飞得不像先前那样快了。正在这时，我看到，在他们的正上方，隼正在收拢翅膀：他正准备下降，刹那间，他像一块石头似的砸向他们。绝望之际，我把手指放在嘴里，发出一声尖厉的口哨，大声警告。鸽子们像落剑一样向下俯冲，但隼紧追不舍。每时每刻，他都在一寸寸地逼近他们。他落得越来越快：此刻，他和他的猎物之间几乎不到二十英尺了。毫无疑问，他是在瞄准彩虹鸽。我可以看到他的魔爪。“那些愚蠢的鸽子难道不想做些什么进行自救吗？”我在极度的痛苦中思考着。隼现在距离彩虹鸽如此之近——只要他们保持镇静就行了，而——就在这时，鸽子们兜了一个大圈，改为向上盘旋。隼紧追不放。随后，鸽子们在一个平稳而硕大的椭圆形路线上飞行。要是一只鸟在一个圆圈里飞行，他要么飞向那个圆圈中央，要么远离那个圆圈中央。此刻，隼没有明白鸽子们的意图，飞向了圆圈中央，在他们那个大圆圈里绕起了小圆圈。他的背一转向三只鸽子，他们就又一次俯冲，快要落到我们的房顶了，但那个阴险的家伙并没有放弃。他像一道黑色闪电随之而来。他的猎物以呈曲线的路线俯冲到房顶上，终于安全地躲藏在我张开的手臂之下！那个瞬间，我听到空中传来一阵尖锐的风声，大约在我头顶一英尺的地方，隼飞了过去，他的眼睛中燃烧着黄色的火焰，爪子像毒蛇的芯子一般抖动着。他飞过的时候，我能听到风声在他的羽毛中呼啸着。",
+        "在我的爱鸟那次九死一生之后，我开始训练彩虹鸽的方向感。有一天，我用笼子装起三只鸽子，向城镇东边走去。上午九点整，我将他们放飞。他们安全回到家里。第二天，我带着他们向西边走出相同的距离。一个星期内，在半径至少十五英里内，他们在任何方向都知道回我们家的路线。",
+        "在这个世界上，任何事情都不会一帆风顺，对彩虹鸽的训练最终遇到了阻碍。我曾经带着他和他的父母坐船顺恒河而下。我们出发时，大约是早晨六点钟。天空中飘着一些游云，一阵和风从南面吹来。我们坐的船上高高地堆着雪白的大米，大米顶上堆着一些红色和金黄色的杧果，看上去就像夕阳点燃的一座雪白的山峰一样。",
+        "我本来应该预测到，这样吉祥的天气也可能突然演变成一场可怕的暴风雨，毕竟，尽管我是一个男孩子，但我对六月雨季的反复无常有所了解。",
+        "我们刚走出二十英里，第一片季节雨云就飞快地掠过了天空。风速非常大，刮掉了我们船上的一面帆。看到机不可失，我就打开鸽笼，把三只鸽子放了出去。他们遇到了大风，拱身飞行，飞得很低，几乎落进了水里。他们这样贴着河面飞行了十五分钟，顶着强风，没有前进多少。但是，他们坚持不懈，又过了十分钟，只见他们安全地顶风转向，向陆地飞行。就在他们大约刚刚到达我们左侧的一溜村庄的时候，天空变得一片漆黑，倾盆大雨覆盖了一切，我们只看到一片片黑漆漆的水，闪电曲折，穿过黑水，跳着死亡的舞蹈。我放弃了再找到我的鸽子的所有希望。我们的船也差点儿失事，但幸运的是，我们的船搁浅在了一个村子的岸边。第二天早晨，我坐火车回到家里的时候，发现了两只湿漉漉的鸽子，而不是三只。彩虹鸽的父亲在暴风雨中遇难了。毫无疑问，这都是我的过错，在接下来的几天里，我们家陷入了哀痛之中。每当雨稍微停息，我和两只鸽子就上到房顶，目的是想细看天空，瞥见彩虹鸽的父亲。可叹的是，他再也没有回来。",
+        "[1]梵文，印度雅利安语的早期名称。印度教经典《吠陀经》就是用梵文写成，其语法和发音均被当作一种宗教礼仪分毫不差地保存下来。十九世纪时梵语成为重构印欧诸语言的关键语种。",
+        "[2]隼，隼形目猛禽的统称。"
+      ],
+      "en_paragraphs": [
+        "# Chapter Two Education of Gay-Neck",
+        "Chapter Two Education of Gay-Neck",
+        "There are two sweet sights in the bird world: one when the mother breaks open her egg in order to bring to light her child, and the other when she broods and feeds him. Gay-Neck was brooded most affectionately by both his parents. This brooding did for him what cuddling does for human children. It gives the helpless ones warmth and happiness. It is as necessary to them as food. This is the time when a pigeon-hole should not be stuffed with too much cotton or flannel, which should be put there more and more sparingly so that the temperature of the nest does not get too hot. Ignorant pigeon fanciers do not realize that as the baby grows larger he puts forth more and more heat from his own body. And I think it is wise not to clean the nest frequently during this time. Everything that the parents allow to remain in the nest contributes to making their baby comfortable and happy.",
+        "I remember distinctly how, from the second day of his birth, little Gay-Neck automatically opened his beak and expanded his carnation-coloured body like a bellows every time one of his parents flew back to their nest. The father or the mother put their beaks into his wide-open maw and poured into it the milk made in their own organs from millet seeds that they had eaten. I noticed this; the food that was poured into his mouth was very soft. No pigeon ever gives any seeds to its baby even when it is nearly a month old without first keeping them in its throat for some time, which softens the food before it enters the delicate stomach of the baby.",
+        "Our Gay-Neck was a tremendous eater. He kept one of his parents busy getting food while the other brooded or stayed with him. I think the father bird brooded and worked for him no less hard than the mother. No wonder his body grew very fat. His carnation colour changed into a yellowish-white—the first sign of feathers coming on. Then that gave way to prickly white feathers, round and somewhat stiff, like a porcupine needle. The yellow things that hung about his mouth and eyes fell away. Slowly the beak emerged, firm, sharp and long. What a powerful jaw! When he was about three weeks old, an ant was crawling past him into the pigeon hole at whose entrance he was sitting. Without any instruction from anybody he struck it with his beak. Where there had been a whole ant now lay its two halves. He brought his nose down to the dead ant and examined what he had done. There was no doubt that he had taken that black ant for a seed, and killed an innocent passer-by who was friendly to his race. Let us hope he was ashamed of it. Anyway, he never killed another ant the rest of his life.",
+        "By the time he was five weeks old he could hop out of his birth nest and take a drink from the pan of water left near the pigeon holes. Even now he had to be fed by his parents, though every day he tried to get food on his own account. He would sit on my wrist and dig up a seed at a time from the palm of my hand. He juggled it two or three times in his throat like a juggler throwing up balls in the air, and swallowed it. Every time Gay-neck did that, he turned his head and looked into my eyes as much as to say: \"Am I not doing it well? You must tell my parents how clever I am when they come down from sunning themselves on the roof.\" All the same, he was the slowest of my pigeons in developing his powers.",
+        "Just at this time I made a discovery. I never knew before how pigeons could fly in a dust-storm without going blind. But as I watched the ever-growing Gay-Neck, I noticed one day that a film was drawn over his eyes. I thought he was losing his sight. In my consternation I put forth my hand to draw him nearer to my face in order to examine him closely. No sooner had I made the gesture than he opened his golden eyes and receded into the rear of the hole. But just the same I caught him and took him up on the roof, and in the burning sunlight of May I scrutinized his eyelids. Yes, there it was: he had, attached to his eyelid, another thin lid as delicate as tissue paper, and every time I put his face toward the sun he drew that film over the two orbits of gold. And so I learned that it was a protective film for the eye that enabled the bird to fly in a dust-storm or straight toward the sun.",
+        "In another fortnight Gay-Neck was taught how to fly. It was not at all easy, bird though he was by birth. A human child may love the water, yet he has to make mistakes and swallow water while learning the art of swimming. Similarly with my pigeon. He had a mild distrust of opening his wings, and for hours he sat on our roof, where the winds of the sky blew without quickening him to flight. In order to make the situation clear, let me describe our roof to you. It was railed with a solid concrete wall as high as a boy of fourteen. That prevented even a sleep-walker from slipping off the height of four stories on summer nights, when most of us slept on the roof.",
+        "Gay-Neck I put on that concrete wall every day. There he sat for hours at a time, facing the wind, but that was all. One day I put some peanuts on the roof and called him to hop down and get them. He looked at me with an inquiring eye for a few moments. Turning from me, he looked down again at the peanuts. He repeated this process several times. When at last he was convinced that I was not going to bring these delicious morsels up for him to eat, he began to walk up and down the railing, craning his neck occasionally towards the peanuts about three feet below. At last, after fifteen minutes of heart-breaking hesitancy, he hopped down. Just as his feet struck the floor, his wings, hitherto unopened, suddenly spread themselves out full sail as he balanced himself over the nuts. What a triumph!",
+        "About this time I noticed the change of colours on his feathers. Instead of a nondescript grey-blue, a glossy aquamarine glowed all over him. And suddenly one morning in the sunlight his throat glistened like iridescent beads.",
+        "Now came the supreme question of flight. I waited for his parents to teach him the first lessons, though I helped the only way I could. Every day for a few minutes I made him perch on my wrist; then I would swing my arm up and down many times, and in order to balance himself on such a difficult perch he had to shut and open his wings frequently. That was good for him, but there ended my part of the teaching. You may ask me the reason of my hurrying matters so. He was already behind in his flying lessons, and in June the rains begin to fall in India; and with the approach of the rainy season any long flight becomes impossible. I wished to train him in learning his directions as soon as I could.",
+        "However, one day long before the end of May, his father undertook the task. This particular day a brisk north wind, which had been sweeping about and cooling the atmosphere of the city, had just died down. The sky was as clear as a limpid sapphire. The spaces were so clear that you could see the house-tops of our town, then the fields and arbours of the country in the farthest distance. About three o'clock in the afternoon, Gay-Neck was sunning himself on the concrete wall of the roof. His father, who had been flying about in the air, came down and perched next to him. He looked at his son with a queer glance, as much as to say: \"Here, lazy-bones, you are nearly three months old, yet you do not dare to fly. Are you a pigeon or an earthworm?\" But Gay-Neck, the soul of dignity, made no answer. That exasperated his father, who began to coo and boom at him in pigeon-language. In order to get away from that volubility, Gay-Neck moved; but his father followed, cooing, booming and banging his wings. Gay-Neck went on removing himself farther and farther; and the old fellow, instead of relenting, redoubled his talk, and pursued. At last the father pushed him so close to the edge that Gay-Neck had only one alternative, that is, to slip off the roof. Suddenly his father thrust upon his young body all the weight of his old frame. Gay-Neck slipped. Hardly had he fallen half a foot when he opened his wings, and flew. Oh, what an exhilarating moment for all concerned! His mother, who was downstairs dipping herself in the water, and performing her afternoon toilet, came up through the staircase and flew to keep her son company. They circled above the roof for at least ten minutes before they came down to perch. When they reached the roof the mother folded her wings as a matter of course, and sat still. Not so the son: he was in a panic, like a boy walking into cold and deep water. His whole body shook, and his feet trod the roof gingerly as he alighted, skating over it furiously and flapping his wings in order to balance himself. At last he stopped, as his chest struck the side of the wall, and he folded his wings as swiftly as we shut a fan. Gay-Neck was panting with excitement, while his mother rubbed him and placed her chest against him as if he were a mere baby who badly needed brooding. Seeing that his task had been done successfully, Gay-Neck's father went down to take his bath."
+      ]
     },
     {
-      "zh": "第一章 彩虹鸽降生",
-      "en": "DHAN GOPAL MUKERJI"
+      "chapter_idx": 4,
+      "title_zh": "第四章 喜马拉雅山上的彩虹鸽",
+      "title_en": "Chapter Three Training in Direction",
+      "pairs": [
+        {
+          "zh": "# 第四章 喜马拉雅山上的彩虹鸽",
+          "en": "# Chapter Three Training in Direction"
+        },
+        {
+          "zh": "第四章 喜马拉雅山上的彩虹鸽",
+          "en": "Chapter Three Training in Direction"
+        },
+        {
+          "zh": "平原上雨水过多、天气炎热，所以家人决定把我们带到喜马拉雅山去。你要是有一张印度地图，就会发现东北角有一个叫作大吉岭[1]的城镇，几乎跟世界上最高的山峰珠穆朗玛峰面对而立。坐上大篷车，从大吉岭出发，不紧不慢地旅行了好几天之后，我们一家、我自己和两只鸽子到达了丹坦小村。在那里我们所处的海拔是一万英尺。美国的山脉或阿尔卑斯山，到达这样的高度，至少会有一些积雪，但在处于热带的印度，而且是在喜马拉雅山上，几乎还不到赤道以北三十度，一万英尺以下并没有到达雪线，遍布各种动物的山麓丘陵丛林，九月过后非常寒冷，所有的居民都要南迁。",
+          "en": "Now that, like a newly trained diver, he had overcome his fear of plunging into the air, Gay-Neck ventured on longer and higher flights. In a week's time he was able to fly steadily for half an hour, and when he came home to the roof, he swooped down as gracefully as his parents. There was no more of that panicky beating of wings in order to balance himself as his feet touched the roof."
+        },
+        {
+          "zh": "让我简单给你描述一下我们周围的环境。我们的石头和泥土盖成的房子俯瞰着一道道生长着茶树的小山谷。林木密集的山岭之间开辟出了一道道粗糙而雄伟的弯道，远处是一道道布满稻田、玉米地和果园的山谷。更远处耸起的是苍翠的悬崖峭壁，悬崖峭壁上面是数千英尺高的纯白山脉，那就是干城章嘉峰[2]、马卡鲁峰[3]和珠穆朗玛峰一线山脉。在黎明的第一缕曙光中，它们看上去白茫茫的，但是，随着光线越变越亮、太阳越升越高，一座座山峰在地平线不远处清晰展现出来，但刺破天空的正中处，太阳从那里泻下了一道道深红色的光线，宛若赐福的血液一般。",
+          "en": "His parents, who had accompanied Gay-Neck in his preliminary flights, now began to leave him behind, and to fly much higher above him. For a while I thought that they were trying to make him fly still higher; for the son always made an effort to reach the level of his parents. Perhaps his elders were setting the little fellow a superb example. But at last, one day early in June, that explanation of mine was shaken by the following fateful incident. Gay-Neck was flying high: he looked half his usual size. Above him flew his parents, almost as small as a man's fist. They were circling above him with the regularity of a merry-go-round. It looked monotonous and meaningless. I removed my gaze from them; after all, it is not comfortable to look steadily upwards for long. As I lowered my eyes towards the horizon, they were held by a black spot moving swiftly, and growing larger every second. I wondered what sort of bird he was, coming at such a speed in a straight line, for in India birds are named in the Sanskrit, Turyak, or \"curve-tracers.\""
+        },
+        {
+          "zh": "观看喜马拉雅山脉，通常最好是在早晨，因为一天的其他时候，喜马拉雅山脉被云雾笼罩。印度教徒都是非常虔诚的人，他们及早起床，观看崇山，向神祈祷。对祈祷者来说，还能有比大多数山峰依然无人走过、无人勘察的那些山脉更好的地方吗？他们的不可侵犯的圣洁是宝贵的东西，这种东西依然是一种神性的永恒象征。像珠穆朗玛峰这样的高峰是神明的象征。它们也代表着神灵的神秘，因为像我说过的那样，除了早晨以外，它们整天被云雾笼罩。到印度来的外国人以为，这些山峰他们想什么时候看就什么时候看，但是，什么时候不会让任何人有所抱怨，因为观看过珠穆朗玛峰早晨壮观的景象和令人敬畏的光芒的人都会说：“这太崇高了，不能整天观看。谁在他面前都无法持续承受这种震撼。”",
+          "en": "But this one was coming straight, like an arrow. In another two minutes my doubts were dispelled. It was a hawk making for little Gay-Neck. I looked up and beheld a miraculous sight. His father was tumbling steadily down in order to reach his level, while his mother, bent on the same purpose, was making swift downward curves. Ere the terrible hawk had come within ten yards of the innocent little fellow, both his flanks were covered. Now the three flew downwards at a right angle from the path of their enemy. Undeterred by such a move, the hawk charged. At once the three pigeons made a dip that frustrated him, but the force with which he had made the attack was so great that it carried him a long distance beyond them. The pigeons kept on circling in the air with an ever-increasing downward trend. In another minute they were half-way to our roof. Now the hawk changed his mind. He went higher and higher into the sky: in fact, he flew so high that the pigeons could not hear the wind whistling in the feathers of his wings; and as he was above them they could not see their foe. Feeling that they were safe, they relaxed. It was evident that they were not flying so fast as before. Just then I saw that above them, way up, the hawk was folding his wings: he was about to drop, and in an instant he fell upon them like a stone. In desperation I put my fingers in my mouth and made a shrill whistle, a cry of warning. The pigeons dived like a falling sword, yet the hawk followed. Inch by inch, moment by moment he was gaining on them. Faster and faster he fell: now there were scarcely twenty feet between him and his prey. There was no doubt that he was aiming at Gay-Neck. I could see his sinister claws. \"Won't those stupid pigeons do anything to save themselves?\" I thought in an agony. He was so near him now—if they would only keep their heads, and—Just then they made a vast upward circle. The hawk followed. Then they flew on an even but large elliptical path. If a bird flies in a circle, he either tends to swing to the centre of that circle or away from it. Now the hawk missed their intention, and tended towards the centre, making a small circle inside their big one. No sooner was his back turned to them than the three pigeons made another dive, almost to our roof, but the sinister one was not to be deterred. He followed like a tongue of black lightning. His prey made a curving dive onto the roof, where they were safe at last under my wide spread arms! That instant I heard the shriek of the wind in the air; about a foot above my head the hawk flew by, his eyes blazing with yellow fire and his claws quivering like the tongue of a viper. As he passed I could hear the wind still whistling in his feathers."
+        },
+        {
+          "zh": "七月是雨季，珠穆朗玛峰早晨那些景象不会每天都赐予我们。所有的山脉都处在最具破坏性的暴风雪的掌握之中。偶尔，在肆虐的暴风雪之上，那些山峰也会出现——一团密致坚硬的冰块和白色火光，在阳光下发出耀眼的光芒，而山脚下雪云旋转落下，犹如狂热的托钵僧在可怕的神灵面前狂舞。",
+          "en": "After that narrow escape of my pet birds, I began to train Gay- Neck to a sense of direction. One day I took all three birds in a cage towards the east of our town. Exactly at nine in the morning I set them free. They came home safely. The next day I took them and equal distance to the west. Inside a week they knew the way to our house from within a radius of at least fifteen miles in any direction."
+        },
+        {
+          "zh": "夏天期间，我的朋友拉迪亚和我们的丛林知识老师老刚德来我们家拜访。拉迪亚十六岁左右，已经是一位婆罗门祭司；而老刚德，我们之所以总是叫他老刚德，是因为谁也不知道他的年龄。我和拉迪亚被交给最能干的这位猎人，目的是在他的指导下研究丛林动物生活的秘密。因为我在其他书里描述过他们，所以我自己在这里就不赘述了。",
+          "en": "Since nothing ends smoothly in this world, the training of Gay- Neck finally met with a check. I had taken him and his parents down the Ganges in a boat. When we started, it was about six in the morning. The sky was littered with stray clouds, and a moderate wind was blowing from the south. Our boat was piled high with rice as white as snow on whose top were heaped mangoes red and golden in colour, like a white peak afire with the sunset."
+        },
+        {
+          "zh": "我们一在丹坦安顿下来，我就开始训练鸽子们的方向技能。每当晴天，我们就整个上午都向处在冬青和香脂森林中的更高山峰爬去，然后从寺院的房顶或从一个贵族的房子释放我们的鸟儿。临近傍晚回家的时候，我们总是发现彩虹鸽和他的母亲在等着我们。",
+          "en": "I should have foreseen that such auspicious weather might turn suddenly into a terrible storm, for after all, boy though I was, I knew something about the freaks of the monsoon in June."
+        },
+        {
+          "zh": "整个七月份，几乎只有不到六个晴天，但在简直无所不知的刚德的指导下，在我的朋友拉迪亚的陪伴下，我们在短短的时间内游览了很远的地方。我们访问各个阶层的山民，跟他们待在一起。这些山民看上去很像中国人。他们举止优雅，热情好客。当然，我们都随身带着鸽子，有时候放在笼子里，但大多都放在外衣下面。尽管我们常常被雨淋透，但彩虹鸽和他的母亲都受到我们的精心保护，未受天气影响。",
+          "en": "Hardly had we gone twenty miles before the first rain-clouds of the season raced across the sky. The velocity of the wind was so great that it ripped off one of the sails of our boat. Seeing that there was no time to be lost, I opened the cage and released the three pigeons. As they struck the wind, they vaulted right over and flew very low, almost falling into the water. They flew thus close to the surface of the river for a quarter of an hour, making very little headway against the hard wind. But they persisted, and another ten minutes saw them safely tacking and flying landward. Just about the time they had reached the string of villages on our left, the sky grew pitch black, a torrential cloudburst blotted everything out, and we saw nothing but inky sheets of water through which the lightning zigzagged and danced the dance of death. I gave up all hope of finding my pigeons again. We were almost shipwrecked ourselves, but fortunately our boat was beached on the shore of a village. Next morning, when I came home by train, I found two wet pigeons instead of three. Gay-Neck's father had perished in the storm. No doubt it was all my fault; and for the few days that followed, our house was given up to mourning. The two pigeons and I used to go up on the roof, whenever the rain left off a bit, in order to scan the sky for a glimpse of the father. Alas, he never returned."
+        },
+        {
+          "zh": "快到七月底的时候，我们三个人和两只鸽子已经游览过了锡金[4]每一座喇嘛庙（寺院）和男爵城堡。我们经过辛加里拉，那里有一座漂亮的小寺院。之后，我们继续向法拉特和未知的地方走去。最后，我们到达了鹰的故乡。我们四周是裸露的花岗岩悬崖，悬崖被冷杉丛和矮松团团围住，我们北面横亘着干城章嘉峰和珠穆朗玛山脉。这时，我们来到了一道深渊的边缘，放出了两只鸽子。在那种爽快的空气中，他们像一天结束后跑出学校的孩子们一样飞翔。彩虹鸽的母亲向上远飞，以便向她的儿子展示崇高的云天。",
+          "en": ""
+        },
+        {
+          "zh": "两只鸽子飞走之后，我们三个人谈起了鸽子飞过那些高峰时会看到什么。毫无疑问，他们面前会矗立着干城章嘉的两座山峰，比珠穆朗玛峰稍低些，但就像那座没有留下人类足迹的完美山峰一样圣洁庄严。这一事实在我们心里激起了深厚的情感。我们从远处看那座山，就几分钟，像上帝面前的一面镜子，我对自己说：“噢，你这圣洁的高峰，你这神圣与永恒，没有人会玷污你，甚至也没有任何人以轻微的触摸玷污你的纯净。愿你永远不被征服，噢，你这宇宙的脊梁和不朽的度量。”",
+          "en": ""
+        },
+        {
+          "zh": "但是，我给你讲述这些高峰，并不是想告诉你有关山脉的情况，而是要讲述我们在那里的一次历险。因为彩虹鸽母子俩已经飞走了，所以我们不再望向他们，开始寻找鹰巢，鹰巢在附近的一个悬崖上。喜马拉雅鹰呈棕色，闪着金黄色的柔光，羽毛看上去非常漂亮——是漂亮与力量的完美均衡——但也是一种凶猛的肉食动物。",
+          "en": ""
+        },
+        {
+          "zh": "但是，这个特殊的下午，我们起初没有遇到什么野兽。相反，我们在一个鹰巢里发现了两只毛茸茸的小白鹰。他们看上去像新生儿一样迷人。南风正吹进他们的眼里，但他们并不在意。把巢筑在迎风的方向，是喜马拉雅山鹰的本性。为什么？没有人知道。显然，那只鸟喜欢迎风站立，在风中他会飘浮起来。",
+          "en": ""
+        },
+        {
+          "zh": "两只小鹰快三个星期大了，因为他们已经脱下了生下来时像棉花一样的外衣，开始长出真正的羽毛。对他们这么大的鹰来说，爪子已足够尖利，喙也坚硬锋利。",
+          "en": ""
+        },
+        {
+          "zh": "鹰巢开阔宽大。鹰巢的入口平台——也就是降落处——大约有六七英尺宽，相当干净。但是，里面阴暗狭窄，堆满了大大小小的树枝、猎物的毛发和羽毛，猎物的其他部分都被小鹰吞吃掉了。鹰爸爸、鹰妈妈连骨带肉，掺杂着毛发和羽毛，吞吃掉了猎物的大部分。",
+          "en": ""
+        },
+        {
+          "zh": "尽管悬崖周围长着矮松树，但还是充满了鸟叫声。另外，奇怪的昆虫在冷杉树丛中嗡嗡叫着。宝石般的苍蝇扇动蓝色的翅膀，飞过淡紫色的兰花；大片大片大大小小的杜鹃花绚丽夺目，有时像月亮一样大。偶尔传来一声野猫叫，显然是午睡时的呓语。",
+          "en": ""
+        },
+        {
+          "zh": "突然，刚德吩咐我们跑十二码远，藏在一个灌木丛里。我们刚藏好，周围的嘈杂声就开始减弱了。又过了一分钟，昆虫不再嗡嗡叫了，鸟儿也停止了鸣叫，就连树木也好像因充满期待而一动不动。慢慢地，空中响起了一阵微弱的呼啸声。又过了一阵子，呼啸声变得更低了。一种奇异的尖叫声猛然传来，随后一只巨大的鸟儿飞落到了鹰巢边。风还在巨鸟的翅膀里呼啸着。根据巨鸟的体型，刚德认为那是两只小鹰的母亲。她停在空中一动不动，直到小鹰退到他们家的里屋。母鹰的爪子上挂着一只被完全剥掉皮的东西，像一只大兔子。母鹰落下来，把猎物放在巢穴入口处。你可以看到她张开的翅膀有六英尺宽。她像人叠纸一样收拢翅膀；然后，看到她的孩子们向她飞来，她收起爪子，以免刺伤小鹰没有盔甲的嫩肉。这时候，母鹰像瘸子一样跛行。两个小家伙跑过来，钻到了她半张半合的翅膀下面，消失不见了，但他们不想处在母亲的羽翼之下，因为他们饿了。于是，母鹰带着他们走到死兔旁边，撕掉一些兔肉，剔除上面的骨头，扔给他们吞吃。下面和周围又响起了虫鸟的叫声。我们从藏身的地方站起来，跟着拉迪亚向家里走去。我缠着刚德让他答应我，等小鹰羽毛丰满后，他再带我们来看。",
+          "en": ""
+        },
+        {
+          "zh": "于是，一个多月后，我们又回到了这里。我们带来了彩虹鸽母子俩，因为我希望彩虹鸽进行第二次飞翔，以便他绝对肯定地了解每一个村庄、每一座喇嘛庙、每一条湖泊与河流，以及野兽和其他鸟类——鹤、鹦鹉、喜马拉雅苍鹭、大雁、潜鸟、雀鹰[5]和雨燕。在这次旅途上，我们在距离鹰巢一百码远的地方走动。秋天的手指已经触摸了杜鹃花。火红的花瓣纷纷凋谢；许多英尺高的长茎干在风中飒飒作响。许多树的叶子已经开始变黄，到处都充满了忧郁的气息。十一点钟左右，我们打开鸟笼，两只鸽子飞向了宝石蓝的天空，犹如白色山峰上的船帆一样。",
+          "en": ""
+        },
+        {
+          "zh": "他们飞行了大约半个小时，这时候一只隼出现在了他们的上空。那只隼离两只鸽子越来越近，然后冲向他们。但是，猎物十分警觉，毫发无损地逃脱了。就在彩虹鸽母子俩飞快地降落到有树的地方时，隼的配偶出现，发起了攻击。母隼像她的丈夫一样飞扑向他们，但没有命中目标。看到猎物要逃脱，公隼对母隼尖叫起来；听到尖叫声，母隼停在了空中，只是在等待时机。鸽子们感觉安全了，就加速扇动翅膀，向南飞行，这时候两只隼尾随其后，从东西两个方向朝他们聚拢过来，他们连续拍击着翅膀，逼近鸽子。两只隼的翅膀形状像屠夫削掉了尾端的斧头，如暴风一般划过天空……一、二、三——仿佛长矛似的落下。彩虹鸽的母亲停住，仅仅飘浮在空中。这打乱了两只隼的如意算盘。现在怎么办呢？该扑向哪一只呢？这样的疑问花费时间，彩虹鸽抓住机会改变了路线，急速地越飞越高。过了一会儿，他的母亲也如法炮制，但她失去了时机，两只隼几乎飞跃到了她身边。这时，彩虹鸽的母亲显然一下子惊慌失措，担心那些隼追赶她的儿子，为了保护儿子——这样做完全没必要——她朝两个捕猎者飞去。又过了一分钟，两个捕猎者已经扑向了她。羽毛纷纷从空中散落下来！这个情景吓坏了彩虹鸽，他飞落到最近的悬崖上，寻求保护和安全。正是母鸽的失误葬送了自己的生命，说不定还会危及儿子的生命。",
+          "en": ""
+        },
+        {
+          "zh": "我们三个人开始在悬崖上搜寻彩虹鸽落在了哪里。这并非易事，因为喜马拉雅山非常险恶。就是没有老虎，也要担心蟒蛇。然而，我的朋友拉迪亚坚持要去，猎人刚德也同意他的做法，说这会增长我们的见识。",
+          "en": ""
+        },
+        {
+          "zh": "我们从所在的悬崖上爬下来，走进了一个嶂谷[6]。嶂谷地上的生骨使我们深信，某只猎兽前一天夜里在那里享用过猎物。但是，我们并不害怕，因为我们的向导是刚德，他是孟加拉装备最精良的猎人。很快，我们就费力爬过了裂口和缝隙，青苔上开满了紫色的兰花。冷杉和香脂的气味向我们扑鼻而来。有时候，我们会看到一朵还在开放的杜鹃花。空气寒冷，攀登没有止境。下午两点钟后，我们吃了一把寇拉豆（放在水里泡软的干豆）。我们到达彩虹鸽藏身的那个悬崖。让我们吃惊的是，我们发现这里是有那个两只小鹰的鹰巢——就是我们上次拜访过的那两只小鹰——现在羽毛丰满了。他们正卧在鹰巢的那块平台上，同时让我们万分惊讶的是，我们看到彩虹鸽就躲在附近一个平台最远处的角落里，畏畏缩缩，弱不禁风。看到我们走近，两只小鹰走向前，要用嘴攻击我们。拉迪亚的手离他们最近，受到了可怕的一击。这一击撕裂了他大拇指上的皮肤，鲜血汩汩直流。小鹰处在我们和彩虹鸽之间，我要够到彩虹鸽，只有爬到更高的一个悬崖上。像我们第一次来时那样，我们刚走到距离鹰巢六码的地方，刚德又向我们示意躲藏。我们迅速地躲到了一棵松树下面，很快空中传来了一阵柔和的轰鸣声，其中一只老鹰逼近了。几秒钟后，那只鹰飞进巢里的时候，响起了一阵高声的尖叫。她的尾羽擦过我们藏身的树木，我听到那种无言的呼啸声，这时候我的脊背上掠过了一阵剧烈的快感似的战栗。",
+          "en": ""
+        },
+        {
+          "zh": "让我再强调一下这个事实，就是人们有一个想法，认为鹰会把巢筑在难以接近的孤崖上，这种想法是错误的。一只猛禽或猛兽在选择家时，不需要那样小心翼翼，粗心大意也能负担得起。这样一个巨鸟的巢首先必须有充足的空间，以便能在家的外院张合翅膀，而且一个如此宽敞的地方不可能会难以接近。其次，鹰根本没有筑巢的技巧。鹰喜欢选择那种伸出悬崖洞穴外面的壁架，大自然已经在那里完成了三分之二的任务。最后的三分之一由那些鸟做就行了，仅仅是把一些树枝、落叶和草拾到一起，作为一张粗糙的床，在那里产蛋和孵蛋。",
+          "en": ""
+        },
+        {
+          "zh": "所有这些细节都是我们爬出藏身处，从远处仔细观察鹰巢得到的——这是第二次来了。毫无疑问，他们——就是两只已经长大的小鹰和他们的母亲——是我们的老朋友了。即使现在小鹰都长大了，母鹰还是习惯收拢爪子，以免伤到孩子们。不过，这是瞬间的；在她确定他们正在飞速跑来迎接她之后，她会张开爪子，牢牢地站在外面的壁架上。两只小鹰（尽管现在不应该叫他们小鹰了，因为他们羽毛丰满了）跑向前，躲在她大大张开的翅膀下面。但是，两只小小鸟在那里没待多久，他们不是想得到母爱，他们饥肠辘辘，想要吃东西，唉，她什么都没有带回来。见此情景，他们从母亲身边走开，迎风站在那里等待着。",
+          "en": ""
+        },
+        {
+          "zh": "看到刚德的手势，我们三个都站起来，开始攀登。在接下来的一个小时中，我们已经像蜥蜴一样爬到了鹰巢的顶端。就在我爬过鹰巢的时候，一股骨头和干肉发出的恶臭味扑鼻而来。这证明鹰尽管是鸟王，但并不像鸽子那样清洁。因为这一点，所以，与鹰巢相比，我更喜欢鸽巢。",
+          "en": ""
+        },
+        {
+          "zh": "很快，我们爬到了彩虹鸽身边，想设法把他放进笼子里。他看到我们很高兴，但却避开了笼子。天越来越晚了，我给了他一些扁豆吃。就在他聚精会神地吃东西的时候，我努力伸出手，想抓住他。这吓坏了可怜的鸟儿，于是他就飞走了。他飞起时发出的响声把母鹰从巢的深处引了出来。她向外张望，嘴微微颤抖，翅膀几乎张开，准备起飞。下面的丛林立刻静了下来，母鹰翩然飞去。我们觉得彩虹鸽在劫难逃。突然，一个黑影落在彩虹鸽的身上，我想那是猛扑过去的鹰；然而，那个黑影只在上面停留了一会儿，然后就后退了，但彩虹鸽吓得要死，在极度恐惧的驱使下，呈曲折航线飞走了，远远消失在了我们的视野中。",
+          "en": ""
+        },
+        {
+          "zh": "我深信我们已经失去了彩虹鸽。但是，刚德一口咬定说，我们一两天后就会找到那只鸟，所以我们决定等待，在那里消磨时光。",
+          "en": ""
+        },
+        {
+          "zh": "夜幕很快降临了。于是，我们在一些松树下面栖身。第二天早上，刚德告诉我们说，小鹰飞行的一天已经到来了。他总结说：“鹰从来不给自己的孩子上飞行课，他们知道自己的孩子什么时候做好飞行的准备。到时候，他们就会永远离开。”",
+          "en": ""
+        },
+        {
+          "zh": "整整一天，母鹰都没有飞回巢里。夜幕再次降临，小鹰们放弃了妈妈回来的所有希望，缩进了巢里。对我们来说，这是一个值得纪念的夜晚。我们爬得很高，以确保不受四足猛兽的攻击。老虎和豹子之所以在下面走动，不是因为他们怕高，而是因为他们像所有的动物一样要追踪猎物。羚羊、鹿、水牛和野猪都在山谷多、丛林密的地方吃草，因为他们可以去青草、树苗、甘美嫩枝生长的河岸，总之那里有他们的食物，那些以他们为食的动物也在那里寻找食物。因此，在高峰上，除了鸟类和野猫、蟒蛇和雪豹少数动物之外，没有其他猛兽。即使取代母牛的牦牛，也不会常常爬那么高，而且不会大批出现。偶尔会看到一两只野山羊，但没有更大的动物，所以我们的夜晚没有任何激动人心的体验。不过，黎明时分，寒冷刺骨，冻得人浑身发抖，这种体验得到了充分补偿。睡觉是不可能的了，于是，我坐起来，把铺垫的毛毯全都裹在身上，观察，倾听。万籁俱寂——就像紧绷的一面鼓，甚至吹一口气就会使它奏响似的。我感觉自己被四面八方刺骨的沉寂团团包围。偶尔，一只轻轻行走的野猫从不远处的树枝上跳下来，跳到秋天干燥的落叶上面，就像一阵爆炸似的噼里啪啦乱响。那种声音像一块石头落入不断上升的潮水里一样很快就消失了。慢慢地，星星也一个接一个地落下了。四处渐渐升起的迷雾越来越浓，这时像长矛的抖动一样，有什么东西在鹰巢里飒飒作响。毫无疑问，现在天正在破晓。那种飒飒声又从同一个地方升起。小鹰们正在梳理翅膀，就像人完全从睡梦中醒来伸懒腰一样。这时候，我可以听到附近传来一阵飒飒声。从这飒飒声，我判断一定是两只小鹰向巢穴的前壁架上走来。不久，传来了其他的响声。几只鹳从头顶飞过；几只像鹤一样的奇鸟飞在天空。附近，牦牛的吼叫声撕裂了寂静，就像他把自己的犄角穿过了鼓面一般。远处的山下，鸟儿相互鸣叫。最后，一道白光落在了干城章嘉山脉上。接着，马卡鲁峰随着背后一片巨大的蛋白色光晕出现了。那些像勃朗峰[7]一样高的较低山脉穿上了亮晶晶的乳白色衣服，石头与树木的形状和颜色跃入了视野。兰花随着晨露颤抖。现在，太阳像一头狮子，跃上天空的肩膀，积雪形成的地平线燃烧着鲜红色的火焰。",
+          "en": ""
+        },
+        {
+          "zh": "刚德和拉迪亚已经醒来了，站起身；这时候，作为一位训练有素的祭司，拉迪亚用吠陀梵语向太阳神沙维特力祈祷：",
+          "en": ""
+        },
+        {
+          "zh": "噢，你这东方沉默之花，",
+          "en": ""
+        },
+        {
+          "zh": "走着杳无人迹的老路。",
+          "en": ""
+        },
+        {
+          "zh": "继续神秘的无尘之路，",
+          "en": ""
+        },
+        {
+          "zh": "到达神的金色宝座，",
+          "en": ""
+        },
+        {
+          "zh": "在神的沉默和慈悲面前无语，",
+          "en": ""
+        },
+        {
+          "zh": "支持我们。",
+          "en": ""
+        },
+        {
+          "zh": "他的祷告吓着了两只小鹰，因为他们不习惯人的声音。但是，还没等他们激动发怒，我们小小的仪式就结束了，我们藏到了矮松下面。鹰妈妈没有留下任何早饭，两只小鹰向外张望，细看天空中有没有妈妈的迹象。他们凝视下面一群群鹦鹉和松鸦飞过的地方，那些鸟像蜂鸟那样小。在雪峰睡了一夜之后，大雁越过雪峰，继续向南飞行，很快也变成了像甲虫那样小，融入了太空。时间一个小时一个小时地过去了，但还是不见鹰妈妈的影子！两只羽毛丰满的小鹰感到越来越饿，开始在巢里烦躁起来。我们听到鹰巢里发生了一场争斗，争斗的强度和声音越来越大，其中一只鹰厌恶地离开了家，开始攀登悬崖，越爬越高。他没有用翅膀，一直向上走。到现在，已过了中午，我们吃起了午饭，但鹰爸爸、鹰妈妈还是没有出现。我们判断，那只留在巢里的鹰是妹妹，因为看上去她比另一只小鹰个头小。鹰妹妹迎风站在那里，望着远处，但她也变得情绪低落。尽管听上去可能奇怪，但我还没有看到过一只喜马拉雅鹰从出生到学会飞行的过程中不迎风站着呢。就像一名水手学徒坐着看海直到开始喜欢航行一样。到了下午两点钟左右，鹰妹妹在巢里等得不耐烦了，就出去寻找哥哥。她的哥哥眼下正落在高高的悬崖顶上，也迎着风。当妹妹上来的时候，他的眼睛发光。独自待着，他不开心，看到妹妹，他就不再闷闷不乐想着飞去寻找食物了。我从来没有见过鹰爸爸和鹰妈妈教自己的孩子飞行。这就是小鹰直到饿得受不了才会张开翅膀的原因。鹰爸爸和鹰妈妈对这一点一清二楚，这就是等小鹰长大那个时刻到来的时候，鹰爸爸和鹰妈妈撇下他们走开的原因。",
+          "en": ""
+        },
+        {
+          "zh": "小妹妹吃力地爬到了哥哥的身边，但可惜的是，那里容不下两只鹰。他们在高处没能保持平衡，由于妹妹的身体差点儿撞倒哥哥。哥哥马上张开了翅膀，风把他举了起来。他伸出爪子，但落地已经来不及了。他至少已经在空中两英尺高了。于是，他扇动翅膀，稍微升高，摇动尾巴，举止像方向舵那样，向侧面摇摆，时而向东，时而向南，时而又向东，在我们头顶盘旋，我们可以听到他的翅膀扇动发出的低低的风声。就在这时，一切都陷入了肃静，昆虫的叫声停止了，要是有兔子的话，兔子也藏进了洞里。就连树叶好像也在静静地倾听这个空中新帝王越飞越高时翅膀的拍击声。他不得不一路向上，因为只有飞得远，他才能找到自己寻找的猎物。一只鹰有时能在一千八百到三千英尺的高度看到地上四处跳跃的兔子，然后收拢翅膀，像闪电一般从空中呼啸而下。鹰飞来的可怕声音几乎使可怜的兔子进入催眠状态，兔子被定在原地，听凭敌人雷鸣般逼近，随后被鹰的利爪刺穿。",
+          "en": ""
+        },
+        {
+          "zh": "妹妹看着哥哥这样飞去，害怕孤单，也突然展开了翅膀。从下面吹起的风把她抛了起来。她也飘浮在空中，通过尾巴控制飞行方向，朝同伴飞去。过了一会儿，他们俩就不见了踪影。现在到了我们离开那些山寻找彩虹鸽的时候了。他可能已经回到了丹坦。但是，我们有必要搜寻每一座喇嘛庙和男爵城堡，因为在过去的飞行中，这些曾经都是彩虹鸽的地标。",
+          "en": ""
+        },
+        {
+          "zh": "[1]大吉岭，印度西孟加拉邦的一座小城，大吉岭区的首府，位于喜马拉雅山麓的西瓦利克山脉。",
+          "en": ""
+        },
+        {
+          "zh": "[2]干城章嘉峰，海拔8586米，世界第三高峰，位于喜马拉雅山脉中段尼泊尔和印度边界处，被称作“雪中五宝”，因它有五个峰顶而得名，其中四个峰顶高逾8450米，也是全世界14座8000米高峰中位置最东的一座。",
+          "en": ""
+        },
+        {
+          "zh": "[3]马卡鲁峰，海拔8463米，世界第五高峰，位于喜马拉雅山脉中段，其西北方向距珠穆朗玛峰24千米，沿西北-东南山脊为界，北侧在中国西藏境内，南侧在尼泊尔境内。",
+          "en": ""
+        },
+        {
+          "zh": "[4]锡金，位于喜马拉雅山脉南坡。东面邻接不丹，南面与西孟加拉邦接壤，西面毗邻尼泊尔，北面与中国西藏自治区交界。",
+          "en": ""
+        },
+        {
+          "zh": "[5]雀鹰，又名黄鹰、鹞鹰等，是小型猛禽，体长30—41cm，为脊索动物门，鸟纲，隼形目，鹰科鹰属的鸟类，是世界濒危物种之一。",
+          "en": ""
+        },
+        {
+          "zh": "[6]嶂谷，谷坡陡直深度远大于宽度的峡谷。V形谷的一种。",
+          "en": ""
+        },
+        {
+          "zh": "[7]勃朗峰，又译为白朗峰，海拔4810.90米，是阿尔卑斯山的最高峰，位于法国上萨瓦省和意大利瓦莱达奥斯塔的交界处。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章 喜马拉雅山上的彩虹鸽",
+        "第四章 喜马拉雅山上的彩虹鸽",
+        "平原上雨水过多、天气炎热，所以家人决定把我们带到喜马拉雅山去。你要是有一张印度地图，就会发现东北角有一个叫作大吉岭[1]的城镇，几乎跟世界上最高的山峰珠穆朗玛峰面对而立。坐上大篷车，从大吉岭出发，不紧不慢地旅行了好几天之后，我们一家、我自己和两只鸽子到达了丹坦小村。在那里我们所处的海拔是一万英尺。美国的山脉或阿尔卑斯山，到达这样的高度，至少会有一些积雪，但在处于热带的印度，而且是在喜马拉雅山上，几乎还不到赤道以北三十度，一万英尺以下并没有到达雪线，遍布各种动物的山麓丘陵丛林，九月过后非常寒冷，所有的居民都要南迁。",
+        "让我简单给你描述一下我们周围的环境。我们的石头和泥土盖成的房子俯瞰着一道道生长着茶树的小山谷。林木密集的山岭之间开辟出了一道道粗糙而雄伟的弯道，远处是一道道布满稻田、玉米地和果园的山谷。更远处耸起的是苍翠的悬崖峭壁，悬崖峭壁上面是数千英尺高的纯白山脉，那就是干城章嘉峰[2]、马卡鲁峰[3]和珠穆朗玛峰一线山脉。在黎明的第一缕曙光中，它们看上去白茫茫的，但是，随着光线越变越亮、太阳越升越高，一座座山峰在地平线不远处清晰展现出来，但刺破天空的正中处，太阳从那里泻下了一道道深红色的光线，宛若赐福的血液一般。",
+        "观看喜马拉雅山脉，通常最好是在早晨，因为一天的其他时候，喜马拉雅山脉被云雾笼罩。印度教徒都是非常虔诚的人，他们及早起床，观看崇山，向神祈祷。对祈祷者来说，还能有比大多数山峰依然无人走过、无人勘察的那些山脉更好的地方吗？他们的不可侵犯的圣洁是宝贵的东西，这种东西依然是一种神性的永恒象征。像珠穆朗玛峰这样的高峰是神明的象征。它们也代表着神灵的神秘，因为像我说过的那样，除了早晨以外，它们整天被云雾笼罩。到印度来的外国人以为，这些山峰他们想什么时候看就什么时候看，但是，什么时候不会让任何人有所抱怨，因为观看过珠穆朗玛峰早晨壮观的景象和令人敬畏的光芒的人都会说：“这太崇高了，不能整天观看。谁在他面前都无法持续承受这种震撼。”",
+        "七月是雨季，珠穆朗玛峰早晨那些景象不会每天都赐予我们。所有的山脉都处在最具破坏性的暴风雪的掌握之中。偶尔，在肆虐的暴风雪之上，那些山峰也会出现——一团密致坚硬的冰块和白色火光，在阳光下发出耀眼的光芒，而山脚下雪云旋转落下，犹如狂热的托钵僧在可怕的神灵面前狂舞。",
+        "夏天期间，我的朋友拉迪亚和我们的丛林知识老师老刚德来我们家拜访。拉迪亚十六岁左右，已经是一位婆罗门祭司；而老刚德，我们之所以总是叫他老刚德，是因为谁也不知道他的年龄。我和拉迪亚被交给最能干的这位猎人，目的是在他的指导下研究丛林动物生活的秘密。因为我在其他书里描述过他们，所以我自己在这里就不赘述了。",
+        "我们一在丹坦安顿下来，我就开始训练鸽子们的方向技能。每当晴天，我们就整个上午都向处在冬青和香脂森林中的更高山峰爬去，然后从寺院的房顶或从一个贵族的房子释放我们的鸟儿。临近傍晚回家的时候，我们总是发现彩虹鸽和他的母亲在等着我们。",
+        "整个七月份，几乎只有不到六个晴天，但在简直无所不知的刚德的指导下，在我的朋友拉迪亚的陪伴下，我们在短短的时间内游览了很远的地方。我们访问各个阶层的山民，跟他们待在一起。这些山民看上去很像中国人。他们举止优雅，热情好客。当然，我们都随身带着鸽子，有时候放在笼子里，但大多都放在外衣下面。尽管我们常常被雨淋透，但彩虹鸽和他的母亲都受到我们的精心保护，未受天气影响。",
+        "快到七月底的时候，我们三个人和两只鸽子已经游览过了锡金[4]每一座喇嘛庙（寺院）和男爵城堡。我们经过辛加里拉，那里有一座漂亮的小寺院。之后，我们继续向法拉特和未知的地方走去。最后，我们到达了鹰的故乡。我们四周是裸露的花岗岩悬崖，悬崖被冷杉丛和矮松团团围住，我们北面横亘着干城章嘉峰和珠穆朗玛山脉。这时，我们来到了一道深渊的边缘，放出了两只鸽子。在那种爽快的空气中，他们像一天结束后跑出学校的孩子们一样飞翔。彩虹鸽的母亲向上远飞，以便向她的儿子展示崇高的云天。",
+        "两只鸽子飞走之后，我们三个人谈起了鸽子飞过那些高峰时会看到什么。毫无疑问，他们面前会矗立着干城章嘉的两座山峰，比珠穆朗玛峰稍低些，但就像那座没有留下人类足迹的完美山峰一样圣洁庄严。这一事实在我们心里激起了深厚的情感。我们从远处看那座山，就几分钟，像上帝面前的一面镜子，我对自己说：“噢，你这圣洁的高峰，你这神圣与永恒，没有人会玷污你，甚至也没有任何人以轻微的触摸玷污你的纯净。愿你永远不被征服，噢，你这宇宙的脊梁和不朽的度量。”",
+        "但是，我给你讲述这些高峰，并不是想告诉你有关山脉的情况，而是要讲述我们在那里的一次历险。因为彩虹鸽母子俩已经飞走了，所以我们不再望向他们，开始寻找鹰巢，鹰巢在附近的一个悬崖上。喜马拉雅鹰呈棕色，闪着金黄色的柔光，羽毛看上去非常漂亮——是漂亮与力量的完美均衡——但也是一种凶猛的肉食动物。",
+        "但是，这个特殊的下午，我们起初没有遇到什么野兽。相反，我们在一个鹰巢里发现了两只毛茸茸的小白鹰。他们看上去像新生儿一样迷人。南风正吹进他们的眼里，但他们并不在意。把巢筑在迎风的方向，是喜马拉雅山鹰的本性。为什么？没有人知道。显然，那只鸟喜欢迎风站立，在风中他会飘浮起来。",
+        "两只小鹰快三个星期大了，因为他们已经脱下了生下来时像棉花一样的外衣，开始长出真正的羽毛。对他们这么大的鹰来说，爪子已足够尖利，喙也坚硬锋利。",
+        "鹰巢开阔宽大。鹰巢的入口平台——也就是降落处——大约有六七英尺宽，相当干净。但是，里面阴暗狭窄，堆满了大大小小的树枝、猎物的毛发和羽毛，猎物的其他部分都被小鹰吞吃掉了。鹰爸爸、鹰妈妈连骨带肉，掺杂着毛发和羽毛，吞吃掉了猎物的大部分。",
+        "尽管悬崖周围长着矮松树，但还是充满了鸟叫声。另外，奇怪的昆虫在冷杉树丛中嗡嗡叫着。宝石般的苍蝇扇动蓝色的翅膀，飞过淡紫色的兰花；大片大片大大小小的杜鹃花绚丽夺目，有时像月亮一样大。偶尔传来一声野猫叫，显然是午睡时的呓语。",
+        "突然，刚德吩咐我们跑十二码远，藏在一个灌木丛里。我们刚藏好，周围的嘈杂声就开始减弱了。又过了一分钟，昆虫不再嗡嗡叫了，鸟儿也停止了鸣叫，就连树木也好像因充满期待而一动不动。慢慢地，空中响起了一阵微弱的呼啸声。又过了一阵子，呼啸声变得更低了。一种奇异的尖叫声猛然传来，随后一只巨大的鸟儿飞落到了鹰巢边。风还在巨鸟的翅膀里呼啸着。根据巨鸟的体型，刚德认为那是两只小鹰的母亲。她停在空中一动不动，直到小鹰退到他们家的里屋。母鹰的爪子上挂着一只被完全剥掉皮的东西，像一只大兔子。母鹰落下来，把猎物放在巢穴入口处。你可以看到她张开的翅膀有六英尺宽。她像人叠纸一样收拢翅膀；然后，看到她的孩子们向她飞来，她收起爪子，以免刺伤小鹰没有盔甲的嫩肉。这时候，母鹰像瘸子一样跛行。两个小家伙跑过来，钻到了她半张半合的翅膀下面，消失不见了，但他们不想处在母亲的羽翼之下，因为他们饿了。于是，母鹰带着他们走到死兔旁边，撕掉一些兔肉，剔除上面的骨头，扔给他们吞吃。下面和周围又响起了虫鸟的叫声。我们从藏身的地方站起来，跟着拉迪亚向家里走去。我缠着刚德让他答应我，等小鹰羽毛丰满后，他再带我们来看。",
+        "于是，一个多月后，我们又回到了这里。我们带来了彩虹鸽母子俩，因为我希望彩虹鸽进行第二次飞翔，以便他绝对肯定地了解每一个村庄、每一座喇嘛庙、每一条湖泊与河流，以及野兽和其他鸟类——鹤、鹦鹉、喜马拉雅苍鹭、大雁、潜鸟、雀鹰[5]和雨燕。在这次旅途上，我们在距离鹰巢一百码远的地方走动。秋天的手指已经触摸了杜鹃花。火红的花瓣纷纷凋谢；许多英尺高的长茎干在风中飒飒作响。许多树的叶子已经开始变黄，到处都充满了忧郁的气息。十一点钟左右，我们打开鸟笼，两只鸽子飞向了宝石蓝的天空，犹如白色山峰上的船帆一样。",
+        "他们飞行了大约半个小时，这时候一只隼出现在了他们的上空。那只隼离两只鸽子越来越近，然后冲向他们。但是，猎物十分警觉，毫发无损地逃脱了。就在彩虹鸽母子俩飞快地降落到有树的地方时，隼的配偶出现，发起了攻击。母隼像她的丈夫一样飞扑向他们，但没有命中目标。看到猎物要逃脱，公隼对母隼尖叫起来；听到尖叫声，母隼停在了空中，只是在等待时机。鸽子们感觉安全了，就加速扇动翅膀，向南飞行，这时候两只隼尾随其后，从东西两个方向朝他们聚拢过来，他们连续拍击着翅膀，逼近鸽子。两只隼的翅膀形状像屠夫削掉了尾端的斧头，如暴风一般划过天空……一、二、三——仿佛长矛似的落下。彩虹鸽的母亲停住，仅仅飘浮在空中。这打乱了两只隼的如意算盘。现在怎么办呢？该扑向哪一只呢？这样的疑问花费时间，彩虹鸽抓住机会改变了路线，急速地越飞越高。过了一会儿，他的母亲也如法炮制，但她失去了时机，两只隼几乎飞跃到了她身边。这时，彩虹鸽的母亲显然一下子惊慌失措，担心那些隼追赶她的儿子，为了保护儿子——这样做完全没必要——她朝两个捕猎者飞去。又过了一分钟，两个捕猎者已经扑向了她。羽毛纷纷从空中散落下来！这个情景吓坏了彩虹鸽，他飞落到最近的悬崖上，寻求保护和安全。正是母鸽的失误葬送了自己的生命，说不定还会危及儿子的生命。",
+        "我们三个人开始在悬崖上搜寻彩虹鸽落在了哪里。这并非易事，因为喜马拉雅山非常险恶。就是没有老虎，也要担心蟒蛇。然而，我的朋友拉迪亚坚持要去，猎人刚德也同意他的做法，说这会增长我们的见识。",
+        "我们从所在的悬崖上爬下来，走进了一个嶂谷[6]。嶂谷地上的生骨使我们深信，某只猎兽前一天夜里在那里享用过猎物。但是，我们并不害怕，因为我们的向导是刚德，他是孟加拉装备最精良的猎人。很快，我们就费力爬过了裂口和缝隙，青苔上开满了紫色的兰花。冷杉和香脂的气味向我们扑鼻而来。有时候，我们会看到一朵还在开放的杜鹃花。空气寒冷，攀登没有止境。下午两点钟后，我们吃了一把寇拉豆（放在水里泡软的干豆）。我们到达彩虹鸽藏身的那个悬崖。让我们吃惊的是，我们发现这里是有那个两只小鹰的鹰巢——就是我们上次拜访过的那两只小鹰——现在羽毛丰满了。他们正卧在鹰巢的那块平台上，同时让我们万分惊讶的是，我们看到彩虹鸽就躲在附近一个平台最远处的角落里，畏畏缩缩，弱不禁风。看到我们走近，两只小鹰走向前，要用嘴攻击我们。拉迪亚的手离他们最近，受到了可怕的一击。这一击撕裂了他大拇指上的皮肤，鲜血汩汩直流。小鹰处在我们和彩虹鸽之间，我要够到彩虹鸽，只有爬到更高的一个悬崖上。像我们第一次来时那样，我们刚走到距离鹰巢六码的地方，刚德又向我们示意躲藏。我们迅速地躲到了一棵松树下面，很快空中传来了一阵柔和的轰鸣声，其中一只老鹰逼近了。几秒钟后，那只鹰飞进巢里的时候，响起了一阵高声的尖叫。她的尾羽擦过我们藏身的树木，我听到那种无言的呼啸声，这时候我的脊背上掠过了一阵剧烈的快感似的战栗。",
+        "让我再强调一下这个事实，就是人们有一个想法，认为鹰会把巢筑在难以接近的孤崖上，这种想法是错误的。一只猛禽或猛兽在选择家时，不需要那样小心翼翼，粗心大意也能负担得起。这样一个巨鸟的巢首先必须有充足的空间，以便能在家的外院张合翅膀，而且一个如此宽敞的地方不可能会难以接近。其次，鹰根本没有筑巢的技巧。鹰喜欢选择那种伸出悬崖洞穴外面的壁架，大自然已经在那里完成了三分之二的任务。最后的三分之一由那些鸟做就行了，仅仅是把一些树枝、落叶和草拾到一起，作为一张粗糙的床，在那里产蛋和孵蛋。",
+        "所有这些细节都是我们爬出藏身处，从远处仔细观察鹰巢得到的——这是第二次来了。毫无疑问，他们——就是两只已经长大的小鹰和他们的母亲——是我们的老朋友了。即使现在小鹰都长大了，母鹰还是习惯收拢爪子，以免伤到孩子们。不过，这是瞬间的；在她确定他们正在飞速跑来迎接她之后，她会张开爪子，牢牢地站在外面的壁架上。两只小鹰（尽管现在不应该叫他们小鹰了，因为他们羽毛丰满了）跑向前，躲在她大大张开的翅膀下面。但是，两只小小鸟在那里没待多久，他们不是想得到母爱，他们饥肠辘辘，想要吃东西，唉，她什么都没有带回来。见此情景，他们从母亲身边走开，迎风站在那里等待着。",
+        "看到刚德的手势，我们三个都站起来，开始攀登。在接下来的一个小时中，我们已经像蜥蜴一样爬到了鹰巢的顶端。就在我爬过鹰巢的时候，一股骨头和干肉发出的恶臭味扑鼻而来。这证明鹰尽管是鸟王，但并不像鸽子那样清洁。因为这一点，所以，与鹰巢相比，我更喜欢鸽巢。",
+        "很快，我们爬到了彩虹鸽身边，想设法把他放进笼子里。他看到我们很高兴，但却避开了笼子。天越来越晚了，我给了他一些扁豆吃。就在他聚精会神地吃东西的时候，我努力伸出手，想抓住他。这吓坏了可怜的鸟儿，于是他就飞走了。他飞起时发出的响声把母鹰从巢的深处引了出来。她向外张望，嘴微微颤抖，翅膀几乎张开，准备起飞。下面的丛林立刻静了下来，母鹰翩然飞去。我们觉得彩虹鸽在劫难逃。突然，一个黑影落在彩虹鸽的身上，我想那是猛扑过去的鹰；然而，那个黑影只在上面停留了一会儿，然后就后退了，但彩虹鸽吓得要死，在极度恐惧的驱使下，呈曲折航线飞走了，远远消失在了我们的视野中。",
+        "我深信我们已经失去了彩虹鸽。但是，刚德一口咬定说，我们一两天后就会找到那只鸟，所以我们决定等待，在那里消磨时光。",
+        "夜幕很快降临了。于是，我们在一些松树下面栖身。第二天早上，刚德告诉我们说，小鹰飞行的一天已经到来了。他总结说：“鹰从来不给自己的孩子上飞行课，他们知道自己的孩子什么时候做好飞行的准备。到时候，他们就会永远离开。”",
+        "整整一天，母鹰都没有飞回巢里。夜幕再次降临，小鹰们放弃了妈妈回来的所有希望，缩进了巢里。对我们来说，这是一个值得纪念的夜晚。我们爬得很高，以确保不受四足猛兽的攻击。老虎和豹子之所以在下面走动，不是因为他们怕高，而是因为他们像所有的动物一样要追踪猎物。羚羊、鹿、水牛和野猪都在山谷多、丛林密的地方吃草，因为他们可以去青草、树苗、甘美嫩枝生长的河岸，总之那里有他们的食物，那些以他们为食的动物也在那里寻找食物。因此，在高峰上，除了鸟类和野猫、蟒蛇和雪豹少数动物之外，没有其他猛兽。即使取代母牛的牦牛，也不会常常爬那么高，而且不会大批出现。偶尔会看到一两只野山羊，但没有更大的动物，所以我们的夜晚没有任何激动人心的体验。不过，黎明时分，寒冷刺骨，冻得人浑身发抖，这种体验得到了充分补偿。睡觉是不可能的了，于是，我坐起来，把铺垫的毛毯全都裹在身上，观察，倾听。万籁俱寂——就像紧绷的一面鼓，甚至吹一口气就会使它奏响似的。我感觉自己被四面八方刺骨的沉寂团团包围。偶尔，一只轻轻行走的野猫从不远处的树枝上跳下来，跳到秋天干燥的落叶上面，就像一阵爆炸似的噼里啪啦乱响。那种声音像一块石头落入不断上升的潮水里一样很快就消失了。慢慢地，星星也一个接一个地落下了。四处渐渐升起的迷雾越来越浓，这时像长矛的抖动一样，有什么东西在鹰巢里飒飒作响。毫无疑问，现在天正在破晓。那种飒飒声又从同一个地方升起。小鹰们正在梳理翅膀，就像人完全从睡梦中醒来伸懒腰一样。这时候，我可以听到附近传来一阵飒飒声。从这飒飒声，我判断一定是两只小鹰向巢穴的前壁架上走来。不久，传来了其他的响声。几只鹳从头顶飞过；几只像鹤一样的奇鸟飞在天空。附近，牦牛的吼叫声撕裂了寂静，就像他把自己的犄角穿过了鼓面一般。远处的山下，鸟儿相互鸣叫。最后，一道白光落在了干城章嘉山脉上。接着，马卡鲁峰随着背后一片巨大的蛋白色光晕出现了。那些像勃朗峰[7]一样高的较低山脉穿上了亮晶晶的乳白色衣服，石头与树木的形状和颜色跃入了视野。兰花随着晨露颤抖。现在，太阳像一头狮子，跃上天空的肩膀，积雪形成的地平线燃烧着鲜红色的火焰。",
+        "刚德和拉迪亚已经醒来了，站起身；这时候，作为一位训练有素的祭司，拉迪亚用吠陀梵语向太阳神沙维特力祈祷：",
+        "噢，你这东方沉默之花，",
+        "走着杳无人迹的老路。",
+        "继续神秘的无尘之路，",
+        "到达神的金色宝座，",
+        "在神的沉默和慈悲面前无语，",
+        "支持我们。",
+        "他的祷告吓着了两只小鹰，因为他们不习惯人的声音。但是，还没等他们激动发怒，我们小小的仪式就结束了，我们藏到了矮松下面。鹰妈妈没有留下任何早饭，两只小鹰向外张望，细看天空中有没有妈妈的迹象。他们凝视下面一群群鹦鹉和松鸦飞过的地方，那些鸟像蜂鸟那样小。在雪峰睡了一夜之后，大雁越过雪峰，继续向南飞行，很快也变成了像甲虫那样小，融入了太空。时间一个小时一个小时地过去了，但还是不见鹰妈妈的影子！两只羽毛丰满的小鹰感到越来越饿，开始在巢里烦躁起来。我们听到鹰巢里发生了一场争斗，争斗的强度和声音越来越大，其中一只鹰厌恶地离开了家，开始攀登悬崖，越爬越高。他没有用翅膀，一直向上走。到现在，已过了中午，我们吃起了午饭，但鹰爸爸、鹰妈妈还是没有出现。我们判断，那只留在巢里的鹰是妹妹，因为看上去她比另一只小鹰个头小。鹰妹妹迎风站在那里，望着远处，但她也变得情绪低落。尽管听上去可能奇怪，但我还没有看到过一只喜马拉雅鹰从出生到学会飞行的过程中不迎风站着呢。就像一名水手学徒坐着看海直到开始喜欢航行一样。到了下午两点钟左右，鹰妹妹在巢里等得不耐烦了，就出去寻找哥哥。她的哥哥眼下正落在高高的悬崖顶上，也迎着风。当妹妹上来的时候，他的眼睛发光。独自待着，他不开心，看到妹妹，他就不再闷闷不乐想着飞去寻找食物了。我从来没有见过鹰爸爸和鹰妈妈教自己的孩子飞行。这就是小鹰直到饿得受不了才会张开翅膀的原因。鹰爸爸和鹰妈妈对这一点一清二楚，这就是等小鹰长大那个时刻到来的时候，鹰爸爸和鹰妈妈撇下他们走开的原因。",
+        "小妹妹吃力地爬到了哥哥的身边，但可惜的是，那里容不下两只鹰。他们在高处没能保持平衡，由于妹妹的身体差点儿撞倒哥哥。哥哥马上张开了翅膀，风把他举了起来。他伸出爪子，但落地已经来不及了。他至少已经在空中两英尺高了。于是，他扇动翅膀，稍微升高，摇动尾巴，举止像方向舵那样，向侧面摇摆，时而向东，时而向南，时而又向东，在我们头顶盘旋，我们可以听到他的翅膀扇动发出的低低的风声。就在这时，一切都陷入了肃静，昆虫的叫声停止了，要是有兔子的话，兔子也藏进了洞里。就连树叶好像也在静静地倾听这个空中新帝王越飞越高时翅膀的拍击声。他不得不一路向上，因为只有飞得远，他才能找到自己寻找的猎物。一只鹰有时能在一千八百到三千英尺的高度看到地上四处跳跃的兔子，然后收拢翅膀，像闪电一般从空中呼啸而下。鹰飞来的可怕声音几乎使可怜的兔子进入催眠状态，兔子被定在原地，听凭敌人雷鸣般逼近，随后被鹰的利爪刺穿。",
+        "妹妹看着哥哥这样飞去，害怕孤单，也突然展开了翅膀。从下面吹起的风把她抛了起来。她也飘浮在空中，通过尾巴控制飞行方向，朝同伴飞去。过了一会儿，他们俩就不见了踪影。现在到了我们离开那些山寻找彩虹鸽的时候了。他可能已经回到了丹坦。但是，我们有必要搜寻每一座喇嘛庙和男爵城堡，因为在过去的飞行中，这些曾经都是彩虹鸽的地标。",
+        "[1]大吉岭，印度西孟加拉邦的一座小城，大吉岭区的首府，位于喜马拉雅山麓的西瓦利克山脉。",
+        "[2]干城章嘉峰，海拔8586米，世界第三高峰，位于喜马拉雅山脉中段尼泊尔和印度边界处，被称作“雪中五宝”，因它有五个峰顶而得名，其中四个峰顶高逾8450米，也是全世界14座8000米高峰中位置最东的一座。",
+        "[3]马卡鲁峰，海拔8463米，世界第五高峰，位于喜马拉雅山脉中段，其西北方向距珠穆朗玛峰24千米，沿西北-东南山脊为界，北侧在中国西藏境内，南侧在尼泊尔境内。",
+        "[4]锡金，位于喜马拉雅山脉南坡。东面邻接不丹，南面与西孟加拉邦接壤，西面毗邻尼泊尔，北面与中国西藏自治区交界。",
+        "[5]雀鹰，又名黄鹰、鹞鹰等，是小型猛禽，体长30—41cm，为脊索动物门，鸟纲，隼形目，鹰科鹰属的鸟类，是世界濒危物种之一。",
+        "[6]嶂谷，谷坡陡直深度远大于宽度的峡谷。V形谷的一种。",
+        "[7]勃朗峰，又译为白朗峰，海拔4810.90米，是阿尔卑斯山的最高峰，位于法国上萨瓦省和意大利瓦莱达奥斯塔的交界处。"
+      ],
+      "en_paragraphs": [
+        "# Chapter Three Training in Direction",
+        "Chapter Three Training in Direction",
+        "Now that, like a newly trained diver, he had overcome his fear of plunging into the air, Gay-Neck ventured on longer and higher flights. In a week's time he was able to fly steadily for half an hour, and when he came home to the roof, he swooped down as gracefully as his parents. There was no more of that panicky beating of wings in order to balance himself as his feet touched the roof.",
+        "His parents, who had accompanied Gay-Neck in his preliminary flights, now began to leave him behind, and to fly much higher above him. For a while I thought that they were trying to make him fly still higher; for the son always made an effort to reach the level of his parents. Perhaps his elders were setting the little fellow a superb example. But at last, one day early in June, that explanation of mine was shaken by the following fateful incident. Gay-Neck was flying high: he looked half his usual size. Above him flew his parents, almost as small as a man's fist. They were circling above him with the regularity of a merry-go-round. It looked monotonous and meaningless. I removed my gaze from them; after all, it is not comfortable to look steadily upwards for long. As I lowered my eyes towards the horizon, they were held by a black spot moving swiftly, and growing larger every second. I wondered what sort of bird he was, coming at such a speed in a straight line, for in India birds are named in the Sanskrit, Turyak, or \"curve-tracers.\"",
+        "But this one was coming straight, like an arrow. In another two minutes my doubts were dispelled. It was a hawk making for little Gay-Neck. I looked up and beheld a miraculous sight. His father was tumbling steadily down in order to reach his level, while his mother, bent on the same purpose, was making swift downward curves. Ere the terrible hawk had come within ten yards of the innocent little fellow, both his flanks were covered. Now the three flew downwards at a right angle from the path of their enemy. Undeterred by such a move, the hawk charged. At once the three pigeons made a dip that frustrated him, but the force with which he had made the attack was so great that it carried him a long distance beyond them. The pigeons kept on circling in the air with an ever-increasing downward trend. In another minute they were half-way to our roof. Now the hawk changed his mind. He went higher and higher into the sky: in fact, he flew so high that the pigeons could not hear the wind whistling in the feathers of his wings; and as he was above them they could not see their foe. Feeling that they were safe, they relaxed. It was evident that they were not flying so fast as before. Just then I saw that above them, way up, the hawk was folding his wings: he was about to drop, and in an instant he fell upon them like a stone. In desperation I put my fingers in my mouth and made a shrill whistle, a cry of warning. The pigeons dived like a falling sword, yet the hawk followed. Inch by inch, moment by moment he was gaining on them. Faster and faster he fell: now there were scarcely twenty feet between him and his prey. There was no doubt that he was aiming at Gay-Neck. I could see his sinister claws. \"Won't those stupid pigeons do anything to save themselves?\" I thought in an agony. He was so near him now—if they would only keep their heads, and—Just then they made a vast upward circle. The hawk followed. Then they flew on an even but large elliptical path. If a bird flies in a circle, he either tends to swing to the centre of that circle or away from it. Now the hawk missed their intention, and tended towards the centre, making a small circle inside their big one. No sooner was his back turned to them than the three pigeons made another dive, almost to our roof, but the sinister one was not to be deterred. He followed like a tongue of black lightning. His prey made a curving dive onto the roof, where they were safe at last under my wide spread arms! That instant I heard the shriek of the wind in the air; about a foot above my head the hawk flew by, his eyes blazing with yellow fire and his claws quivering like the tongue of a viper. As he passed I could hear the wind still whistling in his feathers.",
+        "After that narrow escape of my pet birds, I began to train Gay- Neck to a sense of direction. One day I took all three birds in a cage towards the east of our town. Exactly at nine in the morning I set them free. They came home safely. The next day I took them and equal distance to the west. Inside a week they knew the way to our house from within a radius of at least fifteen miles in any direction.",
+        "Since nothing ends smoothly in this world, the training of Gay- Neck finally met with a check. I had taken him and his parents down the Ganges in a boat. When we started, it was about six in the morning. The sky was littered with stray clouds, and a moderate wind was blowing from the south. Our boat was piled high with rice as white as snow on whose top were heaped mangoes red and golden in colour, like a white peak afire with the sunset.",
+        "I should have foreseen that such auspicious weather might turn suddenly into a terrible storm, for after all, boy though I was, I knew something about the freaks of the monsoon in June.",
+        "Hardly had we gone twenty miles before the first rain-clouds of the season raced across the sky. The velocity of the wind was so great that it ripped off one of the sails of our boat. Seeing that there was no time to be lost, I opened the cage and released the three pigeons. As they struck the wind, they vaulted right over and flew very low, almost falling into the water. They flew thus close to the surface of the river for a quarter of an hour, making very little headway against the hard wind. But they persisted, and another ten minutes saw them safely tacking and flying landward. Just about the time they had reached the string of villages on our left, the sky grew pitch black, a torrential cloudburst blotted everything out, and we saw nothing but inky sheets of water through which the lightning zigzagged and danced the dance of death. I gave up all hope of finding my pigeons again. We were almost shipwrecked ourselves, but fortunately our boat was beached on the shore of a village. Next morning, when I came home by train, I found two wet pigeons instead of three. Gay-Neck's father had perished in the storm. No doubt it was all my fault; and for the few days that followed, our house was given up to mourning. The two pigeons and I used to go up on the roof, whenever the rain left off a bit, in order to scan the sky for a glimpse of the father. Alas, he never returned."
+      ]
     },
     {
-      "zh": "第二章 彩虹鸽接受教育",
-      "en": ""
-    },
-    {
-      "zh": "第三章 训练方向感",
-      "en": ""
-    },
-    {
-      "zh": "第四章 喜马拉雅山上的彩虹鸽",
-      "en": ""
-    },
-    {
-      "zh": "第五章 追踪彩虹鸽",
-      "en": ""
-    },
-    {
-      "zh": "第六章 彩虹鸽出走",
-      "en": ""
-    },
-    {
-      "zh": "第七章 彩虹鸽的故事",
-      "en": ""
-    },
-    {
-      "zh": "第八章 彩虹鸽的冒险历程（续）",
-      "en": ""
-    },
-    {
-      "zh": "第二部",
-      "en": ""
-    },
-    {
-      "zh": "第一章 彩虹鸽战前训练",
-      "en": ""
-    },
-    {
-      "zh": "第二章 战前训练（续）",
-      "en": ""
-    },
-    {
-      "zh": "第三章 彩虹鸽求偶",
-      "en": ""
-    },
-    {
-      "zh": "第四章 战争召唤彩虹鸽",
-      "en": ""
-    },
-    {
-      "zh": "第五章 第二次冒险",
-      "en": ""
-    },
-    {
-      "zh": "第六章 刚德去侦察",
-      "en": ""
-    },
-    {
-      "zh": "第七章 彩虹鸽讲述如何送情报",
-      "en": ""
-    },
-    {
-      "zh": "第八章 治愈仇恨和恐惧",
-      "en": ""
-    },
-    {
-      "zh": "第九章 喇嘛的智慧",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第五章 追踪彩虹鸽",
+      "title_en": "Chapter Four Gay-Neck in the Himalayas",
+      "pairs": [
+        {
+          "zh": "# 第五章 追踪彩虹鸽",
+          "en": "# Chapter Four Gay-Neck in the Himalayas"
+        },
+        {
+          "zh": "第五章 追踪彩虹鸽",
+          "en": "Chapter Four Gay-Neck in the Himalayas"
+        },
+        {
+          "zh": "我们下山，进入下面峡谷的荒凉地带，突然发现自己到了一个越来越昏暗的世界，尽管几乎还不到下午三点钟。这是因为我们都在高高的山峰投下的长影中行走。我们加快步伐，寒气驱使我们向前。我们一下到一千英尺多，就变得相对温暖了些，但随着夜晚飞快降临，气温又降低了，促使我们希望到一家友好的喇嘛庙寻求庇护。我们到达了那个特殊的“客栈”，那里的喇嘛慷慨大方地款待了我们。他们只是在给我们上饭和陪我们去房间的时候才跟我们说话。他们晚上都在打坐中度过。",
+          "en": "Since the rain and the heat in the plains proved excessive, my family decided to take us to the Himalayas. If you take a map of India, you will find that in its northeast corner is a town called Darjeeling, standing almost face to face with Mount Everest, the highest peak in the world. After travelling, not too fast, by caravan, several days from Darjeeling, my family, myself and my two pigeons reached the little village of Dentam. There we were ten thousand feet above sea-level. At such a height an American mountain or the Alps would have at least some snow, but in India, which is in the tropics, and on the Himalayas, hardly thirty degrees north of the equator, the snowline does not commence under ten thousand feet, and the jungle of the foot-hills, abounding with animals, is so cold after September that all its denizens migrate southwards."
+        },
+        {
+          "zh": "我们住在山坡上开出的三间小石屋里，前面是一块草坪，外缘被栏杆隔开了。借着提灯的光亮，我们发现小石屋里只有草垫。然而，夜晚很快过去了，因为我们太累了，睡得像母亲怀抱里的孩子们一样。第二天凌晨四点钟左右，我听到了许多杂乱的脚步声，这使我从睡梦中完全惊醒。我钻出被窝，循声而去，很快看清了几盏明亮的灯。我走下石阶，然后又登上一段高高的石阶，来到了喇嘛庙的中央小圣堂——悬岩下面的一个巨大洞穴，三面敞开。我面前站着八位提灯的喇嘛，他们默默地放好灯，盘腿坐下，开始打坐。昏暗的灯光落在他们黄褐色的脸上和蓝色长袍上，他们脸上露出的只有安详和慈爱。",
+          "en": "Let me give you just a slight picture of our setting. Our house of stone and mud overlooked small valleys where tea was grown. Beyond, between serried ridges that struck out in harsh but majestic curves, were valleys full of rice-fields, maize, and fruit orchards. Farther on rose the dark evergreen-clad precipices over which reared thousands of feet of pure white ranges, the Kangchenjunga, the peak Makalu, and the Everest ranges. In the first flush of dawn they looked white; but as the light grew in brightness and the sun rose higher, peak after peak defined itself, not far off on the horizon, but piercing the very middle of the sky whence poured a flood of crimson light like the very blood of benediction."
+        },
+        {
+          "zh": "过了一会儿，住持用印度斯坦语[1]对我说道：“为所有睡眠中的人祈祷，几百年来一直是我们的传统。在黑夜的这个时刻，即使患失眠症的人，也会神志不清；因为人们在睡眠时无法拥有意识思维，所以我们祈祷永恒的爱心可以净化他们，这样他们早晨醒来的时候，就会以纯洁、善良和勇敢的思想开始新的一天。你愿意跟我们一起打坐吗？”",
+          "en": "One usually sees the Himalayas best in the early morning, for they are covered with clouds during the rest of the day. Hindus, who are religious people, get up in good time to behold the sublime hills and to pray to God. Can there be a better setting to prayers than those mountains most of whose peaks yet remain unexplored and untrodden by man? Their inviolate sanctity is something precious that remains a perpetual symbol of divinity. Heights like that of the Everest are symbols of the highest reality—GOD. They are symbolic of God's mystery, too, for with the exception of the early morning they are, as I have said, shrouded with clouds all day. Foreigners who come to India imagine they would like to see them all the time; but let no one complain, for he who has beheld Everest in its morning grandeur and awe-inspiring glory will say: \"It is too sublime to be gazed at all day long. None could bear it continually before his eyes.\""
+        },
+        {
+          "zh": "我欣然同意。我们坐下来，为整个人类祈祷。即使到今天，我早早醒来时，也会想起喜马拉雅山里的那些僧人，他们每天为净化所有还在睡眠中的人们的思想祈祷。",
+          "en": "In July those early-morning views of the Everest are not vouchsafed us every day, for it is the month of rain. All the ranges lie in the grip of the most devastating blizzards. Once in a while, above the battle of storms and driven snow, the peaks appear—a compact mass of hard ice and white fire. They glow intensely in the sunlight, while at their feet the snow-clouds whirl and fall like fanatical dervishes dancing frenziedly before their terrible god."
+        },
+        {
+          "zh": "天很快就亮了。我发现自己正坐在一座山的裂缝中，我们脚边横着一道陡峭荒凉的悬崖。银铃的叮当声在阳光照射的空气中柔柔地响起；铃有的是银色的，有的是金色的，它们轻轻响起，空气中弥漫着甜美的音乐：这是喇嘛们在迎接黎明的曙光。太阳吹响了胜利的号角——光明战胜黑暗、生命战胜死亡的号角。",
+          "en": "During the summer my friend Radja and our teacher in jungle lore, old Ghond, came to visit our home. Radja was about sixteen years old, already a Brahmin priest, and Ghond we always called old, for none knew his age. Both Radja and I were handed over to that most competent of hunters for the purpose of studying under his guidance the secrets of jungle and animal life. Since I have described them in my other books, I need not repeat myself here."
+        },
+        {
+          "zh": "我在下面碰见了正在吃早饭的刚德和拉迪亚。这时，一个为我们上饭的喇嘛说：“昨天，你们的鸽子来过这里躲避。”他描述了彩虹鸽的外貌，甚至准确到鼻头的特征、大小和颜色。",
+          "en": "As soon as we had settled down in Dentam, I began to train my pigeons in the art of direction. Whenever we had a clear day we climbed all the forenoon toward the higher peaks amid ilexes and balsam forests, and released our birds from some monastery roof or from the house of a nobleman. And towards evening, when we returned home, we invariably found Gay-Neck and his mother there before us."
+        },
+        {
+          "zh": "刚德问：“你怎么知道我们在寻找鸽子？”",
+          "en": "We had hardly half a dozen clear days during the whole month of July, but under the guidance of the almost omniscient Ghond, and with my friend Radja, we travelled very far in a short time. We visited and stayed with all classes of the mountain folk, who looked much like Chinese. Their manners were elegant and their hospitality was generous. Of course, we took the pigeons with us, sometimes in a cage but most of the time under our tunics. Though we were frequently soaked with rain, Gay-Neck and his mother were religiously guarded from the weather."
+        },
+        {
+          "zh": "平脸喇嘛连眼睫毛都没有动，就用平淡的语气说：“我能读懂你们的想法。”",
+          "en": "Towards the end of July we made a journey beyond every lamasery (monastery) and baron's castle of Sikkim that we three human beings and the two pigeons had seen and known. We passed Singalila, where there was a nice little lamasery, on towards Phalut and the Unknown. At last we reached the homeland of the eagles. Around us were bare granite cliffs surrounded by firtrees and stunted pines; before us to the north lay the Kangchenjunga and the Everest ranges. Here, on the edge of an abyss, we released our two birds. In that exhilarating air they flew like children running from school at the end of the day. Gay-Neck's mother flew far upwards in order to show her son the sublime heights."
+        },
+        {
+          "zh": "拉迪亚用急切的语气问道：“你怎么能读懂我们的想法呢？”",
+          "en": "After the two birds had flown away, we three men talked of what they might be seeing as they sped above the altitudes. Before them, no doubt, rose the twin peaks of the Kangchenjunga group, slightly lower than Mount Everest but just as impeccable and austere as that immaculate peak untrodden still by the feet of men. That fact roused profound emotions in us. We saw the mountain in the distance, just for a few minutes, like a mirror before the Face of God, and I said to myself: \"O thou summit of sanctity, thou inviolate and eternal, may no man tarnish thee, nor may any mortal stain thy purity even by his slightest touch. May thou remain forever unvanquished, O thou backbone of the universe, and measurement of immortality.\""
+        },
+        {
+          "zh": "喇嘛回答说：“要是你每天四个小时为所有生灵的快乐向大慈大悲的观音菩萨祈祷，十二年后，他就会赐给你读懂一些人思想的能力，尤其是那些来到这里的人的思想……你的鸽子来我们这里躲避时，我们给他喂食，治好了他的恐惧症。”",
+          "en": "But I have brought you so high not to tell you about mountains, but of an adventure that befell us there. Now that Gay-Neck and his mother had flown, we gave up watching them and went in quest of an eagle's nest that was on a neighbouring cliff. The Himalayan eagle is brown with a soft golden glow, and though very beautiful to look at—it is in perfect proportion of beauty with strength—yet it is a fierce beast of prey."
+        },
+        {
+          "zh": "“治好了恐惧症，我的天哪！”我高声叫道。",
+          "en": "But at first on this particular afternoon we encountered nothing savage. On the contrary, we found two fluffy white eaglets in an eyrie. They looked as engaging as new-born babes. The southern wind was blowing right in their eyes, but they did not mind it. It is in the nature of the Himalayan eagle to build his nest facing the direction of the wind. Why? No one knows. Apparently the bird likes to face that which he floats up on."
+        },
+        {
+          "zh": "喇嘛言简意赅而肯定地说：“是的，他深受惊吓。于是，我把他捧在手里，抚摸他的头，告诉他不要害怕。后来，也就是昨天早晨，我放走了他。他再也不会受到伤害了。”",
+          "en": "The younglings were nearly three weeks old, for they were already shedding their birthday cotton-like appearance, and had begun to grow real plumage. Their talons were sharp enough for their age, and their beaks hard and keen."
+        },
+        {
+          "zh": "“长老，你这样说能给出理由吗？”刚德礼貌地问道。",
+          "en": "An eagle's eyrie is open and large. Its entrance-ledge—that is to say, landing-place—is about six or seven feet wide, and quite clean. But within, where it is dark and narrow, there is a perfect litter of twigs, branches, and a little of the hair and feathers of victims, every other part of their prey being devoured by the eaglets. The parents devour most of the bones, hair and feathers with the meat."
+        },
+        {
+          "zh": "这位圣者这样回答他：“噢，猎人中的宝石，你一定知道，无论是动物还是人，只要不被敌人吓得魂不附体，就不会受到攻击，也不会送命。我亲眼见过，兔子摆脱恐惧的时候，甚至可以逃脱猎狗和狐狸的追踪。恐惧会蒙蔽人的机智，麻痹人的神经。把自己交给恐惧的人会死在自己手里。”",
+          "en": "Though the surrounding country was clad in stunted pine trees, yet it was full of bird noises. Also, strange insects buzzed in the firtrees. Jewelled flies fluttered on blue wings over mauve orchids, and enormous rhododendrons glowed in sizes sometimes as large as the moon. Now and then a wild cat called, apparently talking in his noonday sleep."
+        },
+        {
+          "zh": "“可是，长老，你是怎么治愈一只鸟的恐惧症的呢？”",
+          "en": "Suddenly Ghond told us to run a dozen yards and hide in a bush. Hardly had we done so when the noises about us began to subside. In another sixty seconds the insects stopped their buzzing, the birds ceased to call, and even the trees seemed to grow still with expectation. In the air slowly rose the thin whistle of something. In a few moments it fell into a lower key. Hard upon it came a weird noise almost sounding like a shriek, and a giant bird flew down to the eagle's eyrie. The wind was still whistling in its wings. By its size Ghond thought it was the mother of the two babies. She remained still in the air till the eaglets withdrew into the inner recesses of their home. From her talons hung something well skinned, like a large rabbit. She landed, dropping her prey on the ledge. One could see that her wings from tip to tip measured half a dozen feet. She folded them as a man folds a paper; then, seeing that her children were coming towards her, she drew in her talons lest they pierce their unarmoured tender flesh. Now she hobbled like a cripple. The two little fellows ran and disappeared under her half-open wings, but they did not want to be brooded, for they were hungry. So she led them outwards to the dead rabbit, tore away some of its flesh, excluded any bone that clung to it, and gave it to them to swallow. Again, from below and all about, the insects and birds resumed their noises. We rose from our hiding and started homeward after Radja and I had extracted a promise from Ghond that he would bring us back later to see the full-fledged eaglets."
+        },
+        {
+          "zh": "对于拉迪亚的这个问题，圣者回答说：“要是你没有恐惧，你不仅可以保持思想纯净，而且你的睡眠连续几个月都不受任何噩梦的玷污，那么，无论你接触什么东西都会变得无所畏惧。你的鸽子现在没有恐惧症，因为我曾把他捧在手里，将近二十年来，我在思想、行动和梦中都不曾害怕过。目前，你的爱鸟安然无恙，再也没有什么会伤害他了。”",
+          "en": "And so in a little over a month we returned. We brought with us Gay-Neck and his mother, for I wished the little fellow to fly the second time so that he would know with absolute certainty every village, lamasery, lake and river as well as the beasts, and the other birds—cranes, parrots, Himalayan herons, wild geese, divers, sparrow-hawks and swifts. On this trip we went about a hundred yards beyond the eagle's nest. The finger of autumn had already touched the rhododendrons. Their flaming petals were falling out; their long stems, many feet high, rustled in the winds. Leaves of many trees had begun to turn, and the air was full of melancholy. At about eleven, we uncaged our pigeons, who flew away into the sapphire sky that hung like a sail from the white peaks."
+        },
+        {
+          "zh": "他说话时平静而笃定，没有加强语气，我感到彩虹鸽的确安然无恙。为了不再浪费时间，我告别了佛陀的信徒们，向南出发。要是让我说的话，那就是我坚信喇嘛们是对的。要是你每天早晨为别人祈祷，你就能使他们以纯洁、勇敢和爱开始新的一天。",
+          "en": "They had flown for about half an hour when a hawk appeared above them. It drew nearer the two pigeons and then drove at them. But the prey proved too wary; they escaped scatheless. Just as Gay- Neck and his mother were coming down swiftly to where the trees were, the hawk's mate appeared and attacked. She flew at them as her husband had done, without gaining her objective. Seeing that their prey was escaping, the male hawk cried shrilly to his mate; at that, she stopped in the air, just marking time. The pigeons, feeling safe, quickened their wing motion and flew southwards, while the two hawks followed, converging upon them from the east and the west. Wing-beat upon wing-beat, they gained on the pigeons. Their wings, shaped like a butcher's hatchet tipped off at the end, cut through the air like a storm… one, two, three—they fell like spears! Gay-Neck's mother stopped, and just floated in the air. That upset the calculation of the hawks. What to do now? Which one to fall upon? Such questioning takes time, and Gay-Neck seized the chance to change his course. Swiftly he rose higher and higher. In a few moments his example was followed by his mother, but she had lost time, and the hawks rose almost vaulting up to her. Then apparently a sudden panic seized her; she was afraid that the hawks were after her son, and in order to protect him—which was utterly unnecessary—she flew towards the two pursuers. In another minute both of those birds of prey had pounced upon her. The air was filled with a shower of feathers! The sight frightened Gay-Neck, who fell upon the nearest cliff for protection and safety. It was his mother's error that deprived her of her own life and probably imperiled that of her son."
+        },
+        {
+          "zh": "此刻，我们飞快地向丹坦走去。我们一路通过了那些变得越来越炎热、越来越熟悉的地方。我们再也看不见杜鹃花了。更远的山上，把树叶染成深红色、金黄色、樱桃色和青铜色的秋天，还没有来到这里。樱桃树上还挂着果实，树上长出了厚厚的苔藓，风已经吹掉了苔藓上落的兰花花粉，兰花像你的手掌那样大，盛开着紫色和深红色的花朵。在太阳的蒸汽热中，许多白曼陀罗渗出了露滴。树木开始显得更加高大、更加可怕。竹子像一座座刺破天空的尖塔一样向上飙升。匍匐植物粗如蟒蛇般盘绕着，挡在我们前行的路上。蝉鸣声持续不断，让人难以忍受，松鸦在树林中叽叽喳喳叫个不停。偶尔会有一群绿鹦鹉扇动着翠绿色的翅膀面对太阳飞过，随后就不见了踪影。昆虫大量繁殖。巨大的天鹅绒般的黑蝴蝶蜂拥着从一朵花飞到另一朵花，数不清的小鸟捕食着无数嗡嗡叫的苍蝇。我们受到了虫子最厉害的叮咬，偶尔不得不停下来，等着让横穿而来的毒蛇过去。要不是刚德有一双训练有素的眼睛，知道动物们来往于哪一条道路，我们已经被蛇咬死或被水牛顶死十几回了。有时，刚德会把耳朵贴在地上倾听。几分钟后，他会说：“我们前面，有一群水牛过来了。我们先让他们过去吧。”很快，我们就听到刺耳的牛蹄声带着凶险的噪音从下层丛林传来，就像一把巨大的镰刀不停地砍着我们脚下的土地。然而，停下来半小时，吃过午餐之后，我们还是继续向前行进。最后，我们到达了锡金的边界，那里的小山谷闪闪发亮，挂满了正在成熟的红粟、绿色的橘子和金黄色的香蕉，山坡上金光闪闪，缀满了金盏花，金盏花上面紫罗兰闪耀着柔和的光。",
+          "en": "We three human beings began a search for the cliff where Gay- Neck had fallen. It was no easy task, for the Himalayas are very treacherous. Pythons, if not tigers, were to be feared. Yet my friend Radja insisted, and Ghond the hunter agreed with him, saying that it would augment our knowledge."
+        },
+        {
+          "zh": "正在这时，我们看到了永远难忘的一幕。我们的脚下，狭窄的马帮路上，热浪滚滚，呈现出彩虹色：热浪太大，随着色彩簌簌振动。我们刚走了几码远，突然一大群喜马拉雅野雉霹雳般飞起，随后飞进了丛林，他们的翅膀像孔雀羽毛似的在暖烘烘的空气中燃烧。我们继续向前移动。又过了几分钟，另一群鸟飞了起来，但这些鸟是土黄色的。我困惑地请刚德说明原因。",
+          "en": "We descended from the cliff that we were on and entered a narrow gorge where the raw bones lying on the ground convinced us that some beast of prey had dined on its victim the previous night. But we were not frightened, for our leader was Ghond, the most well-equipped hunter of Bengal. Very soon we began a laborious climb through clefts and crevices full of purple orchids on green moss. The odour of fir and balsam filled our nostrils. Sometimes we saw a rhododendron still in bloom. The air was cold and the climb unending. After two in the afternoon, having lunched on a handful of chola (dried beans softened in water), we reached the cliff where Gay-Neck was hiding. To our surprise we discovered that it was the eagle's nest with two eaglets—the babies of our previous visit—now full-fledged. They were sitting on the front ledge of their eyrie, while to our utter amazement we saw Gay-Neck at the farthest corner of a neighbouring ledge, cowering and weak. At our approach the eaglets came forward to attack us with their beaks. Radja, whose hand was nearest, received an awful stroke that ripped open the skin of his thumb, whence blood flowed freely. The eagles were between us and Gay-Neck, and there was nothing to be done but to climb over a higher cliff to reach him. Hardly had we gone six yards away from the nest when Ghond signed to us to hide as we had done the first time we had come. We did so with celerity, under a pine, and soon, with a soft roar in the air, one of the parent eagles drew near. In a few seconds there fell a high-pitched sound as the eagle sailed into its nest. A shiver of exquisite pleasure ran up and down my spine as her tail-feather grazed our tree and I heard that whistling mute itself."
+        },
+        {
+          "zh": "他说：“幸福的孩子啊，你看到经过这里的大篷车装满了小米吗？其中一只麻袋破了洞。在麻袋缝好之前，几把小米漏在了路上。随后，这些鸟就来啄食。我们突然碰到他们，就把他们吓得飞走了。”",
+          "en": "Let me re-emphasize the fact that people who have an idea that the eagle builds its nest on an isolated, inaccessible cliff are mistaken. A powerful bird or beast does not have to be so careful in choosing its home. It can afford to be negligent. The nest of such a gigantic bird must have as its first requirement space so that it can open and shut its wings in the outer court of its home, and a place so spacious cannot be too inaccessible. Next, the eagle has no knack at building nests. It chooses a ledge that juts out of a cliff-cavern where nature has already performed two-thirds of the task. The last third is done by the birds themselves, and it merely consists in getting branches, leaves, and blades of grass together as a rough bed where the eggs may be laid and hatched."
+        },
+        {
+          "zh": "“可是，智慧王冠啊，”我问，“为什么雄雉看上去那样色彩鲜艳，雌雉却是土褐色？造物主总是偏爱雄性吗？”",
+          "en": "All those details we gathered as we crawled out of our hiding place and examined—for the second time—the eyrie from a distance. There was no doubt that they were our old friends—the two babies—grown big, and their mother. She, even now though they were grown up, drew in her talons as a matter of habit lest they hurt her children. But it was momentary; after she had made sure that they were racing to meet her, she opened them and stood firmly on the outer ledge. The eaglets, though they should not be called so now that they were full-fledged, rushed forward and took shelter under her wide-spread wings. But the little beasts did not stay there long; they did not want to be loved; they were very hungry; they wanted something to eat, and alas, she had brought nothing. At that, they turned from her and sat facing the wind, waiting."
+        },
+        {
+          "zh": "刚德做了如下说明：“据说，大自然给了所有的鸟儿躲避敌人的颜色。可是，难道你不明白为什么那些野鸡如此光彩照人，即使瞎子也能看见他们，把他们杀死吗？”",
+          "en": "At Ghond's signal we all three rose and began to climb. In the course of another hour we had crawled in lizard-like silence over the roof of the eagles' nest. Just as I passed over it, an abominable odour of bones and drying flesh greeted my nostrils. That proved that the eagle—king of birds though he is—is not so clean and tidy as a pigeon. I, for one, prefer a pigeon's nest to an eagle's eyrie."
+        },
+        {
+          "zh": "拉迪亚惊叫道：“瞎子能看见？”",
+          "en": "Soon we reached Gay-Neck and tried to put him in his cage. He was glad to see us, but fought shy of the cage. Since it was getting late, I gave him some lentils to eat. Just about the middle of his meal, seeing him deeply absorbed in eating, I made an effort to grab him with my hand. That frightened the poor bird, and he flew away. The noise of his flight brought the mother eagle out of the inner recess of her nest. She looked out, her beak quivering and her wings almost opening for flight. At once all the jungle noises below were stilled, and she sailed away. We felt that all was over for Gay-Neck. Suddenly a shadow fell upon him. I thought it was the eagle pouncing; however, it rested on him only a moment and then receded, but he had had the fright of his life, and he flew away, driven by sheer terror, in a zigzag course, far beyond our sight."
+        },
+        {
+          "zh": "刚德回答说：“噢，你这小小的年龄挺机警的，瞎子看不见！真正的原因是野雉都生活在树上，在地面很热之前，他们不飞下来。在我们这个炎热的印度，地面以上两英寸的空气火烧火燎的，随着上千种颜色颤动；野雉羽毛的颜色与此非常相似。当我们看着他们的时候，我们看到的不是鸟，而是多种色彩的空气，这种颜色完全把他们伪装了起来。几分钟前，我们就差点儿踩到他们身上，以为他们不过是我们脚下的道路。”",
+          "en": "I was convinced that we had lost Gay-Neck. But Ghond insisted that we would find the bird in a day or two, so we decided to wait and spend our time there."
+        },
+        {
+          "zh": "“我明白了。”拉迪亚又虔诚地说道。“可是，为什么雌雉看上去是土褐色的？他们为什么不跟雄雉一起飞呢？”",
+          "en": "Night came on apace, and we sought shelter under some pines. The next morning we were told by Ghond that the day had come for the young eagles to fly. He concluded: \"Eagles never give their children lessons in flight. They know when their eaglets are ready for it. Then the parents leave for ever.\""
+        },
+        {
+          "zh": "刚德毫不犹豫地回答说：“当敌人走近，对他们进行突然袭击的时候，尽管雄雉没有想到行侠仗义，但他们会飞起来抵挡敌人的子弹。雌雉的翅膀不是那么好。此外，雌雉是土地那样的颜色，所以他们会张开翅膀，掩护自己的孩子，然后趴在地上，完全把自己的身体融入那种色彩当中。当敌人离开去寻找已被杀死的雄雉的尸体的时候，雌雉就会带着孩子们逃进距离最近的灌木丛……即使她们的宝宝已经长大不跟她们在一起，母鸟还是会单独匍匐在地，趴在那里，做出保护孩子的姿势。牺牲自我已经成为她们的一个习惯，无论有没有孩子，雌雉都会习惯性地张开翅膀。我们遇到她们的时候，她们就是这样做的；后来，她们才突然意识到自己没有孩子需要保护。当我们仍然继续向她们逼近的时候，她们就逃走了，尽管她们是可怜的飞行者。”",
+          "en": "All that day the parent eagle did not re-visit her nest. When night came again her children gave up all hope of her return, and withdrew into the inner part of their home. It proved a memorable night for us. We were so far up that we were quite sure of no attack by a four-footed beast of prey. Tigers and leopards go downwards, not that they fear the heights, but because, like all animals, they follow their food. Antelopes, deer, water buffalo and wild boars graze where valleys and jungle-growth are plentiful, and since they go where grass, sapling, luscious twigs, in short, their dinner, grows on riverbanks, those who live by eating them search for them there. That is why, with the exception of birds and a few animals such as wild cats, pythons and snow leopards, the heights are free of beasts of prey. Even the yak, who takes the place of the cow, does not climb so high very frequently or in large numbers. One or two mountain goats one sees occasionally, but nothing larger, and so our night was free of any dramatic experience. But this was amply compensated for by the piercing cold that possessed and shook our bodies in the early dawn. Sleep was out of the question, so I sat up, and wrapping all the blankets of my bedding around me, watched and listened. The stillness was intense—like a drum whose skin had been so stretched that even breathing on it would make it groan. I felt hemmed in by the piercing soundlessness from every direction. Now and then, like an explosion, came the crackling of some dry autumn leaves as a soft-footed wild cat leaped on them from the branch of a tree not far away. That sound very soon sank like a stone in the ever-rising tide of stillness. Slowly, one by one, the stars set. The rising tide of mystery that was reigning everywhere deepened, when like the shaking of lances something shivered in the eagles' eyrie. There was no doubt now that the day was breaking. Again rose the same sound from the same place. The eagles were preening their wings as a man stretches himself before fully waking from sleep. Now I could hear a rustle near by that I thought must be the two eagles coming forward on the front ledge of their nest. Soon came other noises. Storks flew by overhead; strange birds like cranes shouldered the sky. And near by the bellow of a yak tore the stillness asunder as if he had put his horn through the skin of a drum. Far down, birds called one another. At last fell a white light on the Kangchenjunga Range. Then Makalu appeared with an immense halo of opal back of his head. The lower ranges, as high as Mont Blanc, put on their vesture of milk-white glory; shapes and colours of stone and tree leaped into sight. Orchids trembled with morning dew. Now the sun, like a lion, leaped on the shoulder of the sky, and the snow-bastioned horizons bled with scarlet fire."
+        },
+        {
+          "zh": "随着黄昏降临，我们安歇在锡金一个贵族的家里。他的儿子是我们的一个朋友。在那里，我们又进一步发现了彩虹鸽的种种痕迹。彩虹鸽先前曾经到过他们家好多次；他最近一次来到这个熟悉的地方之后，吃了一些小米粒、喝了水、洗了澡。此外，他还梳理了自己的翅膀，留下了两根小小的天蓝色羽毛，那羽毛颜色很漂亮，我的朋友就保存了下来。我看到那两根羽毛，心里乐得直跳。那天夜里，我睡得非常平静和满足。我睡得好还有一个原因，就是刚德吩咐我们要好好休息，明天出发之后，我们要在丛林中过夜。",
+          "en": "Ghond and Radja, who were already awake, stood up; then the latter, a well-trained priest, chanted the Sanskrit Vedic prayer to Savitar—the Sun:"
+        },
+        {
+          "zh": "第二天夜里，我们坐在丛林深处的树顶上。我常常想起我的那位锡金朋友的家和那个家里的舒适。",
+          "en": "O thou blossom of eastern silence,"
+        },
+        {
+          "zh": "你自己想象一下，行进了整整一天，然后在危机四伏的森林中心地带一棵非常高大的菩提树上过夜是什么情景！我们花了半个多小时才找到那棵树，因为菩提树常常不长在高海拔地区，而且出于同样的原因，我们选择了那棵菩提树，我们要寻找一棵非常高大的菩提树——要是它过于细长，那对我们来说不起任何作用，因为一头大象后退撞在上面就会撞倒它。这种厚皮动物就是这样破坏一些非常粗壮的大树的。我们寻找的是一些非常粗壮的高大树木，大象的鼻子够不到上面的树枝，即使两头大象一起推撞也撞不断。",
+          "en": "Take thy ancient way untrodden of men."
+        },
+        {
+          "zh": "我们终于找到了一棵合我们心的树。拉迪亚站在刚德的肩膀上，我站在拉迪亚的肩膀上，直至我们探到像人的躯干一样粗的树枝。我爬上去，坐在一根树枝上，把绳梯从上面放下来。在丛林里，我们总是随身带着现在这种绳梯，以应付紧急情况。拉迪亚爬上来，在我身边坐下；随后，刚德爬上了树枝，坐在我们俩之间。现在，我们看到我们下面刚德刚才站过的地方不仅像煤矿的中心地带一样黑，而且还有两盏相互离得很近的绿灯闪耀。我们非常清楚那是什么。刚德愉快地大声嚷道：“要是我在下面再耽搁两分钟，那个有斑纹的家伙就会咬死我。”",
+          "en": "Go on thy dustless path of mystery,"
+        },
+        {
+          "zh": "看到猎物从身边逃脱，老虎发出了雷鸣般的吼叫，像诅咒一样鞭打着空气。一片紧张的寂静马上降临，覆盖了所有昆虫和小动物的声音。吼叫声变得低沉，渐渐远去，最后渗入了地下，似乎抓住了树根一般。",
+          "en": "Reach thou the golden throne of God,"
+        },
+        {
+          "zh": "我们稳当地坐在了树枝上，刚德把极其柔韧的绳梯拴在自己的腰上，然后又拴在我和拉迪亚的腰上，接着把剩下的部分紧紧地绑在树的主干上。我们一次让它承受一个人的重量，检验绳梯是不是牢固。这个预防措施是为了防止我们的组员睡着时滑下来掉到丛林的地上，毕竟，在睡眠中，身体放松下来，会像石头一样落下。最后，在睡意来临的时候，刚德伸出手臂给我们当枕头。",
+          "en": "And be our advocate"
+        },
+        {
+          "zh": "我们已经做好了一切必要的防范措施，所以就聚精会神地观察下面发生的事情。老虎已经从我们的树下消失了。昆虫们重又欢唱起来。当一些巨大的身影从远处的树上轻轻落下的时候，这些欢唱一次又一次地静止几秒钟。那些是花豹和黑豹，他们整个白天都在树上睡觉，夜晚来临的时候纵身跳下来捕食。",
+          "en": "Before His Silence and His compassionate speechlessness."
+        },
+        {
+          "zh": "豹子走后，青蛙呱呱叫，昆虫不停嗡嗡，猫头鹰也枭叫起来。各种喧响声像钻石一样打开了百万个晶面。各种声音跃入了各人的耳朵，就像阳光投射进无遮无拦的眼睛一样。一头野猪路过，折断了他面前的一切。很快，青蛙停止了呱呱叫；在丛林里的地上，我们听到高草和灌木丛像一个干草堆一样升起，然后随着一声叹息回落。那种柔和阴险、犹如浪花卷起的叹息声越来越近，随后……它慢慢地经过我们藏身的大树。噢，真是如释重负！原来是一条大蟒要去水坑。我们像树皮一样静静地待在树上——刚德害怕我们的呼吸声可能会把我们的位置暴露给大蟒。",
+          "en": "The prayer frightened the eagles, unaccustomed to human voices. But ere they were excited to fury, our little ritual was over and we hid ourselves under the stunted pine. The eagles, left without any breakfast, looked out and scanned the sky for a sign of their parent. They gazed below where flocks of parrots and jays flew, as small as humming-birds. Wild geese came trailing across the snowy peaks where they had spent the night on their journey southwards. Soon they too grew as small as beetles, and melted into space. Hour after hour passed, yet no sight of the big eagle! The full-fledged eaglets felt hungrier and hungrier, and began to fret in their nest. We heard a quarrel going on in the interior of the eyrie that grew in intensity and noise till one of them left home in disgust and began to climb the cliff. He went higher and higher. Up and up he walked without using his wings. By now it was past midday; we had luncheon, yet still there was no sight of the parent birds. We judged that the eagle left in the nest was the sister, for she looked smaller than the other eaglet. She sat facing the wind, peering into the distance, but she too grew downhearted. Strange though it may sound, I have yet to see a Himalayan eagle that does not sit facing the wind from the time of its birth until it learns to fly, as a sailor boy might sit looking at the sea until he takes to navigating it. About two in the afternoon, that eagle grew tired of waiting in the nest. She set out in quest of her brother, who was now perching on the top of a cliff far above. He too was facing the wind. As his sister came up, his eyes brightened. He was glad not to be alone, and the sight of her saved him from the melancholy thought of flying for food. No eagle-child have I seen being taught to fly by its parents. That is why younglings will not open their wings until driven by hunger. The parent eagles know this very well, and that is why when their babies grow up, and the time has come, they leave them and go away."
+        },
+        {
+          "zh": "过了一会儿，我们听到一两声小树枝断裂的声音，简直就像一个人打响指一样微弱。原来是一只公鹿的角被一些藤蔓缠住了。公鹿正在折断藤蔓，好让自己挣脱。公鹿刚过去，丛林就像预期的那样突然变得紧张起来。各种声音渐渐地消失了。我们同时听到的十几种不同的响声，现在只剩下了三种：昆虫的鸣叫、公鹿短促的哀号——毫无疑问，大蟒正在水坑附近扼杀他——还有头顶的风声。现在，一群大象来了，大约有五十头，他们来我们树下的地上玩耍。雌象的长声尖叫、雄象的呼噜声和小象们的奔跑声弥漫在空中。",
+          "en": "The little sister, laboriously climbed till she reached her brother's side, but alas, there was no room for two. Instead of balancing themselves on their perch, the sister's weight knocked her brother almost over. Instantly he opened his wings wide. The wind bore him up. He stretched out his talons, but too late to reach the ground. He was at least two feet up in the air already, so he flapped his wings and rose a little higher. He dipped his tail—which acted like a rudder, and swung him sideways, east, south, east. He swung over us, and we could hear the wind crooning in his wings. Just at that moment a solemn silence fell on everything; the noises of insects stopped; rabbits, if there were rabbits, hid in their holes. Even the leaves seemed to listen in silence to the wing-beats of this new monarch of the air as he sailed higher and higher. And he had to go way up, for only by going very far could he find what he sought. Sometimes eighteen hundred to three thousand feet below him, an eagle sees a hare hopping about on the ground. Then he folds his wings and roars down the air like lightning. The terrible sound of his coming almost hypnotizes the poor creature, and holds him bound to the spot, listening to his enemy's thunderous approach, and then the eagle's talons pierce him."
+        },
+        {
+          "zh": "接下来发生的事情我记不得了，因为我已经处在半睡半醒当中。在那种状态当中，我听到自己对彩虹鸽说起了鸽语，正经历着睡眠和梦境的深深的困惑。有人摇醒了我，让我万分惊讶的是，刚德轻声说道：“我再也撑不住你了。快醒醒吧！麻烦来了。一头疯狂的大象被落在了后面。这头掉队的大象一心想害人。我们没有高到他的鼻子完全够不到的地方，他要是举起鼻子再够远点，就会嗅到我们。野象既恨人又怕人，一旦嗅到我们的气味，他说不定就会整天守在这里，以便找出我们在哪里。小伙子，提高警惕。在敌人攻击之前，你要拔出警惕的剑。”",
+          "en": "Seeing her brother go off in this way, and being afraid of loneliness, the sister suddenly spread her wings too. The wind blowing from under threw her up. She also floated in the air and tacked her flight by her tail towards her comrade, and in a few minutes both were lost to sight. Now it was our turn to depart from those hills in search of our pigeon. He might have gone to Dentam. But it behooved us to search every lamasery and baronial castle that had served Gay-Neck as a landmark in his past flights."
+        },
+        {
+          "zh": "关于那头象的情况，刚德说得完全没错。在拂晓的淡光中，我可以看清一个小山似的黑影在我们的树下来回走动。他从一棵树走到另一棵树，嘎巴折断一些秋天还没有枯萎的多汁细枝。他似乎非常贪婪，一心一意吃着那些美食，一年中这个时候是很少见的。大约过了半个小时，他玩起了一种奇怪的游戏，就是把前爪搭在一棵粗树的树干上摆动他的鼻子。这使他看上去像一头远远伸展身体的猛犸。他那样长长地伸展，几乎触到了那棵树的顶端，拽掉了大树枝上面最美味的分枝。拽光了鲜嫩树枝之后，他来到紧挨着我们那棵树的一棵树边，如此这般故技重演。现在，他发现了一棵他用鼻子拽倒的细长树木，把前蹄搭在那棵可怜巴巴的弯树上，用自身的重量嘎巴一声把它踩断。他尽可能吃光了那棵树。在他这样吃早饭的时候，他的横冲直撞吓坏了鸟儿和猴子，鸟儿纷纷飞到了空中，猴子惊恐地从一棵树跑到另一棵树，嘴里含糊急速地叫着。随后，大象用脚踩在断树桩上，鼻子一直伸到了我们坐的树枝上。他刚伸过来，就发出了一声长长的尖叫，飞快地缩回了鼻子，因为所有的动物都害怕人的气味。大象独自嘟嘟囔囔，之后又把鼻子伸到了刚德的脸边。正在这时，刚德几乎对着大象的鼻子打了一个喷嚏。这吓得大象惊慌失措，他以为自己遭到了人类的围攻。他像一个受惊的恶魔一样，嗥叫着，尖叫着，飞快地穿过丛林，折断踩碎了他面前的一切。那些厚得像绿帆一样的鹦鹉飞入了天空。猴子尖叫着飞跑过一棵又一棵树。野猪和公鹿在丛林的地上惊跑起来。一时间，喧嚣声和骚动声响成了一片，乱成了一团。我们必须得等待一段时间，才敢从我们坐的地方下来，继续我们的归途。",
+          "en": ""
+        },
+        {
+          "zh": "那天晚些时候，我们幸运地遇到了一支沙漠商队，于是就骑着马回了家。尽管我们三个人累得要死，但我们看到待在丹坦我们家里鸽巢中的彩虹鸽就忘记了疲劳。噢，真开心！那天晚上睡觉前，我想起了那位喇嘛平静而自信地说：“你的鸟儿安然无恙。”",
+          "en": ""
+        },
+        {
+          "zh": "[1]印度斯坦语，又称印地-乌尔都语，为语言学家用于描述印度次大陆印地语和乌尔都语两种官方语言，同时还包括几种非规范方言，这些语言语法基本相同，有共同的基本词汇。事实上，在印度成为英国殖民地以前，印度斯坦语和乌尔都语所指完全相同。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章 追踪彩虹鸽",
+        "第五章 追踪彩虹鸽",
+        "我们下山，进入下面峡谷的荒凉地带，突然发现自己到了一个越来越昏暗的世界，尽管几乎还不到下午三点钟。这是因为我们都在高高的山峰投下的长影中行走。我们加快步伐，寒气驱使我们向前。我们一下到一千英尺多，就变得相对温暖了些，但随着夜晚飞快降临，气温又降低了，促使我们希望到一家友好的喇嘛庙寻求庇护。我们到达了那个特殊的“客栈”，那里的喇嘛慷慨大方地款待了我们。他们只是在给我们上饭和陪我们去房间的时候才跟我们说话。他们晚上都在打坐中度过。",
+        "我们住在山坡上开出的三间小石屋里，前面是一块草坪，外缘被栏杆隔开了。借着提灯的光亮，我们发现小石屋里只有草垫。然而，夜晚很快过去了，因为我们太累了，睡得像母亲怀抱里的孩子们一样。第二天凌晨四点钟左右，我听到了许多杂乱的脚步声，这使我从睡梦中完全惊醒。我钻出被窝，循声而去，很快看清了几盏明亮的灯。我走下石阶，然后又登上一段高高的石阶，来到了喇嘛庙的中央小圣堂——悬岩下面的一个巨大洞穴，三面敞开。我面前站着八位提灯的喇嘛，他们默默地放好灯，盘腿坐下，开始打坐。昏暗的灯光落在他们黄褐色的脸上和蓝色长袍上，他们脸上露出的只有安详和慈爱。",
+        "过了一会儿，住持用印度斯坦语[1]对我说道：“为所有睡眠中的人祈祷，几百年来一直是我们的传统。在黑夜的这个时刻，即使患失眠症的人，也会神志不清；因为人们在睡眠时无法拥有意识思维，所以我们祈祷永恒的爱心可以净化他们，这样他们早晨醒来的时候，就会以纯洁、善良和勇敢的思想开始新的一天。你愿意跟我们一起打坐吗？”",
+        "我欣然同意。我们坐下来，为整个人类祈祷。即使到今天，我早早醒来时，也会想起喜马拉雅山里的那些僧人，他们每天为净化所有还在睡眠中的人们的思想祈祷。",
+        "天很快就亮了。我发现自己正坐在一座山的裂缝中，我们脚边横着一道陡峭荒凉的悬崖。银铃的叮当声在阳光照射的空气中柔柔地响起；铃有的是银色的，有的是金色的，它们轻轻响起，空气中弥漫着甜美的音乐：这是喇嘛们在迎接黎明的曙光。太阳吹响了胜利的号角——光明战胜黑暗、生命战胜死亡的号角。",
+        "我在下面碰见了正在吃早饭的刚德和拉迪亚。这时，一个为我们上饭的喇嘛说：“昨天，你们的鸽子来过这里躲避。”他描述了彩虹鸽的外貌，甚至准确到鼻头的特征、大小和颜色。",
+        "刚德问：“你怎么知道我们在寻找鸽子？”",
+        "平脸喇嘛连眼睫毛都没有动，就用平淡的语气说：“我能读懂你们的想法。”",
+        "拉迪亚用急切的语气问道：“你怎么能读懂我们的想法呢？”",
+        "喇嘛回答说：“要是你每天四个小时为所有生灵的快乐向大慈大悲的观音菩萨祈祷，十二年后，他就会赐给你读懂一些人思想的能力，尤其是那些来到这里的人的思想……你的鸽子来我们这里躲避时，我们给他喂食，治好了他的恐惧症。”",
+        "“治好了恐惧症，我的天哪！”我高声叫道。",
+        "喇嘛言简意赅而肯定地说：“是的，他深受惊吓。于是，我把他捧在手里，抚摸他的头，告诉他不要害怕。后来，也就是昨天早晨，我放走了他。他再也不会受到伤害了。”",
+        "“长老，你这样说能给出理由吗？”刚德礼貌地问道。",
+        "这位圣者这样回答他：“噢，猎人中的宝石，你一定知道，无论是动物还是人，只要不被敌人吓得魂不附体，就不会受到攻击，也不会送命。我亲眼见过，兔子摆脱恐惧的时候，甚至可以逃脱猎狗和狐狸的追踪。恐惧会蒙蔽人的机智，麻痹人的神经。把自己交给恐惧的人会死在自己手里。”",
+        "“可是，长老，你是怎么治愈一只鸟的恐惧症的呢？”",
+        "对于拉迪亚的这个问题，圣者回答说：“要是你没有恐惧，你不仅可以保持思想纯净，而且你的睡眠连续几个月都不受任何噩梦的玷污，那么，无论你接触什么东西都会变得无所畏惧。你的鸽子现在没有恐惧症，因为我曾把他捧在手里，将近二十年来，我在思想、行动和梦中都不曾害怕过。目前，你的爱鸟安然无恙，再也没有什么会伤害他了。”",
+        "他说话时平静而笃定，没有加强语气，我感到彩虹鸽的确安然无恙。为了不再浪费时间，我告别了佛陀的信徒们，向南出发。要是让我说的话，那就是我坚信喇嘛们是对的。要是你每天早晨为别人祈祷，你就能使他们以纯洁、勇敢和爱开始新的一天。",
+        "此刻，我们飞快地向丹坦走去。我们一路通过了那些变得越来越炎热、越来越熟悉的地方。我们再也看不见杜鹃花了。更远的山上，把树叶染成深红色、金黄色、樱桃色和青铜色的秋天，还没有来到这里。樱桃树上还挂着果实，树上长出了厚厚的苔藓，风已经吹掉了苔藓上落的兰花花粉，兰花像你的手掌那样大，盛开着紫色和深红色的花朵。在太阳的蒸汽热中，许多白曼陀罗渗出了露滴。树木开始显得更加高大、更加可怕。竹子像一座座刺破天空的尖塔一样向上飙升。匍匐植物粗如蟒蛇般盘绕着，挡在我们前行的路上。蝉鸣声持续不断，让人难以忍受，松鸦在树林中叽叽喳喳叫个不停。偶尔会有一群绿鹦鹉扇动着翠绿色的翅膀面对太阳飞过，随后就不见了踪影。昆虫大量繁殖。巨大的天鹅绒般的黑蝴蝶蜂拥着从一朵花飞到另一朵花，数不清的小鸟捕食着无数嗡嗡叫的苍蝇。我们受到了虫子最厉害的叮咬，偶尔不得不停下来，等着让横穿而来的毒蛇过去。要不是刚德有一双训练有素的眼睛，知道动物们来往于哪一条道路，我们已经被蛇咬死或被水牛顶死十几回了。有时，刚德会把耳朵贴在地上倾听。几分钟后，他会说：“我们前面，有一群水牛过来了。我们先让他们过去吧。”很快，我们就听到刺耳的牛蹄声带着凶险的噪音从下层丛林传来，就像一把巨大的镰刀不停地砍着我们脚下的土地。然而，停下来半小时，吃过午餐之后，我们还是继续向前行进。最后，我们到达了锡金的边界，那里的小山谷闪闪发亮，挂满了正在成熟的红粟、绿色的橘子和金黄色的香蕉，山坡上金光闪闪，缀满了金盏花，金盏花上面紫罗兰闪耀着柔和的光。",
+        "正在这时，我们看到了永远难忘的一幕。我们的脚下，狭窄的马帮路上，热浪滚滚，呈现出彩虹色：热浪太大，随着色彩簌簌振动。我们刚走了几码远，突然一大群喜马拉雅野雉霹雳般飞起，随后飞进了丛林，他们的翅膀像孔雀羽毛似的在暖烘烘的空气中燃烧。我们继续向前移动。又过了几分钟，另一群鸟飞了起来，但这些鸟是土黄色的。我困惑地请刚德说明原因。",
+        "他说：“幸福的孩子啊，你看到经过这里的大篷车装满了小米吗？其中一只麻袋破了洞。在麻袋缝好之前，几把小米漏在了路上。随后，这些鸟就来啄食。我们突然碰到他们，就把他们吓得飞走了。”",
+        "“可是，智慧王冠啊，”我问，“为什么雄雉看上去那样色彩鲜艳，雌雉却是土褐色？造物主总是偏爱雄性吗？”",
+        "刚德做了如下说明：“据说，大自然给了所有的鸟儿躲避敌人的颜色。可是，难道你不明白为什么那些野鸡如此光彩照人，即使瞎子也能看见他们，把他们杀死吗？”",
+        "拉迪亚惊叫道：“瞎子能看见？”",
+        "刚德回答说：“噢，你这小小的年龄挺机警的，瞎子看不见！真正的原因是野雉都生活在树上，在地面很热之前，他们不飞下来。在我们这个炎热的印度，地面以上两英寸的空气火烧火燎的，随着上千种颜色颤动；野雉羽毛的颜色与此非常相似。当我们看着他们的时候，我们看到的不是鸟，而是多种色彩的空气，这种颜色完全把他们伪装了起来。几分钟前，我们就差点儿踩到他们身上，以为他们不过是我们脚下的道路。”",
+        "“我明白了。”拉迪亚又虔诚地说道。“可是，为什么雌雉看上去是土褐色的？他们为什么不跟雄雉一起飞呢？”",
+        "刚德毫不犹豫地回答说：“当敌人走近，对他们进行突然袭击的时候，尽管雄雉没有想到行侠仗义，但他们会飞起来抵挡敌人的子弹。雌雉的翅膀不是那么好。此外，雌雉是土地那样的颜色，所以他们会张开翅膀，掩护自己的孩子，然后趴在地上，完全把自己的身体融入那种色彩当中。当敌人离开去寻找已被杀死的雄雉的尸体的时候，雌雉就会带着孩子们逃进距离最近的灌木丛……即使她们的宝宝已经长大不跟她们在一起，母鸟还是会单独匍匐在地，趴在那里，做出保护孩子的姿势。牺牲自我已经成为她们的一个习惯，无论有没有孩子，雌雉都会习惯性地张开翅膀。我们遇到她们的时候，她们就是这样做的；后来，她们才突然意识到自己没有孩子需要保护。当我们仍然继续向她们逼近的时候，她们就逃走了，尽管她们是可怜的飞行者。”",
+        "随着黄昏降临，我们安歇在锡金一个贵族的家里。他的儿子是我们的一个朋友。在那里，我们又进一步发现了彩虹鸽的种种痕迹。彩虹鸽先前曾经到过他们家好多次；他最近一次来到这个熟悉的地方之后，吃了一些小米粒、喝了水、洗了澡。此外，他还梳理了自己的翅膀，留下了两根小小的天蓝色羽毛，那羽毛颜色很漂亮，我的朋友就保存了下来。我看到那两根羽毛，心里乐得直跳。那天夜里，我睡得非常平静和满足。我睡得好还有一个原因，就是刚德吩咐我们要好好休息，明天出发之后，我们要在丛林中过夜。",
+        "第二天夜里，我们坐在丛林深处的树顶上。我常常想起我的那位锡金朋友的家和那个家里的舒适。",
+        "你自己想象一下，行进了整整一天，然后在危机四伏的森林中心地带一棵非常高大的菩提树上过夜是什么情景！我们花了半个多小时才找到那棵树，因为菩提树常常不长在高海拔地区，而且出于同样的原因，我们选择了那棵菩提树，我们要寻找一棵非常高大的菩提树——要是它过于细长，那对我们来说不起任何作用，因为一头大象后退撞在上面就会撞倒它。这种厚皮动物就是这样破坏一些非常粗壮的大树的。我们寻找的是一些非常粗壮的高大树木，大象的鼻子够不到上面的树枝，即使两头大象一起推撞也撞不断。",
+        "我们终于找到了一棵合我们心的树。拉迪亚站在刚德的肩膀上，我站在拉迪亚的肩膀上，直至我们探到像人的躯干一样粗的树枝。我爬上去，坐在一根树枝上，把绳梯从上面放下来。在丛林里，我们总是随身带着现在这种绳梯，以应付紧急情况。拉迪亚爬上来，在我身边坐下；随后，刚德爬上了树枝，坐在我们俩之间。现在，我们看到我们下面刚德刚才站过的地方不仅像煤矿的中心地带一样黑，而且还有两盏相互离得很近的绿灯闪耀。我们非常清楚那是什么。刚德愉快地大声嚷道：“要是我在下面再耽搁两分钟，那个有斑纹的家伙就会咬死我。”",
+        "看到猎物从身边逃脱，老虎发出了雷鸣般的吼叫，像诅咒一样鞭打着空气。一片紧张的寂静马上降临，覆盖了所有昆虫和小动物的声音。吼叫声变得低沉，渐渐远去，最后渗入了地下，似乎抓住了树根一般。",
+        "我们稳当地坐在了树枝上，刚德把极其柔韧的绳梯拴在自己的腰上，然后又拴在我和拉迪亚的腰上，接着把剩下的部分紧紧地绑在树的主干上。我们一次让它承受一个人的重量，检验绳梯是不是牢固。这个预防措施是为了防止我们的组员睡着时滑下来掉到丛林的地上，毕竟，在睡眠中，身体放松下来，会像石头一样落下。最后，在睡意来临的时候，刚德伸出手臂给我们当枕头。",
+        "我们已经做好了一切必要的防范措施，所以就聚精会神地观察下面发生的事情。老虎已经从我们的树下消失了。昆虫们重又欢唱起来。当一些巨大的身影从远处的树上轻轻落下的时候，这些欢唱一次又一次地静止几秒钟。那些是花豹和黑豹，他们整个白天都在树上睡觉，夜晚来临的时候纵身跳下来捕食。",
+        "豹子走后，青蛙呱呱叫，昆虫不停嗡嗡，猫头鹰也枭叫起来。各种喧响声像钻石一样打开了百万个晶面。各种声音跃入了各人的耳朵，就像阳光投射进无遮无拦的眼睛一样。一头野猪路过，折断了他面前的一切。很快，青蛙停止了呱呱叫；在丛林里的地上，我们听到高草和灌木丛像一个干草堆一样升起，然后随着一声叹息回落。那种柔和阴险、犹如浪花卷起的叹息声越来越近，随后……它慢慢地经过我们藏身的大树。噢，真是如释重负！原来是一条大蟒要去水坑。我们像树皮一样静静地待在树上——刚德害怕我们的呼吸声可能会把我们的位置暴露给大蟒。",
+        "过了一会儿，我们听到一两声小树枝断裂的声音，简直就像一个人打响指一样微弱。原来是一只公鹿的角被一些藤蔓缠住了。公鹿正在折断藤蔓，好让自己挣脱。公鹿刚过去，丛林就像预期的那样突然变得紧张起来。各种声音渐渐地消失了。我们同时听到的十几种不同的响声，现在只剩下了三种：昆虫的鸣叫、公鹿短促的哀号——毫无疑问，大蟒正在水坑附近扼杀他——还有头顶的风声。现在，一群大象来了，大约有五十头，他们来我们树下的地上玩耍。雌象的长声尖叫、雄象的呼噜声和小象们的奔跑声弥漫在空中。",
+        "接下来发生的事情我记不得了，因为我已经处在半睡半醒当中。在那种状态当中，我听到自己对彩虹鸽说起了鸽语，正经历着睡眠和梦境的深深的困惑。有人摇醒了我，让我万分惊讶的是，刚德轻声说道：“我再也撑不住你了。快醒醒吧！麻烦来了。一头疯狂的大象被落在了后面。这头掉队的大象一心想害人。我们没有高到他的鼻子完全够不到的地方，他要是举起鼻子再够远点，就会嗅到我们。野象既恨人又怕人，一旦嗅到我们的气味，他说不定就会整天守在这里，以便找出我们在哪里。小伙子，提高警惕。在敌人攻击之前，你要拔出警惕的剑。”",
+        "关于那头象的情况，刚德说得完全没错。在拂晓的淡光中，我可以看清一个小山似的黑影在我们的树下来回走动。他从一棵树走到另一棵树，嘎巴折断一些秋天还没有枯萎的多汁细枝。他似乎非常贪婪，一心一意吃着那些美食，一年中这个时候是很少见的。大约过了半个小时，他玩起了一种奇怪的游戏，就是把前爪搭在一棵粗树的树干上摆动他的鼻子。这使他看上去像一头远远伸展身体的猛犸。他那样长长地伸展，几乎触到了那棵树的顶端，拽掉了大树枝上面最美味的分枝。拽光了鲜嫩树枝之后，他来到紧挨着我们那棵树的一棵树边，如此这般故技重演。现在，他发现了一棵他用鼻子拽倒的细长树木，把前蹄搭在那棵可怜巴巴的弯树上，用自身的重量嘎巴一声把它踩断。他尽可能吃光了那棵树。在他这样吃早饭的时候，他的横冲直撞吓坏了鸟儿和猴子，鸟儿纷纷飞到了空中，猴子惊恐地从一棵树跑到另一棵树，嘴里含糊急速地叫着。随后，大象用脚踩在断树桩上，鼻子一直伸到了我们坐的树枝上。他刚伸过来，就发出了一声长长的尖叫，飞快地缩回了鼻子，因为所有的动物都害怕人的气味。大象独自嘟嘟囔囔，之后又把鼻子伸到了刚德的脸边。正在这时，刚德几乎对着大象的鼻子打了一个喷嚏。这吓得大象惊慌失措，他以为自己遭到了人类的围攻。他像一个受惊的恶魔一样，嗥叫着，尖叫着，飞快地穿过丛林，折断踩碎了他面前的一切。那些厚得像绿帆一样的鹦鹉飞入了天空。猴子尖叫着飞跑过一棵又一棵树。野猪和公鹿在丛林的地上惊跑起来。一时间，喧嚣声和骚动声响成了一片，乱成了一团。我们必须得等待一段时间，才敢从我们坐的地方下来，继续我们的归途。",
+        "那天晚些时候，我们幸运地遇到了一支沙漠商队，于是就骑着马回了家。尽管我们三个人累得要死，但我们看到待在丹坦我们家里鸽巢中的彩虹鸽就忘记了疲劳。噢，真开心！那天晚上睡觉前，我想起了那位喇嘛平静而自信地说：“你的鸟儿安然无恙。”",
+        "[1]印度斯坦语，又称印地-乌尔都语，为语言学家用于描述印度次大陆印地语和乌尔都语两种官方语言，同时还包括几种非规范方言，这些语言语法基本相同，有共同的基本词汇。事实上，在印度成为英国殖民地以前，印度斯坦语和乌尔都语所指完全相同。"
+      ],
+      "en_paragraphs": [
+        "# Chapter Four Gay-Neck in the Himalayas",
+        "Chapter Four Gay-Neck in the Himalayas",
+        "Since the rain and the heat in the plains proved excessive, my family decided to take us to the Himalayas. If you take a map of India, you will find that in its northeast corner is a town called Darjeeling, standing almost face to face with Mount Everest, the highest peak in the world. After travelling, not too fast, by caravan, several days from Darjeeling, my family, myself and my two pigeons reached the little village of Dentam. There we were ten thousand feet above sea-level. At such a height an American mountain or the Alps would have at least some snow, but in India, which is in the tropics, and on the Himalayas, hardly thirty degrees north of the equator, the snowline does not commence under ten thousand feet, and the jungle of the foot-hills, abounding with animals, is so cold after September that all its denizens migrate southwards.",
+        "Let me give you just a slight picture of our setting. Our house of stone and mud overlooked small valleys where tea was grown. Beyond, between serried ridges that struck out in harsh but majestic curves, were valleys full of rice-fields, maize, and fruit orchards. Farther on rose the dark evergreen-clad precipices over which reared thousands of feet of pure white ranges, the Kangchenjunga, the peak Makalu, and the Everest ranges. In the first flush of dawn they looked white; but as the light grew in brightness and the sun rose higher, peak after peak defined itself, not far off on the horizon, but piercing the very middle of the sky whence poured a flood of crimson light like the very blood of benediction.",
+        "One usually sees the Himalayas best in the early morning, for they are covered with clouds during the rest of the day. Hindus, who are religious people, get up in good time to behold the sublime hills and to pray to God. Can there be a better setting to prayers than those mountains most of whose peaks yet remain unexplored and untrodden by man? Their inviolate sanctity is something precious that remains a perpetual symbol of divinity. Heights like that of the Everest are symbols of the highest reality—GOD. They are symbolic of God's mystery, too, for with the exception of the early morning they are, as I have said, shrouded with clouds all day. Foreigners who come to India imagine they would like to see them all the time; but let no one complain, for he who has beheld Everest in its morning grandeur and awe-inspiring glory will say: \"It is too sublime to be gazed at all day long. None could bear it continually before his eyes.\"",
+        "In July those early-morning views of the Everest are not vouchsafed us every day, for it is the month of rain. All the ranges lie in the grip of the most devastating blizzards. Once in a while, above the battle of storms and driven snow, the peaks appear—a compact mass of hard ice and white fire. They glow intensely in the sunlight, while at their feet the snow-clouds whirl and fall like fanatical dervishes dancing frenziedly before their terrible god.",
+        "During the summer my friend Radja and our teacher in jungle lore, old Ghond, came to visit our home. Radja was about sixteen years old, already a Brahmin priest, and Ghond we always called old, for none knew his age. Both Radja and I were handed over to that most competent of hunters for the purpose of studying under his guidance the secrets of jungle and animal life. Since I have described them in my other books, I need not repeat myself here.",
+        "As soon as we had settled down in Dentam, I began to train my pigeons in the art of direction. Whenever we had a clear day we climbed all the forenoon toward the higher peaks amid ilexes and balsam forests, and released our birds from some monastery roof or from the house of a nobleman. And towards evening, when we returned home, we invariably found Gay-Neck and his mother there before us.",
+        "We had hardly half a dozen clear days during the whole month of July, but under the guidance of the almost omniscient Ghond, and with my friend Radja, we travelled very far in a short time. We visited and stayed with all classes of the mountain folk, who looked much like Chinese. Their manners were elegant and their hospitality was generous. Of course, we took the pigeons with us, sometimes in a cage but most of the time under our tunics. Though we were frequently soaked with rain, Gay-Neck and his mother were religiously guarded from the weather.",
+        "Towards the end of July we made a journey beyond every lamasery (monastery) and baron's castle of Sikkim that we three human beings and the two pigeons had seen and known. We passed Singalila, where there was a nice little lamasery, on towards Phalut and the Unknown. At last we reached the homeland of the eagles. Around us were bare granite cliffs surrounded by firtrees and stunted pines; before us to the north lay the Kangchenjunga and the Everest ranges. Here, on the edge of an abyss, we released our two birds. In that exhilarating air they flew like children running from school at the end of the day. Gay-Neck's mother flew far upwards in order to show her son the sublime heights.",
+        "After the two birds had flown away, we three men talked of what they might be seeing as they sped above the altitudes. Before them, no doubt, rose the twin peaks of the Kangchenjunga group, slightly lower than Mount Everest but just as impeccable and austere as that immaculate peak untrodden still by the feet of men. That fact roused profound emotions in us. We saw the mountain in the distance, just for a few minutes, like a mirror before the Face of God, and I said to myself: \"O thou summit of sanctity, thou inviolate and eternal, may no man tarnish thee, nor may any mortal stain thy purity even by his slightest touch. May thou remain forever unvanquished, O thou backbone of the universe, and measurement of immortality.\"",
+        "But I have brought you so high not to tell you about mountains, but of an adventure that befell us there. Now that Gay-Neck and his mother had flown, we gave up watching them and went in quest of an eagle's nest that was on a neighbouring cliff. The Himalayan eagle is brown with a soft golden glow, and though very beautiful to look at—it is in perfect proportion of beauty with strength—yet it is a fierce beast of prey.",
+        "But at first on this particular afternoon we encountered nothing savage. On the contrary, we found two fluffy white eaglets in an eyrie. They looked as engaging as new-born babes. The southern wind was blowing right in their eyes, but they did not mind it. It is in the nature of the Himalayan eagle to build his nest facing the direction of the wind. Why? No one knows. Apparently the bird likes to face that which he floats up on.",
+        "The younglings were nearly three weeks old, for they were already shedding their birthday cotton-like appearance, and had begun to grow real plumage. Their talons were sharp enough for their age, and their beaks hard and keen.",
+        "An eagle's eyrie is open and large. Its entrance-ledge—that is to say, landing-place—is about six or seven feet wide, and quite clean. But within, where it is dark and narrow, there is a perfect litter of twigs, branches, and a little of the hair and feathers of victims, every other part of their prey being devoured by the eaglets. The parents devour most of the bones, hair and feathers with the meat.",
+        "Though the surrounding country was clad in stunted pine trees, yet it was full of bird noises. Also, strange insects buzzed in the firtrees. Jewelled flies fluttered on blue wings over mauve orchids, and enormous rhododendrons glowed in sizes sometimes as large as the moon. Now and then a wild cat called, apparently talking in his noonday sleep.",
+        "Suddenly Ghond told us to run a dozen yards and hide in a bush. Hardly had we done so when the noises about us began to subside. In another sixty seconds the insects stopped their buzzing, the birds ceased to call, and even the trees seemed to grow still with expectation. In the air slowly rose the thin whistle of something. In a few moments it fell into a lower key. Hard upon it came a weird noise almost sounding like a shriek, and a giant bird flew down to the eagle's eyrie. The wind was still whistling in its wings. By its size Ghond thought it was the mother of the two babies. She remained still in the air till the eaglets withdrew into the inner recesses of their home. From her talons hung something well skinned, like a large rabbit. She landed, dropping her prey on the ledge. One could see that her wings from tip to tip measured half a dozen feet. She folded them as a man folds a paper; then, seeing that her children were coming towards her, she drew in her talons lest they pierce their unarmoured tender flesh. Now she hobbled like a cripple. The two little fellows ran and disappeared under her half-open wings, but they did not want to be brooded, for they were hungry. So she led them outwards to the dead rabbit, tore away some of its flesh, excluded any bone that clung to it, and gave it to them to swallow. Again, from below and all about, the insects and birds resumed their noises. We rose from our hiding and started homeward after Radja and I had extracted a promise from Ghond that he would bring us back later to see the full-fledged eaglets.",
+        "And so in a little over a month we returned. We brought with us Gay-Neck and his mother, for I wished the little fellow to fly the second time so that he would know with absolute certainty every village, lamasery, lake and river as well as the beasts, and the other birds—cranes, parrots, Himalayan herons, wild geese, divers, sparrow-hawks and swifts. On this trip we went about a hundred yards beyond the eagle's nest. The finger of autumn had already touched the rhododendrons. Their flaming petals were falling out; their long stems, many feet high, rustled in the winds. Leaves of many trees had begun to turn, and the air was full of melancholy. At about eleven, we uncaged our pigeons, who flew away into the sapphire sky that hung like a sail from the white peaks.",
+        "They had flown for about half an hour when a hawk appeared above them. It drew nearer the two pigeons and then drove at them. But the prey proved too wary; they escaped scatheless. Just as Gay- Neck and his mother were coming down swiftly to where the trees were, the hawk's mate appeared and attacked. She flew at them as her husband had done, without gaining her objective. Seeing that their prey was escaping, the male hawk cried shrilly to his mate; at that, she stopped in the air, just marking time. The pigeons, feeling safe, quickened their wing motion and flew southwards, while the two hawks followed, converging upon them from the east and the west. Wing-beat upon wing-beat, they gained on the pigeons. Their wings, shaped like a butcher's hatchet tipped off at the end, cut through the air like a storm… one, two, three—they fell like spears! Gay-Neck's mother stopped, and just floated in the air. That upset the calculation of the hawks. What to do now? Which one to fall upon? Such questioning takes time, and Gay-Neck seized the chance to change his course. Swiftly he rose higher and higher. In a few moments his example was followed by his mother, but she had lost time, and the hawks rose almost vaulting up to her. Then apparently a sudden panic seized her; she was afraid that the hawks were after her son, and in order to protect him—which was utterly unnecessary—she flew towards the two pursuers. In another minute both of those birds of prey had pounced upon her. The air was filled with a shower of feathers! The sight frightened Gay-Neck, who fell upon the nearest cliff for protection and safety. It was his mother's error that deprived her of her own life and probably imperiled that of her son.",
+        "We three human beings began a search for the cliff where Gay- Neck had fallen. It was no easy task, for the Himalayas are very treacherous. Pythons, if not tigers, were to be feared. Yet my friend Radja insisted, and Ghond the hunter agreed with him, saying that it would augment our knowledge.",
+        "We descended from the cliff that we were on and entered a narrow gorge where the raw bones lying on the ground convinced us that some beast of prey had dined on its victim the previous night. But we were not frightened, for our leader was Ghond, the most well-equipped hunter of Bengal. Very soon we began a laborious climb through clefts and crevices full of purple orchids on green moss. The odour of fir and balsam filled our nostrils. Sometimes we saw a rhododendron still in bloom. The air was cold and the climb unending. After two in the afternoon, having lunched on a handful of chola (dried beans softened in water), we reached the cliff where Gay-Neck was hiding. To our surprise we discovered that it was the eagle's nest with two eaglets—the babies of our previous visit—now full-fledged. They were sitting on the front ledge of their eyrie, while to our utter amazement we saw Gay-Neck at the farthest corner of a neighbouring ledge, cowering and weak. At our approach the eaglets came forward to attack us with their beaks. Radja, whose hand was nearest, received an awful stroke that ripped open the skin of his thumb, whence blood flowed freely. The eagles were between us and Gay-Neck, and there was nothing to be done but to climb over a higher cliff to reach him. Hardly had we gone six yards away from the nest when Ghond signed to us to hide as we had done the first time we had come. We did so with celerity, under a pine, and soon, with a soft roar in the air, one of the parent eagles drew near. In a few seconds there fell a high-pitched sound as the eagle sailed into its nest. A shiver of exquisite pleasure ran up and down my spine as her tail-feather grazed our tree and I heard that whistling mute itself.",
+        "Let me re-emphasize the fact that people who have an idea that the eagle builds its nest on an isolated, inaccessible cliff are mistaken. A powerful bird or beast does not have to be so careful in choosing its home. It can afford to be negligent. The nest of such a gigantic bird must have as its first requirement space so that it can open and shut its wings in the outer court of its home, and a place so spacious cannot be too inaccessible. Next, the eagle has no knack at building nests. It chooses a ledge that juts out of a cliff-cavern where nature has already performed two-thirds of the task. The last third is done by the birds themselves, and it merely consists in getting branches, leaves, and blades of grass together as a rough bed where the eggs may be laid and hatched.",
+        "All those details we gathered as we crawled out of our hiding place and examined—for the second time—the eyrie from a distance. There was no doubt that they were our old friends—the two babies—grown big, and their mother. She, even now though they were grown up, drew in her talons as a matter of habit lest they hurt her children. But it was momentary; after she had made sure that they were racing to meet her, she opened them and stood firmly on the outer ledge. The eaglets, though they should not be called so now that they were full-fledged, rushed forward and took shelter under her wide-spread wings. But the little beasts did not stay there long; they did not want to be loved; they were very hungry; they wanted something to eat, and alas, she had brought nothing. At that, they turned from her and sat facing the wind, waiting.",
+        "At Ghond's signal we all three rose and began to climb. In the course of another hour we had crawled in lizard-like silence over the roof of the eagles' nest. Just as I passed over it, an abominable odour of bones and drying flesh greeted my nostrils. That proved that the eagle—king of birds though he is—is not so clean and tidy as a pigeon. I, for one, prefer a pigeon's nest to an eagle's eyrie.",
+        "Soon we reached Gay-Neck and tried to put him in his cage. He was glad to see us, but fought shy of the cage. Since it was getting late, I gave him some lentils to eat. Just about the middle of his meal, seeing him deeply absorbed in eating, I made an effort to grab him with my hand. That frightened the poor bird, and he flew away. The noise of his flight brought the mother eagle out of the inner recess of her nest. She looked out, her beak quivering and her wings almost opening for flight. At once all the jungle noises below were stilled, and she sailed away. We felt that all was over for Gay-Neck. Suddenly a shadow fell upon him. I thought it was the eagle pouncing; however, it rested on him only a moment and then receded, but he had had the fright of his life, and he flew away, driven by sheer terror, in a zigzag course, far beyond our sight.",
+        "I was convinced that we had lost Gay-Neck. But Ghond insisted that we would find the bird in a day or two, so we decided to wait and spend our time there.",
+        "Night came on apace, and we sought shelter under some pines. The next morning we were told by Ghond that the day had come for the young eagles to fly. He concluded: \"Eagles never give their children lessons in flight. They know when their eaglets are ready for it. Then the parents leave for ever.\"",
+        "All that day the parent eagle did not re-visit her nest. When night came again her children gave up all hope of her return, and withdrew into the inner part of their home. It proved a memorable night for us. We were so far up that we were quite sure of no attack by a four-footed beast of prey. Tigers and leopards go downwards, not that they fear the heights, but because, like all animals, they follow their food. Antelopes, deer, water buffalo and wild boars graze where valleys and jungle-growth are plentiful, and since they go where grass, sapling, luscious twigs, in short, their dinner, grows on riverbanks, those who live by eating them search for them there. That is why, with the exception of birds and a few animals such as wild cats, pythons and snow leopards, the heights are free of beasts of prey. Even the yak, who takes the place of the cow, does not climb so high very frequently or in large numbers. One or two mountain goats one sees occasionally, but nothing larger, and so our night was free of any dramatic experience. But this was amply compensated for by the piercing cold that possessed and shook our bodies in the early dawn. Sleep was out of the question, so I sat up, and wrapping all the blankets of my bedding around me, watched and listened. The stillness was intense—like a drum whose skin had been so stretched that even breathing on it would make it groan. I felt hemmed in by the piercing soundlessness from every direction. Now and then, like an explosion, came the crackling of some dry autumn leaves as a soft-footed wild cat leaped on them from the branch of a tree not far away. That sound very soon sank like a stone in the ever-rising tide of stillness. Slowly, one by one, the stars set. The rising tide of mystery that was reigning everywhere deepened, when like the shaking of lances something shivered in the eagles' eyrie. There was no doubt now that the day was breaking. Again rose the same sound from the same place. The eagles were preening their wings as a man stretches himself before fully waking from sleep. Now I could hear a rustle near by that I thought must be the two eagles coming forward on the front ledge of their nest. Soon came other noises. Storks flew by overhead; strange birds like cranes shouldered the sky. And near by the bellow of a yak tore the stillness asunder as if he had put his horn through the skin of a drum. Far down, birds called one another. At last fell a white light on the Kangchenjunga Range. Then Makalu appeared with an immense halo of opal back of his head. The lower ranges, as high as Mont Blanc, put on their vesture of milk-white glory; shapes and colours of stone and tree leaped into sight. Orchids trembled with morning dew. Now the sun, like a lion, leaped on the shoulder of the sky, and the snow-bastioned horizons bled with scarlet fire.",
+        "Ghond and Radja, who were already awake, stood up; then the latter, a well-trained priest, chanted the Sanskrit Vedic prayer to Savitar—the Sun:",
+        "O thou blossom of eastern silence,",
+        "Take thy ancient way untrodden of men.",
+        "Go on thy dustless path of mystery,",
+        "Reach thou the golden throne of God,",
+        "And be our advocate",
+        "Before His Silence and His compassionate speechlessness.",
+        "The prayer frightened the eagles, unaccustomed to human voices. But ere they were excited to fury, our little ritual was over and we hid ourselves under the stunted pine. The eagles, left without any breakfast, looked out and scanned the sky for a sign of their parent. They gazed below where flocks of parrots and jays flew, as small as humming-birds. Wild geese came trailing across the snowy peaks where they had spent the night on their journey southwards. Soon they too grew as small as beetles, and melted into space. Hour after hour passed, yet no sight of the big eagle! The full-fledged eaglets felt hungrier and hungrier, and began to fret in their nest. We heard a quarrel going on in the interior of the eyrie that grew in intensity and noise till one of them left home in disgust and began to climb the cliff. He went higher and higher. Up and up he walked without using his wings. By now it was past midday; we had luncheon, yet still there was no sight of the parent birds. We judged that the eagle left in the nest was the sister, for she looked smaller than the other eaglet. She sat facing the wind, peering into the distance, but she too grew downhearted. Strange though it may sound, I have yet to see a Himalayan eagle that does not sit facing the wind from the time of its birth until it learns to fly, as a sailor boy might sit looking at the sea until he takes to navigating it. About two in the afternoon, that eagle grew tired of waiting in the nest. She set out in quest of her brother, who was now perching on the top of a cliff far above. He too was facing the wind. As his sister came up, his eyes brightened. He was glad not to be alone, and the sight of her saved him from the melancholy thought of flying for food. No eagle-child have I seen being taught to fly by its parents. That is why younglings will not open their wings until driven by hunger. The parent eagles know this very well, and that is why when their babies grow up, and the time has come, they leave them and go away.",
+        "The little sister, laboriously climbed till she reached her brother's side, but alas, there was no room for two. Instead of balancing themselves on their perch, the sister's weight knocked her brother almost over. Instantly he opened his wings wide. The wind bore him up. He stretched out his talons, but too late to reach the ground. He was at least two feet up in the air already, so he flapped his wings and rose a little higher. He dipped his tail—which acted like a rudder, and swung him sideways, east, south, east. He swung over us, and we could hear the wind crooning in his wings. Just at that moment a solemn silence fell on everything; the noises of insects stopped; rabbits, if there were rabbits, hid in their holes. Even the leaves seemed to listen in silence to the wing-beats of this new monarch of the air as he sailed higher and higher. And he had to go way up, for only by going very far could he find what he sought. Sometimes eighteen hundred to three thousand feet below him, an eagle sees a hare hopping about on the ground. Then he folds his wings and roars down the air like lightning. The terrible sound of his coming almost hypnotizes the poor creature, and holds him bound to the spot, listening to his enemy's thunderous approach, and then the eagle's talons pierce him.",
+        "Seeing her brother go off in this way, and being afraid of loneliness, the sister suddenly spread her wings too. The wind blowing from under threw her up. She also floated in the air and tacked her flight by her tail towards her comrade, and in a few minutes both were lost to sight. Now it was our turn to depart from those hills in search of our pigeon. He might have gone to Dentam. But it behooved us to search every lamasery and baronial castle that had served Gay-Neck as a landmark in his past flights."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 目 录",
-    "献给苏雷什·钱德拉·巴纳吉先生",
-    "第一部",
-    "第一章 彩虹鸽降生",
-    "第二章 彩虹鸽接受教育",
-    "第三章 训练方向感",
-    "第四章 喜马拉雅山上的彩虹鸽",
-    "第五章 追踪彩虹鸽",
-    "第六章 彩虹鸽出走",
-    "第七章 彩虹鸽的故事",
-    "第八章 彩虹鸽的冒险历程（续）",
-    "第二部",
-    "第一章 彩虹鸽战前训练",
-    "第二章 战前训练（续）",
-    "第三章 彩虹鸽求偶",
-    "第四章 战争召唤彩虹鸽",
-    "第五章 第二次冒险",
-    "第六章 刚德去侦察",
-    "第七章 彩虹鸽讲述如何送情报",
-    "第八章 治愈仇恨和恐惧",
-    "第九章 喇嘛的智慧"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "书名页",
-    "GAY-NECK, THE STORY OF A PIGEON",
-    "DHAN GOPAL MUKERJI"
-  ],
-  "zh_text": "# 目 录\n\n献给苏雷什·钱德拉·巴纳吉先生\n\n第一部\n\n第一章 彩虹鸽降生\n\n第二章 彩虹鸽接受教育\n\n第三章 训练方向感\n\n第四章 喜马拉雅山上的彩虹鸽\n\n第五章 追踪彩虹鸽\n\n第六章 彩虹鸽出走\n\n第七章 彩虹鸽的故事\n\n第八章 彩虹鸽的冒险历程（续）\n\n第二部\n\n第一章 彩虹鸽战前训练\n\n第二章 战前训练（续）\n\n第三章 彩虹鸽求偶\n\n第四章 战争召唤彩虹鸽\n\n第五章 第二次冒险\n\n第六章 刚德去侦察\n\n第七章 彩虹鸽讲述如何送情报\n\n第八章 治愈仇恨和恐惧\n\n第九章 喇嘛的智慧",
-  "en_text": "# Chapter_02\n\n书名页\n\nGAY-NECK, THE STORY OF A PIGEON\n\nDHAN GOPAL MUKERJI"
+  ]
 }

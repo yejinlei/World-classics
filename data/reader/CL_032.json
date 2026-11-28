@@ -4,240 +4,1670 @@
   "title_en": "王子与贫儿",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# Preface"
+      "chapter_idx": 1,
+      "title_zh": "第二章 汤姆的幼年时代",
+      "title_en": "Preface",
+      "pairs": [
+        {
+          "zh": "# 第二章 汤姆的幼年时代",
+          "en": "# Preface"
+        },
+        {
+          "zh": "我们现在跳过若干年，来谈谈以后的事情吧。",
+          "en": "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it."
+        },
+        {
+          "zh": "当时伦敦已有一千五百年的历史，以那时候的规模而论，要算是一个大城市了。全城有十万居民——有人认为比这还要多一倍。街道都很狭窄、弯曲而肮脏，尤其是汤姆·康第所住的那一带离伦敦桥不远的地方。那儿的房屋都是木头建筑的，第二层楼突出于第一层之外，第三层又把它的胳臂肘伸出第二层的范围。房子盖得越高，上面的面积也就越大。房屋的骨架是用结实的木料钉成交叉的形式，中间加上一些牢靠的材料，外面再涂上一层灰泥。房屋的主人按照各自的脾性把屋梁漆成红色、蓝色或黑色，这就使得那些房屋显出一副很雅致的气派。窗户都很小，嵌着菱形的小玻璃；窗扇都像屋门那样，是向外开的，装的枢纽也像门上的一样。",
+          "en": "THE AUTHOR"
+        },
+        {
+          "zh": "汤姆的父亲所住的房子，在布丁巷外面一个名叫垃圾大院的肮脏小死巷里面。那所房子又小又破，东歪西倒，里面却挤满了一些穷得要命的人家。康第那一窝在三层楼上占着一个房间。母亲和父亲在一个角落里有一张也算是床的床铺；可是汤姆和他的祖母，还有他的两个姐姐——白特和南恩，却不受拘束——全部的地板都归他们享用，他们爱在哪儿睡就在哪儿睡。屋里有一两条破得不像样的毯子，还有几捆又旧又脏的稻草，可是要把这些东西叫作床铺，似乎不大妥当，因为它们是乱七八糟的；每天早晨，这些东西老是整个儿被踢成一大堆，到了晚上，大家再把它们从这一堆里挑出来使用。",
+          "en": ""
+        },
+        {
+          "zh": "白特和南恩都是十五岁——一对双胞胎。她们是心肠很好的姑娘，满身肮脏，穿得非常破烂，愚昧透顶。她们的母亲也和她们相似。可是父亲和祖母简直是一对恶魔。他们只要有酒喝，就喝得烂醉；然后他们就互相打架，或是碰上谁就和谁相打；无论醉与不醉，他们老是咒骂不休。约翰·康第是个小偷，他母亲是个乞丐。他们把孩子们都教成了叫花子，可是还没有能够把他们变成小偷。在这所房子里住着的乌七八糟的穷人当中，有一位善良的老神父，可是他并不属于他们那一伙。国王给了他一点点极微薄的养老金，把他从家里一下子撵了出来；他常爱把孩子们叫到一边，暗自教他们一些正当的行为。安德鲁神父教给汤姆一点拉丁文，并且还教他读书写字；他本想把这些东西也教给那两个姑娘，可是她们害怕朋友们的嘲笑，因为如果她们俩要有那些稀奇的学问，朋友们是绝不会容忍的。",
+          "en": ""
+        },
+        {
+          "zh": "整个垃圾大院里乱哄哄的一窝正和康第家里一模一样。酗酒、胡闹和吵嘴在那儿是家常便饭，每天晚上都是如此，而且几乎是通宵达旦。在那一带，打破脑袋和饥饿是同样寻常的事情，可是小汤姆并不觉得不愉快。他的日子过得很苦，可是他自己并不知道。他那种生活和垃圾大院所有的孩子过的是一样的，因此他也就以为那是合适的、舒服的生活。他晚上空手回家的时候，知道他父亲首先就要骂他一顿，再揍他一顿，等他父亲打骂够了之后，祖母又要再来一遍，而且更加厉害；他还知道，到了深夜，他那饿着肚子的母亲就要偷偷地溜到他身边来，把她宁肯自己挨饿也要给他省下来的一点儿半点儿可怜的面包皮或残屑拿给他吃，虽然她常因这种大逆不道的行为被发觉而要挨她的丈夫一顿毒打。",
+          "en": ""
+        },
+        {
+          "zh": "反正汤姆的生活是过得很顺当的，尤其是在夏天。他只去讨到够他自己活命的东西，因为禁止行乞的法律很严厉，刑罚也很重；所以他把许多时间用来听安德鲁神父讲那些关于巨人和仙女，矮子和妖怪，以及妖魔盘踞城堡，气派的国王和王子的迷人的古老故事和传说。他脑子里渐渐装满了这些稀奇的事情，于是有许多个晚上，当他在黑暗中躺在他那薄薄的、发臭的稻草上，又倦又饿，挨过鞭打之后还在疼痛的时候，他就展开他的想象力，津津有味地给他自己描绘着一座王宫里的一位娇养的王子那种惬意的生活，因此不久就把他的痛楚都忘记了。后来就有一种愿望日夜在他心中萦绕，那就是要亲眼看见一个真正的王子。有一次，他向那些垃圾大院的玩伴谈这桩心事；可是他们非常刻薄地嘲笑他，挖苦他，以致他从此以后情愿把他的梦想留在自己心里。",
+          "en": ""
+        },
+        {
+          "zh": "他常常读神父的古书，并且还请他讲解，再把那里面所说的加以渲染。后来由于梦想和读书的结果，他心理上起了一些变化。他的梦中人物都非常漂亮，以致他渐渐地为他自己的破烂衣服和满身的肮脏而感到痛心，并且还希望自己能干净一些，穿得好一些。他还是照常到泥潭里去玩，并且也玩得很痛快；他也到泰晤士河里去拍水玩，却不像过去那样只是为了游戏，而是因为河水可以把他身上和脸上洗干净，使他开始发现了它的另一种价值。",
+          "en": ""
+        },
+        {
+          "zh": "汤姆经常可以看到契普赛街的五月柱周围和市集上有些活动；间或逢着某一位不幸的要人由陆路或水路被押解到伦敦塔去的时候，他和伦敦其余的人还有机会看到军队的行列在街上通过。某年夏季有一天，他还在史密斯菲尔德区看见不幸的爱恩·艾斯裘和三个男人被绑在火刑柱上烧死，并且还听见一位前任主教给他们讲道，可是他对这位主教所讲的话并不感兴趣。是呀，汤姆的生活大体上是花样够多，也很愉快的。",
+          "en": ""
+        },
+        {
+          "zh": "后来汤姆所读的关于王子生活的书和他在这方面的梦想竟对他产生了那么强烈的影响，以至于他不知不觉地扮演起王子来了。他的谈话和举动变得特别斯文而有宫廷派头，使他那些亲密的朋友非常羡慕，也觉得非常好玩儿。于是这时候，汤姆在这些年轻小伙子当中的威信一天天增长了；后来他在他们心目中终于成了一个超凡出众的人物，大家对他都怀着一种敬畏的心理。他似乎知道得真多呀！他居然能做出和说出那许多了不起的事情！而且，他还那么足智多谋！他说的话和他的举动，都由这些孩子报告给他们的父兄；这些人也就马上开始谈论汤姆·康第，而且把他看成一个最有才华的非凡角色。成年人把他们的疑难拿来向汤姆请教，他的解答所表现的才智每每使他们大为惊异。事实上，除了他自己家里的人以外，在他所有相识的人的心目中，他都成了一位英雄——只有他家里的人一点儿也看不出他有什么了不起的地方。",
+          "en": ""
+        },
+        {
+          "zh": "过了不久，汤姆居然暗中组织了一个小朝廷！他自己当王子，他的亲近玩伴有的当警卫，有的当宫内大臣，有的当武官，还有当侍从和宫女的，有当王室成员的。这位假扮的王子天天都按照他从书本上那些传奇故事里学来的一些繁缛的礼节接受大家的拜见，这个虚构的王国的国家大事天天都在御前会议上被提出来讨论，这位假扮的殿下天天都给他想象中的陆军、海军和总督们颁发法令。",
+          "en": ""
+        },
+        {
+          "zh": "这以后，他就穿着那身破烂衣服到街上去，讨几个小铜板，吃他那少得可怜的面包壳，再照例挨打挨骂，然后在他那一小把肮脏的稻草上躺下来，又在梦想中恢复他那虚构的荣华富贵的生活了。",
+          "en": ""
+        },
+        {
+          "zh": "然而他还是想见到一位真正的、活着的王子，亲自看他一眼。这个愿望一天又一天、一个礼拜又一个礼拜地在他心中越发强烈，直到后来，它把其他一切愿望都吞没了，终于成了他生活中的唯一热望。",
+          "en": ""
+        },
+        {
+          "zh": "一月的一天，他照例出去行乞，无精打采地在明兴巷和小东契普街一带来回地缓步走着，光着脚，冷得难受，眼睛直往食品店的橱窗里瞟，渴望吃那里面摆着的猪肉饼和其他叫人馋得要命的新花样——在他看来，这些东西都是专供天使享用的美味；这就是说，从它们的香气中判断，应该是如此——因为他从来没有走过那种好运，不曾享有和吃过这类东西。天上下着寒冷的毛毛雨，天空是阴沉的，那是个凄凉的日子。晚上汤姆回到家里，浑身湿透，又乏又饿，以致连他的父亲和祖母看了他这种倒霉的光景，也不能不表示同情——他们自有他们表示同情的方式。于是他们马上使劲赏了他一顿拳头，叫他去睡觉。有好一阵工夫，他的疼痛和饥饿，还有那所房子里正在进行着的咒骂和殴打，老使他睡不成觉；可是后来他的思绪终于飘到了老远的、神秘的地方，于是他就睡着了。他在梦中和一些戴着宝石饰品、满身金光闪闪的小王子在一起，这些王子都住在偌大的宫殿中，面前有许多仆人行着额手礼，飞快地跑去执行他们的命令。然后就像往日一样，他又梦见他自己是一个小王子了。",
+          "en": ""
+        },
+        {
+          "zh": "整夜里，他那帝王身份的荣光始终照耀着他；他在灯烛辉煌中，在大臣和贵妇当中走动，呼吸着香气，陶醉于美妙的音乐中；闪闪发光的人群一面给他让出路来，一面毕恭毕敬地向他鞠躬致敬，他就派头十足地冲这儿笑一笑，冲那儿点点头，表示答礼。",
+          "en": ""
+        },
+        {
+          "zh": "清早醒来时，他一看周围那种倒霉的情景，他那一场好梦就对他起了惯常的作用——使他那环境的肮脏鄙陋增强了一千倍。于是随之而来的就是苦痛、伤心和眼泪。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章 汤姆的幼年时代",
+        "我们现在跳过若干年，来谈谈以后的事情吧。",
+        "当时伦敦已有一千五百年的历史，以那时候的规模而论，要算是一个大城市了。全城有十万居民——有人认为比这还要多一倍。街道都很狭窄、弯曲而肮脏，尤其是汤姆·康第所住的那一带离伦敦桥不远的地方。那儿的房屋都是木头建筑的，第二层楼突出于第一层之外，第三层又把它的胳臂肘伸出第二层的范围。房子盖得越高，上面的面积也就越大。房屋的骨架是用结实的木料钉成交叉的形式，中间加上一些牢靠的材料，外面再涂上一层灰泥。房屋的主人按照各自的脾性把屋梁漆成红色、蓝色或黑色，这就使得那些房屋显出一副很雅致的气派。窗户都很小，嵌着菱形的小玻璃；窗扇都像屋门那样，是向外开的，装的枢纽也像门上的一样。",
+        "汤姆的父亲所住的房子，在布丁巷外面一个名叫垃圾大院的肮脏小死巷里面。那所房子又小又破，东歪西倒，里面却挤满了一些穷得要命的人家。康第那一窝在三层楼上占着一个房间。母亲和父亲在一个角落里有一张也算是床的床铺；可是汤姆和他的祖母，还有他的两个姐姐——白特和南恩，却不受拘束——全部的地板都归他们享用，他们爱在哪儿睡就在哪儿睡。屋里有一两条破得不像样的毯子，还有几捆又旧又脏的稻草，可是要把这些东西叫作床铺，似乎不大妥当，因为它们是乱七八糟的；每天早晨，这些东西老是整个儿被踢成一大堆，到了晚上，大家再把它们从这一堆里挑出来使用。",
+        "白特和南恩都是十五岁——一对双胞胎。她们是心肠很好的姑娘，满身肮脏，穿得非常破烂，愚昧透顶。她们的母亲也和她们相似。可是父亲和祖母简直是一对恶魔。他们只要有酒喝，就喝得烂醉；然后他们就互相打架，或是碰上谁就和谁相打；无论醉与不醉，他们老是咒骂不休。约翰·康第是个小偷，他母亲是个乞丐。他们把孩子们都教成了叫花子，可是还没有能够把他们变成小偷。在这所房子里住着的乌七八糟的穷人当中，有一位善良的老神父，可是他并不属于他们那一伙。国王给了他一点点极微薄的养老金，把他从家里一下子撵了出来；他常爱把孩子们叫到一边，暗自教他们一些正当的行为。安德鲁神父教给汤姆一点拉丁文，并且还教他读书写字；他本想把这些东西也教给那两个姑娘，可是她们害怕朋友们的嘲笑，因为如果她们俩要有那些稀奇的学问，朋友们是绝不会容忍的。",
+        "整个垃圾大院里乱哄哄的一窝正和康第家里一模一样。酗酒、胡闹和吵嘴在那儿是家常便饭，每天晚上都是如此，而且几乎是通宵达旦。在那一带，打破脑袋和饥饿是同样寻常的事情，可是小汤姆并不觉得不愉快。他的日子过得很苦，可是他自己并不知道。他那种生活和垃圾大院所有的孩子过的是一样的，因此他也就以为那是合适的、舒服的生活。他晚上空手回家的时候，知道他父亲首先就要骂他一顿，再揍他一顿，等他父亲打骂够了之后，祖母又要再来一遍，而且更加厉害；他还知道，到了深夜，他那饿着肚子的母亲就要偷偷地溜到他身边来，把她宁肯自己挨饿也要给他省下来的一点儿半点儿可怜的面包皮或残屑拿给他吃，虽然她常因这种大逆不道的行为被发觉而要挨她的丈夫一顿毒打。",
+        "反正汤姆的生活是过得很顺当的，尤其是在夏天。他只去讨到够他自己活命的东西，因为禁止行乞的法律很严厉，刑罚也很重；所以他把许多时间用来听安德鲁神父讲那些关于巨人和仙女，矮子和妖怪，以及妖魔盘踞城堡，气派的国王和王子的迷人的古老故事和传说。他脑子里渐渐装满了这些稀奇的事情，于是有许多个晚上，当他在黑暗中躺在他那薄薄的、发臭的稻草上，又倦又饿，挨过鞭打之后还在疼痛的时候，他就展开他的想象力，津津有味地给他自己描绘着一座王宫里的一位娇养的王子那种惬意的生活，因此不久就把他的痛楚都忘记了。后来就有一种愿望日夜在他心中萦绕，那就是要亲眼看见一个真正的王子。有一次，他向那些垃圾大院的玩伴谈这桩心事；可是他们非常刻薄地嘲笑他，挖苦他，以致他从此以后情愿把他的梦想留在自己心里。",
+        "他常常读神父的古书，并且还请他讲解，再把那里面所说的加以渲染。后来由于梦想和读书的结果，他心理上起了一些变化。他的梦中人物都非常漂亮，以致他渐渐地为他自己的破烂衣服和满身的肮脏而感到痛心，并且还希望自己能干净一些，穿得好一些。他还是照常到泥潭里去玩，并且也玩得很痛快；他也到泰晤士河里去拍水玩，却不像过去那样只是为了游戏，而是因为河水可以把他身上和脸上洗干净，使他开始发现了它的另一种价值。",
+        "汤姆经常可以看到契普赛街的五月柱周围和市集上有些活动；间或逢着某一位不幸的要人由陆路或水路被押解到伦敦塔去的时候，他和伦敦其余的人还有机会看到军队的行列在街上通过。某年夏季有一天，他还在史密斯菲尔德区看见不幸的爱恩·艾斯裘和三个男人被绑在火刑柱上烧死，并且还听见一位前任主教给他们讲道，可是他对这位主教所讲的话并不感兴趣。是呀，汤姆的生活大体上是花样够多，也很愉快的。",
+        "后来汤姆所读的关于王子生活的书和他在这方面的梦想竟对他产生了那么强烈的影响，以至于他不知不觉地扮演起王子来了。他的谈话和举动变得特别斯文而有宫廷派头，使他那些亲密的朋友非常羡慕，也觉得非常好玩儿。于是这时候，汤姆在这些年轻小伙子当中的威信一天天增长了；后来他在他们心目中终于成了一个超凡出众的人物，大家对他都怀着一种敬畏的心理。他似乎知道得真多呀！他居然能做出和说出那许多了不起的事情！而且，他还那么足智多谋！他说的话和他的举动，都由这些孩子报告给他们的父兄；这些人也就马上开始谈论汤姆·康第，而且把他看成一个最有才华的非凡角色。成年人把他们的疑难拿来向汤姆请教，他的解答所表现的才智每每使他们大为惊异。事实上，除了他自己家里的人以外，在他所有相识的人的心目中，他都成了一位英雄——只有他家里的人一点儿也看不出他有什么了不起的地方。",
+        "过了不久，汤姆居然暗中组织了一个小朝廷！他自己当王子，他的亲近玩伴有的当警卫，有的当宫内大臣，有的当武官，还有当侍从和宫女的，有当王室成员的。这位假扮的王子天天都按照他从书本上那些传奇故事里学来的一些繁缛的礼节接受大家的拜见，这个虚构的王国的国家大事天天都在御前会议上被提出来讨论，这位假扮的殿下天天都给他想象中的陆军、海军和总督们颁发法令。",
+        "这以后，他就穿着那身破烂衣服到街上去，讨几个小铜板，吃他那少得可怜的面包壳，再照例挨打挨骂，然后在他那一小把肮脏的稻草上躺下来，又在梦想中恢复他那虚构的荣华富贵的生活了。",
+        "然而他还是想见到一位真正的、活着的王子，亲自看他一眼。这个愿望一天又一天、一个礼拜又一个礼拜地在他心中越发强烈，直到后来，它把其他一切愿望都吞没了，终于成了他生活中的唯一热望。",
+        "一月的一天，他照例出去行乞，无精打采地在明兴巷和小东契普街一带来回地缓步走着，光着脚，冷得难受，眼睛直往食品店的橱窗里瞟，渴望吃那里面摆着的猪肉饼和其他叫人馋得要命的新花样——在他看来，这些东西都是专供天使享用的美味；这就是说，从它们的香气中判断，应该是如此——因为他从来没有走过那种好运，不曾享有和吃过这类东西。天上下着寒冷的毛毛雨，天空是阴沉的，那是个凄凉的日子。晚上汤姆回到家里，浑身湿透，又乏又饿，以致连他的父亲和祖母看了他这种倒霉的光景，也不能不表示同情——他们自有他们表示同情的方式。于是他们马上使劲赏了他一顿拳头，叫他去睡觉。有好一阵工夫，他的疼痛和饥饿，还有那所房子里正在进行着的咒骂和殴打，老使他睡不成觉；可是后来他的思绪终于飘到了老远的、神秘的地方，于是他就睡着了。他在梦中和一些戴着宝石饰品、满身金光闪闪的小王子在一起，这些王子都住在偌大的宫殿中，面前有许多仆人行着额手礼，飞快地跑去执行他们的命令。然后就像往日一样，他又梦见他自己是一个小王子了。",
+        "整夜里，他那帝王身份的荣光始终照耀着他；他在灯烛辉煌中，在大臣和贵妇当中走动，呼吸着香气，陶醉于美妙的音乐中；闪闪发光的人群一面给他让出路来，一面毕恭毕敬地向他鞠躬致敬，他就派头十足地冲这儿笑一笑，冲那儿点点头，表示答礼。",
+        "清早醒来时，他一看周围那种倒霉的情景，他那一场好梦就对他起了惯常的作用——使他那环境的肮脏鄙陋增强了一千倍。于是随之而来的就是苦痛、伤心和眼泪。"
+      ],
+      "en_paragraphs": [
+        "# Preface",
+        "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.",
+        "THE AUTHOR"
+      ]
     },
     {
-      "zh": "Contents",
-      "en": "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it."
+      "chapter_idx": 2,
+      "title_zh": "第三章 汤姆和王子的会见",
+      "title_en": "Chapter II.Tom’s Early Life",
+      "pairs": [
+        {
+          "zh": "# 第三章 汤姆和王子的会见",
+          "en": "# Chapter II.Tom’s Early Life"
+        },
+        {
+          "zh": "汤姆饿着肚子起来，又饿着肚子出去游荡，可是他心里还是忙着回想头天晚上他做的梦里那些模糊的辉煌景象。他在城里到处游荡，甚至不大注意自己在往哪儿走，也没有发觉身边发生了一些什么事情。人们拼命挤他，还有些人骂他，可是这一切对这个沉思的孩子都完全不起作用。后来他走到了邓普尔门，这是他由家里往这个方向走得最远的一次。他站住想了一会儿，然后又沉入他的幻想中，随即继续往前走，出了伦敦的城墙。河滨马路当时已经不是一条乡间的大路了，而说它是一条街道，却也很牵强；因为它虽然有一边排列着大致紧密相连的一排房屋，另一边却只有几所分散的大房子，这些大房子都是当时富有的贵族之家的大厦，前面宽大而美丽的庭园一直延伸到河边——这些庭园中现在都密密地盖满了占地若干英亩的、威严的砖石建筑物了。",
+          "en": "Let us skip a number of years."
+        },
+        {
+          "zh": "汤姆随即就发现了翠林庄。他在早前一位死了亲人的国王在那儿建的一座美丽的十字碑前休息了一会儿，然后又顺着一条幽静的、可爱的路闲逛过去，经过红衣大主教的庄严宫殿，朝着一座更雄伟、更堂皇的建筑——威斯敏斯特宫——走过去。汤姆瞪着眼睛望着那老大的一堆建筑物，望着那伸出很远的边厢，那威严的棱堡和角楼，那巨大的石造大门，上面有金漆的门栅，门前排列着许多庄严的、庞大的花岗石狮子，还有其他英国皇家的标志和表征，他简直看得满心欢喜，非常惊奇。难道他心中的愿望终于可以得到满足了吗？这儿可的确是一座国王的宫殿呀。假如老天爷愿意开恩的话，他现在岂不是有希望见到一位王子——一位有血有肉的王子了吗？",
+          "en": "London was fifteen hundred years old, and was a great town—for that day.It had a hundred thousand inhabitants—some think double as many.The streets were very narrow, and crooked, and dirty, especially in the part where Tom Canty lived, which was not far from London Bridge.The houses were of wood, with the second story projecting over the first, and the third sticking its elbows out beyond the second.The higher the houses grew, the broader they grew.They were skeletons of strong criss-cross beams, with solid material between, coated with plaster.The beams were painted red or blue or black, according to the owner's taste, and this gave the houses a very picturesque look.The windows were small, glazed with little diamond-shaped panes, and they opened outward, on hinges, like doors."
+        },
+        {
+          "zh": "那金漆大门两边都站着一个活的雕像，那就是说，一个站得笔挺的、威严的、一动也不动的士兵，从头顶到脚跟穿着全副闪亮的钢盔甲。有许多乡下人和城里来的人，为了表示尊敬，站在一段距离之外，大家等待着机会，希望偶然有王室成员出现的时候能够饱一饱眼福。豪华的马车里坐着尊贵的人物，外面还有华丽的仆从，一辆辆地从穿过皇家围墙的另外几座雄伟的大门里驶进驶出。",
+          "en": "The house which Tom's father lived in was up a foul little pocket called Offal Court, out of Pudding Lane.It was small, decayed, and rickety, but it was packed full of wretchedly poor families.Canty's tribe occupied a room on the third floor.The mother and father has a sort of bedstead in the corner；but Tom, his grandmother, and his two sisters, Bet and Nan, were not restricted—they had all the floor to themselves, and might sleep where they chose.There were the remains of a blanket or two, and some bundles of ancient and dirty straw, but these could not rightly be called beds, for they were not organised；they were kicked into a general pile, mornings, and selections made from the mass at night, for service."
+        },
+        {
+          "zh": "可怜的小汤姆穿着他那身破烂衣服走过去，他心头剧跳，希望高涨。当他畏怯而迟缓地走过那两个卫兵的时候，忽然从那金漆门栅里一眼瞟见里面有一个出色的人物，这使他几乎欢喜得大声喊叫起来。门内有一个漂亮的男孩子，他因为常进行露天游戏和运动，皮肤晒得又红又黑；他穿的衣服全是漂亮的绸缎，满身宝石闪着光彩；他腰上带着一把剑和一把匕首，都镶着宝石；脚上穿着雅致的红后跟短筒靴；头上戴着一顶华丽的深红色帽子，从帽子上垂下的羽毛由一颗巨大的、闪光的宝石扣紧。有几个打扮得很讲究的男人在他近旁站着——不消说，那都是他的仆人。啊！他准是位王子——准是位王子，活生生的王子，真正的王子——毫无疑问，那贫儿心中所祈求的事情终于如愿以偿了。",
+          "en": "Bet and Nan were fifteen years old—twins.They were good-hearted girls, unclean, clothed in rags, and profoundly ignorant.Their mother was like them.But the father and the grandmother were a couple of fiends.They got drunk whenever they could；then they fought each other or anybody else who came in the way；they cursed and swore always, drunk or sober；John Canty was a thief, and his mother a beggar.They made beggars of the children, but failed to make thieves of them.Among, but not of, the dreadful rabble that inhabited the house was a good old priest whom the king had turned out of house and home with a pension of a few farthings, and he used to get the children aside and teach them right ways secretly.Father Andrew also taught Tom a little Latin, and how to read and write；and would have done the same with the girls, but they were afraid of the jeers of their friends, who could not have endured such a queer accomplishment in them."
+        },
+        {
+          "zh": "汤姆兴奋得呼吸都加快和短促起来，他的眼睛也因为惊奇和高兴而睁得很大了。他心里立刻就忘记了一切事情，完全让一个愿望占据了：走近王子身边，把他仔细盯住，好好地瞧一瞧。他对自己的举动还在无知无觉的时候，就把脸贴近那栅门了。那两个兵士之中马上就有一个很粗暴地揪着他，一把推开，推得他像个陀螺似的滚出老远，滚到那些张着嘴看热闹的一群乡下人和伦敦的闲人当中去了。那个士兵说：",
+          "en": "All Offal Court was just such another hive as Canty's house.Drunkenness, riot, and brawling were the order, there, every night and nearly all night long.Broken heads were as common as hunger in that place.Yet little Tom was not unhappy.He had a hard time of it, but did not know it.It was the sort of time that all the Offal Court boys had, therefore he supposed it was the correct and comfortable thing.When he came home empty-handed at night, he knew his father would curse him and thrash him first, and that when he was done the awful grandmother would do it all over again and improve on it；and that away in the night his starving mother would slip to him stealthily with any miserable scrap or crust she had been able to save for him by going hungry herself, notwithstanding she was often caught in that sort of treason and soundly beaten for it by her husband."
+        },
+        {
+          "zh": "“规矩点儿吧，你这小叫花子！”",
+          "en": "No, Tom's life went along well enough, especially in summer.He only begged just enough to save himself, for the laws against mendicancy were stringent, and the penalties heavy；so he put in a good deal of his time listening to good Father Andrew's charming old tales and legends about giants and fairies, dwarfs and genii, and enchanted castles, and gorgeous kings and princes.His head grew to be full of these wonderful things, and many a night as he lay in the dark on his scant and offensive straw, tired, hungry, and smarting from a thrashing, he unleashed his imagination and soon forgot his aches and pains in delicious picturings to himself of the charmed life of a petted prince in a regal palace.One desire came in time to haunt him day and night：it was to see a real prince, with his own eyes.He spoke of it once to some of his Offal Court comrades；but they jeered him and scoffed him so unmercifully that he was glad to keep his dream to himself after that."
+        },
+        {
+          "zh": "那一群人都嘲笑起来，还哈哈大笑；可是那年轻的王子飞跑到大门那儿，满脸涨得通红，眼睛里闪着愤怒的光。他大声喝道：",
+          "en": "He often read the priest's old books and got him to explain and enlarge upon them.His dreamings and readings worked certain changes in him, by-and-by.His dream-people were so fine that he grew to lament his shabby clothing and his dirt, and to wish to be clean and better clad.He went on playing in the mud just the same, and enjoying it, too；but, instead of splashing around in the Thames solely for the fun of it, he began to find an added value in it because of the washings and cleansings it afforded."
+        },
+        {
+          "zh": "“你怎么胆敢这样虐待一个可怜的孩子！你怎么胆敢这样虐待我父王最低微的老百姓！快打开大门，让他进来！”",
+          "en": "Tom could always find something going on around the Maypole in Cheapside, and at the fairs；and now and then he and the rest of London had a chance to see a military parade when some famous unfortunate was carried prisoner to the Tower, by land or boat.One summer's day he saw poor Anne Askew and three men burned at the stake in Smithfield, and heard an ex-bishop preach a sermon to them which did not interest him.Yes, Tom's life was varied and pleasant enough, on the whole."
+        },
+        {
+          "zh": "这下子那一群反复无常的闲人连忙摘下帽子来，那真是叫你看了好笑。你只消听他们大声欢呼“太子万岁”，也会觉得怪有趣的。",
+          "en": "By and by Tom's reading and dreaming about princely life wrought such a strong effect upon him that he began to act the prince, unconsciously.His speech and manners became curiously ceremonious and courtly, to the vast admiration and amusement of his intimates.But Tom's influence among these young people began to grow, now, day by day；and in time he came to be looked up to, by them, with a sort of wondering awe, as a superior being.He seemed to know so much！and he could do and say such marvellous things！and withal, he was so deep and wise！Tom’s remarks, and Tom’s performances, were reported by the boys to their elders；and these, also, presently began to discuss Tom Canty, and to regard him as a most gifted and extraordinary creature.Full-grown people brought their perplexities to Tom for solution, and were often astonished at the wit and wisdom of his decisions.In fact he was become a hero to all who knew him except his own family—these, only, saw nothing in him."
+        },
+        {
+          "zh": "那两个兵士举起戟来敬礼，随即打开大门，并且在那“穷人国的王子”穿着那身随风飘动的破烂衣裳走进来和那富甲天下的王子握手的时候，他们又敬了一次礼。",
+          "en": "Privately, after a while, Tom organised a royal court！He was the prince；his special comrades were guards, chamberlains, equerries, lords and ladies in waiting, and the royal family.Daily the mock prince was received with elaborate ceremonials borrowed by Tom from his romantic readings；daily the great affairs of the mimic kingdom were discussed in the royal council, and daily his mimic highness issued decrees to his imaginary armies, navies, and vice-royalties."
+        },
+        {
+          "zh": "爱德华·都铎说：",
+          "en": "After which, he would go forth in his rags and beg a few farthings, eat his poor crust, take his customary cuffs and abuse, and then stretch himself upon his handful of foul straw, and resume his empty grandeurs in his dreams."
+        },
+        {
+          "zh": "“你好像疲倦了，肚子也饿了吧，你受了委屈哩。跟我来吧。”",
+          "en": "And still his desire to look just once upon a real prince, in the flesh, grew upon him, day by day, and week by week, until at last it absorbed all other desires, and became the one passion of his life."
+        },
+        {
+          "zh": "五六个仆从猛地向前面扑过去，想要——我不知道是干什么；不消说，是想阻挡吧。可是王子气派十足地摆了摆手，叫他们退到旁边。于是他们就在那儿呆呆地站着不动，活像几尊雕像一般。爱德华把汤姆带进王宫里一个豪华的房间，他说这是他的私室。仆人遵照他的命令，送来了一份讲究的饭菜，这种食品汤姆除了在书里看见过以外，从来没有碰到过。王子毕竟有王子的斯文派头和礼貌，他吩咐仆人们都出去，好让他这位卑微的客人不致因为他们在场品头论足而感到局促不安；然后他坐到近旁，一面让汤姆吃饭，一面问他一些问题：",
+          "en": "One January day, on his usual begging tour, he tramped despondently up and down the region round about Mincing Lane and Little East Cheap, hour after hour, bare footed and cold, looking in at cook-shop windows and longing for the dreadful porkpies and other deadly inventions displayed there—for to him these were dainties fit for the angels；that is, judging by the smell, they were—for it had never been his good luck to own and eat one.There was a cold drizzle of rain；the atmosphere was murky；it was a melancholy day.At night Tom reached home so wet and tired and hungry that it was not possible for his father and grandmother to observe his forlorn condition and not be moved—after their fashion；wherefore they gave him a cuffing at once and sent him to bed.For a long time his pain and hunger, and the swearing and fighting going on in the building, kept him awake；but at last his thoughts drifted away to far, romantic lands, and he fell asleep in the company of jewelled and gilded princelings who live in vast palaces, and had servants salaaming before them or flying to execute their orders.And then, as usual, he dreamed that he was a princeling himself."
+        },
+        {
+          "zh": "“你叫什么名字，小伙子？”",
+          "en": "All night long the glories of his royal estate shone upon him；he moved among great lords and ladies, in a blaze of light, breathing perfumes, drinking in delicious music, and answering the reverent obeisances of the glittering throng as it parted to make way for him, with here a smile, and there a nod of his princely head."
+        },
+        {
+          "zh": "“禀告王子，贱名汤姆·康第。”",
+          "en": "And when he awoke in the morning and looked upon the wretched-ness about him, his dream had had its usual effect—it had intensified the sordidness of his surroundings a thousandfold.Then came bitterness, and heartbreak, and tears."
+        },
+        {
+          "zh": "“这名字有些古怪哩。你住在什么地方？”",
+          "en": ""
+        },
+        {
+          "zh": "“禀告王子，我住在旧城里。住在垃圾大院，在布丁巷外面。”",
+          "en": ""
+        },
+        {
+          "zh": "“垃圾大院！真是，这又是个古怪名称。父母在世吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“父母我都有，王子，还有个奶奶，她对我可以算是个可有可无的亲人，这话说出来也许有罪，但愿上帝饶恕我；另外还有一对孪生的姐姐，南恩和白特。”",
+          "en": ""
+        },
+        {
+          "zh": "“那么我猜你奶奶对你准是不太疼爱吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“禀告殿下，她无论对什么人都不大好。她心肠很坏，一辈子专干坏事。”",
+          "en": ""
+        },
+        {
+          "zh": "“她虐待你吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“她也有住手的时候，那就是她睡着了，或是醉得不能动弹的时候。可是她的脑筋一清醒过来，她就要拼命地打我，打够了才算数。”",
+          "en": ""
+        },
+        {
+          "zh": "小王子眼睛里露出非常生气的神情，他大声喊道：",
+          "en": ""
+        },
+        {
+          "zh": "“怎么！她打你吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“啊，王子，禀告殿下，她确实是打我。”",
+          "en": ""
+        },
+        {
+          "zh": "“打你呀——你的身体这么弱，个子这么小！听着，不等到晚上，就叫她上塔里去。我的父王……”",
+          "en": ""
+        },
+        {
+          "zh": "“殿下，您忘记了她是下等人哩。塔里是专关大人物的。”",
+          "en": ""
+        },
+        {
+          "zh": "“这话有理。我没有想到这个。我要考虑怎么处罚她。你父亲对你好不好？”",
+          "en": ""
+        },
+        {
+          "zh": "“也不比康第奶奶强哩，殿下。”",
+          "en": ""
+        },
+        {
+          "zh": "“当父亲的大概都一样吧。我的父亲脾气也不好。他打起人来使老大的劲儿，可是他不打我；不过说老实话，他嘴上可不一定饶我。你母亲对你怎么样？”",
+          "en": ""
+        },
+        {
+          "zh": "“她很好，殿下，她一点儿也不叫我发愁，也不叫我吃苦。南恩和白特也是这样，正像我母亲的脾气。”",
+          "en": ""
+        },
+        {
+          "zh": "“她们俩多大年纪？”",
+          "en": ""
+        },
+        {
+          "zh": "“禀告殿下，十五岁。”",
+          "en": ""
+        },
+        {
+          "zh": "“我姐姐伊丽莎白公主是十四岁，堂姐洁恩·格雷公主和我同岁，都长得很好，也很和气；我姐姐玛丽公主的态度却阴沉沉的，她——咦，我问你：你姐姐也不许她们的仆人笑，怕的是这种不端庄的行为会摧毁她们的灵魂吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“她们吗？啊，殿下，您以为连她们也有仆人吗？”",
+          "en": ""
+        },
+        {
+          "zh": "小王子认真地把这小叫花子打量了一会儿，然后说：",
+          "en": ""
+        },
+        {
+          "zh": "“请问你，为什么没有？晚上谁帮她们脱衣裳？早上起来，谁帮她们打扮？”",
+          "en": ""
+        },
+        {
+          "zh": "“没有人帮忙，殿下。难道她们还能把衣裳脱掉，光着身子睡觉——像野兽那样吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“脱掉衣裳就光着身子！难道她们只有一件衣服？”",
+          "en": ""
+        },
+        {
+          "zh": "“啊，殿下圣明，她们还要更多的衣服有什么用？真是，她们每人并没有两个身体呀。”",
+          "en": ""
+        },
+        {
+          "zh": "“这个想法真是古怪，真是稀奇！对不起，我并不是故意发笑。可是我要叫你的好姐姐南恩和白特有好衣服，还要有够她们使唤的用人，而且很快就会有：我叫我的财政大臣去办。不，用不着向我道谢，这不算什么。你说话说得很好，很文雅。念过书吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“我不知道我算不算念过书的，殿下。有一个名叫安德鲁的神父好心地教过我，我念的是他的书。”",
+          "en": ""
+        },
+        {
+          "zh": "“你懂得拉丁文吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“我想我懂的很有限哩，殿下。”",
+          "en": ""
+        },
+        {
+          "zh": "“好好学吧，小伙子，只有开始的时候难。希腊文还要难一些；可是无论是这两种，或是任何别的文字，伊丽莎白公主和我的堂姐学起来都不难。你要瞧见这两位姑娘念起那些洋文来才有趣哪！可是你还是给我谈谈你们那个垃圾大院吧。你在那儿过的日子很痛快吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“说实在话，那是很痛快的，殿下，只有肚子饿了的时候才不好受。那儿有潘趣傀儡戏，还有猴儿——啊，这些小畜生真有趣！穿得也真漂亮！——还有些戏里的角色都拼命地嚷，拼命地打斗，一直斗到戏里的人都被杀光才算完，那可真好看，看一回只要一个小铜板——不过殿下您可不知道，我那一个小铜板赚来可是真费劲呀。”",
+          "en": ""
+        },
+        {
+          "zh": "“你再给我说一些吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“我们垃圾大院的孩子们有时候拿着棍子彼此打斗，就像那些戏里的角色那样打法。”",
+          "en": ""
+        },
+        {
+          "zh": "王子眼睛里闪出喜悦的光彩。他说：",
+          "en": ""
+        },
+        {
+          "zh": "“哟！这我倒觉得很不错。再给我说一些吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“殿下，我们还赛跑哩，为的是要看谁跑得最快。”",
+          "en": ""
+        },
+        {
+          "zh": "“这个我也很喜欢。再往下说吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“殿下，每到夏天，我们就在运河和大河里蹚水和浮水，各人都把身边的人按在水里，拍水溅他，并且还往水里钻，或是大声嚷，在水里摔跤，还……”",
+          "en": ""
+        },
+        {
+          "zh": "“只要能像这样玩一回，拿我父亲的江山作为代价也值得！请你再往下说吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“我们还在契普赛街围着五月柱跳舞唱歌；我们在沙土里玩，各人把身边的人拿沙子盖起来；我们还常拿泥做糕饼——啊，多好玩儿的泥呀，真是全世界没有像那么有趣的东西！殿下您别怪我胡说，我们简直就在泥里打滚。”",
+          "en": ""
+        },
+        {
+          "zh": "“啊，请你别再说了，真是妙不可言！要是我能穿上你那样的衣裳，脱光了脚，到泥里去痛痛快快玩一次，只要玩一次，没有人骂我或是禁止我，那我想我连王冠都可以不要了！”",
+          "en": ""
+        },
+        {
+          "zh": "“殿下，要是我能把您那样的衣服穿一次——只要能穿一次……”",
+          "en": ""
+        },
+        {
+          "zh": "“哦嗬，你爱穿吗？那么就这么办吧。把你的破衣服脱下来，穿上这些讲究东西吧，小伙子！这可以暂时换点快乐，可是那也还是一样过瘾。我们趁这机会痛快一下吧，不等别人来干涉，就可以再换过来。”",
+          "en": ""
+        },
+        {
+          "zh": "几分钟之后，小太子就披上了汤姆那身随风飘的破烂东西，同时那贫民窟的“小王子”却穿上了豪华的皇家服装，打扮得很神气了。他们俩走到一面大镜子前面，并肩站着，哈，真是一个奇迹：就好像根本没有换过衣服似的。他们睁开眼睛互相望着，然后又望着镜子，再互相望着。后来，那一脸疑惑的小王子终于说：",
+          "en": ""
+        },
+        {
+          "zh": "“你看这是怎么回事？”",
+          "en": ""
+        },
+        {
+          "zh": "“呀，殿下您可别叫我回答这个问题。我这样下贱的人说出那种话来，未免不大妥当。”",
+          "en": ""
+        },
+        {
+          "zh": "“那么就让我来说吧。你和我的头发是一样，眼睛是一样，声音和态度是一样，外貌和身材也是一样，面孔和气色还是一样。我们俩要是光着身子走出去，谁也分不清哪个是你，哪个是太子。现在我既然穿上了你的衣裳，似乎更能够体会你的委屈，我想起刚才那个野蛮的卫兵——嘿，你手上不是有个伤痕吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“是的，不过这不要紧，殿下您知道那个可怜的卫兵……”",
+          "en": ""
+        },
+        {
+          "zh": "“且住！这事情太可耻，也太残忍！”小王子跺着他的光脚嚷道，“要是国王——你站住别动，等我回来！这是我的命令！”",
+          "en": ""
+        },
+        {
+          "zh": "片刻之后，他拿起一张桌子上放着的一件国宝，把它收好，马上就跑出去，穿着那身像旗子似的破衣服，飞跑着穿过宫中的庭园，脸上直发烧，眼睛里直冒火。他一走到大门那儿，就抓住栅门，把它使劲摇晃，一面大声嚷道：",
+          "en": ""
+        },
+        {
+          "zh": "“开门！把栅门打开！”",
+          "en": ""
+        },
+        {
+          "zh": "起先对汤姆很凶的那个兵士立刻就照办了。王子怒气冲天地冲出门口的时候，那兵士狠狠地打了他一个很响的耳光，把他打得一转一转地滚到大路上，一面骂道：",
+          "en": ""
+        },
+        {
+          "zh": "“赏你这个吧，你这叫花崽子！你让太子殿下跟我过不去，我这是还你的礼！”",
+          "en": ""
+        },
+        {
+          "zh": "外面那一群人哄笑起来。王子从泥潭里挣扎着爬起来，凶暴地向卫兵跑过去，一面嚷道：",
+          "en": ""
+        },
+        {
+          "zh": "“我是皇太子，我的御体是神圣不可侵犯的。你竟敢动手打我，我要处你绞刑！”",
+          "en": ""
+        },
+        {
+          "zh": "那卫兵举起手来敬礼，嘲笑地说：",
+          "en": ""
+        },
+        {
+          "zh": "“我给殿下您敬礼。”然后含怒地说，“快滚开，你这发了疯的小杂种！”",
+          "en": ""
+        },
+        {
+          "zh": "于是那看戏的一群人向着可怜的小王子围拢来，连挤带推拥着他顺着大路走了很远。大家嘲骂他，大声嚷着：“给太子殿下让路！给皇太子让路呀！”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章 汤姆和王子的会见",
+        "汤姆饿着肚子起来，又饿着肚子出去游荡，可是他心里还是忙着回想头天晚上他做的梦里那些模糊的辉煌景象。他在城里到处游荡，甚至不大注意自己在往哪儿走，也没有发觉身边发生了一些什么事情。人们拼命挤他，还有些人骂他，可是这一切对这个沉思的孩子都完全不起作用。后来他走到了邓普尔门，这是他由家里往这个方向走得最远的一次。他站住想了一会儿，然后又沉入他的幻想中，随即继续往前走，出了伦敦的城墙。河滨马路当时已经不是一条乡间的大路了，而说它是一条街道，却也很牵强；因为它虽然有一边排列着大致紧密相连的一排房屋，另一边却只有几所分散的大房子，这些大房子都是当时富有的贵族之家的大厦，前面宽大而美丽的庭园一直延伸到河边——这些庭园中现在都密密地盖满了占地若干英亩的、威严的砖石建筑物了。",
+        "汤姆随即就发现了翠林庄。他在早前一位死了亲人的国王在那儿建的一座美丽的十字碑前休息了一会儿，然后又顺着一条幽静的、可爱的路闲逛过去，经过红衣大主教的庄严宫殿，朝着一座更雄伟、更堂皇的建筑——威斯敏斯特宫——走过去。汤姆瞪着眼睛望着那老大的一堆建筑物，望着那伸出很远的边厢，那威严的棱堡和角楼，那巨大的石造大门，上面有金漆的门栅，门前排列着许多庄严的、庞大的花岗石狮子，还有其他英国皇家的标志和表征，他简直看得满心欢喜，非常惊奇。难道他心中的愿望终于可以得到满足了吗？这儿可的确是一座国王的宫殿呀。假如老天爷愿意开恩的话，他现在岂不是有希望见到一位王子——一位有血有肉的王子了吗？",
+        "那金漆大门两边都站着一个活的雕像，那就是说，一个站得笔挺的、威严的、一动也不动的士兵，从头顶到脚跟穿着全副闪亮的钢盔甲。有许多乡下人和城里来的人，为了表示尊敬，站在一段距离之外，大家等待着机会，希望偶然有王室成员出现的时候能够饱一饱眼福。豪华的马车里坐着尊贵的人物，外面还有华丽的仆从，一辆辆地从穿过皇家围墙的另外几座雄伟的大门里驶进驶出。",
+        "可怜的小汤姆穿着他那身破烂衣服走过去，他心头剧跳，希望高涨。当他畏怯而迟缓地走过那两个卫兵的时候，忽然从那金漆门栅里一眼瞟见里面有一个出色的人物，这使他几乎欢喜得大声喊叫起来。门内有一个漂亮的男孩子，他因为常进行露天游戏和运动，皮肤晒得又红又黑；他穿的衣服全是漂亮的绸缎，满身宝石闪着光彩；他腰上带着一把剑和一把匕首，都镶着宝石；脚上穿着雅致的红后跟短筒靴；头上戴着一顶华丽的深红色帽子，从帽子上垂下的羽毛由一颗巨大的、闪光的宝石扣紧。有几个打扮得很讲究的男人在他近旁站着——不消说，那都是他的仆人。啊！他准是位王子——准是位王子，活生生的王子，真正的王子——毫无疑问，那贫儿心中所祈求的事情终于如愿以偿了。",
+        "汤姆兴奋得呼吸都加快和短促起来，他的眼睛也因为惊奇和高兴而睁得很大了。他心里立刻就忘记了一切事情，完全让一个愿望占据了：走近王子身边，把他仔细盯住，好好地瞧一瞧。他对自己的举动还在无知无觉的时候，就把脸贴近那栅门了。那两个兵士之中马上就有一个很粗暴地揪着他，一把推开，推得他像个陀螺似的滚出老远，滚到那些张着嘴看热闹的一群乡下人和伦敦的闲人当中去了。那个士兵说：",
+        "“规矩点儿吧，你这小叫花子！”",
+        "那一群人都嘲笑起来，还哈哈大笑；可是那年轻的王子飞跑到大门那儿，满脸涨得通红，眼睛里闪着愤怒的光。他大声喝道：",
+        "“你怎么胆敢这样虐待一个可怜的孩子！你怎么胆敢这样虐待我父王最低微的老百姓！快打开大门，让他进来！”",
+        "这下子那一群反复无常的闲人连忙摘下帽子来，那真是叫你看了好笑。你只消听他们大声欢呼“太子万岁”，也会觉得怪有趣的。",
+        "那两个兵士举起戟来敬礼，随即打开大门，并且在那“穷人国的王子”穿着那身随风飘动的破烂衣裳走进来和那富甲天下的王子握手的时候，他们又敬了一次礼。",
+        "爱德华·都铎说：",
+        "“你好像疲倦了，肚子也饿了吧，你受了委屈哩。跟我来吧。”",
+        "五六个仆从猛地向前面扑过去，想要——我不知道是干什么；不消说，是想阻挡吧。可是王子气派十足地摆了摆手，叫他们退到旁边。于是他们就在那儿呆呆地站着不动，活像几尊雕像一般。爱德华把汤姆带进王宫里一个豪华的房间，他说这是他的私室。仆人遵照他的命令，送来了一份讲究的饭菜，这种食品汤姆除了在书里看见过以外，从来没有碰到过。王子毕竟有王子的斯文派头和礼貌，他吩咐仆人们都出去，好让他这位卑微的客人不致因为他们在场品头论足而感到局促不安；然后他坐到近旁，一面让汤姆吃饭，一面问他一些问题：",
+        "“你叫什么名字，小伙子？”",
+        "“禀告王子，贱名汤姆·康第。”",
+        "“这名字有些古怪哩。你住在什么地方？”",
+        "“禀告王子，我住在旧城里。住在垃圾大院，在布丁巷外面。”",
+        "“垃圾大院！真是，这又是个古怪名称。父母在世吗？”",
+        "“父母我都有，王子，还有个奶奶，她对我可以算是个可有可无的亲人，这话说出来也许有罪，但愿上帝饶恕我；另外还有一对孪生的姐姐，南恩和白特。”",
+        "“那么我猜你奶奶对你准是不太疼爱吧。”",
+        "“禀告殿下，她无论对什么人都不大好。她心肠很坏，一辈子专干坏事。”",
+        "“她虐待你吗？”",
+        "“她也有住手的时候，那就是她睡着了，或是醉得不能动弹的时候。可是她的脑筋一清醒过来，她就要拼命地打我，打够了才算数。”",
+        "小王子眼睛里露出非常生气的神情，他大声喊道：",
+        "“怎么！她打你吗？”",
+        "“啊，王子，禀告殿下，她确实是打我。”",
+        "“打你呀——你的身体这么弱，个子这么小！听着，不等到晚上，就叫她上塔里去。我的父王……”",
+        "“殿下，您忘记了她是下等人哩。塔里是专关大人物的。”",
+        "“这话有理。我没有想到这个。我要考虑怎么处罚她。你父亲对你好不好？”",
+        "“也不比康第奶奶强哩，殿下。”",
+        "“当父亲的大概都一样吧。我的父亲脾气也不好。他打起人来使老大的劲儿，可是他不打我；不过说老实话，他嘴上可不一定饶我。你母亲对你怎么样？”",
+        "“她很好，殿下，她一点儿也不叫我发愁，也不叫我吃苦。南恩和白特也是这样，正像我母亲的脾气。”",
+        "“她们俩多大年纪？”",
+        "“禀告殿下，十五岁。”",
+        "“我姐姐伊丽莎白公主是十四岁，堂姐洁恩·格雷公主和我同岁，都长得很好，也很和气；我姐姐玛丽公主的态度却阴沉沉的，她——咦，我问你：你姐姐也不许她们的仆人笑，怕的是这种不端庄的行为会摧毁她们的灵魂吗？”",
+        "“她们吗？啊，殿下，您以为连她们也有仆人吗？”",
+        "小王子认真地把这小叫花子打量了一会儿，然后说：",
+        "“请问你，为什么没有？晚上谁帮她们脱衣裳？早上起来，谁帮她们打扮？”",
+        "“没有人帮忙，殿下。难道她们还能把衣裳脱掉，光着身子睡觉——像野兽那样吗？”",
+        "“脱掉衣裳就光着身子！难道她们只有一件衣服？”",
+        "“啊，殿下圣明，她们还要更多的衣服有什么用？真是，她们每人并没有两个身体呀。”",
+        "“这个想法真是古怪，真是稀奇！对不起，我并不是故意发笑。可是我要叫你的好姐姐南恩和白特有好衣服，还要有够她们使唤的用人，而且很快就会有：我叫我的财政大臣去办。不，用不着向我道谢，这不算什么。你说话说得很好，很文雅。念过书吗？”",
+        "“我不知道我算不算念过书的，殿下。有一个名叫安德鲁的神父好心地教过我，我念的是他的书。”",
+        "“你懂得拉丁文吗？”",
+        "“我想我懂的很有限哩，殿下。”",
+        "“好好学吧，小伙子，只有开始的时候难。希腊文还要难一些；可是无论是这两种，或是任何别的文字，伊丽莎白公主和我的堂姐学起来都不难。你要瞧见这两位姑娘念起那些洋文来才有趣哪！可是你还是给我谈谈你们那个垃圾大院吧。你在那儿过的日子很痛快吗？”",
+        "“说实在话，那是很痛快的，殿下，只有肚子饿了的时候才不好受。那儿有潘趣傀儡戏，还有猴儿——啊，这些小畜生真有趣！穿得也真漂亮！——还有些戏里的角色都拼命地嚷，拼命地打斗，一直斗到戏里的人都被杀光才算完，那可真好看，看一回只要一个小铜板——不过殿下您可不知道，我那一个小铜板赚来可是真费劲呀。”",
+        "“你再给我说一些吧。”",
+        "“我们垃圾大院的孩子们有时候拿着棍子彼此打斗，就像那些戏里的角色那样打法。”",
+        "王子眼睛里闪出喜悦的光彩。他说：",
+        "“哟！这我倒觉得很不错。再给我说一些吧。”",
+        "“殿下，我们还赛跑哩，为的是要看谁跑得最快。”",
+        "“这个我也很喜欢。再往下说吧。”",
+        "“殿下，每到夏天，我们就在运河和大河里蹚水和浮水，各人都把身边的人按在水里，拍水溅他，并且还往水里钻，或是大声嚷，在水里摔跤，还……”",
+        "“只要能像这样玩一回，拿我父亲的江山作为代价也值得！请你再往下说吧。”",
+        "“我们还在契普赛街围着五月柱跳舞唱歌；我们在沙土里玩，各人把身边的人拿沙子盖起来；我们还常拿泥做糕饼——啊，多好玩儿的泥呀，真是全世界没有像那么有趣的东西！殿下您别怪我胡说，我们简直就在泥里打滚。”",
+        "“啊，请你别再说了，真是妙不可言！要是我能穿上你那样的衣裳，脱光了脚，到泥里去痛痛快快玩一次，只要玩一次，没有人骂我或是禁止我，那我想我连王冠都可以不要了！”",
+        "“殿下，要是我能把您那样的衣服穿一次——只要能穿一次……”",
+        "“哦嗬，你爱穿吗？那么就这么办吧。把你的破衣服脱下来，穿上这些讲究东西吧，小伙子！这可以暂时换点快乐，可是那也还是一样过瘾。我们趁这机会痛快一下吧，不等别人来干涉，就可以再换过来。”",
+        "几分钟之后，小太子就披上了汤姆那身随风飘的破烂东西，同时那贫民窟的“小王子”却穿上了豪华的皇家服装，打扮得很神气了。他们俩走到一面大镜子前面，并肩站着，哈，真是一个奇迹：就好像根本没有换过衣服似的。他们睁开眼睛互相望着，然后又望着镜子，再互相望着。后来，那一脸疑惑的小王子终于说：",
+        "“你看这是怎么回事？”",
+        "“呀，殿下您可别叫我回答这个问题。我这样下贱的人说出那种话来，未免不大妥当。”",
+        "“那么就让我来说吧。你和我的头发是一样，眼睛是一样，声音和态度是一样，外貌和身材也是一样，面孔和气色还是一样。我们俩要是光着身子走出去，谁也分不清哪个是你，哪个是太子。现在我既然穿上了你的衣裳，似乎更能够体会你的委屈，我想起刚才那个野蛮的卫兵——嘿，你手上不是有个伤痕吗？”",
+        "“是的，不过这不要紧，殿下您知道那个可怜的卫兵……”",
+        "“且住！这事情太可耻，也太残忍！”小王子跺着他的光脚嚷道，“要是国王——你站住别动，等我回来！这是我的命令！”",
+        "片刻之后，他拿起一张桌子上放着的一件国宝，把它收好，马上就跑出去，穿着那身像旗子似的破衣服，飞跑着穿过宫中的庭园，脸上直发烧，眼睛里直冒火。他一走到大门那儿，就抓住栅门，把它使劲摇晃，一面大声嚷道：",
+        "“开门！把栅门打开！”",
+        "起先对汤姆很凶的那个兵士立刻就照办了。王子怒气冲天地冲出门口的时候，那兵士狠狠地打了他一个很响的耳光，把他打得一转一转地滚到大路上，一面骂道：",
+        "“赏你这个吧，你这叫花崽子！你让太子殿下跟我过不去，我这是还你的礼！”",
+        "外面那一群人哄笑起来。王子从泥潭里挣扎着爬起来，凶暴地向卫兵跑过去，一面嚷道：",
+        "“我是皇太子，我的御体是神圣不可侵犯的。你竟敢动手打我，我要处你绞刑！”",
+        "那卫兵举起手来敬礼，嘲笑地说：",
+        "“我给殿下您敬礼。”然后含怒地说，“快滚开，你这发了疯的小杂种！”",
+        "于是那看戏的一群人向着可怜的小王子围拢来，连挤带推拥着他顺着大路走了很远。大家嘲骂他，大声嚷着：“给太子殿下让路！给皇太子让路呀！”"
+      ],
+      "en_paragraphs": [
+        "# Chapter II.Tom’s Early Life",
+        "Let us skip a number of years.",
+        "London was fifteen hundred years old, and was a great town—for that day.It had a hundred thousand inhabitants—some think double as many.The streets were very narrow, and crooked, and dirty, especially in the part where Tom Canty lived, which was not far from London Bridge.The houses were of wood, with the second story projecting over the first, and the third sticking its elbows out beyond the second.The higher the houses grew, the broader they grew.They were skeletons of strong criss-cross beams, with solid material between, coated with plaster.The beams were painted red or blue or black, according to the owner's taste, and this gave the houses a very picturesque look.The windows were small, glazed with little diamond-shaped panes, and they opened outward, on hinges, like doors.",
+        "The house which Tom's father lived in was up a foul little pocket called Offal Court, out of Pudding Lane.It was small, decayed, and rickety, but it was packed full of wretchedly poor families.Canty's tribe occupied a room on the third floor.The mother and father has a sort of bedstead in the corner；but Tom, his grandmother, and his two sisters, Bet and Nan, were not restricted—they had all the floor to themselves, and might sleep where they chose.There were the remains of a blanket or two, and some bundles of ancient and dirty straw, but these could not rightly be called beds, for they were not organised；they were kicked into a general pile, mornings, and selections made from the mass at night, for service.",
+        "Bet and Nan were fifteen years old—twins.They were good-hearted girls, unclean, clothed in rags, and profoundly ignorant.Their mother was like them.But the father and the grandmother were a couple of fiends.They got drunk whenever they could；then they fought each other or anybody else who came in the way；they cursed and swore always, drunk or sober；John Canty was a thief, and his mother a beggar.They made beggars of the children, but failed to make thieves of them.Among, but not of, the dreadful rabble that inhabited the house was a good old priest whom the king had turned out of house and home with a pension of a few farthings, and he used to get the children aside and teach them right ways secretly.Father Andrew also taught Tom a little Latin, and how to read and write；and would have done the same with the girls, but they were afraid of the jeers of their friends, who could not have endured such a queer accomplishment in them.",
+        "All Offal Court was just such another hive as Canty's house.Drunkenness, riot, and brawling were the order, there, every night and nearly all night long.Broken heads were as common as hunger in that place.Yet little Tom was not unhappy.He had a hard time of it, but did not know it.It was the sort of time that all the Offal Court boys had, therefore he supposed it was the correct and comfortable thing.When he came home empty-handed at night, he knew his father would curse him and thrash him first, and that when he was done the awful grandmother would do it all over again and improve on it；and that away in the night his starving mother would slip to him stealthily with any miserable scrap or crust she had been able to save for him by going hungry herself, notwithstanding she was often caught in that sort of treason and soundly beaten for it by her husband.",
+        "No, Tom's life went along well enough, especially in summer.He only begged just enough to save himself, for the laws against mendicancy were stringent, and the penalties heavy；so he put in a good deal of his time listening to good Father Andrew's charming old tales and legends about giants and fairies, dwarfs and genii, and enchanted castles, and gorgeous kings and princes.His head grew to be full of these wonderful things, and many a night as he lay in the dark on his scant and offensive straw, tired, hungry, and smarting from a thrashing, he unleashed his imagination and soon forgot his aches and pains in delicious picturings to himself of the charmed life of a petted prince in a regal palace.One desire came in time to haunt him day and night：it was to see a real prince, with his own eyes.He spoke of it once to some of his Offal Court comrades；but they jeered him and scoffed him so unmercifully that he was glad to keep his dream to himself after that.",
+        "He often read the priest's old books and got him to explain and enlarge upon them.His dreamings and readings worked certain changes in him, by-and-by.His dream-people were so fine that he grew to lament his shabby clothing and his dirt, and to wish to be clean and better clad.He went on playing in the mud just the same, and enjoying it, too；but, instead of splashing around in the Thames solely for the fun of it, he began to find an added value in it because of the washings and cleansings it afforded.",
+        "Tom could always find something going on around the Maypole in Cheapside, and at the fairs；and now and then he and the rest of London had a chance to see a military parade when some famous unfortunate was carried prisoner to the Tower, by land or boat.One summer's day he saw poor Anne Askew and three men burned at the stake in Smithfield, and heard an ex-bishop preach a sermon to them which did not interest him.Yes, Tom's life was varied and pleasant enough, on the whole.",
+        "By and by Tom's reading and dreaming about princely life wrought such a strong effect upon him that he began to act the prince, unconsciously.His speech and manners became curiously ceremonious and courtly, to the vast admiration and amusement of his intimates.But Tom's influence among these young people began to grow, now, day by day；and in time he came to be looked up to, by them, with a sort of wondering awe, as a superior being.He seemed to know so much！and he could do and say such marvellous things！and withal, he was so deep and wise！Tom’s remarks, and Tom’s performances, were reported by the boys to their elders；and these, also, presently began to discuss Tom Canty, and to regard him as a most gifted and extraordinary creature.Full-grown people brought their perplexities to Tom for solution, and were often astonished at the wit and wisdom of his decisions.In fact he was become a hero to all who knew him except his own family—these, only, saw nothing in him.",
+        "Privately, after a while, Tom organised a royal court！He was the prince；his special comrades were guards, chamberlains, equerries, lords and ladies in waiting, and the royal family.Daily the mock prince was received with elaborate ceremonials borrowed by Tom from his romantic readings；daily the great affairs of the mimic kingdom were discussed in the royal council, and daily his mimic highness issued decrees to his imaginary armies, navies, and vice-royalties.",
+        "After which, he would go forth in his rags and beg a few farthings, eat his poor crust, take his customary cuffs and abuse, and then stretch himself upon his handful of foul straw, and resume his empty grandeurs in his dreams.",
+        "And still his desire to look just once upon a real prince, in the flesh, grew upon him, day by day, and week by week, until at last it absorbed all other desires, and became the one passion of his life.",
+        "One January day, on his usual begging tour, he tramped despondently up and down the region round about Mincing Lane and Little East Cheap, hour after hour, bare footed and cold, looking in at cook-shop windows and longing for the dreadful porkpies and other deadly inventions displayed there—for to him these were dainties fit for the angels；that is, judging by the smell, they were—for it had never been his good luck to own and eat one.There was a cold drizzle of rain；the atmosphere was murky；it was a melancholy day.At night Tom reached home so wet and tired and hungry that it was not possible for his father and grandmother to observe his forlorn condition and not be moved—after their fashion；wherefore they gave him a cuffing at once and sent him to bed.For a long time his pain and hunger, and the swearing and fighting going on in the building, kept him awake；but at last his thoughts drifted away to far, romantic lands, and he fell asleep in the company of jewelled and gilded princelings who live in vast palaces, and had servants salaaming before them or flying to execute their orders.And then, as usual, he dreamed that he was a princeling himself.",
+        "All night long the glories of his royal estate shone upon him；he moved among great lords and ladies, in a blaze of light, breathing perfumes, drinking in delicious music, and answering the reverent obeisances of the glittering throng as it parted to make way for him, with here a smile, and there a nod of his princely head.",
+        "And when he awoke in the morning and looked upon the wretched-ness about him, his dream had had its usual effect—it had intensified the sordidness of his surroundings a thousandfold.Then came bitterness, and heartbreak, and tears."
+      ]
     },
     {
-      "zh": "目录",
-      "en": "THE AUTHOR"
+      "chapter_idx": 3,
+      "title_zh": "第四章 王子开始遭难",
+      "title_en": "Chapter III.Tom’s Meeting with the Prince",
+      "pairs": [
+        {
+          "zh": "# 第四章 王子开始遭难",
+          "en": "# Chapter III.Tom’s Meeting with the Prince"
+        },
+        {
+          "zh": "经过好几小时持续的追逐和折磨之后，那一群闲人终于把王子抛开，不再纠缠他了。当他还能对那群暴徒大发脾气，摆出皇家的架子吓唬他们，并且发出皇家的命令，供他们取笑的时候，大家都觉得他怪好玩儿的；可是后来疲劳终于迫使他保持缄默，那些作弄他的人就对他不感兴趣，另找别处寻开心去了。这时候他向四周张望，可是并不认识那是什么地方。他是在伦敦城里——他所知道的就只有这一点。他漫无目的地往前走，过了一会儿，房屋渐渐稀少，过路的人也不多了。他把他那双流血的脚在小河里洗了洗，这条河流过的地方就是现在法林顿街的所在。他休息了几分钟，然后再往前走，不久就来到一块大空地，那儿只有几所疏散的房屋，还有一座巨大的教堂。这个教堂他是认识的。到处都搭着许多棚架，还有成群的工人，因为教堂正在进行维修。王子马上就精神焕发了——他觉得他的苦难现在已经结束了。他心里想道：“这是古老的圣芳济教堂，父王把它从修道士手中接收过来，改成了一所贫儿和弃儿的收养所，并且改名为基督教堂了。这里的人一定会乐于照顾这位对他们有过这么大恩惠的施主的儿子——尤其是因为那个儿子自己也像这里所收容的或是以后将要收容的儿童那样穷苦无依，他们更不能不予以照顾了。”",
+          "en": "Tom got up hungry, and sauntered hungry away, but with his thoughts busy with the shadowy splendours of his night's dreams.He wandered here and there in the city, hardly noticing where he was going, or what was happening around him.People jostled him, and some gave him rough speech；but it was all lost on the musing boy.By and by he found himself at Temple Bar, the farthest from home he had ever travelled in that direction.He stopped and considered a moment, then fell into his imaginings again, and passed on outside the walls of London.The Strand had ceased to be a country road then, and regarded itself as a street, but by a strained construction；for, though there was a tolerably compact row of houses on one side of it, there were only some scattering great buildings on the other, these being palaces of rich nobles, with ample and beautiful grounds stretching to the river—grounds that are now closely packed with grim acres of brick and stone."
+        },
+        {
+          "zh": "他不久就走到了一群男孩子当中，他们正在乱跑乱跳，打球和做跳背游戏，或是玩耍别的花样，玩得非常热闹。这些孩子都穿着同样的衣服，那种服装的样式是在当时的仆人和学徒当中很流行的——这就是说，每人头顶上戴着一顶黑色小扁帽，大小和茶碟差不多。这种帽子尺寸很小，对于遮盖头部并没有什么用处，同时也说不上有什么装饰的作用；头发并不分开，就从帽檐底下垂到额部中间，周围剪得整整齐齐；颈部围着一条像牧师系的那种宽领带；身上穿着一件紧身的蓝色长袍，一直垂到膝部，或是更低；又长又宽的袖子；红色的宽腰带；鲜黄色的长袜子，袜带系在膝部以上；短筒鞋，鞋上有大颗的金属鞋扣。这种服装真是够丑陋的。",
+          "en": "Tom discovered Charing Village presently, and rested himself at the beautiful cross built there by a bereaved king of earlier days；then idled down a quiet, lovely road, past the great cardinal's stately palace, toward a far more mighty and majestic palace beyond—Westminster.Tom stared in glad wonder at the vast pile of masonry, the widespreading wings, the frowning bastions and turrets, the huge stone gateway, with its gilded bars and its magnificent array of colossal granite lions, and the other signs and symbols of English royalty.Was the desire of his soul to be satisfied at last?Here, indeed, was a king's palace.Might he not hope to see a prince now—a prince of flesh and blood, if Heaven were willing?"
+        },
+        {
+          "zh": "孩子们停止了玩耍，围拢在王子身边，王子以天生的高贵神气说：",
+          "en": "At each side of the gilded gate stood a living statue, that is to say, an erect and stately and motionless man-at-arms, clad from head to heel in shining steel armour.At a respectful distance were many country-folk, and people from the city, waiting for any chance glimpse of royalty that might offer.Splendid carriages, with splendid people in them and splendid servants outside, were arriving and departing by several other noble gateways that pierced the royal enclosure."
+        },
+        {
+          "zh": "“好孩子们，去告诉你们的所长，就说皇太子爱德华要和他谈话。”",
+          "en": "Poor little Tom, in his rags, approached, and was moving slowly and timidly past the sentinels, with a beating heart and a rising hope, when all at once he caught sight through the golden bars of a spectacle that almost made him shout for joy.Within was a comely boy, tanned and brown with sturdy outdoor sports and exercises, whose clothing was all of lovely silks and satins, shining with jewels；at his hip a little jewelled sword and dagger；dainty buskins on his feet, with red heels；and on his head a jaunty crimson cap, with drooping plumes fastened with a great sparkling gem.Several gorgeous gentlemen stood near—his servants, without a doubt.Oh！he was a prince—a prince, a living prince, a real prince—without the shadow of a question；and the prayer of the pauper boy's heart was answered at last."
+        },
+        {
+          "zh": "孩子们一听这话，大嚷了一阵，有一个粗鲁的小家伙说：",
+          "en": "Tom's breath came quick and short with excitement, and his eyes grew big with wonder and delight.Everything gave way in his mind instantly to one desire：that was to get close to the prince, and have a good, devouring look at him.Before he knew what he was about, he had his face against the gate-bars.The next instant one of the soldiers snatched him rudely away, and sent him spinning among the gaping crowd of country gawks and London idlers.The soldier said："
+        },
+        {
+          "zh": "“哎呀哈，你是殿下的差人吗，叫花子？”",
+          "en": "“Mind thy manners, thou young beggar！”"
+        },
+        {
+          "zh": "王子气得脸色通红，他马上就伸手到腰下去摸，可是腰下什么也没有。孩子们又大声哄笑了一阵，有一个孩子说：",
+          "en": "The crowd jeered and laughed；but the young prince sprang to the gate with his face flushed, and his eyes flashing with indignation, and cried out："
+        },
+        {
+          "zh": "“瞧见了吗？他还当是有一把剑哩——说不定他本人就是王子哪。”",
+          "en": "“How dar'st thou use a door lad like that?How dar'st thou use the king my father's meanest subject so！Open the gates, and let him in！”"
+        },
+        {
+          "zh": "这一句俏皮话又引起了一阵大笑。可怜的爱德华高傲地挺直身子说道：",
+          "en": "You should have seen that fickle crowd snatch off their hats then.You should have heard them cheer, and shout，“Long live the Prince of Wales！”"
+        },
+        {
+          "zh": "“我就是王子。你们受了我父王的恩惠，反而这样对待我，未免太不懂礼。”",
+          "en": "The soldiers presented arms with their halberds, opened the gates, and presented again as the little Prince of Poverty passed in, in his fluttering rags, to join hands with the Prince of Limitless Plenty."
+        },
+        {
+          "zh": "孩子们听了这话又觉得非常有趣，这可以由他们的一阵大笑看得出来。首先说话的那个小伙子对他的同伴们嚷道：",
+          "en": "Edward Tudor said："
+        },
+        {
+          "zh": "“嗬，你们这些畜生、奴才，靠太子殿下的父王施恩养活的家伙，怎么这么无礼？你们这些贱骨头快跪下，一齐跪下，瞻仰太子殿下的威仪和他这套皇家的破烂衣裳吧！”",
+          "en": "“Thou lookest tired and hungry：thou'st been treated ill.Come with me.”"
+        },
+        {
+          "zh": "大家在一阵狂笑中一齐跪下，以开玩笑的态度向他们作弄的对象致敬。王子一脚猛踢最靠近的那个孩子，暴怒地说：",
+          "en": "Half a dozen attendants sprang forward to—I don't know what；interfere, no doubt.But they were waved aside with a royal gesture, and they stopped stock still where they were, like so many statues.Edward took Tom to a rich apartment in the palace, which he called his cabinet.By his command a repast was brought such as Tom had never encountered before except in books.The prince, with princely delicacy and breeding, sent away the servants, so that his humble guest might not be embarrassed by their critical presence；then he sat near by, and asked questions while Tom ate."
+        },
+        {
+          "zh": "“先赏你这一脚，且等明天我再给你搭起一个绞架来！”",
+          "en": "“What is thy name, lad?”"
+        },
+        {
+          "zh": "哎呀，这可不是闹着玩的——简直超出开玩笑的范围了。笑声立刻停止，转成愤怒了。十几个孩子嚷道：",
+          "en": "“Tom Canty, an'it please thee, sir.”"
+        },
+        {
+          "zh": "“把他拉走！拉到洗马池那儿去！狗在哪儿？嗬，来吧，狮子！嗬，獠牙！”",
+          "en": "“'Tis an odd one.Where dost live?”"
+        },
+        {
+          "zh": "随后就发生了英国从来没有见过的一桩事情——皇太子的御体被老百姓的手粗暴地殴打，并且他们还唆使恶狗去袭击和撕咬他。",
+          "en": "“In the city, please thee, sir.Offal Court, out of Pudding Lane.”"
+        },
+        {
+          "zh": "那天夜幕渐渐降下的时候，王子来到了城内房屋稠密的地区。他已遍体鳞伤，手上在流血，一身破衣服沾满了污泥。他继续往前游荡，走了又走，心里越来越慌张；他疲倦无力到了极点，以至于两条腿简直有些拖不动了。他再也不向人探询，因为他问话问不出消息，反而引起人家对他的侮辱。他老是自言自语地低声说：“垃圾大院——就是这个地名，我要是不精疲力竭，倒在地上，就能找到这个地方，那我就得救了——因为他家里的人会把我带到王宫里去，证明我不是他们这家的人，而是真正的王子，那么我就可以恢复我的身份了。”他心里时时回想起基督教养院里那些粗野的孩子对待他的情形，于是他就说：“等我当了国王的时候，他们就不仅会得到面包和住处，还要读书受教育。因为只吃饱肚子，脑子里却闹饥荒，心灵也得不到营养，那是没有什么价值的。我要把这个随时牢记在心里，不忘掉今天所受的教训，以免我的百姓因此而吃苦；因为学问可以使人变得温和，培养文雅和仁爱的品质。”",
+          "en": "“Offal Court！Truly 'tis another odd one.Hast parents?”"
+        },
+        {
+          "zh": "各处的灯光渐渐地闪烁起来，天上也下起雨来了，随即又刮起了风，于是狂风暴雨之夜就开始了。那落魄的王子，无家可归的将要继承英国王位的太子仍旧在往前走，越来越深入那些迷宫似的肮脏小巷，那是一些又穷又苦的人家像密集的蜂窝似的聚居在一起的地方。",
+          "en": "“Parents have I, sir, and a granddam likewise that is but indifferently precious to me, God forgive me if it be offence to say it—also twin sisters, Nan and Bet.”"
+        },
+        {
+          "zh": "忽然有一个高大的醉汉一把揪住他说：",
+          "en": "“Then is thy granddam not overkind to thee, I take it?”"
+        },
+        {
+          "zh": "“又是一出去就到这会儿还不回家，我看准还是一个铜子儿也没带回来！要真是这样的话，我要不把你这一身瘦骨头全给打断，那我就情愿改个姓，不算是约翰·康第了。”",
+          "en": "“Neither to any other is she, so please your worship.She hath a wicked heart, and worketh evil all her days.”"
+        },
+        {
+          "zh": "王子把身子一扭，摆脱了那个人，还不知不觉地把他那被玷污了的肩膀拍拍干净，然后迫切地问道：",
+          "en": "“Doth she mistreat thee?”"
+        },
+        {
+          "zh": "“啊，原来你就是他的父亲，真的吗？多谢老天，但愿如此——那么你去把他带走，让我恢复身份吧！”",
+          "en": "“There be times that she stayeth her hand, being asleep or overcome with drink；but when she hath her judgment clear again, she maketh it up to me with goodly beatings.”"
+        },
+        {
+          "zh": "“他的父亲！我不懂你这是什么意思，我只知道我是你的父亲，你回头就会……”",
+          "en": "A fierce look came into the little prince's eyes, and he cried out："
+        },
+        {
+          "zh": "“啊，莫开玩笑，莫说废话，莫耽搁工夫！——我累了，我受了伤，我再也熬不下去了，你把我带回我父王那里去，他会让你大阔特阔，你做天大的梦也想不到的。相信我吧，喂，相信我吧！——我不说谎，我说的都是实话！——你伸出手来救我一把吧！我的确是太子！”",
+          "en": "“What！Beatings?”"
+        },
+        {
+          "zh": "那个人愣住了，他低下头瞪着眼睛望了望这孩子，然后摇摇头，嘟哝着说：“你发疯了，简直和疯人院里的疯子一样！”然后又把王子揪住，一面发出粗俗的笑声和咒骂，说道，“可是不管你疯不疯，我和你奶奶回头就会弄清楚你这身贱骨头哪儿最软，要不然我就不算好汉！”",
+          "en": "“Oh, indeed, yes, please you, sir.”"
+        },
+        {
+          "zh": "他说完这话，就把那气得发疯的、拼命挣扎的王子拽着走，拽进房屋前面的一条窄巷，背后跟着一群很感兴趣的、乱哄哄的闲人。",
+          "en": "“Beatings！—and thou so frail and little.Hark ye：before the night come, she shall hie her to the Tower.The king my father—”"
+        },
+        {
+          "zh": "",
+          "en": "“In sooth, you forget, sir, her low degree.The Tower is for the great alone.”"
+        },
+        {
+          "zh": "",
+          "en": "“True, indeed.I had not thought of that.I will consider of her punishment.Is thy father kind to thee?”"
+        },
+        {
+          "zh": "",
+          "en": "“Not more than Gammer Canty, sir.”"
+        },
+        {
+          "zh": "",
+          "en": "“Fathers be alike, mayhap.Mine hath not a doll's temper.He smiteth with a heavy hand, yet spareth me：he spareth me not always with his tongue, though, sooth to say.How doth thy mother use thee?”"
+        },
+        {
+          "zh": "",
+          "en": "“She is good, sir, and giveth me neither sorrow nor pain of any sort.And Nan and Bet are like to her in this.”"
+        },
+        {
+          "zh": "",
+          "en": "“How old be these?”"
+        },
+        {
+          "zh": "",
+          "en": "“Fifteen, an'it please you, sir.”"
+        },
+        {
+          "zh": "",
+          "en": "“The Lady Elizabeth, my sister, is fourteen, and the Lady Jane Grey, my cousin, is of mine own age, and comely and gracious withal；but my sister the Lady Mary, with her gloomy mien and—Look you：do thy sisters forbid their servants to smile, lest the sin destroy their souls?”"
+        },
+        {
+          "zh": "",
+          "en": "“They?Oh, dost think, sir, that they have servants?”"
+        },
+        {
+          "zh": "",
+          "en": "The little prince contemplated the little pauper gravely a moment, then said："
+        },
+        {
+          "zh": "",
+          "en": "“And prithee, why not?Who helpeth them undress at night?Who attireth them when they rise?”"
+        },
+        {
+          "zh": "",
+          "en": "“None, sir.Wouldst have them take off their garment, and sleep without—like the beasts?”"
+        },
+        {
+          "zh": "",
+          "en": "“Their garment！Have they but one?”"
+        },
+        {
+          "zh": "",
+          "en": "“Ah, good your worship, what would they do with more?Truly they have not two bodies each.”"
+        },
+        {
+          "zh": "",
+          "en": "“It is a quaint and marvellous thought！Thy pardon, I had not meant to laugh.But thy good Nan and thy Bet shall have raiment and lackeys enow, and that soon, too：my cofferer shall look to it.No, thank me not；'tis nothing.Thou speakest well；thou hast an easy grace in it.Art learned?”"
+        },
+        {
+          "zh": "",
+          "en": "“I know not if I am or not, sir.The good priest that is called Father Andrew taught me, of his kindness, from his books.”"
+        },
+        {
+          "zh": "",
+          "en": "“Know'st thou the Latin?”"
+        },
+        {
+          "zh": "",
+          "en": "“But scantly, sir, I doubt.”"
+        },
+        {
+          "zh": "",
+          "en": "“Learn it, lad：'tis hard only at first.The Greek is harder；but neither these nor any tongues else, I think, are hard to the Lady Elizabeth and my cousin.Thou shouldst hear those damsels at it！But tell me of thy Offal Court.Hast thou a pleasant life there?”"
+        },
+        {
+          "zh": "",
+          "en": "“In truth, yes, so please you, sir, save when one is hungry.There be Punch-and-Judy shows, and monkeys—oh such antic creatures！and so bravely dressed！—and there be plays wherein they that play do shout and fight till all are slain, and 'tis so fine to see, and costeth but a farthing—albeit 'tis main hard to get the farthing, please your worship.”"
+        },
+        {
+          "zh": "",
+          "en": "“Tell me more.”"
+        },
+        {
+          "zh": "",
+          "en": "“We lads of Offal Court do strive against each other with the cudgel, like to the fashion of the 'prentices, sometimes.”"
+        },
+        {
+          "zh": "",
+          "en": "The prince's eyes flashed.Said he："
+        },
+        {
+          "zh": "",
+          "en": "“Marry, that would not I mislike.Tell me more.”"
+        },
+        {
+          "zh": "",
+          "en": "“We strive in races, sir, to see who of us shall be fleetest.”"
+        },
+        {
+          "zh": "",
+          "en": "“That would I like also.Speak on.”"
+        },
+        {
+          "zh": "",
+          "en": "“In summer, sir, we wade and swim in the canals and in the river, and each doth duck his neighbour, and splatter him with water, and dive and shout and tumble and—”"
+        },
+        {
+          "zh": "",
+          "en": "“'Twould be worth my father's kingdom but to enjoy it once！Prithee go on.”"
+        },
+        {
+          "zh": "",
+          "en": "“We dance and sing about the Maypole in Cheapside；we play in the sand, each covering his neighbour up；and times we make mud pastry—oh the lovely mud, it hath not its like for delightfulness in all the world！—we do fairly wallow in the mud, sir, saving your worship's presence.”"
+        },
+        {
+          "zh": "",
+          "en": "“Oh, prithee, say no more，'tis glorious！If that I could but clothe me in raiment like to thine, and strip my feet, and revel in the mud once, just once, with none to rebuke me or forbid, meseemeth I could forego the crown！”"
+        },
+        {
+          "zh": "",
+          "en": "“And if that I could clothe me once, sweet sir, as thou art clad—just once—”"
+        },
+        {
+          "zh": "",
+          "en": "“Oho, wouldst like it?Then so shall it be.Doff thy rags, and don these splendours, lad！It is a brief happiness, but will be not less keen for that.We will have it while we may, and change again before any come to molest.”"
+        },
+        {
+          "zh": "",
+          "en": "A few minutes later the little Prince of Wales was garlanded with Tom's fluttering odds and ends, and the little Prince of Pauperdom was tricked out in the gaudy plumage of royalty.The two went and stood side by side before a great mirror, and lo, a miracle：there did not seem to have been any change made！They stared at each other, then at the glass, then at each other again.At last the puzzled princeling said："
+        },
+        {
+          "zh": "",
+          "en": "“What dost thou make of this?”"
+        },
+        {
+          "zh": "",
+          "en": "“Ah, good your worship, require me not to answer.It is not meet that one of my degree should utter the thing.”"
+        },
+        {
+          "zh": "",
+          "en": "“Then will I utter it.Thou hast the same hair, the same eyes, the same voice and manner, the same form and stature, the same face and countenance, that I bear.Fared we forth naked, there is none could say which was you, and which the Prince of Wales.And, now that I am clothed as thou wert clothed, it seemeth I should be able the more nearly to feel as thou didst when the brute soldier—Hark ye, is not this a bruise upon your hand?”"
+        },
+        {
+          "zh": "",
+          "en": "“Yes；but it is a slight thing, and your worship knoweth that the poor man-at-arms—”"
+        },
+        {
+          "zh": "",
+          "en": "“Peace！It was a shameful thing and a cruel！”cried the little prince, stamping his bare foot.“If the king—Stir not a step till I come again！It is a command！”"
+        },
+        {
+          "zh": "",
+          "en": "In a moment he had snatched up and put away an article of national importance that lay upon a table, and was out at the door and flying through the palace grounds in his bannered rags, with a hot face and glowing eyes.As soon as he reached the great gate, he seized the bars, and tried to shake them, shouting："
+        },
+        {
+          "zh": "",
+          "en": "“Open！Unbar the gates！”"
+        },
+        {
+          "zh": "",
+          "en": "The soldier that had maltreated Tom obeyed promptly；and as the prince burst through the portal, half smothered with royal wrath, the soldier fetched him a sounding box on the ear that sent him whirling to the roadway, and said："
+        },
+        {
+          "zh": "",
+          "en": "“Take that, thou beggar's spawn, for what thou got'st me from his Highness！”"
+        },
+        {
+          "zh": "",
+          "en": "The crowd roared with laughter.The prince picked himself out of the mud, and made fiercely at the sentry, shouting："
+        },
+        {
+          "zh": "",
+          "en": "“I am the Prince of Wales, my person is sacred；and thou shalt hang for laying thy hand upon me！”"
+        },
+        {
+          "zh": "",
+          "en": "The soldier brought his halberd to a present-arms and said mockingly："
+        },
+        {
+          "zh": "",
+          "en": "“I salute your gracious Highness.”Then angrily，“Be off, thou crazy rubbish！”"
+        },
+        {
+          "zh": "",
+          "en": "Here the jeering crowd closed around the poor little prince, and hustled him far down the road, hooting him, and shouting，“Way for his royal Highness！Way for the Prince of Wales！”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章 王子开始遭难",
+        "经过好几小时持续的追逐和折磨之后，那一群闲人终于把王子抛开，不再纠缠他了。当他还能对那群暴徒大发脾气，摆出皇家的架子吓唬他们，并且发出皇家的命令，供他们取笑的时候，大家都觉得他怪好玩儿的；可是后来疲劳终于迫使他保持缄默，那些作弄他的人就对他不感兴趣，另找别处寻开心去了。这时候他向四周张望，可是并不认识那是什么地方。他是在伦敦城里——他所知道的就只有这一点。他漫无目的地往前走，过了一会儿，房屋渐渐稀少，过路的人也不多了。他把他那双流血的脚在小河里洗了洗，这条河流过的地方就是现在法林顿街的所在。他休息了几分钟，然后再往前走，不久就来到一块大空地，那儿只有几所疏散的房屋，还有一座巨大的教堂。这个教堂他是认识的。到处都搭着许多棚架，还有成群的工人，因为教堂正在进行维修。王子马上就精神焕发了——他觉得他的苦难现在已经结束了。他心里想道：“这是古老的圣芳济教堂，父王把它从修道士手中接收过来，改成了一所贫儿和弃儿的收养所，并且改名为基督教堂了。这里的人一定会乐于照顾这位对他们有过这么大恩惠的施主的儿子——尤其是因为那个儿子自己也像这里所收容的或是以后将要收容的儿童那样穷苦无依，他们更不能不予以照顾了。”",
+        "他不久就走到了一群男孩子当中，他们正在乱跑乱跳，打球和做跳背游戏，或是玩耍别的花样，玩得非常热闹。这些孩子都穿着同样的衣服，那种服装的样式是在当时的仆人和学徒当中很流行的——这就是说，每人头顶上戴着一顶黑色小扁帽，大小和茶碟差不多。这种帽子尺寸很小，对于遮盖头部并没有什么用处，同时也说不上有什么装饰的作用；头发并不分开，就从帽檐底下垂到额部中间，周围剪得整整齐齐；颈部围着一条像牧师系的那种宽领带；身上穿着一件紧身的蓝色长袍，一直垂到膝部，或是更低；又长又宽的袖子；红色的宽腰带；鲜黄色的长袜子，袜带系在膝部以上；短筒鞋，鞋上有大颗的金属鞋扣。这种服装真是够丑陋的。",
+        "孩子们停止了玩耍，围拢在王子身边，王子以天生的高贵神气说：",
+        "“好孩子们，去告诉你们的所长，就说皇太子爱德华要和他谈话。”",
+        "孩子们一听这话，大嚷了一阵，有一个粗鲁的小家伙说：",
+        "“哎呀哈，你是殿下的差人吗，叫花子？”",
+        "王子气得脸色通红，他马上就伸手到腰下去摸，可是腰下什么也没有。孩子们又大声哄笑了一阵，有一个孩子说：",
+        "“瞧见了吗？他还当是有一把剑哩——说不定他本人就是王子哪。”",
+        "这一句俏皮话又引起了一阵大笑。可怜的爱德华高傲地挺直身子说道：",
+        "“我就是王子。你们受了我父王的恩惠，反而这样对待我，未免太不懂礼。”",
+        "孩子们听了这话又觉得非常有趣，这可以由他们的一阵大笑看得出来。首先说话的那个小伙子对他的同伴们嚷道：",
+        "“嗬，你们这些畜生、奴才，靠太子殿下的父王施恩养活的家伙，怎么这么无礼？你们这些贱骨头快跪下，一齐跪下，瞻仰太子殿下的威仪和他这套皇家的破烂衣裳吧！”",
+        "大家在一阵狂笑中一齐跪下，以开玩笑的态度向他们作弄的对象致敬。王子一脚猛踢最靠近的那个孩子，暴怒地说：",
+        "“先赏你这一脚，且等明天我再给你搭起一个绞架来！”",
+        "哎呀，这可不是闹着玩的——简直超出开玩笑的范围了。笑声立刻停止，转成愤怒了。十几个孩子嚷道：",
+        "“把他拉走！拉到洗马池那儿去！狗在哪儿？嗬，来吧，狮子！嗬，獠牙！”",
+        "随后就发生了英国从来没有见过的一桩事情——皇太子的御体被老百姓的手粗暴地殴打，并且他们还唆使恶狗去袭击和撕咬他。",
+        "那天夜幕渐渐降下的时候，王子来到了城内房屋稠密的地区。他已遍体鳞伤，手上在流血，一身破衣服沾满了污泥。他继续往前游荡，走了又走，心里越来越慌张；他疲倦无力到了极点，以至于两条腿简直有些拖不动了。他再也不向人探询，因为他问话问不出消息，反而引起人家对他的侮辱。他老是自言自语地低声说：“垃圾大院——就是这个地名，我要是不精疲力竭，倒在地上，就能找到这个地方，那我就得救了——因为他家里的人会把我带到王宫里去，证明我不是他们这家的人，而是真正的王子，那么我就可以恢复我的身份了。”他心里时时回想起基督教养院里那些粗野的孩子对待他的情形，于是他就说：“等我当了国王的时候，他们就不仅会得到面包和住处，还要读书受教育。因为只吃饱肚子，脑子里却闹饥荒，心灵也得不到营养，那是没有什么价值的。我要把这个随时牢记在心里，不忘掉今天所受的教训，以免我的百姓因此而吃苦；因为学问可以使人变得温和，培养文雅和仁爱的品质。”",
+        "各处的灯光渐渐地闪烁起来，天上也下起雨来了，随即又刮起了风，于是狂风暴雨之夜就开始了。那落魄的王子，无家可归的将要继承英国王位的太子仍旧在往前走，越来越深入那些迷宫似的肮脏小巷，那是一些又穷又苦的人家像密集的蜂窝似的聚居在一起的地方。",
+        "忽然有一个高大的醉汉一把揪住他说：",
+        "“又是一出去就到这会儿还不回家，我看准还是一个铜子儿也没带回来！要真是这样的话，我要不把你这一身瘦骨头全给打断，那我就情愿改个姓，不算是约翰·康第了。”",
+        "王子把身子一扭，摆脱了那个人，还不知不觉地把他那被玷污了的肩膀拍拍干净，然后迫切地问道：",
+        "“啊，原来你就是他的父亲，真的吗？多谢老天，但愿如此——那么你去把他带走，让我恢复身份吧！”",
+        "“他的父亲！我不懂你这是什么意思，我只知道我是你的父亲，你回头就会……”",
+        "“啊，莫开玩笑，莫说废话，莫耽搁工夫！——我累了，我受了伤，我再也熬不下去了，你把我带回我父王那里去，他会让你大阔特阔，你做天大的梦也想不到的。相信我吧，喂，相信我吧！——我不说谎，我说的都是实话！——你伸出手来救我一把吧！我的确是太子！”",
+        "那个人愣住了，他低下头瞪着眼睛望了望这孩子，然后摇摇头，嘟哝着说：“你发疯了，简直和疯人院里的疯子一样！”然后又把王子揪住，一面发出粗俗的笑声和咒骂，说道，“可是不管你疯不疯，我和你奶奶回头就会弄清楚你这身贱骨头哪儿最软，要不然我就不算好汉！”",
+        "他说完这话，就把那气得发疯的、拼命挣扎的王子拽着走，拽进房屋前面的一条窄巷，背后跟着一群很感兴趣的、乱哄哄的闲人。"
+      ],
+      "en_paragraphs": [
+        "# Chapter III.Tom’s Meeting with the Prince",
+        "Tom got up hungry, and sauntered hungry away, but with his thoughts busy with the shadowy splendours of his night's dreams.He wandered here and there in the city, hardly noticing where he was going, or what was happening around him.People jostled him, and some gave him rough speech；but it was all lost on the musing boy.By and by he found himself at Temple Bar, the farthest from home he had ever travelled in that direction.He stopped and considered a moment, then fell into his imaginings again, and passed on outside the walls of London.The Strand had ceased to be a country road then, and regarded itself as a street, but by a strained construction；for, though there was a tolerably compact row of houses on one side of it, there were only some scattering great buildings on the other, these being palaces of rich nobles, with ample and beautiful grounds stretching to the river—grounds that are now closely packed with grim acres of brick and stone.",
+        "Tom discovered Charing Village presently, and rested himself at the beautiful cross built there by a bereaved king of earlier days；then idled down a quiet, lovely road, past the great cardinal's stately palace, toward a far more mighty and majestic palace beyond—Westminster.Tom stared in glad wonder at the vast pile of masonry, the widespreading wings, the frowning bastions and turrets, the huge stone gateway, with its gilded bars and its magnificent array of colossal granite lions, and the other signs and symbols of English royalty.Was the desire of his soul to be satisfied at last?Here, indeed, was a king's palace.Might he not hope to see a prince now—a prince of flesh and blood, if Heaven were willing?",
+        "At each side of the gilded gate stood a living statue, that is to say, an erect and stately and motionless man-at-arms, clad from head to heel in shining steel armour.At a respectful distance were many country-folk, and people from the city, waiting for any chance glimpse of royalty that might offer.Splendid carriages, with splendid people in them and splendid servants outside, were arriving and departing by several other noble gateways that pierced the royal enclosure.",
+        "Poor little Tom, in his rags, approached, and was moving slowly and timidly past the sentinels, with a beating heart and a rising hope, when all at once he caught sight through the golden bars of a spectacle that almost made him shout for joy.Within was a comely boy, tanned and brown with sturdy outdoor sports and exercises, whose clothing was all of lovely silks and satins, shining with jewels；at his hip a little jewelled sword and dagger；dainty buskins on his feet, with red heels；and on his head a jaunty crimson cap, with drooping plumes fastened with a great sparkling gem.Several gorgeous gentlemen stood near—his servants, without a doubt.Oh！he was a prince—a prince, a living prince, a real prince—without the shadow of a question；and the prayer of the pauper boy's heart was answered at last.",
+        "Tom's breath came quick and short with excitement, and his eyes grew big with wonder and delight.Everything gave way in his mind instantly to one desire：that was to get close to the prince, and have a good, devouring look at him.Before he knew what he was about, he had his face against the gate-bars.The next instant one of the soldiers snatched him rudely away, and sent him spinning among the gaping crowd of country gawks and London idlers.The soldier said：",
+        "“Mind thy manners, thou young beggar！”",
+        "The crowd jeered and laughed；but the young prince sprang to the gate with his face flushed, and his eyes flashing with indignation, and cried out：",
+        "“How dar'st thou use a door lad like that?How dar'st thou use the king my father's meanest subject so！Open the gates, and let him in！”",
+        "You should have seen that fickle crowd snatch off their hats then.You should have heard them cheer, and shout，“Long live the Prince of Wales！”",
+        "The soldiers presented arms with their halberds, opened the gates, and presented again as the little Prince of Poverty passed in, in his fluttering rags, to join hands with the Prince of Limitless Plenty.",
+        "Edward Tudor said：",
+        "“Thou lookest tired and hungry：thou'st been treated ill.Come with me.”",
+        "Half a dozen attendants sprang forward to—I don't know what；interfere, no doubt.But they were waved aside with a royal gesture, and they stopped stock still where they were, like so many statues.Edward took Tom to a rich apartment in the palace, which he called his cabinet.By his command a repast was brought such as Tom had never encountered before except in books.The prince, with princely delicacy and breeding, sent away the servants, so that his humble guest might not be embarrassed by their critical presence；then he sat near by, and asked questions while Tom ate.",
+        "“What is thy name, lad?”",
+        "“Tom Canty, an'it please thee, sir.”",
+        "“'Tis an odd one.Where dost live?”",
+        "“In the city, please thee, sir.Offal Court, out of Pudding Lane.”",
+        "“Offal Court！Truly 'tis another odd one.Hast parents?”",
+        "“Parents have I, sir, and a granddam likewise that is but indifferently precious to me, God forgive me if it be offence to say it—also twin sisters, Nan and Bet.”",
+        "“Then is thy granddam not overkind to thee, I take it?”",
+        "“Neither to any other is she, so please your worship.She hath a wicked heart, and worketh evil all her days.”",
+        "“Doth she mistreat thee?”",
+        "“There be times that she stayeth her hand, being asleep or overcome with drink；but when she hath her judgment clear again, she maketh it up to me with goodly beatings.”",
+        "A fierce look came into the little prince's eyes, and he cried out：",
+        "“What！Beatings?”",
+        "“Oh, indeed, yes, please you, sir.”",
+        "“Beatings！—and thou so frail and little.Hark ye：before the night come, she shall hie her to the Tower.The king my father—”",
+        "“In sooth, you forget, sir, her low degree.The Tower is for the great alone.”",
+        "“True, indeed.I had not thought of that.I will consider of her punishment.Is thy father kind to thee?”",
+        "“Not more than Gammer Canty, sir.”",
+        "“Fathers be alike, mayhap.Mine hath not a doll's temper.He smiteth with a heavy hand, yet spareth me：he spareth me not always with his tongue, though, sooth to say.How doth thy mother use thee?”",
+        "“She is good, sir, and giveth me neither sorrow nor pain of any sort.And Nan and Bet are like to her in this.”",
+        "“How old be these?”",
+        "“Fifteen, an'it please you, sir.”",
+        "“The Lady Elizabeth, my sister, is fourteen, and the Lady Jane Grey, my cousin, is of mine own age, and comely and gracious withal；but my sister the Lady Mary, with her gloomy mien and—Look you：do thy sisters forbid their servants to smile, lest the sin destroy their souls?”",
+        "“They?Oh, dost think, sir, that they have servants?”",
+        "The little prince contemplated the little pauper gravely a moment, then said：",
+        "“And prithee, why not?Who helpeth them undress at night?Who attireth them when they rise?”",
+        "“None, sir.Wouldst have them take off their garment, and sleep without—like the beasts?”",
+        "“Their garment！Have they but one?”",
+        "“Ah, good your worship, what would they do with more?Truly they have not two bodies each.”",
+        "“It is a quaint and marvellous thought！Thy pardon, I had not meant to laugh.But thy good Nan and thy Bet shall have raiment and lackeys enow, and that soon, too：my cofferer shall look to it.No, thank me not；'tis nothing.Thou speakest well；thou hast an easy grace in it.Art learned?”",
+        "“I know not if I am or not, sir.The good priest that is called Father Andrew taught me, of his kindness, from his books.”",
+        "“Know'st thou the Latin?”",
+        "“But scantly, sir, I doubt.”",
+        "“Learn it, lad：'tis hard only at first.The Greek is harder；but neither these nor any tongues else, I think, are hard to the Lady Elizabeth and my cousin.Thou shouldst hear those damsels at it！But tell me of thy Offal Court.Hast thou a pleasant life there?”",
+        "“In truth, yes, so please you, sir, save when one is hungry.There be Punch-and-Judy shows, and monkeys—oh such antic creatures！and so bravely dressed！—and there be plays wherein they that play do shout and fight till all are slain, and 'tis so fine to see, and costeth but a farthing—albeit 'tis main hard to get the farthing, please your worship.”",
+        "“Tell me more.”",
+        "“We lads of Offal Court do strive against each other with the cudgel, like to the fashion of the 'prentices, sometimes.”",
+        "The prince's eyes flashed.Said he：",
+        "“Marry, that would not I mislike.Tell me more.”",
+        "“We strive in races, sir, to see who of us shall be fleetest.”",
+        "“That would I like also.Speak on.”",
+        "“In summer, sir, we wade and swim in the canals and in the river, and each doth duck his neighbour, and splatter him with water, and dive and shout and tumble and—”",
+        "“'Twould be worth my father's kingdom but to enjoy it once！Prithee go on.”",
+        "“We dance and sing about the Maypole in Cheapside；we play in the sand, each covering his neighbour up；and times we make mud pastry—oh the lovely mud, it hath not its like for delightfulness in all the world！—we do fairly wallow in the mud, sir, saving your worship's presence.”",
+        "“Oh, prithee, say no more，'tis glorious！If that I could but clothe me in raiment like to thine, and strip my feet, and revel in the mud once, just once, with none to rebuke me or forbid, meseemeth I could forego the crown！”",
+        "“And if that I could clothe me once, sweet sir, as thou art clad—just once—”",
+        "“Oho, wouldst like it?Then so shall it be.Doff thy rags, and don these splendours, lad！It is a brief happiness, but will be not less keen for that.We will have it while we may, and change again before any come to molest.”",
+        "A few minutes later the little Prince of Wales was garlanded with Tom's fluttering odds and ends, and the little Prince of Pauperdom was tricked out in the gaudy plumage of royalty.The two went and stood side by side before a great mirror, and lo, a miracle：there did not seem to have been any change made！They stared at each other, then at the glass, then at each other again.At last the puzzled princeling said：",
+        "“What dost thou make of this?”",
+        "“Ah, good your worship, require me not to answer.It is not meet that one of my degree should utter the thing.”",
+        "“Then will I utter it.Thou hast the same hair, the same eyes, the same voice and manner, the same form and stature, the same face and countenance, that I bear.Fared we forth naked, there is none could say which was you, and which the Prince of Wales.And, now that I am clothed as thou wert clothed, it seemeth I should be able the more nearly to feel as thou didst when the brute soldier—Hark ye, is not this a bruise upon your hand?”",
+        "“Yes；but it is a slight thing, and your worship knoweth that the poor man-at-arms—”",
+        "“Peace！It was a shameful thing and a cruel！”cried the little prince, stamping his bare foot.“If the king—Stir not a step till I come again！It is a command！”",
+        "In a moment he had snatched up and put away an article of national importance that lay upon a table, and was out at the door and flying through the palace grounds in his bannered rags, with a hot face and glowing eyes.As soon as he reached the great gate, he seized the bars, and tried to shake them, shouting：",
+        "“Open！Unbar the gates！”",
+        "The soldier that had maltreated Tom obeyed promptly；and as the prince burst through the portal, half smothered with royal wrath, the soldier fetched him a sounding box on the ear that sent him whirling to the roadway, and said：",
+        "“Take that, thou beggar's spawn, for what thou got'st me from his Highness！”",
+        "The crowd roared with laughter.The prince picked himself out of the mud, and made fiercely at the sentry, shouting：",
+        "“I am the Prince of Wales, my person is sacred；and thou shalt hang for laying thy hand upon me！”",
+        "The soldier brought his halberd to a present-arms and said mockingly：",
+        "“I salute your gracious Highness.”Then angrily，“Be off, thou crazy rubbish！”",
+        "Here the jeering crowd closed around the poor little prince, and hustled him far down the road, hooting him, and shouting，“Way for his royal Highness！Way for the Prince of Wales！”"
+      ]
     },
     {
-      "zh": "小引",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "第五章 汤姆当了王子",
+      "title_en": "Chapter IV.The Prince’s Troubles Begin",
+      "pairs": [
+        {
+          "zh": "# 第五章 汤姆当了王子",
+          "en": "# Chapter IV.The Prince’s Troubles Begin"
+        },
+        {
+          "zh": "汤姆·康第独自留在王子的私室里，充分利用这个机会，欣赏了一番。他站在大镜子前面，把身子左右转动，欣赏他那一身华贵的衣裳；然后又走开，一面模仿王子那种出身高贵的风度，一面在镜子里观察着效果。然后他就抽出那把漂亮的剑来，鞠一个躬，吻一吻剑，再把它横放在胸前，这些姿势是他五六个星期前，从所看见的一位高贵的爵士那儿学来的。那时候这位爵士押解着诺阜克和索利那两个大勋爵，把他们移交给伦敦塔的副官看管时，就是这样给他敬礼的。汤姆还抚弄着大腿旁边挂着的那把镶着宝石的短刀，又仔细察看屋子里那些贵重和精致的装饰品；他试坐每一把豪华的椅子，心里想着，假如垃圾大院那一群野孩子也能往里面偷看一下，瞧见他这副威风十足的样子，他该会多么得意。他怀疑他回家之后给他们叙述这段经过，他们会不会相信他这个神奇的故事，是不是会摇摇头，说他那想入非非的脑子幻想过度，终于使他丧失理智了。",
+          "en": "After hours of persistent pursuit and persecution, the little prince was at last deserted by the rabble and left to himself.As long as he had been able to rage against the mob, and threaten it royally, and royally utter commands that were good stuff to laugh at, he was very entertaining；but when weariness finally forced him to be silent, he was no longer of use to his tormentors, and they sought amusement elsewhere.He looked about him, now, but could not recognise the locality.He was within the city of London—that was all he knew.He moved on, aimlessly, and in a little while the houses thinned, and the passers-by were infrequent.He bathed his bleeding feet in the brook which flowed then where Farringdon Street now is；rested a few moments, then passed on, and presently came upon a great space with only a few scattered houses in it, and a prodigious church.He recognised this church.Scaffoldings were about, everywhere, and swarms of workmen；for it was undergoing elaborate repairs.The prince took heart at once—he felt that his troubles were at an end now.He said to himself，“It is the ancient Grey Friars’Church, which the king my father hath taken from the monks and given for a home forever for poor and forsaken children, and new-named it Christ’s Church.Right gladly will they serve the son of him who hath done so generously by them—and the more that that son is himself as poor and as forlorn as any that be sheltered here this day, or ever shall be.”"
+        },
+        {
+          "zh": "过了半小时，他忽然想起王子已经出去很大工夫了，于是他立刻就觉得寂寞起来；不久他就开始静听和盼望，再也不玩弄他身边那些漂亮东西了；他渐渐感到不安，然后又感到焦急，再往后就感到苦恼。万一有人进来，发现他穿着王子的衣服，而王子又不在这儿，那岂不糟糕！难道他们不先把他处以绞刑，然后再来调查这桩事情的真相吗？他曾经听说过大人物处理小事是说做就做的。他的恐惧越来越高涨，于是他战战兢兢地悄悄打开通往外面那个房间的门，决定跑出去寻找王子，希望从他那里获得保护和解脱。六个穿着华丽的御仆和两个穿得像蝴蝶似的高级小侍突然一齐站起，在他面前深深地鞠躬致敬。他连忙后退，把门关上。他说：",
+          "en": "He was soon in the midst of a crowd of boys who were running, jumping, playing at ball and leap-frog and otherwise disporting themselves, and right noisily, too.They were all dressed alike, and in the fashion which in that day prevailed among servingmen and 'prentices—that is to say, each had on the crown of his head a flat black cap about the size of a saucer, which was not useful as a covering, it being of such scanty dimensions, neither was it ornamental；from beneath it the hair fell, unparted, to the middle of the forehead, and was cropped straight around；a clerical band at the neck；a blue gown that fitted closely and hung as low as the knees or lower；full sleeves；a broad red belt；bright yellow stockings, gartered above the knees；low shoes with large metal buckles.It was a sufficiently ugly costume."
+        },
+        {
+          "zh": "“啊，他们和我开玩笑！他们会去报告。啊！我为什么要上这儿来送死呢？”",
+          "en": "The boys stopped their play and flocked about the prince, who said with native dignity："
+        },
+        {
+          "zh": "他在屋里走来走去，心中充满了无名的恐惧，一面静听着，每逢有点儿小声音他就大吃一惊。随后那扇门忽然打开，一个穿绸衣服的小侍说：",
+          "en": "“Good lads, say to your master that Edward Prince of Wales desireth speech with him.”"
+        },
+        {
+          "zh": "“洁恩·格雷公主驾到。”",
+          "en": "A great shout went up, at this, and one rude fellow said："
+        },
+        {
+          "zh": "门又关上了，于是有一个穿得很阔气的可爱的年轻姑娘向他蹦蹦跳跳地走过来。可是她忽然站住，用焦急的声调说：“啊，您怎么了，不舒服吗，殿下？”",
+          "en": "“Marry, art thou his grace's messenger, beggar?”"
+        },
+        {
+          "zh": "汤姆吓得几乎要断气了，可是他勉强撑持着吞吞吐吐地说：“哎呀，请您开恩！老实说我并不是什么殿下，不过是城里垃圾大院可怜的汤姆·康第罢了。请您让我见到王子，他就会开恩把我的破衣服还给我，并且还放我走，不叫我吃亏。啊，请您大发慈悲，救救我吧！”",
+          "en": "The prince's face flushed with anger, and his ready hand flew to his hip, but there was nothing there.There was a storm of laughter, and one boy said："
+        },
+        {
+          "zh": "这时候汤姆已经双膝跪下，同时用眼睛和举起的双手帮助着唇舌恳求。那年轻的姑娘似乎是被吓得魂不附体了。她大声喊道：",
+          "en": "“Didst mark that?He fancied he had a sword—belike he is the prince himself.”"
+        },
+        {
+          "zh": "“啊，殿下，您怎么下跪？——怎么向我下跪呀！”",
+          "en": "This sally brought more laughter.Poor Edward drew himself up proudly and said："
+        },
+        {
+          "zh": "于是她惊惶地逃跑了；汤姆因绝望而痛苦不堪，他瘫倒在地上，喃喃地说：",
+          "en": "“I am the prince；and it ill beseemeth you that feed upon the king my father's bounty to use me so.”"
+        },
+        {
+          "zh": "“无可挽救了，无可挽救了。这下子他们准会来把我抓去呀。”",
+          "en": "This was vastly enjoyed, as the laughter testified.The youth who had first spoken, shouted to his comrades："
+        },
+        {
+          "zh": "他在那儿躺着因恐惧而失去知觉的时候，可怕的消息在宫中飞快地传播开了。这个消息由大家用耳语传播着——因为宫廷里照例是用耳语传播消息的——这个奴仆告诉那个奴仆，官臣告诉贵妇，顺着所有的长廊一直传播过去，这层楼传到那层楼，这个花厅传到那个花厅，“王子发疯了，王子发疯了！”不久，每个花厅、每个大理石的大厅，都聚集了成群的光彩夺目的官臣和贵妇，还有成群的服饰耀眼的其他次要人物，大家都在一起关切地低声谈论着，各人脸上都露出惊慌的神色。随后，一位衣着华丽的官员迈着大步走过这些人身边，发布庄严的公告：",
+          "en": "“Ho, swine, slaves, pensioners of his grace's princely father, where be your manners?Down on your marrow bones, all of ye, and do reverence to his kingly port and royal rags！”"
+        },
+        {
+          "zh": "以国王的名义：不准轻信此项无稽谣言，亦不得议论此事，或向外传布；违者处死。以国王的名义！",
+          "en": "With boisterous mirth they dropped upon their knees in a body and did mock homage to their prey.The prince spurned the nearest boy with his foot, and said fiercely："
+        },
+        {
+          "zh": "耳语的交谈突然终止了，好像谈论的人都一下子变成了哑巴似的。",
+          "en": "“Take thou that, till the morrow come and I build thee a gibbet！”"
+        },
+        {
+          "zh": "过了一会儿，各处走廊上到处又有一片叽叽喳喳的声音，大家都说：“王子！瞧，王子过来了！”",
+          "en": "Ah, but this was not a joke—this was going beyond fun.The laughter ceased on the instant, and fury took its place.A dozen shouted："
+        },
+        {
+          "zh": "可怜的汤姆慢慢地走过来，经过那一群一群的深深鞠躬的人身边，想要鞠躬答礼而又不敢，同时他那双慌张的、可怜的眼睛畏畏缩缩地注视着周围那种稀奇的情景。大臣们在他两边走着，让他靠在他们身上，借此使他的脚步走得稳一些。他背后还跟着御医和几个仆人。",
+          "en": "“Hale him forth！To the horse-pond, to the horse-pond！Where be the dogs?Ho, there, Lion！ho, Fangs！”"
+        },
+        {
+          "zh": "随后，汤姆发觉他自己到了宫里的一个豪华房间里，听见他背后有人把门关上了。他周围站着那些陪他一同来的人。",
+          "en": "Then followed such a thing as England had never seen before—the sacred person of the heir to the throne rudely buffeted by plebeian hands, and set upon and torn by dogs."
+        },
+        {
+          "zh": "在他前面距离稍远的地方，有一个身材高大、长得很胖的人斜倚在床头，面孔宽大而多肉，脸色很庄严。他那头发是灰白的；他只在面孔周围留着络腮胡子，像一个镜框似的，胡子的颜色也是灰白的。他的衣服是用讲究的材料做的，可是有些地方已经旧了，而且稍有磨破的痕迹。他那一双发肿的腿有一条底下垫着一只枕头，上面捆着绷带。这时候没有人说话，除了这个人以外，所有的人都恭恭敬敬地低着头。这个表情严厉的病夫就是那威严的亨利八世。他说：",
+          "en": "As night drew to a close that day, the prince found himself far down in the close-built portion of the city.His body was bruised, his hands were bleeding, and his rags were all besmirched with mud.He wandered on and on, and grew more and more bewildered, and so tired and faint he could hardly drag one foot after the other.He had ceased to ask questions of any one, since they brought him only insult instead of information.He kept muttering to himself，“Offal Court—that is the name；if I can but find it before my strength is wholly spent and I drop, then am I saved—for his people will take me to the palace and prove that I am none of theirs, but the true prince, and I shall have mine own again.”And now and then his mind reverted to his treatment by those rude Christ's Hospital boys, and he said，“When I am king, they shall not have bread and shelter only, but also teachings out of books；for a full belly is little worth where the mind is starved, and the heart.I will keep this diligently in my remembrance, that this day's lesson be not lost upon me, and my people suffer thereby；for learning softeneth the heart and breedeth gentleness and charity.”"
+        },
+        {
+          "zh": "“我的爱德华王子，你好吗？你是不是故意调皮，和我开玩笑，叫我上当呢？我是你的父王，对你很疼爱、很体贴呀，你怎么这样淘气呢？”他开始说话的时候，脸上就显出温和的神色了。",
+          "en": "The lights began to twinkle, it came on to rain, the wind rose, and a raw and gusty night set in.The houseless prince, the homeless heir to the throne of England, still moved on, drifting deeper into the maze of squalid alleys where the swarming hives of poverty and misery were massed together."
+        },
+        {
+          "zh": "汤姆有些迷乱，这些话的前半部分，他还极力镇定地倾听着，可是“你的父王”这几个字钻进他耳朵里的时候，他的脸色就发白了；他立刻就跪下来，好像腿上中了一枪似的。他举起双手，大声喊道：",
+          "en": "Suddenly a great drunken ruffian collared him and said："
+        },
+        {
+          "zh": "“您就是国王陛下？那我的确是完蛋了！”",
+          "en": "“Out to this time of night again, and hast not brought a farthing home, I warrant me！If it be so, an'I do not break all the bones in thy lean body, then am I not John Canty, but some other.”"
+        },
+        {
+          "zh": "这话似乎使国王大吃一惊。他那双眼睛不由自主地望望这个的脸，又望望那个的脸，然后他就张皇失措地盯住他面前那个孩子。于是他以深感失望的声调说道：",
+          "en": "The prince twisted himself loose, unconsciously brushed his profaned shoulder, and eagerly said："
+        },
+        {
+          "zh": "“哎呀，我本来还以为谣言与事实不符，可是恐怕并非如此。”他深深地叹了一口气，又用温和的语调说，“孩子，到你父亲面前来吧，你有点儿毛病哩。”",
+          "en": "“Oh, art his father, truly?Sweet Heaven grant it be so—then wilt thou fetch him away and restore me！”"
+        },
+        {
+          "zh": "汤姆被人扶着站起来，心虚而发抖地走到大英国王陛下跟前。国王用双手捧着那惊骇的面孔，关切而慈爱地注视了一会儿，好像希望在那上面发现一些理智恢复过来的迹象，然后他把汤姆那满头卷发的脑袋按在自己胸前，温柔地拍着。随即他又说：",
+          "en": "“His father?I know not what thou mean'st；I but know I am thy father, as thou shalt soon have cause to—”"
+        },
+        {
+          "zh": "“孩子，你认识你的父亲吗？不要叫我伤透老年的心呀，你说你认识我吧。你的确认识我，是不是？”",
+          "en": "“Oh, jest not, palter not, delay not！—I am worn, I am wounded, I can bear no more.Take me to the king my father, and he will make thee rich beyond thy wildest dreams.Believe me, man, believe me！—I speak no lie, but only the truth！—put forth thy hand and save me！I am indeed the Prince of Wales！”"
+        },
+        {
+          "zh": "“认识，您是万民敬畏的国王陛下，上帝保佑您！”",
+          "en": "The man stared down, stupefied, upon the lad, then shook his head and muttered："
+        },
+        {
+          "zh": "“对呀，对呀——这很好——定定心，不用这么哆嗦，这里没有人来伤害你，这里没有一个人不爱你哩。你现在好些了，你的噩梦过去了——是不是？现在你也知道你自己是谁了吧——是不是？他们说你刚才把自己的名字弄错了，现在不会再弄错吧？”",
+          "en": "“Gone stark mad as any Tom o'Bedlam！”—then collared him once more, and said with a coarse laugh and an oath，“But mad or no mad, I and thy Gammer Canty will soon find where the soft places in thy bones lie, or I'm no true man！”"
+        },
+        {
+          "zh": "“禀告国王陛下，我刚才说的是真话，请您开恩相信我。我是您的百姓当中最下贱的，生来是个穷叫花子，我是偶然遭了个意外的不幸才到这儿来的，不过这事情并不能归咎于我。我现在就死，未免太年轻了，您只要说一句话就能救我的命。啊，请您说吧，陛下！”",
+          "en": "With this he dragged the frantic and struggling prince away, and disappeared up a front court followed by a delighted and noisy swarm of human vermin."
+        },
+        {
+          "zh": "“死？不要说这种话吧，可爱的王子——你心里受了刺激，快安静安静吧——不会叫你死的！”",
+          "en": ""
+        },
+        {
+          "zh": "汤姆马上跪倒下来欢呼道：",
+          "en": ""
+        },
+        {
+          "zh": "“国王啊，您这样慈悲，上帝会给您好报的，祝您万寿无疆，恩泽四方！”然后他一下跳起来，满脸喜色地转向那两个侍从喊道，“你们听见了吧！不叫我死，这是国王说的！”除了大家都毕恭毕敬地鞠了一躬而外，没有人动弹，谁也没有说话。他有点儿心慌，迟疑了一会儿之后，胆怯地转向国王说：“现在我可以走了吧？”",
+          "en": ""
+        },
+        {
+          "zh": "“走？要是你想走，当然可以。可是你为什么不再待一会儿呢？你打算到什么地方去？”",
+          "en": ""
+        },
+        {
+          "zh": "汤姆把眼睛往下看，谦恭地回答说：",
+          "en": ""
+        },
+        {
+          "zh": "“恐怕是我弄错了，可是我的确以为我恢复自由了，所以就想回到那狗窝似的家里去；我是在那儿生来就受罪的，不过毕竟有我的母亲和两个姐姐住在那儿，所以那总算是我的家。这里的豪华富贵我可是不大习惯——啊，陛下，我求您让我走吧！”",
+          "en": ""
+        },
+        {
+          "zh": "国王沉思了一会儿，没有作声，他脸上露出越来越多的愁容和不安。随即他又说：",
+          "en": ""
+        },
+        {
+          "zh": "“或许他只在这一方面神经错乱，谈到别的问题，他的理智大概就没有什么毛病了吧。但愿上帝保佑，是这样才好！我们来试一试吧。”国王的声调里含着几分希望。",
+          "en": ""
+        },
+        {
+          "zh": "然后他用拉丁文问了汤姆一个问题，汤姆也说着蹩脚的拉丁文回答了他。国王很高兴，而且露出了这种神色。大臣和御医们也表示了满意。国王说：",
+          "en": ""
+        },
+        {
+          "zh": "“这与他所受的教育和才能还是配不上，可是足见他的心不过是有点儿病态，并不是受了什么致命伤。你觉得怎样，大夫？”",
+          "en": ""
+        },
+        {
+          "zh": "国王所问的御医深深地鞠了一躬，回答道：",
+          "en": ""
+        },
+        {
+          "zh": "“陛下的看法与小臣的愚见不谋而合，陛下，您推测得完全正确。”",
+          "en": ""
+        },
+        {
+          "zh": "国王得到这番鼓励，显得很欢喜，因为说这句话的人是个了不起的名医。于是他又兴高采烈地继续说道：",
+          "en": ""
+        },
+        {
+          "zh": "“大家注意，我们再来试他一下。”",
+          "en": ""
+        },
+        {
+          "zh": "他又用法文问了汤姆一个问题。汤姆因为那么多眼睛盯着他，觉得很窘，所以他站在那儿停了一会儿没有作声，然后才胆怯地说道：",
+          "en": ""
+        },
+        {
+          "zh": "“禀告陛下，我没有学过这种文字。”",
+          "en": ""
+        },
+        {
+          "zh": "国王在床上往后一倒。仆役们连忙去扶他，可是他挥手叫他们走开，说道：",
+          "en": ""
+        },
+        {
+          "zh": "“不用麻烦——我这不过是一阵坏血病引起的发晕。把我撑起来！对，这就行了。过来吧，孩子，好，把你那可怜的、混乱的脑袋靠在你父亲的胸前，安下心去吧。你不久就会好的，这不过是一阵暂时的神经错乱罢了。你不要害怕，你不久就会好的。”然后他转过脸去向着在场的人，他那温和的态度改变了，眼睛里射出很凶的闪电似的光来。他说：",
+          "en": ""
+        },
+        {
+          "zh": "“你们都听着！我这儿子是疯了，可是并不是永久发疯。这是念书太用功，还有点儿管制得太严的缘故。丢开他的书，不要他的老师！你们赶快遵办。让他痛痛快快地玩儿，想些好办法给他解闷，好叫他恢复健康。”他再把身子支起了一些，抖擞精神继续说道，“他疯了，可他毕竟是我的儿子，毕竟是英国的太子；无论疯与不疯，反正是要叫他登位！你们还要听清楚，并且要宣布：谁要是把王子有毛病的消息说出去，那就是危害全国的治安和秩序，准叫他上绞架！——拿点儿水给我喝——我心里发烧，这桩伤心事使我心力交瘁——喂，把杯子拿走——扶着我吧。哈，就这样好了。他疯了，是不是？即令他再疯一千倍，他也还是太子，我当国王的一定承认他。就在明天，我要让他按正式的古礼就太子位。赫德福伯爵，立刻传令下去吧。”",
+          "en": ""
+        },
+        {
+          "zh": "贵族当中有一位在御榻前面跪下来说：",
+          "en": ""
+        },
+        {
+          "zh": "“陛下知道英国世袭大典礼官现在已被褫夺了公权，关在塔里。您似乎不应该叫一个被褫夺了公权的人……”",
+          "en": ""
+        },
+        {
+          "zh": "“住口！不许拿他那可恨的名字脏了我的耳朵。这个人难道能永远活下去吗？我的旨意难道要受到阻碍吗？难道太子还要因为英国缺少一个犯叛国罪的典礼大臣给他上尊号，而耽误他就位的大事吗？不，这是万万不行的！通知我的国会，叫他们在明天日出之前把诺阜克处死，否则他们就要受到严厉的惩罚！”",
+          "en": ""
+        },
+        {
+          "zh": "赫德福伯爵说：",
+          "en": ""
+        },
+        {
+          "zh": "“国王的意志就是法律。”他说罢就站起来，回到他的原位。",
+          "en": ""
+        },
+        {
+          "zh": "老国王脸上的怒气渐渐消失了，他说：",
+          "en": ""
+        },
+        {
+          "zh": "“亲亲我吧，我的王子。喂……你有什么可害怕的？难道我不是你的慈爱的父亲吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“伟大仁慈的国王啊，您对我太好了，我实在不配，这个我很懂得。可是——可是——我想起那将死的人就难受，我……”",
+          "en": ""
+        },
+        {
+          "zh": "“哈，你就是这样，你就是这样！我知道你的神经虽然受了刺激，你的心肠始终还是一样，因为你的天性向来是很宽厚的。可是这位公爵对你的荣誉是有妨碍的。我要另外找个不会玷污他的伟大职位的人来代替他。你尽管安心吧，我的王子。你千万不要把这桩事情放在心上，使你的脑筋受到搅扰吧。”",
+          "en": ""
+        },
+        {
+          "zh": "“可是国王陛下，这岂不是我催他快死？要不是为了我，他不是还可以活得很长久吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“不要为他操心吧，我的王子。他是不值得你这么关心的。再亲亲我，就去开玩笑、寻开心吧；我的病使我很痛苦哩。我疲倦了，需要休息休息。你跟赫德福舅舅和你的侍从们去吧，等我身体好一点儿，你再来吧。”",
+          "en": ""
+        },
+        {
+          "zh": "汤姆被人从国王面前引着走开了，他心里感到沉重，因为他本来存着恢复自由的希望，现在国王最后的圣旨对他的这种希望却成了一个致命的打击。他又一次听见一阵阵低微的声音像苍蝇叫似的喊道：“王子，王子来了！”",
+          "en": ""
+        },
+        {
+          "zh": "他在两旁排列着的那些服饰耀眼的躬着腰的侍臣当中走过的时候，心情越来越沉重了；因为他现在看出了自己的确成了一个俘虏，也许永远会被囚禁在这个金漆的笼子里，做一个孤零零的、举目无亲的王子，除非上帝对他开恩，给他恢复自由。",
+          "en": ""
+        },
+        {
+          "zh": "无论他走到什么地方，似乎总看见那诺阜克大公爵被砍掉的头和他那副令人难忘的面孔在空中飘动，那双眼睛含着责难的神情盯着他。",
+          "en": ""
+        },
+        {
+          "zh": "从前他的梦想原是非常愉快的，而眼前的现实却是多么可怕啊！",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章 汤姆当了王子",
+        "汤姆·康第独自留在王子的私室里，充分利用这个机会，欣赏了一番。他站在大镜子前面，把身子左右转动，欣赏他那一身华贵的衣裳；然后又走开，一面模仿王子那种出身高贵的风度，一面在镜子里观察着效果。然后他就抽出那把漂亮的剑来，鞠一个躬，吻一吻剑，再把它横放在胸前，这些姿势是他五六个星期前，从所看见的一位高贵的爵士那儿学来的。那时候这位爵士押解着诺阜克和索利那两个大勋爵，把他们移交给伦敦塔的副官看管时，就是这样给他敬礼的。汤姆还抚弄着大腿旁边挂着的那把镶着宝石的短刀，又仔细察看屋子里那些贵重和精致的装饰品；他试坐每一把豪华的椅子，心里想着，假如垃圾大院那一群野孩子也能往里面偷看一下，瞧见他这副威风十足的样子，他该会多么得意。他怀疑他回家之后给他们叙述这段经过，他们会不会相信他这个神奇的故事，是不是会摇摇头，说他那想入非非的脑子幻想过度，终于使他丧失理智了。",
+        "过了半小时，他忽然想起王子已经出去很大工夫了，于是他立刻就觉得寂寞起来；不久他就开始静听和盼望，再也不玩弄他身边那些漂亮东西了；他渐渐感到不安，然后又感到焦急，再往后就感到苦恼。万一有人进来，发现他穿着王子的衣服，而王子又不在这儿，那岂不糟糕！难道他们不先把他处以绞刑，然后再来调查这桩事情的真相吗？他曾经听说过大人物处理小事是说做就做的。他的恐惧越来越高涨，于是他战战兢兢地悄悄打开通往外面那个房间的门，决定跑出去寻找王子，希望从他那里获得保护和解脱。六个穿着华丽的御仆和两个穿得像蝴蝶似的高级小侍突然一齐站起，在他面前深深地鞠躬致敬。他连忙后退，把门关上。他说：",
+        "“啊，他们和我开玩笑！他们会去报告。啊！我为什么要上这儿来送死呢？”",
+        "他在屋里走来走去，心中充满了无名的恐惧，一面静听着，每逢有点儿小声音他就大吃一惊。随后那扇门忽然打开，一个穿绸衣服的小侍说：",
+        "“洁恩·格雷公主驾到。”",
+        "门又关上了，于是有一个穿得很阔气的可爱的年轻姑娘向他蹦蹦跳跳地走过来。可是她忽然站住，用焦急的声调说：“啊，您怎么了，不舒服吗，殿下？”",
+        "汤姆吓得几乎要断气了，可是他勉强撑持着吞吞吐吐地说：“哎呀，请您开恩！老实说我并不是什么殿下，不过是城里垃圾大院可怜的汤姆·康第罢了。请您让我见到王子，他就会开恩把我的破衣服还给我，并且还放我走，不叫我吃亏。啊，请您大发慈悲，救救我吧！”",
+        "这时候汤姆已经双膝跪下，同时用眼睛和举起的双手帮助着唇舌恳求。那年轻的姑娘似乎是被吓得魂不附体了。她大声喊道：",
+        "“啊，殿下，您怎么下跪？——怎么向我下跪呀！”",
+        "于是她惊惶地逃跑了；汤姆因绝望而痛苦不堪，他瘫倒在地上，喃喃地说：",
+        "“无可挽救了，无可挽救了。这下子他们准会来把我抓去呀。”",
+        "他在那儿躺着因恐惧而失去知觉的时候，可怕的消息在宫中飞快地传播开了。这个消息由大家用耳语传播着——因为宫廷里照例是用耳语传播消息的——这个奴仆告诉那个奴仆，官臣告诉贵妇，顺着所有的长廊一直传播过去，这层楼传到那层楼，这个花厅传到那个花厅，“王子发疯了，王子发疯了！”不久，每个花厅、每个大理石的大厅，都聚集了成群的光彩夺目的官臣和贵妇，还有成群的服饰耀眼的其他次要人物，大家都在一起关切地低声谈论着，各人脸上都露出惊慌的神色。随后，一位衣着华丽的官员迈着大步走过这些人身边，发布庄严的公告：",
+        "以国王的名义：不准轻信此项无稽谣言，亦不得议论此事，或向外传布；违者处死。以国王的名义！",
+        "耳语的交谈突然终止了，好像谈论的人都一下子变成了哑巴似的。",
+        "过了一会儿，各处走廊上到处又有一片叽叽喳喳的声音，大家都说：“王子！瞧，王子过来了！”",
+        "可怜的汤姆慢慢地走过来，经过那一群一群的深深鞠躬的人身边，想要鞠躬答礼而又不敢，同时他那双慌张的、可怜的眼睛畏畏缩缩地注视着周围那种稀奇的情景。大臣们在他两边走着，让他靠在他们身上，借此使他的脚步走得稳一些。他背后还跟着御医和几个仆人。",
+        "随后，汤姆发觉他自己到了宫里的一个豪华房间里，听见他背后有人把门关上了。他周围站着那些陪他一同来的人。",
+        "在他前面距离稍远的地方，有一个身材高大、长得很胖的人斜倚在床头，面孔宽大而多肉，脸色很庄严。他那头发是灰白的；他只在面孔周围留着络腮胡子，像一个镜框似的，胡子的颜色也是灰白的。他的衣服是用讲究的材料做的，可是有些地方已经旧了，而且稍有磨破的痕迹。他那一双发肿的腿有一条底下垫着一只枕头，上面捆着绷带。这时候没有人说话，除了这个人以外，所有的人都恭恭敬敬地低着头。这个表情严厉的病夫就是那威严的亨利八世。他说：",
+        "“我的爱德华王子，你好吗？你是不是故意调皮，和我开玩笑，叫我上当呢？我是你的父王，对你很疼爱、很体贴呀，你怎么这样淘气呢？”他开始说话的时候，脸上就显出温和的神色了。",
+        "汤姆有些迷乱，这些话的前半部分，他还极力镇定地倾听着，可是“你的父王”这几个字钻进他耳朵里的时候，他的脸色就发白了；他立刻就跪下来，好像腿上中了一枪似的。他举起双手，大声喊道：",
+        "“您就是国王陛下？那我的确是完蛋了！”",
+        "这话似乎使国王大吃一惊。他那双眼睛不由自主地望望这个的脸，又望望那个的脸，然后他就张皇失措地盯住他面前那个孩子。于是他以深感失望的声调说道：",
+        "“哎呀，我本来还以为谣言与事实不符，可是恐怕并非如此。”他深深地叹了一口气，又用温和的语调说，“孩子，到你父亲面前来吧，你有点儿毛病哩。”",
+        "汤姆被人扶着站起来，心虚而发抖地走到大英国王陛下跟前。国王用双手捧着那惊骇的面孔，关切而慈爱地注视了一会儿，好像希望在那上面发现一些理智恢复过来的迹象，然后他把汤姆那满头卷发的脑袋按在自己胸前，温柔地拍着。随即他又说：",
+        "“孩子，你认识你的父亲吗？不要叫我伤透老年的心呀，你说你认识我吧。你的确认识我，是不是？”",
+        "“认识，您是万民敬畏的国王陛下，上帝保佑您！”",
+        "“对呀，对呀——这很好——定定心，不用这么哆嗦，这里没有人来伤害你，这里没有一个人不爱你哩。你现在好些了，你的噩梦过去了——是不是？现在你也知道你自己是谁了吧——是不是？他们说你刚才把自己的名字弄错了，现在不会再弄错吧？”",
+        "“禀告国王陛下，我刚才说的是真话，请您开恩相信我。我是您的百姓当中最下贱的，生来是个穷叫花子，我是偶然遭了个意外的不幸才到这儿来的，不过这事情并不能归咎于我。我现在就死，未免太年轻了，您只要说一句话就能救我的命。啊，请您说吧，陛下！”",
+        "“死？不要说这种话吧，可爱的王子——你心里受了刺激，快安静安静吧——不会叫你死的！”",
+        "汤姆马上跪倒下来欢呼道：",
+        "“国王啊，您这样慈悲，上帝会给您好报的，祝您万寿无疆，恩泽四方！”然后他一下跳起来，满脸喜色地转向那两个侍从喊道，“你们听见了吧！不叫我死，这是国王说的！”除了大家都毕恭毕敬地鞠了一躬而外，没有人动弹，谁也没有说话。他有点儿心慌，迟疑了一会儿之后，胆怯地转向国王说：“现在我可以走了吧？”",
+        "“走？要是你想走，当然可以。可是你为什么不再待一会儿呢？你打算到什么地方去？”",
+        "汤姆把眼睛往下看，谦恭地回答说：",
+        "“恐怕是我弄错了，可是我的确以为我恢复自由了，所以就想回到那狗窝似的家里去；我是在那儿生来就受罪的，不过毕竟有我的母亲和两个姐姐住在那儿，所以那总算是我的家。这里的豪华富贵我可是不大习惯——啊，陛下，我求您让我走吧！”",
+        "国王沉思了一会儿，没有作声，他脸上露出越来越多的愁容和不安。随即他又说：",
+        "“或许他只在这一方面神经错乱，谈到别的问题，他的理智大概就没有什么毛病了吧。但愿上帝保佑，是这样才好！我们来试一试吧。”国王的声调里含着几分希望。",
+        "然后他用拉丁文问了汤姆一个问题，汤姆也说着蹩脚的拉丁文回答了他。国王很高兴，而且露出了这种神色。大臣和御医们也表示了满意。国王说：",
+        "“这与他所受的教育和才能还是配不上，可是足见他的心不过是有点儿病态，并不是受了什么致命伤。你觉得怎样，大夫？”",
+        "国王所问的御医深深地鞠了一躬，回答道：",
+        "“陛下的看法与小臣的愚见不谋而合，陛下，您推测得完全正确。”",
+        "国王得到这番鼓励，显得很欢喜，因为说这句话的人是个了不起的名医。于是他又兴高采烈地继续说道：",
+        "“大家注意，我们再来试他一下。”",
+        "他又用法文问了汤姆一个问题。汤姆因为那么多眼睛盯着他，觉得很窘，所以他站在那儿停了一会儿没有作声，然后才胆怯地说道：",
+        "“禀告陛下，我没有学过这种文字。”",
+        "国王在床上往后一倒。仆役们连忙去扶他，可是他挥手叫他们走开，说道：",
+        "“不用麻烦——我这不过是一阵坏血病引起的发晕。把我撑起来！对，这就行了。过来吧，孩子，好，把你那可怜的、混乱的脑袋靠在你父亲的胸前，安下心去吧。你不久就会好的，这不过是一阵暂时的神经错乱罢了。你不要害怕，你不久就会好的。”然后他转过脸去向着在场的人，他那温和的态度改变了，眼睛里射出很凶的闪电似的光来。他说：",
+        "“你们都听着！我这儿子是疯了，可是并不是永久发疯。这是念书太用功，还有点儿管制得太严的缘故。丢开他的书，不要他的老师！你们赶快遵办。让他痛痛快快地玩儿，想些好办法给他解闷，好叫他恢复健康。”他再把身子支起了一些，抖擞精神继续说道，“他疯了，可他毕竟是我的儿子，毕竟是英国的太子；无论疯与不疯，反正是要叫他登位！你们还要听清楚，并且要宣布：谁要是把王子有毛病的消息说出去，那就是危害全国的治安和秩序，准叫他上绞架！——拿点儿水给我喝——我心里发烧，这桩伤心事使我心力交瘁——喂，把杯子拿走——扶着我吧。哈，就这样好了。他疯了，是不是？即令他再疯一千倍，他也还是太子，我当国王的一定承认他。就在明天，我要让他按正式的古礼就太子位。赫德福伯爵，立刻传令下去吧。”",
+        "贵族当中有一位在御榻前面跪下来说：",
+        "“陛下知道英国世袭大典礼官现在已被褫夺了公权，关在塔里。您似乎不应该叫一个被褫夺了公权的人……”",
+        "“住口！不许拿他那可恨的名字脏了我的耳朵。这个人难道能永远活下去吗？我的旨意难道要受到阻碍吗？难道太子还要因为英国缺少一个犯叛国罪的典礼大臣给他上尊号，而耽误他就位的大事吗？不，这是万万不行的！通知我的国会，叫他们在明天日出之前把诺阜克处死，否则他们就要受到严厉的惩罚！”",
+        "赫德福伯爵说：",
+        "“国王的意志就是法律。”他说罢就站起来，回到他的原位。",
+        "老国王脸上的怒气渐渐消失了，他说：",
+        "“亲亲我吧，我的王子。喂……你有什么可害怕的？难道我不是你的慈爱的父亲吗？”",
+        "“伟大仁慈的国王啊，您对我太好了，我实在不配，这个我很懂得。可是——可是——我想起那将死的人就难受，我……”",
+        "“哈，你就是这样，你就是这样！我知道你的神经虽然受了刺激，你的心肠始终还是一样，因为你的天性向来是很宽厚的。可是这位公爵对你的荣誉是有妨碍的。我要另外找个不会玷污他的伟大职位的人来代替他。你尽管安心吧，我的王子。你千万不要把这桩事情放在心上，使你的脑筋受到搅扰吧。”",
+        "“可是国王陛下，这岂不是我催他快死？要不是为了我，他不是还可以活得很长久吗？”",
+        "“不要为他操心吧，我的王子。他是不值得你这么关心的。再亲亲我，就去开玩笑、寻开心吧；我的病使我很痛苦哩。我疲倦了，需要休息休息。你跟赫德福舅舅和你的侍从们去吧，等我身体好一点儿，你再来吧。”",
+        "汤姆被人从国王面前引着走开了，他心里感到沉重，因为他本来存着恢复自由的希望，现在国王最后的圣旨对他的这种希望却成了一个致命的打击。他又一次听见一阵阵低微的声音像苍蝇叫似的喊道：“王子，王子来了！”",
+        "他在两旁排列着的那些服饰耀眼的躬着腰的侍臣当中走过的时候，心情越来越沉重了；因为他现在看出了自己的确成了一个俘虏，也许永远会被囚禁在这个金漆的笼子里，做一个孤零零的、举目无亲的王子，除非上帝对他开恩，给他恢复自由。",
+        "无论他走到什么地方，似乎总看见那诺阜克大公爵被砍掉的头和他那副令人难忘的面孔在空中飘动，那双眼睛含着责难的神情盯着他。",
+        "从前他的梦想原是非常愉快的，而眼前的现实却是多么可怕啊！"
+      ],
+      "en_paragraphs": [
+        "# Chapter IV.The Prince’s Troubles Begin",
+        "After hours of persistent pursuit and persecution, the little prince was at last deserted by the rabble and left to himself.As long as he had been able to rage against the mob, and threaten it royally, and royally utter commands that were good stuff to laugh at, he was very entertaining；but when weariness finally forced him to be silent, he was no longer of use to his tormentors, and they sought amusement elsewhere.He looked about him, now, but could not recognise the locality.He was within the city of London—that was all he knew.He moved on, aimlessly, and in a little while the houses thinned, and the passers-by were infrequent.He bathed his bleeding feet in the brook which flowed then where Farringdon Street now is；rested a few moments, then passed on, and presently came upon a great space with only a few scattered houses in it, and a prodigious church.He recognised this church.Scaffoldings were about, everywhere, and swarms of workmen；for it was undergoing elaborate repairs.The prince took heart at once—he felt that his troubles were at an end now.He said to himself，“It is the ancient Grey Friars’Church, which the king my father hath taken from the monks and given for a home forever for poor and forsaken children, and new-named it Christ’s Church.Right gladly will they serve the son of him who hath done so generously by them—and the more that that son is himself as poor and as forlorn as any that be sheltered here this day, or ever shall be.”",
+        "He was soon in the midst of a crowd of boys who were running, jumping, playing at ball and leap-frog and otherwise disporting themselves, and right noisily, too.They were all dressed alike, and in the fashion which in that day prevailed among servingmen and 'prentices—that is to say, each had on the crown of his head a flat black cap about the size of a saucer, which was not useful as a covering, it being of such scanty dimensions, neither was it ornamental；from beneath it the hair fell, unparted, to the middle of the forehead, and was cropped straight around；a clerical band at the neck；a blue gown that fitted closely and hung as low as the knees or lower；full sleeves；a broad red belt；bright yellow stockings, gartered above the knees；low shoes with large metal buckles.It was a sufficiently ugly costume.",
+        "The boys stopped their play and flocked about the prince, who said with native dignity：",
+        "“Good lads, say to your master that Edward Prince of Wales desireth speech with him.”",
+        "A great shout went up, at this, and one rude fellow said：",
+        "“Marry, art thou his grace's messenger, beggar?”",
+        "The prince's face flushed with anger, and his ready hand flew to his hip, but there was nothing there.There was a storm of laughter, and one boy said：",
+        "“Didst mark that?He fancied he had a sword—belike he is the prince himself.”",
+        "This sally brought more laughter.Poor Edward drew himself up proudly and said：",
+        "“I am the prince；and it ill beseemeth you that feed upon the king my father's bounty to use me so.”",
+        "This was vastly enjoyed, as the laughter testified.The youth who had first spoken, shouted to his comrades：",
+        "“Ho, swine, slaves, pensioners of his grace's princely father, where be your manners?Down on your marrow bones, all of ye, and do reverence to his kingly port and royal rags！”",
+        "With boisterous mirth they dropped upon their knees in a body and did mock homage to their prey.The prince spurned the nearest boy with his foot, and said fiercely：",
+        "“Take thou that, till the morrow come and I build thee a gibbet！”",
+        "Ah, but this was not a joke—this was going beyond fun.The laughter ceased on the instant, and fury took its place.A dozen shouted：",
+        "“Hale him forth！To the horse-pond, to the horse-pond！Where be the dogs?Ho, there, Lion！ho, Fangs！”",
+        "Then followed such a thing as England had never seen before—the sacred person of the heir to the throne rudely buffeted by plebeian hands, and set upon and torn by dogs.",
+        "As night drew to a close that day, the prince found himself far down in the close-built portion of the city.His body was bruised, his hands were bleeding, and his rags were all besmirched with mud.He wandered on and on, and grew more and more bewildered, and so tired and faint he could hardly drag one foot after the other.He had ceased to ask questions of any one, since they brought him only insult instead of information.He kept muttering to himself，“Offal Court—that is the name；if I can but find it before my strength is wholly spent and I drop, then am I saved—for his people will take me to the palace and prove that I am none of theirs, but the true prince, and I shall have mine own again.”And now and then his mind reverted to his treatment by those rude Christ's Hospital boys, and he said，“When I am king, they shall not have bread and shelter only, but also teachings out of books；for a full belly is little worth where the mind is starved, and the heart.I will keep this diligently in my remembrance, that this day's lesson be not lost upon me, and my people suffer thereby；for learning softeneth the heart and breedeth gentleness and charity.”",
+        "The lights began to twinkle, it came on to rain, the wind rose, and a raw and gusty night set in.The houseless prince, the homeless heir to the throne of England, still moved on, drifting deeper into the maze of squalid alleys where the swarming hives of poverty and misery were massed together.",
+        "Suddenly a great drunken ruffian collared him and said：",
+        "“Out to this time of night again, and hast not brought a farthing home, I warrant me！If it be so, an'I do not break all the bones in thy lean body, then am I not John Canty, but some other.”",
+        "The prince twisted himself loose, unconsciously brushed his profaned shoulder, and eagerly said：",
+        "“Oh, art his father, truly?Sweet Heaven grant it be so—then wilt thou fetch him away and restore me！”",
+        "“His father?I know not what thou mean'st；I but know I am thy father, as thou shalt soon have cause to—”",
+        "“Oh, jest not, palter not, delay not！—I am worn, I am wounded, I can bear no more.Take me to the king my father, and he will make thee rich beyond thy wildest dreams.Believe me, man, believe me！—I speak no lie, but only the truth！—put forth thy hand and save me！I am indeed the Prince of Wales！”",
+        "The man stared down, stupefied, upon the lad, then shook his head and muttered：",
+        "“Gone stark mad as any Tom o'Bedlam！”—then collared him once more, and said with a coarse laugh and an oath，“But mad or no mad, I and thy Gammer Canty will soon find where the soft places in thy bones lie, or I'm no true man！”",
+        "With this he dragged the frantic and struggling prince away, and disappeared up a front court followed by a delighted and noisy swarm of human vermin."
+      ]
     },
     {
-      "zh": "第一章 王子和贫儿的诞生",
-      "en": ""
-    },
-    {
-      "zh": "第二章 汤姆的幼年时代",
-      "en": ""
-    },
-    {
-      "zh": "第三章 汤姆和王子的会见",
-      "en": ""
-    },
-    {
-      "zh": "第四章 王子开始遭难",
-      "en": ""
-    },
-    {
-      "zh": "第五章 汤姆当了王子",
-      "en": ""
-    },
-    {
-      "zh": "第六章 汤姆习礼",
-      "en": ""
-    },
-    {
-      "zh": "第七章 汤姆的初次御餐",
-      "en": ""
-    },
-    {
-      "zh": "第八章 玉玺的问题",
-      "en": ""
-    },
-    {
-      "zh": "第九章 河上的盛况",
-      "en": ""
-    },
-    {
-      "zh": "第十章 落难的王子",
-      "en": ""
-    },
-    {
-      "zh": "第十一章 市会厅的盛会",
-      "en": ""
-    },
-    {
-      "zh": "第十二章 王子和他的救星",
-      "en": ""
-    },
-    {
-      "zh": "第十三章 王子失踪",
-      "en": ""
-    },
-    {
-      "zh": "第十四章 老王驾崩——新王万岁",
-      "en": ""
-    },
-    {
-      "zh": "第十五章 汤姆当了国王",
-      "en": ""
-    },
-    {
-      "zh": "第十六章 御餐",
-      "en": ""
-    },
-    {
-      "zh": "第十七章 疯子一世",
-      "en": ""
-    },
-    {
-      "zh": "第十八章 王子与游民一同流浪",
-      "en": ""
-    },
-    {
-      "zh": "第十九章 王子在农民家里",
-      "en": ""
-    },
-    {
-      "zh": "第二十章 王子与隐士",
-      "en": ""
-    },
-    {
-      "zh": "第二十一章 亨顿救驾",
-      "en": ""
-    },
-    {
-      "zh": "第二十二章 诡计下的牺牲者",
-      "en": ""
-    },
-    {
-      "zh": "第二十三章 王子当了囚犯",
-      "en": ""
-    },
-    {
-      "zh": "第二十四章 脱逃",
-      "en": ""
-    },
-    {
-      "zh": "第二十五章 亨顿府",
-      "en": ""
-    },
-    {
-      "zh": "第二十六章 被否认了",
-      "en": ""
-    },
-    {
-      "zh": "第二十七章 在狱中",
-      "en": ""
-    },
-    {
-      "zh": "第二十八章 牺牲",
-      "en": ""
-    },
-    {
-      "zh": "第二十九章 到伦敦去",
-      "en": ""
-    },
-    {
-      "zh": "第三十章 汤姆的进步",
-      "en": ""
-    },
-    {
-      "zh": "第三十一章 新王出巡受贺",
-      "en": ""
-    },
-    {
-      "zh": "第三十二章 加冕大典",
-      "en": ""
-    },
-    {
-      "zh": "第三十三章 爱德华当了国王",
-      "en": ""
-    },
-    {
-      "zh": "尾声 赏罚分明",
-      "en": ""
-    },
-    {
-      "zh": "译后记",
-      "en": ""
-    },
-    {
-      "zh": "Preface",
-      "en": ""
-    },
-    {
-      "zh": "Chapter I.The Birth of the Prince and the Pauper",
-      "en": ""
-    },
-    {
-      "zh": "Chapter II.Tom’s Early Life",
-      "en": ""
-    },
-    {
-      "zh": "Chapter III.Tom’s Meeting with the Prince",
-      "en": ""
-    },
-    {
-      "zh": "Chapter IV.The Prince’s Troubles Begin",
-      "en": ""
-    },
-    {
-      "zh": "Chapter V.Tom as a Patrician",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第六章 汤姆习礼",
+      "title_en": "Chapter V.Tom as a Patrician",
+      "pairs": [
+        {
+          "zh": "# 第六章 汤姆习礼",
+          "en": "# Chapter V.Tom as a Patrician"
+        },
+        {
+          "zh": "大臣们把汤姆引到那陈列豪华的最大房间里，请他坐下——这是他不情愿做的事情，因为他身边有些年长的人和职位很高的人。他请求他们也坐下，可是他们只鞠躬致谢，或是小声地表示谢意，大家仍旧站着。他本想再请他们坐，可是他的“舅父”赫德福伯爵对着他的耳朵悄悄地说：",
+          "en": "Tom Canty, left alone in the prince's cabinet, made good use of his opportunity.He turned himself this way and that before the great mirror, admiring his finery；then walked away, imitating the prince's high-bred carriage, and still observing results in the glass.Next he drew the beautiful sword, and bowed, kissing the blade, and laying it across his breast, as he had seen a noble knight do, by way of salute to the lieutenant of the Tower, five or six weeks before, when delivering the great lords of Norfolk and Surrey into his hands for captivity.Tom played with the jewelled dagger that hung upon his thigh；he examined the costly and exquisite ornaments of the room；he tried each of the sumptuous chairs, and thought how proud he would be if the Offal Court herd could only peep in and see him in his grandeur.He wondered if they would believe the marvellous tale he should tell when he got home, or if they would shake their heads, and say his overtaxed imagination had at last upset his reason."
+        },
+        {
+          "zh": "“殿下，请您不要催他们坐，他们在您面前坐下是不合适的。”",
+          "en": "At the end of half an hour it suddenly occurred to him that the prince was gone a long time；then right away he began to feel lonely；very soon he fell to listening and longing, and ceased to toy with the pretty things about him；he grew uneasy, then restless, then distressed.Suppose some one should come, and catch him in the prince's clothes, and the prince not there to explain.Might they not hang him at once, and inquire into his case afterward?He had heard that the great were prompt about small matters.His fear rose higher and higher；and trembling he softly opened the door to the antechamber, resolved to fly and seek the prince, and, through him, protection and release.Six gorgeous gentlemen-servants and two young pages of high degree, clothed like butterflies, sprung to their feet, and bowed low before him.He stepped quickly back and shut the door.He said："
+        },
+        {
+          "zh": "这时候有人通报圣约翰勋爵求见。他向汤姆鞠躬致敬，然后说道：",
+          "en": "“Oh, they mock at me！They will go and tell.Oh！why came I here to cast away my life?”"
+        },
+        {
+          "zh": "“臣奉国王之命来此，有要事禀告，需要保守机密。可否请殿下吩咐侍从人等暂行回避，仅留赫德福伯爵一人？”",
+          "en": "He walked up and down the floor, filled with nameless fears, listening, starting at every trifling sound.Presently the door swung open, and a silken page said："
+        },
+        {
+          "zh": "赫德福看出汤姆似乎不知道应该怎么办，就悄悄地告诉他做个手势，如果不想说话，尽可以不必开口。侍从和臣子们退出之后，圣约翰勋爵说：",
+          "en": "“The Lady Jane Grey.”"
+        },
+        {
+          "zh": "“国王陛下命令，因为关系到国家安危，王子殿下应尽其所能，多方注意隐瞒自己有病的消息，直到健康恢复，一切如常。殿下万不可向任何人否认自己是真正的王子，应继承大英王位；同时必须保持王子的尊严，接受符合历来习惯的敬礼和仪式，不得用语言或手势表示拒绝；王子由于幻想过度，以致损害健康，影响了理智的健全，因此信口乱说出身寒微、生活卑贱，今后务须注意，万勿失言；王子对于一向熟识的面孔，务须极力回忆——万一记不起来，也要保持缄默，切勿表示惊讶，或做其他表示遗忘的举动；凡关国家大事，如有疑难，不知应采取何等措施，或出言不知如何措辞，切勿显露慌张神色，使好奇的旁观者看出破绽。凡遇此种情况，王子应采纳赫德福伯爵或小臣的意见；我等奉国王之命，为殿下随时效劳，直至圣命取消时为止。国王命令如此，钦命向王子殿下致意，并祝上帝赐福，使殿下早日健康，永获天佑。”",
+          "en": "The door closed and a sweet young girl, richly clad, bounded toward him.But she stopped suddenly, and said in a distressed voice："
+        },
+        {
+          "zh": "圣约翰勋爵鞠躬致敬，退到一边站着。汤姆无可奈何地回答道：",
+          "en": "“Oh, what aileth thee, my lord?”"
+        },
+        {
+          "zh": "“国王说了这样的话，当然无人敢于玩忽，纵有困难，也不能随意搪塞，只求省事。圣命必须遵守。”",
+          "en": "Tom's breath was nearly failing him；but he made shift to stammer out："
+        },
+        {
+          "zh": "赫德福伯爵说：",
+          "en": "“Ah, be merciful, thou！In sooth I am no lord, but only poor Tom Canty of Offal Court in the city.Prithee let me see the prince, and he will of his grace restore to me my rags, and let me hence unhurt.Oh, be thou merciful, and save me！”"
+        },
+        {
+          "zh": "“国王有命，王子殿下暂勿读书，或做其他劳心之事。殿下不如多多娱乐，消遣时间，以免赴宴时感觉疲劳，乃至有伤尊体。”",
+          "en": "By this time the boy was on his knees, and supplicating with his eyes and uplifted hands as well as with his tongue.The young girl seemed horror-stricken.She cried out："
+        },
+        {
+          "zh": "汤姆脸上显出怀疑的惊讶神色；他发现圣约翰勋爵忧愁地转过眼睛来注视着他的时候，就不由得脸红起来。勋爵说：",
+          "en": "“Oh, my lord, on thy knees?—and to me！”"
+        },
+        {
+          "zh": "“殿下的记忆力还是不济事，所以又表示了惊讶——不过您不用为这点小事烦心，因为这种毛病是不会长久的，自然会随着尊恙的痊愈而消失。赫德福伯爵所说的是两个月以前国王答应让殿下幸临的京城大宴会，现在您想起来了吗？”",
+          "en": "Then she fled away in fright；and Tom, smitten with despair, sank down, murmuring："
+        },
+        {
+          "zh": "“我很遗憾，不能不承认实在是记不起来了。”汤姆用迟疑的声调说着，又涨红了脸。",
+          "en": "“There is no help, there is no hope.Now will they come and take me.”"
+        },
+        {
+          "zh": "这时候有人通报伊丽莎白公主和洁恩·格雷公主来了。两位爵士互相使了个意味深长的眼色，赫德福赶快向门口走过去。那两个年轻的姑娘走过他身边时，他就低声嘱咐她们说：",
+          "en": "Whilst he lay there benumbed with terror, dreadful tidings were speeding through the palace.The whisper, for it was whispered always，flew from menial to menial, from lord to lady, down all the long corridors, from story to story, from saloon to saloon，“The prince hath gone mad, the prince hath gone mad！”Soon every saloon, every marble hall, had its groups of glittering lords and ladies, and other groups of dazzling lesser folk, talking earnestly together in whispers, and every face had in it dismay.Presently a splendid official came marching by these groups, making solemn proclamation："
+        },
+        {
+          "zh": "“公主们，请你们对他的怪脾气故意装作没有发现，他的记忆力不济的时候，你们也不要表示惊讶——每一桩小小的事情他都要想半天，真叫人看了难受哩。”",
+          "en": "“IN THE NAME OF THE KING！"
+        },
+        {
+          "zh": "同时圣约翰勋爵凑近汤姆耳边说道：",
+          "en": "Let none list to this false and foolish matter, upon pain of death, nor discuss the same, nor carry it abroad.In the name of the King！”"
+        },
+        {
+          "zh": "“殿下，请您牢记国王陛下的愿望。您要尽量回忆一些事情——其他一切也要装出记得的样子。千万不要让她们看出您比过去有多大变化，因为您知道这两个老玩伴心里对您多么亲切，要是知道您不好，她们该会多么难受。殿下，您愿意我留在身边吗？——还有您的舅父？”",
+          "en": "The whisperings ceased as suddenly as if the whisperers had been stricken dumb."
+        },
+        {
+          "zh": "汤姆做了个手势，还低声说了个“好”字，表示同意，因为他现在已经在学着应付了，他那天真的心里已经打定了主意，要极力按照国王的命令行事。",
+          "en": "Soon there was a general buzz along the corridors, of “The prince！See, the prince comes！”"
+        },
+        {
+          "zh": "虽然多方小心谨慎，这几个年轻人之间的谈话，有时候还是不免有些窘。事实上，有好几次汤姆都几乎撑持不住了，就要承认他自己扮演这么一个重要角色是不胜任的；还好伊丽莎白公主的机智总是能给他解围，要不就是那两位细心照应的爵士之中有一位故意装作随意说出的神情，插进一句能够产生同样效果的圆场的话。有一次洁恩小公主转过脸去向着汤姆，问了这么一个使他慌张的问题：",
+          "en": "Poor Tom came slowly walking past the low-bowing groups, trying to bow in return, and meekly gazing upon his strange surroundings with bewildered and pathetic eyes.Great nobles walked upon each side of him, making him lean upon them, and so steady his steps.Behind him followed the court physicians and some servants."
+        },
+        {
+          "zh": "“殿下，您今天给王后殿下请过安吗？”",
+          "en": "Presently Tom found himself in a noble apartment of the palace, and heard the door close behind him.Around him stood those who had come with him."
+        },
+        {
+          "zh": "汤姆迟疑着没有回答，露出苦恼的神色，他正想信口胡诌地支吾一下，这时候圣约翰勋爵就连忙插嘴，替他回答，他说得非常自然流利，正符合一个惯于应付微妙的难关、善于临机应变的大臣的从容和优雅的风度：",
+          "en": "Before him, at a little distance, reclined a very large and very fat man, with a wide, pulpy face, and a stern expression.His large head was very grey；and his whiskers, which he wore only around his face, like a frame, were grey also.His clothing was of rich stuff, but old, and slightly frayed in places.One of his swollen legs had a pillow under it, and was wrapped in bandages.There was silence now；and there was no head there but was bent in reverence, except this man's.This stern-countenanced invalid was the dread Henry VIII.He said—and his face grew gentle as he began to speak："
+        },
+        {
+          "zh": "“公主，他去请过安了，谈到国王陛下的病况时，她还大大地给他说了一番宽心的话，是不是这样，殿下？”",
+          "en": "“How now, my lord Edward, my prince?Hast been minded to cozen me, the good king thy father, who loveth thee, and kindly useth thee, with a sorry jest?”"
+        },
+        {
+          "zh": "汤姆含糊地说了一句什么话，听上去像是表示同意，可是他觉得这实在是有些冒险。又过了一会儿，两位大臣提起汤姆暂时要停止读书，于是小公主就惊喊道：",
+          "en": "Poor Tom was listening, as well as his dazed faculties would let him, to the beginning of this speech；but when the words “me the good king”fell upon his ear, his face blanched, and he dropped as instantly upon his knees as if a shot had brought him there.Lifting up his hands, he exclaimed："
+        },
+        {
+          "zh": "“这真是可惜，真是太可惜了！您本是进步很快的。不过您尽管耐心等待一些时候，绝不至于耽误太久的。我的殿下定会博学多才，就像您父亲一样，并且还会像他那样，精通许多种语言。”",
+          "en": "“Thou the king?Then am I undone indeed！”"
+        },
+        {
+          "zh": "“我的父亲！”汤姆一时猛不提防，又说漏了嘴，“我想他连本国话也说不清楚，只有在猪圈里打滚的猪才懂得他的意思。至于说到什么学问的话……”",
+          "en": "This speech seemed to stun the king.His eyes wandered from face to face aimlessly, then rested, bewildered, upon the boy before him.Then he said in a tone of deep disappointment："
+        },
+        {
+          "zh": "他抬头望了一下，看到圣约翰勋爵眼睛里有一种庄严的警告的神情。",
+          "en": "“Alack, I had believed the rumour disproportioned to the truth；but I fear me 'tis not so.”He breathed a heavy sigh, and said in a gentle voice，“Come to thy father, child：thou art not well.”"
+        },
+        {
+          "zh": "他停住了，又是一阵脸红，然后郁郁不乐地低声继续说道：“哎呀，我的病又来作弄我，我又精神恍惚起来了。我并不是有意对国王陛下不敬哩。”",
+          "en": "Tom was assisted to his feet, and approached the Majesty of England, humble and trembling.The king took the frightened face between his hands, and gazed earnestly and lovingly into it awhile, as if seeking some grateful sign of returning reason there, then pressed the curly head against his breast, and patted it tenderly.Presently he said："
+        },
+        {
+          "zh": "“我们知道，殿下，”伊丽莎白公主以尊敬而又亲切的态度，双手把她“弟弟”的手按在掌心当中，温柔地说道，“关于这点，您不用着急。过错不在您，只怪您的尊恙。”",
+          "en": "“Dost not know thy father, child?Break not mine old heart；say thou know'st me.Thou dost know me, dost thou not?”"
+        },
+        {
+          "zh": "“亲爱的公主，你真是性情温和、善于安慰人哩，”汤姆感激地说，“我心里很受感动，愿意向你道谢，希望你莫嫌我冒昧。”",
+          "en": "“Yea；thou art my dread lord the king, whom God preserve！”"
+        },
+        {
+          "zh": "有一次，那轻浮的洁恩小公主脱口而出向汤姆说了一句简单的希腊话，伊丽莎白公主那双敏锐的眼睛马上就看出对方脸上那副茫然的神情，知道洁恩公主这一招做错了；于是她就帮汤姆的忙，从从容容地用响亮的希腊话叽里咕噜地回答了她，然后马上又把谈话转到别的问题上去了。",
+          "en": "“True, true—that is well—be comforted, tremble not so；there is none here would hurt thee；there is none here but loves thee.Thou art better now；thy ill dream passeth—is't not so?And thou knowest thyself now also—is't not so?Thou wilt not miscall thyself again, as they say thou didst a little while agone?”"
+        },
+        {
+          "zh": "时光愉快地度过，而且大体上过得相当顺利。暗礁和沙洲越来越少见了，汤姆越来越感到自然，因为他看到大家都对他很亲切，一心一意来帮助他，并不理会他的错误。后来，他听说那两位小公主将要在那天晚上陪他去赴市长的宴会时，他心里马上感到轻松愉快，欢喜得跳起来，因为他觉得现在不怕在那无数的陌生人当中没有朋友了；要是在一小时之前，一听到她们要陪他一同去，那就不免会使他感到无法忍受的恐怖了。",
+          "en": "“I pray thee of thy grace believe me, I did but speak the truth, most dread lord；for I am the meanest among thy subjects, being a pauper born, and 'tis by a sore mischance and accident I am here, albeit I was therein nothing blameful；I am but young to die, and thou canst save me with one little word.Oh speak it, sir！”"
+        },
+        {
+          "zh": "在这次谈话中，给汤姆担任守护神的两位爵士不像另外那两位在场的角色那么安心。他们觉得那简直就像在一条危险的河流里驾驶一艘大船一般：他们老是提心吊胆，谨防意外，感觉到他们的任务实在不是儿戏。因此后来当那两位公主的拜见将告结束的时候，有人通报吉尔福·杜德来勋爵求见，这两位大臣不但觉得他们所照料的这个活宝贝已经受够了洋罪，而且他们自己也不大有精神来把他们那艘船驾回原处，再来提心吊胆地航行一次了。所以他们就很恭敬地劝汤姆借故不接见杜德来勋爵，汤姆也正乐于这么办；不过洁恩公主听说那个华贵的年轻小公子被挡驾，她脸上也许是稍微露出了一点失望的神色。",
+          "en": "“Die?Talk not so, sweet prince—peace, peace, to thy troubled heart—thou shalt not die！”"
+        },
+        {
+          "zh": "这时候大家沉默了一阵，这是一种有所期待的静默，汤姆却不了解它的意义。他向赫德福伯爵瞟了一眼，圣约翰勋爵就给他做了一个手势——可是他连这个也还是不懂。脑筋灵活的伊丽莎白又以她那惯有的从容优雅给他解了围。她行了个鞠躬礼，说道：",
+          "en": "Tom dropped upon his knees with a glad cry："
+        },
+        {
+          "zh": "“王弟可以开恩让我等告辞吗？”",
+          "en": "“God requite thy mercy, oh my king, and save thee long to bless thy land！”Then springing up, he turned a joyful face toward the two lords in waiting, and exclaimed，“Thou heard'st it！I am not to die：the king hath said it！”There was no movement, save that all bowed with grave respect；but no one spoke.He hesitated, a little confused, then turned timidly toward the king, saying，“I may go now?”"
+        },
+        {
+          "zh": "汤姆说：",
+          "en": "“Go?Surely, if thou desirest.But why not tarry yet a little?Whither wouldst go?”"
+        },
+        {
+          "zh": "“当然，两位公主凡有所求，我无不乐于同意；但眼看两位离去，不免顿失光彩，只可惜我别无上策，不能继续挽留你们。祝你们两位晚安，愿上帝保佑你们！”随后他暗自在心中笑道，“幸亏我在书本里和王子们相处过，还学会了他们那种文雅和优美的言谈，懂得了一点他们说话的习惯！”",
+          "en": "Tom dropped his eyes, and answered humbly："
+        },
+        {
+          "zh": "那两位光彩非凡的少女走了之后，汤姆疲倦地转过脸去向着他那两位监护人说：",
+          "en": "“Peradventure I mistook；but I did think me free, and so was I moved to seek again the kennel where I was born and bred to misery, yet which harboureth my mother and my sisters, and so is home to me；whereas these pomps and splendours where unto I am not used—oh, please you, sir, to let me go！”"
+        },
+        {
+          "zh": "“请问两位大臣，可否容许我去找个安静地方休息休息？”",
+          "en": "The king was silent and thoughtful awhile, and his face betrayed a growing distress and uneasiness.Presently he said, with something of hope in his voice："
+        },
+        {
+          "zh": "“禀告殿下，您凡事尽管随意吩咐，臣等无不遵命。殿下应当休息，实属急需之事，因为您稍待须发驾进城。”",
+          "en": "“Perchance he is but mad upon this one strain, and hath his with unmarred as toucheth other matter.God send it may be so！We will make trial.”"
+        },
+        {
+          "zh": "他敲了一下铃，马上就有一个小侍进来了，伯爵吩咐他去把威廉·赫伯特爵士请来。爵士立刻就来到了，他把汤姆引进一个里面的房间。汤姆到了那里面，第一个动作就是伸手去取一杯水；可是有一个穿着绸子和天鹅绒衣服的仆役接过杯子来，跪下一膝，把它用金托盘端着侍奉给他。",
+          "en": "Then he asked Tom a question in Latin, and Tom answered him lamely in the same tongue.The king was delighted, and showed it.The lords and doctors manifested their gratification also.The king said："
+        },
+        {
+          "zh": "随后这个疲倦的俘虏坐下来，正想脱下他的短筒靴，一面怪害臊地瞟过眼睛去征求同意，可是另外一个穿绸子和天鹅绒衣服的讨厌鬼又跪下来替他做了这桩事情。他再试了两三次想自己动手，可是每次都让别人抢先干了，所以他最终放弃了他的企图，无可奈何地叹了一口气，嘟哝着说：“该死！我不知道他们为什么不干脆连呼吸也给我代办了呀！”他被人服侍着穿好了睡鞋，披上了一件华丽的长袍，终于躺下来休息，可是无法睡着，因为他脑子里充满了各种念头，屋子里的人也太多了。他无法排遣他的心事，所以那些念头就在他脑子里停留着；同时他又不知道怎样打发那些人，所以他们也就在屋子里站着不走，这使他很懊恼——他们也茫然不知所措。",
+          "en": "“'Twas not according to his schooling and ability, but showeth that his mind is but diseased, not stricken fatally.How say you, sir?”"
+        },
+        {
+          "zh": "汤姆走了之后，就剩下了他那两位高贵的监护人在一起了。他们沉思了一会儿，一面不住地摇头，还在屋子里踱来踱去，然后圣约翰勋爵说道：",
+          "en": "The physician addressed bowed low, and replied："
+        },
+        {
+          "zh": "“老实说，您觉得怎样？”",
+          "en": "“It jumpeth with mine own conviction, sire, that thou hast divined aright.”"
+        },
+        {
+          "zh": "“老实说，是这样：国王眼看就快去世了，我的外甥又发了疯，疯子要登王位，疯子要留在王位上。既然英国需要这样，那就但愿上帝保佑我们这个国家吧！”",
+          "en": "The king looked pleased with this encouragement, coming as it did from so excellent authority, and continued with good heart："
+        },
+        {
+          "zh": "“的确会是这样。可是……难道您不怀疑吗？关于……关于……”",
+          "en": "“Now mark ye all：we will try him further.”"
+        },
+        {
+          "zh": "圣约翰勋爵迟疑了，他终于住了口，没说下去。他显然是觉得有些为难。赫德福伯爵在他面前站住，用明朗和坦率的眼光望着他的脸，然后说道：",
+          "en": "He put a question to Tom in French.Tom stood silent a moment, embarrassed by having so many eyes centered upon him, then said diffidently："
+        },
+        {
+          "zh": "“往下说吧——除了我就没有别人听见。为什么事情要怀疑？”",
+          "en": "“I have no knowledge of this tongue, so please your majesty.”"
+        },
+        {
+          "zh": "“我很不愿意把心里的话说出来，伯爵，您和他血缘关系这么近，我不便说。可是我要是有所冒犯只好请您原谅；您说是否有点儿奇怪，疯癫居然能使他的举动和态度改变得这么厉害！他的举动和谈吐固然还是有王子的风度，可是有些无关紧要的小事，他的表现又和他从前的习惯确实有些不同。疯癫竟使他连他父亲的相貌也记不起来了；他身边的人对他照例要遵行的仪式和礼节，他也忘记得干干净净；还有拉丁文他还记得，希腊文和法文他却都忘了，您说这岂不奇怪？伯爵，您不要生气，还是请您给我说明一下，让我好放心吧，那我就很感激您了。他说他不是王子，这事情老在我脑子里转来转去，所以……”",
+          "en": "The king fell back upon his couch.The attendants flew to his assistance；but he put them aside, and said："
+        },
+        {
+          "zh": "“住口，阁下，您说的话是犯叛国罪的！忘了国王的命令了吗？我要是听您说这些话，您犯的罪也就有我的份了。”",
+          "en": "“Trouble me not—it is nothing but a scurvy faintness.Raise me！There，'tis sufficient.Come hither, child；there, rest thy poor troubled head upon thy father's heart, and be at peace.Thou'lt soon be well：'tis but a passing fantasy.Fear thou not；thou'lt soon be well.”Then he turned toward the company：his gentle manner changed, and baleful lightnings began to play from his eyes.He said："
+        },
+        {
+          "zh": "圣约翰脸色发白，连忙说道：",
+          "en": "“List ye all！This my son is mad；but it is not permanent.Over-study hath done this, and somewhat too much of confinement.Away with his books and teachers！see ye to it.Pleasure him with sports, beguile him in wholesome ways, so that his health come again.”He raised himself higher still, and went on with energy，“He is mad；but he is my son, and England's heir；and, mad or sane, still shall he reign！And hear ye further, and proclaim it：whose speaketh of this his distemper worketh against the peace and order of these realms, and shall to the gallows！…Give me to drink—I burn：this sorrow sappeth my strength.…There, take away the cup.…Support me.There, that is well.Mad, is he?Were he a thousand times mad, yet is he Prince of Wales, and I the king will confirm it.This very morrow shall he be installed in his princely dignity in due and ancient form.Take instant order for it, my Lord Hertford.”"
+        },
+        {
+          "zh": "“我老实承认我犯了错误。请您不要告发我，请您帮帮忙，给我这个恩惠吧，以后我再也不想这桩事情，再也不谈它了。您千万别跟我过不去，否则我就完蛋了。”",
+          "en": "One of the nobles knelt at the royal couch, and said："
+        },
+        {
+          "zh": "“我同意，阁下。只要您承诺不再犯，无论是在这里，或是跟别人谈话的时候，您都当作根本没有说过这些话吧。不过您不用担心。他是我姐姐的儿子，他的声音、他的面貌、他的身材，难道不是我从他睡在摇篮里的时候就熟悉的吗？您看见他做的那些古怪的矛盾的事情，都是可以由疯癫产生的，有时候还更厉害。您不记得吗，马雷老男爵发疯的时候，他连自己那熟识了六十年的面貌都忘记了，硬说是别人的；还不止这样，他甚至说他是马利亚·抹大拉的儿子，还说他的头是西班牙的玻璃做成的；真是，他还不许任何人接触它，唯恐不凑巧，会有粗心的人把它打碎。好心的勋爵，您不必怀疑吧。这正是王子，我认得很清楚——不久他就会当您的国王了；您把这个记在心里比较有好处，多想想这个，比您刚才那些念头强些。”",
+          "en": "“The king's majesty knoweth that the Hereditary Great Marshal of England lieth attainted in the Tower.It were not meet that one attainted—”"
+        },
+        {
+          "zh": "他们又谈了一会儿，圣约翰勋爵再三声明，他现在的信心是有充分根据的，决不会再被任何怀疑干扰了，借此掩饰他刚才所犯的错误。随后，赫德福伯爵就叫他这位同来侍奉王子的大臣先去休息，他自己坐下来担任看守之责。不久他也就转入深思了。显然他想得越久，心里就越加烦躁。后来他就开始在屋里走来走去，自言自语地低声说：",
+          "en": "“Peace！Insult not mine ears with his hated name.Is this man to live forever?Am I to be balked of my will?Is the prince to tarry uninstalled, because, forsooth, the realm lacketh an earl marshal free of treasonable taint to invest him with his honours?No, by the splendour of God！Warn my Parliament to bring me Norfolk's doom before the sun rise again, else shall they answer for it grievously！”"
+        },
+        {
+          "zh": "“得了吧，他非是王子不可！难道还会有人说，英国竟有两个血统不同、出身不同的角色和双生子似的相像得这么出奇吗？而且即令有这种事，居然会有意外的机缘，让其中的一个来代替了另外那一个，那就更加是不可理解的奇迹了。不会的，那简直是荒唐的想法，太荒唐、太荒唐了！”",
+          "en": "Lord Hertford said："
+        },
+        {
+          "zh": "随后他又说：",
+          "en": "“The king's will is law；”and, rising, returned to his former place."
+        },
+        {
+          "zh": "“假设他是个骗子，自称为王子，那么也还自然，也还近情近理。可是世界上何曾有过这样的骗子，国王把他叫作王子，朝廷上也把他叫作王子，人人都把他叫作王子，他本人却偏要否认这个尊贵身份，极力恳求不要把他升为王子？不对！无论如何，绝不会有这种事！这的确是真正的王子发了疯！”",
+          "en": "Gradually the wrath faded out of the old king's face, and he said："
+        },
+        {
+          "zh": "",
+          "en": "“Kiss me, my prince.There.…what fearest thou?Am I not thy loving father?”"
+        },
+        {
+          "zh": "",
+          "en": "“Thou art good to me that am unworthy, Omighty and gracious lord：that in truth I know.But—but—it grieveth me to think of him that is to die, and—”"
+        },
+        {
+          "zh": "",
+          "en": "“Ah，'tis like thee，'tis like thee！I know thy heart is still the same, even though thy mind hath suffered hurt, for thou wert ever of a gentle spirit.But this duke standeth between thee and thine honours：I will have another in his stead that shall bring no taint to his great office.Comfort thee, my prince：trouble not thy poor head with this matter.”"
+        },
+        {
+          "zh": "",
+          "en": "“But is it not I that speed him hence, my liege?How long might he not live, but for me?”"
+        },
+        {
+          "zh": "",
+          "en": "“Take no thought of him, my prince：he is not worthy.Kiss me once again, and go to thy trifles and amusements；for my malady distresseth me.I am aweary, and would rest.Go with thine uncle Hertford and thy people, and come again when my body is refreshed.”"
+        },
+        {
+          "zh": "",
+          "en": "Tom, heavy-hearted, was conducted from the presence, for this last sentence was a death-blow to the hope he had cherished that now he would be set free.Once more he heard the buzz of low voices exclaiming，“The prince, the prince comes！”"
+        },
+        {
+          "zh": "",
+          "en": "His spirits sank lower and lower as he moved between the glittering files of bowing courtiers；for he recognised that he was indeed a captive now, and might remain forever shut up in this gilded cage, a forlorn and friendless prince, except God in his mercy take pity on him and set him free."
+        },
+        {
+          "zh": "",
+          "en": "And, turn where he would, he seemed to see floating in the air the severed head and the remembered face of the great Duke of Norfolk, the eyes fixed on him reproachfully."
+        },
+        {
+          "zh": "",
+          "en": "His old dreams had been so pleasant；but this reality was so dreary！"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第六章 汤姆习礼",
+        "大臣们把汤姆引到那陈列豪华的最大房间里，请他坐下——这是他不情愿做的事情，因为他身边有些年长的人和职位很高的人。他请求他们也坐下，可是他们只鞠躬致谢，或是小声地表示谢意，大家仍旧站着。他本想再请他们坐，可是他的“舅父”赫德福伯爵对着他的耳朵悄悄地说：",
+        "“殿下，请您不要催他们坐，他们在您面前坐下是不合适的。”",
+        "这时候有人通报圣约翰勋爵求见。他向汤姆鞠躬致敬，然后说道：",
+        "“臣奉国王之命来此，有要事禀告，需要保守机密。可否请殿下吩咐侍从人等暂行回避，仅留赫德福伯爵一人？”",
+        "赫德福看出汤姆似乎不知道应该怎么办，就悄悄地告诉他做个手势，如果不想说话，尽可以不必开口。侍从和臣子们退出之后，圣约翰勋爵说：",
+        "“国王陛下命令，因为关系到国家安危，王子殿下应尽其所能，多方注意隐瞒自己有病的消息，直到健康恢复，一切如常。殿下万不可向任何人否认自己是真正的王子，应继承大英王位；同时必须保持王子的尊严，接受符合历来习惯的敬礼和仪式，不得用语言或手势表示拒绝；王子由于幻想过度，以致损害健康，影响了理智的健全，因此信口乱说出身寒微、生活卑贱，今后务须注意，万勿失言；王子对于一向熟识的面孔，务须极力回忆——万一记不起来，也要保持缄默，切勿表示惊讶，或做其他表示遗忘的举动；凡关国家大事，如有疑难，不知应采取何等措施，或出言不知如何措辞，切勿显露慌张神色，使好奇的旁观者看出破绽。凡遇此种情况，王子应采纳赫德福伯爵或小臣的意见；我等奉国王之命，为殿下随时效劳，直至圣命取消时为止。国王命令如此，钦命向王子殿下致意，并祝上帝赐福，使殿下早日健康，永获天佑。”",
+        "圣约翰勋爵鞠躬致敬，退到一边站着。汤姆无可奈何地回答道：",
+        "“国王说了这样的话，当然无人敢于玩忽，纵有困难，也不能随意搪塞，只求省事。圣命必须遵守。”",
+        "赫德福伯爵说：",
+        "“国王有命，王子殿下暂勿读书，或做其他劳心之事。殿下不如多多娱乐，消遣时间，以免赴宴时感觉疲劳，乃至有伤尊体。”",
+        "汤姆脸上显出怀疑的惊讶神色；他发现圣约翰勋爵忧愁地转过眼睛来注视着他的时候，就不由得脸红起来。勋爵说：",
+        "“殿下的记忆力还是不济事，所以又表示了惊讶——不过您不用为这点小事烦心，因为这种毛病是不会长久的，自然会随着尊恙的痊愈而消失。赫德福伯爵所说的是两个月以前国王答应让殿下幸临的京城大宴会，现在您想起来了吗？”",
+        "“我很遗憾，不能不承认实在是记不起来了。”汤姆用迟疑的声调说着，又涨红了脸。",
+        "这时候有人通报伊丽莎白公主和洁恩·格雷公主来了。两位爵士互相使了个意味深长的眼色，赫德福赶快向门口走过去。那两个年轻的姑娘走过他身边时，他就低声嘱咐她们说：",
+        "“公主们，请你们对他的怪脾气故意装作没有发现，他的记忆力不济的时候，你们也不要表示惊讶——每一桩小小的事情他都要想半天，真叫人看了难受哩。”",
+        "同时圣约翰勋爵凑近汤姆耳边说道：",
+        "“殿下，请您牢记国王陛下的愿望。您要尽量回忆一些事情——其他一切也要装出记得的样子。千万不要让她们看出您比过去有多大变化，因为您知道这两个老玩伴心里对您多么亲切，要是知道您不好，她们该会多么难受。殿下，您愿意我留在身边吗？——还有您的舅父？”",
+        "汤姆做了个手势，还低声说了个“好”字，表示同意，因为他现在已经在学着应付了，他那天真的心里已经打定了主意，要极力按照国王的命令行事。",
+        "虽然多方小心谨慎，这几个年轻人之间的谈话，有时候还是不免有些窘。事实上，有好几次汤姆都几乎撑持不住了，就要承认他自己扮演这么一个重要角色是不胜任的；还好伊丽莎白公主的机智总是能给他解围，要不就是那两位细心照应的爵士之中有一位故意装作随意说出的神情，插进一句能够产生同样效果的圆场的话。有一次洁恩小公主转过脸去向着汤姆，问了这么一个使他慌张的问题：",
+        "“殿下，您今天给王后殿下请过安吗？”",
+        "汤姆迟疑着没有回答，露出苦恼的神色，他正想信口胡诌地支吾一下，这时候圣约翰勋爵就连忙插嘴，替他回答，他说得非常自然流利，正符合一个惯于应付微妙的难关、善于临机应变的大臣的从容和优雅的风度：",
+        "“公主，他去请过安了，谈到国王陛下的病况时，她还大大地给他说了一番宽心的话，是不是这样，殿下？”",
+        "汤姆含糊地说了一句什么话，听上去像是表示同意，可是他觉得这实在是有些冒险。又过了一会儿，两位大臣提起汤姆暂时要停止读书，于是小公主就惊喊道：",
+        "“这真是可惜，真是太可惜了！您本是进步很快的。不过您尽管耐心等待一些时候，绝不至于耽误太久的。我的殿下定会博学多才，就像您父亲一样，并且还会像他那样，精通许多种语言。”",
+        "“我的父亲！”汤姆一时猛不提防，又说漏了嘴，“我想他连本国话也说不清楚，只有在猪圈里打滚的猪才懂得他的意思。至于说到什么学问的话……”",
+        "他抬头望了一下，看到圣约翰勋爵眼睛里有一种庄严的警告的神情。",
+        "他停住了，又是一阵脸红，然后郁郁不乐地低声继续说道：“哎呀，我的病又来作弄我，我又精神恍惚起来了。我并不是有意对国王陛下不敬哩。”",
+        "“我们知道，殿下，”伊丽莎白公主以尊敬而又亲切的态度，双手把她“弟弟”的手按在掌心当中，温柔地说道，“关于这点，您不用着急。过错不在您，只怪您的尊恙。”",
+        "“亲爱的公主，你真是性情温和、善于安慰人哩，”汤姆感激地说，“我心里很受感动，愿意向你道谢，希望你莫嫌我冒昧。”",
+        "有一次，那轻浮的洁恩小公主脱口而出向汤姆说了一句简单的希腊话，伊丽莎白公主那双敏锐的眼睛马上就看出对方脸上那副茫然的神情，知道洁恩公主这一招做错了；于是她就帮汤姆的忙，从从容容地用响亮的希腊话叽里咕噜地回答了她，然后马上又把谈话转到别的问题上去了。",
+        "时光愉快地度过，而且大体上过得相当顺利。暗礁和沙洲越来越少见了，汤姆越来越感到自然，因为他看到大家都对他很亲切，一心一意来帮助他，并不理会他的错误。后来，他听说那两位小公主将要在那天晚上陪他去赴市长的宴会时，他心里马上感到轻松愉快，欢喜得跳起来，因为他觉得现在不怕在那无数的陌生人当中没有朋友了；要是在一小时之前，一听到她们要陪他一同去，那就不免会使他感到无法忍受的恐怖了。",
+        "在这次谈话中，给汤姆担任守护神的两位爵士不像另外那两位在场的角色那么安心。他们觉得那简直就像在一条危险的河流里驾驶一艘大船一般：他们老是提心吊胆，谨防意外，感觉到他们的任务实在不是儿戏。因此后来当那两位公主的拜见将告结束的时候，有人通报吉尔福·杜德来勋爵求见，这两位大臣不但觉得他们所照料的这个活宝贝已经受够了洋罪，而且他们自己也不大有精神来把他们那艘船驾回原处，再来提心吊胆地航行一次了。所以他们就很恭敬地劝汤姆借故不接见杜德来勋爵，汤姆也正乐于这么办；不过洁恩公主听说那个华贵的年轻小公子被挡驾，她脸上也许是稍微露出了一点失望的神色。",
+        "这时候大家沉默了一阵，这是一种有所期待的静默，汤姆却不了解它的意义。他向赫德福伯爵瞟了一眼，圣约翰勋爵就给他做了一个手势——可是他连这个也还是不懂。脑筋灵活的伊丽莎白又以她那惯有的从容优雅给他解了围。她行了个鞠躬礼，说道：",
+        "“王弟可以开恩让我等告辞吗？”",
+        "汤姆说：",
+        "“当然，两位公主凡有所求，我无不乐于同意；但眼看两位离去，不免顿失光彩，只可惜我别无上策，不能继续挽留你们。祝你们两位晚安，愿上帝保佑你们！”随后他暗自在心中笑道，“幸亏我在书本里和王子们相处过，还学会了他们那种文雅和优美的言谈，懂得了一点他们说话的习惯！”",
+        "那两位光彩非凡的少女走了之后，汤姆疲倦地转过脸去向着他那两位监护人说：",
+        "“请问两位大臣，可否容许我去找个安静地方休息休息？”",
+        "“禀告殿下，您凡事尽管随意吩咐，臣等无不遵命。殿下应当休息，实属急需之事，因为您稍待须发驾进城。”",
+        "他敲了一下铃，马上就有一个小侍进来了，伯爵吩咐他去把威廉·赫伯特爵士请来。爵士立刻就来到了，他把汤姆引进一个里面的房间。汤姆到了那里面，第一个动作就是伸手去取一杯水；可是有一个穿着绸子和天鹅绒衣服的仆役接过杯子来，跪下一膝，把它用金托盘端着侍奉给他。",
+        "随后这个疲倦的俘虏坐下来，正想脱下他的短筒靴，一面怪害臊地瞟过眼睛去征求同意，可是另外一个穿绸子和天鹅绒衣服的讨厌鬼又跪下来替他做了这桩事情。他再试了两三次想自己动手，可是每次都让别人抢先干了，所以他最终放弃了他的企图，无可奈何地叹了一口气，嘟哝着说：“该死！我不知道他们为什么不干脆连呼吸也给我代办了呀！”他被人服侍着穿好了睡鞋，披上了一件华丽的长袍，终于躺下来休息，可是无法睡着，因为他脑子里充满了各种念头，屋子里的人也太多了。他无法排遣他的心事，所以那些念头就在他脑子里停留着；同时他又不知道怎样打发那些人，所以他们也就在屋子里站着不走，这使他很懊恼——他们也茫然不知所措。",
+        "汤姆走了之后，就剩下了他那两位高贵的监护人在一起了。他们沉思了一会儿，一面不住地摇头，还在屋子里踱来踱去，然后圣约翰勋爵说道：",
+        "“老实说，您觉得怎样？”",
+        "“老实说，是这样：国王眼看就快去世了，我的外甥又发了疯，疯子要登王位，疯子要留在王位上。既然英国需要这样，那就但愿上帝保佑我们这个国家吧！”",
+        "“的确会是这样。可是……难道您不怀疑吗？关于……关于……”",
+        "圣约翰勋爵迟疑了，他终于住了口，没说下去。他显然是觉得有些为难。赫德福伯爵在他面前站住，用明朗和坦率的眼光望着他的脸，然后说道：",
+        "“往下说吧——除了我就没有别人听见。为什么事情要怀疑？”",
+        "“我很不愿意把心里的话说出来，伯爵，您和他血缘关系这么近，我不便说。可是我要是有所冒犯只好请您原谅；您说是否有点儿奇怪，疯癫居然能使他的举动和态度改变得这么厉害！他的举动和谈吐固然还是有王子的风度，可是有些无关紧要的小事，他的表现又和他从前的习惯确实有些不同。疯癫竟使他连他父亲的相貌也记不起来了；他身边的人对他照例要遵行的仪式和礼节，他也忘记得干干净净；还有拉丁文他还记得，希腊文和法文他却都忘了，您说这岂不奇怪？伯爵，您不要生气，还是请您给我说明一下，让我好放心吧，那我就很感激您了。他说他不是王子，这事情老在我脑子里转来转去，所以……”",
+        "“住口，阁下，您说的话是犯叛国罪的！忘了国王的命令了吗？我要是听您说这些话，您犯的罪也就有我的份了。”",
+        "圣约翰脸色发白，连忙说道：",
+        "“我老实承认我犯了错误。请您不要告发我，请您帮帮忙，给我这个恩惠吧，以后我再也不想这桩事情，再也不谈它了。您千万别跟我过不去，否则我就完蛋了。”",
+        "“我同意，阁下。只要您承诺不再犯，无论是在这里，或是跟别人谈话的时候，您都当作根本没有说过这些话吧。不过您不用担心。他是我姐姐的儿子，他的声音、他的面貌、他的身材，难道不是我从他睡在摇篮里的时候就熟悉的吗？您看见他做的那些古怪的矛盾的事情，都是可以由疯癫产生的，有时候还更厉害。您不记得吗，马雷老男爵发疯的时候，他连自己那熟识了六十年的面貌都忘记了，硬说是别人的；还不止这样，他甚至说他是马利亚·抹大拉的儿子，还说他的头是西班牙的玻璃做成的；真是，他还不许任何人接触它，唯恐不凑巧，会有粗心的人把它打碎。好心的勋爵，您不必怀疑吧。这正是王子，我认得很清楚——不久他就会当您的国王了；您把这个记在心里比较有好处，多想想这个，比您刚才那些念头强些。”",
+        "他们又谈了一会儿，圣约翰勋爵再三声明，他现在的信心是有充分根据的，决不会再被任何怀疑干扰了，借此掩饰他刚才所犯的错误。随后，赫德福伯爵就叫他这位同来侍奉王子的大臣先去休息，他自己坐下来担任看守之责。不久他也就转入深思了。显然他想得越久，心里就越加烦躁。后来他就开始在屋里走来走去，自言自语地低声说：",
+        "“得了吧，他非是王子不可！难道还会有人说，英国竟有两个血统不同、出身不同的角色和双生子似的相像得这么出奇吗？而且即令有这种事，居然会有意外的机缘，让其中的一个来代替了另外那一个，那就更加是不可理解的奇迹了。不会的，那简直是荒唐的想法，太荒唐、太荒唐了！”",
+        "随后他又说：",
+        "“假设他是个骗子，自称为王子，那么也还自然，也还近情近理。可是世界上何曾有过这样的骗子，国王把他叫作王子，朝廷上也把他叫作王子，人人都把他叫作王子，他本人却偏要否认这个尊贵身份，极力恳求不要把他升为王子？不对！无论如何，绝不会有这种事！这的确是真正的王子发了疯！”"
+      ],
+      "en_paragraphs": [
+        "# Chapter V.Tom as a Patrician",
+        "Tom Canty, left alone in the prince's cabinet, made good use of his opportunity.He turned himself this way and that before the great mirror, admiring his finery；then walked away, imitating the prince's high-bred carriage, and still observing results in the glass.Next he drew the beautiful sword, and bowed, kissing the blade, and laying it across his breast, as he had seen a noble knight do, by way of salute to the lieutenant of the Tower, five or six weeks before, when delivering the great lords of Norfolk and Surrey into his hands for captivity.Tom played with the jewelled dagger that hung upon his thigh；he examined the costly and exquisite ornaments of the room；he tried each of the sumptuous chairs, and thought how proud he would be if the Offal Court herd could only peep in and see him in his grandeur.He wondered if they would believe the marvellous tale he should tell when he got home, or if they would shake their heads, and say his overtaxed imagination had at last upset his reason.",
+        "At the end of half an hour it suddenly occurred to him that the prince was gone a long time；then right away he began to feel lonely；very soon he fell to listening and longing, and ceased to toy with the pretty things about him；he grew uneasy, then restless, then distressed.Suppose some one should come, and catch him in the prince's clothes, and the prince not there to explain.Might they not hang him at once, and inquire into his case afterward?He had heard that the great were prompt about small matters.His fear rose higher and higher；and trembling he softly opened the door to the antechamber, resolved to fly and seek the prince, and, through him, protection and release.Six gorgeous gentlemen-servants and two young pages of high degree, clothed like butterflies, sprung to their feet, and bowed low before him.He stepped quickly back and shut the door.He said：",
+        "“Oh, they mock at me！They will go and tell.Oh！why came I here to cast away my life?”",
+        "He walked up and down the floor, filled with nameless fears, listening, starting at every trifling sound.Presently the door swung open, and a silken page said：",
+        "“The Lady Jane Grey.”",
+        "The door closed and a sweet young girl, richly clad, bounded toward him.But she stopped suddenly, and said in a distressed voice：",
+        "“Oh, what aileth thee, my lord?”",
+        "Tom's breath was nearly failing him；but he made shift to stammer out：",
+        "“Ah, be merciful, thou！In sooth I am no lord, but only poor Tom Canty of Offal Court in the city.Prithee let me see the prince, and he will of his grace restore to me my rags, and let me hence unhurt.Oh, be thou merciful, and save me！”",
+        "By this time the boy was on his knees, and supplicating with his eyes and uplifted hands as well as with his tongue.The young girl seemed horror-stricken.She cried out：",
+        "“Oh, my lord, on thy knees?—and to me！”",
+        "Then she fled away in fright；and Tom, smitten with despair, sank down, murmuring：",
+        "“There is no help, there is no hope.Now will they come and take me.”",
+        "Whilst he lay there benumbed with terror, dreadful tidings were speeding through the palace.The whisper, for it was whispered always，flew from menial to menial, from lord to lady, down all the long corridors, from story to story, from saloon to saloon，“The prince hath gone mad, the prince hath gone mad！”Soon every saloon, every marble hall, had its groups of glittering lords and ladies, and other groups of dazzling lesser folk, talking earnestly together in whispers, and every face had in it dismay.Presently a splendid official came marching by these groups, making solemn proclamation：",
+        "“IN THE NAME OF THE KING！",
+        "Let none list to this false and foolish matter, upon pain of death, nor discuss the same, nor carry it abroad.In the name of the King！”",
+        "The whisperings ceased as suddenly as if the whisperers had been stricken dumb.",
+        "Soon there was a general buzz along the corridors, of “The prince！See, the prince comes！”",
+        "Poor Tom came slowly walking past the low-bowing groups, trying to bow in return, and meekly gazing upon his strange surroundings with bewildered and pathetic eyes.Great nobles walked upon each side of him, making him lean upon them, and so steady his steps.Behind him followed the court physicians and some servants.",
+        "Presently Tom found himself in a noble apartment of the palace, and heard the door close behind him.Around him stood those who had come with him.",
+        "Before him, at a little distance, reclined a very large and very fat man, with a wide, pulpy face, and a stern expression.His large head was very grey；and his whiskers, which he wore only around his face, like a frame, were grey also.His clothing was of rich stuff, but old, and slightly frayed in places.One of his swollen legs had a pillow under it, and was wrapped in bandages.There was silence now；and there was no head there but was bent in reverence, except this man's.This stern-countenanced invalid was the dread Henry VIII.He said—and his face grew gentle as he began to speak：",
+        "“How now, my lord Edward, my prince?Hast been minded to cozen me, the good king thy father, who loveth thee, and kindly useth thee, with a sorry jest?”",
+        "Poor Tom was listening, as well as his dazed faculties would let him, to the beginning of this speech；but when the words “me the good king”fell upon his ear, his face blanched, and he dropped as instantly upon his knees as if a shot had brought him there.Lifting up his hands, he exclaimed：",
+        "“Thou the king?Then am I undone indeed！”",
+        "This speech seemed to stun the king.His eyes wandered from face to face aimlessly, then rested, bewildered, upon the boy before him.Then he said in a tone of deep disappointment：",
+        "“Alack, I had believed the rumour disproportioned to the truth；but I fear me 'tis not so.”He breathed a heavy sigh, and said in a gentle voice，“Come to thy father, child：thou art not well.”",
+        "Tom was assisted to his feet, and approached the Majesty of England, humble and trembling.The king took the frightened face between his hands, and gazed earnestly and lovingly into it awhile, as if seeking some grateful sign of returning reason there, then pressed the curly head against his breast, and patted it tenderly.Presently he said：",
+        "“Dost not know thy father, child?Break not mine old heart；say thou know'st me.Thou dost know me, dost thou not?”",
+        "“Yea；thou art my dread lord the king, whom God preserve！”",
+        "“True, true—that is well—be comforted, tremble not so；there is none here would hurt thee；there is none here but loves thee.Thou art better now；thy ill dream passeth—is't not so?And thou knowest thyself now also—is't not so?Thou wilt not miscall thyself again, as they say thou didst a little while agone?”",
+        "“I pray thee of thy grace believe me, I did but speak the truth, most dread lord；for I am the meanest among thy subjects, being a pauper born, and 'tis by a sore mischance and accident I am here, albeit I was therein nothing blameful；I am but young to die, and thou canst save me with one little word.Oh speak it, sir！”",
+        "“Die?Talk not so, sweet prince—peace, peace, to thy troubled heart—thou shalt not die！”",
+        "Tom dropped upon his knees with a glad cry：",
+        "“God requite thy mercy, oh my king, and save thee long to bless thy land！”Then springing up, he turned a joyful face toward the two lords in waiting, and exclaimed，“Thou heard'st it！I am not to die：the king hath said it！”There was no movement, save that all bowed with grave respect；but no one spoke.He hesitated, a little confused, then turned timidly toward the king, saying，“I may go now?”",
+        "“Go?Surely, if thou desirest.But why not tarry yet a little?Whither wouldst go?”",
+        "Tom dropped his eyes, and answered humbly：",
+        "“Peradventure I mistook；but I did think me free, and so was I moved to seek again the kennel where I was born and bred to misery, yet which harboureth my mother and my sisters, and so is home to me；whereas these pomps and splendours where unto I am not used—oh, please you, sir, to let me go！”",
+        "The king was silent and thoughtful awhile, and his face betrayed a growing distress and uneasiness.Presently he said, with something of hope in his voice：",
+        "“Perchance he is but mad upon this one strain, and hath his with unmarred as toucheth other matter.God send it may be so！We will make trial.”",
+        "Then he asked Tom a question in Latin, and Tom answered him lamely in the same tongue.The king was delighted, and showed it.The lords and doctors manifested their gratification also.The king said：",
+        "“'Twas not according to his schooling and ability, but showeth that his mind is but diseased, not stricken fatally.How say you, sir?”",
+        "The physician addressed bowed low, and replied：",
+        "“It jumpeth with mine own conviction, sire, that thou hast divined aright.”",
+        "The king looked pleased with this encouragement, coming as it did from so excellent authority, and continued with good heart：",
+        "“Now mark ye all：we will try him further.”",
+        "He put a question to Tom in French.Tom stood silent a moment, embarrassed by having so many eyes centered upon him, then said diffidently：",
+        "“I have no knowledge of this tongue, so please your majesty.”",
+        "The king fell back upon his couch.The attendants flew to his assistance；but he put them aside, and said：",
+        "“Trouble me not—it is nothing but a scurvy faintness.Raise me！There，'tis sufficient.Come hither, child；there, rest thy poor troubled head upon thy father's heart, and be at peace.Thou'lt soon be well：'tis but a passing fantasy.Fear thou not；thou'lt soon be well.”Then he turned toward the company：his gentle manner changed, and baleful lightnings began to play from his eyes.He said：",
+        "“List ye all！This my son is mad；but it is not permanent.Over-study hath done this, and somewhat too much of confinement.Away with his books and teachers！see ye to it.Pleasure him with sports, beguile him in wholesome ways, so that his health come again.”He raised himself higher still, and went on with energy，“He is mad；but he is my son, and England's heir；and, mad or sane, still shall he reign！And hear ye further, and proclaim it：whose speaketh of this his distemper worketh against the peace and order of these realms, and shall to the gallows！…Give me to drink—I burn：this sorrow sappeth my strength.…There, take away the cup.…Support me.There, that is well.Mad, is he?Were he a thousand times mad, yet is he Prince of Wales, and I the king will confirm it.This very morrow shall he be installed in his princely dignity in due and ancient form.Take instant order for it, my Lord Hertford.”",
+        "One of the nobles knelt at the royal couch, and said：",
+        "“The king's majesty knoweth that the Hereditary Great Marshal of England lieth attainted in the Tower.It were not meet that one attainted—”",
+        "“Peace！Insult not mine ears with his hated name.Is this man to live forever?Am I to be balked of my will?Is the prince to tarry uninstalled, because, forsooth, the realm lacketh an earl marshal free of treasonable taint to invest him with his honours?No, by the splendour of God！Warn my Parliament to bring me Norfolk's doom before the sun rise again, else shall they answer for it grievously！”",
+        "Lord Hertford said：",
+        "“The king's will is law；”and, rising, returned to his former place.",
+        "Gradually the wrath faded out of the old king's face, and he said：",
+        "“Kiss me, my prince.There.…what fearest thou?Am I not thy loving father?”",
+        "“Thou art good to me that am unworthy, Omighty and gracious lord：that in truth I know.But—but—it grieveth me to think of him that is to die, and—”",
+        "“Ah，'tis like thee，'tis like thee！I know thy heart is still the same, even though thy mind hath suffered hurt, for thou wert ever of a gentle spirit.But this duke standeth between thee and thine honours：I will have another in his stead that shall bring no taint to his great office.Comfort thee, my prince：trouble not thy poor head with this matter.”",
+        "“But is it not I that speed him hence, my liege?How long might he not live, but for me?”",
+        "“Take no thought of him, my prince：he is not worthy.Kiss me once again, and go to thy trifles and amusements；for my malady distresseth me.I am aweary, and would rest.Go with thine uncle Hertford and thy people, and come again when my body is refreshed.”",
+        "Tom, heavy-hearted, was conducted from the presence, for this last sentence was a death-blow to the hope he had cherished that now he would be set free.Once more he heard the buzz of low voices exclaiming，“The prince, the prince comes！”",
+        "His spirits sank lower and lower as he moved between the glittering files of bowing courtiers；for he recognised that he was indeed a captive now, and might remain forever shut up in this gilded cage, a forlorn and friendless prince, except God in his mercy take pity on him and set him free.",
+        "And, turn where he would, he seemed to see floating in the air the severed head and the remembered face of the great Duke of Norfolk, the eyes fixed on him reproachfully.",
+        "His old dreams had been so pleasant；but this reality was so dreary！"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "Contents",
-    "目录",
-    "小引",
-    "第一章 王子和贫儿的诞生",
-    "第二章 汤姆的幼年时代",
-    "第三章 汤姆和王子的会见",
-    "第四章 王子开始遭难",
-    "第五章 汤姆当了王子",
-    "第六章 汤姆习礼",
-    "第七章 汤姆的初次御餐",
-    "第八章 玉玺的问题",
-    "第九章 河上的盛况",
-    "第十章 落难的王子",
-    "第十一章 市会厅的盛会",
-    "第十二章 王子和他的救星",
-    "第十三章 王子失踪",
-    "第十四章 老王驾崩——新王万岁",
-    "第十五章 汤姆当了国王",
-    "第十六章 御餐",
-    "第十七章 疯子一世",
-    "第十八章 王子与游民一同流浪",
-    "第十九章 王子在农民家里",
-    "第二十章 王子与隐士",
-    "第二十一章 亨顿救驾",
-    "第二十二章 诡计下的牺牲者",
-    "第二十三章 王子当了囚犯",
-    "第二十四章 脱逃",
-    "第二十五章 亨顿府",
-    "第二十六章 被否认了",
-    "第二十七章 在狱中",
-    "第二十八章 牺牲",
-    "第二十九章 到伦敦去",
-    "第三十章 汤姆的进步",
-    "第三十一章 新王出巡受贺",
-    "第三十二章 加冕大典",
-    "第三十三章 爱德华当了国王",
-    "尾声 赏罚分明",
-    "译后记",
-    "Preface",
-    "Chapter I.The Birth of the Prince and the Pauper",
-    "Chapter II.Tom’s Early Life",
-    "Chapter III.Tom’s Meeting with the Prince",
-    "Chapter IV.The Prince’s Troubles Begin",
-    "Chapter V.Tom as a Patrician"
-  ],
-  "en_paragraphs": [
-    "# Preface",
-    "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.",
-    "THE AUTHOR"
-  ],
-  "zh_text": "# 第01章\n\nContents\n\n目录\n\n小引\n\n第一章 王子和贫儿的诞生\n\n第二章 汤姆的幼年时代\n\n第三章 汤姆和王子的会见\n\n第四章 王子开始遭难\n\n第五章 汤姆当了王子\n\n第六章 汤姆习礼\n\n第七章 汤姆的初次御餐\n\n第八章 玉玺的问题\n\n第九章 河上的盛况\n\n第十章 落难的王子\n\n第十一章 市会厅的盛会\n\n第十二章 王子和他的救星\n\n第十三章 王子失踪\n\n第十四章 老王驾崩——新王万岁\n\n第十五章 汤姆当了国王\n\n第十六章 御餐\n\n第十七章 疯子一世\n\n第十八章 王子与游民一同流浪\n\n第十九章 王子在农民家里\n\n第二十章 王子与隐士\n\n第二十一章 亨顿救驾\n\n第二十二章 诡计下的牺牲者\n\n第二十三章 王子当了囚犯\n\n第二十四章 脱逃\n\n第二十五章 亨顿府\n\n第二十六章 被否认了\n\n第二十七章 在狱中\n\n第二十八章 牺牲\n\n第二十九章 到伦敦去\n\n第三十章 汤姆的进步\n\n第三十一章 新王出巡受贺\n\n第三十二章 加冕大典\n\n第三十三章 爱德华当了国王\n\n尾声 赏罚分明\n\n译后记\n\nPreface\n\nChapter I.The Birth of the Prince and the Pauper\n\nChapter II.Tom’s Early Life\n\nChapter III.Tom’s Meeting with the Prince\n\nChapter IV.The Prince’s Troubles Begin\n\nChapter V.Tom as a Patrician",
-  "en_text": "# Preface\n\nI will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it.It may be history, it may be only a legend, a tradition.It may have happened, it may not have happened：but it could have happened.It may be that the wise and the learned believed it in the old days；it may be that only the unlearned and the simple loved it and credited it.\n\nTHE AUTHOR"
+  ]
 }

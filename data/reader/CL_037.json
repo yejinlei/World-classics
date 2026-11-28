@@ -4,41 +4,468 @@
   "title_en": "豪夫童话",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# Chapter_02"
-    },
-    {
-      "zh": "Contents",
-      "en": "HAUFF’S FAIRY TALES"
-    },
-    {
-      "zh": "总目录",
-      "en": "Wilhelm Hauff"
-    },
-    {
-      "zh": "豪夫童话",
-      "en": "Yinlin Translation Publishing House"
-    },
-    {
-      "zh": "HAUFF’S FAIRY TALES",
-      "en": ""
+      "chapter_idx": 1,
+      "title_zh": "译序 威廉·豪夫和德国艺术童话童话装扮成年鉴大漠商旅鹭鸶哈里发幽灵船断手营救法特美小矮子穆克假王子亚",
+      "title_en": "IntroductionThe CaravanThe Caliph StorkThe History",
+      "pairs": [
+        {
+          "zh": "# 译序 威廉·豪夫和德国艺术童话童话装扮成年鉴大漠商旅鹭鸶哈里发幽灵船断手营救法特美小矮子穆克假王子亚",
+          "en": "# IntroductionThe CaravanThe Caliph StorkThe History"
+        },
+        {
+          "zh": "十八世纪末，和整个欧洲文学一样，德国文学的发展进入了浪漫主义时期。在文学史上以创作童话著称的威廉·豪夫，便是德国后期浪漫派的重要作家之一。他虽然只生活了短短的二十五个年头，创作多集中于其早夭前的一两年内，以童话和小说为主的成果却相当丰富。特别是被称作“豪夫童话”的前者，更如格林童话一样不但在德国家喻户晓，而且被译成各种语言，受到了全世界的孩子和青少年，甚至包括成人在内的广大文学爱好者的喜爱。豪夫童话理所当然地被视作世界儿童文学的经典。在我国，也早已出版和流行过豪夫童话的各种选本，这里奉献给读者的，则是完完整整的一个全集。",
+          "en": "In a beautiful distant kingdom, of which there is a saying, that the sun on its everlasting green gardens never goes down, ruled, from the beginning of time even to the present day, Queen Phantasie. With full hands, she used to distribute for many hundred years, the abundance of her blessings among her subjects, and was beloved and respected by all who knew her. The heart of the Queen, however, was too great to allow her to stop at her own land with her charities; she herself, in the royal attire of her everlasting youth and beauty, descended upon the earth; for she had heard that there men lived, who passed their lives in sorrowful seriousness, in the midst of care and toil. Unto these she had sent the finest gifts out of her kingdom, and ever since the beauteous Queen came through the fields of earth, men were merry at their labor, and happy in their seriousness."
+        },
+        {
+          "zh": "说到格林童话，大家都知道它是德语文学的一大瑰宝，在世界童话之林中与丹麦的安徒生童话形同双璧，占据着最显要的、至高无上的地位。豪夫童话比格林童话晚产生十多个年头，同为重视民间文学搜集整理的德国浪漫派的重要成果，在整个风格情调上深受追求奇异、重视想象的浪漫主义文风的影响。",
+          "en": "Her children, moreover, not less fair and lovely than their royal mother, she had sent forth to bring happiness to men. One day Märchen, the eldest daughter of the Queen, came back in haste from the earth. The mother observed that Märchen was sorrowful; yes, at times it would seem to her as if her eyes would be consumed by weeping."
+        },
+        {
+          "zh": "不过，在豪夫童话和格林童话之间，存在着一个重要的区别：格林童话乃是格林兄弟搜集、整理的民间童话，豪夫童话却系作家所创作——在这点上更近乎安徒生童话，因此在德语文学史上也被称作艺术童话。由艺术童话这个称谓，我们就可大致知道这类作品的特点。那就是它们一般都更富于艺术性，更讲究谋篇布局，情节也更曲折复杂，人物刻画、环境描写也更深入、细腻，时代精神和社会意义也更浓重、强烈，读者对象也已经不限于儿童。从一定意义上讲，艺术童话实质上就是具有童话特征的小说，即童话小说。",
+          "en": "“What is the matter with you, beloved Märchen?” said the Queen to her. “Ever since your journey, you are so sorrowful and dejected; wilt you not confide to your mother what ails you?”"
+        },
+        {
+          "zh": "反之，作为民间童话杰出代表的格林童话，则更自然、质朴、单纯和稚拙，就体裁论体裁，也许就更富于童话的特质，更符合儿童的心理和审美趣味。",
+          "en": "“Ah! Dear mother,” answered Märchen, “I would have kept silence, had I not known that my sorrow is your also.”"
+        },
+        {
+          "zh": "不过，艺术童话也好，民间童话也好，都同样具有想象瑰丽奇特、情节生动有趣、是非善恶分明这样一些优点；除了这些共同点，两者可谓各有所长。",
+          "en": "“Speak, my daughter!” entreated the fair Queen. “Grief is a stone, which presses down him who bears it alone, but two draw it lightly out of the way.”"
+        },
+        {
+          "zh": "具体比较格林童话和豪夫童话，前者的内容更加丰富——豪夫童话总计不超过二十篇，虽然每篇都要长一些；格林童话则多达二百多篇，在世界各国包括我国也都流传更广，更加受到重视，一些名篇如《白雪公主》《灰姑娘》《小红帽》等受到了一代代小读者的喜爱。豪夫童话，特别是其中的《年轻的英国人》《施廷福岩洞》和《冷酷的心》等名篇，则更富于资本主义发展初期的时代特色和社会批判精神，艺术方面也更成熟、精细，虽说流传还不如格林童话广泛。",
+          "en": "“You wish it,” rejoined Märchen, “so listen. You know how gladly I associate with men, how cheerfully I sit down before the huts of the poor, to while away a little hour for them after their labor; formerly, when I came, they used to ask me kindly for my hand to salute, and looked upon me afterwards, when I went away, smiling and contented; but in these days, it is so no longer!”"
+        },
+        {
+          "zh": "艺术童话或者说童话小说，在德语文学中算得上是一种传统久远和独具特色的样式。从歌德到当代作家，许许多多的著名作家都曾进行过艺术童话的创作，特别是在十九世纪上半叶的浪漫派时期，这种样式更是登峰造极，产生了无数的名篇佳作，如霍夫曼的《侏儒查赫斯》和《金罐》，福凯的《水精昂蒂娜》（旧译《涡堤孩》），沙米索的《彼得·施勒密奇遇记》（亦译《出卖影子的人》）等，都流传至今，闻名遐迩。后来的施笃姆、黑塞、格拉斯等著名小说家，同样也在艺术童话的创作方面有所建树。但以这一特殊体裁创作的数量和质量论，像掠过夜空的彗星一样英年早逝的威廉·豪夫，则无疑是其中最引人注目的佼佼者。",
+          "en": "“Poor Märchen!” said the Queen as she caressed her cheek, which was wet with a tear. “But, perhaps, you only fanciest all this.”"
+        },
+        {
+          "zh": "豪夫一八○二年出生在德国的斯图加特市，早年在迪宾根大学攻读神学和哲学，毕业后当过家庭教师和报纸编辑。他虽然写过一部开德国历史小说先河的长篇小说《列支敦士登》，也成功地创作了一些中篇小说和诗歌，但是，威廉·豪夫这个名字之所以留在文学史上，之所以迄今仍为世人熟知，主要还是因为他把一系列成功、感人的艺术童话奉献给了读者。",
+          "en": "“Believe me, I feel it but too well,” rejoined Märchen; “they love me no more. Wherever I go, cold looks meet me; nowhere am I any more gladly seen; even the children, who ever loved me so well, laugh at me, and slyly turn their backs upon me.”"
+        },
+        {
+          "zh": "豪夫童话可以说是德国艺术童话的杰出代表。它尽管篇数有限，题材内容和艺术风格却称得上丰富多彩。故事不仅发生在他德意志祖国的城市、乡村和莽莽黑森林（《冷酷的心》和《年轻的英国人》），也发生在遥远的异国他乡，如广袤的阿拉伯大沙漠（《营救法特美》《赛义德历险记》），如荒凉的苏格兰小岛屿（《施廷福岩洞》），等等。在风格上，豪夫童话更是兼收并蓄、广采博取，既富有民间童话善恶分明的教育意义和清新、自然、幽默的语言特色（《鹭鸶哈里发》《小矮子穆克》和《阿布纳尔，什么也没看见的犹太人》），也不乏浪漫派童话小说的想象奇异、诡谲、怪诞，气氛神秘、恐怖（《断手》《幽灵船》和《施廷福岩洞》）。但与此同时，它又有不少区别于，或者说优异于民间童话和一般浪漫派艺术童话的地方。",
+          "en": "The Queen leaned her forehead on her hand, and was silent in reflection."
+        },
+        {
+          "zh": "与民间童话相比，豪夫童话艺术上更成熟、完美，甚至可谓精雕细刻。它十分讲究情节安排和谋篇布局，对故事套故事的“框形结构”这一源于《十日谈》的传统手法，更是用得纯熟自然，且多有发展创新。十分值得我们玩味和借鉴的是，在豪夫童话中，这种讲故事的“框子”，不只起着交代背景和营造气氛的作用，本身也常常就是一个引人入胜的故事，而且不少时候与包含其中的小故事交织、融合在一起，使情节更加起伏跌宕、紧张曲折，往往叫人一直读到整个故事的结尾，才悬念顿消、恍然大悟。再有，作者有时也借“框子”中讲故事者之口，或发表自己有关童话创作的美学主张，或对作品反映的世态人情进行评论。可惜，在以往的选本里，这意义很大、用处很多的“框子”，几乎都被删去了，因此也没法让人一睹豪夫童话的全貌。",
+          "en": "“And how, then, Märchen,” she asked, “should it happen that the people there below have become so changed?”"
+        },
+        {
+          "zh": "再者，豪夫童话中的人物已不再如民间童话似的简单化、模式化，而多半有了一个性格形成和发展的过程，因此更加栩栩如生、有血有肉，其行为动机、经历、遭遇和结局也更加令人信服。如《冷酷的心》的主人公年轻烧炭夫彼得，便是一个塑造得很成功的典型，而前民主德国根据这篇童话所拍的同名电影，二十世纪五六十年代在我国放映以后，更是把主人公彼得的形象深深地刻在了当时的一代观众的记忆中。",
+          "en": "“See, O Queen Phantasie! Men have stationed vigilant watchmen, who inspect and examine all that comes from your kingdom, with sharp eyes. If one should arrive who is not according to their mind, they raise a loud cry, and put him to death, or else so slander him to men, who believe their every word, that one finds no longer any love, any little ray of confidence. Ah! How fortunate are my brothers, the Dreams! They leap merrily and lightly down upon the earth, care nothing for those artful men, seek the slumbering, and weave and paint for them, what makes happy the heart, and brightens the eye with joy.”"
+        },
+        {
+          "zh": "较之一般浪漫派作品，豪夫童话更富有现实性和社会批判精神。不管故事发生在什么地方，它反映的多半是资本主义发展初期的社会生活，表达了市民阶层对财富、幸福的渴望和追求，当然也批判了他们金钱至上和贪得无厌的丑行乃至罪恶。从总的倾向上看，豪夫童话的基调都比较明朗、欢快，都更富有积极乐观和向上进取的精神。",
+          "en": "“Your brothers are light-footed,” said the Queen, “and you, my darling, have no reason for envying them. Besides, I know these border-watchmen well; men are not so wrong in sending them out; there came so many boastful fellows, who acted as if they had come straight from my kingdom, and yet they had, at best, only looked down upon us from some mountain.”"
+        },
+        {
+          "zh": "在这里也不能不指出，我们的《豪夫童话》也包含一篇思想内容和艺术风格都欠佳的作品，就是《阿布纳尔，什么也没看见的犹太人》。与其说它是篇童话，不如说是则笑话，而嘲笑的对象正是主人公犹太人阿布纳尔。这篇原本并不重要但“全集”中似乎又不便随意删掉的作品，反映出欧洲，特别是德国长期存在的对犹太民族的成见。但是，与此同时，只要我们在读的时候稍加分析，也还可以看出犹太人当时完全处于受压迫的无权地位这一历史事实。",
+          "en": "“But why did they make me, your own daughter, suffer for this?”wept forth Märchen. “Ah, if you knew how they have acted towards me!They called me an old maid, and threatened the next time not to admit me!”"
+        },
+        {
+          "zh": "豪夫童话和格林童话都诞生在德国，艺术童话这种样式在德国特别发达，绝非什么偶然现象，而是与德意志民族的民族特性及其所处的社会、历史、地理条件有着密切的联系。我们都讲日耳曼民族特别善于思索。这个特点和优点，在探索自然宇宙的奥秘、认识社会人生的意义等宏观和深刻的方面得以发挥，便产生了如康德、黑格尔、马克思，以及爱因斯坦这样的伟大思想家、哲学家和科学家；在抽象玄虚而又气魄宏大的音乐创作中得以发挥，便产生了如巴赫、贝多芬和门德尔松这样的音乐圣手；而在民间，当无数日常的自然和社会现象需要解释，令人感到压抑、窒息的无聊和苦闷需要排解时，善于思索的这一德国民族特点就变成爱好幻想，于是产生了无数的童话和讲童话故事的能手。我们这里译介的豪夫童话，虽包含着更多的作家创作成分，但追根溯源，其题材内容仍多半来自民间，具体地讲，和格林童话一样是来自德国黑森林地区的民间传说，一样是善于思索和幻想的德国民众的创造。",
+          "en": "“How, my daughter?—not to admit you more?” asked the Queen, as anger heightened the color on her cheeks. “But already I see whence this comes; that wicked cousin has slandered us!”"
+        },
+        {
+          "zh": "那么，日耳曼民族为什么特别善于思索呢？",
+          "en": "“Fashion? Impossible!” exclaimed Märchen; “she always used to act so friendly towards us.”"
+        },
+        {
+          "zh": "对这个问题，当然非一篇短文可以全面回答。略而言之，笔者认为它是这个民族所处的人文、地理环境和所经历的曲折多难的社会发展过程造成的结果。在人类文明史上，日耳曼民族是个后来者；在近代欧洲，它经历了特别漫长的封建统治和战乱之苦，想改变现状和消除种种社会不公的努力屡遭挫折和失败。于是，在缺少阳光的天空下，在索然寡味的生活中，人们便逃向内心，要么苦思冥想，要么驰骋幻象。这就为大量民间童话和传说的产生提供了适宜的气候和土壤；就使这些奇丽的幻想之花，在黑森林孤寂的茅舍里，在严寒的冬季的壁炉旁，一朵朵、一束束地竞相开放。",
+          "en": "“Oh, I know her, the false one!” answered the Queen. “But try it again in spite of her, my daughter: whoever wishes to do good, must not rest.”"
+        },
+        {
+          "zh": "今天我们推出这部《豪夫童话》，除了重视它本身积极的思想意义和高度的艺术成就，除了它确实雅俗共赏、老少咸宜，还有以下两个着眼点。",
+          "en": "“Ah, Mother! Suppose, then, they send me back again, or slander me so that men let me stay in a corner, disregarded, or alone and slighted!”"
+        },
+        {
+          "zh": "一是读过并喜爱格林童话的众多小朋友和文学爱好者，如果再读一读同样产生于十九世纪初的德国，几乎可以看作它的孪生兄弟的豪夫童话，把两者进行一番对比，一定会有不少新的发现，获得不少意外的惊喜。",
+          "en": "“If the old, deluded by Fashion, value you at nothing, then turn you to the young; truly they are my little favorites. I send to them my loveliest pictures through your brothers, the Dreams; yes, already I have often hovered over them in person, caressed and kissed them, and played fine games with them. They, also, know me well, though not by name; for I have often observed how in the night they laugh at my stars, and in the morning, when my shining fleeces play over the heavens, how they clap their hands for joy. Moreover, when they grow larger, they love me still;then I help the charming maids to weave variegated garlands, and the wild boys to become still, while I seat myself near them, on the lofty summit of a cliff, steep lofty cities and brilliant palaces in the mist-world of the blue mountains in the distance, and, on the red-tinged clouds of evening, paint brave troops of horsemen, and strange pilgrim processions.”"
+        },
+        {
+          "zh": "二是我们的文学研究家和文学爱好者，读一读似乎不起眼的豪夫童话，同样会有这样那样的收获。举个例子，他们说不定会加深对德国浪漫派乃至后来的一些重要作家和重要作品的认识了解。因为，在德国古今许多著名小说家的作品中，如霍夫曼的代表作《雄猫穆尔的生活观》、格拉斯的代表作《鲽鱼》和《铁皮鼓》，都显然可以或多或少地发现艺术童话的痕迹和影响。",
+          "en": "“Oh, the dear children!” exclaimed Märchen, deeply affected. “Yes—be it so! With them I will make one more trial.”"
+        },
+        {
+          "zh": "总之，豪夫童话也像格林童话一样，会使我们在轻松愉快的阅读中，既增加见识，又获得乐趣。",
+          "en": "“Yes, my good child,” answered the Queen; “go unto them; but I will attire you in fine style, that you may please the little ones, and that the old may not drive you away. See! The dress of an Almanachwill I give you.”"
+        },
+        {
+          "zh": "这个集子的翻译工作，是我和我妻子王荫祺共同完成的，它的出版因此令我倍感欣慰。其实又何止这个集子，在我将近四十年的著译生涯中，又有哪项成果不包含着她的辛劳，融汇着她的心血呢！",
+          "en": "“An Almanach, Mother? Ah!—I will be ashamed to parade, in such a way, before the people.”"
+        },
+        {
+          "zh": "杨武能",
+          "en": "The Queen gave the signal, and the attendants brought in the rich dress of an Almanach. It was inwrought with brilliant colors, and beautiful figures."
+        },
+        {
+          "zh": "相传有一个遥远而美丽的国度，在它四季常青的花园里太阳永远不会沉落；从远古直至今日，都是幻想女王统治着这个国度。千百年来，女王慷慨大度地赐福她的臣民，因此受到所有知道她的人的尊崇和爱戴。然而，女王的心胸过分博大，不满足于仅仅在自己的国度内施恩行善，而是纡尊降贵、亲临尘世，因为她听说尘世上的人们日子过得不但严肃烦闷，而且劳累艰苦。话说永远是青春焕发、雍容华贵的幻想女王来到世上，把自己国内最贵重的礼物带给人们。美丽的女王走到哪里，哪里田野上的人们干活儿时便高高兴兴，即使讨论起严肃的问题来也不再愁眉苦脸。",
+          "en": "The waiting-maids plaited the long hair of the fair girl, bound golden sandals on her feet, and arrayed her in the robe."
+        },
+        {
+          "zh": "为了造福人类，女王还把自己的孩子派到了人间。一次，她的大女儿童话从地球上回来，一副难过伤心的模样。可不是吗，母亲打量着她，甚至怀疑她曾经流过泪哭过鼻子来着。",
+          "en": "The modest Märchen dared not look up; her mother, however, beheld her with satisfaction, and clasped her in her arms. “Go forth!” said she unto the little one; “my blessing be with you. If they despise and scorn you, turn quickly unto me; perhaps later generations, more true to nature, may again incline to you their hearts.”"
+        },
+        {
+          "zh": "“你怎么啦，亲爱的童话？”女王问女儿，“你这次旅行回来一直垂头丧气、愁眉不展，难道不肯告诉妈妈，到底发生了什么事吗？”",
+          "en": "Thus spoke Queen Phantasie, while Märchen went down upon the earth. With beating heart she approached the city, in which the cunning watchmen dwelt: she dropped her head towards the earth, wrapped her fine robe closely around her, and with trembling step drew near unto the gate."
+        },
+        {
+          "zh": "“唉，好妈妈，”童话回答，“要是我知道我的苦闷也是您的苦闷，我肯定不会沉默这么久的。”",
+          "en": "“Hold!” exclaimed a deep, rough voice. “Look out, there! Here comes a new Almanach!”"
+        },
+        {
+          "zh": "“只管讲吧，我的女儿，”美丽的女王请求道，“苦闷像块石头，它只能压垮独自承受的人，只要两个人在一起，就可以轻轻松松搬走它啦。”",
+          "en": "Märchen trembled as she heard this; many old men, with gloomy countenances, rushed forth; they had sharp quills in their fists, and held them towards Märchen. One of the multitude strode up to her, and seized her with rough hand by the chin."
+        },
+        {
+          "zh": "“既然您要我讲，”童话回答，“那就请听好了：您知道，我多么乐意与人类打交道，多么喜欢坐在穷人的茅屋前，等他们干完活儿以后和他们闲聊上个一时半会儿。想当初，我一出现，他们总是高高兴兴地立刻握着我的手表示欢迎；我继续往前走，他们仍旧面带微笑、心满意足地目送着我。可是近来，再也没有这样的事啦！”",
+          "en": "“Just lift up your head, Mr. Almanach,” he cried, “that one may see in your eyes whether you be right or not.”"
+        },
+        {
+          "zh": "“可怜的童话！”女王说，同时抚摸着女儿被眼泪弄湿了的脸蛋儿，“所有这些，可别都只是你无中生有的想象吧？”",
+          "en": "Blushing, Märchen lifted her little head quite up, and raised her dark eye."
+        },
+        {
+          "zh": "“相信我，我的感觉完全正确，”童话回答，“他们确实不再喜欢我啦。不管去到哪里，人家都待我以冷眼。我在哪里都不再受欢迎，就连那些我一直十分钟爱的孩子也嘲笑我，对我不理不睬，变得老成又世故。”",
+          "en": "“Märchen!” exclaimed the watchmen, laughing boisterously.“Märchen! That we should have had any doubt as to who was here! How come you, now, by this dress?”"
+        },
+        {
+          "zh": "女王手撑着额头，默默地陷入了沉思。",
+          "en": "“Mother put it on me,” answered Märchen."
+        },
+        {
+          "zh": "“究竟是怎么回事呀，世人竟完全变了样？”女王问女儿童话。",
+          "en": "“So! She wishes to smuggle you past us! Not this time! Out of the way; see that you be gone!” exclaimed the watchmen among themselves, lifting up their sharp quills."
+        },
+        {
+          "zh": "“幻想女王啊，听我说，人类给自己派了一些聪明的边境卫士，任何从您的国度去的使者都遭到他们严格的审查和监视。只要有谁不合他们的心意，他们立刻就会大喊大叫，要么揍死他，要么对他大肆诽谤，使得对他们言听计从的人类压根儿不再爱我们，对我们不再有丝毫的信任。唉，我的那些兄长才叫幸运喽，那些梦！他们轻松愉快地在地球上蹦来跳去，根本不理睬聪明的卫士，只管去拜访沉睡中的人们，给他们编织和描绘出种种悦目赏心的景象！”",
+          "en": "“But, indeed, I will go only to the children,” entreated Märchen; “this,surely, you will grant to me.”"
+        },
+        {
+          "zh": "“你的兄长是些轻浮的家伙，”女王说，“而你，我的宝贝，没有理由羡慕他们。那些边境上的卫士嘛，我很了解；人类让他们守在那里也并非没有道理；不时地有些个浪荡子跑去冒充我的使臣，而实际上呢，他们和我们根本没有什么关系。”",
+          "en": "“Stay there not, already, enough of these menials in the land around?” exclaimed one of the watchmen. “They only prattle nonsense to our children.”"
+        },
+        {
+          "zh": "“可人类为什么要把气出在我——您的亲生女儿身上呢！”童话哭道，“唉，你要知道他们是怎样对待我的就好啦。他们骂我是个老处女，还威胁说，下次根本不再放我进门！”",
+          "en": "“Let us see what she knows this time,” said another."
+        },
+        {
+          "zh": "“怎么，不再放我的女儿进门？”女王吼道，愤怒烧红了她的脸颊，“不过我已清楚是怎么回事啦，是那个假惺惺的刁婆子诽谤了咱们！”",
+          "en": "“Well then,” cried they, “tell us what you know; but make haste, for we have not much time for you.”"
+        },
+        {
+          "zh": "“时髦吗？不可能！”童话嚷嚷道，“她平常可总是那么友好啊。”",
+          "en": "Märchen stretched forth her hand, and described with the forefinger, various figures in the air. Thereupon they saw confused images move slowly across it; —caravans, fine horses, riders gayly attired, numerous tents upon the sand of the desert; birds, and ships upon the stormy seas;silent forests, and populous places, and highways; battles, and peaceful wandering tribes—all hovered, a motley crowd, in animated pictures, over before them."
+        },
+        {
+          "zh": "“哦，咱了解她，这个虚伪婆娘，”女王回答，“不过你得努力排除她的干扰，我的女儿，一个想做善事的人不可以松懈。”",
+          "en": "Märchen, in the eagerness with which she had caused the figures to rise forth, had not observed that the watchmen of the gate had one by one fallen asleep. Just as she was about to describe new lines, a friendly man came up to her, and seized her hand."
+        },
+        {
+          "zh": "“唉，妈妈！要是人家又将我遣返，或者诽谤我，弄得谁都不愿正眼瞧我一瞧，或者鄙视我，把我独自一人冷在一旁呢？”",
+          "en": "“Look here, good Märchen,” said he, as he pointed to the sleepers;“for these your varied creations are as nothing; slip nimbly through the door; they will not suspect that you are in the land, and you can quietly and unobserved pursue your way. I will lead you unto my children; in my house will give you a peaceful, friendly home; there you may remain and live by yourself; whenever my sons and daughters shall have learned their lessons well, they shall be permitted to run to you with their plays, and attend to you. Do you agree?”"
+        },
+        {
+          "zh": "“要是成年人受了时髦的蛊惑鄙视你，你就去找那些小孩子，真的，他们是我的心肝宝贝儿，我经常派你的兄长梦送去我那些最美丽的图画。是的，我还多次亲自飞到他们身边，逗他们欢笑，亲吻他们，和他们一块儿玩儿最有趣的游戏。他们也很了解我，虽说并不知道我叫什么名字。可我经常发现，他们夜里总爱仰望着天空中我的星星微笑，早上呢，当我那些亮晶晶的羊羔从空中飘过时，他们便高兴得拍起手来。即使他们长大些了，他们仍旧爱我，随后我便帮助可爱的小姑娘们编织五彩的花环；还有那些个野男孩子，我也要坐在高高的崖头上，让他们看见从远方云雾缭绕的蓝色群山中如何高耸起巍峨的城堡、闪亮的宫殿，看见红色的晚霞变成一队队勇敢的骑士、一行行令人赞叹的朝圣者。”",
+          "en": "“Oh! How gladly will I follow you unto your dear children! How diligently will I endeavor to make, at times, for them, a happy little hour!”"
+        },
+        {
+          "zh": "“哦，可爱的孩子们！”童话激动得直嚷嚷，“是的是的！我乐意再去他们那里试试看。”",
+          "en": "The good man nodded to her cordially, and assisted her to step over the feet of the sleeping men. Märchen, when she had got safely across, looked around smilingly, and then slipped quickly through the gate."
+        },
+        {
+          "zh": "“这就对啦，好女儿，”女王说，“去他们那里吧。不过我要给你穿戴打扮一下，以便讨得孩子们的欢心，使大人也不排斥你。瞧，我就给你穿上这件年鉴的外衣。”",
+          "en": "Note:"
+        },
+        {
+          "zh": "“年鉴的外衣，妈妈？唉！——我可不好意思以这副打扮去丢人现眼。”",
+          "en": "[1] Märchen represents the fairy or legendary tales, of which the Germans were at one time so fond."
+        },
+        {
+          "zh": "女王发出信号，使女们应声送来一套精致的年鉴盛装，不只色彩缤纷灿烂，而且绣着许多漂亮的人和动物。",
+          "en": "[2] The German “Almanach” corresponds in a measure with the English“Annual.”"
+        },
+        {
+          "zh": "使女们替美丽的童话姑娘梳了一条长长的辫子，系好穿在她脚上的金鞋，最后再给她披上外套。",
+          "en": "Once upon a time, there marched through the wilderness a large Caravan. Upon the vast plain, where one sees nothing but sand and heaven, were heard already, in the far distance, the little bells of the camels, and the silver-toned ones of the horses; a thick cloud of dust, which preceded them, announced their approach, and when a gale of wind separated the clouds, glittering weapons and brilliant dresses dazzled the eye. Such was the appearance of the Caravan to a man who was riding up towards it in an oblique direction. He was mounted on a fine Arabian courser, covered with a tiger-skin; silver bells were suspended from the deep-red stripe work, and on the head of the horse waved a plume of heron feathers. The rider was of majestic mien, and his attire corresponded with the splendor of his horse—a white turban, richly inwrought with gold, adorned his head, his habit and wide pantaloons were of bright red, and a curved sword with a magnificent handle hung by his side. He had arranged the turban far down upon his forehead; this, together with the dark eyes which gleamed forth from under his bushy brows, and the long beard which hung down under his arched nose, gave him a wild, daring expression. When the horseman had advanced fifty paces farther, the foremost line of the Caravan was near, and putting spurs to his steed, in the twinkling of an eye he was at the head of the procession. It was so unusual a thing to see a solitary rider traveling through the desert, that the guard, apprehending an attack, thrust out their spears."
+        },
+        {
+          "zh": "谦逊腼腆的童话姑娘连头都不敢抬，她母亲却满意地打量着她，把她搂到了怀里。",
+          "en": "“What mean you?” exclaimed the horseman, as he saw this warlike reception. “Do you imagine that a single man would attack your Caravan?”"
+        },
+        {
+          "zh": "“去吧，”女王对小姑娘讲，“我时刻为你祝福。万一人家再鄙视你，奚落你，你就回到我这里来。也许啊，只有那些更忠于自然的未来人类，才会重新对你敞开他们的心扉。”",
+          "en": "Ashamed of their precipitation, the guards lowered their lances, and their leader rode forth to the stranger, and asked to know his pleasure."
+        },
+        {
+          "zh": "幻想女王如是说。童话呢，便再次降临尘世。她心怦怦跳着，走向那班聪明的卫士驻守的城市。她低垂着脑袋，裹紧身上的漂亮外衣，脚步哆哆嗦嗦地向城门靠近。",
+          "en": "“Who is the lord of this Caravan?” inquired the cavalier."
+        },
+        {
+          "zh": "“站住！”一个低沉粗鲁的声音响起，“卫士们，快出来！那边又来了个新年鉴！”",
+          "en": "“It belongs to no single lord,” answered the interrogated one, “but to several merchants, who march from Mecca to their native country, and whom we escort through the desert; for oftentimes scoundrels of every kind alarm those who travel here.”"
+        },
+        {
+          "zh": "童话听了浑身颤抖。一大群阴沉着脸的男人冲向她，手里握着尖尖的鹅毛笔，伸到童话的面前指指点点。从人群里走过来一个人，用粗大的手抓住她的下巴。",
+          "en": "“Then lead me to the merchants,” responded the stranger."
+        },
+        {
+          "zh": "“你给我抬起头来吧，年鉴先生，”他喝道，“让咱们瞅瞅你的眼睛，看有没有啥不对劲儿。”",
+          "en": "“That cannot be now,” rejoined the other, “for we must proceed without delay, and the merchants are at least a quarter of a mile behind;if, however, you would like to ride along with me until we halt to take our siesta, I will execute your desire.”"
+        },
+        {
+          "zh": "童话红着脸仰起小脑袋，睁大黑溜溜的眼睛。",
+          "en": "The stranger said nothing further; he drew forth a long pipe which he had attached to his saddle, and began to smoke with slow puffs, as he rode along by the leader of the van. The latter knew not what to make of the stranger, and ventured not to ask his name in so many words; but when he artfully endeavored to weave up a conversation, the cavalier, to his remarks, “You smoke there a good tobacco,” or, “Your horse has a brave gait,” constantly replied with only a brief “Yes, yes!”"
+        },
+        {
+          "zh": "“童话！”卫士们吼起来，一个个纵声大笑，“原来是你！咱们还当来了神仙呢！你怎么会这身打扮？”",
+          "en": "At last they arrived at the place where they were to halt for the siesta:the chief sent his people forward to keep a look-out, while he remained with the stranger to receive the Caravan. First, thirty camels passed by, heavily laden, guided by armed drivers. After these, on fine horses, came the five merchants to whom the Caravan belonged. They were, for the most part, men of advanced age, of grave and serious aspect; one, however, seemed much younger, as well as more gay and lively than the rest. A large number of camels and pack-horses closed the procession."
+        },
+        {
+          "zh": "“是妈妈给我穿的。”童话姑娘回答。",
+          "en": "Tents were pitched, and the camels and horses fastened around. In the midst was a large pavilion of blue silk, to which the chief of the escort conducted the stranger. When they reached the entrance, they saw the five merchants sitting on gold-embroidered cushions, while black slaves handed them food and drink."
+        },
+        {
+          "zh": "“原来是这样！她想让你从我们眼皮底下混过去吗？没门儿！走，乖乖儿给我滚开！”卫士们七嘴八舌地吼起来，同时举起尖利的鹅毛笔。",
+          "en": "“Whom bring you hither to us?” exclaimed the young merchant unto the leader."
+        },
+        {
+          "zh": "“可我只是想去孩子们那里，”童话恳求道“，这你们总该允许的吧。”",
+          "en": "Before, however, the latter could reply, the stranger spoke."
+        },
+        {
+          "zh": "“咱们国内像你似的流浪汉已经够多啦！”一个卫士吼道，“他们灌输给咱们孩子的净是些蠢话。”",
+          "en": "“I am called Selim Baruch, and am from Bagdad; I was taken captive by a robber-horde on a ride to Mecca, but three days ago managed to free myself from confinement. The mighty Prophet permitted me to hear, in the far distance, the little bells of your Caravan, and so I came to you. Allow me to ride in your company; you will grant your protection to no unworthy person; and when we reach Bagdad, I will reward your kindness richly, for I am the nephew of the Grand Vizier.”"
+        },
+        {
+          "zh": "“让咱们瞧瞧，她这次又知道些什么？”另一个卫士说。",
+          "en": "The oldest of the merchants took up the discourse: “Selim Baruch,”said he, “welcome to our protection! It affords us joy to be of assistance to you. But first of all, sit down, and eat and drink with us.”"
+        },
+        {
+          "zh": "“是啊，”卫士们一起嚷嚷，“快讲讲你知道什么，快快地，咱们可没有许多时间来陪你玩儿！”",
+          "en": "Selim Baruch seated himself among the merchants, and ate and drank with them. After the meal, the slaves removed the table, and brought long pipes and Turkish sherbet. The merchants sat for some time in silence, while they puffed out before them the bluish, smoke-clouds, watching how they formed circle after circle, and at last were dissipated in the ambient air. The young merchant finally broke the silence."
+        },
+        {
+          "zh": "童话于是抬起胳膊，用食指在空中画了许多图形。卫士们随即看见面前飘过无数形象：由骏马组成的一支支商队，骑手们穿着鲜艳的服装，沙漠中帐篷连片；波涛汹涌的大海，鸥鸟与帆船齐飞；静悄悄的森林，人头攒动的广场和街市；浴血的战斗，和平宁静的游牧部落……都以生动的形象和斑驳的场景打众人眼前飘过。",
+          "en": "“Here sit we for three days,” said he, “on horseback, and at table, without doing any thing to while away the time. I feel this tediousness much, for I am accustomed after dinner to see dancers, or to hear singing and music. Know you nothing, my friends, that will pass away the time for us?”"
+        },
+        {
+          "zh": "童话姑娘忙不迭地向卫士们展示着一切，没有发现他们已一个接一个地睡着了。正当她准备画出新的图像时，一个和蔼可亲的男人向她走来，抓住了她的手。",
+          "en": "The four elder merchants smoked away, and seemed to be seriously reflecting, but the stranger spoke—"
+        },
+        {
+          "zh": "“瞧，可爱的童话，”他指着酣睡的卫士，说，“对于这帮家伙，你五彩缤纷的形象毫无意义。快溜进城门去吧，他们做梦也想不到你已经在城内；你可以平平安安赶自己的路，任何人也不会察觉。我要带你去我的孩子们那里。到了我家里，我会给你一个安静、舒适的角落，你可以在那里居住，无忧无虑地生活。将来我的儿女们要是学习成绩好，我就允许他们跟小伙伴一起上你的住处来，听你讲故事，你愿意这样吗？”",
+          "en": "“If it is allowed, I will make a proposition to you. I think one of us, at this resting-place, could relate something for the amusement of the rest:this, certainly, would serve to pass the time.”"
+        },
+        {
+          "zh": "“哦，我太乐意跟着您去您的孩子们那里啦！太乐意为您效劳，时不时地让孩子们开开心啦！”",
+          "en": "“Selim Baruch, you hast well spoken,” said Achmet, the oldest of the merchants; “let us accept the proposal.”"
+        },
+        {
+          "zh": "好心的中年人冲她亲切地点点头，帮助她从酣睡的卫士们的脚边跨过。随后，童话面带微笑环顾四周，一溜烟儿跑进城门去了。",
+          "en": "“I am rejoiced that it pleases you,” answered Selim; “and, in order that you may see that I desire nothing unreasonable, I will myself begin.”"
+        },
+        {
+          "zh": "注释：",
+          "en": "The five merchants, overjoyed, drew nearer together, and placed the stranger in their midst. The slaves replenished their cups, filled the pipes of their masters afresh, and brought glowing coals for a light. Selim cleared his voice with a hearty draught of sherbet, smoothed back the long beard from his mouth, and said—"
+        },
+        {
+          "zh": "[1] 年鉴原文为Almanach，十六世纪之前纯粹是一种历书，其后渐渐增加了插图和一些短小的消遣性文学作品，例如格言、童话、笑话，等等，在德国民间广为流传。",
+          "en": "“Listen, then, to the History of Caliph Stork.”"
+        },
+        {
+          "zh": "沙漠中行进着一支长长的商队。无边的原野上，除了黄沙和蓝天，什么也看不见。只听远远地传来驼铃声和骏马辔头上的银管儿的碰击声。陡然腾起的尘云，预示商队正慢慢靠近。当狂风撕开云幛后，闪亮的武器和华丽的衣饰却又叫人眼花缭乱。就这样，商队呈现在了一个从侧面驰来的骑手眼前。他骑的是一匹阿拉伯骏马，马背上搭着虎皮毯子，鲜红的辔头挂着银质铃铛，马脑袋上一大丛鸟羽毛颤颤巍巍，煞是威武漂亮。骑手仪表堂堂，穿着打扮和胯下的宝马正好般配。他头缠层层绣金的白头巾，身上的长袍和宽腿裤子颜色火红，腰间斜挎一柄弯刀，刀把上镶着许多宝石。他把头巾压得低低的，加之浓眉底下一双黑眼睛炯炯发光，鹰钩鼻子下边垂着长长的胡须，整个模样就更显得勇武而豪放。在离骆驼商队的先导大约五十步光景，骑士用马刺一踢胯下的坐骑，转瞬之间便奔到了商队前头。看见一名骑士单独驰骋在沙漠中，可算一个非同寻常的经历，商队的护卫们生怕遭遇到打劫的强盗，都冲他举起了长矛。",
+          "en": "I"
+        },
+        {
+          "zh": "“你们这是干吗？”骑士看见自己受到敌视，喊道，“难道你们相信，我单枪匹马就会袭击你们的商队不成？”",
+          "en": "One fine afternoon, Chasid, Caliph of Bagdad, reclined on his divan. Owing to the heat of the day he had fallen asleep, and was now but just awakened, feeling much refreshed by his nap. He puffed at a long-stemmed rosewood pipe, pausing now and then to sip the coffee handed him by an attentive slave, and testifying his approval of the same by stroking his beard. In short, one could see at a glance that the Caliph was in an excellent humor. Of all others, this was the hour when he might be most easily approached, as he was now quite indulgent and companionable; and therefore it was the custom of his Grand Vizier, Mansor, to visit him every day at this time."
+        },
+        {
+          "zh": "卫士们不好意思地放下了长矛，领头的策马来到陌生人跟前，问他想干什么。",
+          "en": "As usual, he came to-day; but, as was unusual with him, his expression was quite serious.The Caliph, removing the pipe from his mouth for a moment, said—"
+        },
+        {
+          "zh": "“哪位是商队的主人？”骑士问。",
+          "en": "“Why do you wear so sober a face, Grand Vizier?”"
+        },
+        {
+          "zh": "“它不只有一位主人，”对方回答，“而是许多位商人结伴从麦加返回故乡，请我们护送穿过沙漠，因为经常有各种各样的匪帮叫旅行客商不得安宁。”",
+          "en": "The Vizier crossed his arms on his breast, bowed low before his master, and made answer—"
+        },
+        {
+          "zh": "“那就请领我去见商人们吧。”陌生人请求道。",
+          "en": "“Sire, whether my face be sober or no, I know not. But beneath the castle walls stands a trader, who has such beautiful wares that I cannot help regretting that I have no spare money.”"
+        },
+        {
+          "zh": "“眼下还不成，”卫士头儿回答，“咱们得马不停蹄地往前赶，商人们却落在后边至少有一刻钟路程的地方。您要乐意同我一起继续走一段，等到中午我们停下来休息的时候，我才可能满足您的愿望。”",
+          "en": "The Caliph, who had long wished for an opportunity to do his Vizier a favor, sent his black slave below to bring up the trader. The slave soon returned with the man, who was short and stout, of dark brown complexion, and clothed in rags. He carried a box containing all manner of wares: strings of pearls, rings, and richly-chased pistols, cups and combs. The Caliph and Grand Vizier looked them all over, and finally the Caliph selected a fine pair of pistols for Mansor and himself, as well as a comb for the Vizier’s wife. Now just as the merchant was about to close his box, the Caliph espied a small drawer therein, and desired to know if it contained still other valuables. By way of reply, the trader opened the drawer, disclosing a little box containing a blackish powder, and a paper covered with singular writing, that neither the Caliph nor Mansor was able to read."
+        },
+        {
+          "zh": "陌生人听后没有再说什么。他拔下一根捆在马鞍上的长烟袋，一边随着卫士头儿往前赶路，一边大口大口地吸起烟来。卫士头儿不知陌生人究竟是干什么的，也不敢直接问他尊姓大名，只得硬着头皮和他搭讪，说什么“您抽的烟草挺香啊”或者“您的坐骑跑起来挺棒啊”等，陌生人却总是干巴巴地应一声：“嗯，嗯！”",
+          "en": "“These two articles,” explained the trader, “came into my possession through a merchant who found them on the street in Mecca. I do not know what they contain, but, for a small consideration, you are welcome to them, as I can make nothing of them.” The Caliph, who took pleasure in preserving old manuscripts in his library, even though he might not be able to read them, bought both the paper and the box, and dismissed the merchant. Then, curious to know what the manuscript contained, he inquired of the Vizier if he knew of any one who could decipher it."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 译序 威廉·豪夫和德国艺术童话童话装扮成年鉴大漠商旅鹭鸶哈里发幽灵船断手营救法特美小矮子穆克假王子亚",
+        "十八世纪末，和整个欧洲文学一样，德国文学的发展进入了浪漫主义时期。在文学史上以创作童话著称的威廉·豪夫，便是德国后期浪漫派的重要作家之一。他虽然只生活了短短的二十五个年头，创作多集中于其早夭前的一两年内，以童话和小说为主的成果却相当丰富。特别是被称作“豪夫童话”的前者，更如格林童话一样不但在德国家喻户晓，而且被译成各种语言，受到了全世界的孩子和青少年，甚至包括成人在内的广大文学爱好者的喜爱。豪夫童话理所当然地被视作世界儿童文学的经典。在我国，也早已出版和流行过豪夫童话的各种选本，这里奉献给读者的，则是完完整整的一个全集。",
+        "说到格林童话，大家都知道它是德语文学的一大瑰宝，在世界童话之林中与丹麦的安徒生童话形同双璧，占据着最显要的、至高无上的地位。豪夫童话比格林童话晚产生十多个年头，同为重视民间文学搜集整理的德国浪漫派的重要成果，在整个风格情调上深受追求奇异、重视想象的浪漫主义文风的影响。",
+        "不过，在豪夫童话和格林童话之间，存在着一个重要的区别：格林童话乃是格林兄弟搜集、整理的民间童话，豪夫童话却系作家所创作——在这点上更近乎安徒生童话，因此在德语文学史上也被称作艺术童话。由艺术童话这个称谓，我们就可大致知道这类作品的特点。那就是它们一般都更富于艺术性，更讲究谋篇布局，情节也更曲折复杂，人物刻画、环境描写也更深入、细腻，时代精神和社会意义也更浓重、强烈，读者对象也已经不限于儿童。从一定意义上讲，艺术童话实质上就是具有童话特征的小说，即童话小说。",
+        "反之，作为民间童话杰出代表的格林童话，则更自然、质朴、单纯和稚拙，就体裁论体裁，也许就更富于童话的特质，更符合儿童的心理和审美趣味。",
+        "不过，艺术童话也好，民间童话也好，都同样具有想象瑰丽奇特、情节生动有趣、是非善恶分明这样一些优点；除了这些共同点，两者可谓各有所长。",
+        "具体比较格林童话和豪夫童话，前者的内容更加丰富——豪夫童话总计不超过二十篇，虽然每篇都要长一些；格林童话则多达二百多篇，在世界各国包括我国也都流传更广，更加受到重视，一些名篇如《白雪公主》《灰姑娘》《小红帽》等受到了一代代小读者的喜爱。豪夫童话，特别是其中的《年轻的英国人》《施廷福岩洞》和《冷酷的心》等名篇，则更富于资本主义发展初期的时代特色和社会批判精神，艺术方面也更成熟、精细，虽说流传还不如格林童话广泛。",
+        "艺术童话或者说童话小说，在德语文学中算得上是一种传统久远和独具特色的样式。从歌德到当代作家，许许多多的著名作家都曾进行过艺术童话的创作，特别是在十九世纪上半叶的浪漫派时期，这种样式更是登峰造极，产生了无数的名篇佳作，如霍夫曼的《侏儒查赫斯》和《金罐》，福凯的《水精昂蒂娜》（旧译《涡堤孩》），沙米索的《彼得·施勒密奇遇记》（亦译《出卖影子的人》）等，都流传至今，闻名遐迩。后来的施笃姆、黑塞、格拉斯等著名小说家，同样也在艺术童话的创作方面有所建树。但以这一特殊体裁创作的数量和质量论，像掠过夜空的彗星一样英年早逝的威廉·豪夫，则无疑是其中最引人注目的佼佼者。",
+        "豪夫一八○二年出生在德国的斯图加特市，早年在迪宾根大学攻读神学和哲学，毕业后当过家庭教师和报纸编辑。他虽然写过一部开德国历史小说先河的长篇小说《列支敦士登》，也成功地创作了一些中篇小说和诗歌，但是，威廉·豪夫这个名字之所以留在文学史上，之所以迄今仍为世人熟知，主要还是因为他把一系列成功、感人的艺术童话奉献给了读者。",
+        "豪夫童话可以说是德国艺术童话的杰出代表。它尽管篇数有限，题材内容和艺术风格却称得上丰富多彩。故事不仅发生在他德意志祖国的城市、乡村和莽莽黑森林（《冷酷的心》和《年轻的英国人》），也发生在遥远的异国他乡，如广袤的阿拉伯大沙漠（《营救法特美》《赛义德历险记》），如荒凉的苏格兰小岛屿（《施廷福岩洞》），等等。在风格上，豪夫童话更是兼收并蓄、广采博取，既富有民间童话善恶分明的教育意义和清新、自然、幽默的语言特色（《鹭鸶哈里发》《小矮子穆克》和《阿布纳尔，什么也没看见的犹太人》），也不乏浪漫派童话小说的想象奇异、诡谲、怪诞，气氛神秘、恐怖（《断手》《幽灵船》和《施廷福岩洞》）。但与此同时，它又有不少区别于，或者说优异于民间童话和一般浪漫派艺术童话的地方。",
+        "与民间童话相比，豪夫童话艺术上更成熟、完美，甚至可谓精雕细刻。它十分讲究情节安排和谋篇布局，对故事套故事的“框形结构”这一源于《十日谈》的传统手法，更是用得纯熟自然，且多有发展创新。十分值得我们玩味和借鉴的是，在豪夫童话中，这种讲故事的“框子”，不只起着交代背景和营造气氛的作用，本身也常常就是一个引人入胜的故事，而且不少时候与包含其中的小故事交织、融合在一起，使情节更加起伏跌宕、紧张曲折，往往叫人一直读到整个故事的结尾，才悬念顿消、恍然大悟。再有，作者有时也借“框子”中讲故事者之口，或发表自己有关童话创作的美学主张，或对作品反映的世态人情进行评论。可惜，在以往的选本里，这意义很大、用处很多的“框子”，几乎都被删去了，因此也没法让人一睹豪夫童话的全貌。",
+        "再者，豪夫童话中的人物已不再如民间童话似的简单化、模式化，而多半有了一个性格形成和发展的过程，因此更加栩栩如生、有血有肉，其行为动机、经历、遭遇和结局也更加令人信服。如《冷酷的心》的主人公年轻烧炭夫彼得，便是一个塑造得很成功的典型，而前民主德国根据这篇童话所拍的同名电影，二十世纪五六十年代在我国放映以后，更是把主人公彼得的形象深深地刻在了当时的一代观众的记忆中。",
+        "较之一般浪漫派作品，豪夫童话更富有现实性和社会批判精神。不管故事发生在什么地方，它反映的多半是资本主义发展初期的社会生活，表达了市民阶层对财富、幸福的渴望和追求，当然也批判了他们金钱至上和贪得无厌的丑行乃至罪恶。从总的倾向上看，豪夫童话的基调都比较明朗、欢快，都更富有积极乐观和向上进取的精神。",
+        "在这里也不能不指出，我们的《豪夫童话》也包含一篇思想内容和艺术风格都欠佳的作品，就是《阿布纳尔，什么也没看见的犹太人》。与其说它是篇童话，不如说是则笑话，而嘲笑的对象正是主人公犹太人阿布纳尔。这篇原本并不重要但“全集”中似乎又不便随意删掉的作品，反映出欧洲，特别是德国长期存在的对犹太民族的成见。但是，与此同时，只要我们在读的时候稍加分析，也还可以看出犹太人当时完全处于受压迫的无权地位这一历史事实。",
+        "豪夫童话和格林童话都诞生在德国，艺术童话这种样式在德国特别发达，绝非什么偶然现象，而是与德意志民族的民族特性及其所处的社会、历史、地理条件有着密切的联系。我们都讲日耳曼民族特别善于思索。这个特点和优点，在探索自然宇宙的奥秘、认识社会人生的意义等宏观和深刻的方面得以发挥，便产生了如康德、黑格尔、马克思，以及爱因斯坦这样的伟大思想家、哲学家和科学家；在抽象玄虚而又气魄宏大的音乐创作中得以发挥，便产生了如巴赫、贝多芬和门德尔松这样的音乐圣手；而在民间，当无数日常的自然和社会现象需要解释，令人感到压抑、窒息的无聊和苦闷需要排解时，善于思索的这一德国民族特点就变成爱好幻想，于是产生了无数的童话和讲童话故事的能手。我们这里译介的豪夫童话，虽包含着更多的作家创作成分，但追根溯源，其题材内容仍多半来自民间，具体地讲，和格林童话一样是来自德国黑森林地区的民间传说，一样是善于思索和幻想的德国民众的创造。",
+        "那么，日耳曼民族为什么特别善于思索呢？",
+        "对这个问题，当然非一篇短文可以全面回答。略而言之，笔者认为它是这个民族所处的人文、地理环境和所经历的曲折多难的社会发展过程造成的结果。在人类文明史上，日耳曼民族是个后来者；在近代欧洲，它经历了特别漫长的封建统治和战乱之苦，想改变现状和消除种种社会不公的努力屡遭挫折和失败。于是，在缺少阳光的天空下，在索然寡味的生活中，人们便逃向内心，要么苦思冥想，要么驰骋幻象。这就为大量民间童话和传说的产生提供了适宜的气候和土壤；就使这些奇丽的幻想之花，在黑森林孤寂的茅舍里，在严寒的冬季的壁炉旁，一朵朵、一束束地竞相开放。",
+        "今天我们推出这部《豪夫童话》，除了重视它本身积极的思想意义和高度的艺术成就，除了它确实雅俗共赏、老少咸宜，还有以下两个着眼点。",
+        "一是读过并喜爱格林童话的众多小朋友和文学爱好者，如果再读一读同样产生于十九世纪初的德国，几乎可以看作它的孪生兄弟的豪夫童话，把两者进行一番对比，一定会有不少新的发现，获得不少意外的惊喜。",
+        "二是我们的文学研究家和文学爱好者，读一读似乎不起眼的豪夫童话，同样会有这样那样的收获。举个例子，他们说不定会加深对德国浪漫派乃至后来的一些重要作家和重要作品的认识了解。因为，在德国古今许多著名小说家的作品中，如霍夫曼的代表作《雄猫穆尔的生活观》、格拉斯的代表作《鲽鱼》和《铁皮鼓》，都显然可以或多或少地发现艺术童话的痕迹和影响。",
+        "总之，豪夫童话也像格林童话一样，会使我们在轻松愉快的阅读中，既增加见识，又获得乐趣。",
+        "这个集子的翻译工作，是我和我妻子王荫祺共同完成的，它的出版因此令我倍感欣慰。其实又何止这个集子，在我将近四十年的著译生涯中，又有哪项成果不包含着她的辛劳，融汇着她的心血呢！",
+        "杨武能",
+        "相传有一个遥远而美丽的国度，在它四季常青的花园里太阳永远不会沉落；从远古直至今日，都是幻想女王统治着这个国度。千百年来，女王慷慨大度地赐福她的臣民，因此受到所有知道她的人的尊崇和爱戴。然而，女王的心胸过分博大，不满足于仅仅在自己的国度内施恩行善，而是纡尊降贵、亲临尘世，因为她听说尘世上的人们日子过得不但严肃烦闷，而且劳累艰苦。话说永远是青春焕发、雍容华贵的幻想女王来到世上，把自己国内最贵重的礼物带给人们。美丽的女王走到哪里，哪里田野上的人们干活儿时便高高兴兴，即使讨论起严肃的问题来也不再愁眉苦脸。",
+        "为了造福人类，女王还把自己的孩子派到了人间。一次，她的大女儿童话从地球上回来，一副难过伤心的模样。可不是吗，母亲打量着她，甚至怀疑她曾经流过泪哭过鼻子来着。",
+        "“你怎么啦，亲爱的童话？”女王问女儿，“你这次旅行回来一直垂头丧气、愁眉不展，难道不肯告诉妈妈，到底发生了什么事吗？”",
+        "“唉，好妈妈，”童话回答，“要是我知道我的苦闷也是您的苦闷，我肯定不会沉默这么久的。”",
+        "“只管讲吧，我的女儿，”美丽的女王请求道，“苦闷像块石头，它只能压垮独自承受的人，只要两个人在一起，就可以轻轻松松搬走它啦。”",
+        "“既然您要我讲，”童话回答，“那就请听好了：您知道，我多么乐意与人类打交道，多么喜欢坐在穷人的茅屋前，等他们干完活儿以后和他们闲聊上个一时半会儿。想当初，我一出现，他们总是高高兴兴地立刻握着我的手表示欢迎；我继续往前走，他们仍旧面带微笑、心满意足地目送着我。可是近来，再也没有这样的事啦！”",
+        "“可怜的童话！”女王说，同时抚摸着女儿被眼泪弄湿了的脸蛋儿，“所有这些，可别都只是你无中生有的想象吧？”",
+        "“相信我，我的感觉完全正确，”童话回答，“他们确实不再喜欢我啦。不管去到哪里，人家都待我以冷眼。我在哪里都不再受欢迎，就连那些我一直十分钟爱的孩子也嘲笑我，对我不理不睬，变得老成又世故。”",
+        "女王手撑着额头，默默地陷入了沉思。",
+        "“究竟是怎么回事呀，世人竟完全变了样？”女王问女儿童话。",
+        "“幻想女王啊，听我说，人类给自己派了一些聪明的边境卫士，任何从您的国度去的使者都遭到他们严格的审查和监视。只要有谁不合他们的心意，他们立刻就会大喊大叫，要么揍死他，要么对他大肆诽谤，使得对他们言听计从的人类压根儿不再爱我们，对我们不再有丝毫的信任。唉，我的那些兄长才叫幸运喽，那些梦！他们轻松愉快地在地球上蹦来跳去，根本不理睬聪明的卫士，只管去拜访沉睡中的人们，给他们编织和描绘出种种悦目赏心的景象！”",
+        "“你的兄长是些轻浮的家伙，”女王说，“而你，我的宝贝，没有理由羡慕他们。那些边境上的卫士嘛，我很了解；人类让他们守在那里也并非没有道理；不时地有些个浪荡子跑去冒充我的使臣，而实际上呢，他们和我们根本没有什么关系。”",
+        "“可人类为什么要把气出在我——您的亲生女儿身上呢！”童话哭道，“唉，你要知道他们是怎样对待我的就好啦。他们骂我是个老处女，还威胁说，下次根本不再放我进门！”",
+        "“怎么，不再放我的女儿进门？”女王吼道，愤怒烧红了她的脸颊，“不过我已清楚是怎么回事啦，是那个假惺惺的刁婆子诽谤了咱们！”",
+        "“时髦吗？不可能！”童话嚷嚷道，“她平常可总是那么友好啊。”",
+        "“哦，咱了解她，这个虚伪婆娘，”女王回答，“不过你得努力排除她的干扰，我的女儿，一个想做善事的人不可以松懈。”",
+        "“唉，妈妈！要是人家又将我遣返，或者诽谤我，弄得谁都不愿正眼瞧我一瞧，或者鄙视我，把我独自一人冷在一旁呢？”",
+        "“要是成年人受了时髦的蛊惑鄙视你，你就去找那些小孩子，真的，他们是我的心肝宝贝儿，我经常派你的兄长梦送去我那些最美丽的图画。是的，我还多次亲自飞到他们身边，逗他们欢笑，亲吻他们，和他们一块儿玩儿最有趣的游戏。他们也很了解我，虽说并不知道我叫什么名字。可我经常发现，他们夜里总爱仰望着天空中我的星星微笑，早上呢，当我那些亮晶晶的羊羔从空中飘过时，他们便高兴得拍起手来。即使他们长大些了，他们仍旧爱我，随后我便帮助可爱的小姑娘们编织五彩的花环；还有那些个野男孩子，我也要坐在高高的崖头上，让他们看见从远方云雾缭绕的蓝色群山中如何高耸起巍峨的城堡、闪亮的宫殿，看见红色的晚霞变成一队队勇敢的骑士、一行行令人赞叹的朝圣者。”",
+        "“哦，可爱的孩子们！”童话激动得直嚷嚷，“是的是的！我乐意再去他们那里试试看。”",
+        "“这就对啦，好女儿，”女王说，“去他们那里吧。不过我要给你穿戴打扮一下，以便讨得孩子们的欢心，使大人也不排斥你。瞧，我就给你穿上这件年鉴的外衣。”",
+        "“年鉴的外衣，妈妈？唉！——我可不好意思以这副打扮去丢人现眼。”",
+        "女王发出信号，使女们应声送来一套精致的年鉴盛装，不只色彩缤纷灿烂，而且绣着许多漂亮的人和动物。",
+        "使女们替美丽的童话姑娘梳了一条长长的辫子，系好穿在她脚上的金鞋，最后再给她披上外套。",
+        "谦逊腼腆的童话姑娘连头都不敢抬，她母亲却满意地打量着她，把她搂到了怀里。",
+        "“去吧，”女王对小姑娘讲，“我时刻为你祝福。万一人家再鄙视你，奚落你，你就回到我这里来。也许啊，只有那些更忠于自然的未来人类，才会重新对你敞开他们的心扉。”",
+        "幻想女王如是说。童话呢，便再次降临尘世。她心怦怦跳着，走向那班聪明的卫士驻守的城市。她低垂着脑袋，裹紧身上的漂亮外衣，脚步哆哆嗦嗦地向城门靠近。",
+        "“站住！”一个低沉粗鲁的声音响起，“卫士们，快出来！那边又来了个新年鉴！”",
+        "童话听了浑身颤抖。一大群阴沉着脸的男人冲向她，手里握着尖尖的鹅毛笔，伸到童话的面前指指点点。从人群里走过来一个人，用粗大的手抓住她的下巴。",
+        "“你给我抬起头来吧，年鉴先生，”他喝道，“让咱们瞅瞅你的眼睛，看有没有啥不对劲儿。”",
+        "童话红着脸仰起小脑袋，睁大黑溜溜的眼睛。",
+        "“童话！”卫士们吼起来，一个个纵声大笑，“原来是你！咱们还当来了神仙呢！你怎么会这身打扮？”",
+        "“是妈妈给我穿的。”童话姑娘回答。",
+        "“原来是这样！她想让你从我们眼皮底下混过去吗？没门儿！走，乖乖儿给我滚开！”卫士们七嘴八舌地吼起来，同时举起尖利的鹅毛笔。",
+        "“可我只是想去孩子们那里，”童话恳求道“，这你们总该允许的吧。”",
+        "“咱们国内像你似的流浪汉已经够多啦！”一个卫士吼道，“他们灌输给咱们孩子的净是些蠢话。”",
+        "“让咱们瞧瞧，她这次又知道些什么？”另一个卫士说。",
+        "“是啊，”卫士们一起嚷嚷，“快讲讲你知道什么，快快地，咱们可没有许多时间来陪你玩儿！”",
+        "童话于是抬起胳膊，用食指在空中画了许多图形。卫士们随即看见面前飘过无数形象：由骏马组成的一支支商队，骑手们穿着鲜艳的服装，沙漠中帐篷连片；波涛汹涌的大海，鸥鸟与帆船齐飞；静悄悄的森林，人头攒动的广场和街市；浴血的战斗，和平宁静的游牧部落……都以生动的形象和斑驳的场景打众人眼前飘过。",
+        "童话姑娘忙不迭地向卫士们展示着一切，没有发现他们已一个接一个地睡着了。正当她准备画出新的图像时，一个和蔼可亲的男人向她走来，抓住了她的手。",
+        "“瞧，可爱的童话，”他指着酣睡的卫士，说，“对于这帮家伙，你五彩缤纷的形象毫无意义。快溜进城门去吧，他们做梦也想不到你已经在城内；你可以平平安安赶自己的路，任何人也不会察觉。我要带你去我的孩子们那里。到了我家里，我会给你一个安静、舒适的角落，你可以在那里居住，无忧无虑地生活。将来我的儿女们要是学习成绩好，我就允许他们跟小伙伴一起上你的住处来，听你讲故事，你愿意这样吗？”",
+        "“哦，我太乐意跟着您去您的孩子们那里啦！太乐意为您效劳，时不时地让孩子们开开心啦！”",
+        "好心的中年人冲她亲切地点点头，帮助她从酣睡的卫士们的脚边跨过。随后，童话面带微笑环顾四周，一溜烟儿跑进城门去了。",
+        "注释：",
+        "[1] 年鉴原文为Almanach，十六世纪之前纯粹是一种历书，其后渐渐增加了插图和一些短小的消遣性文学作品，例如格言、童话、笑话，等等，在德国民间广为流传。",
+        "沙漠中行进着一支长长的商队。无边的原野上，除了黄沙和蓝天，什么也看不见。只听远远地传来驼铃声和骏马辔头上的银管儿的碰击声。陡然腾起的尘云，预示商队正慢慢靠近。当狂风撕开云幛后，闪亮的武器和华丽的衣饰却又叫人眼花缭乱。就这样，商队呈现在了一个从侧面驰来的骑手眼前。他骑的是一匹阿拉伯骏马，马背上搭着虎皮毯子，鲜红的辔头挂着银质铃铛，马脑袋上一大丛鸟羽毛颤颤巍巍，煞是威武漂亮。骑手仪表堂堂，穿着打扮和胯下的宝马正好般配。他头缠层层绣金的白头巾，身上的长袍和宽腿裤子颜色火红，腰间斜挎一柄弯刀，刀把上镶着许多宝石。他把头巾压得低低的，加之浓眉底下一双黑眼睛炯炯发光，鹰钩鼻子下边垂着长长的胡须，整个模样就更显得勇武而豪放。在离骆驼商队的先导大约五十步光景，骑士用马刺一踢胯下的坐骑，转瞬之间便奔到了商队前头。看见一名骑士单独驰骋在沙漠中，可算一个非同寻常的经历，商队的护卫们生怕遭遇到打劫的强盗，都冲他举起了长矛。",
+        "“你们这是干吗？”骑士看见自己受到敌视，喊道，“难道你们相信，我单枪匹马就会袭击你们的商队不成？”",
+        "卫士们不好意思地放下了长矛，领头的策马来到陌生人跟前，问他想干什么。",
+        "“哪位是商队的主人？”骑士问。",
+        "“它不只有一位主人，”对方回答，“而是许多位商人结伴从麦加返回故乡，请我们护送穿过沙漠，因为经常有各种各样的匪帮叫旅行客商不得安宁。”",
+        "“那就请领我去见商人们吧。”陌生人请求道。",
+        "“眼下还不成，”卫士头儿回答，“咱们得马不停蹄地往前赶，商人们却落在后边至少有一刻钟路程的地方。您要乐意同我一起继续走一段，等到中午我们停下来休息的时候，我才可能满足您的愿望。”",
+        "陌生人听后没有再说什么。他拔下一根捆在马鞍上的长烟袋，一边随着卫士头儿往前赶路，一边大口大口地吸起烟来。卫士头儿不知陌生人究竟是干什么的，也不敢直接问他尊姓大名，只得硬着头皮和他搭讪，说什么“您抽的烟草挺香啊”或者“您的坐骑跑起来挺棒啊”等，陌生人却总是干巴巴地应一声：“嗯，嗯！”"
+      ],
+      "en_paragraphs": [
+        "# IntroductionThe CaravanThe Caliph StorkThe History",
+        "In a beautiful distant kingdom, of which there is a saying, that the sun on its everlasting green gardens never goes down, ruled, from the beginning of time even to the present day, Queen Phantasie. With full hands, she used to distribute for many hundred years, the abundance of her blessings among her subjects, and was beloved and respected by all who knew her. The heart of the Queen, however, was too great to allow her to stop at her own land with her charities; she herself, in the royal attire of her everlasting youth and beauty, descended upon the earth; for she had heard that there men lived, who passed their lives in sorrowful seriousness, in the midst of care and toil. Unto these she had sent the finest gifts out of her kingdom, and ever since the beauteous Queen came through the fields of earth, men were merry at their labor, and happy in their seriousness.",
+        "Her children, moreover, not less fair and lovely than their royal mother, she had sent forth to bring happiness to men. One day Märchen, the eldest daughter of the Queen, came back in haste from the earth. The mother observed that Märchen was sorrowful; yes, at times it would seem to her as if her eyes would be consumed by weeping.",
+        "“What is the matter with you, beloved Märchen?” said the Queen to her. “Ever since your journey, you are so sorrowful and dejected; wilt you not confide to your mother what ails you?”",
+        "“Ah! Dear mother,” answered Märchen, “I would have kept silence, had I not known that my sorrow is your also.”",
+        "“Speak, my daughter!” entreated the fair Queen. “Grief is a stone, which presses down him who bears it alone, but two draw it lightly out of the way.”",
+        "“You wish it,” rejoined Märchen, “so listen. You know how gladly I associate with men, how cheerfully I sit down before the huts of the poor, to while away a little hour for them after their labor; formerly, when I came, they used to ask me kindly for my hand to salute, and looked upon me afterwards, when I went away, smiling and contented; but in these days, it is so no longer!”",
+        "“Poor Märchen!” said the Queen as she caressed her cheek, which was wet with a tear. “But, perhaps, you only fanciest all this.”",
+        "“Believe me, I feel it but too well,” rejoined Märchen; “they love me no more. Wherever I go, cold looks meet me; nowhere am I any more gladly seen; even the children, who ever loved me so well, laugh at me, and slyly turn their backs upon me.”",
+        "The Queen leaned her forehead on her hand, and was silent in reflection.",
+        "“And how, then, Märchen,” she asked, “should it happen that the people there below have become so changed?”",
+        "“See, O Queen Phantasie! Men have stationed vigilant watchmen, who inspect and examine all that comes from your kingdom, with sharp eyes. If one should arrive who is not according to their mind, they raise a loud cry, and put him to death, or else so slander him to men, who believe their every word, that one finds no longer any love, any little ray of confidence. Ah! How fortunate are my brothers, the Dreams! They leap merrily and lightly down upon the earth, care nothing for those artful men, seek the slumbering, and weave and paint for them, what makes happy the heart, and brightens the eye with joy.”",
+        "“Your brothers are light-footed,” said the Queen, “and you, my darling, have no reason for envying them. Besides, I know these border-watchmen well; men are not so wrong in sending them out; there came so many boastful fellows, who acted as if they had come straight from my kingdom, and yet they had, at best, only looked down upon us from some mountain.”",
+        "“But why did they make me, your own daughter, suffer for this?”wept forth Märchen. “Ah, if you knew how they have acted towards me!They called me an old maid, and threatened the next time not to admit me!”",
+        "“How, my daughter?—not to admit you more?” asked the Queen, as anger heightened the color on her cheeks. “But already I see whence this comes; that wicked cousin has slandered us!”",
+        "“Fashion? Impossible!” exclaimed Märchen; “she always used to act so friendly towards us.”",
+        "“Oh, I know her, the false one!” answered the Queen. “But try it again in spite of her, my daughter: whoever wishes to do good, must not rest.”",
+        "“Ah, Mother! Suppose, then, they send me back again, or slander me so that men let me stay in a corner, disregarded, or alone and slighted!”",
+        "“If the old, deluded by Fashion, value you at nothing, then turn you to the young; truly they are my little favorites. I send to them my loveliest pictures through your brothers, the Dreams; yes, already I have often hovered over them in person, caressed and kissed them, and played fine games with them. They, also, know me well, though not by name; for I have often observed how in the night they laugh at my stars, and in the morning, when my shining fleeces play over the heavens, how they clap their hands for joy. Moreover, when they grow larger, they love me still;then I help the charming maids to weave variegated garlands, and the wild boys to become still, while I seat myself near them, on the lofty summit of a cliff, steep lofty cities and brilliant palaces in the mist-world of the blue mountains in the distance, and, on the red-tinged clouds of evening, paint brave troops of horsemen, and strange pilgrim processions.”",
+        "“Oh, the dear children!” exclaimed Märchen, deeply affected. “Yes—be it so! With them I will make one more trial.”",
+        "“Yes, my good child,” answered the Queen; “go unto them; but I will attire you in fine style, that you may please the little ones, and that the old may not drive you away. See! The dress of an Almanachwill I give you.”",
+        "“An Almanach, Mother? Ah!—I will be ashamed to parade, in such a way, before the people.”",
+        "The Queen gave the signal, and the attendants brought in the rich dress of an Almanach. It was inwrought with brilliant colors, and beautiful figures.",
+        "The waiting-maids plaited the long hair of the fair girl, bound golden sandals on her feet, and arrayed her in the robe.",
+        "The modest Märchen dared not look up; her mother, however, beheld her with satisfaction, and clasped her in her arms. “Go forth!” said she unto the little one; “my blessing be with you. If they despise and scorn you, turn quickly unto me; perhaps later generations, more true to nature, may again incline to you their hearts.”",
+        "Thus spoke Queen Phantasie, while Märchen went down upon the earth. With beating heart she approached the city, in which the cunning watchmen dwelt: she dropped her head towards the earth, wrapped her fine robe closely around her, and with trembling step drew near unto the gate.",
+        "“Hold!” exclaimed a deep, rough voice. “Look out, there! Here comes a new Almanach!”",
+        "Märchen trembled as she heard this; many old men, with gloomy countenances, rushed forth; they had sharp quills in their fists, and held them towards Märchen. One of the multitude strode up to her, and seized her with rough hand by the chin.",
+        "“Just lift up your head, Mr. Almanach,” he cried, “that one may see in your eyes whether you be right or not.”",
+        "Blushing, Märchen lifted her little head quite up, and raised her dark eye.",
+        "“Märchen!” exclaimed the watchmen, laughing boisterously.“Märchen! That we should have had any doubt as to who was here! How come you, now, by this dress?”",
+        "“Mother put it on me,” answered Märchen.",
+        "“So! She wishes to smuggle you past us! Not this time! Out of the way; see that you be gone!” exclaimed the watchmen among themselves, lifting up their sharp quills.",
+        "“But, indeed, I will go only to the children,” entreated Märchen; “this,surely, you will grant to me.”",
+        "“Stay there not, already, enough of these menials in the land around?” exclaimed one of the watchmen. “They only prattle nonsense to our children.”",
+        "“Let us see what she knows this time,” said another.",
+        "“Well then,” cried they, “tell us what you know; but make haste, for we have not much time for you.”",
+        "Märchen stretched forth her hand, and described with the forefinger, various figures in the air. Thereupon they saw confused images move slowly across it; —caravans, fine horses, riders gayly attired, numerous tents upon the sand of the desert; birds, and ships upon the stormy seas;silent forests, and populous places, and highways; battles, and peaceful wandering tribes—all hovered, a motley crowd, in animated pictures, over before them.",
+        "Märchen, in the eagerness with which she had caused the figures to rise forth, had not observed that the watchmen of the gate had one by one fallen asleep. Just as she was about to describe new lines, a friendly man came up to her, and seized her hand.",
+        "“Look here, good Märchen,” said he, as he pointed to the sleepers;“for these your varied creations are as nothing; slip nimbly through the door; they will not suspect that you are in the land, and you can quietly and unobserved pursue your way. I will lead you unto my children; in my house will give you a peaceful, friendly home; there you may remain and live by yourself; whenever my sons and daughters shall have learned their lessons well, they shall be permitted to run to you with their plays, and attend to you. Do you agree?”",
+        "“Oh! How gladly will I follow you unto your dear children! How diligently will I endeavor to make, at times, for them, a happy little hour!”",
+        "The good man nodded to her cordially, and assisted her to step over the feet of the sleeping men. Märchen, when she had got safely across, looked around smilingly, and then slipped quickly through the gate.",
+        "Note:",
+        "[1] Märchen represents the fairy or legendary tales, of which the Germans were at one time so fond.",
+        "[2] The German “Almanach” corresponds in a measure with the English“Annual.”",
+        "Once upon a time, there marched through the wilderness a large Caravan. Upon the vast plain, where one sees nothing but sand and heaven, were heard already, in the far distance, the little bells of the camels, and the silver-toned ones of the horses; a thick cloud of dust, which preceded them, announced their approach, and when a gale of wind separated the clouds, glittering weapons and brilliant dresses dazzled the eye. Such was the appearance of the Caravan to a man who was riding up towards it in an oblique direction. He was mounted on a fine Arabian courser, covered with a tiger-skin; silver bells were suspended from the deep-red stripe work, and on the head of the horse waved a plume of heron feathers. The rider was of majestic mien, and his attire corresponded with the splendor of his horse—a white turban, richly inwrought with gold, adorned his head, his habit and wide pantaloons were of bright red, and a curved sword with a magnificent handle hung by his side. He had arranged the turban far down upon his forehead; this, together with the dark eyes which gleamed forth from under his bushy brows, and the long beard which hung down under his arched nose, gave him a wild, daring expression. When the horseman had advanced fifty paces farther, the foremost line of the Caravan was near, and putting spurs to his steed, in the twinkling of an eye he was at the head of the procession. It was so unusual a thing to see a solitary rider traveling through the desert, that the guard, apprehending an attack, thrust out their spears.",
+        "“What mean you?” exclaimed the horseman, as he saw this warlike reception. “Do you imagine that a single man would attack your Caravan?”",
+        "Ashamed of their precipitation, the guards lowered their lances, and their leader rode forth to the stranger, and asked to know his pleasure.",
+        "“Who is the lord of this Caravan?” inquired the cavalier.",
+        "“It belongs to no single lord,” answered the interrogated one, “but to several merchants, who march from Mecca to their native country, and whom we escort through the desert; for oftentimes scoundrels of every kind alarm those who travel here.”",
+        "“Then lead me to the merchants,” responded the stranger.",
+        "“That cannot be now,” rejoined the other, “for we must proceed without delay, and the merchants are at least a quarter of a mile behind;if, however, you would like to ride along with me until we halt to take our siesta, I will execute your desire.”",
+        "The stranger said nothing further; he drew forth a long pipe which he had attached to his saddle, and began to smoke with slow puffs, as he rode along by the leader of the van. The latter knew not what to make of the stranger, and ventured not to ask his name in so many words; but when he artfully endeavored to weave up a conversation, the cavalier, to his remarks, “You smoke there a good tobacco,” or, “Your horse has a brave gait,” constantly replied with only a brief “Yes, yes!”",
+        "At last they arrived at the place where they were to halt for the siesta:the chief sent his people forward to keep a look-out, while he remained with the stranger to receive the Caravan. First, thirty camels passed by, heavily laden, guided by armed drivers. After these, on fine horses, came the five merchants to whom the Caravan belonged. They were, for the most part, men of advanced age, of grave and serious aspect; one, however, seemed much younger, as well as more gay and lively than the rest. A large number of camels and pack-horses closed the procession.",
+        "Tents were pitched, and the camels and horses fastened around. In the midst was a large pavilion of blue silk, to which the chief of the escort conducted the stranger. When they reached the entrance, they saw the five merchants sitting on gold-embroidered cushions, while black slaves handed them food and drink.",
+        "“Whom bring you hither to us?” exclaimed the young merchant unto the leader.",
+        "Before, however, the latter could reply, the stranger spoke.",
+        "“I am called Selim Baruch, and am from Bagdad; I was taken captive by a robber-horde on a ride to Mecca, but three days ago managed to free myself from confinement. The mighty Prophet permitted me to hear, in the far distance, the little bells of your Caravan, and so I came to you. Allow me to ride in your company; you will grant your protection to no unworthy person; and when we reach Bagdad, I will reward your kindness richly, for I am the nephew of the Grand Vizier.”",
+        "The oldest of the merchants took up the discourse: “Selim Baruch,”said he, “welcome to our protection! It affords us joy to be of assistance to you. But first of all, sit down, and eat and drink with us.”",
+        "Selim Baruch seated himself among the merchants, and ate and drank with them. After the meal, the slaves removed the table, and brought long pipes and Turkish sherbet. The merchants sat for some time in silence, while they puffed out before them the bluish, smoke-clouds, watching how they formed circle after circle, and at last were dissipated in the ambient air. The young merchant finally broke the silence.",
+        "“Here sit we for three days,” said he, “on horseback, and at table, without doing any thing to while away the time. I feel this tediousness much, for I am accustomed after dinner to see dancers, or to hear singing and music. Know you nothing, my friends, that will pass away the time for us?”",
+        "The four elder merchants smoked away, and seemed to be seriously reflecting, but the stranger spoke—",
+        "“If it is allowed, I will make a proposition to you. I think one of us, at this resting-place, could relate something for the amusement of the rest:this, certainly, would serve to pass the time.”",
+        "“Selim Baruch, you hast well spoken,” said Achmet, the oldest of the merchants; “let us accept the proposal.”",
+        "“I am rejoiced that it pleases you,” answered Selim; “and, in order that you may see that I desire nothing unreasonable, I will myself begin.”",
+        "The five merchants, overjoyed, drew nearer together, and placed the stranger in their midst. The slaves replenished their cups, filled the pipes of their masters afresh, and brought glowing coals for a light. Selim cleared his voice with a hearty draught of sherbet, smoothed back the long beard from his mouth, and said—",
+        "“Listen, then, to the History of Caliph Stork.”",
+        "I",
+        "One fine afternoon, Chasid, Caliph of Bagdad, reclined on his divan. Owing to the heat of the day he had fallen asleep, and was now but just awakened, feeling much refreshed by his nap. He puffed at a long-stemmed rosewood pipe, pausing now and then to sip the coffee handed him by an attentive slave, and testifying his approval of the same by stroking his beard. In short, one could see at a glance that the Caliph was in an excellent humor. Of all others, this was the hour when he might be most easily approached, as he was now quite indulgent and companionable; and therefore it was the custom of his Grand Vizier, Mansor, to visit him every day at this time.",
+        "As usual, he came to-day; but, as was unusual with him, his expression was quite serious.The Caliph, removing the pipe from his mouth for a moment, said—",
+        "“Why do you wear so sober a face, Grand Vizier?”",
+        "The Vizier crossed his arms on his breast, bowed low before his master, and made answer—",
+        "“Sire, whether my face be sober or no, I know not. But beneath the castle walls stands a trader, who has such beautiful wares that I cannot help regretting that I have no spare money.”",
+        "The Caliph, who had long wished for an opportunity to do his Vizier a favor, sent his black slave below to bring up the trader. The slave soon returned with the man, who was short and stout, of dark brown complexion, and clothed in rags. He carried a box containing all manner of wares: strings of pearls, rings, and richly-chased pistols, cups and combs. The Caliph and Grand Vizier looked them all over, and finally the Caliph selected a fine pair of pistols for Mansor and himself, as well as a comb for the Vizier’s wife. Now just as the merchant was about to close his box, the Caliph espied a small drawer therein, and desired to know if it contained still other valuables. By way of reply, the trader opened the drawer, disclosing a little box containing a blackish powder, and a paper covered with singular writing, that neither the Caliph nor Mansor was able to read.",
+        "“These two articles,” explained the trader, “came into my possession through a merchant who found them on the street in Mecca. I do not know what they contain, but, for a small consideration, you are welcome to them, as I can make nothing of them.” The Caliph, who took pleasure in preserving old manuscripts in his library, even though he might not be able to read them, bought both the paper and the box, and dismissed the merchant. Then, curious to know what the manuscript contained, he inquired of the Vizier if he knew of any one who could decipher it."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "Contents",
-    "总目录",
-    "豪夫童话",
-    "HAUFF’S FAIRY TALES"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "HAUFF’S FAIRY TALES",
-    "Wilhelm Hauff",
-    "Yinlin Translation Publishing House"
-  ],
-  "zh_text": "# 第01章\n\nContents\n\n总目录\n\n豪夫童话\n\nHAUFF’S FAIRY TALES",
-  "en_text": "# Chapter_02\n\nHAUFF’S FAIRY TALES\n\nWilhelm Hauff\n\nYinlin Translation Publishing House"
+  ]
 }

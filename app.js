@@ -2,6 +2,7 @@
 let g_booksData = [];
 let g_activeTab = 'dashboard';
 let g_currentReaderBookId = 'CL_001'; // Default to Little Women
+let g_currentChapterIdx = 1;
 let g_readerMode = 'bilingual';
 let g_chartInstance1 = null;
 let g_chartInstance2 = null;
@@ -437,12 +438,24 @@ function populateReaderSelect() {
   
   selector.addEventListener("change", (e) => {
     g_currentReaderBookId = e.target.value;
+    g_currentChapterIdx = 1;
     loadAndRenderReader(g_currentReaderBookId);
   });
+
+  // Chapter Select Listener
+  const chSelector = document.getElementById("reader-chapter-select");
+  if (chSelector) {
+    chSelector.addEventListener("change", (e) => {
+      g_currentChapterIdx = parseInt(e.target.value, 10) || 1;
+      renderCurrentReaderContent();
+      window.scrollTo({ top: 350, behavior: 'smooth' });
+    });
+  }
 }
 
 function openInReader(bookId) {
   g_currentReaderBookId = bookId;
+  g_currentChapterIdx = 1;
   const selector = document.getElementById("reader-book-select");
   if (selector) selector.value = bookId;
   
@@ -466,20 +479,34 @@ function setReaderMode(mode) {
   renderCurrentReaderContent();
 }
 
+function navigateChapter(delta) {
+  const data = g_cachedReaderData[g_currentReaderBookId];
+  if (!data || !data.chapters) return;
+  
+  const total = data.chapters.length;
+  const target = g_currentChapterIdx + delta;
+  if (target >= 1 && target <= total) {
+    g_currentChapterIdx = target;
+    const chSelector = document.getElementById("reader-chapter-select");
+    if (chSelector) chSelector.value = target.toString();
+    renderCurrentReaderContent();
+    window.scrollTo({ top: 350, behavior: 'smooth' });
+  }
+}
+
 async function loadAndRenderReader(bookId) {
   const container = document.getElementById("reader-content-body");
   if (!container) return;
   
-  // Show loading indicator
   container.innerHTML = `
     <div class="py-20 text-center text-slate-400 space-y-3">
       <i class="fa-solid fa-spinner fa-spin text-3xl text-amber-400"></i>
-      <p class="text-sm font-medium">正在加载名著正文与双语对齐段落...</p>
+      <p class="text-sm font-medium">正在拉取名著正文与双语对齐段落...</p>
     </div>
   `;
   
-  // Check in-memory cache
   if (g_cachedReaderData[bookId]) {
+    updateChapterDropdown();
     renderCurrentReaderContent();
     return;
   }
@@ -489,16 +516,35 @@ async function loadAndRenderReader(bookId) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     g_cachedReaderData[bookId] = data;
+    updateChapterDropdown();
     renderCurrentReaderContent();
   } catch (err) {
     console.error("Failed to fetch reader data:", err);
     container.innerHTML = `
       <div class="py-16 text-center text-slate-400 space-y-2">
         <i class="fa-solid fa-triangle-exclamation text-2xl text-amber-400"></i>
-        <p class="text-sm">该作品正文加载失败，请稍后重试。</p>
+        <p class="text-sm">该作品正文加载失败，请检查网络或刷新页面重试。</p>
       </div>
     `;
   }
+}
+
+function updateChapterDropdown() {
+  const data = g_cachedReaderData[g_currentReaderBookId];
+  const chSelector = document.getElementById("reader-chapter-select");
+  if (!chSelector || !data || !data.chapters) return;
+  
+  chSelector.innerHTML = "";
+  data.chapters.forEach((ch, idx) => {
+    const opt = document.createElement("option");
+    opt.value = (idx + 1).toString();
+    const t_zh = ch.title_zh ? ch.title_zh.replace(/#\s*/g, '') : `第 ${idx+1} 章`;
+    opt.textContent = `第 ${idx+1} 讲: ${t_zh}`;
+    if (idx + 1 === g_currentChapterIdx) {
+      opt.selected = true;
+    }
+    chSelector.appendChild(opt);
+  });
 }
 
 function renderCurrentReaderContent() {
@@ -506,16 +552,34 @@ function renderCurrentReaderContent() {
   if (!container) return;
   
   const data = g_cachedReaderData[g_currentReaderBookId];
-  if (!data) return;
-  
-  const pairs = data.pairs || [];
-  const zhParas = data.zh_paragraphs || [];
-  const enParas = data.en_paragraphs || [];
-  
-  if (pairs.length === 0 && zhParas.length === 0 && enParas.length === 0) {
-    container.innerHTML = `<div class="py-16 text-center text-slate-500">本名著暂无预置段落</div>`;
+  if (!data || !data.chapters || data.chapters.length === 0) {
+    container.innerHTML = `<div class="py-16 text-center text-slate-500">本名著暂无正文段落</div>`;
     return;
   }
+  
+  const chapters = data.chapters;
+  const currentChapter = chapters[g_currentChapterIdx - 1] || chapters[0];
+  const totalChapters = chapters.length;
+  
+  // Update nav footer
+  const progressEl = document.getElementById("reader-chapter-progress");
+  if (progressEl) {
+    progressEl.textContent = `第 ${g_currentChapterIdx} / ${totalChapters} 节`;
+  }
+  const btnPrev = document.getElementById("btn-prev-chapter");
+  const btnNext = document.getElementById("btn-next-chapter");
+  if (btnPrev) {
+    btnPrev.disabled = g_currentChapterIdx <= 1;
+    btnPrev.classList.toggle("opacity-40", g_currentChapterIdx <= 1);
+  }
+  if (btnNext) {
+    btnNext.disabled = g_currentChapterIdx >= totalChapters;
+    btnNext.classList.toggle("opacity-40", g_currentChapterIdx >= totalChapters);
+  }
+  
+  const pairs = currentChapter.pairs || [];
+  const zhParas = currentChapter.zh_paragraphs || [];
+  const enParas = currentChapter.en_paragraphs || [];
   
   // Header info in reader
   const headerHtml = `
@@ -535,7 +599,7 @@ function renderCurrentReaderContent() {
   
   if (g_readerMode === 'bilingual') {
     let rowsHtml = "";
-    pairs.forEach((p, idx) => {
+    pairs.forEach(p => {
       const zp = (p.zh || "").trim();
       const ep = (p.en || "").trim();
       
@@ -572,7 +636,7 @@ function renderCurrentReaderContent() {
       <div class="max-w-3xl mx-auto space-y-6 reader-zh leading-relaxed text-justify">
         ${zhParas.map(p => {
           if (p.startsWith('#') || p.startsWith('第') && p.length < 25) {
-            return `<h4 class="text-xl font-bold text-amber-400 pt-4 pb-2 text-center border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
+            return `<h4 class="text-xl font-bold text-amber-400 pt-4 pb-2 text-center border-b border-slate-800 font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
           }
           return `<p class="indent-8">${p}</p>`;
         }).join("")}
@@ -580,7 +644,7 @@ function renderCurrentReaderContent() {
     `;
   } else if (g_readerMode === 'en') {
     bodyHtml = `
-      <div class="max-w-3xl mx-auto space-y-6 reader-en leading-relaxed text-justify">
+      <div class="max-w-3xl mx-auto space-y-6 reader-en leading-relaxed text-justify font-serif">
         ${enParas.map(p => {
           if (p.startsWith('#') || p.toUpperCase().startsWith('CHAPTER') && p.length < 35) {
             return `<h4 class="text-xl font-bold text-indigo-400 pt-4 pb-2 text-center font-cinzel border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;

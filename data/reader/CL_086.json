@@ -4,101 +4,1168 @@
   "title_en": "莎乐美",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 剧中人",
-      "en": "# CONTENTS"
+      "chapter_idx": 1,
+      "title_zh": "第 1 节 / Part 1",
+      "title_en": "SCENE",
+      "pairs": [
+        {
+          "zh": "# 第01章",
+          "en": "# SCENE"
+        },
+        {
+          "zh": "封面",
+          "en": "SCENE"
+        },
+        {
+          "zh": "# 目录",
+          "en": "［A great terrace in the Palace of Herod，set above the banqueting-hall．Some soldiers are leaning over the balcony．To the right there is a gigantic staircase，to the left，at the back，an old cistern surrounded by a wall of green bronze．The moon is shining very brightly．］"
+        },
+        {
+          "zh": "Table of Contents",
+          "en": "THE YOUNG SYRIAN"
+        },
+        {
+          "zh": "剧中人",
+          "en": "How beautiful is the Princess Salome to-night！"
+        },
+        {
+          "zh": "场景",
+          "en": "THE PAGE OF HERODIAS"
+        },
+        {
+          "zh": "莎乐美英文版",
+          "en": "Look at the moon．How strange the moon seems！She is like a woman rising from a tomb．She is like a dead woman．One might fancy she was looking for dead things．"
+        },
+        {
+          "zh": "返回总目录",
+          "en": "She has a strange look．She is like a little princess who wears a yellow veil，and whose feet are of silver．She is like a princess who has little white doves for feet．One might fancy she was dancing．"
+        },
+        {
+          "zh": "# 剧中人",
+          "en": "She is like a woman who is dead．She moves very slowly．"
+        },
+        {
+          "zh": "希律·安提帕：希律王，犹太分封王",
+          "en": "［Noise in the banqueting-hall．］"
+        },
+        {
+          "zh": "希罗底王后：希律王的妻子",
+          "en": "FIRST SOLDIER"
+        },
+        {
+          "zh": "莎乐美：希罗底的女儿",
+          "en": "What an uproar！Who are those wild beasts howling？"
+        },
+        {
+          "zh": "约翰：先知",
+          "en": "The Woman in the Moon"
+        },
+        {
+          "zh": "年轻叙利亚军官：近卫军上尉",
+          "en": "SECOND SOLDIER"
+        },
+        {
+          "zh": "提格利纳斯：罗马少年",
+          "en": "The Jews．They are always like that．They are disputing about their religion．"
+        },
+        {
+          "zh": "一个卡帕多西亚人",
+          "en": "Why do they dispute about their religion？"
+        },
+        {
+          "zh": "一个努比亚人",
+          "en": "I cannot tell．They are always doing it．The Pharisees，for instance，say that there are angels，and the Sadducees declare that angels do not exist．"
+        },
+        {
+          "zh": "士兵一",
+          "en": "I think it is ridiculous to dispute about such things．"
+        },
+        {
+          "zh": "士兵二",
+          "en": "You are always looking at her．You look at her too much．It is dangerous to look at people in such fashion．Something terrible may happen．"
+        },
+        {
+          "zh": "希罗底的侍从",
+          "en": "She is very beautiful to-night．"
+        },
+        {
+          "zh": "犹太人，拿撒勒人，等等",
+          "en": "The Tetrarch has a sombre aspect．"
+        },
+        {
+          "zh": "一个奴隶",
+          "en": "Yes；he has a sombre aspect．"
+        },
+        {
+          "zh": "那阿曼：刽子手",
+          "en": "He is looking at something．"
+        },
+        {
+          "zh": "莎乐美的奴隶们",
+          "en": "He is looking at some one．"
+        },
+        {
+          "zh": "# 场景",
+          "en": "At whom is he looking？"
+        },
+        {
+          "zh": "希律王的宫殿里有一个巨型高台，高台设在宴会厅之上。几名士兵斜倚在露台上。他们右边是一个大大的阶梯，左后方是一口老旧的水井，周围围着生了锈的铜墙。皓月当空。",
+          "en": "I cannot tell．"
+        },
+        {
+          "zh": "年轻叙利亚军官",
+          "en": "How pale the Princess is！Never have I seen her so pale．She is like the shadow of a white rose in a mirror of silver．"
+        },
+        {
+          "zh": "今晚，莎乐美公主好美！",
+          "en": "You must not look at her．You look too much at her．"
+        },
+        {
+          "zh": "看哪，那月亮看上去多么诡异，仿佛一个从墓穴里出来的女人。她似乎已经死去。人们或许会想象她寻觅死亡之物时的样子。",
+          "en": "Herodias has filled the cup of the Tetrarch．"
+        },
+        {
+          "zh": "她看上去很奇怪，好像一个戴着黄色头纱，长着银造双脚的小公主。她还像一个以小白鸽为脚的公主。人们或许会遥想她跳舞时的样子。",
+          "en": "THE CAPPADOCIAN"
+        },
+        {
+          "zh": "她像个已死的女人。她行动迟缓。",
+          "en": "Is that the Queen Herodias，she who wears a black mitre sewed with pearls，and whose hair is powdered with blue dust？"
+        },
+        {
+          "zh": "宴会厅变得吵闹起来。",
+          "en": "Yes；that is Herodias，the Tetrarch's wife．"
+        },
+        {
+          "zh": "怎么这么吵！那些咆哮的野兽是什么人？",
+          "en": "The Tetrarch is very fond of wine．He has wine of three sorts．One which is brought from the Island of Samothrace，and is purple like the cloak of Caesar．"
+        },
+        {
+          "zh": "月亮上的女人",
+          "en": "I have never seen Caesar．"
+        },
+        {
+          "zh": "是那些犹太人。他们总是那个样子，一说到他们的宗教，就争吵个没完没了。",
+          "en": "Another that comes from a town called Cyprus，and is as yellow as gold．"
+        },
+        {
+          "zh": "",
+          "en": "I love gold．"
+        },
+        {
+          "zh": "",
+          "en": "And the third is a wine of Sicily．That wine is as red as blood．"
+        },
+        {
+          "zh": "",
+          "en": "The Black Cape"
+        },
+        {
+          "zh": "",
+          "en": "THE NUBIAN"
+        },
+        {
+          "zh": "",
+          "en": "The gods of my country are very fond of blood．Twice in the year we sacrifice to them young men and maidens： fifty young men and a hundred maidens．But I am afraid that we never give them quite enough，for they are very harsh to us．"
+        },
+        {
+          "zh": "",
+          "en": "In my country there are no gods left．The Romans have driven them out．There are some who say that they have hidden themselves in the mountains，but I do not believe it．Three nights I have been on the mountains seeking them everywhere．I did not find them，and at last I called them by their names，and they did not come．I think they are dead．"
+        },
+        {
+          "zh": "",
+          "en": "The Jews worship a God that one cannot see．"
+        },
+        {
+          "zh": "",
+          "en": "I cannot understand that．"
+        },
+        {
+          "zh": "",
+          "en": "In fact，they only believe in things that one cannot see．"
+        },
+        {
+          "zh": "",
+          "en": "That seems to me altogether ridiculous．"
+        },
+        {
+          "zh": "",
+          "en": "THE VOICE OF IOKANAAN"
+        },
+        {
+          "zh": "",
+          "en": "After me shall come another mightier than I．I am not worthy so much as to unloose the latchet of his shoes．When he cometh the solitary places shall be glad．They shall blossom like the rose．The eyes of the blind shall see the day，and the ears of the deaf shall be opened．The sucking child shall put his hand upon the dragon's lair，he shall lead the lions by their manes．"
+        },
+        {
+          "zh": "",
+          "en": "Make him be silent．He is always saying ridiculous things．"
+        },
+        {
+          "zh": "",
+          "en": "No，no．He is a holy man．He is very gentle，too．Every day when I give him to eat he thanks me．"
+        },
+        {
+          "zh": "",
+          "en": "Who is he？"
+        },
+        {
+          "zh": "",
+          "en": "A prophet．"
+        },
+        {
+          "zh": "",
+          "en": "What is his name？"
+        },
+        {
+          "zh": "",
+          "en": "Iokanaan．"
+        },
+        {
+          "zh": "",
+          "en": "Whence comes he？"
+        },
+        {
+          "zh": "",
+          "en": "From the desert，where he fed on locusts and wild honey．He was clothed in camel's hair，and round his loins he had a leathern belt．He was very terrible to look upon．A great multitude used to follow him．He even had disciples．"
+        },
+        {
+          "zh": "",
+          "en": "What is he talking of？"
+        },
+        {
+          "zh": "",
+          "en": "We can never tell．Sometimes he says things that affright one，but it is impossible to understand what he says．"
+        },
+        {
+          "zh": "",
+          "en": "May one see him？"
+        },
+        {
+          "zh": "",
+          "en": "No．The Tetrarch has forbidden it．"
+        },
+        {
+          "zh": "",
+          "en": "The Princess has hidden her face behind her fan！Her little white hands are fluttering like doves that fly to their dove-cots．They are like white butterflies．They are just like white butterflies．"
+        },
+        {
+          "zh": "",
+          "en": "The Peacock Skirt"
+        },
+        {
+          "zh": "",
+          "en": "What is that to you？Why do you look at her？You must not look at her… Something terrible may happen．"
+        },
+        {
+          "zh": "",
+          "en": "［Pointing to the cistern．］What a strange prison！"
+        },
+        {
+          "zh": "",
+          "en": "It is an old cistern．"
+        },
+        {
+          "zh": "",
+          "en": "An old cistern！That must be a poisonous place in which to dwell！"
+        },
+        {
+          "zh": "",
+          "en": "Oh no！For instance，the Tetrarch's brother，his elder brother，the first husband of Herodias the Queen，was imprisoned there for twelve years．It did not kill him．At the end of the twelve years he had to be strangled．"
+        },
+        {
+          "zh": "",
+          "en": "Strangled？Who dared to do that？"
+        },
+        {
+          "zh": "",
+          "en": "［Pointing to the Executioner，a huge negro．］That man yonder，Naaman．"
+        },
+        {
+          "zh": "",
+          "en": "He was not afraid？"
+        },
+        {
+          "zh": "",
+          "en": "Oh no！The Tetrarch sent him the ring．"
+        },
+        {
+          "zh": "",
+          "en": "What ring？"
+        },
+        {
+          "zh": "",
+          "en": "The death ring．So he was not afraid．"
+        },
+        {
+          "zh": "",
+          "en": "Yet it is a terrible thing to strangle a king．"
+        },
+        {
+          "zh": "",
+          "en": "Why？Kings have but one neek，like other folk．"
+        },
+        {
+          "zh": "",
+          "en": "I think it terrible．"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第01章",
+        "封面",
+        "# 目录",
+        "Table of Contents",
+        "剧中人",
+        "场景",
+        "莎乐美英文版",
+        "返回总目录",
+        "# 剧中人",
+        "希律·安提帕：希律王，犹太分封王",
+        "希罗底王后：希律王的妻子",
+        "莎乐美：希罗底的女儿",
+        "约翰：先知",
+        "年轻叙利亚军官：近卫军上尉",
+        "提格利纳斯：罗马少年",
+        "一个卡帕多西亚人",
+        "一个努比亚人",
+        "士兵一",
+        "士兵二",
+        "希罗底的侍从",
+        "犹太人，拿撒勒人，等等",
+        "一个奴隶",
+        "那阿曼：刽子手",
+        "莎乐美的奴隶们",
+        "# 场景",
+        "希律王的宫殿里有一个巨型高台，高台设在宴会厅之上。几名士兵斜倚在露台上。他们右边是一个大大的阶梯，左后方是一口老旧的水井，周围围着生了锈的铜墙。皓月当空。",
+        "年轻叙利亚军官",
+        "今晚，莎乐美公主好美！",
+        "看哪，那月亮看上去多么诡异，仿佛一个从墓穴里出来的女人。她似乎已经死去。人们或许会想象她寻觅死亡之物时的样子。",
+        "她看上去很奇怪，好像一个戴着黄色头纱，长着银造双脚的小公主。她还像一个以小白鸽为脚的公主。人们或许会遥想她跳舞时的样子。",
+        "她像个已死的女人。她行动迟缓。",
+        "宴会厅变得吵闹起来。",
+        "怎么这么吵！那些咆哮的野兽是什么人？",
+        "月亮上的女人",
+        "是那些犹太人。他们总是那个样子，一说到他们的宗教，就争吵个没完没了。"
+      ],
+      "en_paragraphs": [
+        "# SCENE",
+        "SCENE",
+        "［A great terrace in the Palace of Herod，set above the banqueting-hall．Some soldiers are leaning over the balcony．To the right there is a gigantic staircase，to the left，at the back，an old cistern surrounded by a wall of green bronze．The moon is shining very brightly．］",
+        "THE YOUNG SYRIAN",
+        "How beautiful is the Princess Salome to-night！",
+        "THE PAGE OF HERODIAS",
+        "Look at the moon．How strange the moon seems！She is like a woman rising from a tomb．She is like a dead woman．One might fancy she was looking for dead things．",
+        "She has a strange look．She is like a little princess who wears a yellow veil，and whose feet are of silver．She is like a princess who has little white doves for feet．One might fancy she was dancing．",
+        "She is like a woman who is dead．She moves very slowly．",
+        "［Noise in the banqueting-hall．］",
+        "FIRST SOLDIER",
+        "What an uproar！Who are those wild beasts howling？",
+        "The Woman in the Moon",
+        "SECOND SOLDIER",
+        "The Jews．They are always like that．They are disputing about their religion．",
+        "Why do they dispute about their religion？",
+        "I cannot tell．They are always doing it．The Pharisees，for instance，say that there are angels，and the Sadducees declare that angels do not exist．",
+        "I think it is ridiculous to dispute about such things．",
+        "You are always looking at her．You look at her too much．It is dangerous to look at people in such fashion．Something terrible may happen．",
+        "She is very beautiful to-night．",
+        "The Tetrarch has a sombre aspect．",
+        "Yes；he has a sombre aspect．",
+        "He is looking at something．",
+        "He is looking at some one．",
+        "At whom is he looking？",
+        "I cannot tell．",
+        "How pale the Princess is！Never have I seen her so pale．She is like the shadow of a white rose in a mirror of silver．",
+        "You must not look at her．You look too much at her．",
+        "Herodias has filled the cup of the Tetrarch．",
+        "THE CAPPADOCIAN",
+        "Is that the Queen Herodias，she who wears a black mitre sewed with pearls，and whose hair is powdered with blue dust？",
+        "Yes；that is Herodias，the Tetrarch's wife．",
+        "The Tetrarch is very fond of wine．He has wine of three sorts．One which is brought from the Island of Samothrace，and is purple like the cloak of Caesar．",
+        "I have never seen Caesar．",
+        "Another that comes from a town called Cyprus，and is as yellow as gold．",
+        "I love gold．",
+        "And the third is a wine of Sicily．That wine is as red as blood．",
+        "The Black Cape",
+        "THE NUBIAN",
+        "The gods of my country are very fond of blood．Twice in the year we sacrifice to them young men and maidens： fifty young men and a hundred maidens．But I am afraid that we never give them quite enough，for they are very harsh to us．",
+        "In my country there are no gods left．The Romans have driven them out．There are some who say that they have hidden themselves in the mountains，but I do not believe it．Three nights I have been on the mountains seeking them everywhere．I did not find them，and at last I called them by their names，and they did not come．I think they are dead．",
+        "The Jews worship a God that one cannot see．",
+        "I cannot understand that．",
+        "In fact，they only believe in things that one cannot see．",
+        "That seems to me altogether ridiculous．",
+        "THE VOICE OF IOKANAAN",
+        "After me shall come another mightier than I．I am not worthy so much as to unloose the latchet of his shoes．When he cometh the solitary places shall be glad．They shall blossom like the rose．The eyes of the blind shall see the day，and the ears of the deaf shall be opened．The sucking child shall put his hand upon the dragon's lair，he shall lead the lions by their manes．",
+        "Make him be silent．He is always saying ridiculous things．",
+        "No，no．He is a holy man．He is very gentle，too．Every day when I give him to eat he thanks me．",
+        "Who is he？",
+        "A prophet．",
+        "What is his name？",
+        "Iokanaan．",
+        "Whence comes he？",
+        "From the desert，where he fed on locusts and wild honey．He was clothed in camel's hair，and round his loins he had a leathern belt．He was very terrible to look upon．A great multitude used to follow him．He even had disciples．",
+        "What is he talking of？",
+        "We can never tell．Sometimes he says things that affright one，but it is impossible to understand what he says．",
+        "May one see him？",
+        "No．The Tetrarch has forbidden it．",
+        "The Princess has hidden her face behind her fan！Her little white hands are fluttering like doves that fly to their dove-cots．They are like white butterflies．They are just like white butterflies．",
+        "The Peacock Skirt",
+        "What is that to you？Why do you look at her？You must not look at her… Something terrible may happen．",
+        "［Pointing to the cistern．］What a strange prison！",
+        "It is an old cistern．",
+        "An old cistern！That must be a poisonous place in which to dwell！",
+        "Oh no！For instance，the Tetrarch's brother，his elder brother，the first husband of Herodias the Queen，was imprisoned there for twelve years．It did not kill him．At the end of the twelve years he had to be strangled．",
+        "Strangled？Who dared to do that？",
+        "［Pointing to the Executioner，a huge negro．］That man yonder，Naaman．",
+        "He was not afraid？",
+        "Oh no！The Tetrarch sent him the ring．",
+        "What ring？",
+        "The death ring．So he was not afraid．",
+        "Yet it is a terrible thing to strangle a king．",
+        "Why？Kings have but one neek，like other folk．",
+        "I think it terrible．"
+      ]
     },
     {
-      "zh": "剧中人",
-      "en": "THE PERSONS OF THE PLAY"
+      "chapter_idx": 2,
+      "title_zh": "第 2 节 / Part 2",
+      "title_en": "Chapter 2",
+      "pairs": [
+        {
+          "zh": "为什么他们要争辩宗教问题？",
+          "en": ""
+        },
+        {
+          "zh": "谁知道啊。他们总这样。好比，法利赛人说天使是存在的，可撒都该人却坚称天使是不存在的。",
+          "en": ""
+        },
+        {
+          "zh": "依我看，争论这样的事实在是可笑。",
+          "en": ""
+        },
+        {
+          "zh": "你一直盯着她看，这样太过了。用这般眼光盯着一个人看，是很危险的。可能有不好的事情要发生。",
+          "en": ""
+        },
+        {
+          "zh": "今晚，她真的好美。",
+          "en": ""
+        },
+        {
+          "zh": "陛下看上去脸色阴沉。",
+          "en": ""
+        },
+        {
+          "zh": "是啊，他的脸色看上去很阴沉。",
+          "en": ""
+        },
+        {
+          "zh": "他正在看着什么。",
+          "en": ""
+        },
+        {
+          "zh": "他正在看着某人。",
+          "en": ""
+        },
+        {
+          "zh": "他正在看谁呢？",
+          "en": ""
+        },
+        {
+          "zh": "不知道啊。",
+          "en": ""
+        },
+        {
+          "zh": "公主怎么这么苍白！我还没见过她的脸色如此苍白。她好像一朵白玫瑰映在银镜中的影子。",
+          "en": ""
+        },
+        {
+          "zh": "你不许再盯着她看。你对她的关注多得过分了。",
+          "en": ""
+        },
+        {
+          "zh": "希罗底为陛下斟满了酒。",
+          "en": ""
+        },
+        {
+          "zh": "卡帕多西亚人",
+          "en": ""
+        },
+        {
+          "zh": "戴着嵌有珍珠的黑色头冠，头发上饰有蓝粉的女人，她就是希罗底王后吗？",
+          "en": ""
+        },
+        {
+          "zh": "是的，她就是希罗底——陛下之妻。",
+          "en": ""
+        },
+        {
+          "zh": "陛下对酒情有独钟。他有三种酒，很是特别。一种有着恺撒的袍子一样的紫色，产自萨摩斯拉斯岛。",
+          "en": ""
+        },
+        {
+          "zh": "我从没见过恺撒。",
+          "en": ""
+        },
+        {
+          "zh": "还有一种色泽如金，产自塞浦路斯的城镇。",
+          "en": ""
+        },
+        {
+          "zh": "我喜欢金子。",
+          "en": ""
+        },
+        {
+          "zh": "第三种酒如血般鲜红，产自西西里岛。",
+          "en": ""
+        },
+        {
+          "zh": "黑斗篷",
+          "en": ""
+        },
+        {
+          "zh": "努彼亚人",
+          "en": ""
+        },
+        {
+          "zh": "在我的国家，神明非常喜欢鲜血。我们每年两次向他们进献童男童女，总共牺牲了五十名童男，一百名童女。但是，我恐怕这样还是没能让他们满意。要不然，他们为什么还是对我们如此严酷？",
+          "en": ""
+        },
+        {
+          "zh": "我们国家没有神明。罗马人把他们驱赶出去了。人们说他们隐居深山了，可我不相信。我曾前往山中去寻找他们，找了三个晚上，找了各处，仍没有找到。最后，我呼喊他们的名字，他们还是没有出现。我觉得，他们都已死去。",
+          "en": ""
+        },
+        {
+          "zh": "犹太人膜拜的那个上帝，人们是看不见的。",
+          "en": ""
+        },
+        {
+          "zh": "我不明白。",
+          "en": ""
+        },
+        {
+          "zh": "实际上，他们只相信人们眼不能见的。",
+          "en": ""
+        },
+        {
+          "zh": "在我看来，那似乎太可笑了。",
+          "en": ""
+        },
+        {
+          "zh": "约翰的声音",
+          "en": ""
+        },
+        {
+          "zh": "继我之后出现的那个人，将会更加强大。我于他而言，连给他解鞋带的资格都没有。他降临之时，凄清之地将被欢乐填满，他们会像盛开的玫瑰。盲眼之人可重见天日，失聪的耳朵将能听见声音，连吃奶的孩童都敢去龙穴探险，还敢拽着狮子的鬃毛领它前行。",
+          "en": ""
+        },
+        {
+          "zh": "让他安静点儿。他总说些荒诞不经的事。",
+          "en": ""
+        },
+        {
+          "zh": "不要这样。他是位圣人，为人也很温和有礼。每天当我给他送去吃的，他都会对我说谢谢。",
+          "en": ""
+        },
+        {
+          "zh": "他是谁？",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "为什么他们要争辩宗教问题？",
+        "谁知道啊。他们总这样。好比，法利赛人说天使是存在的，可撒都该人却坚称天使是不存在的。",
+        "依我看，争论这样的事实在是可笑。",
+        "你一直盯着她看，这样太过了。用这般眼光盯着一个人看，是很危险的。可能有不好的事情要发生。",
+        "今晚，她真的好美。",
+        "陛下看上去脸色阴沉。",
+        "是啊，他的脸色看上去很阴沉。",
+        "他正在看着什么。",
+        "他正在看着某人。",
+        "他正在看谁呢？",
+        "不知道啊。",
+        "公主怎么这么苍白！我还没见过她的脸色如此苍白。她好像一朵白玫瑰映在银镜中的影子。",
+        "你不许再盯着她看。你对她的关注多得过分了。",
+        "希罗底为陛下斟满了酒。",
+        "卡帕多西亚人",
+        "戴着嵌有珍珠的黑色头冠，头发上饰有蓝粉的女人，她就是希罗底王后吗？",
+        "是的，她就是希罗底——陛下之妻。",
+        "陛下对酒情有独钟。他有三种酒，很是特别。一种有着恺撒的袍子一样的紫色，产自萨摩斯拉斯岛。",
+        "我从没见过恺撒。",
+        "还有一种色泽如金，产自塞浦路斯的城镇。",
+        "我喜欢金子。",
+        "第三种酒如血般鲜红，产自西西里岛。",
+        "黑斗篷",
+        "努彼亚人",
+        "在我的国家，神明非常喜欢鲜血。我们每年两次向他们进献童男童女，总共牺牲了五十名童男，一百名童女。但是，我恐怕这样还是没能让他们满意。要不然，他们为什么还是对我们如此严酷？",
+        "我们国家没有神明。罗马人把他们驱赶出去了。人们说他们隐居深山了，可我不相信。我曾前往山中去寻找他们，找了三个晚上，找了各处，仍没有找到。最后，我呼喊他们的名字，他们还是没有出现。我觉得，他们都已死去。",
+        "犹太人膜拜的那个上帝，人们是看不见的。",
+        "我不明白。",
+        "实际上，他们只相信人们眼不能见的。",
+        "在我看来，那似乎太可笑了。",
+        "约翰的声音",
+        "继我之后出现的那个人，将会更加强大。我于他而言，连给他解鞋带的资格都没有。他降临之时，凄清之地将被欢乐填满，他们会像盛开的玫瑰。盲眼之人可重见天日，失聪的耳朵将能听见声音，连吃奶的孩童都敢去龙穴探险，还敢拽着狮子的鬃毛领它前行。",
+        "让他安静点儿。他总说些荒诞不经的事。",
+        "不要这样。他是位圣人，为人也很温和有礼。每天当我给他送去吃的，他都会对我说谢谢。",
+        "他是谁？"
+      ],
+      "en_paragraphs": []
     },
     {
-      "zh": "希律·安提帕：希律王，犹太分封王",
-      "en": "SCENE"
+      "chapter_idx": 3,
+      "title_zh": "第 3 节 / Part 3",
+      "title_en": "Chapter 3",
+      "pairs": [
+        {
+          "zh": "一位先知。",
+          "en": ""
+        },
+        {
+          "zh": "他叫什么名字？",
+          "en": ""
+        },
+        {
+          "zh": "约翰。",
+          "en": ""
+        },
+        {
+          "zh": "他来自何处？",
+          "en": ""
+        },
+        {
+          "zh": "他从沙漠来，在那里以蝗虫和野蜂蜜为食。他身穿骆驼的皮毛，腰上缠着皮带，样子看上去很是糟糕。但是，他拥有众多的追随者，甚至还有些门徒。",
+          "en": ""
+        },
+        {
+          "zh": "他宣讲些什么？",
+          "en": ""
+        },
+        {
+          "zh": "我们说不清。有时他所讲的非常骇人听闻，但人们无法理解他说的那些话。",
+          "en": ""
+        },
+        {
+          "zh": "他能见人吗？",
+          "en": ""
+        },
+        {
+          "zh": "不行。陛下下令禁止了。",
+          "en": ""
+        },
+        {
+          "zh": "公主用她的扇子遮住了脸！她的双手美丽洁白，正在摇动，好像翩翩飞舞着回巢的鸽子。它们犹如白色蝴蝶。对，它们就是像白色蝴蝶。",
+          "en": ""
+        },
+        {
+          "zh": "孔雀裙子",
+          "en": ""
+        },
+        {
+          "zh": "那又怎么样？为什么你还是盯着她看？你不要再看着她……可能会发生可怕的事情。",
+          "en": ""
+        },
+        {
+          "zh": "（指着水井）好奇怪的囚室！",
+          "en": ""
+        },
+        {
+          "zh": "一口老旧的水井而已。",
+          "en": ""
+        },
+        {
+          "zh": "老旧水井！居住在里面必定对身体有害。",
+          "en": ""
+        },
+        {
+          "zh": "噢，不然。比如，陛下的兄弟，他的兄长——希罗底王后的前任丈夫，曾被囚禁在那里十二年，而他并没有死在里面。十二年后，他们只好绞杀了他。",
+          "en": ""
+        },
+        {
+          "zh": "绞杀？谁有胆去执行啊？",
+          "en": ""
+        },
+        {
+          "zh": "（指向行刑人，那是个壮硕的黑人）那边那个人，他叫那阿曼。",
+          "en": ""
+        },
+        {
+          "zh": "他不会害怕吗？",
+          "en": ""
+        },
+        {
+          "zh": "噢，不！陛下把指环赐给了他。",
+          "en": ""
+        },
+        {
+          "zh": "什么指环？",
+          "en": ""
+        },
+        {
+          "zh": "死亡指环。所以他才不会害怕。",
+          "en": ""
+        },
+        {
+          "zh": "绞杀的可是一位国王啊，这是很可怕的！",
+          "en": ""
+        },
+        {
+          "zh": "有什么呀，国王也只有一个脖颈，还不是跟庶民一样。",
+          "en": ""
+        },
+        {
+          "zh": "我还是觉得可怕。",
+          "en": ""
+        },
+        {
+          "zh": "公主站起身了！她离开桌子了！她看上去很不开心。啊，她正朝这边走来。是的，她在向我们走过来。她怎么这么苍白？我从没见她的脸色如此苍白过。",
+          "en": ""
+        },
+        {
+          "zh": "不要盯着她看。求你了，不要看她了。",
+          "en": ""
+        },
+        {
+          "zh": "她好似一只鸽子，找不到回巢的路了……她好似一朵水仙，在风中摇摆颤抖……她好似一朵银色的花。",
+          "en": ""
+        },
+        {
+          "zh": "莎乐美出场。",
+          "en": ""
+        },
+        {
+          "zh": "莎乐美",
+          "en": ""
+        },
+        {
+          "zh": "我不想待在那里了，真是坐不下去了！陛下那鼹鼠似的眼睛，眼皮跳动着，一直看着我。他为什么要这样？他是我母亲的丈夫啊，却那样看着我，多么怪异！我不明白那意味着什么。其实，我太知道他在想什么了。",
+          "en": ""
+        },
+        {
+          "zh": "公主，您真的要离开宴会吗？",
+          "en": ""
+        },
+        {
+          "zh": "这儿的空气多好啊！到了这儿我才能喘口气！宴席那儿，那些来自耶路撒冷的犹太人，为了宗教上的繁文缛节争论不休，简直要把彼此都撕碎了；还有些野蛮的家伙一个劲儿地往肚里灌酒，酒都被他们洒到地上了；还有那些来自斯米尔纳的希腊人，把眼睛和脸颊涂得花里胡哨，把头发弄得一卷一卷地缠在一起；还有那些埃及人，沉默却很狡诈，戴着翡翠长指甲，穿着赤褐色的斗篷；那些罗马人呢，野蛮且低俗，张嘴就是粗鲁的暗语。啊！我很讨厌罗马人！他们本来粗俗无奇，却要自诩为高尚的贵族。",
+          "en": ""
+        },
+        {
+          "zh": "您要坐会儿吗？公主。",
+          "en": ""
+        },
+        {
+          "zh": "你为什么和她说话？啊！可怕的事情就要发生了！你为什么盯着她看？",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "一位先知。",
+        "他叫什么名字？",
+        "约翰。",
+        "他来自何处？",
+        "他从沙漠来，在那里以蝗虫和野蜂蜜为食。他身穿骆驼的皮毛，腰上缠着皮带，样子看上去很是糟糕。但是，他拥有众多的追随者，甚至还有些门徒。",
+        "他宣讲些什么？",
+        "我们说不清。有时他所讲的非常骇人听闻，但人们无法理解他说的那些话。",
+        "他能见人吗？",
+        "不行。陛下下令禁止了。",
+        "公主用她的扇子遮住了脸！她的双手美丽洁白，正在摇动，好像翩翩飞舞着回巢的鸽子。它们犹如白色蝴蝶。对，它们就是像白色蝴蝶。",
+        "孔雀裙子",
+        "那又怎么样？为什么你还是盯着她看？你不要再看着她……可能会发生可怕的事情。",
+        "（指着水井）好奇怪的囚室！",
+        "一口老旧的水井而已。",
+        "老旧水井！居住在里面必定对身体有害。",
+        "噢，不然。比如，陛下的兄弟，他的兄长——希罗底王后的前任丈夫，曾被囚禁在那里十二年，而他并没有死在里面。十二年后，他们只好绞杀了他。",
+        "绞杀？谁有胆去执行啊？",
+        "（指向行刑人，那是个壮硕的黑人）那边那个人，他叫那阿曼。",
+        "他不会害怕吗？",
+        "噢，不！陛下把指环赐给了他。",
+        "什么指环？",
+        "死亡指环。所以他才不会害怕。",
+        "绞杀的可是一位国王啊，这是很可怕的！",
+        "有什么呀，国王也只有一个脖颈，还不是跟庶民一样。",
+        "我还是觉得可怕。",
+        "公主站起身了！她离开桌子了！她看上去很不开心。啊，她正朝这边走来。是的，她在向我们走过来。她怎么这么苍白？我从没见她的脸色如此苍白过。",
+        "不要盯着她看。求你了，不要看她了。",
+        "她好似一只鸽子，找不到回巢的路了……她好似一朵水仙，在风中摇摆颤抖……她好似一朵银色的花。",
+        "莎乐美出场。",
+        "莎乐美",
+        "我不想待在那里了，真是坐不下去了！陛下那鼹鼠似的眼睛，眼皮跳动着，一直看着我。他为什么要这样？他是我母亲的丈夫啊，却那样看着我，多么怪异！我不明白那意味着什么。其实，我太知道他在想什么了。",
+        "公主，您真的要离开宴会吗？",
+        "这儿的空气多好啊！到了这儿我才能喘口气！宴席那儿，那些来自耶路撒冷的犹太人，为了宗教上的繁文缛节争论不休，简直要把彼此都撕碎了；还有些野蛮的家伙一个劲儿地往肚里灌酒，酒都被他们洒到地上了；还有那些来自斯米尔纳的希腊人，把眼睛和脸颊涂得花里胡哨，把头发弄得一卷一卷地缠在一起；还有那些埃及人，沉默却很狡诈，戴着翡翠长指甲，穿着赤褐色的斗篷；那些罗马人呢，野蛮且低俗，张嘴就是粗鲁的暗语。啊！我很讨厌罗马人！他们本来粗俗无奇，却要自诩为高尚的贵族。",
+        "您要坐会儿吗？公主。",
+        "你为什么和她说话？啊！可怕的事情就要发生了！你为什么盯着她看？"
+      ],
+      "en_paragraphs": []
     },
     {
-      "zh": "希罗底王后：希律王的妻子",
-      "en": "返回中文目录"
+      "chapter_idx": 4,
+      "title_zh": "第 4 节 / Part 4",
+      "title_en": "Chapter 4",
+      "pairs": [
+        {
+          "zh": "看见月亮真是好啊！她像一小块钱币，又像一朵银白的小花。她清冷而纯洁。我敢肯定她是个处子，因为她如处子般静美。肯定是的，她是个处子，从未被亵渎。和别的女神不同，她没让男人沾染自己的身体。",
+          "en": ""
+        },
+        {
+          "zh": "看哪！主降临了。人子即将到来。人首马身的怪物将身体掩藏于河流中，水中仙女离开水流藏身于丛林的树叶下。",
+          "en": ""
+        },
+        {
+          "zh": "谁人在此喧哗？",
+          "en": ""
+        },
+        {
+          "zh": "是那个先知，公主。",
+          "en": ""
+        },
+        {
+          "zh": "噢，是先知啊！就是陛下害怕的那个人吗？",
+          "en": ""
+        },
+        {
+          "zh": "对此，我们一无所知，公主。刚才大声呼喊的那个人是先知约翰。",
+          "en": ""
+        },
+        {
+          "zh": "公主，请您示下，是否让我吩咐人去抬您的轿子过来？今夜庭院中甚是美丽。",
+          "en": ""
+        },
+        {
+          "zh": "就是他说了我母亲很多坏话吗？",
+          "en": ""
+        },
+        {
+          "zh": "公主，我们听不懂他在说什么。",
+          "en": ""
+        },
+        {
+          "zh": "没错，他说了我母亲的坏话。",
+          "en": ""
+        },
+        {
+          "zh": "一个奴隶出场。",
+          "en": ""
+        },
+        {
+          "zh": "奴隶",
+          "en": ""
+        },
+        {
+          "zh": "公主，陛下请您回宴席。",
+          "en": ""
+        },
+        {
+          "zh": "我不要回去。",
+          "en": ""
+        },
+        {
+          "zh": "恕我多嘴，公主，要是您不回去，可能会发生不幸的事。",
+          "en": ""
+        },
+        {
+          "zh": "那个先知，是个很老的人吗？",
+          "en": ""
+        },
+        {
+          "zh": "公主，请您还是回去吧。请允许我护送你到里面去。",
+          "en": ""
+        },
+        {
+          "zh": "那个先知……是个很老的人吗？",
+          "en": ""
+        },
+        {
+          "zh": "不是的，公主，他很年轻。",
+          "en": ""
+        },
+        {
+          "zh": "没人能确定他是怎样的人。在某些人眼里，他是伊利亚。",
+          "en": ""
+        },
+        {
+          "zh": "伊利亚是谁？",
+          "en": ""
+        },
+        {
+          "zh": "公主，他是本国的先知，不过他的时代已经很久远了。",
+          "en": ""
+        },
+        {
+          "zh": "公主，我该怎么去回陛下的话呢？",
+          "en": ""
+        },
+        {
+          "zh": "巴勒斯坦的土地，抽打你的棒子已经折断。但是莫要欢喜啊，因为蛇的后代将衍生出长得像蜥蜴一样的怪物。它一旦出世，将会毁灭空中的飞鸟。",
+          "en": ""
+        },
+        {
+          "zh": "这声音好奇异！我想和他说说话。",
+          "en": ""
+        },
+        {
+          "zh": "公主，恐怕不行。陛下不允许任何人与他交谈，甚至连大祭司都不行。",
+          "en": ""
+        },
+        {
+          "zh": "我渴望与他交谈。",
+          "en": ""
+        },
+        {
+          "zh": "公主，恕我不能答应。",
+          "en": ""
+        },
+        {
+          "zh": "我想和他说说话。",
+          "en": ""
+        },
+        {
+          "zh": "回到宴会上去不是更好吗？",
+          "en": ""
+        },
+        {
+          "zh": "把那个先知带上来。",
+          "en": ""
+        },
+        {
+          "zh": "我们不敢，公主。",
+          "en": ""
+        },
+        {
+          "zh": "（走到水井前，向下看去）那底下好黑呀。住在这样一个黑洞里，肯定很恐怖！它就像一个墓穴……（转向士兵）你们听不见我说什么吗？把先知放出来。我要见到他。",
+          "en": ""
+        },
+        {
+          "zh": "公主，我请求您，不要命令我做这件事。",
+          "en": ""
+        },
+        {
+          "zh": "你们是想让我等着，直到你乐意了吗？",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "看见月亮真是好啊！她像一小块钱币，又像一朵银白的小花。她清冷而纯洁。我敢肯定她是个处子，因为她如处子般静美。肯定是的，她是个处子，从未被亵渎。和别的女神不同，她没让男人沾染自己的身体。",
+        "看哪！主降临了。人子即将到来。人首马身的怪物将身体掩藏于河流中，水中仙女离开水流藏身于丛林的树叶下。",
+        "谁人在此喧哗？",
+        "是那个先知，公主。",
+        "噢，是先知啊！就是陛下害怕的那个人吗？",
+        "对此，我们一无所知，公主。刚才大声呼喊的那个人是先知约翰。",
+        "公主，请您示下，是否让我吩咐人去抬您的轿子过来？今夜庭院中甚是美丽。",
+        "就是他说了我母亲很多坏话吗？",
+        "公主，我们听不懂他在说什么。",
+        "没错，他说了我母亲的坏话。",
+        "一个奴隶出场。",
+        "奴隶",
+        "公主，陛下请您回宴席。",
+        "我不要回去。",
+        "恕我多嘴，公主，要是您不回去，可能会发生不幸的事。",
+        "那个先知，是个很老的人吗？",
+        "公主，请您还是回去吧。请允许我护送你到里面去。",
+        "那个先知……是个很老的人吗？",
+        "不是的，公主，他很年轻。",
+        "没人能确定他是怎样的人。在某些人眼里，他是伊利亚。",
+        "伊利亚是谁？",
+        "公主，他是本国的先知，不过他的时代已经很久远了。",
+        "公主，我该怎么去回陛下的话呢？",
+        "巴勒斯坦的土地，抽打你的棒子已经折断。但是莫要欢喜啊，因为蛇的后代将衍生出长得像蜥蜴一样的怪物。它一旦出世，将会毁灭空中的飞鸟。",
+        "这声音好奇异！我想和他说说话。",
+        "公主，恐怕不行。陛下不允许任何人与他交谈，甚至连大祭司都不行。",
+        "我渴望与他交谈。",
+        "公主，恕我不能答应。",
+        "我想和他说说话。",
+        "回到宴会上去不是更好吗？",
+        "把那个先知带上来。",
+        "我们不敢，公主。",
+        "（走到水井前，向下看去）那底下好黑呀。住在这样一个黑洞里，肯定很恐怖！它就像一个墓穴……（转向士兵）你们听不见我说什么吗？把先知放出来。我要见到他。",
+        "公主，我请求您，不要命令我做这件事。",
+        "你们是想让我等着，直到你乐意了吗？"
+      ],
+      "en_paragraphs": []
     },
     {
-      "zh": "莎乐美：希罗底的女儿",
-      "en": ""
-    },
-    {
-      "zh": "约翰：先知",
-      "en": ""
-    },
-    {
-      "zh": "年轻叙利亚军官：近卫军上尉",
-      "en": ""
-    },
-    {
-      "zh": "提格利纳斯：罗马少年",
-      "en": ""
-    },
-    {
-      "zh": "一个卡帕多西亚人",
-      "en": ""
-    },
-    {
-      "zh": "一个努比亚人",
-      "en": ""
-    },
-    {
-      "zh": "士兵一",
-      "en": ""
-    },
-    {
-      "zh": "士兵二",
-      "en": ""
-    },
-    {
-      "zh": "希罗底的侍从",
-      "en": ""
-    },
-    {
-      "zh": "犹太人，拿撒勒人，等等",
-      "en": ""
-    },
-    {
-      "zh": "一个奴隶",
-      "en": ""
-    },
-    {
-      "zh": "那阿曼：刽子手",
-      "en": ""
-    },
-    {
-      "zh": "莎乐美的奴隶们",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第 5 节 / Part 5",
+      "title_en": "Chapter 5",
+      "pairs": [
+        {
+          "zh": "公主，我们愿为您献上生命，但不能执行您的这道命令。实际上，您对我们提出这个要求是没有用的。",
+          "en": ""
+        },
+        {
+          "zh": "（看着年轻的叙利亚军官）啊！",
+          "en": ""
+        },
+        {
+          "zh": "啊！要发生什么事了吗？我很确定，可怕的事很快就要发生了。",
+          "en": ""
+        },
+        {
+          "zh": "（走到年轻的叙利亚军官跟前）你会为我做这件事的，不是吗？纳拉博斯，你会为我做的。我对你一直都很好啊，你会为我做的。我只是想见见他，这个怪人先知。人们说了很多他的事，我也总听陛下谈起他。依我看，陛下很怕他。你呢，甚至连你都怕他吗？纳拉博斯。",
+          "en": ""
+        },
+        {
+          "zh": "我不怕他，公主。没人能让我害怕。只是，陛下已经明令禁止，任何人不得揭开井盖。",
+          "en": ""
+        },
+        {
+          "zh": "纳拉博斯，你会为我做这件事的，对吗？明天，我的轿子会经过人偶店的大门，到时我会扔给你一朵小花，一朵绿色的小花。",
+          "en": ""
+        },
+        {
+          "zh": "公主，不行，我不能这样做啊。",
+          "en": ""
+        },
+        {
+          "zh": "（露出微笑）你会为我这样做的，纳拉博斯。你最清楚，你会为我这样做的。明天，当我的轿子经过人偶商店的大桥时，我戴着薄面纱看向你。纳拉博斯，我会看着你，或许还向你展露笑颜。看着我，纳拉博斯，看着我。啊！你最清楚你会答应我的请求，你最清楚不过了……我知道你会为我做这件事的。",
+          "en": ""
+        },
+        {
+          "zh": "（示意士兵三）把先知放出来……莎乐美公主想要见他。",
+          "en": ""
+        },
+        {
+          "zh": "啊！",
+          "en": ""
+        },
+        {
+          "zh": "噢！月亮看上去好诡异，就像一个已死的女人，伸出手去想要摸索一件寿衣来包裹自己。",
+          "en": ""
+        },
+        {
+          "zh": "她面露怪异之相。她像个长着琥珀色眼睛的小公主。尽管脸上蒙着如云的面纱，但看得出她正笑得像一位小公主。",
+          "en": ""
+        },
+        {
+          "zh": "先知走出水井。莎乐美看着他，慢慢地后退了几步。",
+          "en": ""
+        },
+        {
+          "zh": "约翰",
+          "en": ""
+        },
+        {
+          "zh": "那个将憎恶装满杯子的人，现在在哪儿？他在哪里，那个有朝一日要身穿银袍，陈尸众人面前的人在哪儿？把他带上前来，这样他才能够倾听荒废之地和王宫中的哭泣之声。",
+          "en": ""
+        },
+        {
+          "zh": "他是在说谁？",
+          "en": ""
+        },
+        {
+          "zh": "没人知道，公主。",
+          "en": ""
+        },
+        {
+          "zh": "那个女人，她看到墙壁上有男子的画像，即便那只是一幅彩色的迦勒底男子画像，也使她放纵自己，让眼睛里充满淫欲，甚至派出使者前往迦勒底。那个女人在哪儿？",
+          "en": ""
+        },
+        {
+          "zh": "他说的是我的母亲。",
+          "en": ""
+        },
+        {
+          "zh": "噢，不是的，公主。",
+          "en": ""
+        },
+        {
+          "zh": "是！他就是在说我的母亲。",
+          "en": ""
+        },
+        {
+          "zh": "那个将自己献给腰缠精美饰带、头戴彩冠的亚述酋长们的女人在哪儿？那个将自己献给身穿漂亮紫色亚麻衣服，手持金盾，头戴银盔，身体强壮的埃及年轻小伙儿们的女人在哪儿？去，把她从那令人厌憎的床榻上拉起来——从那通奸乱伦的床榻上。这样她或许能听得进为主筑路的人的忠言，这样她或许能为自己的罪恶忏悔。即便她不愿意忏悔，更愿意在自己的罪恶里泥足深陷，但还是去把她带过来，因为主正手持鞭子等着她。",
+          "en": ""
+        },
+        {
+          "zh": "啊，他真的好可怕，他好可怕！",
+          "en": ""
+        },
+        {
+          "zh": "约翰和莎乐美",
+          "en": ""
+        },
+        {
+          "zh": "公主，我恳请您，不要在此地停留了。",
+          "en": ""
+        },
+        {
+          "zh": "没有什么东西比他的眼睛更可怕了。它们像泰尔的织锦上被火炬烧出的两个黑洞，它们像恶龙居住的黑岩洞——那种恶龙用来营造巢穴的埃及黑岩洞，它们像被诡异月光照着的黑色湖水……你觉得他会再说一次吗？",
+          "en": ""
+        },
+        {
+          "zh": "不要在这儿停留了，公主，我求您，不要在这儿停留了。",
+          "en": ""
+        },
+        {
+          "zh": "看他多颓废！他就像是一个消瘦的象牙雕像，像一尊银色的人像。我相信他就像月亮，也是纯洁的。他像一缕月光，像一支银色的箭。他的身躯必定是冰冷的，如象牙一般冰冷。我要仔细看看他。",
+          "en": ""
+        },
+        {
+          "zh": "不，不，公主。",
+          "en": ""
+        },
+        {
+          "zh": "我必须仔细看看他。",
+          "en": ""
+        },
+        {
+          "zh": "公主！公主！",
+          "en": ""
+        },
+        {
+          "zh": "这个女人是谁？她在盯着我看。我不想让她看着我。她那发着亮光的眼睑下的金色眼睛缘何一直看着我？我不知道她是谁。我不想知道她是谁。不要让她在这里。我不想和她说话。",
+          "en": ""
+        },
+        {
+          "zh": "我是莎乐美，希罗底的女儿，犹太国的公主。",
+          "en": ""
+        },
+        {
+          "zh": "退下！巴比伦的女儿！不许朝主选择的人走过来。你的母亲已将她的罪孽之酒洒满了大地，她的罪恶引起的哭喊声四起，连上帝都能听到。",
+          "en": ""
+        },
+        {
+          "zh": "约翰，再说一遍。在我的耳朵听来，你的声音犹如音乐。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "公主，我们愿为您献上生命，但不能执行您的这道命令。实际上，您对我们提出这个要求是没有用的。",
+        "（看着年轻的叙利亚军官）啊！",
+        "啊！要发生什么事了吗？我很确定，可怕的事很快就要发生了。",
+        "（走到年轻的叙利亚军官跟前）你会为我做这件事的，不是吗？纳拉博斯，你会为我做的。我对你一直都很好啊，你会为我做的。我只是想见见他，这个怪人先知。人们说了很多他的事，我也总听陛下谈起他。依我看，陛下很怕他。你呢，甚至连你都怕他吗？纳拉博斯。",
+        "我不怕他，公主。没人能让我害怕。只是，陛下已经明令禁止，任何人不得揭开井盖。",
+        "纳拉博斯，你会为我做这件事的，对吗？明天，我的轿子会经过人偶店的大门，到时我会扔给你一朵小花，一朵绿色的小花。",
+        "公主，不行，我不能这样做啊。",
+        "（露出微笑）你会为我这样做的，纳拉博斯。你最清楚，你会为我这样做的。明天，当我的轿子经过人偶商店的大桥时，我戴着薄面纱看向你。纳拉博斯，我会看着你，或许还向你展露笑颜。看着我，纳拉博斯，看着我。啊！你最清楚你会答应我的请求，你最清楚不过了……我知道你会为我做这件事的。",
+        "（示意士兵三）把先知放出来……莎乐美公主想要见他。",
+        "啊！",
+        "噢！月亮看上去好诡异，就像一个已死的女人，伸出手去想要摸索一件寿衣来包裹自己。",
+        "她面露怪异之相。她像个长着琥珀色眼睛的小公主。尽管脸上蒙着如云的面纱，但看得出她正笑得像一位小公主。",
+        "先知走出水井。莎乐美看着他，慢慢地后退了几步。",
+        "约翰",
+        "那个将憎恶装满杯子的人，现在在哪儿？他在哪里，那个有朝一日要身穿银袍，陈尸众人面前的人在哪儿？把他带上前来，这样他才能够倾听荒废之地和王宫中的哭泣之声。",
+        "他是在说谁？",
+        "没人知道，公主。",
+        "那个女人，她看到墙壁上有男子的画像，即便那只是一幅彩色的迦勒底男子画像，也使她放纵自己，让眼睛里充满淫欲，甚至派出使者前往迦勒底。那个女人在哪儿？",
+        "他说的是我的母亲。",
+        "噢，不是的，公主。",
+        "是！他就是在说我的母亲。",
+        "那个将自己献给腰缠精美饰带、头戴彩冠的亚述酋长们的女人在哪儿？那个将自己献给身穿漂亮紫色亚麻衣服，手持金盾，头戴银盔，身体强壮的埃及年轻小伙儿们的女人在哪儿？去，把她从那令人厌憎的床榻上拉起来——从那通奸乱伦的床榻上。这样她或许能听得进为主筑路的人的忠言，这样她或许能为自己的罪恶忏悔。即便她不愿意忏悔，更愿意在自己的罪恶里泥足深陷，但还是去把她带过来，因为主正手持鞭子等着她。",
+        "啊，他真的好可怕，他好可怕！",
+        "约翰和莎乐美",
+        "公主，我恳请您，不要在此地停留了。",
+        "没有什么东西比他的眼睛更可怕了。它们像泰尔的织锦上被火炬烧出的两个黑洞，它们像恶龙居住的黑岩洞——那种恶龙用来营造巢穴的埃及黑岩洞，它们像被诡异月光照着的黑色湖水……你觉得他会再说一次吗？",
+        "不要在这儿停留了，公主，我求您，不要在这儿停留了。",
+        "看他多颓废！他就像是一个消瘦的象牙雕像，像一尊银色的人像。我相信他就像月亮，也是纯洁的。他像一缕月光，像一支银色的箭。他的身躯必定是冰冷的，如象牙一般冰冷。我要仔细看看他。",
+        "不，不，公主。",
+        "我必须仔细看看他。",
+        "公主！公主！",
+        "这个女人是谁？她在盯着我看。我不想让她看着我。她那发着亮光的眼睑下的金色眼睛缘何一直看着我？我不知道她是谁。我不想知道她是谁。不要让她在这里。我不想和她说话。",
+        "我是莎乐美，希罗底的女儿，犹太国的公主。",
+        "退下！巴比伦的女儿！不许朝主选择的人走过来。你的母亲已将她的罪孽之酒洒满了大地，她的罪恶引起的哭喊声四起，连上帝都能听到。",
+        "约翰，再说一遍。在我的耳朵听来，你的声音犹如音乐。"
+      ],
+      "en_paragraphs": []
     }
-  ],
-  "zh_paragraphs": [
-    "# 剧中人",
-    "剧中人",
-    "希律·安提帕：希律王，犹太分封王",
-    "希罗底王后：希律王的妻子",
-    "莎乐美：希罗底的女儿",
-    "约翰：先知",
-    "年轻叙利亚军官：近卫军上尉",
-    "提格利纳斯：罗马少年",
-    "一个卡帕多西亚人",
-    "一个努比亚人",
-    "士兵一",
-    "士兵二",
-    "希罗底的侍从",
-    "犹太人，拿撒勒人，等等",
-    "一个奴隶",
-    "那阿曼：刽子手",
-    "莎乐美的奴隶们"
-  ],
-  "en_paragraphs": [
-    "# CONTENTS",
-    "THE PERSONS OF THE PLAY",
-    "SCENE",
-    "返回中文目录"
-  ],
-  "zh_text": "# 剧中人\n\n剧中人\n\n希律·安提帕：希律王，犹太分封王\n\n希罗底王后：希律王的妻子\n\n莎乐美：希罗底的女儿\n\n约翰：先知\n\n年轻叙利亚军官：近卫军上尉\n\n提格利纳斯：罗马少年\n\n一个卡帕多西亚人\n\n一个努比亚人\n\n士兵一\n\n士兵二\n\n希罗底的侍从\n\n犹太人，拿撒勒人，等等\n\n一个奴隶\n\n那阿曼：刽子手\n\n莎乐美的奴隶们",
-  "en_text": "# CONTENTS\n\nTHE PERSONS OF THE PLAY\n\nSCENE\n\n返回中文目录"
+  ]
 }

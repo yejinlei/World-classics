@@ -4,30 +4,468 @@
   "title_en": "The Hairy Ape",
   "category": "悬疑冒险经典",
   "author": "尤金·奥尼尔（美）著",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Eugene O'Neill"
-    },
-    {
-      "zh": "毛猿",
-      "en": "The Hairy Ape"
-    },
-    {
-      "zh": "尤金·奥尼尔（美）著",
-      "en": "北京 Beijing"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "SCENE I",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "SCENE I"
+        },
+        {
+          "zh": "第一场",
+          "en": "SCENE—The firemen's forecastle of a transatlantic liner an hour after sailing from New York for the voyage across. Tiers of narrow, steel bunks, three deep, on all sides. An entrance in rear. Benches on the floor before the bunks. The room is crowded with men, shouting, cursing, laughing, singing—a confused, inchoate uproar swelling into a sort of unity, a meaning—the bewildered, furious, baffled defiance of a beast in a cage. Nearly all the men are drunk. Many bottles are passed from hand to hand. All are dressed in dungaree pants, heavy ugly shoes. Some wear singlets, but the majority are stripped to the waist."
+        },
+        {
+          "zh": "景——一艘横渡大西洋的班轮从纽约出发一个小时后，船上烧火工人们的前舱。船舱里四面都是一排排钢铁制成的狭小床铺，分上中下三层。船的后部有一个入口。那些床铺前面的地板上有一些长凳。房间里挤满了人，他们叫呀、骂呀、笑呀、唱呀——混乱而模糊的骚动声渐渐高涨，之后变得整齐一致而意味深长——就像笼中困兽那猛烈而无奈的反抗。几乎所有的人都喝醉了。人们依次传着一瓶瓶酒。所有的人都身穿粗棉布裤子，脚踩笨重、丑陋的鞋子。有些人穿着汗衫，但大多数人都是打着赤膊。",
+          "en": "The treatment of this scene, or of any other scene in the play, should by no means be naturalistic. The effect sought after is a cramped space in the bowels of a ship, imprisoned by white steel. The lines of bunks, the uprights supporting them, cross each other like the steel framework of a cage. The ceiling crushes down upon the men's heads. They cannot stand upright. This accentuates the natural stooping posture which shovelling coal and the resultant over-development of back and shoulder muscles have given them. The men themselves should resemble those pictures in which the appearance of Neanderthal Man is guessed at. All are hairy-chested, with long arms of tremendous power, and low, receding brows above their small, fierce, resentful eyes. All the civilized white races are represented, but except for the slight differentiation in color of hair, skin, eyes, all these men are alike."
+        },
+        {
+          "zh": "本剧中的这一场戏或其他诸场戏的处理方法绝不应该过于写实。我们追求的效果是一个处于船腹中的局促空间，四周被白色的钢条所禁锢。一排排的床铺和支撑它们的立柱相互交叉，像一个笼子的钢铁构架似的。他们头上的天花板压得很低。他们都无法挺立站直。因为铲煤，他们背部和肩部的肌肉变得过于发达，这让他们会自然地摆出弯腰弓背的姿态。而这低沉的天花板让这种姿态越发明显。这群工人应该和那些图片中所设想的尼安得特穴居人很相像。所有人的胸脯上都长满了毛，长长的双臂孔武有力，他们那凶狠、愤恨的小眼睛上面长着低低的、渐渐脱落的眉毛。这些人代表了所有的文明的白种人，他们都很相像，只是在头发、皮肤和眼睛的颜色上有着细微的差别。",
+          "en": "The curtain rises on a tumult of sound. YANK is seated in the foreground. He seems broader, fiercer, more truculent, more powerful, more sure of himself than the rest. They respect his superior strength—the grudging respect of fear. Then, too, he represents to them a self-expression, the very last word in what they are, their most highly developed individual. VOICES—Gif me trink dere, you!"
+        },
+        {
+          "zh": "在一阵喧闹声中，幕布拉开了。扬克坐在前台。他看起来好像要比其他人更魁梧、更凶狠、更好斗、更强健、更自信。他们尊重他那超群的体力——是出于畏惧而不得不表示的那种尊重。而他也向他们展示了如何表现自我，对他们的身份做出了终极阐释，代表了他们发展到极致时的个性。七嘴八舌的声音——你们给我喝一口！",
+          "en": "'Ave a wet!"
+        },
+        {
+          "zh": "喝上一口！",
+          "en": "Salute!"
+        },
+        {
+          "zh": "致敬！",
+          "en": "Gesundheit!"
+        },
+        {
+          "zh": "祝你健康！",
+          "en": "Skoal!"
+        },
+        {
+          "zh": "干杯！",
+          "en": "Drunk as a lord, God stiffen you!"
+        },
+        {
+          "zh": "像高贵的人那样喝醉，上帝让你死去！",
+          "en": "Here's how!"
+        },
+        {
+          "zh": "就这样！",
+          "en": "Luck!"
+        },
+        {
+          "zh": "祝你好运！",
+          "en": "Pass back that bottle, damn you!"
+        },
+        {
+          "zh": "该死的东西，把那酒瓶递回来！",
+          "en": "Pourin' it down his neck!"
+        },
+        {
+          "zh": "灌死他！",
+          "en": "Ho, Froggy! Where the devil have you been?"
+        },
+        {
+          "zh": "嗨，蛤蟆似的法国佬！你死哪儿去了？",
+          "en": "La Touraine."
+        },
+        {
+          "zh": "图赖讷。",
+          "en": "I hit him smash in yaw, py Gott!"
+        },
+        {
+          "zh": "上帝啊，我要打烂他的下巴！",
+          "en": "Jenkins—the First—he's a rotten swine—"
+        },
+        {
+          "zh": "詹金斯——那个水手长——是头烂猪——",
+          "en": "And the coppers nabbed him—and I run—"
+        },
+        {
+          "zh": "警察逮住了他——然后我就跑掉了——",
+          "en": "I like peer better. It don't pig head gif you."
+        },
+        {
+          "zh": "我还是更喜欢啤酒。喝了头不晕。",
+          "en": "A slut, I'm sayin'! She robbed me aslape—"
+        },
+        {
+          "zh": "我说，一个婊子！她抢了我的东西——",
+          "en": "To hell with 'em all!"
+        },
+        {
+          "zh": "让她们全都见鬼去！",
+          "en": "You're a bloody liar!"
+        },
+        {
+          "zh": "你是个没人性的骗子！",
+          "en": "Say dot again!"
+        },
+        {
+          "zh": "再说一遍！",
+          "en": "(Commotion. Two men about to fight are pulled apart.) No scrappin' now!"
+        },
+        {
+          "zh": "（舞台上一阵骚乱。两个将要打起架来的人被拉开了）现在不许打架！",
+          "en": "To-night—"
+        },
+        {
+          "zh": "今晚——",
+          "en": "See who's the best man!"
+        },
+        {
+          "zh": "看看谁是最牛的人！",
+          "en": "Bloody Dutchman!"
+        },
+        {
+          "zh": "残暴的荷兰佬！",
+          "en": "To-night on the for'ard square."
+        },
+        {
+          "zh": "今晚去船头空地上。",
+          "en": "I'll bet on Dutchy."
+        },
+        {
+          "zh": "我赌荷兰佬赢。",
+          "en": "He packa da wallop, I tella you!"
+        },
+        {
+          "zh": "他很能打的，我告诉你！",
+          "en": "Shut up, Wop!"
+        },
+        {
+          "zh": "闭嘴，意大利佬！",
+          "en": "No fightin’, maties. We're all chums, ain't we?"
+        },
+        {
+          "zh": "老兄，不要打架。我们都是好朋友，对吧？",
+          "en": "(A voice starts bawling a song.)"
+        },
+        {
+          "zh": "（一个人开始大声唱起来）",
+          "en": "\"Beer, beer, glorious beer!"
+        },
+        {
+          "zh": "“啤酒啊！啤酒啊！让人叫好的啤酒啊！",
+          "en": "Fill yourselves right up to here.”"
+        },
+        {
+          "zh": "在这里把你们自己灌个饱吧。”",
+          "en": "YANK—(For the first time seeming to take notice of the uproar about him, turns around threateningly—in a tone of contemptuous authority. ) \"Choke off dat noise! Where d'yuh get dat beer stuff? Beer, hell! Beer's for goils—and Dutchmen. Me for somep'n wit a kick to it! Gimme a drink, one of youse guys. (Several bottles are eagerly offered. He takes a tremendous gulp at one of them; then, keeping the bottle in his hand, glares belligerently at the owner, who hastens to acquiesce in this robbery by saying:) All righto, Yank. Keep it and have another.” (Yank contemptuously turns his back on the crowd again. For a second there is an embarrassed silence. Then—)"
+        },
+        {
+          "zh": "扬克——（似乎是第一次注意到他周边的喧嚣声，让人害怕地转过身来——语气轻蔑而威严）“都不要吵了！你们从哪里搞来的啤酒？啤酒，该死！啤酒是给姑娘们喝的——还有荷兰佬。我要喝就喝点烈的！你们哪个家伙给我来一口。（那群家伙急切地递上了几瓶酒。他接过一瓶酒，猛喝了一大口；然后把酒瓶抓在手里，挑衅地瞪着酒瓶的主人，瓶主忙不迭地默许扬克拿他的酒瓶，说道）“得，扬克。拿着吧，再来一口。”（扬克又一次傲慢地转身背对人群。出现了一阵尴尬的沉默。随后——）",
+          "en": "VOICES—We must be passing the Hook. She's beginning to roll to it. Six days in hell—and then Southampton. Py Yesus, I vish somepody take my first vatch for me! Gittin' seasick, Square-head? Drink up and forget it! What's in your bottle? Gin. Dot's nigger trink. Absinthe? It's doped. You'll go off your chump, Froggy! Cochon! Whiskey, that's the ticket! Where's Paddy? Going asleep. Sing us that whiskey song, Paddy. (They all turn to an old, wizened Irishman who is dozing, very drunk, on the benches forward. His face is extremely monkey-like with all the sad, patient pathos of that animal in his small eyes.) Singa da song, Caruso Pat! He's gettin' old. The drink is too much for him. He's too drunk."
+        },
+        {
+          "zh": "七嘴八舌的声音——我们肯定过了海岬。船正朝海岬驶去。还要在地狱里受六天的罪——然后才是南安普敦。上帝啊，我希望有人替我打头班！晕船了，荷兰佬？喝光，别去管它！你的瓶子里是什么酒？杜松子酒。那是黑鬼喝的酒。苦艾酒吗？那是添加了麻醉剂的。你喝了会头晕的，法国佬！猪猡！威士忌，那才好！帕迪在哪儿？睡着了。唱那首威士忌歌曲给我们听，帕迪。（他们全都转身望着一个干瘪的爱尔兰老头，他喝得烂醉，正坐在前面的长凳上打瞌睡。他的脸长得极像猴子，他的那双小眼睛里满是那种动物的悲伤、坚忍的痛苦神情）唱那首歌吧，爱尔兰的卡鲁索！（注：“卡鲁索”为意大利歌王）他老了。那酒他受不了。他醉得太厉害了。",
+          "en": "PADDY—(Blinking about him, starts to his feet resentfully, swaying, holding on to the edge of a bunk.) I'm never too drunk to sing. 'Tis only when I'm dead to the world I'd be wishful to sing at all. (With a sort of sad contempt. ) \"Whiskey Johnny,\" ye want? A chanty, ye want? Now that's a queer wish from the ugly like of you, God help you. But no matther. (He starts to sing in a thin, nasal, doleful tone:)"
+        },
+        {
+          "zh": "帕迪——（四下眨巴眼睛，愤恨地站起身来，摇晃着，紧紧抓住一张床铺的边缘）我从来没有醉到不能唱歌。只有当我对这个世界毫无感觉的时候，才打算不唱歌。（带着一种悲伤的蔑视）《威士忌，约翰尼》，你们要听吗？一首船夫曲，你们要听吗？像你们这群丑八怪居然想听歌，真是怪哉，上帝救救你们吧。但这无关紧要。（他开始用一种微弱的、带鼻音的、令人悲伤的腔调唱了起来）",
+          "en": "Oh, whiskey is the life of man!"
+        },
+        {
+          "zh": "啊，威士忌是男人的生命！",
+          "en": "Whiskey! O Johnny! (They all join in on this. )"
+        },
+        {
+          "zh": "威士忌！啊，约翰尼！（唱到这句时，他们全都一起唱了起来）",
+          "en": "Whiskey for my Johnny! (Again chorus)"
+        },
+        {
+          "zh": "威士忌是给我的约翰尼喝的！（又齐声合唱）",
+          "en": "Oh, whiskey drove my old man mad!"
+        },
+        {
+          "zh": "啊，威士忌使我的老头发狂！",
+          "en": "Whiskey! O Johnny!"
+        },
+        {
+          "zh": "威士忌！啊，约翰尼！",
+          "en": "Whiskey for my Johnny!"
+        },
+        {
+          "zh": "威士忌是给我的约翰尼喝的！",
+          "en": "YANK—(Again turning around scornfully.) Aw hell! Nix on dat old sailing ship stuff! All dat bull's dead, see? And you're dead, too, yuh damned old Harp, on'y yuh don't know it. Take it easy, see. Give us a rest. Nix on de loud noise. (With a cynical grin. ) Can't youse see I'm tryin' to t'ink?"
+        },
+        {
+          "zh": "扬克——（又一次轻蔑地转过身来）哦，该死！别唱那帆船时代的古老玩意了！所有的胡说八道全都过时了，知道吗？你也过时了，你这该死的老竖琴（注：竖琴为爱尔兰特产，指代爱尔兰人），只是你不知道罢了。放轻松，懂吧。让我们歇一下。别再大声乱唱了。（带着一种愤世嫉俗的冷笑）你没看到我正在思考吗？",
+          "en": "ALL—(Repeating the word after him as one with same cynical amused mockery. ) Think! (The chorused word has a brazen metallic quality as if their throats were phonograph horns. It is followed by a general uproar of hard, barking laughter.)"
+        },
+        {
+          "zh": "大伙——（跟着他重复了一遍那个词，带着同样的讽刺意味）思考！（这个众口同声说出的词带有一种响亮刺耳的金属音质，就好像他们的喉咙是留声机的喇叭似的。接着是一片冷酷无情、令人害怕的哄堂大笑）",
+          "en": "VOICES—Don't be cracking your head wid ut, Yank."
+        },
+        {
+          "zh": "七嘴八舌的声音——别伤脑筋了，扬克。",
+          "en": "You gat headache, py yingo!"
+        },
+        {
+          "zh": "哎呀，你会头疼的！",
+          "en": "One thing about it—it rhymes with drink!"
+        },
+        {
+          "zh": "恰好有一样——这个字眼和喝猫尿倒是押韵！",
+          "en": "Ha, ha, ha!"
+        },
+        {
+          "zh": "哈，哈，哈！",
+          "en": "Drink, don't think!"
+        },
+        {
+          "zh": "喝猫尿，别思考！",
+          "en": "Drink, don't think! (A whole chorus of voices has taken up this refrain, stamping on the floor, pounding on the benches with fists.)"
+        },
+        {
+          "zh": "喝猫尿，别思考！（大家异口同声地唱起了这个叠句，并在地板上跺脚，挥拳敲击着长凳）",
+          "en": "YANK—(Taking a gulp from his bottle—good-naturedly.) Aw right. Can de noise. I got yuh de foist time. (The uproar subsides. A very drunken sentimental tenor begins to sing:) \"Far away in Canada,"
+        },
+        {
+          "zh": "扬克——（对着酒瓶喝了一大口——和蔼可亲地）好啦。别吵啦。我还是头一次听见你们讲话。（喧嚣声平息下来了。一个喝得烂醉的、多愁善感的男高音开始唱了起来）“远远地在加拿大，",
+          "en": "Far across the sea,"
+        },
+        {
+          "zh": "远远地隔着大海，",
+          "en": "There's a lass who fondly waits"
+        },
+        {
+          "zh": "有一位女郎痴痴地等待",
+          "en": "Making a home for me—”"
+        },
+        {
+          "zh": "要跟我成家——”",
+          "en": "YANK—(Fiercely contemptuous. ) Shut up, yuh lousey boob! Where d'yuh get dat tripe? Home? Home, hell! I'll make a home for yuh! I'll knock yuh dead. Home! T'hell wit home! Where d'yuh get dat tripe? Dis is home, see? What d'yuh want wit home? (Proudly. ) I runned away from mine when I was a kid. On'y too glad to beat it, dat was me. Home was lickings for me, dat's all. But yuh can bet your shoit noone ain't never licked me since! Wanter try it, any of youse? Huh! I guess not. (In a more placated but still contemptuous tone.) Goils waitin' for yuh, huh? Aw, hell! Dat's all tripe. Dey don't wait for noone. Dey'd double-cross yuh for a nickel. Dey're all tarts, get me? Treat 'em rough, dat's me. To hell wit 'em. Tarts, dat's what, de whole bunch of 'em."
+        },
+        {
+          "zh": "扬克——（极为藐视地）闭嘴，你这个讨厌的笨蛋！你从哪里学到那些废话的？家？家，去它的！我来给你搞个家！我要揍死你！家！叫家见鬼去吧！你从哪里学来那些废话的？这就是家，知道吗？你要家干什么？（得意洋洋地）当我还是个小娃娃的时候，我就离家出走了。能逃走就太高兴啦，我就是那样。对我来说，家就是挨揍，没有别的。不过你可以拿你的衬衫来打赌，从那以后还没有人打过我！你们中哪一个人想来试试？嘿！我想没有吧。（带着一种更为平和的、但依然傲慢的腔调）姑娘们在等你，哈？哦，见鬼！那全是胡说八道。她们不会等任何人。她们会为了一枚五分镍币就出卖你。她们全都是婊子，懂我的意思吗？要粗暴地对待她们，我就是那么干的。见她们的鬼去。婊子，就是那么回事，她们全都是那一号的。",
+          "en": "LONG—(Very drunk, jumps on a bench excitedly, gesticulating with a bottle in his hand.) Listen 'ere, Comrades! Yank 'ere is right. 'E says this 'ere stinkin' ship is our 'ome. And 'e says as 'ome is 'ell. And 'e’s right! This is 'ell. We lives in 'ell, Comrades—and right enough we'll die in it. (Raging.) And who's ter blame, I arsks yer? We ain't. We wasn't born this rotten way. All men is born free and ekal. That's in the bleedin' Bible, maties. But what d'they care for the Bible—them lazy, bloated swine what travels first cabin? Them's the ones. They dragged us down 'til we're on'y wage slaves in the bowels of a bloody ship, sweatin’, burnin' up, eatin' coal dust! Hit's them's ter blame—the damned capitalist clarss! (There had been a gradual murmur of contemptuous resentment rising among the men until now he is interrupted by a storm of catcalls, hisses, boos, hard laughter.)"
+        },
+        {
+          "zh": "朗——（烂醉如泥，兴奋地跳上一条长凳，手里拿着一个酒瓶子打着手势）听着，同志们！扬克说得对。他说这艘发臭的船就是我们的家。他还说，家就是地狱。他说对啦！这里就是地狱。我们活在地狱里，同志们——的确，我们也将死在这里。（发怒）我问你们，这该怪谁呢？不能怪到我们头上。我们不是一出生就这么差劲的。人人生而自由、平等。兄弟们，那是狗日的《圣经》里的话。但是那些坐头等舱的、懒惰的肥猪们——他们会管《圣经》吗？就怪他们。他们把我们拖垮了，使我们只能在这艘该死的船舱里面当雇工，不停地流汗，受苦，吃煤灰！就怪他们——这群天杀的资产阶级！（人群中早已发出了一种既轻蔑又愤恨的嘀咕声，并渐渐高涨起来，到了这时，他的话被一阵猛烈的不满之声、嘘声、呸声、冷酷的笑声所打断）",
+          "en": "VOICES—Turn it off!"
+        },
+        {
+          "zh": "七嘴八舌的声音——闭上你的臭嘴！",
+          "en": "Shut up!"
+        },
+        {
+          "zh": "住嘴！",
+          "en": "Sit down!"
+        },
+        {
+          "zh": "坐下！",
+          "en": "Closa da face!"
+        },
+        {
+          "zh": "别摆出那副嘴脸！",
+          "en": "Tamn fool! (Etc.)"
+        },
+        {
+          "zh": "混蛋！（等等）",
+          "en": "YANK—(Standing up and glaring at Long.) Sit down before I knock yuh down! (Long makes haste to efface himself. Yank goes on contemptuously.) De Bible, huh? De Cap'tlist class, huh? Aw nix on dat Salvation Army-Socialist bull. Git a soapbox! Hire a hall! Come and be saved, huh? Jerk us to Jesus, huh? Aw g'wan! I've listened to lots of guys like you, see, Yuh're all wrong. Wanter know what I t'ink? Yuh ain't no good for noone. Yuh're de bunk. Yuh ain't got no noive, get me? Yuh're yellow, dat's what. Yellow, dat's you. Say! What's dem slobs in de foist cabin got to do wit us? We're better men dan dey are, ain't we? Sure! One of us guys could clean up de whole mob wit one mit. Put one of 'em down here for one watch in de stokehole, what'd happen? Dey'd carry him off on a stretcher. Dem boids don't amount to nothin’. Dey're just baggage. Who makes dis old tub run? Ain't it us guys? Well den, we belong, don't we? We belong and dey don't. Dat's all. (A loud chorus of approval. Yank goes on) As for dis bein' hell—aw, nuts! Yuh lost your noive, dat's what. Dis is a man's job, get me? It belongs. It runs dis tub. No stiffs need apply. But yuh're a stiff, see? Yuh're yellow, dat's you."
+        },
+        {
+          "zh": "扬克——（站起身来怒视着朗）坐下来，要不我就把你打个嘴啃泥！（朗赶紧让自己消失。扬克继续轻蔑地说着）《圣经》，哈？资产阶级，哈？不要听那种号称救世军的社会党的屁话。搞一个肥皂箱当演讲台！租一个礼堂！来了就能得救，哈？就能把我们拖到上帝那里去，哈？全是白费！像你们这帮人讲的话，我听得太多了，知道嘛，你们全都错了。想知道我的想法吗？你们都是饭桶。你们说的是废话。你们没有胆量，懂得我的意思吗？你们是胆小鬼，就这么回事。胆小鬼，就是你们这号人。嘿！头等舱里的那伙蠢人和我们有什么关系呢？我们比他们更好，是不是？当然啦！我们当中任何一个人一出手就能把那群混蛋修理一顿。把他们中的一个放到炉膛口这里值一次班，会怎么样？他们就得用担架把他抬走。那群鸟人不顶事。他们就是垃圾。谁在驾驶这艘旧船？难道不是我们吗？那么，我们有用，不是吗？我们有用，他们没用。就是这样。（大家异口同声地表示赞许。扬克继续说下去）说到这里是地狱——哦，放屁！你吓破了胆，就是这么回事。这是男人干的活，明白我的意思吗？这活顶用。它能开动这艘船。流浪汉干不了。可你就是一个流浪汉，懂吗？你是胆小鬼，你就是那种人。",
+          "en": "VOICES—(With a great hard pride in them.)"
+        },
+        {
+          "zh": "七嘴八舌的声音——（他们都带着强烈的自豪感）",
+          "en": "Righto!"
+        },
+        {
+          "zh": "对！",
+          "en": "A man's job!"
+        },
+        {
+          "zh": "男人干的活！",
+          "en": "Talk is cheap, Long."
+        },
+        {
+          "zh": "磨嘴皮子不费事，朗。",
+          "en": "He never could hold up his end."
+        },
+        {
+          "zh": "他从来都没有做好过自己分内的事。",
+          "en": "Divil take him!"
+        },
+        {
+          "zh": "见他的鬼去！",
+          "en": "Yank's right. We make it go."
+        },
+        {
+          "zh": "扬克说得对。是我们开动这艘船的。",
+          "en": "Py Gott, Yank say right ting!"
+        },
+        {
+          "zh": "上帝呀，扬克说得对！",
+          "en": "We don't need noone cryin' over us."
+        },
+        {
+          "zh": "我们不需要任何人为我们痛哭。",
+          "en": "Makin' speeches."
+        },
+        {
+          "zh": "演讲吧。",
+          "en": "Throw him out!"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一场",
+        "景——一艘横渡大西洋的班轮从纽约出发一个小时后，船上烧火工人们的前舱。船舱里四面都是一排排钢铁制成的狭小床铺，分上中下三层。船的后部有一个入口。那些床铺前面的地板上有一些长凳。房间里挤满了人，他们叫呀、骂呀、笑呀、唱呀——混乱而模糊的骚动声渐渐高涨，之后变得整齐一致而意味深长——就像笼中困兽那猛烈而无奈的反抗。几乎所有的人都喝醉了。人们依次传着一瓶瓶酒。所有的人都身穿粗棉布裤子，脚踩笨重、丑陋的鞋子。有些人穿着汗衫，但大多数人都是打着赤膊。",
+        "本剧中的这一场戏或其他诸场戏的处理方法绝不应该过于写实。我们追求的效果是一个处于船腹中的局促空间，四周被白色的钢条所禁锢。一排排的床铺和支撑它们的立柱相互交叉，像一个笼子的钢铁构架似的。他们头上的天花板压得很低。他们都无法挺立站直。因为铲煤，他们背部和肩部的肌肉变得过于发达，这让他们会自然地摆出弯腰弓背的姿态。而这低沉的天花板让这种姿态越发明显。这群工人应该和那些图片中所设想的尼安得特穴居人很相像。所有人的胸脯上都长满了毛，长长的双臂孔武有力，他们那凶狠、愤恨的小眼睛上面长着低低的、渐渐脱落的眉毛。这些人代表了所有的文明的白种人，他们都很相像，只是在头发、皮肤和眼睛的颜色上有着细微的差别。",
+        "在一阵喧闹声中，幕布拉开了。扬克坐在前台。他看起来好像要比其他人更魁梧、更凶狠、更好斗、更强健、更自信。他们尊重他那超群的体力——是出于畏惧而不得不表示的那种尊重。而他也向他们展示了如何表现自我，对他们的身份做出了终极阐释，代表了他们发展到极致时的个性。七嘴八舌的声音——你们给我喝一口！",
+        "喝上一口！",
+        "致敬！",
+        "祝你健康！",
+        "干杯！",
+        "像高贵的人那样喝醉，上帝让你死去！",
+        "就这样！",
+        "祝你好运！",
+        "该死的东西，把那酒瓶递回来！",
+        "灌死他！",
+        "嗨，蛤蟆似的法国佬！你死哪儿去了？",
+        "图赖讷。",
+        "上帝啊，我要打烂他的下巴！",
+        "詹金斯——那个水手长——是头烂猪——",
+        "警察逮住了他——然后我就跑掉了——",
+        "我还是更喜欢啤酒。喝了头不晕。",
+        "我说，一个婊子！她抢了我的东西——",
+        "让她们全都见鬼去！",
+        "你是个没人性的骗子！",
+        "再说一遍！",
+        "（舞台上一阵骚乱。两个将要打起架来的人被拉开了）现在不许打架！",
+        "今晚——",
+        "看看谁是最牛的人！",
+        "残暴的荷兰佬！",
+        "今晚去船头空地上。",
+        "我赌荷兰佬赢。",
+        "他很能打的，我告诉你！",
+        "闭嘴，意大利佬！",
+        "老兄，不要打架。我们都是好朋友，对吧？",
+        "（一个人开始大声唱起来）",
+        "“啤酒啊！啤酒啊！让人叫好的啤酒啊！",
+        "在这里把你们自己灌个饱吧。”",
+        "扬克——（似乎是第一次注意到他周边的喧嚣声，让人害怕地转过身来——语气轻蔑而威严）“都不要吵了！你们从哪里搞来的啤酒？啤酒，该死！啤酒是给姑娘们喝的——还有荷兰佬。我要喝就喝点烈的！你们哪个家伙给我来一口。（那群家伙急切地递上了几瓶酒。他接过一瓶酒，猛喝了一大口；然后把酒瓶抓在手里，挑衅地瞪着酒瓶的主人，瓶主忙不迭地默许扬克拿他的酒瓶，说道）“得，扬克。拿着吧，再来一口。”（扬克又一次傲慢地转身背对人群。出现了一阵尴尬的沉默。随后——）",
+        "七嘴八舌的声音——我们肯定过了海岬。船正朝海岬驶去。还要在地狱里受六天的罪——然后才是南安普敦。上帝啊，我希望有人替我打头班！晕船了，荷兰佬？喝光，别去管它！你的瓶子里是什么酒？杜松子酒。那是黑鬼喝的酒。苦艾酒吗？那是添加了麻醉剂的。你喝了会头晕的，法国佬！猪猡！威士忌，那才好！帕迪在哪儿？睡着了。唱那首威士忌歌曲给我们听，帕迪。（他们全都转身望着一个干瘪的爱尔兰老头，他喝得烂醉，正坐在前面的长凳上打瞌睡。他的脸长得极像猴子，他的那双小眼睛里满是那种动物的悲伤、坚忍的痛苦神情）唱那首歌吧，爱尔兰的卡鲁索！（注：“卡鲁索”为意大利歌王）他老了。那酒他受不了。他醉得太厉害了。",
+        "帕迪——（四下眨巴眼睛，愤恨地站起身来，摇晃着，紧紧抓住一张床铺的边缘）我从来没有醉到不能唱歌。只有当我对这个世界毫无感觉的时候，才打算不唱歌。（带着一种悲伤的蔑视）《威士忌，约翰尼》，你们要听吗？一首船夫曲，你们要听吗？像你们这群丑八怪居然想听歌，真是怪哉，上帝救救你们吧。但这无关紧要。（他开始用一种微弱的、带鼻音的、令人悲伤的腔调唱了起来）",
+        "啊，威士忌是男人的生命！",
+        "威士忌！啊，约翰尼！（唱到这句时，他们全都一起唱了起来）",
+        "威士忌是给我的约翰尼喝的！（又齐声合唱）",
+        "啊，威士忌使我的老头发狂！",
+        "威士忌！啊，约翰尼！",
+        "威士忌是给我的约翰尼喝的！",
+        "扬克——（又一次轻蔑地转过身来）哦，该死！别唱那帆船时代的古老玩意了！所有的胡说八道全都过时了，知道吗？你也过时了，你这该死的老竖琴（注：竖琴为爱尔兰特产，指代爱尔兰人），只是你不知道罢了。放轻松，懂吧。让我们歇一下。别再大声乱唱了。（带着一种愤世嫉俗的冷笑）你没看到我正在思考吗？",
+        "大伙——（跟着他重复了一遍那个词，带着同样的讽刺意味）思考！（这个众口同声说出的词带有一种响亮刺耳的金属音质，就好像他们的喉咙是留声机的喇叭似的。接着是一片冷酷无情、令人害怕的哄堂大笑）",
+        "七嘴八舌的声音——别伤脑筋了，扬克。",
+        "哎呀，你会头疼的！",
+        "恰好有一样——这个字眼和喝猫尿倒是押韵！",
+        "哈，哈，哈！",
+        "喝猫尿，别思考！",
+        "喝猫尿，别思考！（大家异口同声地唱起了这个叠句，并在地板上跺脚，挥拳敲击着长凳）",
+        "扬克——（对着酒瓶喝了一大口——和蔼可亲地）好啦。别吵啦。我还是头一次听见你们讲话。（喧嚣声平息下来了。一个喝得烂醉的、多愁善感的男高音开始唱了起来）“远远地在加拿大，",
+        "远远地隔着大海，",
+        "有一位女郎痴痴地等待",
+        "要跟我成家——”",
+        "扬克——（极为藐视地）闭嘴，你这个讨厌的笨蛋！你从哪里学到那些废话的？家？家，去它的！我来给你搞个家！我要揍死你！家！叫家见鬼去吧！你从哪里学来那些废话的？这就是家，知道吗？你要家干什么？（得意洋洋地）当我还是个小娃娃的时候，我就离家出走了。能逃走就太高兴啦，我就是那样。对我来说，家就是挨揍，没有别的。不过你可以拿你的衬衫来打赌，从那以后还没有人打过我！你们中哪一个人想来试试？嘿！我想没有吧。（带着一种更为平和的、但依然傲慢的腔调）姑娘们在等你，哈？哦，见鬼！那全是胡说八道。她们不会等任何人。她们会为了一枚五分镍币就出卖你。她们全都是婊子，懂我的意思吗？要粗暴地对待她们，我就是那么干的。见她们的鬼去。婊子，就是那么回事，她们全都是那一号的。",
+        "朗——（烂醉如泥，兴奋地跳上一条长凳，手里拿着一个酒瓶子打着手势）听着，同志们！扬克说得对。他说这艘发臭的船就是我们的家。他还说，家就是地狱。他说对啦！这里就是地狱。我们活在地狱里，同志们——的确，我们也将死在这里。（发怒）我问你们，这该怪谁呢？不能怪到我们头上。我们不是一出生就这么差劲的。人人生而自由、平等。兄弟们，那是狗日的《圣经》里的话。但是那些坐头等舱的、懒惰的肥猪们——他们会管《圣经》吗？就怪他们。他们把我们拖垮了，使我们只能在这艘该死的船舱里面当雇工，不停地流汗，受苦，吃煤灰！就怪他们——这群天杀的资产阶级！（人群中早已发出了一种既轻蔑又愤恨的嘀咕声，并渐渐高涨起来，到了这时，他的话被一阵猛烈的不满之声、嘘声、呸声、冷酷的笑声所打断）",
+        "七嘴八舌的声音——闭上你的臭嘴！",
+        "住嘴！",
+        "坐下！",
+        "别摆出那副嘴脸！",
+        "混蛋！（等等）",
+        "扬克——（站起身来怒视着朗）坐下来，要不我就把你打个嘴啃泥！（朗赶紧让自己消失。扬克继续轻蔑地说着）《圣经》，哈？资产阶级，哈？不要听那种号称救世军的社会党的屁话。搞一个肥皂箱当演讲台！租一个礼堂！来了就能得救，哈？就能把我们拖到上帝那里去，哈？全是白费！像你们这帮人讲的话，我听得太多了，知道嘛，你们全都错了。想知道我的想法吗？你们都是饭桶。你们说的是废话。你们没有胆量，懂得我的意思吗？你们是胆小鬼，就这么回事。胆小鬼，就是你们这号人。嘿！头等舱里的那伙蠢人和我们有什么关系呢？我们比他们更好，是不是？当然啦！我们当中任何一个人一出手就能把那群混蛋修理一顿。把他们中的一个放到炉膛口这里值一次班，会怎么样？他们就得用担架把他抬走。那群鸟人不顶事。他们就是垃圾。谁在驾驶这艘旧船？难道不是我们吗？那么，我们有用，不是吗？我们有用，他们没用。就是这样。（大家异口同声地表示赞许。扬克继续说下去）说到这里是地狱——哦，放屁！你吓破了胆，就是这么回事。这是男人干的活，明白我的意思吗？这活顶用。它能开动这艘船。流浪汉干不了。可你就是一个流浪汉，懂吗？你是胆小鬼，你就是那种人。",
+        "七嘴八舌的声音——（他们都带着强烈的自豪感）",
+        "对！",
+        "男人干的活！",
+        "磨嘴皮子不费事，朗。",
+        "他从来都没有做好过自己分内的事。",
+        "见他的鬼去！",
+        "扬克说得对。是我们开动这艘船的。",
+        "上帝呀，扬克说得对！",
+        "我们不需要任何人为我们痛哭。",
+        "演讲吧。"
+      ],
+      "en_paragraphs": [
+        "SCENE I",
+        "SCENE—The firemen's forecastle of a transatlantic liner an hour after sailing from New York for the voyage across. Tiers of narrow, steel bunks, three deep, on all sides. An entrance in rear. Benches on the floor before the bunks. The room is crowded with men, shouting, cursing, laughing, singing—a confused, inchoate uproar swelling into a sort of unity, a meaning—the bewildered, furious, baffled defiance of a beast in a cage. Nearly all the men are drunk. Many bottles are passed from hand to hand. All are dressed in dungaree pants, heavy ugly shoes. Some wear singlets, but the majority are stripped to the waist.",
+        "The treatment of this scene, or of any other scene in the play, should by no means be naturalistic. The effect sought after is a cramped space in the bowels of a ship, imprisoned by white steel. The lines of bunks, the uprights supporting them, cross each other like the steel framework of a cage. The ceiling crushes down upon the men's heads. They cannot stand upright. This accentuates the natural stooping posture which shovelling coal and the resultant over-development of back and shoulder muscles have given them. The men themselves should resemble those pictures in which the appearance of Neanderthal Man is guessed at. All are hairy-chested, with long arms of tremendous power, and low, receding brows above their small, fierce, resentful eyes. All the civilized white races are represented, but except for the slight differentiation in color of hair, skin, eyes, all these men are alike.",
+        "The curtain rises on a tumult of sound. YANK is seated in the foreground. He seems broader, fiercer, more truculent, more powerful, more sure of himself than the rest. They respect his superior strength—the grudging respect of fear. Then, too, he represents to them a self-expression, the very last word in what they are, their most highly developed individual. VOICES—Gif me trink dere, you!",
+        "'Ave a wet!",
+        "Salute!",
+        "Gesundheit!",
+        "Skoal!",
+        "Drunk as a lord, God stiffen you!",
+        "Here's how!",
+        "Luck!",
+        "Pass back that bottle, damn you!",
+        "Pourin' it down his neck!",
+        "Ho, Froggy! Where the devil have you been?",
+        "La Touraine.",
+        "I hit him smash in yaw, py Gott!",
+        "Jenkins—the First—he's a rotten swine—",
+        "And the coppers nabbed him—and I run—",
+        "I like peer better. It don't pig head gif you.",
+        "A slut, I'm sayin'! She robbed me aslape—",
+        "To hell with 'em all!",
+        "You're a bloody liar!",
+        "Say dot again!",
+        "(Commotion. Two men about to fight are pulled apart.) No scrappin' now!",
+        "To-night—",
+        "See who's the best man!",
+        "Bloody Dutchman!",
+        "To-night on the for'ard square.",
+        "I'll bet on Dutchy.",
+        "He packa da wallop, I tella you!",
+        "Shut up, Wop!",
+        "No fightin’, maties. We're all chums, ain't we?",
+        "(A voice starts bawling a song.)",
+        "\"Beer, beer, glorious beer!",
+        "Fill yourselves right up to here.”",
+        "YANK—(For the first time seeming to take notice of the uproar about him, turns around threateningly—in a tone of contemptuous authority. ) \"Choke off dat noise! Where d'yuh get dat beer stuff? Beer, hell! Beer's for goils—and Dutchmen. Me for somep'n wit a kick to it! Gimme a drink, one of youse guys. (Several bottles are eagerly offered. He takes a tremendous gulp at one of them; then, keeping the bottle in his hand, glares belligerently at the owner, who hastens to acquiesce in this robbery by saying:) All righto, Yank. Keep it and have another.” (Yank contemptuously turns his back on the crowd again. For a second there is an embarrassed silence. Then—)",
+        "VOICES—We must be passing the Hook. She's beginning to roll to it. Six days in hell—and then Southampton. Py Yesus, I vish somepody take my first vatch for me! Gittin' seasick, Square-head? Drink up and forget it! What's in your bottle? Gin. Dot's nigger trink. Absinthe? It's doped. You'll go off your chump, Froggy! Cochon! Whiskey, that's the ticket! Where's Paddy? Going asleep. Sing us that whiskey song, Paddy. (They all turn to an old, wizened Irishman who is dozing, very drunk, on the benches forward. His face is extremely monkey-like with all the sad, patient pathos of that animal in his small eyes.) Singa da song, Caruso Pat! He's gettin' old. The drink is too much for him. He's too drunk.",
+        "PADDY—(Blinking about him, starts to his feet resentfully, swaying, holding on to the edge of a bunk.) I'm never too drunk to sing. 'Tis only when I'm dead to the world I'd be wishful to sing at all. (With a sort of sad contempt. ) \"Whiskey Johnny,\" ye want? A chanty, ye want? Now that's a queer wish from the ugly like of you, God help you. But no matther. (He starts to sing in a thin, nasal, doleful tone:)",
+        "Oh, whiskey is the life of man!",
+        "Whiskey! O Johnny! (They all join in on this. )",
+        "Whiskey for my Johnny! (Again chorus)",
+        "Oh, whiskey drove my old man mad!",
+        "Whiskey! O Johnny!",
+        "Whiskey for my Johnny!",
+        "YANK—(Again turning around scornfully.) Aw hell! Nix on dat old sailing ship stuff! All dat bull's dead, see? And you're dead, too, yuh damned old Harp, on'y yuh don't know it. Take it easy, see. Give us a rest. Nix on de loud noise. (With a cynical grin. ) Can't youse see I'm tryin' to t'ink?",
+        "ALL—(Repeating the word after him as one with same cynical amused mockery. ) Think! (The chorused word has a brazen metallic quality as if their throats were phonograph horns. It is followed by a general uproar of hard, barking laughter.)",
+        "VOICES—Don't be cracking your head wid ut, Yank.",
+        "You gat headache, py yingo!",
+        "One thing about it—it rhymes with drink!",
+        "Ha, ha, ha!",
+        "Drink, don't think!",
+        "Drink, don't think! (A whole chorus of voices has taken up this refrain, stamping on the floor, pounding on the benches with fists.)",
+        "YANK—(Taking a gulp from his bottle—good-naturedly.) Aw right. Can de noise. I got yuh de foist time. (The uproar subsides. A very drunken sentimental tenor begins to sing:) \"Far away in Canada,",
+        "Far across the sea,",
+        "There's a lass who fondly waits",
+        "Making a home for me—”",
+        "YANK—(Fiercely contemptuous. ) Shut up, yuh lousey boob! Where d'yuh get dat tripe? Home? Home, hell! I'll make a home for yuh! I'll knock yuh dead. Home! T'hell wit home! Where d'yuh get dat tripe? Dis is home, see? What d'yuh want wit home? (Proudly. ) I runned away from mine when I was a kid. On'y too glad to beat it, dat was me. Home was lickings for me, dat's all. But yuh can bet your shoit noone ain't never licked me since! Wanter try it, any of youse? Huh! I guess not. (In a more placated but still contemptuous tone.) Goils waitin' for yuh, huh? Aw, hell! Dat's all tripe. Dey don't wait for noone. Dey'd double-cross yuh for a nickel. Dey're all tarts, get me? Treat 'em rough, dat's me. To hell wit 'em. Tarts, dat's what, de whole bunch of 'em.",
+        "LONG—(Very drunk, jumps on a bench excitedly, gesticulating with a bottle in his hand.) Listen 'ere, Comrades! Yank 'ere is right. 'E says this 'ere stinkin' ship is our 'ome. And 'e says as 'ome is 'ell. And 'e’s right! This is 'ell. We lives in 'ell, Comrades—and right enough we'll die in it. (Raging.) And who's ter blame, I arsks yer? We ain't. We wasn't born this rotten way. All men is born free and ekal. That's in the bleedin' Bible, maties. But what d'they care for the Bible—them lazy, bloated swine what travels first cabin? Them's the ones. They dragged us down 'til we're on'y wage slaves in the bowels of a bloody ship, sweatin’, burnin' up, eatin' coal dust! Hit's them's ter blame—the damned capitalist clarss! (There had been a gradual murmur of contemptuous resentment rising among the men until now he is interrupted by a storm of catcalls, hisses, boos, hard laughter.)",
+        "VOICES—Turn it off!",
+        "Shut up!",
+        "Sit down!",
+        "Closa da face!",
+        "Tamn fool! (Etc.)",
+        "YANK—(Standing up and glaring at Long.) Sit down before I knock yuh down! (Long makes haste to efface himself. Yank goes on contemptuously.) De Bible, huh? De Cap'tlist class, huh? Aw nix on dat Salvation Army-Socialist bull. Git a soapbox! Hire a hall! Come and be saved, huh? Jerk us to Jesus, huh? Aw g'wan! I've listened to lots of guys like you, see, Yuh're all wrong. Wanter know what I t'ink? Yuh ain't no good for noone. Yuh're de bunk. Yuh ain't got no noive, get me? Yuh're yellow, dat's what. Yellow, dat's you. Say! What's dem slobs in de foist cabin got to do wit us? We're better men dan dey are, ain't we? Sure! One of us guys could clean up de whole mob wit one mit. Put one of 'em down here for one watch in de stokehole, what'd happen? Dey'd carry him off on a stretcher. Dem boids don't amount to nothin’. Dey're just baggage. Who makes dis old tub run? Ain't it us guys? Well den, we belong, don't we? We belong and dey don't. Dat's all. (A loud chorus of approval. Yank goes on) As for dis bein' hell—aw, nuts! Yuh lost your noive, dat's what. Dis is a man's job, get me? It belongs. It runs dis tub. No stiffs need apply. But yuh're a stiff, see? Yuh're yellow, dat's you.",
+        "VOICES—(With a great hard pride in them.)",
+        "Righto!",
+        "A man's job!",
+        "Talk is cheap, Long.",
+        "He never could hold up his end.",
+        "Divil take him!",
+        "Yank's right. We make it go.",
+        "Py Gott, Yank say right ting!",
+        "We don't need noone cryin' over us.",
+        "Makin' speeches.",
+        "Throw him out!"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "毛猿",
-    "尤金·奥尼尔（美）著"
-  ],
-  "en_paragraphs": [
-    "Eugene O'Neill",
-    "The Hairy Ape",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n毛猿\n\n尤金·奥尼尔（美）著",
-  "en_text": "Eugene O'Neill\n\nThe Hairy Ape\n\n北京 Beijing"
+  ]
 }

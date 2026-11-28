@@ -4,251 +4,520 @@
   "title_en": "永不凋谢的紫罗兰——英美爱情诗歌选",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# 1. Sister, Awake!"
+      "chapter_idx": 1,
+      "title_zh": "序言",
+      "title_en": "1. Sister, Awake!",
+      "pairs": [
+        {
+          "zh": "# 序言",
+          "en": "# 1. Sister, Awake!"
+        },
+        {
+          "zh": "爱情是什么？爱情是两性间一种难以名状而又魅力无限的情结。它有时是健康的，有时是病态的；有时在皆大欢喜中让你获得大满足，有时在刻骨铭心的悲痛中铸成人生的大痛苦。试想一下：你一片痴情爱上一位异性，这段经历消耗你好几个年头的生命，到头来却发现自己付出的爱像水一样白白流失。她（或他）受某种陈腐观念的束缚，不敢接受你虔诚奉献的玫瑰，或者根本就麻木不仁，不珍惜你情感的价值，这时你心里是怎样的滋味？你会不会痛心疾首，像《瞎子吃下许多苍蝇》的作者那样，用刻薄的语言来诅咒你的爱人？如果你这样做了，先不论你的认识是否有失偏颇，你已经有了自己的关于“爱情是什么”的答案了。",
+          "en": "——Anonym"
+        },
+        {
+          "zh": "不错，人类最复杂的情感莫过于爱情了！难怪世世代代的文人骚客总要围绕这个主题喋喋不休，再三宣称它是文学永恒的主题。他们不断描绘爱情的情状，不惜引用自己的隐私说事，无奈仍揭不开爱情的谜底。但在这种徒劳的探索中，人类的文学宝库却增添了许多闪光的诗篇，如马韦尔的《致害羞的情人》，彭斯的《一朵红红的玫瑰》，爱伦·坡的《安娜贝尔·莉》，普拉斯的《对手》，等等。",
+          "en": "Sister, awake, close not your eyes!"
+        },
+        {
+          "zh": "2000年，上海一家出版社出版过我编译的英美爱情诗歌选集。现我以那个本子为基础，增添必要的篇什，以加强这一类别的作品在文学史意义上的系统性。不敢说英美两国最优秀的爱情诗篇在这里已一览无余，但窥豹之用一定还是有的。至于书名，就叫作《永不凋谢的紫罗兰》吧，因为紫罗兰是一种神秘而优雅的爱情之花，据说还是维纳斯女神的眼泪幻化而成的。",
+          "en": "The day her light discloses,"
+        },
+        {
+          "zh": "译文会有诸多不如意处，好在原文也一同印出，方便读者直接通过原文欣赏诗歌的美，并对我的译文提出指正。",
+          "en": "And the bright morning doth arise,"
+        },
+        {
+          "zh": "陈才宇 2017年元月",
+          "en": "Out of her bed of roses."
+        },
+        {
+          "zh": "于杭州寓所",
+          "en": "See, the clear sun, the world's bright eye,"
+        },
+        {
+          "zh": "",
+          "en": "In at our window peeping,"
+        },
+        {
+          "zh": "",
+          "en": "Lo, how he blusheth to espy"
+        },
+        {
+          "zh": "",
+          "en": "Us idle wenches sleeping!"
+        },
+        {
+          "zh": "",
+          "en": "Therefore awake, make haste, I say,"
+        },
+        {
+          "zh": "",
+          "en": "And let us, without staying,"
+        },
+        {
+          "zh": "",
+          "en": "All in our gowns of green so gay"
+        },
+        {
+          "zh": "",
+          "en": "Into the Park a maying!"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 序言",
+        "爱情是什么？爱情是两性间一种难以名状而又魅力无限的情结。它有时是健康的，有时是病态的；有时在皆大欢喜中让你获得大满足，有时在刻骨铭心的悲痛中铸成人生的大痛苦。试想一下：你一片痴情爱上一位异性，这段经历消耗你好几个年头的生命，到头来却发现自己付出的爱像水一样白白流失。她（或他）受某种陈腐观念的束缚，不敢接受你虔诚奉献的玫瑰，或者根本就麻木不仁，不珍惜你情感的价值，这时你心里是怎样的滋味？你会不会痛心疾首，像《瞎子吃下许多苍蝇》的作者那样，用刻薄的语言来诅咒你的爱人？如果你这样做了，先不论你的认识是否有失偏颇，你已经有了自己的关于“爱情是什么”的答案了。",
+        "不错，人类最复杂的情感莫过于爱情了！难怪世世代代的文人骚客总要围绕这个主题喋喋不休，再三宣称它是文学永恒的主题。他们不断描绘爱情的情状，不惜引用自己的隐私说事，无奈仍揭不开爱情的谜底。但在这种徒劳的探索中，人类的文学宝库却增添了许多闪光的诗篇，如马韦尔的《致害羞的情人》，彭斯的《一朵红红的玫瑰》，爱伦·坡的《安娜贝尔·莉》，普拉斯的《对手》，等等。",
+        "2000年，上海一家出版社出版过我编译的英美爱情诗歌选集。现我以那个本子为基础，增添必要的篇什，以加强这一类别的作品在文学史意义上的系统性。不敢说英美两国最优秀的爱情诗篇在这里已一览无余，但窥豹之用一定还是有的。至于书名，就叫作《永不凋谢的紫罗兰》吧，因为紫罗兰是一种神秘而优雅的爱情之花，据说还是维纳斯女神的眼泪幻化而成的。",
+        "译文会有诸多不如意处，好在原文也一同印出，方便读者直接通过原文欣赏诗歌的美，并对我的译文提出指正。",
+        "陈才宇 2017年元月",
+        "于杭州寓所"
+      ],
+      "en_paragraphs": [
+        "# 1. Sister, Awake!",
+        "——Anonym",
+        "Sister, awake, close not your eyes!",
+        "The day her light discloses,",
+        "And the bright morning doth arise,",
+        "Out of her bed of roses.",
+        "See, the clear sun, the world's bright eye,",
+        "In at our window peeping,",
+        "Lo, how he blusheth to espy",
+        "Us idle wenches sleeping!",
+        "Therefore awake, make haste, I say,",
+        "And let us, without staying,",
+        "All in our gowns of green so gay",
+        "Into the Park a maying!"
+      ]
     },
     {
-      "zh": "Contents",
-      "en": "——Anonym"
+      "chapter_idx": 2,
+      "title_zh": "第 2 章",
+      "title_en": "2. The Blind Eateth Many a Fly",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# 2. The Blind Eateth Many a Fly"
+        },
+        {
+          "zh": "",
+          "en": "——Anonym"
+        },
+        {
+          "zh": "",
+          "en": "Look well about, ye that lovers be;"
+        },
+        {
+          "zh": "",
+          "en": "Let not your lustes lead you to dotage."
+        },
+        {
+          "zh": "",
+          "en": "Be not enamored on all things that ye see——"
+        },
+        {
+          "zh": "",
+          "en": "Samson the fort and Solomon the sage,"
+        },
+        {
+          "zh": "",
+          "en": "Deceived were, for all their great corage."
+        },
+        {
+          "zh": "",
+          "en": "Men deem it right, that they see with eye——"
+        },
+        {
+          "zh": "",
+          "en": "Beware, therefore: the blind eateth many a fly."
+        },
+        {
+          "zh": "",
+          "en": "I mean, of women, for all their cheeres quaint,"
+        },
+        {
+          "zh": "",
+          "en": "Trust them not too much——their troth is but geason."
+        },
+        {
+          "zh": "",
+          "en": "The fairest outward well can they paint;"
+        },
+        {
+          "zh": "",
+          "en": "Their steadfastness endureth but a season,"
+        },
+        {
+          "zh": "",
+          "en": "For they feign friendliness and worken treason."
+        },
+        {
+          "zh": "",
+          "en": "And for they are changeable naturally,"
+        },
+        {
+          "zh": "",
+          "en": "What wight alive trusteth on their cheers,"
+        },
+        {
+          "zh": "",
+          "en": "Shall have at last his guerdon and his meed,"
+        },
+        {
+          "zh": "",
+          "en": "For women can shave nearer than razors or shears."
+        },
+        {
+          "zh": "",
+          "en": "All is not gold that shineth——men, take heed."
+        },
+        {
+          "zh": "",
+          "en": "Their gall is hid under a sugared weed."
+        },
+        {
+          "zh": "",
+          "en": "It is full quaint their fantasy to espy."
+        },
+        {
+          "zh": "",
+          "en": "Though all the world do its busy cure"
+        },
+        {
+          "zh": "",
+          "en": "To make women stand in stableness,"
+        },
+        {
+          "zh": "",
+          "en": "It will not be, it is against nature:"
+        },
+        {
+          "zh": "",
+          "en": "The world is done when they lack doubleness,"
+        },
+        {
+          "zh": "",
+          "en": "For they can laugh and love not——this is express."
+        },
+        {
+          "zh": "",
+          "en": "To trust on them, it is but fantasy."
+        },
+        {
+          "zh": "",
+          "en": "Women of kinde have conditions three:"
+        },
+        {
+          "zh": "",
+          "en": "The first is they be full of deceit;"
+        },
+        {
+          "zh": "",
+          "en": "To spin also is theire property;"
+        },
+        {
+          "zh": "",
+          "en": "And women have a wonderful conceit."
+        },
+        {
+          "zh": "",
+          "en": "For they can weep oft, and all is a sleight,"
+        },
+        {
+          "zh": "",
+          "en": "And ever when they list, the tear is in the eye."
+        },
+        {
+          "zh": "",
+          "en": "In sooth to say, though all the earth so wan"
+        },
+        {
+          "zh": "",
+          "en": "Were parchment smooth, white, and scribable,"
+        },
+        {
+          "zh": "",
+          "en": "And the great sea that called is the ocean"
+        },
+        {
+          "zh": "",
+          "en": "Were turned into ink blacker than sable,"
+        },
+        {
+          "zh": "",
+          "en": "Every stick a pen, each man a scrivener able,"
+        },
+        {
+          "zh": "",
+          "en": "Not could they then write woman's treachery."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# 2. The Blind Eateth Many a Fly",
+        "——Anonym",
+        "Look well about, ye that lovers be;",
+        "Let not your lustes lead you to dotage.",
+        "Be not enamored on all things that ye see——",
+        "Samson the fort and Solomon the sage,",
+        "Deceived were, for all their great corage.",
+        "Men deem it right, that they see with eye——",
+        "Beware, therefore: the blind eateth many a fly.",
+        "I mean, of women, for all their cheeres quaint,",
+        "Trust them not too much——their troth is but geason.",
+        "The fairest outward well can they paint;",
+        "Their steadfastness endureth but a season,",
+        "For they feign friendliness and worken treason.",
+        "And for they are changeable naturally,",
+        "What wight alive trusteth on their cheers,",
+        "Shall have at last his guerdon and his meed,",
+        "For women can shave nearer than razors or shears.",
+        "All is not gold that shineth——men, take heed.",
+        "Their gall is hid under a sugared weed.",
+        "It is full quaint their fantasy to espy.",
+        "Though all the world do its busy cure",
+        "To make women stand in stableness,",
+        "It will not be, it is against nature:",
+        "The world is done when they lack doubleness,",
+        "For they can laugh and love not——this is express.",
+        "To trust on them, it is but fantasy.",
+        "Women of kinde have conditions three:",
+        "The first is they be full of deceit;",
+        "To spin also is theire property;",
+        "And women have a wonderful conceit.",
+        "For they can weep oft, and all is a sleight,",
+        "And ever when they list, the tear is in the eye.",
+        "In sooth to say, though all the earth so wan",
+        "Were parchment smooth, white, and scribable,",
+        "And the great sea that called is the ocean",
+        "Were turned into ink blacker than sable,",
+        "Every stick a pen, each man a scrivener able,",
+        "Not could they then write woman's treachery."
+      ]
     },
     {
-      "zh": "目录",
-      "en": "Sister, awake, close not your eyes!"
+      "chapter_idx": 3,
+      "title_zh": "第 3 章",
+      "title_en": "3. The Bird Rondel",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# 3. The Bird Rondel"
+        },
+        {
+          "zh": "",
+          "en": "——Geoffrey Chaucer"
+        },
+        {
+          "zh": "",
+          "en": "Now welcome, summer, with thy sunshine soft,"
+        },
+        {
+          "zh": "",
+          "en": "This wintry weather thou wilt overtake,"
+        },
+        {
+          "zh": "",
+          "en": "And drive away the night so long and black!"
+        },
+        {
+          "zh": "",
+          "en": "Saint Valentine, thou who art crowned aloft,"
+        },
+        {
+          "zh": "",
+          "en": "The little birds are signing for thy sake:"
+        },
+        {
+          "zh": "",
+          "en": "This wintry weather thou wilt overtake."
+        },
+        {
+          "zh": "",
+          "en": "They have good reason to be glad, and oft,"
+        },
+        {
+          "zh": "",
+          "en": "Since each has found his mate in bush and brake."
+        },
+        {
+          "zh": "",
+          "en": "O blissful they sing when they awake:"
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# 3. The Bird Rondel",
+        "——Geoffrey Chaucer",
+        "Now welcome, summer, with thy sunshine soft,",
+        "This wintry weather thou wilt overtake,",
+        "And drive away the night so long and black!",
+        "Saint Valentine, thou who art crowned aloft,",
+        "The little birds are signing for thy sake:",
+        "This wintry weather thou wilt overtake.",
+        "They have good reason to be glad, and oft,",
+        "Since each has found his mate in bush and brake.",
+        "O blissful they sing when they awake:"
+      ]
     },
     {
-      "zh": "中文部分",
-      "en": "The day her light discloses,"
+      "chapter_idx": 4,
+      "title_zh": "第 4 章",
+      "title_en": "4. A Rondel of Merciless Beauty",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# 4. A Rondel of Merciless Beauty"
+        },
+        {
+          "zh": "",
+          "en": "——Geoffrey Chaucer"
+        },
+        {
+          "zh": "",
+          "en": "Your two great eyes will slay me suddenly;"
+        },
+        {
+          "zh": "",
+          "en": "Their beauty shakes me who was once serene;"
+        },
+        {
+          "zh": "",
+          "en": "Straight through my heart the wound is quick and keen."
+        },
+        {
+          "zh": "",
+          "en": "Only your word will heal the injury"
+        },
+        {
+          "zh": "",
+          "en": "To my hurt heart, whiled yet the wound is clean——"
+        },
+        {
+          "zh": "",
+          "en": "Their beauty shakes me who was once serene."
+        },
+        {
+          "zh": "",
+          "en": "Upon my word, I tell you faithfully"
+        },
+        {
+          "zh": "",
+          "en": "Through life and after death you are my queen;"
+        },
+        {
+          "zh": "",
+          "en": "For with my death the whole truth shall be seen."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# 4. A Rondel of Merciless Beauty",
+        "——Geoffrey Chaucer",
+        "Your two great eyes will slay me suddenly;",
+        "Their beauty shakes me who was once serene;",
+        "Straight through my heart the wound is quick and keen.",
+        "Only your word will heal the injury",
+        "To my hurt heart, whiled yet the wound is clean——",
+        "Their beauty shakes me who was once serene.",
+        "Upon my word, I tell you faithfully",
+        "Through life and after death you are my queen;",
+        "For with my death the whole truth shall be seen."
+      ]
     },
     {
-      "zh": "序言",
-      "en": "And the bright morning doth arise,"
-    },
-    {
-      "zh": "英国部分",
-      "en": "Out of her bed of roses."
-    },
-    {
-      "zh": "1 好妹妹，快醒醒",
-      "en": "See, the clear sun, the world's bright eye,"
-    },
-    {
-      "zh": "2 瞎子吃下许多苍蝇",
-      "en": "In at our window peeping,"
-    },
-    {
-      "zh": "3 鸟儿回旋曲",
-      "en": "Lo, how he blusheth to espy"
-    },
-    {
-      "zh": "4 无情美人回旋曲",
-      "en": "Us idle wenches sleeping!"
-    },
-    {
-      "zh": "5 冬青发新枝",
-      "en": "Therefore awake, make haste, I say,"
-    },
-    {
-      "zh": "6 我还能有何言",
-      "en": "And let us, without staying,"
-    },
-    {
-      "zh": "7 恳求你",
-      "en": "All in our gowns of green so gay"
-    },
-    {
-      "zh": "8 甘美的季节",
-      "en": "Into the Park a maying!"
-    },
-    {
-      "zh": "9 十四行诗第54首",
-      "en": ""
-    },
-    {
-      "zh": "10 十四行诗第75首",
-      "en": ""
-    },
-    {
-      "zh": "11 林中仙女答牧羊人",
-      "en": ""
-    },
-    {
-      "zh": "12 交易",
-      "en": ""
-    },
-    {
-      "zh": "13 他的狄安娜",
-      "en": ""
-    },
-    {
-      "zh": "14 戴菲妮娅",
-      "en": ""
-    },
-    {
-      "zh": "15 爱是一种病",
-      "en": ""
-    },
-    {
-      "zh": "16 如果这就是爱",
-      "en": ""
-    },
-    {
-      "zh": "17 痴情的牧羊人致爱人",
-      "en": ""
-    },
-    {
-      "zh": "18 春之歌",
-      "en": ""
-    },
-    {
-      "zh": "19 听！听！云雀",
-      "en": ""
-    },
-    {
-      "zh": "20 十四行诗第18首",
-      "en": ""
-    },
-    {
-      "zh": "21 十四行诗第129首",
-      "en": ""
-    },
-    {
-      "zh": "22 十四行诗第154首",
-      "en": ""
-    },
-    {
-      "zh": "23 她的脸上有一座花园",
-      "en": ""
-    },
-    {
-      "zh": "24 你并不美",
-      "en": ""
-    },
-    {
-      "zh": "25 千万别恋爱",
-      "en": ""
-    },
-    {
-      "zh": "26 春光",
-      "en": ""
-    },
-    {
-      "zh": "27 别再哭泣",
-      "en": ""
-    },
-    {
-      "zh": "28 歌",
-      "en": ""
-    },
-    {
-      "zh": "29 早安",
-      "en": ""
-    },
-    {
-      "zh": "30 太阳升起",
-      "en": ""
-    },
-    {
-      "zh": "31 离别赠言：说眼泪",
-      "en": ""
-    },
-    {
-      "zh": "32 离别赠言：莫悲伤",
-      "en": ""
-    },
-    {
-      "zh": "33 歌：致西丽娅",
-      "en": ""
-    },
-    {
-      "zh": "34 女人是男人的影子",
-      "en": ""
-    },
-    {
-      "zh": "35 总是衣冠楚楚",
-      "en": ""
-    },
-    {
-      "zh": "36 晨曲",
-      "en": ""
-    },
-    {
-      "zh": "37 我爱过一位美丽的姑娘",
-      "en": ""
-    },
-    {
-      "zh": "38 致少女：珍惜时光",
-      "en": ""
-    },
-    {
-      "zh": "39 砍樱桃枝",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第 5 章",
+      "title_en": "8. The Soote Season",
+      "pairs": [
+        {
+          "zh": "",
+          "en": "# 8. The Soote Season"
+        },
+        {
+          "zh": "",
+          "en": "——E. of Surrey"
+        },
+        {
+          "zh": "",
+          "en": "The soote season, that bud and bloom forth brings,"
+        },
+        {
+          "zh": "",
+          "en": "With green hath clad the hill and eke the vale;"
+        },
+        {
+          "zh": "",
+          "en": "The nightingale with feathers new she sings;"
+        },
+        {
+          "zh": "",
+          "en": "The turtle to her make hath told her tale."
+        },
+        {
+          "zh": "",
+          "en": "Summer is come, for every spray now springs;"
+        },
+        {
+          "zh": "",
+          "en": "The hart hath hung his old head on the pale;"
+        },
+        {
+          "zh": "",
+          "en": "The buck in brake his winter coat he flings,"
+        },
+        {
+          "zh": "",
+          "en": "The fishes float with new repairéd scale"
+        },
+        {
+          "zh": "",
+          "en": "The adder all her slough away she slings,"
+        },
+        {
+          "zh": "",
+          "en": "The swift swallow pursueth the flies small;"
+        },
+        {
+          "zh": "",
+          "en": "The busy bee her honey now she mings."
+        },
+        {
+          "zh": "",
+          "en": "Winter is worn, that was the flowers' bale."
+        },
+        {
+          "zh": "",
+          "en": "And thus I see among these pleasant things,"
+        },
+        {
+          "zh": "",
+          "en": "Each care decays, and yet my sorrow springs."
+        }
+      ],
+      "zh_paragraphs": [],
+      "en_paragraphs": [
+        "# 8. The Soote Season",
+        "——E. of Surrey",
+        "The soote season, that bud and bloom forth brings,",
+        "With green hath clad the hill and eke the vale;",
+        "The nightingale with feathers new she sings;",
+        "The turtle to her make hath told her tale.",
+        "Summer is come, for every spray now springs;",
+        "The hart hath hung his old head on the pale;",
+        "The buck in brake his winter coat he flings,",
+        "The fishes float with new repairéd scale",
+        "The adder all her slough away she slings,",
+        "The swift swallow pursueth the flies small;",
+        "The busy bee her honey now she mings.",
+        "Winter is worn, that was the flowers' bale.",
+        "And thus I see among these pleasant things,",
+        "Each care decays, and yet my sorrow springs."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "Contents",
-    "目录",
-    "中文部分",
-    "序言",
-    "英国部分",
-    "1 好妹妹，快醒醒",
-    "2 瞎子吃下许多苍蝇",
-    "3 鸟儿回旋曲",
-    "4 无情美人回旋曲",
-    "5 冬青发新枝",
-    "6 我还能有何言",
-    "7 恳求你",
-    "8 甘美的季节",
-    "9 十四行诗第54首",
-    "10 十四行诗第75首",
-    "11 林中仙女答牧羊人",
-    "12 交易",
-    "13 他的狄安娜",
-    "14 戴菲妮娅",
-    "15 爱是一种病",
-    "16 如果这就是爱",
-    "17 痴情的牧羊人致爱人",
-    "18 春之歌",
-    "19 听！听！云雀",
-    "20 十四行诗第18首",
-    "21 十四行诗第129首",
-    "22 十四行诗第154首",
-    "23 她的脸上有一座花园",
-    "24 你并不美",
-    "25 千万别恋爱",
-    "26 春光",
-    "27 别再哭泣",
-    "28 歌",
-    "29 早安",
-    "30 太阳升起",
-    "31 离别赠言：说眼泪",
-    "32 离别赠言：莫悲伤",
-    "33 歌：致西丽娅",
-    "34 女人是男人的影子",
-    "35 总是衣冠楚楚",
-    "36 晨曲",
-    "37 我爱过一位美丽的姑娘",
-    "38 致少女：珍惜时光",
-    "39 砍樱桃枝"
-  ],
-  "en_paragraphs": [
-    "# 1. Sister, Awake!",
-    "——Anonym",
-    "Sister, awake, close not your eyes!",
-    "The day her light discloses,",
-    "And the bright morning doth arise,",
-    "Out of her bed of roses.",
-    "See, the clear sun, the world's bright eye,",
-    "In at our window peeping,",
-    "Lo, how he blusheth to espy",
-    "Us idle wenches sleeping!",
-    "Therefore awake, make haste, I say,",
-    "And let us, without staying,",
-    "All in our gowns of green so gay",
-    "Into the Park a maying!"
-  ],
-  "zh_text": "# 第01章\n\nContents\n\n目录\n\n中文部分\n\n序言\n\n英国部分\n\n1 好妹妹，快醒醒\n\n2 瞎子吃下许多苍蝇\n\n3 鸟儿回旋曲\n\n4 无情美人回旋曲\n\n5 冬青发新枝\n\n6 我还能有何言\n\n7 恳求你\n\n8 甘美的季节\n\n9 十四行诗第54首\n\n10 十四行诗第75首\n\n11 林中仙女答牧羊人\n\n12 交易\n\n13 他的狄安娜\n\n14 戴菲妮娅\n\n15 爱是一种病\n\n16 如果这就是爱\n\n17 痴情的牧羊人致爱人\n\n18 春之歌\n\n19 听！听！云雀\n\n20 十四行诗第18首\n\n21 十四行诗第129首\n\n22 十四行诗第154首\n\n23 她的脸上有一座花园\n\n24 你并不美\n\n25 千万别恋爱\n\n26 春光\n\n27 别再哭泣\n\n28 歌\n\n29 早安\n\n30 太阳升起\n\n31 离别赠言：说眼泪\n\n32 离别赠言：莫悲伤\n\n33 歌：致西丽娅\n\n34 女人是男人的影子\n\n35 总是衣冠楚楚\n\n36 晨曲\n\n37 我爱过一位美丽的姑娘\n\n38 致少女：珍惜时光\n\n39 砍樱桃枝",
-  "en_text": "# 1. Sister, Awake!\n\n——Anonym\n\nSister, awake, close not your eyes!\n\nThe day her light discloses,\n\nAnd the bright morning doth arise,\n\nOut of her bed of roses.\n\nSee, the clear sun, the world's bright eye,\n\nIn at our window peeping,\n\nLo, how he blusheth to espy\n\nUs idle wenches sleeping!\n\nTherefore awake, make haste, I say,\n\nAnd let us, without staying,\n\nAll in our gowns of green so gay\n\nInto the Park a maying!"
+  ]
 }

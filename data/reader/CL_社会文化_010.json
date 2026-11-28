@@ -4,247 +4,852 @@
   "title_en": "高尔吉亚篇",
   "category": "社会文化经典",
   "author": "",
-  "pairs": [
+  "total_chapters": 3,
+  "chapters": [
     {
-      "zh": "版权页",
-      "en": "GORGIAS"
+      "chapter_idx": 1,
+      "title_zh": "高尔吉亚篇",
+      "title_en": "GORGIAS",
+      "pairs": [
+        {
+          "zh": "高尔吉亚篇",
+          "en": "GORGIAS"
+        },
+        {
+          "zh": "总序",
+          "en": "PERSONS OF THE DIALOGUE: CALLICLES; SOCRATES; CHAEREPHON; GORGIAS; POLUS"
+        },
+        {
+          "zh": "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+          "en": "Scene: The house of Callicles."
+        },
+        {
+          "zh": "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+          "en": "Callicles: The wise man, as the proverb says, is late for a fray, but not for a feast."
+        },
+        {
+          "zh": "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+          "en": "Socrates: And are we late for a feast?"
+        },
+        {
+          "zh": "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+          "en": "Cal: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things."
+        },
+        {
+          "zh": "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+          "en": "Soc: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora."
+        },
+        {
+          "zh": "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+          "en": "Chaerephon: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time."
+        },
+        {
+          "zh": "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。",
+          "en": "Cal: What is the matter, Chaerephon—does Socrates want to hear Gorgias?"
+        },
+        {
+          "zh": "",
+          "en": "Chaer: Yes, that was our intention in coming."
+        },
+        {
+          "zh": "",
+          "en": "Cal: Come into my house, then; for Gorgias is staying with me, and he shall exhibit to you."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Very good, Callicles; but will he answer our questions? for I want to hear from him what is the nature of his art, and what it is which he professes and teaches; he may, as you (Chaerephon) suggest, defer the exhibition to some other time."
+        },
+        {
+          "zh": "",
+          "en": "Cal: There is nothing like asking him, Socrates; and indeed to answer questions is a part of his exhibition, for he was saying only just now, that any one in my house might put any question to him, and that he would answer."
+        },
+        {
+          "zh": "",
+          "en": "Soc: How fortunate! will you ask him, Chaerephon—?"
+        },
+        {
+          "zh": "",
+          "en": "Chaer: What shall I ask him?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: Ask him who he is."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: What do you mean?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: I mean such a question as would elicit from him, if he had been a maker of shoes, the answer that he is a cobbler. Do you understand?"
+        },
+        {
+          "zh": "",
+          "en": "Chaer: I understand, and will ask him: Tell me, Gorgias, is our friend Callicles right in saying that you undertake to answer any questions which you are asked?"
+        },
+        {
+          "zh": "",
+          "en": "Gorgias: Quite right, Chaerephon: I was saying as much only just now; and I may add, that many years have elapsed since any one has asked me a new one."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: Then you must be very ready, Gorgias."
+        },
+        {
+          "zh": "",
+          "en": "Gor: Of that, Chaerephon, you can make trial."
+        },
+        {
+          "zh": "",
+          "en": "Polus: Yes, indeed, and if you like, Chaerephon, you may make trial of me too, for I think that Gorgias, who has been talking a long time, is tired."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: And do you, Polus, think that you can answer better than Gorgias?"
+        },
+        {
+          "zh": "",
+          "en": "Pol: What does that matter if I answer well enough for you?"
+        },
+        {
+          "zh": "",
+          "en": "Chaer: Not at all:—and you shall answer if you like."
+        },
+        {
+          "zh": "",
+          "en": "Pol: Ask:—"
+        },
+        {
+          "zh": "",
+          "en": "Chaer: My question is this: If Gorgias had the skill of his brother Herodicus, what ought we to call him? Ought he not to have the name which is given to his brother?"
+        },
+        {
+          "zh": "",
+          "en": "Pol: Certainly."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: Then we should be right in calling him a physician?"
+        },
+        {
+          "zh": "",
+          "en": "Pol: Yes."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: And if he had the skill of Aristophon the son of Aglaophon, or of his brother Polygnotus, what ought we to call him?"
+        },
+        {
+          "zh": "",
+          "en": "Pol: Clearly, a painter."
+        },
+        {
+          "zh": "",
+          "en": "Chaer: But now what shall we call him—what is the art in which he is skilled."
+        },
+        {
+          "zh": "",
+          "en": "Pol: O Chaerephon, there are many arts among mankind which are experimental, and have their origin in experience, for experience makes the days of men to proceed according to art, and inexperience according to chance, and different persons in different ways are proficient in different arts, and the best persons in the best arts. And our friend Gorgias is one of the best, and the art in which he is a proficient is the noblest."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Polus has been taught how to make a capital speech, Gorgias; but he is not fulfilling the promise which he made to Chaerephon."
+        },
+        {
+          "zh": "",
+          "en": "Gor: What do you mean, Socrates?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: I mean that he has not exactly answered the question which he was asked."
+        },
+        {
+          "zh": "",
+          "en": "Gor: Then why not ask him yourself?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: But I would much rather ask you, if you are disposed to answer: for I see, from the few words which Polus has uttered, that he has attended more to the art which is called rhetoric than to dialectic."
+        },
+        {
+          "zh": "",
+          "en": "Pol: What makes you say so, Socrates?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: Because, Polus, when Chaerephon asked you what was the art which Gorgias knows, you praised it as if you were answering some one who found fault with it, but you never said what the art was."
+        },
+        {
+          "zh": "",
+          "en": "Pol: Why, did I not say that it was the noblest of arts?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: Yes, indeed, but that was no answer to the question: nobody asked what was the quality, but what was the nature, of the art, and by what name we were to describe Gorgias: And I would still beg you briefly and clearly, as you answered Chaerephon when he asked you at first, to say what this art is, and what we ought to call Gorgias: Or rather, Gorgias, let me turn to you, and ask the same question what are we to call you, and what is the art which you profess?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Rhetoric, Socrates, is my art."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Then I am to call you a rhetorician?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Yes, Socrates, and a good one too, if you would call me that which, in Homeric language, \"I boast myself to be.\""
+        },
+        {
+          "zh": "",
+          "en": "Soc: I should wish to do so."
+        },
+        {
+          "zh": "",
+          "en": "Gor: Then pray do."
+        },
+        {
+          "zh": "",
+          "en": "Soc: And are we to say that you are able to make other men rhetoricians?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Yes, that is exactly what I profess to make them, not only at Athens, but in all places."
+        },
+        {
+          "zh": "",
+          "en": "Soc: And will you continue to ask and answer questions, Gorgias, as we are at present doing and reserve for another occasion the longer mode of speech which Polus was attempting? Will you keep your promise, and answer shortly the questions which are asked of you?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Some answers, Socrates, are of necessity longer; but I will do my best to make them as short as possible; for a part of my profession is that I can be as short as any one."
+        },
+        {
+          "zh": "",
+          "en": "Soc: That is what is wanted, Gorgias; exhibit the shorter method now, and the longer one at some other time."
+        },
+        {
+          "zh": "",
+          "en": "Gor: Well, I will; and you will certainly say, that you never heard a man use fewer words."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Very good then; as you profess to be a rhetorician, and a maker of rhetoricians, let me ask you, with what is rhetoric concerned: I might ask with what is weaving concerned, and you would reply (would you not?), with the making of garments?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Yes."
+        },
+        {
+          "zh": "",
+          "en": "Soc: And music is concerned with the composition of melodies?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: It is."
+        },
+        {
+          "zh": "",
+          "en": "Soc: By Here, Gorgias, I admire the surpassing brevity of your answers."
+        },
+        {
+          "zh": "",
+          "en": "Gor: Yes, Socrates, I do think myself good at that."
+        },
+        {
+          "zh": "",
+          "en": "Soc: I am glad to hear it; answer me in like manner about rhetoric: with what is rhetoric concerned?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: With discourse."
+        },
+        {
+          "zh": "",
+          "en": "Soc: What sort of discourse, Gorgias?—such discourse as would teach the sick under what treatment they might get well?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: No."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Then rhetoric does not treat of all kinds of discourse?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Certainly not."
+        },
+        {
+          "zh": "",
+          "en": "Soc: And yet rhetoric makes men able to speak?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: And to understand that about which they speak?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Of course."
+        },
+        {
+          "zh": "",
+          "en": "Soc: But does not the art of medicine, which we were just now mentioning, also make men able to understand and speak about the sick?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Certainly."
+        },
+        {
+          "zh": "",
+          "en": "Soc: Then medicine also treats of discourse?"
+        },
+        {
+          "zh": "",
+          "en": "Soc: Of discourse concerning diseases?"
+        },
+        {
+          "zh": "",
+          "en": "Gor: Just so."
+        }
+      ],
+      "zh_paragraphs": [
+        "高尔吉亚篇",
+        "总序",
+        "外研社自创立之日起就一贯秉承“记载人类文明，沟通世界文化”的宗旨。上世纪90年代以来，我们陆续出版了“九十年代英语系列丛书”、“大师经典文库”、“英美文学文库”等系列经典图书，在最大限度满足国内英语学习者阅读需求的同时，也为中华民族引进和吸收海外优秀文化发挥了重要的桥梁纽带作用。",
+        "在多年出版实践中我们发现，对原版图书简单地以外语形式呈现，会使一些初级和中级外语学习者望而却步；而纯粹的译著，在翻译过程中又容易失掉原著中的某些精妙之笔，甚至丢失信息，因为每种语言都蕴含着其他语言无法精确对应的情致、智慧和对真善美的洞见。文化交流本身是一个双向互动的过程，因此在大量引入外文作品的同时，我们也不能忽略本民族文化在世界范围内的推广和传播，即把中国文化传递给世界。",
+        "基于上述考虑，我们应时推出“外研社双语读库”，立足经典，涵盖中外名家名作，涉及社会科学各个领域，以书系划分，采用双语编排，对文化背景附有注释。旨在积累世界各民族精粹文化的同时，向世界传递中国文化，为国内广大英语学习者提供题材广泛、质量过硬的双语经典读物，也为社科各领域学者了解西方学术经典提供优质的研究素材。",
+        "2010年1月，双语读库“文·书系”出版问世，该书系收录了20部西方经典著作，多出自19和20世纪著名作家、学者、思想家和哲学家笔下，作品的题材丰富，包括传记、小说、游记、杂文、回忆录等。该书系自问世以来，受到了广大英语爱好者的欢迎和好评。",
+        "2010年3月，外研社和中国外语教育研究中心联合设立“外汉翻译教学研究基金”项目，选取百余部国外经典学术著作，面向全国高校公开招募翻译项目组，参与投标者遍及全国近百所高校，在国内具有较大影响力。中标的译者多为全国重点高校的翻译专家、学者及中青年翻译人才，经过层层选拔脱颖而出；每个中标项目组还聘请相关领域的专家顾问，为其提供专业领域方面的支持和帮助，以确保译文的准确性和权威性。",
+        "此次推出的双语读库“学·书系”拟收录该“基金”项目中的优秀译作分批次进行出版，并细分为哲学辑、经济学辑、历史学辑、地理学辑、语言学辑、社会学辑、教育学辑等。“学·书系”依旧采用英汉对照编排，可作为社科各领域的学术研究读物以及中、高端英汉双语读物使用。",
+        "“学·书系”所选原作虽为经典名著，却也无法避免时间和空间上的局限性，希望读者朋友们能“取其精华，去其糟粕”。各篇译作均为译者倾尽全力、呕心沥血之作，不足之处，还请各位读者批评、指正。"
+      ],
+      "en_paragraphs": [
+        "GORGIAS",
+        "PERSONS OF THE DIALOGUE: CALLICLES; SOCRATES; CHAEREPHON; GORGIAS; POLUS",
+        "Scene: The house of Callicles.",
+        "Callicles: The wise man, as the proverb says, is late for a fray, but not for a feast.",
+        "Socrates: And are we late for a feast?",
+        "Cal: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things.",
+        "Soc: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora.",
+        "Chaerephon: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time.",
+        "Cal: What is the matter, Chaerephon—does Socrates want to hear Gorgias?",
+        "Chaer: Yes, that was our intention in coming.",
+        "Cal: Come into my house, then; for Gorgias is staying with me, and he shall exhibit to you.",
+        "Soc: Very good, Callicles; but will he answer our questions? for I want to hear from him what is the nature of his art, and what it is which he professes and teaches; he may, as you (Chaerephon) suggest, defer the exhibition to some other time.",
+        "Cal: There is nothing like asking him, Socrates; and indeed to answer questions is a part of his exhibition, for he was saying only just now, that any one in my house might put any question to him, and that he would answer.",
+        "Soc: How fortunate! will you ask him, Chaerephon—?",
+        "Chaer: What shall I ask him?",
+        "Soc: Ask him who he is.",
+        "Chaer: What do you mean?",
+        "Soc: I mean such a question as would elicit from him, if he had been a maker of shoes, the answer that he is a cobbler. Do you understand?",
+        "Chaer: I understand, and will ask him: Tell me, Gorgias, is our friend Callicles right in saying that you undertake to answer any questions which you are asked?",
+        "Gorgias: Quite right, Chaerephon: I was saying as much only just now; and I may add, that many years have elapsed since any one has asked me a new one.",
+        "Chaer: Then you must be very ready, Gorgias.",
+        "Gor: Of that, Chaerephon, you can make trial.",
+        "Polus: Yes, indeed, and if you like, Chaerephon, you may make trial of me too, for I think that Gorgias, who has been talking a long time, is tired.",
+        "Chaer: And do you, Polus, think that you can answer better than Gorgias?",
+        "Pol: What does that matter if I answer well enough for you?",
+        "Chaer: Not at all:—and you shall answer if you like.",
+        "Pol: Ask:—",
+        "Chaer: My question is this: If Gorgias had the skill of his brother Herodicus, what ought we to call him? Ought he not to have the name which is given to his brother?",
+        "Pol: Certainly.",
+        "Chaer: Then we should be right in calling him a physician?",
+        "Pol: Yes.",
+        "Chaer: And if he had the skill of Aristophon the son of Aglaophon, or of his brother Polygnotus, what ought we to call him?",
+        "Pol: Clearly, a painter.",
+        "Chaer: But now what shall we call him—what is the art in which he is skilled.",
+        "Pol: O Chaerephon, there are many arts among mankind which are experimental, and have their origin in experience, for experience makes the days of men to proceed according to art, and inexperience according to chance, and different persons in different ways are proficient in different arts, and the best persons in the best arts. And our friend Gorgias is one of the best, and the art in which he is a proficient is the noblest.",
+        "Soc: Polus has been taught how to make a capital speech, Gorgias; but he is not fulfilling the promise which he made to Chaerephon.",
+        "Gor: What do you mean, Socrates?",
+        "Soc: I mean that he has not exactly answered the question which he was asked.",
+        "Gor: Then why not ask him yourself?",
+        "Soc: But I would much rather ask you, if you are disposed to answer: for I see, from the few words which Polus has uttered, that he has attended more to the art which is called rhetoric than to dialectic.",
+        "Pol: What makes you say so, Socrates?",
+        "Soc: Because, Polus, when Chaerephon asked you what was the art which Gorgias knows, you praised it as if you were answering some one who found fault with it, but you never said what the art was.",
+        "Pol: Why, did I not say that it was the noblest of arts?",
+        "Soc: Yes, indeed, but that was no answer to the question: nobody asked what was the quality, but what was the nature, of the art, and by what name we were to describe Gorgias: And I would still beg you briefly and clearly, as you answered Chaerephon when he asked you at first, to say what this art is, and what we ought to call Gorgias: Or rather, Gorgias, let me turn to you, and ask the same question what are we to call you, and what is the art which you profess?",
+        "Gor: Rhetoric, Socrates, is my art.",
+        "Soc: Then I am to call you a rhetorician?",
+        "Gor: Yes, Socrates, and a good one too, if you would call me that which, in Homeric language, \"I boast myself to be.\"",
+        "Soc: I should wish to do so.",
+        "Gor: Then pray do.",
+        "Soc: And are we to say that you are able to make other men rhetoricians?",
+        "Gor: Yes, that is exactly what I profess to make them, not only at Athens, but in all places.",
+        "Soc: And will you continue to ask and answer questions, Gorgias, as we are at present doing and reserve for another occasion the longer mode of speech which Polus was attempting? Will you keep your promise, and answer shortly the questions which are asked of you?",
+        "Gor: Some answers, Socrates, are of necessity longer; but I will do my best to make them as short as possible; for a part of my profession is that I can be as short as any one.",
+        "Soc: That is what is wanted, Gorgias; exhibit the shorter method now, and the longer one at some other time.",
+        "Gor: Well, I will; and you will certainly say, that you never heard a man use fewer words.",
+        "Soc: Very good then; as you profess to be a rhetorician, and a maker of rhetoricians, let me ask you, with what is rhetoric concerned: I might ask with what is weaving concerned, and you would reply (would you not?), with the making of garments?",
+        "Gor: Yes.",
+        "Soc: And music is concerned with the composition of melodies?",
+        "Gor: It is.",
+        "Soc: By Here, Gorgias, I admire the surpassing brevity of your answers.",
+        "Gor: Yes, Socrates, I do think myself good at that.",
+        "Soc: I am glad to hear it; answer me in like manner about rhetoric: with what is rhetoric concerned?",
+        "Gor: With discourse.",
+        "Soc: What sort of discourse, Gorgias?—such discourse as would teach the sick under what treatment they might get well?",
+        "Gor: No.",
+        "Soc: Then rhetoric does not treat of all kinds of discourse?",
+        "Gor: Certainly not.",
+        "Soc: And yet rhetoric makes men able to speak?",
+        "Soc: And to understand that about which they speak?",
+        "Gor: Of course.",
+        "Soc: But does not the art of medicine, which we were just now mentioning, also make men able to understand and speak about the sick?",
+        "Gor: Certainly.",
+        "Soc: Then medicine also treats of discourse?",
+        "Soc: Of discourse concerning diseases?",
+        "Gor: Just so."
+      ]
     },
     {
-      "zh": "（外研社双语读库. 学·书系）",
-      "en": "PERSONS OF THE DIALOGUE: CALLICLES; SOCRATES; CHAEREPHON; GORGIAS; POLUS"
+      "chapter_idx": 2,
+      "title_zh": "高尔吉亚篇",
+      "title_en": "Chapter 2",
+      "pairs": [
+        {
+          "zh": "高尔吉亚篇",
+          "en": ""
+        },
+        {
+          "zh": "译者 序",
+          "en": ""
+        },
+        {
+          "zh": "柏拉图（Plato，Πλáτων， 约公元前427年—前347年），是古希腊伟大的哲学家，也是西方哲学史上伟大的哲学家和思想家之一。",
+          "en": ""
+        },
+        {
+          "zh": "《高尔吉亚篇》是柏拉图关于修辞学的三部对话录之一（另外两部是Protagoras和Phaedrus），是学习、研究西方古典修辞学的必读书目之一。根据目前的考证，“修辞学”（rhetoric）这一术语最早便出自这部对话录。《高尔吉亚篇》能够使中国读者了解柏拉图对修辞学的看法，明了修辞学与哲学的关系，因而对于修辞学研究者来说具有重大的学术意义。虽然现当代西方修辞学门类繁多、发展迅速，但研究者从未忽略过古典修辞学，当代修辞学与古典修辞学的关系也越来越引起人们的兴趣。国内对柏拉图的研究主要集中在其哲学思想，相对忽视其修辞学思想，这也是翻译《高尔吉亚篇》的迫切原因之一。",
+          "en": ""
+        },
+        {
+          "zh": "同时，作为苏格拉底的对话录之一，这部作品也体现了“柏拉图的苏格拉底”的哲学观点。在身体与灵魂的关系、正义与权利的关系方面，作品都有深刻的论述，这些观点对于当代哲学、政治学研究也具有启示意义。",
+          "en": ""
+        },
+        {
+          "zh": "此外，书中关于演讲、辩论的观点和技巧对当代读者如何睿智演讲、心灵相交，具有实践价值。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底重视节制、正直和公平，反对过度的权利，尊重哲学对人生的正义引导，这些对一味追求商品价值、追逐权力的当今世界来说尤其具有振聋发聩的作用。这部作品的道德价值、社会影响虽然不可量化，但我们相信《高尔吉亚篇》会影响一部分人。",
+          "en": ""
+        },
+        {
+          "zh": "《高尔吉亚篇》拥有大量说理性的比喻、隐喻、拟人等修辞手法，文笔流畅、优美，译者在翻译类似句子的时候，特别注意保留原文蕴含的美感。原文读来朴素、幽默、琅琅上口。译文最大程度保留了原文口语体的风格，具备自然、流畅又不失美感的特点。",
+          "en": ""
+        },
+        {
+          "zh": "王晓朝先生从希腊文译出的《高尔吉亚篇》，收入《柏拉图全集》第1卷，由人民出版社于2002年出版。我们对前辈的工作表示感谢；在人名及术语的确定方面，我们参考了王先生《高尔吉亚篇》和相关柏拉图著作的中译本。",
+          "en": ""
+        },
+        {
+          "zh": "最后，对许多朋友对译文文字润色所提供的批评意见表示感谢。本书的翻译不足之处、错误之处，恳请读者批评指正。",
+          "en": ""
+        },
+        {
+          "zh": "2011年春",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "高尔吉亚篇",
+        "译者 序",
+        "柏拉图（Plato，Πλáτων， 约公元前427年—前347年），是古希腊伟大的哲学家，也是西方哲学史上伟大的哲学家和思想家之一。",
+        "《高尔吉亚篇》是柏拉图关于修辞学的三部对话录之一（另外两部是Protagoras和Phaedrus），是学习、研究西方古典修辞学的必读书目之一。根据目前的考证，“修辞学”（rhetoric）这一术语最早便出自这部对话录。《高尔吉亚篇》能够使中国读者了解柏拉图对修辞学的看法，明了修辞学与哲学的关系，因而对于修辞学研究者来说具有重大的学术意义。虽然现当代西方修辞学门类繁多、发展迅速，但研究者从未忽略过古典修辞学，当代修辞学与古典修辞学的关系也越来越引起人们的兴趣。国内对柏拉图的研究主要集中在其哲学思想，相对忽视其修辞学思想，这也是翻译《高尔吉亚篇》的迫切原因之一。",
+        "同时，作为苏格拉底的对话录之一，这部作品也体现了“柏拉图的苏格拉底”的哲学观点。在身体与灵魂的关系、正义与权利的关系方面，作品都有深刻的论述，这些观点对于当代哲学、政治学研究也具有启示意义。",
+        "此外，书中关于演讲、辩论的观点和技巧对当代读者如何睿智演讲、心灵相交，具有实践价值。",
+        "苏格拉底重视节制、正直和公平，反对过度的权利，尊重哲学对人生的正义引导，这些对一味追求商品价值、追逐权力的当今世界来说尤其具有振聋发聩的作用。这部作品的道德价值、社会影响虽然不可量化，但我们相信《高尔吉亚篇》会影响一部分人。",
+        "《高尔吉亚篇》拥有大量说理性的比喻、隐喻、拟人等修辞手法，文笔流畅、优美，译者在翻译类似句子的时候，特别注意保留原文蕴含的美感。原文读来朴素、幽默、琅琅上口。译文最大程度保留了原文口语体的风格，具备自然、流畅又不失美感的特点。",
+        "王晓朝先生从希腊文译出的《高尔吉亚篇》，收入《柏拉图全集》第1卷，由人民出版社于2002年出版。我们对前辈的工作表示感谢；在人名及术语的确定方面，我们参考了王先生《高尔吉亚篇》和相关柏拉图著作的中译本。",
+        "最后，对许多朋友对译文文字润色所提供的批评意见表示感谢。本书的翻译不足之处、错误之处，恳请读者批评指正。",
+        "2011年春"
+      ],
+      "en_paragraphs": []
     },
     {
-      "zh": "书名原文： Gorgias",
-      "en": "Scene: The house of Callicles."
-    },
-    {
-      "zh": "Ⅰ. ①高… Ⅱ. ①柏… ②李… Ⅲ. ①英语—汉语—对照读物 ②修辞学—古希腊 Ⅳ. ①H319.4：H",
-      "en": "Callicles: The wise man, as the proverb says, is late for a fray, but not for a feast."
-    },
-    {
-      "zh": "出版人： 蔡剑峰",
-      "en": "Socrates: And are we late for a feast?"
-    },
-    {
-      "zh": "封面设计： 袁 璐 刘 冬",
-      "en": "Cal: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things."
-    },
-    {
-      "zh": "社 址： 北京市西三环北路19号（100089）",
-      "en": "Soc: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora."
-    },
-    {
-      "zh": "版 次： 2011年10月第1版 2011年10月第1次印刷",
-      "en": "Chaerephon: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time."
-    },
-    {
-      "zh": "制售盗版必究举报查实奖励",
-      "en": "Cal: What is the matter, Chaerephon—does Socrates want to hear Gorgias?"
-    },
-    {
-      "zh": "版权保护办公室举报电话：(010) 88817519",
-      "en": "Chaer: Yes, that was our intention in coming."
-    },
-    {
-      "zh": "",
-      "en": "Cal: Come into my house, then; for Gorgias is staying with me, and he shall exhibit to you."
-    },
-    {
-      "zh": "",
-      "en": "Soc: Very good, Callicles; but will he answer our questions? for I want to hear from him what is the nature of his art, and what it is which he professes and teaches; he may, as you (Chaerephon) suggest, defer the exhibition to some other time."
-    },
-    {
-      "zh": "",
-      "en": "Cal: There is nothing like asking him, Socrates; and indeed to answer questions is a part of his exhibition, for he was saying only just now, that any one in my house might put any question to him, and that he would answer."
-    },
-    {
-      "zh": "",
-      "en": "Soc: How fortunate! will you ask him, Chaerephon—?"
-    },
-    {
-      "zh": "",
-      "en": "Chaer: What shall I ask him?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: Ask him who he is."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: What do you mean?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: I mean such a question as would elicit from him, if he had been a maker of shoes, the answer that he is a cobbler. Do you understand?"
-    },
-    {
-      "zh": "",
-      "en": "Chaer: I understand, and will ask him: Tell me, Gorgias, is our friend Callicles right in saying that you undertake to answer any questions which you are asked?"
-    },
-    {
-      "zh": "",
-      "en": "Gorgias: Quite right, Chaerephon: I was saying as much only just now; and I may add, that many years have elapsed since any one has asked me a new one."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: Then you must be very ready, Gorgias."
-    },
-    {
-      "zh": "",
-      "en": "Gor: Of that, Chaerephon, you can make trial."
-    },
-    {
-      "zh": "",
-      "en": "Polus: Yes, indeed, and if you like, Chaerephon, you may make trial of me too, for I think that Gorgias, who has been talking a long time, is tired."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: And do you, Polus, think that you can answer better than Gorgias?"
-    },
-    {
-      "zh": "",
-      "en": "Pol: What does that matter if I answer well enough for you?"
-    },
-    {
-      "zh": "",
-      "en": "Chaer: Not at all:—and you shall answer if you like."
-    },
-    {
-      "zh": "",
-      "en": "Pol: Ask:—"
-    },
-    {
-      "zh": "",
-      "en": "Chaer: My question is this: If Gorgias had the skill of his brother Herodicus, what ought we to call him? Ought he not to have the name which is given to his brother?"
-    },
-    {
-      "zh": "",
-      "en": "Pol: Certainly."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: Then we should be right in calling him a physician?"
-    },
-    {
-      "zh": "",
-      "en": "Pol: Yes."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: And if he had the skill of Aristophon the son of Aglaophon, or of his brother Polygnotus, what ought we to call him?"
-    },
-    {
-      "zh": "",
-      "en": "Pol: Clearly, a painter."
-    },
-    {
-      "zh": "",
-      "en": "Chaer: But now what shall we call him—what is the art in which he is skilled."
-    },
-    {
-      "zh": "",
-      "en": "Pol: O Chaerephon, there are many arts among mankind which are experimental, and have their origin in experience, for experience makes the days of men to proceed according to art, and inexperience according to chance, and different persons in different ways are proficient in different arts, and the best persons in the best arts. And our friend Gorgias is one of the best, and the art in which he is a proficient is the noblest."
-    },
-    {
-      "zh": "",
-      "en": "Soc: Polus has been taught how to make a capital speech, Gorgias; but he is not fulfilling the promise which he made to Chaerephon."
-    },
-    {
-      "zh": "",
-      "en": "Gor: What do you mean, Socrates?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: I mean that he has not exactly answered the question which he was asked."
-    },
-    {
-      "zh": "",
-      "en": "Gor: Then why not ask him yourself?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: But I would much rather ask you, if you are disposed to answer: for I see, from the few words which Polus has uttered, that he has attended more to the art which is called rhetoric than to dialectic."
-    },
-    {
-      "zh": "",
-      "en": "Pol: What makes you say so, Socrates?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: Because, Polus, when Chaerephon asked you what was the art which Gorgias knows, you praised it as if you were answering some one who found fault with it, but you never said what the art was."
-    },
-    {
-      "zh": "",
-      "en": "Pol: Why, did I not say that it was the noblest of arts?"
-    },
-    {
-      "zh": "",
-      "en": "Soc: Yes, indeed, but that was no answer to the question: nobody asked what was the quality, but what was the nature, of the art, and by what name we were to describe Gorgias: And I would still beg you briefly and clearly, as you answered Chaerephon when he asked you at first, to say what this art is, and what we ought to call Gorgias: Or rather, Gorgias, let me turn to you, and ask the same question what are we to call you, and what is the art which you profess?"
-    },
-    {
-      "zh": "",
-      "en": "Gor: Rhetoric, Socrates, is my art."
+      "chapter_idx": 3,
+      "title_zh": "高尔吉亚篇",
+      "title_en": "Chapter 3",
+      "pairs": [
+        {
+          "zh": "高尔吉亚篇",
+          "en": ""
+        },
+        {
+          "zh": "对话人物：卡利克勒，苏格拉底，凯勒丰，高尔吉亚，波卢斯",
+          "en": ""
+        },
+        {
+          "zh": "场景：卡利克勒家",
+          "en": ""
+        },
+        {
+          "zh": "卡利克勒：俗话说，聪明人避免争执，却不会缺席于盛宴。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：我们刚错过了一场盛宴？",
+          "en": ""
+        },
+        {
+          "zh": "卡利克勒：对，一场令人愉快的盛宴；高尔吉亚才向我们展示了许多绝妙的事物。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：这不是我的过错，卡利克勒；要怪就怪我们的朋友凯勒丰，是他让我们在市民辩论会场逗留过久。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：没关系，苏格拉底；这场错失因我而起，我会给予补偿；高尔吉亚是我的朋友，我会让他重新展示一次，要么现在，要么另找时间，如果你愿意的话。",
+          "en": ""
+        },
+        {
+          "zh": "卡利克勒：怎么回事，凯勒丰，苏格拉底要听高尔吉亚的演讲？",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：对，这正是我们此行的目的。",
+          "en": ""
+        },
+        {
+          "zh": "卡利克勒：那么到我家来；高尔吉亚就在舍下，他会为你们展示一番。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：很好，卡利克勒；但他愿意回答我们的问题吗？因为我想请教他，他技艺的本质为何，还有他所教授的是什么。至于展示，如你（凯勒丰）所言，可以推迟到以后。",
+          "en": ""
+        },
+        {
+          "zh": "卡利克勒：不用问他愿不愿意，苏格拉底；事实上，回答提问也是他展示的一部分。他刚才还说，在我家若有任何人提出任何问题，他都会回答。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：真是太幸运了！凯勒丰，要不由你来提问？",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：我问什么呢？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：问他是谁。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：你的意思是？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：我是说问一个能引导他这样作答的问题。比如他是做鞋的，他就会回答自己是鞋匠。明白了吗？",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：明白了，我这就问他；请问，高尔吉亚，我们的朋友卡利克勒说你承诺过对别人的问题有问必答，是这样吗？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：确有此事，凯勒丰，我刚才也强调过这一点。再有，这么多年过去了，都没人向我提出过有新意的问题。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：那你肯定准备就绪了，高尔吉亚。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：这个嘛，凯勒丰，你不妨一试。",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：的确如此，凯勒丰，如果你愿意，不妨提问我试试。高尔吉亚已经讲了很久，想必已经疲倦了。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：波卢斯，你认为自己能比高尔吉亚回答得更好吗？",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：要是我的回答足以令你满意，由谁回答又有什么区别呢？",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：毫无区别—你愿意的话你就来回答。",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：请问吧—",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：我的问题是：假设高尔吉亚具有他的兄弟希罗狄库的技艺，我们应该怎么称呼他呢？难道不应该用称呼他兄弟的名称来称呼他吗？",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：当然应该。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：那我们称他为医生不会错吧？",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：没错。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：再假设他有和阿格拉俄封之子阿里斯托封或者阿里斯托封的兄弟波利格诺托斯那样的技能，我们该怎么称呼他呢？",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：显而易见，画家。",
+          "en": ""
+        },
+        {
+          "zh": "凯勒丰：可是现在我们该称他什么呢？他擅长什么技艺呢？",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：凯勒丰啊，人类有许多技艺是基于经验的，这些技艺源于经验的积累。经验形成技艺，使人类文明不断演进，而缺乏经验使之依赖于偶然。不同的人，术业专攻各不相同，层次水平各不相同，最优秀的人精通那些最优秀的技艺。我们的朋友高尔吉亚就是最优秀的人物之一，他所擅长的技艺是最高尚的。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：波卢斯已经学会了怎样作一场一流的演讲，高尔吉亚；但是，他并没有践行他给凯勒丰作出的承诺。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：苏格拉底，你这是什么意思呢？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：我是说波卢斯答非所问。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：那你为何不亲自问他呢？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：如果你愿意回答的话，我更愿意请教你。因为我从波卢斯所说不多的字句中看出，他使用更多的是修辞术而不是辩证法。",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：苏格拉底，你这么说的依据何在？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：波卢斯，这是因为凯勒丰问你高尔吉亚所精通的技艺是什么时，你极力赞扬这种技艺，仿佛在回应某人对它的诋毁，对这种技艺到底是什么，你却只字未提。",
+          "en": ""
+        },
+        {
+          "zh": "波卢斯：怎么会呢，难道我没有说它是最高尚的技艺吗？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：是的，你确实谈到了这点，但这回答不了凯勒丰的问题。他问的不是这门技艺的性质优劣，而是本质为何，还有应该怎么称呼高尔吉亚。我还是想恳请你像之前回答凯勒丰那样，给我一个简洁明确的答案，告诉我高尔吉亚所擅长的技艺是什么，我们该如何称呼他。或者，高尔吉亚，我还是来问你吧，问题不变—我们该怎么称呼你，你所精通的技艺叫什么？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：修辞就是我的技艺，苏格拉底。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：那么我应该称你为修辞学家了？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：对，苏格拉底，我还是个优秀的修辞学家。如果你愿意用荷马的语言那样称呼我的话，那么“很荣幸我就是一名修辞学家。”",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：我愿意这样称呼你。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：那就请这样称呼吧。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：你能训练别人成为修辞学家，我们可以这样认为吗？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：可以。我确实宣称要把他们变成修辞学家，不光是在雅典，而是在世界各地。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：高尔吉亚，你愿意像现在这样继续和我进行问答，而把波卢斯试图进行的长篇大论留待以后吗？能否请你遵守承诺，尽量简洁到位地回答我的提问？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：有些回答相对冗长是不可避免的，苏格拉底，不过我会尽我所能地力求简洁。我职业的要求之一就是越简洁越好。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：这才是我们所期待的，高尔吉亚；展示一下简洁的风格吧，现在，长篇大论另找时间吧。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：好吧，我会的，你会发现从没有人比我更言简意赅。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：很好。你自诩是修辞学家，又是修辞学家的缔造者，我来问你，修辞关乎何事。我可能会问织布关乎何事，你会回答关乎制衣。你不会这么回答吗？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：我会这么回答。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：音乐关乎旋律的编排？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：正是。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：到目前为止，高尔吉亚，你的回答简洁非凡，我表示赞赏。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：对，苏格拉底，我确实认为自己长于此道。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：你这样说我很高兴。请以同样简洁的方式回答修辞关乎何事。",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：关乎话语。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：何种话语，高尔吉亚？像教会病人接受何种治疗可康复的话语？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：不是。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：如此说来，修辞涵盖不了所有的话语？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：当然涵盖不了。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：修辞使人能说会道？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：是的。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：修辞使人对所言之物心中有数？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：没错。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：我们刚刚谈到医学，医学不也使人能够了解并谈论病情吗？",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：所以医学也研究话语了？",
+          "en": ""
+        },
+        {
+          "zh": "高尔吉亚：对。",
+          "en": ""
+        },
+        {
+          "zh": "苏格拉底：研究关于疾病的话语？",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "高尔吉亚篇",
+        "对话人物：卡利克勒，苏格拉底，凯勒丰，高尔吉亚，波卢斯",
+        "场景：卡利克勒家",
+        "卡利克勒：俗话说，聪明人避免争执，却不会缺席于盛宴。",
+        "苏格拉底：我们刚错过了一场盛宴？",
+        "卡利克勒：对，一场令人愉快的盛宴；高尔吉亚才向我们展示了许多绝妙的事物。",
+        "苏格拉底：这不是我的过错，卡利克勒；要怪就怪我们的朋友凯勒丰，是他让我们在市民辩论会场逗留过久。",
+        "凯勒丰：没关系，苏格拉底；这场错失因我而起，我会给予补偿；高尔吉亚是我的朋友，我会让他重新展示一次，要么现在，要么另找时间，如果你愿意的话。",
+        "卡利克勒：怎么回事，凯勒丰，苏格拉底要听高尔吉亚的演讲？",
+        "凯勒丰：对，这正是我们此行的目的。",
+        "卡利克勒：那么到我家来；高尔吉亚就在舍下，他会为你们展示一番。",
+        "苏格拉底：很好，卡利克勒；但他愿意回答我们的问题吗？因为我想请教他，他技艺的本质为何，还有他所教授的是什么。至于展示，如你（凯勒丰）所言，可以推迟到以后。",
+        "卡利克勒：不用问他愿不愿意，苏格拉底；事实上，回答提问也是他展示的一部分。他刚才还说，在我家若有任何人提出任何问题，他都会回答。",
+        "苏格拉底：真是太幸运了！凯勒丰，要不由你来提问？",
+        "凯勒丰：我问什么呢？",
+        "苏格拉底：问他是谁。",
+        "凯勒丰：你的意思是？",
+        "苏格拉底：我是说问一个能引导他这样作答的问题。比如他是做鞋的，他就会回答自己是鞋匠。明白了吗？",
+        "凯勒丰：明白了，我这就问他；请问，高尔吉亚，我们的朋友卡利克勒说你承诺过对别人的问题有问必答，是这样吗？",
+        "高尔吉亚：确有此事，凯勒丰，我刚才也强调过这一点。再有，这么多年过去了，都没人向我提出过有新意的问题。",
+        "凯勒丰：那你肯定准备就绪了，高尔吉亚。",
+        "高尔吉亚：这个嘛，凯勒丰，你不妨一试。",
+        "波卢斯：的确如此，凯勒丰，如果你愿意，不妨提问我试试。高尔吉亚已经讲了很久，想必已经疲倦了。",
+        "凯勒丰：波卢斯，你认为自己能比高尔吉亚回答得更好吗？",
+        "波卢斯：要是我的回答足以令你满意，由谁回答又有什么区别呢？",
+        "凯勒丰：毫无区别—你愿意的话你就来回答。",
+        "波卢斯：请问吧—",
+        "凯勒丰：我的问题是：假设高尔吉亚具有他的兄弟希罗狄库的技艺，我们应该怎么称呼他呢？难道不应该用称呼他兄弟的名称来称呼他吗？",
+        "波卢斯：当然应该。",
+        "凯勒丰：那我们称他为医生不会错吧？",
+        "波卢斯：没错。",
+        "凯勒丰：再假设他有和阿格拉俄封之子阿里斯托封或者阿里斯托封的兄弟波利格诺托斯那样的技能，我们该怎么称呼他呢？",
+        "波卢斯：显而易见，画家。",
+        "凯勒丰：可是现在我们该称他什么呢？他擅长什么技艺呢？",
+        "波卢斯：凯勒丰啊，人类有许多技艺是基于经验的，这些技艺源于经验的积累。经验形成技艺，使人类文明不断演进，而缺乏经验使之依赖于偶然。不同的人，术业专攻各不相同，层次水平各不相同，最优秀的人精通那些最优秀的技艺。我们的朋友高尔吉亚就是最优秀的人物之一，他所擅长的技艺是最高尚的。",
+        "苏格拉底：波卢斯已经学会了怎样作一场一流的演讲，高尔吉亚；但是，他并没有践行他给凯勒丰作出的承诺。",
+        "高尔吉亚：苏格拉底，你这是什么意思呢？",
+        "苏格拉底：我是说波卢斯答非所问。",
+        "高尔吉亚：那你为何不亲自问他呢？",
+        "苏格拉底：如果你愿意回答的话，我更愿意请教你。因为我从波卢斯所说不多的字句中看出，他使用更多的是修辞术而不是辩证法。",
+        "波卢斯：苏格拉底，你这么说的依据何在？",
+        "苏格拉底：波卢斯，这是因为凯勒丰问你高尔吉亚所精通的技艺是什么时，你极力赞扬这种技艺，仿佛在回应某人对它的诋毁，对这种技艺到底是什么，你却只字未提。",
+        "波卢斯：怎么会呢，难道我没有说它是最高尚的技艺吗？",
+        "苏格拉底：是的，你确实谈到了这点，但这回答不了凯勒丰的问题。他问的不是这门技艺的性质优劣，而是本质为何，还有应该怎么称呼高尔吉亚。我还是想恳请你像之前回答凯勒丰那样，给我一个简洁明确的答案，告诉我高尔吉亚所擅长的技艺是什么，我们该如何称呼他。或者，高尔吉亚，我还是来问你吧，问题不变—我们该怎么称呼你，你所精通的技艺叫什么？",
+        "高尔吉亚：修辞就是我的技艺，苏格拉底。",
+        "苏格拉底：那么我应该称你为修辞学家了？",
+        "高尔吉亚：对，苏格拉底，我还是个优秀的修辞学家。如果你愿意用荷马的语言那样称呼我的话，那么“很荣幸我就是一名修辞学家。”",
+        "苏格拉底：我愿意这样称呼你。",
+        "高尔吉亚：那就请这样称呼吧。",
+        "苏格拉底：你能训练别人成为修辞学家，我们可以这样认为吗？",
+        "高尔吉亚：可以。我确实宣称要把他们变成修辞学家，不光是在雅典，而是在世界各地。",
+        "苏格拉底：高尔吉亚，你愿意像现在这样继续和我进行问答，而把波卢斯试图进行的长篇大论留待以后吗？能否请你遵守承诺，尽量简洁到位地回答我的提问？",
+        "高尔吉亚：有些回答相对冗长是不可避免的，苏格拉底，不过我会尽我所能地力求简洁。我职业的要求之一就是越简洁越好。",
+        "苏格拉底：这才是我们所期待的，高尔吉亚；展示一下简洁的风格吧，现在，长篇大论另找时间吧。",
+        "高尔吉亚：好吧，我会的，你会发现从没有人比我更言简意赅。",
+        "苏格拉底：很好。你自诩是修辞学家，又是修辞学家的缔造者，我来问你，修辞关乎何事。我可能会问织布关乎何事，你会回答关乎制衣。你不会这么回答吗？",
+        "高尔吉亚：我会这么回答。",
+        "苏格拉底：音乐关乎旋律的编排？",
+        "高尔吉亚：正是。",
+        "苏格拉底：到目前为止，高尔吉亚，你的回答简洁非凡，我表示赞赏。",
+        "高尔吉亚：对，苏格拉底，我确实认为自己长于此道。",
+        "苏格拉底：你这样说我很高兴。请以同样简洁的方式回答修辞关乎何事。",
+        "高尔吉亚：关乎话语。",
+        "苏格拉底：何种话语，高尔吉亚？像教会病人接受何种治疗可康复的话语？",
+        "高尔吉亚：不是。",
+        "苏格拉底：如此说来，修辞涵盖不了所有的话语？",
+        "高尔吉亚：当然涵盖不了。",
+        "苏格拉底：修辞使人能说会道？",
+        "高尔吉亚：是的。",
+        "苏格拉底：修辞使人对所言之物心中有数？",
+        "高尔吉亚：没错。",
+        "苏格拉底：我们刚刚谈到医学，医学不也使人能够了解并谈论病情吗？",
+        "苏格拉底：所以医学也研究话语了？",
+        "高尔吉亚：对。",
+        "苏格拉底：研究关于疾病的话语？"
+      ],
+      "en_paragraphs": []
     }
-  ],
-  "zh_paragraphs": [
-    "版权页",
-    "（外研社双语读库. 学·书系）",
-    "书名原文： Gorgias",
-    "Ⅰ. ①高… Ⅱ. ①柏… ②李… Ⅲ. ①英语—汉语—对照读物 ②修辞学—古希腊 Ⅳ. ①H319.4：H",
-    "出版人： 蔡剑峰",
-    "封面设计： 袁 璐 刘 冬",
-    "社 址： 北京市西三环北路19号（100089）",
-    "版 次： 2011年10月第1版 2011年10月第1次印刷",
-    "制售盗版必究举报查实奖励",
-    "版权保护办公室举报电话：(010) 88817519"
-  ],
-  "en_paragraphs": [
-    "GORGIAS",
-    "PERSONS OF THE DIALOGUE: CALLICLES; SOCRATES; CHAEREPHON; GORGIAS; POLUS",
-    "Scene: The house of Callicles.",
-    "Callicles: The wise man, as the proverb says, is late for a fray, but not for a feast.",
-    "Socrates: And are we late for a feast?",
-    "Cal: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things.",
-    "Soc: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora.",
-    "Chaerephon: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time.",
-    "Cal: What is the matter, Chaerephon—does Socrates want to hear Gorgias?",
-    "Chaer: Yes, that was our intention in coming.",
-    "Cal: Come into my house, then; for Gorgias is staying with me, and he shall exhibit to you.",
-    "Soc: Very good, Callicles; but will he answer our questions? for I want to hear from him what is the nature of his art, and what it is which he professes and teaches; he may, as you (Chaerephon) suggest, defer the exhibition to some other time.",
-    "Cal: There is nothing like asking him, Socrates; and indeed to answer questions is a part of his exhibition, for he was saying only just now, that any one in my house might put any question to him, and that he would answer.",
-    "Soc: How fortunate! will you ask him, Chaerephon—?",
-    "Chaer: What shall I ask him?",
-    "Soc: Ask him who he is.",
-    "Chaer: What do you mean?",
-    "Soc: I mean such a question as would elicit from him, if he had been a maker of shoes, the answer that he is a cobbler. Do you understand?",
-    "Chaer: I understand, and will ask him: Tell me, Gorgias, is our friend Callicles right in saying that you undertake to answer any questions which you are asked?",
-    "Gorgias: Quite right, Chaerephon: I was saying as much only just now; and I may add, that many years have elapsed since any one has asked me a new one.",
-    "Chaer: Then you must be very ready, Gorgias.",
-    "Gor: Of that, Chaerephon, you can make trial.",
-    "Polus: Yes, indeed, and if you like, Chaerephon, you may make trial of me too, for I think that Gorgias, who has been talking a long time, is tired.",
-    "Chaer: And do you, Polus, think that you can answer better than Gorgias?",
-    "Pol: What does that matter if I answer well enough for you?",
-    "Chaer: Not at all:—and you shall answer if you like.",
-    "Pol: Ask:—",
-    "Chaer: My question is this: If Gorgias had the skill of his brother Herodicus, what ought we to call him? Ought he not to have the name which is given to his brother?",
-    "Pol: Certainly.",
-    "Chaer: Then we should be right in calling him a physician?",
-    "Pol: Yes.",
-    "Chaer: And if he had the skill of Aristophon the son of Aglaophon, or of his brother Polygnotus, what ought we to call him?",
-    "Pol: Clearly, a painter.",
-    "Chaer: But now what shall we call him—what is the art in which he is skilled.",
-    "Pol: O Chaerephon, there are many arts among mankind which are experimental, and have their origin in experience, for experience makes the days of men to proceed according to art, and inexperience according to chance, and different persons in different ways are proficient in different arts, and the best persons in the best arts. And our friend Gorgias is one of the best, and the art in which he is a proficient is the noblest.",
-    "Soc: Polus has been taught how to make a capital speech, Gorgias; but he is not fulfilling the promise which he made to Chaerephon.",
-    "Gor: What do you mean, Socrates?",
-    "Soc: I mean that he has not exactly answered the question which he was asked.",
-    "Gor: Then why not ask him yourself?",
-    "Soc: But I would much rather ask you, if you are disposed to answer: for I see, from the few words which Polus has uttered, that he has attended more to the art which is called rhetoric than to dialectic.",
-    "Pol: What makes you say so, Socrates?",
-    "Soc: Because, Polus, when Chaerephon asked you what was the art which Gorgias knows, you praised it as if you were answering some one who found fault with it, but you never said what the art was.",
-    "Pol: Why, did I not say that it was the noblest of arts?",
-    "Soc: Yes, indeed, but that was no answer to the question: nobody asked what was the quality, but what was the nature, of the art, and by what name we were to describe Gorgias: And I would still beg you briefly and clearly, as you answered Chaerephon when he asked you at first, to say what this art is, and what we ought to call Gorgias: Or rather, Gorgias, let me turn to you, and ask the same question what are we to call you, and what is the art which you profess?",
-    "Gor: Rhetoric, Socrates, is my art."
-  ],
-  "zh_text": "版权页\n\n（外研社双语读库. 学·书系）\n\n书名原文： Gorgias\n\nⅠ. ①高… Ⅱ. ①柏… ②李… Ⅲ. ①英语—汉语—对照读物 ②修辞学—古希腊 Ⅳ. ①H319.4：H\n\n出版人： 蔡剑峰\n\n封面设计： 袁 璐 刘 冬\n\n社 址： 北京市西三环北路19号（100089）\n\n版 次： 2011年10月第1版 2011年10月第1次印刷\n\n制售盗版必究举报查实奖励\n\n版权保护办公室举报电话：(010) 88817519",
-  "en_text": "GORGIAS\n\nPERSONS OF THE DIALOGUE: CALLICLES; SOCRATES; CHAEREPHON; GORGIAS; POLUS\n\nScene: The house of Callicles.\n\nCallicles: The wise man, as the proverb says, is late for a fray, but not for a feast.\n\nSocrates: And are we late for a feast?\n\nCal: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things.\n\nSoc: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora.\n\nChaerephon: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time.\n\nCal: What is the matter, Chaerephon—does Socrates want to hear Gorgias?\n\nChaer: Yes, that was our intention in coming.\n\nCal: Come into my house, then; for Gorgias is staying with me, and he shall exhibit to you.\n\nSoc: Very good, Callicles; but will he answer our questions? for I want to hear from him what is the nature of his art, and what it is which he professes and teaches; he may, as you (Chaerephon) suggest, defer the exhibition to some other time.\n\nCal: There is nothing like asking him, Socrates; and indeed to answer questions is a part of his exhibition, for he was saying only just now, that any one in my house might put any question to him, and that he would answer.\n\nSoc: How fortunate! will you ask him, Chaerephon—?\n\nChaer: What shall I ask him?\n\nSoc: Ask him who he is.\n\nChaer: What do you mean?\n\nSoc: I mean such a question as would elicit from him, if he had been a maker of shoes, the answer that he is a cobbler. Do you understand?\n\nChaer: I understand, and will ask him: Tell me, Gorgias, is our friend Callicles right in saying that you undertake to answer any questions which you are asked?\n\nGorgias: Quite right, Chaerephon: I was saying as much only just now; and I may add, that many years have elapsed since any one has asked me a new one.\n\nChaer: Then you must be very ready, Gorgias.\n\nGor: Of that, Chaerephon, you can make trial.\n\nPolus: Yes, indeed, and if you like, Chaerephon, you may make trial of me too, for I think that Gorgias, who has been talking a long time, is tired.\n\nChaer: And do you, Polus, think that you can answer better than Gorgias?\n\nPol: What does that matter if I answer well enough for you?\n\nChaer: Not at all:—and you shall answer if you like.\n\nPol: Ask:—\n\nChaer: My question is this: If Gorgias had the skill of his brother Herodicus, what ought we to call him? Ought he not to have the name which is given to his brother?\n\nPol: Certainly.\n\nChaer: Then we should be right in calling him a physician?\n\nPol: Yes.\n\nChaer: And if he had the skill of Aristophon the son of Aglaophon, or of his brother Polygnotus, what ought we to call him?\n\nPol: Clearly, a painter.\n\nChaer: But now what shall we call him—what is the art in which he is skilled.\n\nPol: O Chaerephon, there are many arts among mankind which are experimental, and have their origin in experience, for experience makes the days of men to proceed according to art, and inexperience according to chance, and different persons in different ways are proficient in different arts, and the best persons in the best arts. And our friend Gorgias is one of the best, and the art in which he is a proficient is the noblest.\n\nSoc: Polus has been taught how to make a capital speech, Gorgias; but he is not fulfilling the promise which he made to Chaerephon.\n\nGor: What do you mean, Socrates?\n\nSoc: I mean that he has not exactly answered the question which he was asked.\n\nGor: Then why not ask him yourself?\n\nSoc: But I would much rather ask you, if you are disposed to answer: for I see, from the few words which Polus has uttered, that he has attended more to the art which is called rhetoric than to dialectic.\n\nPol: What makes you say so, Socrates?\n\nSoc: Because, Polus, when Chaerephon asked you what was the art which Gorgias knows, you praised it as if you were answering some one who found fault with it, but you never said what the art was.\n\nPol: Why, did I not say that it was the noblest of arts?\n\nSoc: Yes, indeed, but that was no answer to the question: nobody asked what was the quality, but what was the nature, of the art, and by what name we were to describe Gorgias: And I would still beg you briefly and clearly, as you answered Chaerephon when he asked you at first, to say what this art is, and what we ought to call Gorgias: Or rather, Gorgias, let me turn to you, and ask the same question what are we to call you, and what is the art which you profess?\n\nGor: Rhetoric, Socrates, is my art."
+  ]
 }

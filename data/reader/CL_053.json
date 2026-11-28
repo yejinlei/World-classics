@@ -4,30 +4,173 @@
   "title_en": "伊索寓言",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 狐狸和葡萄",
-      "en": "# THE FOX AND THE GRAPES"
+      "chapter_idx": 1,
+      "title_zh": "小丑和乡下人",
+      "title_en": "THE FOX AND THE GRAPES",
+      "pairs": [
+        {
+          "zh": "# 小丑和乡下人",
+          "en": "# THE FOX AND THE GRAPES"
+        },
+        {
+          "zh": "小丑和乡下人",
+          "en": "THE FOX AND THE GRAPES"
+        },
+        {
+          "zh": "有一个贵族宣布说要在剧院举办一场公共娱乐活动，对于有新奇异能、想要在其中表演亮相的人都会给予优厚报酬。这一启事吸引了很多魔术师、杂耍艺人、杂技演员，其中还有一个很受人欢迎的小丑，他说要在表演时拿出一个全新的节目来。到了那天，表演还没开始，剧院里里外外就挤满了人。有好多表演者都演出了自己的节目，然后最受欢迎的那位小丑两手空空、独自一人出现在舞台上。观众们立刻鸦雀无声，满怀期待。他把头低垂到胸口，模仿小猪叫的声音，他的模仿十分精彩，所以观众们都认为他身上偷偷藏了一头小猪，让他快点把小猪拿出来。但是他说服观众自己并没有带猪，一时间掌声雷动。在观众当中，有一个乡下人，他觉得小丑的表演没有什么好的，宣称自己明天会表演更加精彩的节目。第二天，剧院又挤满了人，小丑又表演了模仿节目，赢得了观众的欢呼。乡下人在上台前在自己的衣服下面藏了一头小猪，观众们开始嘲笑他，他就揪了一下小猪的耳朵，让它大声叫了起来。但是观众们众口一词地说小丑的模仿更加逼真。于是，乡下人把小猪从衣服底下拿出来，挖苦地说：“看，你们到底是什么样的裁判啊！”",
+          "en": "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, “I thought those Grapes were ripe, but I see now they are quite sour.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 小丑和乡下人",
+        "小丑和乡下人",
+        "有一个贵族宣布说要在剧院举办一场公共娱乐活动，对于有新奇异能、想要在其中表演亮相的人都会给予优厚报酬。这一启事吸引了很多魔术师、杂耍艺人、杂技演员，其中还有一个很受人欢迎的小丑，他说要在表演时拿出一个全新的节目来。到了那天，表演还没开始，剧院里里外外就挤满了人。有好多表演者都演出了自己的节目，然后最受欢迎的那位小丑两手空空、独自一人出现在舞台上。观众们立刻鸦雀无声，满怀期待。他把头低垂到胸口，模仿小猪叫的声音，他的模仿十分精彩，所以观众们都认为他身上偷偷藏了一头小猪，让他快点把小猪拿出来。但是他说服观众自己并没有带猪，一时间掌声雷动。在观众当中，有一个乡下人，他觉得小丑的表演没有什么好的，宣称自己明天会表演更加精彩的节目。第二天，剧院又挤满了人，小丑又表演了模仿节目，赢得了观众的欢呼。乡下人在上台前在自己的衣服下面藏了一头小猪，观众们开始嘲笑他，他就揪了一下小猪的耳朵，让它大声叫了起来。但是观众们众口一词地说小丑的模仿更加逼真。于是，乡下人把小猪从衣服底下拿出来，挖苦地说：“看，你们到底是什么样的裁判啊！”"
+      ],
+      "en_paragraphs": [
+        "# THE FOX AND THE GRAPES",
+        "THE FOX AND THE GRAPES",
+        "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, “I thought those Grapes were ripe, but I see now they are quite sour.”"
+      ]
     },
     {
-      "zh": "狐狸和葡萄",
-      "en": "THE FOX AND THE GRAPES"
+      "chapter_idx": 2,
+      "title_zh": "城里的老鼠和乡下的老鼠",
+      "title_en": "THE GOOSE THAT LAID THE GOLDEN EGGS",
+      "pairs": [
+        {
+          "zh": "# 城里的老鼠和乡下的老鼠",
+          "en": "# THE GOOSE THAT LAID THE GOLDEN EGGS"
+        },
+        {
+          "zh": "城里的老鼠和乡下的老鼠",
+          "en": "THE GOOSE THAT LAID THE GOLDEN EGGS"
+        },
+        {
+          "zh": "有一只城里的老鼠和一只乡下的老鼠是朋友。有一天，乡下的老鼠邀请朋友来自己在田野中的家做客。城里的老鼠来到后，乡下老鼠以大麦粒和植物根来款待客人。植物根透着一种明显的泥土的气息，城里老鼠并不太喜欢这种口味，吃了没多久，他便开口：“我可怜的朋友，你过得比蚂蚁还不如。你去看看我吃的是什么吧！我的储藏室里面满是珍馐美味，你一定得和我一起回家，我保证你会养尊处优的。”他回城的时候，便带着乡下老鼠和他一起，他给乡下老鼠展示那装满了面粉、燕麦、无花果、蜂蜜和蜜枣的储藏室。乡下老鼠从来都没有见过这些东西，便坐下来享受朋友的款待。但是他们还没开始吃，储藏室的门便开了，有人走了进来。两只老鼠立刻落荒而逃，藏身到一个狭小而不舒服的洞里。过了一会儿，一切安静下来，他们又出去继续吃，但是很快又有人来了，他们再次落荒而逃。乡下老鼠实在受不了了，说：“再见，我要走了。你是生活得很奢侈，我都看到了，但是你被危险包围着，而在我家，我可以安心无忧地享受根和谷物这些简单饭肴。”",
+          "en": "A Man and his Wife had the good fortune to possess a Goose which laid a Golden Egg every day. Lucky though they were, they soon began to think they were not getting rich fast enough, and, imagining the bird must be made of gold inside, they decided to kill it in order to secure the whole store of precious metal at once. But when they cut it open they found it was just like any other goose. Thus, they neither got rich all at once, as they had hoped, nor enjoyed any longer the daily addition to their wealth."
+        },
+        {
+          "zh": "",
+          "en": "Much wants more and loses all."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 城里的老鼠和乡下的老鼠",
+        "城里的老鼠和乡下的老鼠",
+        "有一只城里的老鼠和一只乡下的老鼠是朋友。有一天，乡下的老鼠邀请朋友来自己在田野中的家做客。城里的老鼠来到后，乡下老鼠以大麦粒和植物根来款待客人。植物根透着一种明显的泥土的气息，城里老鼠并不太喜欢这种口味，吃了没多久，他便开口：“我可怜的朋友，你过得比蚂蚁还不如。你去看看我吃的是什么吧！我的储藏室里面满是珍馐美味，你一定得和我一起回家，我保证你会养尊处优的。”他回城的时候，便带着乡下老鼠和他一起，他给乡下老鼠展示那装满了面粉、燕麦、无花果、蜂蜜和蜜枣的储藏室。乡下老鼠从来都没有见过这些东西，便坐下来享受朋友的款待。但是他们还没开始吃，储藏室的门便开了，有人走了进来。两只老鼠立刻落荒而逃，藏身到一个狭小而不舒服的洞里。过了一会儿，一切安静下来，他们又出去继续吃，但是很快又有人来了，他们再次落荒而逃。乡下老鼠实在受不了了，说：“再见，我要走了。你是生活得很奢侈，我都看到了，但是你被危险包围着，而在我家，我可以安心无忧地享受根和谷物这些简单饭肴。”"
+      ],
+      "en_paragraphs": [
+        "# THE GOOSE THAT LAID THE GOLDEN EGGS",
+        "THE GOOSE THAT LAID THE GOLDEN EGGS",
+        "A Man and his Wife had the good fortune to possess a Goose which laid a Golden Egg every day. Lucky though they were, they soon began to think they were not getting rich fast enough, and, imagining the bird must be made of gold inside, they decided to kill it in order to secure the whole store of precious metal at once. But when they cut it open they found it was just like any other goose. Thus, they neither got rich all at once, as they had hoped, nor enjoyed any longer the daily addition to their wealth.",
+        "Much wants more and loses all."
+      ]
     },
     {
-      "zh": "一架葡萄沿着一个高高的葡萄架生长，几串很好的葡萄垂下来。一只饥饿的狐狸看到了，费了很大力气，又蹦又跳，却怎么也够不到。这简直是白费力气，因为葡萄长得太高了。于是，狐狸放弃了，趾高气扬、漫不经心地大步走开，边走边说：“我原以为这些葡萄已经熟了，但现在一想，它们肯定很酸。”",
-      "en": "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, “I thought those Grapes were ripe, but I see now they are quite sour.”"
+      "chapter_idx": 3,
+      "title_zh": "磨坊主父子和他们的驴",
+      "title_en": "THE CAT AND THE MICE",
+      "pairs": [
+        {
+          "zh": "# 磨坊主父子和他们的驴",
+          "en": "# THE CAT AND THE MICE"
+        },
+        {
+          "zh": "磨坊主父子和他们的驴",
+          "en": "THE CAT AND THE MICE"
+        },
+        {
+          "zh": "有一个磨坊主，带着小儿子，赶着驴去市场，希望能够把驴卖掉。走在路上，他们遇到了一群女孩，女孩们笑着说：“你们见过这样的两个傻瓜吗？明明可以骑驴，却还在这么一条沙尘滚滚的路上艰难跋涉！”磨坊主觉得她们说得有道理，便让儿子骑到了驴背上，他自己走在一边。不久，他们又遇到了他的几个朋友，他们跟他打招呼，然后说：“你这样会把你儿子宠坏的，你居然让他骑在驴背上，自己在费力走路！让他下来走路，让这年轻的懒骨头动一动！这对他只有好处。”磨坊主又采纳了他们的建议，自己骑上了驴，让孩子跟在后面走。没走多远，他们又遇到了一群带着孩子的女人。磨坊主听到她们说：“真是个自私的老家伙！自己舒舒服服地骑驴，却让可怜的小男孩在后面用尽力气全速跟着跑！”于是，他让儿子也上了驴。再往前走，他们又遇到了一些旅行者，旅行者问磨坊主，这头驴是他自己的财产，还是租来的。磨坊主说，驴是他自己的，他要带去市场上卖掉。旅行者们说：“天啊！这可怜的牲口负重那么多，到了市场肯定精疲力竭，没有人愿意看他一眼的。哎呀，你们最好还是扛着驴吧。”“只要如你们所愿，”老人说，“我们很愿意尝试。”于是，他和儿子从驴背上下来，用绳子绑住了驴的腿，然后用一根杆子穿起来，两个人抬着，终于到了镇上。这情形引来了很多人的关注，人们都跑来笑话他们，无情地嘲笑这对父子，有些人甚至叫他们疯子。他们正在过桥，驴因为周围的噪音和自己不寻常的处境而惊慌不已，便猛烈地踢腾，挣脱了绑着他的绳子，结果落入河里淹死了。于是，不幸的磨坊主又羞又恼，只好回家了。他才明白，他想努力去讨所有人的欢心，结果谁的欢心也没有讨到，最后还损失了驴。",
+          "en": "There was once a house that was overrun with Mice. A Cat heard of this, and said to herself, “That's the place for me,” and off she went and took up her quarters in the house, and caught the Mice one by one and ate them. At last the Mice could stand it no longer, and they determined to take to their holes and stay there. “That's awkward,” said the Cat to herself: “the only thing to do is to coax them out by a trick.” So she considered a while, and then climbed up the wall and let herself hang down by her hind legs from a peg, and pretended to be dead. By and by a Mouse peeped out and saw the Cat hanging there. “Aha!” it cried, “you're very clever, madam, no doubt: but you may turn yourself into a bag of meal hanging there, if you like, yet you won't catch us coming anywhere near you.”"
+        },
+        {
+          "zh": "",
+          "en": "If you are wise you won't be deceived by the innocent airs of those whom you have once found to be dangerous."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 磨坊主父子和他们的驴",
+        "磨坊主父子和他们的驴",
+        "有一个磨坊主，带着小儿子，赶着驴去市场，希望能够把驴卖掉。走在路上，他们遇到了一群女孩，女孩们笑着说：“你们见过这样的两个傻瓜吗？明明可以骑驴，却还在这么一条沙尘滚滚的路上艰难跋涉！”磨坊主觉得她们说得有道理，便让儿子骑到了驴背上，他自己走在一边。不久，他们又遇到了他的几个朋友，他们跟他打招呼，然后说：“你这样会把你儿子宠坏的，你居然让他骑在驴背上，自己在费力走路！让他下来走路，让这年轻的懒骨头动一动！这对他只有好处。”磨坊主又采纳了他们的建议，自己骑上了驴，让孩子跟在后面走。没走多远，他们又遇到了一群带着孩子的女人。磨坊主听到她们说：“真是个自私的老家伙！自己舒舒服服地骑驴，却让可怜的小男孩在后面用尽力气全速跟着跑！”于是，他让儿子也上了驴。再往前走，他们又遇到了一些旅行者，旅行者问磨坊主，这头驴是他自己的财产，还是租来的。磨坊主说，驴是他自己的，他要带去市场上卖掉。旅行者们说：“天啊！这可怜的牲口负重那么多，到了市场肯定精疲力竭，没有人愿意看他一眼的。哎呀，你们最好还是扛着驴吧。”“只要如你们所愿，”老人说，“我们很愿意尝试。”于是，他和儿子从驴背上下来，用绳子绑住了驴的腿，然后用一根杆子穿起来，两个人抬着，终于到了镇上。这情形引来了很多人的关注，人们都跑来笑话他们，无情地嘲笑这对父子，有些人甚至叫他们疯子。他们正在过桥，驴因为周围的噪音和自己不寻常的处境而惊慌不已，便猛烈地踢腾，挣脱了绑着他的绳子，结果落入河里淹死了。于是，不幸的磨坊主又羞又恼，只好回家了。他才明白，他想努力去讨所有人的欢心，结果谁的欢心也没有讨到，最后还损失了驴。"
+      ],
+      "en_paragraphs": [
+        "# THE CAT AND THE MICE",
+        "THE CAT AND THE MICE",
+        "There was once a house that was overrun with Mice. A Cat heard of this, and said to herself, “That's the place for me,” and off she went and took up her quarters in the house, and caught the Mice one by one and ate them. At last the Mice could stand it no longer, and they determined to take to their holes and stay there. “That's awkward,” said the Cat to herself: “the only thing to do is to coax them out by a trick.” So she considered a while, and then climbed up the wall and let herself hang down by her hind legs from a peg, and pretended to be dead. By and by a Mouse peeped out and saw the Cat hanging there. “Aha!” it cried, “you're very clever, madam, no doubt: but you may turn yourself into a bag of meal hanging there, if you like, yet you won't catch us coming anywhere near you.”",
+        "If you are wise you won't be deceived by the innocent airs of those whom you have once found to be dangerous."
+      ]
+    },
+    {
+      "chapter_idx": 4,
+      "title_zh": "墨丘利和樵夫",
+      "title_en": "THE MISCHIEVOUS DOG",
+      "pairs": [
+        {
+          "zh": "# 墨丘利和樵夫",
+          "en": "# THE MISCHIEVOUS DOG"
+        },
+        {
+          "zh": "墨丘利和樵夫",
+          "en": "THE MISCHIEVOUS DOG"
+        },
+        {
+          "zh": "一个樵夫从树上跌落到了河岸上，他的斧子从手中滑出，掉到了水里。当他站在水边伤心难过时，墨丘利出现在他的面前，问他为什么伤心。得知事情的经过后，墨丘利很同情这个樵夫，于是潜入水中，捞起了一把金斧子，问樵夫这是他丢失的斧子吗，樵夫回答说不是。墨丘利又潜入水中，捞起了一把银斧子，问樵夫这是他丢失的斧子吗，樵夫回答说：“不，这也不是我的。”于是墨丘利第三次潜入水中，捞起了他丢失的斧子。失而复得，樵夫大喜过望，非常热情地感谢自己的恩人。墨丘利很欣赏他的诚实，于是把另外两把斧子当作礼物送给了他。樵夫将这件事讲给自己的朋友听，其中有一个人很嫉妒他的好运，也想去试试自己的运气。于是他也到河边，故意从树上跌落下来，非常费力地让自己的斧子落入了河中。墨丘利又出现了，得知他的斧子掉入水中后便潜入了水中，捞起了一把金斧子，就像之前一样。而这次这个樵夫却没有等墨丘利问斧子是不是他的，就激动地叫起来：“这是我的！这是我的！”然后伸出手，满怀希望地去夺那把斧子，但是墨丘利因为樵夫的不诚实而非常厌恶他，不仅没有把这把金斧子交给他，而且也不愿意再下水帮他打捞那把掉入水中的斧子了。",
+          "en": "There was once a Dog who used to snap at people and bite them without any provocation, and who was a great nuisance to every one who came to his master's house. So his master fastened a bell round his neck to warn people of his presence. The Dog was very proud of the bell, and strutted about tinkling it with immense satisfaction. But an old dog came up to him and said, “The fewer airs you give yourself the better, my friend. You don't think, do you, that your bell was given you as a reward of merit? On the contrary, it is a badge of disgrace.”"
+        },
+        {
+          "zh": "训诫：诚实方为上策。",
+          "en": "Notoriety is often mistaken for fame."
+        },
+        {
+          "zh": "月亮和母亲",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 墨丘利和樵夫",
+        "墨丘利和樵夫",
+        "一个樵夫从树上跌落到了河岸上，他的斧子从手中滑出，掉到了水里。当他站在水边伤心难过时，墨丘利出现在他的面前，问他为什么伤心。得知事情的经过后，墨丘利很同情这个樵夫，于是潜入水中，捞起了一把金斧子，问樵夫这是他丢失的斧子吗，樵夫回答说不是。墨丘利又潜入水中，捞起了一把银斧子，问樵夫这是他丢失的斧子吗，樵夫回答说：“不，这也不是我的。”于是墨丘利第三次潜入水中，捞起了他丢失的斧子。失而复得，樵夫大喜过望，非常热情地感谢自己的恩人。墨丘利很欣赏他的诚实，于是把另外两把斧子当作礼物送给了他。樵夫将这件事讲给自己的朋友听，其中有一个人很嫉妒他的好运，也想去试试自己的运气。于是他也到河边，故意从树上跌落下来，非常费力地让自己的斧子落入了河中。墨丘利又出现了，得知他的斧子掉入水中后便潜入了水中，捞起了一把金斧子，就像之前一样。而这次这个樵夫却没有等墨丘利问斧子是不是他的，就激动地叫起来：“这是我的！这是我的！”然后伸出手，满怀希望地去夺那把斧子，但是墨丘利因为樵夫的不诚实而非常厌恶他，不仅没有把这把金斧子交给他，而且也不愿意再下水帮他打捞那把掉入水中的斧子了。",
+        "训诫：诚实方为上策。",
+        "月亮和母亲"
+      ],
+      "en_paragraphs": [
+        "# THE MISCHIEVOUS DOG",
+        "THE MISCHIEVOUS DOG",
+        "There was once a Dog who used to snap at people and bite them without any provocation, and who was a great nuisance to every one who came to his master's house. So his master fastened a bell round his neck to warn people of his presence. The Dog was very proud of the bell, and strutted about tinkling it with immense satisfaction. But an old dog came up to him and said, “The fewer airs you give yourself the better, my friend. You don't think, do you, that your bell was given you as a reward of merit? On the contrary, it is a badge of disgrace.”",
+        "Notoriety is often mistaken for fame."
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "贼和旅馆老板",
+      "title_en": "THE CHARCOAL-BURNER AND THE FULLER",
+      "pairs": [
+        {
+          "zh": "# 贼和旅馆老板",
+          "en": "# THE CHARCOAL-BURNER AND THE FULLER"
+        },
+        {
+          "zh": "贼和旅馆老板",
+          "en": "THE CHARCOAL-BURNER AND THE FULLER"
+        },
+        {
+          "zh": "有一个贼在一个旅馆里租了一个房间，在那里住了几天，想看看有什么东西可偷。不过，却一直都没有机会，直到有一天恰逢一个节日，会有庆祝活动，旅馆老板穿上了一件特别好的新外套，坐在旅馆门前。贼一看到那件外套就想据为己有。由于店内没有生意，所以他便走过去，坐在了旅馆老板旁边，和他攀谈。他们聊了一会天，然后贼突然间打哈欠，并像狼一样号叫。旅馆老板关心地问他是不是不舒服。贼回答：“跟你说说我的事情吧，先生，但是请你帮我照看我的衣服，因为我要把它们留在你这里。我为什么会这样打哈欠我也说不清，也许这是对我的恶行的惩罚。但是不管为什么，事实上，当我打三次哈欠，我就会变成一只恶狼，飞扑向人们的喉咙。”他说完，便又打了第二次哈欠，又像刚才一样发出一阵号叫。旅馆老板相信了他的话，很害怕要面对一只狼，于是匆匆站起身，向旅馆内跑去，但是贼却抓住他的衣服，想要拦住他，他喊道：“等等，先生，等等，帮我看着我的衣服，要不我就再也见不到它们了。”他说着便张开了口，准备第三次打哈欠。旅馆老板担心自己被狼吃了，吓得都快疯了，于是褪掉了被小偷抓住的外套，缩进旅馆里，紧紧地锁上了身后的门，贼便带着战利品溜走了。",
+          "en": "There was once a Charcoal-burner who lived and worked by himself. A Fuller, however, happened to come and settle in the same neighbourhood; and the Charcoal-burner, having made his acquaintance and finding he was an agreeable sort of fellow, asked him if he would come and share his house: “We shall get to know one another better that way,” he said, “and, beside, our household expenses will be diminished.” The Fuller thanked him, but replied, “I couldn't think of it, sir: why, everything I take such pains to whiten would be blackened in no time by your charcoal.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 贼和旅馆老板",
+        "贼和旅馆老板",
+        "有一个贼在一个旅馆里租了一个房间，在那里住了几天，想看看有什么东西可偷。不过，却一直都没有机会，直到有一天恰逢一个节日，会有庆祝活动，旅馆老板穿上了一件特别好的新外套，坐在旅馆门前。贼一看到那件外套就想据为己有。由于店内没有生意，所以他便走过去，坐在了旅馆老板旁边，和他攀谈。他们聊了一会天，然后贼突然间打哈欠，并像狼一样号叫。旅馆老板关心地问他是不是不舒服。贼回答：“跟你说说我的事情吧，先生，但是请你帮我照看我的衣服，因为我要把它们留在你这里。我为什么会这样打哈欠我也说不清，也许这是对我的恶行的惩罚。但是不管为什么，事实上，当我打三次哈欠，我就会变成一只恶狼，飞扑向人们的喉咙。”他说完，便又打了第二次哈欠，又像刚才一样发出一阵号叫。旅馆老板相信了他的话，很害怕要面对一只狼，于是匆匆站起身，向旅馆内跑去，但是贼却抓住他的衣服，想要拦住他，他喊道：“等等，先生，等等，帮我看着我的衣服，要不我就再也见不到它们了。”他说着便张开了口，准备第三次打哈欠。旅馆老板担心自己被狼吃了，吓得都快疯了，于是褪掉了被小偷抓住的外套，缩进旅馆里，紧紧地锁上了身后的门，贼便带着战利品溜走了。"
+      ],
+      "en_paragraphs": [
+        "# THE CHARCOAL-BURNER AND THE FULLER",
+        "THE CHARCOAL-BURNER AND THE FULLER",
+        "There was once a Charcoal-burner who lived and worked by himself. A Fuller, however, happened to come and settle in the same neighbourhood; and the Charcoal-burner, having made his acquaintance and finding he was an agreeable sort of fellow, asked him if he would come and share his house: “We shall get to know one another better that way,” he said, “and, beside, our household expenses will be diminished.” The Fuller thanked him, but replied, “I couldn't think of it, sir: why, everything I take such pains to whiten would be blackened in no time by your charcoal.”"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 狐狸和葡萄",
-    "狐狸和葡萄",
-    "一架葡萄沿着一个高高的葡萄架生长，几串很好的葡萄垂下来。一只饥饿的狐狸看到了，费了很大力气，又蹦又跳，却怎么也够不到。这简直是白费力气，因为葡萄长得太高了。于是，狐狸放弃了，趾高气扬、漫不经心地大步走开，边走边说：“我原以为这些葡萄已经熟了，但现在一想，它们肯定很酸。”"
-  ],
-  "en_paragraphs": [
-    "# THE FOX AND THE GRAPES",
-    "THE FOX AND THE GRAPES",
-    "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, “I thought those Grapes were ripe, but I see now they are quite sour.”"
-  ],
-  "zh_text": "# 狐狸和葡萄\n\n狐狸和葡萄\n\n一架葡萄沿着一个高高的葡萄架生长，几串很好的葡萄垂下来。一只饥饿的狐狸看到了，费了很大力气，又蹦又跳，却怎么也够不到。这简直是白费力气，因为葡萄长得太高了。于是，狐狸放弃了，趾高气扬、漫不经心地大步走开，边走边说：“我原以为这些葡萄已经熟了，但现在一想，它们肯定很酸。”",
-  "en_text": "# THE FOX AND THE GRAPES\n\nTHE FOX AND THE GRAPES\n\nA hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, “I thought those Grapes were ripe, but I see now they are quite sour.”"
+  ]
 }

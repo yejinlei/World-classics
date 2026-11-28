@@ -4,30 +4,468 @@
   "title_en": "Salome",
   "category": "情感故事经典",
   "author": "外研社编译组 &nbsp;译",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "Oscar Wilde"
-    },
-    {
-      "zh": "莎乐美",
-      "en": "Salome"
-    },
-    {
-      "zh": "奥斯卡·王尔德（英） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "Salome",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Salome"
+        },
+        {
+          "zh": "莎乐美",
+          "en": "THE PERSONS IN THE PLAY:"
+        },
+        {
+          "zh": "剧中人物：",
+          "en": "HEROD ANTIPAS, TETRARCH OF JUDAEA"
+        },
+        {
+          "zh": "朱迪亚的分封王，希律·安提帕",
+          "en": "IOKANAAN, THE PROPHET"
+        },
+        {
+          "zh": "先知，约翰",
+          "en": "THE YOUNG SYRIAN, CAPTAIN OF THE GUARD"
+        },
+        {
+          "zh": "年轻的叙利亚军官",
+          "en": "TIGELLINUS, A YOUNG ROMAN"
+        },
+        {
+          "zh": "罗马青年，提格利奴斯",
+          "en": "A CAPPODOCIAN"
+        },
+        {
+          "zh": "卡帕多西亚人",
+          "en": "A NUBIAN"
+        },
+        {
+          "zh": "努比亚人",
+          "en": "FIRST SOLDIER"
+        },
+        {
+          "zh": "士兵一",
+          "en": "SECOND SOLDIER"
+        },
+        {
+          "zh": "士兵二",
+          "en": "THE PAGE OF HERODIAS"
+        },
+        {
+          "zh": "希罗底的侍从",
+          "en": "JEWS, NAZARENES, ETC."
+        },
+        {
+          "zh": "犹太人、拿撒勒人等",
+          "en": "A SLAVE"
+        },
+        {
+          "zh": "奴隶",
+          "en": "NAMAAN, THE EXECUTIONER"
+        },
+        {
+          "zh": "行刑者，那曼",
+          "en": "HERODIAS, WIFE OF THE TETRARCH"
+        },
+        {
+          "zh": "分封王的妻子，希罗底",
+          "en": "SALOME, DAUGHTER OF HERODIAS"
+        },
+        {
+          "zh": "希罗底的女儿，莎乐美",
+          "en": "THE SLAVES OF SALOME"
+        },
+        {
+          "zh": "莎乐美的奴仆们",
+          "en": "SCENE A great terrace in the Palace of Herod, set above the banqueting-hall. Some soldiers are leaning over the balcony. To the right there is a gigantic staircase, to the left, at the back, an old cistern surrounded by a wall of green bronze. The moon is shining very brightly."
+        },
+        {
+          "zh": "场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
+          "en": "THE YOUNG SYRIAN How beautiful is the Princess Salome to-night!"
+        },
+        {
+          "zh": "年轻的叙利亚军官：今晚莎乐美公主多么光彩照人啊！",
+          "en": "THE PAGE OF HERODIAS Look at the moon. How strange the moon seems! She is like a woman rising from a tomb. She is like a dead woman. One might fancy she was looking for dead things."
+        },
+        {
+          "zh": "希罗底的侍从：看那月亮。月亮看上去多么奇怪啊！她就像一个从坟墓里缓缓而来的女人。她活像一具行尸走肉。人们可能觉得她在寻找死去的东西。",
+          "en": "THE YOUNG SYRIAN She has a strange look. She is like a little princess who wears a yellow veil, and whose feet are of silver. She is like a princess who has little white doves for feet. One might fancy she was dancing."
+        },
+        {
+          "zh": "年轻的叙利亚军官：她表情怪诞。她像一个头戴黄色面纱、双脚呈银白色的小公主。她像一个公主，有着如白鸽般的双脚。人们可能觉得她正在跳舞。",
+          "en": "THE PAGE OF HERODIAS She is like a woman who is dead. She moves very slowly."
+        },
+        {
+          "zh": "希罗底的侍从：她像是死去的人。她行动缓慢。",
+          "en": "(Noise in the banqueting-hall.)"
+        },
+        {
+          "zh": "（宴会厅传来响声。）",
+          "en": "FIRST SOLDIER What an uproar! Who are those wild beasts howling?"
+        },
+        {
+          "zh": "士兵一：真吵闹！那些嚎叫的野兽是谁？",
+          "en": "SECOND SOLDIER The Jews. They are always like that. They are disputing about their religion."
+        },
+        {
+          "zh": "士兵二：是犹太人。他们总是这样。他们总是争论他们的宗教信仰。",
+          "en": "FIRST SOLDIER Why do they dispute about their religion?"
+        },
+        {
+          "zh": "士兵一：他们为什么争论他们的宗教信仰呢？",
+          "en": "SECOND SOLDIER I cannot tell. They are always doing it. The Pharisees, for instance, say that there are angels, and the Sadducees declare that angels do not exist."
+        },
+        {
+          "zh": "士兵二：我说不好。他们总是一直不停地争论。比如说，法利赛人说天使存在，而撒都该人却声称天使不存在。",
+          "en": "FIRST SOLDIER I think it is ridiculous to dispute about such things."
+        },
+        {
+          "zh": "士兵一：我认为为这样的事情争论是很荒唐的。",
+          "en": "THE YOUNG SYRIAN How beautiful is the Princess Salome to-night!"
+        },
+        {
+          "zh": "希罗底的侍从：你总是看着她！你看她看得太过分了。这样看人是非常危险的。很可能会发生可怕的事情。",
+          "en": "THE PAGE OF HERODIAS You are always looking at her. You look at her too much. It is dangerous to look at people in such fashion. Something terrible may happen."
+        },
+        {
+          "zh": "年轻的叙利亚军官：她今晚光彩照人。",
+          "en": "THE YOUNG SYRIAN She is very beautiful to-night."
+        },
+        {
+          "zh": "士兵一：陛下看起来相当忧郁。",
+          "en": "FIRST SOLDIER The Tetrarch has a sombre aspect."
+        },
+        {
+          "zh": "士兵二：是的，他看起来愁容满面。",
+          "en": "SECOND SOLDIER Yes; he has a sombre aspect."
+        },
+        {
+          "zh": "士兵一：他正在看着什么东西。",
+          "en": "FIRST SOLDIER He is looking at something."
+        },
+        {
+          "zh": "士兵二：他是在看什么人。",
+          "en": "SECOND SOLDIER He is looking at some one."
+        },
+        {
+          "zh": "士兵一：他在看谁？",
+          "en": "FIRST SOLDIER At whom is he looking?"
+        },
+        {
+          "zh": "士兵二：我不知道。",
+          "en": "SECOND SOLDIER I cannot tell."
+        },
+        {
+          "zh": "年轻的叙利亚军官：公主脸色多么苍白啊！我从未见她脸色如此苍白。她就像是银镜里白玫瑰花的影子。",
+          "en": "THE YOUNG SYRIAN How pale the Princess is! Never have I seen her so pale. She is like the shadow of a white rose in a mirror of silver."
+        },
+        {
+          "zh": "希罗底的侍从：你千万别再看她了。你看得太过分了。",
+          "en": "THE PAGE OF HERODIAS You must not look at her. You look too much at her."
+        },
+        {
+          "zh": "士兵一：希罗底王后为陛下斟满了美酒。",
+          "en": "FIRST SOLDIER Herodias has filled the cup of the Tetrarch."
+        },
+        {
+          "zh": "卡帕多西亚人：那位头上戴着镶嵌了珍珠的黑色王冠、头发上扑着蓝粉的就是希罗底王后吗？",
+          "en": "THE CAPPADOCIAN Is that the Queen Herodias, she who wears a black mitre sewed with pearls, and whose hair is powdered with blue dust?"
+        },
+        {
+          "zh": "士兵一：是的，那就是希罗底王后，陛下的妻子。",
+          "en": "FIRST SOLDIER Yes; that is Herodias, the Tetrarch's wife."
+        },
+        {
+          "zh": "士兵二：陛下很喜欢喝葡萄酒。他有三种葡萄酒。其中一种来自萨莫色雷斯岛，紫得就像凯撒的长袍一样。",
+          "en": "SECOND SOLDIER The Tetrarch is very fond of wine. He has wine of three sorts. One which is brought from the Island of Samothrace, and is purple like the cloak of Caesar."
+        },
+        {
+          "zh": "卡帕多西亚人：我从未见过凯撒。",
+          "en": "THE CAPPADOCIAN I have never seen Caesar."
+        },
+        {
+          "zh": "士兵二：还有一种来自一个叫塞浦路斯的小城镇，黄澄澄的，像金子一样。",
+          "en": "SECOND SOLDIER Another that comes from a town called Cyprus, and is as yellow as gold."
+        },
+        {
+          "zh": "卡帕多西亚人：我喜爱金子。",
+          "en": "THE CAPPADOCIAN I love gold."
+        },
+        {
+          "zh": "士兵二：第三种是西西里葡萄酒。那种葡萄酒火红如血。",
+          "en": "SECOND SOLDIER And the third is a wine of Sicily. That wine is as red as blood."
+        },
+        {
+          "zh": "努比亚人：我们国家的神明很喜欢鲜血。一年两次，我们用五十个童男和一百个童女来祭拜他们。但我认为我们进贡得还不够多，因为他们对我们非常苛刻。",
+          "en": "THE NUBIAN The gods of my country are very fond of blood. Twice in the year we sacrifice to them young men and maidens: fifty young men and a hundred maidens. But I am afraid that we never give them quite enough, for they are very harsh to us."
+        },
+        {
+          "zh": "卡帕多西亚人：在我的国家里已经没有神明了。罗马人把他们都赶走了。有些人说他们藏到了大山里，但我不相信。我曾经在山上找了三天三夜，找遍了山上的每个角落。但我没找到，最后我大声咒骂他们，他们也没有出现。我想他们已经死了。",
+          "en": "THE CAPPADOCIAN In my country there are no gods left. The Romans have driven them out. There are some who say that they have hidden themselves in the mountains, but I do not believe it. Three nights I have been on the mountains seeking them everywhere. I did not find them, and at last I called them by their names, and they did not come. I think they are dead."
+        },
+        {
+          "zh": "士兵一：犹太人崇拜一种人们看不到的神。",
+          "en": "FIRST SOLDIER The Jews worship a God that one cannot see."
+        },
+        {
+          "zh": "卡帕多西亚人：我无法理解。",
+          "en": "THE CAPPADOCIAN I cannot understand that."
+        },
+        {
+          "zh": "士兵一：事实上，他们只相信人们看不到的事物。",
+          "en": "FIRST SOLDIER In fact, they only believe in things that one cannot see."
+        },
+        {
+          "zh": "卡帕多西亚人：我觉得那荒唐至极。",
+          "en": "THE CAPPADOCIAN That seems to me altogether ridiculous."
+        },
+        {
+          "zh": "先知约翰的声音：在我之后会有位比我更伟大的人来到这里。我甚至没有资格替他解鞋带。当他到来的时候，冷清的地方也会热闹起来。它们将会繁荣兴旺起来，就像盛开的玫瑰花一样。盲人的眼睛将会看见光明，聋子的耳朵将会听见声音。还未断奶的婴儿将会把手放到龙的毛发上，还会牵着狮子的鬃毛领着狮子走。",
+          "en": "THE VOICE OF IOKANAAN After me shall come another mightier than I. I am not worthy so much as to unloose the latchet of his shoes. When he cometh the solitary places shall be glad. They shall blossom like the rose. The eyes of the blind shall see the day, and the ears of the deaf shall be opened. The sucking child shall put his hand upon the dragon's lair, he shall lead the lions by their manes."
+        },
+        {
+          "zh": "士兵二：让他住口。他总是说些荒唐的事情。",
+          "en": "SECOND SOLDIER Make him be silent. He is always saying ridiculous things."
+        },
+        {
+          "zh": "士兵一：不，不。他是圣人。他也非常温和。每天我给他送餐的时候，他总是很感谢我。",
+          "en": "FIRST SOLDIER No, no. He is a holy man. He is very gentle, too. Every day when I give him to eat he thanks me."
+        },
+        {
+          "zh": "卡帕多西亚人：他是谁？",
+          "en": "THE CAPPADOCIAN Who is he?"
+        },
+        {
+          "zh": "士兵一：一位先知。",
+          "en": "FIRST SOLDIER A prophet."
+        },
+        {
+          "zh": "卡帕多西亚人：他叫什么名字？",
+          "en": "THE CAPPADOCIAN What is his name?"
+        },
+        {
+          "zh": "士兵一：约翰。",
+          "en": "FIRST SOLDIER Iokanaan."
+        },
+        {
+          "zh": "卡帕多西亚人：他从哪里来？",
+          "en": "THE CAPPADOCIAN Whence comes he?"
+        },
+        {
+          "zh": "士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
+          "en": "FIRST SOLDIER From the desert, where he fed on locusts and wild honey. He was clothed in camel's hair, and round his loins he had a leathern belt. He was very terrible to look upon. A great multitude used to follow him. He even had disciples."
+        },
+        {
+          "zh": "卡帕多西亚人：他在谈论什么？",
+          "en": "THE CAPPADOCIAN What is he talking of?"
+        },
+        {
+          "zh": "士兵一：我们不知道。有时他说的事情很吓人，但是我们无法理解他说的话。",
+          "en": "FIRST SOLDIER We can never tell. Sometimes he says things that affright one, but it is impossible to understand what he says."
+        },
+        {
+          "zh": "卡帕多西亚人：别人可以见他吗？",
+          "en": "THE CAPPADOCIAN May one see him?"
+        },
+        {
+          "zh": "士兵一：不行，陛下不让别人见他。",
+          "en": "FIRST SOLDIER No. The Tetrarch has forbidden it."
+        },
+        {
+          "zh": "年轻的叙利亚军官：公主用扇子挡住了自己的脸！她小巧白皙的双手挥动着，正如飞向巢穴的白鸽。它们像是白蝴蝶。它们就像是白蝴蝶。",
+          "en": "THE YOUNG SYRIAN The Princess has hidden her face behind her fan! Her little white hands are fluttering like doves that fly to their dove-cots. They are like white butterflies. They are just like white butterflies."
+        },
+        {
+          "zh": "希罗底的侍从：和你有什么关系？你为什么老是看着她？你不能再看她了……很可能会发生可怕的事情。",
+          "en": "THE PAGE OF HERODIAS What is that to you? Why do you look at her? You must not look at her.... Something terrible may happen."
+        },
+        {
+          "zh": "卡帕多西亚人：（指着蓄水池。）多么奇特的监狱啊！",
+          "en": "THE CAPPADOCIAN (Pointing to the cistern.) What a strange prison!"
+        },
+        {
+          "zh": "士兵二：那是个旧的蓄水池。",
+          "en": "SECOND SOLDIER It is an old cistern."
+        },
+        {
+          "zh": "卡帕多西亚人：一座旧的蓄水池！那肯定是一个险恶的地方！",
+          "en": "THE CAPPADOCIAN An old cistern! That must be a poisonous place in which to dwell!"
+        },
+        {
+          "zh": "士兵二：哦，才不是！举个例子，陛下的哥哥，希罗底王后的第一任丈夫，就被囚禁在那里十二年。他并没有因此而死。十二年之后他才被绞死。",
+          "en": "SECOND SOLDIER Oh no! For instance, the Tetrarch's brother, his elder brother, the first husband of Herodias the Queen, was imprisoned there for twelve years. It did not kill him. At the end of the twelve years he had to be strangled."
+        },
+        {
+          "zh": "卡帕多西亚人：绞死？谁敢那么做？",
+          "en": "THE CAPPADOCIAN Strangled? Who dared to do that?"
+        },
+        {
+          "zh": "士兵二：（指向一个体形健硕的黑人行刑者。）那儿的那个人，那曼。",
+          "en": "SECOND SOLDIER (Pointing to the Executioner, a huge negro.) That man yonder, Naaman."
+        },
+        {
+          "zh": "卡帕多西亚人：他不害怕么？",
+          "en": "THE CAPPADOCIAN He was not afraid?"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "莎乐美",
+        "剧中人物：",
+        "朱迪亚的分封王，希律·安提帕",
+        "先知，约翰",
+        "年轻的叙利亚军官",
+        "罗马青年，提格利奴斯",
+        "卡帕多西亚人",
+        "努比亚人",
+        "士兵一",
+        "士兵二",
+        "希罗底的侍从",
+        "犹太人、拿撒勒人等",
+        "奴隶",
+        "行刑者，那曼",
+        "分封王的妻子，希罗底",
+        "希罗底的女儿，莎乐美",
+        "莎乐美的奴仆们",
+        "场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
+        "年轻的叙利亚军官：今晚莎乐美公主多么光彩照人啊！",
+        "希罗底的侍从：看那月亮。月亮看上去多么奇怪啊！她就像一个从坟墓里缓缓而来的女人。她活像一具行尸走肉。人们可能觉得她在寻找死去的东西。",
+        "年轻的叙利亚军官：她表情怪诞。她像一个头戴黄色面纱、双脚呈银白色的小公主。她像一个公主，有着如白鸽般的双脚。人们可能觉得她正在跳舞。",
+        "希罗底的侍从：她像是死去的人。她行动缓慢。",
+        "（宴会厅传来响声。）",
+        "士兵一：真吵闹！那些嚎叫的野兽是谁？",
+        "士兵二：是犹太人。他们总是这样。他们总是争论他们的宗教信仰。",
+        "士兵一：他们为什么争论他们的宗教信仰呢？",
+        "士兵二：我说不好。他们总是一直不停地争论。比如说，法利赛人说天使存在，而撒都该人却声称天使不存在。",
+        "士兵一：我认为为这样的事情争论是很荒唐的。",
+        "希罗底的侍从：你总是看着她！你看她看得太过分了。这样看人是非常危险的。很可能会发生可怕的事情。",
+        "年轻的叙利亚军官：她今晚光彩照人。",
+        "士兵一：陛下看起来相当忧郁。",
+        "士兵二：是的，他看起来愁容满面。",
+        "士兵一：他正在看着什么东西。",
+        "士兵二：他是在看什么人。",
+        "士兵一：他在看谁？",
+        "士兵二：我不知道。",
+        "年轻的叙利亚军官：公主脸色多么苍白啊！我从未见她脸色如此苍白。她就像是银镜里白玫瑰花的影子。",
+        "希罗底的侍从：你千万别再看她了。你看得太过分了。",
+        "士兵一：希罗底王后为陛下斟满了美酒。",
+        "卡帕多西亚人：那位头上戴着镶嵌了珍珠的黑色王冠、头发上扑着蓝粉的就是希罗底王后吗？",
+        "士兵一：是的，那就是希罗底王后，陛下的妻子。",
+        "士兵二：陛下很喜欢喝葡萄酒。他有三种葡萄酒。其中一种来自萨莫色雷斯岛，紫得就像凯撒的长袍一样。",
+        "卡帕多西亚人：我从未见过凯撒。",
+        "士兵二：还有一种来自一个叫塞浦路斯的小城镇，黄澄澄的，像金子一样。",
+        "卡帕多西亚人：我喜爱金子。",
+        "士兵二：第三种是西西里葡萄酒。那种葡萄酒火红如血。",
+        "努比亚人：我们国家的神明很喜欢鲜血。一年两次，我们用五十个童男和一百个童女来祭拜他们。但我认为我们进贡得还不够多，因为他们对我们非常苛刻。",
+        "卡帕多西亚人：在我的国家里已经没有神明了。罗马人把他们都赶走了。有些人说他们藏到了大山里，但我不相信。我曾经在山上找了三天三夜，找遍了山上的每个角落。但我没找到，最后我大声咒骂他们，他们也没有出现。我想他们已经死了。",
+        "士兵一：犹太人崇拜一种人们看不到的神。",
+        "卡帕多西亚人：我无法理解。",
+        "士兵一：事实上，他们只相信人们看不到的事物。",
+        "卡帕多西亚人：我觉得那荒唐至极。",
+        "先知约翰的声音：在我之后会有位比我更伟大的人来到这里。我甚至没有资格替他解鞋带。当他到来的时候，冷清的地方也会热闹起来。它们将会繁荣兴旺起来，就像盛开的玫瑰花一样。盲人的眼睛将会看见光明，聋子的耳朵将会听见声音。还未断奶的婴儿将会把手放到龙的毛发上，还会牵着狮子的鬃毛领着狮子走。",
+        "士兵二：让他住口。他总是说些荒唐的事情。",
+        "士兵一：不，不。他是圣人。他也非常温和。每天我给他送餐的时候，他总是很感谢我。",
+        "卡帕多西亚人：他是谁？",
+        "士兵一：一位先知。",
+        "卡帕多西亚人：他叫什么名字？",
+        "士兵一：约翰。",
+        "卡帕多西亚人：他从哪里来？",
+        "士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
+        "卡帕多西亚人：他在谈论什么？",
+        "士兵一：我们不知道。有时他说的事情很吓人，但是我们无法理解他说的话。",
+        "卡帕多西亚人：别人可以见他吗？",
+        "士兵一：不行，陛下不让别人见他。",
+        "年轻的叙利亚军官：公主用扇子挡住了自己的脸！她小巧白皙的双手挥动着，正如飞向巢穴的白鸽。它们像是白蝴蝶。它们就像是白蝴蝶。",
+        "希罗底的侍从：和你有什么关系？你为什么老是看着她？你不能再看她了……很可能会发生可怕的事情。",
+        "卡帕多西亚人：（指着蓄水池。）多么奇特的监狱啊！",
+        "士兵二：那是个旧的蓄水池。",
+        "卡帕多西亚人：一座旧的蓄水池！那肯定是一个险恶的地方！",
+        "士兵二：哦，才不是！举个例子，陛下的哥哥，希罗底王后的第一任丈夫，就被囚禁在那里十二年。他并没有因此而死。十二年之后他才被绞死。",
+        "卡帕多西亚人：绞死？谁敢那么做？",
+        "士兵二：（指向一个体形健硕的黑人行刑者。）那儿的那个人，那曼。",
+        "卡帕多西亚人：他不害怕么？"
+      ],
+      "en_paragraphs": [
+        "Salome",
+        "THE PERSONS IN THE PLAY:",
+        "HEROD ANTIPAS, TETRARCH OF JUDAEA",
+        "IOKANAAN, THE PROPHET",
+        "THE YOUNG SYRIAN, CAPTAIN OF THE GUARD",
+        "TIGELLINUS, A YOUNG ROMAN",
+        "A CAPPODOCIAN",
+        "A NUBIAN",
+        "FIRST SOLDIER",
+        "SECOND SOLDIER",
+        "THE PAGE OF HERODIAS",
+        "JEWS, NAZARENES, ETC.",
+        "A SLAVE",
+        "NAMAAN, THE EXECUTIONER",
+        "HERODIAS, WIFE OF THE TETRARCH",
+        "SALOME, DAUGHTER OF HERODIAS",
+        "THE SLAVES OF SALOME",
+        "SCENE A great terrace in the Palace of Herod, set above the banqueting-hall. Some soldiers are leaning over the balcony. To the right there is a gigantic staircase, to the left, at the back, an old cistern surrounded by a wall of green bronze. The moon is shining very brightly.",
+        "THE YOUNG SYRIAN How beautiful is the Princess Salome to-night!",
+        "THE PAGE OF HERODIAS Look at the moon. How strange the moon seems! She is like a woman rising from a tomb. She is like a dead woman. One might fancy she was looking for dead things.",
+        "THE YOUNG SYRIAN She has a strange look. She is like a little princess who wears a yellow veil, and whose feet are of silver. She is like a princess who has little white doves for feet. One might fancy she was dancing.",
+        "THE PAGE OF HERODIAS She is like a woman who is dead. She moves very slowly.",
+        "(Noise in the banqueting-hall.)",
+        "FIRST SOLDIER What an uproar! Who are those wild beasts howling?",
+        "SECOND SOLDIER The Jews. They are always like that. They are disputing about their religion.",
+        "FIRST SOLDIER Why do they dispute about their religion?",
+        "SECOND SOLDIER I cannot tell. They are always doing it. The Pharisees, for instance, say that there are angels, and the Sadducees declare that angels do not exist.",
+        "FIRST SOLDIER I think it is ridiculous to dispute about such things.",
+        "THE YOUNG SYRIAN How beautiful is the Princess Salome to-night!",
+        "THE PAGE OF HERODIAS You are always looking at her. You look at her too much. It is dangerous to look at people in such fashion. Something terrible may happen.",
+        "THE YOUNG SYRIAN She is very beautiful to-night.",
+        "FIRST SOLDIER The Tetrarch has a sombre aspect.",
+        "SECOND SOLDIER Yes; he has a sombre aspect.",
+        "FIRST SOLDIER He is looking at something.",
+        "SECOND SOLDIER He is looking at some one.",
+        "FIRST SOLDIER At whom is he looking?",
+        "SECOND SOLDIER I cannot tell.",
+        "THE YOUNG SYRIAN How pale the Princess is! Never have I seen her so pale. She is like the shadow of a white rose in a mirror of silver.",
+        "THE PAGE OF HERODIAS You must not look at her. You look too much at her.",
+        "FIRST SOLDIER Herodias has filled the cup of the Tetrarch.",
+        "THE CAPPADOCIAN Is that the Queen Herodias, she who wears a black mitre sewed with pearls, and whose hair is powdered with blue dust?",
+        "FIRST SOLDIER Yes; that is Herodias, the Tetrarch's wife.",
+        "SECOND SOLDIER The Tetrarch is very fond of wine. He has wine of three sorts. One which is brought from the Island of Samothrace, and is purple like the cloak of Caesar.",
+        "THE CAPPADOCIAN I have never seen Caesar.",
+        "SECOND SOLDIER Another that comes from a town called Cyprus, and is as yellow as gold.",
+        "THE CAPPADOCIAN I love gold.",
+        "SECOND SOLDIER And the third is a wine of Sicily. That wine is as red as blood.",
+        "THE NUBIAN The gods of my country are very fond of blood. Twice in the year we sacrifice to them young men and maidens: fifty young men and a hundred maidens. But I am afraid that we never give them quite enough, for they are very harsh to us.",
+        "THE CAPPADOCIAN In my country there are no gods left. The Romans have driven them out. There are some who say that they have hidden themselves in the mountains, but I do not believe it. Three nights I have been on the mountains seeking them everywhere. I did not find them, and at last I called them by their names, and they did not come. I think they are dead.",
+        "FIRST SOLDIER The Jews worship a God that one cannot see.",
+        "THE CAPPADOCIAN I cannot understand that.",
+        "FIRST SOLDIER In fact, they only believe in things that one cannot see.",
+        "THE CAPPADOCIAN That seems to me altogether ridiculous.",
+        "THE VOICE OF IOKANAAN After me shall come another mightier than I. I am not worthy so much as to unloose the latchet of his shoes. When he cometh the solitary places shall be glad. They shall blossom like the rose. The eyes of the blind shall see the day, and the ears of the deaf shall be opened. The sucking child shall put his hand upon the dragon's lair, he shall lead the lions by their manes.",
+        "SECOND SOLDIER Make him be silent. He is always saying ridiculous things.",
+        "FIRST SOLDIER No, no. He is a holy man. He is very gentle, too. Every day when I give him to eat he thanks me.",
+        "THE CAPPADOCIAN Who is he?",
+        "FIRST SOLDIER A prophet.",
+        "THE CAPPADOCIAN What is his name?",
+        "FIRST SOLDIER Iokanaan.",
+        "THE CAPPADOCIAN Whence comes he?",
+        "FIRST SOLDIER From the desert, where he fed on locusts and wild honey. He was clothed in camel's hair, and round his loins he had a leathern belt. He was very terrible to look upon. A great multitude used to follow him. He even had disciples.",
+        "THE CAPPADOCIAN What is he talking of?",
+        "FIRST SOLDIER We can never tell. Sometimes he says things that affright one, but it is impossible to understand what he says.",
+        "THE CAPPADOCIAN May one see him?",
+        "FIRST SOLDIER No. The Tetrarch has forbidden it.",
+        "THE YOUNG SYRIAN The Princess has hidden her face behind her fan! Her little white hands are fluttering like doves that fly to their dove-cots. They are like white butterflies. They are just like white butterflies.",
+        "THE PAGE OF HERODIAS What is that to you? Why do you look at her? You must not look at her.... Something terrible may happen.",
+        "THE CAPPADOCIAN (Pointing to the cistern.) What a strange prison!",
+        "SECOND SOLDIER It is an old cistern.",
+        "THE CAPPADOCIAN An old cistern! That must be a poisonous place in which to dwell!",
+        "SECOND SOLDIER Oh no! For instance, the Tetrarch's brother, his elder brother, the first husband of Herodias the Queen, was imprisoned there for twelve years. It did not kill him. At the end of the twelve years he had to be strangled.",
+        "THE CAPPADOCIAN Strangled? Who dared to do that?",
+        "SECOND SOLDIER (Pointing to the Executioner, a huge negro.) That man yonder, Naaman.",
+        "THE CAPPADOCIAN He was not afraid?"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "莎乐美",
-    "奥斯卡·王尔德（英） 著"
-  ],
-  "en_paragraphs": [
-    "Oscar Wilde",
-    "Salome",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n莎乐美\n\n奥斯卡·王尔德（英） 著",
-  "en_text": "Oscar Wilde\n\nSalome\n\n北京 Beijing"
+  ]
 }

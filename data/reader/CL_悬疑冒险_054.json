@@ -4,35 +4,833 @@
   "title_en": "小王子",
   "category": "悬疑冒险经典",
   "author": "",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "献给利昂·沃思",
-      "en": "The Little Prince"
+      "chapter_idx": 1,
+      "title_zh": "第一章",
+      "title_en": "The Little Prince",
+      "pairs": [
+        {
+          "zh": "第一章",
+          "en": "The Little Prince"
+        },
+        {
+          "zh": "——我们将认识这位叙述者，一位飞行员，并了解他对成年人的看法",
+          "en": "To Leon Werth"
+        },
+        {
+          "zh": "六岁那年，有一次，我在一本名为《大自然的真相》的书上，看到一幅关于原始森林壮观的插图。画面上一条大蟒蛇正要吞下一只动物。这里给出的是这幅画的摹本。",
+          "en": "I ask the indulgence of the children who may read this book for dedicating it to a grown-up. I have a serious reason: he is the best friend I have in the world. I have another reason: this grown-up understands everything, even books about children. I have a third reason: he lives in France where he is hungry and cold. He needs cheering up. If all these reasons are not enough, I will dedicate the book to the child from whom this grown-up grew. All grown-ups were once children—although few of them remember it. And so I correct my dedication:"
+        },
+        {
+          "zh": "书中写道：“大蟒蛇将它们的猎物整个吞下，嚼都不嚼一下。之后它们动弹不得，一睡就是六个月，从而将食物消化掉。”",
+          "en": "when he was a little boy"
+        },
+        {
+          "zh": "于是我对森林里的惊险事件沉思良久。我拿起彩色铅笔挥舞一番后，竟成功地造就了我的第一部画作。我的一号作品。",
+          "en": ""
+        },
+        {
+          "zh": "我把我的杰作拿给大人们看，问他们有没有被它吓到。",
+          "en": ""
+        },
+        {
+          "zh": "可他们却回答道：“吓到？怎么会有人被一顶帽子吓到呢？”",
+          "en": ""
+        },
+        {
+          "zh": "我画的并非一顶帽子。那是一条正在消化一头大象的蟒蛇。可由于那些大人们没有看出来，我就画了另一幅画。我把大蟒蛇肚子里的情形画了出来，好让大人们看得清楚些。这些大人们总是需要让人作解释。",
+          "en": ""
+        },
+        {
+          "zh": "这回大人们的回答是，劝我把我的大蟒蛇图画，不管是画出肚子内部的，还是只画出外部轮廓的，都统统放到一边，好好把心思用在地理、历史、算数和语法上。那就是为什么我在六岁时放弃了我的爱好，不然我可能成为一个伟大的职业画家。一号作品和二号作品的失败让我心灰意冷。大人们从不自己动脑思考，还总是让人不停地给他们解释，这让孩子们感到厌烦。",
+          "en": ""
+        },
+        {
+          "zh": "因此，我后来选择了另一个行业，学会了开飞机。我几乎飞遍了世界各地。对我来说，地理还真的很管用。只看一眼，我就能够区分开中国和美国。若是夜间迷失了方向，这些知识就很有价值。",
+          "en": ""
+        },
+        {
+          "zh": "这段生活期间，我认识了很多人，他们都是些与重要事件相关的人物。我在大人们中间生活了很长一段时间。我和他们交往密切，相伴左右。但这并没有太多地改变我对他们的看法。",
+          "en": ""
+        },
+        {
+          "zh": "每当遇上一位在我看来算得上具有敏锐眼光的成年人，我就会试探性地把我一直保存的一号画作拿出来让他看看。这样做是想看看他是否真的是一位理解能力很强的人。然而，不论是谁，不论男女，都总是回答说：",
+          "en": ""
+        },
+        {
+          "zh": "“这是一顶帽子。”",
+          "en": ""
+        },
+        {
+          "zh": "然后我就决不会和那个人谈论有关大蟒蛇、原始森林或是星星的事情。我会把自己降到和他一样的水平。我会和他谈论桥牌，谈高尔夫，谈政治，谈领带。于是大人们会非常高兴遇上我这样一个聪明人。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "第一章",
+        "——我们将认识这位叙述者，一位飞行员，并了解他对成年人的看法",
+        "六岁那年，有一次，我在一本名为《大自然的真相》的书上，看到一幅关于原始森林壮观的插图。画面上一条大蟒蛇正要吞下一只动物。这里给出的是这幅画的摹本。",
+        "书中写道：“大蟒蛇将它们的猎物整个吞下，嚼都不嚼一下。之后它们动弹不得，一睡就是六个月，从而将食物消化掉。”",
+        "于是我对森林里的惊险事件沉思良久。我拿起彩色铅笔挥舞一番后，竟成功地造就了我的第一部画作。我的一号作品。",
+        "我把我的杰作拿给大人们看，问他们有没有被它吓到。",
+        "可他们却回答道：“吓到？怎么会有人被一顶帽子吓到呢？”",
+        "我画的并非一顶帽子。那是一条正在消化一头大象的蟒蛇。可由于那些大人们没有看出来，我就画了另一幅画。我把大蟒蛇肚子里的情形画了出来，好让大人们看得清楚些。这些大人们总是需要让人作解释。",
+        "这回大人们的回答是，劝我把我的大蟒蛇图画，不管是画出肚子内部的，还是只画出外部轮廓的，都统统放到一边，好好把心思用在地理、历史、算数和语法上。那就是为什么我在六岁时放弃了我的爱好，不然我可能成为一个伟大的职业画家。一号作品和二号作品的失败让我心灰意冷。大人们从不自己动脑思考，还总是让人不停地给他们解释，这让孩子们感到厌烦。",
+        "因此，我后来选择了另一个行业，学会了开飞机。我几乎飞遍了世界各地。对我来说，地理还真的很管用。只看一眼，我就能够区分开中国和美国。若是夜间迷失了方向，这些知识就很有价值。",
+        "这段生活期间，我认识了很多人，他们都是些与重要事件相关的人物。我在大人们中间生活了很长一段时间。我和他们交往密切，相伴左右。但这并没有太多地改变我对他们的看法。",
+        "每当遇上一位在我看来算得上具有敏锐眼光的成年人，我就会试探性地把我一直保存的一号画作拿出来让他看看。这样做是想看看他是否真的是一位理解能力很强的人。然而，不论是谁，不论男女，都总是回答说：",
+        "“这是一顶帽子。”",
+        "然后我就决不会和那个人谈论有关大蟒蛇、原始森林或是星星的事情。我会把自己降到和他一样的水平。我会和他谈论桥牌，谈高尔夫，谈政治，谈领带。于是大人们会非常高兴遇上我这样一个聪明人。"
+      ],
+      "en_paragraphs": [
+        "The Little Prince",
+        "To Leon Werth",
+        "I ask the indulgence of the children who may read this book for dedicating it to a grown-up. I have a serious reason: he is the best friend I have in the world. I have another reason: this grown-up understands everything, even books about children. I have a third reason: he lives in France where he is hungry and cold. He needs cheering up. If all these reasons are not enough, I will dedicate the book to the child from whom this grown-up grew. All grown-ups were once children—although few of them remember it. And so I correct my dedication:",
+        "when he was a little boy"
+      ]
     },
     {
-      "zh": "我请求可能阅读这本书的孩子们，原谅我将此书献给一个成年人。我有一个重要的理由：他是我在这个世界上最好的朋友。我还有一个理由：这个成年人什么都懂，甚至是关于孩子们的书籍。我还有第三个理由：他住在法国，在那里挨饿受冻。他需要得到鼓励，振作起来。如果这些理由还不够，我愿将此书献给孩童时的这个大人。所有的成年人都曾是孩子（尽管其中很少人记得这一点）。于是我将献词改为：",
-      "en": "Antoine de Saint-Exupery"
+      "chapter_idx": 2,
+      "title_zh": "第四章",
+      "title_en": "The Little Prince",
+      "pairs": [
+        {
+          "zh": "第四章",
+          "en": "The Little Prince"
+        },
+        {
+          "zh": "——叙述者推测小王子来自哪颗行星",
+          "en": "CHAPTER 1"
+        },
+        {
+          "zh": "因此，我知道了另一个非常重要的事实：小王子所在的那个星球比一座房子大不了多少！",
+          "en": "—we are introduced to the narrator, a pilot, and his ideas about grown-ups"
+        },
+        {
+          "zh": "但那并没有让我感到多么惊讶。我非常清楚，除了大行星，像地球、木星、火星、金星这些我们已经命名的行星，还有其他成百上千的行星存在，其中有些特别小，甚至用望远镜也很难看到。当一个天文学家发现一颗小行星，他是不会给它取名的，只是给它一个编号而已。举个例子，他可能把它叫做“小行星325”。",
+          "en": "Once when I was six years old I saw a magnificent picture in a book, called True Stories from Nature, about the primeval forest. It was a picture of a boa constrictor in the act of swallowing an animal. Here is a copy of the drawing."
+        },
+        {
+          "zh": "我有充分的理由认为小王子来自一个叫做B-612的小行星。",
+          "en": "In the book it said: \"Boa constrictors swallow their prey whole, without chewing it. After that they are not able to move, and they sleep through the six months that they need for digestion.\""
+        },
+        {
+          "zh": "这颗小行星仅被天文学家用望远镜看见过一次。是被一位土耳其天文学家在1909年发现的。",
+          "en": "I pondered deeply, then, over the adventures of the jungle. And after some work with a colored pencil I succeeded in making my first drawing. My Drawing Number One."
+        },
+        {
+          "zh": "为了证明他的发现，这位天文学者在国际天文大会上对此作了重要论证。但由于他身着土耳其服装，没有人愿意相信他的话。",
+          "en": "I showed my masterpiece to the grown-ups, and asked them whether the drawing frightened them."
+        },
+        {
+          "zh": "大人们总是那样……",
+          "en": "But they answered: \"Frighten? Why should any one be frightened by a hat?\""
+        },
+        {
+          "zh": "然而，幸运的是，为了B-612小行星的名誉，一位土耳其的独裁者制定了一条法律，命令他的臣民必须换上欧洲式样的服装，违者处死。于是1920年，那位天文学者穿着款式独特、高贵优雅的服装，从头到尾重新作了一次论证。这一次，每个人都接受了他的观点。",
+          "en": "My drawing was not a picture of a hat. It was a picture of a boa constrictor digesting an elephant. But since the grown-ups were not able to understand it, I made another drawing: I drew the inside of the boa constrictor, so that the grown-ups could see it clearly. They always need to have things explained."
+        },
+        {
+          "zh": "我能把这些关于小行星的细节讲出来，而且还能说出它的编号来，都是为了大人们以及他们处事方法的缘故。当你告诉他们，你交了位新朋友，他们从不问那些至关重要的问题。他们从来不问你：“他的声音听起来怎样啊？他最喜欢玩什么游戏啊？他收集蝴蝶标本吗？”相反，他们却问：“他多大了？他兄弟几个？他体重多少？他爸爸挣多少钱？”只有通过这些数字，他们才觉得对他有了些了解。",
+          "en": "The grown-ups' response, this time, was to advise me to lay aside my drawings of boa constrictors, whether from the inside or the outside, and devote myself instead to geography, history, arithmetic and grammar. That is why, at the age of six, I gave up what might have been a magnificent career as a painter. I had been disheartened by the failure of my Drawing Number One and my Drawing Number Two. Grown-ups never understand anything by themselves, and it is tiresome for children to be always and forever explaining things to them."
+        },
+        {
+          "zh": "如果你和大人们说：“我看见一座漂亮房子，用玫瑰色的红砖砌成，窗子里是天竺葵，屋顶上有鸽子”，他们完全不能明白这房子长什么样。若是你不得不告诉他们：“我看见一座价值两万美元的房子。”他们则会大叫：“噢！那该是多么漂亮的房子啊！”",
+          "en": "So then I chose another profession, and learned to pilot airplanes. I have flown a little over all parts of the world; and it is true that geography has been very useful to me. At a glance I can distinguish China from America. If one gets lost in the night, such knowledge is valuable."
+        },
+        {
+          "zh": "就是这样，你可能会说给他们听：“小王子存在的证据就是，他很迷人，他笑了，他在找一只羊。若是有人想要一只羊，就说明他是真实的存在。”那么告诉他们这些有什么用呢？他们会耸耸肩，把你当个孩子。但如果你跟他们说：“他来自一个星球，叫做B-612小行星。”那么，他们就会信服于你，不再提任何问题，让你清清静静地呆着。",
+          "en": "In the course of this life I have had a great many encounters with a great many people who have been concerned with matters of consequence. I have lived a great deal among grown-ups. I have seen them intimately, close at hand. And that hasn't much improved my opinion of them."
+        },
+        {
+          "zh": "他们就是那样。不需要因此来和他们作对。孩子应该总是给予大人们宽容。",
+          "en": "Whenever I met one of them who seemed to me at all clear-sighted, I tried the experiment of showing him my Drawing Number One, which I have always kept. I would try to find out, so, if this was a person of true understanding. But, whoever it was, he, or she, would always say:"
+        },
+        {
+          "zh": "不过当然，对于我们这样懂得生活的人，数字是没有感情可言的。我本该时髦一些，用一个童话开始我的故事。我本该这样开始：“在很久很久以前，有一个小王子，他住在一个星球上，这个星球比他自己大不了多少，他想要一只羊……”",
+          "en": "\"That is a hat.\""
+        },
+        {
+          "zh": "对那些懂得生活的人而言，我的故事显得更加真实。",
+          "en": "Then I would never talk to that person about boa constrictors, or primeval forests, or stars. I would bring myself down to his level. I would talk to him about bridge, and golf, and politics, and neckties. And the grown-up would be greatly pleased to have met such a sensible man."
+        },
+        {
+          "zh": "因为我并不想读者看我的书时不认真。我在写下这些回忆时特别地悲伤。自从我的朋友带着他的羊离开我那天起，已经有六个年头了。我在这里描绘他，是为了确定我还没有把他忘记。忘记一个朋友真令人伤心。并非人人都有过朋友。如果我忘记了他，我可能会变得和那些只对数字感兴趣的大人一样。",
+          "en": ""
+        },
+        {
+          "zh": "正是这个缘故，我又去买了一盒颜料和一些铅笔。到了我这个年龄，很难再重新拿起画笔作画，除了六岁时画的一幅画出肚里大象的蟒蛇和一幅只画出外部轮廓的蟒蛇外，我就再没画过什么画了。当然，我还是要尽我所能把他的肖像画得逼真一些。不过，我一点也没有把握会成功。一幅画得还算好，而另一幅则和它的原型大相径庭。小王子的身高我也没画对，一处太高，另一处则太矮。他衣服的颜色我也不确定。所以我尽最大努力改进，一会好，一会又坏，我希望总体上过得去就行。",
+          "en": ""
+        },
+        {
+          "zh": "某些比较重要的细节，我也会出错。可是那不怨我。我的朋友从没向我作任何解释。可能他认为我和他一样。可是天啊，我并不知道怎么能隔着匣子看到里面的羊。或许我和大人们还是有点像。我已经变老了。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "第四章",
+        "——叙述者推测小王子来自哪颗行星",
+        "因此，我知道了另一个非常重要的事实：小王子所在的那个星球比一座房子大不了多少！",
+        "但那并没有让我感到多么惊讶。我非常清楚，除了大行星，像地球、木星、火星、金星这些我们已经命名的行星，还有其他成百上千的行星存在，其中有些特别小，甚至用望远镜也很难看到。当一个天文学家发现一颗小行星，他是不会给它取名的，只是给它一个编号而已。举个例子，他可能把它叫做“小行星325”。",
+        "我有充分的理由认为小王子来自一个叫做B-612的小行星。",
+        "这颗小行星仅被天文学家用望远镜看见过一次。是被一位土耳其天文学家在1909年发现的。",
+        "为了证明他的发现，这位天文学者在国际天文大会上对此作了重要论证。但由于他身着土耳其服装，没有人愿意相信他的话。",
+        "大人们总是那样……",
+        "然而，幸运的是，为了B-612小行星的名誉，一位土耳其的独裁者制定了一条法律，命令他的臣民必须换上欧洲式样的服装，违者处死。于是1920年，那位天文学者穿着款式独特、高贵优雅的服装，从头到尾重新作了一次论证。这一次，每个人都接受了他的观点。",
+        "我能把这些关于小行星的细节讲出来，而且还能说出它的编号来，都是为了大人们以及他们处事方法的缘故。当你告诉他们，你交了位新朋友，他们从不问那些至关重要的问题。他们从来不问你：“他的声音听起来怎样啊？他最喜欢玩什么游戏啊？他收集蝴蝶标本吗？”相反，他们却问：“他多大了？他兄弟几个？他体重多少？他爸爸挣多少钱？”只有通过这些数字，他们才觉得对他有了些了解。",
+        "如果你和大人们说：“我看见一座漂亮房子，用玫瑰色的红砖砌成，窗子里是天竺葵，屋顶上有鸽子”，他们完全不能明白这房子长什么样。若是你不得不告诉他们：“我看见一座价值两万美元的房子。”他们则会大叫：“噢！那该是多么漂亮的房子啊！”",
+        "就是这样，你可能会说给他们听：“小王子存在的证据就是，他很迷人，他笑了，他在找一只羊。若是有人想要一只羊，就说明他是真实的存在。”那么告诉他们这些有什么用呢？他们会耸耸肩，把你当个孩子。但如果你跟他们说：“他来自一个星球，叫做B-612小行星。”那么，他们就会信服于你，不再提任何问题，让你清清静静地呆着。",
+        "他们就是那样。不需要因此来和他们作对。孩子应该总是给予大人们宽容。",
+        "不过当然，对于我们这样懂得生活的人，数字是没有感情可言的。我本该时髦一些，用一个童话开始我的故事。我本该这样开始：“在很久很久以前，有一个小王子，他住在一个星球上，这个星球比他自己大不了多少，他想要一只羊……”",
+        "对那些懂得生活的人而言，我的故事显得更加真实。",
+        "因为我并不想读者看我的书时不认真。我在写下这些回忆时特别地悲伤。自从我的朋友带着他的羊离开我那天起，已经有六个年头了。我在这里描绘他，是为了确定我还没有把他忘记。忘记一个朋友真令人伤心。并非人人都有过朋友。如果我忘记了他，我可能会变得和那些只对数字感兴趣的大人一样。",
+        "正是这个缘故，我又去买了一盒颜料和一些铅笔。到了我这个年龄，很难再重新拿起画笔作画，除了六岁时画的一幅画出肚里大象的蟒蛇和一幅只画出外部轮廓的蟒蛇外，我就再没画过什么画了。当然，我还是要尽我所能把他的肖像画得逼真一些。不过，我一点也没有把握会成功。一幅画得还算好，而另一幅则和它的原型大相径庭。小王子的身高我也没画对，一处太高，另一处则太矮。他衣服的颜色我也不确定。所以我尽最大努力改进，一会好，一会又坏，我希望总体上过得去就行。",
+        "某些比较重要的细节，我也会出错。可是那不怨我。我的朋友从没向我作任何解释。可能他认为我和他一样。可是天啊，我并不知道怎么能隔着匣子看到里面的羊。或许我和大人们还是有点像。我已经变老了。"
+      ],
+      "en_paragraphs": [
+        "The Little Prince",
+        "CHAPTER 1",
+        "—we are introduced to the narrator, a pilot, and his ideas about grown-ups",
+        "Once when I was six years old I saw a magnificent picture in a book, called True Stories from Nature, about the primeval forest. It was a picture of a boa constrictor in the act of swallowing an animal. Here is a copy of the drawing.",
+        "In the book it said: \"Boa constrictors swallow their prey whole, without chewing it. After that they are not able to move, and they sleep through the six months that they need for digestion.\"",
+        "I pondered deeply, then, over the adventures of the jungle. And after some work with a colored pencil I succeeded in making my first drawing. My Drawing Number One.",
+        "I showed my masterpiece to the grown-ups, and asked them whether the drawing frightened them.",
+        "But they answered: \"Frighten? Why should any one be frightened by a hat?\"",
+        "My drawing was not a picture of a hat. It was a picture of a boa constrictor digesting an elephant. But since the grown-ups were not able to understand it, I made another drawing: I drew the inside of the boa constrictor, so that the grown-ups could see it clearly. They always need to have things explained.",
+        "The grown-ups' response, this time, was to advise me to lay aside my drawings of boa constrictors, whether from the inside or the outside, and devote myself instead to geography, history, arithmetic and grammar. That is why, at the age of six, I gave up what might have been a magnificent career as a painter. I had been disheartened by the failure of my Drawing Number One and my Drawing Number Two. Grown-ups never understand anything by themselves, and it is tiresome for children to be always and forever explaining things to them.",
+        "So then I chose another profession, and learned to pilot airplanes. I have flown a little over all parts of the world; and it is true that geography has been very useful to me. At a glance I can distinguish China from America. If one gets lost in the night, such knowledge is valuable.",
+        "In the course of this life I have had a great many encounters with a great many people who have been concerned with matters of consequence. I have lived a great deal among grown-ups. I have seen them intimately, close at hand. And that hasn't much improved my opinion of them.",
+        "Whenever I met one of them who seemed to me at all clear-sighted, I tried the experiment of showing him my Drawing Number One, which I have always kept. I would try to find out, so, if this was a person of true understanding. But, whoever it was, he, or she, would always say:",
+        "\"That is a hat.\"",
+        "Then I would never talk to that person about boa constrictors, or primeval forests, or stars. I would bring myself down to his level. I would talk to him about bridge, and golf, and politics, and neckties. And the grown-up would be greatly pleased to have met such a sensible man."
+      ]
     },
     {
-      "zh": "献给利昂·沃思——",
-      "en": "北京 Beijing"
+      "chapter_idx": 3,
+      "title_zh": "第五章",
+      "title_en": "The Little Prince",
+      "pairs": [
+        {
+          "zh": "第五章",
+          "en": "The Little Prince"
+        },
+        {
+          "zh": "——警告我们要小心猴面包树",
+          "en": "CHAPTER 2"
+        },
+        {
+          "zh": "随着日子一天天过去，我逐渐从我们的谈话中了解到更多关于小王子星球的事，他怎么离开那里以及他的旅程。这些信息我都是慢慢得到的，因为它们都是偶然从小王子的想法中透露出来的。就是以这种方式，第三天的时候，我听说了有关猴面包树的灾难。",
+          "en": "—the narrator crashes in the desert and makes the acquaintance of the little prince"
+        },
+        {
+          "zh": "这一次又是羊的功劳。因为小王子一脸的怀疑，神情严肃，突然问我道：“羊吃小灌木，这是真的，对不对？”",
+          "en": "So I lived my life alone, without anyone that I could really talk to, until I had an accident with my plane in the Desert of Sahara, six years ago. Something was broken in my engine. And as I had with me neither a mechanic nor any passengers, I set myself to attempt the difficult repairs all alone. It was a question of life or death for me: I had scarcely enough drinking water to last a week."
+        },
+        {
+          "zh": "“是啊，是真的。”",
+          "en": "The first night, then, I went to sleep on the sand, a thousand miles from any human habitation. I was more isolated than a shipwrecked sailor on a raft in the middle of the ocean. Thus you can imagine my amazement, at sunrise, when I was awakened by an odd little voice. It said:"
+        },
+        {
+          "zh": "“啊！我很高兴！”",
+          "en": "\"If you please—draw me a sheep!”"
+        },
+        {
+          "zh": "我不明白，为什么羊吃小灌木这么重要。可小王子又接着说道：",
+          "en": "\"What!\""
+        },
+        {
+          "zh": "“那么由此推断，他们也要吃猴面包树喽？”",
+          "en": "\"Draw me a sheep!\""
+        },
+        {
+          "zh": "我向小王子指出，猴面包树并不是小灌木，相反，是和城堡一样高的大树；我告诉他，即使他带上一整群大象，他们也吃不完一棵猴面包树的。",
+          "en": "I jumped to my feet, completely thunderstruck. I blinked my eyes hard. I looked carefully all around me. And I saw a most extraordinary small person, who stood there examining me with great seriousness. Here you may see the best portrait that, later, I was able to make of him. But my drawing is certainly very much less charming than its model."
+        },
+        {
+          "zh": "一整群大象的想法让小王子笑了起来。",
+          "en": "That, however, is not my fault. The grown-ups discouraged me in my painter's career when I was six years old, and I never learned to draw anything, except boas from the outside and boas from the inside."
+        },
+        {
+          "zh": "“我们得把他们一个个摞起来才行。”他说道。",
+          "en": "Now I stared at this sudden apparition with my eyes fairly starting out of my head in astonishment. Remember, I had crashed in the desert a thousand miles from any inhabited region. And yet my little man seemed neither to be straying uncertainly among the sands, nor to be fainting from fatigue or hunger or thirst or fear. Nothing about him gave any suggestion of a child lost in the middle of the desert, a thousand miles from any human habitation. When at last I was able to speak, I said to him:"
+        },
+        {
+          "zh": "不过他之后的看法倒是很有见地。",
+          "en": "\"But—what are you doing here?”"
+        },
+        {
+          "zh": "“他们长大之前，也是从小树开始长起的呀。”",
+          "en": "And in answer he repeated, very slowly, as if he were speaking of a matter of great consequence: \"If you please—draw me a sheep...”"
+        },
+        {
+          "zh": "“完全正确。”我回答说，“可是你为什么想让羊吃小猴面包树呢？”",
+          "en": "When a mystery is too overpowering, one dare not disobey. Absurd as it might seem to me, a thousand miles from any human habitation and in danger of death, I took out of my pocket a sheet of paper and my fountain-pen. But then I remembered how my studies had been concentrated on geography, history, arithmetic, and grammar, and I told the little chap (a little crossly, too) that I did not know how to draw. He answered me:"
+        },
+        {
+          "zh": "他立即回答道：“噢，那还用说！”似乎他说的都是些不言而喻的事情。于是我不得不费了极大的心思，靠自己来解决这个问题。",
+          "en": "\"That doesn't matter. Draw me a sheep...\""
+        },
+        {
+          "zh": "其实，就我所知，小王子的星球上（所有的星球都是这样）有好的植物，也有坏的植物。结果，好的植物留下了好种子，而坏的植物则结下了恶种。可这些种子是看不见的。它们在大地的怀抱里沉睡，周围一片黑暗，直到其中一颗种子挣扎着醒来。之后，这颗小小的种子使劲地向上钻，开始还有些胆怯，后来则奋力长出一片可爱的小嫩芽，乖乖地向着太阳看齐。如果只是一颗萝卜芽或是要长成玫瑰丛的小嫩苗，人们就会让它自由地成长。但若是一株不好的植物，人们就必须在第一眼认出它时尽快将它铲除。",
+          "en": "But I had never drawn a sheep. So I drew for him one of the two pictures I had drawn so often. It was that of the boa constrictor from the outside. And I was astounded to hear the little fellow greet it with,"
+        },
+        {
+          "zh": "现在，小王子家园的那个星球上就有一些可怕的种子，就是猴面包树的种子。这些种子在那星球的土壤里肆意滋生。如果你没有及早除掉猴面包树的话，那么就永远无法摆脱它了。它可以长满整个星球。它的根可以穿透星球。如果星球太小，而猴面包树太多，那么它们会把星球扯得粉碎……",
+          "en": "\"No, no, no! I do not want an elephant inside a boa constrictor. A boa constrictor is a very dangerous creature, and an elephant is very cumbersome. Where I live, everything is very small. What I need is a sheep. Draw me a sheep.\""
+        },
+        {
+          "zh": "“这是纪律问题。”小王子后来跟我说。“早上你梳洗完毕后，就该给你的星球梳洗了，就这样，精心地照看它。你必须确保按时拔掉所有的猴面包树，它们小的时候和玫瑰苗长得极为相似，所以一经辨认就得立即除掉。这是非常乏味的工作，”小王子补充说，“可也是非常容易的。”",
+          "en": "So then I made a drawing."
+        },
+        {
+          "zh": "一天，他告诉我说：“你应该画一幅漂亮的图画，这样你住的地方的那些孩子就会很清楚，所有的一切是怎么一回事。如果有一天他们想要旅行，那对他们会大有用处的。有时，”他又接着说道，“将一些工作推迟几天，改天再做也没有坏处。可如果是猴面包树的事，那一定意味着灾难。我知道一个星球，那里住着一个懒人。他漏掉了三棵小树苗……”",
+          "en": "He looked at it carefully, then he said:"
+        },
+        {
+          "zh": "于是，边听小王子向我描述，我边把那个星球画了出来。我不大愿意以一个道德家的口吻说话。但是猴面包树的危险却很少有人能明白，而且任何一个可能迷失在小行星上的人都会冒很大的风险，因而，只有这一次我打破了我一贯有所保留的作风。我清清楚楚地说：“孩子们，要小心猴面包树啊！”",
+          "en": "\"No. This sheep is already very sickly. Make me another.\""
+        },
+        {
+          "zh": "我的朋友们和我一样，长期以来处于这种危险的边缘，却对它一无所知。因此，正是为了他们，我才努力作了这幅画。我用这种方式传递给他们这一经验教训，虽然费劲，但很值得。",
+          "en": "So I made another drawing."
+        },
+        {
+          "zh": "或许你会这样问我：“为什么这本书里找不到其他图画像这幅猴面包树的画作一样壮观，一样让人印象深刻呢？”",
+          "en": "My friend smiled gently and indulgently."
+        },
+        {
+          "zh": "我的回答很简单。我试过。但是画其他画我却没有成功过。当我画猴面包树的时候，一种迫切的需求给了我灵感，让我超越了自我。",
+          "en": "\"You see yourself,\" he said, \"that this is not a sheep. This is a ram. It has horns.\""
+        },
+        {
+          "zh": "",
+          "en": "So then I did my drawing over once more."
+        },
+        {
+          "zh": "",
+          "en": "But it was rejected too, just like the others."
+        },
+        {
+          "zh": "",
+          "en": "\"This one is too old. I want a sheep that will live a long time.\""
+        },
+        {
+          "zh": "",
+          "en": "By this time my patience was exhausted, because I was in a hurry to start taking my engine apart. So I tossed off this drawing."
+        },
+        {
+          "zh": "",
+          "en": "And I threw out an explanation with it."
+        },
+        {
+          "zh": "",
+          "en": "\"This is only his box. The sheep you asked for is inside.\""
+        },
+        {
+          "zh": "",
+          "en": "I was very surprised to see a light break over the face of my young judge:"
+        },
+        {
+          "zh": "",
+          "en": "\"That is exactly the way I wanted it! Do you think that this sheep will have to have a great deal of grass?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Why?\""
+        },
+        {
+          "zh": "",
+          "en": "\"Because where I live everything is very small...\""
+        },
+        {
+          "zh": "",
+          "en": "\"There will surely be enough grass for him,\" I said. \"It is a very small sheep that I have given you.\""
+        },
+        {
+          "zh": "",
+          "en": "He bent his head over the drawing:"
+        },
+        {
+          "zh": "",
+          "en": "\"Not so small that—Look! He has gone to sleep...”"
+        },
+        {
+          "zh": "",
+          "en": "And that is how I made the acquaintance of the little prince."
+        }
+      ],
+      "zh_paragraphs": [
+        "第五章",
+        "——警告我们要小心猴面包树",
+        "随着日子一天天过去，我逐渐从我们的谈话中了解到更多关于小王子星球的事，他怎么离开那里以及他的旅程。这些信息我都是慢慢得到的，因为它们都是偶然从小王子的想法中透露出来的。就是以这种方式，第三天的时候，我听说了有关猴面包树的灾难。",
+        "这一次又是羊的功劳。因为小王子一脸的怀疑，神情严肃，突然问我道：“羊吃小灌木，这是真的，对不对？”",
+        "“是啊，是真的。”",
+        "“啊！我很高兴！”",
+        "我不明白，为什么羊吃小灌木这么重要。可小王子又接着说道：",
+        "“那么由此推断，他们也要吃猴面包树喽？”",
+        "我向小王子指出，猴面包树并不是小灌木，相反，是和城堡一样高的大树；我告诉他，即使他带上一整群大象，他们也吃不完一棵猴面包树的。",
+        "一整群大象的想法让小王子笑了起来。",
+        "“我们得把他们一个个摞起来才行。”他说道。",
+        "不过他之后的看法倒是很有见地。",
+        "“他们长大之前，也是从小树开始长起的呀。”",
+        "“完全正确。”我回答说，“可是你为什么想让羊吃小猴面包树呢？”",
+        "他立即回答道：“噢，那还用说！”似乎他说的都是些不言而喻的事情。于是我不得不费了极大的心思，靠自己来解决这个问题。",
+        "其实，就我所知，小王子的星球上（所有的星球都是这样）有好的植物，也有坏的植物。结果，好的植物留下了好种子，而坏的植物则结下了恶种。可这些种子是看不见的。它们在大地的怀抱里沉睡，周围一片黑暗，直到其中一颗种子挣扎着醒来。之后，这颗小小的种子使劲地向上钻，开始还有些胆怯，后来则奋力长出一片可爱的小嫩芽，乖乖地向着太阳看齐。如果只是一颗萝卜芽或是要长成玫瑰丛的小嫩苗，人们就会让它自由地成长。但若是一株不好的植物，人们就必须在第一眼认出它时尽快将它铲除。",
+        "现在，小王子家园的那个星球上就有一些可怕的种子，就是猴面包树的种子。这些种子在那星球的土壤里肆意滋生。如果你没有及早除掉猴面包树的话，那么就永远无法摆脱它了。它可以长满整个星球。它的根可以穿透星球。如果星球太小，而猴面包树太多，那么它们会把星球扯得粉碎……",
+        "“这是纪律问题。”小王子后来跟我说。“早上你梳洗完毕后，就该给你的星球梳洗了，就这样，精心地照看它。你必须确保按时拔掉所有的猴面包树，它们小的时候和玫瑰苗长得极为相似，所以一经辨认就得立即除掉。这是非常乏味的工作，”小王子补充说，“可也是非常容易的。”",
+        "一天，他告诉我说：“你应该画一幅漂亮的图画，这样你住的地方的那些孩子就会很清楚，所有的一切是怎么一回事。如果有一天他们想要旅行，那对他们会大有用处的。有时，”他又接着说道，“将一些工作推迟几天，改天再做也没有坏处。可如果是猴面包树的事，那一定意味着灾难。我知道一个星球，那里住着一个懒人。他漏掉了三棵小树苗……”",
+        "于是，边听小王子向我描述，我边把那个星球画了出来。我不大愿意以一个道德家的口吻说话。但是猴面包树的危险却很少有人能明白，而且任何一个可能迷失在小行星上的人都会冒很大的风险，因而，只有这一次我打破了我一贯有所保留的作风。我清清楚楚地说：“孩子们，要小心猴面包树啊！”",
+        "我的朋友们和我一样，长期以来处于这种危险的边缘，却对它一无所知。因此，正是为了他们，我才努力作了这幅画。我用这种方式传递给他们这一经验教训，虽然费劲，但很值得。",
+        "或许你会这样问我：“为什么这本书里找不到其他图画像这幅猴面包树的画作一样壮观，一样让人印象深刻呢？”",
+        "我的回答很简单。我试过。但是画其他画我却没有成功过。当我画猴面包树的时候，一种迫切的需求给了我灵感，让我超越了自我。"
+      ],
+      "en_paragraphs": [
+        "The Little Prince",
+        "CHAPTER 2",
+        "—the narrator crashes in the desert and makes the acquaintance of the little prince",
+        "So I lived my life alone, without anyone that I could really talk to, until I had an accident with my plane in the Desert of Sahara, six years ago. Something was broken in my engine. And as I had with me neither a mechanic nor any passengers, I set myself to attempt the difficult repairs all alone. It was a question of life or death for me: I had scarcely enough drinking water to last a week.",
+        "The first night, then, I went to sleep on the sand, a thousand miles from any human habitation. I was more isolated than a shipwrecked sailor on a raft in the middle of the ocean. Thus you can imagine my amazement, at sunrise, when I was awakened by an odd little voice. It said:",
+        "\"If you please—draw me a sheep!”",
+        "\"What!\"",
+        "\"Draw me a sheep!\"",
+        "I jumped to my feet, completely thunderstruck. I blinked my eyes hard. I looked carefully all around me. And I saw a most extraordinary small person, who stood there examining me with great seriousness. Here you may see the best portrait that, later, I was able to make of him. But my drawing is certainly very much less charming than its model.",
+        "That, however, is not my fault. The grown-ups discouraged me in my painter's career when I was six years old, and I never learned to draw anything, except boas from the outside and boas from the inside.",
+        "Now I stared at this sudden apparition with my eyes fairly starting out of my head in astonishment. Remember, I had crashed in the desert a thousand miles from any inhabited region. And yet my little man seemed neither to be straying uncertainly among the sands, nor to be fainting from fatigue or hunger or thirst or fear. Nothing about him gave any suggestion of a child lost in the middle of the desert, a thousand miles from any human habitation. When at last I was able to speak, I said to him:",
+        "\"But—what are you doing here?”",
+        "And in answer he repeated, very slowly, as if he were speaking of a matter of great consequence: \"If you please—draw me a sheep...”",
+        "When a mystery is too overpowering, one dare not disobey. Absurd as it might seem to me, a thousand miles from any human habitation and in danger of death, I took out of my pocket a sheet of paper and my fountain-pen. But then I remembered how my studies had been concentrated on geography, history, arithmetic, and grammar, and I told the little chap (a little crossly, too) that I did not know how to draw. He answered me:",
+        "\"That doesn't matter. Draw me a sheep...\"",
+        "But I had never drawn a sheep. So I drew for him one of the two pictures I had drawn so often. It was that of the boa constrictor from the outside. And I was astounded to hear the little fellow greet it with,",
+        "\"No, no, no! I do not want an elephant inside a boa constrictor. A boa constrictor is a very dangerous creature, and an elephant is very cumbersome. Where I live, everything is very small. What I need is a sheep. Draw me a sheep.\"",
+        "So then I made a drawing.",
+        "He looked at it carefully, then he said:",
+        "\"No. This sheep is already very sickly. Make me another.\"",
+        "So I made another drawing.",
+        "My friend smiled gently and indulgently.",
+        "\"You see yourself,\" he said, \"that this is not a sheep. This is a ram. It has horns.\"",
+        "So then I did my drawing over once more.",
+        "But it was rejected too, just like the others.",
+        "\"This one is too old. I want a sheep that will live a long time.\"",
+        "By this time my patience was exhausted, because I was in a hurry to start taking my engine apart. So I tossed off this drawing.",
+        "And I threw out an explanation with it.",
+        "\"This is only his box. The sheep you asked for is inside.\"",
+        "I was very surprised to see a light break over the face of my young judge:",
+        "\"That is exactly the way I wanted it! Do you think that this sheep will have to have a great deal of grass?\"",
+        "\"Why?\"",
+        "\"Because where I live everything is very small...\"",
+        "\"There will surely be enough grass for him,\" I said. \"It is a very small sheep that I have given you.\"",
+        "He bent his head over the drawing:",
+        "\"Not so small that—Look! He has gone to sleep...”",
+        "And that is how I made the acquaintance of the little prince."
+      ]
     },
     {
-      "zh": "还是小男孩时的他",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "第七章",
+      "title_en": "The Little Prince",
+      "pairs": [
+        {
+          "zh": "第七章",
+          "en": "The Little Prince"
+        },
+        {
+          "zh": "——叙述者知道了小王子生活的秘密",
+          "en": "CHAPTER 3"
+        },
+        {
+          "zh": "第五天，一如既往，又是因为羊，我知道了小王子生活的秘密。很突然，没有任何暗示，似乎他已经把他的事情默默地思索了很久才想出这样一个问题，他问我：",
+          "en": "—the narrator learns more about from where the little prince came"
+        },
+        {
+          "zh": "“羊如果吃小灌木，那吃不吃花呢？”",
+          "en": "It took me a long time to learn where he came from. The little prince, who asked me so many questions, never seemed to hear the ones I asked him. It was from words dropped by chance that, little by little, everything was revealed to me."
+        },
+        {
+          "zh": "我回答他说：“只要是够得到的东西，它都要吃。”",
+          "en": "The first time he saw my airplane, for instance (I shall not draw my airplane; that would be much too complicated for me), he asked me:"
+        },
+        {
+          "zh": "“甚至是带刺的花吗？”",
+          "en": "\"What is that object?\""
+        },
+        {
+          "zh": "“是的，就算是长刺的花。”",
+          "en": "\"That is not an object. It flies. It is an airplane. It is my airplane.\""
+        },
+        {
+          "zh": "“那么那些刺——它们有什么用呢？”",
+          "en": "And I was proud to have him learn that I could fly."
+        },
+        {
+          "zh": "我不知道。那一刻，我正忙着旋开一个卡在引擎里的螺栓。我太焦虑了，因为我愈加明白，我的飞机出现的故障有多严重。而且，我的饮用水也所剩无几，这让我不得不做出最坏的打算。",
+          "en": "He cried out, then:"
+        },
+        {
+          "zh": "“那些刺有什么用处呢？”",
+          "en": "\"What! You dropped down from the sky?\""
+        },
+        {
+          "zh": "小王子只要问了一个问题，就从来不会放过它。而我，却在为那个螺栓而心烦呢。于是，我不假思索地回答道：",
+          "en": "\"Yes,\" I answered, modestly."
+        },
+        {
+          "zh": "“那些刺根本没什么用。花长刺只是为了扎人而已！”",
+          "en": "\"Oh! That is funny!\""
+        },
+        {
+          "zh": "“噢！”",
+          "en": "And the little prince broke into a lovely peal of laughter, which irritated me very much. I like my misfortunes to be taken seriously."
+        },
+        {
+          "zh": "一时间，鸦雀无声。然后，小王子便带着一种愤恨的表情冲着我大叫：",
+          "en": "Then he added:"
+        },
+        {
+          "zh": "“我不信！花是弱势生物。它们很单纯。它们尽可能让自己安心。它们相信它们的刺就是厉害的武器……”",
+          "en": "\"So you, too, come from the sky! Which is your planet?\""
+        },
+        {
+          "zh": "我没有回答他。那一瞬间我对自己说：“如果这个螺栓还转不动，我就拿锤子把它砸掉。”小王子再一次扰乱了我的思绪。",
+          "en": "At that moment I caught a gleam of light in the impenetrable mystery of his presence; and I demanded, abruptly:"
+        },
+        {
+          "zh": "“你真的认为花——”",
+          "en": "\"Do you come from another planet?\""
+        },
+        {
+          "zh": "“噢，不！”我叫喊起来。“不，不，不！我没有任何看法。我想到什么就信口回答你什么了。你没看到吗？我正忙重要的事呢！”",
+          "en": "But he did not reply. He tossed his head gently, without taking his eyes from my plane:"
+        },
+        {
+          "zh": "他盯着我，惊呆了。",
+          "en": "\"It is true that on that you can't have come from very far away...\""
+        },
+        {
+          "zh": "“重要的事！”",
+          "en": "And he sank into a reverie, which lasted a long time. Then, taking my sheep out of his pocket, he buried himself in the contemplation of his treasure."
+        },
+        {
+          "zh": "他就看着我在那儿，手里拿着个锤子，指头上满是黑色的机油，俯身弄着一个对他来说似乎特别丑陋的东西……",
+          "en": "You can imagine how my curiosity was aroused by this half-confidence about the \"other planets.\" I made a great effort, therefore, to find out more on this subject."
+        },
+        {
+          "zh": "“你讲话就跟那些大人一个样！”",
+          "en": "\"My little man, where do you come from? What is this 'where I live,' of which you speak? Where do you want to take your sheep?\""
+        },
+        {
+          "zh": "这让我有些惭愧。可他继续无情地说道：",
+          "en": "After a reflective silence he answered:"
+        },
+        {
+          "zh": "“你把什么事情都混为一谈……什么都没有搞清楚……”",
+          "en": "\"The thing that is so good about the box you have given me is that at night he can use it as his house.\""
+        },
+        {
+          "zh": "他真的是非常生气。他猛摇着头，金黄色的发卷在微风中颤抖。",
+          "en": "\"That is so. And if you are good I will give you a string, too, so that you can tie him during the day, and a post to tie him to.\""
+        },
+        {
+          "zh": "“我知道在一个星球上，有那么一个红脸的先生。他从未闻过一朵花。他从未看过一颗星星。他从来没有爱过任何人。除了算数，他这辈子什么事情也没做过。他整天不停地唠叨，就像你一样：‘我在忙重要的事呢！’而且这让他自我膨胀。可他不是人，他是个蘑菇！”",
+          "en": "But the little prince seemed shocked by this offer:"
+        },
+        {
+          "zh": "“是个什么？”",
+          "en": "\"Tie him! What a queer idea!\""
+        },
+        {
+          "zh": "“蘑菇！”",
+          "en": "\"But if you don't tie him,\" I said, \"he will wander off somewhere, and get lost.\""
+        },
+        {
+          "zh": "此刻，小王子气得脸色发白。",
+          "en": "My friend broke into another peal of laughter:"
+        },
+        {
+          "zh": "“几百万年来，花都长着刺。因为几百万年来，羊都一样要吃它们。那么，弄明白花为什么费了这么大劲长出那些毫无用处的刺来，不是一件重要的事吗？羊与花的战争难道就不重要吗？难道就不比那个红脸胖子先生的数字更重要吗？若是我知道——我是说我，我自己——知道有这么一朵花，它是世界上独一无二的，只在我的星球上生长，其他地方都找不到，而有那么一天早上，一只小羊只啃了一口，就将它毁掉了，却丝毫没有察觉他做了什么事情——噢！你竟认为那不重要！”",
+          "en": "\"But where do you think he would go?\""
+        },
+        {
+          "zh": "他继续说道，脸色从白色变成通红：",
+          "en": "\"Anywhere. Straight ahead of him.\""
+        },
+        {
+          "zh": "“如果一个人喜爱一株花，这花又是亿万颗星星上唯一的一株，那么只是看着星星就足以让他开心。他可以对自己说：‘某个地方，我的花就在那里……’但如果羊把花吃掉了，顷刻间，他所有的星星都会熄灭……你居然认为那不重要！”",
+          "en": "Then the little prince said, earnestly:"
+        },
+        {
+          "zh": "他再也说不出话来。他哽咽了，开始抽泣起来。",
+          "en": "\"That doesn't matter. Where I live, everything is so small!\""
+        },
+        {
+          "zh": "夜幕降临。我把手里的工具放下。现在管它什么锤子、螺栓，是口渴，还是死亡？在一颗星星上，一个星球上，在我的星球上，地球上，有一个小王子需要我去安慰。我把他搂在怀里，摇着他。我对他说：",
+          "en": "And, with perhaps a hint of sadness, he added:"
+        },
+        {
+          "zh": "“你喜爱的花很安全。我给你的羊画一个嘴套。我再给你画个栏杆，把你的花围在里面。我会——”",
+          "en": "\"Straight ahead of him, nobody can go very far...\""
+        },
+        {
+          "zh": "我不知道该跟他说什么。我感到很尴尬，觉得自己很笨拙。我不知道怎样才能触动他的内心，再次赶上他，和他携手向前。",
+          "en": ""
+        },
+        {
+          "zh": "泪水的世界是这样一个神秘的地方。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "第七章",
+        "——叙述者知道了小王子生活的秘密",
+        "第五天，一如既往，又是因为羊，我知道了小王子生活的秘密。很突然，没有任何暗示，似乎他已经把他的事情默默地思索了很久才想出这样一个问题，他问我：",
+        "“羊如果吃小灌木，那吃不吃花呢？”",
+        "我回答他说：“只要是够得到的东西，它都要吃。”",
+        "“甚至是带刺的花吗？”",
+        "“是的，就算是长刺的花。”",
+        "“那么那些刺——它们有什么用呢？”",
+        "我不知道。那一刻，我正忙着旋开一个卡在引擎里的螺栓。我太焦虑了，因为我愈加明白，我的飞机出现的故障有多严重。而且，我的饮用水也所剩无几，这让我不得不做出最坏的打算。",
+        "“那些刺有什么用处呢？”",
+        "小王子只要问了一个问题，就从来不会放过它。而我，却在为那个螺栓而心烦呢。于是，我不假思索地回答道：",
+        "“那些刺根本没什么用。花长刺只是为了扎人而已！”",
+        "“噢！”",
+        "一时间，鸦雀无声。然后，小王子便带着一种愤恨的表情冲着我大叫：",
+        "“我不信！花是弱势生物。它们很单纯。它们尽可能让自己安心。它们相信它们的刺就是厉害的武器……”",
+        "我没有回答他。那一瞬间我对自己说：“如果这个螺栓还转不动，我就拿锤子把它砸掉。”小王子再一次扰乱了我的思绪。",
+        "“你真的认为花——”",
+        "“噢，不！”我叫喊起来。“不，不，不！我没有任何看法。我想到什么就信口回答你什么了。你没看到吗？我正忙重要的事呢！”",
+        "他盯着我，惊呆了。",
+        "“重要的事！”",
+        "他就看着我在那儿，手里拿着个锤子，指头上满是黑色的机油，俯身弄着一个对他来说似乎特别丑陋的东西……",
+        "“你讲话就跟那些大人一个样！”",
+        "这让我有些惭愧。可他继续无情地说道：",
+        "“你把什么事情都混为一谈……什么都没有搞清楚……”",
+        "他真的是非常生气。他猛摇着头，金黄色的发卷在微风中颤抖。",
+        "“我知道在一个星球上，有那么一个红脸的先生。他从未闻过一朵花。他从未看过一颗星星。他从来没有爱过任何人。除了算数，他这辈子什么事情也没做过。他整天不停地唠叨，就像你一样：‘我在忙重要的事呢！’而且这让他自我膨胀。可他不是人，他是个蘑菇！”",
+        "“是个什么？”",
+        "“蘑菇！”",
+        "此刻，小王子气得脸色发白。",
+        "“几百万年来，花都长着刺。因为几百万年来，羊都一样要吃它们。那么，弄明白花为什么费了这么大劲长出那些毫无用处的刺来，不是一件重要的事吗？羊与花的战争难道就不重要吗？难道就不比那个红脸胖子先生的数字更重要吗？若是我知道——我是说我，我自己——知道有这么一朵花，它是世界上独一无二的，只在我的星球上生长，其他地方都找不到，而有那么一天早上，一只小羊只啃了一口，就将它毁掉了，却丝毫没有察觉他做了什么事情——噢！你竟认为那不重要！”",
+        "他继续说道，脸色从白色变成通红：",
+        "“如果一个人喜爱一株花，这花又是亿万颗星星上唯一的一株，那么只是看着星星就足以让他开心。他可以对自己说：‘某个地方，我的花就在那里……’但如果羊把花吃掉了，顷刻间，他所有的星星都会熄灭……你居然认为那不重要！”",
+        "他再也说不出话来。他哽咽了，开始抽泣起来。",
+        "夜幕降临。我把手里的工具放下。现在管它什么锤子、螺栓，是口渴，还是死亡？在一颗星星上，一个星球上，在我的星球上，地球上，有一个小王子需要我去安慰。我把他搂在怀里，摇着他。我对他说：",
+        "“你喜爱的花很安全。我给你的羊画一个嘴套。我再给你画个栏杆，把你的花围在里面。我会——”",
+        "我不知道该跟他说什么。我感到很尴尬，觉得自己很笨拙。我不知道怎样才能触动他的内心，再次赶上他，和他携手向前。",
+        "泪水的世界是这样一个神秘的地方。"
+      ],
+      "en_paragraphs": [
+        "The Little Prince",
+        "CHAPTER 3",
+        "—the narrator learns more about from where the little prince came",
+        "It took me a long time to learn where he came from. The little prince, who asked me so many questions, never seemed to hear the ones I asked him. It was from words dropped by chance that, little by little, everything was revealed to me.",
+        "The first time he saw my airplane, for instance (I shall not draw my airplane; that would be much too complicated for me), he asked me:",
+        "\"What is that object?\"",
+        "\"That is not an object. It flies. It is an airplane. It is my airplane.\"",
+        "And I was proud to have him learn that I could fly.",
+        "He cried out, then:",
+        "\"What! You dropped down from the sky?\"",
+        "\"Yes,\" I answered, modestly.",
+        "\"Oh! That is funny!\"",
+        "And the little prince broke into a lovely peal of laughter, which irritated me very much. I like my misfortunes to be taken seriously.",
+        "Then he added:",
+        "\"So you, too, come from the sky! Which is your planet?\"",
+        "At that moment I caught a gleam of light in the impenetrable mystery of his presence; and I demanded, abruptly:",
+        "\"Do you come from another planet?\"",
+        "But he did not reply. He tossed his head gently, without taking his eyes from my plane:",
+        "\"It is true that on that you can't have come from very far away...\"",
+        "And he sank into a reverie, which lasted a long time. Then, taking my sheep out of his pocket, he buried himself in the contemplation of his treasure.",
+        "You can imagine how my curiosity was aroused by this half-confidence about the \"other planets.\" I made a great effort, therefore, to find out more on this subject.",
+        "\"My little man, where do you come from? What is this 'where I live,' of which you speak? Where do you want to take your sheep?\"",
+        "After a reflective silence he answered:",
+        "\"The thing that is so good about the box you have given me is that at night he can use it as his house.\"",
+        "\"That is so. And if you are good I will give you a string, too, so that you can tie him during the day, and a post to tie him to.\"",
+        "But the little prince seemed shocked by this offer:",
+        "\"Tie him! What a queer idea!\"",
+        "\"But if you don't tie him,\" I said, \"he will wander off somewhere, and get lost.\"",
+        "My friend broke into another peal of laughter:",
+        "\"But where do you think he would go?\"",
+        "\"Anywhere. Straight ahead of him.\"",
+        "Then the little prince said, earnestly:",
+        "\"That doesn't matter. Where I live, everything is so small!\"",
+        "And, with perhaps a hint of sadness, he added:",
+        "\"Straight ahead of him, nobody can go very far...\""
+      ]
+    },
+    {
+      "chapter_idx": 5,
+      "title_zh": "第八章",
+      "title_en": "The Little Prince",
+      "pairs": [
+        {
+          "zh": "第八章",
+          "en": "The Little Prince"
+        },
+        {
+          "zh": "——玫瑰来到小王子的星球",
+          "en": "CHAPTER 4"
+        },
+        {
+          "zh": "不久，我对这花有了进一步的了解。在小王子的星球上，花一直以来都是非常简单的。它们只有一层花瓣，而且一点也不会占什么地方，所以不会给任何人带来麻烦。早上，它们出现在草丛中，到了晚上就会静静地凋谢。可是有一天，不知道是从哪里吹来的种子，长出了一种新的花。小王子非常仔细地观察，发现这小嫩苗与星球上其他的新芽都不一样。你瞧，它可能是猴面包树的一个新品种。",
+          "en": "—the narrator speculates as to which asteroid from which the little prince came"
+        },
+        {
+          "zh": "小灌木很快就停止了生长，开始做好开花的准备。巨大的花蕾第一次出现的时候，小王子便来到它的面前。他立刻感到某种不可思议的特异景象一定会从中出现。可是这花并不满足在绿阴丛中完成孕育美丽的过程。她小心翼翼地选择她的颜色。她一片一片地调整自己的花瓣。她不愿像罂粟花一样，满脸皱褶地来到这个世界。只有让她的美光彩照人，她才愿意来到这个世界上。噢，是啊！她是那么婀娜多姿的生灵！她神秘的装扮日复一日，永不停歇。",
+          "en": "I had thus learned a second fact of great importance: this was that the planet the little prince came from was scarcely any larger than a house!"
+        },
+        {
+          "zh": "于是，一天早上，就在日出之时，她突然出现了。",
+          "en": "But that did not really surprise me much. I knew very well that in addition to the great planets—such as the Earth, Jupiter, Mars, Venus—to which we have given names, there are also hundreds of others, some of which are so small that one has a hard time seeing them through the telescope. When an astronomer discovers one of these he does not give it a name, but only a number. He might call it, for example, \"Asteroid 325.”"
+        },
+        {
+          "zh": "经过这番精心准备，她打着哈欠说道：",
+          "en": "I have serious reason to believe that the planet from which the little prince came is the asteroid known as B-612."
+        },
+        {
+          "zh": "“啊！我还没完全醒来。我恳求你原谅我。我的花瓣还是乱糟糟的……”",
+          "en": "This asteroid has only once been seen through the telescope. That was by a Turkish astronomer, in 1909."
+        },
+        {
+          "zh": "可小王子按捺不住他的爱慕之情，说道：",
+          "en": "On making his discovery, the astronomer had presented it to the International Astronomical Congress, in a great demonstration. But he was in Turkish costume, and so nobody would believe what he said."
+        },
+        {
+          "zh": "“噢！你多美啊！”",
+          "en": "Grown-ups are like that..."
+        },
+        {
+          "zh": "“怎么会不美呢？”花儿甜甜地回答道，“我是和太阳同时出生的哦……”",
+          "en": "Fortunately, however, for the reputation of Asteroid B-612, a Turkish dictator made a law that his subjects, under pain of death, should change to European costume. So in 1920 the astronomer gave his demonstration all over again, dressed with impressive style and elegance. And this time everybody accepted his report."
+        },
+        {
+          "zh": "小王子很容易就能猜出她一点也不太谦虚——可是，她那么动人——那么令人兴奋！",
+          "en": "If I have told you these details about the asteroid, and made a note of its number for you, it is on account of the grown-ups and their ways. When you tell them that you have made a new friend, they never ask you any questions about essential matters. They never say to you, \"What does his voice sound like? What games does he love best? Does he collect butterflies?\" Instead, they demand: \"How old is he? How many brothers has he? How much does he weigh? How much money does his father make?\" Only from these figures do they think they have learned anything about him."
+        },
+        {
+          "zh": "“我想，该吃早饭了。”片刻，她又说道，“你能否好心考虑一下我的需求——”",
+          "en": "If you were to say to the grown-ups: \"I saw a beautiful house made of rosy brick, with geraniums in the windows and doves on the roof,\" they would not be able to get any idea of that house at all. You would have to say to them: \"I saw a house that cost $20,000.” Then they would exclaim: \"Oh, what a pretty house that is!\""
+        },
+        {
+          "zh": "小王子感到特别羞愧，就去找了一个喷壶，装了些淡水来。就这样，他照料着这朵花。",
+          "en": "Just so, you might say to them: \"The proof that the little prince existed is that he was charming, that he laughed, and that he was looking for a sheep. If anybody wants a sheep, that is a proof that he exists.\" And what good would it do to tell them that? They would shrug their shoulders, and treat you like a child. But if you said to them: \"The planet he came from is Asteroid B-612,\" then they would be convinced, and leave you in peace from their questions."
+        },
+        {
+          "zh": "也就这样，这朵花很快开始以她的虚荣心来折磨小王子。但如果真相大白，这还真的有点棘手。比如，有一天，说起她的四根刺时，她对小王子说：",
+          "en": "They are like that. One must not hold it against them. Children should always show great forbearance toward grown-up people."
+        },
+        {
+          "zh": "“让老虎张着爪子来吧！”",
+          "en": "But certainly, for us who understand life, figures are a matter of indifference. I should have liked to begin this story in the fashion of the fairy-tales. I should have like to say: \"Once upon a time there was a little prince who lived on a planet that was scarcely any bigger than himself, and who had need of a sheep...\""
+        },
+        {
+          "zh": "“我的星球上没有老虎。”小王子反驳说。“而且，不管怎样，老虎都不吃草。”",
+          "en": "To those who understand life, that would have given a much greater air of truth to my story."
+        },
+        {
+          "zh": "“我又不是草。”花儿柔声回答道。",
+          "en": "For I do not want any one to read my book carelessly. I have suffered too much grief in setting down these memories. Six years have already passed since my friend went away from me, with his sheep. If I try to describe him here, it is to make sure that I shall not forget him. To forget a friend is sad. Not every one has had a friend. And if I forget him, I may become like the grown-ups who are no longer interested in anything but figures..."
+        },
+        {
+          "zh": "“请原谅我……”",
+          "en": "It is for that purpose, again, that I have bought a box of paints and some pencils. It is hard to take up drawing again at my age, when I have never made any pictures except those of the boa constrictor from the outside and the boa constrictor from the inside, since I was six. I shall certainly try to make my portraits as true to life as possible. But I am not at all sure of success. One drawing goes along all right, and another has no resemblance to its subject. I make some errors, too, in the little prince's height: in one place he is too tall and in another too short. And I feel some doubts about the color of his costume. So I fumble along as best I can, now good, now bad, and I hope generally fair-to-middling."
+        },
+        {
+          "zh": "“我一点也不怕老虎，”她继续说，“但我害怕风。我想你是不会给我弄来一扇屏风吧？”",
+          "en": "In certain more important details I shall make mistakes, also. But that is something that will not be my fault. My friend never explained anything to me. He thought, perhaps, that I was like himself. But I, alas, do not know how to see sheep throught he walls of boxes. Perhaps I am a little like the grown-ups. I have had to grow old."
+        },
+        {
+          "zh": "“害怕风——对一株植物来说，那确实很不幸。”小王子说道，接着又自言自语道：“这朵花还真是很复杂……”",
+          "en": ""
+        },
+        {
+          "zh": "“晚上我想让你把我放在玻璃罩下面。你这地方真是冷。我来的那个地方——”",
+          "en": ""
+        },
+        {
+          "zh": "可是说到这里，她打住了。她是由一粒种子变来的。她本来就不可能知道什么别的世界。把自己逼到这样一个天真的谎言里，她感到很窘迫，于是就咳嗽了两三声，好让小王子觉得是他的错。",
+          "en": ""
+        },
+        {
+          "zh": "“屏风呢？”",
+          "en": ""
+        },
+        {
+          "zh": "“我刚想去找，可你又和我说……”",
+          "en": ""
+        },
+        {
+          "zh": "于是她又挤出了几声咳嗽，同样是为了让小王子自责。",
+          "en": ""
+        },
+        {
+          "zh": "因此，尽管小王子对她的爱满是善意，他还是很快就怀疑起她来。他把那些无足轻重的话看得很重，这让他很不开心。",
+          "en": ""
+        },
+        {
+          "zh": "一天，他向我吐露心扉说：“我本不该听信她的话。一个人绝不该相信花儿的话。他只要看一看它们，闻一闻它们的香气就可以了。我那朵花的香气溢满整个星球。可我却不知如何欣赏她全部的美。老虎爪子那件事让我非常不安，可本该让我内心充满同情和怜悯才是。”",
+          "en": ""
+        },
+        {
+          "zh": "他继续向我吐露他的心事：",
+          "en": ""
+        },
+        {
+          "zh": "“事实是，我以前不知道怎么去看待事物！我该从行动，而非言语来判别是非。她向我释放她的香气，展示她的美艳。我绝不该从她身边逃离……我本该猜出她可怜的小把戏后头隐藏的全部情感。花儿是这样表里不一啊！可我当时太年轻，还不知道怎么去爱她……”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "第八章",
+        "——玫瑰来到小王子的星球",
+        "不久，我对这花有了进一步的了解。在小王子的星球上，花一直以来都是非常简单的。它们只有一层花瓣，而且一点也不会占什么地方，所以不会给任何人带来麻烦。早上，它们出现在草丛中，到了晚上就会静静地凋谢。可是有一天，不知道是从哪里吹来的种子，长出了一种新的花。小王子非常仔细地观察，发现这小嫩苗与星球上其他的新芽都不一样。你瞧，它可能是猴面包树的一个新品种。",
+        "小灌木很快就停止了生长，开始做好开花的准备。巨大的花蕾第一次出现的时候，小王子便来到它的面前。他立刻感到某种不可思议的特异景象一定会从中出现。可是这花并不满足在绿阴丛中完成孕育美丽的过程。她小心翼翼地选择她的颜色。她一片一片地调整自己的花瓣。她不愿像罂粟花一样，满脸皱褶地来到这个世界。只有让她的美光彩照人，她才愿意来到这个世界上。噢，是啊！她是那么婀娜多姿的生灵！她神秘的装扮日复一日，永不停歇。",
+        "于是，一天早上，就在日出之时，她突然出现了。",
+        "经过这番精心准备，她打着哈欠说道：",
+        "“啊！我还没完全醒来。我恳求你原谅我。我的花瓣还是乱糟糟的……”",
+        "可小王子按捺不住他的爱慕之情，说道：",
+        "“噢！你多美啊！”",
+        "“怎么会不美呢？”花儿甜甜地回答道，“我是和太阳同时出生的哦……”",
+        "小王子很容易就能猜出她一点也不太谦虚——可是，她那么动人——那么令人兴奋！",
+        "“我想，该吃早饭了。”片刻，她又说道，“你能否好心考虑一下我的需求——”",
+        "小王子感到特别羞愧，就去找了一个喷壶，装了些淡水来。就这样，他照料着这朵花。",
+        "也就这样，这朵花很快开始以她的虚荣心来折磨小王子。但如果真相大白，这还真的有点棘手。比如，有一天，说起她的四根刺时，她对小王子说：",
+        "“让老虎张着爪子来吧！”",
+        "“我的星球上没有老虎。”小王子反驳说。“而且，不管怎样，老虎都不吃草。”",
+        "“我又不是草。”花儿柔声回答道。",
+        "“请原谅我……”",
+        "“我一点也不怕老虎，”她继续说，“但我害怕风。我想你是不会给我弄来一扇屏风吧？”",
+        "“害怕风——对一株植物来说，那确实很不幸。”小王子说道，接着又自言自语道：“这朵花还真是很复杂……”",
+        "“晚上我想让你把我放在玻璃罩下面。你这地方真是冷。我来的那个地方——”",
+        "可是说到这里，她打住了。她是由一粒种子变来的。她本来就不可能知道什么别的世界。把自己逼到这样一个天真的谎言里，她感到很窘迫，于是就咳嗽了两三声，好让小王子觉得是他的错。",
+        "“屏风呢？”",
+        "“我刚想去找，可你又和我说……”",
+        "于是她又挤出了几声咳嗽，同样是为了让小王子自责。",
+        "因此，尽管小王子对她的爱满是善意，他还是很快就怀疑起她来。他把那些无足轻重的话看得很重，这让他很不开心。",
+        "一天，他向我吐露心扉说：“我本不该听信她的话。一个人绝不该相信花儿的话。他只要看一看它们，闻一闻它们的香气就可以了。我那朵花的香气溢满整个星球。可我却不知如何欣赏她全部的美。老虎爪子那件事让我非常不安，可本该让我内心充满同情和怜悯才是。”",
+        "他继续向我吐露他的心事：",
+        "“事实是，我以前不知道怎么去看待事物！我该从行动，而非言语来判别是非。她向我释放她的香气，展示她的美艳。我绝不该从她身边逃离……我本该猜出她可怜的小把戏后头隐藏的全部情感。花儿是这样表里不一啊！可我当时太年轻，还不知道怎么去爱她……”"
+      ],
+      "en_paragraphs": [
+        "The Little Prince",
+        "CHAPTER 4",
+        "—the narrator speculates as to which asteroid from which the little prince came",
+        "I had thus learned a second fact of great importance: this was that the planet the little prince came from was scarcely any larger than a house!",
+        "But that did not really surprise me much. I knew very well that in addition to the great planets—such as the Earth, Jupiter, Mars, Venus—to which we have given names, there are also hundreds of others, some of which are so small that one has a hard time seeing them through the telescope. When an astronomer discovers one of these he does not give it a name, but only a number. He might call it, for example, \"Asteroid 325.”",
+        "I have serious reason to believe that the planet from which the little prince came is the asteroid known as B-612.",
+        "This asteroid has only once been seen through the telescope. That was by a Turkish astronomer, in 1909.",
+        "On making his discovery, the astronomer had presented it to the International Astronomical Congress, in a great demonstration. But he was in Turkish costume, and so nobody would believe what he said.",
+        "Grown-ups are like that...",
+        "Fortunately, however, for the reputation of Asteroid B-612, a Turkish dictator made a law that his subjects, under pain of death, should change to European costume. So in 1920 the astronomer gave his demonstration all over again, dressed with impressive style and elegance. And this time everybody accepted his report.",
+        "If I have told you these details about the asteroid, and made a note of its number for you, it is on account of the grown-ups and their ways. When you tell them that you have made a new friend, they never ask you any questions about essential matters. They never say to you, \"What does his voice sound like? What games does he love best? Does he collect butterflies?\" Instead, they demand: \"How old is he? How many brothers has he? How much does he weigh? How much money does his father make?\" Only from these figures do they think they have learned anything about him.",
+        "If you were to say to the grown-ups: \"I saw a beautiful house made of rosy brick, with geraniums in the windows and doves on the roof,\" they would not be able to get any idea of that house at all. You would have to say to them: \"I saw a house that cost $20,000.” Then they would exclaim: \"Oh, what a pretty house that is!\"",
+        "Just so, you might say to them: \"The proof that the little prince existed is that he was charming, that he laughed, and that he was looking for a sheep. If anybody wants a sheep, that is a proof that he exists.\" And what good would it do to tell them that? They would shrug their shoulders, and treat you like a child. But if you said to them: \"The planet he came from is Asteroid B-612,\" then they would be convinced, and leave you in peace from their questions.",
+        "They are like that. One must not hold it against them. Children should always show great forbearance toward grown-up people.",
+        "But certainly, for us who understand life, figures are a matter of indifference. I should have liked to begin this story in the fashion of the fairy-tales. I should have like to say: \"Once upon a time there was a little prince who lived on a planet that was scarcely any bigger than himself, and who had need of a sheep...\"",
+        "To those who understand life, that would have given a much greater air of truth to my story.",
+        "For I do not want any one to read my book carelessly. I have suffered too much grief in setting down these memories. Six years have already passed since my friend went away from me, with his sheep. If I try to describe him here, it is to make sure that I shall not forget him. To forget a friend is sad. Not every one has had a friend. And if I forget him, I may become like the grown-ups who are no longer interested in anything but figures...",
+        "It is for that purpose, again, that I have bought a box of paints and some pencils. It is hard to take up drawing again at my age, when I have never made any pictures except those of the boa constrictor from the outside and the boa constrictor from the inside, since I was six. I shall certainly try to make my portraits as true to life as possible. But I am not at all sure of success. One drawing goes along all right, and another has no resemblance to its subject. I make some errors, too, in the little prince's height: in one place he is too tall and in another too short. And I feel some doubts about the color of his costume. So I fumble along as best I can, now good, now bad, and I hope generally fair-to-middling.",
+        "In certain more important details I shall make mistakes, also. But that is something that will not be my fault. My friend never explained anything to me. He thought, perhaps, that I was like himself. But I, alas, do not know how to see sheep throught he walls of boxes. Perhaps I am a little like the grown-ups. I have had to grow old."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "献给利昂·沃思",
-    "我请求可能阅读这本书的孩子们，原谅我将此书献给一个成年人。我有一个重要的理由：他是我在这个世界上最好的朋友。我还有一个理由：这个成年人什么都懂，甚至是关于孩子们的书籍。我还有第三个理由：他住在法国，在那里挨饿受冻。他需要得到鼓励，振作起来。如果这些理由还不够，我愿将此书献给孩童时的这个大人。所有的成年人都曾是孩子（尽管其中很少人记得这一点）。于是我将献词改为：",
-    "献给利昂·沃思——",
-    "还是小男孩时的他"
-  ],
-  "en_paragraphs": [
-    "The Little Prince",
-    "Antoine de Saint-Exupery",
-    "北京 Beijing"
-  ],
-  "zh_text": "献给利昂·沃思\n\n我请求可能阅读这本书的孩子们，原谅我将此书献给一个成年人。我有一个重要的理由：他是我在这个世界上最好的朋友。我还有一个理由：这个成年人什么都懂，甚至是关于孩子们的书籍。我还有第三个理由：他住在法国，在那里挨饿受冻。他需要得到鼓励，振作起来。如果这些理由还不够，我愿将此书献给孩童时的这个大人。所有的成年人都曾是孩子（尽管其中很少人记得这一点）。于是我将献词改为：\n\n献给利昂·沃思——\n\n还是小男孩时的他",
-  "en_text": "The Little Prince\n\nAntoine de Saint-Exupery\n\n北京 Beijing"
+  ]
 }

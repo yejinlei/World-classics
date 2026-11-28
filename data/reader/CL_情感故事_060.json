@@ -4,150 +4,468 @@
   "title_en": "Smoke",
   "category": "情感故事经典",
   "author": "（俄）屠格涅夫&nbsp;著",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "I 第一章",
-      "en": "Smoke"
-    },
-    {
-      "zh": "II 第二章",
-      "en": "Ivan Sergeevich Turgenev"
-    },
-    {
-      "zh": "III 第三章",
-      "en": "北京 Beijing"
-    },
-    {
-      "zh": "IV 第四章",
-      "en": ""
-    },
-    {
-      "zh": "V 第五章",
-      "en": ""
-    },
-    {
-      "zh": "VI 第六章",
-      "en": ""
-    },
-    {
-      "zh": "VII 第七章",
-      "en": ""
-    },
-    {
-      "zh": "VIII 第八章",
-      "en": ""
-    },
-    {
-      "zh": "IX 第九章",
-      "en": ""
-    },
-    {
-      "zh": "X 第十章",
-      "en": ""
-    },
-    {
-      "zh": "XI 第十一章",
-      "en": ""
-    },
-    {
-      "zh": "XII 第十二章",
-      "en": ""
-    },
-    {
-      "zh": "XIII 第十三章",
-      "en": ""
-    },
-    {
-      "zh": "XIV 第十四章",
-      "en": ""
-    },
-    {
-      "zh": "XV 第十五章",
-      "en": ""
-    },
-    {
-      "zh": "XVI 第十六章",
-      "en": ""
-    },
-    {
-      "zh": "XVII 第十七章",
-      "en": ""
-    },
-    {
-      "zh": "XVIII 第十八章",
-      "en": ""
-    },
-    {
-      "zh": "XIX 第十九章",
-      "en": ""
-    },
-    {
-      "zh": "XX 第二十章",
-      "en": ""
-    },
-    {
-      "zh": "XXI 第二十一章",
-      "en": ""
-    },
-    {
-      "zh": "XXII 第二十二章",
-      "en": ""
-    },
-    {
-      "zh": "XXIII 第二十三章",
-      "en": ""
-    },
-    {
-      "zh": "XXIV 第二十四章",
-      "en": ""
-    },
-    {
-      "zh": "XXV 第二十五章",
-      "en": ""
-    },
-    {
-      "zh": "XXVI 第二十六章",
-      "en": ""
-    },
-    {
-      "zh": "XXVII 第二十七章",
-      "en": ""
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "I",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "I"
+        },
+        {
+          "zh": "第一章",
+          "en": "On the 10th of August, 1862, at four o'clock in the afternoon, a great number of people were thronging before the well-known konversation in Baden-Baden."
+        },
+        {
+          "zh": "1862年8月10日，下午四点，巴登—巴登著名的“晤谈厅”前，聚集了许多人。",
+          "en": "The weather was lovely; everything around—the green trees, the bright houses of the gay city, and the undulating outline of the mountains—everything was in holiday mood, basking in the rays of the kindly sun shine; everything seemed smiling with a sort of blind, confiding delight; and the same glad, vague smile strayed over the human faces, too, old and young, ugly and beautiful alike. Even the blackened and whitened visages of the Parisian demi-monde could not destroy the general impression of bright content and elation, while their many-colored ribbons and feathers and the sparks of gold and steel on their hats and veils involuntarily recalled the intensified brilliance and light fluttering of birds in spring, with their rainbow-tinted wings. But the dry, guttural snapping of the French jargon, heard on all sides could not equal the song of birds, nor be compared with it."
+        },
+        {
+          "zh": "这一天，天朗气清，四周的一切——葱翠的树木、这座欢乐的城市中一幢幢明亮的房舍和高低起伏的群山——全都沐浴在慷慨的阳光中，洋溢着节日的气氛。万物似乎都带着隐约的、信任的微笑。同时，无论是老人还是年轻人，丑陋的还是漂亮的，都流露出同样愉悦和朦胧的微笑。即便是那些浓妆艳裹的巴黎女郎，也无法破坏这明亮而又欢乐的总体印象。镶嵌在她们帽子和面纱上的五颜六色的缎带、羽毛及熠熠闪光的金银饰品，使人不由自主地想起春天里小鸟轻轻扇动的分外炫目的七彩羽翼。可是那随处可以听到的乏味而带明显喉音的法语行话无法取代鸟儿的鸣叫，更别谈与之媲美了。",
+          "en": "Everything, however, was going on in its accustomed way. The orchestra in the Pavilion played first a medley from the Traviata, then one of Strauss's waltzes, then \"Tell her,\" a Russian song, adapted for instruments by an obliging conductor. In the gambling saloons, round the green tables, crowded the same familiar figures, with the same dull, greedy, half-stupefied, half-exasperated, wholly rapacious expression, which the gambling fever lends to all, even the most aristocratic, features. The same well-fed and ultra-fashionably dressed Russian landowner from Tambov with wide staring eyes leaned over the table, and with uncomprehending haste, heedless of the cold smiles of the croupiers themselves, at the very instant of the cry \"rien ne va plus,\" laid with perspiring hand golden rings of louis d'or on all the four corners of the roulette, depriving himself by so doing of every possibility of gaining anything, even in case of success. This did not in the least prevent him the same evening from affirming the contrary with disinterested indignation to Prince Kokó, one of the well-known leaders of the aristocratic opposition, the Prince Kokó, who in Paris at the salon of the Princess Mathilde, so happily remarked in the presence of the Emperor: \"Madame, le principe de la propriété est profondément ébranlé en Russie.\""
+        },
+        {
+          "zh": "然而，一切都在照常进行着。音乐厅里的管弦乐队首先演奏了《茶花女》的并奏曲，接着是一首施特劳斯的华尔兹舞曲，然后是一首俄国歌曲《告诉她》，为听众着想，贴心的指挥将这首歌改编成由乐器演奏。在几间赌博厅里，绿色赌桌周围挤满了我们熟悉的那同一批人，他们脸上还是带着那种呆滞、贪婪、半惊呆半愤怒的表情。对赌博的痴狂使得所有人都是这副贪婪凶残的嘴脸，即使最具贵族气质的人也不例外。那位体型肥胖、衣着过度时髦的来自坦波夫的俄国地主瞪圆了双眼，趴在赌桌上，不顾赌场总管的冷笑，就在他们喊着“停止下注！”的瞬间，以迅雷不及掩耳的速度，伸出满是汗的手，将赌金撒在轮盘的四个角上。这样一来，即便押中了，也根本不可能赢得一分钱。但这丝毫无碍他当晚带着毫无偏私的愤慨之情跟珂珂公爵唱反调。珂珂公爵是贵族反对派的著名领袖之一，曾在巴黎的玛蒂尔德公主的沙龙里，当着皇帝的面高兴地说：“夫人，俄国的私有制已经彻底动摇了。”",
+          "en": "At the Russian tree, à l'arbre Russe, our dear fellow-countrymen and countrywomen were assembled after their wont. They approached haughtily and carelessly in fashionable style, greeted each other with dignity and elegant ease, as befits beings who find themselves at the topmost pinnacle of contemporary culture."
+        },
+        {
+          "zh": "我们亲爱的男同胞和女同胞们仍像往常一样聚集到“俄国树”下。他们打交道时傲慢而随意，但举止入时，问候对方时不失高贵优雅，完全符合他们处于当代文化之巅的身份。",
+          "en": "But when they had met and sat down together, they were absolutely at a loss for anything to say to one another, and had to be content with a pitiful interchange of inanities, or with the exceedingly indecent and exceedingly insipid old jokes of a hopelessly stale French wit, once a journalist, a chattering buffoon with Jewish shoes on his paltry little legs, and a contemptible little beard on his mean little visage. He retailed to them, à ces princes russes, all the sweet absurdities from the old comic almanacs Charivari and Tintamarre, and they, ces princes russes, burst into grateful laughter, as though forced in spite of themselves to recognize the crushing superiority of foreign wit, and their own hopeless incapacity to invent anything amusing. Yet here were almost all the \"fine fleur\" of our society, \"all the high-life and mirrors of fashion.\" Here was Count X., our incomparable dilettante, a profoundly musical nature; who so divinely recites songs on the piano, but cannot, in fact, take two notes correctly without fumbling at random on the keys, and sings in a style something between that of a poor gypsy singer and a Parisian hairdresser. Here was our enchanting Baron Q., a master in every line: literature, administration, oratory, and card-sharping. Here, too, was Prince Y., the friend of religion and the people, who in the blissful epoch when the spirit-trade was a monopoly, had made himself betimes a huge fortune by the sale of vodka adulterated with belladonna; and the brilliant General O. O., who had achieved the subjugation of something, and the pacification of something else, and who is nevertheless still a nonentity, and does not know what to do with himself. And R. R. the amusing fat man, who regards himself as a great invalid and a great wit, though he is, in fact, as strong as a bull, and as dull as a post... This R. R. is almost the only man in our day who has preserved the traditions of the dandies of the forties, of the epoch of the \"Hero of our Times,\" and the Countess Vorotinsky. He has preserved, too, the special gait with the swing on the heels, and le culte de la pose(it cannot even be put into words in Russian), the unnatural deliberation of movement, the sleepy dignity of expression, the immoyable, offended-looking countenance, and the habit of interrupting other people's remarks with a yawn, gazing at his own finger-nails, laughing through his nose, suddenly shifting his hat from the back of his head on to his eyebrows, etc. Here, too, were people in government circles, diplomats, big-wigs with European names, men of wisdom and intellect, who imagine that the Golden Bull was an edict of the Pope, and that the English poor-tax is a tax levied on the poor. And here, too, were the hot-blooded, though tongue-tied, devotees of the dames aux camellias, young society dandies, with superb partings down the back of their heads, and splendid drooping whiskers, dressed in real London costumes, young bucks whom one would fancy there was nothing to hinder from becoming as vulgar as the illustrious French wit above mentioned. But no! our home products are not in fashion it seems; and Countess S., the celebrated arbitress of fashion and grand genre, by spiteful tongues nicknamed \"Queen of the Wasps,\" and \"Medusa in a mob-cap,\" prefers, in the absence of the French wit, to consort with the Italians, Moldavians, American spiritualists, smart secretaries of foreign embassies, and Germans of effeminate, but prematurely circumspect, physiognomy, of whom the place is full. The example of the Countess is followed by the Princess Babette, she in whose arms Chopin died (the ladies in Europe in whose arms he expired are to be reckoned by thousands); and the Princess Annette, who would have been perfectly captivating, if the simple village washerwoman had not suddenly peeped out in her at times, like a smell of cabbage, wafted across the most delicate perfume; and Princess Pachette, to whom the following mischance had occurred: her husband had fallen into a good berth, and all at once, Dieu sait pourpuoi, he had thrashed the provost and stolen 20,000 rubles of public money; and the laughing Princess Zizi; and the tearful Princess Zozo. They all left their compatriots on one side, and were merciless in their treatment of them. Let us, too, leave them on one side, these charming ladies, and walk away from the renowned tree near which they sit in such costly but somewhat tasteless costumes, and God grant them relief from the boredom consuming them!"
+        },
+        {
+          "zh": "但是，一旦见了面坐在一起，他们就会变得完全不知所措，不知该说什么，只能可怜地相互说着一些空洞的话，或者听一位迂腐得无可救药的法国智者讲述极其下流、乏味的老笑话。这位智者曾经是名记者，双腿又瘦又短，穿着一双犹太式鞋子，刻薄的小脸上蓄着令人讨厌的小胡须，俨然一个喋喋不休的小丑。他把老笑话年鉴《沙里瓦里和田达马尔》杂志里所有可笑的荒诞故事转述给这些俄国公爵，而这些俄国公爵们呢，竟然感激得哈哈大笑，仿佛不由自主地被迫承认外国人的智慧具有压倒性优势，而他们自己则不可救药，编造不出有趣的故事。但是，这里几乎聚集了我们社会的所有“精英”，“所有的名门贵族和时尚界楷模”。这里有X伯爵，我们举世无双的业余艺术爱好者，颇具天赋的音乐家。他能用钢琴出色地演奏乐曲，但实际上，如果不在琴键上笨拙地胡乱弹几下，他连两个音符都辨别不对。而且，他唱起歌来，模样就介于拙劣的吉普赛歌手和巴黎的理发师之间。这里还有我们迷人的Q男爵，通晓各个领域，如文学、行政管理、演说、打牌。这里也有Y.亲王，宗教和人民的朋友。他生活在酒垄断贸易的幸福时代，通过出售掺有颠茄的伏特加酒早早地赚了一大笔钱。还有这位英明的O.O.将军。他曾经成功地镇压过一些地方，还平定过一些叛乱，但现在仍是一个无名小卒，不知道该拿自己怎么办才好。还有这位肥胖、有趣的R.R.先生。他认为自己身患重病，其实健壮如牛；他自以为才智过人，实际上愣得像块木头……R.R.先生几乎是当今唯一一个保持着四十年代，即“当代英雄”和沃罗滕斯卡娅伯爵夫人时代的花花公子们的传统的人。他仍然保留着用脚后跟摇摆走路的特殊步伐，依旧“崇尚风采”（俄语中甚至都找不到词来形容这种传统），仍保留着矫揉造作的从容动作、困倦而庄重的表情、刻板愠怒的面容，以及以下习惯：用打哈欠的方式来打断别人的话，盯着自己的手指甲，用鼻子发出冷笑声，突然将帽子从后脑勺拉到眉毛上等等。这里也有一些政府官员、外交家、有欧洲姓氏的大人物和聪慧的学者们。这些学者们猜想，《黄金诏书》是教皇的法令，英国的“济贫税”是向穷人征收的。这里还有尽管缄口不语但热血沸腾地迷恋着烟花女子的人，社交界年轻的花花公子。他们将后脑勺上的头发梳得一丝不苟，蓄着极好的连鬓胡须，穿着道地的伦敦服装。您不禁想到，没有什么能阻止这些年轻的纨绔子弟变得和上文提及的杰出法国智者一样低俗。但是，不！我们的国货似乎没那么时髦。这位S.女伯爵，有名的时尚和风度的仲裁者，被一些毒舌之人称为“黄蜂女王”和“戴睡帽的美杜莎”，如果法国文人不在，她宁愿与意大利人、摩尔多瓦人、美国巫师、外国使馆聪明的秘书们和带有女人气而一本正经的德国人结交，而不愿与同胞交往。效仿伯爵夫人的有芭贝特王妃，肖邦就是在她的怀里死去的（在欧洲，认为肖邦死于自己怀里的女士估计有数千人）。还有埃尼特王妃，本来是可以相当迷人的，如果她没有时不时地表现出乡下洗衣女的愚蠢的话，这就如同最精致的香水中散发出了卷心菜的气味一般。还有一位巴切特王妃，她经历了以下不幸；她的丈夫找到了一份好差事，可天晓得他为何会突然殴打市长，并且盗用两万银卢布的公款。还有爱笑的琪琪王妃和爱哭的柔柔王妃。她们都把同胞搁在一边并且残忍地对待他们。我们也把这些迷人的女士们搁在一边吧，远离这知名的俄国树，坐在它旁边的女士们都穿着极其华贵但有点儿庸俗的衣服。愿上帝能减轻消耗她们的乏味无聊！",
+          "en": "II"
+        },
+        {
+          "zh": "第二章",
+          "en": "A few paces from the \"Russian tree,\" at a little table in front of Weber's coffee-house, there was sitting a good-looking man, about thirty, of medium height, thin and dark, with a manly and pleasant face. He sat bending forward with both arms leaning on his stick, with the calm and simple air of a man to whom the idea had not occurred that any one would notice him or pay any attention to him. His large expressive golden-brown eyes were gazing deliberately about him, sometimes screwed up to keep the sunshine out of them, and then watching fixedly some eccentric figure that passed by him while a childlike smile faintly stirred his fine moustache and lips, and his prominent short chin. He wore a roomy coat of German cut, and a soft gray hat hid half of his high forehead. At the first glance he made the impression of an honest, sensible, rather self-confident young man such as there are many in the world. He seemed to be resting from prolonged labors and to be deriving all the more simple-minded amusement from the scene spread out before him because his thoughts were far away, and because they moved too, those thoughts, in a world utterly unlike that which surrounded him at the moment. He was a Russian; his name was Grigory Mihalovitch Litvinov."
+        },
+        {
+          "zh": "离“俄国树”几步远处、韦伯咖啡屋的小桌前，坐着一位英俊潇洒的男士。他三十岁左右，中等身材，身体削瘦，皮肤黝黑，面容坚毅、讨人喜欢。他身体前倾，双手拄着拐杖，神态沉静安详，从来不会想到有人会注意到他或者关注他。他那双炯炯有神的金褐色大眼睛刻意地注视着四周。有时他会眯起双眼，抵挡阳光，然后又死死地盯着从他身边走过的古怪之人。这时候，孩子般的微笑则会隐约掠过他那整齐的胡子、嘴唇和突出的短下巴。他身着宽大的德国式外衣，灰色的软帽把他高高的额头遮了一半。乍看之下，他给人的印象是他是个诚实、明智、颇有自信的年轻人，而这世上有许多这样的人。他似乎是经过了漫长的工作之后正在休息，从展现在他眼前的景致中汲取所有更加单纯的快乐，因为他的思想在远处，并且那些思想转移到了与他此刻所处的世界迥然不同的一片天地。他是个俄国人。他的名字是格里高利·米哈伊洛维奇·李特维诺夫。",
+          "en": "We have to make his acquaintance, and so it will be well to relate in a few words his past, which presents little of much interest or complexity."
+        },
+        {
+          "zh": "我们必须了解他，所以不妨三言两语讲述下他平淡无奇、简简单单的过去。",
+          "en": "He was the son of an honest retired official of plebian extraction, but be(he) was educated, not as one would naturally expect, in the town, but in the country. His mother was of noble family, and had been educated in a government school. She was a good-natured and very enthusiastic creature, not devoid of character, however. Though she was twenty years younger than her husband, she remodelled him, as far as she could, drew him out of the petty official groove into the landowner's way of life, and softened and refined his harsh and stubborn character. Thanks to her, he began to dress with neatness, and to behave with decorum; he came to respect learned men and learning, though, of course, he never took a single book in his hand; he gave up swearing, and tried in every way not to demean himself. He even arrived at walking more quietly and speaking in a subdued voice, mostly of elevated subjects, which cost him no small effort. \"Ah! they ought to be flogged, and that's all about it!\" he sometimes thought to himself, but aloud he pronounced: \"Yes, yes, that's so... of course; it is a great question.\" Litvinov's mother set her household, too, upon a European footing; she addressed the servants by 'the plural \"you\" instead of the familiar \"thou,\" and never allowed any one to gorge himself into a state of lethargy at her table. As regards the property belonging to her, neither she nor her husband was capable of looking after it at all. It had been long allowed to run to waste, but there was plenty of land, with all sorts of useful appurtenances, forest-lands and a lake, on which there had once stood a factory, which had been founded by a zealous but unsystematic owner, and had flourished in the hands of a scoundrelly merchant, and gone utterly to ruin under the superintendence of a conscientious German manager. Madame Litvinov was contented so long as she did not dissipate her fortune or contract debts. Unluckily she could not boast of good health, and she died of consumption in the very year that her son entered the Moscow university. He did not complete his course there owing to circumstances of which the reader will hear more later on, and went back to his provincial home, where he idled away some time without work and without ties, almost without acquaintances. Thanks to the disinclination for active service of the local gentry, who were, however, not so much penetrated by the Western theory of the evils of \"absenteeism,\" as by the home-grown conviction that \"one's own shirt is the nearest to one's skin,\" he was drawn for military service in 1855, and almost died of typhus in the Crimea, where he spent six months in a mud-hut on the shore of the Putrid Sea, without ever seeing a single ally. After that, he served, not of course without unpleasant experiences, on the councils of the nobility, and after being a little time in the country, acquired a passion for farming. He realized that his mother's property, under the indolent and feeble management of his infirm old father, did not yield a tenth of the revenue it might yield, and that in experienced and skillful hands it might be converted into a perfect gold mine. But he realized, too, that experience and skill were just what he lacked—and he went abroad to study agriculture and technology—to learn them from the first rudiments. More than four years he had spent in Mecklenburg, in Silesia, and in Carlsruhe, and he had traveled in Belgium and in England. He had worked conscientiously and accumulated information; he had not acquired it easily; but he had persevered through his difficulties to the end, and now with confidence in himself, in his future, and in his usefulness to his neighbors, perhaps even to the whole countryside, he was preparing to return home, where he was summoned with despairing prayers and entreaties in every letter from his father, now completely bewildered by the emancipation, the redivision of lands, and the terms of redemption—by the new régime in short. But why was he in Baden?"
+        },
+        {
+          "zh": "他是一个诚实的、平民出身的退休官员的儿子。人们自然会认为他是在镇上受的教育，但其实不是，他是在乡下上的学。他的母亲出身贵族，曾经就读于官办学校。她是个善良、充满热情的人，但并不缺乏个性。虽然她比丈夫小二十岁，但她竭尽所能地重塑他，把他从琐碎的官员生活中拉进了地主式的生活，使他苛刻固执的性格变得温文尔雅。多亏有她，他开始穿得整齐干净，与人相处彬彬有礼。他开始尊重博学之人，尊重学习。当然了他一本书都没读过，但尽管如此，他不再咒骂了，而是想方设法不做有失身份的事情。他甚至连走路的步子都变轻了，说话的嗓门也变小了，且谈的大多是高尚的话题。他为此作出的努力可不小。“啊！他们真应该被揍一顿，就是这样！”有时候他心里会这么想，但是他会大声地说：“是的，是的，的确是这样……当然，这是个极好的问题。”李特维诺夫的母亲也以欧式方法来经营她的家庭。她对仆人使用“您”这个称呼，而并不是我们熟悉的“你”。而且她从不允许任何人在她的餐桌上狼吞虎咽、吃得昏昏欲睡。至于她名下的那座庄园，她和她的丈夫都根本无力照看。庄园老早就荒废了，但是那里却有广袤的土地，各种有用的配套设施、林地和一个湖泊。一位热心但缺乏组织能力的地主曾在那里建了一个工厂，工厂在一位奸商手里曾兴旺过，但却在一名尽心尽职的德国经理的监管下彻底毁了。只要没有破产或负债，李特维诺夫夫人就心满意足了。不幸的是，她身体不好，就在儿子进入莫斯科大学就读的那一年，她因患肺病去世了。他没有完成学业（原因读者稍后会知道）就回到了家乡，在那里虚度了一段时光，既不工作，又不与人交往，几乎没有相识的人。幸亏当地的乡绅不怎么喜欢服兵役，他们坚持本土“自己的衬衫最贴身”的信念而不怎么信奉“弃权有害”的西方理论，所以李特维诺夫1855年才被拉去服兵役。他差点儿因斑疹伤寒死在在克里米亚。他在克里米亚腐海之滨的一个泥屋呆了六个月，却连一个盟友都没见到。在此之后，他在贵族委员会工作，当然也有些不愉快的经历。在乡下呆了一段时间后，他对农业产生了热情。他意识到，母亲的庄园在身体衰弱的老父亲懈怠无力的经营下，收益还不到本该有的十分之一，但是在有经验的、技术熟练的人手中，它也许会变成一个极好的金矿。但是他也意识到，经验和技术恰恰是他所缺乏的东西。于是他到国外去学习农业和技术——从基础知识学起。他在梅克伦堡、西里西亚、卡尔斯鲁厄生活了四年多并且游览了比利时和英国。他认真地工作，积累知识；掌握这些知识并非易事，但他克服了诸多困难，坚持到了最后。现在他对自己和自己的未来充满了信心，自信能够帮助邻居们，也许甚至还能帮到整个乡村。他正打算回家乡，父亲正用一封封信件召唤着他，信中满是绝望的祈求和哀求。他的父亲现如今正被解放农奴、土地再分配、赎金条款——简而言之就是新政权搞得眼花缭乱。但是，他为什么在巴登呢？",
+          "en": "Well, he was in Baden because he was from day to day expecting the arrival there of his cousin and betrothed, Tatyana Petrovna Shestov. He had known her almost from childhood, and had spent the spring and summer with her at Dresden, where she was living with her aunt. He felt sincere love and profound respect for his young kinswoman, and on the conclusion of his dull preparatory labors, when he was preparing to enter on a new field, to begin real, unofficial duties, he proposed to her as a woman dearly loved, a comrade and a friend, to unite her life with his—for happiness and for sorrow, for labor and for rest, \"for better, for worse\" as the English say. She had consented, and he had returned to Carlsruhe, where his books, papers and properties had been left."
+        },
+        {
+          "zh": "嗯，他在巴登是因为他在日复一日地等待他的表妹，也是他的未婚妻——塔吉娅娜·彼得罗芙娜·舍斯托娃的到来。他几乎是从孩童时代就认识她，还和她在德累斯顿度过了一个春夏，当时她和她姑妈住在一起。他真心地爱着她并且深深地尊重着这位年轻的亲戚。当他完成了枯燥的准备工作，打算开辟一片新天地，开始从事一份实实在在的平民事业的时候，便向他的这位恋人、同志和朋友求婚——把她的生命和他的生命连结起来——休戚与共，风雨同舟，也就是英国人说的“有福同享，有祸同当”。她同意了。后来他回到了卡尔斯鲁厄，因为他的书、文件和他的财产都留在那里。",
+          "en": "But why was he at Baden, you ask again?"
+        },
+        {
+          "zh": "但是，你又要问了，为什么他在巴登呢？",
+          "en": "Well, he was at Baden, because Tatyana's aunt, who had brought her up, Kapitolina Markovna Shestov, an old unmarried lady of fifty-five, a most good-natured, honest, eccentric soul, a free thinker, all aglow with the fire of self-sacrifice and abnegation, an esprit fort(she read Strauss, it is true she concealed the fact from her niece) and a democrat, sworn opponent of aristocracy and fashionable society, could not resist the temptation of gazing for once on this aristocratic society in such a fashionable place as Baden... Kapitolina Markovna wore no crinoline and had her white hair cut in a round crop, but luxury and splendor had a secret fascination for her, and it was her favorite pastime to rail at them and express her contempt of them. How could one refuse to gratify the good old lady? But Litvinov was so quiet and simple, he gazed so self-confidently about him, because his life lay so clearly mapped out before him, because his career was defined, and because he was proud of this career, and rejoiced in it as the work of his own hands."
+        },
+        {
+          "zh": "好吧，他之所以在巴登，是因为把塔吉娅娜养大的姑妈——卡比托里娜·马尔科芙娜·舍斯托娃的缘故。她是一个老处女，已经五十五岁，非常善良、诚实，很古怪，是个自由思想者，全身闪耀着自我牺牲和否定精神的火花。她是个自由思想家（她读过施特劳斯的作品，的确，她没把这事告诉她的侄女）和民主思想家，誓死反对贵族和上流社会。但她却一次都没能抵制住在像巴登这样时髦地方一睹贵族社交界风采的诱惑……卡比托里娜·马尔科芙娜不穿衬裙，把一头白发剪成了圆形，但是她对奢侈显赫暗暗着迷，但同时她最喜欢的消遣就是责骂和蔑视这种生活。人们怎能拒绝满足这位善良老妇人的愿望呢？但是，李特维诺夫是如此地安静和单纯。他非常自信地环顾四周，因为他的眼前清楚地呈现出他未来生活的画面，因为他的事业已经确定了，因为他为自己的事业感到自豪，为亲手设计了自己的事业而感到高兴。",
+          "en": "III"
+        },
+        {
+          "zh": "第三章",
+          "en": "\"Hullo! hullo! here he is!\" he suddenly heard a squeaky voice just above his ear, and a plump hand slapped him on the shoulder. He lifted his head, and perceived one of his few Moscow acquaintances, a certain Bambaev, a good-natured but good-for-nothing fellow. He was no longer young, he had a flabby nose and soft cheeks, that looked as if they had been boiled, dishevelled greasy locks, and a fat squat person. Everlastingly short of cash, and everlastingly in raptures over something, Rostislav Bambaev wandered, aimless but exclamatory, over the face of our long-suffering mother-earth. \"Well, this is something like a meeting!\" he repeated, opening wide his sunken eyes, and drawing down his thick lips, over which the straggling dyed moustaches seemed strangely out of place. \"Ah, Baden! All the world runs here like black-beetles! How did you come here, Grisha?\""
+        },
+        {
+          "zh": "“嘿！嘿！他在这里啊！”他的耳际突然传来又尖又细的声音，一只肥胖的手拍了一下他的肩膀。他抬头，认出是他在莫斯科认识的少数熟人之一：庞巴耶夫。他为人和善，但一无是处。他已不再年轻，鼻子和脸颊都十分松弛，好像被水煮过一样，头发凌乱而油腻，身材矮胖。罗斯季斯拉夫·庞巴耶夫老是缺钱，但总是兴奋不已。他在我们饱受磨难的大地母亲身上漫无目的但不无赞叹地游荡。“啊，真是巧啊！”他反复说道，睁着一双凹陷的大眼睛，撅着厚唇，嘴唇上凌乱的染过色的胡须显得很奇怪，与整张脸格格不入。“啊，巴登！世界上所有的人像蟑螂一样涌到这里来了！您怎么也到这里来了，格里沙？”",
+          "en": "There was positively no one in the world Bambaev did not address by his Christian name."
+        },
+        {
+          "zh": "庞巴耶夫对世界上所有的人一律用教名称呼。",
+          "en": "\"I came here three days ago.\""
+        },
+        {
+          "zh": "“我三天前来的。”",
+          "en": "\"From where?\""
+        },
+        {
+          "zh": "“从哪里来？”",
+          "en": "\"Why do you ask?\""
+        },
+        {
+          "zh": "“您问这干什么？”",
+          "en": "\"Why indeed? But stop, stop a minute, Grisha. You are, perhaps, not aware who has just arrived here! Gubaryov himself, in person! That's who's here! He came yesterday from Heidelberg. You know him of course?\""
+        },
+        {
+          "zh": "“这是什么话？但是，等一下，就等一分钟，格里沙。您也许不知道刚刚谁来了！古巴廖夫他亲自来了！就是他，他在这里！他昨天从海德堡来。您肯定认识他吧？”",
+          "en": "\"I have heard of him.\""
+        },
+        {
+          "zh": "“我听说过他。”",
+          "en": "\"Is that all? Upon my word! At once, this very minute we will haul you along to him. Not know a man like that! And by the way here's Voroshilov... Stop a minute, Grisha, perhaps you don't know him either? I have the honor to present you to one another. Both learned men! He's a phoenix, indeed! Kiss each other!”"
+        },
+        {
+          "zh": "“仅此而已吗？太奇怪了！那我现在、马上拉您去见他。您居然不认识像他那样的人！顺便说一下，沃罗希洛夫也来了……等一下，格里沙,您或许也不认识他吧？我很荣幸介绍你们俩认识。你们都是知识渊博的人！他实在是人中之凤！你们相互亲吻吧！”",
+          "en": "And uttering these words, Bambaev turned to a good-looking young man standing near him with a fresh and rosy, but prematurely demure face. Litvinov got up, and, it need hardly be said, did not kiss him, but exchanged a cursory bow with the phoenix, who, to judge from the severity of his demeanor, was not overpleased at this unexpected introduction."
+        },
+        {
+          "zh": "说完，庞巴耶夫转向他身旁站着的一位英俊的年轻人。这个年轻人精神饱满、面色红润，但表情过于严肃。李特维诺夫站起来。不用说，他没有亲吻他，只是向那只凤凰微微鞠了个躬。从对方严肃的神情来看，他似乎也不怎么喜欢这出乎意料的介绍。",
+          "en": "\"I said a phoenix, and I will not go back from my word,\" continued Bambaev; \"go to Petersburg, to the military school, and look at the golden board; whose name stands first there? The name of Voroshilov, Semyon Yakovlevitch! But, Gubaryov, Gubaryov, my dear fellow! It's to him we must fly! I absolutely worship that man! And I'm not alone, every one's at his feet! Ah, what a work he is writing, O—O—O!...\""
+        },
+        {
+          "zh": "“我说他是只凤凰，绝不会收回这句话。”庞巴耶夫继续说，“您到彼得斯堡军校的光荣榜上看看，谁的名字居于榜首？是沃罗希洛夫·谢苗·雅科夫列维奇！但是古巴廖夫，古巴廖夫，我亲爱的老兄！他才是我们奋斗的目标！我对他崇拜得五体投地！而且，崇拜他的可不只我一个，每个人都匍匐在他脚下。啊，他正在写一部鸿篇巨著。噢……噢……噢！”",
+          "en": "\"What is his work about?\" inquired Litvinov."
+        },
+        {
+          "zh": "“是关于什么的？”李特维诺夫问道。",
+          "en": "\"About everything, my dear boy, after the style of Buckle, you know... but more profound, more profound… Everything will be solved and made clear in it?\""
+        },
+        {
+          "zh": "“关于一切，我亲爱的老弟。您知道的，仿效的是巴克尔的风格……但是更加深刻，更加深刻……一切问题都能解决并且阐述清楚？”",
+          "en": "\"And have you read this work yourself?\""
+        },
+        {
+          "zh": "“您自己已经读过这部作品了？”",
+          "en": "\"No, I have not read it, and indeed it's a secret, which must not be spread about; but from Gubaryov one may expect everything, everything! Yes!\" Bambaev sighed and clasped his hands. \"Ah, if we had two or three intellects like that growing up in Russia, ah, what mightn't we see then, my God! I tell you one thing, Grisha; whatever pursuit you may have been engaged in in these latter days—and I don't even know what your pursuits are in general—whatever your convictions may be—I don't know them either—from him, Gubaryov, you will find something to learn. Unluckily, he is not here for long. We must make the most of him, we must go. To him, to him!”"
+        },
+        {
+          "zh": "“不，我还没读。这的确是个秘密，不能泄露。但是古巴廖夫能够办到所有的事情，所有的事情，是的！”庞巴耶夫叹了口气，握紧双手。“啊，如果我们俄国也能有两三个他那样的智者，哦，我的天哪！我们就没什么做不到的了！告诉您件事情，格里沙。不管您近来在追求什么——我连您的追求大致是什么也不知道——不管您的信仰是什么——对此我也一无所知——但是，您将在古巴廖夫的身上找到需要您去学习的东西。不幸的是，他不会在这里久留。我们必须充分利用他，我们必须走了。去拜访他，拜访他！”",
+          "en": "A passing dandy with reddish curls and a blue ribbon on his low hat, turned round and stared through his eyeglass with a sarcastic smile at Bambaev. Litvinov felt irritated."
+        },
+        {
+          "zh": "一位留着淡红色卷发、低腰礼帽上系着蓝色丝带的花花公子正经过这里。他转过头，透过眼镜盯着庞巴耶夫看，脸上堆着嘲讽的笑容。李特维诺夫感到很恼火。",
+          "en": "\"What are you shouting for?\" he said; \"one would think you were hallooing dogs on at a hunt! I have not had dinner yet.\""
+        },
+        {
+          "zh": "“您叫什么叫？”他说，“人们会以为您是在呼喊猎犬去追捕猎物！我还没吃晚饭呢。”",
+          "en": "\"Well, think of that! we can go at once to Weber's... the three of us... capital! You have the cash to pay for me?\" he added in an undertone."
+        },
+        {
+          "zh": "“呃，既然这样,我们可以马上去韦伯咖啡馆……我们三个……钱！您有钱给我买单吗？”他低声补充道。",
+          "en": "\"Yes, yes; only, I really don't know—\""
+        },
+        {
+          "zh": "“有，有的；只是，我真不知道——”",
+          "en": "\"Leave off, please; you will thank me for it, and he will be delighted. Ah, heavens!\" Bambaev interrupted himself. \"It's the finale from Ernani they're playing. How delicious!... A som... mo Carlo... What a fellow I am, though! In tears in a minute. Well, Semyon Yakovlevitch! Voroshilov! shall we go, eh?\" Voroshilov, who had remained all the while standing with immovable propriety, still maintaining his former haughty dignity of demeanor, dropped his eyes expressively, frowned, and muttered something between his teeth... but he did not refuse; and Litvinov thought, \"Well, we may as well do it, as I've plenty of time on my hands.\" Bambaev took his arm, but before turning towards the café he beckoned to Isabelle the renowned flower-girl of the Jockey Club: he had conceived the idea of buying a bunch of flowers of her. But the aristocratic flower-girl did not stir; and, indeed, what should induce her to approach a gentleman without gloves, in a soiled fustian jacket, streaky cravat, and boots trodden down at heel, whom she had not even seen in Paris? Then Voroshilov in his turn beckoned to her. To him she responded, and he, taking a tiny bunch of violets from her basket, flung her a florin. He thought to astonish her by his munificence, but not an eyelash on her face quivered, and when he had turned away, she pursed up her mouth contemptuously. Voroshilov was dressed very fashionably, even exquisitely, but the experienced eye of the Parisian girl noted at once in his get-up and in his bearing, in his very walk, which showed traces of premature military drill, the absence of genuine, pure-blooded \"chic\"."
+        },
+        {
+          "zh": "“请别说了；您会为此感激我的，他也会很高兴的。啊，天哪！”庞巴耶夫打断了自己的话，“他们在演奏《欧那尼》的终曲。多美妙啊！……向伟大的卡尔致敬……但是，瞧我这人！只消一分钟就会流泪。嗨，谢苗·雅科夫列维奇！沃罗希洛夫！我们可以走了吧，嗯？”沃罗希洛夫依旧保持着傲慢而端庄的神情，一动不动地站着。他意味深长地垂下了双眼，皱起了眉毛，喃喃自语着……但是他并没有拒绝。李特维诺夫想道：“好，去就去吧，反正我还有的是时间。”庞巴耶夫挽住他的胳膊，但是在去咖啡馆之前，他跟跑马俱乐部有名的卖花女伊萨贝拉打了个手势：他想向她买束花。不过，那位带有贵族气质的卖花女没搭理他。也是，有什么能诱使她接近这样一位绅士呢？他不仅不戴手套，还穿着件肮脏的棉亚麻混纺粗布短上衣，系着条纹领带，穿着一双脚跟磨损的皮鞋，就是在巴黎她也没见过这种人。于是轮到沃罗希洛夫跟他做了个手势。她走近他，他在她的花篮里挑了一小束紫罗兰并且扔给她一先令。他想凭借他的慷慨令她吃惊，但她连睫毛都没动一下。而且，当他转身离开时，她轻蔑地撅起嘴。沃罗希洛夫穿着入时，甚至说得上精致，但是见多识广的巴黎女郎从他的穿衣打扮、行为举止和他那尽显早年军队训练痕迹的步伐中，马上就注意到他缺乏真正的、纯血统的“气质”。",
+          "en": "When they had taken their seats in the principal dining-hall at Weber's, and ordered dinner, our friends fell into conversation. Bambaev discoursed loudly and, hotly upon the immense importance of Gubaryov, but soon he ceased speaking, and, gasping and chewing noisily, drained off glass after glass. Voroshilov ate and drank little, and as it were reluctantly, and after questioning Litvinov as to the nature of his interests, fell to giving expression to his own opinions—not so much on those interests, as on questions of various kinds in general… All at once he warmed up, and set off at a gallop like a spirited horse, boldly and decisively assigning to every syllable, every letter, its due weight, like a confident cadet going up for his \"final\" examination, with vehement, but inappropriate gestures. At every instant, since no one interrupted him, he became more eloquent, more emphatic; it seemed as though he were reading a dissertation or lecture. The names of the most recent scientific authorities—with the addition of the dates of the birth or death of each of them—the titles of pamphlets that had only just appeared, and names, names, names... fell in showers together from his tongue, affording himself intense satisfaction, reflected in his glowing eyes. Voroshilov, seemingly, despised everything old, and attached value only to the cream of culture, the latest, most advanced points of science; to mention, however inappropriately, a book of some Doctor Zauerbengel on Pennsylvanian prisons, or yesterday's articles in the Asiatic Journal on the Vedas and Puranas (he pronounced it Journal in the English fashion, though he certainly did not know English) was for him a real joy, a felicity. Litvinov listened and listened to him, and could not make out what could be his special line. At one moment his talk was of the part played by the Celtic race in history; then he was carried away to the ancient world, and discoursed upon the Æginetan marbles, harangued with great warmth on the sculptor living earlier than Phidias, Onetas, who was, however, transformed by him into Jonathan, which lent his whole discourse a half-Biblical, half-American flavor; then he suddenly bounded away to political economy and called Bastiat a fool or a blockhead, \"as bad as Adam Smith and all the physiocrats.\" \"Physiocrats,\" murmured Bambaev after him... \"aristocrats?\" Among other things Voroshilov called forth an expression of bewilderment on Bambaev's face by criticism, dropped casually in passing, of Macaulay, as an old-fashioned writer, superseded by modem historical science; as for Gneist, he declared he need scarcely refer to him, and he shrugged his shoulders. Bambaev shrugged his shoulders too. \"And all this at once, without any inducement, before strangers, in a café”—Litvinov reflected, looking at the fair hair, clear eyes, and white teeth of his new acquaintance (he was specially embarrassed by those large sugar-white teeth, and those hands with their inappropriate gesticulations), \"and he doesn't once smile; and with it all, he would seem to be a nice lad, and absolutely inexperienced.\" Voroshilov began to calm down at last, his voice, youthfully resonant and shrill as a young cock's, broke a little... Bambaev seized the opportunity to declaim verses and again nearly burst into tears, which scandalized one table near them, round which was seated an English family, and set another tittering; two Parisian cocottes were dining at this second table with a creature who resembled an ancient baby in a wig. The waiter brought the bill; the friends paid it."
+        },
+        {
+          "zh": "在韦伯咖啡馆的主厅就座并点完餐之后，我们的朋友们便开始聊天了。庞巴耶夫大声、热烈地说着古巴廖夫的重要性有多么巨大，但很快就不说话了，开始一杯接一杯地喝酒，嘴里发出吵闹的喘气和咀嚼声。沃罗希洛夫吃得少、喝得少，好像很不情愿的样子。问完李特维诺夫从事怎样的工作之后，他便开始发表自己的见解——与其说是关于那类工作的见解，不如说是关于各种问题笼统的见解……他马上变得活跃起来，像一匹兴高采烈的骏马驰骋似地侃侃而谈。他就像一位自信的军校学员参加期末考试，说话清晰果断，一字一句不失其应有的分量，虽激情四溢，但手势不当。由于停顿之处都没有人打断他，他变得越来越雄辩，语气变得越来越坚决，仿佛在读一篇论文或发表演讲。最近出现的科学界权威人士的名字，他们每个人的生卒年月和新作品的名称，总之，名字连着名字……从他嘴里倾泻而出，给他带来了巨大的满足感，这一点从他那闪闪发光的眼睛中便可以看出。沃罗希洛夫似乎藐视一切旧事物，仅仅珍视文化精髓和最新最先进的科学观点。尽管很不恰当，但是只要提及某位扎魏尔宾格里博士写的关于宾夕法尼亚监狱的作品或《亚洲杂志》昨天刊登的关于吠陀和往世书的文章（尽管他肯定不懂英语，他还是用英语说出“杂志”这个词），对他而言，就是一种真正的快乐和幸福。李特维诺夫一直听他说着，但仍猜不出他是做哪行的。他一度谈及凯尔特民族在历史上扮演的角色，然后又说到古代世界，继而谈论埃吉纳湾石雕，热情洋溢地大谈费迪亚斯之前的雕刻家奥纳塔斯。但是，奥纳塔斯在他嘴里后来又变成了乔纳森，致使他的整段言论带有半圣经式和半美国式的味道；突然他又跳转到政治经济学，骂巴斯夏是个傻子、笨蛋，“同亚当·斯密和所有的重农主义者一样糟糕。”“重农主义者。”庞巴耶夫接着他轻声说……“是贵族学派吗？”除这些以外，沃罗希洛夫又漫不经心地批评麦考莱是位过气的作家，已经被现代历史学所淘汰。这番言论使得庞巴耶夫一脸困惑的表情。至于海因斯特，他声称只需稍稍提及就够了，于是耸了耸肩。庞巴耶夫也耸了耸肩。“在咖啡馆里，当着陌生人的面，无缘无故地说出这一切，”李特维诺夫看着他刚结识的这位留着浅黄色的头发、有着明亮的眼睛和洁白的牙齿（那白糖似的牙齿和做着不当手势的双手使他感到特别地局促不安）的朋友，心想，“虽然他一次都没笑过，不过尽管如此，他看上去是个善良但毫无经验的的小伙子。”沃罗希洛夫终于开始冷静了下来，他那充满活力、年轻响亮、尖锐得像只公鸡似的嗓音有点儿哑了……庞巴耶夫抓住机会朗诵一首诗，并再一次差点儿热泪盈眶，使得坐在旁边那张桌子上的一家英国人很愤怒。另一张桌上的两个巴黎妓女则窃笑不已，她们正陪着一位头戴假发的老顽童在吃饭。侍者拿来账单，这几位朋友付了钱。",
+          "en": "\"Well,\" cried Bambaev, getting heavily up from his chair, \"now for a cup of coffee, and quick march. There she is,' our Russia,\" he added, stopping in the doorway, and pointing almost rapturously with his soft red hand to Voroshilov and Litvinov... \"What do you think of her?...\""
+        },
+        {
+          "zh": "“好了，”庞巴耶夫一边费力地从凳子上站起来一边叫道，“现在，再喝杯咖啡，然后赶紧动身吧。“这就是我们的俄国。”他补充道。他站在门口，兴高采烈地伸出又红又软的手，指着沃罗希洛夫和李特维诺夫……“觉得她怎么样？……”",
+          "en": "\"Russia, indeed,\" thought Litvinov; and Voroshilov, whose face had by now regained its concentrated expression, again smiled condescendingly, and gave a little tap with his heels."
+        },
+        {
+          "zh": "“的确是俄国。”李特维诺夫心想。沃罗希洛夫的脸上恢复了全神贯注的表情，再一次谦逊地笑了笑，轻扣了下脚后跟。",
+          "en": "Within five minutes they were all three mounting the stairs of the hotel where Stepan Nikolaitch Gubaryov was staying… A tail slender lady, in a hat with a short black veil, was coming quickly down the same staircase. Catching sight of Litvinov she turned suddenly round to him, and stopped still as though struck by amazement. Her' face flushed instantaneously, and then as quickly grew pale under its thick lace veil; but Litvinov did not observe her, and the lady, ran down the wide steps more quickly than before."
+        },
+        {
+          "zh": "五分钟之后，他们三个人全都走上了斯捷潘·尼古拉耶维奇·古巴廖夫住的旅馆的楼梯……一位身材苗条、头戴一顶带有短黑面纱的礼帽的女士正迅速走下楼梯。见到李特维诺夫，她突然转向他并停下脚步，像是非常惊讶的样子。在那厚厚的蕾丝面纱下，她的脸一下子变得通红，然后又迅速变得苍白。但是李特维诺夫并没有注意到她，她则用比之前更快的速度跑下宽敞的楼梯。",
+          "en": "IV"
+        },
+        {
+          "zh": "第四章",
+          "en": "\"Grigory Litvinov, a brick, a true Russian heart. I commend him to you,\" cried Bambaev, conducting Litvinov up to a short man of the figure of a country gentleman, with an unbuttoned collar, in a short jacket, gray morning trousers and slippers, standing in the middle of a light, and very well-furnished room; \"and this,\" he added, addressing himself to Litvinov, \"is he, the man himself, do you understand? Gubaryov, then, in a word.\" Litvinov stared with curiosity at \"the man himself.\" He did not at first sight find in him anything out of the common. He saw before him a gentleman of respectable, somewhat dull exterior, with a broad forehead, large eyes, full lips, a big beard, and a thick neck, with a fixed gaze, bent sidelong and downwards. This gentleman simpered, and said, \"Mmm... ah... very pleased,...\" raised his hand to his own face, and at once turning his back on Litvinov, took a few paces upon the carpet, with a slow and peculiar shuffle, as though he were trying to slink along unseen. Gubaryov had the habit of continually walking up and down, and constantly plucking and combing his beard with the tips of his long hard nails. Besides Gubaryov, there was also in the room a lady of about fifty, in a shabby silk dress, with an excessively mobile face almost as yellow as a lemon, a little black moustache on her upper lip, and eyes which moved so quickly that they seemed as though they were jumping out of her head; there was too a broad-shouldered man sitting bent up in a corner."
+        },
+        {
+          "zh": "“这位是格里高利·李特维诺夫，一位心肠好的、真正的俄国小伙子。我把他介绍给您。”庞巴耶夫叫道，把李特维诺夫带到一位身材矮小的乡绅面前。那位乡绅的衣领敞着，身着一件短上衣和一条灰色睡裤，穿着一双拖鞋，站在明亮的、家具齐全的房间中央。“而这位，”庞巴耶夫又向李特维诺夫补充道，“这就是他本人，知道吗？简言之，这位就是古巴廖夫。”李特维诺夫好奇地盯着“他本人”。乍一看，李特维诺夫并未发现这人有什么特别之处。他看到的是一位受人尊敬的绅士，但他外表有点儿迟钝，宽额头、大眼睛、厚唇、大胡须和粗脖子，眼睛一动不动地向下斜视着。这位绅士傻笑着说：“嗯…… 啊…… 很高兴…… ”他用手拖着腮帮子，然后立刻背对着李特维诺夫，在地毯上缓慢而怪异地拖着脚走了几步，像是想要偷偷地逃走。古巴廖夫习惯不停地来回踱步，并用他那又长又硬的指甲尖不停地捋捋拽拽胡须。除了古巴廖夫，房间里还有一位五十岁左右、穿着破旧的丝质长裙的女士。她的脸像柠檬一样蜡黄，但表情极其丰富，上唇之上长着一层黑黑的汗毛，眼睛转动得很快，像要从头上蹦出来似的。角落里还蹲坐着一位肩膀很宽的男人。",
+          "en": "\"Well, honored Matrona Semyonovna,\" began Gubaryov, turning to the lady, and apparently not considering it necessary to introduce Litvinov to her, \"what was it you were beginning to tell us?\""
+        },
+        {
+          "zh": "“嗯，尊敬的玛特辽娜·谢苗诺夫娜，”古巴廖夫对那位女士说，显然认为没有必要把李特维诺夫介绍给她，“您刚才跟我们说什么来着？”",
+          "en": "The lady (her name was Matrona Semyonovna Suhantchikov—she was a widow, childless, and not rich, and had been traveling from country to country for two years past) began with peculiar exasperated vehemence:"
+        },
+        {
+          "zh": "那位女士（她叫玛特辽娜·谢苗诺夫娜·苏汉契科娃，是个寡妇，没有孩子，并不富裕，这两年来一直周游各国）便开始异常兴高采烈地说：",
+          "en": "\"Well, so he appears before the prince and says to him: 'Your Excellency,' he says, 'in such an office and such a position as yours, what will it cost you to alleviate my lot? 'You,' he says, 'cannot but respect the purity of my ideas! And is it possible,' he says, 'in these days to persecute a man for his ideas?' And what do you suppose the prince did, that cultivated dignitary in that exalted position?\" \"Why, what did he do?\" observed Gubaryov, lighting a cigarette with a meditative air."
+        },
+        {
+          "zh": "“于是，他去见亲王并对亲王说：‘阁下，您高高在上，身居要职，改善我的命运岂不是轻而易举的事？‘您，’他说，‘得尊敬我纯洁的思想！现在，难道能仅仅因为一个人的思想就迫害他？’你们猜这位地位高贵的且有教养的亲王是怎么做的？”“啊，他怎么做的？”古巴廖夫若有所思地点了根香烟，问道。",
+          "en": "The lady drew herself up and held out her bony right hand, with the first finger separated from the rest."
+        },
+        {
+          "zh": "那位女士挺直腰板，伸出她那骨瘦如柴的右手，翘起大拇指。",
+          "en": "\"He called his groom and said to him, 'Take off that man's coat at once, and keep it yourself. I make you a present of that coat!’”"
+        },
+        {
+          "zh": "“他叫来他的男仆并对他说：‘马上把那个人的衣服脱下来，归您了。我把那件衣服赏给您了！’”",
+          "en": "\"And did the groom take it?\" asked Bambaev, throwing up his arms."
+        },
+        {
+          "zh": "“那个仆人真的把衣服拿走了吗？”庞巴耶夫扬起双手问道。",
+          "en": "\"He took it and kept it. And that was done by Prince Barnaulov, the well-known rich grandee, invested with special powers, the representative of the government. What is one to expect after that!”"
+        },
+        {
+          "zh": "“拿了并且把它占为己有。这就是巴尔纳乌洛夫亲王干的事。他是位有钱的显贵，拥有特权，还是政府代表。他就这样，我们还有什么好指望的呢！”",
+          "en": "The whole frail person of Madame Suhantchikov was shaking with indignation, spasms passed over her face, her withered bosom was heaving convulsively under her flat corset; of her eyes it is needless to speak, they were fairly leaping out of her head. But then they were always leaping, whatever she might be talking about."
+        },
+        {
+          "zh": "虚弱的苏汉契科娃女士气得全身发抖，脸上的肌肉一阵痉挛，松弛的胸部在扁平的紧身胸衣下剧烈地起伏，更别说她的双眼了，简直要从她的头上跳出来了。不过不管她说什么，它们总是像要跳出来似的。",
+          "en": "\"A crying shame, a crying shame!\" cried Bambaev. \"No punishment could be bad enough!\""
+        },
+        {
+          "zh": "“太可耻了，太可耻了！”庞巴耶夫叫道，“没有比这更坏的惩罚了！”",
+          "en": "\"Mmm… Mmm... From top to bottom it's all rotten,\" observed Gubaryov, without raising his voice, however. \"In that case punishment is not... that needs... other measures.\""
+        },
+        {
+          "zh": "“嗯……嗯……这个人全身上下都坏透了。”古巴廖夫说道，但他并没有提高声调。“在那种情况下，惩罚并不能解决问题……需要……用其他的方法。”",
+          "en": "\"But is it really true?\" commented Litvinov."
+        },
+        {
+          "zh": "“但这是真的吗？”李特维诺夫问道。",
+          "en": "\"Is it true?\" broke in Madame Suhantchikov. \"Why, that one can't even dream of doubting... can't even d—d—d—ream of it.\" She pronounced these words with such energy that she was fairly shaking with the effort. \"I was told of that by a very trustworthy man. And you, Stepan Nikolaitch, know him—Elistratov, Kapiton. He heard it himself from eyewitnesses, spectators of this disgraceful scene.\""
+        },
+        {
+          "zh": "“是真的吗？”苏汉契科娃插话道，“哎呀，那是做梦都毋庸质疑的……连做——做——做梦都想不到。”她如此掷地有声地说出这些话，以至于浑身简直在发抖。“是一个非常可靠的人告诉我的。斯捷潘·尼古拉耶维奇，您认识他的——叶里斯特拉托夫·卡比东。他是听一些目击者说的，他们目睹了这可耻的一幕。”",
+          "en": "\"What Elistratov?\" inquired Gubaryov. \"The one who was in Kazan?\""
+        },
+        {
+          "zh": "“哪个叶里斯特拉托夫？”古巴廖夫问，“就是那个去过喀山的人吗？”",
+          "en": "\"Yes. I know, Stepan Nikolaitch, a rumor was spread about him that he took bribes there from some contractors or distillers. But then who is it says so? Pelikanov! And how can one believe Pelikanov when every one knows he is simply—a spy!”"
+        },
+        {
+          "zh": "“是的。我知道斯捷潘·尼古拉耶维奇，有一些关于他的谣言，说他从一些承包商和酿酒商那里收受了贿赂。不过是谁说的呢？别里康诺夫！但既然所有的人都知道他只是一个间谍，我们又怎能相信他呢！”",
+          "en": "\"No, with your permission, Matrona Semyonovna,\" interposed Bambaev, \"I am friends with Pelikanov, he is not a spy at all.\""
+        },
+        {
+          "zh": "“不，请允许我说，玛特辽娜·谢苗诺夫娜，”庞巴耶夫插话说，“别里康诺夫是我的朋友，他根本不是什么间谍。”",
+          "en": "\"Yes, yes, that's just what he is, a spy!”"
+        },
+        {
+          "zh": "“是的，是的，他就是个间谍！”",
+          "en": "\"But wait a minute, kindly—\""
+        },
+        {
+          "zh": "“但是等等，请您耐心等会儿——”",
+          "en": "\"A spy, a spy!\" shrieked Madame Suhantchikov."
+        },
+        {
+          "zh": "“间谍，间谍！”苏汉契科娃尖叫道。",
+          "en": "\"No, no, one minute, I tell you what,\" shrieked Bambaev in his turn."
+        },
+        {
+          "zh": "“不，不，听我说。”这次轮到庞巴耶夫尖叫了。",
+          "en": "\"A spy, a spy,\" persisted Madame Suhantchikov."
+        },
+        {
+          "zh": "“间谍！间谍！”苏汉契科娃坚称。",
+          "en": "\"No, no! There's Tentelyev now, that's a different matter,\" roared Bambaev with all the force of his lungs."
+        },
+        {
+          "zh": "“不，不是这样的！现在是田捷列耶夫了，那是另一码事了。”庞巴耶夫用尽肺部所有的力气怒吼道。",
+          "en": "Madame Suhantchikov was silent for a moment. \"I know for a fact about that gentleman,\" he continued in his ordinary voice, \"that when he was summoned before the secret police, he groveled at the feet of the Countess Blazenkrampff and kept whining, 'Save me, intercede for me!' But Pelikanov never demeaned 'himself to baseness like that.\""
+        },
+        {
+          "zh": "苏汉契科娃沉默了一会儿。“关于这位绅士，我知道一件事情，”他以平常的口吻继续说，“当他被召唤到秘密警察面前时，他跪在勃拉辛克拉普伯爵夫人面前，不住地哀诉：‘救救我，帮我说下情吧！’但别里康诺夫决不会做出‘那种自贬身份的事。’",
+          "en": "\"Mm... Tentelyev...\" muttered Gubaryov, \"that... that ought to be noted.\" Madame Suhantchikov shrugged her shoulders contemptuously."
+        },
+        {
+          "zh": "“嗯……田捷列耶夫……”古巴廖夫喃喃自语说，“这个……这个我们应当注意一下。”苏汉契科娃蔑视地耸耸肩。",
+          "en": "\"They're one worse than another,\" she said, \"but I know a still better story about Tentelyev. He was, as every one knows, a most horrible despot with his serfs, though he gave himself out for an emancipator. Well, he was once at some friend's house in Paris, and suddenly in comes Madame Beecher Stowe—you know, Uncle Tom's Cabin. Tentelyev, who's an awfully pushing fellow, began asking the host to present him; but directly she heard his name. 'What?' she said, 'he presumes to be introduced to the author of Uncle Tom?' And she gave him a slap on the cheek! 'Go away!' she says, 'at once!' And what do you think? Tentelyev took his hat and slunk away, pretty crestfallen.\" \"Come, I think that's exaggerated,\" observed Bambaev. “'Go away' she certainly did say, that's a fact, but she didn't give him a smack!”"
+        },
+        {
+          "zh": "“他们一个不如一个，”她说，“但我还知道一个更好的有关田捷列耶夫的故事。众所周知，他对待他的农奴就像一位可怕至极的暴君，可还以解放者自居。田捷列耶夫有一次在巴黎的一位朋友家里，突然比彻·斯托夫人，也就是——您知道的，《汤姆叔叔的小屋》的作者来了。田捷列耶夫这个十分莽撞的家伙想请主人引荐一下，但斯托夫人一听见他的名字就说：‘什么？想认识《汤姆叔叔的小屋》的作者？’她在他的脸上扇了一耳光!‘滚出去！’她说，‘马上!’你们猜怎么样了？田捷列耶夫拿起帽子，相当气馁地溜走了。”“别说了，我觉得那也太夸张了吧。”庞巴耶夫说，“她确实说了‘滚出去’，那是事实，但并没有扇他耳光。”",
+          "en": "\"She did, she did!\" repeated Madame Suhantchikov with convulsive intensity: \"I am not talking idle gossip. And you are friends with men like that!\""
+        },
+        {
+          "zh": "“扇了！扇了！”苏汉契科娃略带痉挛地反复说道，“我并没有瞎扯。您竟然和那种人做朋友！”",
+          "en": "\"Excuse me, excuse me, Matrona Semyonovna, I never spoke of Tentelyev as a friend of mine; I was speaking of Pelikanov.\""
+        },
+        {
+          "zh": "“对不起，对不起，玛特辽娜·谢苗诺夫娜！我从没说过田捷列耶夫是我的朋友。我说的是别里康诺夫。”",
+          "en": "\"Well, if it's not Tentelyev, it's another. Mihnyov, for example.\""
+        },
+        {
+          "zh": "“好吧，如果不是田捷列耶夫，就是另一个人。例如米赫涅夫。”",
+          "en": "\"What did he do then?\" asked Bambaev, already showing signs of alarm. \"What? Is it possible you don't know? He exclaimed on the Poznesensky Prospect in the hearing of all the world that all the liberals ought to be in prison; and what's more, an old schoolfellow came to him, a poor man of course, and said, 'Can I come to dinner with you?' And this was his answer. 'No, impossible; I have two counts dining with me to-day... get along with you!’”"
+        },
+        {
+          "zh": "“他又干什么事啦？”庞巴耶夫问道，显得有点儿惊慌。“什么事？您怎么可能不知道？他在沃滋涅先斯基大街当着世人的面喊叫，所有的自由主义者都应进监狱。更有甚者，他的一位老校友，当然是位穷同学，来找他，问道：‘我能来这里和您一起吃顿饭吗？’下面就是他的回答。‘不，不行，今天我要和两位伯爵一起吃饭。您自己想办法吧！’”",
+          "en": "\"But that's slander, upon my word!\" vociferated Bambaev."
+        },
+        {
+          "zh": "“那是诽谤，我敢保证！”庞巴耶夫叫喊着。",
+          "en": "\"Slander?... slander? In the first place, Prince Vahrushkin, who was also dining at your Mihnyov's—\" \"Prince Vahrushkin,\" Gubaryov interpolated severely, \"is my cousin; but I don't allow him to enter my house… So there is no need to mention him, even.\" \"In the second place,\" continued Madame Suhantchikov, with a submissive nod in Gubaryov's direction, \"Praskovya Yakovlevna told me so herself.\""
+        },
+        {
+          "zh": "“诽谤？……诽谤？首先，瓦赫罗什金亲王也在您的米赫涅夫那里吃饭…… ”“瓦赫罗什金公爵，”古巴廖夫严厉地插嘴说，“他是我的侄子，但是我不允许他进我的家门……因此，根本没有必要提他。”“其次，”苏汉契科娃朝古巴廖夫顺从地点点头，继续说道：“是普拉斯科菲娅·雅可夫列夫娜亲口告诉我的。”",
+          "en": "\"You have hit on a fine authority to quote! Why, she and Sarkizov are the greatest scandal-mongers going.\""
+        },
+        {
+          "zh": "“您找到了一位可靠的证人！她和萨尔基佐夫最喜欢到处散播谣言了。”",
+          "en": "\"I beg your pardon, Sarkizov is a liar, certainly. He filched the very pall of brocade off his dead father's coffin. I will never dispute that; but Praskovya Yakovlovna—there's no comparison! Remember how magnanimously she parted from her husband! But you, I know, are always ready—\""
+        },
+        {
+          "zh": "“对不起，萨尔基佐夫的确爱说谎。他偷了已故父亲棺材上的锦缎棺罩。这一点我从不怀疑。但是普拉斯科菲娅·雅可夫列夫娜怎能和他相比呢！别忘了，她和丈夫离婚时，她表现得多么宽宏大量啊！但您，我知道，您总是准备——”",
+          "en": "\"Come, enough, enough, Matrona Semyonovna,\" said Bambaev, interrupting her, \"let us give up this tittletattle, and take a loftier flight. I am not new to the work, you know. Have you read Mlle. de la Quintinie? That's something charming now! And quite in accord with your principles at the same time!” \"I never read novels now,\" was Madame Suhantchikov's dry and sharp reply."
+        },
+        {
+          "zh": "“够了，够了。玛特辽娜·谢苗诺夫娜，”庞巴耶夫打断她，“我们不谈论这一无聊的话题了，说个高尚的话题吧。您知道的，我对这个并不陌生。您读过《昆提尼小姐》吗？现在可流行了！同时,它十分符合您的原则！”“我现在再也不读小说了。”苏汉契科娃冷淡而尖锐地回答。",
+          "en": "\"Why?\""
+        },
+        {
+          "zh": "“为什么？”",
+          "en": "\"Because I have not the time now; I have no thoughts now but for one thing, sewing machines.\""
+        },
+        {
+          "zh": "“因为我现在没那时间。我现在什么事情也不想，只想一样东西，缝纫机。”",
+          "en": "\"What machines?\" inquired Litvinov. \"Sewing, sewing; all women ought to provide themselves with sewing-machines, and form societies; in that way they will all be enabled to earn their living, and will become independent at once. In no other way can they ever be emancipated. That is an important, most important social question. I had such an argument about it with Boleslav Stadnitsky. Boleslav Stadnitsky is a marvelous nature, but he looks at these things in an awfully frivolous spirit. He does nothing but laugh. Idiot!”"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一章",
+        "1862年8月10日，下午四点，巴登—巴登著名的“晤谈厅”前，聚集了许多人。",
+        "这一天，天朗气清，四周的一切——葱翠的树木、这座欢乐的城市中一幢幢明亮的房舍和高低起伏的群山——全都沐浴在慷慨的阳光中，洋溢着节日的气氛。万物似乎都带着隐约的、信任的微笑。同时，无论是老人还是年轻人，丑陋的还是漂亮的，都流露出同样愉悦和朦胧的微笑。即便是那些浓妆艳裹的巴黎女郎，也无法破坏这明亮而又欢乐的总体印象。镶嵌在她们帽子和面纱上的五颜六色的缎带、羽毛及熠熠闪光的金银饰品，使人不由自主地想起春天里小鸟轻轻扇动的分外炫目的七彩羽翼。可是那随处可以听到的乏味而带明显喉音的法语行话无法取代鸟儿的鸣叫，更别谈与之媲美了。",
+        "然而，一切都在照常进行着。音乐厅里的管弦乐队首先演奏了《茶花女》的并奏曲，接着是一首施特劳斯的华尔兹舞曲，然后是一首俄国歌曲《告诉她》，为听众着想，贴心的指挥将这首歌改编成由乐器演奏。在几间赌博厅里，绿色赌桌周围挤满了我们熟悉的那同一批人，他们脸上还是带着那种呆滞、贪婪、半惊呆半愤怒的表情。对赌博的痴狂使得所有人都是这副贪婪凶残的嘴脸，即使最具贵族气质的人也不例外。那位体型肥胖、衣着过度时髦的来自坦波夫的俄国地主瞪圆了双眼，趴在赌桌上，不顾赌场总管的冷笑，就在他们喊着“停止下注！”的瞬间，以迅雷不及掩耳的速度，伸出满是汗的手，将赌金撒在轮盘的四个角上。这样一来，即便押中了，也根本不可能赢得一分钱。但这丝毫无碍他当晚带着毫无偏私的愤慨之情跟珂珂公爵唱反调。珂珂公爵是贵族反对派的著名领袖之一，曾在巴黎的玛蒂尔德公主的沙龙里，当着皇帝的面高兴地说：“夫人，俄国的私有制已经彻底动摇了。”",
+        "我们亲爱的男同胞和女同胞们仍像往常一样聚集到“俄国树”下。他们打交道时傲慢而随意，但举止入时，问候对方时不失高贵优雅，完全符合他们处于当代文化之巅的身份。",
+        "但是，一旦见了面坐在一起，他们就会变得完全不知所措，不知该说什么，只能可怜地相互说着一些空洞的话，或者听一位迂腐得无可救药的法国智者讲述极其下流、乏味的老笑话。这位智者曾经是名记者，双腿又瘦又短，穿着一双犹太式鞋子，刻薄的小脸上蓄着令人讨厌的小胡须，俨然一个喋喋不休的小丑。他把老笑话年鉴《沙里瓦里和田达马尔》杂志里所有可笑的荒诞故事转述给这些俄国公爵，而这些俄国公爵们呢，竟然感激得哈哈大笑，仿佛不由自主地被迫承认外国人的智慧具有压倒性优势，而他们自己则不可救药，编造不出有趣的故事。但是，这里几乎聚集了我们社会的所有“精英”，“所有的名门贵族和时尚界楷模”。这里有X伯爵，我们举世无双的业余艺术爱好者，颇具天赋的音乐家。他能用钢琴出色地演奏乐曲，但实际上，如果不在琴键上笨拙地胡乱弹几下，他连两个音符都辨别不对。而且，他唱起歌来，模样就介于拙劣的吉普赛歌手和巴黎的理发师之间。这里还有我们迷人的Q男爵，通晓各个领域，如文学、行政管理、演说、打牌。这里也有Y.亲王，宗教和人民的朋友。他生活在酒垄断贸易的幸福时代，通过出售掺有颠茄的伏特加酒早早地赚了一大笔钱。还有这位英明的O.O.将军。他曾经成功地镇压过一些地方，还平定过一些叛乱，但现在仍是一个无名小卒，不知道该拿自己怎么办才好。还有这位肥胖、有趣的R.R.先生。他认为自己身患重病，其实健壮如牛；他自以为才智过人，实际上愣得像块木头……R.R.先生几乎是当今唯一一个保持着四十年代，即“当代英雄”和沃罗滕斯卡娅伯爵夫人时代的花花公子们的传统的人。他仍然保留着用脚后跟摇摆走路的特殊步伐，依旧“崇尚风采”（俄语中甚至都找不到词来形容这种传统），仍保留着矫揉造作的从容动作、困倦而庄重的表情、刻板愠怒的面容，以及以下习惯：用打哈欠的方式来打断别人的话，盯着自己的手指甲，用鼻子发出冷笑声，突然将帽子从后脑勺拉到眉毛上等等。这里也有一些政府官员、外交家、有欧洲姓氏的大人物和聪慧的学者们。这些学者们猜想，《黄金诏书》是教皇的法令，英国的“济贫税”是向穷人征收的。这里还有尽管缄口不语但热血沸腾地迷恋着烟花女子的人，社交界年轻的花花公子。他们将后脑勺上的头发梳得一丝不苟，蓄着极好的连鬓胡须，穿着道地的伦敦服装。您不禁想到，没有什么能阻止这些年轻的纨绔子弟变得和上文提及的杰出法国智者一样低俗。但是，不！我们的国货似乎没那么时髦。这位S.女伯爵，有名的时尚和风度的仲裁者，被一些毒舌之人称为“黄蜂女王”和“戴睡帽的美杜莎”，如果法国文人不在，她宁愿与意大利人、摩尔多瓦人、美国巫师、外国使馆聪明的秘书们和带有女人气而一本正经的德国人结交，而不愿与同胞交往。效仿伯爵夫人的有芭贝特王妃，肖邦就是在她的怀里死去的（在欧洲，认为肖邦死于自己怀里的女士估计有数千人）。还有埃尼特王妃，本来是可以相当迷人的，如果她没有时不时地表现出乡下洗衣女的愚蠢的话，这就如同最精致的香水中散发出了卷心菜的气味一般。还有一位巴切特王妃，她经历了以下不幸；她的丈夫找到了一份好差事，可天晓得他为何会突然殴打市长，并且盗用两万银卢布的公款。还有爱笑的琪琪王妃和爱哭的柔柔王妃。她们都把同胞搁在一边并且残忍地对待他们。我们也把这些迷人的女士们搁在一边吧，远离这知名的俄国树，坐在它旁边的女士们都穿着极其华贵但有点儿庸俗的衣服。愿上帝能减轻消耗她们的乏味无聊！",
+        "第二章",
+        "离“俄国树”几步远处、韦伯咖啡屋的小桌前，坐着一位英俊潇洒的男士。他三十岁左右，中等身材，身体削瘦，皮肤黝黑，面容坚毅、讨人喜欢。他身体前倾，双手拄着拐杖，神态沉静安详，从来不会想到有人会注意到他或者关注他。他那双炯炯有神的金褐色大眼睛刻意地注视着四周。有时他会眯起双眼，抵挡阳光，然后又死死地盯着从他身边走过的古怪之人。这时候，孩子般的微笑则会隐约掠过他那整齐的胡子、嘴唇和突出的短下巴。他身着宽大的德国式外衣，灰色的软帽把他高高的额头遮了一半。乍看之下，他给人的印象是他是个诚实、明智、颇有自信的年轻人，而这世上有许多这样的人。他似乎是经过了漫长的工作之后正在休息，从展现在他眼前的景致中汲取所有更加单纯的快乐，因为他的思想在远处，并且那些思想转移到了与他此刻所处的世界迥然不同的一片天地。他是个俄国人。他的名字是格里高利·米哈伊洛维奇·李特维诺夫。",
+        "我们必须了解他，所以不妨三言两语讲述下他平淡无奇、简简单单的过去。",
+        "他是一个诚实的、平民出身的退休官员的儿子。人们自然会认为他是在镇上受的教育，但其实不是，他是在乡下上的学。他的母亲出身贵族，曾经就读于官办学校。她是个善良、充满热情的人，但并不缺乏个性。虽然她比丈夫小二十岁，但她竭尽所能地重塑他，把他从琐碎的官员生活中拉进了地主式的生活，使他苛刻固执的性格变得温文尔雅。多亏有她，他开始穿得整齐干净，与人相处彬彬有礼。他开始尊重博学之人，尊重学习。当然了他一本书都没读过，但尽管如此，他不再咒骂了，而是想方设法不做有失身份的事情。他甚至连走路的步子都变轻了，说话的嗓门也变小了，且谈的大多是高尚的话题。他为此作出的努力可不小。“啊！他们真应该被揍一顿，就是这样！”有时候他心里会这么想，但是他会大声地说：“是的，是的，的确是这样……当然，这是个极好的问题。”李特维诺夫的母亲也以欧式方法来经营她的家庭。她对仆人使用“您”这个称呼，而并不是我们熟悉的“你”。而且她从不允许任何人在她的餐桌上狼吞虎咽、吃得昏昏欲睡。至于她名下的那座庄园，她和她的丈夫都根本无力照看。庄园老早就荒废了，但是那里却有广袤的土地，各种有用的配套设施、林地和一个湖泊。一位热心但缺乏组织能力的地主曾在那里建了一个工厂，工厂在一位奸商手里曾兴旺过，但却在一名尽心尽职的德国经理的监管下彻底毁了。只要没有破产或负债，李特维诺夫夫人就心满意足了。不幸的是，她身体不好，就在儿子进入莫斯科大学就读的那一年，她因患肺病去世了。他没有完成学业（原因读者稍后会知道）就回到了家乡，在那里虚度了一段时光，既不工作，又不与人交往，几乎没有相识的人。幸亏当地的乡绅不怎么喜欢服兵役，他们坚持本土“自己的衬衫最贴身”的信念而不怎么信奉“弃权有害”的西方理论，所以李特维诺夫1855年才被拉去服兵役。他差点儿因斑疹伤寒死在在克里米亚。他在克里米亚腐海之滨的一个泥屋呆了六个月，却连一个盟友都没见到。在此之后，他在贵族委员会工作，当然也有些不愉快的经历。在乡下呆了一段时间后，他对农业产生了热情。他意识到，母亲的庄园在身体衰弱的老父亲懈怠无力的经营下，收益还不到本该有的十分之一，但是在有经验的、技术熟练的人手中，它也许会变成一个极好的金矿。但是他也意识到，经验和技术恰恰是他所缺乏的东西。于是他到国外去学习农业和技术——从基础知识学起。他在梅克伦堡、西里西亚、卡尔斯鲁厄生活了四年多并且游览了比利时和英国。他认真地工作，积累知识；掌握这些知识并非易事，但他克服了诸多困难，坚持到了最后。现在他对自己和自己的未来充满了信心，自信能够帮助邻居们，也许甚至还能帮到整个乡村。他正打算回家乡，父亲正用一封封信件召唤着他，信中满是绝望的祈求和哀求。他的父亲现如今正被解放农奴、土地再分配、赎金条款——简而言之就是新政权搞得眼花缭乱。但是，他为什么在巴登呢？",
+        "嗯，他在巴登是因为他在日复一日地等待他的表妹，也是他的未婚妻——塔吉娅娜·彼得罗芙娜·舍斯托娃的到来。他几乎是从孩童时代就认识她，还和她在德累斯顿度过了一个春夏，当时她和她姑妈住在一起。他真心地爱着她并且深深地尊重着这位年轻的亲戚。当他完成了枯燥的准备工作，打算开辟一片新天地，开始从事一份实实在在的平民事业的时候，便向他的这位恋人、同志和朋友求婚——把她的生命和他的生命连结起来——休戚与共，风雨同舟，也就是英国人说的“有福同享，有祸同当”。她同意了。后来他回到了卡尔斯鲁厄，因为他的书、文件和他的财产都留在那里。",
+        "但是，你又要问了，为什么他在巴登呢？",
+        "好吧，他之所以在巴登，是因为把塔吉娅娜养大的姑妈——卡比托里娜·马尔科芙娜·舍斯托娃的缘故。她是一个老处女，已经五十五岁，非常善良、诚实，很古怪，是个自由思想者，全身闪耀着自我牺牲和否定精神的火花。她是个自由思想家（她读过施特劳斯的作品，的确，她没把这事告诉她的侄女）和民主思想家，誓死反对贵族和上流社会。但她却一次都没能抵制住在像巴登这样时髦地方一睹贵族社交界风采的诱惑……卡比托里娜·马尔科芙娜不穿衬裙，把一头白发剪成了圆形，但是她对奢侈显赫暗暗着迷，但同时她最喜欢的消遣就是责骂和蔑视这种生活。人们怎能拒绝满足这位善良老妇人的愿望呢？但是，李特维诺夫是如此地安静和单纯。他非常自信地环顾四周，因为他的眼前清楚地呈现出他未来生活的画面，因为他的事业已经确定了，因为他为自己的事业感到自豪，为亲手设计了自己的事业而感到高兴。",
+        "第三章",
+        "“嘿！嘿！他在这里啊！”他的耳际突然传来又尖又细的声音，一只肥胖的手拍了一下他的肩膀。他抬头，认出是他在莫斯科认识的少数熟人之一：庞巴耶夫。他为人和善，但一无是处。他已不再年轻，鼻子和脸颊都十分松弛，好像被水煮过一样，头发凌乱而油腻，身材矮胖。罗斯季斯拉夫·庞巴耶夫老是缺钱，但总是兴奋不已。他在我们饱受磨难的大地母亲身上漫无目的但不无赞叹地游荡。“啊，真是巧啊！”他反复说道，睁着一双凹陷的大眼睛，撅着厚唇，嘴唇上凌乱的染过色的胡须显得很奇怪，与整张脸格格不入。“啊，巴登！世界上所有的人像蟑螂一样涌到这里来了！您怎么也到这里来了，格里沙？”",
+        "庞巴耶夫对世界上所有的人一律用教名称呼。",
+        "“我三天前来的。”",
+        "“从哪里来？”",
+        "“您问这干什么？”",
+        "“这是什么话？但是，等一下，就等一分钟，格里沙。您也许不知道刚刚谁来了！古巴廖夫他亲自来了！就是他，他在这里！他昨天从海德堡来。您肯定认识他吧？”",
+        "“我听说过他。”",
+        "“仅此而已吗？太奇怪了！那我现在、马上拉您去见他。您居然不认识像他那样的人！顺便说一下，沃罗希洛夫也来了……等一下，格里沙,您或许也不认识他吧？我很荣幸介绍你们俩认识。你们都是知识渊博的人！他实在是人中之凤！你们相互亲吻吧！”",
+        "说完，庞巴耶夫转向他身旁站着的一位英俊的年轻人。这个年轻人精神饱满、面色红润，但表情过于严肃。李特维诺夫站起来。不用说，他没有亲吻他，只是向那只凤凰微微鞠了个躬。从对方严肃的神情来看，他似乎也不怎么喜欢这出乎意料的介绍。",
+        "“我说他是只凤凰，绝不会收回这句话。”庞巴耶夫继续说，“您到彼得斯堡军校的光荣榜上看看，谁的名字居于榜首？是沃罗希洛夫·谢苗·雅科夫列维奇！但是古巴廖夫，古巴廖夫，我亲爱的老兄！他才是我们奋斗的目标！我对他崇拜得五体投地！而且，崇拜他的可不只我一个，每个人都匍匐在他脚下。啊，他正在写一部鸿篇巨著。噢……噢……噢！”",
+        "“是关于什么的？”李特维诺夫问道。",
+        "“关于一切，我亲爱的老弟。您知道的，仿效的是巴克尔的风格……但是更加深刻，更加深刻……一切问题都能解决并且阐述清楚？”",
+        "“您自己已经读过这部作品了？”",
+        "“不，我还没读。这的确是个秘密，不能泄露。但是古巴廖夫能够办到所有的事情，所有的事情，是的！”庞巴耶夫叹了口气，握紧双手。“啊，如果我们俄国也能有两三个他那样的智者，哦，我的天哪！我们就没什么做不到的了！告诉您件事情，格里沙。不管您近来在追求什么——我连您的追求大致是什么也不知道——不管您的信仰是什么——对此我也一无所知——但是，您将在古巴廖夫的身上找到需要您去学习的东西。不幸的是，他不会在这里久留。我们必须充分利用他，我们必须走了。去拜访他，拜访他！”",
+        "一位留着淡红色卷发、低腰礼帽上系着蓝色丝带的花花公子正经过这里。他转过头，透过眼镜盯着庞巴耶夫看，脸上堆着嘲讽的笑容。李特维诺夫感到很恼火。",
+        "“您叫什么叫？”他说，“人们会以为您是在呼喊猎犬去追捕猎物！我还没吃晚饭呢。”",
+        "“呃，既然这样,我们可以马上去韦伯咖啡馆……我们三个……钱！您有钱给我买单吗？”他低声补充道。",
+        "“有，有的；只是，我真不知道——”",
+        "“请别说了；您会为此感激我的，他也会很高兴的。啊，天哪！”庞巴耶夫打断了自己的话，“他们在演奏《欧那尼》的终曲。多美妙啊！……向伟大的卡尔致敬……但是，瞧我这人！只消一分钟就会流泪。嗨，谢苗·雅科夫列维奇！沃罗希洛夫！我们可以走了吧，嗯？”沃罗希洛夫依旧保持着傲慢而端庄的神情，一动不动地站着。他意味深长地垂下了双眼，皱起了眉毛，喃喃自语着……但是他并没有拒绝。李特维诺夫想道：“好，去就去吧，反正我还有的是时间。”庞巴耶夫挽住他的胳膊，但是在去咖啡馆之前，他跟跑马俱乐部有名的卖花女伊萨贝拉打了个手势：他想向她买束花。不过，那位带有贵族气质的卖花女没搭理他。也是，有什么能诱使她接近这样一位绅士呢？他不仅不戴手套，还穿着件肮脏的棉亚麻混纺粗布短上衣，系着条纹领带，穿着一双脚跟磨损的皮鞋，就是在巴黎她也没见过这种人。于是轮到沃罗希洛夫跟他做了个手势。她走近他，他在她的花篮里挑了一小束紫罗兰并且扔给她一先令。他想凭借他的慷慨令她吃惊，但她连睫毛都没动一下。而且，当他转身离开时，她轻蔑地撅起嘴。沃罗希洛夫穿着入时，甚至说得上精致，但是见多识广的巴黎女郎从他的穿衣打扮、行为举止和他那尽显早年军队训练痕迹的步伐中，马上就注意到他缺乏真正的、纯血统的“气质”。",
+        "在韦伯咖啡馆的主厅就座并点完餐之后，我们的朋友们便开始聊天了。庞巴耶夫大声、热烈地说着古巴廖夫的重要性有多么巨大，但很快就不说话了，开始一杯接一杯地喝酒，嘴里发出吵闹的喘气和咀嚼声。沃罗希洛夫吃得少、喝得少，好像很不情愿的样子。问完李特维诺夫从事怎样的工作之后，他便开始发表自己的见解——与其说是关于那类工作的见解，不如说是关于各种问题笼统的见解……他马上变得活跃起来，像一匹兴高采烈的骏马驰骋似地侃侃而谈。他就像一位自信的军校学员参加期末考试，说话清晰果断，一字一句不失其应有的分量，虽激情四溢，但手势不当。由于停顿之处都没有人打断他，他变得越来越雄辩，语气变得越来越坚决，仿佛在读一篇论文或发表演讲。最近出现的科学界权威人士的名字，他们每个人的生卒年月和新作品的名称，总之，名字连着名字……从他嘴里倾泻而出，给他带来了巨大的满足感，这一点从他那闪闪发光的眼睛中便可以看出。沃罗希洛夫似乎藐视一切旧事物，仅仅珍视文化精髓和最新最先进的科学观点。尽管很不恰当，但是只要提及某位扎魏尔宾格里博士写的关于宾夕法尼亚监狱的作品或《亚洲杂志》昨天刊登的关于吠陀和往世书的文章（尽管他肯定不懂英语，他还是用英语说出“杂志”这个词），对他而言，就是一种真正的快乐和幸福。李特维诺夫一直听他说着，但仍猜不出他是做哪行的。他一度谈及凯尔特民族在历史上扮演的角色，然后又说到古代世界，继而谈论埃吉纳湾石雕，热情洋溢地大谈费迪亚斯之前的雕刻家奥纳塔斯。但是，奥纳塔斯在他嘴里后来又变成了乔纳森，致使他的整段言论带有半圣经式和半美国式的味道；突然他又跳转到政治经济学，骂巴斯夏是个傻子、笨蛋，“同亚当·斯密和所有的重农主义者一样糟糕。”“重农主义者。”庞巴耶夫接着他轻声说……“是贵族学派吗？”除这些以外，沃罗希洛夫又漫不经心地批评麦考莱是位过气的作家，已经被现代历史学所淘汰。这番言论使得庞巴耶夫一脸困惑的表情。至于海因斯特，他声称只需稍稍提及就够了，于是耸了耸肩。庞巴耶夫也耸了耸肩。“在咖啡馆里，当着陌生人的面，无缘无故地说出这一切，”李特维诺夫看着他刚结识的这位留着浅黄色的头发、有着明亮的眼睛和洁白的牙齿（那白糖似的牙齿和做着不当手势的双手使他感到特别地局促不安）的朋友，心想，“虽然他一次都没笑过，不过尽管如此，他看上去是个善良但毫无经验的的小伙子。”沃罗希洛夫终于开始冷静了下来，他那充满活力、年轻响亮、尖锐得像只公鸡似的嗓音有点儿哑了……庞巴耶夫抓住机会朗诵一首诗，并再一次差点儿热泪盈眶，使得坐在旁边那张桌子上的一家英国人很愤怒。另一张桌上的两个巴黎妓女则窃笑不已，她们正陪着一位头戴假发的老顽童在吃饭。侍者拿来账单，这几位朋友付了钱。",
+        "“好了，”庞巴耶夫一边费力地从凳子上站起来一边叫道，“现在，再喝杯咖啡，然后赶紧动身吧。“这就是我们的俄国。”他补充道。他站在门口，兴高采烈地伸出又红又软的手，指着沃罗希洛夫和李特维诺夫……“觉得她怎么样？……”",
+        "“的确是俄国。”李特维诺夫心想。沃罗希洛夫的脸上恢复了全神贯注的表情，再一次谦逊地笑了笑，轻扣了下脚后跟。",
+        "五分钟之后，他们三个人全都走上了斯捷潘·尼古拉耶维奇·古巴廖夫住的旅馆的楼梯……一位身材苗条、头戴一顶带有短黑面纱的礼帽的女士正迅速走下楼梯。见到李特维诺夫，她突然转向他并停下脚步，像是非常惊讶的样子。在那厚厚的蕾丝面纱下，她的脸一下子变得通红，然后又迅速变得苍白。但是李特维诺夫并没有注意到她，她则用比之前更快的速度跑下宽敞的楼梯。",
+        "第四章",
+        "“这位是格里高利·李特维诺夫，一位心肠好的、真正的俄国小伙子。我把他介绍给您。”庞巴耶夫叫道，把李特维诺夫带到一位身材矮小的乡绅面前。那位乡绅的衣领敞着，身着一件短上衣和一条灰色睡裤，穿着一双拖鞋，站在明亮的、家具齐全的房间中央。“而这位，”庞巴耶夫又向李特维诺夫补充道，“这就是他本人，知道吗？简言之，这位就是古巴廖夫。”李特维诺夫好奇地盯着“他本人”。乍一看，李特维诺夫并未发现这人有什么特别之处。他看到的是一位受人尊敬的绅士，但他外表有点儿迟钝，宽额头、大眼睛、厚唇、大胡须和粗脖子，眼睛一动不动地向下斜视着。这位绅士傻笑着说：“嗯…… 啊…… 很高兴…… ”他用手拖着腮帮子，然后立刻背对着李特维诺夫，在地毯上缓慢而怪异地拖着脚走了几步，像是想要偷偷地逃走。古巴廖夫习惯不停地来回踱步，并用他那又长又硬的指甲尖不停地捋捋拽拽胡须。除了古巴廖夫，房间里还有一位五十岁左右、穿着破旧的丝质长裙的女士。她的脸像柠檬一样蜡黄，但表情极其丰富，上唇之上长着一层黑黑的汗毛，眼睛转动得很快，像要从头上蹦出来似的。角落里还蹲坐着一位肩膀很宽的男人。",
+        "“嗯，尊敬的玛特辽娜·谢苗诺夫娜，”古巴廖夫对那位女士说，显然认为没有必要把李特维诺夫介绍给她，“您刚才跟我们说什么来着？”",
+        "那位女士（她叫玛特辽娜·谢苗诺夫娜·苏汉契科娃，是个寡妇，没有孩子，并不富裕，这两年来一直周游各国）便开始异常兴高采烈地说：",
+        "“于是，他去见亲王并对亲王说：‘阁下，您高高在上，身居要职，改善我的命运岂不是轻而易举的事？‘您，’他说，‘得尊敬我纯洁的思想！现在，难道能仅仅因为一个人的思想就迫害他？’你们猜这位地位高贵的且有教养的亲王是怎么做的？”“啊，他怎么做的？”古巴廖夫若有所思地点了根香烟，问道。",
+        "那位女士挺直腰板，伸出她那骨瘦如柴的右手，翘起大拇指。",
+        "“他叫来他的男仆并对他说：‘马上把那个人的衣服脱下来，归您了。我把那件衣服赏给您了！’”",
+        "“那个仆人真的把衣服拿走了吗？”庞巴耶夫扬起双手问道。",
+        "“拿了并且把它占为己有。这就是巴尔纳乌洛夫亲王干的事。他是位有钱的显贵，拥有特权，还是政府代表。他就这样，我们还有什么好指望的呢！”",
+        "虚弱的苏汉契科娃女士气得全身发抖，脸上的肌肉一阵痉挛，松弛的胸部在扁平的紧身胸衣下剧烈地起伏，更别说她的双眼了，简直要从她的头上跳出来了。不过不管她说什么，它们总是像要跳出来似的。",
+        "“太可耻了，太可耻了！”庞巴耶夫叫道，“没有比这更坏的惩罚了！”",
+        "“嗯……嗯……这个人全身上下都坏透了。”古巴廖夫说道，但他并没有提高声调。“在那种情况下，惩罚并不能解决问题……需要……用其他的方法。”",
+        "“但这是真的吗？”李特维诺夫问道。",
+        "“是真的吗？”苏汉契科娃插话道，“哎呀，那是做梦都毋庸质疑的……连做——做——做梦都想不到。”她如此掷地有声地说出这些话，以至于浑身简直在发抖。“是一个非常可靠的人告诉我的。斯捷潘·尼古拉耶维奇，您认识他的——叶里斯特拉托夫·卡比东。他是听一些目击者说的，他们目睹了这可耻的一幕。”",
+        "“哪个叶里斯特拉托夫？”古巴廖夫问，“就是那个去过喀山的人吗？”",
+        "“是的。我知道斯捷潘·尼古拉耶维奇，有一些关于他的谣言，说他从一些承包商和酿酒商那里收受了贿赂。不过是谁说的呢？别里康诺夫！但既然所有的人都知道他只是一个间谍，我们又怎能相信他呢！”",
+        "“不，请允许我说，玛特辽娜·谢苗诺夫娜，”庞巴耶夫插话说，“别里康诺夫是我的朋友，他根本不是什么间谍。”",
+        "“是的，是的，他就是个间谍！”",
+        "“但是等等，请您耐心等会儿——”",
+        "“间谍，间谍！”苏汉契科娃尖叫道。",
+        "“不，不，听我说。”这次轮到庞巴耶夫尖叫了。",
+        "“间谍！间谍！”苏汉契科娃坚称。",
+        "“不，不是这样的！现在是田捷列耶夫了，那是另一码事了。”庞巴耶夫用尽肺部所有的力气怒吼道。",
+        "苏汉契科娃沉默了一会儿。“关于这位绅士，我知道一件事情，”他以平常的口吻继续说，“当他被召唤到秘密警察面前时，他跪在勃拉辛克拉普伯爵夫人面前，不住地哀诉：‘救救我，帮我说下情吧！’但别里康诺夫决不会做出‘那种自贬身份的事。’",
+        "“嗯……田捷列耶夫……”古巴廖夫喃喃自语说，“这个……这个我们应当注意一下。”苏汉契科娃蔑视地耸耸肩。",
+        "“他们一个不如一个，”她说，“但我还知道一个更好的有关田捷列耶夫的故事。众所周知，他对待他的农奴就像一位可怕至极的暴君，可还以解放者自居。田捷列耶夫有一次在巴黎的一位朋友家里，突然比彻·斯托夫人，也就是——您知道的，《汤姆叔叔的小屋》的作者来了。田捷列耶夫这个十分莽撞的家伙想请主人引荐一下，但斯托夫人一听见他的名字就说：‘什么？想认识《汤姆叔叔的小屋》的作者？’她在他的脸上扇了一耳光!‘滚出去！’她说，‘马上!’你们猜怎么样了？田捷列耶夫拿起帽子，相当气馁地溜走了。”“别说了，我觉得那也太夸张了吧。”庞巴耶夫说，“她确实说了‘滚出去’，那是事实，但并没有扇他耳光。”",
+        "“扇了！扇了！”苏汉契科娃略带痉挛地反复说道，“我并没有瞎扯。您竟然和那种人做朋友！”",
+        "“对不起，对不起，玛特辽娜·谢苗诺夫娜！我从没说过田捷列耶夫是我的朋友。我说的是别里康诺夫。”",
+        "“好吧，如果不是田捷列耶夫，就是另一个人。例如米赫涅夫。”",
+        "“他又干什么事啦？”庞巴耶夫问道，显得有点儿惊慌。“什么事？您怎么可能不知道？他在沃滋涅先斯基大街当着世人的面喊叫，所有的自由主义者都应进监狱。更有甚者，他的一位老校友，当然是位穷同学，来找他，问道：‘我能来这里和您一起吃顿饭吗？’下面就是他的回答。‘不，不行，今天我要和两位伯爵一起吃饭。您自己想办法吧！’”",
+        "“那是诽谤，我敢保证！”庞巴耶夫叫喊着。",
+        "“诽谤？……诽谤？首先，瓦赫罗什金亲王也在您的米赫涅夫那里吃饭…… ”“瓦赫罗什金公爵，”古巴廖夫严厉地插嘴说，“他是我的侄子，但是我不允许他进我的家门……因此，根本没有必要提他。”“其次，”苏汉契科娃朝古巴廖夫顺从地点点头，继续说道：“是普拉斯科菲娅·雅可夫列夫娜亲口告诉我的。”",
+        "“您找到了一位可靠的证人！她和萨尔基佐夫最喜欢到处散播谣言了。”",
+        "“对不起，萨尔基佐夫的确爱说谎。他偷了已故父亲棺材上的锦缎棺罩。这一点我从不怀疑。但是普拉斯科菲娅·雅可夫列夫娜怎能和他相比呢！别忘了，她和丈夫离婚时，她表现得多么宽宏大量啊！但您，我知道，您总是准备——”",
+        "“够了，够了。玛特辽娜·谢苗诺夫娜，”庞巴耶夫打断她，“我们不谈论这一无聊的话题了，说个高尚的话题吧。您知道的，我对这个并不陌生。您读过《昆提尼小姐》吗？现在可流行了！同时,它十分符合您的原则！”“我现在再也不读小说了。”苏汉契科娃冷淡而尖锐地回答。",
+        "“为什么？”",
+        "“因为我现在没那时间。我现在什么事情也不想，只想一样东西，缝纫机。”"
+      ],
+      "en_paragraphs": [
+        "I",
+        "On the 10th of August, 1862, at four o'clock in the afternoon, a great number of people were thronging before the well-known konversation in Baden-Baden.",
+        "The weather was lovely; everything around—the green trees, the bright houses of the gay city, and the undulating outline of the mountains—everything was in holiday mood, basking in the rays of the kindly sun shine; everything seemed smiling with a sort of blind, confiding delight; and the same glad, vague smile strayed over the human faces, too, old and young, ugly and beautiful alike. Even the blackened and whitened visages of the Parisian demi-monde could not destroy the general impression of bright content and elation, while their many-colored ribbons and feathers and the sparks of gold and steel on their hats and veils involuntarily recalled the intensified brilliance and light fluttering of birds in spring, with their rainbow-tinted wings. But the dry, guttural snapping of the French jargon, heard on all sides could not equal the song of birds, nor be compared with it.",
+        "Everything, however, was going on in its accustomed way. The orchestra in the Pavilion played first a medley from the Traviata, then one of Strauss's waltzes, then \"Tell her,\" a Russian song, adapted for instruments by an obliging conductor. In the gambling saloons, round the green tables, crowded the same familiar figures, with the same dull, greedy, half-stupefied, half-exasperated, wholly rapacious expression, which the gambling fever lends to all, even the most aristocratic, features. The same well-fed and ultra-fashionably dressed Russian landowner from Tambov with wide staring eyes leaned over the table, and with uncomprehending haste, heedless of the cold smiles of the croupiers themselves, at the very instant of the cry \"rien ne va plus,\" laid with perspiring hand golden rings of louis d'or on all the four corners of the roulette, depriving himself by so doing of every possibility of gaining anything, even in case of success. This did not in the least prevent him the same evening from affirming the contrary with disinterested indignation to Prince Kokó, one of the well-known leaders of the aristocratic opposition, the Prince Kokó, who in Paris at the salon of the Princess Mathilde, so happily remarked in the presence of the Emperor: \"Madame, le principe de la propriété est profondément ébranlé en Russie.\"",
+        "At the Russian tree, à l'arbre Russe, our dear fellow-countrymen and countrywomen were assembled after their wont. They approached haughtily and carelessly in fashionable style, greeted each other with dignity and elegant ease, as befits beings who find themselves at the topmost pinnacle of contemporary culture.",
+        "But when they had met and sat down together, they were absolutely at a loss for anything to say to one another, and had to be content with a pitiful interchange of inanities, or with the exceedingly indecent and exceedingly insipid old jokes of a hopelessly stale French wit, once a journalist, a chattering buffoon with Jewish shoes on his paltry little legs, and a contemptible little beard on his mean little visage. He retailed to them, à ces princes russes, all the sweet absurdities from the old comic almanacs Charivari and Tintamarre, and they, ces princes russes, burst into grateful laughter, as though forced in spite of themselves to recognize the crushing superiority of foreign wit, and their own hopeless incapacity to invent anything amusing. Yet here were almost all the \"fine fleur\" of our society, \"all the high-life and mirrors of fashion.\" Here was Count X., our incomparable dilettante, a profoundly musical nature; who so divinely recites songs on the piano, but cannot, in fact, take two notes correctly without fumbling at random on the keys, and sings in a style something between that of a poor gypsy singer and a Parisian hairdresser. Here was our enchanting Baron Q., a master in every line: literature, administration, oratory, and card-sharping. Here, too, was Prince Y., the friend of religion and the people, who in the blissful epoch when the spirit-trade was a monopoly, had made himself betimes a huge fortune by the sale of vodka adulterated with belladonna; and the brilliant General O. O., who had achieved the subjugation of something, and the pacification of something else, and who is nevertheless still a nonentity, and does not know what to do with himself. And R. R. the amusing fat man, who regards himself as a great invalid and a great wit, though he is, in fact, as strong as a bull, and as dull as a post... This R. R. is almost the only man in our day who has preserved the traditions of the dandies of the forties, of the epoch of the \"Hero of our Times,\" and the Countess Vorotinsky. He has preserved, too, the special gait with the swing on the heels, and le culte de la pose(it cannot even be put into words in Russian), the unnatural deliberation of movement, the sleepy dignity of expression, the immoyable, offended-looking countenance, and the habit of interrupting other people's remarks with a yawn, gazing at his own finger-nails, laughing through his nose, suddenly shifting his hat from the back of his head on to his eyebrows, etc. Here, too, were people in government circles, diplomats, big-wigs with European names, men of wisdom and intellect, who imagine that the Golden Bull was an edict of the Pope, and that the English poor-tax is a tax levied on the poor. And here, too, were the hot-blooded, though tongue-tied, devotees of the dames aux camellias, young society dandies, with superb partings down the back of their heads, and splendid drooping whiskers, dressed in real London costumes, young bucks whom one would fancy there was nothing to hinder from becoming as vulgar as the illustrious French wit above mentioned. But no! our home products are not in fashion it seems; and Countess S., the celebrated arbitress of fashion and grand genre, by spiteful tongues nicknamed \"Queen of the Wasps,\" and \"Medusa in a mob-cap,\" prefers, in the absence of the French wit, to consort with the Italians, Moldavians, American spiritualists, smart secretaries of foreign embassies, and Germans of effeminate, but prematurely circumspect, physiognomy, of whom the place is full. The example of the Countess is followed by the Princess Babette, she in whose arms Chopin died (the ladies in Europe in whose arms he expired are to be reckoned by thousands); and the Princess Annette, who would have been perfectly captivating, if the simple village washerwoman had not suddenly peeped out in her at times, like a smell of cabbage, wafted across the most delicate perfume; and Princess Pachette, to whom the following mischance had occurred: her husband had fallen into a good berth, and all at once, Dieu sait pourpuoi, he had thrashed the provost and stolen 20,000 rubles of public money; and the laughing Princess Zizi; and the tearful Princess Zozo. They all left their compatriots on one side, and were merciless in their treatment of them. Let us, too, leave them on one side, these charming ladies, and walk away from the renowned tree near which they sit in such costly but somewhat tasteless costumes, and God grant them relief from the boredom consuming them!",
+        "II",
+        "A few paces from the \"Russian tree,\" at a little table in front of Weber's coffee-house, there was sitting a good-looking man, about thirty, of medium height, thin and dark, with a manly and pleasant face. He sat bending forward with both arms leaning on his stick, with the calm and simple air of a man to whom the idea had not occurred that any one would notice him or pay any attention to him. His large expressive golden-brown eyes were gazing deliberately about him, sometimes screwed up to keep the sunshine out of them, and then watching fixedly some eccentric figure that passed by him while a childlike smile faintly stirred his fine moustache and lips, and his prominent short chin. He wore a roomy coat of German cut, and a soft gray hat hid half of his high forehead. At the first glance he made the impression of an honest, sensible, rather self-confident young man such as there are many in the world. He seemed to be resting from prolonged labors and to be deriving all the more simple-minded amusement from the scene spread out before him because his thoughts were far away, and because they moved too, those thoughts, in a world utterly unlike that which surrounded him at the moment. He was a Russian; his name was Grigory Mihalovitch Litvinov.",
+        "We have to make his acquaintance, and so it will be well to relate in a few words his past, which presents little of much interest or complexity.",
+        "He was the son of an honest retired official of plebian extraction, but be(he) was educated, not as one would naturally expect, in the town, but in the country. His mother was of noble family, and had been educated in a government school. She was a good-natured and very enthusiastic creature, not devoid of character, however. Though she was twenty years younger than her husband, she remodelled him, as far as she could, drew him out of the petty official groove into the landowner's way of life, and softened and refined his harsh and stubborn character. Thanks to her, he began to dress with neatness, and to behave with decorum; he came to respect learned men and learning, though, of course, he never took a single book in his hand; he gave up swearing, and tried in every way not to demean himself. He even arrived at walking more quietly and speaking in a subdued voice, mostly of elevated subjects, which cost him no small effort. \"Ah! they ought to be flogged, and that's all about it!\" he sometimes thought to himself, but aloud he pronounced: \"Yes, yes, that's so... of course; it is a great question.\" Litvinov's mother set her household, too, upon a European footing; she addressed the servants by 'the plural \"you\" instead of the familiar \"thou,\" and never allowed any one to gorge himself into a state of lethargy at her table. As regards the property belonging to her, neither she nor her husband was capable of looking after it at all. It had been long allowed to run to waste, but there was plenty of land, with all sorts of useful appurtenances, forest-lands and a lake, on which there had once stood a factory, which had been founded by a zealous but unsystematic owner, and had flourished in the hands of a scoundrelly merchant, and gone utterly to ruin under the superintendence of a conscientious German manager. Madame Litvinov was contented so long as she did not dissipate her fortune or contract debts. Unluckily she could not boast of good health, and she died of consumption in the very year that her son entered the Moscow university. He did not complete his course there owing to circumstances of which the reader will hear more later on, and went back to his provincial home, where he idled away some time without work and without ties, almost without acquaintances. Thanks to the disinclination for active service of the local gentry, who were, however, not so much penetrated by the Western theory of the evils of \"absenteeism,\" as by the home-grown conviction that \"one's own shirt is the nearest to one's skin,\" he was drawn for military service in 1855, and almost died of typhus in the Crimea, where he spent six months in a mud-hut on the shore of the Putrid Sea, without ever seeing a single ally. After that, he served, not of course without unpleasant experiences, on the councils of the nobility, and after being a little time in the country, acquired a passion for farming. He realized that his mother's property, under the indolent and feeble management of his infirm old father, did not yield a tenth of the revenue it might yield, and that in experienced and skillful hands it might be converted into a perfect gold mine. But he realized, too, that experience and skill were just what he lacked—and he went abroad to study agriculture and technology—to learn them from the first rudiments. More than four years he had spent in Mecklenburg, in Silesia, and in Carlsruhe, and he had traveled in Belgium and in England. He had worked conscientiously and accumulated information; he had not acquired it easily; but he had persevered through his difficulties to the end, and now with confidence in himself, in his future, and in his usefulness to his neighbors, perhaps even to the whole countryside, he was preparing to return home, where he was summoned with despairing prayers and entreaties in every letter from his father, now completely bewildered by the emancipation, the redivision of lands, and the terms of redemption—by the new régime in short. But why was he in Baden?",
+        "Well, he was in Baden because he was from day to day expecting the arrival there of his cousin and betrothed, Tatyana Petrovna Shestov. He had known her almost from childhood, and had spent the spring and summer with her at Dresden, where she was living with her aunt. He felt sincere love and profound respect for his young kinswoman, and on the conclusion of his dull preparatory labors, when he was preparing to enter on a new field, to begin real, unofficial duties, he proposed to her as a woman dearly loved, a comrade and a friend, to unite her life with his—for happiness and for sorrow, for labor and for rest, \"for better, for worse\" as the English say. She had consented, and he had returned to Carlsruhe, where his books, papers and properties had been left.",
+        "But why was he at Baden, you ask again?",
+        "Well, he was at Baden, because Tatyana's aunt, who had brought her up, Kapitolina Markovna Shestov, an old unmarried lady of fifty-five, a most good-natured, honest, eccentric soul, a free thinker, all aglow with the fire of self-sacrifice and abnegation, an esprit fort(she read Strauss, it is true she concealed the fact from her niece) and a democrat, sworn opponent of aristocracy and fashionable society, could not resist the temptation of gazing for once on this aristocratic society in such a fashionable place as Baden... Kapitolina Markovna wore no crinoline and had her white hair cut in a round crop, but luxury and splendor had a secret fascination for her, and it was her favorite pastime to rail at them and express her contempt of them. How could one refuse to gratify the good old lady? But Litvinov was so quiet and simple, he gazed so self-confidently about him, because his life lay so clearly mapped out before him, because his career was defined, and because he was proud of this career, and rejoiced in it as the work of his own hands.",
+        "III",
+        "\"Hullo! hullo! here he is!\" he suddenly heard a squeaky voice just above his ear, and a plump hand slapped him on the shoulder. He lifted his head, and perceived one of his few Moscow acquaintances, a certain Bambaev, a good-natured but good-for-nothing fellow. He was no longer young, he had a flabby nose and soft cheeks, that looked as if they had been boiled, dishevelled greasy locks, and a fat squat person. Everlastingly short of cash, and everlastingly in raptures over something, Rostislav Bambaev wandered, aimless but exclamatory, over the face of our long-suffering mother-earth. \"Well, this is something like a meeting!\" he repeated, opening wide his sunken eyes, and drawing down his thick lips, over which the straggling dyed moustaches seemed strangely out of place. \"Ah, Baden! All the world runs here like black-beetles! How did you come here, Grisha?\"",
+        "There was positively no one in the world Bambaev did not address by his Christian name.",
+        "\"I came here three days ago.\"",
+        "\"From where?\"",
+        "\"Why do you ask?\"",
+        "\"Why indeed? But stop, stop a minute, Grisha. You are, perhaps, not aware who has just arrived here! Gubaryov himself, in person! That's who's here! He came yesterday from Heidelberg. You know him of course?\"",
+        "\"I have heard of him.\"",
+        "\"Is that all? Upon my word! At once, this very minute we will haul you along to him. Not know a man like that! And by the way here's Voroshilov... Stop a minute, Grisha, perhaps you don't know him either? I have the honor to present you to one another. Both learned men! He's a phoenix, indeed! Kiss each other!”",
+        "And uttering these words, Bambaev turned to a good-looking young man standing near him with a fresh and rosy, but prematurely demure face. Litvinov got up, and, it need hardly be said, did not kiss him, but exchanged a cursory bow with the phoenix, who, to judge from the severity of his demeanor, was not overpleased at this unexpected introduction.",
+        "\"I said a phoenix, and I will not go back from my word,\" continued Bambaev; \"go to Petersburg, to the military school, and look at the golden board; whose name stands first there? The name of Voroshilov, Semyon Yakovlevitch! But, Gubaryov, Gubaryov, my dear fellow! It's to him we must fly! I absolutely worship that man! And I'm not alone, every one's at his feet! Ah, what a work he is writing, O—O—O!...\"",
+        "\"What is his work about?\" inquired Litvinov.",
+        "\"About everything, my dear boy, after the style of Buckle, you know... but more profound, more profound… Everything will be solved and made clear in it?\"",
+        "\"And have you read this work yourself?\"",
+        "\"No, I have not read it, and indeed it's a secret, which must not be spread about; but from Gubaryov one may expect everything, everything! Yes!\" Bambaev sighed and clasped his hands. \"Ah, if we had two or three intellects like that growing up in Russia, ah, what mightn't we see then, my God! I tell you one thing, Grisha; whatever pursuit you may have been engaged in in these latter days—and I don't even know what your pursuits are in general—whatever your convictions may be—I don't know them either—from him, Gubaryov, you will find something to learn. Unluckily, he is not here for long. We must make the most of him, we must go. To him, to him!”",
+        "A passing dandy with reddish curls and a blue ribbon on his low hat, turned round and stared through his eyeglass with a sarcastic smile at Bambaev. Litvinov felt irritated.",
+        "\"What are you shouting for?\" he said; \"one would think you were hallooing dogs on at a hunt! I have not had dinner yet.\"",
+        "\"Well, think of that! we can go at once to Weber's... the three of us... capital! You have the cash to pay for me?\" he added in an undertone.",
+        "\"Yes, yes; only, I really don't know—\"",
+        "\"Leave off, please; you will thank me for it, and he will be delighted. Ah, heavens!\" Bambaev interrupted himself. \"It's the finale from Ernani they're playing. How delicious!... A som... mo Carlo... What a fellow I am, though! In tears in a minute. Well, Semyon Yakovlevitch! Voroshilov! shall we go, eh?\" Voroshilov, who had remained all the while standing with immovable propriety, still maintaining his former haughty dignity of demeanor, dropped his eyes expressively, frowned, and muttered something between his teeth... but he did not refuse; and Litvinov thought, \"Well, we may as well do it, as I've plenty of time on my hands.\" Bambaev took his arm, but before turning towards the café he beckoned to Isabelle the renowned flower-girl of the Jockey Club: he had conceived the idea of buying a bunch of flowers of her. But the aristocratic flower-girl did not stir; and, indeed, what should induce her to approach a gentleman without gloves, in a soiled fustian jacket, streaky cravat, and boots trodden down at heel, whom she had not even seen in Paris? Then Voroshilov in his turn beckoned to her. To him she responded, and he, taking a tiny bunch of violets from her basket, flung her a florin. He thought to astonish her by his munificence, but not an eyelash on her face quivered, and when he had turned away, she pursed up her mouth contemptuously. Voroshilov was dressed very fashionably, even exquisitely, but the experienced eye of the Parisian girl noted at once in his get-up and in his bearing, in his very walk, which showed traces of premature military drill, the absence of genuine, pure-blooded \"chic\".",
+        "When they had taken their seats in the principal dining-hall at Weber's, and ordered dinner, our friends fell into conversation. Bambaev discoursed loudly and, hotly upon the immense importance of Gubaryov, but soon he ceased speaking, and, gasping and chewing noisily, drained off glass after glass. Voroshilov ate and drank little, and as it were reluctantly, and after questioning Litvinov as to the nature of his interests, fell to giving expression to his own opinions—not so much on those interests, as on questions of various kinds in general… All at once he warmed up, and set off at a gallop like a spirited horse, boldly and decisively assigning to every syllable, every letter, its due weight, like a confident cadet going up for his \"final\" examination, with vehement, but inappropriate gestures. At every instant, since no one interrupted him, he became more eloquent, more emphatic; it seemed as though he were reading a dissertation or lecture. The names of the most recent scientific authorities—with the addition of the dates of the birth or death of each of them—the titles of pamphlets that had only just appeared, and names, names, names... fell in showers together from his tongue, affording himself intense satisfaction, reflected in his glowing eyes. Voroshilov, seemingly, despised everything old, and attached value only to the cream of culture, the latest, most advanced points of science; to mention, however inappropriately, a book of some Doctor Zauerbengel on Pennsylvanian prisons, or yesterday's articles in the Asiatic Journal on the Vedas and Puranas (he pronounced it Journal in the English fashion, though he certainly did not know English) was for him a real joy, a felicity. Litvinov listened and listened to him, and could not make out what could be his special line. At one moment his talk was of the part played by the Celtic race in history; then he was carried away to the ancient world, and discoursed upon the Æginetan marbles, harangued with great warmth on the sculptor living earlier than Phidias, Onetas, who was, however, transformed by him into Jonathan, which lent his whole discourse a half-Biblical, half-American flavor; then he suddenly bounded away to political economy and called Bastiat a fool or a blockhead, \"as bad as Adam Smith and all the physiocrats.\" \"Physiocrats,\" murmured Bambaev after him... \"aristocrats?\" Among other things Voroshilov called forth an expression of bewilderment on Bambaev's face by criticism, dropped casually in passing, of Macaulay, as an old-fashioned writer, superseded by modem historical science; as for Gneist, he declared he need scarcely refer to him, and he shrugged his shoulders. Bambaev shrugged his shoulders too. \"And all this at once, without any inducement, before strangers, in a café”—Litvinov reflected, looking at the fair hair, clear eyes, and white teeth of his new acquaintance (he was specially embarrassed by those large sugar-white teeth, and those hands with their inappropriate gesticulations), \"and he doesn't once smile; and with it all, he would seem to be a nice lad, and absolutely inexperienced.\" Voroshilov began to calm down at last, his voice, youthfully resonant and shrill as a young cock's, broke a little... Bambaev seized the opportunity to declaim verses and again nearly burst into tears, which scandalized one table near them, round which was seated an English family, and set another tittering; two Parisian cocottes were dining at this second table with a creature who resembled an ancient baby in a wig. The waiter brought the bill; the friends paid it.",
+        "\"Well,\" cried Bambaev, getting heavily up from his chair, \"now for a cup of coffee, and quick march. There she is,' our Russia,\" he added, stopping in the doorway, and pointing almost rapturously with his soft red hand to Voroshilov and Litvinov... \"What do you think of her?...\"",
+        "\"Russia, indeed,\" thought Litvinov; and Voroshilov, whose face had by now regained its concentrated expression, again smiled condescendingly, and gave a little tap with his heels.",
+        "Within five minutes they were all three mounting the stairs of the hotel where Stepan Nikolaitch Gubaryov was staying… A tail slender lady, in a hat with a short black veil, was coming quickly down the same staircase. Catching sight of Litvinov she turned suddenly round to him, and stopped still as though struck by amazement. Her' face flushed instantaneously, and then as quickly grew pale under its thick lace veil; but Litvinov did not observe her, and the lady, ran down the wide steps more quickly than before.",
+        "IV",
+        "\"Grigory Litvinov, a brick, a true Russian heart. I commend him to you,\" cried Bambaev, conducting Litvinov up to a short man of the figure of a country gentleman, with an unbuttoned collar, in a short jacket, gray morning trousers and slippers, standing in the middle of a light, and very well-furnished room; \"and this,\" he added, addressing himself to Litvinov, \"is he, the man himself, do you understand? Gubaryov, then, in a word.\" Litvinov stared with curiosity at \"the man himself.\" He did not at first sight find in him anything out of the common. He saw before him a gentleman of respectable, somewhat dull exterior, with a broad forehead, large eyes, full lips, a big beard, and a thick neck, with a fixed gaze, bent sidelong and downwards. This gentleman simpered, and said, \"Mmm... ah... very pleased,...\" raised his hand to his own face, and at once turning his back on Litvinov, took a few paces upon the carpet, with a slow and peculiar shuffle, as though he were trying to slink along unseen. Gubaryov had the habit of continually walking up and down, and constantly plucking and combing his beard with the tips of his long hard nails. Besides Gubaryov, there was also in the room a lady of about fifty, in a shabby silk dress, with an excessively mobile face almost as yellow as a lemon, a little black moustache on her upper lip, and eyes which moved so quickly that they seemed as though they were jumping out of her head; there was too a broad-shouldered man sitting bent up in a corner.",
+        "\"Well, honored Matrona Semyonovna,\" began Gubaryov, turning to the lady, and apparently not considering it necessary to introduce Litvinov to her, \"what was it you were beginning to tell us?\"",
+        "The lady (her name was Matrona Semyonovna Suhantchikov—she was a widow, childless, and not rich, and had been traveling from country to country for two years past) began with peculiar exasperated vehemence:",
+        "\"Well, so he appears before the prince and says to him: 'Your Excellency,' he says, 'in such an office and such a position as yours, what will it cost you to alleviate my lot? 'You,' he says, 'cannot but respect the purity of my ideas! And is it possible,' he says, 'in these days to persecute a man for his ideas?' And what do you suppose the prince did, that cultivated dignitary in that exalted position?\" \"Why, what did he do?\" observed Gubaryov, lighting a cigarette with a meditative air.",
+        "The lady drew herself up and held out her bony right hand, with the first finger separated from the rest.",
+        "\"He called his groom and said to him, 'Take off that man's coat at once, and keep it yourself. I make you a present of that coat!’”",
+        "\"And did the groom take it?\" asked Bambaev, throwing up his arms.",
+        "\"He took it and kept it. And that was done by Prince Barnaulov, the well-known rich grandee, invested with special powers, the representative of the government. What is one to expect after that!”",
+        "The whole frail person of Madame Suhantchikov was shaking with indignation, spasms passed over her face, her withered bosom was heaving convulsively under her flat corset; of her eyes it is needless to speak, they were fairly leaping out of her head. But then they were always leaping, whatever she might be talking about.",
+        "\"A crying shame, a crying shame!\" cried Bambaev. \"No punishment could be bad enough!\"",
+        "\"Mmm… Mmm... From top to bottom it's all rotten,\" observed Gubaryov, without raising his voice, however. \"In that case punishment is not... that needs... other measures.\"",
+        "\"But is it really true?\" commented Litvinov.",
+        "\"Is it true?\" broke in Madame Suhantchikov. \"Why, that one can't even dream of doubting... can't even d—d—d—ream of it.\" She pronounced these words with such energy that she was fairly shaking with the effort. \"I was told of that by a very trustworthy man. And you, Stepan Nikolaitch, know him—Elistratov, Kapiton. He heard it himself from eyewitnesses, spectators of this disgraceful scene.\"",
+        "\"What Elistratov?\" inquired Gubaryov. \"The one who was in Kazan?\"",
+        "\"Yes. I know, Stepan Nikolaitch, a rumor was spread about him that he took bribes there from some contractors or distillers. But then who is it says so? Pelikanov! And how can one believe Pelikanov when every one knows he is simply—a spy!”",
+        "\"No, with your permission, Matrona Semyonovna,\" interposed Bambaev, \"I am friends with Pelikanov, he is not a spy at all.\"",
+        "\"Yes, yes, that's just what he is, a spy!”",
+        "\"But wait a minute, kindly—\"",
+        "\"A spy, a spy!\" shrieked Madame Suhantchikov.",
+        "\"No, no, one minute, I tell you what,\" shrieked Bambaev in his turn.",
+        "\"A spy, a spy,\" persisted Madame Suhantchikov.",
+        "\"No, no! There's Tentelyev now, that's a different matter,\" roared Bambaev with all the force of his lungs.",
+        "Madame Suhantchikov was silent for a moment. \"I know for a fact about that gentleman,\" he continued in his ordinary voice, \"that when he was summoned before the secret police, he groveled at the feet of the Countess Blazenkrampff and kept whining, 'Save me, intercede for me!' But Pelikanov never demeaned 'himself to baseness like that.\"",
+        "\"Mm... Tentelyev...\" muttered Gubaryov, \"that... that ought to be noted.\" Madame Suhantchikov shrugged her shoulders contemptuously.",
+        "\"They're one worse than another,\" she said, \"but I know a still better story about Tentelyev. He was, as every one knows, a most horrible despot with his serfs, though he gave himself out for an emancipator. Well, he was once at some friend's house in Paris, and suddenly in comes Madame Beecher Stowe—you know, Uncle Tom's Cabin. Tentelyev, who's an awfully pushing fellow, began asking the host to present him; but directly she heard his name. 'What?' she said, 'he presumes to be introduced to the author of Uncle Tom?' And she gave him a slap on the cheek! 'Go away!' she says, 'at once!' And what do you think? Tentelyev took his hat and slunk away, pretty crestfallen.\" \"Come, I think that's exaggerated,\" observed Bambaev. “'Go away' she certainly did say, that's a fact, but she didn't give him a smack!”",
+        "\"She did, she did!\" repeated Madame Suhantchikov with convulsive intensity: \"I am not talking idle gossip. And you are friends with men like that!\"",
+        "\"Excuse me, excuse me, Matrona Semyonovna, I never spoke of Tentelyev as a friend of mine; I was speaking of Pelikanov.\"",
+        "\"Well, if it's not Tentelyev, it's another. Mihnyov, for example.\"",
+        "\"What did he do then?\" asked Bambaev, already showing signs of alarm. \"What? Is it possible you don't know? He exclaimed on the Poznesensky Prospect in the hearing of all the world that all the liberals ought to be in prison; and what's more, an old schoolfellow came to him, a poor man of course, and said, 'Can I come to dinner with you?' And this was his answer. 'No, impossible; I have two counts dining with me to-day... get along with you!’”",
+        "\"But that's slander, upon my word!\" vociferated Bambaev.",
+        "\"Slander?... slander? In the first place, Prince Vahrushkin, who was also dining at your Mihnyov's—\" \"Prince Vahrushkin,\" Gubaryov interpolated severely, \"is my cousin; but I don't allow him to enter my house… So there is no need to mention him, even.\" \"In the second place,\" continued Madame Suhantchikov, with a submissive nod in Gubaryov's direction, \"Praskovya Yakovlevna told me so herself.\"",
+        "\"You have hit on a fine authority to quote! Why, she and Sarkizov are the greatest scandal-mongers going.\"",
+        "\"I beg your pardon, Sarkizov is a liar, certainly. He filched the very pall of brocade off his dead father's coffin. I will never dispute that; but Praskovya Yakovlovna—there's no comparison! Remember how magnanimously she parted from her husband! But you, I know, are always ready—\"",
+        "\"Come, enough, enough, Matrona Semyonovna,\" said Bambaev, interrupting her, \"let us give up this tittletattle, and take a loftier flight. I am not new to the work, you know. Have you read Mlle. de la Quintinie? That's something charming now! And quite in accord with your principles at the same time!” \"I never read novels now,\" was Madame Suhantchikov's dry and sharp reply.",
+        "\"Why?\"",
+        "\"Because I have not the time now; I have no thoughts now but for one thing, sewing machines.\"",
+        "\"What machines?\" inquired Litvinov. \"Sewing, sewing; all women ought to provide themselves with sewing-machines, and form societies; in that way they will all be enabled to earn their living, and will become independent at once. In no other way can they ever be emancipated. That is an important, most important social question. I had such an argument about it with Boleslav Stadnitsky. Boleslav Stadnitsky is a marvelous nature, but he looks at these things in an awfully frivolous spirit. He does nothing but laugh. Idiot!”"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "I 第一章",
-    "II 第二章",
-    "III 第三章",
-    "IV 第四章",
-    "V 第五章",
-    "VI 第六章",
-    "VII 第七章",
-    "VIII 第八章",
-    "IX 第九章",
-    "X 第十章",
-    "XI 第十一章",
-    "XII 第十二章",
-    "XIII 第十三章",
-    "XIV 第十四章",
-    "XV 第十五章",
-    "XVI 第十六章",
-    "XVII 第十七章",
-    "XVIII 第十八章",
-    "XIX 第十九章",
-    "XX 第二十章",
-    "XXI 第二十一章",
-    "XXII 第二十二章",
-    "XXIII 第二十三章",
-    "XXIV 第二十四章",
-    "XXV 第二十五章",
-    "XXVI 第二十六章",
-    "XXVII 第二十七章"
-  ],
-  "en_paragraphs": [
-    "Smoke",
-    "Ivan Sergeevich Turgenev",
-    "北京 Beijing"
-  ],
-  "zh_text": "I 第一章\n\nII 第二章\n\nIII 第三章\n\nIV 第四章\n\nV 第五章\n\nVI 第六章\n\nVII 第七章\n\nVIII 第八章\n\nIX 第九章\n\nX 第十章\n\nXI 第十一章\n\nXII 第十二章\n\nXIII 第十三章\n\nXIV 第十四章\n\nXV 第十五章\n\nXVI 第十六章\n\nXVII 第十七章\n\nXVIII 第十八章\n\nXIX 第十九章\n\nXX 第二十章\n\nXXI 第二十一章\n\nXXII 第二十二章\n\nXXIII 第二十三章\n\nXXIV 第二十四章\n\nXXV 第二十五章\n\nXXVI 第二十六章\n\nXXVII 第二十七章",
-  "en_text": "Smoke\n\nIvan Sergeevich Turgenev\n\n北京 Beijing"
+  ]
 }

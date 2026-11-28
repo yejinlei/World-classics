@@ -4,30 +4,1390 @@
   "title_en": "Major Barbara",
   "category": "社会文化经典",
   "author": "乔治·萧伯纳（爱尔兰）  著",
-  "pairs": [
+  "total_chapters": 3,
+  "chapters": [
     {
-      "zh": "书名页",
-      "en": "George Bernard Shaw"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "ACT I",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "ACT I"
+        },
+        {
+          "zh": "第一幕",
+          "en": "(It is after dinner on a January night, in the library in Lady Britomart Undershaft's house in Wilton Crescent. A large and comfortable settee is in the middle of the room, upholstered in dark leather. A person sitting on it (it is vacant at present) would have, on his right, Lady Britomart's writing table, with the lady herself busy at it; a smaller writing table behind him on his left; the door behind him on Lady Britomart's side; and a window with a window seat directly on his left. Near the window is an armchair."
+        },
+        {
+          "zh": "（这是一月某天的晚餐后，事情发生在薄丽托玛·安德谢夫太太的威尔顿新月区住宅的书房里。在书房中间有一张宽大而又舒适的长沙发，表面还包着暗色的皮革。要是有人坐上去——现在是空着的——就会看见薄丽托玛太太坐在右边的书桌前，正专心写着什么；在左后方有一张小一点的书桌；他的背后，即太太的侧面则是房门；而在正左方有一扇窗，窗下是可以坐的窗台。窗户旁边是一把扶手椅。",
+          "en": "Lady Britomart is a woman of fifty or thereabouts, well dressed and yet careless of her dress, well bred and quite reckless of her breeding, well mannered and yet appallingly outspoken and indifferent to the opinion of her interlocutory, amiable and yet peremptory, arbitrary, and high-tempered to the last bearable degree, and withal a very typical managing matron of the upper class, treated as a naughty child until she grew into a scolding mother, and finally settling down with plenty of practical ability and worldly experience, limited in the oddest way with domestic and class limitations, conceiving the universe exactly as if it were a large house in Wilton Crescent, though handling her corner of it very effectively on that assumption, and being quite enlightened and liberal as to the books in the library, the pictures on the walls, the music in the portfolios, and the articles in the papers."
+        },
+        {
+          "zh": "薄丽托玛太太是一位五十岁左右的女士，她衣着得体，但好像又不注意个人服饰；她有良好的教养，但好像对培养孩子又漫不经心；她举止得体，但又直言不讳，对谈话者的意见也不理不睬。她为人亲切，却又独断专行、随心所欲，脾气倔得让人无法忍受。她是上流社会那种喜欢指手画脚的贵妇人，孩提时就任意妄为，终于变成一位苛刻严厉的母亲。如今她阅历丰富、老于世故。说来也奇怪，由于局限于自己的家庭和本阶层之内，她认为宇宙好像就只是威尔顿新月区的一栋大房子，正是基于这种想法，她有效地管理着她的这个角落；而书房里的书籍、墙上的画、收藏的乐谱以及报纸上的那些文章，这些无一不表明她很有见识，而且宽宏大度。",
+          "en": "Her son, Stephen, comes in. He is a gravely correct young man under 25, taking himself very seriously, but still in some awe of his mother, from childish habit and bachelor shyness rather than from any weakness of character.)"
+        },
+        {
+          "zh": "她的儿子斯蒂芬走了进来。他是个行为端正、严肃正统的年轻人，还不满二十五岁，却自命不凡，但对母亲还依然有些敬畏。这并不是他性格软弱，而是自童年时代就养成的习惯，以及单身男子的腼腆。）",
+          "en": "STEPHEN: What's the matter?"
+        },
+        {
+          "zh": "斯蒂芬：有事吗？",
+          "en": "LADY BRITOMART: Presently, Stephen."
+        },
+        {
+          "zh": "薄丽托玛太太：斯蒂芬，稍等。",
+          "en": "(Stephen submissively walks to the settee and sits down. He takes up The Speaker.)"
+        },
+        {
+          "zh": "（斯蒂芬顺从地走到长沙发边坐下。他拿起《演讲者》来。）",
+          "en": "LADY BRITOMART: Don't begin to read, Stephen. I shall require all your attention."
+        },
+        {
+          "zh": "薄丽托玛太太：不要看，斯蒂芬。我要求你全神贯注。",
+          "en": "STEPHEN: It was only while I was waiting—"
+        },
+        {
+          "zh": "斯蒂芬：只有等候的时候，我才——",
+          "en": "LADY BRITOMART: Don't make excuses, Stephen. (He puts down The Speaker.) Now! (She finishes her writing; rises; and comes to the settee.) I have not kept you waiting very long, I think."
+        },
+        {
+          "zh": "薄丽托玛太太：别找借口了，斯蒂芬。（他放下了《演讲者》。）行了！（她终于写完，站起来，朝长沙发走去。）我想，我没让你等很久吧？",
+          "en": "STEPHEN: Not at all, mother."
+        },
+        {
+          "zh": "斯蒂芬：当然没有，母亲。",
+          "en": "LADY BRITOMART: Bring me my cushion. (He takes the cushion from the chair at the desk and arranges it for her as she sits down on the settee.) Sit down. (He sits down and fingers his tie nervously.) Don't fiddle with your tie, Stephen: there is nothing the matter with it."
+        },
+        {
+          "zh": "薄丽托玛太太：帮我把靠垫拿来。（他从书桌旁的椅子上取来靠垫，在她要坐到沙发上时为她铺好垫子。）坐吧。（他坐了下来，紧张地拨弄着自己的领带。）别乱动你的领带了，斯蒂芬，领带没有问题。",
+          "en": "STEPHEN: I beg your pardon. (He fiddles with his watch chain instead.)"
+        },
+        {
+          "zh": "斯蒂芬：对不起。（他又玩起他的表链。）",
+          "en": "LADY BRITOMART: Now are you attending to me, Stephen?"
+        },
+        {
+          "zh": "薄丽托玛太太：斯蒂芬，你现在在听我讲话吗？",
+          "en": "STEPHEN: Of course, mother."
+        },
+        {
+          "zh": "斯蒂芬：当然，母亲。",
+          "en": "LADY BRITOMART: No: it's not of course. I want something much more than your everyday matter-of-course attention. I am going to speak to you very seriously, Stephen. I wish you would let that chain alone."
+        },
+        {
+          "zh": "薄丽托玛太太：不行，不能想当然。我要你比平时更专注，不要像往常那样的理所当然。我得认真地跟你谈一谈，斯蒂芬。我希望你别碰那条表链了。",
+          "en": "STEPHEN: (hastily relinquishing the chain) Have I done anything to annoy you, mother? If so, it was quite unintentional."
+        },
+        {
+          "zh": "斯蒂芬：（赶紧松开表链）母亲，我惹您生气了吗？要是有，那的确不是存心的。",
+          "en": "LADY BRITOMART: (astonished) Nonsense! (With some remorse) My poor boy, did you think I was angry with you?"
+        },
+        {
+          "zh": "薄丽托玛太太：（吓了一跳）胡说！（有点后悔）我可怜的儿子，你以为我生你的气了？",
+          "en": "STEPHEN: What is it, then, mother? You are making me very uneasy."
+        },
+        {
+          "zh": "斯蒂芬：那到底怎么了，母亲？您让我深感不安。",
+          "en": "LADY BRITOMART: (squaring herself at him rather aggressively) Stephen: may I ask how soon you intend to realize that you are a grown-up man, and that I am only a woman?"
+        },
+        {
+          "zh": "薄丽托玛太太：（朝他摆出一副咄咄逼人的架势）斯蒂芬，我想问你，到底要多久你才知道自己已经长大成人，而我只是一个妇人？",
+          "en": "STEPHEN: (amazed) Only a—"
+        },
+        {
+          "zh": "斯蒂芬：（惊讶地）只是一个——",
+          "en": "LADY BRITOMART: Don't repeat my words, please: It is a most aggravating habit. You must learn to face life seriously, Stephen. I really cannot bear the whole burden of our family affairs any longer. You must advise me: you must assume the responsibility."
+        },
+        {
+          "zh": "薄丽托玛太太：请不要重复我说过的话，这是个很讨人厌的习惯。你要学会认真地面对生活，斯蒂芬。我真的不能再忍受独自承担家庭重担了。你得给我出谋划策，必须承担起责任来。",
+          "en": "STEPHEN: I!"
+        },
+        {
+          "zh": "斯蒂芬：我！",
+          "en": "LADY BRITOMART: Yes, you, of course. You were 24 last June. You've been at Harrow and Cambridge. You've been to India and Japan. You must know a lot of things now; unless you have wasted your time most scandalously. Well, advise me."
+        },
+        {
+          "zh": "薄丽托玛太太：对，你，当然了。去年六月你就二十四岁了。你在哈罗公学和剑桥大学学习过。你去过印度、日本。如今你应该很懂事了，除非这么多年以来你一直都在可耻地虚度光阴。好了，给我些建议吧。",
+          "en": "STEPHEN: (much perplexed) You know I have never interfered in the household—"
+        },
+        {
+          "zh": "斯蒂芬：（茫然不知所措）您明白，我从不过问家务事——",
+          "en": "LADY BRITOMART: No: I should think not. I don't want you to order the dinner."
+        },
+        {
+          "zh": "薄丽托玛太太：当然，我知道本不该让你过问，我又没让你安排每顿的饮食。",
+          "en": "STEPHEN: I mean in our family affairs."
+        },
+        {
+          "zh": "斯蒂芬：我的意思是，我们家族里的事。",
+          "en": "LADY BRITOMART: Well, you must interfere now; for they are getting quite beyond me."
+        },
+        {
+          "zh": "薄丽托玛太太：好吧，眼下你必须得管管了，因为我实在没有办法了。",
+          "en": "STEPHEN: (troubled) I have thought sometimes that perhaps I ought; but really, mother, I know so little about them; and what I do know is so painful—it is so impossible to mention some things to you—(He stops, ashamed.)"
+        },
+        {
+          "zh": "斯蒂芬：（左右为难）我有时也曾想，或许我应该过问一下；然而，母亲，我确实对家务事知之甚少；而我所知道的，实在是说不出口——而有些事跟您说，也不大可能——（他戛然而止，面露愧色）",
+          "en": "LADY BRITOMART: I suppose you mean your father."
+        },
+        {
+          "zh": "薄丽托玛太太：我想，你说的是你父亲吧。",
+          "en": "STEPHEN: (almost inaudibly) Yes."
+        },
+        {
+          "zh": "斯蒂芬：（很轻微地）嗯。",
+          "en": "LADY BRITOMART: My dear: we can't go on all our lives not mentioning him. Of course you were quite right not to open the subject until I asked you to; but you are old enough now to be taken into my confidence, and to help me to deal with him about the girls."
+        },
+        {
+          "zh": "薄丽托玛太太：亲爱的，我们总不能一辈子都不提他吧。当然了，在我问你之前，你没谈及这个话题是完全正确的。但现在，你也长大了，我相信你能帮我想办法，就你妹妹的问题与他周旋。",
+          "en": "STEPHEN: But the girls are all right. They are engaged."
+        },
+        {
+          "zh": "斯蒂芬：但是姑娘们都还不错。她们都已订婚。",
+          "en": "LADY BRITOMART: (complacently) Yes: I have made a very good match for Sarah. Charles Lomax will be a millionaire at 35. But that is ten years ahead; and in the meantime his trustees cannot under the terms of his father's will allow him more than 800 pounds a year."
+        },
+        {
+          "zh": "薄丽托玛太太：（沾沾自喜地）是啊，我为萨拉安排了一门很不错的亲事。查尔斯·洛马克斯在三十五岁时就会成为百万富翁。但那是十年以后的事了，在此期间，按照他父亲的遗嘱，他的受托人每年最多就拿八百英镑给他。",
+          "en": "STEPHEN: But the will says also that if he increases his income by his own exertions, they may double the increase."
+        },
+        {
+          "zh": "斯蒂芬：但遗嘱也说，要是他靠个人奋斗而使收入增加，他们要另外给他一笔钱，相当于增加额的一倍。",
+          "en": "LADY BRITOMART: Charles Lomax's exertions are much more likely to decrease his income than to increase it. Sarah will have to find at least another 800 pounds a year for the next ten years; and even then they will be as poor as church mice. And what about Barbara? I thought Barbara was going to make the most brilliant career of all of you. And what does she do? Joins the Salvation Army; discharges her maid; lives on a pound a week; and walks in one evening with a professor of Greek whom she has picked up in the street, and who pretends to be a Salvationist, and actually plays the big drum for her in public because he has fallen head over ears in love with her."
+        },
+        {
+          "zh": "薄丽托玛太太：要是靠查尔斯·洛马克斯的奋斗，只有可能使其收入减少，而非增加。在接下来的十年，萨拉每年至少还需要八百英镑，即使如此，他们也会像教堂的老鼠一样过着贫困潦倒的生活。而巴巴拉呢？我还以为巴巴拉将会是你们三个当中最有成就的。但她做了什么呢？加入救世军，解雇女仆，一周就用一英镑，还有一天晚上往家里带回一个希腊语教授，说什么在街上结识的，那人佯称自己是一名救世军，却在公众面前为她击大鼓，那不过就是因为他无可救药地爱上了巴巴拉。",
+          "en": "STEPHEN: I was certainly rather taken aback when I heard they were engaged. Cusins is a very nice fellow, certainly: nobody would ever guess that he was born in Australia; but—"
+        },
+        {
+          "zh": "斯蒂芬：当我听到他们订婚时，真的吓了一跳。库森斯是个多好的人啊，真的；没有人会料到他出生于澳大利亚，但是——",
+          "en": "LADY BRITOMART: Oh, Adolphus Cusins will make a very good husband. After all, nobody can say a word against Greek: it stamps a man at once as an educated gentleman. And my family, thank Heaven, is not a pig-headed Tory one. We are Whigs, and believe in liberty. Let snobbish people say what they please: Barbara shall marry, not the man they like, but the man I like."
+        },
+        {
+          "zh": "薄丽托玛太太：嗯，阿道弗斯·库森斯会是个很不错的丈夫。毕竟，没有人会对希腊语有微词，而且马上会让人觉得这是一位受过教育的绅士。感谢上帝，我们家可不是顽固的保守分子。我们都是辉格党人，相信自由。就让势利鬼说他们的去吧，巴巴拉要跟一个他们不喜欢的人结婚，但这个人却是我喜欢的。",
+          "en": "STEPHEN: Of course I was thinking only of his income. However, he is not likely to be extravagant."
+        },
+        {
+          "zh": "斯蒂芬：当然，我想到的只是他的收入。不过呢，他也不太可能铺张浪费。",
+          "en": "LADY BRITOMART: Don't be too sure of that, Stephen. I know your quiet, simple, refined, poetic people like Adolphus—quite content with the best of everything! They cost more than your extravagant people, who are always as mean as they are second rate. No: Barbara will need at least 2000 pounds a year. You see it means two additional households. Besides, my dear, you must marry soon. I don't approve of the present fashion of philandering bachelors and late marriages; and I am trying to arrange something for you."
+        },
+        {
+          "zh": "薄丽托玛太太：对这一点别太肯定了，斯蒂芬。我知道像阿道弗斯这样安静纯朴、又斯文得体的读书人——只要每件事都做到最好就满足了。他们花钱比你说的那种人还要铺张浪费，你口中那种人一般都像二流货色那样小气吝啬。不对，巴巴拉每年需要至少两千英镑。你懂了吧，这就是说要添两个新家。另外，亲爱的，你也该结婚了。我就不赞成现在那些单身汉过着灯红酒绿的生活，还时兴晚婚；我正在想法儿给你张罗呢。",
+          "en": "STEPHEN: It's very good of you, mother; but perhaps I had better arrange that for myself."
+        },
+        {
+          "zh": "斯蒂芬：母亲，您真是太好了，但或许让我自己准备要好些吧。",
+          "en": "LADY BRITOMART: Nonsense! You are much too young to begin matchmaking: you would be taken in by some pretty little nobody. Of course I don't mean that you are not to be consulted: you know that as well as I do. (Stephen closes his lips and is silent.) Now don't sulk, Stephen."
+        },
+        {
+          "zh": "薄丽托玛太太：荒唐！你年龄还太小，对说媒的事情还不懂，你会被长得漂亮的无名小丫头骗的。当然，我并不是说不跟你商量，你知道我不会那样的。（斯蒂芬闭上嘴唇，无言以对了。）不要绷着张脸，斯蒂芬。",
+          "en": "STEPHEN: I am not sulking, mother. What has all this got to do with—with—with my father?"
+        },
+        {
+          "zh": "斯蒂芬：我没绷着脸，母亲。所有这些事与——与我父亲又有何关系呢？",
+          "en": "LADY BRITOMART: My dear Stephen: where is the money to come from? It is easy enough for you and the other children to live on my income as long as we are in the same house; but I can't keep four families in four separate houses. You know how poor my father is: he has barely seven thousand a year now; and really, if he were not the Earl of Stevenage, he would have to give up society. He can do nothing for us: he says, naturally enough, that it is absurd that he should be asked to provide for the children of a man who is rolling in money. You see, Stephen, your father must be fabulously wealthy, because there is always a war going on somewhere."
+        },
+        {
+          "zh": "薄丽托玛太太：我亲爱的斯蒂芬，钱从哪来呢？要是我们都住在一起，你和其他孩子靠我的收入生活是足够了，但我可负担不起分住在四处的四家人啊。你是知道我父亲有多穷的。如今他每年收入仅仅只有七千英镑，说真的，如果他不是斯蒂芬尼奇伯爵的话，那就只有停止一切社交活动了。而对我们，他也帮不上什么，这其实也很在理，要让他来供养一个大富翁的孩子，那真是太荒谬了。你明白吧，斯蒂芬，你父亲肯定非常有钱，因为总是有什么地方爆发战争。",
+          "en": "STEPHEN: You need not remind me of that, mother. I have hardly ever opened a newspaper in my life without seeing our name in it. The Undershaft torpedo! The Undershaft quick firers! The Undershaft ten inch! the Undershaft disappearing rampart gun! the Undershaft submarine! and now the Undershaft aerial battleship! At Harrow they called me the Woolwich Infant. At Cambridge it was the same. A little brute at King's who was always trying to get up revivals, spoilt my Bible—your first birthday present to me—by writing under my name, \"Son and heir to Undershaft and Lazarus, Death and Destruction Dealers: address, Christendom and Judea.” But that was not so bad as the way I was kowtowed to everywhere because my father was making millions by selling cannons."
+        },
+        {
+          "zh": "斯蒂芬：母亲，这一点，您大可不必提醒我。有生以来，我几乎没有哪一次翻开报纸时，在上面看不到我们家的名字。安德谢夫水雷！安德谢夫速射枪！安德谢夫十英寸口径炮！安德谢夫隐显兰帕特枪！安德谢夫潜艇！如今还有安德谢夫空中战舰！在哈罗公学时，同学都叫我“伍利奇的孩子”。在剑桥也是如此。在国王学院时，一个捣蛋鬼老是无端生事，还弄脏了我的《圣经》——那是您送我的第一份生日礼物——他在我姓名下方这样写道：“安德谢夫与拉扎勒斯的子嗣，死亡与毁灭的贩徒；地址：基督教世界和犹太教区”。但更令人不快的是，我无论在哪里都受人追捧，原因就在于我的父亲靠贩卖军火而发了大财。",
+          "en": "LADY BRITOMART: It is not only the cannons, but the war loans that Lazarus arranges under cover of giving credit for the cannons. You know, Stephen, it's perfectly scandalous. Those two men, Andrew Undershaft and Lazarus, positively have Europe under their thumbs. That is why your father is able to behave as he does. He is above the law. Do you think Bismarck or Gladstone or Disraeli could have openly defied every social and moral obligation all their lives as your father has? They simply wouldn't have dared. I asked Gladstone to take it up. I asked The Times to take it up. I asked the Lord Chamberlain to take it up. But it was just like asking them to declare war on the Sultan. They WOULDN'T. They said they couldn't touch him. I believe they were afraid."
+        },
+        {
+          "zh": "薄丽托玛太太：不仅仅是军火，还有拉扎勒斯以筹备军火贷款为借口而发放的战时公债。斯蒂芬，你也知道，这真是叫人深恶痛绝啊。那两个男人，安德鲁·安德谢夫和拉扎勒斯，完全把欧洲置于他们的掌控之下了。正因为如此，你父亲才能够这样为所欲为。他凌驾于法律之上了。你觉得，俾斯麦、格拉德斯通以及迪斯雷利，他们谁能够像你父亲一样，终生都公然反抗一切社会义务和道德责任？他们肯定不敢。我向格拉德斯通提出过，要求他处理。我也向《泰晤士报》提出要求干预。我还向内侍大臣提出过。但是这简直就像让他们对苏丹宣战一样。他们不肯啊。他们说他们对付不了他。我想呢，他们是害怕。",
+          "en": "STEPHEN: What could they do? He does not actually break the law."
+        },
+        {
+          "zh": "斯蒂芬：他们又能干什么呢？实际上，他并没有触犯法律。",
+          "en": "LADY BRITOMART: Not break the law! He is always breaking the law. He broke the law when he was born: his parents were not married."
+        },
+        {
+          "zh": "薄丽托玛太太：没触犯法律！他一直都在触犯法律。他一出生就犯法了，他父母都没结婚呢。",
+          "en": "STEPHEN: Mother! Is that true?"
+        },
+        {
+          "zh": "斯蒂芬：母亲！此话当真？",
+          "en": "LADY BRITOMART: Of course it's true: that was why we separated."
+        },
+        {
+          "zh": "薄丽托玛太太：自然是当真了，这就是我们分开的原因。",
+          "en": "STEPHEN: He married without letting you know this!"
+        },
+        {
+          "zh": "斯蒂芬：他结婚时都没让你知道此事！",
+          "en": "LADY BRITOMART: (rather taken aback by this inference) Oh no. To do Andrew justice, that was not the sort of thing he did. Besides, you know the Undershaft motto: Unashamed. Everybody knew."
+        },
+        {
+          "zh": "薄丽托玛太太：（诧异于这种推断）噢，不是这样的。说实在的，这可不是安德鲁行事的风格。更何况了，你也知道安德谢夫的座右铭“问心无愧”。众所周知了吧。",
+          "en": "STEPHEN: But you said that was why you separated."
+        },
+        {
+          "zh": "斯蒂芬：但是您说这是您们分开的原因啊。",
+          "en": "LADY BRITOMART: Yes, because he was not content with being a foundling himself: he wanted to disinherit you for another foundling. That was what I couldn't stand."
+        },
+        {
+          "zh": "薄丽托玛太太：是的，因为他不满足于自己是个弃儿，他还想剥夺你的继承权，而把它拱手让给另一个弃儿。这就是我无法忍受的。",
+          "en": "STEPHEN: (ashamed) Do you mean for—for—for—"
+        },
+        {
+          "zh": "斯蒂芬：（惭愧地）您的意思是，为了——为了——为了——",
+          "en": "LADY BRITOMART: Don't stammer, Stephen. Speak distinctly."
+        },
+        {
+          "zh": "薄丽托玛太太：别结结巴巴的，斯蒂芬。说清楚。",
+          "en": "STEPHEN: But this is so frightful to me, mother. To have to speak to you about such things!"
+        },
+        {
+          "zh": "斯蒂芬：但这实在让我烦透了，母亲。竟然要跟您谈这种事！",
+          "en": "LADY BRITOMART: It's not pleasant for me, either, especially if you are still so childish that you must make it worse by a display of embarrassment. It is only in the middle classes, Stephen, that people get into a state of dumb helpless horror when they find that there are wicked people in the world. In our class, we have to decide what is to be done with wicked people; and nothing should disturb our self possession. Now ask your question properly."
+        },
+        {
+          "zh": "薄丽托玛太太：对我来说也不是什么高兴的事，尤其是如果你依然这么孩子气，动不动就弄得自己很难堪，那你反而会把事情弄得更糟。斯蒂芬，只有中产阶级发现这世上还有坏人时，才会吓得哑然失神、无能为力。在我们这个阶层，我们得决定如何对付坏人；没有什么能够扰乱我们的自制力。行啦，提点像样的问题吧。",
+          "en": "STEPHEN: Mother: you have no consideration for me. For Heaven's sake either treat me as a child, as you always do, and tell me nothing at all; or tell me everything and let me take it as best I can."
+        },
+        {
+          "zh": "斯蒂芬：母亲，您没有为我设想过。看在上帝的份上，要么就当我是小孩，一如您一贯的做法，什么都别对我说；要么就告诉我一切，由我自己来处理吧。",
+          "en": "LADY BRITOMART: Treat you as a child! What do you mean? It is most unkind and ungrateful of you to say such a thing. You know I have never treated any of you as children. I have always made you my companions and friends, and allowed you perfect freedom to do and say whatever you liked, so long as you liked what I could approve of."
+        },
+        {
+          "zh": "薄丽托玛太太：当你是小孩！什么意思？你真是又残忍，又没良心，居然说出这种话来。你知道的，我从未把你们任何一个当成小孩。我一直当你们是我的同伴、我的朋友，给你们绝对自由去做想做的，说想说的，只要获得我的批准就行了。",
+          "en": "STEPHEN: (desperately) I daresay we have been the very imperfect children of a very perfect mother; but I do beg you to let me alone for once, and tell me about this horrible business of my father wanting to set me aside for another son."
+        },
+        {
+          "zh": "斯蒂芬：（绝望地）我敢说，我们一直都是满身缺点的孩子，却有一位十全十美的母亲；但我求您别管我了，仅此一次，给我说说吧，居然还有这么恐怖的事，我父亲为了别的儿子，要对我不管不顾。",
+          "en": "LADY BRITOMART: (amazed) Another son! I never said anything of the kind. I never dreamt of such a thing. This is what comes of interrupting me."
+        },
+        {
+          "zh": "薄丽托玛太太：（感到惊讶）别的儿子！我根本就没这么说。我做梦也没想过这种事。这就是你打断我讲话的结果。",
+          "en": "STEPHEN: But you said—"
+        },
+        {
+          "zh": "斯蒂芬：但是您刚才说——",
+          "en": "LADY BRITOMART: (cutting him short) Now be a good boy, Stephen, and listen to me patiently. The Undershafts are descended from a foundling in the parish of St. Andrew Undershaft in the city. That was long ago, in the reign of James the First. Well, this foundling was adopted by an armorer and gun-maker. In the course of time the foundling succeeded to the business; and from some notion of gratitude, or some vow or something, he adopted another foundling, and left the business to him. And that foundling did the same. Ever since that, the cannon business has always been left to an adopted foundling named Andrew Undershaft."
+        },
+        {
+          "zh": "薄丽托玛太太：（打断他的话）斯蒂芬，行了，你要乖，耐心听我把话说完吧。安德谢夫家族是城里圣安德鲁·安德谢夫教区的一个弃儿传下来的。那是很久以前，詹姆斯一世统治时期了。这个弃儿呢，被一位制造武器和枪械的人所收养。后来这位弃儿就接替了这份产业；大概是出于感恩的想法，或立下了誓言什么的，他也收养了一个弃儿，最后把产业留给了他。而这个弃子也照做了。从此以后，军火生意一直都由一名收养来的弃儿接管，都叫做安德鲁·安德谢夫。",
+          "en": "STEPHEN: But did they never marry? Were there no legitimate sons?"
+        },
+        {
+          "zh": "斯蒂芬：可是他们就永不娶妻？就没有合法的儿子么？",
+          "en": "LADY BRITOMART: Oh yes: they married just as your father did; and they were rich enough to buy land for their own children and leave them well provided for. But they always adopted and trained some foundling to succeed them in the business; and of course they always quarrelled with their wives furiously over it. Your father was adopted in that way; and he pretends to consider himself bound to keep up the tradition and adopt somebody to leave the business to. Of course I was not going to stand that. There may have been some reason for it when the Undershafts could only marry women in their own class, whose sons were not fit to govern great estates. But there could be no excuse for passing over my son."
+        },
+        {
+          "zh": "薄丽托玛太太：哦，不是这样的。他们也结婚，就跟你父亲一样；他们很富有，能给自己的亲生子女买地，让他们过上很富裕的生活。但他们总是要收养一个弃儿，栽培他并把产业交给他；当然啦，他们为此也老是与自己的太太大吵大闹。你父亲也是这样被人收养的；如今他假装说自己有责任把这一传统坚持下去，要领养一个人来接替这份产业呢。对此，我当然是无法忍受的。以前安德谢夫家族的人只能娶他们自己阶层的女人，所生的儿子当然没资格管理如此庞大的产业，这样做还是情有可原的。但现在没有理由忽视我的儿子啊。",
+          "en": "STEPHEN: (dubiously) I am afraid I should make a poor hand of managing a cannon foundry."
+        },
+        {
+          "zh": "斯蒂芬：（犹豫地）我担心，我也不擅于管理军火制造厂。",
+          "en": "LADY BRITOMART: Nonsense! you could easily get a manager and pay him a salary."
+        },
+        {
+          "zh": "薄丽托玛太太：荒唐！你可以毫不费力地找到一名经理，付他薪水就行了。",
+          "en": "STEPHEN: My father evidently had no great opinion of my capacity."
+        },
+        {
+          "zh": "斯蒂芬：很明显，我父亲认为我的能力不行呢。",
+          "en": "LADY BRITOMART: Stuff, child! you were only a baby: it had nothing to do with your capacity. Andrew did it on principle, just as he did every perverse and wicked thing on principle. When my father remonstrated, Andrew actually told him to his face that history tells us of only two successful institutions: one the Undershaft firm, and the other the Roman Empire under the Antonines. That was because the Antonine emperors all adopted their successors. Such rubbish! The Stevenages are as good as the Antonines, I hope; and you are a Stevenage. But that was Andrew all over. There you have the man! Always clever and unanswerable when he was defending nonsense and wickedness: always awkward and sullen when he had to behave sensibly and decently!"
+        },
+        {
+          "zh": "薄丽托玛太太：孩子，胡说八道！你当时不过是个小孩子，这与你的才能没有任何关系。安德鲁是根据原则才这样做的，如同他所做的每件荒唐的坏事一样，都是根据自己的原则。当初我父亲表示反对，安德鲁竟然当面对他说，历史告诉我们，成功的机构只有两家：一家是安德谢夫的企业，另一家就是安东尼王朝统治下的罗马帝国。那是因为安东尼王朝的每位皇帝的继承人都是收养的。真是一派胡言！我坚信，斯蒂芬尼奇家族的人与安东尼家族的人一样优秀；而你就是斯蒂芬尼奇家族的一员。但安德鲁就是这种脾气。现在你该了解他了吧！当他为他的愚蠢和恶毒辩解时，总是显得聪明又机智，让人无以辩驳；而当他必须表现得明智像样一点时，又总是显得很笨拙、闷闷不乐的！",
+          "en": "STEPHEN: Then it was on my account that your home life was broken up, mother. I am sorry."
+        },
+        {
+          "zh": "斯蒂芬：母亲，那么，都是因为我的缘故才导致了你的家庭生活的破裂。我很抱歉。",
+          "en": "LADY BRITOMART: Well, dear, there were other differences. I really cannot bear an immoral man. I am not a Pharisee, I hope; and I should not have minded his merely doing wrong things: we are none of us perfect. But your father didn't exactly do wrong things: he said them and thought them: that was what was so dreadful. He really had a sort of religion of wrongness just as one doesn't mind men practising immorality so long as they own that they are in the wrong by preaching morality; so I couldn't forgive Andrew for preaching immorality while he practised morality. You would all have grown up without principles, without any knowledge of right and wrong, if he had been in the house. You know, my dear, your father was a very attractive man in some ways. Children did not dislike him; and he took advantage of it to put the wickedest ideas into their heads, and make them quite unmanageable. I did not dislike him myself: very far from it; but nothing can bridge over moral disagreement."
+        },
+        {
+          "zh": "薄丽托玛太太：唉，亲爱的，我们之间还有其他分歧呢。我真的不能忍受一个放荡的人。我想，我并不是一个伪善的人；我本也不该介意的，他不过就是做错了事而已，我们谁都不是完人嘛。而确切地说，你的父亲也没有做错什么事，他口中说的，心里想的，却都是这些事，这才是最可怕的。他完全就是在拿错误当信仰了。人们不会介意别人做点伤风败俗的事，只要这些人能鼓吹道义，承认自己干了坏事就行了；而我呢，却无法原谅安德鲁，因为他嘴里说着不道德，同时又做着仁义之事。如果他一直住在这个家里，你们长大后就会不讲原则，一点是非观念都没有了。亲爱的，你要知道，在某些方面，你父亲还是个很有魅力的人。孩子们都喜欢他；凭这一点，他就把最邪恶的思想灌输给了他们，结果这些孩子都变得难以管教。我呢，也并不讨厌他，一点都不讨厌他；但是，无论如何道德上的分歧是不能妥协的。",
+          "en": "STEPHEN: All this simply bewilders me, mother. People may differ about matters of opinion, or even about religion; but how can they differ about right and wrong? Right is right; and wrong is wrong; and if a man cannot distinguish them properly, he is either a fool or a rascal: that's all."
+        },
+        {
+          "zh": "斯蒂芬：这一切真把我弄糊涂了，母亲。人与人互相有分歧，有可能是观念上的，甚至是信仰上的，可是，人们又怎么会在大是大非的问题上存在分歧呢？对就是对，错就是错；一个人要是不能正确地辨别是非，那他要么是傻子，要么就是无赖，我是这么看的。",
+          "en": "LADY BRITOMART: (touched) That's my own boy (She pats his cheek!) Your father never could answer that: he used to laugh and get out of it under cover of some affectionate nonsense. And now that you understand the situation, what do you advise me to do?"
+        },
+        {
+          "zh": "薄丽托玛太太：（感动）这才是我的好儿子！（她轻轻地拍他的脸颊。）你父亲绝对回答不了这种问题，他过去就只是发笑，说些甜言蜜语就敷衍过去了。既然你对情况都了解了，那你建议我怎么办？",
+          "en": "STEPHEN: Well, what can you do?"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第一幕",
+        "（这是一月某天的晚餐后，事情发生在薄丽托玛·安德谢夫太太的威尔顿新月区住宅的书房里。在书房中间有一张宽大而又舒适的长沙发，表面还包着暗色的皮革。要是有人坐上去——现在是空着的——就会看见薄丽托玛太太坐在右边的书桌前，正专心写着什么；在左后方有一张小一点的书桌；他的背后，即太太的侧面则是房门；而在正左方有一扇窗，窗下是可以坐的窗台。窗户旁边是一把扶手椅。",
+        "薄丽托玛太太是一位五十岁左右的女士，她衣着得体，但好像又不注意个人服饰；她有良好的教养，但好像对培养孩子又漫不经心；她举止得体，但又直言不讳，对谈话者的意见也不理不睬。她为人亲切，却又独断专行、随心所欲，脾气倔得让人无法忍受。她是上流社会那种喜欢指手画脚的贵妇人，孩提时就任意妄为，终于变成一位苛刻严厉的母亲。如今她阅历丰富、老于世故。说来也奇怪，由于局限于自己的家庭和本阶层之内，她认为宇宙好像就只是威尔顿新月区的一栋大房子，正是基于这种想法，她有效地管理着她的这个角落；而书房里的书籍、墙上的画、收藏的乐谱以及报纸上的那些文章，这些无一不表明她很有见识，而且宽宏大度。",
+        "她的儿子斯蒂芬走了进来。他是个行为端正、严肃正统的年轻人，还不满二十五岁，却自命不凡，但对母亲还依然有些敬畏。这并不是他性格软弱，而是自童年时代就养成的习惯，以及单身男子的腼腆。）",
+        "斯蒂芬：有事吗？",
+        "薄丽托玛太太：斯蒂芬，稍等。",
+        "（斯蒂芬顺从地走到长沙发边坐下。他拿起《演讲者》来。）",
+        "薄丽托玛太太：不要看，斯蒂芬。我要求你全神贯注。",
+        "斯蒂芬：只有等候的时候，我才——",
+        "薄丽托玛太太：别找借口了，斯蒂芬。（他放下了《演讲者》。）行了！（她终于写完，站起来，朝长沙发走去。）我想，我没让你等很久吧？",
+        "斯蒂芬：当然没有，母亲。",
+        "薄丽托玛太太：帮我把靠垫拿来。（他从书桌旁的椅子上取来靠垫，在她要坐到沙发上时为她铺好垫子。）坐吧。（他坐了下来，紧张地拨弄着自己的领带。）别乱动你的领带了，斯蒂芬，领带没有问题。",
+        "斯蒂芬：对不起。（他又玩起他的表链。）",
+        "薄丽托玛太太：斯蒂芬，你现在在听我讲话吗？",
+        "斯蒂芬：当然，母亲。",
+        "薄丽托玛太太：不行，不能想当然。我要你比平时更专注，不要像往常那样的理所当然。我得认真地跟你谈一谈，斯蒂芬。我希望你别碰那条表链了。",
+        "斯蒂芬：（赶紧松开表链）母亲，我惹您生气了吗？要是有，那的确不是存心的。",
+        "薄丽托玛太太：（吓了一跳）胡说！（有点后悔）我可怜的儿子，你以为我生你的气了？",
+        "斯蒂芬：那到底怎么了，母亲？您让我深感不安。",
+        "薄丽托玛太太：（朝他摆出一副咄咄逼人的架势）斯蒂芬，我想问你，到底要多久你才知道自己已经长大成人，而我只是一个妇人？",
+        "斯蒂芬：（惊讶地）只是一个——",
+        "薄丽托玛太太：请不要重复我说过的话，这是个很讨人厌的习惯。你要学会认真地面对生活，斯蒂芬。我真的不能再忍受独自承担家庭重担了。你得给我出谋划策，必须承担起责任来。",
+        "斯蒂芬：我！",
+        "薄丽托玛太太：对，你，当然了。去年六月你就二十四岁了。你在哈罗公学和剑桥大学学习过。你去过印度、日本。如今你应该很懂事了，除非这么多年以来你一直都在可耻地虚度光阴。好了，给我些建议吧。",
+        "斯蒂芬：（茫然不知所措）您明白，我从不过问家务事——",
+        "薄丽托玛太太：当然，我知道本不该让你过问，我又没让你安排每顿的饮食。",
+        "斯蒂芬：我的意思是，我们家族里的事。",
+        "薄丽托玛太太：好吧，眼下你必须得管管了，因为我实在没有办法了。",
+        "斯蒂芬：（左右为难）我有时也曾想，或许我应该过问一下；然而，母亲，我确实对家务事知之甚少；而我所知道的，实在是说不出口——而有些事跟您说，也不大可能——（他戛然而止，面露愧色）",
+        "薄丽托玛太太：我想，你说的是你父亲吧。",
+        "斯蒂芬：（很轻微地）嗯。",
+        "薄丽托玛太太：亲爱的，我们总不能一辈子都不提他吧。当然了，在我问你之前，你没谈及这个话题是完全正确的。但现在，你也长大了，我相信你能帮我想办法，就你妹妹的问题与他周旋。",
+        "斯蒂芬：但是姑娘们都还不错。她们都已订婚。",
+        "薄丽托玛太太：（沾沾自喜地）是啊，我为萨拉安排了一门很不错的亲事。查尔斯·洛马克斯在三十五岁时就会成为百万富翁。但那是十年以后的事了，在此期间，按照他父亲的遗嘱，他的受托人每年最多就拿八百英镑给他。",
+        "斯蒂芬：但遗嘱也说，要是他靠个人奋斗而使收入增加，他们要另外给他一笔钱，相当于增加额的一倍。",
+        "薄丽托玛太太：要是靠查尔斯·洛马克斯的奋斗，只有可能使其收入减少，而非增加。在接下来的十年，萨拉每年至少还需要八百英镑，即使如此，他们也会像教堂的老鼠一样过着贫困潦倒的生活。而巴巴拉呢？我还以为巴巴拉将会是你们三个当中最有成就的。但她做了什么呢？加入救世军，解雇女仆，一周就用一英镑，还有一天晚上往家里带回一个希腊语教授，说什么在街上结识的，那人佯称自己是一名救世军，却在公众面前为她击大鼓，那不过就是因为他无可救药地爱上了巴巴拉。",
+        "斯蒂芬：当我听到他们订婚时，真的吓了一跳。库森斯是个多好的人啊，真的；没有人会料到他出生于澳大利亚，但是——",
+        "薄丽托玛太太：嗯，阿道弗斯·库森斯会是个很不错的丈夫。毕竟，没有人会对希腊语有微词，而且马上会让人觉得这是一位受过教育的绅士。感谢上帝，我们家可不是顽固的保守分子。我们都是辉格党人，相信自由。就让势利鬼说他们的去吧，巴巴拉要跟一个他们不喜欢的人结婚，但这个人却是我喜欢的。",
+        "斯蒂芬：当然，我想到的只是他的收入。不过呢，他也不太可能铺张浪费。",
+        "薄丽托玛太太：对这一点别太肯定了，斯蒂芬。我知道像阿道弗斯这样安静纯朴、又斯文得体的读书人——只要每件事都做到最好就满足了。他们花钱比你说的那种人还要铺张浪费，你口中那种人一般都像二流货色那样小气吝啬。不对，巴巴拉每年需要至少两千英镑。你懂了吧，这就是说要添两个新家。另外，亲爱的，你也该结婚了。我就不赞成现在那些单身汉过着灯红酒绿的生活，还时兴晚婚；我正在想法儿给你张罗呢。",
+        "斯蒂芬：母亲，您真是太好了，但或许让我自己准备要好些吧。",
+        "薄丽托玛太太：荒唐！你年龄还太小，对说媒的事情还不懂，你会被长得漂亮的无名小丫头骗的。当然，我并不是说不跟你商量，你知道我不会那样的。（斯蒂芬闭上嘴唇，无言以对了。）不要绷着张脸，斯蒂芬。",
+        "斯蒂芬：我没绷着脸，母亲。所有这些事与——与我父亲又有何关系呢？",
+        "薄丽托玛太太：我亲爱的斯蒂芬，钱从哪来呢？要是我们都住在一起，你和其他孩子靠我的收入生活是足够了，但我可负担不起分住在四处的四家人啊。你是知道我父亲有多穷的。如今他每年收入仅仅只有七千英镑，说真的，如果他不是斯蒂芬尼奇伯爵的话，那就只有停止一切社交活动了。而对我们，他也帮不上什么，这其实也很在理，要让他来供养一个大富翁的孩子，那真是太荒谬了。你明白吧，斯蒂芬，你父亲肯定非常有钱，因为总是有什么地方爆发战争。",
+        "斯蒂芬：母亲，这一点，您大可不必提醒我。有生以来，我几乎没有哪一次翻开报纸时，在上面看不到我们家的名字。安德谢夫水雷！安德谢夫速射枪！安德谢夫十英寸口径炮！安德谢夫隐显兰帕特枪！安德谢夫潜艇！如今还有安德谢夫空中战舰！在哈罗公学时，同学都叫我“伍利奇的孩子”。在剑桥也是如此。在国王学院时，一个捣蛋鬼老是无端生事，还弄脏了我的《圣经》——那是您送我的第一份生日礼物——他在我姓名下方这样写道：“安德谢夫与拉扎勒斯的子嗣，死亡与毁灭的贩徒；地址：基督教世界和犹太教区”。但更令人不快的是，我无论在哪里都受人追捧，原因就在于我的父亲靠贩卖军火而发了大财。",
+        "薄丽托玛太太：不仅仅是军火，还有拉扎勒斯以筹备军火贷款为借口而发放的战时公债。斯蒂芬，你也知道，这真是叫人深恶痛绝啊。那两个男人，安德鲁·安德谢夫和拉扎勒斯，完全把欧洲置于他们的掌控之下了。正因为如此，你父亲才能够这样为所欲为。他凌驾于法律之上了。你觉得，俾斯麦、格拉德斯通以及迪斯雷利，他们谁能够像你父亲一样，终生都公然反抗一切社会义务和道德责任？他们肯定不敢。我向格拉德斯通提出过，要求他处理。我也向《泰晤士报》提出要求干预。我还向内侍大臣提出过。但是这简直就像让他们对苏丹宣战一样。他们不肯啊。他们说他们对付不了他。我想呢，他们是害怕。",
+        "斯蒂芬：他们又能干什么呢？实际上，他并没有触犯法律。",
+        "薄丽托玛太太：没触犯法律！他一直都在触犯法律。他一出生就犯法了，他父母都没结婚呢。",
+        "斯蒂芬：母亲！此话当真？",
+        "薄丽托玛太太：自然是当真了，这就是我们分开的原因。",
+        "斯蒂芬：他结婚时都没让你知道此事！",
+        "薄丽托玛太太：（诧异于这种推断）噢，不是这样的。说实在的，这可不是安德鲁行事的风格。更何况了，你也知道安德谢夫的座右铭“问心无愧”。众所周知了吧。",
+        "斯蒂芬：但是您说这是您们分开的原因啊。",
+        "薄丽托玛太太：是的，因为他不满足于自己是个弃儿，他还想剥夺你的继承权，而把它拱手让给另一个弃儿。这就是我无法忍受的。",
+        "斯蒂芬：（惭愧地）您的意思是，为了——为了——为了——",
+        "薄丽托玛太太：别结结巴巴的，斯蒂芬。说清楚。",
+        "斯蒂芬：但这实在让我烦透了，母亲。竟然要跟您谈这种事！",
+        "薄丽托玛太太：对我来说也不是什么高兴的事，尤其是如果你依然这么孩子气，动不动就弄得自己很难堪，那你反而会把事情弄得更糟。斯蒂芬，只有中产阶级发现这世上还有坏人时，才会吓得哑然失神、无能为力。在我们这个阶层，我们得决定如何对付坏人；没有什么能够扰乱我们的自制力。行啦，提点像样的问题吧。",
+        "斯蒂芬：母亲，您没有为我设想过。看在上帝的份上，要么就当我是小孩，一如您一贯的做法，什么都别对我说；要么就告诉我一切，由我自己来处理吧。",
+        "薄丽托玛太太：当你是小孩！什么意思？你真是又残忍，又没良心，居然说出这种话来。你知道的，我从未把你们任何一个当成小孩。我一直当你们是我的同伴、我的朋友，给你们绝对自由去做想做的，说想说的，只要获得我的批准就行了。",
+        "斯蒂芬：（绝望地）我敢说，我们一直都是满身缺点的孩子，却有一位十全十美的母亲；但我求您别管我了，仅此一次，给我说说吧，居然还有这么恐怖的事，我父亲为了别的儿子，要对我不管不顾。",
+        "薄丽托玛太太：（感到惊讶）别的儿子！我根本就没这么说。我做梦也没想过这种事。这就是你打断我讲话的结果。",
+        "斯蒂芬：但是您刚才说——",
+        "薄丽托玛太太：（打断他的话）斯蒂芬，行了，你要乖，耐心听我把话说完吧。安德谢夫家族是城里圣安德鲁·安德谢夫教区的一个弃儿传下来的。那是很久以前，詹姆斯一世统治时期了。这个弃儿呢，被一位制造武器和枪械的人所收养。后来这位弃儿就接替了这份产业；大概是出于感恩的想法，或立下了誓言什么的，他也收养了一个弃儿，最后把产业留给了他。而这个弃子也照做了。从此以后，军火生意一直都由一名收养来的弃儿接管，都叫做安德鲁·安德谢夫。",
+        "斯蒂芬：可是他们就永不娶妻？就没有合法的儿子么？",
+        "薄丽托玛太太：哦，不是这样的。他们也结婚，就跟你父亲一样；他们很富有，能给自己的亲生子女买地，让他们过上很富裕的生活。但他们总是要收养一个弃儿，栽培他并把产业交给他；当然啦，他们为此也老是与自己的太太大吵大闹。你父亲也是这样被人收养的；如今他假装说自己有责任把这一传统坚持下去，要领养一个人来接替这份产业呢。对此，我当然是无法忍受的。以前安德谢夫家族的人只能娶他们自己阶层的女人，所生的儿子当然没资格管理如此庞大的产业，这样做还是情有可原的。但现在没有理由忽视我的儿子啊。",
+        "斯蒂芬：（犹豫地）我担心，我也不擅于管理军火制造厂。",
+        "薄丽托玛太太：荒唐！你可以毫不费力地找到一名经理，付他薪水就行了。",
+        "斯蒂芬：很明显，我父亲认为我的能力不行呢。",
+        "薄丽托玛太太：孩子，胡说八道！你当时不过是个小孩子，这与你的才能没有任何关系。安德鲁是根据原则才这样做的，如同他所做的每件荒唐的坏事一样，都是根据自己的原则。当初我父亲表示反对，安德鲁竟然当面对他说，历史告诉我们，成功的机构只有两家：一家是安德谢夫的企业，另一家就是安东尼王朝统治下的罗马帝国。那是因为安东尼王朝的每位皇帝的继承人都是收养的。真是一派胡言！我坚信，斯蒂芬尼奇家族的人与安东尼家族的人一样优秀；而你就是斯蒂芬尼奇家族的一员。但安德鲁就是这种脾气。现在你该了解他了吧！当他为他的愚蠢和恶毒辩解时，总是显得聪明又机智，让人无以辩驳；而当他必须表现得明智像样一点时，又总是显得很笨拙、闷闷不乐的！",
+        "斯蒂芬：母亲，那么，都是因为我的缘故才导致了你的家庭生活的破裂。我很抱歉。",
+        "薄丽托玛太太：唉，亲爱的，我们之间还有其他分歧呢。我真的不能忍受一个放荡的人。我想，我并不是一个伪善的人；我本也不该介意的，他不过就是做错了事而已，我们谁都不是完人嘛。而确切地说，你的父亲也没有做错什么事，他口中说的，心里想的，却都是这些事，这才是最可怕的。他完全就是在拿错误当信仰了。人们不会介意别人做点伤风败俗的事，只要这些人能鼓吹道义，承认自己干了坏事就行了；而我呢，却无法原谅安德鲁，因为他嘴里说着不道德，同时又做着仁义之事。如果他一直住在这个家里，你们长大后就会不讲原则，一点是非观念都没有了。亲爱的，你要知道，在某些方面，你父亲还是个很有魅力的人。孩子们都喜欢他；凭这一点，他就把最邪恶的思想灌输给了他们，结果这些孩子都变得难以管教。我呢，也并不讨厌他，一点都不讨厌他；但是，无论如何道德上的分歧是不能妥协的。",
+        "斯蒂芬：这一切真把我弄糊涂了，母亲。人与人互相有分歧，有可能是观念上的，甚至是信仰上的，可是，人们又怎么会在大是大非的问题上存在分歧呢？对就是对，错就是错；一个人要是不能正确地辨别是非，那他要么是傻子，要么就是无赖，我是这么看的。",
+        "薄丽托玛太太：（感动）这才是我的好儿子！（她轻轻地拍他的脸颊。）你父亲绝对回答不了这种问题，他过去就只是发笑，说些甜言蜜语就敷衍过去了。既然你对情况都了解了，那你建议我怎么办？"
+      ],
+      "en_paragraphs": [
+        "ACT I",
+        "(It is after dinner on a January night, in the library in Lady Britomart Undershaft's house in Wilton Crescent. A large and comfortable settee is in the middle of the room, upholstered in dark leather. A person sitting on it (it is vacant at present) would have, on his right, Lady Britomart's writing table, with the lady herself busy at it; a smaller writing table behind him on his left; the door behind him on Lady Britomart's side; and a window with a window seat directly on his left. Near the window is an armchair.",
+        "Lady Britomart is a woman of fifty or thereabouts, well dressed and yet careless of her dress, well bred and quite reckless of her breeding, well mannered and yet appallingly outspoken and indifferent to the opinion of her interlocutory, amiable and yet peremptory, arbitrary, and high-tempered to the last bearable degree, and withal a very typical managing matron of the upper class, treated as a naughty child until she grew into a scolding mother, and finally settling down with plenty of practical ability and worldly experience, limited in the oddest way with domestic and class limitations, conceiving the universe exactly as if it were a large house in Wilton Crescent, though handling her corner of it very effectively on that assumption, and being quite enlightened and liberal as to the books in the library, the pictures on the walls, the music in the portfolios, and the articles in the papers.",
+        "Her son, Stephen, comes in. He is a gravely correct young man under 25, taking himself very seriously, but still in some awe of his mother, from childish habit and bachelor shyness rather than from any weakness of character.)",
+        "STEPHEN: What's the matter?",
+        "LADY BRITOMART: Presently, Stephen.",
+        "(Stephen submissively walks to the settee and sits down. He takes up The Speaker.)",
+        "LADY BRITOMART: Don't begin to read, Stephen. I shall require all your attention.",
+        "STEPHEN: It was only while I was waiting—",
+        "LADY BRITOMART: Don't make excuses, Stephen. (He puts down The Speaker.) Now! (She finishes her writing; rises; and comes to the settee.) I have not kept you waiting very long, I think.",
+        "STEPHEN: Not at all, mother.",
+        "LADY BRITOMART: Bring me my cushion. (He takes the cushion from the chair at the desk and arranges it for her as she sits down on the settee.) Sit down. (He sits down and fingers his tie nervously.) Don't fiddle with your tie, Stephen: there is nothing the matter with it.",
+        "STEPHEN: I beg your pardon. (He fiddles with his watch chain instead.)",
+        "LADY BRITOMART: Now are you attending to me, Stephen?",
+        "STEPHEN: Of course, mother.",
+        "LADY BRITOMART: No: it's not of course. I want something much more than your everyday matter-of-course attention. I am going to speak to you very seriously, Stephen. I wish you would let that chain alone.",
+        "STEPHEN: (hastily relinquishing the chain) Have I done anything to annoy you, mother? If so, it was quite unintentional.",
+        "LADY BRITOMART: (astonished) Nonsense! (With some remorse) My poor boy, did you think I was angry with you?",
+        "STEPHEN: What is it, then, mother? You are making me very uneasy.",
+        "LADY BRITOMART: (squaring herself at him rather aggressively) Stephen: may I ask how soon you intend to realize that you are a grown-up man, and that I am only a woman?",
+        "STEPHEN: (amazed) Only a—",
+        "LADY BRITOMART: Don't repeat my words, please: It is a most aggravating habit. You must learn to face life seriously, Stephen. I really cannot bear the whole burden of our family affairs any longer. You must advise me: you must assume the responsibility.",
+        "STEPHEN: I!",
+        "LADY BRITOMART: Yes, you, of course. You were 24 last June. You've been at Harrow and Cambridge. You've been to India and Japan. You must know a lot of things now; unless you have wasted your time most scandalously. Well, advise me.",
+        "STEPHEN: (much perplexed) You know I have never interfered in the household—",
+        "LADY BRITOMART: No: I should think not. I don't want you to order the dinner.",
+        "STEPHEN: I mean in our family affairs.",
+        "LADY BRITOMART: Well, you must interfere now; for they are getting quite beyond me.",
+        "STEPHEN: (troubled) I have thought sometimes that perhaps I ought; but really, mother, I know so little about them; and what I do know is so painful—it is so impossible to mention some things to you—(He stops, ashamed.)",
+        "LADY BRITOMART: I suppose you mean your father.",
+        "STEPHEN: (almost inaudibly) Yes.",
+        "LADY BRITOMART: My dear: we can't go on all our lives not mentioning him. Of course you were quite right not to open the subject until I asked you to; but you are old enough now to be taken into my confidence, and to help me to deal with him about the girls.",
+        "STEPHEN: But the girls are all right. They are engaged.",
+        "LADY BRITOMART: (complacently) Yes: I have made a very good match for Sarah. Charles Lomax will be a millionaire at 35. But that is ten years ahead; and in the meantime his trustees cannot under the terms of his father's will allow him more than 800 pounds a year.",
+        "STEPHEN: But the will says also that if he increases his income by his own exertions, they may double the increase.",
+        "LADY BRITOMART: Charles Lomax's exertions are much more likely to decrease his income than to increase it. Sarah will have to find at least another 800 pounds a year for the next ten years; and even then they will be as poor as church mice. And what about Barbara? I thought Barbara was going to make the most brilliant career of all of you. And what does she do? Joins the Salvation Army; discharges her maid; lives on a pound a week; and walks in one evening with a professor of Greek whom she has picked up in the street, and who pretends to be a Salvationist, and actually plays the big drum for her in public because he has fallen head over ears in love with her.",
+        "STEPHEN: I was certainly rather taken aback when I heard they were engaged. Cusins is a very nice fellow, certainly: nobody would ever guess that he was born in Australia; but—",
+        "LADY BRITOMART: Oh, Adolphus Cusins will make a very good husband. After all, nobody can say a word against Greek: it stamps a man at once as an educated gentleman. And my family, thank Heaven, is not a pig-headed Tory one. We are Whigs, and believe in liberty. Let snobbish people say what they please: Barbara shall marry, not the man they like, but the man I like.",
+        "STEPHEN: Of course I was thinking only of his income. However, he is not likely to be extravagant.",
+        "LADY BRITOMART: Don't be too sure of that, Stephen. I know your quiet, simple, refined, poetic people like Adolphus—quite content with the best of everything! They cost more than your extravagant people, who are always as mean as they are second rate. No: Barbara will need at least 2000 pounds a year. You see it means two additional households. Besides, my dear, you must marry soon. I don't approve of the present fashion of philandering bachelors and late marriages; and I am trying to arrange something for you.",
+        "STEPHEN: It's very good of you, mother; but perhaps I had better arrange that for myself.",
+        "LADY BRITOMART: Nonsense! You are much too young to begin matchmaking: you would be taken in by some pretty little nobody. Of course I don't mean that you are not to be consulted: you know that as well as I do. (Stephen closes his lips and is silent.) Now don't sulk, Stephen.",
+        "STEPHEN: I am not sulking, mother. What has all this got to do with—with—with my father?",
+        "LADY BRITOMART: My dear Stephen: where is the money to come from? It is easy enough for you and the other children to live on my income as long as we are in the same house; but I can't keep four families in four separate houses. You know how poor my father is: he has barely seven thousand a year now; and really, if he were not the Earl of Stevenage, he would have to give up society. He can do nothing for us: he says, naturally enough, that it is absurd that he should be asked to provide for the children of a man who is rolling in money. You see, Stephen, your father must be fabulously wealthy, because there is always a war going on somewhere.",
+        "STEPHEN: You need not remind me of that, mother. I have hardly ever opened a newspaper in my life without seeing our name in it. The Undershaft torpedo! The Undershaft quick firers! The Undershaft ten inch! the Undershaft disappearing rampart gun! the Undershaft submarine! and now the Undershaft aerial battleship! At Harrow they called me the Woolwich Infant. At Cambridge it was the same. A little brute at King's who was always trying to get up revivals, spoilt my Bible—your first birthday present to me—by writing under my name, \"Son and heir to Undershaft and Lazarus, Death and Destruction Dealers: address, Christendom and Judea.” But that was not so bad as the way I was kowtowed to everywhere because my father was making millions by selling cannons.",
+        "LADY BRITOMART: It is not only the cannons, but the war loans that Lazarus arranges under cover of giving credit for the cannons. You know, Stephen, it's perfectly scandalous. Those two men, Andrew Undershaft and Lazarus, positively have Europe under their thumbs. That is why your father is able to behave as he does. He is above the law. Do you think Bismarck or Gladstone or Disraeli could have openly defied every social and moral obligation all their lives as your father has? They simply wouldn't have dared. I asked Gladstone to take it up. I asked The Times to take it up. I asked the Lord Chamberlain to take it up. But it was just like asking them to declare war on the Sultan. They WOULDN'T. They said they couldn't touch him. I believe they were afraid.",
+        "STEPHEN: What could they do? He does not actually break the law.",
+        "LADY BRITOMART: Not break the law! He is always breaking the law. He broke the law when he was born: his parents were not married.",
+        "STEPHEN: Mother! Is that true?",
+        "LADY BRITOMART: Of course it's true: that was why we separated.",
+        "STEPHEN: He married without letting you know this!",
+        "LADY BRITOMART: (rather taken aback by this inference) Oh no. To do Andrew justice, that was not the sort of thing he did. Besides, you know the Undershaft motto: Unashamed. Everybody knew.",
+        "STEPHEN: But you said that was why you separated.",
+        "LADY BRITOMART: Yes, because he was not content with being a foundling himself: he wanted to disinherit you for another foundling. That was what I couldn't stand.",
+        "STEPHEN: (ashamed) Do you mean for—for—for—",
+        "LADY BRITOMART: Don't stammer, Stephen. Speak distinctly.",
+        "STEPHEN: But this is so frightful to me, mother. To have to speak to you about such things!",
+        "LADY BRITOMART: It's not pleasant for me, either, especially if you are still so childish that you must make it worse by a display of embarrassment. It is only in the middle classes, Stephen, that people get into a state of dumb helpless horror when they find that there are wicked people in the world. In our class, we have to decide what is to be done with wicked people; and nothing should disturb our self possession. Now ask your question properly.",
+        "STEPHEN: Mother: you have no consideration for me. For Heaven's sake either treat me as a child, as you always do, and tell me nothing at all; or tell me everything and let me take it as best I can.",
+        "LADY BRITOMART: Treat you as a child! What do you mean? It is most unkind and ungrateful of you to say such a thing. You know I have never treated any of you as children. I have always made you my companions and friends, and allowed you perfect freedom to do and say whatever you liked, so long as you liked what I could approve of.",
+        "STEPHEN: (desperately) I daresay we have been the very imperfect children of a very perfect mother; but I do beg you to let me alone for once, and tell me about this horrible business of my father wanting to set me aside for another son.",
+        "LADY BRITOMART: (amazed) Another son! I never said anything of the kind. I never dreamt of such a thing. This is what comes of interrupting me.",
+        "STEPHEN: But you said—",
+        "LADY BRITOMART: (cutting him short) Now be a good boy, Stephen, and listen to me patiently. The Undershafts are descended from a foundling in the parish of St. Andrew Undershaft in the city. That was long ago, in the reign of James the First. Well, this foundling was adopted by an armorer and gun-maker. In the course of time the foundling succeeded to the business; and from some notion of gratitude, or some vow or something, he adopted another foundling, and left the business to him. And that foundling did the same. Ever since that, the cannon business has always been left to an adopted foundling named Andrew Undershaft.",
+        "STEPHEN: But did they never marry? Were there no legitimate sons?",
+        "LADY BRITOMART: Oh yes: they married just as your father did; and they were rich enough to buy land for their own children and leave them well provided for. But they always adopted and trained some foundling to succeed them in the business; and of course they always quarrelled with their wives furiously over it. Your father was adopted in that way; and he pretends to consider himself bound to keep up the tradition and adopt somebody to leave the business to. Of course I was not going to stand that. There may have been some reason for it when the Undershafts could only marry women in their own class, whose sons were not fit to govern great estates. But there could be no excuse for passing over my son.",
+        "STEPHEN: (dubiously) I am afraid I should make a poor hand of managing a cannon foundry.",
+        "LADY BRITOMART: Nonsense! you could easily get a manager and pay him a salary.",
+        "STEPHEN: My father evidently had no great opinion of my capacity.",
+        "LADY BRITOMART: Stuff, child! you were only a baby: it had nothing to do with your capacity. Andrew did it on principle, just as he did every perverse and wicked thing on principle. When my father remonstrated, Andrew actually told him to his face that history tells us of only two successful institutions: one the Undershaft firm, and the other the Roman Empire under the Antonines. That was because the Antonine emperors all adopted their successors. Such rubbish! The Stevenages are as good as the Antonines, I hope; and you are a Stevenage. But that was Andrew all over. There you have the man! Always clever and unanswerable when he was defending nonsense and wickedness: always awkward and sullen when he had to behave sensibly and decently!",
+        "STEPHEN: Then it was on my account that your home life was broken up, mother. I am sorry.",
+        "LADY BRITOMART: Well, dear, there were other differences. I really cannot bear an immoral man. I am not a Pharisee, I hope; and I should not have minded his merely doing wrong things: we are none of us perfect. But your father didn't exactly do wrong things: he said them and thought them: that was what was so dreadful. He really had a sort of religion of wrongness just as one doesn't mind men practising immorality so long as they own that they are in the wrong by preaching morality; so I couldn't forgive Andrew for preaching immorality while he practised morality. You would all have grown up without principles, without any knowledge of right and wrong, if he had been in the house. You know, my dear, your father was a very attractive man in some ways. Children did not dislike him; and he took advantage of it to put the wickedest ideas into their heads, and make them quite unmanageable. I did not dislike him myself: very far from it; but nothing can bridge over moral disagreement.",
+        "STEPHEN: All this simply bewilders me, mother. People may differ about matters of opinion, or even about religion; but how can they differ about right and wrong? Right is right; and wrong is wrong; and if a man cannot distinguish them properly, he is either a fool or a rascal: that's all.",
+        "LADY BRITOMART: (touched) That's my own boy (She pats his cheek!) Your father never could answer that: he used to laugh and get out of it under cover of some affectionate nonsense. And now that you understand the situation, what do you advise me to do?",
+        "STEPHEN: Well, what can you do?"
+      ]
     },
     {
-      "zh": "巴巴拉少校",
-      "en": "Major Barbara"
+      "chapter_idx": 2,
+      "title_zh": "正文",
+      "title_en": "ACT II",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "ACT II"
+        },
+        {
+          "zh": "第二幕",
+          "en": "(The yard of the West Ham shelter of the Salvation Army is a cold place on a January morning. The building itself, an old warehouse, is newly whitewashed. Its gabled end projects into the yard in the middle, with a door on the ground floor, and another in the loft above it without any balcony or ladder, but with a pulley rigged over it for hoisting sacks. Those who come from this central gable end into the yard have the gateway leading to the street on their left, with a stone horse-trough just beyond it, and, on the right, a penthouse shielding a table from the weather. There are forms at the table; and on them are seated a man and a woman, both much down on their luck, finishing a meal of bread (one thick slice each, with margarine and golden syrup) and diluted milk."
+        },
+        {
+          "zh": "（在一月的清晨，救世军西哈姆收容所的院子显得格外地寒冷。院里的房屋其实是一间旧仓库，才刚刚粉刷过。房屋的人字屋顶一直延伸到院子的中央，房屋底楼有一扇门，楼上的阁楼同样有一扇门，不过没有阳台或阶梯，上面只装配了一个可以升降袋子的滑轮。人们要是从底楼那扇门走到院子里，会发现从左边的小路穿过大门可以直通街道，小路旁边是一个石头做的马槽，而右边则是一个雨篷，可以给篷下的桌子遮风挡雨。在桌子旁边有几张条凳，此刻凳子上面坐着一男一女，他们显得都很落魄，正吃着面包——每人吃一厚片，上面都抹了人造黄油和餐用糖浆——喝着兑得很淡牛奶。",
+          "en": "The man, a workman out of employment, is young, agile, a talker, a poser, sharp enough to be capable of anything in reason except honesty or altruistic considerations of any kind. The woman is a commonplace old bundle of poverty and hard-worn humanity. She looks sixty and probably is forty-five. If they were rich people, gloved and muffed and well wrapped up in furs and overcoats, they would be numbed and miserable; for it is a grindingly cold, raw, January day; and a glance at the background of grimy warehouses and leaden sky visible over the whitewashed walls of the yard would drive any idle rich person straight to the Mediterranean. But these two, being no more troubled with visions of the Mediterranean than of the moon, and being compelled to keep more of their clothes in the pawnshop, and less on their persons, in winter than in summer, are not depressed by the cold: rather are they stung into vivacity, to which their meal has just now given an almost jolly turn. The man takes a pull at his mug, and then gets up and moves about the yard with his hands deep in his pockets, occasionally breaking into a stepdance.)"
+        },
+        {
+          "zh": "男人是个个失业工人，他年轻、机灵，不仅巧舌如簧、装腔作势，而且头脑灵活，除了正直诚实、有利他人的事之外，他无所不能。女人呢，就是个随处可见的普通老太婆，贫穷而饱经风霜。她看起来有六十岁了，但可能只有四十五岁。他们要是富人，戴着手套、披着围巾，身上裹着厚厚的毛皮和大衣，他们还是会冷得全身发麻，可怜兮兮；而眼下刚好是一月里寒冷刺骨又阴湿的一天；只需看一眼到处是污垢的仓库，还有铅灰色天空下刷得灰白的院墙，任何一位有空闲的富人都会直奔地中海而去的。而对这两位而言，去地中海就如同登月一样遥不可及，也自然不会为这种幻想而苦恼了，越是临近冬天，他们越是要把衣服一件件地抵押在典当行里，而不是穿在自己的身上，最后他们不但没有因为寒冷而愁眉苦脸，反而变得欢快活跃起来，刚刚才吃过饭，他们现在显得很兴奋。男人从杯中喝了一口，站起身来在院里转悠，两只手深深地插进衣袋里，时不时还跳上一段儿踢踏舞。）",
+          "en": "THE WOMAN: Feel better otter your meal, sir?"
+        },
+        {
+          "zh": "女人：吃了饭，好多了吧，先生？",
+          "en": "THE MAN: No. Call that a meal! Good enough for you, props; but wot is it to me, an intelligent workin man."
+        },
+        {
+          "zh": "男人：没有。那也叫饭么！给你吃呢，可能还过得去；但怎么能给我吃这种饭呢，我可是又用脑又出力的人。",
+          "en": "THE WOMAN: Workin man! Wot are you?"
+        },
+        {
+          "zh": "女人：出力的人！你是干什么的？",
+          "en": "THE MAN: Painter."
+        },
+        {
+          "zh": "男人：油漆工。",
+          "en": "THE WOMAN: (sceptically) Yus, I dessay."
+        },
+        {
+          "zh": "女人：（怀疑地）是啊，我信。",
+          "en": "THE MAN: Yus, you dessay! I know. Every loafer that can't do nothink calls isself a painter. Well, I'm a real painter: grainer, finisher, thirty-eight bob a week when I can get it."
+        },
+        {
+          "zh": "男人：是啊，你信！我明白。那些啥也不会的二愣子，都自称是油漆工。但我确实是个真正的油漆工，能漆木纹、抛光，有活儿的时候一周能挣三十八先令。",
+          "en": "THE WOMAN: Then why don't you go and get it?"
+        },
+        {
+          "zh": "女人：那你为什么不去找活儿呢？",
+          "en": "THE MAN: I'll tell you why. Fust: I'm intelligent—fffff! it's rotten cold here (he dances a step or two)—yes: intelligent beyond the station o life into which it has pleased the capitalists to call me; and they don't like a man that sees through em. Second, an intelligent bein needs a doo share of appiness; so I drink somethink cruel when I get the chawnce. Third, I stand by my class and do as little as I can so's to leave arf the job for me fellow workers. Fourth, I'm fly enough to know wots inside the law and wots outside it; and inside it I do as the capitalists do: pinch wot I can lay me ands on. In a proper state of society I am sober, industrious and honest: in Rome, so to speak, I do as the Romans do. Wots the consequence? When trade is bad—and it's rotten bad just now—and the employers az to sack arf their men, they generally start on me."
+        },
+        {
+          "zh": "男人：我给你说说吧。首先，我聪明——嘶！这里真是太冷了（他跳了一两步）——没错儿，我的聪明程度远远超出了资本家对我进行的职位安排，而他们不喜欢能够识破他们的人。其次，一个聪明人总需要点乐子吧，所以呢，我一有机会就喝他个烂醉。再有呢，我为了支持我的阶级兄弟，自己尽量少做，把一半的活儿都留给了工友。还有，我够机灵，知道哪些事受法律约束，哪些事不受它约束；受法律约束的，我就按资本家的要求去做，能捞一把是一把。如果活在一个正统的社会，我能做到头脑清醒、勤劳肯干，还诚实可信；可在这儿呢，也就是说，要入乡随俗嘛。但结果如何呢？生意差的时候——目前就糟糕透了——那些老板就要裁掉一半的人，他们通常都拿我开刀。",
+          "en": "THE WOMAN: What's your name?"
+        },
+        {
+          "zh": "女人：你叫什么名字？",
+          "en": "THE MAN: Price. Bronterre O'Brien Price. Usually called Snobby Price, for short."
+        },
+        {
+          "zh": "男人：普赖斯。勃朗泰·奥布赖恩·普赖斯。人称自大狂普赖斯，简明好记。",
+          "en": "THE WOMAN: Snobby's a carpenter, ain't it? You said you was a painter."
+        },
+        {
+          "zh": "女人：自大狂是个木工，对吧？你却说你是个油漆工。",
+          "en": "PRICE: Not that kind of snob, but the genteel sort. I'm too uppish, owing to my intelligence, and my father being a Chartist and a reading, thinking man: a stationer, too. I'm none of your common hewers of wood and drawers of water; and don't you forget it. (He returns to his seat at the table, and takes up his mug). Wots YOUR name?"
+        },
+        {
+          "zh": "普赖斯：不是那种自大狂，而是上流社会的那种。我很傲慢，因为我聪明嘛，另外，我爸还是宪章派的，一个看书读报、动脑子的人，还开过文具店呢。我可不是你们这种砍柴挑水的，你可别忘了。（他返回桌边的凳子坐下，举起杯子来。）你叫啥名儿？",
+          "en": "THE WOMAN: Rummy Mitchens, sir."
+        },
+        {
+          "zh": "女人：拉梅·米琴斯，先生。",
+          "en": "PRICE (quaffing the remains of his milk to her) Your elth, Miss Mitchens."
+        },
+        {
+          "zh": "普赖斯（面对着她，将剩下的牛奶一饮而尽）米琴斯小姐，祝你健康。",
+          "en": "RUMMY: (correcting him) Missis Mitchens."
+        },
+        {
+          "zh": "拉梅：（纠正他）米琴斯太太。",
+          "en": "PRICE: Wot! Oh Rummy, Rummy! Respectable married woman, Rummy, gittin rescued by the Salvation Army by pretendin to be a bad un. Same old game!"
+        },
+        {
+          "zh": "普赖斯：啥！噢，拉梅，拉梅！一个体面的已婚女人，拉梅啊，为了得到救世军的拯救，你竟然假扮成一个堕落女人。这招太过时了！",
+          "en": "RUMMY: What am I to do? I can't starve. Them Salvation lasses is dear good girls; but the better you are, the worse they likes to think you were before they rescued you. Why shouldn't they av a bit o credit, poor loves? They're worn to rags by their work. And where would they get the money to rescue us if we was to let on we're no worse than other people? You know what ladies and gentlemen are."
+        },
+        {
+          "zh": "拉梅：那我该怎么办？我挨不了饿。她们救世军都是些好姑娘啊，但她们更希望在拯救你之前，你是越坏越好啊。为什么她们就不该得点称赞呢？可怜的姑娘哦！她们一直干活儿，都累得筋疲力尽了。要是我们承认自己跟别人一样，并不怎么坏，那她们还会到哪儿找钱来救我们呢？你知道那些出身高贵的小姐、先生都是什么人吧。",
+          "en": "PRICE: Thievin swine! Wish I ad their job, Rummy, all the same. Wot does Rummy stand for? Pet name props?"
+        },
+        {
+          "zh": "普赖斯：一群猪！不过，我还是愿意做他们做的活儿。拉梅指的是什么？大概是乳名吧？",
+          "en": "RUMMY: Short for Romola."
+        },
+        {
+          "zh": "拉梅：是罗莫拉的简称。",
+          "en": "PRICE: For wot!?"
+        },
+        {
+          "zh": "普赖斯：啥的简称？",
+          "en": "RUMMY: Romola. It was out of a new book. Somebody me mother wanted me to grow up like."
+        },
+        {
+          "zh": "拉梅：罗莫拉。是当时一本新书里的人。我妈妈希望我长大后就要像她。",
+          "en": "PRICE: We're companions in misfortune, Rummy. Both on us got names that nobody cawnt pronounce. Consequently I'm Snobby and you're Rummy because Bill and Sally wasn't good enough for our parents. Such is life!"
+        },
+        {
+          "zh": "普赖斯：我们都很不幸啊，拉梅。我们俩的名字都是别人读不出的。结果呢，我成了“自大狂”，你成了“拉梅”，因为比尔、萨莉这些名字，咱们父母都认为不够好。这就是命哪！",
+          "en": "RUMMY: Who saved you, Mr. Price? Was it Major Barbara?"
+        },
+        {
+          "zh": "拉梅：是谁拯救的你，普赖斯先生？不会是巴巴拉少校吧？",
+          "en": "PRICE: No: I come here on my own. I'm goin to be Bronterre O'Brien Price, the converted painter. I know wot they like. I'll tell em how I blasphemed and gambled and wopped my poor old mother—"
+        },
+        {
+          "zh": "普赖斯：不，我自己来这儿的。我要当勃朗泰·奥布赖恩·普赖斯，改邪归正的油漆工。我晓得他们喜欢什么。我要给他们讲，我如何辱骂上帝，拿钱去赌，又是如何毒打我那可怜的老母亲——",
+          "en": "RUMMY: (shocked) Used you to beat your mother?"
+        },
+        {
+          "zh": "拉梅：（吓一跳）你打过你母亲？",
+          "en": "PRICE: Not likely. She used to beat me. No matter: you come and listen to the converted painter, and you'll hear how she was a pious woman that taught me me prayers at er knee, an how I used to come home drunk and drag her out o bed be er snow white airs, an lam into er with the poker."
+        },
+        {
+          "zh": "普赖斯：没有。她过去常常打我。不打紧，你来听我这个浪子回头的油漆工讲吧，听听我母亲有多虔诚，当我还在她怀里时就教我祷告，再听听我又如何喝得酩酊大醉，回家就抓住她满头的白发，把她拖到床底下，最后用火钳把她痛打一顿。",
+          "en": "RUMMY: That's what's so unfair to us women. Your confessions is just as big lies as ours: you don't tell what you really done no more than us; but you men can tell your lies right out at the meetins and be made much of for it; while the sort o confessions we az to make az to be wispered to one lady at a time. It ain't right, spite of all their piety."
+        },
+        {
+          "zh": "拉梅：这简直对我们女人太不公平了。你们的忏悔跟我们的差不多，全都是谎话；你们跟我们一样，根本不会讲你们到底干了些什么，但你们男人却能在大庭广众下满嘴胡说，人们为此大加赞赏。而我们呢，却只能小声对一个女士忏悔，还是单独进行的。尽管大家都是一心向善，可还是不行。",
+          "en": "PRICE: Right! Do you spose the Army'd be allowed if it went and did right? Not much. It combs our air and makes us good little blokes to be robbed and put upon. But I'll play the game as good as any of em. I'll see somebody struck by lightnin, or hear a voice sayin \"Snobby Price: where will you spend eternity?” I'll ave a time of it, I tell you."
+        },
+        {
+          "zh": "普赖斯：对！你以为呢？军队干的事要是正当的话，还能允许存在吗？不太可能。军队就是来维持秩序的，要把我们都变成傻瓜蛋，受人抢夺、任人欺侮。但是我跟他们一样，我也会耍这套伎俩。我会亲眼目睹有人给雷劈了，或者是亲耳听到一个声音说：“‘自大狂’普赖斯，你要到何处度过来世？”我给你讲，这一刻总会到来的。",
+          "en": "RUMMY: You won't be let drink, though."
+        },
+        {
+          "zh": "拉梅：不过，你可别想再喝酒了。",
+          "en": "PRICE: I'll take it out in gorspellin, then. I don't want to drink if I can get fun enough any other way."
+        },
+        {
+          "zh": "普赖斯：就当做接受福音传播的代价吧。要是别的事儿也能找到乐子，我才不喝呢。",
+          "en": "(Jenny Hill, a pale, overwrought, pretty Salvation lass of 18, comes in through the yard gate, leading Peter Shirley, a half hardened, harl worn-out elderly man, weak with hunger.)"
+        },
+        {
+          "zh": "（珍妮·希尔，脸色灰白，疲惫不堪地从院门走了进来。在这位十八岁的漂亮救世军姑娘后面，跟着上了年纪的的彼得·舍里，他身体快累垮了，神情仍然坚定，由于饥饿他已经虚弱无力了。）",
+          "en": "JENNY: (supporting him) Come! Pluck up. I'll get you something to eat. You'll be all right then."
+        },
+        {
+          "zh": "珍妮：（扶着他）来吧！打起精神来。我去给你拿点吃的来。这样你会好些的。",
+          "en": "PRICE: (rising and hurrying officiously to take the old man off Jenny's hands) Poor old man! Cheer up, brother: you'll find rest and peace and appiness ere. Hurry up with the food, miss: e's fair done. (Jenny hurries into the shelter). Ere, buck up, daddy! She's fetchin y'a thick slice o breadn treacle, an a mug o skyblue. (He seats him at the corner of the table)."
+        },
+        {
+          "zh": "普赖斯：（站起身，赶紧殷勤地从珍妮手上扶过老人）可怜的老头儿！老兄，高兴点，你会在这儿找到祥和、平静，还有快乐的。赶紧去拿点吃的东西，小姐，他快不行了。（珍妮匆匆忙忙地走进棚屋里。）唉，老爷子，精神点！她要给你拿一块厚厚的面包，涂了糖蜜，还有一大杯牛奶哦。（他让彼得在桌子角边坐下。）",
+          "en": "RUMMY: (gaily) Keep up your old art! Never say die!"
+        },
+        {
+          "zh": "拉梅：（欢快地）老就得有老的样子啊！别死啊死的！",
+          "en": "SHIRLEY: I'm not an old man. I'm ony 46. I'm as good as ever I was. The grey patch come in my hair before I was thirty. All it wants is three pennorth o hair dye: am I to be turned on the streets to starve for it? Holy God! I've worked ten to twelve hours a day since I was thirteen, and paid my way all through; and now am I to be thrown into the gutter and my job given to a young man that can do it no better than me because I've black hair that goes white at the first change?"
+        },
+        {
+          "zh": "舍里：我还不老。我才四十六岁。我跟以前一样。还不满三十，头发就开始灰白了。其实呢，只需三便士的染发药水就行了，因为白头发我就该被赶到街上去挨饿吗？圣洁的神哪！从十三岁开始，我每天都要工作十到十二个钟头，一直都是我自己挣钱，而如今呢，我却被扔到了臭水沟，工作也让给了能力跟我差不多的小伙子，就因为我的黑发过早变白了？",
+          "en": "PRICE: (cheerfully) No good jawrin about it. You're ony a jumped-up, jerked-off, or spittle-turned-out incurable of an ole workin man: who cares about you? Eh? Make the thievin swine give you a meal: they've stole many a one from you. Get a bit o your own back. (Jenny returns with the usual meal). There you are, brother. Awsk a blessin an tuck that into you."
+        },
+        {
+          "zh": "普赖斯：（快乐地）抱怨是没用的。你不过就是个出身卑微的老工人，都病入膏肓了，被人像吐唾沫一样给扔掉，谁还在乎你啊？呃？应该让这些偷窃成性的猪请你吃饭，他们从你身上偷走那么多。总要还些给你啊。（珍妮带着平常的饭量回来了。）老哥，快来吧。祈祷完，就痛痛快快地吃吧。",
+          "en": "SHIRLEY: (looking at it ravenously but not touching it, and crying like a child) I never took anything before."
+        },
+        {
+          "zh": "舍里：（贪婪地盯着饭，却不开口吃，然后就像小孩一样哭了起来）我可从没有白吃过别人的东西。",
+          "en": "JENNY: (petting him) Come, come! the Lord sends it to you: he wasn't above taking bread from his friends; and why should you be? Besides, when we find you a job you can pay us for it if you like."
+        },
+        {
+          "zh": "珍妮：（拍拍他）来，来！这是上帝赐予你的，上帝在上天之前也接受过他朋友的面包，你干嘛不接受呢？何况，一旦我们给你找到工作，你如果愿意也可以还我们的。",
+          "en": "SHIRLEY: (eagerly) Yes, yes: that's true. I can pay you back: it's only a loan. (Shivering) Oh Lord! oh Lord! (He turns to the table and attacks the meal ravenously)."
+        },
+        {
+          "zh": "舍里：（热切地）对，对，那倒是。我可以还给你们的，这只是借啊。（颤抖着）噢，上帝！噢，上帝！（他转回到桌边，饿狼般地大吃起来。）",
+          "en": "JENNY: Well, Rummy, are you more comfortable now?"
+        },
+        {
+          "zh": "珍妮：对了，拉梅，你现在好多了吧？",
+          "en": "RUMMY: God bless you, lovey! You've fed my body and saved my soul, haven't you? (Jenny, touched, kisses her) Sit down and rest a bit: you must be ready to drop."
+        },
+        {
+          "zh": "拉梅：上帝保佑你，亲爱的！你给我饭吃，还拯救了我的灵魂，不是吗？（珍妮感动地吻了吻她）坐下来休息一会儿；你肯定都快累趴下了。",
+          "en": "JENNY: I've been going hard since morning. But there's more work than we can do. I mustn't stop."
+        },
+        {
+          "zh": "珍妮：我从早上起就一直在努力工作。但还有很多活儿都还没干哪。我绝对不能停下。",
+          "en": "RUMMY: Try a prayer for just two minutes. You'll work all the better after."
+        },
+        {
+          "zh": "拉梅：那就试试祷告吧，只要两分钟。祷告后你做事就更有劲儿了。",
+          "en": "JENNY: (her eyes lighting up) Oh isn't it wonderful how a few minutes prayer revives you! I was quite lightheaded at twelve o'clock, I was so tired; but Major Barbara just sent me to pray for five minutes; and I was able to go on as if I had only just begun. (To Price) Did you have a piece of bread?"
+        },
+        {
+          "zh": "珍妮：（她眼睛一亮）真是太神奇了，祷告上几分钟，就让你重新打起精神！十二点时我忙得都头昏眼花了，实在太累了；巴巴拉少校马上让我祷告了五分钟，最后我又精神百倍，就像刚开工一样。（对普赖斯）你吃了面包吗？",
+          "en": "PRICE: (with unction) Yes, miss; but I've got the piece that I value more; and that's the peace that passeth hall hannerstennin."
+        },
+        {
+          "zh": "普赖斯：（虚情假意地）吃了，小姐，但更可贵的是，我的灵魂得到了救赎，这种平静是言语无法形容的。",
+          "en": "RUMMY: (fervently) Glory Hallelujah!"
+        },
+        {
+          "zh": "拉梅：（热心地）感谢上帝！",
+          "en": "(Bill Walker, a rough customer of about 25, appears at the yard gate and looks malevolently at Jenny.)"
+        },
+        {
+          "zh": "（比尔·沃克是一个年约二十五岁的壮汉，他出现在院门口，恶狠狠地看着珍妮。）",
+          "en": "JENNY: That makes me so happy. When you say that, I feel wicked for loitering here. I must get to work again."
+        },
+        {
+          "zh": "珍妮：那让我太高兴了。你这样一说，我倒觉得在这里闲着，真是罪过啊。我要回去做事儿了。",
+          "en": "(She is hurrying to the shelter, when the new-comer moves quickly up to the door and intercepts her. His manner is so threatening that she retreats as he comes at her truculently, driving her down the yard.)"
+        },
+        {
+          "zh": "（她快步朝收容所里走去，这时新来的这位迅速走向门口，挡住了她的去路。他态度十分蛮横，凶悍地向珍妮步步逼近，使得她顺着院子直往后退。）",
+          "en": "BILL: I know you. You're the one that took away my girl. You're the one that set er agen me. Well, I'm goin to av er out. Not that I care a curse for her or you: see? But I'll let er know; and I'll let you know. I'm goin to give er a doin that'll teach er to cut away from me. Now in with you and tell er to come out afore I come in and kick er out. Tell er Bill Walker wants er. She'll know what that means; and if she keeps me waitin it'll be worse. You stop to jaw back at me; and I'll start on you: d'ye hear? There's your way. In you go. (He takes her by the arm and slings her towards the door of the shelter. She falls on her hand and knee. Rummy helps her up again.)"
+        },
+        {
+          "zh": "比尔：我认识你。你就是那个夺走我的姑娘的人。就是你让她甩掉我的。好啊，我准备把她找出来。别以为我还想着她，你懂吗？但我要让她知道，也要让你知道。我要给她点厉害瞧瞧，看她还敢不敢一脚把我给蹬了。现在你进去叫她出来，否则我就进去拽她出来。给她说，比尔·沃克找她。她知道是怎么回事；别让我一直等下去，否则可就更麻烦了。你也别跟我顶嘴；不然我就拿你开刀，听懂了吗？这边儿。往里走。（他抓住她一条胳膊，然后把她往屋门口一扔。她手撑着地，跪在了地上。拉梅又把她搀了起来。）",
+          "en": "PRICE: (rising, and venturing irresolutely towards Bill) Easy there, mate. She ain't doin you no arm."
+        },
+        {
+          "zh": "普赖斯：（站起身，鼓起勇气向沃克走去，却又战战兢兢地）哥们儿，放松点。她可没招惹你。",
+          "en": "BILL: Who are you callin mate? (Standing over him threateningly.) You're goin to stand up for her, are you? Put up your ands."
+        },
+        {
+          "zh": "比尔：你叫谁哥们儿？（他恶狠狠地恐吓普莱斯。）你是不是打算给她帮忙啊？",
+          "en": "RUMMY: (running indignantly to him to scold him) Oh, you great brute—(He instantly swings his left hand back against her face. She screams and reels back to the trough, where she sits down, covering her bruised face with her hands and rocking and moaning with pain.)"
+        },
+        {
+          "zh": "拉梅：（愤怒地跑过来叱责他）唉，你这个畜生——（他迅速把左手向后一甩，刚好打在她脸上。她一声尖叫，踉踉跄跄地后退到水槽边上坐了下来，双手护着青肿的脸，晃晃悠悠地疼得直呻吟。）",
+          "en": "JENNY: (going to her) Oh God forgive you! How could you strike an old woman like that?"
+        },
+        {
+          "zh": "珍妮：（走向她）噢，愿上帝宽恕你！你怎么可以打这样一位老太太？",
+          "en": "BILL: (seizing her by the hair so violently that she also screams, and tearing her away from the old woman) You Gawd forgive me again and I'll Gawd forgive you one on the jaw that'll stop you prayin for a week. (Holding her and turning fiercely on Price) Av you anything to say agen it? Eh?"
+        },
+        {
+          "zh": "比尔：（使劲揪住珍妮的头发，使得她也尖叫起来，并把她从老妇身边扯开）你再说一声上帝宽恕，我就给你一耳刮子，那你一周都别想再祷告了。（揪住她，凶恶地转向普赖斯）难道你要表示反对？呃？",
+          "en": "PRICE: (intimidated) No, matey: she ain't anything to do with me."
+        },
+        {
+          "zh": "普赖斯：（被胁迫着）不，老兄，她跟我毫无瓜葛。",
+          "en": "BILL: Good job for you! I'd put two meals into you and fight you with one finger after, you starved cur. (To Jenny) Now are you goin to fetch out Mog Habbijam; or am I to knock your face off you and fetch her myself?"
+        },
+        {
+          "zh": "比尔：好样儿的！我就算让你吃上两顿饱饭，也只需要一根手指，就能把你打趴下，你这只快饿死的狗杂种。（又转向珍妮）那现在，是你去叫莫格·阿比詹姆出来；还是让我打得你脸蛋儿开花，再亲自找她去？",
+          "en": "JENNY: (writhing in his grasp) Oh please someone go in and tell Major Barbara—(she screams again as he wrenches her head down; and Price and Rummy, flee into the shelter.)"
+        },
+        {
+          "zh": "珍妮：（挣扎着想要摆脱他的控制）请你们派人进去叫巴巴拉少校——（他把她的头往下摁，她又一声尖叫，普赖斯和拉梅溜进了屋内。）",
+          "en": "BILL: You want to go in and tell your Major of me, do you?"
+        },
+        {
+          "zh": "比尔：你想进去向你们少校告我的状吧，是吧？",
+          "en": "JENNY: Oh please don't drag my hair. Let me go."
+        },
+        {
+          "zh": "珍妮：求你了，别拽我的头发。放了我吧。",
+          "en": "BILL: Do you or don't you? (She stifles a scream.) Yes or no."
+        },
+        {
+          "zh": "比尔：到底是不是？（她强忍着，没喊出来。）是不是？",
+          "en": "JENNY: God give me strength—"
+        },
+        {
+          "zh": "珍妮：上帝赐予我力量——",
+          "en": "BILL: (striking her with his fist in the face) Go and show her that, and tell her if she wants one like it to come and interfere with me. (Jenny, crying with pain, goes into the shed. He goes to the form and addresses the old man.) Here: finish your mess; and get out o my way."
+        },
+        {
+          "zh": "比尔：（挥起拳头揍她的脸）去给她瞧瞧吧，给她讲，要是她也想挨揍，那就来碍我的事儿吧！（珍妮疼得直哭，走进屋里去。而比尔走到凳子边，跟老人讲话。）喂，收好你的烂摊子，就给我滚蛋。",
+          "en": "SHIRLEY: (springing up and facing him fiercely, with the mug in his hand) You take a liberty with me, and I'll smash you over the face with the mug and cut your eye out. Ain't you satisfied—young whelps like you—with takin the bread out o the mouths of your elders that have brought you up and slaved for you, but you must come shovin and cheekin and bullyin in here, where the bread o charity is sickenin in our stummicks?"
+        },
+        {
+          "zh": "舍里：（一下跳起来，生气地对着他，手里还端着杯子）你敢对我放肆，我就拿这杯子把你的脸打个稀巴烂，把你的眼珠也挖出来。你们还不满足——你们这些兔崽子——你们的上一辈含辛茹苦把你们抚养成人，你们不但抢走他们的饭碗，还要来这儿横行霸道、胡作非为，这里可是施舍面包的地方，面包吃在肚子里，我们心头不好受。",
+          "en": "BILL: (contemptuously, but backing a little) Wot good are you, you old palsy mug? Wot good are you?"
+        },
+        {
+          "zh": "比尔：（蔑视地，身体却稍稍向后退）你有什么用，你这个老不死的？你还有啥用？",
+          "en": "SHIRLEY: As good as you and better. I'll do a day's work agen you or any fat young soaker of your age. Go and take my job at Horrockses, where I worked for ten year. They want young men there: they can't afford to keep men over forty-five. They're very sorry—give you a character and happy to help you to get anything suited to your years—sure a steady man won't be long out of a job. Well, let em try you. They'll find the differ. What do you know? Not as much as how to beeyave yourself—layin your dirty fist across the mouth of a respectable woman!"
+        },
+        {
+          "zh": "舍里：比你有用多啦。我就跟你比干活，干一天的活，或者找个你这年龄的胖酒鬼也行。来吧，瞧瞧我有啥本事，我在霍罗克斯公司都工作十年了。他们那里要找年轻人，超过四十五岁的人，就请不起啦。他们深表遗憾地说——可以给您推荐，也乐于帮您找到适合您年纪的工作——一个踏实可靠的人肯定不会一直失业的。好啊，让他们来试用你。他们会看出差别的。你知道个啥？你就连如何管好自己都不知道——还拿你的脏蹄子打一个值得尊敬的女人！",
+          "en": "BILL: Don't provoke me to lay it acrost yours: d'ye hear?"
+        },
+        {
+          "zh": "比尔：别把我惹毛了，不然连你一块教训，听到没？",
+          "en": "SHIRLEY: (with blighting contempt) Yes: you like an old man to hit, don't you, when you've finished with the women. I ain't seen you hit a young one yet."
+        },
+        {
+          "zh": "舍里：（蔑视的表情让对手泄了气）好嘛，刚刚才对女人撒完气，又准备对老头子动手了。我还没见你找个小伙子来比划比划呢。",
+          "en": "BILL: (stung) You lie, you old soupkitchener, you. There was a young man here. Did I offer to hit him or did I not?"
+        },
+        {
+          "zh": "比尔：（被激怒）你胡说，你这个吃剩饭的臭老头。这儿有个小伙子。我刚刚还说要打他呢，不是吗？",
+          "en": "SHIRLEY: Was he starvin or was he not? Was he a man or only a crosseyed thief an a loafer? Would you hit my son-in-law's brother?"
+        },
+        {
+          "zh": "舍里：他肚子里有啥货哦？他也算男人么？不过就是个好吃懒做的二流子。你敢跟我女婿的哥哥比划比划么？",
+          "en": "BILL: Who's he?"
+        },
+        {
+          "zh": "比尔：他是谁？",
+          "en": "SHIRLEY: Todger Fairmile o Balls Pond. Him that won 20 pounds off the Japanese wrastler at the music hall by standin out 17 minutes 4 seconds agen him."
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第二幕",
+        "（在一月的清晨，救世军西哈姆收容所的院子显得格外地寒冷。院里的房屋其实是一间旧仓库，才刚刚粉刷过。房屋的人字屋顶一直延伸到院子的中央，房屋底楼有一扇门，楼上的阁楼同样有一扇门，不过没有阳台或阶梯，上面只装配了一个可以升降袋子的滑轮。人们要是从底楼那扇门走到院子里，会发现从左边的小路穿过大门可以直通街道，小路旁边是一个石头做的马槽，而右边则是一个雨篷，可以给篷下的桌子遮风挡雨。在桌子旁边有几张条凳，此刻凳子上面坐着一男一女，他们显得都很落魄，正吃着面包——每人吃一厚片，上面都抹了人造黄油和餐用糖浆——喝着兑得很淡牛奶。",
+        "男人是个个失业工人，他年轻、机灵，不仅巧舌如簧、装腔作势，而且头脑灵活，除了正直诚实、有利他人的事之外，他无所不能。女人呢，就是个随处可见的普通老太婆，贫穷而饱经风霜。她看起来有六十岁了，但可能只有四十五岁。他们要是富人，戴着手套、披着围巾，身上裹着厚厚的毛皮和大衣，他们还是会冷得全身发麻，可怜兮兮；而眼下刚好是一月里寒冷刺骨又阴湿的一天；只需看一眼到处是污垢的仓库，还有铅灰色天空下刷得灰白的院墙，任何一位有空闲的富人都会直奔地中海而去的。而对这两位而言，去地中海就如同登月一样遥不可及，也自然不会为这种幻想而苦恼了，越是临近冬天，他们越是要把衣服一件件地抵押在典当行里，而不是穿在自己的身上，最后他们不但没有因为寒冷而愁眉苦脸，反而变得欢快活跃起来，刚刚才吃过饭，他们现在显得很兴奋。男人从杯中喝了一口，站起身来在院里转悠，两只手深深地插进衣袋里，时不时还跳上一段儿踢踏舞。）",
+        "女人：吃了饭，好多了吧，先生？",
+        "男人：没有。那也叫饭么！给你吃呢，可能还过得去；但怎么能给我吃这种饭呢，我可是又用脑又出力的人。",
+        "女人：出力的人！你是干什么的？",
+        "男人：油漆工。",
+        "女人：（怀疑地）是啊，我信。",
+        "男人：是啊，你信！我明白。那些啥也不会的二愣子，都自称是油漆工。但我确实是个真正的油漆工，能漆木纹、抛光，有活儿的时候一周能挣三十八先令。",
+        "女人：那你为什么不去找活儿呢？",
+        "男人：我给你说说吧。首先，我聪明——嘶！这里真是太冷了（他跳了一两步）——没错儿，我的聪明程度远远超出了资本家对我进行的职位安排，而他们不喜欢能够识破他们的人。其次，一个聪明人总需要点乐子吧，所以呢，我一有机会就喝他个烂醉。再有呢，我为了支持我的阶级兄弟，自己尽量少做，把一半的活儿都留给了工友。还有，我够机灵，知道哪些事受法律约束，哪些事不受它约束；受法律约束的，我就按资本家的要求去做，能捞一把是一把。如果活在一个正统的社会，我能做到头脑清醒、勤劳肯干，还诚实可信；可在这儿呢，也就是说，要入乡随俗嘛。但结果如何呢？生意差的时候——目前就糟糕透了——那些老板就要裁掉一半的人，他们通常都拿我开刀。",
+        "女人：你叫什么名字？",
+        "男人：普赖斯。勃朗泰·奥布赖恩·普赖斯。人称自大狂普赖斯，简明好记。",
+        "女人：自大狂是个木工，对吧？你却说你是个油漆工。",
+        "普赖斯：不是那种自大狂，而是上流社会的那种。我很傲慢，因为我聪明嘛，另外，我爸还是宪章派的，一个看书读报、动脑子的人，还开过文具店呢。我可不是你们这种砍柴挑水的，你可别忘了。（他返回桌边的凳子坐下，举起杯子来。）你叫啥名儿？",
+        "女人：拉梅·米琴斯，先生。",
+        "普赖斯（面对着她，将剩下的牛奶一饮而尽）米琴斯小姐，祝你健康。",
+        "拉梅：（纠正他）米琴斯太太。",
+        "普赖斯：啥！噢，拉梅，拉梅！一个体面的已婚女人，拉梅啊，为了得到救世军的拯救，你竟然假扮成一个堕落女人。这招太过时了！",
+        "拉梅：那我该怎么办？我挨不了饿。她们救世军都是些好姑娘啊，但她们更希望在拯救你之前，你是越坏越好啊。为什么她们就不该得点称赞呢？可怜的姑娘哦！她们一直干活儿，都累得筋疲力尽了。要是我们承认自己跟别人一样，并不怎么坏，那她们还会到哪儿找钱来救我们呢？你知道那些出身高贵的小姐、先生都是什么人吧。",
+        "普赖斯：一群猪！不过，我还是愿意做他们做的活儿。拉梅指的是什么？大概是乳名吧？",
+        "拉梅：是罗莫拉的简称。",
+        "普赖斯：啥的简称？",
+        "拉梅：罗莫拉。是当时一本新书里的人。我妈妈希望我长大后就要像她。",
+        "普赖斯：我们都很不幸啊，拉梅。我们俩的名字都是别人读不出的。结果呢，我成了“自大狂”，你成了“拉梅”，因为比尔、萨莉这些名字，咱们父母都认为不够好。这就是命哪！",
+        "拉梅：是谁拯救的你，普赖斯先生？不会是巴巴拉少校吧？",
+        "普赖斯：不，我自己来这儿的。我要当勃朗泰·奥布赖恩·普赖斯，改邪归正的油漆工。我晓得他们喜欢什么。我要给他们讲，我如何辱骂上帝，拿钱去赌，又是如何毒打我那可怜的老母亲——",
+        "拉梅：（吓一跳）你打过你母亲？",
+        "普赖斯：没有。她过去常常打我。不打紧，你来听我这个浪子回头的油漆工讲吧，听听我母亲有多虔诚，当我还在她怀里时就教我祷告，再听听我又如何喝得酩酊大醉，回家就抓住她满头的白发，把她拖到床底下，最后用火钳把她痛打一顿。",
+        "拉梅：这简直对我们女人太不公平了。你们的忏悔跟我们的差不多，全都是谎话；你们跟我们一样，根本不会讲你们到底干了些什么，但你们男人却能在大庭广众下满嘴胡说，人们为此大加赞赏。而我们呢，却只能小声对一个女士忏悔，还是单独进行的。尽管大家都是一心向善，可还是不行。",
+        "普赖斯：对！你以为呢？军队干的事要是正当的话，还能允许存在吗？不太可能。军队就是来维持秩序的，要把我们都变成傻瓜蛋，受人抢夺、任人欺侮。但是我跟他们一样，我也会耍这套伎俩。我会亲眼目睹有人给雷劈了，或者是亲耳听到一个声音说：“‘自大狂’普赖斯，你要到何处度过来世？”我给你讲，这一刻总会到来的。",
+        "拉梅：不过，你可别想再喝酒了。",
+        "普赖斯：就当做接受福音传播的代价吧。要是别的事儿也能找到乐子，我才不喝呢。",
+        "（珍妮·希尔，脸色灰白，疲惫不堪地从院门走了进来。在这位十八岁的漂亮救世军姑娘后面，跟着上了年纪的的彼得·舍里，他身体快累垮了，神情仍然坚定，由于饥饿他已经虚弱无力了。）",
+        "珍妮：（扶着他）来吧！打起精神来。我去给你拿点吃的来。这样你会好些的。",
+        "普赖斯：（站起身，赶紧殷勤地从珍妮手上扶过老人）可怜的老头儿！老兄，高兴点，你会在这儿找到祥和、平静，还有快乐的。赶紧去拿点吃的东西，小姐，他快不行了。（珍妮匆匆忙忙地走进棚屋里。）唉，老爷子，精神点！她要给你拿一块厚厚的面包，涂了糖蜜，还有一大杯牛奶哦。（他让彼得在桌子角边坐下。）",
+        "拉梅：（欢快地）老就得有老的样子啊！别死啊死的！",
+        "舍里：我还不老。我才四十六岁。我跟以前一样。还不满三十，头发就开始灰白了。其实呢，只需三便士的染发药水就行了，因为白头发我就该被赶到街上去挨饿吗？圣洁的神哪！从十三岁开始，我每天都要工作十到十二个钟头，一直都是我自己挣钱，而如今呢，我却被扔到了臭水沟，工作也让给了能力跟我差不多的小伙子，就因为我的黑发过早变白了？",
+        "普赖斯：（快乐地）抱怨是没用的。你不过就是个出身卑微的老工人，都病入膏肓了，被人像吐唾沫一样给扔掉，谁还在乎你啊？呃？应该让这些偷窃成性的猪请你吃饭，他们从你身上偷走那么多。总要还些给你啊。（珍妮带着平常的饭量回来了。）老哥，快来吧。祈祷完，就痛痛快快地吃吧。",
+        "舍里：（贪婪地盯着饭，却不开口吃，然后就像小孩一样哭了起来）我可从没有白吃过别人的东西。",
+        "珍妮：（拍拍他）来，来！这是上帝赐予你的，上帝在上天之前也接受过他朋友的面包，你干嘛不接受呢？何况，一旦我们给你找到工作，你如果愿意也可以还我们的。",
+        "舍里：（热切地）对，对，那倒是。我可以还给你们的，这只是借啊。（颤抖着）噢，上帝！噢，上帝！（他转回到桌边，饿狼般地大吃起来。）",
+        "珍妮：对了，拉梅，你现在好多了吧？",
+        "拉梅：上帝保佑你，亲爱的！你给我饭吃，还拯救了我的灵魂，不是吗？（珍妮感动地吻了吻她）坐下来休息一会儿；你肯定都快累趴下了。",
+        "珍妮：我从早上起就一直在努力工作。但还有很多活儿都还没干哪。我绝对不能停下。",
+        "拉梅：那就试试祷告吧，只要两分钟。祷告后你做事就更有劲儿了。",
+        "珍妮：（她眼睛一亮）真是太神奇了，祷告上几分钟，就让你重新打起精神！十二点时我忙得都头昏眼花了，实在太累了；巴巴拉少校马上让我祷告了五分钟，最后我又精神百倍，就像刚开工一样。（对普赖斯）你吃了面包吗？",
+        "普赖斯：（虚情假意地）吃了，小姐，但更可贵的是，我的灵魂得到了救赎，这种平静是言语无法形容的。",
+        "拉梅：（热心地）感谢上帝！",
+        "（比尔·沃克是一个年约二十五岁的壮汉，他出现在院门口，恶狠狠地看着珍妮。）",
+        "珍妮：那让我太高兴了。你这样一说，我倒觉得在这里闲着，真是罪过啊。我要回去做事儿了。",
+        "（她快步朝收容所里走去，这时新来的这位迅速走向门口，挡住了她的去路。他态度十分蛮横，凶悍地向珍妮步步逼近，使得她顺着院子直往后退。）",
+        "比尔：我认识你。你就是那个夺走我的姑娘的人。就是你让她甩掉我的。好啊，我准备把她找出来。别以为我还想着她，你懂吗？但我要让她知道，也要让你知道。我要给她点厉害瞧瞧，看她还敢不敢一脚把我给蹬了。现在你进去叫她出来，否则我就进去拽她出来。给她说，比尔·沃克找她。她知道是怎么回事；别让我一直等下去，否则可就更麻烦了。你也别跟我顶嘴；不然我就拿你开刀，听懂了吗？这边儿。往里走。（他抓住她一条胳膊，然后把她往屋门口一扔。她手撑着地，跪在了地上。拉梅又把她搀了起来。）",
+        "普赖斯：（站起身，鼓起勇气向沃克走去，却又战战兢兢地）哥们儿，放松点。她可没招惹你。",
+        "比尔：你叫谁哥们儿？（他恶狠狠地恐吓普莱斯。）你是不是打算给她帮忙啊？",
+        "拉梅：（愤怒地跑过来叱责他）唉，你这个畜生——（他迅速把左手向后一甩，刚好打在她脸上。她一声尖叫，踉踉跄跄地后退到水槽边上坐了下来，双手护着青肿的脸，晃晃悠悠地疼得直呻吟。）",
+        "珍妮：（走向她）噢，愿上帝宽恕你！你怎么可以打这样一位老太太？",
+        "比尔：（使劲揪住珍妮的头发，使得她也尖叫起来，并把她从老妇身边扯开）你再说一声上帝宽恕，我就给你一耳刮子，那你一周都别想再祷告了。（揪住她，凶恶地转向普赖斯）难道你要表示反对？呃？",
+        "普赖斯：（被胁迫着）不，老兄，她跟我毫无瓜葛。",
+        "比尔：好样儿的！我就算让你吃上两顿饱饭，也只需要一根手指，就能把你打趴下，你这只快饿死的狗杂种。（又转向珍妮）那现在，是你去叫莫格·阿比詹姆出来；还是让我打得你脸蛋儿开花，再亲自找她去？",
+        "珍妮：（挣扎着想要摆脱他的控制）请你们派人进去叫巴巴拉少校——（他把她的头往下摁，她又一声尖叫，普赖斯和拉梅溜进了屋内。）",
+        "比尔：你想进去向你们少校告我的状吧，是吧？",
+        "珍妮：求你了，别拽我的头发。放了我吧。",
+        "比尔：到底是不是？（她强忍着，没喊出来。）是不是？",
+        "珍妮：上帝赐予我力量——",
+        "比尔：（挥起拳头揍她的脸）去给她瞧瞧吧，给她讲，要是她也想挨揍，那就来碍我的事儿吧！（珍妮疼得直哭，走进屋里去。而比尔走到凳子边，跟老人讲话。）喂，收好你的烂摊子，就给我滚蛋。",
+        "舍里：（一下跳起来，生气地对着他，手里还端着杯子）你敢对我放肆，我就拿这杯子把你的脸打个稀巴烂，把你的眼珠也挖出来。你们还不满足——你们这些兔崽子——你们的上一辈含辛茹苦把你们抚养成人，你们不但抢走他们的饭碗，还要来这儿横行霸道、胡作非为，这里可是施舍面包的地方，面包吃在肚子里，我们心头不好受。",
+        "比尔：（蔑视地，身体却稍稍向后退）你有什么用，你这个老不死的？你还有啥用？",
+        "舍里：比你有用多啦。我就跟你比干活，干一天的活，或者找个你这年龄的胖酒鬼也行。来吧，瞧瞧我有啥本事，我在霍罗克斯公司都工作十年了。他们那里要找年轻人，超过四十五岁的人，就请不起啦。他们深表遗憾地说——可以给您推荐，也乐于帮您找到适合您年纪的工作——一个踏实可靠的人肯定不会一直失业的。好啊，让他们来试用你。他们会看出差别的。你知道个啥？你就连如何管好自己都不知道——还拿你的脏蹄子打一个值得尊敬的女人！",
+        "比尔：别把我惹毛了，不然连你一块教训，听到没？",
+        "舍里：（蔑视的表情让对手泄了气）好嘛，刚刚才对女人撒完气，又准备对老头子动手了。我还没见你找个小伙子来比划比划呢。",
+        "比尔：（被激怒）你胡说，你这个吃剩饭的臭老头。这儿有个小伙子。我刚刚还说要打他呢，不是吗？",
+        "舍里：他肚子里有啥货哦？他也算男人么？不过就是个好吃懒做的二流子。你敢跟我女婿的哥哥比划比划么？",
+        "比尔：他是谁？"
+      ],
+      "en_paragraphs": [
+        "ACT II",
+        "(The yard of the West Ham shelter of the Salvation Army is a cold place on a January morning. The building itself, an old warehouse, is newly whitewashed. Its gabled end projects into the yard in the middle, with a door on the ground floor, and another in the loft above it without any balcony or ladder, but with a pulley rigged over it for hoisting sacks. Those who come from this central gable end into the yard have the gateway leading to the street on their left, with a stone horse-trough just beyond it, and, on the right, a penthouse shielding a table from the weather. There are forms at the table; and on them are seated a man and a woman, both much down on their luck, finishing a meal of bread (one thick slice each, with margarine and golden syrup) and diluted milk.",
+        "The man, a workman out of employment, is young, agile, a talker, a poser, sharp enough to be capable of anything in reason except honesty or altruistic considerations of any kind. The woman is a commonplace old bundle of poverty and hard-worn humanity. She looks sixty and probably is forty-five. If they were rich people, gloved and muffed and well wrapped up in furs and overcoats, they would be numbed and miserable; for it is a grindingly cold, raw, January day; and a glance at the background of grimy warehouses and leaden sky visible over the whitewashed walls of the yard would drive any idle rich person straight to the Mediterranean. But these two, being no more troubled with visions of the Mediterranean than of the moon, and being compelled to keep more of their clothes in the pawnshop, and less on their persons, in winter than in summer, are not depressed by the cold: rather are they stung into vivacity, to which their meal has just now given an almost jolly turn. The man takes a pull at his mug, and then gets up and moves about the yard with his hands deep in his pockets, occasionally breaking into a stepdance.)",
+        "THE WOMAN: Feel better otter your meal, sir?",
+        "THE MAN: No. Call that a meal! Good enough for you, props; but wot is it to me, an intelligent workin man.",
+        "THE WOMAN: Workin man! Wot are you?",
+        "THE MAN: Painter.",
+        "THE WOMAN: (sceptically) Yus, I dessay.",
+        "THE MAN: Yus, you dessay! I know. Every loafer that can't do nothink calls isself a painter. Well, I'm a real painter: grainer, finisher, thirty-eight bob a week when I can get it.",
+        "THE WOMAN: Then why don't you go and get it?",
+        "THE MAN: I'll tell you why. Fust: I'm intelligent—fffff! it's rotten cold here (he dances a step or two)—yes: intelligent beyond the station o life into which it has pleased the capitalists to call me; and they don't like a man that sees through em. Second, an intelligent bein needs a doo share of appiness; so I drink somethink cruel when I get the chawnce. Third, I stand by my class and do as little as I can so's to leave arf the job for me fellow workers. Fourth, I'm fly enough to know wots inside the law and wots outside it; and inside it I do as the capitalists do: pinch wot I can lay me ands on. In a proper state of society I am sober, industrious and honest: in Rome, so to speak, I do as the Romans do. Wots the consequence? When trade is bad—and it's rotten bad just now—and the employers az to sack arf their men, they generally start on me.",
+        "THE WOMAN: What's your name?",
+        "THE MAN: Price. Bronterre O'Brien Price. Usually called Snobby Price, for short.",
+        "THE WOMAN: Snobby's a carpenter, ain't it? You said you was a painter.",
+        "PRICE: Not that kind of snob, but the genteel sort. I'm too uppish, owing to my intelligence, and my father being a Chartist and a reading, thinking man: a stationer, too. I'm none of your common hewers of wood and drawers of water; and don't you forget it. (He returns to his seat at the table, and takes up his mug). Wots YOUR name?",
+        "THE WOMAN: Rummy Mitchens, sir.",
+        "PRICE (quaffing the remains of his milk to her) Your elth, Miss Mitchens.",
+        "RUMMY: (correcting him) Missis Mitchens.",
+        "PRICE: Wot! Oh Rummy, Rummy! Respectable married woman, Rummy, gittin rescued by the Salvation Army by pretendin to be a bad un. Same old game!",
+        "RUMMY: What am I to do? I can't starve. Them Salvation lasses is dear good girls; but the better you are, the worse they likes to think you were before they rescued you. Why shouldn't they av a bit o credit, poor loves? They're worn to rags by their work. And where would they get the money to rescue us if we was to let on we're no worse than other people? You know what ladies and gentlemen are.",
+        "PRICE: Thievin swine! Wish I ad their job, Rummy, all the same. Wot does Rummy stand for? Pet name props?",
+        "RUMMY: Short for Romola.",
+        "PRICE: For wot!?",
+        "RUMMY: Romola. It was out of a new book. Somebody me mother wanted me to grow up like.",
+        "PRICE: We're companions in misfortune, Rummy. Both on us got names that nobody cawnt pronounce. Consequently I'm Snobby and you're Rummy because Bill and Sally wasn't good enough for our parents. Such is life!",
+        "RUMMY: Who saved you, Mr. Price? Was it Major Barbara?",
+        "PRICE: No: I come here on my own. I'm goin to be Bronterre O'Brien Price, the converted painter. I know wot they like. I'll tell em how I blasphemed and gambled and wopped my poor old mother—",
+        "RUMMY: (shocked) Used you to beat your mother?",
+        "PRICE: Not likely. She used to beat me. No matter: you come and listen to the converted painter, and you'll hear how she was a pious woman that taught me me prayers at er knee, an how I used to come home drunk and drag her out o bed be er snow white airs, an lam into er with the poker.",
+        "RUMMY: That's what's so unfair to us women. Your confessions is just as big lies as ours: you don't tell what you really done no more than us; but you men can tell your lies right out at the meetins and be made much of for it; while the sort o confessions we az to make az to be wispered to one lady at a time. It ain't right, spite of all their piety.",
+        "PRICE: Right! Do you spose the Army'd be allowed if it went and did right? Not much. It combs our air and makes us good little blokes to be robbed and put upon. But I'll play the game as good as any of em. I'll see somebody struck by lightnin, or hear a voice sayin \"Snobby Price: where will you spend eternity?” I'll ave a time of it, I tell you.",
+        "RUMMY: You won't be let drink, though.",
+        "PRICE: I'll take it out in gorspellin, then. I don't want to drink if I can get fun enough any other way.",
+        "(Jenny Hill, a pale, overwrought, pretty Salvation lass of 18, comes in through the yard gate, leading Peter Shirley, a half hardened, harl worn-out elderly man, weak with hunger.)",
+        "JENNY: (supporting him) Come! Pluck up. I'll get you something to eat. You'll be all right then.",
+        "PRICE: (rising and hurrying officiously to take the old man off Jenny's hands) Poor old man! Cheer up, brother: you'll find rest and peace and appiness ere. Hurry up with the food, miss: e's fair done. (Jenny hurries into the shelter). Ere, buck up, daddy! She's fetchin y'a thick slice o breadn treacle, an a mug o skyblue. (He seats him at the corner of the table).",
+        "RUMMY: (gaily) Keep up your old art! Never say die!",
+        "SHIRLEY: I'm not an old man. I'm ony 46. I'm as good as ever I was. The grey patch come in my hair before I was thirty. All it wants is three pennorth o hair dye: am I to be turned on the streets to starve for it? Holy God! I've worked ten to twelve hours a day since I was thirteen, and paid my way all through; and now am I to be thrown into the gutter and my job given to a young man that can do it no better than me because I've black hair that goes white at the first change?",
+        "PRICE: (cheerfully) No good jawrin about it. You're ony a jumped-up, jerked-off, or spittle-turned-out incurable of an ole workin man: who cares about you? Eh? Make the thievin swine give you a meal: they've stole many a one from you. Get a bit o your own back. (Jenny returns with the usual meal). There you are, brother. Awsk a blessin an tuck that into you.",
+        "SHIRLEY: (looking at it ravenously but not touching it, and crying like a child) I never took anything before.",
+        "JENNY: (petting him) Come, come! the Lord sends it to you: he wasn't above taking bread from his friends; and why should you be? Besides, when we find you a job you can pay us for it if you like.",
+        "SHIRLEY: (eagerly) Yes, yes: that's true. I can pay you back: it's only a loan. (Shivering) Oh Lord! oh Lord! (He turns to the table and attacks the meal ravenously).",
+        "JENNY: Well, Rummy, are you more comfortable now?",
+        "RUMMY: God bless you, lovey! You've fed my body and saved my soul, haven't you? (Jenny, touched, kisses her) Sit down and rest a bit: you must be ready to drop.",
+        "JENNY: I've been going hard since morning. But there's more work than we can do. I mustn't stop.",
+        "RUMMY: Try a prayer for just two minutes. You'll work all the better after.",
+        "JENNY: (her eyes lighting up) Oh isn't it wonderful how a few minutes prayer revives you! I was quite lightheaded at twelve o'clock, I was so tired; but Major Barbara just sent me to pray for five minutes; and I was able to go on as if I had only just begun. (To Price) Did you have a piece of bread?",
+        "PRICE: (with unction) Yes, miss; but I've got the piece that I value more; and that's the peace that passeth hall hannerstennin.",
+        "RUMMY: (fervently) Glory Hallelujah!",
+        "(Bill Walker, a rough customer of about 25, appears at the yard gate and looks malevolently at Jenny.)",
+        "JENNY: That makes me so happy. When you say that, I feel wicked for loitering here. I must get to work again.",
+        "(She is hurrying to the shelter, when the new-comer moves quickly up to the door and intercepts her. His manner is so threatening that she retreats as he comes at her truculently, driving her down the yard.)",
+        "BILL: I know you. You're the one that took away my girl. You're the one that set er agen me. Well, I'm goin to av er out. Not that I care a curse for her or you: see? But I'll let er know; and I'll let you know. I'm goin to give er a doin that'll teach er to cut away from me. Now in with you and tell er to come out afore I come in and kick er out. Tell er Bill Walker wants er. She'll know what that means; and if she keeps me waitin it'll be worse. You stop to jaw back at me; and I'll start on you: d'ye hear? There's your way. In you go. (He takes her by the arm and slings her towards the door of the shelter. She falls on her hand and knee. Rummy helps her up again.)",
+        "PRICE: (rising, and venturing irresolutely towards Bill) Easy there, mate. She ain't doin you no arm.",
+        "BILL: Who are you callin mate? (Standing over him threateningly.) You're goin to stand up for her, are you? Put up your ands.",
+        "RUMMY: (running indignantly to him to scold him) Oh, you great brute—(He instantly swings his left hand back against her face. She screams and reels back to the trough, where she sits down, covering her bruised face with her hands and rocking and moaning with pain.)",
+        "JENNY: (going to her) Oh God forgive you! How could you strike an old woman like that?",
+        "BILL: (seizing her by the hair so violently that she also screams, and tearing her away from the old woman) You Gawd forgive me again and I'll Gawd forgive you one on the jaw that'll stop you prayin for a week. (Holding her and turning fiercely on Price) Av you anything to say agen it? Eh?",
+        "PRICE: (intimidated) No, matey: she ain't anything to do with me.",
+        "BILL: Good job for you! I'd put two meals into you and fight you with one finger after, you starved cur. (To Jenny) Now are you goin to fetch out Mog Habbijam; or am I to knock your face off you and fetch her myself?",
+        "JENNY: (writhing in his grasp) Oh please someone go in and tell Major Barbara—(she screams again as he wrenches her head down; and Price and Rummy, flee into the shelter.)",
+        "BILL: You want to go in and tell your Major of me, do you?",
+        "JENNY: Oh please don't drag my hair. Let me go.",
+        "BILL: Do you or don't you? (She stifles a scream.) Yes or no.",
+        "JENNY: God give me strength—",
+        "BILL: (striking her with his fist in the face) Go and show her that, and tell her if she wants one like it to come and interfere with me. (Jenny, crying with pain, goes into the shed. He goes to the form and addresses the old man.) Here: finish your mess; and get out o my way.",
+        "SHIRLEY: (springing up and facing him fiercely, with the mug in his hand) You take a liberty with me, and I'll smash you over the face with the mug and cut your eye out. Ain't you satisfied—young whelps like you—with takin the bread out o the mouths of your elders that have brought you up and slaved for you, but you must come shovin and cheekin and bullyin in here, where the bread o charity is sickenin in our stummicks?",
+        "BILL: (contemptuously, but backing a little) Wot good are you, you old palsy mug? Wot good are you?",
+        "SHIRLEY: As good as you and better. I'll do a day's work agen you or any fat young soaker of your age. Go and take my job at Horrockses, where I worked for ten year. They want young men there: they can't afford to keep men over forty-five. They're very sorry—give you a character and happy to help you to get anything suited to your years—sure a steady man won't be long out of a job. Well, let em try you. They'll find the differ. What do you know? Not as much as how to beeyave yourself—layin your dirty fist across the mouth of a respectable woman!",
+        "BILL: Don't provoke me to lay it acrost yours: d'ye hear?",
+        "SHIRLEY: (with blighting contempt) Yes: you like an old man to hit, don't you, when you've finished with the women. I ain't seen you hit a young one yet.",
+        "BILL: (stung) You lie, you old soupkitchener, you. There was a young man here. Did I offer to hit him or did I not?",
+        "SHIRLEY: Was he starvin or was he not? Was he a man or only a crosseyed thief an a loafer? Would you hit my son-in-law's brother?",
+        "BILL: Who's he?",
+        "SHIRLEY: Todger Fairmile o Balls Pond. Him that won 20 pounds off the Japanese wrastler at the music hall by standin out 17 minutes 4 seconds agen him."
+      ]
     },
     {
-      "zh": "乔治·萧伯纳（爱尔兰） 著",
-      "en": "北京 Beijing"
+      "chapter_idx": 3,
+      "title_zh": "正文",
+      "title_en": "ACT III",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "ACT III"
+        },
+        {
+          "zh": "第三幕",
+          "en": "(Next day after lunch Lady Britomart is writing in the library in Wilton Crescent. Sarah is reading in the armchair near the window. Barbara, in ordinary dresss, pale and brooding, is on the settee. Charley Lomax enters. Coming forward between the settee and the writing table, he starts on seeing Barbara fashionably attired and in low spirits.)"
+        },
+        {
+          "zh": "（次日午饭后，薄丽托玛太太正在威尔顿新月区住宅的书房中写着什么。萨拉坐在窗口的扶手椅上，看着书。巴巴拉身着平常的衣服，面容惨淡，坐在长沙发上沉思着。查尔斯·洛马克斯走了进来。来到躺椅与写字桌中间时，他才发现虽然巴巴拉衣着入时，但情绪却很低落。）",
+          "en": "LOMAX: You've left off your uniform!"
+        },
+        {
+          "zh": "洛马克斯：你不穿制服了！",
+          "en": "(Barbara says nothing; but an expression of pain passes over her face.)"
+        },
+        {
+          "zh": "（巴巴拉一言不发，脸上却掠过一丝痛苦的神情。）",
+          "en": "LADY BRITOMART: (warning him in low tones to be careful) Charles!"
+        },
+        {
+          "zh": "薄丽托玛太太：（低声警告他）查尔斯！",
+          "en": "LOMAX: (much concerned, sitting down sympathetically on the settee beside Barbara) I'm awfully sorry, Barbara. You know I helped you all I could with the concertina and so forth. (Momentously) Still, I have never shut my eyes to the fact that there is a certain amount of tosh about the Salvation Army. Now the claims of the Church of England—"
+        },
+        {
+          "zh": "洛马克斯：（非常关心，同情地挨着巴巴拉在长沙发坐下）实在太抱歉了，巴巴拉。你知道啊，我在尽力帮助你，比如说为你拉手风琴什么的。（郑重地）不过，我一直都看得真切，从某种程度上说，救世军还真是有些胡诌。就像英国国教所主张的——",
+          "en": "LADY BRITOMART: That's enough, Charles. Speak of something suited to your mental capacity."
+        },
+        {
+          "zh": "薄丽托玛太太：查尔斯，够了。聊点与你的智商相符的话题吧。",
+          "en": "LOMAX: But surely the Church of England is suited to all our capacities."
+        },
+        {
+          "zh": "洛马克斯：但是英国国教肯定与我们大家的水平都相符吧。",
+          "en": "BARBARA: (pressing his hand) Thank you for your sympathy, Cholly. Now go and spoon with Sarah."
+        },
+        {
+          "zh": "巴巴拉：（紧握着他的手）查理，谢谢你的同情。好了，去跟萨拉呆会儿吧。",
+          "en": "LOMAX: (rising and going to Sarah) How is my ownest today?"
+        },
+        {
+          "zh": "洛马克斯：（起身，走向萨拉身边）今天如何啊，我的小宝贝儿？",
+          "en": "SARAH: I wish you wouldn't tell Cholly to do things, Barbara. He always comes straight and does them. Cholly: we're going to the works at Perivale St. Andrews this afternoon."
+        },
+        {
+          "zh": "萨拉：巴巴拉，请你不要吩咐洛马克斯做这做那的。他老是言听计从，让做什么就做什么。查理，我们今天下午准备到圣安德鲁佩里维尔的工厂去。",
+          "en": "LOMAX: What works?"
+        },
+        {
+          "zh": "洛马克斯：什么厂？",
+          "en": "SARAH: The cannon works."
+        },
+        {
+          "zh": "萨拉：军火厂。",
+          "en": "LOMAX: What! Your governor's shop!"
+        },
+        {
+          "zh": "洛马克斯：什么！你们老爸的厂！",
+          "en": "SARAH: Yes."
+        },
+        {
+          "zh": "萨拉：是的。",
+          "en": "LOMAX: Oh I say!"
+        },
+        {
+          "zh": "洛马克斯：噢，我明白了！",
+          "en": "(Cusins enters in poor condition. He also starts visibly when he sees Barbara without her uniform.)"
+        },
+        {
+          "zh": "（库森斯进来了，身体情况欠佳。看见巴巴拉没穿制服，很显然也大吃了一惊。）",
+          "en": "BARBARA: I expected you this morning, Dolly. Didn't you guess that?"
+        },
+        {
+          "zh": "巴巴拉：今天一个上午我都盼着你来，多利。难道你想不到？",
+          "en": "CUSINS: (sitting down beside her) I'm sorry. I have only just breakfasted."
+        },
+        {
+          "zh": "库森斯：（在她身旁坐下）抱歉。我才吃完早饭。",
+          "en": "SARAH: But we've just finished lunch."
+        },
+        {
+          "zh": "萨拉：但我们刚都吃完午饭了。",
+          "en": "BARBARA: Have you had one of your bad nights?"
+        },
+        {
+          "zh": "巴巴拉：你又一整晚没睡好？",
+          "en": "CUSINS: No: I had rather a good night: in fact, one of the most remarkable nights I have ever passed."
+        },
+        {
+          "zh": "库森斯：没有，我昨晚过得很愉快，事实上，我还从没经历过这样难忘的夜晚。",
+          "en": "BARBARA: The meeting?"
+        },
+        {
+          "zh": "巴巴拉：那个集会？",
+          "en": "CUSINS: No: after the meeting."
+        },
+        {
+          "zh": "库森斯：不是，是集会以后。",
+          "en": "LADY BRITOMART: You should have gone to bed after the meeting. What were you doing?"
+        },
+        {
+          "zh": "薄丽托玛太太：大会之后，你该回家睡觉才是。你做什么了？",
+          "en": "CUSINS: Drinking."
+        },
+        {
+          "zh": "库森斯：饮酒。",
+          "en": "LADY BRITOMART: (Adolphus! SARAH (Dolly! BARBARA. (Dolly! LOMAX. (Oh I say!"
+        },
+        {
+          "zh": "薄丽托玛太太：（同时）阿道弗斯！萨拉（同时）多利！巴巴拉（同时）多利！洛马克斯（同时）噢，真的！",
+          "en": "LADY BRITOMART: What were you drinking, may I ask?"
+        },
+        {
+          "zh": "薄丽托玛太太：我请问，你饮的什么酒？",
+          "en": "CUSINS: A most devilish kind of Spanish burgundy, warranted free from added alcohol: a Temperance burgundy in fact. Its richness in natural alcohol made any addition superfluous."
+        },
+        {
+          "zh": "库森斯：一种最烈性的西班牙勃艮第红葡萄酒，保证没有添加任何酒精，也就是所谓的节制饮酒。其实它本身就有很丰富的天然酒精，任何添加成分都是多余。",
+          "en": "BARBARA: Are you joking, Dolly?"
+        },
+        {
+          "zh": "巴巴拉：多利，你是在说笑吧？",
+          "en": "CUSINS: (patiently) No. I have been making a night of it with the nominal head of this household: that is all."
+        },
+        {
+          "zh": "库森斯：（有耐性地）没有，和我一起度过这愉快夜晚的人，就是这个家名义上的主人，仅此而已。",
+          "en": "LADY BRITOMART: Andrew made you drunk!"
+        },
+        {
+          "zh": "薄丽托玛太太：安德鲁让你酗酒！",
+          "en": "CUSINS: No: he only provided the wine. I think it was Dionysos who made me drunk. (To Barbara) I told you I was possessed."
+        },
+        {
+          "zh": "库森斯：没有，他只供应酒而已。把我灌醉的，应该是希腊酒神才对。（对巴巴拉）我告诉过你，我被附体了。",
+          "en": "LADY BRITOMART: You're not sober yet. Go home to bed at once."
+        },
+        {
+          "zh": "薄丽托玛太太：你还没清醒吧。立即回家睡觉去。",
+          "en": "CUSINS: I have never before ventured to reproach you, Lady Brit; but how could you marry the Prince of Darkness?"
+        },
+        {
+          "zh": "库森斯：我以前从未斗胆指责过您，太太，不过，您怎么会嫁给这个黑暗王子呢？",
+          "en": "LADY BRITOMART: It was much more excusable to marry him than to get drunk with him. That is a new accomplishment of Andrew's, by the way. He usen't to drink."
+        },
+        {
+          "zh": "薄丽托玛太太：要说嫁给他，总比与他一起喝得酩酊大醉更情有可原吧。顺便提一下，这可是安德鲁的一项新才艺。他过去可从不饮酒啊。",
+          "en": "CUSINS: He doesn't now. He only sat there and completed the wreck of my moral basis, the rout of my convictions, the purchase of my soul. He cares for you, Barbara. That is what makes him so dangerous to me."
+        },
+        {
+          "zh": "库森斯：他现在也不喝。他不过是坐在那里，就把我的道德基础彻底摧毁，还击垮了我的信念，然后还收买了我的灵魂。他很关心你，巴巴拉。对我来说，这就是他的危险之处。",
+          "en": "BARBARA: That has nothing to do with it, Dolly. There are larger loves and diviner dreams than the fireside ones. You know that, don't you?"
+        },
+        {
+          "zh": "巴巴拉：多利，这两者一点关系都没有。有些大爱与梦想，比家庭所包含的东西更重要。这你懂吧，对不对？",
+          "en": "CUSINS: Yes: that is our understanding. I know it. I hold to it. Unless he can win me on that holier ground he may amuse me for a while; but he can get no deeper hold, strong as he is."
+        },
+        {
+          "zh": "库森斯：当然，这是我们达成的共识。我明白。我也坚守。他只能暂时嘲弄我，除非他可以从更神圣的高度来征服我；不过就算他再强大，也不能把我彻底掌握。",
+          "en": "BARBARA: Keep to that; and the end will be right. Now tell me what happened at the meeting?"
+        },
+        {
+          "zh": "巴巴拉：那就坚持下去，必定会有好结果。好吧，告诉我，昨天举行的集会怎么样？",
+          "en": "CUSINS: It was an amazing meeting. Mrs Baines almost died of emotion. Jenny Hill went stark mad with hysteria. The Prince of Darkness played his trombone like a madman: its brazen roarings were like the laughter of the damned. 117 conversions took place then and there. They prayed with the most touching sincerity and gratitude for Bodger, and for the anonymous donor of the 5000 pounds. Your father would not let his name be given."
+        },
+        {
+          "zh": "库森斯：这次集会太让人吃惊了。贝恩斯太太情绪激动，差点没死过去。珍妮·希尔歇斯底里地，完全失控了。而黑暗王子演奏他的长号，简直发狂了；那声音极其刺耳，如同地狱发出的狂笑。此情此景，竟然有一百一十七个人进行了忏悔。他们出于最感人的真诚和感激之情，为包杰祈祷，也为那位捐出五千英镑的无名人士而祈祷。你父亲还不愿透露自己的名字哩。",
+          "en": "LOMAX: That was rather fine of the old man, you know. Most chaps would have wanted the advertisement."
+        },
+        {
+          "zh": "洛马克斯：老爷子这样做，还真够意思。多数人都想借此大作宣传呢。",
+          "en": "CUSINS: He said all the charitable institutions would be down on him like kites on a battle field if he gave his name."
+        },
+        {
+          "zh": "库森斯：他说，如果他说出姓名，所有慈善机构都会对他怀恨在心的，就像战场上的风筝一样。",
+          "en": "LADY BRITOMART: That's Andrew all over. He never does a proper thing without giving an improper reason for it."
+        },
+        {
+          "zh": "薄丽托玛太太：这才像安德鲁说的话。他每做一件正经事，都要为之找一个不正经的理由来。",
+          "en": "CUSINS: He convinced me that I have all my life been doing improper things for proper reasons."
+        },
+        {
+          "zh": "库森斯：他让我相信，我这一生都在打着正当的名号做不正当的事。",
+          "en": "LADY BRITOMART: Adolphus: now that Barbara has left the Salvation Army, you had better leave it too. I will not have you playing that drum in the streets."
+        },
+        {
+          "zh": "薄丽托玛太太：阿道弗斯，既然巴巴拉离开了救世军，你最好也退出吧。我不想让你在大街上敲锣打鼓了。",
+          "en": "CUSINS: Your orders are already obeyed, Lady Brit."
+        },
+        {
+          "zh": "库森斯：薄丽托玛太太，我早就遵从您的命令了。",
+          "en": "BARBARA: Dolly: were you ever really in earnest about it? Would you have joined if you had never seen me?"
+        },
+        {
+          "zh": "巴巴拉：多利，你真的是诚心诚意加入救世军的吗？要是你没遇到我，你还会加入吗？",
+          "en": "CUSINS: (disingenuously) Well—er—well, possibly, as a collector of religions—"
+        },
+        {
+          "zh": "库森斯：（不老实地）那个——呃——怎么说呢，也许吧，作为一个宗教收集者——",
+          "en": "LOMAX: (cunningly) Not as a drummer, though, you know. You are a very clearheaded brainy chap, Dolly; and it must have been apparent to you that there is a certain amount of tosh about—"
+        },
+        {
+          "zh": "洛马克斯：（奸诈地）不过，你不是去当鼓手的，是吧。多利，你这家伙头脑清楚、够聪明；你肯定早就明白，救世军真有点像垃圾——",
+          "en": "LADY BRITOMART: Charles: if you must drivel, drivel like a grown-up man and not like a schoolboy."
+        },
+        {
+          "zh": "薄丽托玛太太：查尔斯，你要非得胡言乱语，至少也要表现得像个成人，别跟个学生似的。",
+          "en": "LOMAX: (out of countenance) Well, drivel is drivel, don't you know, whatever a man's age."
+        },
+        {
+          "zh": "洛马克斯：（局促不安）哎哟，胡言乱语就是胡言乱语嘛，任何年龄都会啊。",
+          "en": "LADY BRITOMART: In good society in England, Charles, men drivel at all ages by repeating silly formulas with an air of wisdom. Schoolboys make their own formulas out of slang, like you. When they reach your age, and get political private secretaryships and things of that sort, they drop slang and get their formulas out of The Spectator or The Times. You had better confine yourself to The Times. You will find that there is a certain amount of tosh about The Times; but at least its language is reputable."
+        },
+        {
+          "zh": "薄丽托玛太太：查尔斯，在英格兰的上流社会，各个年龄段的男人都会胡言乱语，可他们使用的是无聊的规范用语，表现得也很智慧。而学生呢，却只会用粗陋的俚语胡说八道，就跟你一样。当他们到了你的年龄，成为了某位政要的私人秘书或类似的职位，他们就把俚语给丢掉了，说的也全都是《观察者报》或《泰晤士报》里的规范用语。你最好也学着点，看看《泰晤士报》。你会发觉，《泰晤士报》也有点神叨叨的，然而至少它的语言还是值得称赞的。",
+          "en": "LOMAX: (overwhelmed) You are so awfully strong-minded, Lady Brit—"
+        },
+        {
+          "zh": "洛马克斯：（不知所措）您不愧是有主见啊，薄丽托玛太太——",
+          "en": "LADY BRITOMART: Rubbish! (Morrison comes in.) What is it?"
+        },
+        {
+          "zh": "薄丽托玛太太：废话！（莫里森走进来。）有事？",
+          "en": "MORRISON: If you please, my lady, Mr Undershaft has just drove up to the door."
+        },
+        {
+          "zh": "莫里森：太太，回您的话，安德谢夫先生驾车前来，刚刚抵达门口。",
+          "en": "LADY BRITOMART: Well, let him in. (Morrison hesitates.) What's the matter with you?"
+        },
+        {
+          "zh": "薄丽托玛太太：好吧，让他进来。（莫里森犹豫着。）你怎么回事？",
+          "en": "MORRISON: Shall I announce him, my lady; or is he at home here, so to speak, my lady?"
+        },
+        {
+          "zh": "莫里森：太太，我应该通报他的光临呢，还是，怎么说呢，通报他回家来了？",
+          "en": "LADY BRITOMART: Announce him."
+        },
+        {
+          "zh": "薄丽托玛太太：通报他的光临。",
+          "en": "MORRISON: Thank you, my lady. You won't mind my asking, I hope. The occasion is in a manner of speaking new to me."
+        },
+        {
+          "zh": "莫里森：谢谢，太太。但愿您别介意我这样问。这种场合，可以说，我还是第一次碰到呢。",
+          "en": "LADY BRITOMART: Quite right. Go and let him in."
+        },
+        {
+          "zh": "薄丽托玛太太：做得不错。去请他进来吧。",
+          "en": "MORRISON: Thank you, my lady. (He withdraws.)"
+        },
+        {
+          "zh": "莫里森：谢谢，太太。（他退出。）",
+          "en": "LADY BRITOMART: Children: go and get ready. (Sarah and Barbara go upstairs for their out-of-door wrap.) Charles: go and tell Stephen to come down here in five minutes: you will find him in the drawing room. (Charles goes.) Adolphus: tell them to send round the carriage in about fifteen minutes. (Adolphus goes.)"
+        },
+        {
+          "zh": "薄丽托玛太太：孩子们，快去准备吧。（萨拉和巴巴拉上楼拿户外穿的大衣。）查尔斯，去告诉斯蒂芬，五分钟后到楼下来，你去客厅找他吧。（查尔斯离开。）阿道弗斯，告诉他们，大概一刻钟后派马车过来。（阿道弗斯离开。）",
+          "en": "MORRISON: (at the door) Mr Undershaft."
+        },
+        {
+          "zh": "莫里森：（在门边）安德谢夫先生到。",
+          "en": "(Undershaft comes in. Morrison goes out.)"
+        },
+        {
+          "zh": "（安德谢夫走进来。莫里森退出。）",
+          "en": "UNDERSHAFT: Alone! How fortunate!"
+        },
+        {
+          "zh": "安德谢夫：你一个人！我多幸运啊！",
+          "en": "LADY BRITOMART: (rising) Don't be sentimental, Andrew. Sit down. (She sits on the settee: he sits beside her, on her left. She comes to the point before he has time to breathe.) Sarah must have 800 pounds a year until Charles Lomax comes into his property. Barbara will need more, and need it permanently, because Adolphus hasn't any property."
+        },
+        {
+          "zh": "薄丽托玛太太：（起身）不要煽情了，安德鲁。坐下。（她在长沙发上坐下；安德鲁在她的左手边，也坐下。还不等他喘过气来，她就直截了当地说。）查尔斯·洛马克斯继承财产前，萨拉每年得有八百英镑。巴巴拉需要更多，还是长期的，因为阿道弗斯没有一点财产。",
+          "en": "UNDERSHAFT: (resignedly) Yes, my dear: I will see to it. Anything else? for yourself, for instance?"
+        },
+        {
+          "zh": "安德谢夫：（顺从地）明白，亲爱的，我会留心的。别的呢？比如，为你自己？",
+          "en": "LADY BRITOMART: I want to talk to you about Stephen."
+        },
+        {
+          "zh": "薄丽托玛太太：我想跟你谈的，是斯蒂芬。",
+          "en": "UNDERSHAFT: (rather wearily) Don't, my dear. Stephen doesn't interest me."
+        },
+        {
+          "zh": "安德谢夫：（很厌倦地）别，亲爱的。斯蒂芬可激发不了我的兴趣。",
+          "en": "LADY BRITOMART: He does interest me. He is our son."
+        },
+        {
+          "zh": "薄丽托玛太太：但我有兴趣。他是我们的儿子。",
+          "en": "UNDERSHAFT: Do you really think so? He has induced us to bring him into the world; but he chose his parents very incongruously, I think. I see nothing of myself in him, and less of you."
+        },
+        {
+          "zh": "安德谢夫：你真这么想？是他让我们把他带到这个世界来的；不过我看，他选择我们做父母并不合适。我在他身上一点都看不到自己的影子，也看不到你的。",
+          "en": "LADY BRITOMART: Andrew: Stephen is an excellent son, and a most steady, capable, highminded young man. YOU are simply trying to find an excuse for disinheriting him."
+        },
+        {
+          "zh": "薄丽托玛太太：安德鲁，斯蒂芬是个出色的儿子，也是个稳重、能干，思想高尚的年轻人。而你呢，不过是想寻找借口来剥夺他的继承权。",
+          "en": "UNDERSHAFT: My dear Biddy: the Undershaft tradition disinherits him. It would be dishonest of me to leave the cannon foundry to my son."
+        },
+        {
+          "zh": "安德谢夫：我亲爱的薄丽，是安德谢夫的传统剥夺了他的继承权。我如果把军火厂留给我的儿子，那就是欺骗。",
+          "en": "LADY BRITOMART: It would be most unnatural and improper of you to leave it to anyone else, Andrew. Do you suppose this wicked and immoral tradition can be kept up for ever? Do you pretend that Stephen could not carry on the foundry just as well as all the other sons of the big business houses?"
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "第三幕",
+        "（次日午饭后，薄丽托玛太太正在威尔顿新月区住宅的书房中写着什么。萨拉坐在窗口的扶手椅上，看着书。巴巴拉身着平常的衣服，面容惨淡，坐在长沙发上沉思着。查尔斯·洛马克斯走了进来。来到躺椅与写字桌中间时，他才发现虽然巴巴拉衣着入时，但情绪却很低落。）",
+        "洛马克斯：你不穿制服了！",
+        "（巴巴拉一言不发，脸上却掠过一丝痛苦的神情。）",
+        "薄丽托玛太太：（低声警告他）查尔斯！",
+        "洛马克斯：（非常关心，同情地挨着巴巴拉在长沙发坐下）实在太抱歉了，巴巴拉。你知道啊，我在尽力帮助你，比如说为你拉手风琴什么的。（郑重地）不过，我一直都看得真切，从某种程度上说，救世军还真是有些胡诌。就像英国国教所主张的——",
+        "薄丽托玛太太：查尔斯，够了。聊点与你的智商相符的话题吧。",
+        "洛马克斯：但是英国国教肯定与我们大家的水平都相符吧。",
+        "巴巴拉：（紧握着他的手）查理，谢谢你的同情。好了，去跟萨拉呆会儿吧。",
+        "洛马克斯：（起身，走向萨拉身边）今天如何啊，我的小宝贝儿？",
+        "萨拉：巴巴拉，请你不要吩咐洛马克斯做这做那的。他老是言听计从，让做什么就做什么。查理，我们今天下午准备到圣安德鲁佩里维尔的工厂去。",
+        "洛马克斯：什么厂？",
+        "萨拉：军火厂。",
+        "洛马克斯：什么！你们老爸的厂！",
+        "萨拉：是的。",
+        "洛马克斯：噢，我明白了！",
+        "（库森斯进来了，身体情况欠佳。看见巴巴拉没穿制服，很显然也大吃了一惊。）",
+        "巴巴拉：今天一个上午我都盼着你来，多利。难道你想不到？",
+        "库森斯：（在她身旁坐下）抱歉。我才吃完早饭。",
+        "萨拉：但我们刚都吃完午饭了。",
+        "巴巴拉：你又一整晚没睡好？",
+        "库森斯：没有，我昨晚过得很愉快，事实上，我还从没经历过这样难忘的夜晚。",
+        "巴巴拉：那个集会？",
+        "库森斯：不是，是集会以后。",
+        "薄丽托玛太太：大会之后，你该回家睡觉才是。你做什么了？",
+        "库森斯：饮酒。",
+        "薄丽托玛太太：（同时）阿道弗斯！萨拉（同时）多利！巴巴拉（同时）多利！洛马克斯（同时）噢，真的！",
+        "薄丽托玛太太：我请问，你饮的什么酒？",
+        "库森斯：一种最烈性的西班牙勃艮第红葡萄酒，保证没有添加任何酒精，也就是所谓的节制饮酒。其实它本身就有很丰富的天然酒精，任何添加成分都是多余。",
+        "巴巴拉：多利，你是在说笑吧？",
+        "库森斯：（有耐性地）没有，和我一起度过这愉快夜晚的人，就是这个家名义上的主人，仅此而已。",
+        "薄丽托玛太太：安德鲁让你酗酒！",
+        "库森斯：没有，他只供应酒而已。把我灌醉的，应该是希腊酒神才对。（对巴巴拉）我告诉过你，我被附体了。",
+        "薄丽托玛太太：你还没清醒吧。立即回家睡觉去。",
+        "库森斯：我以前从未斗胆指责过您，太太，不过，您怎么会嫁给这个黑暗王子呢？",
+        "薄丽托玛太太：要说嫁给他，总比与他一起喝得酩酊大醉更情有可原吧。顺便提一下，这可是安德鲁的一项新才艺。他过去可从不饮酒啊。",
+        "库森斯：他现在也不喝。他不过是坐在那里，就把我的道德基础彻底摧毁，还击垮了我的信念，然后还收买了我的灵魂。他很关心你，巴巴拉。对我来说，这就是他的危险之处。",
+        "巴巴拉：多利，这两者一点关系都没有。有些大爱与梦想，比家庭所包含的东西更重要。这你懂吧，对不对？",
+        "库森斯：当然，这是我们达成的共识。我明白。我也坚守。他只能暂时嘲弄我，除非他可以从更神圣的高度来征服我；不过就算他再强大，也不能把我彻底掌握。",
+        "巴巴拉：那就坚持下去，必定会有好结果。好吧，告诉我，昨天举行的集会怎么样？",
+        "库森斯：这次集会太让人吃惊了。贝恩斯太太情绪激动，差点没死过去。珍妮·希尔歇斯底里地，完全失控了。而黑暗王子演奏他的长号，简直发狂了；那声音极其刺耳，如同地狱发出的狂笑。此情此景，竟然有一百一十七个人进行了忏悔。他们出于最感人的真诚和感激之情，为包杰祈祷，也为那位捐出五千英镑的无名人士而祈祷。你父亲还不愿透露自己的名字哩。",
+        "洛马克斯：老爷子这样做，还真够意思。多数人都想借此大作宣传呢。",
+        "库森斯：他说，如果他说出姓名，所有慈善机构都会对他怀恨在心的，就像战场上的风筝一样。",
+        "薄丽托玛太太：这才像安德鲁说的话。他每做一件正经事，都要为之找一个不正经的理由来。",
+        "库森斯：他让我相信，我这一生都在打着正当的名号做不正当的事。",
+        "薄丽托玛太太：阿道弗斯，既然巴巴拉离开了救世军，你最好也退出吧。我不想让你在大街上敲锣打鼓了。",
+        "库森斯：薄丽托玛太太，我早就遵从您的命令了。",
+        "巴巴拉：多利，你真的是诚心诚意加入救世军的吗？要是你没遇到我，你还会加入吗？",
+        "库森斯：（不老实地）那个——呃——怎么说呢，也许吧，作为一个宗教收集者——",
+        "洛马克斯：（奸诈地）不过，你不是去当鼓手的，是吧。多利，你这家伙头脑清楚、够聪明；你肯定早就明白，救世军真有点像垃圾——",
+        "薄丽托玛太太：查尔斯，你要非得胡言乱语，至少也要表现得像个成人，别跟个学生似的。",
+        "洛马克斯：（局促不安）哎哟，胡言乱语就是胡言乱语嘛，任何年龄都会啊。",
+        "薄丽托玛太太：查尔斯，在英格兰的上流社会，各个年龄段的男人都会胡言乱语，可他们使用的是无聊的规范用语，表现得也很智慧。而学生呢，却只会用粗陋的俚语胡说八道，就跟你一样。当他们到了你的年龄，成为了某位政要的私人秘书或类似的职位，他们就把俚语给丢掉了，说的也全都是《观察者报》或《泰晤士报》里的规范用语。你最好也学着点，看看《泰晤士报》。你会发觉，《泰晤士报》也有点神叨叨的，然而至少它的语言还是值得称赞的。",
+        "洛马克斯：（不知所措）您不愧是有主见啊，薄丽托玛太太——",
+        "薄丽托玛太太：废话！（莫里森走进来。）有事？",
+        "莫里森：太太，回您的话，安德谢夫先生驾车前来，刚刚抵达门口。",
+        "薄丽托玛太太：好吧，让他进来。（莫里森犹豫着。）你怎么回事？",
+        "莫里森：太太，我应该通报他的光临呢，还是，怎么说呢，通报他回家来了？",
+        "薄丽托玛太太：通报他的光临。",
+        "莫里森：谢谢，太太。但愿您别介意我这样问。这种场合，可以说，我还是第一次碰到呢。",
+        "薄丽托玛太太：做得不错。去请他进来吧。",
+        "莫里森：谢谢，太太。（他退出。）",
+        "薄丽托玛太太：孩子们，快去准备吧。（萨拉和巴巴拉上楼拿户外穿的大衣。）查尔斯，去告诉斯蒂芬，五分钟后到楼下来，你去客厅找他吧。（查尔斯离开。）阿道弗斯，告诉他们，大概一刻钟后派马车过来。（阿道弗斯离开。）",
+        "莫里森：（在门边）安德谢夫先生到。",
+        "（安德谢夫走进来。莫里森退出。）",
+        "安德谢夫：你一个人！我多幸运啊！",
+        "薄丽托玛太太：（起身）不要煽情了，安德鲁。坐下。（她在长沙发上坐下；安德鲁在她的左手边，也坐下。还不等他喘过气来，她就直截了当地说。）查尔斯·洛马克斯继承财产前，萨拉每年得有八百英镑。巴巴拉需要更多，还是长期的，因为阿道弗斯没有一点财产。",
+        "安德谢夫：（顺从地）明白，亲爱的，我会留心的。别的呢？比如，为你自己？",
+        "薄丽托玛太太：我想跟你谈的，是斯蒂芬。",
+        "安德谢夫：（很厌倦地）别，亲爱的。斯蒂芬可激发不了我的兴趣。",
+        "薄丽托玛太太：但我有兴趣。他是我们的儿子。",
+        "安德谢夫：你真这么想？是他让我们把他带到这个世界来的；不过我看，他选择我们做父母并不合适。我在他身上一点都看不到自己的影子，也看不到你的。",
+        "薄丽托玛太太：安德鲁，斯蒂芬是个出色的儿子，也是个稳重、能干，思想高尚的年轻人。而你呢，不过是想寻找借口来剥夺他的继承权。",
+        "安德谢夫：我亲爱的薄丽，是安德谢夫的传统剥夺了他的继承权。我如果把军火厂留给我的儿子，那就是欺骗。"
+      ],
+      "en_paragraphs": [
+        "ACT III",
+        "(Next day after lunch Lady Britomart is writing in the library in Wilton Crescent. Sarah is reading in the armchair near the window. Barbara, in ordinary dresss, pale and brooding, is on the settee. Charley Lomax enters. Coming forward between the settee and the writing table, he starts on seeing Barbara fashionably attired and in low spirits.)",
+        "LOMAX: You've left off your uniform!",
+        "(Barbara says nothing; but an expression of pain passes over her face.)",
+        "LADY BRITOMART: (warning him in low tones to be careful) Charles!",
+        "LOMAX: (much concerned, sitting down sympathetically on the settee beside Barbara) I'm awfully sorry, Barbara. You know I helped you all I could with the concertina and so forth. (Momentously) Still, I have never shut my eyes to the fact that there is a certain amount of tosh about the Salvation Army. Now the claims of the Church of England—",
+        "LADY BRITOMART: That's enough, Charles. Speak of something suited to your mental capacity.",
+        "LOMAX: But surely the Church of England is suited to all our capacities.",
+        "BARBARA: (pressing his hand) Thank you for your sympathy, Cholly. Now go and spoon with Sarah.",
+        "LOMAX: (rising and going to Sarah) How is my ownest today?",
+        "SARAH: I wish you wouldn't tell Cholly to do things, Barbara. He always comes straight and does them. Cholly: we're going to the works at Perivale St. Andrews this afternoon.",
+        "LOMAX: What works?",
+        "SARAH: The cannon works.",
+        "LOMAX: What! Your governor's shop!",
+        "SARAH: Yes.",
+        "LOMAX: Oh I say!",
+        "(Cusins enters in poor condition. He also starts visibly when he sees Barbara without her uniform.)",
+        "BARBARA: I expected you this morning, Dolly. Didn't you guess that?",
+        "CUSINS: (sitting down beside her) I'm sorry. I have only just breakfasted.",
+        "SARAH: But we've just finished lunch.",
+        "BARBARA: Have you had one of your bad nights?",
+        "CUSINS: No: I had rather a good night: in fact, one of the most remarkable nights I have ever passed.",
+        "BARBARA: The meeting?",
+        "CUSINS: No: after the meeting.",
+        "LADY BRITOMART: You should have gone to bed after the meeting. What were you doing?",
+        "CUSINS: Drinking.",
+        "LADY BRITOMART: (Adolphus! SARAH (Dolly! BARBARA. (Dolly! LOMAX. (Oh I say!",
+        "LADY BRITOMART: What were you drinking, may I ask?",
+        "CUSINS: A most devilish kind of Spanish burgundy, warranted free from added alcohol: a Temperance burgundy in fact. Its richness in natural alcohol made any addition superfluous.",
+        "BARBARA: Are you joking, Dolly?",
+        "CUSINS: (patiently) No. I have been making a night of it with the nominal head of this household: that is all.",
+        "LADY BRITOMART: Andrew made you drunk!",
+        "CUSINS: No: he only provided the wine. I think it was Dionysos who made me drunk. (To Barbara) I told you I was possessed.",
+        "LADY BRITOMART: You're not sober yet. Go home to bed at once.",
+        "CUSINS: I have never before ventured to reproach you, Lady Brit; but how could you marry the Prince of Darkness?",
+        "LADY BRITOMART: It was much more excusable to marry him than to get drunk with him. That is a new accomplishment of Andrew's, by the way. He usen't to drink.",
+        "CUSINS: He doesn't now. He only sat there and completed the wreck of my moral basis, the rout of my convictions, the purchase of my soul. He cares for you, Barbara. That is what makes him so dangerous to me.",
+        "BARBARA: That has nothing to do with it, Dolly. There are larger loves and diviner dreams than the fireside ones. You know that, don't you?",
+        "CUSINS: Yes: that is our understanding. I know it. I hold to it. Unless he can win me on that holier ground he may amuse me for a while; but he can get no deeper hold, strong as he is.",
+        "BARBARA: Keep to that; and the end will be right. Now tell me what happened at the meeting?",
+        "CUSINS: It was an amazing meeting. Mrs Baines almost died of emotion. Jenny Hill went stark mad with hysteria. The Prince of Darkness played his trombone like a madman: its brazen roarings were like the laughter of the damned. 117 conversions took place then and there. They prayed with the most touching sincerity and gratitude for Bodger, and for the anonymous donor of the 5000 pounds. Your father would not let his name be given.",
+        "LOMAX: That was rather fine of the old man, you know. Most chaps would have wanted the advertisement.",
+        "CUSINS: He said all the charitable institutions would be down on him like kites on a battle field if he gave his name.",
+        "LADY BRITOMART: That's Andrew all over. He never does a proper thing without giving an improper reason for it.",
+        "CUSINS: He convinced me that I have all my life been doing improper things for proper reasons.",
+        "LADY BRITOMART: Adolphus: now that Barbara has left the Salvation Army, you had better leave it too. I will not have you playing that drum in the streets.",
+        "CUSINS: Your orders are already obeyed, Lady Brit.",
+        "BARBARA: Dolly: were you ever really in earnest about it? Would you have joined if you had never seen me?",
+        "CUSINS: (disingenuously) Well—er—well, possibly, as a collector of religions—",
+        "LOMAX: (cunningly) Not as a drummer, though, you know. You are a very clearheaded brainy chap, Dolly; and it must have been apparent to you that there is a certain amount of tosh about—",
+        "LADY BRITOMART: Charles: if you must drivel, drivel like a grown-up man and not like a schoolboy.",
+        "LOMAX: (out of countenance) Well, drivel is drivel, don't you know, whatever a man's age.",
+        "LADY BRITOMART: In good society in England, Charles, men drivel at all ages by repeating silly formulas with an air of wisdom. Schoolboys make their own formulas out of slang, like you. When they reach your age, and get political private secretaryships and things of that sort, they drop slang and get their formulas out of The Spectator or The Times. You had better confine yourself to The Times. You will find that there is a certain amount of tosh about The Times; but at least its language is reputable.",
+        "LOMAX: (overwhelmed) You are so awfully strong-minded, Lady Brit—",
+        "LADY BRITOMART: Rubbish! (Morrison comes in.) What is it?",
+        "MORRISON: If you please, my lady, Mr Undershaft has just drove up to the door.",
+        "LADY BRITOMART: Well, let him in. (Morrison hesitates.) What's the matter with you?",
+        "MORRISON: Shall I announce him, my lady; or is he at home here, so to speak, my lady?",
+        "LADY BRITOMART: Announce him.",
+        "MORRISON: Thank you, my lady. You won't mind my asking, I hope. The occasion is in a manner of speaking new to me.",
+        "LADY BRITOMART: Quite right. Go and let him in.",
+        "MORRISON: Thank you, my lady. (He withdraws.)",
+        "LADY BRITOMART: Children: go and get ready. (Sarah and Barbara go upstairs for their out-of-door wrap.) Charles: go and tell Stephen to come down here in five minutes: you will find him in the drawing room. (Charles goes.) Adolphus: tell them to send round the carriage in about fifteen minutes. (Adolphus goes.)",
+        "MORRISON: (at the door) Mr Undershaft.",
+        "(Undershaft comes in. Morrison goes out.)",
+        "UNDERSHAFT: Alone! How fortunate!",
+        "LADY BRITOMART: (rising) Don't be sentimental, Andrew. Sit down. (She sits on the settee: he sits beside her, on her left. She comes to the point before he has time to breathe.) Sarah must have 800 pounds a year until Charles Lomax comes into his property. Barbara will need more, and need it permanently, because Adolphus hasn't any property.",
+        "UNDERSHAFT: (resignedly) Yes, my dear: I will see to it. Anything else? for yourself, for instance?",
+        "LADY BRITOMART: I want to talk to you about Stephen.",
+        "UNDERSHAFT: (rather wearily) Don't, my dear. Stephen doesn't interest me.",
+        "LADY BRITOMART: He does interest me. He is our son.",
+        "UNDERSHAFT: Do you really think so? He has induced us to bring him into the world; but he chose his parents very incongruously, I think. I see nothing of myself in him, and less of you.",
+        "LADY BRITOMART: Andrew: Stephen is an excellent son, and a most steady, capable, highminded young man. YOU are simply trying to find an excuse for disinheriting him.",
+        "UNDERSHAFT: My dear Biddy: the Undershaft tradition disinherits him. It would be dishonest of me to leave the cannon foundry to my son.",
+        "LADY BRITOMART: It would be most unnatural and improper of you to leave it to anyone else, Andrew. Do you suppose this wicked and immoral tradition can be kept up for ever? Do you pretend that Stephen could not carry on the foundry just as well as all the other sons of the big business houses?"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "书名页",
-    "巴巴拉少校",
-    "乔治·萧伯纳（爱尔兰） 著"
-  ],
-  "en_paragraphs": [
-    "George Bernard Shaw",
-    "Major Barbara",
-    "北京 Beijing"
-  ],
-  "zh_text": "书名页\n\n巴巴拉少校\n\n乔治·萧伯纳（爱尔兰） 著",
-  "en_text": "George Bernard Shaw\n\nMajor Barbara\n\n北京 Beijing"
+  ]
 }

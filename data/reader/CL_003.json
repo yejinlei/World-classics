@@ -4,51 +4,856 @@
   "title_en": "面纱",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第01章",
-      "en": "# Chapter_02"
+      "chapter_idx": 1,
+      "title_zh": "前言",
+      "title_en": "PREFACE",
+      "pairs": [
+        {
+          "zh": "# 前言",
+          "en": "# PREFACE"
+        },
+        {
+          "zh": "前言",
+          "en": "PREFACE"
+        },
+        {
+          "zh": "这个故事受到了但丁诗歌的启发，诗行[1]如下：",
+          "en": "This story was suggested by the lines of Dante that run as follows:"
+        },
+        {
+          "zh": "“喂，等你重返人间，",
+          "en": "Deh, quando tu sarai tomato al mondo,"
+        },
+        {
+          "zh": "在漫长的旅途中得以歇息，”",
+          "en": "E riposato della lunga via,"
+        },
+        {
+          "zh": "第三个精灵接着第二个精灵说道，",
+          "en": "Seguito il terzo spirito al secondo,"
+        },
+        {
+          "zh": "“请记住我，我就是皮娅[2]。",
+          "en": "Ricorditi di me, che son la Pia:"
+        },
+        {
+          "zh": "锡耶纳[3]养育了我，而马雷马[4]却毁了我，",
+          "en": "Siena mi fè; disfecemi Maremma:"
+        },
+        {
+          "zh": "那个娶了我的人，知道这事，",
+          "en": "Salsi colui, che, innanellata pria"
+        },
+        {
+          "zh": "他把宝石戒指戴上我的手指。”",
+          "en": "Disposando m'avea con la sua gemma."
+        },
+        {
+          "zh": "我当时是圣托马斯医学院的学生，刚满二十岁，复活节正好有六周的假期。于是，我提着装着衣服的格莱斯顿式旅行提包，口袋里带着二十英镑就出发了。我去了热那亚和比萨，然后又去了佛罗伦萨。在佛罗伦萨的劳拉街[5]上我租了间小屋，从房间的窗户能看见大教堂可爱的圆屋顶。房主是个寡妇，有一个女儿，她接受食宿全包（经过好一阵激烈的讨价还价之后达成的）、每天四个里拉的租金这一条件。恐怕她也赚不了什么钱，因为我的饭量巨大，可以轻而易举地把小山般的几盘意大利通心粉一扫而光。她在托斯卡纳小山上有一块葡萄园，在我的记忆中，她用自己种植的葡萄酿成的基安蒂红葡萄酒是我在意大利喝过的最棒的葡萄酒了。寡妇的女儿每天给我上一节意大利语课，在我看来，她虽说已经过了豆蔻年华，但我想不会超过二十六岁。她曾经历过不幸，未婚夫是个军官，在阿比西尼亚[6]遇难，而她此后便守身如玉。不难理解，在她母亲（她是个丰满的、灰头发、生性快乐的夫人，在亲爱的上帝看到合适的机会之前，她是不打算去见他的）去世后，艾尔斯丽娅肯定会投身宗教，对于做修女，艾尔斯丽娅怀着快乐的心情在期盼着。她很爱笑，我们在午餐和晚餐的时候，都很开心，但是她一给我上起课来，就变得严肃起来了。每当我犯傻或者精神不集中的时候，她就会用黑色的尺子猛地敲打我的指关节。被像小孩子般地对待，按理我应该感到气愤，但是一想到我曾在书中读到过的对那种老派小学教师的描述，我就忍不住哈哈大笑起来。",
+          "en": "“Pray, when you are returned to the world, and rested from the long journey,” followed the third spirit on the second, “remember me, who am Pia. Siena made me, Maremma unmade me: this he knows who after betrothal espoused me with his ring.”"
+        },
+        {
+          "zh": "我的日子过得忙忙碌碌。每一天都是先从翻译几页易卜生戏剧开始，这样做是为了使我的写作技巧更加纯熟，在写对话时能更加轻松自如。然后，我手里拿着本罗斯金[7]的著作去探究佛罗伦萨的风物。按照书中的指导，我对乔托钟楼[8]和吉贝尔蒂[9]设计建造的各种青铜门佩服得五体投地。而且，我对乌菲齐美术馆[10]内波提切利[11]的作品表现出了适当的热情，而因为那时我也有着年轻人惯有的偏激，对这位大师不欣赏的作品也不屑一顾。在午餐过后，我会上意大利语课，然后再出一次家门，去参观各式各样的教堂，一边沿着亚诺河溜达，一边做着白日梦。吃完晚饭，我又会出门去寻找刺激，但我是如此单纯，或者至少是如此羞怯，总而言之，我回到家里时和踏出家门时一样纯洁。虽然房东太太已经给了我钥匙，但她听到我进屋并把门闩上后，会如释重负地松一口气，因为她总是怕我忘了闩门。回到自己的房间，我又开始精读圭尔甫派和吉伯林派[12]斗争的历史。但我会很辛酸地意识到，浪漫主义时期的作家们是不会像我这样做的，我怀疑他们中任何一个人是否能像我一样，在意大利用二十英镑度过六周时间。我过得清醒而勤勉，也很喜欢这种生活。",
+          "en": "I was a student at St. Thomas's Hospital and the Easter vacation gave me six weeks to myself. With my clothes in a gladstone bag and twenty pounds in my pocket I set out. I was twenty. I went to Genoa and Pisa and then to Florence. Here I took a room in the via Laura, from the window of which I could see the lovely dome of the Cathedral, in the apartment of a widow lady, with a daughter, who offered me board and lodging (after a good deal of haggling) for four lire a day. I am afraid that she did not make a very good thing out of it, since my appetite was enormous, and I could devour a mountain of macaroni without inconvenience. She had a vineyard in the Tuscan hills, and my recollection is that the Chianti she got from it was the best I have ever drunk in Italy. Her daughter gave me an Italian lesson every day. She seemed to me then of mature age, but I do not suppose that she was more than twenty-six. She had had trouble. Her betrothed, an officer, had been killed in Abyssinia and she was consecrated to virginity. It was an understood thing that on her mother's death (a buxom, gray-haired, jovial lady who did not mean to die a day before the dear Lord saw fit) Ersilia would enter religion. But she looked forward to this with cheerfulness. She loved a good laugh. We were very gay at luncheon and dinner, but she took her lessons seriously, and when I was stupid or inattentive rapped me over the knuckles with a black ruler. I should have been indignant at being treated like a child if it had not reminded me of the old-fashioned pedagogues I had read of in books and so made me laugh."
+        },
+        {
+          "zh": "我已经读过《地狱篇》了（我借助了翻译本，但碰到生词我还是很认真地查字典），所以艾尔斯丽娅便从《炼狱篇》教起。当我们进行到上文我引用到的那几句诗行时，她告诉我皮娅是锡耶纳的一位贵妇，她的丈夫怀疑她与人通奸，但考虑到她的家庭出身，不敢直接处死她，便把她带到了马雷马的城堡里，以为沼泽地里的毒气会让她丧命，他对自己的这个计谋深信不疑。但是，她过了很长时间都没死，他有些不耐烦了，把她从窗户扔了出去。我真的不知道艾尔斯丽娅是从哪儿听到的这个故事，据我所知，但丁不会把故事描写得这样详细，但是出于某种原因，这个故事激发了我的想象力。我在脑海中反复酝酿，很多年来，我时不时地会沉思默想它两三天，过去还常常在心底重复这诗行：锡耶纳养育了我，而马雷马却毁了我。然而，它只是我构思的众多题材中的一个而已，有很长一段时间，我都把它忘了。当然，我把它当成一个现代故事了，但无法想象在当今世界上，哪里才是这个故事发生的合理背景。直到我在中国做了一次漫长的旅行，我终于发现了这样一个背景。",
+          "en": "I lived laborious days. I started each one by translating a few pages of one of Ibsen's plays so that I might acquire mastery of technique and ease in writing dialogue; then, with Ruskin in my hand, I examined the sights of Florence. I admired according to instructions the tower of Giotto and the bronze doors of Ghiberti. I was properly enthusiastic over the Botticellis in the Uffizi and I turned the scornful shoulder of extreme youth on what the master disapproved of. After luncheon I had my Italian lesson and then going out once more I visited the churches and wandered day-dreaming along the Arno. When dinner was done I went out to look for adventure, but such was my innocence, or at least my shyness, I always came home as virtuous as I had gone out. The Signora, though she had given me a key, sighed with relief when she heard me come in and bolt the door, for she was always afraid I should forget to do this, and I returned to my perusal of the history of the Guelphs and Ghibellines. I was bitterly conscious that not thus behaved the writers of the romantic era, though I doubt whether any of them managed to spend six weeks in Italy on twenty pounds, and I much enjoyed my sober and industrious life."
+        },
+        {
+          "zh": "我觉得这部长篇小说可能是我所有作品中唯一一部从故事本身而不是从人物开始的小说，而解释人物和情节之间的关系比较困难，你不能凭空去想象一个人物，在你想象他的时候，你要把他放到某种情景之下，想象他正在做着某事，这样一来，关于这个人物和至少他的主要行动的想象才是同步一致的。但是，这一次我先构思了故事情节，然后选择合适人物来配合故事情节的逐步展开。这些人物是以我在不同环境中早已熟知的人为原型塑造出来的。",
+          "en": "I had already read the Inferno (with the help of a translation, but conscientiously looking out in a dictionary the words I did not know), so with Ersilia started on the Purgatorio. When we came to the passage I have quoted above she told me that Pia was a gentlewoman of Siena whose husband, suspecting her of adultery and afraid on account of her family to put her to death, took her down to his castle in the Maremma the noxious vapors of which he was confident would do the trick; but she took so long to die that he grew impatient and had her thrown out of the window. I do not know where Ersilia learnt all this, the note in my own Dante was less circumstantial, but the story for some reason caught my imagination. I turned it over in my mind and for many years from time to time would brood over it for two or three days. I used to repeat to myself the line: Siena mi fè; disfecemi Maremma. But it was one among many subjects that occupied my fancy and for long periods I forgot it. Of course I saw it as a modern story, and I could not think of a setting in the world of to-day in which such events might plausibly happen. It was not till I made a long journey in China that I found this."
+        },
+        {
+          "zh": "这本书让我碰到了一名作家可能会遇到的困难与麻烦，我最初把我的主人公叫作雷恩，一个普普通通的名字。但是好像在香港，有那么几个人的名字也叫雷恩。他们提起了诉讼，连载我小说的杂志的老板不得不赔付了二百五十英镑才了结了此事。所以，我把主人公的名字改为了费恩。可随后，殖民地大臣助理觉得自己受到了诽谤，威胁要开始启动司法程序了。我感到很吃惊，因为在英国，我们可以把首相搬上舞台，或者把他作为小说中的人物。坎特伯雷大主教、大法官，以及其他位高权重的人都会面不改色心不跳。可令我感到奇怪的是这位无足轻重的，随时就得拍屁股走人的芝麻官竟然会认为小说是针对他的，但是为了避免麻烦，我还是把香港改成了一个虚构的殖民地——清延[13]。当此事发生的时候，本书已经出版，因此只能被召回。某些已经收到此书的精明的书评家，以这样或那样的借口拒绝退还此书，这些书就此产生了书志学上的价值，我觉得存世的大约有六十本，都被收藏家用高价买去了。",
+          "en": "I think this is the only novel I have written in which I started from a story rather than from a character. It is difficult to explain the relation between character and plot. You cannot very well think of a character in the void; the moment you think of him, you think of him in some situation, doing something; so that the character and at least his principle action seem to be the result of a simultaneous act of the imagination. But in this case the characters were chosen to fit the story I gradually evolved; they were constructed from persons I had long known in different circumstances."
+        },
+        {
+          "zh": "[1]出自但丁《神曲》第二部分“炼狱篇”诗歌。",
+          "en": "I had with this book some of the difficulties that are apt to befall an author. I had originally called my hero and heroine Lane, a common enough name, but it appeared that there were people of that name in Hong Kong. They brought an action, which the proprietors of the magazine in which my novel was serialized, settled for two hundred and fifty pounds, and I changed the name to Fane. Then the Assistant Colonial Secretary, thinking himself libeled, threatened to institute proceedings. I was surprised, since in England we can put a Prime Minister on the stage or use him as the character of a novel, an Archbishop of Canterbury or a Lord Chancellor, and the tenants of these exalted offices do not turn a hair. It seemed to me strange that the temporary occupant of so insignificant a post should think himself aimed at, but in order to save trouble I changed Hong Kong to an imaginary colony of Tching-Yen1[1]. The book had already been published when the incident arose and was recalled. A certain number of astute reviewers who had received it did not on one pretext and another return their copies. These have now acquired a bibliographical value, I think there are about sixty of them in existence, and are bought by collectors at a high price."
+        },
+        {
+          "zh": "[2]皮娅，出生在锡耶纳城，其夫奈罗怀疑其出轨，将其杀死在马雷马。",
+          "en": "[1]Tching-Yen has now been replaced by Hong Kong."
+        },
+        {
+          "zh": "[3]锡耶纳是意大利的城市名。",
+          "en": ""
+        },
+        {
+          "zh": "[4]马雷马，位于意大利托斯卡纳地区，以沼泽地闻名。",
+          "en": ""
+        },
+        {
+          "zh": "[5]原文为via Laura，意大利语via是街道的意思。",
+          "en": ""
+        },
+        {
+          "zh": "[6]即现今的埃塞俄比亚。",
+          "en": ""
+        },
+        {
+          "zh": "[7]约翰·罗斯金（1819—1900），英国作家和美术评论家，还是建筑、意大利文艺复兴史方面的专家。",
+          "en": ""
+        },
+        {
+          "zh": "[8]佛罗伦萨主教堂的乔托钟楼是该城的著名景观，为哥特式建筑。该钟楼的设计者不是别人，正是意大利文艺复兴初期一位与诗人但丁同时代的大壁画家乔托，故又名乔托钟楼。",
+          "en": ""
+        },
+        {
+          "zh": "[9]洛伦佐·吉贝尔蒂（1378—1455），文艺复兴早期佛罗伦萨雕塑家，从哥特式美术向文艺复兴美术过渡时期的代表人物。",
+          "en": ""
+        },
+        {
+          "zh": "[10]世界著名绘画艺术博物馆，在意大利佛罗伦萨市乌菲齐宫内。",
+          "en": ""
+        },
+        {
+          "zh": "[11]桑德罗·波提切利（1445—1510），十五世纪末佛罗伦萨著名画家，欧洲文艺复兴早期佛罗伦萨画派的最后一位画家。",
+          "en": ""
+        },
+        {
+          "zh": "[12]中世纪意大利的两个宗教派别，彼此之间相互争斗。",
+          "en": ""
+        },
+        {
+          "zh": "[13]清延现在又改回了“香港”。——作者注",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 前言",
+        "前言",
+        "这个故事受到了但丁诗歌的启发，诗行[1]如下：",
+        "“喂，等你重返人间，",
+        "在漫长的旅途中得以歇息，”",
+        "第三个精灵接着第二个精灵说道，",
+        "“请记住我，我就是皮娅[2]。",
+        "锡耶纳[3]养育了我，而马雷马[4]却毁了我，",
+        "那个娶了我的人，知道这事，",
+        "他把宝石戒指戴上我的手指。”",
+        "我当时是圣托马斯医学院的学生，刚满二十岁，复活节正好有六周的假期。于是，我提着装着衣服的格莱斯顿式旅行提包，口袋里带着二十英镑就出发了。我去了热那亚和比萨，然后又去了佛罗伦萨。在佛罗伦萨的劳拉街[5]上我租了间小屋，从房间的窗户能看见大教堂可爱的圆屋顶。房主是个寡妇，有一个女儿，她接受食宿全包（经过好一阵激烈的讨价还价之后达成的）、每天四个里拉的租金这一条件。恐怕她也赚不了什么钱，因为我的饭量巨大，可以轻而易举地把小山般的几盘意大利通心粉一扫而光。她在托斯卡纳小山上有一块葡萄园，在我的记忆中，她用自己种植的葡萄酿成的基安蒂红葡萄酒是我在意大利喝过的最棒的葡萄酒了。寡妇的女儿每天给我上一节意大利语课，在我看来，她虽说已经过了豆蔻年华，但我想不会超过二十六岁。她曾经历过不幸，未婚夫是个军官，在阿比西尼亚[6]遇难，而她此后便守身如玉。不难理解，在她母亲（她是个丰满的、灰头发、生性快乐的夫人，在亲爱的上帝看到合适的机会之前，她是不打算去见他的）去世后，艾尔斯丽娅肯定会投身宗教，对于做修女，艾尔斯丽娅怀着快乐的心情在期盼着。她很爱笑，我们在午餐和晚餐的时候，都很开心，但是她一给我上起课来，就变得严肃起来了。每当我犯傻或者精神不集中的时候，她就会用黑色的尺子猛地敲打我的指关节。被像小孩子般地对待，按理我应该感到气愤，但是一想到我曾在书中读到过的对那种老派小学教师的描述，我就忍不住哈哈大笑起来。",
+        "我的日子过得忙忙碌碌。每一天都是先从翻译几页易卜生戏剧开始，这样做是为了使我的写作技巧更加纯熟，在写对话时能更加轻松自如。然后，我手里拿着本罗斯金[7]的著作去探究佛罗伦萨的风物。按照书中的指导，我对乔托钟楼[8]和吉贝尔蒂[9]设计建造的各种青铜门佩服得五体投地。而且，我对乌菲齐美术馆[10]内波提切利[11]的作品表现出了适当的热情，而因为那时我也有着年轻人惯有的偏激，对这位大师不欣赏的作品也不屑一顾。在午餐过后，我会上意大利语课，然后再出一次家门，去参观各式各样的教堂，一边沿着亚诺河溜达，一边做着白日梦。吃完晚饭，我又会出门去寻找刺激，但我是如此单纯，或者至少是如此羞怯，总而言之，我回到家里时和踏出家门时一样纯洁。虽然房东太太已经给了我钥匙，但她听到我进屋并把门闩上后，会如释重负地松一口气，因为她总是怕我忘了闩门。回到自己的房间，我又开始精读圭尔甫派和吉伯林派[12]斗争的历史。但我会很辛酸地意识到，浪漫主义时期的作家们是不会像我这样做的，我怀疑他们中任何一个人是否能像我一样，在意大利用二十英镑度过六周时间。我过得清醒而勤勉，也很喜欢这种生活。",
+        "我已经读过《地狱篇》了（我借助了翻译本，但碰到生词我还是很认真地查字典），所以艾尔斯丽娅便从《炼狱篇》教起。当我们进行到上文我引用到的那几句诗行时，她告诉我皮娅是锡耶纳的一位贵妇，她的丈夫怀疑她与人通奸，但考虑到她的家庭出身，不敢直接处死她，便把她带到了马雷马的城堡里，以为沼泽地里的毒气会让她丧命，他对自己的这个计谋深信不疑。但是，她过了很长时间都没死，他有些不耐烦了，把她从窗户扔了出去。我真的不知道艾尔斯丽娅是从哪儿听到的这个故事，据我所知，但丁不会把故事描写得这样详细，但是出于某种原因，这个故事激发了我的想象力。我在脑海中反复酝酿，很多年来，我时不时地会沉思默想它两三天，过去还常常在心底重复这诗行：锡耶纳养育了我，而马雷马却毁了我。然而，它只是我构思的众多题材中的一个而已，有很长一段时间，我都把它忘了。当然，我把它当成一个现代故事了，但无法想象在当今世界上，哪里才是这个故事发生的合理背景。直到我在中国做了一次漫长的旅行，我终于发现了这样一个背景。",
+        "我觉得这部长篇小说可能是我所有作品中唯一一部从故事本身而不是从人物开始的小说，而解释人物和情节之间的关系比较困难，你不能凭空去想象一个人物，在你想象他的时候，你要把他放到某种情景之下，想象他正在做着某事，这样一来，关于这个人物和至少他的主要行动的想象才是同步一致的。但是，这一次我先构思了故事情节，然后选择合适人物来配合故事情节的逐步展开。这些人物是以我在不同环境中早已熟知的人为原型塑造出来的。",
+        "这本书让我碰到了一名作家可能会遇到的困难与麻烦，我最初把我的主人公叫作雷恩，一个普普通通的名字。但是好像在香港，有那么几个人的名字也叫雷恩。他们提起了诉讼，连载我小说的杂志的老板不得不赔付了二百五十英镑才了结了此事。所以，我把主人公的名字改为了费恩。可随后，殖民地大臣助理觉得自己受到了诽谤，威胁要开始启动司法程序了。我感到很吃惊，因为在英国，我们可以把首相搬上舞台，或者把他作为小说中的人物。坎特伯雷大主教、大法官，以及其他位高权重的人都会面不改色心不跳。可令我感到奇怪的是这位无足轻重的，随时就得拍屁股走人的芝麻官竟然会认为小说是针对他的，但是为了避免麻烦，我还是把香港改成了一个虚构的殖民地——清延[13]。当此事发生的时候，本书已经出版，因此只能被召回。某些已经收到此书的精明的书评家，以这样或那样的借口拒绝退还此书，这些书就此产生了书志学上的价值，我觉得存世的大约有六十本，都被收藏家用高价买去了。",
+        "[1]出自但丁《神曲》第二部分“炼狱篇”诗歌。",
+        "[2]皮娅，出生在锡耶纳城，其夫奈罗怀疑其出轨，将其杀死在马雷马。",
+        "[3]锡耶纳是意大利的城市名。",
+        "[4]马雷马，位于意大利托斯卡纳地区，以沼泽地闻名。",
+        "[5]原文为via Laura，意大利语via是街道的意思。",
+        "[6]即现今的埃塞俄比亚。",
+        "[7]约翰·罗斯金（1819—1900），英国作家和美术评论家，还是建筑、意大利文艺复兴史方面的专家。",
+        "[8]佛罗伦萨主教堂的乔托钟楼是该城的著名景观，为哥特式建筑。该钟楼的设计者不是别人，正是意大利文艺复兴初期一位与诗人但丁同时代的大壁画家乔托，故又名乔托钟楼。",
+        "[9]洛伦佐·吉贝尔蒂（1378—1455），文艺复兴早期佛罗伦萨雕塑家，从哥特式美术向文艺复兴美术过渡时期的代表人物。",
+        "[10]世界著名绘画艺术博物馆，在意大利佛罗伦萨市乌菲齐宫内。",
+        "[11]桑德罗·波提切利（1445—1510），十五世纪末佛罗伦萨著名画家，欧洲文艺复兴早期佛罗伦萨画派的最后一位画家。",
+        "[12]中世纪意大利的两个宗教派别，彼此之间相互争斗。",
+        "[13]清延现在又改回了“香港”。——作者注"
+      ],
+      "en_paragraphs": [
+        "# PREFACE",
+        "PREFACE",
+        "This story was suggested by the lines of Dante that run as follows:",
+        "Deh, quando tu sarai tomato al mondo,",
+        "E riposato della lunga via,",
+        "Seguito il terzo spirito al secondo,",
+        "Ricorditi di me, che son la Pia:",
+        "Siena mi fè; disfecemi Maremma:",
+        "Salsi colui, che, innanellata pria",
+        "Disposando m'avea con la sua gemma.",
+        "“Pray, when you are returned to the world, and rested from the long journey,” followed the third spirit on the second, “remember me, who am Pia. Siena made me, Maremma unmade me: this he knows who after betrothal espoused me with his ring.”",
+        "I was a student at St. Thomas's Hospital and the Easter vacation gave me six weeks to myself. With my clothes in a gladstone bag and twenty pounds in my pocket I set out. I was twenty. I went to Genoa and Pisa and then to Florence. Here I took a room in the via Laura, from the window of which I could see the lovely dome of the Cathedral, in the apartment of a widow lady, with a daughter, who offered me board and lodging (after a good deal of haggling) for four lire a day. I am afraid that she did not make a very good thing out of it, since my appetite was enormous, and I could devour a mountain of macaroni without inconvenience. She had a vineyard in the Tuscan hills, and my recollection is that the Chianti she got from it was the best I have ever drunk in Italy. Her daughter gave me an Italian lesson every day. She seemed to me then of mature age, but I do not suppose that she was more than twenty-six. She had had trouble. Her betrothed, an officer, had been killed in Abyssinia and she was consecrated to virginity. It was an understood thing that on her mother's death (a buxom, gray-haired, jovial lady who did not mean to die a day before the dear Lord saw fit) Ersilia would enter religion. But she looked forward to this with cheerfulness. She loved a good laugh. We were very gay at luncheon and dinner, but she took her lessons seriously, and when I was stupid or inattentive rapped me over the knuckles with a black ruler. I should have been indignant at being treated like a child if it had not reminded me of the old-fashioned pedagogues I had read of in books and so made me laugh.",
+        "I lived laborious days. I started each one by translating a few pages of one of Ibsen's plays so that I might acquire mastery of technique and ease in writing dialogue; then, with Ruskin in my hand, I examined the sights of Florence. I admired according to instructions the tower of Giotto and the bronze doors of Ghiberti. I was properly enthusiastic over the Botticellis in the Uffizi and I turned the scornful shoulder of extreme youth on what the master disapproved of. After luncheon I had my Italian lesson and then going out once more I visited the churches and wandered day-dreaming along the Arno. When dinner was done I went out to look for adventure, but such was my innocence, or at least my shyness, I always came home as virtuous as I had gone out. The Signora, though she had given me a key, sighed with relief when she heard me come in and bolt the door, for she was always afraid I should forget to do this, and I returned to my perusal of the history of the Guelphs and Ghibellines. I was bitterly conscious that not thus behaved the writers of the romantic era, though I doubt whether any of them managed to spend six weeks in Italy on twenty pounds, and I much enjoyed my sober and industrious life.",
+        "I had already read the Inferno (with the help of a translation, but conscientiously looking out in a dictionary the words I did not know), so with Ersilia started on the Purgatorio. When we came to the passage I have quoted above she told me that Pia was a gentlewoman of Siena whose husband, suspecting her of adultery and afraid on account of her family to put her to death, took her down to his castle in the Maremma the noxious vapors of which he was confident would do the trick; but she took so long to die that he grew impatient and had her thrown out of the window. I do not know where Ersilia learnt all this, the note in my own Dante was less circumstantial, but the story for some reason caught my imagination. I turned it over in my mind and for many years from time to time would brood over it for two or three days. I used to repeat to myself the line: Siena mi fè; disfecemi Maremma. But it was one among many subjects that occupied my fancy and for long periods I forgot it. Of course I saw it as a modern story, and I could not think of a setting in the world of to-day in which such events might plausibly happen. It was not till I made a long journey in China that I found this.",
+        "I think this is the only novel I have written in which I started from a story rather than from a character. It is difficult to explain the relation between character and plot. You cannot very well think of a character in the void; the moment you think of him, you think of him in some situation, doing something; so that the character and at least his principle action seem to be the result of a simultaneous act of the imagination. But in this case the characters were chosen to fit the story I gradually evolved; they were constructed from persons I had long known in different circumstances.",
+        "I had with this book some of the difficulties that are apt to befall an author. I had originally called my hero and heroine Lane, a common enough name, but it appeared that there were people of that name in Hong Kong. They brought an action, which the proprietors of the magazine in which my novel was serialized, settled for two hundred and fifty pounds, and I changed the name to Fane. Then the Assistant Colonial Secretary, thinking himself libeled, threatened to institute proceedings. I was surprised, since in England we can put a Prime Minister on the stage or use him as the character of a novel, an Archbishop of Canterbury or a Lord Chancellor, and the tenants of these exalted offices do not turn a hair. It seemed to me strange that the temporary occupant of so insignificant a post should think himself aimed at, but in order to save trouble I changed Hong Kong to an imaginary colony of Tching-Yen1[1]. The book had already been published when the incident arose and was recalled. A certain number of astute reviewers who had received it did not on one pretext and another return their copies. These have now acquired a bibliographical value, I think there are about sixty of them in existence, and are bought by collectors at a high price.",
+        "[1]Tching-Yen has now been replaced by Hong Kong."
+      ]
     },
     {
-      "zh": "书名页",
-      "en": "Titlepage"
+      "chapter_idx": 2,
+      "title_zh": "第一章",
+      "title_en": "1",
+      "pairs": [
+        {
+          "zh": "# 第一章",
+          "en": "# 1"
+        },
+        {
+          "zh": "第一章",
+          "en": "1"
+        },
+        {
+          "zh": "她发出一声惊叫。",
+          "en": "She gave a startled cry."
+        },
+        {
+          "zh": "“怎么了？”他问道。",
+          "en": "“What's the matter?” he asked."
+        },
+        {
+          "zh": "百叶窗早已拉下，他已经适应了房间里的黑暗，猛然看见她的脸由于恐惧而变得有些扭曲。",
+          "en": "Notwithstanding the darkness of the shuttered room he saw her face on a sudden distraught with terror."
+        },
+        {
+          "zh": "“刚才有人动了一下门。”",
+          "en": "“Some one just tried the door.”"
+        },
+        {
+          "zh": "“没事，也许是女仆，或者八成是哪个男仆。”",
+          "en": "“Well, perhaps it was the amah, or one of the boys.”"
+        },
+        {
+          "zh": "“这个时候他们是不会来的，他们都知道我在午饭后总是要睡一会儿的。”",
+          "en": "“They never come at this time. They know I always sleep after tiffin.”"
+        },
+        {
+          "zh": "“那还有可能会是谁呢？”",
+          "en": "“Who else could it be?”"
+        },
+        {
+          "zh": "“沃尔特。”她小声地说，嘴唇颤抖着。",
+          "en": "“Walter,” she whispered, her lips trembling."
+        },
+        {
+          "zh": "她指了指他的鞋。他努力地想把鞋穿上，但因为她的惊慌影响了他，他自己也开始紧张起来，笨手笨脚的，况且鞋子本身也有点儿紧，怎么也穿不进去。她不耐烦地轻叹了一口气，递给他一副鞋拔子，然后，自己慌忙地套上一件宽大的袍子，光着脚走到梳妆台前。她的头发已经剪短，在他系第二只鞋的鞋带之前，她已经用梳子把蓬乱的头发整理了一下，接着把他的外套递给他。",
+          "en": "She pointed to his shoes. He tried to put them on, but his nervousness, for her alarm was affecting him, made him clumsy, and besides, they were on the tight side. With a faint gasp of impatience she gave him a shoe horn. She slipped into a kimono and in her bare feet went over to her dressing-table. Her hair was shingled and with a comb she had repaired its disorder before he had laced his second shoe. She handed him his coat."
+        },
+        {
+          "zh": "“我怎么出去呀？”",
+          "en": "“How shall I get out?”"
+        },
+        {
+          "zh": "“你最好等一会儿。我出去看看，没事了你再出去。”",
+          "en": "“You'd better wait a bit. I'll look out and see that it's all right.”"
+        },
+        {
+          "zh": "“不太可能是沃尔特，在五点之前他不会离开实验室的。”",
+          "en": "“It can't possibly be Walter. He doesn't leave the laboratory till five.”"
+        },
+        {
+          "zh": "“那会是谁？”",
+          "en": "“Who is it then?”"
+        },
+        {
+          "zh": "他们又开始小声嘀咕起来，她全身发抖。他脑海里突然闪过一个念头，在紧急时刻，她总是惊慌失措，他不免对她生起气来。如果不安全，她为什么老是说没事呢？她屏住呼吸，抓住他的胳膊。他顺着她的目光看去，面前是几扇窗户，窗外是阳台，百叶窗已经拉上了，但他们分明看见白色陶瓷的球状把手在慢慢地转动。之前他们没有听见有人在阳台走动的脚步声，所以看到把手无声地转动感到惊恐万状。一分钟过去了，还是寂静无声。随后，他们又看到另一扇窗户上的白瓷圆把手也开始诡异地转动起来，以一种同刚才一样的鬼鬼祟祟、悄无声息、令人毛骨悚然的方式。这情景如此吓人，以致凯蒂的精神一下子崩溃了，张开嘴马上要惊呼起来。但是，他似乎意识到了她的下一步举动，迅速地用手捂住了她的嘴，她的惊叫声生生被他的手掌闷住了。",
+          "en": "They spoke in whispers now. She was quaking. It occurred to him that in an emergency she would lose her head and on a sudden he felt angry with her. If it wasn't safe why the devil had she said it was? She caught her breath and put her hand on his arm. He followed the direction of her glance. They stood facing the windows that led out on the verandah. They were shuttered and the shutters were bolted. They saw the white china knob of the handle slowly turn. They had heard no one walk along the verandah. It was terrifying to see that silent motion. A minute passed and there was no sound. Then, with the ghastliness of the supernatural, in the same stealthy, noiseless and horrifying manner, they saw the white china knob of the handle at the other window turn also. It was so frightening that Kitty, her nerves failing her, opened her mouth to scream; but, seeing what she was going to do, he swiftly put his hand over it and her cry was smothered in his fingers."
+        },
+        {
+          "zh": "还是一片寂静，她斜靠在他的身上，双腿筛糠似的抖个不停，他也担心她可能会晕倒，皱着眉头，咬紧牙关，把她搀扶到床边，让她坐了下来。她的脸色煞白，尽管他的脸已经晒成了古铜色，但此时也失去了血色。他站在她的旁边，眼睛着魔似的死死盯着那个圆形的瓷把手。他们都没有吭声，接着他看到她又要惊叫了。",
+          "en": "Silence. She leaned against him, her knees shaking, and he was afraid she would faint. Frowning, his jaw set, he carried her to the bed and sat her down upon it. She was as white as the sheet and notwithstanding his tan his cheeks were pale too. He stood by her side looking with fascinated gaze at the china knob. They did not speak. Then he saw that she was crying."
+        },
+        {
+          "zh": "“看在上帝的分儿上，别喊叫，”他气急败坏地小声说，“该来的终究会来，我们不得不豁出去了。”",
+          "en": "“For God's sake don't do that,” he whispered irritably. “If we're in for it we're in for it. We shall just have to brazen it out.”"
+        },
+        {
+          "zh": "她在摸索手帕，看出了她的心思，他把她的包递给了她。",
+          "en": "She looked for her handkerchief and knowing what she wanted he gave her her bag."
+        },
+        {
+          "zh": "“你的遮阳帽呢？”",
+          "en": "“Where's your topee?”"
+        },
+        {
+          "zh": "“我把它落在楼下了。”",
+          "en": "“I left it downstairs.”"
+        },
+        {
+          "zh": "“噢，我的上帝！”",
+          "en": "“Oh, my God!”"
+        },
+        {
+          "zh": "“我说，你必须打起点儿精神来，百分之百不会是沃尔特的，他怎么可能在这个钟点儿回来呢？他绝不会在大中午跑回家来，是吧？”",
+          "en": "“I say, you must pull yourself together. It's a hundred to one it wasn't Walter. Why on earth should he come back at this hour? He never does come home in the middle of the day, does he?”"
+        },
+        {
+          "zh": "“是的。”",
+          "en": "“Never.”"
+        },
+        {
+          "zh": "“我敢肯定那是某个女仆。”",
+          "en": "“I'll bet you anything you like it was amah.”"
+        },
+        {
+          "zh": "她冲着他淡淡地笑了一下，他那浑厚的、充满爱抚的声音让她镇定了许多，她拉起他的手，深情地紧握着。他给了她片刻时间让她慢慢地安静下来。",
+          "en": "She gave him the shadow of a smile. His rich, caressing voice reassured her and she took his hand and affectionately pressed it. He gave her a moment to collect herself."
+        },
+        {
+          "zh": "“你瞧，我们不能永远待在这儿呀，”他随后说道，“你觉得能走到阳台上去看看情况吗？”",
+          "en": "“Look here, we can't stay here for ever,” he said then. “Do you feel up to going out on the verandah and having a look?”"
+        },
+        {
+          "zh": "“我觉得我还站不起来。”",
+          "en": "“I don't think I can stand.”"
+        },
+        {
+          "zh": "“这儿有白兰地吗？”",
+          "en": "“Have you got any brandy in here?”"
+        },
+        {
+          "zh": "她摇了摇头。他眉头紧锁，脸色阴沉，心里又开始烦躁起来，他也不是很清楚接下来应该做些什么。突然，她更加紧张地攥着他的手。",
+          "en": "She shook her head. A frown for an instant darkened his brow, he was growing impatient, he did not quite know what to do. Suddenly she clutched his hand more tightly."
+        },
+        {
+          "zh": "“如果他正在外面等着该怎么办呀？”",
+          "en": "“Suppose he's waiting there?”"
+        },
+        {
+          "zh": "他从嘴角挤出一丝微笑，尽量使声音保持温柔，用一种不容置疑的口吻说服她，他自己很清楚用这种语气跟她说话所能达到的效果。",
+          "en": "He forced his lips to smile and his voice retained the gentle, persuasive tone the effect of which he was so fully conscious of."
+        },
+        {
+          "zh": "“那不太可能。振作点儿，凯蒂。怎么可能是你丈夫呢？假设他回来，在门厅里看见一顶陌生的遮阳帽，来到楼上发现你的房门紧锁，肯定会大喊大叫的。所以，一定是你的某个仆人，况且只有中国人才会那样拧把手。”",
+          "en": "“That's not very likely. Have a little pluck, Kitty. How can it possibly be your husband? If he'd come in and seen a strange topee in the hall and come upstairs and found your room locked, surely he would have made some sort of row. It must have been one of the servants. Only a Chinese would turn a handle in that way.”"
+        },
+        {
+          "zh": "她现在确实感觉回过神来了。",
+          "en": "She did feel more herself now."
+        },
+        {
+          "zh": "“即使是个女仆，也不大妙。”",
+          "en": "“It's not very pleasant even if it was only the amah.”"
+        },
+        {
+          "zh": "“我能摆平她，如果有必要，我会搬出上帝来吓唬她。虽然作为一名政府官员好处并不多，但是总能发挥点儿作用。”",
+          "en": "“She can be squared and if necessary I'll put the fear of God into her. There are not many advantages in being a government official, but you may as well get what you can out of it.”"
+        },
+        {
+          "zh": "他一定是对的。她站起身来，冲着他张开了双臂，他把她搂在了怀中，亲吻着她的双唇。在狂喜中夹杂着痛楚，她崇拜他。他松开了她，她走向了窗户，抽回了窗闩，把百叶窗打开了一道缝隙，向外观望。外面没有人，她又悄悄跑到阳台上，向她丈夫的更衣室里看了看，又望了望自己的起居室，两个房间都空无一人。她回到卧室，向他挥手示意。",
+          "en": "He must be right. She stood up and turning to him stretched out her arms: he took her in his and kissed her on the lips. It was such rapture that it was pain. She adored him. He released her and she went to the window. She slid back the bolt and opening the shutter a little looked out. There was not a soul. She slipped on to the verandah, looked into her husband's dressing-room and then into her own sitting-room. Both were empty. She went back to the bedroom and beckoned to him."
+        },
+        {
+          "zh": "“没有人。”",
+          "en": "“Nobody.”"
+        },
+        {
+          "zh": "“我觉得打开头就是我们看花了眼。”",
+          "en": "“I believe the whole thing was an optical delusion.”"
+        },
+        {
+          "zh": "“别笑，吓死我了。你先去我的起居室坐会儿，我得把长筒袜和鞋穿上。”",
+          "en": "“Don't laugh. I was terrified. Go into my sitting-room and sit down. I'll put on my stockings and some shoes.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章",
+        "第一章",
+        "她发出一声惊叫。",
+        "“怎么了？”他问道。",
+        "百叶窗早已拉下，他已经适应了房间里的黑暗，猛然看见她的脸由于恐惧而变得有些扭曲。",
+        "“刚才有人动了一下门。”",
+        "“没事，也许是女仆，或者八成是哪个男仆。”",
+        "“这个时候他们是不会来的，他们都知道我在午饭后总是要睡一会儿的。”",
+        "“那还有可能会是谁呢？”",
+        "“沃尔特。”她小声地说，嘴唇颤抖着。",
+        "她指了指他的鞋。他努力地想把鞋穿上，但因为她的惊慌影响了他，他自己也开始紧张起来，笨手笨脚的，况且鞋子本身也有点儿紧，怎么也穿不进去。她不耐烦地轻叹了一口气，递给他一副鞋拔子，然后，自己慌忙地套上一件宽大的袍子，光着脚走到梳妆台前。她的头发已经剪短，在他系第二只鞋的鞋带之前，她已经用梳子把蓬乱的头发整理了一下，接着把他的外套递给他。",
+        "“我怎么出去呀？”",
+        "“你最好等一会儿。我出去看看，没事了你再出去。”",
+        "“不太可能是沃尔特，在五点之前他不会离开实验室的。”",
+        "“那会是谁？”",
+        "他们又开始小声嘀咕起来，她全身发抖。他脑海里突然闪过一个念头，在紧急时刻，她总是惊慌失措，他不免对她生起气来。如果不安全，她为什么老是说没事呢？她屏住呼吸，抓住他的胳膊。他顺着她的目光看去，面前是几扇窗户，窗外是阳台，百叶窗已经拉上了，但他们分明看见白色陶瓷的球状把手在慢慢地转动。之前他们没有听见有人在阳台走动的脚步声，所以看到把手无声地转动感到惊恐万状。一分钟过去了，还是寂静无声。随后，他们又看到另一扇窗户上的白瓷圆把手也开始诡异地转动起来，以一种同刚才一样的鬼鬼祟祟、悄无声息、令人毛骨悚然的方式。这情景如此吓人，以致凯蒂的精神一下子崩溃了，张开嘴马上要惊呼起来。但是，他似乎意识到了她的下一步举动，迅速地用手捂住了她的嘴，她的惊叫声生生被他的手掌闷住了。",
+        "还是一片寂静，她斜靠在他的身上，双腿筛糠似的抖个不停，他也担心她可能会晕倒，皱着眉头，咬紧牙关，把她搀扶到床边，让她坐了下来。她的脸色煞白，尽管他的脸已经晒成了古铜色，但此时也失去了血色。他站在她的旁边，眼睛着魔似的死死盯着那个圆形的瓷把手。他们都没有吭声，接着他看到她又要惊叫了。",
+        "“看在上帝的分儿上，别喊叫，”他气急败坏地小声说，“该来的终究会来，我们不得不豁出去了。”",
+        "她在摸索手帕，看出了她的心思，他把她的包递给了她。",
+        "“你的遮阳帽呢？”",
+        "“我把它落在楼下了。”",
+        "“噢，我的上帝！”",
+        "“我说，你必须打起点儿精神来，百分之百不会是沃尔特的，他怎么可能在这个钟点儿回来呢？他绝不会在大中午跑回家来，是吧？”",
+        "“是的。”",
+        "“我敢肯定那是某个女仆。”",
+        "她冲着他淡淡地笑了一下，他那浑厚的、充满爱抚的声音让她镇定了许多，她拉起他的手，深情地紧握着。他给了她片刻时间让她慢慢地安静下来。",
+        "“你瞧，我们不能永远待在这儿呀，”他随后说道，“你觉得能走到阳台上去看看情况吗？”",
+        "“我觉得我还站不起来。”",
+        "“这儿有白兰地吗？”",
+        "她摇了摇头。他眉头紧锁，脸色阴沉，心里又开始烦躁起来，他也不是很清楚接下来应该做些什么。突然，她更加紧张地攥着他的手。",
+        "“如果他正在外面等着该怎么办呀？”",
+        "他从嘴角挤出一丝微笑，尽量使声音保持温柔，用一种不容置疑的口吻说服她，他自己很清楚用这种语气跟她说话所能达到的效果。",
+        "“那不太可能。振作点儿，凯蒂。怎么可能是你丈夫呢？假设他回来，在门厅里看见一顶陌生的遮阳帽，来到楼上发现你的房门紧锁，肯定会大喊大叫的。所以，一定是你的某个仆人，况且只有中国人才会那样拧把手。”",
+        "她现在确实感觉回过神来了。",
+        "“即使是个女仆，也不大妙。”",
+        "“我能摆平她，如果有必要，我会搬出上帝来吓唬她。虽然作为一名政府官员好处并不多，但是总能发挥点儿作用。”",
+        "他一定是对的。她站起身来，冲着他张开了双臂，他把她搂在了怀中，亲吻着她的双唇。在狂喜中夹杂着痛楚，她崇拜他。他松开了她，她走向了窗户，抽回了窗闩，把百叶窗打开了一道缝隙，向外观望。外面没有人，她又悄悄跑到阳台上，向她丈夫的更衣室里看了看，又望了望自己的起居室，两个房间都空无一人。她回到卧室，向他挥手示意。",
+        "“没有人。”",
+        "“我觉得打开头就是我们看花了眼。”",
+        "“别笑，吓死我了。你先去我的起居室坐会儿，我得把长筒袜和鞋穿上。”"
+      ],
+      "en_paragraphs": [
+        "# 1",
+        "1",
+        "She gave a startled cry.",
+        "“What's the matter?” he asked.",
+        "Notwithstanding the darkness of the shuttered room he saw her face on a sudden distraught with terror.",
+        "“Some one just tried the door.”",
+        "“Well, perhaps it was the amah, or one of the boys.”",
+        "“They never come at this time. They know I always sleep after tiffin.”",
+        "“Who else could it be?”",
+        "“Walter,” she whispered, her lips trembling.",
+        "She pointed to his shoes. He tried to put them on, but his nervousness, for her alarm was affecting him, made him clumsy, and besides, they were on the tight side. With a faint gasp of impatience she gave him a shoe horn. She slipped into a kimono and in her bare feet went over to her dressing-table. Her hair was shingled and with a comb she had repaired its disorder before he had laced his second shoe. She handed him his coat.",
+        "“How shall I get out?”",
+        "“You'd better wait a bit. I'll look out and see that it's all right.”",
+        "“It can't possibly be Walter. He doesn't leave the laboratory till five.”",
+        "“Who is it then?”",
+        "They spoke in whispers now. She was quaking. It occurred to him that in an emergency she would lose her head and on a sudden he felt angry with her. If it wasn't safe why the devil had she said it was? She caught her breath and put her hand on his arm. He followed the direction of her glance. They stood facing the windows that led out on the verandah. They were shuttered and the shutters were bolted. They saw the white china knob of the handle slowly turn. They had heard no one walk along the verandah. It was terrifying to see that silent motion. A minute passed and there was no sound. Then, with the ghastliness of the supernatural, in the same stealthy, noiseless and horrifying manner, they saw the white china knob of the handle at the other window turn also. It was so frightening that Kitty, her nerves failing her, opened her mouth to scream; but, seeing what she was going to do, he swiftly put his hand over it and her cry was smothered in his fingers.",
+        "Silence. She leaned against him, her knees shaking, and he was afraid she would faint. Frowning, his jaw set, he carried her to the bed and sat her down upon it. She was as white as the sheet and notwithstanding his tan his cheeks were pale too. He stood by her side looking with fascinated gaze at the china knob. They did not speak. Then he saw that she was crying.",
+        "“For God's sake don't do that,” he whispered irritably. “If we're in for it we're in for it. We shall just have to brazen it out.”",
+        "She looked for her handkerchief and knowing what she wanted he gave her her bag.",
+        "“Where's your topee?”",
+        "“I left it downstairs.”",
+        "“Oh, my God!”",
+        "“I say, you must pull yourself together. It's a hundred to one it wasn't Walter. Why on earth should he come back at this hour? He never does come home in the middle of the day, does he?”",
+        "“Never.”",
+        "“I'll bet you anything you like it was amah.”",
+        "She gave him the shadow of a smile. His rich, caressing voice reassured her and she took his hand and affectionately pressed it. He gave her a moment to collect herself.",
+        "“Look here, we can't stay here for ever,” he said then. “Do you feel up to going out on the verandah and having a look?”",
+        "“I don't think I can stand.”",
+        "“Have you got any brandy in here?”",
+        "She shook her head. A frown for an instant darkened his brow, he was growing impatient, he did not quite know what to do. Suddenly she clutched his hand more tightly.",
+        "“Suppose he's waiting there?”",
+        "He forced his lips to smile and his voice retained the gentle, persuasive tone the effect of which he was so fully conscious of.",
+        "“That's not very likely. Have a little pluck, Kitty. How can it possibly be your husband? If he'd come in and seen a strange topee in the hall and come upstairs and found your room locked, surely he would have made some sort of row. It must have been one of the servants. Only a Chinese would turn a handle in that way.”",
+        "She did feel more herself now.",
+        "“It's not very pleasant even if it was only the amah.”",
+        "“She can be squared and if necessary I'll put the fear of God into her. There are not many advantages in being a government official, but you may as well get what you can out of it.”",
+        "He must be right. She stood up and turning to him stretched out her arms: he took her in his and kissed her on the lips. It was such rapture that it was pain. She adored him. He released her and she went to the window. She slid back the bolt and opening the shutter a little looked out. There was not a soul. She slipped on to the verandah, looked into her husband's dressing-room and then into her own sitting-room. Both were empty. She went back to the bedroom and beckoned to him.",
+        "“Nobody.”",
+        "“I believe the whole thing was an optical delusion.”",
+        "“Don't laugh. I was terrified. Go into my sitting-room and sit down. I'll put on my stockings and some shoes.”"
+      ]
     },
     {
-      "zh": "双语译林",
-      "en": "THE PAINTED VEIL"
+      "chapter_idx": 3,
+      "title_zh": "第三章",
+      "title_en": "2",
+      "pairs": [
+        {
+          "zh": "# 第三章",
+          "en": "# 2"
+        },
+        {
+          "zh": "第三章",
+          "en": "2"
+        },
+        {
+          "zh": "她走出起居室来到阳台上，目送他离开。他向她挥了挥手，看着他的身影，她仍然有点儿激动。他已经四十一岁了，但身形轻盈，走路像个大男孩似的蹦蹦跳跳。",
+          "en": "He did as she bade and in five minutes she joined him. He was smoking a cigarette."
+        },
+        {
+          "zh": "阳台处于阴影当中了，她带着满足的爱，心也放松下来，反而觉得慵懒的感觉袭来。他们的这栋房子坐落在幸福山谷，在小山的一侧，住在山顶可能会更称心如意，但房价要贵得多，他们负担不起。她在阳台上逗留了一阵儿，但愣着神，似乎没有注意到蓝色的海洋和港口中拥挤的船只，满脑子想的只有她的情人。",
+          "en": "“I say, could I have a brandy and soda?”"
+        },
+        {
+          "zh": "当然，今天下午他们的所作所为是愚蠢的，但是如果他想要她，她又如何能做到小心谨慎？在午饭后，他以前也来过两三次，在一天正热的时候，没人会想到要出门，所以甚至仆人们也没看到他的到来和离开。在香港，他们幽会很困难，她不喜欢这座中国城市，每次走进位于维多利亚路上的那栋肮脏而狭小的楼房时，她总是非常紧张。这是个古董商店，也是他们经常幽会的地方，坐在里面的中国人盯着她，令人讨厌。她也不喜欢那个满脸堆笑的老头儿，他把她带到商店的后堂，然后爬上一段黑乎乎的楼梯，她被领进一间散发着霉味的房间，一张大木床紧靠着墙，让她不寒而栗。",
+          "en": "“Yes, I'll ring.”"
+        },
+        {
+          "zh": "“这也太脏了，不是吗？”当她第一次在那儿见查理时，她对他说道。",
+          "en": "“I don't think it would hurt you by the look of things.”"
+        },
+        {
+          "zh": "“你来了，这儿就不一样了。”他回答道。",
+          "en": "They waited in silence for the boy to answer. She gave the order."
+        },
+        {
+          "zh": "当然，他把她搂入怀中的那一刻，她忘了一切。",
+          "en": "“Ring up the laboratory and ask if Walter is there,” she said then. “They won't know your voice.”"
+        },
+        {
+          "zh": "哦，她是个有夫之妇，真是可恨，更可恨的是他们两个人都不是自由身。她不喜欢他的妻子，凯蒂漫无目的的思绪现在有那么一会儿落在了多萝西·汤森身上。叫多萝西这个名字可真是不怎么样！它是那么老气横秋，她至少三十八岁了，但是查理从不提她。当然，他也不在乎她，她让他烦得要死。但他是个绅士，丝毫没表现出嫌弃他妻子的样子。凯蒂充满感情又有些鄙夷地微笑着：这可真是他的做派，傻乎乎的老家伙，他可以对她不忠，但他又绝不会说出一个瞧不起她的字儿。多萝西是个高个子的女人，比凯蒂要高，既不胖也不瘦，淡褐色的头发很浓密。除了年龄还不算太大以外，她跟漂亮从不沾边。她的身材保持得很好，没有发福，蓝色的眼睛冷冷的，肤色让人没法看第二眼，脸颊上没有血色。但是她的穿着嘛，嗯，和她作为香港殖民地大臣助理妻子的身份还算匹配。想到这里，凯蒂笑了起来，还略微耸了耸肩。",
+          "en": "He took up the receiver and asked for the number. He inquired whether Dr. Fane was in. He put down the receiver."
+        },
+        {
+          "zh": "当然，没人会否认多萝西·汤森有一副动人的嗓音，她也是一位好母亲，查理总是提到这一点，也就是凯蒂的母亲所说的淑女。但是，凯蒂并不喜欢她，也不喜欢她随意的举止。和你在一起的时候，她会礼貌地招待你，请你喝茶或者留下来吃饭，但就是这种礼貌会让你感到恼火，因为你能感觉到她根本没把你放在心上。凯蒂心想，她什么都不在乎，只在乎她的孩子们。她的两个儿子在英国上学，明年她还会把跟着她的六岁大的儿子也送回英国。她的脸仿佛戴着面具，她会边微笑着，边用她甜美的声音和礼貌的态度谈论符合她身份的事情，但是显然缺乏热诚，使你产生距离感。她在香港有几个闺中密友，她们都特别喜欢她。凯蒂想搞清在汤森太太的眼中，是否她多少有点儿出身寒酸，想到这里，她不禁脸有点儿红了。但多萝西也不该有什么理由来端架子，虽说她的父亲曾经官至殖民地的总督，当然在位时确实很风光——当他走进房间时，每个人都会起立；当他走过人们的身旁乘车离开时，男人们都会脱下帽子致敬——但是还有什么比一个退了休的殖民地总督更不起眼的呢？多萝西的父亲现在靠退休金度日，住在伯爵广场地区的一栋小房子里。凯蒂的母亲并不常让她回家看看，如果她去了，她母亲反而觉得无聊透顶。凯蒂的父亲，伯纳德·贾斯汀是一位王室法律顾问，有朝一日成为一名法官是水到渠成的事，他们一家住在南肯辛顿富人区。",
+          "en": "“He hasn't been in since tiffin,” he told her. “Ask the boy whether he has been here.”"
+        },
+        {
+          "zh": "",
+          "en": "“I daren't. It'll look so funny if he has and I didn't see him.”"
+        },
+        {
+          "zh": "",
+          "en": "The boy brought the drinks and Townsend helped himself. When he offered her some she shook her head."
+        },
+        {
+          "zh": "",
+          "en": "“What's to be done if it was Walter?” she asked."
+        },
+        {
+          "zh": "",
+          "en": "“Perhaps he wouldn't care.”"
+        },
+        {
+          "zh": "",
+          "en": "“Walter?”"
+        },
+        {
+          "zh": "",
+          "en": "Her tone was incredulous."
+        },
+        {
+          "zh": "",
+          "en": "“It's always struck me he was rather shy. Some men can't bear scenes, you know. He's got sense enough to know that there's nothing to be gained by making a scandal. I don't believe for a minute it was Walter, but even if it was, my impression is that he'll do nothing. I think he'll ignore it.”"
+        },
+        {
+          "zh": "",
+          "en": "She reflected for a moment."
+        },
+        {
+          "zh": "",
+          "en": "“He's awfully in love with me.”"
+        },
+        {
+          "zh": "",
+          "en": "“Well, that's all to the good. You'll get round him.”"
+        },
+        {
+          "zh": "",
+          "en": "He gave her that charming smile of his which she had always found so irresistible. It was a slow smile which started in his clear blue eyes and travelled by perceptible degrees to his shapely mouth. He had small white even teeth. It was a very sensual smile and it made her heart melt in her body."
+        },
+        {
+          "zh": "",
+          "en": "“I don't very much care,” she said, with a flash of gaiety. “It was worth it.”"
+        },
+        {
+          "zh": "",
+          "en": "“It was my fault.”"
+        },
+        {
+          "zh": "",
+          "en": "“Why did you come? I was amazed to see you.”"
+        },
+        {
+          "zh": "",
+          "en": "“I couldn't resist it.”"
+        },
+        {
+          "zh": "",
+          "en": "“You dear.”"
+        },
+        {
+          "zh": "",
+          "en": "She leaned a little towards him, her dark and shining eyes gazing passionately into his, her mouth a little open with desire, and he put his arms round her. She abandoned herself with a sigh of ecstasy to their shelter."
+        },
+        {
+          "zh": "",
+          "en": "“You know you can always count on me.” he said."
+        },
+        {
+          "zh": "",
+          "en": "“I'm so happy with you. I wish I could make you as happy as you make me.”"
+        },
+        {
+          "zh": "",
+          "en": "“You're not frightened any more?”"
+        },
+        {
+          "zh": "",
+          "en": "“I hate Walter,” she answered."
+        },
+        {
+          "zh": "",
+          "en": "He did not quite know what to say to this, so he kissed her. Her face was very soft against his."
+        },
+        {
+          "zh": "",
+          "en": "But he took her wrist on which was a little gold watch and looked at the time."
+        },
+        {
+          "zh": "",
+          "en": "“Do you know what I must do now?”"
+        },
+        {
+          "zh": "",
+          "en": "“Bolt?” she smiled."
+        },
+        {
+          "zh": "",
+          "en": "He nodded. For one instant she clung to him more closely, but she felt his desire to go, and she released him."
+        },
+        {
+          "zh": "",
+          "en": "“It's shameful the way you neglect your work. Be off with you.”"
+        },
+        {
+          "zh": "",
+          "en": "He could never resist the temptation to flirt."
+        },
+        {
+          "zh": "",
+          "en": "“You seem in a devil of a hurry to get rid of me,” he said lightly."
+        },
+        {
+          "zh": "",
+          "en": "“You know that I hate to let you go.”"
+        },
+        {
+          "zh": "",
+          "en": "Her answer was low and deep and serious. He gave a flattered laugh."
+        },
+        {
+          "zh": "",
+          "en": "“Don't worry your pretty little head about our mysterious visitor. I'm quite sure it was the amah. And if there's any trouble I guarantee to get you out of it.”"
+        },
+        {
+          "zh": "",
+          "en": "“Have you had a lot of experience?”"
+        },
+        {
+          "zh": "",
+          "en": "His smile was amused and complacent."
+        },
+        {
+          "zh": "",
+          "en": "“No, but I flatter myself that I've got a head screwed on my shoulders.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章",
+        "第三章",
+        "她走出起居室来到阳台上，目送他离开。他向她挥了挥手，看着他的身影，她仍然有点儿激动。他已经四十一岁了，但身形轻盈，走路像个大男孩似的蹦蹦跳跳。",
+        "阳台处于阴影当中了，她带着满足的爱，心也放松下来，反而觉得慵懒的感觉袭来。他们的这栋房子坐落在幸福山谷，在小山的一侧，住在山顶可能会更称心如意，但房价要贵得多，他们负担不起。她在阳台上逗留了一阵儿，但愣着神，似乎没有注意到蓝色的海洋和港口中拥挤的船只，满脑子想的只有她的情人。",
+        "当然，今天下午他们的所作所为是愚蠢的，但是如果他想要她，她又如何能做到小心谨慎？在午饭后，他以前也来过两三次，在一天正热的时候，没人会想到要出门，所以甚至仆人们也没看到他的到来和离开。在香港，他们幽会很困难，她不喜欢这座中国城市，每次走进位于维多利亚路上的那栋肮脏而狭小的楼房时，她总是非常紧张。这是个古董商店，也是他们经常幽会的地方，坐在里面的中国人盯着她，令人讨厌。她也不喜欢那个满脸堆笑的老头儿，他把她带到商店的后堂，然后爬上一段黑乎乎的楼梯，她被领进一间散发着霉味的房间，一张大木床紧靠着墙，让她不寒而栗。",
+        "“这也太脏了，不是吗？”当她第一次在那儿见查理时，她对他说道。",
+        "“你来了，这儿就不一样了。”他回答道。",
+        "当然，他把她搂入怀中的那一刻，她忘了一切。",
+        "哦，她是个有夫之妇，真是可恨，更可恨的是他们两个人都不是自由身。她不喜欢他的妻子，凯蒂漫无目的的思绪现在有那么一会儿落在了多萝西·汤森身上。叫多萝西这个名字可真是不怎么样！它是那么老气横秋，她至少三十八岁了，但是查理从不提她。当然，他也不在乎她，她让他烦得要死。但他是个绅士，丝毫没表现出嫌弃他妻子的样子。凯蒂充满感情又有些鄙夷地微笑着：这可真是他的做派，傻乎乎的老家伙，他可以对她不忠，但他又绝不会说出一个瞧不起她的字儿。多萝西是个高个子的女人，比凯蒂要高，既不胖也不瘦，淡褐色的头发很浓密。除了年龄还不算太大以外，她跟漂亮从不沾边。她的身材保持得很好，没有发福，蓝色的眼睛冷冷的，肤色让人没法看第二眼，脸颊上没有血色。但是她的穿着嘛，嗯，和她作为香港殖民地大臣助理妻子的身份还算匹配。想到这里，凯蒂笑了起来，还略微耸了耸肩。",
+        "当然，没人会否认多萝西·汤森有一副动人的嗓音，她也是一位好母亲，查理总是提到这一点，也就是凯蒂的母亲所说的淑女。但是，凯蒂并不喜欢她，也不喜欢她随意的举止。和你在一起的时候，她会礼貌地招待你，请你喝茶或者留下来吃饭，但就是这种礼貌会让你感到恼火，因为你能感觉到她根本没把你放在心上。凯蒂心想，她什么都不在乎，只在乎她的孩子们。她的两个儿子在英国上学，明年她还会把跟着她的六岁大的儿子也送回英国。她的脸仿佛戴着面具，她会边微笑着，边用她甜美的声音和礼貌的态度谈论符合她身份的事情，但是显然缺乏热诚，使你产生距离感。她在香港有几个闺中密友，她们都特别喜欢她。凯蒂想搞清在汤森太太的眼中，是否她多少有点儿出身寒酸，想到这里，她不禁脸有点儿红了。但多萝西也不该有什么理由来端架子，虽说她的父亲曾经官至殖民地的总督，当然在位时确实很风光——当他走进房间时，每个人都会起立；当他走过人们的身旁乘车离开时，男人们都会脱下帽子致敬——但是还有什么比一个退了休的殖民地总督更不起眼的呢？多萝西的父亲现在靠退休金度日，住在伯爵广场地区的一栋小房子里。凯蒂的母亲并不常让她回家看看，如果她去了，她母亲反而觉得无聊透顶。凯蒂的父亲，伯纳德·贾斯汀是一位王室法律顾问，有朝一日成为一名法官是水到渠成的事，他们一家住在南肯辛顿富人区。"
+      ],
+      "en_paragraphs": [
+        "# 2",
+        "2",
+        "He did as she bade and in five minutes she joined him. He was smoking a cigarette.",
+        "“I say, could I have a brandy and soda?”",
+        "“Yes, I'll ring.”",
+        "“I don't think it would hurt you by the look of things.”",
+        "They waited in silence for the boy to answer. She gave the order.",
+        "“Ring up the laboratory and ask if Walter is there,” she said then. “They won't know your voice.”",
+        "He took up the receiver and asked for the number. He inquired whether Dr. Fane was in. He put down the receiver.",
+        "“He hasn't been in since tiffin,” he told her. “Ask the boy whether he has been here.”",
+        "“I daren't. It'll look so funny if he has and I didn't see him.”",
+        "The boy brought the drinks and Townsend helped himself. When he offered her some she shook her head.",
+        "“What's to be done if it was Walter?” she asked.",
+        "“Perhaps he wouldn't care.”",
+        "“Walter?”",
+        "Her tone was incredulous.",
+        "“It's always struck me he was rather shy. Some men can't bear scenes, you know. He's got sense enough to know that there's nothing to be gained by making a scandal. I don't believe for a minute it was Walter, but even if it was, my impression is that he'll do nothing. I think he'll ignore it.”",
+        "She reflected for a moment.",
+        "“He's awfully in love with me.”",
+        "“Well, that's all to the good. You'll get round him.”",
+        "He gave her that charming smile of his which she had always found so irresistible. It was a slow smile which started in his clear blue eyes and travelled by perceptible degrees to his shapely mouth. He had small white even teeth. It was a very sensual smile and it made her heart melt in her body.",
+        "“I don't very much care,” she said, with a flash of gaiety. “It was worth it.”",
+        "“It was my fault.”",
+        "“Why did you come? I was amazed to see you.”",
+        "“I couldn't resist it.”",
+        "“You dear.”",
+        "She leaned a little towards him, her dark and shining eyes gazing passionately into his, her mouth a little open with desire, and he put his arms round her. She abandoned herself with a sigh of ecstasy to their shelter.",
+        "“You know you can always count on me.” he said.",
+        "“I'm so happy with you. I wish I could make you as happy as you make me.”",
+        "“You're not frightened any more?”",
+        "“I hate Walter,” she answered.",
+        "He did not quite know what to say to this, so he kissed her. Her face was very soft against his.",
+        "But he took her wrist on which was a little gold watch and looked at the time.",
+        "“Do you know what I must do now?”",
+        "“Bolt?” she smiled.",
+        "He nodded. For one instant she clung to him more closely, but she felt his desire to go, and she released him.",
+        "“It's shameful the way you neglect your work. Be off with you.”",
+        "He could never resist the temptation to flirt.",
+        "“You seem in a devil of a hurry to get rid of me,” he said lightly.",
+        "“You know that I hate to let you go.”",
+        "Her answer was low and deep and serious. He gave a flattered laugh.",
+        "“Don't worry your pretty little head about our mysterious visitor. I'm quite sure it was the amah. And if there's any trouble I guarantee to get you out of it.”",
+        "“Have you had a lot of experience?”",
+        "His smile was amused and complacent.",
+        "“No, but I flatter myself that I've got a head screwed on my shoulders.”"
+      ]
     },
     {
-      "zh": "壹力文库",
-      "en": "W. Somerset Maugham"
+      "chapter_idx": 4,
+      "title_zh": "第四章",
+      "title_en": "3",
+      "pairs": [
+        {
+          "zh": "# 第四章",
+          "en": "# 3"
+        },
+        {
+          "zh": "第四章",
+          "en": "3"
+        },
+        {
+          "zh": "凯蒂婚后和丈夫来到了香港，却发现一时很难适应这里的社交场合，因为她的社交地位是由其丈夫的职业所决定的。当然每个人都对她很好，有那么两三个月他们夫妇几乎每天晚上都要参加聚会。在政府官邸出席晚宴时，总督对待她就像对待新娘子一般。但是她自己很快就明白了，作为一名政府雇用的细菌学家的妻子，其实大家并没把她太当回事，这让她很是郁闷。",
+          "en": "She went out on to the verandah and watched him leave the house. He waved his hand to her. It gave her a little thrill as she looked at him; he was forty-one, but he had the lithe figure and the springing step of a boy."
+        },
+        {
+          "zh": "“真是太荒唐了，”她对自己的丈夫说，“唉，这儿的人几乎没有人愿意来咱们家，如果来了待上五分钟都觉得麻烦。我母亲绝对不会愿意邀请他们到我们家来吃饭的。”",
+          "en": "The verandah was in shadow; and lazily, her heart at ease with satisfied love, she lingered. Their house stood in the Happey Valley, on the side of the hill, for they could not afford to live on the more eligible but expensive Peak. But her abstracted gaze scarcely noticed the blue sea and the crowded shipping in the harbour. She could think only of her lover."
+        },
+        {
+          "zh": "“你不必为这么点儿小事烦心。”他回答道，“真的无所谓。”",
+          "en": "Of course it was stupid to behave as they had done that afternoon, but if he wanted her how could she be prudent? He had come two or three times after tiffin, when in the heat of the day no one thought of stirring out, and not even the boys had seen him come and go. It was very difficult at Hong Kong. She hated the Chinese city and it made her nervous to go into the filthy little house off the Victoria Road in which they were in the habit of meeting. It was a curio dealer's; and the Chinese who were sitting about stared at her unpleasantly; she hated the ingratiating smile of the old man who took her to the back of the shop and then up a dark flight of stairs. The room into which he led her was frowsy and the large wooden bed against the wall made her shudder."
+        },
+        {
+          "zh": "“当然无所谓啦，这只能显得他们很愚蠢。过去在英国时，大家都争着来我们家吃饭，而在这儿，我们被当作垃圾，这也太滑稽了。”",
+          "en": "“This is dreadfully sordid, isn't it?” she said to Charlie the first time she met him there."
+        },
+        {
+          "zh": "“从社交的立场上看，科学家就是微不足道的。”他笑着回答道。",
+          "en": "“It was till you came in,” he answered,"
+        },
+        {
+          "zh": "她现在知道了这点，可当初嫁给他时，她还没明白这个道理。",
+          "en": "Of course the moment he took her in his arms she forgot everything."
+        },
+        {
+          "zh": "“我还不知道自己是被半岛东方邮轮公司的代理人带着去出席晚宴的，这确实让我感到好笑。”为了让她的话听上去不那么势利，她笑着说道。",
+          "en": "Oh, how hateful it was that she wasn't free, that they both weren't free! She didn't like his wife. Kitty's wandering thoughts dwelt now for a moment on Dorothy Townsend. How unfortunate to be called Dorothy! It dated you. She was thirty-eight at least. But Charlie never spoke of her. Of course he didn't care for her; she bored him to death. But he was a gentleman. Kitty smiled with affectionate irony: it was just like him, silly old thing; he might be unfaithful to her, but he would never allow a word in disparagement of her to cross his lips. She was a tallish woman, taller than Kitty, neither stout nor thin, with a good deal of pale brown hair; she could never have been pretty with anything but the prettiness of youth; her features were good enough without being remarkable and her blue eyes were cold. She had a skin that you would never look at twice and no color in her cheeks. And she dressed like--well, like what she was, the wife of the Assistant Colonial Secretary at Hong Kong. Kitty smiled and gave her shoulders a faint shrug."
+        },
+        {
+          "zh": "也许他听出了她故意显得轻松的话语中责备的含义，他拉起她的一只手，不好意思地放在自己的掌心里。",
+          "en": "Of course no one could deny that Dorothy Townsend had a pleasant voice. She was a wonderful mother, Charlie always said that of her, and she was what Kitty's mother called a gentlewoman. But Kitty did not like her. She did not like her casual manner; and the politeness with which she treated you when you went there, to tea or dinner, was exasperating because you could not but feel how little interest she took in you. The fact was, Kitty supposed, that she cared for nothing but her children: there were two boys at school in England, and another boy of six whom she was going to take home next year. Her face was a mask. She smiled and in her pleasant, well-mannered way said the things that were expected of her; but for all her cordiality held you at a distance. She had a few intimate friends in the Colony and they greatly admired her. Kitty wondered whether Mrs. Townsend thought her a little common. She flushed. After all there was no reason for her to put on airs. It was true that her father had been a Colonial Governor and of course it was very grand while it lasted--every one stood up when you entered a room and men took off their hats to you as you passed in your car--but what could be more insignificant than a Colonial Governor when he had retired? Dorothy Townsend's father lived on a pension in a small house at Earl's Court. Kitty's mother would think it a dreadful bore if she asked her to call. Kitty's father, Bernard Garstin, was a K.C. and there was no reason why he should not be made a judge one of these days. Anyhow they lived in South Kensington."
+        },
+        {
+          "zh": "“我真的很抱歉，亲爱的凯蒂，别郁闷了，好吗？”",
+          "en": ""
+        },
+        {
+          "zh": "“噢，我不会再胡思乱想了。”",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章",
+        "第四章",
+        "凯蒂婚后和丈夫来到了香港，却发现一时很难适应这里的社交场合，因为她的社交地位是由其丈夫的职业所决定的。当然每个人都对她很好，有那么两三个月他们夫妇几乎每天晚上都要参加聚会。在政府官邸出席晚宴时，总督对待她就像对待新娘子一般。但是她自己很快就明白了，作为一名政府雇用的细菌学家的妻子，其实大家并没把她太当回事，这让她很是郁闷。",
+        "“真是太荒唐了，”她对自己的丈夫说，“唉，这儿的人几乎没有人愿意来咱们家，如果来了待上五分钟都觉得麻烦。我母亲绝对不会愿意邀请他们到我们家来吃饭的。”",
+        "“你不必为这么点儿小事烦心。”他回答道，“真的无所谓。”",
+        "“当然无所谓啦，这只能显得他们很愚蠢。过去在英国时，大家都争着来我们家吃饭，而在这儿，我们被当作垃圾，这也太滑稽了。”",
+        "“从社交的立场上看，科学家就是微不足道的。”他笑着回答道。",
+        "她现在知道了这点，可当初嫁给他时，她还没明白这个道理。",
+        "“我还不知道自己是被半岛东方邮轮公司的代理人带着去出席晚宴的，这确实让我感到好笑。”为了让她的话听上去不那么势利，她笑着说道。",
+        "也许他听出了她故意显得轻松的话语中责备的含义，他拉起她的一只手，不好意思地放在自己的掌心里。",
+        "“我真的很抱歉，亲爱的凯蒂，别郁闷了，好吗？”",
+        "“噢，我不会再胡思乱想了。”"
+      ],
+      "en_paragraphs": [
+        "# 3",
+        "3",
+        "She went out on to the verandah and watched him leave the house. He waved his hand to her. It gave her a little thrill as she looked at him; he was forty-one, but he had the lithe figure and the springing step of a boy.",
+        "The verandah was in shadow; and lazily, her heart at ease with satisfied love, she lingered. Their house stood in the Happey Valley, on the side of the hill, for they could not afford to live on the more eligible but expensive Peak. But her abstracted gaze scarcely noticed the blue sea and the crowded shipping in the harbour. She could think only of her lover.",
+        "Of course it was stupid to behave as they had done that afternoon, but if he wanted her how could she be prudent? He had come two or three times after tiffin, when in the heat of the day no one thought of stirring out, and not even the boys had seen him come and go. It was very difficult at Hong Kong. She hated the Chinese city and it made her nervous to go into the filthy little house off the Victoria Road in which they were in the habit of meeting. It was a curio dealer's; and the Chinese who were sitting about stared at her unpleasantly; she hated the ingratiating smile of the old man who took her to the back of the shop and then up a dark flight of stairs. The room into which he led her was frowsy and the large wooden bed against the wall made her shudder.",
+        "“This is dreadfully sordid, isn't it?” she said to Charlie the first time she met him there.",
+        "“It was till you came in,” he answered,",
+        "Of course the moment he took her in his arms she forgot everything.",
+        "Oh, how hateful it was that she wasn't free, that they both weren't free! She didn't like his wife. Kitty's wandering thoughts dwelt now for a moment on Dorothy Townsend. How unfortunate to be called Dorothy! It dated you. She was thirty-eight at least. But Charlie never spoke of her. Of course he didn't care for her; she bored him to death. But he was a gentleman. Kitty smiled with affectionate irony: it was just like him, silly old thing; he might be unfaithful to her, but he would never allow a word in disparagement of her to cross his lips. She was a tallish woman, taller than Kitty, neither stout nor thin, with a good deal of pale brown hair; she could never have been pretty with anything but the prettiness of youth; her features were good enough without being remarkable and her blue eyes were cold. She had a skin that you would never look at twice and no color in her cheeks. And she dressed like--well, like what she was, the wife of the Assistant Colonial Secretary at Hong Kong. Kitty smiled and gave her shoulders a faint shrug.",
+        "Of course no one could deny that Dorothy Townsend had a pleasant voice. She was a wonderful mother, Charlie always said that of her, and she was what Kitty's mother called a gentlewoman. But Kitty did not like her. She did not like her casual manner; and the politeness with which she treated you when you went there, to tea or dinner, was exasperating because you could not but feel how little interest she took in you. The fact was, Kitty supposed, that she cared for nothing but her children: there were two boys at school in England, and another boy of six whom she was going to take home next year. Her face was a mask. She smiled and in her pleasant, well-mannered way said the things that were expected of her; but for all her cordiality held you at a distance. She had a few intimate friends in the Colony and they greatly admired her. Kitty wondered whether Mrs. Townsend thought her a little common. She flushed. After all there was no reason for her to put on airs. It was true that her father had been a Colonial Governor and of course it was very grand while it lasted--every one stood up when you entered a room and men took off their hats to you as you passed in your car--but what could be more insignificant than a Colonial Governor when he had retired? Dorothy Townsend's father lived on a pension in a small house at Earl's Court. Kitty's mother would think it a dreadful bore if she asked her to call. Kitty's father, Bernard Garstin, was a K.C. and there was no reason why he should not be made a judge one of these days. Anyhow they lived in South Kensington."
+      ]
     },
     {
-      "zh": "156",
-      "en": ""
-    },
-    {
-      "zh": "〔英国〕威廉·萨默塞特·毛姆 著",
-      "en": ""
-    },
-    {
-      "zh": "面纱",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第五章",
+      "title_en": "4",
+      "pairs": [
+        {
+          "zh": "# 第五章",
+          "en": "# 4"
+        },
+        {
+          "zh": "第五章",
+          "en": "4"
+        },
+        {
+          "zh": "下午的神秘人物不会是沃尔特的，一定是某个仆人，而且不管怎样他们也不会把它当回事的。这些中国仆人知道一切，但他们不会胡说八道的。",
+          "en": "Kitty, coming to Hong Kong on her marriage, had found it hard to reconcile herself to the fact that her social position was determined by her husband's occupation. Of course everyone had been very kind and for two or three months they had gone out to parties almost every night; when they dined at Government House the Governor took her in as a bride; but she had understood quickly that as the wife of the Government bacteriologist she was of no particular consequence. It made her angry."
+        },
+        {
+          "zh": "当她回想起白色的瓷把手慢慢转动的情景，她的心跳又开始加快了。他们下次一定不会冒这个险了，还是去古董店见面更安全些。看见她进去的人不会胡乱猜想，在那儿他们绝对安全。店主知道查理的身份，他不会傻到在殖民地大臣助理的背后嚼舌头，但是如果查理爱她，这些事又有什么关系呢？",
+          "en": "“It's too absurd,” she told her husband. “Why, there's hardly any one here that one would bother about for five minutes at home. Mother wouldn't dream of asking any of them to dine at our house.”"
+        },
+        {
+          "zh": "她从阳台转过身去，走回了起居室，一屁股坐到沙发上，伸出手想去拿一支香烟，突然看到一本书上放着一张便条。她把纸条打开，上面用铅笔写着：",
+          "en": "“You mustn't let it worry you,” he answered. “It doesn't really matter, you know.”"
+        },
+        {
+          "zh": "亲爱的凯蒂：",
+          "en": "“Of course it doesn't matter, it only shows how stupid they are, but it is rather funny when you think of all the people who used to come to our house at home that here we should be treated like dirt.”"
+        },
+        {
+          "zh": "这本书是你想看的。我正打算把它给你送来时，碰巧遇到了费恩博士，他说正好要路过自己家，他可以把书捎给你。",
+          "en": "“From a social standpoint the man of science does not exist,” he smiled."
+        },
+        {
+          "zh": "V. H．",
+          "en": "She knew that now, but she had not known it when she married him."
+        },
+        {
+          "zh": "她摇了摇铃，当男仆进来时，她着急地问他是谁把这本书放到这儿的，什么时候放的。",
+          "en": "“I don't know that it exactly amuses me to be taken in to dinner by the agent of the P. and O.,” she said, laughing in order that what she said might not seem snobbish."
+        },
+        {
+          "zh": "“是老爷带来的书，夫人，在午饭后。”他回答道。",
+          "en": "Perhaps he saw the reproach behind her lightness of manner, for he took her hand and shyly pressed it."
+        },
+        {
+          "zh": "那个人一定就是沃尔特了。她马上抄起了电话，拨通了殖民地大臣办公室的电话找查理，告诉他刚刚了解到的情况。有一段时间他没有说话。",
+          "en": "“I'm awfully sorry, Kitty dear, but don't let it vex you.”"
+        },
+        {
+          "zh": "“我该怎么办？”她问道。",
+          "en": "“Oh. I'm not going to let it do that.”"
+        },
+        {
+          "zh": "“我正跟人商量重要的事情，恐怕现在不能和你说话，我建议你先按兵不动。”",
+          "en": ""
+        },
+        {
+          "zh": "她放下了听筒，知道他不是一个人待着，但她对他的那些事有些不耐烦。",
+          "en": ""
+        },
+        {
+          "zh": "她又在一张书桌旁坐了下来，把脸埋在手掌里想把目前的状况好好捋一下。当然沃尔特可能只是认为她正在睡觉，她把门锁上也不是说不通。她设法回想他们是不是一直在说话，当然他们即使在说话也是压低了声音的。还有帽子，查理真可恨，把它落在了楼下。然而，再为此责怪他也没用，顺手一放也很正常，没有什么迹象表明沃尔特已经注意到了它。他可能回来得匆忙，只是放下了书和便条，就离开去办和他工作相关的事了。奇怪的是，他应该先推门，然后才去开那两扇窗户。如果他想到她睡着了，不太可能去打扰她的。她真是个大傻瓜！",
+          "en": ""
+        },
+        {
+          "zh": "她又开始发抖了，心里再一次感到了甜蜜的痛楚，每次她想到查理的时候，这种感觉总是在心头涌现，但她觉得值得。他说过会站到她的身边，如果事情到了不可收拾的地步，好吧……如果沃尔特要闹，就让他大闹一场吧。她拥有查理，她还在乎什么呢？或许让他知道最好不过了，自从她爱上查理以后，就根本不在乎沃尔特了，而且丈夫的殷勤已经使她烦恼和感到讨厌，她想和他彻底划清界限。她不知道他能找出什么证据，如果他指控她出轨，她会矢口否认，如果局面极度尴尬，她就不再抵赖，好吧，她会一股脑儿告诉他真相，让他自己看着办。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章",
+        "第五章",
+        "下午的神秘人物不会是沃尔特的，一定是某个仆人，而且不管怎样他们也不会把它当回事的。这些中国仆人知道一切，但他们不会胡说八道的。",
+        "当她回想起白色的瓷把手慢慢转动的情景，她的心跳又开始加快了。他们下次一定不会冒这个险了，还是去古董店见面更安全些。看见她进去的人不会胡乱猜想，在那儿他们绝对安全。店主知道查理的身份，他不会傻到在殖民地大臣助理的背后嚼舌头，但是如果查理爱她，这些事又有什么关系呢？",
+        "她从阳台转过身去，走回了起居室，一屁股坐到沙发上，伸出手想去拿一支香烟，突然看到一本书上放着一张便条。她把纸条打开，上面用铅笔写着：",
+        "亲爱的凯蒂：",
+        "这本书是你想看的。我正打算把它给你送来时，碰巧遇到了费恩博士，他说正好要路过自己家，他可以把书捎给你。",
+        "V. H．",
+        "她摇了摇铃，当男仆进来时，她着急地问他是谁把这本书放到这儿的，什么时候放的。",
+        "“是老爷带来的书，夫人，在午饭后。”他回答道。",
+        "那个人一定就是沃尔特了。她马上抄起了电话，拨通了殖民地大臣办公室的电话找查理，告诉他刚刚了解到的情况。有一段时间他没有说话。",
+        "“我该怎么办？”她问道。",
+        "“我正跟人商量重要的事情，恐怕现在不能和你说话，我建议你先按兵不动。”",
+        "她放下了听筒，知道他不是一个人待着，但她对他的那些事有些不耐烦。",
+        "她又在一张书桌旁坐了下来，把脸埋在手掌里想把目前的状况好好捋一下。当然沃尔特可能只是认为她正在睡觉，她把门锁上也不是说不通。她设法回想他们是不是一直在说话，当然他们即使在说话也是压低了声音的。还有帽子，查理真可恨，把它落在了楼下。然而，再为此责怪他也没用，顺手一放也很正常，没有什么迹象表明沃尔特已经注意到了它。他可能回来得匆忙，只是放下了书和便条，就离开去办和他工作相关的事了。奇怪的是，他应该先推门，然后才去开那两扇窗户。如果他想到她睡着了，不太可能去打扰她的。她真是个大傻瓜！",
+        "她又开始发抖了，心里再一次感到了甜蜜的痛楚，每次她想到查理的时候，这种感觉总是在心头涌现，但她觉得值得。他说过会站到她的身边，如果事情到了不可收拾的地步，好吧……如果沃尔特要闹，就让他大闹一场吧。她拥有查理，她还在乎什么呢？或许让他知道最好不过了，自从她爱上查理以后，就根本不在乎沃尔特了，而且丈夫的殷勤已经使她烦恼和感到讨厌，她想和他彻底划清界限。她不知道他能找出什么证据，如果他指控她出轨，她会矢口否认，如果局面极度尴尬，她就不再抵赖，好吧，她会一股脑儿告诉他真相，让他自己看着办。"
+      ],
+      "en_paragraphs": [
+        "# 4",
+        "4",
+        "Kitty, coming to Hong Kong on her marriage, had found it hard to reconcile herself to the fact that her social position was determined by her husband's occupation. Of course everyone had been very kind and for two or three months they had gone out to parties almost every night; when they dined at Government House the Governor took her in as a bride; but she had understood quickly that as the wife of the Government bacteriologist she was of no particular consequence. It made her angry.",
+        "“It's too absurd,” she told her husband. “Why, there's hardly any one here that one would bother about for five minutes at home. Mother wouldn't dream of asking any of them to dine at our house.”",
+        "“You mustn't let it worry you,” he answered. “It doesn't really matter, you know.”",
+        "“Of course it doesn't matter, it only shows how stupid they are, but it is rather funny when you think of all the people who used to come to our house at home that here we should be treated like dirt.”",
+        "“From a social standpoint the man of science does not exist,” he smiled.",
+        "She knew that now, but she had not known it when she married him.",
+        "“I don't know that it exactly amuses me to be taken in to dinner by the agent of the P. and O.,” she said, laughing in order that what she said might not seem snobbish.",
+        "Perhaps he saw the reproach behind her lightness of manner, for he took her hand and shyly pressed it.",
+        "“I'm awfully sorry, Kitty dear, but don't let it vex you.”",
+        "“Oh. I'm not going to let it do that.”"
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第01章",
-    "书名页",
-    "双语译林",
-    "壹力文库",
-    "156",
-    "〔英国〕威廉·萨默塞特·毛姆 著",
-    "面纱"
-  ],
-  "en_paragraphs": [
-    "# Chapter_02",
-    "Titlepage",
-    "THE PAINTED VEIL",
-    "W. Somerset Maugham"
-  ],
-  "zh_text": "# 第01章\n\n书名页\n\n双语译林\n\n壹力文库\n\n156\n\n〔英国〕威廉·萨默塞特·毛姆 著\n\n面纱",
-  "en_text": "# Chapter_02\n\nTitlepage\n\nTHE PAINTED VEIL\n\nW. Somerset Maugham"
+  ]
 }

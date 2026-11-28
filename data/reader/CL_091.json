@@ -4,95 +4,1652 @@
   "title_en": "小鹿斑比",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "pairs": [
+  "total_chapters": 5,
+  "chapters": [
     {
-      "zh": "# 第一章",
-      "en": "# Chapter_01"
+      "chapter_idx": 1,
+      "title_zh": "第一章",
+      "title_en": "CHAPTER I",
+      "pairs": [
+        {
+          "zh": "# 第一章",
+          "en": "# CHAPTER I"
+        },
+        {
+          "zh": "第一章",
+          "en": "CHAPTER I"
+        },
+        {
+          "zh": "他降生在灌木丛中央，那是一片小小的林间空地。在这座森林里，有很多这样的空地，它们看起来像是敞开的，好似一览无余，但实际上四面八方都被遮挡得严严实实。那块空地实在是不大，也就刚好容得下他和他的妈妈。",
+          "en": "He came into the world in the middle of the thicket, in one of those little, hidden forest glades which seem to be entirely open but are really screened in on all sides. There was very little room in it, scarcely enough for him and his mother."
+        },
+        {
+          "zh": "他站在那里，瘦弱的小腿儿颤颤悠悠，双眼蒙眬地望着前方，初生的眼睛什么也看不清。小家伙垂下小脑袋，哆嗦了好一会儿，一副茫然无措的样子。",
+          "en": "He stood there, swaying unsteadily on his thin legs and staring vaguely in front of him with clouded eyes which saw nothing. He hung his head, trembled a great deal, and was still completely stunned."
+        },
+        {
+          "zh": "“多漂亮的小孩啊！”一只喜鹊大声地欢呼。",
+          "en": "“What a beautiful child,” cried the magpie."
+        },
+        {
+          "zh": "从空地上方飞过时，她被鹿妈妈分娩时发出的低吟声吸引住了，于是停靠在附近树枝上观看。她不停地赞叹道：“多漂亮的小孩啊！”谁也没有回应她，但她还是自顾自地说开了：“一想到他就这么站了起来，还会走路，我就觉得神奇！真是有意思！长这么大，我还从来没有亲眼见过这样的事情呢。当然我还很年轻，你要知道我从鸟巢里飞出来还不到一年哩。不过，我还是觉着这种事太令人吃惊了。这样一个小孩子，刚出生不到一分钟，就能开始走路了。不得不说这实在是一件非比寻常的事情。真的，我觉得你们鹿家族吧，做什么事情都与众不同。哎，他能跑吗？”",
+          "en": "She had flown past, attracted by the deep groans the mother uttered in her labor. The magpie perched on a neighboring branch. “What a beautiful child,” she kept repeating. Receiving no answer, she went on talkatively, “How amazing to think that he should be able to get right up and walk! How interesting! I've never seen the like of it before in all my born days. Of course, I'm still young, only a year out of the nest you might say. But I think it's wonderful. A child like that, hardly a minute in this world, and beginning to walk already! I call that remarkable. Really, I find that everything you deer do is remarkable. Can he run, too?”"
+        },
+        {
+          "zh": "“当然了，”鹿妈妈柔声回答喜鹊，“不过，请原谅我现在不能和你说话，我还有很多事要做，而且现在我的身子还有点虚弱。”",
+          "en": "“Of course,” replied the mother softly. “But you must pardon me if I don't talk with you now. I have so much to do, and I still feel a little faint.”"
+        },
+        {
+          "zh": "“不必为我费神，”喜鹊说，“我自己也很忙的，只不过这种事也不是每天都能看见。想想对我们喜鹊来说，生养孩子是多么费心费力啊！那些小家伙从蛋里孵出来后根本不能动，只能无助地躺在鸟窝里，等着我们去照料。我再说一次，我们要‘照料’他们，估计你们这些鹿根本就不理解这意味着什么。你要给他们喂食，还要时时照看他们，多麻烦，多累心啊！你只需想一想，要天天给他们找吃的，还得时时看着他们，以防发生什么意外，就知道这有多累了。你一离开吧，他们就完全没办法生活，真的，我说的可是大实话。等到他们能够走动，长出羽毛，看起来像那么回事，还不知道要到什么时候。”",
+          "en": "“Don't put yourself out on my account,” said the magpie. “I have very little time myself. But you don't see a sight like this every day. Think what a care and bother such things mean to us. The children can't stir once they are out of the egg but lie helpless in the nest and require an attention, an attention, I repeat, of which you simply can't have any comprehension. What a labor it is to feed them, what a trouble to watch them. Just think for a moment what a strain it is to hunt food for the children and to have to be eternally on guard lest something happen to them. They are helpless if you are not with them. Isn't it the truth? And how long it is before they can move, how long it is before they get their feathers and look like anything at all.”"
+        },
+        {
+          "zh": "“对不起，”鹿妈妈说，“你刚刚说什么了？我没有注意听。”",
+          "en": "“Pardon,” replied the mother, “I wasn't listening.”"
+        },
+        {
+          "zh": "喜鹊飞走了。“真是蠢货，”她心里想，“虽然长得英俊，但真是够蠢的。”",
+          "en": "The magpie flew off. “A stupid soul,” she thought to herself, “very nice, but stupid.”"
+        },
+        {
+          "zh": "鹿妈妈并没有注意到喜鹊飞走了，她满怀热情，继续清理刚出生的宝贝，用舌头温柔地爱抚它的整个身体。",
+          "en": "The mother scarcely noticed that she was gone. She continued zealously washing her newly-born. She washed him with her tongue, fondling and caressing his body in a sort of warm massage."
+        },
+        {
+          "zh": "小东西有点站不住，晃晃悠悠的。在妈妈舌头温柔的舔舐下，他慢慢站定，安安静静地站在那里。点缀着几个白色斑点的小小的红色表皮，看起来依旧很凌乱，他那茫然的脸上满是浓浓的睡意。",
+          "en": "The slight thing staggered a little. Under the strokes of her tongue, which softly touched him here and there, he drew himself together and stood still. His little red coat, that was still somewhat tousled, bore fine white spots, and on his vague baby face there was still a deep, sleepy expression."
+        },
+        {
+          "zh": "在这块空地周围，长满了榛树丛、山茱萸、黑刺李和幼嫩的接骨木；空地上方，高大的枫树、山毛榉和橡树相互缠绕，形成一个天然的绿色“屋顶”；下方的百合花正怒放着，紧贴着地面的草莓叶子刚开始舒展，黑褐色的坚实土壤上遍布着蕨菜、野豌豆和鼠尾草。早上，阳光透过厚厚的叶子照下来，这里就活像被一张金色的网罩住一样。原本宁静的森林也喧闹起来，到处回荡着欢歌笑语。画眉鸟的欢叫声不绝于耳，鸽子在不停“咕咕”叫，燕八哥、小雀鸟婉转个不停，还有山雀在“叽叽喳喳”。在这片歌声交织的世界里，一只松鸦从空中飞过去，嘴里发出尖锐的叫声，像是在和谁吵架一样，一旁的喜鹊看见后就嘲笑松鸦的窘态，而野鸡也高声尖叫起来。偶尔，还会传来啄木鸟的欢乐尖叫。猎鹰掠过树顶发出尖厉的叫声，虽然声音不大，但足以穿透整个树林，还有一群乌鸦，一直扯着喑哑的嗓子在歌唱。",
+          "en": "Round about grew hazel bushes, dogwoods, black-thorns and young elders. Tall maples, beeches and oaks wove a green roof over the thicket and from the firm, dark-brown earth sprang fern fronds, wood-vetch and sage. Underneath, the leaves of the violets, which had already bloomed, and of the strawberries, which were just beginning, clung to the ground. Through the thick foliage, the early sunlight filtered in a golden web. The whole forest resounded with myriad voices, was penetrated by them in a joyous agitation. The wood-thrush rejoiced incessantly, the doves cooed without stopping, the blackbirds whistled, finches warbled, the titmice chirped. Through the midst of these songs the jay flew, uttering its quarrelsome cry, the magpie mocked them, and the pheasants cackled loud and high. At times the shrill exulting of a woodpecker rose above all the other voices. The call of the falcon shrilled, light and piercing, over the tree-tops, and the hoarse crow chorus was heard continuously."
+        },
+        {
+          "zh": "不过，初生的小鹿根本听不懂这其中的任何一首歌，任何一句呼唤，或是对话中的任何一个词语。他甚至根本没有留心这些声音，也没有注意到飘荡在树林里的任何一种味道。他听见的只是鹿妈妈一直不停地用舌头清洗、温暖、亲吻他的沙沙声，他闻到的也只是鹿妈妈身体的味道。鹿妈妈身上的味道真好闻，小鹿向妈妈的身体挪近了一点，依偎着她，搜寻一阵，终于找到了那个给予他生命营养的地方。",
+          "en": "The little fawn understood not one of the many songs and calls, not a word of the conversations. He did not even listen to them. Nor did he heed any of the odors which blew through the woods. He heard only the soft licking against his coat that washed him and warmed him and kissed him. And he smelled nothing but his mother's body near him. She smelled good to him and, snuggling closer to her, he hunted eagerly around and found nourishment for his life."
+        },
+        {
+          "zh": "在小鹿吮吸奶汁时，鹿妈妈仍然爱抚着这个小家伙。她低声呼唤：“斑比。”隔一会儿，鹿妈妈就会抬起头听听四周的声响，并且闻闻空气里的味道，然后又低下头亲吻小鹿，她既满足又开心。",
+          "en": "While he suckled, the mother continued to caress her little one. “Bambi,” she whispered. Every little while she raised her head and, listening, snuffed the wind. Then she kissed her fawn again, reassured and happy."
+        },
+        {
+          "zh": "“斑比，”她不停地低语，“我的小斑比。”",
+          "en": "“Bambi,” she repeated. “My little Bambi.”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第一章",
+        "第一章",
+        "他降生在灌木丛中央，那是一片小小的林间空地。在这座森林里，有很多这样的空地，它们看起来像是敞开的，好似一览无余，但实际上四面八方都被遮挡得严严实实。那块空地实在是不大，也就刚好容得下他和他的妈妈。",
+        "他站在那里，瘦弱的小腿儿颤颤悠悠，双眼蒙眬地望着前方，初生的眼睛什么也看不清。小家伙垂下小脑袋，哆嗦了好一会儿，一副茫然无措的样子。",
+        "“多漂亮的小孩啊！”一只喜鹊大声地欢呼。",
+        "从空地上方飞过时，她被鹿妈妈分娩时发出的低吟声吸引住了，于是停靠在附近树枝上观看。她不停地赞叹道：“多漂亮的小孩啊！”谁也没有回应她，但她还是自顾自地说开了：“一想到他就这么站了起来，还会走路，我就觉得神奇！真是有意思！长这么大，我还从来没有亲眼见过这样的事情呢。当然我还很年轻，你要知道我从鸟巢里飞出来还不到一年哩。不过，我还是觉着这种事太令人吃惊了。这样一个小孩子，刚出生不到一分钟，就能开始走路了。不得不说这实在是一件非比寻常的事情。真的，我觉得你们鹿家族吧，做什么事情都与众不同。哎，他能跑吗？”",
+        "“当然了，”鹿妈妈柔声回答喜鹊，“不过，请原谅我现在不能和你说话，我还有很多事要做，而且现在我的身子还有点虚弱。”",
+        "“不必为我费神，”喜鹊说，“我自己也很忙的，只不过这种事也不是每天都能看见。想想对我们喜鹊来说，生养孩子是多么费心费力啊！那些小家伙从蛋里孵出来后根本不能动，只能无助地躺在鸟窝里，等着我们去照料。我再说一次，我们要‘照料’他们，估计你们这些鹿根本就不理解这意味着什么。你要给他们喂食，还要时时照看他们，多麻烦，多累心啊！你只需想一想，要天天给他们找吃的，还得时时看着他们，以防发生什么意外，就知道这有多累了。你一离开吧，他们就完全没办法生活，真的，我说的可是大实话。等到他们能够走动，长出羽毛，看起来像那么回事，还不知道要到什么时候。”",
+        "“对不起，”鹿妈妈说，“你刚刚说什么了？我没有注意听。”",
+        "喜鹊飞走了。“真是蠢货，”她心里想，“虽然长得英俊，但真是够蠢的。”",
+        "鹿妈妈并没有注意到喜鹊飞走了，她满怀热情，继续清理刚出生的宝贝，用舌头温柔地爱抚它的整个身体。",
+        "小东西有点站不住，晃晃悠悠的。在妈妈舌头温柔的舔舐下，他慢慢站定，安安静静地站在那里。点缀着几个白色斑点的小小的红色表皮，看起来依旧很凌乱，他那茫然的脸上满是浓浓的睡意。",
+        "在这块空地周围，长满了榛树丛、山茱萸、黑刺李和幼嫩的接骨木；空地上方，高大的枫树、山毛榉和橡树相互缠绕，形成一个天然的绿色“屋顶”；下方的百合花正怒放着，紧贴着地面的草莓叶子刚开始舒展，黑褐色的坚实土壤上遍布着蕨菜、野豌豆和鼠尾草。早上，阳光透过厚厚的叶子照下来，这里就活像被一张金色的网罩住一样。原本宁静的森林也喧闹起来，到处回荡着欢歌笑语。画眉鸟的欢叫声不绝于耳，鸽子在不停“咕咕”叫，燕八哥、小雀鸟婉转个不停，还有山雀在“叽叽喳喳”。在这片歌声交织的世界里，一只松鸦从空中飞过去，嘴里发出尖锐的叫声，像是在和谁吵架一样，一旁的喜鹊看见后就嘲笑松鸦的窘态，而野鸡也高声尖叫起来。偶尔，还会传来啄木鸟的欢乐尖叫。猎鹰掠过树顶发出尖厉的叫声，虽然声音不大，但足以穿透整个树林，还有一群乌鸦，一直扯着喑哑的嗓子在歌唱。",
+        "不过，初生的小鹿根本听不懂这其中的任何一首歌，任何一句呼唤，或是对话中的任何一个词语。他甚至根本没有留心这些声音，也没有注意到飘荡在树林里的任何一种味道。他听见的只是鹿妈妈一直不停地用舌头清洗、温暖、亲吻他的沙沙声，他闻到的也只是鹿妈妈身体的味道。鹿妈妈身上的味道真好闻，小鹿向妈妈的身体挪近了一点，依偎着她，搜寻一阵，终于找到了那个给予他生命营养的地方。",
+        "在小鹿吮吸奶汁时，鹿妈妈仍然爱抚着这个小家伙。她低声呼唤：“斑比。”隔一会儿，鹿妈妈就会抬起头听听四周的声响，并且闻闻空气里的味道，然后又低下头亲吻小鹿，她既满足又开心。",
+        "“斑比，”她不停地低语，“我的小斑比。”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER I",
+        "CHAPTER I",
+        "He came into the world in the middle of the thicket, in one of those little, hidden forest glades which seem to be entirely open but are really screened in on all sides. There was very little room in it, scarcely enough for him and his mother.",
+        "He stood there, swaying unsteadily on his thin legs and staring vaguely in front of him with clouded eyes which saw nothing. He hung his head, trembled a great deal, and was still completely stunned.",
+        "“What a beautiful child,” cried the magpie.",
+        "She had flown past, attracted by the deep groans the mother uttered in her labor. The magpie perched on a neighboring branch. “What a beautiful child,” she kept repeating. Receiving no answer, she went on talkatively, “How amazing to think that he should be able to get right up and walk! How interesting! I've never seen the like of it before in all my born days. Of course, I'm still young, only a year out of the nest you might say. But I think it's wonderful. A child like that, hardly a minute in this world, and beginning to walk already! I call that remarkable. Really, I find that everything you deer do is remarkable. Can he run, too?”",
+        "“Of course,” replied the mother softly. “But you must pardon me if I don't talk with you now. I have so much to do, and I still feel a little faint.”",
+        "“Don't put yourself out on my account,” said the magpie. “I have very little time myself. But you don't see a sight like this every day. Think what a care and bother such things mean to us. The children can't stir once they are out of the egg but lie helpless in the nest and require an attention, an attention, I repeat, of which you simply can't have any comprehension. What a labor it is to feed them, what a trouble to watch them. Just think for a moment what a strain it is to hunt food for the children and to have to be eternally on guard lest something happen to them. They are helpless if you are not with them. Isn't it the truth? And how long it is before they can move, how long it is before they get their feathers and look like anything at all.”",
+        "“Pardon,” replied the mother, “I wasn't listening.”",
+        "The magpie flew off. “A stupid soul,” she thought to herself, “very nice, but stupid.”",
+        "The mother scarcely noticed that she was gone. She continued zealously washing her newly-born. She washed him with her tongue, fondling and caressing his body in a sort of warm massage.",
+        "The slight thing staggered a little. Under the strokes of her tongue, which softly touched him here and there, he drew himself together and stood still. His little red coat, that was still somewhat tousled, bore fine white spots, and on his vague baby face there was still a deep, sleepy expression.",
+        "Round about grew hazel bushes, dogwoods, black-thorns and young elders. Tall maples, beeches and oaks wove a green roof over the thicket and from the firm, dark-brown earth sprang fern fronds, wood-vetch and sage. Underneath, the leaves of the violets, which had already bloomed, and of the strawberries, which were just beginning, clung to the ground. Through the thick foliage, the early sunlight filtered in a golden web. The whole forest resounded with myriad voices, was penetrated by them in a joyous agitation. The wood-thrush rejoiced incessantly, the doves cooed without stopping, the blackbirds whistled, finches warbled, the titmice chirped. Through the midst of these songs the jay flew, uttering its quarrelsome cry, the magpie mocked them, and the pheasants cackled loud and high. At times the shrill exulting of a woodpecker rose above all the other voices. The call of the falcon shrilled, light and piercing, over the tree-tops, and the hoarse crow chorus was heard continuously.",
+        "The little fawn understood not one of the many songs and calls, not a word of the conversations. He did not even listen to them. Nor did he heed any of the odors which blew through the woods. He heard only the soft licking against his coat that washed him and warmed him and kissed him. And he smelled nothing but his mother's body near him. She smelled good to him and, snuggling closer to her, he hunted eagerly around and found nourishment for his life.",
+        "While he suckled, the mother continued to caress her little one. “Bambi,” she whispered. Every little while she raised her head and, listening, snuffed the wind. Then she kissed her fawn again, reassured and happy.",
+        "“Bambi,” she repeated. “My little Bambi.”"
+      ]
     },
     {
-      "zh": "第一章",
-      "en": "BAMBI: A LIFE IN THE WOODS"
+      "chapter_idx": 2,
+      "title_zh": "第二章",
+      "title_en": "CHAPTER II",
+      "pairs": [
+        {
+          "zh": "# 第二章",
+          "en": "# CHAPTER II"
+        },
+        {
+          "zh": "第二章",
+          "en": "CHAPTER II"
+        },
+        {
+          "zh": "初夏时节，湛蓝的天空下，树木安安静静地挺立着，向外伸展的枝丫沐浴在阳光里。大树下的灌木丛里，花儿竞相绽放，红的、白的、黄的，像星星一样散布在树丛；有的花儿已经开始结果了，枝干上挂满了数不清的荚果，细致紧实，像握紧的小拳头一样。灌木丛之外的森林里，更是色彩缤纷，花儿放佛五颜六色的星星。整个大地沉浸在柔和的微光里，闪耀着五彩的光芒，静谧而美好。树林间飘荡着新鲜树叶、多彩花朵、潮湿土壤和翠绿大树的芬芳。清晨破晓和日落西山时，整个森林里都会发出万千种声响。蜜蜂、黄蜂们更是一刻都不停息，从早至晚嗡嗡嗡，那声音就回荡在这香气萦绕的森林里。",
+          "en": "In early summer the trees stood still under the blue sky, held their limbs outstretched and received the direct rays of the sun. On the shrubs and bushes in the undergrowth, the flowers unfolded their red, white and yellow stars. On some the seed pods had begun to appear again. They perched innumerable on the fine tips of the branches, tender and firm and resolute, and seemed like small, clenched fists. Out of the earth came whole troops of flowers, like motley stars, so that the soil of the twilit forest floor shone with a silent, ardent, colorful gladness. Everything smelled of fresh leaves, of blossoms, of moist clods and green wood. When morning broke, or when the sun went down, the whole woods resounded with a thousand voices, and from morning till night, the bees hummed, the wasps droned, and filled the fragrant stillness with their murmur."
+        },
+        {
+          "zh": "斑比生命最初的日子就是这样的。此刻，斑比跟在妈妈身后，走在一条贯穿灌木丛的窄窄小径上。从这样的小径上走过是多么愉快啊！两旁浓密的树叶轻轻拂过肚子，然后弯到一边去；有好些地方被东西阻塞了，路不太通，但他们还是能轻而易举地通过。在整个森林里，像这样的小径纵横交错，几乎随处可见。有时候来到一丛灌木前，斑比找不着出口，觉得眼前是不可穿过的绿墙，只得停下来，但鹿妈妈总是知道小径在哪里，她根本不用四下去寻找，也不需要细想斟酌。",
+          "en": "These were the earliest days of Bambi's life. He walked behind his mother on a narrow track that ran through the midst of the bushes. How pleasant it was to walk there. The thick foliage stroked his flanks softly and bent supplely aside. The track appeared to be barred and obstructed in a dozen places, and yet they advanced with the greatest ease. There were tracks like this everywhere, running crisscross through the whole woods. His mother knew them all, and if Bambi sometimes stopped before a bush as if it were an impenetrable green wall, she always found where the path went through, without hesitation or searching."
+        },
+        {
+          "zh": "斑比总是问妈妈问题，他喜欢向妈妈提问，然后听鹿妈妈回答，不管答案是什么，他都会觉得开心。斑比不用费力去想，源源不断的问题就会从脑海里冒出来，对此，斑比也从来不觉得奇怪，他认为有问题是很自然的事情，并且对他来说，提出问题然后听妈妈解答，这是一件天大的乐事。等待答案的过程也是美妙的，如果答案和他想的一样，那他会感到尤为满足；当然也有时，他并不能理解答案，但是没有关系，他依然会觉得高兴，因为他会用自己的方式去思考妈妈给的答案；有的时候，他知道妈妈故意不告诉他完整的答案，最开始他的愉悦感并不会因此减少半分，因为这时斑比的好奇心活跃起来了，神秘而快乐的猜想也在心头一闪而过，对未知世界的期待让他既兴奋又不安，同时他也会安静下来。",
+          "en": "Bambi questioned her. He loved to ask his mother questions. It was the pleasantest thing for him to ask a question and then to hear what answer his mother would give. Bambi was never surprised that question after question should come into his mind continually and without effort. He found it perfectly natural, and it delighted him very much. It was very delightful, too, to wait expectantly till the answer came. If it turned out the way he wanted, he was satisfied. Sometimes, of course, he did not understand, but that was pleasant also because he was kept busy picturing what he had not understood, in his own way. Sometimes he felt very sure that his mother was not giving him a complete answer, was intentionally not telling him all she knew. And at first, that was very pleasant, too. For then there would remain in him such a lively curiosity, such suspicion, mysteriously and joyously flashing through him, such anticipation, that he would become anxious and happy at the same time, and grow silent."
+        },
+        {
+          "zh": "曾经有一次，斑比问妈妈：“妈妈，这条路是谁的呢？”",
+          "en": "Once he asked, “Whom does this trail belong to, Mother?”"
+        },
+        {
+          "zh": "“我们的。”鹿妈妈回答他。",
+          "en": "His mother answered, “To us.”"
+        },
+        {
+          "zh": "“你和我吗？”斑比又问。",
+          "en": "Bambi asked again, “To you and me?”"
+        },
+        {
+          "zh": "“是的，宝贝。”",
+          "en": "“Yes.”"
+        },
+        {
+          "zh": "“我们两个？”",
+          "en": "“To us two?”"
+        },
+        {
+          "zh": "“对啊。”",
+          "en": "“Only to us two?”"
+        },
+        {
+          "zh": "“就只属于我们两个吗？”",
+          "en": "“No,” said his mother, “to us deer.”"
+        },
+        {
+          "zh": "“也不是，”鹿妈妈说，“是我们鹿……”",
+          "en": "“What are deer?” Bambi asked, and laughed."
+        },
+        {
+          "zh": "“什么是鹿呀？”斑比问，然后笑了起来。",
+          "en": "His mother looked at him from head to foot and laughed too. “You are a deer and I am a deer. We're both deer,” she said. “Do you understand?”"
+        },
+        {
+          "zh": "鹿妈妈转身，从头到脚打量着斑比，也笑了起来。“你是鹿，我也是鹿，我们都是鹿啊，”她说，“宝贝，你懂了吗？”",
+          "en": "Bambi sprang into the air for joy. “Yes, I understand,” he said. “I'm a little deer and you're a big deer, aren't you?”"
+        },
+        {
+          "zh": "斑比高兴地跃向空中。“嗯，我明白了，我是一只小鹿，你是一只大鹿，对不对呀？”",
+          "en": "His mother nodded and said, “Now you see.”"
+        },
+        {
+          "zh": "鹿妈妈点点头，说：“对，瞧你的高兴劲儿。”",
+          "en": "But Bambi grew serious again. “Are there other deer besides you and me?” he asked."
+        },
+        {
+          "zh": "不过，斑比又变得认真起来了：“那除了我和你，还有其他的鹿吗？”",
+          "en": "“Certainly,” his mother said. “Many of them.”"
+        },
+        {
+          "zh": "“当然喽，”鹿妈妈说，“还有很多很多鹿。”",
+          "en": "“Where are they?” cried Bambi."
+        },
+        {
+          "zh": "“他们都在哪呢？”斑比兴奋地追问。",
+          "en": "“Here, everywhere.”"
+        },
+        {
+          "zh": "“就在森林里啊，到处都是。”鹿妈妈说。",
+          "en": "“But I don't see them.”"
+        },
+        {
+          "zh": "“可我从来没有见过他们啊？”",
+          "en": "“You will soon,” she said."
+        },
+        {
+          "zh": "“你以后会看见的。”",
+          "en": "“When?” Bambi stood still, wild with curiosity."
+        },
+        {
+          "zh": "“什么时候？”斑比停下脚步，内心满是好奇。",
+          "en": "“Soon.” The mother walked on quietly. Bambi followed her. He kept silent for he was wondering what “soon” might mean. He came to the conclusion that “soon” was certainly not “now”. But he wasn't sure at what time “soon” stopped being “soon” and began to be a “long while”. Suddenly he asked, “Who made this trail?”"
+        },
+        {
+          "zh": "“就快了。”鹿妈妈继续平静地向前走。斑比安安静静跟上去，心里在想“就快了”是什么意思。他得出结论：“就快了”肯定不是指“现在”，但又不知道“就快了”是指多久，多久以后又会变成“很久”。突然，他又问：“这条路是谁修的呢？”",
+          "en": "“We,” his mother answered."
+        },
+        {
+          "zh": "“是我们修的。”鹿妈妈说。",
+          "en": "Bambi was astonished. “We? You and I?”"
+        },
+        {
+          "zh": "斑比可吃惊了：“我们？是你和我吗？”",
+          "en": "The mother said, “Well, we… we deer.”"
+        },
+        {
+          "zh": "鹿妈妈说：“不，我们……是我们鹿。”",
+          "en": "Bambi asked, “Which deer?”"
+        },
+        {
+          "zh": "斑比继续问：“是哪一些鹿呢？”",
+          "en": "“All of us,” his mother said sharply."
+        },
+        {
+          "zh": "“我们所有鹿。”鹿妈妈很快回答。",
+          "en": "They walked on. Bambi was in high spirits and felt like leaping off the path, but he stayed close to his mother. Something rustled in front of them, close to the ground. The fern fronds and wood-lettuce concealed something that advanced in violent motion. A threadlike little cry shrilled out piteously; then all was still. Only the leaves and the blades of grass shivered back into place. A ferret had caught a mouse. He came slinking by, slid sideways, and prepared to enjoy his meal."
+        },
+        {
+          "zh": "他们继续往前走。斑比兴致很高，走着走着就想跳出小径，不过他还是紧紧跟在妈妈后面。这时，一阵窸窸窣窣的响声从前方的路面传来。在蕨菜和莴苣叶下，有个东西正在拼命逃窜。一声尖锐的哀号后，一切又安静下来，只有树叶和草叶还在晃动。原来刚才是一只雪貂在抓老鼠。那雪貂抓完了老鼠，正偷摸地往旁边走，准备去享用它的大餐。",
+          "en": "“What was that?” asked Bambi excitedly."
+        },
+        {
+          "zh": "“那是什么？”斑比惊恐地问。",
+          "en": "“Nothing,” his mother soothed him."
+        },
+        {
+          "zh": "“没什么。”鹿妈妈安慰他。",
+          "en": "“But,” Bambi trembled, “but I saw it.”"
+        },
+        {
+          "zh": "“但是，”斑比颤抖着，“我看见它了。”",
+          "en": "“Yes, yes,” said his mother. “Don't be frightened. The ferret has killed a mouse.” But Bambi was dreadfully frightened. A vast, unknown horror clutched at his heart. It was long before he could speak again. Then he asked, “Why did he kill the mouse?”"
+        },
+        {
+          "zh": "“好，好，”鹿妈妈说，“不要害怕，刚刚那是一只雪貂咬死了一只老鼠。”但是斑比害怕极了，他被一股未知的、巨大的恐惧攫住了。过了好久，斑比才开口说话，他又问：“为什么雪貂要咬死老鼠呢？”",
+          "en": "“Because—” his mother hesitated. “Let us walk faster,” she said, as though something had just occurred to her and as though she had forgotten the question. She began to hurry. Bambi sprang after her."
+        },
+        {
+          "zh": "“因为——”鹿妈妈有点犹豫，“我们走快点吧。”她好像突然想到了什么，好像忘记了斑比的问题。她开始加快脚步，斑比就蹦蹦跳跳地跟在后面。",
+          "en": "A long pause ensued. They walked on quietly again. Finally Bambi asked anxiously, “Shall we kill a mouse, too, sometime?”"
+        },
+        {
+          "zh": "接下来很长一段时间，他们都没有说话，就这样安静地往前走。最后，斑比忐忑不安地问了一句：“妈妈，是不是我们有时也要杀死老鼠啊？”",
+          "en": "“No,” replied his mother."
+        },
+        {
+          "zh": "“不会的。”鹿妈妈回答。",
+          "en": "“Never?” asked Bambi."
+        },
+        {
+          "zh": "“从来不吗？”斑比又问。",
+          "en": "“Never,” came the answer."
+        },
+        {
+          "zh": "“嗯，从来不。”鹿妈妈给出答案。",
+          "en": "“Why not?” asked Bambi, relieved."
+        },
+        {
+          "zh": "“为什么不呢？”听妈妈这么回答，斑比宽慰不少。",
+          "en": "“Because we never kill anything,” said his mother simply."
+        },
+        {
+          "zh": "“因为我们鹿从来不杀生。”鹿妈妈简单地说。",
+          "en": "Bambi grew happy again."
+        },
+        {
+          "zh": "斑比又开心了起来。",
+          "en": "Loud cries were coming from a young ash tree which stood near their path. The mother went along without noticing them, but Bambi stopped inquisitively. Overhead two jays were quarreling about a nest they had plundered."
+        },
+        {
+          "zh": "小径的近旁长着一棵幼小的白蜡树，斑比和鹿妈妈经过时，树上传来一阵大声的争吵。鹿妈妈根本不关心树上发生了什么，她径直往前走，斑比却好奇得停下脚步来。头顶两只松鸦正在为刚抢来的一个鸟窝争执。",
+          "en": "“Get away, you murderer!” cried one."
+        },
+        {
+          "zh": "“滚开，你这个蠢货！”一只松鸦大声叫道。",
+          "en": "“Keep cool, you fool,” the other answered, “I'm not afraid of you.”"
+        },
+        {
+          "zh": "“哼！得了吧，你这个笨蛋，”另一只说，“我可一点不怕你。”",
+          "en": "“Look for your own nests,” the first one shouted, “or I'll break your head for you.” He was beside himself with rage. “What vulgarity!” he chattered. “What vulgarity!”"
+        },
+        {
+          "zh": "“别和我抢，找你自己的窝去，”第一只松鸦喝道，“否则我打爆你的头！”他完全被气疯了。“卑鄙的家伙！”他喋喋不休地念叨，“卑鄙的家伙！”",
+          "en": "The other jay had spied Bambi and fluttered down a few branches to shout at him. “What are you gawking at, you freak?” he screamed."
+        },
+        {
+          "zh": "另一只松鸦注意到斑比在看他们，就从上面飞下来，停在低处的树枝上，对着斑比就是一阵叫嚷：“看什么看？你个小怪物！”",
+          "en": "Bambi sprang away, terrified. He reached his mother and walked behind her again, frightened and obedient, thinking she had not noticed his absence."
+        },
+        {
+          "zh": "斑比害怕极了，赶忙一蹦一跳往前去了。他被刚刚发生的一幕吓坏了，便又乖乖地跟在鹿妈妈身后，心里想：怎么妈妈刚刚都没注意到我不在她身后呢？",
+          "en": "After a pause he asked, “Mother, what is vulgarity?”"
+        },
+        {
+          "zh": "过了一会儿，斑比问鹿妈妈：“妈妈，‘卑鄙’是什么意思啊？”",
+          "en": "“I don't know,” said his mother."
+        },
+        {
+          "zh": "“我不知道。”鹿妈妈说。",
+          "en": "Bambi thought a while; then he began again. “Why were they both so angry with each other, Mother?” he asked."
+        },
+        {
+          "zh": "斑比想了一会儿，又开始发问了：“妈妈，他们怎么都这么生气呢？”",
+          "en": "“They were fighting over food,” his mother answered."
+        },
+        {
+          "zh": "“因为他们在争夺食物。”鹿妈妈回答。",
+          "en": "“Will we fight over food, too, sometime?” Bambi asked."
+        },
+        {
+          "zh": "“妈妈，我们是不是有时也要争夺食物呢？”斑比问。",
+          "en": "“No,” said his mother."
+        },
+        {
+          "zh": "“不，我们不会。”鹿妈妈说。",
+          "en": "Bambi asked, “Why not?”"
+        },
+        {
+          "zh": "“为什么不？”斑比问。",
+          "en": "“Because there is enough for all of us,” his mother replied."
+        },
+        {
+          "zh": "“因为我们有足够的食物。”鹿妈妈回答。",
+          "en": "Bambi wanted to know something else. “Mother,” he began."
+        },
+        {
+          "zh": "斑比还想知道点什么。“妈妈……”于是他又开始问。",
+          "en": "“What is it?”"
+        },
+        {
+          "zh": "“怎么了？”",
+          "en": "“Will we be angry with each other sometime?” he asked."
+        },
+        {
+          "zh": "“我们有时也会这样生气吗？”斑比问。",
+          "en": "“No, child,” said his mother, “we don't do such things.”"
+        },
+        {
+          "zh": "“不，孩子，”鹿妈妈说，“我们可不会这样。”",
+          "en": "They walked along again. Presently it grew light ahead of them. It grew very bright. The trail ended with the tangle of vines and bushes. A few steps more and they would be in the bright open space that spread out before them. Bambi wanted to bound forward, but his mother had stopped."
+        },
+        {
+          "zh": "他们又继续往前走。突然，眼前渐渐变得明亮起来，然后越来越亮。原来他们走到了小径的尽头，那里生长着一团藤蔓和灌木丛，再向前跨几步就是一片敞亮空旷的地方了。斑比想跳到前面去，但被鹿妈妈拦住了。",
+          "en": "“What is it?” he asked impatiently, already delighted."
+        },
+        {
+          "zh": "“那是什么啊？”斑比按捺不住内心的欣喜，急急地问。",
+          "en": "“It's the meadow,” his mother answered."
+        },
+        {
+          "zh": "“那是草地。”鹿妈妈回答他。",
+          "en": "“What is a meadow?” asked Bambi insistently."
+        },
+        {
+          "zh": "“草地是什么？”斑比紧接着问。",
+          "en": "His mother cut him short. “You'll soon find out for yourself,” she said. She had become very serious and watchful. She stood motionless, holding her head high and listening intently. She sucked in deep breathfuls of air and looked very severe."
+        },
+        {
+          "zh": "没等斑比说完，鹿妈妈便回答他：“你一会儿就知道了。”她已经变得严肃起来，并且十分警惕。她一动不动地站着，头高高抬起，专心聆听一切声音，然后深吸了几口气，看起来十分认真。",
+          "en": "“It's all right,” she said at last, “we can go out.”"
+        },
+        {
+          "zh": "“好了。”最后，鹿妈妈对斑比说：“我们可以出去了。”",
+          "en": "Bambi leaped forward, but his mother barred the way."
+        },
+        {
+          "zh": "斑比正要向前一跃，又被妈妈拦下来。",
+          "en": "“Wait till I call you,” she said. Bambi obeyed at once and stood still. “That's right,” said his mother, to encourage him, “and now listen to what I am saying to you.” Bambi heard how seriously his mother spoke and felt terribly excited."
+        },
+        {
+          "zh": "她说：“等我叫你的时候再出来。”斑比听妈妈这么说，立刻安静地站在那里。“没事儿，宝贝，”鹿妈妈为了鼓励斑比，对他说，“接下来好好听我给你讲。”斑比看妈妈语气这么严肃，心里可兴奋了。",
+          "en": "“Walking on the meadow is not so simple,” his mother went on. “It's a difficult and dangerous business. Don't ask me why. You'll find that out later on. Now do exactly as I tell you to. Will you?”"
+        },
+        {
+          "zh": "“在草地上行走不是一件简单的事，”鹿妈妈继续说，“这是一件很困难，而且很危险的事情。你以后会明白的。现在，你要按我说的做，听见了吗？”",
+          "en": "“Yes,” Bambi promised."
+        },
+        {
+          "zh": "“嗯。”斑比向妈妈保证。",
+          "en": "“Good,” said his mother, “I'm going out alone first. Stay here and wait. And don't take your eyes off me for a minute. If you see me run back here, then turn round and run as fast as you can. I'll catch up with you soon.” She grew silent and seemed to be thinking. Then she went on earnestly, “Run away as fast as your legs will carry you. Run even if something should happen… even if you should see me fall to the ground…. Don't think of me, do you understand? No matter what you see or hear, start running right away and just as fast as you possibly can. Do you promise me to do that?”"
+        },
+        {
+          "zh": "“很好，”鹿妈妈说，“我先出去，你在这里等，但是要一直看着我，视线一秒都不要移开。如果你看见我往回走，你就转身跑，跑得越快越好，我会追上你的。”她沉默了片刻，像是在想什么，然后继续认真地说：“你的腿能跑多快，你就要跑多快，不管发生什么都要往前跑……即使看见我倒在地上……也不要去想我发生了什么，明白吗？不管你听到什么，看到什么，都要尽可能一直往前跑。我说的这些，你能答应我做到吗？”",
+          "en": "“Yes,” said Bambi softly. His mother spoke so seriously."
+        },
+        {
+          "zh": "“嗯，我答应你。”斑比轻声说。鹿妈妈说话的语气实在是太严肃了！",
+          "en": "She went on speaking. “Out there if I should call you,” she said, “there must be no looking around and no questions, but you must get behind me instantly. Understand that. Run without pausing or stopping to think. If I begin to run, that means for you to run too, and no stopping until we are back here again. You won't forget, will you?”"
+        },
+        {
+          "zh": "鹿妈妈继续说：“一会儿在草地上，如果我叫你，你也要马上到我的身后来，不要到处看，也不要问问题。记住没有？一刻也不要迟疑，不要多想，一定要跑。如果我开始跑，那么你也要跑，不要停下来，直到我们回到现在这个地方。宝贝，记住了吗？”",
+          "en": "“No,” said Bambi in a troubled voice."
+        },
+        {
+          "zh": "“记住了。”斑比的声音透露出几丝担忧。",
+          "en": "“Now I'm going ahead,” said his mother, and seemed to become calmer."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第二章",
+        "第二章",
+        "初夏时节，湛蓝的天空下，树木安安静静地挺立着，向外伸展的枝丫沐浴在阳光里。大树下的灌木丛里，花儿竞相绽放，红的、白的、黄的，像星星一样散布在树丛；有的花儿已经开始结果了，枝干上挂满了数不清的荚果，细致紧实，像握紧的小拳头一样。灌木丛之外的森林里，更是色彩缤纷，花儿放佛五颜六色的星星。整个大地沉浸在柔和的微光里，闪耀着五彩的光芒，静谧而美好。树林间飘荡着新鲜树叶、多彩花朵、潮湿土壤和翠绿大树的芬芳。清晨破晓和日落西山时，整个森林里都会发出万千种声响。蜜蜂、黄蜂们更是一刻都不停息，从早至晚嗡嗡嗡，那声音就回荡在这香气萦绕的森林里。",
+        "斑比生命最初的日子就是这样的。此刻，斑比跟在妈妈身后，走在一条贯穿灌木丛的窄窄小径上。从这样的小径上走过是多么愉快啊！两旁浓密的树叶轻轻拂过肚子，然后弯到一边去；有好些地方被东西阻塞了，路不太通，但他们还是能轻而易举地通过。在整个森林里，像这样的小径纵横交错，几乎随处可见。有时候来到一丛灌木前，斑比找不着出口，觉得眼前是不可穿过的绿墙，只得停下来，但鹿妈妈总是知道小径在哪里，她根本不用四下去寻找，也不需要细想斟酌。",
+        "斑比总是问妈妈问题，他喜欢向妈妈提问，然后听鹿妈妈回答，不管答案是什么，他都会觉得开心。斑比不用费力去想，源源不断的问题就会从脑海里冒出来，对此，斑比也从来不觉得奇怪，他认为有问题是很自然的事情，并且对他来说，提出问题然后听妈妈解答，这是一件天大的乐事。等待答案的过程也是美妙的，如果答案和他想的一样，那他会感到尤为满足；当然也有时，他并不能理解答案，但是没有关系，他依然会觉得高兴，因为他会用自己的方式去思考妈妈给的答案；有的时候，他知道妈妈故意不告诉他完整的答案，最开始他的愉悦感并不会因此减少半分，因为这时斑比的好奇心活跃起来了，神秘而快乐的猜想也在心头一闪而过，对未知世界的期待让他既兴奋又不安，同时他也会安静下来。",
+        "曾经有一次，斑比问妈妈：“妈妈，这条路是谁的呢？”",
+        "“我们的。”鹿妈妈回答他。",
+        "“你和我吗？”斑比又问。",
+        "“是的，宝贝。”",
+        "“我们两个？”",
+        "“对啊。”",
+        "“就只属于我们两个吗？”",
+        "“也不是，”鹿妈妈说，“是我们鹿……”",
+        "“什么是鹿呀？”斑比问，然后笑了起来。",
+        "鹿妈妈转身，从头到脚打量着斑比，也笑了起来。“你是鹿，我也是鹿，我们都是鹿啊，”她说，“宝贝，你懂了吗？”",
+        "斑比高兴地跃向空中。“嗯，我明白了，我是一只小鹿，你是一只大鹿，对不对呀？”",
+        "鹿妈妈点点头，说：“对，瞧你的高兴劲儿。”",
+        "不过，斑比又变得认真起来了：“那除了我和你，还有其他的鹿吗？”",
+        "“当然喽，”鹿妈妈说，“还有很多很多鹿。”",
+        "“他们都在哪呢？”斑比兴奋地追问。",
+        "“就在森林里啊，到处都是。”鹿妈妈说。",
+        "“可我从来没有见过他们啊？”",
+        "“你以后会看见的。”",
+        "“什么时候？”斑比停下脚步，内心满是好奇。",
+        "“就快了。”鹿妈妈继续平静地向前走。斑比安安静静跟上去，心里在想“就快了”是什么意思。他得出结论：“就快了”肯定不是指“现在”，但又不知道“就快了”是指多久，多久以后又会变成“很久”。突然，他又问：“这条路是谁修的呢？”",
+        "“是我们修的。”鹿妈妈说。",
+        "斑比可吃惊了：“我们？是你和我吗？”",
+        "鹿妈妈说：“不，我们……是我们鹿。”",
+        "斑比继续问：“是哪一些鹿呢？”",
+        "“我们所有鹿。”鹿妈妈很快回答。",
+        "他们继续往前走。斑比兴致很高，走着走着就想跳出小径，不过他还是紧紧跟在妈妈后面。这时，一阵窸窸窣窣的响声从前方的路面传来。在蕨菜和莴苣叶下，有个东西正在拼命逃窜。一声尖锐的哀号后，一切又安静下来，只有树叶和草叶还在晃动。原来刚才是一只雪貂在抓老鼠。那雪貂抓完了老鼠，正偷摸地往旁边走，准备去享用它的大餐。",
+        "“那是什么？”斑比惊恐地问。",
+        "“没什么。”鹿妈妈安慰他。",
+        "“但是，”斑比颤抖着，“我看见它了。”",
+        "“好，好，”鹿妈妈说，“不要害怕，刚刚那是一只雪貂咬死了一只老鼠。”但是斑比害怕极了，他被一股未知的、巨大的恐惧攫住了。过了好久，斑比才开口说话，他又问：“为什么雪貂要咬死老鼠呢？”",
+        "“因为——”鹿妈妈有点犹豫，“我们走快点吧。”她好像突然想到了什么，好像忘记了斑比的问题。她开始加快脚步，斑比就蹦蹦跳跳地跟在后面。",
+        "接下来很长一段时间，他们都没有说话，就这样安静地往前走。最后，斑比忐忑不安地问了一句：“妈妈，是不是我们有时也要杀死老鼠啊？”",
+        "“不会的。”鹿妈妈回答。",
+        "“从来不吗？”斑比又问。",
+        "“嗯，从来不。”鹿妈妈给出答案。",
+        "“为什么不呢？”听妈妈这么回答，斑比宽慰不少。",
+        "“因为我们鹿从来不杀生。”鹿妈妈简单地说。",
+        "斑比又开心了起来。",
+        "小径的近旁长着一棵幼小的白蜡树，斑比和鹿妈妈经过时，树上传来一阵大声的争吵。鹿妈妈根本不关心树上发生了什么，她径直往前走，斑比却好奇得停下脚步来。头顶两只松鸦正在为刚抢来的一个鸟窝争执。",
+        "“滚开，你这个蠢货！”一只松鸦大声叫道。",
+        "“哼！得了吧，你这个笨蛋，”另一只说，“我可一点不怕你。”",
+        "“别和我抢，找你自己的窝去，”第一只松鸦喝道，“否则我打爆你的头！”他完全被气疯了。“卑鄙的家伙！”他喋喋不休地念叨，“卑鄙的家伙！”",
+        "另一只松鸦注意到斑比在看他们，就从上面飞下来，停在低处的树枝上，对着斑比就是一阵叫嚷：“看什么看？你个小怪物！”",
+        "斑比害怕极了，赶忙一蹦一跳往前去了。他被刚刚发生的一幕吓坏了，便又乖乖地跟在鹿妈妈身后，心里想：怎么妈妈刚刚都没注意到我不在她身后呢？",
+        "过了一会儿，斑比问鹿妈妈：“妈妈，‘卑鄙’是什么意思啊？”",
+        "“我不知道。”鹿妈妈说。",
+        "斑比想了一会儿，又开始发问了：“妈妈，他们怎么都这么生气呢？”",
+        "“因为他们在争夺食物。”鹿妈妈回答。",
+        "“妈妈，我们是不是有时也要争夺食物呢？”斑比问。",
+        "“不，我们不会。”鹿妈妈说。",
+        "“为什么不？”斑比问。",
+        "“因为我们有足够的食物。”鹿妈妈回答。",
+        "斑比还想知道点什么。“妈妈……”于是他又开始问。",
+        "“怎么了？”",
+        "“我们有时也会这样生气吗？”斑比问。",
+        "“不，孩子，”鹿妈妈说，“我们可不会这样。”",
+        "他们又继续往前走。突然，眼前渐渐变得明亮起来，然后越来越亮。原来他们走到了小径的尽头，那里生长着一团藤蔓和灌木丛，再向前跨几步就是一片敞亮空旷的地方了。斑比想跳到前面去，但被鹿妈妈拦住了。",
+        "“那是什么啊？”斑比按捺不住内心的欣喜，急急地问。",
+        "“那是草地。”鹿妈妈回答他。",
+        "“草地是什么？”斑比紧接着问。",
+        "没等斑比说完，鹿妈妈便回答他：“你一会儿就知道了。”她已经变得严肃起来，并且十分警惕。她一动不动地站着，头高高抬起，专心聆听一切声音，然后深吸了几口气，看起来十分认真。",
+        "“好了。”最后，鹿妈妈对斑比说：“我们可以出去了。”",
+        "斑比正要向前一跃，又被妈妈拦下来。",
+        "她说：“等我叫你的时候再出来。”斑比听妈妈这么说，立刻安静地站在那里。“没事儿，宝贝，”鹿妈妈为了鼓励斑比，对他说，“接下来好好听我给你讲。”斑比看妈妈语气这么严肃，心里可兴奋了。",
+        "“在草地上行走不是一件简单的事，”鹿妈妈继续说，“这是一件很困难，而且很危险的事情。你以后会明白的。现在，你要按我说的做，听见了吗？”",
+        "“嗯。”斑比向妈妈保证。",
+        "“很好，”鹿妈妈说，“我先出去，你在这里等，但是要一直看着我，视线一秒都不要移开。如果你看见我往回走，你就转身跑，跑得越快越好，我会追上你的。”她沉默了片刻，像是在想什么，然后继续认真地说：“你的腿能跑多快，你就要跑多快，不管发生什么都要往前跑……即使看见我倒在地上……也不要去想我发生了什么，明白吗？不管你听到什么，看到什么，都要尽可能一直往前跑。我说的这些，你能答应我做到吗？”",
+        "“嗯，我答应你。”斑比轻声说。鹿妈妈说话的语气实在是太严肃了！",
+        "鹿妈妈继续说：“一会儿在草地上，如果我叫你，你也要马上到我的身后来，不要到处看，也不要问问题。记住没有？一刻也不要迟疑，不要多想，一定要跑。如果我开始跑，那么你也要跑，不要停下来，直到我们回到现在这个地方。宝贝，记住了吗？”",
+        "“记住了。”斑比的声音透露出几丝担忧。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER II",
+        "CHAPTER II",
+        "In early summer the trees stood still under the blue sky, held their limbs outstretched and received the direct rays of the sun. On the shrubs and bushes in the undergrowth, the flowers unfolded their red, white and yellow stars. On some the seed pods had begun to appear again. They perched innumerable on the fine tips of the branches, tender and firm and resolute, and seemed like small, clenched fists. Out of the earth came whole troops of flowers, like motley stars, so that the soil of the twilit forest floor shone with a silent, ardent, colorful gladness. Everything smelled of fresh leaves, of blossoms, of moist clods and green wood. When morning broke, or when the sun went down, the whole woods resounded with a thousand voices, and from morning till night, the bees hummed, the wasps droned, and filled the fragrant stillness with their murmur.",
+        "These were the earliest days of Bambi's life. He walked behind his mother on a narrow track that ran through the midst of the bushes. How pleasant it was to walk there. The thick foliage stroked his flanks softly and bent supplely aside. The track appeared to be barred and obstructed in a dozen places, and yet they advanced with the greatest ease. There were tracks like this everywhere, running crisscross through the whole woods. His mother knew them all, and if Bambi sometimes stopped before a bush as if it were an impenetrable green wall, she always found where the path went through, without hesitation or searching.",
+        "Bambi questioned her. He loved to ask his mother questions. It was the pleasantest thing for him to ask a question and then to hear what answer his mother would give. Bambi was never surprised that question after question should come into his mind continually and without effort. He found it perfectly natural, and it delighted him very much. It was very delightful, too, to wait expectantly till the answer came. If it turned out the way he wanted, he was satisfied. Sometimes, of course, he did not understand, but that was pleasant also because he was kept busy picturing what he had not understood, in his own way. Sometimes he felt very sure that his mother was not giving him a complete answer, was intentionally not telling him all she knew. And at first, that was very pleasant, too. For then there would remain in him such a lively curiosity, such suspicion, mysteriously and joyously flashing through him, such anticipation, that he would become anxious and happy at the same time, and grow silent.",
+        "Once he asked, “Whom does this trail belong to, Mother?”",
+        "His mother answered, “To us.”",
+        "Bambi asked again, “To you and me?”",
+        "“Yes.”",
+        "“To us two?”",
+        "“Only to us two?”",
+        "“No,” said his mother, “to us deer.”",
+        "“What are deer?” Bambi asked, and laughed.",
+        "His mother looked at him from head to foot and laughed too. “You are a deer and I am a deer. We're both deer,” she said. “Do you understand?”",
+        "Bambi sprang into the air for joy. “Yes, I understand,” he said. “I'm a little deer and you're a big deer, aren't you?”",
+        "His mother nodded and said, “Now you see.”",
+        "But Bambi grew serious again. “Are there other deer besides you and me?” he asked.",
+        "“Certainly,” his mother said. “Many of them.”",
+        "“Where are they?” cried Bambi.",
+        "“Here, everywhere.”",
+        "“But I don't see them.”",
+        "“You will soon,” she said.",
+        "“When?” Bambi stood still, wild with curiosity.",
+        "“Soon.” The mother walked on quietly. Bambi followed her. He kept silent for he was wondering what “soon” might mean. He came to the conclusion that “soon” was certainly not “now”. But he wasn't sure at what time “soon” stopped being “soon” and began to be a “long while”. Suddenly he asked, “Who made this trail?”",
+        "“We,” his mother answered.",
+        "Bambi was astonished. “We? You and I?”",
+        "The mother said, “Well, we… we deer.”",
+        "Bambi asked, “Which deer?”",
+        "“All of us,” his mother said sharply.",
+        "They walked on. Bambi was in high spirits and felt like leaping off the path, but he stayed close to his mother. Something rustled in front of them, close to the ground. The fern fronds and wood-lettuce concealed something that advanced in violent motion. A threadlike little cry shrilled out piteously; then all was still. Only the leaves and the blades of grass shivered back into place. A ferret had caught a mouse. He came slinking by, slid sideways, and prepared to enjoy his meal.",
+        "“What was that?” asked Bambi excitedly.",
+        "“Nothing,” his mother soothed him.",
+        "“But,” Bambi trembled, “but I saw it.”",
+        "“Yes, yes,” said his mother. “Don't be frightened. The ferret has killed a mouse.” But Bambi was dreadfully frightened. A vast, unknown horror clutched at his heart. It was long before he could speak again. Then he asked, “Why did he kill the mouse?”",
+        "“Because—” his mother hesitated. “Let us walk faster,” she said, as though something had just occurred to her and as though she had forgotten the question. She began to hurry. Bambi sprang after her.",
+        "A long pause ensued. They walked on quietly again. Finally Bambi asked anxiously, “Shall we kill a mouse, too, sometime?”",
+        "“No,” replied his mother.",
+        "“Never?” asked Bambi.",
+        "“Never,” came the answer.",
+        "“Why not?” asked Bambi, relieved.",
+        "“Because we never kill anything,” said his mother simply.",
+        "Bambi grew happy again.",
+        "Loud cries were coming from a young ash tree which stood near their path. The mother went along without noticing them, but Bambi stopped inquisitively. Overhead two jays were quarreling about a nest they had plundered.",
+        "“Get away, you murderer!” cried one.",
+        "“Keep cool, you fool,” the other answered, “I'm not afraid of you.”",
+        "“Look for your own nests,” the first one shouted, “or I'll break your head for you.” He was beside himself with rage. “What vulgarity!” he chattered. “What vulgarity!”",
+        "The other jay had spied Bambi and fluttered down a few branches to shout at him. “What are you gawking at, you freak?” he screamed.",
+        "Bambi sprang away, terrified. He reached his mother and walked behind her again, frightened and obedient, thinking she had not noticed his absence.",
+        "After a pause he asked, “Mother, what is vulgarity?”",
+        "“I don't know,” said his mother.",
+        "Bambi thought a while; then he began again. “Why were they both so angry with each other, Mother?” he asked.",
+        "“They were fighting over food,” his mother answered.",
+        "“Will we fight over food, too, sometime?” Bambi asked.",
+        "“No,” said his mother.",
+        "Bambi asked, “Why not?”",
+        "“Because there is enough for all of us,” his mother replied.",
+        "Bambi wanted to know something else. “Mother,” he began.",
+        "“What is it?”",
+        "“Will we be angry with each other sometime?” he asked.",
+        "“No, child,” said his mother, “we don't do such things.”",
+        "They walked along again. Presently it grew light ahead of them. It grew very bright. The trail ended with the tangle of vines and bushes. A few steps more and they would be in the bright open space that spread out before them. Bambi wanted to bound forward, but his mother had stopped.",
+        "“What is it?” he asked impatiently, already delighted.",
+        "“It's the meadow,” his mother answered.",
+        "“What is a meadow?” asked Bambi insistently.",
+        "His mother cut him short. “You'll soon find out for yourself,” she said. She had become very serious and watchful. She stood motionless, holding her head high and listening intently. She sucked in deep breathfuls of air and looked very severe.",
+        "“It's all right,” she said at last, “we can go out.”",
+        "Bambi leaped forward, but his mother barred the way.",
+        "“Wait till I call you,” she said. Bambi obeyed at once and stood still. “That's right,” said his mother, to encourage him, “and now listen to what I am saying to you.” Bambi heard how seriously his mother spoke and felt terribly excited.",
+        "“Walking on the meadow is not so simple,” his mother went on. “It's a difficult and dangerous business. Don't ask me why. You'll find that out later on. Now do exactly as I tell you to. Will you?”",
+        "“Yes,” Bambi promised.",
+        "“Good,” said his mother, “I'm going out alone first. Stay here and wait. And don't take your eyes off me for a minute. If you see me run back here, then turn round and run as fast as you can. I'll catch up with you soon.” She grew silent and seemed to be thinking. Then she went on earnestly, “Run away as fast as your legs will carry you. Run even if something should happen… even if you should see me fall to the ground…. Don't think of me, do you understand? No matter what you see or hear, start running right away and just as fast as you possibly can. Do you promise me to do that?”",
+        "“Yes,” said Bambi softly. His mother spoke so seriously.",
+        "She went on speaking. “Out there if I should call you,” she said, “there must be no looking around and no questions, but you must get behind me instantly. Understand that. Run without pausing or stopping to think. If I begin to run, that means for you to run too, and no stopping until we are back here again. You won't forget, will you?”",
+        "“No,” said Bambi in a troubled voice.",
+        "“Now I'm going ahead,” said his mother, and seemed to become calmer."
+      ]
     },
     {
-      "zh": "他降生在灌木丛中央，那是一片小小的林间空地。在这座森林里，有很多这样的空地，它们看起来像是敞开的，好似一览无余，但实际上四面八方都被遮挡得严严实实。那块空地实在是不大，也就刚好容得下他和他的妈妈。",
-      "en": "Felix Salten"
+      "chapter_idx": 3,
+      "title_zh": "第三章",
+      "title_en": "CHAPTER III",
+      "pairs": [
+        {
+          "zh": "# 第三章",
+          "en": "# CHAPTER III"
+        },
+        {
+          "zh": "第三章",
+          "en": "CHAPTER III"
+        },
+        {
+          "zh": "在森林的中心，就在那条窄窄的小径几步开外的地方，有一块空地是属于鹿妈妈的。森林里的小径是鹿穿过森林的独有通道，但如果你不知道入口在哪里，在茂密的灌木丛中就很难找到它。",
+          "en": "In the heart of the forest was a little glade that belonged to Bambi's mother. It lay only a few steps from the narrow trail where the deer went bounding through the woods. But no one could ever have found it who did not know the little passage leading to it through the thick bushes."
+        },
+        {
+          "zh": "这块空地很小，小到只能刚好容下小鹿斑比和他的妈妈。这里也不高，每次鹿妈妈站起来，她的整个脑袋都会淹没在上方的树枝里。空地上方，榛树、荆豆树和山茱萸的树枝交织在一起，从树顶上洒下来的些许阳光，尽数被遮挡，所以地面从未被阳光亲吻过。斑比就是在这块空地上降生的，这里就是他和妈妈的家。",
+          "en": "The glade was very narrow, so narrow that there was only room for Bambi and his mother, and so low that when Bambi's mother stood up her head was hidden among the branches. Sprays of hazel, furze, and dogwood, woven about each other, intercepted the little bit of sunlight that came through the tree-tops, so that it never reached the ground. Bambi had come into the world in this glade. It was his mother's and his."
+        },
+        {
+          "zh": "鹿妈妈躺在空地上睡着了，斑比也昏昏欲睡。但斑比突然一下清醒过来，他站起来，看着四周。",
+          "en": "His mother was lying asleep on the ground. Bambi had dozed a little, too. But suddenly he had become wide awake. He got up and looked around."
+        },
+        {
+          "zh": "浓密的树荫下，斑比的家显得有些昏暗。树林里有轻柔的沙沙声，不时还会传来山雀们短促而嘹亮的鸣声，啄木鸟敲打树干发出“笃笃笃”的清脆声响，还有乌鸦嘶哑的叫喊声。除此之外，远近没有多余的声响，只是无边的寂静。不过，正值炎夏正午，细细听去，还有阳光难过的喘息声，空气闷热得不行。",
+          "en": "The shadows were so deep where he was that it was almost dark. From the woods came soft rustlings. Now and again the titmice chirped. Now and again came the clear hammering of the woodpecker or the joyless call of a crow. Everything else was still, far and wide. But the air was sizzling in the midday heat so that you could hear it if you listened closely. And it was stiflingly sweet."
+        },
+        {
+          "zh": "斑比低头看看妈妈，开口问：“妈妈，你睡着了吗？”",
+          "en": "Bambi looked down at his mother and said “Are you asleep?”"
+        },
+        {
+          "zh": "鹿妈妈并没有睡着，斑比站起来的时候，她就已经醒了。",
+          "en": "No, his mother was not asleep. She had awakened the moment Bambi got up."
+        },
+        {
+          "zh": "“我们现在要做什么呢？”斑比问。",
+          "en": "“What are we going to do now?” Bambi asked."
+        },
+        {
+          "zh": "“什么也不做，”鹿妈妈回答，“我们待在这里就行。乖宝贝，躺下来睡觉吧。”",
+          "en": "“Nothing,” his mother answered. “We're going to stay right where we are. Lie down, like a good boy, and go to sleep.”"
+        },
+        {
+          "zh": "可是，斑比此时此刻毫无睡意。“妈妈，”他哀求道，“我们去草地吧。”",
+          "en": "But Bambi had no desire to go to sleep. “Come on,” he begged, “let's go to the meadow.”"
+        },
+        {
+          "zh": "鹿妈妈抬起头。“去草地？现在去草地？”鹿妈妈的语气里充满了惊讶之情，斑比听后不由心里一颤。",
+          "en": "His mother lifted her head. “Go to the meadow,” she said, “go to the meadow now?” Her voice was so full of astonishment and terror that Bambi became quite frightened."
+        },
+        {
+          "zh": "“现在不能去草地吗？”他胆怯地问。",
+          "en": "“Can't we go to the meadow?” he asked timidly."
+        },
+        {
+          "zh": "“不能，”鹿妈妈十分坚决地回答，“你不能现在去。”",
+          "en": "“No,” his mother answered, and it sounded very final. “No, you can't go now.”"
+        },
+        {
+          "zh": "“为什么呢？”斑比隐约感觉到有点神秘，他感到越来越害怕，但同时又急于想知道这到底是怎么一回事，于是他问道：“为什么不能去草地？”",
+          "en": "“Why?” Bambi perceived that something mysterious was involved. He grew still more frightened, but at the same time he was terribly anxious to know everything. “Why can't we go to the meadow?” he asked."
+        },
+        {
+          "zh": "“等你长大一点，你就知道了。”鹿妈妈这么回答他。",
+          "en": "“You'll find out all about it later when you're bigger,” his mother replied."
+        },
+        {
+          "zh": "“但是，”斑比并未罢休，“我现在就想知道。”",
+          "en": "“But,” Bambi insisted, “I'd rather know now.”"
+        },
+        {
+          "zh": "“还是等以后吧。”鹿妈妈回答他，“你现在不过是个小孩子，”她继续温柔地说，“有些事是不能和小孩子说的。”她严肃起来，“这时候去草地，亏你想得出。我可从来不会这样想，这可是大白天啊！”",
+          "en": "“Later,” his mother repeated, “you're nothing but a baby yet,” she went on tenderly, “and we don't talk about such things to children.” She had grown quite serious. “Fancy going to the meadow at this time of day. I don't even like to think of it. Why, it's broad daylight.”"
+        },
+        {
+          "zh": "“可是，我们上次去的时候不也是白天吗？”斑比反驳道。",
+          "en": "“But it was broad daylight when we went to the meadow before,” Bambi objected."
+        },
+        {
+          "zh": "“那不一样，”鹿妈妈解释说，“那是在早上。”",
+          "en": "“That's different,” his mother explained, “it was early in the morning.”"
+        },
+        {
+          "zh": "“是不是我们只能在早上才能去草地上？”斑比很好奇地问。",
+          "en": "“Can we only go there early in the morning?” Bambi was very curious."
+        },
+        {
+          "zh": "鹿妈妈向斑比耐心地解释：“我们只在清晨、傍晚，或者深夜去草地。”",
+          "en": "His mother was patient. “Only in the early morning or late evening,” she said, “or at night.”"
+        },
+        {
+          "zh": "“白天不能去吗？我们从来不在白天去吗？”",
+          "en": "“And never in the daytime, never?”"
+        },
+        {
+          "zh": "鹿妈妈迟疑了一下，最后说：“这个嘛，有的时候，有一些鹿会在白天去……不过那是在特殊情况下……我现在还不能跟你解释太多，因为你太小了……有一些鹿确实会白天去……但是那太危险了。”",
+          "en": "His mother hesitated. “Well,” she said at last, “sometimes a few of us do go there in the daytime…. But those are special occasions…. I can't just explain it to you, you are too young yet…. Some of us do go there…. But we are exposed to the greatest danger.”"
+        },
+        {
+          "zh": "“有什么危险呢？”斑比聚精会神地问。",
+          "en": "“What kind of danger?” asked Bambi all attention."
+        },
+        {
+          "zh": "鹿妈妈并不愿意再多说下去：“我们处于危险之中，我的宝贝，你记住这点就好了，你还不能理解这些事情。”",
+          "en": "But his mother did not want to go on with the conversation. “We're in danger, and that's enough for you, my son. You can't understand such things yet.”"
+        },
+        {
+          "zh": "其实斑比觉得自己什么都能理解，就是不明白为什么妈妈不告诉她真相，不过听妈妈这么说，他也就没有继续问下去。",
+          "en": "Bambi thought that he could understand everything except why his mother did not want to tell him the truth. But he kept silent."
+        },
+        {
+          "zh": "“这就是我们的生活。”鹿妈妈继续说，“虽然我们都喜欢白天，尤其是当我们还小的时候，但是在白天，我们必须这么安静地躺着，只能在傍晚到第二天清晨这段时间内四处漫游，你明白了吗？”",
+          "en": "“That's what life means for us,” his mother went on, “though we all love the daylight, especially when we're young, we have to lie quiet all day long. We can only roam around from evening till morning. Do you understand?”"
+        },
+        {
+          "zh": "“嗯。”斑比回答。",
+          "en": "“Yes,” said Bambi."
+        },
+        {
+          "zh": "“所以，我的孩子，我们现在就待在这里吧。我们在这里很安全，现在躺下来，继续睡吧。”",
+          "en": "“So, my son, we'll have to stay where we are. We're safe here. Now lie down again and go to sleep.”"
+        },
+        {
+          "zh": "但是斑比并不愿躺下来，反而继续问：“为什么这里安全呢？”",
+          "en": "But Bambi didn't want to lie down. “Why are we safe here?” he asked."
+        },
+        {
+          "zh": "“因为周围的灌木丛在保护着我们，”鹿妈妈回答，“要是有人经过，碰到灌木丛的枝叶或是干枯的枝干，就会有声音，陈年的落叶被踩时也会发出窸窸窣窣的声音，这些都会提醒我们。还有啊，松鸦和喜鹊会给我们放哨，如果有什么情况，我们在很远就能知道。”",
+          "en": "“Because all the bushes shield us,” his mother answered, “and the twigs snap on the shrubs and the dry twigs crackle and give us warning. And last year's dead leaves lie on the ground and rustle to warn us, and the jays and magpies keep watch so we can tell from a distance if anybody is coming.”"
+        },
+        {
+          "zh": "“陈年落叶是什么？”斑比问。",
+          "en": "“What are last year's leaves?” Bambi asked."
+        },
+        {
+          "zh": "“过来，坐在我边上，”鹿妈妈说，“让我告诉你。”斑比心满意足地坐下来，紧紧依偎着妈妈。鹿妈妈告诉斑比：树叶不会一直都是绿的。阳光、温暖都会消失，天气会变冷，会下霜，叶子会变色，变成黄色的、褐色的、红色的，然后从枝头飘落，那时候，许多树木就只剩下光秃秃的枝干了，伸向天空，一片萧索。不过，对我们来说，地上的干枯叶子可有很大的意义，要是有谁走过，它们就会发出沙沙的声音，我们听见这个声音，就知道肯定有人往这边走。陈年落叶对我们的意义太大了！它们完全尽到了职责，发挥了莫大的警戒作用！即使在盛夏，丛林里也有很多陈年落叶，一有危险，它们就会给我们警报。",
+          "en": "“Come and sit beside me,” said his mother, “and I will tell you.” Bambi sat down contentedly, nestling close to his mother. And she told him how the trees are not always green, how the sunshine and the pleasant warmth disappear. Then it grows cold, the frost turns the leaves yellow, brown and red, and they fall slowly so that the trees and bushes stretch their bare branches to the sky and look perfectly naked. But the dry leaves lie on the ground, and when a foot stirs them they rustle. Then someone is coming. O, how kind last year's dead leaves are! They do their duty so well and are so alert and watchful. Even in mid-summer there are a lot of them hidden beneath the undergrowth. And they give warning in advance of every danger."
+        },
+        {
+          "zh": "斑比将身子紧紧贴着鹿妈妈，这么坐着听妈妈讲话，真是舒服极了！",
+          "en": "Bambi pressed close against his mother. It was so cozy to sit there and listen while his mother talked."
+        },
+        {
+          "zh": "鹿妈妈讲完后，斑比陷入了思考。他心想：“尽管陈年落叶没有生命，被冻在地面，遭受了不少痛苦，可是它们一直为我们放哨，有它们真是好。”他还在想妈妈口中常说的危险到底是什么，不过由于思考太多，他一会儿就累了。周围仍是一片寂静，只能听见空气被热得大声喘气的声音，不一会儿，斑比就进入了梦乡。",
+          "en": "When she grew silent he began to think. He thought it was very kind of the good old leaves to keep watch, though they were all dead and frozen and had suffered so much. He wondered just what that danger could be that his mother was always talking about. But too much thought tired him. Round about him it was still. Only the air sizzling in the heat was audible. Then he fell asleep."
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第三章",
+        "第三章",
+        "在森林的中心，就在那条窄窄的小径几步开外的地方，有一块空地是属于鹿妈妈的。森林里的小径是鹿穿过森林的独有通道，但如果你不知道入口在哪里，在茂密的灌木丛中就很难找到它。",
+        "这块空地很小，小到只能刚好容下小鹿斑比和他的妈妈。这里也不高，每次鹿妈妈站起来，她的整个脑袋都会淹没在上方的树枝里。空地上方，榛树、荆豆树和山茱萸的树枝交织在一起，从树顶上洒下来的些许阳光，尽数被遮挡，所以地面从未被阳光亲吻过。斑比就是在这块空地上降生的，这里就是他和妈妈的家。",
+        "鹿妈妈躺在空地上睡着了，斑比也昏昏欲睡。但斑比突然一下清醒过来，他站起来，看着四周。",
+        "浓密的树荫下，斑比的家显得有些昏暗。树林里有轻柔的沙沙声，不时还会传来山雀们短促而嘹亮的鸣声，啄木鸟敲打树干发出“笃笃笃”的清脆声响，还有乌鸦嘶哑的叫喊声。除此之外，远近没有多余的声响，只是无边的寂静。不过，正值炎夏正午，细细听去，还有阳光难过的喘息声，空气闷热得不行。",
+        "斑比低头看看妈妈，开口问：“妈妈，你睡着了吗？”",
+        "鹿妈妈并没有睡着，斑比站起来的时候，她就已经醒了。",
+        "“我们现在要做什么呢？”斑比问。",
+        "“什么也不做，”鹿妈妈回答，“我们待在这里就行。乖宝贝，躺下来睡觉吧。”",
+        "可是，斑比此时此刻毫无睡意。“妈妈，”他哀求道，“我们去草地吧。”",
+        "鹿妈妈抬起头。“去草地？现在去草地？”鹿妈妈的语气里充满了惊讶之情，斑比听后不由心里一颤。",
+        "“现在不能去草地吗？”他胆怯地问。",
+        "“不能，”鹿妈妈十分坚决地回答，“你不能现在去。”",
+        "“为什么呢？”斑比隐约感觉到有点神秘，他感到越来越害怕，但同时又急于想知道这到底是怎么一回事，于是他问道：“为什么不能去草地？”",
+        "“等你长大一点，你就知道了。”鹿妈妈这么回答他。",
+        "“但是，”斑比并未罢休，“我现在就想知道。”",
+        "“还是等以后吧。”鹿妈妈回答他，“你现在不过是个小孩子，”她继续温柔地说，“有些事是不能和小孩子说的。”她严肃起来，“这时候去草地，亏你想得出。我可从来不会这样想，这可是大白天啊！”",
+        "“可是，我们上次去的时候不也是白天吗？”斑比反驳道。",
+        "“那不一样，”鹿妈妈解释说，“那是在早上。”",
+        "“是不是我们只能在早上才能去草地上？”斑比很好奇地问。",
+        "鹿妈妈向斑比耐心地解释：“我们只在清晨、傍晚，或者深夜去草地。”",
+        "“白天不能去吗？我们从来不在白天去吗？”",
+        "鹿妈妈迟疑了一下，最后说：“这个嘛，有的时候，有一些鹿会在白天去……不过那是在特殊情况下……我现在还不能跟你解释太多，因为你太小了……有一些鹿确实会白天去……但是那太危险了。”",
+        "“有什么危险呢？”斑比聚精会神地问。",
+        "鹿妈妈并不愿意再多说下去：“我们处于危险之中，我的宝贝，你记住这点就好了，你还不能理解这些事情。”",
+        "其实斑比觉得自己什么都能理解，就是不明白为什么妈妈不告诉她真相，不过听妈妈这么说，他也就没有继续问下去。",
+        "“这就是我们的生活。”鹿妈妈继续说，“虽然我们都喜欢白天，尤其是当我们还小的时候，但是在白天，我们必须这么安静地躺着，只能在傍晚到第二天清晨这段时间内四处漫游，你明白了吗？”",
+        "“嗯。”斑比回答。",
+        "“所以，我的孩子，我们现在就待在这里吧。我们在这里很安全，现在躺下来，继续睡吧。”",
+        "但是斑比并不愿躺下来，反而继续问：“为什么这里安全呢？”",
+        "“因为周围的灌木丛在保护着我们，”鹿妈妈回答，“要是有人经过，碰到灌木丛的枝叶或是干枯的枝干，就会有声音，陈年的落叶被踩时也会发出窸窸窣窣的声音，这些都会提醒我们。还有啊，松鸦和喜鹊会给我们放哨，如果有什么情况，我们在很远就能知道。”",
+        "“陈年落叶是什么？”斑比问。",
+        "“过来，坐在我边上，”鹿妈妈说，“让我告诉你。”斑比心满意足地坐下来，紧紧依偎着妈妈。鹿妈妈告诉斑比：树叶不会一直都是绿的。阳光、温暖都会消失，天气会变冷，会下霜，叶子会变色，变成黄色的、褐色的、红色的，然后从枝头飘落，那时候，许多树木就只剩下光秃秃的枝干了，伸向天空，一片萧索。不过，对我们来说，地上的干枯叶子可有很大的意义，要是有谁走过，它们就会发出沙沙的声音，我们听见这个声音，就知道肯定有人往这边走。陈年落叶对我们的意义太大了！它们完全尽到了职责，发挥了莫大的警戒作用！即使在盛夏，丛林里也有很多陈年落叶，一有危险，它们就会给我们警报。",
+        "斑比将身子紧紧贴着鹿妈妈，这么坐着听妈妈讲话，真是舒服极了！",
+        "鹿妈妈讲完后，斑比陷入了思考。他心想：“尽管陈年落叶没有生命，被冻在地面，遭受了不少痛苦，可是它们一直为我们放哨，有它们真是好。”他还在想妈妈口中常说的危险到底是什么，不过由于思考太多，他一会儿就累了。周围仍是一片寂静，只能听见空气被热得大声喘气的声音，不一会儿，斑比就进入了梦乡。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER III",
+        "CHAPTER III",
+        "In the heart of the forest was a little glade that belonged to Bambi's mother. It lay only a few steps from the narrow trail where the deer went bounding through the woods. But no one could ever have found it who did not know the little passage leading to it through the thick bushes.",
+        "The glade was very narrow, so narrow that there was only room for Bambi and his mother, and so low that when Bambi's mother stood up her head was hidden among the branches. Sprays of hazel, furze, and dogwood, woven about each other, intercepted the little bit of sunlight that came through the tree-tops, so that it never reached the ground. Bambi had come into the world in this glade. It was his mother's and his.",
+        "His mother was lying asleep on the ground. Bambi had dozed a little, too. But suddenly he had become wide awake. He got up and looked around.",
+        "The shadows were so deep where he was that it was almost dark. From the woods came soft rustlings. Now and again the titmice chirped. Now and again came the clear hammering of the woodpecker or the joyless call of a crow. Everything else was still, far and wide. But the air was sizzling in the midday heat so that you could hear it if you listened closely. And it was stiflingly sweet.",
+        "Bambi looked down at his mother and said “Are you asleep?”",
+        "No, his mother was not asleep. She had awakened the moment Bambi got up.",
+        "“What are we going to do now?” Bambi asked.",
+        "“Nothing,” his mother answered. “We're going to stay right where we are. Lie down, like a good boy, and go to sleep.”",
+        "But Bambi had no desire to go to sleep. “Come on,” he begged, “let's go to the meadow.”",
+        "His mother lifted her head. “Go to the meadow,” she said, “go to the meadow now?” Her voice was so full of astonishment and terror that Bambi became quite frightened.",
+        "“Can't we go to the meadow?” he asked timidly.",
+        "“No,” his mother answered, and it sounded very final. “No, you can't go now.”",
+        "“Why?” Bambi perceived that something mysterious was involved. He grew still more frightened, but at the same time he was terribly anxious to know everything. “Why can't we go to the meadow?” he asked.",
+        "“You'll find out all about it later when you're bigger,” his mother replied.",
+        "“But,” Bambi insisted, “I'd rather know now.”",
+        "“Later,” his mother repeated, “you're nothing but a baby yet,” she went on tenderly, “and we don't talk about such things to children.” She had grown quite serious. “Fancy going to the meadow at this time of day. I don't even like to think of it. Why, it's broad daylight.”",
+        "“But it was broad daylight when we went to the meadow before,” Bambi objected.",
+        "“That's different,” his mother explained, “it was early in the morning.”",
+        "“Can we only go there early in the morning?” Bambi was very curious.",
+        "His mother was patient. “Only in the early morning or late evening,” she said, “or at night.”",
+        "“And never in the daytime, never?”",
+        "His mother hesitated. “Well,” she said at last, “sometimes a few of us do go there in the daytime…. But those are special occasions…. I can't just explain it to you, you are too young yet…. Some of us do go there…. But we are exposed to the greatest danger.”",
+        "“What kind of danger?” asked Bambi all attention.",
+        "But his mother did not want to go on with the conversation. “We're in danger, and that's enough for you, my son. You can't understand such things yet.”",
+        "Bambi thought that he could understand everything except why his mother did not want to tell him the truth. But he kept silent.",
+        "“That's what life means for us,” his mother went on, “though we all love the daylight, especially when we're young, we have to lie quiet all day long. We can only roam around from evening till morning. Do you understand?”",
+        "“Yes,” said Bambi.",
+        "“So, my son, we'll have to stay where we are. We're safe here. Now lie down again and go to sleep.”",
+        "But Bambi didn't want to lie down. “Why are we safe here?” he asked.",
+        "“Because all the bushes shield us,” his mother answered, “and the twigs snap on the shrubs and the dry twigs crackle and give us warning. And last year's dead leaves lie on the ground and rustle to warn us, and the jays and magpies keep watch so we can tell from a distance if anybody is coming.”",
+        "“What are last year's leaves?” Bambi asked.",
+        "“Come and sit beside me,” said his mother, “and I will tell you.” Bambi sat down contentedly, nestling close to his mother. And she told him how the trees are not always green, how the sunshine and the pleasant warmth disappear. Then it grows cold, the frost turns the leaves yellow, brown and red, and they fall slowly so that the trees and bushes stretch their bare branches to the sky and look perfectly naked. But the dry leaves lie on the ground, and when a foot stirs them they rustle. Then someone is coming. O, how kind last year's dead leaves are! They do their duty so well and are so alert and watchful. Even in mid-summer there are a lot of them hidden beneath the undergrowth. And they give warning in advance of every danger.",
+        "Bambi pressed close against his mother. It was so cozy to sit there and listen while his mother talked.",
+        "When she grew silent he began to think. He thought it was very kind of the good old leaves to keep watch, though they were all dead and frozen and had suffered so much. He wondered just what that danger could be that his mother was always talking about. But too much thought tired him. Round about him it was still. Only the air sizzling in the heat was audible. Then he fell asleep."
+      ]
     },
     {
-      "zh": "他站在那里，瘦弱的小腿儿颤颤悠悠，双眼蒙眬地望着前方，初生的眼睛什么也看不清。小家伙垂下小脑袋，哆嗦了好一会儿，一副茫然无措的样子。",
-      "en": ""
+      "chapter_idx": 4,
+      "title_zh": "第四章",
+      "title_en": "CHAPTER IV",
+      "pairs": [
+        {
+          "zh": "# 第四章",
+          "en": "# CHAPTER IV"
+        },
+        {
+          "zh": "第四章",
+          "en": "CHAPTER IV"
+        },
+        {
+          "zh": "这天晚上，斑比和妈妈又一次在草地上漫步。斑比还以为草地上所能耳闻眼见的事情，自己都知道得差不多了，但似乎一切并不是像他想的那样。",
+          "en": "One evening Bambi was roaming about the meadow again with his mother. He thought that he knew everything there was to see or hear there. But in reality it appeared that he did not know as much as he thought."
+        },
+        {
+          "zh": "和第一次一样，斑比和妈妈在草地上玩着追赶对方的游戏。广阔的草地，高远的天空，清新的空气，斑比沉醉其中，疯玩起来，一圈接着一圈地奔跑。过了一会儿，斑比突然发现妈妈安静地站在一旁，好像在和谁讲话，隔那么远，也看不清那边是谁。当时斑比正往空中跳，看见妈妈在那边说话，就猛地停下来，着地时由于四腿叉得较远，闪了个趔趄，他又往空中一跳，最后才找到平衡，稳稳落在地上。斑比朝着妈妈站的地方，踉踉跄跄走过去，心里好奇极了。",
+          "en": "This time was just like the first. Bambi played tag with his mother. He ran around in circles, and the open space, the deep sky, the fresh air intoxicated him so that he grew perfectly wild. After a while he noticed that his mother was standing still. He stopped short in the middle of a lean so suddenly that his four legs spread far apart. To get his balance he bounded high into the air and then stood erect. His mother seemed to be talking to someone he couldn't make out through the tall grasses. Bambi toddled up inquisitively."
+        },
+        {
+          "zh": "他发现在妈妈面前高高的草地里，竖立着两只长长的耳朵，灰褐色的，上面还有黑色的条纹。斑比止步不前，但鹿妈妈在前面叫：“过来，这是我们的朋友——兔先生。快过来，宝贝，乖乖地让他看看你。”",
+          "en": "Two long ears were moving in the tangled grass stems close to his mother. They were grayish-brown and prettily marked with black stripes. Bambi stopped, but his mother said, “Come here. This is our friend, the Hare. Come here like a nice boy and let him see you.”"
+        },
+        {
+          "zh": "斑比走过去。一只野兔坐在草地里，看起来老实极了，有时候那像勺子一样的耳朵会突然立起来，有时候又会放下去，像是突然病了一样。当看见兔子嘴边直挺挺、硬邦邦的胡须时，斑比有点不敢相信妈妈说的话。不过，他注意到眼前这个小个子面容和善，性情很温和，还不时胆怯地瞪着大眼睛东瞅瞅、西瞧瞧。斑比心想这位兔先生确实很友好，心里的疑虑迅速烟消云散，不过没想到连最开始对兔子的尊敬也忘得一干二净了。",
+          "en": "Bambi went over. There sat the Hare looking like a very honest creature. At times his long spoon-like ears stood bolt upright. At others they fell back limply as though they had suddenly grown weak. Bambi became somewhat critical as he looked at the whiskers that stood out so stiff and straight on both sides of the Hare's mouth. But he noticed that the Hare had a very mild face and extremely good-natured features, and that he cast timid glances at the world from out of his big round eyes. The Hare really did look friendly. Bambi's passing doubts vanished immediately. But oddly enough, he had lost all the respect he originally felt for the Hare."
+        },
+        {
+          "zh": "“晚上好，小伙子。”野兔向斑比打招呼，毕恭毕敬的。",
+          "en": "“Good evening, young man,” the Hare greeted him, with studied politeness."
+        },
+        {
+          "zh": "斑比只是点头问好，他也不知道为什么，竟然只是点了一下头。他一直都很友好，很礼貌，甚至有一点谦逊，反正就是这样的性格，也许是天生注定的吧。",
+          "en": "Bambi merely nodded good evening. He didn't understand why, but he simply nodded. He was very friendly and civil, but a little condescending. He could not help it himself. Perhaps he was born that way."
+        },
+        {
+          "zh": "“哇，多么帅气的一位王子。”野兔对鹿妈妈说。他认真地观察斑比，先竖起一只勺子似的耳朵，接着又竖起另外一只勺子似的耳朵，然后两只耳朵又突然倒下去，软绵绵的样子，可是斑比并不觉得这有趣。兔子的耳朵动来动去，好像在说：“他根本不值得我在意。”",
+          "en": "“What a charming young prince,” said the Hare to Bambi's mother. He looked at Bambi attentively, raising first one spoon-like ear, then the other, and then both of them, and letting them fall again, suddenly and limply, which didn't please Bambi. The motion of the Hare's ears seemed to say, “He isn't worth bothering with.”"
+        },
+        {
+          "zh": "野兔还在观察斑比，他的鼻子、嘴唇，还有嘴边漂亮的胡须不停动来动去，像一个努力控制自己不打喷嚏的人一样。看到这一幕，斑比才不由地笑了。",
+          "en": "Meanwhile the Hare continued to study Bambi with his big round eyes. His nose and his mouth with the handsome whiskers moved incessantly in the same way a man who is trying not to sneeze twitches his nose and lips. Bambi had to laugh."
+        },
+        {
+          "zh": "野兔也很快笑了，眼神透露出关切之情：“恭喜您。”他对鹿妈妈说，“我真诚地恭喜您和您的孩子。放心，他一定会长成一位出色的王子，这一点谁都看得出来。”",
+          "en": "The Hare laughed quickly, too, but his eyes grew more thoughtful. “I congratulate you,” he said to Bambi's mother. “I sincerely congratulate you on your son. Yes, indeed, he'll make a splendid prince in time. Anyone can see that.”"
+        },
+        {
+          "zh": "说完这话，野兔突然抬起两条前腿，直直站起身来，这叫斑比吃惊不已。接着野兔又竖起耳朵，鼻子仍然不停抽动，四周侦察一番，转眼又变成了四腿着地。“抱歉，”他最后说，“我今晚还有很多事要做，就不打扰二位了，请允许我……”他转个身就跳走了，两只耳朵就这么向后耷拉在双肩上。",
+          "en": "To Bambi's boundless surprise he suddenly sat straight on his hind legs. After he had spied all around with his ears stiffened and his nose constantly twitching, he sat down decently on all fours again. “Now if you good people will excuse me,” he said at last, “I have all kinds of things to do to-night. If you'll be so good as to excuse me….” He turned away and hopped off with his ears back so that they touched his shoulders."
+        },
+        {
+          "zh": "“晚安。”斑比在后面喊。",
+          "en": "“Good evening,” Bambi called after him."
+        },
+        {
+          "zh": "鹿妈妈微笑着说：“兔先生是个好人，温文尔雅，在平时也很谨慎，可他在这世上活得不容易。”妈妈的话里充满了同情。",
+          "en": "His mother smiled. “The good Hare,” she said; “he is so suave and prudent. He doesn't have an easy time of it in this world. There was sympathy in her voice."
+        },
+        {
+          "zh": "斑比自己走了一会儿，鹿妈妈在一旁吃草。他想再次遇见之前的朋友，也想结交新的朋友。因为不知道心里到底想要什么，斑比感觉到心中有一种期望。突然，他听见远处传来轻微的沙沙声，感觉有明快而温柔的脚步踏在草地上。他盯着前方，看见草地那边有一个东西正向这边移动。那是有生命的东西吗？不，有两个东西向这边走来。斑比迅速看了鹿妈妈一眼，发现她把头深深地埋在青草里，根本没在意这一切。可那边草地上，那两个东西正绕着圈跑，就像斑比之前在草地上跑一样。斑比有点害怕，他往回跳，似乎想要逃走。这时候，鹿妈妈注意到斑比的举动，抬起了头。",
+          "en": "Bambi strolled about a little and left his mother to her meal. He wanted to meet his friend again and he wanted to make new acquaintances, besides. For without being very clear himself what it was he wanted, he felt a certain expectancy. Suddenly, at a distance, he heard a soft rustling on the meadow, and felt a quick, gentle step tapping the ground. He peered ahead of him. Over on the edge of the woods something was gliding through the grasses. Was it alive? No, there were two things. Bambi cast a quick glance at his mother but she wasn't paying attention to anything and had her head deep in the grass. But the game was going on on the other side of the meadow in a shifting circle exactly as Bambi himself had raced around before. Bambi was so excited that he sprang back as if he wanted to run away. Then his mother noticed him and raised her head."
+        },
+        {
+          "zh": "“怎么了？”她大声问。",
+          "en": "“What's the matter?” she called."
+        },
+        {
+          "zh": "但斑比说不出话来，他根本不知道说什么好，只能结结巴巴地说：“看……那……边……”",
+          "en": "But Bambi was speechless. He could not find his tongue and only stammered, “Look over there.”"
+        },
+        {
+          "zh": "鹿妈妈往那边看。“我知道了。”她说，“那是我的姐姐，看来她现在也生了个孩子。不，她生了两个孩子。”最开始，鹿妈妈语调欢快，但是后来又严肃起来：“埃娜有两个孩子，两个啊。”",
+          "en": "His mother looked over. “I see,” she said, “that's my cousin, and sure enough she has a baby too, now. No, she has two of them.” His mother spoke at first out of pure happiness, but she had grown serious. “To think that Ena has two babies,” she said, “two of them.”"
+        },
+        {
+          "zh": "斑比凝视着前方草地，这时他看见有一个长得和他妈妈一模一样的生物朝这边走来，自己之前并没有注意到那个生物。草地上两个东西绕着圈儿奔跑，但也只能看见他们红色的后背，那两个东西奔跑起来就像两条细小的红色条纹。",
+          "en": "Bambi stood gazing across the meadow. He saw a creature that looked just like his mother. He hadn't even noticed her before. He saw that the grasses were being shaken in a double circle, but only a pair of reddish backs were visible like thin red streaks."
+        },
+        {
+          "zh": "“走，”鹿妈妈说，“我们过去，他们会成为你的小伙伴的。”",
+          "en": "“Come,” his mother said, “we'll go over. They'll be company for you.”"
+        },
+        {
+          "zh": "斑比本来想要跑过去，但是看见妈妈脚步缓慢，每走一步还左右看看，只得慢慢跟在后面，不过他的内心洋溢着兴奋之情，心情可急切了。",
+          "en": "Bambi would have run, but as his mother walked slowly, peering to right and to left at every step, he held himself back. Still, he was bursting with excitement and very impatient."
+        },
+        {
+          "zh": "“我想我们迟早会碰见埃娜阿姨的，”鹿妈妈继续说，“她这一直是住在哪里呢？我知道她会有孩子，这不难猜到。不过，她有两个孩子啊……”",
+          "en": "“I thought we would meet Ena sometime,” his mother went on to say. “Where can she have been keeping herself? I thought I knew she had one child, that wasn't hard to guess. But two of them!…”"
+        },
+        {
+          "zh": "最后，他们也看见了斑比和鹿妈妈，纷纷朝这边走了过来。斑比满满的心思都在那两个小孩身上，但他不得不先向阿姨问好。",
+          "en": "At last the others saw them and came to meet them. Bambi had to greet his aunt, but his mind was entirely on the children."
+        },
+        {
+          "zh": "埃娜阿姨十分友好。“来，”她对斑比说，“这是戈博，这是费琳。现在你们可以一起去玩，一起去跑去跳了。”",
+          "en": "His aunt was very friendly. “Well,” she said to him, “this is Gobo and that is Faline. Now you run along and play together.”"
+        },
+        {
+          "zh": "三个孩子安安静静站着，互相盯着看。斑比站在戈博面前，戈博紧靠费琳站着，谁也没有动一下，他们就这样站着，目瞪口呆地盯着彼此。",
+          "en": "The children stood stock-still and stared at each other, Gobo close beside Faline and Bambi in front of him. None of them stirred. They stood and gaped."
+        },
+        {
+          "zh": "“快去奔跑吧！”鹿妈妈说，“你们很快就会成为朋友的。”",
+          "en": "“Run along,” said Bambi's mother, “you'll soon be friends.”"
+        },
+        {
+          "zh": "“这小孩真可爱，”埃娜阿姨说，“他长得真不错，这么强壮，还站得这么挺直。”",
+          "en": "“What a lovely child,” Aunt Ena replied. “He is really lovely. So strong, and he stands so well.”"
+        },
+        {
+          "zh": "“嗯，还不错，”鹿妈妈谦虚地说，“我们都得知足。可是埃娜，你有两个小孩……”",
+          "en": "“O well,” said his mother modestly, “we have to be content. But to have two of them, Ena!…”"
+        },
+        {
+          "zh": "“是，我明白，”埃娜阿姨说，“亲爱的，你知道，我以前有过孩子。”",
+          "en": "“O yes, that's all very well,” Ena declared; “you know, dear, I've had children before.”"
+        },
+        {
+          "zh": "“斑比是我的第一个。”鹿妈妈说。",
+          "en": "“Bambi is my first,” his mother said."
+        },
+        {
+          "zh": "“慢慢来，”埃娜阿姨安慰她道，“可能下一次就会不一样了。”",
+          "en": "“We'll see,” Ena comforted her, “perhaps it will be different with you next time, too.”"
+        },
+        {
+          "zh": "孩子们依旧站着，谁也不说话。费琳突然向前一跳，然后跑了出去，她可受不了像这样子呆呆站在那里。",
+          "en": "The children were still standing and staring at each other. No one said a word. Suddenly Faline gave a leap and rushed away. It had become too much for her."
+        },
+        {
+          "zh": "斑比看见费琳跑了，就立刻向她追去，戈博也在后面跟着。他们向前绕了半个圈，一个急转身，三个家伙全都摔在地上。然后，他们就到处跑，互相追逐。这实在太开心了！停下来的时候，大家都上气不接下气，累得不成样子。现在，他们已经成为了好朋友，开始各自讲述各自的经历。",
+          "en": "In a moment Bambi darted after her. Gobo followed him. They flew around in a semicircle, they turned tail and fell over each other. Then they chased each other up and down. It was glorious. When they stopped, all topsy-turvy and somewhat breathless, they were already good friends. They began to chatter."
+        },
+        {
+          "zh": "斑比给他们讲自己如何与友善的蚱蜢交谈，还和蝴蝶说了些什么。",
+          "en": "Bambi told them how he talked to the nice grasshopper and the butterfly."
+        },
+        {
+          "zh": "“那你有没有和金龟子说过话呢？”费琳问他。",
+          "en": "“Did you ever talk to the goldbug?” asked Faline."
+        },
+        {
+          "zh": "不，斑比从来没有和金龟子说过话，他连金龟子是什么都还不知道呢。",
+          "en": "No, Bambi had never talked to the goldbug. He did not even know who he was."
+        },
+        {
+          "zh": "“我和他说过话。”费琳有一点得意地说。",
+          "en": "“I've talked to him often,” Faline declared, a little pertly."
+        },
+        {
+          "zh": "“松鸦骂过我。”斑比说。",
+          "en": "“The jay insulted me,” said Bambi."
+        },
+        {
+          "zh": "“真的啊？”戈博语气很吃惊，“松鸦真的骂过你吗？”",
+          "en": "“Really,” said Gobo astonished, “did the jay treat you like that?” Gobo was very easily astonished and was extremely timid."
+        },
+        {
+          "zh": "戈博特别胆小，所以对什么都容易感到惊奇。“好吧，其实，”他说，“刺猬还扎过我鼻子。”不过说起这事，戈博也只是一句话就带过了。",
+          "en": "“Well,” he observed, “the hedgehog stuck me in the nose.” But he only mentioned it in passing."
+        },
+        {
+          "zh": "“刺猬又是什么？”斑比急切地问。在斑比看来，和朋友待在一起，听他们讲这么多精彩的事情，真是太美妙了。",
+          "en": "“Who is the hedgehog?” Bambi asked eagerly. It seemed wonderful to him to be there with friends, listening to so many exciting things."
+        },
+        {
+          "zh": "“刺猬是个讨厌的东西，”费琳大声说，“身上全是长长的刺，他可坏了。”",
+          "en": "“The hedgehog is a terrible creature,” cried Faline, “full of long spines all over his body and very wicked!”"
+        },
+        {
+          "zh": "“你真的觉得刺猬很坏吗？”戈博问她，“可是他从来不伤害别人啊。”",
+          "en": "“Do you really think he's wicked?” asked Gobo. “He never hurts anybody.”"
+        },
+        {
+          "zh": "“是吗？”费琳听了，立马反问他，“难道他没有刺过你吗？”",
+          "en": "“Is that so?” answered Faline quickly. “Didn't he stick you?”"
+        },
+        {
+          "zh": "“哦，那是因为我想和他说话，”戈博回答，“而且只刺了我一下，一点也不疼。”",
+          "en": "“O, that was only because I wanted to speak to him,” Gobo replied, “and only a little anyhow. It didn't hurt me much.”"
+        },
+        {
+          "zh": "斑比问戈博：“为什么他不想和你说话呢？”",
+          "en": "Bambi turned to Gobo. “Why didn't he want you to talk to him?” he asked."
+        },
+        {
+          "zh": "“刺猬不和任何人说话，”费琳打断他俩，“只要有谁靠近，他就会蜷成一团，浑身竖起棘刺。我妈妈说，刺猬不愿意和其他动物打交道。”",
+          "en": "“He doesn't talk to anybody,” Faline interrupted, “even if you just come where he is he rolls himself up so he's nothing but prickles all over. Our mother says he's one of those people who don't want to have anything to do with the world.”"
+        },
+        {
+          "zh": "“可能他只是害怕。”戈博说。",
+          "en": "“Maybe he's only afraid,” Gobo said."
+        },
+        {
+          "zh": "不过，费琳可不是这么想的，她说：“妈妈说的，不要和这种家伙来往。”",
+          "en": "But Faline knew better. “Mother says you shouldn't meddle with such people,” she said."
+        },
+        {
+          "zh": "过了一会儿，斑比轻声问戈博：“你知道什么是‘危险’吗？”",
+          "en": "Presently Bambi began to ask Gobo softly. “Do you know what 'danger' means?”"
+        },
+        {
+          "zh": "斑比说完，和戈博认真思考起来。费琳也加入他俩，三颗小脑袋凑在一块儿。戈博看见斑比满脸好奇地等待他的答案，费劲地想了一会儿。“危险，”戈博小声地说，“是特别不好的东西。”",
+          "en": "Then they both grew serious and all three heads drew together. Gobo thought a while. He made a special effort to remember for he saw how curious Bambi was for the answer. “Danger,” he whispered, “is something very bad.”"
+        },
+        {
+          "zh": "“对，”斑比兴奋地回应，“我知道那是很不好的东西，可是究竟是什么呢？”三个小家伙都害怕地颤抖起来。",
+          "en": "“Yes,” Bambi declared excitedly, “I know it's something very bad, but what?” All three trembled with fear."
+        },
+        {
+          "zh": "突然，费琳高兴地大叫起来：“我知道‘危险’是什么了，就是你想逃离的东西。”她感到害怕，不想再继续待在那里，于是说完就跑开了。斑比和戈博也跟了过去，三个孩子又开始一起玩耍，在碧绿的草地上打滚儿，不一会儿就忘记了那个恼人的问题。又过了一会儿，他们停止嬉戏，站在草地上像之前那样聊天。他们朝妈妈们那个方向望去，看见她俩仍亲密地站在那边，一边悠闲地吃草，一边安静地交谈。",
+          "en": "Suddenly Faline cried out loudly and joyfully, “I know what danger is—it's what you run away from.” She sprang away. She couldn't bear to stay there any longer and be frightened. In an instant, Bambi and Gobo had bounded after her. They began to play again. They tumbled in the rustling, silky green meadow grass, and in a twinkling had forgotten all about the absorbing question. After a while they stopped and stood chattering together as before. They looked towards their mothers. They were standing close together, eating a little and carrying on a quiet conversation."
+        },
+        {
+          "zh": "这时，埃娜阿姨抬起头呼喊她的孩子：“戈博，费琳，快过来，我们要走了。”",
+          "en": "Aunt Ena raised her head and called the children. “Come, Gobo. Come, Faline. We have to go now.”"
+        },
+        {
+          "zh": "鹿妈妈也朝斑比喊道：“斑比，快回来，我们也该走了。”",
+          "en": "And Bambi's mother said to him, “Come, it's time to go.”"
+        },
+        {
+          "zh": "“再等一会儿嘛，”费琳热切地央求，“就一会儿。”",
+          "en": "“Wait just a little longer,” Faline pleaded eagerly, “just a little while.”"
+        },
+        {
+          "zh": "“这里这么好玩，我们再待一会儿吧，好不好？”斑比恳求道。“这里这么好玩，再让我们玩一会儿吧。”戈博也畏怯地重复斑比的话。三个孩子异口同声地央求着。",
+          "en": "“Let's stay a little longer, please,” Bambi pleaded, “it's so nice.” And Gobo repeated timidly, “It's so nice, just a little longer.” All three spoke at once."
+        },
+        {
+          "zh": "埃娜看着斑比的妈妈说：“瞧，我刚怎么跟你说来着？他们现在就不想分开了。”",
+          "en": "Ena looked at Bambi's mother. “What did I tell you,” she said, “they won't want to separate now.”"
+        },
+        {
+          "zh": "对斑比来说，这一天的经历实在是太刺激了，但是更刺激的还在后面。这时，森林里传来一阵脚步声和树枝被折断时发出的噼啪响，也有窸窸窣窣的声音，斑比还没来得及竖起耳朵听，就看见两个身影从灌木丛里冒出来，一个“轰隆隆”地跑在前面，一个在后面追，他们就像一阵风一样，在草地上兜了一个大圈，又迅速消失在灌木丛后，只留下疾驰而去的脚步声。过了一会儿，那两个身影又突然从灌木丛中跑出来，在距离斑比他们二十步远的地方停下来，安静地站在那里。",
+          "en": "Then something happened that was much more exciting than everything else that happened to Bambi that day. Out of the woods came the sound of hoofs beating the earth. Branches snapped, the boughs rustled, and before Bambi had time to listen, something burst out of the thicket. Someone came crashing and rustling with someone else rushing after him. They tore by like the wind, described a wide circle on the meadow and vanished into the woods again, where they could be heard galloping. Then they came bursting out of the thicket again and suddenly stood still, about twenty paces apart."
+        },
+        {
+          "zh": "斑比一动不动地看着他们。他们同鹿妈妈和埃娜阿姨长得很像，唯一不同的是他们头上有一对角，上面布满了褐色珍珠状的东西，角尖银白透亮。斑比完全被迷住了，看看这个，又瞧瞧那个，其中一个身材略小，头上的鹿角也不大；而另一个英俊无比，头高高扬起，鹿角颜色由深向浅渐变，上面点缀着许多珍珠般大小的褐色斑点和黑色斑点，透亮的角尖闪闪发亮。",
+          "en": "Bambi looked at them and did not stir. They looked like his mother and Aunt Ena. But their heads were crowned with gleaming antlers covered with brown beads and bright white prongs. Bambi was completely overcome. He looked from one to the other. One was smaller and his antlers narrower. But the other one was stately and beautiful. He carried his head up and his antlers rose high above it."
+        },
+        {
+          "zh": "“哇！”费琳大声赞叹。“哇！”戈博也轻轻地喊了一句。但斑比什么也没有说，他只是呆呆看着，完全入神了。后来，那两只鹿转过身，各自朝着相反的方向，慢慢走回树林。其中那只英俊的鹿朝斑比他们这边走来，他昂首阔步地往前走，高贵的头颅向上扬起，根本没有瞥斑比他们一眼。",
+          "en": "They flashed from dark to light, adorned with the splendor of many black and brown prongs."
+        },
+        {
+          "zh": "几个孩子大气也不敢出，直到他消失在灌木丛里。他们随即转身看向另外一只，但他早就已经走进了绿色树丛里。",
+          "en": "“O,” cried Faline in admiration. “O,” Gobo repeated softly. But Bambi said nothing. He was entranced and silent. Then they both moved and, turning away from each other, walked slowly back into the woods in opposite directions. The stately stag passed close to the children and Bambi's mother and Aunt Ena. He passed by in silent splendor; holding his noble head royally high and honoring no one with so much as a glance."
+        },
+        {
+          "zh": "费琳首先打破沉默，大声问：“他们是谁啊？”她那原本骄傲的声音现在有些颤抖。",
+          "en": "The children did not dare to breathe till he had disappeared into the thicket. They turned to look after the other one, but at that very moment the green door of the forest closed on him."
+        },
+        {
+          "zh": "“他们是谁？”戈博重复问，声音小到几乎听不见。但斑比沉默不语。",
+          "en": "Faline was the first to break silence. “Who were they?” she cried. But her pert little voice trembled."
+        },
+        {
+          "zh": "埃娜阿姨郑重地对他们说：“那是你们的父亲。”",
+          "en": "“Who were they?” Gobo repeated in a hardly audible voice. Bambi kept silent."
+        },
+        {
+          "zh": "之后大家也没再说什么，就这样分开了。埃娜阿姨带着她的两个孩子走进了最近的灌木丛，那是属于他们的小径，而斑比和妈妈则要横穿整个草地，一直走到那棵橡树，才能到达他们的小径。斑比沉默了好长一段时间，最后开口问：“难道他们没有看见我们吗？”",
+          "en": "Aunt Ena said solemnly, “Those were your fathers.”"
+        },
+        {
+          "zh": "鹿妈妈当然明白斑比在想什么，她回答斑比：“他们当然看见我们了。”",
+          "en": "Nothing more was said, and they parted. Aunt Ena led her children into the nearest thicket. It was her trail. Bambi and his mother had to cross the whole meadow to the oak in order to reach their own path. He was silent for a long time before he finally asked, “Didn't they see us?”"
+        },
+        {
+          "zh": "斑比仍感到困惑，有点羞于继续问，但是自己又想不明白。“那为什么……”他就说了一半，没有继续往下说。",
+          "en": "His mother understood what he meant and replied, “Of course, they saw all of us.”"
+        },
+        {
+          "zh": "鹿妈妈鼓励斑比问下去：“孩子，你想知道什么？”",
+          "en": "Bambi was troubled. He felt shy about asking questions, but it was too much for him. “Then why…” he began, and stopped."
+        },
+        {
+          "zh": "“为什么他们不和我们住在一起？”",
+          "en": "His mother helped him along. “What is it you want to know, son?” she asked."
+        },
+        {
+          "zh": "“他们从来都不和我们住在一起，”鹿妈妈回答，“除了极少数时候以外。”",
+          "en": "“Why didn't they stay with us?”"
+        },
+        {
+          "zh": "斑比继续问：“那他们为什么都不和我们说话呢？”",
+          "en": "“They don't ever stay with us,” his mother answered, “only at times.”"
+        },
+        {
+          "zh": "鹿妈妈说：“他们只是现在不和我们说话，这也是少数情况。我们要等，等他们向我们走来，等他们开口和我们说话。他们想和我们说话时，就会和我们说话了。”",
+          "en": "Bambi continued, “But why didn't they speak to us?”"
+        },
+        {
+          "zh": "斑比满心苦恼，又问：“我的父亲会和我说话吗？”",
+          "en": "His mother said, “They don't speak to us now; only at times. We have to wait till they come to us. And we have to wait for them to speak to us. They do it whenever they like.”"
+        },
+        {
+          "zh": "“当然会。”鹿妈妈向他保证，“等你长大了，他就会和你说话，而且有的时候，你还要和他待在一起。”",
+          "en": "With a troubled heart, Bambi asked, “Will my father speak to me?”"
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第四章",
+        "第四章",
+        "这天晚上，斑比和妈妈又一次在草地上漫步。斑比还以为草地上所能耳闻眼见的事情，自己都知道得差不多了，但似乎一切并不是像他想的那样。",
+        "和第一次一样，斑比和妈妈在草地上玩着追赶对方的游戏。广阔的草地，高远的天空，清新的空气，斑比沉醉其中，疯玩起来，一圈接着一圈地奔跑。过了一会儿，斑比突然发现妈妈安静地站在一旁，好像在和谁讲话，隔那么远，也看不清那边是谁。当时斑比正往空中跳，看见妈妈在那边说话，就猛地停下来，着地时由于四腿叉得较远，闪了个趔趄，他又往空中一跳，最后才找到平衡，稳稳落在地上。斑比朝着妈妈站的地方，踉踉跄跄走过去，心里好奇极了。",
+        "他发现在妈妈面前高高的草地里，竖立着两只长长的耳朵，灰褐色的，上面还有黑色的条纹。斑比止步不前，但鹿妈妈在前面叫：“过来，这是我们的朋友——兔先生。快过来，宝贝，乖乖地让他看看你。”",
+        "斑比走过去。一只野兔坐在草地里，看起来老实极了，有时候那像勺子一样的耳朵会突然立起来，有时候又会放下去，像是突然病了一样。当看见兔子嘴边直挺挺、硬邦邦的胡须时，斑比有点不敢相信妈妈说的话。不过，他注意到眼前这个小个子面容和善，性情很温和，还不时胆怯地瞪着大眼睛东瞅瞅、西瞧瞧。斑比心想这位兔先生确实很友好，心里的疑虑迅速烟消云散，不过没想到连最开始对兔子的尊敬也忘得一干二净了。",
+        "“晚上好，小伙子。”野兔向斑比打招呼，毕恭毕敬的。",
+        "斑比只是点头问好，他也不知道为什么，竟然只是点了一下头。他一直都很友好，很礼貌，甚至有一点谦逊，反正就是这样的性格，也许是天生注定的吧。",
+        "“哇，多么帅气的一位王子。”野兔对鹿妈妈说。他认真地观察斑比，先竖起一只勺子似的耳朵，接着又竖起另外一只勺子似的耳朵，然后两只耳朵又突然倒下去，软绵绵的样子，可是斑比并不觉得这有趣。兔子的耳朵动来动去，好像在说：“他根本不值得我在意。”",
+        "野兔还在观察斑比，他的鼻子、嘴唇，还有嘴边漂亮的胡须不停动来动去，像一个努力控制自己不打喷嚏的人一样。看到这一幕，斑比才不由地笑了。",
+        "野兔也很快笑了，眼神透露出关切之情：“恭喜您。”他对鹿妈妈说，“我真诚地恭喜您和您的孩子。放心，他一定会长成一位出色的王子，这一点谁都看得出来。”",
+        "说完这话，野兔突然抬起两条前腿，直直站起身来，这叫斑比吃惊不已。接着野兔又竖起耳朵，鼻子仍然不停抽动，四周侦察一番，转眼又变成了四腿着地。“抱歉，”他最后说，“我今晚还有很多事要做，就不打扰二位了，请允许我……”他转个身就跳走了，两只耳朵就这么向后耷拉在双肩上。",
+        "“晚安。”斑比在后面喊。",
+        "鹿妈妈微笑着说：“兔先生是个好人，温文尔雅，在平时也很谨慎，可他在这世上活得不容易。”妈妈的话里充满了同情。",
+        "斑比自己走了一会儿，鹿妈妈在一旁吃草。他想再次遇见之前的朋友，也想结交新的朋友。因为不知道心里到底想要什么，斑比感觉到心中有一种期望。突然，他听见远处传来轻微的沙沙声，感觉有明快而温柔的脚步踏在草地上。他盯着前方，看见草地那边有一个东西正向这边移动。那是有生命的东西吗？不，有两个东西向这边走来。斑比迅速看了鹿妈妈一眼，发现她把头深深地埋在青草里，根本没在意这一切。可那边草地上，那两个东西正绕着圈跑，就像斑比之前在草地上跑一样。斑比有点害怕，他往回跳，似乎想要逃走。这时候，鹿妈妈注意到斑比的举动，抬起了头。",
+        "“怎么了？”她大声问。",
+        "但斑比说不出话来，他根本不知道说什么好，只能结结巴巴地说：“看……那……边……”",
+        "鹿妈妈往那边看。“我知道了。”她说，“那是我的姐姐，看来她现在也生了个孩子。不，她生了两个孩子。”最开始，鹿妈妈语调欢快，但是后来又严肃起来：“埃娜有两个孩子，两个啊。”",
+        "斑比凝视着前方草地，这时他看见有一个长得和他妈妈一模一样的生物朝这边走来，自己之前并没有注意到那个生物。草地上两个东西绕着圈儿奔跑，但也只能看见他们红色的后背，那两个东西奔跑起来就像两条细小的红色条纹。",
+        "“走，”鹿妈妈说，“我们过去，他们会成为你的小伙伴的。”",
+        "斑比本来想要跑过去，但是看见妈妈脚步缓慢，每走一步还左右看看，只得慢慢跟在后面，不过他的内心洋溢着兴奋之情，心情可急切了。",
+        "“我想我们迟早会碰见埃娜阿姨的，”鹿妈妈继续说，“她这一直是住在哪里呢？我知道她会有孩子，这不难猜到。不过，她有两个孩子啊……”",
+        "最后，他们也看见了斑比和鹿妈妈，纷纷朝这边走了过来。斑比满满的心思都在那两个小孩身上，但他不得不先向阿姨问好。",
+        "埃娜阿姨十分友好。“来，”她对斑比说，“这是戈博，这是费琳。现在你们可以一起去玩，一起去跑去跳了。”",
+        "三个孩子安安静静站着，互相盯着看。斑比站在戈博面前，戈博紧靠费琳站着，谁也没有动一下，他们就这样站着，目瞪口呆地盯着彼此。",
+        "“快去奔跑吧！”鹿妈妈说，“你们很快就会成为朋友的。”",
+        "“这小孩真可爱，”埃娜阿姨说，“他长得真不错，这么强壮，还站得这么挺直。”",
+        "“嗯，还不错，”鹿妈妈谦虚地说，“我们都得知足。可是埃娜，你有两个小孩……”",
+        "“是，我明白，”埃娜阿姨说，“亲爱的，你知道，我以前有过孩子。”",
+        "“斑比是我的第一个。”鹿妈妈说。",
+        "“慢慢来，”埃娜阿姨安慰她道，“可能下一次就会不一样了。”",
+        "孩子们依旧站着，谁也不说话。费琳突然向前一跳，然后跑了出去，她可受不了像这样子呆呆站在那里。",
+        "斑比看见费琳跑了，就立刻向她追去，戈博也在后面跟着。他们向前绕了半个圈，一个急转身，三个家伙全都摔在地上。然后，他们就到处跑，互相追逐。这实在太开心了！停下来的时候，大家都上气不接下气，累得不成样子。现在，他们已经成为了好朋友，开始各自讲述各自的经历。",
+        "斑比给他们讲自己如何与友善的蚱蜢交谈，还和蝴蝶说了些什么。",
+        "“那你有没有和金龟子说过话呢？”费琳问他。",
+        "不，斑比从来没有和金龟子说过话，他连金龟子是什么都还不知道呢。",
+        "“我和他说过话。”费琳有一点得意地说。",
+        "“松鸦骂过我。”斑比说。",
+        "“真的啊？”戈博语气很吃惊，“松鸦真的骂过你吗？”",
+        "戈博特别胆小，所以对什么都容易感到惊奇。“好吧，其实，”他说，“刺猬还扎过我鼻子。”不过说起这事，戈博也只是一句话就带过了。",
+        "“刺猬又是什么？”斑比急切地问。在斑比看来，和朋友待在一起，听他们讲这么多精彩的事情，真是太美妙了。",
+        "“刺猬是个讨厌的东西，”费琳大声说，“身上全是长长的刺，他可坏了。”",
+        "“你真的觉得刺猬很坏吗？”戈博问她，“可是他从来不伤害别人啊。”",
+        "“是吗？”费琳听了，立马反问他，“难道他没有刺过你吗？”",
+        "“哦，那是因为我想和他说话，”戈博回答，“而且只刺了我一下，一点也不疼。”",
+        "斑比问戈博：“为什么他不想和你说话呢？”",
+        "“刺猬不和任何人说话，”费琳打断他俩，“只要有谁靠近，他就会蜷成一团，浑身竖起棘刺。我妈妈说，刺猬不愿意和其他动物打交道。”",
+        "“可能他只是害怕。”戈博说。",
+        "不过，费琳可不是这么想的，她说：“妈妈说的，不要和这种家伙来往。”",
+        "过了一会儿，斑比轻声问戈博：“你知道什么是‘危险’吗？”",
+        "斑比说完，和戈博认真思考起来。费琳也加入他俩，三颗小脑袋凑在一块儿。戈博看见斑比满脸好奇地等待他的答案，费劲地想了一会儿。“危险，”戈博小声地说，“是特别不好的东西。”",
+        "“对，”斑比兴奋地回应，“我知道那是很不好的东西，可是究竟是什么呢？”三个小家伙都害怕地颤抖起来。",
+        "突然，费琳高兴地大叫起来：“我知道‘危险’是什么了，就是你想逃离的东西。”她感到害怕，不想再继续待在那里，于是说完就跑开了。斑比和戈博也跟了过去，三个孩子又开始一起玩耍，在碧绿的草地上打滚儿，不一会儿就忘记了那个恼人的问题。又过了一会儿，他们停止嬉戏，站在草地上像之前那样聊天。他们朝妈妈们那个方向望去，看见她俩仍亲密地站在那边，一边悠闲地吃草，一边安静地交谈。",
+        "这时，埃娜阿姨抬起头呼喊她的孩子：“戈博，费琳，快过来，我们要走了。”",
+        "鹿妈妈也朝斑比喊道：“斑比，快回来，我们也该走了。”",
+        "“再等一会儿嘛，”费琳热切地央求，“就一会儿。”",
+        "“这里这么好玩，我们再待一会儿吧，好不好？”斑比恳求道。“这里这么好玩，再让我们玩一会儿吧。”戈博也畏怯地重复斑比的话。三个孩子异口同声地央求着。",
+        "埃娜看着斑比的妈妈说：“瞧，我刚怎么跟你说来着？他们现在就不想分开了。”",
+        "对斑比来说，这一天的经历实在是太刺激了，但是更刺激的还在后面。这时，森林里传来一阵脚步声和树枝被折断时发出的噼啪响，也有窸窸窣窣的声音，斑比还没来得及竖起耳朵听，就看见两个身影从灌木丛里冒出来，一个“轰隆隆”地跑在前面，一个在后面追，他们就像一阵风一样，在草地上兜了一个大圈，又迅速消失在灌木丛后，只留下疾驰而去的脚步声。过了一会儿，那两个身影又突然从灌木丛中跑出来，在距离斑比他们二十步远的地方停下来，安静地站在那里。",
+        "斑比一动不动地看着他们。他们同鹿妈妈和埃娜阿姨长得很像，唯一不同的是他们头上有一对角，上面布满了褐色珍珠状的东西，角尖银白透亮。斑比完全被迷住了，看看这个，又瞧瞧那个，其中一个身材略小，头上的鹿角也不大；而另一个英俊无比，头高高扬起，鹿角颜色由深向浅渐变，上面点缀着许多珍珠般大小的褐色斑点和黑色斑点，透亮的角尖闪闪发亮。",
+        "“哇！”费琳大声赞叹。“哇！”戈博也轻轻地喊了一句。但斑比什么也没有说，他只是呆呆看着，完全入神了。后来，那两只鹿转过身，各自朝着相反的方向，慢慢走回树林。其中那只英俊的鹿朝斑比他们这边走来，他昂首阔步地往前走，高贵的头颅向上扬起，根本没有瞥斑比他们一眼。",
+        "几个孩子大气也不敢出，直到他消失在灌木丛里。他们随即转身看向另外一只，但他早就已经走进了绿色树丛里。",
+        "费琳首先打破沉默，大声问：“他们是谁啊？”她那原本骄傲的声音现在有些颤抖。",
+        "“他们是谁？”戈博重复问，声音小到几乎听不见。但斑比沉默不语。",
+        "埃娜阿姨郑重地对他们说：“那是你们的父亲。”",
+        "之后大家也没再说什么，就这样分开了。埃娜阿姨带着她的两个孩子走进了最近的灌木丛，那是属于他们的小径，而斑比和妈妈则要横穿整个草地，一直走到那棵橡树，才能到达他们的小径。斑比沉默了好长一段时间，最后开口问：“难道他们没有看见我们吗？”",
+        "鹿妈妈当然明白斑比在想什么，她回答斑比：“他们当然看见我们了。”",
+        "斑比仍感到困惑，有点羞于继续问，但是自己又想不明白。“那为什么……”他就说了一半，没有继续往下说。",
+        "鹿妈妈鼓励斑比问下去：“孩子，你想知道什么？”",
+        "“为什么他们不和我们住在一起？”",
+        "“他们从来都不和我们住在一起，”鹿妈妈回答，“除了极少数时候以外。”",
+        "斑比继续问：“那他们为什么都不和我们说话呢？”",
+        "鹿妈妈说：“他们只是现在不和我们说话，这也是少数情况。我们要等，等他们向我们走来，等他们开口和我们说话。他们想和我们说话时，就会和我们说话了。”",
+        "斑比满心苦恼，又问：“我的父亲会和我说话吗？”",
+        "“当然会。”鹿妈妈向他保证，“等你长大了，他就会和你说话，而且有的时候，你还要和他待在一起。”"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER IV",
+        "CHAPTER IV",
+        "One evening Bambi was roaming about the meadow again with his mother. He thought that he knew everything there was to see or hear there. But in reality it appeared that he did not know as much as he thought.",
+        "This time was just like the first. Bambi played tag with his mother. He ran around in circles, and the open space, the deep sky, the fresh air intoxicated him so that he grew perfectly wild. After a while he noticed that his mother was standing still. He stopped short in the middle of a lean so suddenly that his four legs spread far apart. To get his balance he bounded high into the air and then stood erect. His mother seemed to be talking to someone he couldn't make out through the tall grasses. Bambi toddled up inquisitively.",
+        "Two long ears were moving in the tangled grass stems close to his mother. They were grayish-brown and prettily marked with black stripes. Bambi stopped, but his mother said, “Come here. This is our friend, the Hare. Come here like a nice boy and let him see you.”",
+        "Bambi went over. There sat the Hare looking like a very honest creature. At times his long spoon-like ears stood bolt upright. At others they fell back limply as though they had suddenly grown weak. Bambi became somewhat critical as he looked at the whiskers that stood out so stiff and straight on both sides of the Hare's mouth. But he noticed that the Hare had a very mild face and extremely good-natured features, and that he cast timid glances at the world from out of his big round eyes. The Hare really did look friendly. Bambi's passing doubts vanished immediately. But oddly enough, he had lost all the respect he originally felt for the Hare.",
+        "“Good evening, young man,” the Hare greeted him, with studied politeness.",
+        "Bambi merely nodded good evening. He didn't understand why, but he simply nodded. He was very friendly and civil, but a little condescending. He could not help it himself. Perhaps he was born that way.",
+        "“What a charming young prince,” said the Hare to Bambi's mother. He looked at Bambi attentively, raising first one spoon-like ear, then the other, and then both of them, and letting them fall again, suddenly and limply, which didn't please Bambi. The motion of the Hare's ears seemed to say, “He isn't worth bothering with.”",
+        "Meanwhile the Hare continued to study Bambi with his big round eyes. His nose and his mouth with the handsome whiskers moved incessantly in the same way a man who is trying not to sneeze twitches his nose and lips. Bambi had to laugh.",
+        "The Hare laughed quickly, too, but his eyes grew more thoughtful. “I congratulate you,” he said to Bambi's mother. “I sincerely congratulate you on your son. Yes, indeed, he'll make a splendid prince in time. Anyone can see that.”",
+        "To Bambi's boundless surprise he suddenly sat straight on his hind legs. After he had spied all around with his ears stiffened and his nose constantly twitching, he sat down decently on all fours again. “Now if you good people will excuse me,” he said at last, “I have all kinds of things to do to-night. If you'll be so good as to excuse me….” He turned away and hopped off with his ears back so that they touched his shoulders.",
+        "“Good evening,” Bambi called after him.",
+        "His mother smiled. “The good Hare,” she said; “he is so suave and prudent. He doesn't have an easy time of it in this world. There was sympathy in her voice.",
+        "Bambi strolled about a little and left his mother to her meal. He wanted to meet his friend again and he wanted to make new acquaintances, besides. For without being very clear himself what it was he wanted, he felt a certain expectancy. Suddenly, at a distance, he heard a soft rustling on the meadow, and felt a quick, gentle step tapping the ground. He peered ahead of him. Over on the edge of the woods something was gliding through the grasses. Was it alive? No, there were two things. Bambi cast a quick glance at his mother but she wasn't paying attention to anything and had her head deep in the grass. But the game was going on on the other side of the meadow in a shifting circle exactly as Bambi himself had raced around before. Bambi was so excited that he sprang back as if he wanted to run away. Then his mother noticed him and raised her head.",
+        "“What's the matter?” she called.",
+        "But Bambi was speechless. He could not find his tongue and only stammered, “Look over there.”",
+        "His mother looked over. “I see,” she said, “that's my cousin, and sure enough she has a baby too, now. No, she has two of them.” His mother spoke at first out of pure happiness, but she had grown serious. “To think that Ena has two babies,” she said, “two of them.”",
+        "Bambi stood gazing across the meadow. He saw a creature that looked just like his mother. He hadn't even noticed her before. He saw that the grasses were being shaken in a double circle, but only a pair of reddish backs were visible like thin red streaks.",
+        "“Come,” his mother said, “we'll go over. They'll be company for you.”",
+        "Bambi would have run, but as his mother walked slowly, peering to right and to left at every step, he held himself back. Still, he was bursting with excitement and very impatient.",
+        "“I thought we would meet Ena sometime,” his mother went on to say. “Where can she have been keeping herself? I thought I knew she had one child, that wasn't hard to guess. But two of them!…”",
+        "At last the others saw them and came to meet them. Bambi had to greet his aunt, but his mind was entirely on the children.",
+        "His aunt was very friendly. “Well,” she said to him, “this is Gobo and that is Faline. Now you run along and play together.”",
+        "The children stood stock-still and stared at each other, Gobo close beside Faline and Bambi in front of him. None of them stirred. They stood and gaped.",
+        "“Run along,” said Bambi's mother, “you'll soon be friends.”",
+        "“What a lovely child,” Aunt Ena replied. “He is really lovely. So strong, and he stands so well.”",
+        "“O well,” said his mother modestly, “we have to be content. But to have two of them, Ena!…”",
+        "“O yes, that's all very well,” Ena declared; “you know, dear, I've had children before.”",
+        "“Bambi is my first,” his mother said.",
+        "“We'll see,” Ena comforted her, “perhaps it will be different with you next time, too.”",
+        "The children were still standing and staring at each other. No one said a word. Suddenly Faline gave a leap and rushed away. It had become too much for her.",
+        "In a moment Bambi darted after her. Gobo followed him. They flew around in a semicircle, they turned tail and fell over each other. Then they chased each other up and down. It was glorious. When they stopped, all topsy-turvy and somewhat breathless, they were already good friends. They began to chatter.",
+        "Bambi told them how he talked to the nice grasshopper and the butterfly.",
+        "“Did you ever talk to the goldbug?” asked Faline.",
+        "No, Bambi had never talked to the goldbug. He did not even know who he was.",
+        "“I've talked to him often,” Faline declared, a little pertly.",
+        "“The jay insulted me,” said Bambi.",
+        "“Really,” said Gobo astonished, “did the jay treat you like that?” Gobo was very easily astonished and was extremely timid.",
+        "“Well,” he observed, “the hedgehog stuck me in the nose.” But he only mentioned it in passing.",
+        "“Who is the hedgehog?” Bambi asked eagerly. It seemed wonderful to him to be there with friends, listening to so many exciting things.",
+        "“The hedgehog is a terrible creature,” cried Faline, “full of long spines all over his body and very wicked!”",
+        "“Do you really think he's wicked?” asked Gobo. “He never hurts anybody.”",
+        "“Is that so?” answered Faline quickly. “Didn't he stick you?”",
+        "“O, that was only because I wanted to speak to him,” Gobo replied, “and only a little anyhow. It didn't hurt me much.”",
+        "Bambi turned to Gobo. “Why didn't he want you to talk to him?” he asked.",
+        "“He doesn't talk to anybody,” Faline interrupted, “even if you just come where he is he rolls himself up so he's nothing but prickles all over. Our mother says he's one of those people who don't want to have anything to do with the world.”",
+        "“Maybe he's only afraid,” Gobo said.",
+        "But Faline knew better. “Mother says you shouldn't meddle with such people,” she said.",
+        "Presently Bambi began to ask Gobo softly. “Do you know what 'danger' means?”",
+        "Then they both grew serious and all three heads drew together. Gobo thought a while. He made a special effort to remember for he saw how curious Bambi was for the answer. “Danger,” he whispered, “is something very bad.”",
+        "“Yes,” Bambi declared excitedly, “I know it's something very bad, but what?” All three trembled with fear.",
+        "Suddenly Faline cried out loudly and joyfully, “I know what danger is—it's what you run away from.” She sprang away. She couldn't bear to stay there any longer and be frightened. In an instant, Bambi and Gobo had bounded after her. They began to play again. They tumbled in the rustling, silky green meadow grass, and in a twinkling had forgotten all about the absorbing question. After a while they stopped and stood chattering together as before. They looked towards their mothers. They were standing close together, eating a little and carrying on a quiet conversation.",
+        "Aunt Ena raised her head and called the children. “Come, Gobo. Come, Faline. We have to go now.”",
+        "And Bambi's mother said to him, “Come, it's time to go.”",
+        "“Wait just a little longer,” Faline pleaded eagerly, “just a little while.”",
+        "“Let's stay a little longer, please,” Bambi pleaded, “it's so nice.” And Gobo repeated timidly, “It's so nice, just a little longer.” All three spoke at once.",
+        "Ena looked at Bambi's mother. “What did I tell you,” she said, “they won't want to separate now.”",
+        "Then something happened that was much more exciting than everything else that happened to Bambi that day. Out of the woods came the sound of hoofs beating the earth. Branches snapped, the boughs rustled, and before Bambi had time to listen, something burst out of the thicket. Someone came crashing and rustling with someone else rushing after him. They tore by like the wind, described a wide circle on the meadow and vanished into the woods again, where they could be heard galloping. Then they came bursting out of the thicket again and suddenly stood still, about twenty paces apart.",
+        "Bambi looked at them and did not stir. They looked like his mother and Aunt Ena. But their heads were crowned with gleaming antlers covered with brown beads and bright white prongs. Bambi was completely overcome. He looked from one to the other. One was smaller and his antlers narrower. But the other one was stately and beautiful. He carried his head up and his antlers rose high above it.",
+        "They flashed from dark to light, adorned with the splendor of many black and brown prongs.",
+        "“O,” cried Faline in admiration. “O,” Gobo repeated softly. But Bambi said nothing. He was entranced and silent. Then they both moved and, turning away from each other, walked slowly back into the woods in opposite directions. The stately stag passed close to the children and Bambi's mother and Aunt Ena. He passed by in silent splendor; holding his noble head royally high and honoring no one with so much as a glance.",
+        "The children did not dare to breathe till he had disappeared into the thicket. They turned to look after the other one, but at that very moment the green door of the forest closed on him.",
+        "Faline was the first to break silence. “Who were they?” she cried. But her pert little voice trembled.",
+        "“Who were they?” Gobo repeated in a hardly audible voice. Bambi kept silent.",
+        "Aunt Ena said solemnly, “Those were your fathers.”",
+        "Nothing more was said, and they parted. Aunt Ena led her children into the nearest thicket. It was her trail. Bambi and his mother had to cross the whole meadow to the oak in order to reach their own path. He was silent for a long time before he finally asked, “Didn't they see us?”",
+        "His mother understood what he meant and replied, “Of course, they saw all of us.”",
+        "Bambi was troubled. He felt shy about asking questions, but it was too much for him. “Then why…” he began, and stopped.",
+        "His mother helped him along. “What is it you want to know, son?” she asked.",
+        "“Why didn't they stay with us?”",
+        "“They don't ever stay with us,” his mother answered, “only at times.”",
+        "Bambi continued, “But why didn't they speak to us?”",
+        "His mother said, “They don't speak to us now; only at times. We have to wait till they come to us. And we have to wait for them to speak to us. They do it whenever they like.”",
+        "With a troubled heart, Bambi asked, “Will my father speak to me?”"
+      ]
     },
     {
-      "zh": "“多漂亮的小孩啊！”一只喜鹊大声地欢呼。",
-      "en": ""
-    },
-    {
-      "zh": "从空地上方飞过时，她被鹿妈妈分娩时发出的低吟声吸引住了，于是停靠在附近树枝上观看。她不停地赞叹道：“多漂亮的小孩啊！”谁也没有回应她，但她还是自顾自地说开了：“一想到他就这么站了起来，还会走路，我就觉得神奇！真是有意思！长这么大，我还从来没有亲眼见过这样的事情呢。当然我还很年轻，你要知道我从鸟巢里飞出来还不到一年哩。不过，我还是觉着这种事太令人吃惊了。这样一个小孩子，刚出生不到一分钟，就能开始走路了。不得不说这实在是一件非比寻常的事情。真的，我觉得你们鹿家族吧，做什么事情都与众不同。哎，他能跑吗？”",
-      "en": ""
-    },
-    {
-      "zh": "“当然了，”鹿妈妈柔声回答喜鹊，“不过，请原谅我现在不能和你说话，我还有很多事要做，而且现在我的身子还有点虚弱。”",
-      "en": ""
-    },
-    {
-      "zh": "“不必为我费神，”喜鹊说，“我自己也很忙的，只不过这种事也不是每天都能看见。想想对我们喜鹊来说，生养孩子是多么费心费力啊！那些小家伙从蛋里孵出来后根本不能动，只能无助地躺在鸟窝里，等着我们去照料。我再说一次，我们要‘照料’他们，估计你们这些鹿根本就不理解这意味着什么。你要给他们喂食，还要时时照看他们，多麻烦，多累心啊！你只需想一想，要天天给他们找吃的，还得时时看着他们，以防发生什么意外，就知道这有多累了。你一离开吧，他们就完全没办法生活，真的，我说的可是大实话。等到他们能够走动，长出羽毛，看起来像那么回事，还不知道要到什么时候。”",
-      "en": ""
-    },
-    {
-      "zh": "“对不起，”鹿妈妈说，“你刚刚说什么了？我没有注意听。”",
-      "en": ""
-    },
-    {
-      "zh": "喜鹊飞走了。“真是蠢货，”她心里想，“虽然长得英俊，但真是够蠢的。”",
-      "en": ""
-    },
-    {
-      "zh": "鹿妈妈并没有注意到喜鹊飞走了，她满怀热情，继续清理刚出生的宝贝，用舌头温柔地爱抚它的整个身体。",
-      "en": ""
-    },
-    {
-      "zh": "小东西有点站不住，晃晃悠悠的。在妈妈舌头温柔的舔舐下，他慢慢站定，安安静静地站在那里。点缀着几个白色斑点的小小的红色表皮，看起来依旧很凌乱，他那茫然的脸上满是浓浓的睡意。",
-      "en": ""
-    },
-    {
-      "zh": "在这块空地周围，长满了榛树丛、山茱萸、黑刺李和幼嫩的接骨木；空地上方，高大的枫树、山毛榉和橡树相互缠绕，形成一个天然的绿色“屋顶”；下方的百合花正怒放着，紧贴着地面的草莓叶子刚开始舒展，黑褐色的坚实土壤上遍布着蕨菜、野豌豆和鼠尾草。早上，阳光透过厚厚的叶子照下来，这里就活像被一张金色的网罩住一样。原本宁静的森林也喧闹起来，到处回荡着欢歌笑语。画眉鸟的欢叫声不绝于耳，鸽子在不停“咕咕”叫，燕八哥、小雀鸟婉转个不停，还有山雀在“叽叽喳喳”。在这片歌声交织的世界里，一只松鸦从空中飞过去，嘴里发出尖锐的叫声，像是在和谁吵架一样，一旁的喜鹊看见后就嘲笑松鸦的窘态，而野鸡也高声尖叫起来。偶尔，还会传来啄木鸟的欢乐尖叫。猎鹰掠过树顶发出尖厉的叫声，虽然声音不大，但足以穿透整个树林，还有一群乌鸦，一直扯着喑哑的嗓子在歌唱。",
-      "en": ""
-    },
-    {
-      "zh": "不过，初生的小鹿根本听不懂这其中的任何一首歌，任何一句呼唤，或是对话中的任何一个词语。他甚至根本没有留心这些声音，也没有注意到飘荡在树林里的任何一种味道。他听见的只是鹿妈妈一直不停地用舌头清洗、温暖、亲吻他的沙沙声，他闻到的也只是鹿妈妈身体的味道。鹿妈妈身上的味道真好闻，小鹿向妈妈的身体挪近了一点，依偎着她，搜寻一阵，终于找到了那个给予他生命营养的地方。",
-      "en": ""
-    },
-    {
-      "zh": "在小鹿吮吸奶汁时，鹿妈妈仍然爱抚着这个小家伙。她低声呼唤：“斑比。”隔一会儿，鹿妈妈就会抬起头听听四周的声响，并且闻闻空气里的味道，然后又低下头亲吻小鹿，她既满足又开心。",
-      "en": ""
-    },
-    {
-      "zh": "“斑比，”她不停地低语，“我的小斑比。”",
-      "en": ""
+      "chapter_idx": 5,
+      "title_zh": "第五章",
+      "title_en": "CHAPTER V",
+      "pairs": [
+        {
+          "zh": "# 第五章",
+          "en": "# CHAPTER V"
+        },
+        {
+          "zh": "第五章",
+          "en": "CHAPTER V"
+        },
+        {
+          "zh": "日子一天天过去，斑比有过很多次探险，经历也越来越丰富，但对斑比来说，每一天都是刺激的，因为他总能接触新鲜的事情。有的时候，斑比真觉得有点应接不暇，因为等着他去学习的东西实在太多、太多了！",
+          "en": "Time passed, and Bambi had many adventures and went through many experiences. Every day brought something new. Sometimes he felt quite giddy. He had so incredibly much to learn."
+        },
+        {
+          "zh": "斑比已经学会了分辨声音，这可不是指能听见附近的声响，那算不上什么本事，这里是指他能分辨出任何动静，甚至能听见微风送来的最细微响动，比如他能听出野鸡在隔壁丛林蹿动时轻微且断续的脚步声，田鼠沿着固定小道来回的奔跑声，鼹鼠高兴时绕着接骨木互相追逐的沙沙声，当白头鹰或者猎鹰飞来，斑比还能听见害怕地盘被抢走的隼发出的尖叫和怒号。鸽子扇动翅膀的声音、远处鸭子的嘎嘎叫，以及其他好多声响，斑比都已经非常熟悉了。",
+          "en": "He could listen now, not merely hear, when things happened so close that they struck the ear of their own accord. No, there was really no art in that. He could really listen intelligently now to everything that stirred, no matter how softly. He heard even the tiniest whisper that the wind brought by. For instance, he knew that a pheasant was running through the next bushes. He recognized clearly the soft quick tread that was always stopping. He knew by ear the sound the field mice make when they run to and fro on their little paths. And the patter of the moles when they are in a good humor and chase one another around the elder bushes so that there is just the slightest rustling. He heard the shrill clear call of the falcon, and he knew from its altered, angry tones when a hawk or an eagle approached. The falcon was angry because she was afraid her field would be taken from her. He knew the beat of the wood-doves' wings, the beautiful, distant, soaring cries of ducks, and many other things besides."
+        },
+        {
+          "zh": "现在，斑比也知道如何嗅闻空气了，用不了多久，他就能和鹿妈妈做得一样好了。到那个时候，无论闻到什么味道，他都能立马分辨出来。当风儿从草地吹过来，他心里会想：“这是苜蓿和青草的香气。兔先生也在草地上，因为我能闻见他的味道。”",
+          "en": "He knew how to snuff the air now, too. Soon he would do it as well as his mother. He could breathe in the air and at the same time analyze it with his senses. “That's clover and meadow grass,” he would think when the wind blew off the fields. “And Friend Hare is out there, too. I can smell him plainly.”"
+        },
+        {
+          "zh": "斑比只要闻闻树叶、泥土、野葱和香草的味道，就可以判断出雪貂是否经过这里；他要是俯身嗅嗅泥土的味道，还能知道狐狸是否走过；有时他还能通过嗅闻知道有其他鹿在附近，可能是埃娜阿姨和她的孩子，也可能是其他的鹿。",
+          "en": "Again he would notice through the smell of leaves and earth, wild leek and wood mustard, that the ferret was passing by. He could tell by putting his nose to the ground and snuffing deeply that the fox was afoot. Or he would know that one of his family was somewhere nearby. It might be Aunt Ena and the children."
+        },
+        {
+          "zh": "斑比再也不会想在大白天跑出去了，他学会了和黑夜做朋友。在白天，他愿意和妈妈躺在树荫笼罩的空地上，听着热辣空气的嘶嘶声，然后安然睡过去。",
+          "en": "By now he was good friends with the night and no longer wanted to run about so much in broad daylight. He was quite willing to lie all day long in the shade of the leafy glade with his mother. He would listen to the air sizzling in the heat and then fall asleep."
+        },
+        {
+          "zh": "偶尔，斑比也会醒来听听动静，嗅嗅空气，看看是不是一切正常。看来很安全！只有小山雀在小声地聊天，从不会安静片刻的蠓虫依旧嗡嗡嗡，然后就是树林里的鸽子在发出声响表达它们内心的柔情。他当然用不着关心这些声音，我们的斑比再次睡着了。",
+          "en": "From time to time, he would wake up, listen and snuff the air to find out how things stood. Everything was as it should be. Only the titmice were chattering a little to each other, the midges who were hardly ever still, hummed, while the wood-doves never ceased declaiming their ecstatic tenderness. What concern was it of his? He would drop off to sleep again."
+        },
+        {
+          "zh": "现在，斑比很享受黑夜。因为在夜晚，他可以随意走动，一切都变得鲜活起来，一切都变得生动起来。当然，他也得小心，不过完全不用像白天那样警惕。无论走到哪里，他都能碰见认识的朋友，他们也和斑比一样，都没有白天那般小心谨慎。",
+          "en": "He liked the night very much now. Everything was alive, everything was in motion. Of course, he had to be cautious at night too, but still he could be less careful. And he could go wherever he wanted to. And everywhere he went he met acquaintances. They too were always less nervous than in the daytime."
+        },
+        {
+          "zh": "夜色中的森林安静且庄严。安静的夜空里，只有偶尔传来的些许声响，听起来和白天完全不一样，显得特别清亮，让人印象更加深刻。",
+          "en": "At night the woods were solemn and still. There were only a few voices. They sounded loud in the stillness, and they had a different ring from daytime voices, and left a deeper impression."
+        },
+        {
+          "zh": "斑比很喜欢猫头鹰，因为她飞行本领一流，而且她的动作也是悄无声息的。蝴蝶也能像她一样安静地飞行，不过她比蝴蝶可大太多了！她性格也好，考虑周到，行事果断。她还有一双美丽的眼睛！斑比着实崇拜她那坚定而又勇敢的眼神。当猫头鹰和鹿妈妈或者其他动物交谈时，斑比总会站在一旁听，不过会往边上靠一点，因为他还是有点害怕她那锐利的眼神。猫头鹰会提到一些很聪明的东西，其中大多数斑比都不能理解，不过他还是相信他们很聪明，也是这些让斑比感到高兴，并且激起了他对猫头鹰的崇敬之情。",
+          "en": "Bambi liked to see the owl. She had such a wonderful flight, perfectly light and perfectly noiseless. She made as little sound as a butterfly, and yet she was so dreadfully big. She had such striking features, too, so pronounced and so deeply thoughtful. And such wonderful eyes! Bambi admired her firm, quietly courageous glance. He liked to listen when she talked to his mother or to anybody else. He would stand a little to one side, for he was somewhat afraid of the masterful glance that he admired so much. He did not understand most of the clever things she said, but he knew they were clever, and they pleased him and filled him with respect for the owl."
+        },
+        {
+          "zh": "有时候，猫头鹰会大声喊：“咯——咕——咕！”这声音和画眉和黄莺的歌声完全不同，和布谷鸟友好的叫声也不一样，但斑比就是特别喜欢猫头鹰的叫声，因为他能从中听到神秘的真挚情感，听到不可言说的智慧，还能听到有一股奇怪的感伤。",
+          "en": "Then the owl would begin to hoot. “Hoaah! — Ha! — Ha! — Haa! —ah!” she would cry. It sounded different from the thrushes' song, or the yellow-birds', different from the friendly notes of the cuckoo, but Bambi loved the owl's cry, for he felt its mysterious earnestness, its unutterable wisdom and strange melancholy."
+        },
+        {
+          "zh": "鸣角鸮也是个可爱的小伙伴，他机灵活泼，对什么都感到好奇，一心想吸引别人的注意，总是使劲叫：“噢哟！呀！噢哟！呀！”他的声音尖锐无比，听上去就像他要死了一样。鸣角鸮似乎总是以吓人为乐，一旦有动物被他的叫声吓到，他就会开心得要命。“噢哟！呀！”他扯开嗓子大叫，森林里方圆一英里都能听见他的声音。不过鸣角鸮在发出怪叫后，总会轻声地“咯咯”笑几声，这只有在离他很近的地方才能听到。",
+          "en": "Then there was the screech-owl, a charming little fellow, lively and gay with no end to his inquisitiveness. He was bent on attracting attention. “Oi, yeek! Oi, yeek!” he would call in a terrible, high-pitched, piercing voice. It sounded as if he were on the point of death. But he was really in a beaming good humor and was hilariously happy whenever he frightened anybody. “Oi, yeek!” he would cry so dreadfully loud that the forests heard it for a mile around. But afterwards he would laugh with a soft chuckle, though you could only hear it if you stood close by."
+        },
+        {
+          "zh": "只要鸣角鸮发现其他动物被自己吓着了，或者其他动物认为他遇上了可怕的大事，他就会十分开心。斑比发现了他的这个特点，只要碰见鸣角鸮，就会红涨着脸问声：“你怎么了？”或者叹口气说：“唉！你刚刚把我吓死了！”这样一来，鸣角鸮就会很高兴。",
+          "en": "Bambi discovered that the screech-owl was delighted whenever he frightened anyone, or when anybody thought that something dreadful had happened to him. After that, whenever Bambi met him, he never failed to rush up and ask, “What has happened to you?” or to say with a sigh, “O, how you frightened me just now!” Then the owl would be delighted."
+        },
+        {
+          "zh": "“哈，是吧，”鸣角鸮总会笑着说，“听起来确实恐怖。”接着他就会把浑身羽毛弄得蓬松起来，变成一个灰白色的圆球，看起来特别酷。",
+          "en": "“O, yes,” he would say, laughing, “it sounds pretty gruesome.” He would puff up his feathers into a grayish-white ball and look extremely handsome."
+        },
+        {
+          "zh": "斑比还遇见过一两次暴风雨，一次在白天，一次在黑夜。白天那次，眼见着所处的空地变得越来越暗，斑比不由得害怕起来。在他看来，这就像是黑暗笼罩了正午的天空。当暴风雨倾注而下，树木大声呜咽时，他吓得浑身哆嗦。到闪电划过天空，雷声滚滚而来时，斑比已经吓得全身麻木，以为世界末日来临了。他跟在鹿妈妈身后跑，当时鹿妈妈也有点六神无主，在灌木丛中来来回回地走动。那时候，斑比脑子里什么也没想，也不明白发生了什么。大雨像狂吼的溪水一般敲打着树林，所有动物都在四处找避雨的地方。很快，树林里就没有动物的踪影了，但是大家还是没有躲过大雨的袭击，因为就连林间最茂密的灌木丛也被雨水淋湿了。不一会儿，闪电消失了，树梢处刺眼的白光也见不到了，雷声渐渐远去，斑比一开始还能听见远处有雷声，不一会儿就什么声响都没有了。雨点变小了，更加均匀、整齐地落在斑比周围。这样过去了一小时，雨终于停了。在这一片宁静中，森林伫立一旁大口呼吸，任由身上的雨水滴落。现在，谁都也不会害怕从林间走出来了，因为雨水已经把那害怕的感觉冲得一干二净。",
+          "en": "There were storms, too, once or twice, both in the daytime and at night. The first was in the daytime and Bambi felt himself grow terrified as it became darker and darker in his glade. It seemed to him as if night had covered the sky at mid-day. When the raging storm broke through the woods so that the trees began to groan aloud, Bambi trembled with terror. And when the lightning flashed and the thunder growled, Bambi was numb with fear and thought the end of the world had come. He ran behind his mother, who had sprung up somewhat disturbed and was walking back and forth in the thicket. He could not think about nor understand anything. The rain fell in raging torrents. Everyone had run to shelter. The woods were empty. But there was no escaping the rain. The pouring water penetrated even the thickest parts of the bushes. Presently the lightning stopped, and the fiery rays ceased to flicker through the tree-tops. The thunder rolled away. Bambi could hear it in the distance, and soon it stopped altogether. The rain beat more gently. It pattered evenly and steadily around him for another hour. The forest stood breathing deeply in the calm and let the water drain off. No one was afraid to come out any more. That feeling had passed. The rain had washed it away."
+        },
+        {
+          "zh": "那天傍晚，鹿妈妈很早就带斑比去草地了。出发的时候天色还未变暗，以前从来没去这么早过。太阳正高挂在天上，空气无比清新，比以往更加甜美，树林里各种声音不绝于耳，每个动物都从避雨处走出来，兴奋地奔走，彼此交谈刚刚发生的一切。",
+          "en": "Never before had Bambi and his mother gone to the meadow as early as on that evening. It was not even dusk yet. The sun was still high in the sky, the air was extremely fresh, and smelt sweeter than usual, and the woods rang with a thousand voices, for everyone had crept out of his shelter and was running excitedly, telling what had just happened."
+        },
+        {
+          "zh": "在到达草地之前，他们要经过一棵高大的橡树，那棵树就在森林的边上，靠近他们小径的地方。每次去草地，他们都得经过那棵又美丽又高大的橡树。",
+          "en": "Before they went on to the meadow, they passed the great oak that stood near the forest's edge, close to their trail. They always had to pass that beautiful big tree when they went to the meadow."
+        },
+        {
+          "zh": "这一次，松鼠坐在树枝上迎接他们。斑比和松鼠是好朋友。第一次见面时，松鼠惊讶地盯着斑比，斑比看他穿着红红的外套，还误以为遇见了一只小鹿。不过那会儿斑比太小了，什么都还不知道。",
+          "en": "This time the squirrel was sitting on a branch and greeted them. Bambi was good friends with the squirrel. The first time he met him he took him for a very small deer because of the squirrel's red coat and stared at him in surprise. But Bambi had been very childish at that time and had known nothing at all."
+        },
+        {
+          "zh": "从那次开始，斑比见着松鼠就很高兴。松鼠礼貌待人，非常健谈。斑比喜欢看他爬树、跳跃、翻滚，还有在树上保持平衡。有时正说着话，松鼠就在光滑的树干上上下跳蹿，或者跳到摇摇晃晃的树枝上，稳稳坐在上面，身子直立着，露出白色的胸脯，前爪大方地握在胸前，毛茸茸的大尾巴优雅地垂在身后，不时冲这边点点头，朝那边点点头，两眼透露着笑意，一眨眼工夫就告诉斑比好多有趣的事儿。",
+          "en": "The squirrel pleased him greatly from the first. He was so thoroughly civil, and talkative. And Bambi loved to see how wonderfully he could turn, and climb, and leap, and balance himself. In the middle of a conversation the squirrel would run up and down the smooth tree trunk as though there were nothing to it. Or he would sit upright on a swaying branch, balance himself comfortably with his bushy tail that stuck up so gracefully behind him, display his white chest, hold his little forepaws elegantly in front of him, nod his head this way and that, laugh with his jolly eyes, and, in a twinkling, say a lot of comical and interesting things. Then he would come down again, so swiftly and with such leaps, that you expected him to tumble on his head."
+        },
+        {
+          "zh": "看见斑比和鹿妈妈走过来，松鼠猛地晃动自己长长的尾巴，在斑比和鹿妈妈头上向他们打招呼：“你们好，你们好，看见你们来真是高兴。”斑比和鹿妈妈应声停下脚步。",
+          "en": "He twitched his long tail violently and called to them from overhead, “Good day! Good day! It's so nice of you to come over.” Bambi and his mother stopped."
+        },
+        {
+          "zh": "松鼠从树干上跑下来。“嗨，”他和他们聊起来，“今儿个还好吧？嗯，我看出来一切还挺好，这是最重要的。”",
+          "en": "The squirrel ran down the smooth trunk. “Well,” he chattered, “did you get through it all right? Of course, I see that everything is first rate. That's the main thing.”"
+        },
+        {
+          "zh": "接着，松鼠又闪电般爬到树上，然后说：“对我来说，下面太湿了，等下，我得找个更好的地方，希望你们别介意。哈哈，我知道你们不会的。这样子我们也可以好好说话。”",
+          "en": "He ran up the trunk again like lightning and said, “It's too wet for me down there. Wait, I'm going to look for a better place. I hope you don't mind. Thanks, I knew you wouldn't. And we can talk just as well from here.”"
+        },
+        {
+          "zh": "他在笔直的树干上不停来回跑。“刚才太可怕了，”他说，“声音那么大，你们都不知道我有多害怕。我像一只胆小鼠一样，躲在角落里，动都不敢动。我最烦的就是不得不那样坐着，还不能动。我知道大家都希望不要发生糟糕的事情，我的这棵树呢，它表现很棒，没有出什么问题。我得说，谁也不可否认这是一棵好树。我对它太满意了。有了这棵树，我就不想再找其他的树了。不过要是再像今天这样，估计在哪里都得心惊胆战。”",
+          "en": "He ran back and forth along a straight limb. “It was a bad business,” he said, “a monstrous uproar! You wouldn't believe how scared I was. I hunched myself up as still as a mouse in the corner and hardly dared move. That's the worst of it, having to sit there and not move. And all the time you're hoping nothing will happen. But my tree is wonderful in such cases. There's no denying it, my tree is wonderful! I'll say that for it. I'm satisfied with it. As long as I've had it, I've never wanted any other. But when it cuts loose the way it did to-day you're sure to get frightened no matter where you are.”"
+        },
+        {
+          "zh": "松鼠边说边坐直身子，靠着竖起的大尾巴稳住自己，露出大白胸脯，两个爪子还是护在胸口。不用再多说什么，我们也相信刚才他真是被吓坏了。",
+          "en": "The squirrel sat up, balancing himself with his handsome upright tail. He displayed his white chest and pressed both forepaws protestingly against his heart. You believed without his adding anything that he had been excited."
+        },
+        {
+          "zh": "“我们要到草地去，去太阳底下把身上的水晒干。”鹿妈妈说。",
+          "en": "“We're going to the meadow now to dry ourselves off in the sun,” Bambi's mother said."
+        },
+        {
+          "zh": "“好主意，”松鼠大声说，“你们真是聪明，我就经常说鹿很聪明。”他说着，纵身一跃跳到了更高的枝条上去。“现在去草地上再好不过了，”他俯身对他们说道，然后轻巧地攀上树梢。“我到上面能晒着太阳的地方去了。”他愉快地说，“浑身都湿透了，我直接去最高处了。”松鼠说完继续往上爬，根本没有留心下面的斑比和鹿妈妈是不是还在听他讲话。",
+          "en": "“That's a good idea,” cried the squirrel, “you're really so clever. I'm always saying how clever you are.” With a bound he sprang onto a higher branch. “You couldn't do anything better than go to the meadow now,” he called down. Then he swung with light bounds back and forth through the tree-top. “I'm going up where I can get the sunlight,” he chattered merrily, “I'm all soaked through. I'm going all the way up.” He didn't care whether they were still listening to him or not."
+        },
+        {
+          "zh": "草地上一片生机盎然。斑比的野兔朋友在那里，他还带来了自己的家人。埃娜阿姨和她的孩子已经在那里了，还有几个熟识的朋友。那天，斑比再次见着了他们的父辈，他们从森林的另一端缓缓走出来，不过比上次多了一只鹿。他们在草地上慢慢地来回走，从不看其他动物，彼此之间也不说一句话。斑比多次观察他们，心中充满了好奇和敬畏之情。",
+          "en": "The meadow was full of life. Friend Hare was there and had brought along his family. Aunt Ena was there with her children and a few acquaintances. That day Bambi saw the fathers again. They came slowly out of the forest from opposite directions. There was a third stag too. Each walked slowly in his track, back and forth, along the meadow. They paid no attention to anyone and did not even talk to one another. Bambi looked at them frequently. He was respectful, but full of curiosity."
+        },
+        {
+          "zh": "后来，斑比就和费琳、戈博还有其他几个小鹿一起聊天了。斑比建议大家玩一会儿，所有人都同意了，于是，大家开始玩绕圈跑的游戏。费琳是玩得最开心的一个，她敏捷、活泼，不断想出好点子，但是戈博不一会儿就累了，他被刚才的暴风雨吓得不轻，心里还回响着“隆隆隆”和“”的声音。戈博身上有很脆弱的地方，但是即使这样，斑比也很喜欢他，因为他善良，乐于助人，而且还总带着一点让人不易察觉的忧郁。",
+          "en": "Then he talked to Faline and Gobo and a few other children. He wanted to play a while. All agreed and they began running around in a circle. Faline was the gayest of all. She was so fresh and nimble and brimming over with bright ideas. But Gobo was soon tired. He had been terribly frightened by the storm. His heart had hammered loudly and was still pounding. There was something very weak about Gobo, but Bambi liked him because he was so good and willing and always a little sad without letting you know it."
+        },
+        {
+          "zh": "时间慢慢地溜走，斑比渐渐知道草地上的青草是多么美味，嫩叶芽和苜蓿是多么柔嫩甜美了。可是渐渐地，当他靠近鹿妈妈，想依偎她的时候，鹿妈妈却经常推开他。",
+          "en": "Time passed and Bambi was learning how good the meadow grass tasted, how tender and sweet the leaf buds and the clover were. When he nestled against his mother for comfort it often happened that she pushed him away."
+        },
+        {
+          "zh": "“你已经不是小孩子了。”她总是这样说。有时，鹿妈妈还会粗鲁地说：“走开，让我安静一会儿。”有时候，在大白天，鹿妈妈就会离开他们那块空地，也不注意斑比是否在后面跟着。有时候，斑比和鹿妈妈一起漫步在熟悉的小道上，鹿妈妈好像有意不去在意斑比的去向，不管他是不是在身后，是不是跟着她走。",
+          "en": "“You aren't a little baby any more,” she would say. Sometimes she even said abruptly, “Go away and let me be.” It even happened sometimes that his mother got up in the little forest glade, got up in the middle of the day, and went off without noticing whether Bambi was following her or not. At times it seemed, when they were wandering down the familiar paths, as if his mother did not want to notice whether Bambi was behind her or was trailing after."
+        },
+        {
+          "zh": "直到有一天，鹿妈妈不见了。斑比从没想过会发生这种事情，他想不明白这到底是怎么一回事。可是，鹿妈妈确实不见了，斑比第一次变成了孤身一个。",
+          "en": "One day his mother was gone. Bambi did not know how such a thing could be possible, he could not figure it out. But his mother was gone and for the first time Bambi was left alone."
+        },
+        {
+          "zh": "斑比急得四处走，他焦虑不安，担心不已，他现在非常需要妈妈。他伤心地站在那里呼喊妈妈，但是一直没有得到回应，也没有谁出现。",
+          "en": "He wandered about, he was troubled, he grew worried and anxious and began to want her terribly. He stood quite sadly, calling her. Nobody answered and nobody came."
+        },
+        {
+          "zh": "他认真地听四周的声响，认真嗅闻空气的味道，可是什么也闻不见。他继续呼喊：“妈妈，妈妈！”声音听起来那么无力，那么伤心，那么催人泪下，可是还是没有得到任何回应，也没有任何人出现。",
+          "en": "He listened and snuffed the air. He could not smell anything. He called again. Softly, pathetically, tearfully, he called “Mother, Mother!” in vain."
+        },
+        {
+          "zh": "绝望开始在斑比心里滋生，他无法忍受，开始往外走。",
+          "en": "Then despair seized him, he could not stand it and started to walk."
+        },
+        {
+          "zh": "他沿着熟悉的小径寻找，边走边喊，迈着犹豫不决的步子越走越远。斑比很害怕，很无助，也很沮丧。",
+          "en": "He wandered down the trails he knew, stopping and calling. He wandered farther and farther with hesitating steps, frightened and helpless. He was very downcast."
+        },
+        {
+          "zh": "他继续往前走啊走，踏上以前从没有去过的小径，经过许多陌生的地方，最后，斑比迷路了，不知道自己是在哪里。",
+          "en": "He went on and on and came to trails where he had never been before. He came to places that were strange to him. He no longer knew where he was going."
+        },
+        {
+          "zh": "突然，他听见另外两个孩子像自己一样在呼唤：“妈妈，妈妈！”他静静站着听，那不就是戈博和费琳吗？对，一定是他俩。",
+          "en": "Then he heard two childish voices like his own calling, “Mother! Mother!” He stood still and listened. Surely that was Gobo and Faline. It must be they."
+        },
+        {
+          "zh": "他迅速朝着声音发出的地方跑去，很快就看见红色的外套在树叶间晃动。戈博和费琳肩并肩站在一棵山茱萸旁边，正在悲伤地喊：“妈妈——妈妈——”",
+          "en": "He ran quickly towards the voices and soon he saw their little red jackets showing through the leaves. Gobo and Faline were standing side by side under a dog-wood tree and calling mournfully, “Mother, Mother!”"
+        },
+        {
+          "zh": "听到树丛里有响声，戈博和费琳都高兴得不得了，可一看是斑比而不是他们的妈妈，又都失望了。不过，看见小伙伴，他俩还是觉得得到了一点安慰。斑比也很高兴，因为他不再是独自一个了。",
+          "en": "They were overjoyed when they heard the rustling in the bushes. But they were disappointed when they saw Bambi. They were a little consoled that he was there, however. And Bambi was glad not to be all alone any more."
+        },
+        {
+          "zh": "“我的妈妈不见了。”斑比告诉他们。",
+          "en": "“My mother is gone,” Bambi said."
+        },
+        {
+          "zh": "“我们的妈妈也不见了。”戈博伤心地说。",
+          "en": "“Ours is gone too,” Gobo answered plaintively."
+        },
+        {
+          "zh": "他们站在那里，你看看我，我看看你，都非常失望。",
+          "en": "They looked at one another and were quite despondent."
+        },
+        {
+          "zh": "“你门说，她们会去哪里了呢？”斑比几乎是用抽泣的声音在问。",
+          "en": "“Where can they be?” asked Bambi. He was almost sobbing."
+        },
+        {
+          "zh": "“不知道。”戈博叹了口气，心怦怦跳，感到很痛苦。",
+          "en": "“I don't know,” sighed Gobo. His heart was pounding and he felt miserable."
+        },
+        {
+          "zh": "费琳突然来了一句：“我猜她们可能和我们的父亲在一起。”",
+          "en": "Suddenly Faline said, “I think they may be with our fathers.”"
+        },
+        {
+          "zh": "戈博和斑比吃惊地看着费琳，对她的这个说法表示崇拜。",
+          "en": "Gobo and Bambi looked at her surprised. They were filled with awe. “You mean that they're visiting our fathers?” asked Bambi and trembled. Faline trembled too, but she made a wise face. She acted like a person who knows more than she will let on. Of course she knew nothing, she could not even guess where her idea came from. But when Gobo repeated, “Do you really think so?” she put on a meaningful air and answered mysteriously, “Yes, I think so.”"
+        },
+        {
+          "zh": "“你的意思是她们去看望我们的父亲了？”斑比颤抖地说。",
+          "en": "Anyway it was a suggestion that needed to be thought about. But in spite of that Bambi felt no easier. He couldn't even think about it, he was too troubled and too sad."
+        },
+        {
+          "zh": "费琳也在发抖，不过她故作镇定，装作自己好像知道很多的样子，其实她什么都不知道，连自己这个想法从哪里冒出来的也不知道。",
+          "en": "He went off. He wouldn't stay in one place. Faline and Gobo went along with him for a little way. All three were calling, “Mother, Mother!” Then Gobo and Faline stopped, they did not dare go any farther. Faline said, “Why should we? Mother knows where we are. Let's stay here so she can find us when she comes back.”"
+        },
+        {
+          "zh": "不过，当斑比重复问她：“你真的这样认为吗？”",
+          "en": "Bambi went on alone. He wandered through a thicket to a little clearing. In the middle of the clearing Bambi stopped short. He suddenly felt as if he were rooted to the ground and could not move."
+        },
+        {
+          "zh": "她依旧装作深思熟虑，然后神神秘秘地说：“对，我就是这样想的。”",
+          "en": "On the edge of the clearing, by a tall hazel bush, a creature was standing. Bambi had never seen such a creature before. At the same time the air brought him a scent such as he had never smelled in his life. It was a strange smell, heavy and acrid. It excited him to the point of madness."
+        },
+        {
+          "zh": "毕竟，现在有了一个猜测，可以往这方面好好想想，可是斑比并没有觉得事情变得简单了，他甚至不会往这方面想，他实在是太担忧、太伤心了。",
+          "en": "Bambi stared at the creature. It stood remarkably erect. It was extremely thin and had a pale face, entirely bare around the nose and the eyes. A kind of dread emanated from that face, a cold terror. That face had a tremendous power over him. It was unbearably painful to look at that face and yet Bambi stood staring fixedly at it."
+        },
+        {
+          "zh": "斑比不愿意待在同一个地方，就继续朝前走，戈博和费琳跟着他走了一会儿，三个孩子都在呼唤：“妈妈，妈妈！”",
+          "en": "For a long time the creature stood without moving. Then it stretched out a leg from high up near its face. Bambi had not even noticed that there was one there. But as that terrible leg was reaching out into the air Bambi was swept away by the mere gesture. In a flash he was back into the thicket he came from, and was running away."
+        },
+        {
+          "zh": "后来，戈博和费琳停住了脚步，他们不敢再走远了。",
+          "en": "In a twinkling his mother was with him again, too. She bounded beside him over shrubs and bushes. They ran side by side as fast as they could. His mother was in the lead. She knew the way and Bambi followed. They ran till they came to their glade."
+        },
+        {
+          "zh": "“我们为什么要往前走呢？妈妈知道我们在哪里，我们得待在这里，等妈妈回来，她就能找着我们了啊。”费琳说。",
+          "en": "“Did you see Him?” asked the mother softly."
+        },
+        {
+          "zh": "斑比独自向前走，他穿过一片树林，来到一块不大的空地上，走到空地中央的时候，斑比突然停下来，感觉自己像被钉在了地上一样，无法挪动脚步。",
+          "en": "Bambi could not answer, he had no breath left. He only nodded."
+        },
+        {
+          "zh": "空地边上有一棵高大的榛树，就在那树下站着一个庞然大物。斑比从未见过这样的生物，也从来没有闻过空气中的这种味道。这气味奇异、浓烈、呛鼻，对斑比来说是全然陌生的，这味道快让斑比发疯了。",
+          "en": "“That was He,” said the mother."
+        },
+        {
+          "zh": "斑比盯着那个怪物，他挺直地站在那里，脸色灰白，身材瘦削，鼻子和眼睛周围都没有毛发，脸上透射出一股冷峻的、令人恐惧的力量。斑比被那张脸吸引住了，即使这张脸让他感受到无法忍受的痛苦，他还是站在那里，目不转睛地盯着那个生物。",
+          "en": "And they both shuddered."
+        },
+        {
+          "zh": "那个生物就那样一动不动地站在那里，过了很长一段时间，他竟然从脑袋附近伸出来一条腿，斑比之前都没有注意那里有一条腿。看着那个生物伸出那条可怕的腿，斑比一溜烟就跑了，他跑出那个树林，飞快地往回跑。",
+          "en": ""
+        },
+        {
+          "zh": "这时，鹿妈妈出现了，她跟着斑比一起飞奔。他们肩并肩以最快的速度向前跑。鹿妈妈知道该往什么地方走，她在前领路，斑比跟在后面，直到跑回属于他们的那个林间空地才停下来。",
+          "en": ""
+        },
+        {
+          "zh": "“你看见他了吗？”鹿妈妈轻声问。",
+          "en": ""
+        },
+        {
+          "zh": "斑比没有回答，他现在上气不接下气，只能点点头。",
+          "en": ""
+        },
+        {
+          "zh": "“就是他！”鹿妈妈说。",
+          "en": ""
+        },
+        {
+          "zh": "斑比和妈妈不约而同地战栗起来。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "# 第五章",
+        "第五章",
+        "日子一天天过去，斑比有过很多次探险，经历也越来越丰富，但对斑比来说，每一天都是刺激的，因为他总能接触新鲜的事情。有的时候，斑比真觉得有点应接不暇，因为等着他去学习的东西实在太多、太多了！",
+        "斑比已经学会了分辨声音，这可不是指能听见附近的声响，那算不上什么本事，这里是指他能分辨出任何动静，甚至能听见微风送来的最细微响动，比如他能听出野鸡在隔壁丛林蹿动时轻微且断续的脚步声，田鼠沿着固定小道来回的奔跑声，鼹鼠高兴时绕着接骨木互相追逐的沙沙声，当白头鹰或者猎鹰飞来，斑比还能听见害怕地盘被抢走的隼发出的尖叫和怒号。鸽子扇动翅膀的声音、远处鸭子的嘎嘎叫，以及其他好多声响，斑比都已经非常熟悉了。",
+        "现在，斑比也知道如何嗅闻空气了，用不了多久，他就能和鹿妈妈做得一样好了。到那个时候，无论闻到什么味道，他都能立马分辨出来。当风儿从草地吹过来，他心里会想：“这是苜蓿和青草的香气。兔先生也在草地上，因为我能闻见他的味道。”",
+        "斑比只要闻闻树叶、泥土、野葱和香草的味道，就可以判断出雪貂是否经过这里；他要是俯身嗅嗅泥土的味道，还能知道狐狸是否走过；有时他还能通过嗅闻知道有其他鹿在附近，可能是埃娜阿姨和她的孩子，也可能是其他的鹿。",
+        "斑比再也不会想在大白天跑出去了，他学会了和黑夜做朋友。在白天，他愿意和妈妈躺在树荫笼罩的空地上，听着热辣空气的嘶嘶声，然后安然睡过去。",
+        "偶尔，斑比也会醒来听听动静，嗅嗅空气，看看是不是一切正常。看来很安全！只有小山雀在小声地聊天，从不会安静片刻的蠓虫依旧嗡嗡嗡，然后就是树林里的鸽子在发出声响表达它们内心的柔情。他当然用不着关心这些声音，我们的斑比再次睡着了。",
+        "现在，斑比很享受黑夜。因为在夜晚，他可以随意走动，一切都变得鲜活起来，一切都变得生动起来。当然，他也得小心，不过完全不用像白天那样警惕。无论走到哪里，他都能碰见认识的朋友，他们也和斑比一样，都没有白天那般小心谨慎。",
+        "夜色中的森林安静且庄严。安静的夜空里，只有偶尔传来的些许声响，听起来和白天完全不一样，显得特别清亮，让人印象更加深刻。",
+        "斑比很喜欢猫头鹰，因为她飞行本领一流，而且她的动作也是悄无声息的。蝴蝶也能像她一样安静地飞行，不过她比蝴蝶可大太多了！她性格也好，考虑周到，行事果断。她还有一双美丽的眼睛！斑比着实崇拜她那坚定而又勇敢的眼神。当猫头鹰和鹿妈妈或者其他动物交谈时，斑比总会站在一旁听，不过会往边上靠一点，因为他还是有点害怕她那锐利的眼神。猫头鹰会提到一些很聪明的东西，其中大多数斑比都不能理解，不过他还是相信他们很聪明，也是这些让斑比感到高兴，并且激起了他对猫头鹰的崇敬之情。",
+        "有时候，猫头鹰会大声喊：“咯——咕——咕！”这声音和画眉和黄莺的歌声完全不同，和布谷鸟友好的叫声也不一样，但斑比就是特别喜欢猫头鹰的叫声，因为他能从中听到神秘的真挚情感，听到不可言说的智慧，还能听到有一股奇怪的感伤。",
+        "鸣角鸮也是个可爱的小伙伴，他机灵活泼，对什么都感到好奇，一心想吸引别人的注意，总是使劲叫：“噢哟！呀！噢哟！呀！”他的声音尖锐无比，听上去就像他要死了一样。鸣角鸮似乎总是以吓人为乐，一旦有动物被他的叫声吓到，他就会开心得要命。“噢哟！呀！”他扯开嗓子大叫，森林里方圆一英里都能听见他的声音。不过鸣角鸮在发出怪叫后，总会轻声地“咯咯”笑几声，这只有在离他很近的地方才能听到。",
+        "只要鸣角鸮发现其他动物被自己吓着了，或者其他动物认为他遇上了可怕的大事，他就会十分开心。斑比发现了他的这个特点，只要碰见鸣角鸮，就会红涨着脸问声：“你怎么了？”或者叹口气说：“唉！你刚刚把我吓死了！”这样一来，鸣角鸮就会很高兴。",
+        "“哈，是吧，”鸣角鸮总会笑着说，“听起来确实恐怖。”接着他就会把浑身羽毛弄得蓬松起来，变成一个灰白色的圆球，看起来特别酷。",
+        "斑比还遇见过一两次暴风雨，一次在白天，一次在黑夜。白天那次，眼见着所处的空地变得越来越暗，斑比不由得害怕起来。在他看来，这就像是黑暗笼罩了正午的天空。当暴风雨倾注而下，树木大声呜咽时，他吓得浑身哆嗦。到闪电划过天空，雷声滚滚而来时，斑比已经吓得全身麻木，以为世界末日来临了。他跟在鹿妈妈身后跑，当时鹿妈妈也有点六神无主，在灌木丛中来来回回地走动。那时候，斑比脑子里什么也没想，也不明白发生了什么。大雨像狂吼的溪水一般敲打着树林，所有动物都在四处找避雨的地方。很快，树林里就没有动物的踪影了，但是大家还是没有躲过大雨的袭击，因为就连林间最茂密的灌木丛也被雨水淋湿了。不一会儿，闪电消失了，树梢处刺眼的白光也见不到了，雷声渐渐远去，斑比一开始还能听见远处有雷声，不一会儿就什么声响都没有了。雨点变小了，更加均匀、整齐地落在斑比周围。这样过去了一小时，雨终于停了。在这一片宁静中，森林伫立一旁大口呼吸，任由身上的雨水滴落。现在，谁都也不会害怕从林间走出来了，因为雨水已经把那害怕的感觉冲得一干二净。",
+        "那天傍晚，鹿妈妈很早就带斑比去草地了。出发的时候天色还未变暗，以前从来没去这么早过。太阳正高挂在天上，空气无比清新，比以往更加甜美，树林里各种声音不绝于耳，每个动物都从避雨处走出来，兴奋地奔走，彼此交谈刚刚发生的一切。",
+        "在到达草地之前，他们要经过一棵高大的橡树，那棵树就在森林的边上，靠近他们小径的地方。每次去草地，他们都得经过那棵又美丽又高大的橡树。",
+        "这一次，松鼠坐在树枝上迎接他们。斑比和松鼠是好朋友。第一次见面时，松鼠惊讶地盯着斑比，斑比看他穿着红红的外套，还误以为遇见了一只小鹿。不过那会儿斑比太小了，什么都还不知道。",
+        "从那次开始，斑比见着松鼠就很高兴。松鼠礼貌待人，非常健谈。斑比喜欢看他爬树、跳跃、翻滚，还有在树上保持平衡。有时正说着话，松鼠就在光滑的树干上上下跳蹿，或者跳到摇摇晃晃的树枝上，稳稳坐在上面，身子直立着，露出白色的胸脯，前爪大方地握在胸前，毛茸茸的大尾巴优雅地垂在身后，不时冲这边点点头，朝那边点点头，两眼透露着笑意，一眨眼工夫就告诉斑比好多有趣的事儿。",
+        "看见斑比和鹿妈妈走过来，松鼠猛地晃动自己长长的尾巴，在斑比和鹿妈妈头上向他们打招呼：“你们好，你们好，看见你们来真是高兴。”斑比和鹿妈妈应声停下脚步。",
+        "松鼠从树干上跑下来。“嗨，”他和他们聊起来，“今儿个还好吧？嗯，我看出来一切还挺好，这是最重要的。”",
+        "接着，松鼠又闪电般爬到树上，然后说：“对我来说，下面太湿了，等下，我得找个更好的地方，希望你们别介意。哈哈，我知道你们不会的。这样子我们也可以好好说话。”",
+        "他在笔直的树干上不停来回跑。“刚才太可怕了，”他说，“声音那么大，你们都不知道我有多害怕。我像一只胆小鼠一样，躲在角落里，动都不敢动。我最烦的就是不得不那样坐着，还不能动。我知道大家都希望不要发生糟糕的事情，我的这棵树呢，它表现很棒，没有出什么问题。我得说，谁也不可否认这是一棵好树。我对它太满意了。有了这棵树，我就不想再找其他的树了。不过要是再像今天这样，估计在哪里都得心惊胆战。”",
+        "松鼠边说边坐直身子，靠着竖起的大尾巴稳住自己，露出大白胸脯，两个爪子还是护在胸口。不用再多说什么，我们也相信刚才他真是被吓坏了。",
+        "“我们要到草地去，去太阳底下把身上的水晒干。”鹿妈妈说。",
+        "“好主意，”松鼠大声说，“你们真是聪明，我就经常说鹿很聪明。”他说着，纵身一跃跳到了更高的枝条上去。“现在去草地上再好不过了，”他俯身对他们说道，然后轻巧地攀上树梢。“我到上面能晒着太阳的地方去了。”他愉快地说，“浑身都湿透了，我直接去最高处了。”松鼠说完继续往上爬，根本没有留心下面的斑比和鹿妈妈是不是还在听他讲话。",
+        "草地上一片生机盎然。斑比的野兔朋友在那里，他还带来了自己的家人。埃娜阿姨和她的孩子已经在那里了，还有几个熟识的朋友。那天，斑比再次见着了他们的父辈，他们从森林的另一端缓缓走出来，不过比上次多了一只鹿。他们在草地上慢慢地来回走，从不看其他动物，彼此之间也不说一句话。斑比多次观察他们，心中充满了好奇和敬畏之情。",
+        "后来，斑比就和费琳、戈博还有其他几个小鹿一起聊天了。斑比建议大家玩一会儿，所有人都同意了，于是，大家开始玩绕圈跑的游戏。费琳是玩得最开心的一个，她敏捷、活泼，不断想出好点子，但是戈博不一会儿就累了，他被刚才的暴风雨吓得不轻，心里还回响着“隆隆隆”和“”的声音。戈博身上有很脆弱的地方，但是即使这样，斑比也很喜欢他，因为他善良，乐于助人，而且还总带着一点让人不易察觉的忧郁。",
+        "时间慢慢地溜走，斑比渐渐知道草地上的青草是多么美味，嫩叶芽和苜蓿是多么柔嫩甜美了。可是渐渐地，当他靠近鹿妈妈，想依偎她的时候，鹿妈妈却经常推开他。",
+        "“你已经不是小孩子了。”她总是这样说。有时，鹿妈妈还会粗鲁地说：“走开，让我安静一会儿。”有时候，在大白天，鹿妈妈就会离开他们那块空地，也不注意斑比是否在后面跟着。有时候，斑比和鹿妈妈一起漫步在熟悉的小道上，鹿妈妈好像有意不去在意斑比的去向，不管他是不是在身后，是不是跟着她走。",
+        "直到有一天，鹿妈妈不见了。斑比从没想过会发生这种事情，他想不明白这到底是怎么一回事。可是，鹿妈妈确实不见了，斑比第一次变成了孤身一个。",
+        "斑比急得四处走，他焦虑不安，担心不已，他现在非常需要妈妈。他伤心地站在那里呼喊妈妈，但是一直没有得到回应，也没有谁出现。",
+        "他认真地听四周的声响，认真嗅闻空气的味道，可是什么也闻不见。他继续呼喊：“妈妈，妈妈！”声音听起来那么无力，那么伤心，那么催人泪下，可是还是没有得到任何回应，也没有任何人出现。",
+        "绝望开始在斑比心里滋生，他无法忍受，开始往外走。",
+        "他沿着熟悉的小径寻找，边走边喊，迈着犹豫不决的步子越走越远。斑比很害怕，很无助，也很沮丧。",
+        "他继续往前走啊走，踏上以前从没有去过的小径，经过许多陌生的地方，最后，斑比迷路了，不知道自己是在哪里。",
+        "突然，他听见另外两个孩子像自己一样在呼唤：“妈妈，妈妈！”他静静站着听，那不就是戈博和费琳吗？对，一定是他俩。",
+        "他迅速朝着声音发出的地方跑去，很快就看见红色的外套在树叶间晃动。戈博和费琳肩并肩站在一棵山茱萸旁边，正在悲伤地喊：“妈妈——妈妈——”",
+        "听到树丛里有响声，戈博和费琳都高兴得不得了，可一看是斑比而不是他们的妈妈，又都失望了。不过，看见小伙伴，他俩还是觉得得到了一点安慰。斑比也很高兴，因为他不再是独自一个了。",
+        "“我的妈妈不见了。”斑比告诉他们。",
+        "“我们的妈妈也不见了。”戈博伤心地说。",
+        "他们站在那里，你看看我，我看看你，都非常失望。",
+        "“你门说，她们会去哪里了呢？”斑比几乎是用抽泣的声音在问。",
+        "“不知道。”戈博叹了口气，心怦怦跳，感到很痛苦。",
+        "费琳突然来了一句：“我猜她们可能和我们的父亲在一起。”",
+        "戈博和斑比吃惊地看着费琳，对她的这个说法表示崇拜。",
+        "“你的意思是她们去看望我们的父亲了？”斑比颤抖地说。",
+        "费琳也在发抖，不过她故作镇定，装作自己好像知道很多的样子，其实她什么都不知道，连自己这个想法从哪里冒出来的也不知道。",
+        "不过，当斑比重复问她：“你真的这样认为吗？”",
+        "她依旧装作深思熟虑，然后神神秘秘地说：“对，我就是这样想的。”",
+        "毕竟，现在有了一个猜测，可以往这方面好好想想，可是斑比并没有觉得事情变得简单了，他甚至不会往这方面想，他实在是太担忧、太伤心了。",
+        "斑比不愿意待在同一个地方，就继续朝前走，戈博和费琳跟着他走了一会儿，三个孩子都在呼唤：“妈妈，妈妈！”",
+        "后来，戈博和费琳停住了脚步，他们不敢再走远了。",
+        "“我们为什么要往前走呢？妈妈知道我们在哪里，我们得待在这里，等妈妈回来，她就能找着我们了啊。”费琳说。",
+        "斑比独自向前走，他穿过一片树林，来到一块不大的空地上，走到空地中央的时候，斑比突然停下来，感觉自己像被钉在了地上一样，无法挪动脚步。",
+        "空地边上有一棵高大的榛树，就在那树下站着一个庞然大物。斑比从未见过这样的生物，也从来没有闻过空气中的这种味道。这气味奇异、浓烈、呛鼻，对斑比来说是全然陌生的，这味道快让斑比发疯了。",
+        "斑比盯着那个怪物，他挺直地站在那里，脸色灰白，身材瘦削，鼻子和眼睛周围都没有毛发，脸上透射出一股冷峻的、令人恐惧的力量。斑比被那张脸吸引住了，即使这张脸让他感受到无法忍受的痛苦，他还是站在那里，目不转睛地盯着那个生物。",
+        "那个生物就那样一动不动地站在那里，过了很长一段时间，他竟然从脑袋附近伸出来一条腿，斑比之前都没有注意那里有一条腿。看着那个生物伸出那条可怕的腿，斑比一溜烟就跑了，他跑出那个树林，飞快地往回跑。",
+        "这时，鹿妈妈出现了，她跟着斑比一起飞奔。他们肩并肩以最快的速度向前跑。鹿妈妈知道该往什么地方走，她在前领路，斑比跟在后面，直到跑回属于他们的那个林间空地才停下来。",
+        "“你看见他了吗？”鹿妈妈轻声问。",
+        "斑比没有回答，他现在上气不接下气，只能点点头。",
+        "“就是他！”鹿妈妈说。",
+        "斑比和妈妈不约而同地战栗起来。"
+      ],
+      "en_paragraphs": [
+        "# CHAPTER V",
+        "CHAPTER V",
+        "Time passed, and Bambi had many adventures and went through many experiences. Every day brought something new. Sometimes he felt quite giddy. He had so incredibly much to learn.",
+        "He could listen now, not merely hear, when things happened so close that they struck the ear of their own accord. No, there was really no art in that. He could really listen intelligently now to everything that stirred, no matter how softly. He heard even the tiniest whisper that the wind brought by. For instance, he knew that a pheasant was running through the next bushes. He recognized clearly the soft quick tread that was always stopping. He knew by ear the sound the field mice make when they run to and fro on their little paths. And the patter of the moles when they are in a good humor and chase one another around the elder bushes so that there is just the slightest rustling. He heard the shrill clear call of the falcon, and he knew from its altered, angry tones when a hawk or an eagle approached. The falcon was angry because she was afraid her field would be taken from her. He knew the beat of the wood-doves' wings, the beautiful, distant, soaring cries of ducks, and many other things besides.",
+        "He knew how to snuff the air now, too. Soon he would do it as well as his mother. He could breathe in the air and at the same time analyze it with his senses. “That's clover and meadow grass,” he would think when the wind blew off the fields. “And Friend Hare is out there, too. I can smell him plainly.”",
+        "Again he would notice through the smell of leaves and earth, wild leek and wood mustard, that the ferret was passing by. He could tell by putting his nose to the ground and snuffing deeply that the fox was afoot. Or he would know that one of his family was somewhere nearby. It might be Aunt Ena and the children.",
+        "By now he was good friends with the night and no longer wanted to run about so much in broad daylight. He was quite willing to lie all day long in the shade of the leafy glade with his mother. He would listen to the air sizzling in the heat and then fall asleep.",
+        "From time to time, he would wake up, listen and snuff the air to find out how things stood. Everything was as it should be. Only the titmice were chattering a little to each other, the midges who were hardly ever still, hummed, while the wood-doves never ceased declaiming their ecstatic tenderness. What concern was it of his? He would drop off to sleep again.",
+        "He liked the night very much now. Everything was alive, everything was in motion. Of course, he had to be cautious at night too, but still he could be less careful. And he could go wherever he wanted to. And everywhere he went he met acquaintances. They too were always less nervous than in the daytime.",
+        "At night the woods were solemn and still. There were only a few voices. They sounded loud in the stillness, and they had a different ring from daytime voices, and left a deeper impression.",
+        "Bambi liked to see the owl. She had such a wonderful flight, perfectly light and perfectly noiseless. She made as little sound as a butterfly, and yet she was so dreadfully big. She had such striking features, too, so pronounced and so deeply thoughtful. And such wonderful eyes! Bambi admired her firm, quietly courageous glance. He liked to listen when she talked to his mother or to anybody else. He would stand a little to one side, for he was somewhat afraid of the masterful glance that he admired so much. He did not understand most of the clever things she said, but he knew they were clever, and they pleased him and filled him with respect for the owl.",
+        "Then the owl would begin to hoot. “Hoaah! — Ha! — Ha! — Haa! —ah!” she would cry. It sounded different from the thrushes' song, or the yellow-birds', different from the friendly notes of the cuckoo, but Bambi loved the owl's cry, for he felt its mysterious earnestness, its unutterable wisdom and strange melancholy.",
+        "Then there was the screech-owl, a charming little fellow, lively and gay with no end to his inquisitiveness. He was bent on attracting attention. “Oi, yeek! Oi, yeek!” he would call in a terrible, high-pitched, piercing voice. It sounded as if he were on the point of death. But he was really in a beaming good humor and was hilariously happy whenever he frightened anybody. “Oi, yeek!” he would cry so dreadfully loud that the forests heard it for a mile around. But afterwards he would laugh with a soft chuckle, though you could only hear it if you stood close by.",
+        "Bambi discovered that the screech-owl was delighted whenever he frightened anyone, or when anybody thought that something dreadful had happened to him. After that, whenever Bambi met him, he never failed to rush up and ask, “What has happened to you?” or to say with a sigh, “O, how you frightened me just now!” Then the owl would be delighted.",
+        "“O, yes,” he would say, laughing, “it sounds pretty gruesome.” He would puff up his feathers into a grayish-white ball and look extremely handsome.",
+        "There were storms, too, once or twice, both in the daytime and at night. The first was in the daytime and Bambi felt himself grow terrified as it became darker and darker in his glade. It seemed to him as if night had covered the sky at mid-day. When the raging storm broke through the woods so that the trees began to groan aloud, Bambi trembled with terror. And when the lightning flashed and the thunder growled, Bambi was numb with fear and thought the end of the world had come. He ran behind his mother, who had sprung up somewhat disturbed and was walking back and forth in the thicket. He could not think about nor understand anything. The rain fell in raging torrents. Everyone had run to shelter. The woods were empty. But there was no escaping the rain. The pouring water penetrated even the thickest parts of the bushes. Presently the lightning stopped, and the fiery rays ceased to flicker through the tree-tops. The thunder rolled away. Bambi could hear it in the distance, and soon it stopped altogether. The rain beat more gently. It pattered evenly and steadily around him for another hour. The forest stood breathing deeply in the calm and let the water drain off. No one was afraid to come out any more. That feeling had passed. The rain had washed it away.",
+        "Never before had Bambi and his mother gone to the meadow as early as on that evening. It was not even dusk yet. The sun was still high in the sky, the air was extremely fresh, and smelt sweeter than usual, and the woods rang with a thousand voices, for everyone had crept out of his shelter and was running excitedly, telling what had just happened.",
+        "Before they went on to the meadow, they passed the great oak that stood near the forest's edge, close to their trail. They always had to pass that beautiful big tree when they went to the meadow.",
+        "This time the squirrel was sitting on a branch and greeted them. Bambi was good friends with the squirrel. The first time he met him he took him for a very small deer because of the squirrel's red coat and stared at him in surprise. But Bambi had been very childish at that time and had known nothing at all.",
+        "The squirrel pleased him greatly from the first. He was so thoroughly civil, and talkative. And Bambi loved to see how wonderfully he could turn, and climb, and leap, and balance himself. In the middle of a conversation the squirrel would run up and down the smooth tree trunk as though there were nothing to it. Or he would sit upright on a swaying branch, balance himself comfortably with his bushy tail that stuck up so gracefully behind him, display his white chest, hold his little forepaws elegantly in front of him, nod his head this way and that, laugh with his jolly eyes, and, in a twinkling, say a lot of comical and interesting things. Then he would come down again, so swiftly and with such leaps, that you expected him to tumble on his head.",
+        "He twitched his long tail violently and called to them from overhead, “Good day! Good day! It's so nice of you to come over.” Bambi and his mother stopped.",
+        "The squirrel ran down the smooth trunk. “Well,” he chattered, “did you get through it all right? Of course, I see that everything is first rate. That's the main thing.”",
+        "He ran up the trunk again like lightning and said, “It's too wet for me down there. Wait, I'm going to look for a better place. I hope you don't mind. Thanks, I knew you wouldn't. And we can talk just as well from here.”",
+        "He ran back and forth along a straight limb. “It was a bad business,” he said, “a monstrous uproar! You wouldn't believe how scared I was. I hunched myself up as still as a mouse in the corner and hardly dared move. That's the worst of it, having to sit there and not move. And all the time you're hoping nothing will happen. But my tree is wonderful in such cases. There's no denying it, my tree is wonderful! I'll say that for it. I'm satisfied with it. As long as I've had it, I've never wanted any other. But when it cuts loose the way it did to-day you're sure to get frightened no matter where you are.”",
+        "The squirrel sat up, balancing himself with his handsome upright tail. He displayed his white chest and pressed both forepaws protestingly against his heart. You believed without his adding anything that he had been excited.",
+        "“We're going to the meadow now to dry ourselves off in the sun,” Bambi's mother said.",
+        "“That's a good idea,” cried the squirrel, “you're really so clever. I'm always saying how clever you are.” With a bound he sprang onto a higher branch. “You couldn't do anything better than go to the meadow now,” he called down. Then he swung with light bounds back and forth through the tree-top. “I'm going up where I can get the sunlight,” he chattered merrily, “I'm all soaked through. I'm going all the way up.” He didn't care whether they were still listening to him or not.",
+        "The meadow was full of life. Friend Hare was there and had brought along his family. Aunt Ena was there with her children and a few acquaintances. That day Bambi saw the fathers again. They came slowly out of the forest from opposite directions. There was a third stag too. Each walked slowly in his track, back and forth, along the meadow. They paid no attention to anyone and did not even talk to one another. Bambi looked at them frequently. He was respectful, but full of curiosity.",
+        "Then he talked to Faline and Gobo and a few other children. He wanted to play a while. All agreed and they began running around in a circle. Faline was the gayest of all. She was so fresh and nimble and brimming over with bright ideas. But Gobo was soon tired. He had been terribly frightened by the storm. His heart had hammered loudly and was still pounding. There was something very weak about Gobo, but Bambi liked him because he was so good and willing and always a little sad without letting you know it.",
+        "Time passed and Bambi was learning how good the meadow grass tasted, how tender and sweet the leaf buds and the clover were. When he nestled against his mother for comfort it often happened that she pushed him away.",
+        "“You aren't a little baby any more,” she would say. Sometimes she even said abruptly, “Go away and let me be.” It even happened sometimes that his mother got up in the little forest glade, got up in the middle of the day, and went off without noticing whether Bambi was following her or not. At times it seemed, when they were wandering down the familiar paths, as if his mother did not want to notice whether Bambi was behind her or was trailing after.",
+        "One day his mother was gone. Bambi did not know how such a thing could be possible, he could not figure it out. But his mother was gone and for the first time Bambi was left alone.",
+        "He wandered about, he was troubled, he grew worried and anxious and began to want her terribly. He stood quite sadly, calling her. Nobody answered and nobody came.",
+        "He listened and snuffed the air. He could not smell anything. He called again. Softly, pathetically, tearfully, he called “Mother, Mother!” in vain.",
+        "Then despair seized him, he could not stand it and started to walk.",
+        "He wandered down the trails he knew, stopping and calling. He wandered farther and farther with hesitating steps, frightened and helpless. He was very downcast.",
+        "He went on and on and came to trails where he had never been before. He came to places that were strange to him. He no longer knew where he was going.",
+        "Then he heard two childish voices like his own calling, “Mother! Mother!” He stood still and listened. Surely that was Gobo and Faline. It must be they.",
+        "He ran quickly towards the voices and soon he saw their little red jackets showing through the leaves. Gobo and Faline were standing side by side under a dog-wood tree and calling mournfully, “Mother, Mother!”",
+        "They were overjoyed when they heard the rustling in the bushes. But they were disappointed when they saw Bambi. They were a little consoled that he was there, however. And Bambi was glad not to be all alone any more.",
+        "“My mother is gone,” Bambi said.",
+        "“Ours is gone too,” Gobo answered plaintively.",
+        "They looked at one another and were quite despondent.",
+        "“Where can they be?” asked Bambi. He was almost sobbing.",
+        "“I don't know,” sighed Gobo. His heart was pounding and he felt miserable.",
+        "Suddenly Faline said, “I think they may be with our fathers.”",
+        "Gobo and Bambi looked at her surprised. They were filled with awe. “You mean that they're visiting our fathers?” asked Bambi and trembled. Faline trembled too, but she made a wise face. She acted like a person who knows more than she will let on. Of course she knew nothing, she could not even guess where her idea came from. But when Gobo repeated, “Do you really think so?” she put on a meaningful air and answered mysteriously, “Yes, I think so.”",
+        "Anyway it was a suggestion that needed to be thought about. But in spite of that Bambi felt no easier. He couldn't even think about it, he was too troubled and too sad.",
+        "He went off. He wouldn't stay in one place. Faline and Gobo went along with him for a little way. All three were calling, “Mother, Mother!” Then Gobo and Faline stopped, they did not dare go any farther. Faline said, “Why should we? Mother knows where we are. Let's stay here so she can find us when she comes back.”",
+        "Bambi went on alone. He wandered through a thicket to a little clearing. In the middle of the clearing Bambi stopped short. He suddenly felt as if he were rooted to the ground and could not move.",
+        "On the edge of the clearing, by a tall hazel bush, a creature was standing. Bambi had never seen such a creature before. At the same time the air brought him a scent such as he had never smelled in his life. It was a strange smell, heavy and acrid. It excited him to the point of madness.",
+        "Bambi stared at the creature. It stood remarkably erect. It was extremely thin and had a pale face, entirely bare around the nose and the eyes. A kind of dread emanated from that face, a cold terror. That face had a tremendous power over him. It was unbearably painful to look at that face and yet Bambi stood staring fixedly at it.",
+        "For a long time the creature stood without moving. Then it stretched out a leg from high up near its face. Bambi had not even noticed that there was one there. But as that terrible leg was reaching out into the air Bambi was swept away by the mere gesture. In a flash he was back into the thicket he came from, and was running away.",
+        "In a twinkling his mother was with him again, too. She bounded beside him over shrubs and bushes. They ran side by side as fast as they could. His mother was in the lead. She knew the way and Bambi followed. They ran till they came to their glade.",
+        "“Did you see Him?” asked the mother softly.",
+        "Bambi could not answer, he had no breath left. He only nodded.",
+        "“That was He,” said the mother.",
+        "And they both shuddered."
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "# 第一章",
-    "第一章",
-    "他降生在灌木丛中央，那是一片小小的林间空地。在这座森林里，有很多这样的空地，它们看起来像是敞开的，好似一览无余，但实际上四面八方都被遮挡得严严实实。那块空地实在是不大，也就刚好容得下他和他的妈妈。",
-    "他站在那里，瘦弱的小腿儿颤颤悠悠，双眼蒙眬地望着前方，初生的眼睛什么也看不清。小家伙垂下小脑袋，哆嗦了好一会儿，一副茫然无措的样子。",
-    "“多漂亮的小孩啊！”一只喜鹊大声地欢呼。",
-    "从空地上方飞过时，她被鹿妈妈分娩时发出的低吟声吸引住了，于是停靠在附近树枝上观看。她不停地赞叹道：“多漂亮的小孩啊！”谁也没有回应她，但她还是自顾自地说开了：“一想到他就这么站了起来，还会走路，我就觉得神奇！真是有意思！长这么大，我还从来没有亲眼见过这样的事情呢。当然我还很年轻，你要知道我从鸟巢里飞出来还不到一年哩。不过，我还是觉着这种事太令人吃惊了。这样一个小孩子，刚出生不到一分钟，就能开始走路了。不得不说这实在是一件非比寻常的事情。真的，我觉得你们鹿家族吧，做什么事情都与众不同。哎，他能跑吗？”",
-    "“当然了，”鹿妈妈柔声回答喜鹊，“不过，请原谅我现在不能和你说话，我还有很多事要做，而且现在我的身子还有点虚弱。”",
-    "“不必为我费神，”喜鹊说，“我自己也很忙的，只不过这种事也不是每天都能看见。想想对我们喜鹊来说，生养孩子是多么费心费力啊！那些小家伙从蛋里孵出来后根本不能动，只能无助地躺在鸟窝里，等着我们去照料。我再说一次，我们要‘照料’他们，估计你们这些鹿根本就不理解这意味着什么。你要给他们喂食，还要时时照看他们，多麻烦，多累心啊！你只需想一想，要天天给他们找吃的，还得时时看着他们，以防发生什么意外，就知道这有多累了。你一离开吧，他们就完全没办法生活，真的，我说的可是大实话。等到他们能够走动，长出羽毛，看起来像那么回事，还不知道要到什么时候。”",
-    "“对不起，”鹿妈妈说，“你刚刚说什么了？我没有注意听。”",
-    "喜鹊飞走了。“真是蠢货，”她心里想，“虽然长得英俊，但真是够蠢的。”",
-    "鹿妈妈并没有注意到喜鹊飞走了，她满怀热情，继续清理刚出生的宝贝，用舌头温柔地爱抚它的整个身体。",
-    "小东西有点站不住，晃晃悠悠的。在妈妈舌头温柔的舔舐下，他慢慢站定，安安静静地站在那里。点缀着几个白色斑点的小小的红色表皮，看起来依旧很凌乱，他那茫然的脸上满是浓浓的睡意。",
-    "在这块空地周围，长满了榛树丛、山茱萸、黑刺李和幼嫩的接骨木；空地上方，高大的枫树、山毛榉和橡树相互缠绕，形成一个天然的绿色“屋顶”；下方的百合花正怒放着，紧贴着地面的草莓叶子刚开始舒展，黑褐色的坚实土壤上遍布着蕨菜、野豌豆和鼠尾草。早上，阳光透过厚厚的叶子照下来，这里就活像被一张金色的网罩住一样。原本宁静的森林也喧闹起来，到处回荡着欢歌笑语。画眉鸟的欢叫声不绝于耳，鸽子在不停“咕咕”叫，燕八哥、小雀鸟婉转个不停，还有山雀在“叽叽喳喳”。在这片歌声交织的世界里，一只松鸦从空中飞过去，嘴里发出尖锐的叫声，像是在和谁吵架一样，一旁的喜鹊看见后就嘲笑松鸦的窘态，而野鸡也高声尖叫起来。偶尔，还会传来啄木鸟的欢乐尖叫。猎鹰掠过树顶发出尖厉的叫声，虽然声音不大，但足以穿透整个树林，还有一群乌鸦，一直扯着喑哑的嗓子在歌唱。",
-    "不过，初生的小鹿根本听不懂这其中的任何一首歌，任何一句呼唤，或是对话中的任何一个词语。他甚至根本没有留心这些声音，也没有注意到飘荡在树林里的任何一种味道。他听见的只是鹿妈妈一直不停地用舌头清洗、温暖、亲吻他的沙沙声，他闻到的也只是鹿妈妈身体的味道。鹿妈妈身上的味道真好闻，小鹿向妈妈的身体挪近了一点，依偎着她，搜寻一阵，终于找到了那个给予他生命营养的地方。",
-    "在小鹿吮吸奶汁时，鹿妈妈仍然爱抚着这个小家伙。她低声呼唤：“斑比。”隔一会儿，鹿妈妈就会抬起头听听四周的声响，并且闻闻空气里的味道，然后又低下头亲吻小鹿，她既满足又开心。",
-    "“斑比，”她不停地低语，“我的小斑比。”"
-  ],
-  "en_paragraphs": [
-    "# Chapter_01",
-    "BAMBI: A LIFE IN THE WOODS",
-    "Felix Salten"
-  ],
-  "zh_text": "# 第一章\n\n第一章\n\n他降生在灌木丛中央，那是一片小小的林间空地。在这座森林里，有很多这样的空地，它们看起来像是敞开的，好似一览无余，但实际上四面八方都被遮挡得严严实实。那块空地实在是不大，也就刚好容得下他和他的妈妈。\n\n他站在那里，瘦弱的小腿儿颤颤悠悠，双眼蒙眬地望着前方，初生的眼睛什么也看不清。小家伙垂下小脑袋，哆嗦了好一会儿，一副茫然无措的样子。\n\n“多漂亮的小孩啊！”一只喜鹊大声地欢呼。\n\n从空地上方飞过时，她被鹿妈妈分娩时发出的低吟声吸引住了，于是停靠在附近树枝上观看。她不停地赞叹道：“多漂亮的小孩啊！”谁也没有回应她，但她还是自顾自地说开了：“一想到他就这么站了起来，还会走路，我就觉得神奇！真是有意思！长这么大，我还从来没有亲眼见过这样的事情呢。当然我还很年轻，你要知道我从鸟巢里飞出来还不到一年哩。不过，我还是觉着这种事太令人吃惊了。这样一个小孩子，刚出生不到一分钟，就能开始走路了。不得不说这实在是一件非比寻常的事情。真的，我觉得你们鹿家族吧，做什么事情都与众不同。哎，他能跑吗？”\n\n“当然了，”鹿妈妈柔声回答喜鹊，“不过，请原谅我现在不能和你说话，我还有很多事要做，而且现在我的身子还有点虚弱。”\n\n“不必为我费神，”喜鹊说，“我自己也很忙的，只不过这种事也不是每天都能看见。想想对我们喜鹊来说，生养孩子是多么费心费力啊！那些小家伙从蛋里孵出来后根本不能动，只能无助地躺在鸟窝里，等着我们去照料。我再说一次，我们要‘照料’他们，估计你们这些鹿根本就不理解这意味着什么。你要给他们喂食，还要时时照看他们，多麻烦，多累心啊！你只需想一想，要天天给他们找吃的，还得时时看着他们，以防发生什么意外，就知道这有多累了。你一离开吧，他们就完全没办法生活，真的，我说的可是大实话。等到他们能够走动，长出羽毛，看起来像那么回事，还不知道要到什么时候。”\n\n“对不起，”鹿妈妈说，“你刚刚说什么了？我没有注意听。”\n\n喜鹊飞走了。“真是蠢货，”她心里想，“虽然长得英俊，但真是够蠢的。”\n\n鹿妈妈并没有注意到喜鹊飞走了，她满怀热情，继续清理刚出生的宝贝，用舌头温柔地爱抚它的整个身体。\n\n小东西有点站不住，晃晃悠悠的。在妈妈舌头温柔的舔舐下，他慢慢站定，安安静静地站在那里。点缀着几个白色斑点的小小的红色表皮，看起来依旧很凌乱，他那茫然的脸上满是浓浓的睡意。\n\n在这块空地周围，长满了榛树丛、山茱萸、黑刺李和幼嫩的接骨木；空地上方，高大的枫树、山毛榉和橡树相互缠绕，形成一个天然的绿色“屋顶”；下方的百合花正怒放着，紧贴着地面的草莓叶子刚开始舒展，黑褐色的坚实土壤上遍布着蕨菜、野豌豆和鼠尾草。早上，阳光透过厚厚的叶子照下来，这里就活像被一张金色的网罩住一样。原本宁静的森林也喧闹起来，到处回荡着欢歌笑语。画眉鸟的欢叫声不绝于耳，鸽子在不停“咕咕”叫，燕八哥、小雀鸟婉转个不停，还有山雀在“叽叽喳喳”。在这片歌声交织的世界里，一只松鸦从空中飞过去，嘴里发出尖锐的叫声，像是在和谁吵架一样，一旁的喜鹊看见后就嘲笑松鸦的窘态，而野鸡也高声尖叫起来。偶尔，还会传来啄木鸟的欢乐尖叫。猎鹰掠过树顶发出尖厉的叫声，虽然声音不大，但足以穿透整个树林，还有一群乌鸦，一直扯着喑哑的嗓子在歌唱。\n\n不过，初生的小鹿根本听不懂这其中的任何一首歌，任何一句呼唤，或是对话中的任何一个词语。他甚至根本没有留心这些声音，也没有注意到飘荡在树林里的任何一种味道。他听见的只是鹿妈妈一直不停地用舌头清洗、温暖、亲吻他的沙沙声，他闻到的也只是鹿妈妈身体的味道。鹿妈妈身上的味道真好闻，小鹿向妈妈的身体挪近了一点，依偎着她，搜寻一阵，终于找到了那个给予他生命营养的地方。\n\n在小鹿吮吸奶汁时，鹿妈妈仍然爱抚着这个小家伙。她低声呼唤：“斑比。”隔一会儿，鹿妈妈就会抬起头听听四周的声响，并且闻闻空气里的味道，然后又低下头亲吻小鹿，她既满足又开心。\n\n“斑比，”她不停地低语，“我的小斑比。”",
-  "en_text": "# Chapter_01\n\nBAMBI: A LIFE IN THE WOODS\n\nFelix Salten"
+  ]
 }

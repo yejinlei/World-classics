@@ -4,40 +4,468 @@
   "title_en": "A Sigh of Nobody",
   "category": "情感故事经典",
   "author": "外研社编译组&nbsp;&nbsp;译",
-  "pairs": [
+  "total_chapters": 1,
+  "chapters": [
     {
-      "zh": "一声叹息",
-      "en": "Bridge Bilingual Classics"
-    },
-    {
-      "zh": "莫泊桑短篇小说集（十）",
-      "en": "Guy de Maupassant's Short Stories (Vol. Ⅹ)"
-    },
-    {
-      "zh": "莫泊桑（法） 著",
-      "en": "A Sigh of Nobody"
-    },
-    {
-      "zh": "",
-      "en": "Guy de Maupassant"
-    },
-    {
-      "zh": "",
-      "en": "北京 Beijing"
+      "chapter_idx": 1,
+      "title_zh": "正文",
+      "title_en": "Mademoiselle Cocotte",
+      "pairs": [
+        {
+          "zh": "正文",
+          "en": "Mademoiselle Cocotte"
+        },
+        {
+          "zh": "科科特小姐",
+          "en": "We were just leaving the asylum when I saw a tall, thin man in a corner of the court who kept on calling an imaginary dog. He was crying in a soft, tender voice: \"Cocotte! Come here, Cocotte, my beauty!\" and slapping his thigh as one does when calling an animal. I asked the physician, \"Who is that man?\" He answered: \"Oh! he is not at all interesting. He is a coachman named Francois, who became insane after drowning his dog.\""
+        },
+        {
+          "zh": "我们正要从精神病院出来，这时我看到院子角落里一个高大清瘦的男人，一直在叫一只想象中的狗的名字，他用温柔亲切的声音不断喊着：“科科特！到这来，科科特，我的美人儿！”他还像人们叫动物那样拍着大腿。我问医生：“那个男人是谁？”他回答说：“哦！他的事没什么意思。他叫弗朗索瓦，是个马车夫，他把自己的狗淹死后就疯了。”",
+          "en": "I insisted: \"Tell me his story. The most simple and humble things are sometimes those which touch our hearts most deeply.\""
+        },
+        {
+          "zh": "我一再请求医生：“讲讲他的故事。有时候最简单、最平常的故事反而最能触动我们心灵的深处。”",
+          "en": "Here is this man's adventure, which was obtained from a friend of his, a groom:"
+        },
+        {
+          "zh": "以下就是这个男人的遭遇，是从他的一位马夫朋友那里得知的：",
+          "en": "There was a family of rich bourgeois who lived in a suburb of Paris. They had a villa in the middle of a park, at the edge of the Seine. Their coachman was this Francois, a country fellow, somewhat dull, kind-hearted, simple and easy to deceive."
+        },
+        {
+          "zh": "在巴黎的市郊有一户富裕的中产阶级家庭。他们在塞纳河边的一个花园中有座别墅。他们的车夫就是这个弗朗索瓦，一个农村小伙子，有点笨，但心地善良，为人简单，容易上当。",
+          "en": "One evening, as he was returning home, a dog began to follow him. At first he paid no attention to it, but the creature's obstinacy at last made him turn round. He looked to see if he knew this dog. No, he had never seen it. It was a female dog and frightfully thin. She was trotting behind him with a mournful and famished look, her tail between her legs, her ears flattened against her head and stopping and starting whenever he did."
+        },
+        {
+          "zh": "一天晚上，在他回家的路上，一条狗开始跟在他后面。起初他并没有在意，但这条固执的狗一直跟着，他只得回头。他想看看是否认得这狗。不，这条狗他从没见过。那是一条瘦得可怜的母狗。它夹着尾巴，耳朵贴在脸上，看起来很饿，一副可怜相，正跟着他走走停停。",
+          "en": "He tried to chase this skeleton away and cried:"
+        },
+        {
+          "zh": "他想把这只瘦骨嶙峋的狗撵走，嚷道：",
+          "en": "\"Run along! Get out! Kss! kss!\" She retreated a few steps, then sat down and waited. And when the coachman started to walk again she followed along behind him."
+        },
+        {
+          "zh": "“滚开！快滚！呜！呜！”它退后几步，坐在那里等着。车夫一走，它又马上跟在后面。",
+          "en": "He pretended to pick up some stones. The animal ran a little farther away, but came back again as soon as the man's back was turned."
+        },
+        {
+          "zh": "车夫假装捡起石头砸它。它向稍远处跑开，但车夫刚一转身它又跟了过来。",
+          "en": "Then the coachman Francois took pity on the beast and called her. The dog approached timidly. The man patted her protruding ribs, moved by the beast's misery, and he cried: \"Come! come here!\" Immediately she began to wag her tail, and, feeling herself taken in, adopted, she began to run along ahead of her new master."
+        },
+        {
+          "zh": "车夫弗朗索瓦感到它很可怜，于是把它叫过来。这只母狗胆怯地靠过来。弗朗索瓦抚摸它凸起的肋骨，这个畜牲的不幸激起了他的同情，于是他说道：“来吧！跟我走吧！”母狗感到自己被接纳、被收留了，很是兴奋，立刻摇着尾巴，跑在新主人前面。",
+          "en": "He made her a bed on the straw in the stable, then he ran to the kitchen for some bread. When she had eaten all she could she curled up and went to sleep."
+        },
+        {
+          "zh": "车夫在马房的草堆里给它铺了张床，又跑去厨房拿了些面包。母狗吃饱喝足后，蜷缩身子睡着了。",
+          "en": "When his employers heard of this the next day they allowed the coachman to keep the animal. It was a good beast, caressing and faithful, intelligent and gentle."
+        },
+        {
+          "zh": "第二天庄园主人听说了这件事，他们也同意了车夫收留这只狗。它是只好狗，亲切、忠心、聪明、温顺。",
+          "en": "Nevertheless Francois adored Cocotte, and he kept repeating: \"That beast is human. She only lacks speech.\""
+        },
+        {
+          "zh": "因此弗朗索瓦很喜欢它，总念叨着：“这狗真通人性，简直跟人一样。只是不能说话而已。”",
+          "en": "He had a magnificent red leather collar made for her which bore these words engraved on a copper plate: \"Mademoiselle Cocotte, belonging to the coachman Francois.\""
+        },
+        {
+          "zh": "他给它做了一条华丽的红色皮子项圈，上面的铜牌上刻着：“科科特小姐，所有者：车夫弗朗索瓦。”",
+          "en": "She was remarkably prolific and four times a year would give birth to a batch of little animals belonging to every variety of the canine race. Francois would pick out one which he would leave her and then he would unmercifully throw the others into the river. But soon the cook joined her complaints to those of the gardener. She would find dogs under the stove, in the ice box, in the coal bin, and they would steal everything they came across."
+        },
+        {
+          "zh": "科科特很能生育，一年能生四窝小狗，而且种类繁多，各不相同。每次弗朗索瓦都会挑出一只留给它，剩下的只能无情地扔到河里。不久厨师也加入了花匠的行列，开始抱怨。炉堂下、冰箱里、煤房都能发现狗，它们见什么偷什么。",
+          "en": "Finally the master, tired of complaints, impatiently ordered Francois to get rid of Cocotte. In despair the man tried to give her away. Nobody wanted her. Then he decided to lose her, and he gave her to a teamster, who was to drop her on the other side of Paris, near Joinville-le-Pont."
+        },
+        {
+          "zh": "最终，庄园主人失去了耐性，对这些抱怨感到厌烦，命令弗朗索瓦把科科特扔掉。绝望中弗朗索瓦只好把科科特送人。没有人想要这只狗。于是他决定扔掉它，把它交给一个卡车司机，把它带到巴黎的另一端：茹安维尔勒蓬附近，在那里把它扔掉。",
+          "en": "Cocotte returned the same day. Some decision had to be taken. Five francs was given to a train conductor to take her to Havre. He was to drop her there."
+        },
+        {
+          "zh": "可是科科特当天就回来了。车夫只得痛下决心。他给了火车车长五法郞，请他把科科特带到勒阿弗尔。他在那里把它扔掉。",
+          "en": "Three days later she returned to the stable, thin, footsore and tired out."
+        },
+        {
+          "zh": "但是三天后，它又回到庄园，瘦弱、脚瘸、精疲力竭。",
+          "en": "The master took pity on her and let her stay. But other dogs were attracted as before, and one evening, when a big dinner party was on, a stuffed turkey was carried away by one of them right under the cook's nose, and she did not dare to stop him."
+        },
+        {
+          "zh": "庄园主人不忍心，把它留了下来。但是其他的公狗又像以前一样被吸引过来。一天晚上在举行一场盛大晚宴的时候，一只肥大的火鸡就在厨师的眼皮底下被一只公狗公然叼走了，但是那个厨师不敢挡它。",
+          "en": "This time the master completely lost his temper and said angrily to Francois: \"If you don't throw this beast into the water before—to-morrow morning, I'll put you out, do you hear?”"
+        },
+        {
+          "zh": "这次主人彻底发火了，气冲冲地对弗朗索瓦说：“如果明天天亮前你还没把这条狗扔到河里，我就把你轰出去，听清楚没有？”",
+          "en": "The man was dumbfounded, and he returned to his room to pack his trunk, preferring to leave the place. Then he bethought himself that he could find no other situation as long as he dragged this animal about with him. He thought of his good position, where he was well paid and well fed, and he decided that a dog was really not worth all that. At last he decided to rid himself of Cocotte at daybreak."
+        },
+        {
+          "zh": "弗朗索瓦吓得目瞪口呆，他情愿自己离开这里，也不会弄死那条狗，于是回到房间收拾行李。然后他想到了，只要他带着这条狗，就一定找不到去处。想到现在很好的生活环境，不错的工资和伙食，他觉得为了一条狗真是不值得。最终他决定在黎明前扔掉科科特。",
+          "en": "He slept badly. He rose at dawn, and taking a strong rope, went to get the dog. She stood up slowly, shook herself, stretched and came to welcome her master."
+        },
+        {
+          "zh": "他睡得不太好。天一亮他就起来了，拿了一根粗绳子，去抓科科特。科科特慢慢地站起来，抖了抖身子，伸伸懒腰，然后跑过来欢迎主人的到来。",
+          "en": "Then his courage forsook him, and he began to pet her affectionately, stroking her long ears, kissing her muzzle and calling her tender names."
+        },
+        {
+          "zh": "他一下子失去了勇气，开始亲切地拥抱它，抚摸它的长耳朵，亲吻它的鼻头，叫着它的昵称。",
+          "en": "But a neighboring clock struck six. He could no longer hesitate. He opened the door, calling: \"Come!\" The beast wagged her tail, understanding that she was to be taken out."
+        },
+        {
+          "zh": "附近的钟声敲了六下。他不能再犹豫了。他打开屋门，叫着：“过来！”那畜牲晃着尾巴，像听懂了似的跟了出来。",
+          "en": "They reached the beach, and he chose a place where the water seemed deep. Then he knotted the rope round the leather collar and tied a heavy stone to the other end. He seized Cocotte in his arms and kissed her madly, as though he were taking leave of some human being. He held her to his breast, rocked her and called her \"my dear little Cocotte, my sweet little Cocotte,\" and she grunted with pleasure."
+        },
+        {
+          "zh": "他们来到海滩，弗朗索瓦选了一处海水看起来比较深的地方。他把绳索的一头系到科科特的皮项圈上，另一头绑上一块大石头。他双手抓住科科特，发疯似的亲吻它，就像他要离开一个人似的。他把它抱在胸前，一边摇晃着一边叫着“我亲爱的小科科特，我可爱的小科科特。”它则沉浸在这溺爱之中，高兴地噜噜叫着。",
+          "en": "Ten times he tried to throw her into the water and each time he lost courage."
+        },
+        {
+          "zh": "多少次他想把它扔到河里，可每次又都退缩下来。",
+          "en": "But suddenly he made up his mind and threw her as far from him as he could. At first she tried to swim, as she did when he gave her a bath, but her head, dragged down by the stone, kept going under, and she looked at her master with wild, human glances as she struggled like a drowning person. Then the front part of her body sank, while her hind legs waved wildly out of the water. Finally those also disappeared."
+        },
+        {
+          "zh": "但是，突然他下定了决心，尽可能远地把它扔了出去。一开始它就像弗朗索瓦给它洗澡时那样，试图划水。但是由于石头的重量它的头不住地往下沉。它就像溺水的人挣扎时那样，用似人的惊恐目光看着弗朗索瓦。接着，它的前半身沉下去了，后腿奋力地蹬水想浮出水面。终于它的后腿也消失了。",
+          "en": "Then, for five minutes, bubbles rose to the surface as though the river were boiling, and Francois, haggard, his heart beating, thought that he saw Cocotte struggling in the mud, and, with the simplicity of a peasant, he kept saying to himself: \"What does the poor beast think of me now?\""
+        },
+        {
+          "zh": "有五分钟的时间河水就像煮沸似的一直冒水泡。弗朗索瓦很憔悴，心脏怦怦跳个不停，想象自己看到科科特在泥浆里挣扎，而且出于农民惯有的淳朴，他对自己说：“这可怜的家伙怎么看我呢？”",
+          "en": "He almost lost his mind. He was ill for a month and every night he dreamed of his dog. He could feel her licking his hands and hear her barking. It was necessary to call in a physician. At last he recovered, and toward the end of June his employers took him to their estate at Biesard, near Rouen."
+        },
+        {
+          "zh": "他几乎精神错乱。他病了足足有一个月，每晚他都梦见这只狗。甚至他都能感到它在舔自己的手，听到它的汪汪声。没有办法只得叫医生来。最后他康复了，快到六月末的时候，庄园主人把他带到鲁昂附近的比埃萨尔，他的主人在那里有另一处产业。",
+          "en": "There again he was near the Seine. He began to take baths. Each morning he would go down with the groom and they would swim across the river."
+        },
+        {
+          "zh": "他再一次来到塞纳河边。他开始在河里洗澡。每天早晨他都和那个马夫下到河里，然后一起游到河对岸去。",
+          "en": "One day, as they were disporting themselves in the water, Francois suddenly cried to his companion: \"Look what's coming! I'm going to give you a chop!”"
+        },
+        {
+          "zh": "一天他们正在河里打闹，弗朗索瓦突然向同伴叫道：“快看，什么东西过来了！我给你们弄份大餐来！”",
+          "en": "It was an enormous, swollen corpse that was floating down with its feet sticking straight up in the air."
+        },
+        {
+          "zh": "漂过来的是一个四脚竖直朝天，肿胀巨大的动物尸体。",
+          "en": "Francois swam up to it, still joking: \"Whew! it's not fresh. What a catch, old man! It isn't thin, either!\" He kept swimming about at a distance from the animal that was in a state of decomposition. Then, suddenly, he was silent and looked at it: attentively. This time he came near enough to touch it. He looked fixedly at the collar, then he stretched out his arm, seized the neck, swung the corpse round and drew it up close to him and read on the copper which had turned green and which still stuck to the discolored leather: \"Mademoiselle Cocotte, belonging to the coachman Francois.\""
+        },
+        {
+          "zh": "弗朗索瓦游过去，还不住地开着玩笑：“哇！不太新鲜了啊。好家伙，个头真不小！还很肥实！”他和那具腐烂的尸体保持着一段距离，围着它游来游去。不一会儿，他突然沉默不语，仔细地看着这具尸体。这次他靠得足够近都能触到它了。他直勾勾地盯着项圈，然后张开手臂，抓住尸体的脖子，一下子把它翻过来，拖到跟前。脖颈上发绿的铜牌仍旧拴在已经褪色的红皮项圈上，他念道：“科科特小姐，所有者：车夫弗朗索瓦。”",
+          "en": "The dead dog had come more than a hundred miles to find its master."
+        },
+        {
+          "zh": "这只死去的母狗漂浮了一百多里地又回到了主人的身边。",
+          "en": "He let out a frightful shriek and began to swim for the beach with all his might, still howling; and as soon as he touched land he ran away wildly, stark naked, through the country. He was insane!"
+        },
+        {
+          "zh": "他发出一声可怕的尖叫，一边嚎叫一边拼命向岸边游去。一上岸，就光着身子在田间疯跑起来。他疯了！",
+          "en": "The Piece of String"
+        },
+        {
+          "zh": "绳子",
+          "en": "It was market-day, and from all the country round Goderville the peasants and their wives were coming toward the town. The men walked slowly, throwing the whole body forward at every step of their long, crooked legs. They were deformed from pushing the plough which makes the left-shoulder higher, and bends their figures side-ways; from reaping the grain, when they have to spread their legs so as to keep on their feet. Their starched blue blouses, glossy as though varnished, ornamented at collar and cuffs with a little embroidered design and blown out around their bony bodies, looked very much like balloons about to soar, whence issued two arms and two feet."
+        },
+        {
+          "zh": "赶集的日子到了，戈代维尔镇各个村子的农夫和他们的妻子都朝镇上赶来。男人们走得很慢，他们的长腿每前进一步，整个身体就向前一倾，因为他们的腿都有些弯曲变形。因为犁地时耸起左肩、身体向一边倾斜才能推着犁头往前走，割麦时必须两腿分开才能站稳，所以他们的身体变得有些畸形。他们上了浆的蓝布罩衫亮得像上了一层清漆一样，领口和袖口点缀着小小的绣花图案。罩衫在他们骨瘦如柴的身体周围鼓起来，简直就像一只要飘起来的气球，里面冒出两只胳膊和两只脚。",
+          "en": "Some of these fellows dragged a cow or a calf at the end of a rope. And just behind the animal followed their wives beating it over the back with a leaf-covered branch to hasten its pace, and carrying large baskets out of which protruded the heads of chickens or ducks. These women walked more quickly and energetically than the men, with their erect, dried-up figures, adorned with scanty little shawls pinned over their flat bosoms, and their heads wrapped round with a white cloth, enclosing the hair and surmounted by a cap."
+        },
+        {
+          "zh": "一些男人用绳索牵着一头母牛或一只小牛崽。紧跟在牲口后面的是他们的女人，她们用一枝长满绿叶的树枝鞭打着牲口，以加快它们的步伐。她们的胳膊上都挎着一些大篮子，篮子里的鸡和鸭露出头来。她们的步伐比男人们快而且有力，身躯干瘦而挺拔，裹在一条用别针别在平坦胸部上的窄小围巾里，头上裹着的白布包住了头发，头上还戴着一顶帽子。",
+          "en": "Now a char-a-banc passed by, jogging along behind a nag and shaking up strangely the two men on the seat, and the woman at the bottom of the cart who held fast to its sides to lessen the hard jolting."
+        },
+        {
+          "zh": "这时，一匹老马拉着一辆敞篷大马车慢慢驶过。坐在前排的两个男人和坐在车尾的那个女人都不可思议地摇晃个不停。女人紧紧地抓住了车边，好让自己颠得没那么厉害。",
+          "en": "In the market-place at Goderville was a great crowd, a mingled multitude of men and beasts. The horns of cattle, the high, long-napped hats of wealthy peasants, the headdresses of the women came to the surface of that sea. And the sharp, shrill, barking voices made a continuous, wild din, while above it occasionally rose a huge burst of laughter from the sturdy lungs of a merry peasant or a prolonged bellow from a cow tied fast to the wall of a house."
+        },
+        {
+          "zh": "戈代维尔镇的集市上挤满了乱哄哄的人群和牲畜。牛角、乡下土财主的长绒高帽子和女人头巾之类的东西，在人海的表面上浮现。种种尖锐刺耳的大叫声汇成了一阵阵持续不断的、野蛮的嘈杂声，而其中偶尔会响起快活的乡下人从他那健壮的胸膛里爆发出的大笑声，或者是被紧紧地拴在墙边的一头母牛发出的长长的厮吼声。",
+          "en": "It all smelled of the stable, of milk, of hay and of perspiration, giving off that half-human, half-animal odor which is peculiar to country folks."
+        },
+        {
+          "zh": "这里闻起来全是牛棚、牛乳、干草，以及汗的味道，还散发着庄稼人所特有的、人畜混杂的气味。",
+          "en": "Maitre Hauchecorne, of Breaute, had just arrived at Goderville and was making his way toward the square when he perceived on the ground a little piece of string. Maitre Hauchecorne, economical as are all true Normans, reflected that everything was worth picking up which could be of any use, and he stooped down, but painfully, because he suffered from rheumatism. He took the bit of thin string from the ground and was carefully preparing to roll it up when he saw Maitre Malandain, the harness maker, on his doorstep staring at him. They had once had a quarrel about a halter, and they had borne each other malice ever since. Maitre Hauchecorne was overcome with a sort of shame at being seen by his enemy picking up a bit of string in the road. He quickly hid it beneath his blouse and then slipped it into his breeches pocket, then pretended to be still looking for something on the ground which he did not discover and finally went off toward the market-place, his head bent forward and his body almost doubled in two by rheumatic pains."
+        },
+        {
+          "zh": "布雷欧特村的奥舍科尔纳老板一到戈代维尔镇就往广场走去，这时他发现地上有一小段绳子。奥舍科尔纳老板如同所有地道的诺曼人一样节俭，他认为不论什么东西都有用，都值得捡起来。他吃力地俯下身子，因为他患有风湿病。他从地上捡起这一小段细绳，正准备仔细地把它卷起来，这时他看见马具店老板马朗丹正在自家的门阶处盯着他。他们俩曾经为一副马笼头争吵过，从那以后一直对对方怀有敌意。自已在路上拾起一段绳子的举动被敌人看见了，奥舍科尔纳老板不免觉得有些丢脸。于是他迅速地把这点绳子藏到自已的布罩衫里，随后又把它移到屁股后面的口袋里，然后假装还在地上寻找没找到的东西，最后他向前探着头，离开了这里向集市走去，风湿痛使得他的身体几乎弯成了两段。",
+          "en": "He was at once lost in the crowd, which kept moving about slowly and noisily as it chaffered and bargained. The peasants examined the cows, went off, came back, always in doubt for fear of being cheated, never quite daring to decide, looking the seller square in the eye in the effort to discover the tricks of the man and the defect in the beast."
+        },
+        {
+          "zh": "他立刻消失在了人群中，那些人正在讨价还价，所以移动得很慢，闹哄哄的。农夫们仔细地检查着那些待售的母牛，犹豫不决地去了又回，总是害怕上当受骗，一直不敢做决定，反而直直地盯着卖主们的眼睛，想识破他们的花招，挑出牲口的毛病。",
+          "en": "The women, having placed their great baskets at their feet, had taken out the poultry, which lay upon the ground, their legs tied together, with terrified eyes and scarlet combs."
+        },
+        {
+          "zh": "女人们把那些大篮子放在自已脚边，从篮子里取出鸡来搁在地上。它们两脚被拴在一起，露出惊恐的眼睛和鲜红的冠子。",
+          "en": "They listened to propositions, maintaining their prices in a decided manner with an impassive face or perhaps deciding to accept the smaller price offered, suddenly calling out to the customer who was starting to go away:"
+        },
+        {
+          "zh": "她们听着买家出价，面无表情，一副坚定的样子，坚持着自已的要价，或者决定在价格上让一小步，突然叫住那个正欲走开的顾客：",
+          "en": "\"All right, I'll let you have them, Mait' Anthime.”"
+        },
+        {
+          "zh": "“好吧，我卖给您了，安汀老板。”",
+          "en": "Then, little by little, the square became empty, and when the Angelus struck midday those who lived at a distance poured into the inns."
+        },
+        {
+          "zh": "后来，广场上渐渐地空了起来。当教堂里正午的奉告祈祷钟声敲响以后，住在远处的人们都纷纷涌进各家客店里。",
+          "en": "At Jourdain's the great room was filled with eaters, just as the vast court was filled with vehicles of every sort—wagons, gigs, chars-a-bancs, tilburies, innumerable vehicles which have no name, yellow with mud, misshapen, pieced together, raising their shafts to heaven like two arms, or it may be with their nose on the ground and their rear in the air."
+        },
+        {
+          "zh": "在茹尔丹客店里，大厅里坐满了用餐的人。宽阔的院子里也停满了各种车辆——有四轮马车，两轮皮篷车，敞篷大马车，两轮轻便马车，还有无数说不出名字的车辆，那都是些沾满了黄泥、拼凑在一起而且变了形的旧家伙。一些车的两个辕子像两只胳膊一样冲向天空，一些车扑倒在地，车尾朝天。",
+          "en": "Just opposite to where the diners were at table the huge fireplace, with its bright flame, gave out a burning heat on the backs of those who sat at the right. Three spits were turning, loaded with chickens, with pigeons and with joints of mutton, and a delectable odor of roast meat and of gravy flowing over crisp brown skin arose from the hearth, kindled merriment, caused mouths to water."
+        },
+        {
+          "zh": "顾客们正在桌旁进餐，对面正好有一个很大的壁炉，熊熊的火光炙烤着右边那些顾客的后背。三把叉着鸡肉、鸽肉和大块羊肉的铁叉在火上翻动着，烤肉的香味和那松脆的棕色肉皮上流淌的油汁的香味从炉膛里散发出来，使得大家兴奋不已，馋涎欲滴。",
+          "en": "All the aristocracy of the plough were eating there at Mait' Jourdain's, the innkeeper's, a dealer in horses also and a sharp fellow who had made a great deal of money in his day."
+        },
+        {
+          "zh": "那些庄稼人中的阔佬们都在茹尔丹老板的店里吃饭，他既是旅店老板，也是个马贩子，一个赚了很多钱、狡猾的家伙。",
+          "en": "The dishes were passed round, were emptied, as were the jugs of yellow cider. Every one told of his affairs, of his purchases and his sales. They exchanged news about the crops. The weather was good for greens, but too wet for grain."
+        },
+        {
+          "zh": "菜一盘一盘地上来了，盘子一会儿就空了，就像盛黄色苹果酒的罐子一样。各人都谈起了自已的生意，买进、卖出的事情。他们交流着庄稼的信息。天气对于蔬菜来说有利，但是对谷物来说则有些过于潮湿。",
+          "en": "Suddenly the drum began to beat in the courtyard before the house. Every one, except some of the most indifferent, was on their feet at once and ran to the door, to the windows, their mouths full and napkins in their hand."
+        },
+        {
+          "zh": "突然，客店门前的院子里响起了鼓声。除了几个最无动于衷的人外，其他人都立刻站了起来，嘴里塞满食物，手中拿着餐巾，跑到门口或窗边去看个究竟。",
+          "en": "When the public crier had finished his tattoo he called forth in a jerky voice, pausing in the wrong places:"
+        },
+        {
+          "zh": "击完鼓之后，镇上的公告传报员便用急促的声音喊话，他总是在不该停顿的地方停顿：",
+          "en": "\"Be it known to the inhabitants of Goderville and in general to all persons present at the market that there has been lost this morning on the Beuzeville road, between nine and ten o'clock, a black leather pocketbook containing five hundred francs and business papers. You are requested to return it to the mayor's office at once or to Maitre Fortune Houlbreque, of Manneville. There will be twenty francs reward.”"
+        },
+        {
+          "zh": "“请戈代维尔镇的所有居民和所有在集市上的人注意，今天早上九点至十点之间，有人在伯兹维尔马路上丢失一个黑皮夹子，装有五百法郎和一些买卖单据。若有拾到者，请立刻送到镇长办公室或曼维尔村的福蒂纳·乌尔布雷克老板家。归还者可得到二十法郎的酬金。”",
+          "en": "Then the man went away. They heard once more at a distance the dull beating of the drum and the faint voice of the crier. Then they all began to talk of this incident, reckoning up the chances which Maitre Houlbreque had of finding or of not finding his pocketbook again."
+        },
+        {
+          "zh": "随后，这个人就离开了。他们又听见远处传来沉闷的鼓声和传报员无力的叫喊声。这时他们开始谈论起这件事，都在推测乌尔布雷克老板找回或者找不回皮夹子的可能性。",
+          "en": "The meal went on. They were finishing their coffee when the corporal of gendarmes appeared on the threshold."
+        },
+        {
+          "zh": "大家继续用餐。当骑兵班长出现在客店门口的时候，他们已经喝过咖啡了。",
+          "en": "He asked:"
+        },
+        {
+          "zh": "他问：",
+          "en": "\"Is Maitre Hauchecorne, of Breaute, here?\""
+        },
+        {
+          "zh": "“布雷欧特村的奥舍科尔纳老板在这儿吗？”",
+          "en": "Maitre Hauchecorne, seated at the other end of the table answered:"
+        },
+        {
+          "zh": "奥舍科尔纳老板坐在餐桌的另一头，他回答道：",
+          "en": "\"Here I am, here I am.\""
+        },
+        {
+          "zh": "“我在这儿，我在这儿。”",
+          "en": "And he followed the corporal."
+        },
+        {
+          "zh": "然后他跟着骑兵班长走了。",
+          "en": "The mayor was waiting for him, seated in an armchair. He was the notary of the place, a tall, grave man of pompous speech."
+        },
+        {
+          "zh": "镇长坐在扶手椅上，正在等他。他就是当地的公证员，是一个身材高大、严肃而且自负的人。",
+          "en": "\"Maitre Hauchecorne,\" said he, \"this morning on the Beuzeville road, you were seen to pick up the pocketbook lost by Maitre Houlbreque, of Manneville.\""
+        },
+        {
+          "zh": "“奥舍科尔纳老板，”他说，“有人看见您今天早上在伯兹维尔路上拾到了曼维尔村乌尔布雷克老板丢失的那个皮夹子。”",
+          "en": "The countryman looked at the mayor in amazement frightened already at this suspicion which rested on him, he knew not why."
+        },
+        {
+          "zh": "这个乡下人惊奇地望着镇长，已经被这个落在他身上的嫌疑吓昏了，不知道发生了什么事情。",
+          "en": "\"I—I picked up that pocketbook?”"
+        },
+        {
+          "zh": "“我……我拾到了那个皮夹子？”",
+          "en": "\"Yes, YOU.\""
+        },
+        {
+          "zh": "“是的，是你。”",
+          "en": "\"I swear I don't even know anything about it.”"
+        },
+        {
+          "zh": "“我发誓，对于这件事我一无所知。”",
+          "en": "\"You were seen.\""
+        },
+        {
+          "zh": "“有人看见您了。”",
+          "en": "\"I was seen—I? Who saw me?”"
+        },
+        {
+          "zh": "“有人看见我了……我？谁看见我了？”",
+          "en": "\"M. Malandain, the harness-maker.”"
+        },
+        {
+          "zh": "“马朗丹先生，马具店的老板。”",
+          "en": "Then the old man remembered, understood, and, reddening with anger, said:"
+        },
+        {
+          "zh": "于是这个老头想起来了，明白过来了，气得满脸通红，说道：",
+          "en": "\"Ah! he saw me, did he, the rascal? He saw me picking up this string here, M'sieu le Maire.”"
+        },
+        {
+          "zh": "“哈！他看见我了，是吗？这个坏蛋！他看见我捡起了这段绳子，您瞧，镇长。”",
+          "en": "And fumbling at the bottom of his pocket, he pulled out of it the little end of string."
+        },
+        {
+          "zh": "于是，他在口袋底下摸索了一番，拉出了那一小段绳子的一端。",
+          "en": "But the mayor incredulously shook his head:"
+        },
+        {
+          "zh": "但是镇长不相信，摇了摇头说：",
+          "en": "\"You will not make me believe, Maitre Hauchecorne, that M. Malandain, who is a man whose word can be relied on, has mistaken this string for a pocketbook.\""
+        }
+      ],
+      "zh_paragraphs": [
+        "正文",
+        "科科特小姐",
+        "我们正要从精神病院出来，这时我看到院子角落里一个高大清瘦的男人，一直在叫一只想象中的狗的名字，他用温柔亲切的声音不断喊着：“科科特！到这来，科科特，我的美人儿！”他还像人们叫动物那样拍着大腿。我问医生：“那个男人是谁？”他回答说：“哦！他的事没什么意思。他叫弗朗索瓦，是个马车夫，他把自己的狗淹死后就疯了。”",
+        "我一再请求医生：“讲讲他的故事。有时候最简单、最平常的故事反而最能触动我们心灵的深处。”",
+        "以下就是这个男人的遭遇，是从他的一位马夫朋友那里得知的：",
+        "在巴黎的市郊有一户富裕的中产阶级家庭。他们在塞纳河边的一个花园中有座别墅。他们的车夫就是这个弗朗索瓦，一个农村小伙子，有点笨，但心地善良，为人简单，容易上当。",
+        "一天晚上，在他回家的路上，一条狗开始跟在他后面。起初他并没有在意，但这条固执的狗一直跟着，他只得回头。他想看看是否认得这狗。不，这条狗他从没见过。那是一条瘦得可怜的母狗。它夹着尾巴，耳朵贴在脸上，看起来很饿，一副可怜相，正跟着他走走停停。",
+        "他想把这只瘦骨嶙峋的狗撵走，嚷道：",
+        "“滚开！快滚！呜！呜！”它退后几步，坐在那里等着。车夫一走，它又马上跟在后面。",
+        "车夫假装捡起石头砸它。它向稍远处跑开，但车夫刚一转身它又跟了过来。",
+        "车夫弗朗索瓦感到它很可怜，于是把它叫过来。这只母狗胆怯地靠过来。弗朗索瓦抚摸它凸起的肋骨，这个畜牲的不幸激起了他的同情，于是他说道：“来吧！跟我走吧！”母狗感到自己被接纳、被收留了，很是兴奋，立刻摇着尾巴，跑在新主人前面。",
+        "车夫在马房的草堆里给它铺了张床，又跑去厨房拿了些面包。母狗吃饱喝足后，蜷缩身子睡着了。",
+        "第二天庄园主人听说了这件事，他们也同意了车夫收留这只狗。它是只好狗，亲切、忠心、聪明、温顺。",
+        "因此弗朗索瓦很喜欢它，总念叨着：“这狗真通人性，简直跟人一样。只是不能说话而已。”",
+        "他给它做了一条华丽的红色皮子项圈，上面的铜牌上刻着：“科科特小姐，所有者：车夫弗朗索瓦。”",
+        "科科特很能生育，一年能生四窝小狗，而且种类繁多，各不相同。每次弗朗索瓦都会挑出一只留给它，剩下的只能无情地扔到河里。不久厨师也加入了花匠的行列，开始抱怨。炉堂下、冰箱里、煤房都能发现狗，它们见什么偷什么。",
+        "最终，庄园主人失去了耐性，对这些抱怨感到厌烦，命令弗朗索瓦把科科特扔掉。绝望中弗朗索瓦只好把科科特送人。没有人想要这只狗。于是他决定扔掉它，把它交给一个卡车司机，把它带到巴黎的另一端：茹安维尔勒蓬附近，在那里把它扔掉。",
+        "可是科科特当天就回来了。车夫只得痛下决心。他给了火车车长五法郞，请他把科科特带到勒阿弗尔。他在那里把它扔掉。",
+        "但是三天后，它又回到庄园，瘦弱、脚瘸、精疲力竭。",
+        "庄园主人不忍心，把它留了下来。但是其他的公狗又像以前一样被吸引过来。一天晚上在举行一场盛大晚宴的时候，一只肥大的火鸡就在厨师的眼皮底下被一只公狗公然叼走了，但是那个厨师不敢挡它。",
+        "这次主人彻底发火了，气冲冲地对弗朗索瓦说：“如果明天天亮前你还没把这条狗扔到河里，我就把你轰出去，听清楚没有？”",
+        "弗朗索瓦吓得目瞪口呆，他情愿自己离开这里，也不会弄死那条狗，于是回到房间收拾行李。然后他想到了，只要他带着这条狗，就一定找不到去处。想到现在很好的生活环境，不错的工资和伙食，他觉得为了一条狗真是不值得。最终他决定在黎明前扔掉科科特。",
+        "他睡得不太好。天一亮他就起来了，拿了一根粗绳子，去抓科科特。科科特慢慢地站起来，抖了抖身子，伸伸懒腰，然后跑过来欢迎主人的到来。",
+        "他一下子失去了勇气，开始亲切地拥抱它，抚摸它的长耳朵，亲吻它的鼻头，叫着它的昵称。",
+        "附近的钟声敲了六下。他不能再犹豫了。他打开屋门，叫着：“过来！”那畜牲晃着尾巴，像听懂了似的跟了出来。",
+        "他们来到海滩，弗朗索瓦选了一处海水看起来比较深的地方。他把绳索的一头系到科科特的皮项圈上，另一头绑上一块大石头。他双手抓住科科特，发疯似的亲吻它，就像他要离开一个人似的。他把它抱在胸前，一边摇晃着一边叫着“我亲爱的小科科特，我可爱的小科科特。”它则沉浸在这溺爱之中，高兴地噜噜叫着。",
+        "多少次他想把它扔到河里，可每次又都退缩下来。",
+        "但是，突然他下定了决心，尽可能远地把它扔了出去。一开始它就像弗朗索瓦给它洗澡时那样，试图划水。但是由于石头的重量它的头不住地往下沉。它就像溺水的人挣扎时那样，用似人的惊恐目光看着弗朗索瓦。接着，它的前半身沉下去了，后腿奋力地蹬水想浮出水面。终于它的后腿也消失了。",
+        "有五分钟的时间河水就像煮沸似的一直冒水泡。弗朗索瓦很憔悴，心脏怦怦跳个不停，想象自己看到科科特在泥浆里挣扎，而且出于农民惯有的淳朴，他对自己说：“这可怜的家伙怎么看我呢？”",
+        "他几乎精神错乱。他病了足足有一个月，每晚他都梦见这只狗。甚至他都能感到它在舔自己的手，听到它的汪汪声。没有办法只得叫医生来。最后他康复了，快到六月末的时候，庄园主人把他带到鲁昂附近的比埃萨尔，他的主人在那里有另一处产业。",
+        "他再一次来到塞纳河边。他开始在河里洗澡。每天早晨他都和那个马夫下到河里，然后一起游到河对岸去。",
+        "一天他们正在河里打闹，弗朗索瓦突然向同伴叫道：“快看，什么东西过来了！我给你们弄份大餐来！”",
+        "漂过来的是一个四脚竖直朝天，肿胀巨大的动物尸体。",
+        "弗朗索瓦游过去，还不住地开着玩笑：“哇！不太新鲜了啊。好家伙，个头真不小！还很肥实！”他和那具腐烂的尸体保持着一段距离，围着它游来游去。不一会儿，他突然沉默不语，仔细地看着这具尸体。这次他靠得足够近都能触到它了。他直勾勾地盯着项圈，然后张开手臂，抓住尸体的脖子，一下子把它翻过来，拖到跟前。脖颈上发绿的铜牌仍旧拴在已经褪色的红皮项圈上，他念道：“科科特小姐，所有者：车夫弗朗索瓦。”",
+        "这只死去的母狗漂浮了一百多里地又回到了主人的身边。",
+        "他发出一声可怕的尖叫，一边嚎叫一边拼命向岸边游去。一上岸，就光着身子在田间疯跑起来。他疯了！",
+        "绳子",
+        "赶集的日子到了，戈代维尔镇各个村子的农夫和他们的妻子都朝镇上赶来。男人们走得很慢，他们的长腿每前进一步，整个身体就向前一倾，因为他们的腿都有些弯曲变形。因为犁地时耸起左肩、身体向一边倾斜才能推着犁头往前走，割麦时必须两腿分开才能站稳，所以他们的身体变得有些畸形。他们上了浆的蓝布罩衫亮得像上了一层清漆一样，领口和袖口点缀着小小的绣花图案。罩衫在他们骨瘦如柴的身体周围鼓起来，简直就像一只要飘起来的气球，里面冒出两只胳膊和两只脚。",
+        "一些男人用绳索牵着一头母牛或一只小牛崽。紧跟在牲口后面的是他们的女人，她们用一枝长满绿叶的树枝鞭打着牲口，以加快它们的步伐。她们的胳膊上都挎着一些大篮子，篮子里的鸡和鸭露出头来。她们的步伐比男人们快而且有力，身躯干瘦而挺拔，裹在一条用别针别在平坦胸部上的窄小围巾里，头上裹着的白布包住了头发，头上还戴着一顶帽子。",
+        "这时，一匹老马拉着一辆敞篷大马车慢慢驶过。坐在前排的两个男人和坐在车尾的那个女人都不可思议地摇晃个不停。女人紧紧地抓住了车边，好让自己颠得没那么厉害。",
+        "戈代维尔镇的集市上挤满了乱哄哄的人群和牲畜。牛角、乡下土财主的长绒高帽子和女人头巾之类的东西，在人海的表面上浮现。种种尖锐刺耳的大叫声汇成了一阵阵持续不断的、野蛮的嘈杂声，而其中偶尔会响起快活的乡下人从他那健壮的胸膛里爆发出的大笑声，或者是被紧紧地拴在墙边的一头母牛发出的长长的厮吼声。",
+        "这里闻起来全是牛棚、牛乳、干草，以及汗的味道，还散发着庄稼人所特有的、人畜混杂的气味。",
+        "布雷欧特村的奥舍科尔纳老板一到戈代维尔镇就往广场走去，这时他发现地上有一小段绳子。奥舍科尔纳老板如同所有地道的诺曼人一样节俭，他认为不论什么东西都有用，都值得捡起来。他吃力地俯下身子，因为他患有风湿病。他从地上捡起这一小段细绳，正准备仔细地把它卷起来，这时他看见马具店老板马朗丹正在自家的门阶处盯着他。他们俩曾经为一副马笼头争吵过，从那以后一直对对方怀有敌意。自已在路上拾起一段绳子的举动被敌人看见了，奥舍科尔纳老板不免觉得有些丢脸。于是他迅速地把这点绳子藏到自已的布罩衫里，随后又把它移到屁股后面的口袋里，然后假装还在地上寻找没找到的东西，最后他向前探着头，离开了这里向集市走去，风湿痛使得他的身体几乎弯成了两段。",
+        "他立刻消失在了人群中，那些人正在讨价还价，所以移动得很慢，闹哄哄的。农夫们仔细地检查着那些待售的母牛，犹豫不决地去了又回，总是害怕上当受骗，一直不敢做决定，反而直直地盯着卖主们的眼睛，想识破他们的花招，挑出牲口的毛病。",
+        "女人们把那些大篮子放在自已脚边，从篮子里取出鸡来搁在地上。它们两脚被拴在一起，露出惊恐的眼睛和鲜红的冠子。",
+        "她们听着买家出价，面无表情，一副坚定的样子，坚持着自已的要价，或者决定在价格上让一小步，突然叫住那个正欲走开的顾客：",
+        "“好吧，我卖给您了，安汀老板。”",
+        "后来，广场上渐渐地空了起来。当教堂里正午的奉告祈祷钟声敲响以后，住在远处的人们都纷纷涌进各家客店里。",
+        "在茹尔丹客店里，大厅里坐满了用餐的人。宽阔的院子里也停满了各种车辆——有四轮马车，两轮皮篷车，敞篷大马车，两轮轻便马车，还有无数说不出名字的车辆，那都是些沾满了黄泥、拼凑在一起而且变了形的旧家伙。一些车的两个辕子像两只胳膊一样冲向天空，一些车扑倒在地，车尾朝天。",
+        "顾客们正在桌旁进餐，对面正好有一个很大的壁炉，熊熊的火光炙烤着右边那些顾客的后背。三把叉着鸡肉、鸽肉和大块羊肉的铁叉在火上翻动着，烤肉的香味和那松脆的棕色肉皮上流淌的油汁的香味从炉膛里散发出来，使得大家兴奋不已，馋涎欲滴。",
+        "那些庄稼人中的阔佬们都在茹尔丹老板的店里吃饭，他既是旅店老板，也是个马贩子，一个赚了很多钱、狡猾的家伙。",
+        "菜一盘一盘地上来了，盘子一会儿就空了，就像盛黄色苹果酒的罐子一样。各人都谈起了自已的生意，买进、卖出的事情。他们交流着庄稼的信息。天气对于蔬菜来说有利，但是对谷物来说则有些过于潮湿。",
+        "突然，客店门前的院子里响起了鼓声。除了几个最无动于衷的人外，其他人都立刻站了起来，嘴里塞满食物，手中拿着餐巾，跑到门口或窗边去看个究竟。",
+        "击完鼓之后，镇上的公告传报员便用急促的声音喊话，他总是在不该停顿的地方停顿：",
+        "“请戈代维尔镇的所有居民和所有在集市上的人注意，今天早上九点至十点之间，有人在伯兹维尔马路上丢失一个黑皮夹子，装有五百法郎和一些买卖单据。若有拾到者，请立刻送到镇长办公室或曼维尔村的福蒂纳·乌尔布雷克老板家。归还者可得到二十法郎的酬金。”",
+        "随后，这个人就离开了。他们又听见远处传来沉闷的鼓声和传报员无力的叫喊声。这时他们开始谈论起这件事，都在推测乌尔布雷克老板找回或者找不回皮夹子的可能性。",
+        "大家继续用餐。当骑兵班长出现在客店门口的时候，他们已经喝过咖啡了。",
+        "他问：",
+        "“布雷欧特村的奥舍科尔纳老板在这儿吗？”",
+        "奥舍科尔纳老板坐在餐桌的另一头，他回答道：",
+        "“我在这儿，我在这儿。”",
+        "然后他跟着骑兵班长走了。",
+        "镇长坐在扶手椅上，正在等他。他就是当地的公证员，是一个身材高大、严肃而且自负的人。",
+        "“奥舍科尔纳老板，”他说，“有人看见您今天早上在伯兹维尔路上拾到了曼维尔村乌尔布雷克老板丢失的那个皮夹子。”",
+        "这个乡下人惊奇地望着镇长，已经被这个落在他身上的嫌疑吓昏了，不知道发生了什么事情。",
+        "“我……我拾到了那个皮夹子？”",
+        "“是的，是你。”",
+        "“我发誓，对于这件事我一无所知。”",
+        "“有人看见您了。”",
+        "“有人看见我了……我？谁看见我了？”",
+        "“马朗丹先生，马具店的老板。”",
+        "于是这个老头想起来了，明白过来了，气得满脸通红，说道：",
+        "“哈！他看见我了，是吗？这个坏蛋！他看见我捡起了这段绳子，您瞧，镇长。”",
+        "于是，他在口袋底下摸索了一番，拉出了那一小段绳子的一端。",
+        "但是镇长不相信，摇了摇头说："
+      ],
+      "en_paragraphs": [
+        "Mademoiselle Cocotte",
+        "We were just leaving the asylum when I saw a tall, thin man in a corner of the court who kept on calling an imaginary dog. He was crying in a soft, tender voice: \"Cocotte! Come here, Cocotte, my beauty!\" and slapping his thigh as one does when calling an animal. I asked the physician, \"Who is that man?\" He answered: \"Oh! he is not at all interesting. He is a coachman named Francois, who became insane after drowning his dog.\"",
+        "I insisted: \"Tell me his story. The most simple and humble things are sometimes those which touch our hearts most deeply.\"",
+        "Here is this man's adventure, which was obtained from a friend of his, a groom:",
+        "There was a family of rich bourgeois who lived in a suburb of Paris. They had a villa in the middle of a park, at the edge of the Seine. Their coachman was this Francois, a country fellow, somewhat dull, kind-hearted, simple and easy to deceive.",
+        "One evening, as he was returning home, a dog began to follow him. At first he paid no attention to it, but the creature's obstinacy at last made him turn round. He looked to see if he knew this dog. No, he had never seen it. It was a female dog and frightfully thin. She was trotting behind him with a mournful and famished look, her tail between her legs, her ears flattened against her head and stopping and starting whenever he did.",
+        "He tried to chase this skeleton away and cried:",
+        "\"Run along! Get out! Kss! kss!\" She retreated a few steps, then sat down and waited. And when the coachman started to walk again she followed along behind him.",
+        "He pretended to pick up some stones. The animal ran a little farther away, but came back again as soon as the man's back was turned.",
+        "Then the coachman Francois took pity on the beast and called her. The dog approached timidly. The man patted her protruding ribs, moved by the beast's misery, and he cried: \"Come! come here!\" Immediately she began to wag her tail, and, feeling herself taken in, adopted, she began to run along ahead of her new master.",
+        "He made her a bed on the straw in the stable, then he ran to the kitchen for some bread. When she had eaten all she could she curled up and went to sleep.",
+        "When his employers heard of this the next day they allowed the coachman to keep the animal. It was a good beast, caressing and faithful, intelligent and gentle.",
+        "Nevertheless Francois adored Cocotte, and he kept repeating: \"That beast is human. She only lacks speech.\"",
+        "He had a magnificent red leather collar made for her which bore these words engraved on a copper plate: \"Mademoiselle Cocotte, belonging to the coachman Francois.\"",
+        "She was remarkably prolific and four times a year would give birth to a batch of little animals belonging to every variety of the canine race. Francois would pick out one which he would leave her and then he would unmercifully throw the others into the river. But soon the cook joined her complaints to those of the gardener. She would find dogs under the stove, in the ice box, in the coal bin, and they would steal everything they came across.",
+        "Finally the master, tired of complaints, impatiently ordered Francois to get rid of Cocotte. In despair the man tried to give her away. Nobody wanted her. Then he decided to lose her, and he gave her to a teamster, who was to drop her on the other side of Paris, near Joinville-le-Pont.",
+        "Cocotte returned the same day. Some decision had to be taken. Five francs was given to a train conductor to take her to Havre. He was to drop her there.",
+        "Three days later she returned to the stable, thin, footsore and tired out.",
+        "The master took pity on her and let her stay. But other dogs were attracted as before, and one evening, when a big dinner party was on, a stuffed turkey was carried away by one of them right under the cook's nose, and she did not dare to stop him.",
+        "This time the master completely lost his temper and said angrily to Francois: \"If you don't throw this beast into the water before—to-morrow morning, I'll put you out, do you hear?”",
+        "The man was dumbfounded, and he returned to his room to pack his trunk, preferring to leave the place. Then he bethought himself that he could find no other situation as long as he dragged this animal about with him. He thought of his good position, where he was well paid and well fed, and he decided that a dog was really not worth all that. At last he decided to rid himself of Cocotte at daybreak.",
+        "He slept badly. He rose at dawn, and taking a strong rope, went to get the dog. She stood up slowly, shook herself, stretched and came to welcome her master.",
+        "Then his courage forsook him, and he began to pet her affectionately, stroking her long ears, kissing her muzzle and calling her tender names.",
+        "But a neighboring clock struck six. He could no longer hesitate. He opened the door, calling: \"Come!\" The beast wagged her tail, understanding that she was to be taken out.",
+        "They reached the beach, and he chose a place where the water seemed deep. Then he knotted the rope round the leather collar and tied a heavy stone to the other end. He seized Cocotte in his arms and kissed her madly, as though he were taking leave of some human being. He held her to his breast, rocked her and called her \"my dear little Cocotte, my sweet little Cocotte,\" and she grunted with pleasure.",
+        "Ten times he tried to throw her into the water and each time he lost courage.",
+        "But suddenly he made up his mind and threw her as far from him as he could. At first she tried to swim, as she did when he gave her a bath, but her head, dragged down by the stone, kept going under, and she looked at her master with wild, human glances as she struggled like a drowning person. Then the front part of her body sank, while her hind legs waved wildly out of the water. Finally those also disappeared.",
+        "Then, for five minutes, bubbles rose to the surface as though the river were boiling, and Francois, haggard, his heart beating, thought that he saw Cocotte struggling in the mud, and, with the simplicity of a peasant, he kept saying to himself: \"What does the poor beast think of me now?\"",
+        "He almost lost his mind. He was ill for a month and every night he dreamed of his dog. He could feel her licking his hands and hear her barking. It was necessary to call in a physician. At last he recovered, and toward the end of June his employers took him to their estate at Biesard, near Rouen.",
+        "There again he was near the Seine. He began to take baths. Each morning he would go down with the groom and they would swim across the river.",
+        "One day, as they were disporting themselves in the water, Francois suddenly cried to his companion: \"Look what's coming! I'm going to give you a chop!”",
+        "It was an enormous, swollen corpse that was floating down with its feet sticking straight up in the air.",
+        "Francois swam up to it, still joking: \"Whew! it's not fresh. What a catch, old man! It isn't thin, either!\" He kept swimming about at a distance from the animal that was in a state of decomposition. Then, suddenly, he was silent and looked at it: attentively. This time he came near enough to touch it. He looked fixedly at the collar, then he stretched out his arm, seized the neck, swung the corpse round and drew it up close to him and read on the copper which had turned green and which still stuck to the discolored leather: \"Mademoiselle Cocotte, belonging to the coachman Francois.\"",
+        "The dead dog had come more than a hundred miles to find its master.",
+        "He let out a frightful shriek and began to swim for the beach with all his might, still howling; and as soon as he touched land he ran away wildly, stark naked, through the country. He was insane!",
+        "The Piece of String",
+        "It was market-day, and from all the country round Goderville the peasants and their wives were coming toward the town. The men walked slowly, throwing the whole body forward at every step of their long, crooked legs. They were deformed from pushing the plough which makes the left-shoulder higher, and bends their figures side-ways; from reaping the grain, when they have to spread their legs so as to keep on their feet. Their starched blue blouses, glossy as though varnished, ornamented at collar and cuffs with a little embroidered design and blown out around their bony bodies, looked very much like balloons about to soar, whence issued two arms and two feet.",
+        "Some of these fellows dragged a cow or a calf at the end of a rope. And just behind the animal followed their wives beating it over the back with a leaf-covered branch to hasten its pace, and carrying large baskets out of which protruded the heads of chickens or ducks. These women walked more quickly and energetically than the men, with their erect, dried-up figures, adorned with scanty little shawls pinned over their flat bosoms, and their heads wrapped round with a white cloth, enclosing the hair and surmounted by a cap.",
+        "Now a char-a-banc passed by, jogging along behind a nag and shaking up strangely the two men on the seat, and the woman at the bottom of the cart who held fast to its sides to lessen the hard jolting.",
+        "In the market-place at Goderville was a great crowd, a mingled multitude of men and beasts. The horns of cattle, the high, long-napped hats of wealthy peasants, the headdresses of the women came to the surface of that sea. And the sharp, shrill, barking voices made a continuous, wild din, while above it occasionally rose a huge burst of laughter from the sturdy lungs of a merry peasant or a prolonged bellow from a cow tied fast to the wall of a house.",
+        "It all smelled of the stable, of milk, of hay and of perspiration, giving off that half-human, half-animal odor which is peculiar to country folks.",
+        "Maitre Hauchecorne, of Breaute, had just arrived at Goderville and was making his way toward the square when he perceived on the ground a little piece of string. Maitre Hauchecorne, economical as are all true Normans, reflected that everything was worth picking up which could be of any use, and he stooped down, but painfully, because he suffered from rheumatism. He took the bit of thin string from the ground and was carefully preparing to roll it up when he saw Maitre Malandain, the harness maker, on his doorstep staring at him. They had once had a quarrel about a halter, and they had borne each other malice ever since. Maitre Hauchecorne was overcome with a sort of shame at being seen by his enemy picking up a bit of string in the road. He quickly hid it beneath his blouse and then slipped it into his breeches pocket, then pretended to be still looking for something on the ground which he did not discover and finally went off toward the market-place, his head bent forward and his body almost doubled in two by rheumatic pains.",
+        "He was at once lost in the crowd, which kept moving about slowly and noisily as it chaffered and bargained. The peasants examined the cows, went off, came back, always in doubt for fear of being cheated, never quite daring to decide, looking the seller square in the eye in the effort to discover the tricks of the man and the defect in the beast.",
+        "The women, having placed their great baskets at their feet, had taken out the poultry, which lay upon the ground, their legs tied together, with terrified eyes and scarlet combs.",
+        "They listened to propositions, maintaining their prices in a decided manner with an impassive face or perhaps deciding to accept the smaller price offered, suddenly calling out to the customer who was starting to go away:",
+        "\"All right, I'll let you have them, Mait' Anthime.”",
+        "Then, little by little, the square became empty, and when the Angelus struck midday those who lived at a distance poured into the inns.",
+        "At Jourdain's the great room was filled with eaters, just as the vast court was filled with vehicles of every sort—wagons, gigs, chars-a-bancs, tilburies, innumerable vehicles which have no name, yellow with mud, misshapen, pieced together, raising their shafts to heaven like two arms, or it may be with their nose on the ground and their rear in the air.",
+        "Just opposite to where the diners were at table the huge fireplace, with its bright flame, gave out a burning heat on the backs of those who sat at the right. Three spits were turning, loaded with chickens, with pigeons and with joints of mutton, and a delectable odor of roast meat and of gravy flowing over crisp brown skin arose from the hearth, kindled merriment, caused mouths to water.",
+        "All the aristocracy of the plough were eating there at Mait' Jourdain's, the innkeeper's, a dealer in horses also and a sharp fellow who had made a great deal of money in his day.",
+        "The dishes were passed round, were emptied, as were the jugs of yellow cider. Every one told of his affairs, of his purchases and his sales. They exchanged news about the crops. The weather was good for greens, but too wet for grain.",
+        "Suddenly the drum began to beat in the courtyard before the house. Every one, except some of the most indifferent, was on their feet at once and ran to the door, to the windows, their mouths full and napkins in their hand.",
+        "When the public crier had finished his tattoo he called forth in a jerky voice, pausing in the wrong places:",
+        "\"Be it known to the inhabitants of Goderville and in general to all persons present at the market that there has been lost this morning on the Beuzeville road, between nine and ten o'clock, a black leather pocketbook containing five hundred francs and business papers. You are requested to return it to the mayor's office at once or to Maitre Fortune Houlbreque, of Manneville. There will be twenty francs reward.”",
+        "Then the man went away. They heard once more at a distance the dull beating of the drum and the faint voice of the crier. Then they all began to talk of this incident, reckoning up the chances which Maitre Houlbreque had of finding or of not finding his pocketbook again.",
+        "The meal went on. They were finishing their coffee when the corporal of gendarmes appeared on the threshold.",
+        "He asked:",
+        "\"Is Maitre Hauchecorne, of Breaute, here?\"",
+        "Maitre Hauchecorne, seated at the other end of the table answered:",
+        "\"Here I am, here I am.\"",
+        "And he followed the corporal.",
+        "The mayor was waiting for him, seated in an armchair. He was the notary of the place, a tall, grave man of pompous speech.",
+        "\"Maitre Hauchecorne,\" said he, \"this morning on the Beuzeville road, you were seen to pick up the pocketbook lost by Maitre Houlbreque, of Manneville.\"",
+        "The countryman looked at the mayor in amazement frightened already at this suspicion which rested on him, he knew not why.",
+        "\"I—I picked up that pocketbook?”",
+        "\"Yes, YOU.\"",
+        "\"I swear I don't even know anything about it.”",
+        "\"You were seen.\"",
+        "\"I was seen—I? Who saw me?”",
+        "\"M. Malandain, the harness-maker.”",
+        "Then the old man remembered, understood, and, reddening with anger, said:",
+        "\"Ah! he saw me, did he, the rascal? He saw me picking up this string here, M'sieu le Maire.”",
+        "And fumbling at the bottom of his pocket, he pulled out of it the little end of string.",
+        "But the mayor incredulously shook his head:",
+        "\"You will not make me believe, Maitre Hauchecorne, that M. Malandain, who is a man whose word can be relied on, has mistaken this string for a pocketbook.\""
+      ]
     }
-  ],
-  "zh_paragraphs": [
-    "一声叹息",
-    "莫泊桑短篇小说集（十）",
-    "莫泊桑（法） 著"
-  ],
-  "en_paragraphs": [
-    "Bridge Bilingual Classics",
-    "Guy de Maupassant's Short Stories (Vol. Ⅹ)",
-    "A Sigh of Nobody",
-    "Guy de Maupassant",
-    "北京 Beijing"
-  ],
-  "zh_text": "一声叹息\n\n莫泊桑短篇小说集（十）\n\n莫泊桑（法） 著",
-  "en_text": "Bridge Bilingual Classics\n\nGuy de Maupassant's Short Stories (Vol. Ⅹ)\n\nA Sigh of Nobody\n\nGuy de Maupassant\n\n北京 Beijing"
+  ]
 }
