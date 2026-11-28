@@ -99,22 +99,25 @@ function setupNavigation() {
 }
 
 function switchTab(tabId) {
-  if (tabId === "dashboard") { setTimeout(initOntologyDashboardCharts, 100); }
-  else if (tabId === "graph") { setTimeout(initDedicatedGraphStudio, 100); }
-  if (tabId === "ontology") {
-    setTimeout(initOntologyGraph, 100);
-  } else if (tabId === "sparql") {
-    setTimeout(initSparqlModule, 100);
-  }
   g_activeTab = tabId;
   document.querySelectorAll(".tab-content").forEach(el => el.classList.add("hidden"));
   const activeEl = document.getElementById(`tab-${tabId}`);
   if (activeEl) activeEl.classList.remove("hidden");
-  
-  if (tabId === 'dashboard') renderCharts();
-    initOntologyDashboardCharts();
-  else if (tabId === 'catalog') filterAndRenderCatalog();
-  else if (tabId === 'reader') loadAndRenderReader(g_currentReaderBookId);
+
+  if (tabId === 'dashboard') {
+    renderCharts();
+    setTimeout(initOntologyDashboardCharts, 50);
+  } else if (tabId === 'graph') {
+    setTimeout(initDedicatedGraphStudio, 50);
+  } else if (tabId === 'ontology') {
+    setTimeout(initOntologyGraph, 50);
+  } else if (tabId === 'sparql') {
+    setTimeout(initSparqlModule, 50);
+  } else if (tabId === 'catalog') {
+    filterAndRenderCatalog();
+  } else if (tabId === 'reader') {
+    loadAndRenderReader(g_currentReaderBookId);
+  }
 }
 
 async function loadData() {
