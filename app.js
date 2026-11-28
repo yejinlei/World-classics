@@ -1,3 +1,144 @@
+const DEFAULT_ONTOLOGY_STATS = {
+  "total_books": 302,
+  "total_zh_words": 27956107,
+  "total_en_words": 14602855,
+  "total_aligned_pairs": 82839,
+  "total_ontology_nodes": 544,
+  "total_ontology_edges": 1591,
+  "genres": [
+    {
+      "name": "批判现实主义",
+      "value": 108
+    },
+    {
+      "name": "现实主义",
+      "value": 66
+    },
+    {
+      "name": "探险与荒野传奇",
+      "value": 64
+    },
+    {
+      "name": "启蒙哲学与思想经典",
+      "value": 61
+    },
+    {
+      "name": "哥特与心理悬疑",
+      "value": 3
+    },
+    {
+      "name": "浪漫主义",
+      "value": 0
+    },
+    {
+      "name": "现代主义",
+      "value": 0
+    },
+    {
+      "name": "自然主义",
+      "value": 0
+    },
+    {
+      "name": "存在主义文学",
+      "value": 0
+    }
+  ],
+  "themes": [
+    {
+      "name": "金色幻梦与时代幻灭",
+      "value": 108
+    },
+    {
+      "name": "女性觉醒与尊严反叛",
+      "value": 66
+    },
+    {
+      "name": "纯真爱情与阶级门第",
+      "value": 66
+    },
+    {
+      "name": "原始野性与生存意志",
+      "value": 64
+    },
+    {
+      "name": "理性求索与科技双刃剑",
+      "value": 64
+    },
+    {
+      "name": "荒诞与存在之思",
+      "value": 0
+    },
+    {
+      "name": "金钱至上与人性异化",
+      "value": 0
+    },
+    {
+      "name": "罪恶沉沦与灵魂救赎",
+      "value": 0
+    }
+  ],
+  "chronotopes": [
+    {
+      "name": "19世纪维多利亚英格兰",
+      "value": 177
+    },
+    {
+      "name": "浩瀚大洋与南海孤岛",
+      "value": 64
+    },
+    {
+      "name": "18世纪欧洲启蒙走廊",
+      "value": 61
+    },
+    {
+      "name": "19世纪法国巴黎与外省",
+      "value": 0
+    },
+    {
+      "name": "19世纪沙皇俄国雪原",
+      "value": 0
+    },
+    {
+      "name": "1920年代爵士时代美利坚",
+      "value": 0
+    },
+    {
+      "name": "北极阿拉斯加淘金荒野",
+      "value": 0
+    },
+    {
+      "name": "世纪之交中欧官僚迷宫",
+      "value": 0
+    }
+  ],
+  "epochs": [
+    {
+      "name": "18世纪启蒙与古典",
+      "value": 61
+    },
+    {
+      "name": "19世纪前期浪漫主义",
+      "value": 5
+    },
+    {
+      "name": "19世纪中后期现实主义巅峰",
+      "value": 236
+    },
+    {
+      "name": "世纪之交自然主义与世纪末",
+      "value": 0
+    },
+    {
+      "name": "20世纪现代主义与两次大战",
+      "value": 0
+    },
+    {
+      "name": "20世纪中叶存在主义与战后",
+      "value": 0
+    }
+  ]
+};
+
 // World Classics Ontology & Corpus Platform - Main App JS
 let g_booksData = [];
 let g_activeTab = 'dashboard';
@@ -968,150 +1109,164 @@ async function initOntologyDashboardCharts() {
   if (!g_ontologyStatsCache) {
     try {
       const res = await fetch(`data/ontology_stats.json?_t=${Date.now()}`);
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      g_ontologyStatsCache = await res.json();
+      if (res.ok) {
+        g_ontologyStatsCache = await res.json();
+      } else {
+        g_ontologyStatsCache = DEFAULT_ONTOLOGY_STATS;
+      }
     } catch (e) {
-      console.error("Failed to fetch ontology stats:", e);
-      return;
+      console.warn("Using default ontology stats fallback:", e);
+      g_ontologyStatsCache = DEFAULT_ONTOLOGY_STATS;
     }
   }
 
-  const stats = g_ontologyStatsCache;
+  const stats = g_ontologyStatsCache || DEFAULT_ONTOLOGY_STATS;
   if (!stats) return;
 
   // Chart 1: Genres Bar
   const domGenre = document.getElementById("chart-ontology-genres");
   if (domGenre) {
-    if (!g_chartGenre) g_chartGenre = echarts.init(domGenre);
-    const genreNames = stats.genres.map(g => g.name);
-    const genreValues = stats.genres.map(g => g.value);
-    g_chartGenre.setOption({
-      backgroundColor: 'transparent',
-      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      grid: { left: '3%', right: '4%', bottom: '8%', top: '8%', containLabel: true },
-      xAxis: {
-        type: 'category',
-        data: genreNames,
-        axisLabel: { color: '#94a3b8', fontSize: 10, interval: 0, rotate: 25 },
-        axisLine: { lineStyle: { color: '#334155' } }
-      },
-      yAxis: {
-        type: 'value',
-        axisLabel: { color: '#94a3b8', fontSize: 10 },
-        splitLine: { lineStyle: { color: '#1e293b' } }
-      },
-      series: [{
-        name: '作品数量',
-        type: 'bar',
-        data: genreValues,
-        itemStyle: {
-          borderRadius: [6, 6, 0, 0],
-          color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-            { offset: 0, color: '#f59e0b' },
-            { offset: 1, color: '#d97706' }
-          ])
+    try {
+      if (!g_chartGenre) g_chartGenre = echarts.init(domGenre);
+      const genreNames = stats.genres.map(g => g.name);
+      const genreValues = stats.genres.map(g => g.value);
+      g_chartGenre.setOption({
+        backgroundColor: 'transparent',
+        tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+        grid: { left: '3%', right: '4%', bottom: '8%', top: '8%', containLabel: true },
+        xAxis: {
+          type: 'category',
+          data: genreNames,
+          axisLabel: { color: '#94a3b8', fontSize: 10, interval: 0, rotate: 25 },
+          axisLine: { lineStyle: { color: '#334155' } }
         },
-        label: { show: true, position: 'top', color: '#fcd34d', fontSize: 10 }
-      }]
-    });
+        yAxis: {
+          type: 'value',
+          axisLabel: { color: '#94a3b8', fontSize: 10 },
+          splitLine: { lineStyle: { color: '#1e293b' } }
+        },
+        series: [{
+          name: '作品数量',
+          type: 'bar',
+          data: genreValues,
+          itemStyle: {
+            borderRadius: [6, 6, 0, 0],
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+              { offset: 0, color: '#f59e0b' },
+              { offset: 1, color: '#d97706' }
+            ])
+          },
+          label: { show: true, position: 'top', color: '#fcd34d', fontSize: 10 }
+        }]
+      });
+      g_chartGenre.resize();
+    } catch(err) { console.error('Error rendering genre chart:', err); }
   }
 
   // Chart 2: Themes Nightingale Rose Chart
   const domTheme = document.getElementById("chart-ontology-themes");
   if (domTheme) {
-    if (!g_chartTheme) g_chartTheme = echarts.init(domTheme);
-    g_chartTheme.setOption({
-      backgroundColor: 'transparent',
-      tooltip: { trigger: 'item', formatter: '{b}: {c} 部 ({d}%)' },
-      legend: { show: false },
-      series: [{
-        name: '核心主题',
-        type: 'pie',
-        radius: [25, 110],
-        center: ['50%', '50%'],
-        roseType: 'radius',
-        itemStyle: { borderRadius: 5 },
-        label: { color: '#cbd5e1', fontSize: 10, formatter: '{b}\n{c}部' },
-        data: stats.themes.map((t, idx) => {
-          const colors = ['#ec4899', '#f43f5e', '#a855f7', '#6366f1', '#3b82f6', '#06b6d4', '#10b981', '#f59e0b'];
-          return { value: t.value, name: t.name, itemStyle: { color: colors[idx % colors.length] } };
-        })
-      }]
-    });
+    try {
+      if (!g_chartTheme) g_chartTheme = echarts.init(domTheme);
+      g_chartTheme.setOption({
+        backgroundColor: 'transparent',
+        tooltip: { trigger: 'item', formatter: '{b}: {c} 部 ({d}%)' },
+        legend: { show: false },
+        series: [{
+          name: '核心主题',
+          type: 'pie',
+          radius: [25, 110],
+          center: ['50%', '50%'],
+          roseType: 'radius',
+          itemStyle: { borderRadius: 5 },
+          label: { color: '#cbd5e1', fontSize: 10, formatter: '{b} ({c}部)' },
+          data: stats.themes.map((t, idx) => {
+            const colors = ['#ec4899', '#f43f5e', '#a855f7', '#6366f1', '#3b82f6', '#06b6d4', '#10b981', '#f59e0b'];
+            return { value: t.value, name: t.name, itemStyle: { color: colors[idx % colors.length] } };
+          })
+        }]
+      });
+      g_chartTheme.resize();
+    } catch(err) { console.error('Error rendering theme chart:', err); }
   }
 
   // Chart 3: Chronotopes Radar
   const domChrono = document.getElementById("chart-ontology-chronotopes");
   if (domChrono) {
-    if (!g_chartChrono) g_chartChrono = echarts.init(domChrono);
-    const maxVal = Math.max(...stats.chronotopes.map(c => c.value)) * 1.15;
-    g_chartChrono.setOption({
-      backgroundColor: 'transparent',
-      tooltip: {},
-      radar: {
-        indicator: stats.chronotopes.map(c => ({ name: c.name, max: maxVal })),
-        splitArea: { show: false },
-        axisLine: { lineStyle: { color: '#334155' } },
-        splitLine: { lineStyle: { color: '#1e293b' } },
-        axisName: { color: '#cbd5e1', fontSize: 10 }
-      },
-      series: [{
-        name: '文学时空体',
-        type: 'radar',
-        data: [{
-          value: stats.chronotopes.map(c => c.value),
-          name: '名著时空分布',
-          symbol: 'circle',
-          symbolSize: 6,
-          lineStyle: { width: 2, color: '#8b5cf6' },
-          areaStyle: { color: 'rgba(139, 92, 246, 0.35)' },
-          itemStyle: { color: '#c084fc' }
+    try {
+      if (!g_chartChrono) g_chartChrono = echarts.init(domChrono);
+      const maxVal = Math.max(...stats.chronotopes.map(c => c.value)) * 1.15;
+      g_chartChrono.setOption({
+        backgroundColor: 'transparent',
+        tooltip: {},
+        radar: {
+          indicator: stats.chronotopes.map(c => ({ name: c.name, max: maxVal })),
+          splitArea: { show: false },
+          axisLine: { lineStyle: { color: '#334155' } },
+          splitLine: { lineStyle: { color: '#1e293b' } },
+          axisName: { color: '#cbd5e1', fontSize: 10 }
+        },
+        series: [{
+          name: '文学时空体',
+          type: 'radar',
+          data: [{
+            value: stats.chronotopes.map(c => c.value),
+            name: '名著时空分布',
+            symbol: 'circle',
+            symbolSize: 6,
+            lineStyle: { width: 2, color: '#8b5cf6' },
+            areaStyle: { color: 'rgba(139, 92, 246, 0.35)' },
+            itemStyle: { color: '#c084fc' }
+          }]
         }]
-      }]
-    });
+      });
+      g_chartChrono.resize();
+    } catch(err) { console.error('Error rendering chrono chart:', err); }
   }
 
   // Chart 4: Epochs Area Stream
   const domEpoch = document.getElementById("chart-ontology-epochs");
   if (domEpoch) {
-    if (!g_chartEpoch) g_chartEpoch = echarts.init(domEpoch);
-    const epochNames = stats.epochs.map(e => e.name);
-    const epochValues = stats.epochs.map(e => e.value);
-    g_chartEpoch.setOption({
-      backgroundColor: 'transparent',
-      tooltip: { trigger: 'axis' },
-      grid: { left: '3%', right: '4%', bottom: '8%', top: '8%', containLabel: true },
-      xAxis: {
-        type: 'category',
-        boundaryGap: false,
-        data: epochNames,
-        axisLabel: { color: '#94a3b8', fontSize: 10, interval: 0, rotate: 18 },
-        axisLine: { lineStyle: { color: '#334155' } }
-      },
-      yAxis: {
-        type: 'value',
-        axisLabel: { color: '#94a3b8', fontSize: 10 },
-        splitLine: { lineStyle: { color: '#1e293b' } }
-      },
-      series: [{
-        name: '创作时代峰峦',
-        type: 'line',
-        smooth: true,
-        data: epochValues,
-        lineStyle: { color: '#10b981', width: 3 },
-        areaStyle: {
-          color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-            { offset: 0, color: 'rgba(16, 185, 129, 0.45)' },
-            { offset: 1, color: 'rgba(16, 185, 129, 0.05)' }
-          ])
+    try {
+      if (!g_chartEpoch) g_chartEpoch = echarts.init(domEpoch);
+      const epochNames = stats.epochs.map(e => e.name);
+      const epochValues = stats.epochs.map(e => e.value);
+      g_chartEpoch.setOption({
+        backgroundColor: 'transparent',
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '8%', top: '8%', containLabel: true },
+        xAxis: {
+          type: 'category',
+          boundaryGap: false,
+          data: epochNames,
+          axisLabel: { color: '#94a3b8', fontSize: 10, interval: 0, rotate: 18 },
+          axisLine: { lineStyle: { color: '#334155' } }
         },
-        itemStyle: { color: '#34d399' }
-      }]
-    });
+        yAxis: {
+          type: 'value',
+          axisLabel: { color: '#94a3b8', fontSize: 10 },
+          splitLine: { lineStyle: { color: '#1e293b' } }
+        },
+        series: [{
+          name: '名著创作思潮',
+          type: 'line',
+          smooth: true,
+          data: epochValues,
+          lineStyle: { width: 3, color: '#10b981' },
+          areaStyle: {
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+              { offset: 0, color: 'rgba(16, 185, 129, 0.45)' },
+              { offset: 1, color: 'rgba(16, 185, 129, 0.02)' }
+            ])
+          },
+          itemStyle: { color: '#34d399' }
+        }]
+      });
+      g_chartEpoch.resize();
+    } catch(err) { console.error('Error rendering epoch chart:', err); }
   }
 }
 
-// Dedicated Knowledge Graph Studio Controller
 async function initDedicatedGraphStudio() {
   const dom = document.getElementById("dedicated-graph-canvas");
   if (!dom || typeof echarts === "undefined") return;
@@ -1276,3 +1431,10 @@ function filterGraphByKeyword(kw) {
 function resetGraphFilter() {
   if (g_graphDataCache) renderDedicatedGraph(g_graphDataCache);
 }
+
+window.addEventListener('resize', () => {
+  if (typeof echarts === 'undefined') return;
+  [g_chartGenre, g_chartTheme, g_chartChrono, g_chartEpoch, g_dedicatedGraphChart, g_ontologyGraphChart].forEach(c => {
+    if (c) { try { c.resize(); } catch(e){} }
+  });
+});
