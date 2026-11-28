@@ -4,162 +4,16 @@
   "title_en": "仲夏夜之梦",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "total_chapters": 6,
+  "total_chapters": 5,
   "chapters": [
     {
       "chapter_idx": 1,
-      "title_zh": "剧中人物",
-      "title_en": "DRAMATIS PERSONAE",
-      "pairs": [
-        {
-          "zh": "# 剧中人物",
-          "en": "# DRAMATIS PERSONAE"
-        },
-        {
-          "zh": "忒修斯 雅典公爵",
-          "en": "THESEUS, Duke of Athens"
-        },
-        {
-          "zh": "伊吉斯 赫米娅之父",
-          "en": "EGEUS, Father to Hermia"
-        },
-        {
-          "zh": "拉山德/狄米特律斯 同恋赫米娅",
-          "en": "LYSANDER, in love with Hermia"
-        },
-        {
-          "zh": "菲劳斯特莱特 忒修斯的掌戏乐之官",
-          "en": "DEMETRIUS, in love with Hermia"
-        },
-        {
-          "zh": "昆斯 木匠",
-          "en": "PHILOSTRATE, Master of the Revels to Theseus"
-        },
-        {
-          "zh": "斯纳格 细工木匠",
-          "en": "QUINCE, a Carpenter"
-        },
-        {
-          "zh": "波顿 织工",
-          "en": "SNUG, a Joiner"
-        },
-        {
-          "zh": "弗鲁特 修风箱者",
-          "en": "BOTTOM, a Weaver"
-        },
-        {
-          "zh": "斯诺特 补锅匠",
-          "en": "FLUTE, a Bellows-mender"
-        },
-        {
-          "zh": "斯塔佛林 裁缝",
-          "en": "SNOUT, a Tinker"
-        },
-        {
-          "zh": "希波吕忒 阿玛宗女王，忒修斯之未婚妻",
-          "en": "STARVELING, a Tailor"
-        },
-        {
-          "zh": "赫米娅 伊吉斯之女，恋拉山德",
-          "en": "HIPPOLYTA, Queen of the Amazons, bethrothed to Theseus"
-        },
-        {
-          "zh": "海丽娜 恋狄米特律斯",
-          "en": "HERMIA, Daughter to Egeus, in love with Lysander"
-        },
-        {
-          "zh": "奥布朗 仙王",
-          "en": "HELENA, in love with Demetrius"
-        },
-        {
-          "zh": "提泰妮娅 仙后",
-          "en": "OBERON, King of the Fairies"
-        },
-        {
-          "zh": "迫克 又名好人儿罗宾",
-          "en": "TITANIA, Queen of the Fairies"
-        },
-        {
-          "zh": "豆花/蛛网/飞蛾/芥子 小神仙",
-          "en": "PUCK, or Robin Goodfellow"
-        },
-        {
-          "zh": "其他侍奉仙王仙后的神仙们",
-          "en": "PEASEBLOSSOM, fairy"
-        },
-        {
-          "zh": "忒修斯及希波吕忒的侍从",
-          "en": "COBWEB, fairy"
-        },
-        {
-          "zh": "",
-          "en": "MOTH, fairy"
-        },
-        {
-          "zh": "",
-          "en": "MUSTARDSEED, fairy"
-        },
-        {
-          "zh": "",
-          "en": "Other Fairies attending their King and Queen. Attendants on Theseus and Hippolyta"
-        }
-      ],
-      "zh_paragraphs": [
-        "# 剧中人物",
-        "忒修斯 雅典公爵",
-        "伊吉斯 赫米娅之父",
-        "拉山德/狄米特律斯 同恋赫米娅",
-        "菲劳斯特莱特 忒修斯的掌戏乐之官",
-        "昆斯 木匠",
-        "斯纳格 细工木匠",
-        "波顿 织工",
-        "弗鲁特 修风箱者",
-        "斯诺特 补锅匠",
-        "斯塔佛林 裁缝",
-        "希波吕忒 阿玛宗女王，忒修斯之未婚妻",
-        "赫米娅 伊吉斯之女，恋拉山德",
-        "海丽娜 恋狄米特律斯",
-        "奥布朗 仙王",
-        "提泰妮娅 仙后",
-        "迫克 又名好人儿罗宾",
-        "豆花/蛛网/飞蛾/芥子 小神仙",
-        "其他侍奉仙王仙后的神仙们",
-        "忒修斯及希波吕忒的侍从"
-      ],
-      "en_paragraphs": [
-        "# DRAMATIS PERSONAE",
-        "THESEUS, Duke of Athens",
-        "EGEUS, Father to Hermia",
-        "LYSANDER, in love with Hermia",
-        "DEMETRIUS, in love with Hermia",
-        "PHILOSTRATE, Master of the Revels to Theseus",
-        "QUINCE, a Carpenter",
-        "SNUG, a Joiner",
-        "BOTTOM, a Weaver",
-        "FLUTE, a Bellows-mender",
-        "SNOUT, a Tinker",
-        "STARVELING, a Tailor",
-        "HIPPOLYTA, Queen of the Amazons, bethrothed to Theseus",
-        "HERMIA, Daughter to Egeus, in love with Lysander",
-        "HELENA, in love with Demetrius",
-        "OBERON, King of the Fairies",
-        "TITANIA, Queen of the Fairies",
-        "PUCK, or Robin Goodfellow",
-        "PEASEBLOSSOM, fairy",
-        "COBWEB, fairy",
-        "MOTH, fairy",
-        "MUSTARDSEED, fairy",
-        "Other Fairies attending their King and Queen. Attendants on Theseus and Hippolyta"
-      ]
-    },
-    {
-      "chapter_idx": 2,
       "title_zh": "第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
       "title_en": "ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2",
       "pairs": [
         {
-          "zh": "# 第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
-          "en": "# ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2"
+          "zh": "第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
+          "en": "ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2"
         },
         {
           "zh": "忒修斯、希波吕忒、菲劳斯特莱特及侍从等上。",
@@ -339,47 +193,47 @@
         },
         {
           "zh": "海丽娜 我越是爱他，他越是讨厌我。",
-          "en": "As she is mine I may dispose of her；"
+          "en": "I beg the ancient privilege of Athens，"
         },
         {
           "zh": "赫米娅 海丽娜，他的傻并不是我的错。",
-          "en": "Which shall be either to this gentleman，"
+          "en": "As she is mine I may dispose of her；"
         },
         {
           "zh": "海丽娜 但那是你的美貌的错处，要是那错处是我的就好了！",
-          "en": "Or to her death, according to our law"
+          "en": "Which shall be either to this gentleman，"
         },
         {
           "zh": "赫米娅 宽心吧，他不会再见我的脸了；拉山德和我将要逃开此地。在我不曾遇见拉山德之前，雅典对于我就像是一座天堂；啊，有怎样一种神奇在我的爱人身上，使他能把天堂变成一座地狱！",
-          "en": "Immediately provided in that case."
+          "en": "Or to her death, according to our law"
         },
         {
           "zh": "拉山德 海丽娜，我们不愿瞒你。明天夜里，当月亮在镜波中反映她的银色的容颜、晶莹的露珠点缀在草叶尖上的时候——那往往是私奔最适当的时候，我们预备溜出雅典的城门。",
-          "en": "THESEUS. What say you, Hermia?Be advis'd, fair maid."
+          "en": "Immediately provided in that case."
         },
         {
           "zh": "赫米娅 我的拉山德和我将要在林中会合，就是你我常常在那边淡雅的樱草花的花坛上躺着彼此吐露柔情的衷曲的所在，从那里我们便将告别雅典，去访寻新的朋友，和陌生人做伴了。再会吧，亲爱的游侣！请你为我们祈祷；愿你重新得到狄米特律斯的心！不要失约，拉山德；我们现在必须暂时挨受一下离别的痛苦，到明晚夜深时再见面吧！",
-          "en": "To you, your father should be as a god；"
+          "en": "THESEUS. What say you, Hermia?Be advis'd, fair maid."
         },
         {
           "zh": "拉山德 一定的，我的赫米娅。（赫米娅下）海丽娜，别了；如同你恋着他一样，但愿狄米特律斯也恋着你！（下）",
-          "en": "One that compos'd your beauties, yea, and one"
+          "en": "To you, your father should be as a god；"
         },
         {
           "zh": "海丽娜 有些人比起其他的人来是多么幸福！在全雅典，大家都认为我跟她一样美；但那又能怎么样呢？狄米特律斯是不以为如此的；除了他一个人之外大家都知道的事情，他不会知道。正如他那样错误地迷恋着赫米娅的秋波一样，我也是只知道爱慕他的才智；一切卑劣的弱点，在恋爱中都变得无足轻重，变成美满和庄严。爱情是不用眼睛而用心灵看着的，因此生着翅膀的丘比特常被描成盲目；而且爱情的判断全然没有理性，光有翅膀不生眼睛表示出鲁莽的急躁，因此爱神便据说是一个孩子，因为在选择方面他常会弄错。正如顽皮的孩子惯爱发假誓一样，司爱情的小儿也到处赌着口不应心的咒。狄米特律斯在没有看见赫米娅之前，他也曾像下冰雹一样发着誓，说他是完全属于我的，但这阵冰雹一感到一丝赫米娅身上的热力，他便溶解了，无数的誓言都化为乌有。我要去告诉他美丽的赫米娅的出逃；他知道了以后，明夜一定会到林中去追寻她。如果因为这次的通报消息，我能得到一些酬谢，我的代价也一定不小；但我的目的是要增加我的苦痛，使我能再一次聆接他的音容。（下）",
-          "en": "To whom you are but as a form in wax，"
+          "en": "One that compos'd your beauties, yea, and one"
         },
         {
           "zh": "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
-          "en": "By him imprinted, and within his power"
+          "en": "To whom you are but as a form in wax，"
         },
         {
           "zh": "昆斯 咱们一伙人都到了吗？",
-          "en": "To leave the fgure, or disfgure it."
+          "en": "By him imprinted, and within his power"
         }
       ],
       "zh_paragraphs": [
-        "# 第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
+        "第一幕第一场 雅典 忒修斯宫中第二场 雅典 昆斯的家中",
         "忒修斯、希波吕忒、菲劳斯特莱特及侍从等上。",
         "忒修斯 美丽的希波吕忒，现在我们的婚期已快要临近了，再过四天幸福的日子，新月便将出来；但是唉！这个旧的月亮消逝得多么慢，它耽延了我的希望，像一个老而不死的后母或寡妇，尽是消耗着年轻人的财产。",
         "希波吕忒 四个白昼很快地便将成为黑夜，四个黑夜很快地可以在梦中消度过去，那时月亮便将像新弯的银弓一样，在天上临视我们的良宵。",
@@ -436,7 +290,7 @@
         "昆斯 咱们一伙人都到了吗？"
       ],
       "en_paragraphs": [
-        "# ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2",
+        "ACT 1.SCENE 1.Athens.the Palace of THESEUS.SCENE 2",
         "[Enter THESEUS, HIPPOLYTA, PHILOSTRATE, and ATTENDANTS.]",
         "THESEUS. Now, fair Hippolyta, our nuptial hour",
         "Draws on apace：four happy days bring in",
@@ -481,6 +335,7 @@
         "To stubborn harshness. And, my gracious duke，",
         "Be it so she will not here before your grace",
         "Consent to marry with Demetrius，",
+        "I beg the ancient privilege of Athens，",
         "As she is mine I may dispose of her；",
         "Which shall be either to this gentleman，",
         "Or to her death, according to our law",
@@ -489,18 +344,17 @@
         "To you, your father should be as a god；",
         "One that compos'd your beauties, yea, and one",
         "To whom you are but as a form in wax，",
-        "By him imprinted, and within his power",
-        "To leave the fgure, or disfgure it."
+        "By him imprinted, and within his power"
       ]
     },
     {
-      "chapter_idx": 3,
+      "chapter_idx": 2,
       "title_zh": "第二幕第一场 雅典附近的森林第二场 林中的另一处",
       "title_en": "ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
       "pairs": [
         {
-          "zh": "# 第二幕第一场 雅典附近的森林第二场 林中的另一处",
-          "en": "# ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P"
+          "zh": "第二幕第一场 雅典附近的森林第二场 林中的另一处",
+          "en": "ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P"
         },
         {
           "zh": "一神仙及迫克自相对方向上。",
@@ -528,199 +382,199 @@
         },
         {
           "zh": "我在各地漂游流浪，",
-          "en": "Swifter than the moon's sphere；"
+          "en": "I do wander every where，"
         },
         {
           "zh": "轻快得像是月亮光；",
-          "en": "And I serve the fairy queen，"
+          "en": "Swifter than the moon's sphere；"
         },
         {
           "zh": "我给仙后奔走服务，",
-          "en": "To dew her orbs upon the green："
+          "en": "And I serve the fairy queen，"
         },
         {
           "zh": "草环7上缀满轻轻露。",
-          "en": "The cowslips tall her pensioners be；"
+          "en": "To dew her orbs upon the green："
         },
         {
           "zh": "亭亭的莲馨花是她的近侍，",
-          "en": "In their gold coats spots you see；"
+          "en": "The cowslips tall her pensioners be；"
         },
         {
           "zh": "黄金的衣上饰着点点斑痣；",
-          "en": "Those be rubies, fairy favours，"
+          "en": "In their gold coats spots you see；"
         },
         {
           "zh": "那些是仙人们投赠的红玉，",
-          "en": "In their freckles live their savours："
+          "en": "Those be rubies, fairy favours，"
         },
         {
           "zh": "中藏着一缕缕的芳香馥郁；",
-          "en": "And hang a pearl in every cowslip's ear."
+          "en": "In their freckles live their savours："
         },
         {
           "zh": "我要在这里访寻几滴露水，",
-          "en": "Farewell, thou lob of spirits：I'll be gone."
+          "en": "I must go seek some dewdrops here，"
         },
         {
           "zh": "给每朵花挂上珍珠的耳坠。",
-          "en": "Our queen and all her elves come here anon."
+          "en": "And hang a pearl in every cowslip's ear."
         },
         {
           "zh": "再会，再会吧，你粗野的精灵！",
-          "en": "PUCK. The king doth keep his revels here tonight."
+          "en": "Farewell, thou lob of spirits：I'll be gone."
         },
         {
           "zh": "因为仙后的大驾快要来临。",
-          "en": "Take heed the queen come not within his sight；"
+          "en": "Our queen and all her elves come here anon."
         },
         {
           "zh": "迫克 今夜大王在这里大开欢宴，",
-          "en": "For Oberon is passing fell and wrath，"
+          "en": "PUCK. The king doth keep his revels here tonight."
         },
         {
           "zh": "千万不要让他俩彼此相见；",
-          "en": "Because that she as her attendant hath"
+          "en": "Take heed the queen come not within his sight；"
         },
         {
           "zh": "奥布朗的脾气可不是顶好，",
-          "en": "A lovely boy, stolen from an Indian king；"
+          "en": "For Oberon is passing fell and wrath，"
         },
         {
           "zh": "为着王后的固执十分着恼；",
-          "en": "She never had so sweet a changeling；"
+          "en": "Because that she as her attendant hath"
         },
         {
           "zh": "她偷到了一个印度小王子，",
-          "en": "And jealous Oberon would have the child"
+          "en": "A lovely boy, stolen from an Indian king；"
         },
         {
           "zh": "就像心肝一样怜爱和珍视；",
-          "en": "Knight of his train, to trace the forests wild；"
+          "en": "She never had so sweet a changeling；"
         },
         {
           "zh": "奥布朗看见了有些儿眼红，",
-          "en": "But she, perforce, withholds the loved boy，"
+          "en": "And jealous Oberon would have the child"
         },
         {
           "zh": "想要把他充作自己的侍童；",
-          "en": "Crowns him with fowers, and makes him all her joy."
+          "en": "Knight of his train, to trace the forests wild；"
         },
         {
           "zh": "可是她哪里便肯把他割爱，",
-          "en": "And now they never meet in grove or green，"
+          "en": "But she, perforce, withholds the loved boy，"
         },
         {
           "zh": "满头花朵她为他亲手插戴。",
-          "en": "By fountain clear, or spangled starlight sheen，"
+          "en": "Crowns him with fowers, and makes him all her joy."
         },
         {
           "zh": "从此林中、草上、泉畔和月下，",
-          "en": "But they do square；that all their elves for fear，"
+          "en": "And now they never meet in grove or green，"
         },
         {
           "zh": "他们一见面便要破口相骂；",
-          "en": "Creep into acorn-cups and hide them there."
+          "en": "By fountain clear, or spangled starlight sheen，"
         },
         {
           "zh": "小妖们往往吓得胆战心慌，",
-          "en": "FAIRY. Either I mistake your shape and making quite，"
+          "en": "But they do square；that all their elves for fear，"
         },
         {
           "zh": "没命地钻向橡斗中间躲藏。",
-          "en": "Or else you are that shrewd and knavish sprite"
+          "en": "Creep into acorn-cups and hide them there."
         },
         {
           "zh": "神仙 要是我没有把你认错，你大概便是名叫罗宾好人儿的狡猾淘气的精灵了。你就是惯爱吓唬乡村的女郎，在人家的牛乳上撮去了乳脂，使那气喘吁吁的主妇整天也搅不出奶油来；有时你暗中替人家磨谷，有时弄坏了酒使它不能发酵；夜里走路的人，你把他们引入了迷路，自己却躲在一旁窃笑；谁叫你“大仙”或是“好迫克”的，你就给他幸运，帮他做工：那就是你吗？",
-          "en": "Call'd Robin Goodfellow：are not you he"
+          "en": "FAIRY. Either I mistake your shape and making quite，"
         },
         {
           "zh": "迫克 仙人，你说得正是；我就是那个快活的夜游者。我在奥布朗跟前想出种种笑话来逗他发笑，看见一匹肥胖精壮的马儿，我就学着雌马的嘶声把它迷昏了头；有时我化作一颗炽熟的野苹果，躲在老太婆的酒碗里，等她举起碗想喝的时候，我就啪地弹到她嘴唇上，把一碗麦酒都倒在她那皱瘪的喉皮上；有时我化作三脚的凳子，满肚皮人情世故的婶婶刚要坐下来讲她那感伤的故事，我便从她的屁股底下滑走，把她翻了一个大元宝，一头喊“好家伙”，一头咳呛个不住，于是周围的人笑得前仰后合，他们越想越好笑，鼻涕眼泪都笑了出来，发誓说从来没有碰到过比这更有趣的事。但是让开路来，仙人，奥布朗来了。",
-          "en": "That frights the maidens of the villagery；"
+          "en": "Or else you are that shrewd and knavish sprite"
         },
         {
           "zh": "神仙 娘娘也来了。他要是走开了才好！",
-          "en": "Skim milk, and sometimes labour in the quern，"
+          "en": "Call'd Robin Goodfellow：are not you he"
         },
         {
           "zh": "奥布朗及提泰妮娅各带侍从，自相对方向上。",
-          "en": "And bootless make the breathless housewife churn；"
+          "en": "That frights the maidens of the villagery；"
         },
         {
           "zh": "奥布朗 真不巧又在月光下碰见你，骄傲的提泰妮娅！",
-          "en": "And sometime make the drink to bear no barm；"
+          "en": "Skim milk, and sometimes labour in the quern，"
         },
         {
           "zh": "提泰妮娅 嘿，嫉妒的奥布朗！神仙们，快快走开，我已经发誓不和他同游同寝了。",
-          "en": "Mislead night-wanderers, laughing at their harm?"
+          "en": "And bootless make the breathless housewife churn；"
         },
         {
           "zh": "奥布朗 等一等，坏脾气的女人！我不是你的夫君吗？",
-          "en": "Those that Hobgoblin call you and sweet Puck，"
+          "en": "And sometime make the drink to bear no barm；"
         },
         {
           "zh": "提泰妮娅 那么我也一定是你的尊夫人了。但是你从前溜出了仙境，扮作牧人的样子，整天吹着麦笛，向风骚的牧女调情，这种事我全知道。今番你为什么要从迢迢的印度平原上赶到这里来呢？无非是为着那位高傲的阿玛宗女王，你的勇武的爱人，要嫁给忒修斯了；所以你得来向他们道贺道贺。",
-          "en": "You do their work, and they shall have good luck："
+          "en": "Mislead night-wanderers, laughing at their harm?"
         },
         {
           "zh": "奥布朗 你怎么好意思说出这种话来，提泰妮娅，把我的名字和希波吕忒牵涉在一起侮蔑我？你自己知道你和忒修斯的私情瞒不过我。不是你在朦胧的夜里引导他离开被他所俘虏的佩丽古娜？不是你使他负心地遗弃了美丽的伊葛尔、爱丽亚邓和安提奥巴8？",
-          "en": "Are not you he?"
+          "en": "Those that Hobgoblin call you and sweet Puck，"
         },
         {
           "zh": "提泰妮娅 这些都是因为嫉妒而捏造出来的谎话。自从仲夏之初，我们每次在山上、谷中、树林里、草场上、细石铺底的泉旁，或是海滨的沙滩上聚集，预备和着鸣啸的风声跳环舞的时候，总是被你吵断了我们的兴致。风因为我们不理会他的吹奏，生了气，便从海中吸起了毒雾；毒雾化成瘴雨下降地上，使每一条小小的溪河都耀武扬威地泛滥到岸上：因此牛儿白白牵着轭，农夫枉费了他的血汗，青青的嫩禾还没有长上芒须，便腐烂了；空了的羊栏露出在一片汪洋的田中，乌鸦饱啖着瘟死了的羊群的尸体；草坪上满是湿泥，杂草乱生的曲径，因为没有人行走，已经辨不出来。执掌潮汐的月亮，因为再也听不见夜间颂神的歌声，气得脸孔发白，把空气中播满了湿气，一沾染上身就要使人害风湿症。因为天时不正，季候也反了常：白头的寒霜倾倒在红颜的蔷薇的怀里，年迈的冬神薄薄的冰冠上，却嘲讽似的缀上了夏天芬芳的蓓蕾的花环。春季、夏季、丰收的秋季、暴怒的冬季，都改换了他们素来的装束，惊愕的世界不能再从他们的出产上辨别出是谁来。这都因为我们的不和所致，我们是一切灾祸的根源。",
-          "en": "PUCK. Fairy, thou speakest aright："
+          "en": "You do their work, and they shall have good luck："
         },
         {
           "zh": "奥布朗 那么你就该设法补救，这全然在你的手中。为什么提泰妮娅要违拗她的奥布朗呢？我所要求的，不过是一个小小的换儿9做我的侍童罢了。",
-          "en": "I am that merry wanderer of the night."
+          "en": "Are not you he?"
         },
         {
           "zh": "提泰妮娅 请你死了心吧，整个仙境谁也不能从我手里换得这个孩子。他的母亲是我神坛前的一个信徒，在芬芳的印度的夜晚，她常常在我身旁闲谈，陪我坐在海边的黄沙上，凝望着水面的商船；我们一起笑看着那些船帆因狂荡的风而怀孕，一个个凸起了肚皮；她那时也正怀孕着这个小宝贝，便学着船帆的样子，美妙而轻快地凌风而行，为我往岸上寻取各种杂物，回来时就像航海而归，带来了无数的商品。但因为她是一个凡人，所以在产下这孩子时便死了。为着她的缘故我才抚养她的孩子，也为着她的缘故我不愿舍弃他。",
-          "en": "When I a fat and bean-fed horse beguile"
+          "en": "PUCK. Fairy, thou speakest aright："
         },
         {
           "zh": "奥布朗 你预备在这林中耽搁多久？",
-          "en": "Neighing in likeness of a flly foal："
+          "en": "I am that merry wanderer of the night."
         },
         {
           "zh": "提泰妮娅 也许要到忒修斯的婚礼以后。要是你肯耐心地和我们一起跳舞，看看我们月光下的游戏，那么跟我们一块儿走吧；不然的话，请你不要见我，我也决不到你的地方来。",
-          "en": "And sometime lurk I in a gossip's bowl，"
+          "en": "I jest to Oberon, and make him smile，"
         },
         {
           "zh": "奥布朗 把那个孩子给我，我就和你一块儿走。",
-          "en": "In very likeness of a roasted crab；"
+          "en": "When I a fat and bean-fed horse beguile"
         },
         {
           "zh": "提泰妮娅 把你的仙国跟我调换都别想。神仙们，去吧！要是我再多留一刻，我们就要吵起来了。（率侍从等下）",
-          "en": "And, when she drinks, against her lips I bob，"
+          "en": "Neighing in likeness of a flly foal："
         },
         {
           "zh": "奥布朗 好，去你的吧！为着这次的侮辱，我一定要在你离开这座林子之前给你一些惩罚。我的好迫克，过来。你记得有一次我坐在一个海岬上，望见一个美人鱼骑在海豚的背上，她的歌声是那样婉转而谐美，镇静了狂暴的怒海，好几个星星都疯狂地跳出了它们的轨道，为要听这海女的音乐。10",
-          "en": "And on her withered dewlap pour the ale."
+          "en": "And sometime lurk I in a gossip's bowl，"
         },
         {
           "zh": "迫克 我记得。",
-          "en": "The wisest aunt, telling the saddest tale，"
+          "en": "In very likeness of a roasted crab；"
         },
         {
           "zh": "奥布朗 就在那个时候，你看不见，但我能看见持着弓箭的丘比特在冷月和地球之间飞着；他瞄准了坐在西方宝座上的一个童贞女11，很灵巧地从他的弓上射出他的爱情之箭，好像它能刺透十万颗心的样子。否则我也许可以看见小丘比特的火箭在如水冷洁的月光中熄灭，那位童贞的女王心中一尘不染，在纯洁的思念中安然无恙；但是我看见那支箭却落在西方一朵小小的花上，它本来是乳白色的，现在已因爱情的创伤而被染成紫色，少女们把它称作“爱懒花”。去给我把那花采来。我曾经给你看过它的样子；它的汁液如果滴在睡着的人的眼皮上，无论男女，醒来一眼看见什么生物，都会发疯似的对它恋爱。给我采这种花来；在鲸鱼还不曾游过三英里路之前，必须回来复命。",
-          "en": "Sometime for three-foot stool mistaketh me；"
+          "en": "And, when she drinks, against her lips I bob，"
         },
         {
           "zh": "迫克 我可以在四十分钟内环绕世界一周。（下）",
-          "en": "Then slip I from her bum, down topples she，"
+          "en": "And on her withered dewlap pour the ale."
         },
         {
           "zh": "奥布朗 这种花汁一到了手，我便留心着等提泰妮娅睡了的时候把它滴在她的眼皮上；她一醒来第一眼看见的东西，无论是狮子也好，熊也好，狼也好，公牛也好，或者好事的猕猴、忙碌的无尾猿也好，她都会用最强烈的爱情追求它。我可以用另一种草解去这种魔力，但第一我先要叫她把那个孩子让给我。可是谁到这儿来啦？他们看不见我，让我听听他们的谈话。",
-          "en": "And‘tailor'cries, and falls into a cough；"
+          "en": "The wisest aunt, telling the saddest tale，"
         },
         {
           "zh": "狄米特律斯上，海丽娜随其后。",
-          "en": "And then the whole quire hold their hips and loff；"
+          "en": "Sometime for three-foot stool mistaketh me；"
         }
       ],
       "zh_paragraphs": [
-        "# 第二幕第一场 雅典附近的森林第二场 林中的另一处",
+        "第二幕第一场 雅典附近的森林第二场 林中的另一处",
         "一神仙及迫克自相对方向上。",
         "迫克 喂，精灵！你漂流到哪里去？",
         "神仙 越过了溪谷和山陵，",
@@ -777,13 +631,14 @@
         "狄米特律斯上，海丽娜随其后。"
       ],
       "en_paragraphs": [
-        "# ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
+        "ACT 2.SCENE 1.A Wood near Athens.SCENE 2.Another P",
         "[Enter a Fairy at one side, and PUCK on the aother.]",
         "PUCK. How now, spirit！Whither wander you?",
         "FAIRY. Over hill, over dale，",
         "Thorough bush, thorough brier，",
         "Over park, over pale，",
         "Thorough food, thorough fre，",
+        "I do wander every where，",
         "Swifter than the moon's sphere；",
         "And I serve the fairy queen，",
         "To dew her orbs upon the green：",
@@ -791,6 +646,7 @@
         "In their gold coats spots you see；",
         "Those be rubies, fairy favours，",
         "In their freckles live their savours：",
+        "I must go seek some dewdrops here，",
         "And hang a pearl in every cowslip's ear.",
         "Farewell, thou lob of spirits：I'll be gone.",
         "Our queen and all her elves come here anon.",
@@ -821,6 +677,7 @@
         "Are not you he?",
         "PUCK. Fairy, thou speakest aright：",
         "I am that merry wanderer of the night.",
+        "I jest to Oberon, and make him smile，",
         "When I a fat and bean-fed horse beguile",
         "Neighing in likeness of a flly foal：",
         "And sometime lurk I in a gossip's bowl，",
@@ -828,20 +685,17 @@
         "And, when she drinks, against her lips I bob，",
         "And on her withered dewlap pour the ale.",
         "The wisest aunt, telling the saddest tale，",
-        "Sometime for three-foot stool mistaketh me；",
-        "Then slip I from her bum, down topples she，",
-        "And‘tailor'cries, and falls into a cough；",
-        "And then the whole quire hold their hips and loff；"
+        "Sometime for three-foot stool mistaketh me；"
       ]
     },
     {
-      "chapter_idx": 4,
+      "chapter_idx": 3,
       "title_zh": "第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
       "title_en": "ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
       "pairs": [
         {
-          "zh": "# 第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
-          "en": "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2."
+          "zh": "第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
+          "en": "ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2."
         },
         {
           "zh": "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
@@ -1061,7 +915,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
+        "第三幕第一场 林中 提泰妮娅熟睡未醒第二场 林中的另一处",
         "昆斯、斯纳格、波顿、弗鲁特、斯诺特、斯塔佛林上。",
         "波顿 咱们都会齐了吗？",
         "昆斯 妙极了，妙极了，这儿真是给咱们练戏用的一块再方便不过的地方。这块草地可以做咱们的戏台，这一丛山楂树便是咱们的后台。咱们可以认真扮演一下，就像当着公爵殿下的面一样。",
@@ -1118,7 +972,7 @@
         "波顿 他们干吗都跑走了呢？这准是他们的恶计，要把咱吓一跳。"
       ],
       "en_paragraphs": [
-        "# ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
+        "ACT 3.SCENE 1.A Wood.TITANIA lying asleep.SCENE 2.",
         "[Enter QUINCE, SNUG, BOTTOM, FLUTE, SNOUT, and STARVELING.]",
         "BOTTOM. Are we all met?",
         "QUINCE. Pat, pat；and here's a marvellous convenient place for our rehearsal.This green plot shall be our stage, this hawthorn-brake our tiring-house；and we will do it in action as we will do it before the duke.",
@@ -1176,13 +1030,13 @@
       ]
     },
     {
-      "chapter_idx": 5,
+      "chapter_idx": 4,
       "title_zh": "第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
       "title_en": "ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
       "pairs": [
         {
-          "zh": "# 第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
-          "en": "# ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,"
+          "zh": "第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+          "en": "ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,"
         },
         {
           "zh": "提泰妮娅及波顿上，众仙随侍；奥布朗潜随其后。",
@@ -1318,91 +1172,91 @@
         },
         {
           "zh": "迫克 仙王，仙王，留心听，",
-          "en": "For she his hairy temples then had rounded"
+          "en": "I did upbraid her and fall out with her；"
         },
         {
           "zh": "我听见云雀歌吟。",
-          "en": "With coronet of fresh and fragrant fowers；"
+          "en": "For she his hairy temples then had rounded"
         },
         {
           "zh": "奥布朗 王后，让我们静静",
-          "en": "And that same dew, which sometime on the buds"
+          "en": "With coronet of fresh and fragrant fowers；"
         },
         {
           "zh": "追随着夜的踪影；",
-          "en": "Was wont to swell like round and orient pearls，"
+          "en": "And that same dew, which sometime on the buds"
         },
         {
           "zh": "我们环绕着地球，",
-          "en": "Stood now within the pretty fowerets'eyes"
+          "en": "Was wont to swell like round and orient pearls，"
         },
         {
           "zh": "快过明月的光流。",
-          "en": "Like tears that did their own disgrace bewail."
+          "en": "Stood now within the pretty fowerets'eyes"
         },
         {
           "zh": "提泰妮娅 夫君，请你在一路",
-          "en": "When I had at my pleasure taunted her，"
+          "en": "Like tears that did their own disgrace bewail."
         },
         {
           "zh": "告诉我一切缘故，",
-          "en": "And she in mild terms begg'd my patience，"
+          "en": "When I had at my pleasure taunted her，"
         },
         {
           "zh": "这些人来自何方，",
-          "en": "Which straight she gave me, and her fairy sent"
+          "en": "And she in mild terms begg'd my patience，"
         },
         {
           "zh": "当我熟睡的时光。（同下。幕内号角声）",
-          "en": "To bear him to my bower in fairy land."
+          "en": "I then did ask of her her changeling child；"
         },
         {
           "zh": "忒修斯、希波吕忒、伊吉斯及侍从等上。",
-          "en": "And now I have the boy, I will undo"
+          "en": "Which straight she gave me, and her fairy sent"
         },
         {
           "zh": "忒修斯 你们中间谁去把猎奴唤来。我们已把五月节的仪式遵行，现在还不过是清晨，我的爱人应当听一听猎犬的音乐。把它们放在西面的山谷里，快去把猎奴唤来。（一侍从下）美丽的王后，让我们到山顶上去，领略着猎犬们的吠叫和山谷中的回声应和在一起的妙乐吧。",
-          "en": "This hateful imperfection of her eyes："
+          "en": "To bear him to my bower in fairy land."
         },
         {
           "zh": "希波吕忒 我曾经同赫拉克勒斯和卡德摩斯一起在克里特林中行猎，25他们用斯巴达的猎犬追赶着巨熊，那种雄壮的吠声我真是第一次听到；除了丛林之外，天空和群山，以及一切附近的区域，似乎混成了一片交互的呐喊。我从来不曾听见过那样谐美的喧声，那样悦耳的雷鸣。",
-          "en": "And, gentle Puck, take this transformed scalp"
+          "en": "And now I have the boy, I will undo"
         },
         {
           "zh": "忒修斯 我的猎犬也是斯巴达种，一样的颊肉下垂，一样的黄沙的毛色；它们的头上垂着两片挥拂晨露的耳朵；它们的膝骨是弯曲的，并且像色萨利26种的公牛一样喉头长着垂肉。它们在追逐时不很迅速，但它们的吠声彼此高下相应，就像钟声那样合调。无论在克里特、斯巴达，或是色萨利，都不曾有过这么一队吠得这样好听的猎犬；你听见了之后便可以自己判断。但是且慢！这些都是什么仙女？",
-          "en": "From off the head of this Athenian swain，"
+          "en": "This hateful imperfection of her eyes："
         },
         {
           "zh": "伊吉斯 殿下，这儿躺着的是我的女儿；这是拉山德；这是狄米特律斯；这是海丽娜，奈达老人的女儿。我不知道他们怎么都在这儿。",
-          "en": "That he, awaking when the other do，"
+          "en": "And, gentle Puck, take this transformed scalp"
         },
         {
           "zh": "忒修斯 他们一定早起守五月节，因为闻知了我们的意旨，所以赶到这儿来参加我们的典礼。但是，伊吉斯，今天不是赫米娅应该决定她的选择的日子吗？",
-          "en": "May all to Athens back again repair，"
+          "en": "From off the head of this Athenian swain，"
         },
         {
           "zh": "伊吉斯 是的，殿下。",
-          "en": "And think no more of this night's accidents"
+          "en": "That he, awaking when the other do，"
         },
         {
           "zh": "忒修斯 去，叫猎奴们吹起号角来惊醒他们。（幕内号角及呐喊声，拉山德、狄米特律斯、赫米娅、海丽娜四人惊醒跳起）早安，朋友们！情人节早已过去了，你们这一班林鸟到现在才配起对来吗？27",
-          "en": "But as the ferce vexation of a dream."
+          "en": "May all to Athens back again repair，"
         },
         {
           "zh": "拉山德 请殿下恕罪！（偕余人并跪下）",
-          "en": "But frst I will release the fairy queen."
+          "en": "And think no more of this night's accidents"
         },
         {
           "zh": "忒修斯 请你们站起来吧。我知道你们两人是对头冤家，怎么会变得这样和气，大家睡在一块儿，没有一点儿猜忌了呢？",
-          "en": "[Touching her eyes with an herb.]"
+          "en": "But as the ferce vexation of a dream."
         },
         {
           "zh": "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——",
-          "en": "Be as thou wast wont to be；"
+          "en": "But frst I will release the fairy queen."
         }
       ],
       "zh_paragraphs": [
-        "# 第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
+        "第四幕第一场 林中 拉山德、狄米特律斯、海丽娜、赫米娅酣睡未醒第二场 雅典 昆斯的家中",
         "提泰妮娅及波顿上，众仙随侍；奥布朗潜随其后。",
         "提泰妮娅 来，坐在这花床上。我要爱抚你可爱的脸颊；我要把麝香玫瑰插在你柔软光滑的头颅上；我要吻你美丽的大耳朵，我的温柔的宝贝！",
         "波顿 豆花呢？",
@@ -1459,7 +1313,7 @@
         "拉山德 殿下，我现在还是糊里糊涂，不知道应当怎样回答您的问话；但是我敢发誓说我真的不知道怎么会在这儿；但是我想——我要说老实话，我现在记起来了，一点儿不错，我是和赫米娅一同到这儿来的；我们想要逃出雅典，避过了雅典法律的峻严，我们便可以——"
       ],
       "en_paragraphs": [
-        "# ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
+        "ACT 4.SCENE 1.A Wood.LYSANDER, DEMETRIUS, HELENA,",
         "[Enter TITANIA and BOTTOM, fairies attending；OBERON behind unseen.]",
         "TITANIA. Come, sit thee down upon this fowery bed，",
         "While I thy amiable cheeks do coy，",
@@ -1493,6 +1347,7 @@
         "Her dotage now I do begin to pity：",
         "For, meeting her of late behind the wood，",
         "Seeking sweet favours for this hateful fool，",
+        "I did upbraid her and fall out with her；",
         "For she his hairy temples then had rounded",
         "With coronet of fresh and fragrant fowers；",
         "And that same dew, which sometime on the buds",
@@ -1501,6 +1356,7 @@
         "Like tears that did their own disgrace bewail.",
         "When I had at my pleasure taunted her，",
         "And she in mild terms begg'd my patience，",
+        "I then did ask of her her changeling child；",
         "Which straight she gave me, and her fairy sent",
         "To bear him to my bower in fairy land.",
         "And now I have the boy, I will undo",
@@ -1511,19 +1367,17 @@
         "May all to Athens back again repair，",
         "And think no more of this night's accidents",
         "But as the ferce vexation of a dream.",
-        "But frst I will release the fairy queen.",
-        "[Touching her eyes with an herb.]",
-        "Be as thou wast wont to be；"
+        "But frst I will release the fairy queen."
       ]
     },
     {
-      "chapter_idx": 6,
+      "chapter_idx": 5,
       "title_zh": "第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
       "title_en": "ACT 5.SCENE 1.Athens.An Apartment in the Palace of",
       "pairs": [
         {
-          "zh": "# 第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
-          "en": "# ACT 5.SCENE 1.Athens.An Apartment in the Palace of"
+          "zh": "第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
+          "en": "ACT 5.SCENE 1.Athens.An Apartment in the Palace of"
         },
         {
           "zh": "忒修斯、希波吕忒、菲劳斯特莱特及大臣侍从等上。",
@@ -1743,7 +1597,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
+        "第五幕第一场 雅典 忒修斯宫廷第二场 同前景",
         "忒修斯、希波吕忒、菲劳斯特莱特及大臣侍从等上。",
         "希波吕忒 忒修斯，这些恋人们所说的话真是奇怪得很。",
         "忒修斯 奇怪得不像是真实的。我永不相信这种古怪的传说和神仙的游戏。情人们和疯子们都富于纷乱的思想和成形的幻觉，他们所理会到的永远不是冷静的理智所能充分了解的。疯子、情人和诗人，都是空想的产儿：疯子眼中所见的鬼，多过于广大的地狱所能容纳的；情人，同样是那么疯狂，能从埃及人的黑脸上看见海伦28的美貌；诗人的眼睛在神奇的狂放的一转中，便能从天上看到地下，从地下看到天上。想象会把不知名的事物用一种方式呈现出来，诗人的笔再使它们具有如实的形象，空虚的无物也会有了居处和名字。强烈的想象往往具有这种本领，只要一领略到一些快乐，就会相信那种快乐的背后有一个赐予的人；夜间一转到恐惧的念头，一株灌木一下子便会变成一头熊。",
@@ -1800,7 +1654,7 @@
         "咱担心咱的提斯柏要失约啦！"
       ],
       "en_paragraphs": [
-        "# ACT 5.SCENE 1.Athens.An Apartment in the Palace of",
+        "ACT 5.SCENE 1.Athens.An Apartment in the Palace of",
         "[Enter THESEUS, HIPPOLYTA, PHILOSTRATE, Lords，",
         "and Attendants.]",
         "HIPPOLYTA.'Tis strange, my Theseus, that these lovers speak of.",

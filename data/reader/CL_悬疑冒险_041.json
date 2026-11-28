@@ -4,7 +4,7 @@
   "title_en": "Confronting Nature",
   "category": "悬疑冒险经典",
   "author": "杰克·伦敦（美）&nbsp;&nbsp;著",
-  "total_chapters": 3,
+  "total_chapters": 4,
   "chapters": [
     {
       "chapter_idx": 1,
@@ -12,147 +12,374 @@
       "title_en": "Part 1: The Beginning",
       "pairs": [
         {
-          "zh": "“说起熊——”",
-          "en": "“'Jest watch me scare him, ' I says to myself, and I stayed out of sight in the trees."
+          "zh": "克莱·迪尔汉姆出了帐篷打算去弄一雪橇柴火，他预计半小时内就能回来。他也是这么跟斯旺森说的，当时斯旺森正在做晚饭。斯旺森和他分属于不同的小组，两个小组都位于斯图尔特河边上，彼此相隔二十英里远；但由于要沿着育空河向下去道森取邮件，两人在旅途中结成了旅伴。",
+          "en": "When Clay Dilham left the tent to get a sled-load of fire-wood, he expected to be back in half an hour. So he told Swanson, who was cooking the dinner. Swanson and he belonged to different outfits, located about twenty miles apart on the Stuart River; but they had become traveling partners on a trip down the Yukon to Dawson to get the mail."
         },
         {
-          "zh": "克朗代克的国王顿了一下，若有所思，旅馆门廊里的人们急忙把椅子拉近了些。",
-          "en": "\"Well, I waited till he was about a hundred feet off, then out I runs into the open."
+          "zh": "当克莱说自己半小时内就能回来时，斯旺森笑了。斯旺森说的话合情合理：离道森这么近的地方可找不着好的干柴火；就算那里原来有什么柴火，也早就被收集起来了；而且如果谁能出去捡到一雪橇的柴火并在克莱预计的时间内返回，柴火就不会卖四十美元一捆了。",
+          "en": "Swanson had laughed when Clay said he would be back in half an hour. It stood to reason, Swanson said, that good, dry fire-wood could not be found so close to Dawson; that whatever fire-wood there was originally had long since been gathered in; that fire-wood would not be selling at forty dollars a cord if any man could go out and get a sled-load and be back in the time Clay expected to make it."
         },
         {
-          "zh": "“说起熊，”他接着说道，“现在北方有各种各样的熊。比如，就在这小小的佩利河上，到了夏天，它们密密麻麻地来到河边，捕食河里的大麻哈鱼。在距离此地一天行程的范围内，你看不见一个印第安人或者白人敢靠近。而兰帕特山上有一种奇特的熊，叫‘山坡灰熊’。它之所以被叫做山坡灰熊，是因为自灭世洪水以来，它就在山坡上游走，后腿比前腿长一倍。它要是恼了，跑得比长耳大野兔还快。可怕吧？它逮住过你吗？上帝保佑，希望没有。你只需要沿着另一条路绕着山坡向下跑就行了。你瞧，这样就使熊先生突然成了长腿在上、短腿在下了。没错，它是个强大而又奇怪的家伙，但这不是我开头想说的。",
-          "en": "“'Oof! oof!' I hollered at him, expectin' to see him turn tail like chain lightning."
+          "zh": "克莱跳上雪橇，赶着狗队驶上了河面上的雪道，这回该轮到他笑了。因为，就在前一天从锡沃斯村落回来的路上，他注意到了一棵枯死的小松树，松树长在很偏僻的地方，那些没他眼尖的人都没能发现。他的眼睛既有年轻人的活力又很敏锐，因为他十七岁生日才刚刚过去。",
+          "en": "Then it was Clay's turn to laugh as he sprang on the sled and mushed the dogs onto the river-trail. For, coming up from the Siwash village the previous day, he had noticed a small dead pine in an out-of-the-way place which had defied discovery by eyes less sharp than his. And his eyes were both young and sharp, for his seventeenth birthday was just cleared."
         },
         {
-          "zh": "“在育空河还有一种熊，腿倒是正常的。这种熊叫光脸灰熊，又大又厉害。只有愚蠢的白人才想着要猎杀它。印第安人可理智多了。但关于光脸熊，有一点你得记住：它绝不会给活物让路。要是你看见它过来了，要是你还疼惜自己的皮肉，你就得给它让路。不然的话，你肯定就有麻烦了。就算是在路上碰见耶和华本人，光脸熊也不会让一英寸。哦，它是个自私的家伙，相信我的话。可我不得不知道这些。来村子之前，我对熊一无所知，只是在孩童时代见过一大群黄褐色的动物，还有那种小的黑色的动物。那些动物倒没什么可怕的。",
-          "en": "\"Turn tail? He jest throwed up his head for one good look and came a comin'."
+          "zh": "雪橇在冰上跑得快，十分钟就能将他带到那个地方，估摸着爬到松树那儿得要十分钟，返回用十分钟，这让他确信斯旺森不用等着他吃饭。",
+          "en": "A swift ten minutes over the ice brought him to the place, and figuring ten minutes to get the tree and ten minutes to return made him certain that Swanson's dinner would not wait."
         },
         {
-          "zh": "“我们在申请的土地上安定下来后，我上山去找一块合适的桦木做斧头柄。可是找块合适的很不容易，我就一直找，找了快两个钟头。你看，我急于想找到一块，因为我正朝福克斯走去，在那儿我可以管老乔·吉借块木头。动身时，我往口袋里装了两块酵头饼干，还有一些肥腊肉，我怕自己会饿。告诉你，我没把它们吃完就到了午餐时间，这些刚好派上用场。",
-          "en": "“'Oof! oof!' I hollered, louder'n ever. But he jest came a comin’."
+          "zh": "就在道森的南面，耸立着从育空地区拔地而起的巍峨的鹿皮山，早在克朗代克出名之前，施沃特卡中尉起就这么叫它了。这座山沿河的一侧被水冲刷得山石陡峭，并形成了溪谷和狭长的三角地带；克莱就是在其中的一个溪谷或是三角洲上看见了那棵树。",
+          "en": "Just below Dawson, and rising out of the Yukon itself, towered the great Moosehide Mountain, so named by Lieutenant Schwatka long ere the Klondike became famous. On the river side the mountain was scarred and gullied and gored; and it was up one of these gores or gullies that Clay had seen the tree."
         },
         {
-          "zh": "“不久以后，我偶然发现了一个再合适不过的小桦木苗，就长在一丛加拿大短叶松当中。我正要抡起斧头去砍时，恰巧看了一眼山下。一只大熊正往山上爬呢，它四脚着地，大摇大摆，直冲我的方向过来了。那是一只光脸熊，可那时候我对这种熊一点也不了解。",
-          "en": "“'Consarn you!' I says to myself, gettin' mad. 'I'll make you jump the trail. ’"
+          "zh": "他勒住身下的狗队，停在了河流的冰面上；他朝上看了看，找了一会儿后就再次发现了那棵树。松树已经枯死，它那经受风雨侵蚀所形成的灰色同岩石的灰色混杂在一起，以至于上千个人路过这里都没能够注意到它。扎根于岩缝之中，这棵树渐渐长大，然后吸尽了土壤的那点儿养分，最后死掉了。树下就是陡坡峭壁，有一百英尺高，下面就是河。要做的就是抡起斧子往干枯的树干上砍上十几下，树就会摔到冰面上，很有可能还会碎成几段，这倒是省了事。克莱信心十足地把路程限定为半小时，其实他早就盘算好了这一点。",
+          "en": "Halting his dogs beneath, on the river ice, he looked up, and after some searching rediscovered it. Being dead, its weather-beaten gray so blended with the gray of rock that a thousand men could pass by and never notice it. Taking root in a cranny, it had grown up, exhausted its bit of soil, and perished. Beneath it the wall fell sheer away for a hundred feet to the river. All one had to do was to sink an ax into the dry trunk a dozen times and it would fall to the ice, and most probably smash conveniently to pieces. This Clay had figured on when confidently limiting the trip to half an hour."
         },
         {
-          "zh": "“‘看我吓吓它。’我心想。于是我躲到了树林里。",
-          "en": "\"So I grabs my hat, and wavin' and hollerin' starts down the trail to meet him. A big sugar pine had gone down in a windfall and lay about breast high. I stops jest behind it, old bald-face comin' all the time. It was jest then that fear came to me. I yelled like a Comanche Indian as he raised up to come over the log, and fired my hat full in his face. Then I lit out."
+          "zh": "在尝试攀爬之前，他彻底地研究了一下这个悬崖。在他看来，绕着山往上爬虽然路途最远，却也是抵达松树所在地的最快方法。沿着几乎垂直的陡坡爬上二十英尺，他就能到达坡面倾斜更为缓和的地方。在这个坡面上沿之字形路线爬上长长一段，然后再往回爬，他就能到达松树那儿了。",
+          "en": "He studied the cliff thoroughly before attempting it. So far as he was concerned, the longest way round was the shortest way to the tree. Twenty feet of nearly perpendicular climbing would bring him to where a slide sloped more gently in. By making a long zigzag across the face of this slide and back again, he would arrive at the pine."
         },
         {
-          "zh": "“一直等它爬出大约一百英尺远，我才跑到空地上。",
-          "en": "\"Say! I rounded the end of that log and put down the hill at a two-twenty clip, old bald-face reachin' for me at every jump. At the bottom was a broad, open flat, quarter of a mile to timber and full of nigger-heads. I knew if ever I slipped I was a goner, but I hit only the high places till you couldn't a-seen my trail for smoke. And the old devil snortin' along hot after me. Midway across, he reached for me, jest strikin' the heel of my moccasin with his claw. Tell you I was doin' some tall thinkin' jest then. I knew he had the wind of me and I could never make the brush, so I pulled my little lunch out of my pocket and dropped it on the fly."
+          "zh": "他把斧子系在肩上，这样就不会妨碍到他的行动；他抓着碎岩石往上爬，手脚并用像只猫似的，直到爬完了二十英尺，他才能在坡沿上歇口气。",
+          "en": "Fastening his ax across his shoulders so that it would not interfere with his movements, he clawed up the broken rock, hand and foot, like a cat, till the twenty feet were cleared, and he could draw breath on the edge of the slide."
         },
         {
-          "zh": "“‘嗷！嗷！’我对着它大叫，以为它会像链状闪电似的跑掉呢。",
-          "en": "\"Never looked back till I hit the timber, and then he was mouthing the biscuits in a way which wasn't nice to see, considerin' how close he'd been to me. I never slacked up. No, sir! Jest kept hittin' the trail for all there was in me. But jest as I came around a bend, heelin' it right lively I tell you, what'd I see in middle of the trail before me, and comin' my way, but another bald-face!"
+          "zh": "坡很陡，积雪覆盖的坡面还很滑。而且，他那海象皮鞋底的平跟软靴因在雪地里走得太多，已被磨得很光滑了；刚迈出第二步，他就意识到自己要靠它们来攀紧坡面几乎是不可能的。在那个地方只要一打滑，他就会从二十英尺高的坡沿上冲下来，跌落到冰面上。再走一百英尺，脚一滑就意味着从五十英尺高的地方摔下去。",
+          "en": "The slide was steep and its snow-covered surface slippery. Further, the heel-less, walrus-hide soles of his muclucs were polished by much ice travel, and by his second step he realized how little he could depend upon them for clinging purposes. A slip at that point meant a plunge over the edge and a twenty-foot fall to the ice. A hundred feet farther along, and a slip would mean a fifty-foot fall."
         },
         {
-          "zh": "“跑掉？它一抬头，看好了就朝我冲来了。",
-          "en": "“'Whoof!' he says when he spotted me, and he came a-runnin."
+          "zh": "他将戴着连指手套的手插进雪里，抓住地面让自己稳固些，接着又继续往上爬。但他不得不爬得十分小心，所以爬完第一段之字形路就花掉了他五分钟。然后，当他横穿坡面转而向松树那边爬回时，他又遇到了新的麻烦。斜坡陡了许多，所以没什么积雪，而那层薄薄的雪下盖着的是去年的枯草，又长又干枯，平贴着地面。",
+          "en": "He thrust his mittened hand through the snow to the earth to steady himself, and went on. But he was forced to exercise such care that the first zigzag consumed five minutes. Then, returning across the face of the slide toward the pine, he met with a new difficulty. The slope steepened considerably, so that little snow collected, while bent flat beneath this thin covering were long, dry last-year's grasses."
         },
         {
-          "zh": "“‘嗷！嗷！’我叫的声音更大了。可它还是冲过来了。",
-          "en": "\"Instanter I was about and hittin' the back trail twice as fast as I'd come. The way this one was puffin' after me, I'd clean forgot all about the other bald-face. First thing I knew I seen him mosying along kind of easy, wonderin' most likely what had become of me, and if I tasted as good as my lunch. Say! when he seen me he looked real pleased. And then he came a-jumpin' for me."
+          "zh": "这样形成的坡面和他的海豹靴一样滑，两者的表面挨上的时候，他的脚踩飞了，脸朝下摔了下去。他一路往下滑，疯狂地想要抓着些什么让自己停下来。",
+          "en": "The surface they presented was glassy as that of his muclucs, and when both surfaces came together his feet shot out and he fell on his face, sliding downward, and convulsively clutching for something to stay himself."
         },
         {
-          "zh": "“‘你自己找的！’我恼怒地想道，‘我会叫你滚到山涧里。’",
-          "en": "“'Whoof!' he says."
+          "zh": "最终他成功地停了下来，尽管他静静地躺了好几分钟后才回过神来。要不是天气已经冷到了零下三十度，他早就已经把海豹靴脱掉直接踩着袜子朝松树扑过去了；只是在这样的温度下，脚很快就会冻僵的。于是他接着爬，在历经了十分钟铤而走险的攀爬之后，他成功来到了一块安全又牢固的岩石上，松树就长在那里。",
+          "en": "This he succeeded in doing, though he lay quiet for a couple of minutes to get back his nerve. He would have taken off his muclucs and gone at it in his socks, only the cold was thirty below zero, and at such temperature his feet would quickly freeze. So he went on, and after ten minutes of risky work made the safe and solid rock where stood the pine."
         },
         {
-          "zh": "“于是我抓起帽子，一边挥舞着帽子，一边呼喊着，顺着小路迎了上去。一大棵兰伯氏松被风刮倒了，大约齐胸高，就拦在路上。我在树后边停了下来，但老光脸熊还是直冲了过来。那时我才觉得害怕。它站起来想越过树干，我像科曼切族印第安人那样呼喊着，一把把帽子扔到它脸上。紧接着我撒腿就跑。",
-          "en": "“'Whoof !' says the one behind me."
+          "zh": "他才挥了几斧头，松树就被砍倒了，掉进了峡谷。他在坡沿上瞥见受惊的狗群，纵情大笑起来。那些狗正要逃跑时，他冲着它们高喊了一声，以示抚慰，于是狗又安心了。",
+          "en": "A few strokes of the ax felled it into the chasm, and peeping over the edge, he indulged in a laugh at the startled dogs. They were on the verge of bolting when he called aloud to them, soothingly, and they were reassured."
         },
         {
-          "zh": "“哎呀！我绕过树就往山下跑，跑得像220码竞速一样快，老光脸熊还是步步紧跟。山下是块宽敞开阔的平地，距离树林四分之一英里，地上满是黑礁砾。我知道我要是脚一滑就完了，可我只到了山顶，然后就消失在了烟雾中。这只恶魔一样的老光脸熊喘着粗气，愤怒地紧追着我。它半路伸出爪子抓我，正抓到我软帮鹿皮鞋的后跟。告诉你，我那时候脑子可不慢。我知道它占了上风，我绝不可能获胜，所以我从口袋里掏出不多的午餐，扔到了空中。",
-          "en": "\"Bang I goes, slap off the trail sideways, a-plungin' and a-clawin through the brush like a wild man. By this time I was clean crazed; thought the whole country was full of bald-faces. Next thing I knows—whop, I comes up against something in a tangle of wild blackberry bushes. Then that something hits me a slap and closes in on me. Another bald-face! And then and there I knew I was gone for sure. But I made up to die game, and of all the rampin' and roarin' and rippin' and tearin' you ever see, that was the worst."
+          "zh": "接着他转过身往回走。他知道下去比上来更危险，不过直到他打滑了六七次，回回又奇迹般地把自己救了回来，他才意识到这究竟有多危险。他一次次地冒险在斜坡上移动，又一次次地碰到草地阻滞不前。",
+          "en": "Then he turned about for the back trip. Going down, he knew, was even more dangerous than coming up, but how dangerous he did not realize till he had slipped half a dozen times, and each time saved himself by what appeared to him a miracle. Time and again he ventured upon the slide, and time and again he was balked when he came to the grasses."
         },
         {
-          "zh": "“我一直跑到树林里才回头去看，那时它正嚼着饼干，样子不太雅观。大家想想它离我有多么近。我没松一口气。真的没有，诸位！我只是一个劲地跑，这是我唯一想的事。但我刚来到转弯处，告诉你，我真的刚转了弯就看见，眼前路中间，朝着我的方向，又来了一只光脸熊！",
-          "en": "“'My God! O, my wife!' it says. And I looked and it was a man I was hammering into kingdom come."
+          "zh": "他坐了下来，看着这个被冰雪覆盖的危险斜坡。显然，他要毫发无伤地下去简直不可能；可是他也不愿到了下面时和松树一样摔得粉碎。",
+          "en": "He sat down and looked at the treacherous snow-covered slope. It was manifestly impossible for him to make it with a whole body, and he did not wish to arrive at the bottom shattered like the pine-tree."
         },
         {
-          "zh": "“‘嗷！’它看到我，大吼一声，接着就冲了过来。",
-          "en": "“'Thought you was a bear,' says I."
+          "zh": "然而，就在他这样一动不动地坐着的时候，严寒偷偷向他袭来；身体骤然打了个寒战，提醒他不能再拖延了。他必须做点什么以保持血液的循环。要是不能直接往下到达底部，他就只好先往上爬再下去了。这是一个非常艰巨的任务，可这也是摆脱困境的唯一办法。",
+          "en": "But while he sat inactive the frost was stealing in on him, and the quick chilling of his body warned him that he could not delay. He must be doing something to keep his blood circulating. If he could not get down by going down, there only remained to him to get down by going up. It was a Herculean task, but it was the only way out of the predicament."
         },
         {
-          "zh": "“我立马往回跑，跑得比来的时候还要快一倍。这只光脸熊喘着气，在后面追我，这样子让我完全忘了还有另一只。我知道的第一件事是，我看到它似乎在悠闲地散步，很可能在想我是怎么了，我是不是和我的午饭一样好吃。哎呀！它看到我时，看起来真高兴。接着它就向我冲了过来。",
-          "en": "\"He kind of caught his breath and looked at me. Then he says, 'Same here.'"
+          "zh": "从他所处的地方看去，他无法看到悬崖的顶部，但他推断斜坡所处的溪谷应该越靠近顶部越向内。从他能观察到的那一点点来看，溪谷呈现出这样一种趋势；他还注意到，斜坡往上延伸了有好几百英尺长，顶端的岩石碎得很厉害，更有利于攀爬。坡面上到处都是从雪里凸出来的一块块小碎石，相互间隔得距离较宽，这能给他的攀爬带来足够的稳定性，令他很受鼓舞。",
+          "en": "From where he was he could not see the top of the cliff, but he reasoned that the gully in which lay the slide must give inward more and more as it approached the top. From what little he could see, the gully displayed this tendency; and he noticed, also, that the slide extended for many hundreds of feet upward, and that where it ended the rock was well broken up and favorable for climbing. Here and there, at several wide intervals, small masses of rock projected through the snow of the slide itself, giving sufficient stability to the enterprise to encourage him."
         },
         {
-          "zh": "“‘嗷！’它嚎叫着。",
-          "en": "\"Seemed as though he'd been chased by a bald-face, too, and had hid in the blackberries. So that's how we mistook each other."
+          "zh": "所以，他没有沿着之字向下走，而是另辟蹊径，沿着三十度的坡面曲折地往上爬。草地给他带来了不少麻烦，让他不禁渴望一双鹿皮鞣制的软帮鞋；穿上那个，他的脚就能像第二双手一样抓紧坡面了。",
+          "en": "So, instead of taking the zigzag which led downward, he made a new one leading upward and crossing the slide at an angle of thirty degrees. The grasses gave him much trouble, and made him long for soft-tanned moosehide moccasins which could make his feet cling like a second pair of hands."
         },
         {
-          "zh": "“‘嗷！’我身后的那只也嚎叫着。",
-          "en": "\"But by that time the racket on the trail was something terrible, and we didn't wait to explain matters. That afternoon we got Joe Gee and some rifles and came back loaded for bear. Mebbe you won't believe me, but when we got to the spot, there was the two bald-faces lyin' dead. You see, when I jumped out, they came together, and each refused to give trail to the other. So they fought it out."
+          "zh": "可不久他就发现，戴着连指手套将手插进雪里去抓草根，不太可靠，也不安全。手套太厚了，他怕抓不牢，所以就把它们脱掉了。可这又给他带来了新的麻烦。当他抓住一把草根时，雪一挨上他温暖赤裸的手就融化了，所以他的双手和羊毛衫袖口都开始滴水。这让严寒迅速地侵袭过来，他的手指冻麻了，使不上一点劲。",
+          "en": "He soon found that thrusting his mittened hands through the snow and clutching the grass-roots was uncertain and unsafe. His mittens were too thick for him to be sure of his grip, so he took them off. But this brought with it new trouble. When he held on to a bunch of roots the snow, coming in contact with his bare warm hand, was melted, so that his hands and the wristbands of his woolen shirt were dripping with water. This the frost was quick to attack, and his fingers were numbed and made worthless."
         },
         {
-          "zh": "“我一下子跳到路边，藏在灌木丛里，四肢着地，就像个野人那样。那时我完全疯了，以为整个村子都是光脸熊。我知道的第二件事是——我在野生黑莓丛里突然撞到了什么东西。那个东西扇了我一巴掌，接着就向我靠近。又一只光脸熊！当时当地，我断定自己肯定完了。可我下定决心拼到底，最糟糕的不过就是，你会看到熊暴跳着、嚎叫着把我扯了。",
-          "en": "\"Talkin' of bear. As I was sayin’—”"
+          "zh": "于是，他不得不寻找一个好的落脚地，能让他在没有支撑的情况下站直了，这样他就可以戴上手套，并不断拍打身体两侧直到暖和起来。",
+          "en": "Then he was forced to seek good footing where he could stand erect unsupported, to put on his mittens, and to thrash his hands against his sides until the heat came back into them."
         },
         {
-          "zh": "“‘我的上帝！哦，天哪！’那个东西说道。我一看，原来我撞上的是个人，天国啊。",
-          "en": "At the Rainbow's End"
+          "zh": "手指头越来越麻木，他的前进也因此慢了下来；但这段之字形的路终于到了尽头，斜坡的侧面是陡峭的岩石石壁，于是他掉转头再一次往上爬。随着他越爬越高，他发现这是个楔形坡，凸出来的岩壁越靠近坡顶就捏缩得越紧。每往上一步，溪谷的深度就有所增加，仿佛张着大口正等着他。",
+          "en": "This constant numbing of his fingers made his progress very slow; but the zigzag came to an end, finally, where the side of the slide was buttressed by perpendicular rock, and he turned back and upward again. As he climbed higher and higher, he found that the slide was wedge-shaped, its rocky buttresses pinching it away as it neared its upper end. Each step increased the depth which seemed to yawn for him."
         },
         {
-          "zh": "“‘我还以为你是熊呢。’我对他说。",
-          "en": "It was for two reasons that Montana Kid discarded his \"chaps\" and Mexican spurs, and shook the dust of the Idaho ranges from his feet. In the first place, the encroachments of a steady, sober, and sternly moral civilization had destroyed the primeval status of the western cattle ranges, and refined society turned the cold eye of disfavor upon him and his ilk. In the second place, in one of its cyclopean moments the race had arisen and shoved back its frontier several thousand miles. Thus, with unconscious foresight, did mature society make room for its adolescent members. True, the new territory was mostly barren; but its several hundred thousand square miles of frigidity at least gave breathing space to those who else would have suffocated at home."
+          "zh": "一边用手拍打着身体两侧，他一边转过身，向下看了一眼那又长又滑的山坡，心里盘算着要是脚下一滑，他就会以高速列车的速度飞起来，直到最后一头栽进育空河的冰床里。",
+          "en": "While beating his hands against his sides he turned and looked down the long slippery slope, and figured, in case he slipped, that he would be flying with the speed of an express-train ere he took the final plunge into the icy bed of the Yukon."
         },
         {
-          "zh": "“他稍稍喘了一口气，看看我。然后他说道：‘我也以为你是熊呢。’",
-          "en": "Montana Kid was such a one. Heading for the sea-coast, with a haste several sheriff's posses might possibly have explained, and with more nerve than coin of the realm, he succeeded in shipping from a Puget Sound port, and managed to survive the contingent miseries of steerage sea-sickness and steerage grub. He was rather sallow and drawn, but still his own indomitable self, when he landed on the Dyea beach one day in the spring of the year. Between the cost of dogs, grub, and outfits, and the customs exactions of the two clashing governments, it speedily penetrated to his understanding that the Northland was anything save a poor man's Mecca. So he cast about him in search of quick harvests. Between the beach and the passes were scattered many thousands of passionate pilgrims. These pilgrims Montana Kid proceeded to farm. At first he dealt faro in a pine-board gambling shack; but disagreeable necessity forced him to drop a sudden period into a man's life, and to move on up trail. Then he effected a corner in horseshoe nails, and they circulated at par with legal tender, four to the dollar, till an unexpected consignment of a hundred barrels or so broke the market and forced him to disgorge his stock at a loss. After that he located at Sheep Camp, organized the professional packers, and jumped the freight ten cents a pound in a single day. In token of their gratitude, the packers patronized his faro and roulette layouts and were mulcted cheerfully of their earnings. But his commercialism was of too lusty a growth to be long endured; so they rushed him one night, burned his shanty, divided the bank, and headed him up the trail with empty pockets."
+          "zh": "他爬过了第一块露出地表的岩石，然后是第二块，一个小时过后他发现自己站在了第三块岩石上，比河面高出了足足五百英尺。而这里距离山顶还有近两百英尺，可是坡的斜度还在逐渐增加。",
+          "en": "He passed the first outcropping rock, and the second, and at the end of an hour found himself above the third and fully five hundred feet above the river. And here, with the end nearly two hundred feet above him, the pitch of the slide was increasing."
         },
         {
-          "zh": "“看来他也被一只光脸熊追赶，躲在黑莓丛中。我们就这样误会了彼此。",
-          "en": "Ill-luck was his running mate. He engaged with responsible parties to run whisky across the line by way of precarious and unknown trails, lost his Indian guides, and had the very first outfit confiscated by the Mounted Police. Numerous other misfortunes tended to make him bitter of heart and wanton of action, and he celebrated his arrival at Lake Bennett by terrorizing the camp for twenty straight hours. Then a miners' meeting took him in hand, and commanded him to make himself scarce. He had a wholesome respect for such assemblages, and he obeyed in such haste that he inadvertently removed himself at the tail-end of another man's dog team. This was equivalent to horse-stealing in a more mellow clime, so he hit only the high places across Bennett and down Tagish, and made his first camp a full hundred miles to the north."
+          "zh": "每一步都变得更加困难艰险，因为之前的卖力，加之还没吃斯旺森做的饭，他感到有些眩晕。他打了三四次趔趄，然后又稳住了；但由于已经累得筋疲力尽，再加上长时间的紧张，他越来越粗心大意。他想要继续爬快些，但赶得太急结果两脚都打滑了，脚下一松，他从坡上跌了下去。",
+          "en": "Each step became more difficult and perilous, and he was faint from exertion and from lack of Swanson's dinner. Three or four times he slipped slightly and recovered himself; but, growing careless from exhaustion and the long tension on his nerves, he tried to continue with too great haste, and was rewarded by a double slip of each foot, which tore loose and started him down the slope."
         },
         {
-          "zh": "“可那时路上喧闹得厉害，我们没时间解释刚才发生的事情。当天下午我们就和乔·吉一块儿，带着几只来复枪，做好了充分准备回去杀熊。也许你不会相信，可当我们回到那里时，那两只光脸熊都躺在地上死了。你知道，我跳到路边后，它们就碰到了一起，谁也不肯给谁让路。于是它们就打算决一雌雄。",
-          "en": "Now it happened that the break of spring was at hand, and many of the principal citizens of Dawson were travelling south on the last ice. These he met and talked with, noted their names and possessions, and passed on. He had a good memory, also a fair imagination; nor was veracity one of his virtues."
+          "zh": "由于坡太陡，上面几乎没有什么积雪；但就是这点儿雪也都被他的身子卷了起来，于是他变成了一场小型雪崩的核心。他用双手拼了命地去抓，可是没什么能抓住的东西，于是他继续往下滑，越滑越快。",
+          "en": "On account of the steepness there was little snow; but what little there was, was displaced by his body, so that he became the nucleus of a young avalanche. He clawed desperately with his hands, but there was little to cling to, and he sped downward faster and faster."
         },
         {
-          "zh": "“说起熊，正像我说的那样——”",
-          "en": "Dawson, always eager for news, beheld Montana Kid's sled heading down the Yukon, and went out on the ice to meet him. No, he hadn't any newspapers; didn't know whether Durrant was hanged yet, nor who had won the Thanksgiving game; hadn't heard whether the United States and Spain had gone to fighting; didn't know who Dreyfus was; but O'Brien? Hadn't they heard? O'Brien, why, he was drowned in the White Horse; Sitka Charley the only one of the party who escaped. Joe Ladue? Both legs frozen and amputated at the Five Fingers. And Jack Dalton? Blown up on the \"Sea Lion\" with all hands. And Bettles? Wrecked on the \"Carthagina,\" in Seymour Narrows,—twenty survivors out of three hundred. And Swiftwater Bill? Gone through the rotten ice of Lake LeBarge with six female members of the opera troupe he was convoying. Governor Walsh? Lost with all hands and eight sleds on the Thirty Mile. Devereaux? Who was Devereaux? Oh, the courier! Shot by Indians on Lake Marsh."
+          "zh": "第一块和第二块露出地面的岩石就在他的下面，可他知道第一块岩石和他不在一条直线上，于是他把希望压在了第二块上面。然而，第一块岩石刚好就在路上绊到了他的一只脚，让他转了几个圈，接着背着地、头朝下地往下滑。",
+          "en": "The first and second outcroppings were below him, but he knew that the first was almost out of line, and pinned his hope on the second. Yet the first was just enough in line to catch one of his feet and to whirl him over and head downward on his back."
         },
         {
-          "zh": "彩虹的尽头",
-          "en": "So it went. The word was passed along. Men shouldered in to ask after friends and partners, and in turn were shouldered out, too stunned for blasphemy. By the time Montana Kid gained the bank he was surrounded by several hundred fur-clad miners. When he passed the Barracks he was the centre of a procession. At the Opera House he was the nucleus of an excited mob, each member struggling for a chance to ask after some absent comrade. On every side he was being invited to drink. Never before had the Klondike thus opened its arms to a che-cha-qua. All Dawson was humming. Such a series of catastrophes had never occurred in its history. Every man of note who had gone south in the spring had been wiped out. The cabins vomited forth their occupants. Wild-eyed men hurried down from the creeks and gulches to seek out this man who had told a tale of such disaster. The Russian half-breed wife of Bettles sought the fireplace, inconsolable, and rocked back and forth, and ever and anon flung white wood-ashes upon her raven hair. The flag at the Barracks flopped dismally at half-mast. Dawson mourned its dead."
+          "zh": "这一下本身就摔得很重，细细的雪在他身上裹成了一团云雾，令他辨不清方向，很是恼火；可他当时思维敏捷清晰，他知道要是脑袋撞到第二块露出地面的岩石后果会是怎样。他让自己翻过来用肚子着地，将双手猛地伸向一侧，狠狠地压在飞速滑过的坡面上。",
+          "en": "The shock of this was severe in itself, and the fine snow enveloped him in a blinding, maddening cloud; but he was thinking quickly and clearly of what would happen if he brought up head first against the second outcropping. He twisted himself over on his stomach, thrust both hands out to one side, and pressed them heavily against the flying surface."
         },
         {
-          "zh": "一",
-          "en": "Why Montana Kid did this thing no man may know. Nor beyond the fact that the truth was not in him, can explanation be hazarded. But for five whole days he plunged the land in wailing and sorrow, and for five whole days he was the only man in the Klondike. The country gave him its best of bed and board. The saloons granted him the freedom of their bars. Men sought him continuously. The high officials bowed down to him for further information, and he was feasted at the Barracks by Constantine and his brother officers. And then, one day, Devereaux, the government courier, halted his tired dogs before the gold commissioner's office. Dead? Who said so? Give him a moose steak and he'd show them how dead he was. Why, Governor Walsh was in camp on the Little Salmon, and O'Brien coming in on the first water. Dead? Give him a moose steak and he'd show them."
+          "zh": "这个动作起到了制动的作用，同时将他的头和肩膀拉向了一边。他保持着这个姿势反复翻滚了几次，然后，他找准时机猛地一拉身子，使得身体在接下来滑落的过程中成为一个圆形。",
+          "en": "This had the effect of a brake, drawing his head and shoulders to the side. In this position he rolled over and over a couple of times, and then, with a quick jerk at the right moment, he got his body the rest of the way round."
         },
         {
-          "zh": "蒙塔纳·基德丢弃了他的“皮护腿套裤”和墨西哥马刺，抖掉了脚上的爱达荷山地的尘土，他这样做有两个原因。首先，稳固、冷静、严肃的道德文明的入侵摧毁了西方养牛场的原始状态，上流社会开始对他这种人冷眼相待。其次，其所在的种族在某一伟大的时刻已经奋起，并将其边境地区向后推进了数千英里。因此，伴随着无意识的远见，成熟的社会为年轻的成员们让出了空间。的确，新的领地几乎全部是荒芜的。但是这数十万平方英里寒冷的地域至少给那些在家乡感到窒息的人们提供了喘息的空间。",
-          "en": "And forthwith Dawson hummed. The Barracks' flag rose to the masthead, and Bettles' wife washed herself and put on clean raiment. The community subtly signified its desire that Montana Kid obliterate himself from the landscape. And Montana Kid obliterated; as usual, at the tail-end of some one else's dog team. Dawson rejoiced when he headed down the Yukon, and wished him godspeed to the ultimate destination of the case-hardened sinner. After that the owner of the dogs bestirred himself, made complaint to Constantine, and from him received the loan of a policeman."
+          "zh": "然后，就在他的脚刚撞上那露出的岩石的下一刻，他的双腿弯曲了起来，时间刚刚好。因为停得突然，肚子里都挤出了一股风来。",
+          "en": "And none too soon, for the next moment his feet drove into the outcropping, his legs doubled up, and the wind was driven from his stomach with the abruptness of the stop."
         },
         {
-          "zh": "蒙塔纳·基德就是这样的人。他前往海岸，其急迫程度可能只有治安官手下的几个人可以解释。他虽钱不多，却很有勇气，成功地从普吉特海湾的一个港口乘船出发，设法从统舱内晕船和食物造成的意外苦难中存活了下来。在这年春季的一天，当他登上戴依海滩时，他的脸色相当灰黄、憔悴，但他仍然是那个不服输的自己。在狗、食物、装备的花费和两个互相对立的政府的海关苛税之间，他很快认识到，北方地区不是穷人的圣地。所以他到处寻找快速的收成。在海滩和关口之间分散着成千上万狂热的朝圣者。蒙塔纳·基德来到这些朝圣者中播种。开始时，他在一个用松木板搭的赌博小屋中发法罗牌。但讨厌的是，他情非得已突然给一个人的生命画上了句号，不得不沿着小路继续前行。之后他垄断了马掌钉市场，马掌钉按照法定货币的票面价值销售——四个法定货币为一美元。但一桩突如其来的、约一百个桶的委托买卖打破了行情，他迫不得已亏本卖出自己储备的马掌钉。那以后，他定居在希普·坎普，组织了一些专业的行李搬运工，一天之内就使运费猛升到了运一磅十美分。搬运工们为了表示对他的感激之情，时常玩他摆出的法罗牌戏和轮盘赌。虽然收入被骗走了，他们却觉得高兴。但是他的营利意识变得太强了，搬运工们也忍不下去了。于是一天晚上他们突然袭击了他，烧毁了小屋，瓜分了庄家的赌本，让身无分文的他沿着小路离开。",
-          "en": "With Circle City in prospect and the last ice crumbling under his runners, Montana Kid took advantage of the lengthening days and travelled his dogs late and early. Further, he had but little doubt that the owner of the dogs in question had taken his trail, and he wished to make American territory before the river broke. But by the afternoon of the third day it became evident that he had lost in his race with spring. The Yukon was growling and straining at its fetters. Long detours became necessary, for the trail had begun to fall through into the swift current beneath, while the ice, in constant unrest, was thundering apart in great gaping fissures. Through these and through countless airholes, the water began to sweep across the surface of the ice, and by the time he pulled into a woodchopper's cabin on the point of an island, the dogs were being rushed off their feet and were swimming more often than not. He was greeted sourly by the two residents, but he unharnessed and proceeded to cook up."
+          "zh": "他脖子里和袖筒里有大量的雪。他丝毫没有在意，立马把雪抖了出来；当他抬头去看自己还得再爬一回的地方时，结果却发现自己已经没了勇气。他像中风了一般浑身颤抖，一阵令人难受的恶心袭来，他开始感到想要呕吐，且虚弱无力。",
+          "en": "There was much snow down his neck and up his sleeves. At once and with unconcern he shook this out, only to discover, when he looked up to where he must climb again, that he had lost his nerve. He was shaking as if with a palsy, and sick and faint from a frightful nausea."
         },
         {
-          "zh": "霉运和蒙塔纳·基德如影相随。他和几个靠得住的同伙接洽，经由危险陌生的小路，越境经营威士忌酒生意。结果他失去了印第安向导，就连第一套装备也被骑警没收了。诸多其他的厄运使蒙塔纳·基德内心痛苦、行为放荡。他连续二十小时不停地恐吓营地，以庆祝自己抵达莱克本尼特，。随后，矿工们集会，控制了蒙塔纳·基德，并命令他离开。他对这群人毕恭毕敬。由于慌张地从命，他一不小心尾随了另一人带领的狗队。这跟在气候更温和的地区盗马没什么两样，所以他穿过本尼特，沿着塔吉什走，只到达了那边的高地，并在离北方足有一百英里远的地方第一次扎营。",
-          "en": "Donald and Davy were fair specimens of frontier inefficients. Canadian-born, city-bred Scots, in a foolish moment they had resigned their counting-house desks, drawn upon their savings, and gone Klondiking. And now they were feeling the rough edge of the country. Grubless, spiritless, with a lust for home in their hearts, they had been staked by the P. C. Company to cut wood for its steamers, with the promise at the end of a passage home. Disregarding the possibilities of the ice-run, they had fittingly demonstrated their inefficiency by their choice of the island on which they located. Montana Kid, though possessing little knowledge of the break-up of a great river, looked about him dubiously, and cast yearning glances at the distant bank where the towering bluffs promised immunity from all the ice of the Northland."
+          "zh": "足足过了十分钟，他才控制住了这些感觉，并积聚起了足够的力量来爬这累人的斜坡。双腿的疼痛折磨着他，他开始一瘸一拐地往前爬；此外，他还感觉到背上有一处疼痛，那个部位刚刚摔到了斧头上。",
+          "en": "Fully ten minutes passed by ere he could master these sensations and summon sufficient strength for the weary climb. His legs hurt him and he was limping, and he was conscious of a sore place in his back, where he had fallen on the ax."
         },
         {
-          "zh": "那时碰巧春天即将来临，道森的许多主要市民都趁着最后的冰面尚未融化前往南方。他遇见了这些市民，和他们攀谈，并且记下了他们的名字和财产，接着就继续前行了。他记性不错，想象力也丰富，但缺乏诚实的美德。",
-          "en": "\"That's where she'll jam,\" he remarked to himself."
+          "zh": "一个钟头后，他又回到了摔倒的地点，凝视着突然变得陡峭起来的斜坡。很明显，他不可能单凭手脚就能爬上去；正当他要再次失去勇气时，他想到了那把斧子。",
+          "en": "In an hour he had regained the point of his tumble, and was contemplating the slide, which so suddenly steepened. It was plain to him that he could not go up with hands and feet alone, and he was beginning to lose his nerve again when he remembered the ax."
         },
         {
-          "zh": "二",
-          "en": "Half a dozen sleds, evidently bound up-stream to Dawson, were splashing through the chill water to the tail of the island. Travel on the river was passing from the precarious to the impossible, and it was nip and tuck with them till they gained the island and came up the path of the wood-choppers toward the cabin. One of them, snow-blind, towed helplessly at the rear of a sled. Husky young fellows they were, rough-garmented and trail-worn, yet Montana Kid had met the breed before and knew at once that it was not his kind."
+          "zh": "他每往上爬一步的距离就会拂去那里的积雪，并在斜坡冰冻的砾石和碎岩上砍出一个浅浅的可以落脚的地方。接着他又往上迈出一步，走向前，并重复了那个动作。就这样，他一步挨一步地砍出了一个又一个的落脚洞。这个艰难行进的生命微小得就如一只落在鹿皮山巍峨的崖壁上的苍蝇一般，他一路奋力往上爬行。",
+          "en": "Reaching upward the distance of a step, he brushed away the snow, and in the frozen gravel and crumbled rock of the slide chopped a shallow resting-place for his foot. Then he came up a step, reached forward, and repeated the manoeuver, And so, step by step, foot-hole by foot-hole, a tiny speck of toiling life poised like a fly on the mighty face of Moosehide Mountain, he fought his upward way."
         },
         {
-          "zh": "道森人总是渴望得到新消息，他们看到蒙塔纳·基德的雪橇往育空方向走，就都出来到冰面上见他。不，他不读任何报纸，不知道达兰特是否已经被绞死了，也不知道谁赢了感恩节的比赛，没听说美国和西班牙是否已经打起来了，不晓得谁是德赖弗斯。但是奥布赖恩呢?难道他们没有听说过？哎呀，奥布赖恩在怀特霍斯溺水身亡。而斯特卡·查利是党派中唯一得以逃脱的人。乔·拉杜呢？在五指半岛，他的两条腿被冻伤，然后截肢了。还有杰克·多尔顿呢？他和众人在“海狮群岛”被炸死了。贝特尔斯呢？他在西摩海峡的“卡特桑吉娜”遇难——三百个人中只有二十个幸免于难。斯威夫特沃特·比尔呢？他和他护送的歌剧团中的六位女成员通过了莱克莱芭基易碎的冰面。沃尔什长官呢？他和所有人还有八套雪橇都在三十里失踪了。德弗罗呢？德弗罗是谁？哦，那个情报员！他在马什湖被印第安人枪毙了。",
-          "en": "\"Hello! How's things up Dawson-way?\" queried the foremost, passing his eye over Donald and Davy and settling it upon the Kid."
+          "zh": "当他到达坡顶，动身往溪谷布满岩石的底部走去时，夜幕已经开始降临。在这里，山腰开始向山顶弯折回去；除了坡面不再那么陡峭，大量的岩石也给了手脚更好的依附。最糟糕的已经结束，最好的即将到来!",
+          "en": "Twilight was beginning to fall when he gained the head of the slide and drew himself into the rocky bottom of the gully. At this point the shoulder of the mountain began to bend back toward the crest, and in addition to its being less steep, the rocks afforded better hand-hold and foot-hold. The worst was over, and the best yet to come!"
         },
         {
-          "zh": "事情就是这样。这个消息传开了。人们用肩膀挤进去探问朋友和伙伴的情况，转而又被挤出来。他们对这种不敬的行为深感震惊。到蒙塔纳·基德登上河岸的时候，他被数百名穿皮衣的矿工围住。当他经过兵营时，他走在队伍正中。在歌剧院，他是一群情绪激动的人们的核心，每个人都努力争取机会去探问某个缺席的伙伴的情况。他被邀请到各处去喝茶。克朗代克地区从未像这样张开双臂欢迎茶。所有道森人都发出疑惑的哼哼声。在道森的历史上，这样一连串的大灾难从未发生过。春季时去南方的名人都被杀掉了。住在小木屋里的人都从屋里搬了出来。狂暴的人们急忙沿着小溪和峡谷顺流而下，来找这个讲述此种灾难故事的人。贝特尔斯的俄国混血妻子朝壁炉走去，伤心欲绝地前倾后仰，不时把白色木灰用力扔在她乌油油的头发上。兵营在悲伤之中呼地降了半旗。道森人为死者哀悼。",
-          "en": "A first meeting in the wilderness is not characterized by formality. The talk quickly became general, and the news of the Upper and Lower Countries was swapped equitably back and forth. But the little the newcomers had was soon over with, for they had wintered at Minook, a thousand miles below, where nothing was doing. Montana Kid, however, was fresh from Salt Water, and they annexed him while they pitched camp, swamping him with questions concerning the outside, from which they had been cut off for a twelvemonth."
+          "zh": "溪谷展开形成了一个小型盆地，一层土壤在盆底沉积下来，结果一小丛松树从那儿长了出来。这些树很久以前就已经耗尽了那层薄薄地皮的养分，全都枯死了，也都风干了。",
+          "en": "The gully opened out into a miniature basin, in which a floor of soil had been deposited, out of which, in turn, a tiny grove of pines had sprung. The trees were all dead, dry and seasoned, having long since exhausted the thin skin of earth."
         }
       ],
       "zh_paragraphs": [
+        "克莱·迪尔汉姆出了帐篷打算去弄一雪橇柴火，他预计半小时内就能回来。他也是这么跟斯旺森说的，当时斯旺森正在做晚饭。斯旺森和他分属于不同的小组，两个小组都位于斯图尔特河边上，彼此相隔二十英里远；但由于要沿着育空河向下去道森取邮件，两人在旅途中结成了旅伴。",
+        "当克莱说自己半小时内就能回来时，斯旺森笑了。斯旺森说的话合情合理：离道森这么近的地方可找不着好的干柴火；就算那里原来有什么柴火，也早就被收集起来了；而且如果谁能出去捡到一雪橇的柴火并在克莱预计的时间内返回，柴火就不会卖四十美元一捆了。",
+        "克莱跳上雪橇，赶着狗队驶上了河面上的雪道，这回该轮到他笑了。因为，就在前一天从锡沃斯村落回来的路上，他注意到了一棵枯死的小松树，松树长在很偏僻的地方，那些没他眼尖的人都没能发现。他的眼睛既有年轻人的活力又很敏锐，因为他十七岁生日才刚刚过去。",
+        "雪橇在冰上跑得快，十分钟就能将他带到那个地方，估摸着爬到松树那儿得要十分钟，返回用十分钟，这让他确信斯旺森不用等着他吃饭。",
+        "就在道森的南面，耸立着从育空地区拔地而起的巍峨的鹿皮山，早在克朗代克出名之前，施沃特卡中尉起就这么叫它了。这座山沿河的一侧被水冲刷得山石陡峭，并形成了溪谷和狭长的三角地带；克莱就是在其中的一个溪谷或是三角洲上看见了那棵树。",
+        "他勒住身下的狗队，停在了河流的冰面上；他朝上看了看，找了一会儿后就再次发现了那棵树。松树已经枯死，它那经受风雨侵蚀所形成的灰色同岩石的灰色混杂在一起，以至于上千个人路过这里都没能够注意到它。扎根于岩缝之中，这棵树渐渐长大，然后吸尽了土壤的那点儿养分，最后死掉了。树下就是陡坡峭壁，有一百英尺高，下面就是河。要做的就是抡起斧子往干枯的树干上砍上十几下，树就会摔到冰面上，很有可能还会碎成几段，这倒是省了事。克莱信心十足地把路程限定为半小时，其实他早就盘算好了这一点。",
+        "在尝试攀爬之前，他彻底地研究了一下这个悬崖。在他看来，绕着山往上爬虽然路途最远，却也是抵达松树所在地的最快方法。沿着几乎垂直的陡坡爬上二十英尺，他就能到达坡面倾斜更为缓和的地方。在这个坡面上沿之字形路线爬上长长一段，然后再往回爬，他就能到达松树那儿了。",
+        "他把斧子系在肩上，这样就不会妨碍到他的行动；他抓着碎岩石往上爬，手脚并用像只猫似的，直到爬完了二十英尺，他才能在坡沿上歇口气。",
+        "坡很陡，积雪覆盖的坡面还很滑。而且，他那海象皮鞋底的平跟软靴因在雪地里走得太多，已被磨得很光滑了；刚迈出第二步，他就意识到自己要靠它们来攀紧坡面几乎是不可能的。在那个地方只要一打滑，他就会从二十英尺高的坡沿上冲下来，跌落到冰面上。再走一百英尺，脚一滑就意味着从五十英尺高的地方摔下去。",
+        "他将戴着连指手套的手插进雪里，抓住地面让自己稳固些，接着又继续往上爬。但他不得不爬得十分小心，所以爬完第一段之字形路就花掉了他五分钟。然后，当他横穿坡面转而向松树那边爬回时，他又遇到了新的麻烦。斜坡陡了许多，所以没什么积雪，而那层薄薄的雪下盖着的是去年的枯草，又长又干枯，平贴着地面。",
+        "这样形成的坡面和他的海豹靴一样滑，两者的表面挨上的时候，他的脚踩飞了，脸朝下摔了下去。他一路往下滑，疯狂地想要抓着些什么让自己停下来。",
+        "最终他成功地停了下来，尽管他静静地躺了好几分钟后才回过神来。要不是天气已经冷到了零下三十度，他早就已经把海豹靴脱掉直接踩着袜子朝松树扑过去了；只是在这样的温度下，脚很快就会冻僵的。于是他接着爬，在历经了十分钟铤而走险的攀爬之后，他成功来到了一块安全又牢固的岩石上，松树就长在那里。",
+        "他才挥了几斧头，松树就被砍倒了，掉进了峡谷。他在坡沿上瞥见受惊的狗群，纵情大笑起来。那些狗正要逃跑时，他冲着它们高喊了一声，以示抚慰，于是狗又安心了。",
+        "接着他转过身往回走。他知道下去比上来更危险，不过直到他打滑了六七次，回回又奇迹般地把自己救了回来，他才意识到这究竟有多危险。他一次次地冒险在斜坡上移动，又一次次地碰到草地阻滞不前。",
+        "他坐了下来，看着这个被冰雪覆盖的危险斜坡。显然，他要毫发无伤地下去简直不可能；可是他也不愿到了下面时和松树一样摔得粉碎。",
+        "然而，就在他这样一动不动地坐着的时候，严寒偷偷向他袭来；身体骤然打了个寒战，提醒他不能再拖延了。他必须做点什么以保持血液的循环。要是不能直接往下到达底部，他就只好先往上爬再下去了。这是一个非常艰巨的任务，可这也是摆脱困境的唯一办法。",
+        "从他所处的地方看去，他无法看到悬崖的顶部，但他推断斜坡所处的溪谷应该越靠近顶部越向内。从他能观察到的那一点点来看，溪谷呈现出这样一种趋势；他还注意到，斜坡往上延伸了有好几百英尺长，顶端的岩石碎得很厉害，更有利于攀爬。坡面上到处都是从雪里凸出来的一块块小碎石，相互间隔得距离较宽，这能给他的攀爬带来足够的稳定性，令他很受鼓舞。",
+        "所以，他没有沿着之字向下走，而是另辟蹊径，沿着三十度的坡面曲折地往上爬。草地给他带来了不少麻烦，让他不禁渴望一双鹿皮鞣制的软帮鞋；穿上那个，他的脚就能像第二双手一样抓紧坡面了。",
+        "可不久他就发现，戴着连指手套将手插进雪里去抓草根，不太可靠，也不安全。手套太厚了，他怕抓不牢，所以就把它们脱掉了。可这又给他带来了新的麻烦。当他抓住一把草根时，雪一挨上他温暖赤裸的手就融化了，所以他的双手和羊毛衫袖口都开始滴水。这让严寒迅速地侵袭过来，他的手指冻麻了，使不上一点劲。",
+        "于是，他不得不寻找一个好的落脚地，能让他在没有支撑的情况下站直了，这样他就可以戴上手套，并不断拍打身体两侧直到暖和起来。",
+        "手指头越来越麻木，他的前进也因此慢了下来；但这段之字形的路终于到了尽头，斜坡的侧面是陡峭的岩石石壁，于是他掉转头再一次往上爬。随着他越爬越高，他发现这是个楔形坡，凸出来的岩壁越靠近坡顶就捏缩得越紧。每往上一步，溪谷的深度就有所增加，仿佛张着大口正等着他。",
+        "一边用手拍打着身体两侧，他一边转过身，向下看了一眼那又长又滑的山坡，心里盘算着要是脚下一滑，他就会以高速列车的速度飞起来，直到最后一头栽进育空河的冰床里。",
+        "他爬过了第一块露出地表的岩石，然后是第二块，一个小时过后他发现自己站在了第三块岩石上，比河面高出了足足五百英尺。而这里距离山顶还有近两百英尺，可是坡的斜度还在逐渐增加。",
+        "每一步都变得更加困难艰险，因为之前的卖力，加之还没吃斯旺森做的饭，他感到有些眩晕。他打了三四次趔趄，然后又稳住了；但由于已经累得筋疲力尽，再加上长时间的紧张，他越来越粗心大意。他想要继续爬快些，但赶得太急结果两脚都打滑了，脚下一松，他从坡上跌了下去。",
+        "由于坡太陡，上面几乎没有什么积雪；但就是这点儿雪也都被他的身子卷了起来，于是他变成了一场小型雪崩的核心。他用双手拼了命地去抓，可是没什么能抓住的东西，于是他继续往下滑，越滑越快。",
+        "第一块和第二块露出地面的岩石就在他的下面，可他知道第一块岩石和他不在一条直线上，于是他把希望压在了第二块上面。然而，第一块岩石刚好就在路上绊到了他的一只脚，让他转了几个圈，接着背着地、头朝下地往下滑。",
+        "这一下本身就摔得很重，细细的雪在他身上裹成了一团云雾，令他辨不清方向，很是恼火；可他当时思维敏捷清晰，他知道要是脑袋撞到第二块露出地面的岩石后果会是怎样。他让自己翻过来用肚子着地，将双手猛地伸向一侧，狠狠地压在飞速滑过的坡面上。",
+        "这个动作起到了制动的作用，同时将他的头和肩膀拉向了一边。他保持着这个姿势反复翻滚了几次，然后，他找准时机猛地一拉身子，使得身体在接下来滑落的过程中成为一个圆形。",
+        "然后，就在他的脚刚撞上那露出的岩石的下一刻，他的双腿弯曲了起来，时间刚刚好。因为停得突然，肚子里都挤出了一股风来。",
+        "他脖子里和袖筒里有大量的雪。他丝毫没有在意，立马把雪抖了出来；当他抬头去看自己还得再爬一回的地方时，结果却发现自己已经没了勇气。他像中风了一般浑身颤抖，一阵令人难受的恶心袭来，他开始感到想要呕吐，且虚弱无力。",
+        "足足过了十分钟，他才控制住了这些感觉，并积聚起了足够的力量来爬这累人的斜坡。双腿的疼痛折磨着他，他开始一瘸一拐地往前爬；此外，他还感觉到背上有一处疼痛，那个部位刚刚摔到了斧头上。",
+        "一个钟头后，他又回到了摔倒的地点，凝视着突然变得陡峭起来的斜坡。很明显，他不可能单凭手脚就能爬上去；正当他要再次失去勇气时，他想到了那把斧子。",
+        "他每往上爬一步的距离就会拂去那里的积雪，并在斜坡冰冻的砾石和碎岩上砍出一个浅浅的可以落脚的地方。接着他又往上迈出一步，走向前，并重复了那个动作。就这样，他一步挨一步地砍出了一个又一个的落脚洞。这个艰难行进的生命微小得就如一只落在鹿皮山巍峨的崖壁上的苍蝇一般，他一路奋力往上爬行。",
+        "当他到达坡顶，动身往溪谷布满岩石的底部走去时，夜幕已经开始降临。在这里，山腰开始向山顶弯折回去；除了坡面不再那么陡峭，大量的岩石也给了手脚更好的依附。最糟糕的已经结束，最好的即将到来!",
+        "溪谷展开形成了一个小型盆地，一层土壤在盆底沉积下来，结果一小丛松树从那儿长了出来。这些树很久以前就已经耗尽了那层薄薄地皮的养分，全都枯死了，也都风干了。"
+      ],
+      "en_paragraphs": [
+        "When Clay Dilham left the tent to get a sled-load of fire-wood, he expected to be back in half an hour. So he told Swanson, who was cooking the dinner. Swanson and he belonged to different outfits, located about twenty miles apart on the Stuart River; but they had become traveling partners on a trip down the Yukon to Dawson to get the mail.",
+        "Swanson had laughed when Clay said he would be back in half an hour. It stood to reason, Swanson said, that good, dry fire-wood could not be found so close to Dawson; that whatever fire-wood there was originally had long since been gathered in; that fire-wood would not be selling at forty dollars a cord if any man could go out and get a sled-load and be back in the time Clay expected to make it.",
+        "Then it was Clay's turn to laugh as he sprang on the sled and mushed the dogs onto the river-trail. For, coming up from the Siwash village the previous day, he had noticed a small dead pine in an out-of-the-way place which had defied discovery by eyes less sharp than his. And his eyes were both young and sharp, for his seventeenth birthday was just cleared.",
+        "A swift ten minutes over the ice brought him to the place, and figuring ten minutes to get the tree and ten minutes to return made him certain that Swanson's dinner would not wait.",
+        "Just below Dawson, and rising out of the Yukon itself, towered the great Moosehide Mountain, so named by Lieutenant Schwatka long ere the Klondike became famous. On the river side the mountain was scarred and gullied and gored; and it was up one of these gores or gullies that Clay had seen the tree.",
+        "Halting his dogs beneath, on the river ice, he looked up, and after some searching rediscovered it. Being dead, its weather-beaten gray so blended with the gray of rock that a thousand men could pass by and never notice it. Taking root in a cranny, it had grown up, exhausted its bit of soil, and perished. Beneath it the wall fell sheer away for a hundred feet to the river. All one had to do was to sink an ax into the dry trunk a dozen times and it would fall to the ice, and most probably smash conveniently to pieces. This Clay had figured on when confidently limiting the trip to half an hour.",
+        "He studied the cliff thoroughly before attempting it. So far as he was concerned, the longest way round was the shortest way to the tree. Twenty feet of nearly perpendicular climbing would bring him to where a slide sloped more gently in. By making a long zigzag across the face of this slide and back again, he would arrive at the pine.",
+        "Fastening his ax across his shoulders so that it would not interfere with his movements, he clawed up the broken rock, hand and foot, like a cat, till the twenty feet were cleared, and he could draw breath on the edge of the slide.",
+        "The slide was steep and its snow-covered surface slippery. Further, the heel-less, walrus-hide soles of his muclucs were polished by much ice travel, and by his second step he realized how little he could depend upon them for clinging purposes. A slip at that point meant a plunge over the edge and a twenty-foot fall to the ice. A hundred feet farther along, and a slip would mean a fifty-foot fall.",
+        "He thrust his mittened hand through the snow to the earth to steady himself, and went on. But he was forced to exercise such care that the first zigzag consumed five minutes. Then, returning across the face of the slide toward the pine, he met with a new difficulty. The slope steepened considerably, so that little snow collected, while bent flat beneath this thin covering were long, dry last-year's grasses.",
+        "The surface they presented was glassy as that of his muclucs, and when both surfaces came together his feet shot out and he fell on his face, sliding downward, and convulsively clutching for something to stay himself.",
+        "This he succeeded in doing, though he lay quiet for a couple of minutes to get back his nerve. He would have taken off his muclucs and gone at it in his socks, only the cold was thirty below zero, and at such temperature his feet would quickly freeze. So he went on, and after ten minutes of risky work made the safe and solid rock where stood the pine.",
+        "A few strokes of the ax felled it into the chasm, and peeping over the edge, he indulged in a laugh at the startled dogs. They were on the verge of bolting when he called aloud to them, soothingly, and they were reassured.",
+        "Then he turned about for the back trip. Going down, he knew, was even more dangerous than coming up, but how dangerous he did not realize till he had slipped half a dozen times, and each time saved himself by what appeared to him a miracle. Time and again he ventured upon the slide, and time and again he was balked when he came to the grasses.",
+        "He sat down and looked at the treacherous snow-covered slope. It was manifestly impossible for him to make it with a whole body, and he did not wish to arrive at the bottom shattered like the pine-tree.",
+        "But while he sat inactive the frost was stealing in on him, and the quick chilling of his body warned him that he could not delay. He must be doing something to keep his blood circulating. If he could not get down by going down, there only remained to him to get down by going up. It was a Herculean task, but it was the only way out of the predicament.",
+        "From where he was he could not see the top of the cliff, but he reasoned that the gully in which lay the slide must give inward more and more as it approached the top. From what little he could see, the gully displayed this tendency; and he noticed, also, that the slide extended for many hundreds of feet upward, and that where it ended the rock was well broken up and favorable for climbing. Here and there, at several wide intervals, small masses of rock projected through the snow of the slide itself, giving sufficient stability to the enterprise to encourage him.",
+        "So, instead of taking the zigzag which led downward, he made a new one leading upward and crossing the slide at an angle of thirty degrees. The grasses gave him much trouble, and made him long for soft-tanned moosehide moccasins which could make his feet cling like a second pair of hands.",
+        "He soon found that thrusting his mittened hands through the snow and clutching the grass-roots was uncertain and unsafe. His mittens were too thick for him to be sure of his grip, so he took them off. But this brought with it new trouble. When he held on to a bunch of roots the snow, coming in contact with his bare warm hand, was melted, so that his hands and the wristbands of his woolen shirt were dripping with water. This the frost was quick to attack, and his fingers were numbed and made worthless.",
+        "Then he was forced to seek good footing where he could stand erect unsupported, to put on his mittens, and to thrash his hands against his sides until the heat came back into them.",
+        "This constant numbing of his fingers made his progress very slow; but the zigzag came to an end, finally, where the side of the slide was buttressed by perpendicular rock, and he turned back and upward again. As he climbed higher and higher, he found that the slide was wedge-shaped, its rocky buttresses pinching it away as it neared its upper end. Each step increased the depth which seemed to yawn for him.",
+        "While beating his hands against his sides he turned and looked down the long slippery slope, and figured, in case he slipped, that he would be flying with the speed of an express-train ere he took the final plunge into the icy bed of the Yukon.",
+        "He passed the first outcropping rock, and the second, and at the end of an hour found himself above the third and fully five hundred feet above the river. And here, with the end nearly two hundred feet above him, the pitch of the slide was increasing.",
+        "Each step became more difficult and perilous, and he was faint from exertion and from lack of Swanson's dinner. Three or four times he slipped slightly and recovered himself; but, growing careless from exhaustion and the long tension on his nerves, he tried to continue with too great haste, and was rewarded by a double slip of each foot, which tore loose and started him down the slope.",
+        "On account of the steepness there was little snow; but what little there was, was displaced by his body, so that he became the nucleus of a young avalanche. He clawed desperately with his hands, but there was little to cling to, and he sped downward faster and faster.",
+        "The first and second outcroppings were below him, but he knew that the first was almost out of line, and pinned his hope on the second. Yet the first was just enough in line to catch one of his feet and to whirl him over and head downward on his back.",
+        "The shock of this was severe in itself, and the fine snow enveloped him in a blinding, maddening cloud; but he was thinking quickly and clearly of what would happen if he brought up head first against the second outcropping. He twisted himself over on his stomach, thrust both hands out to one side, and pressed them heavily against the flying surface.",
+        "This had the effect of a brake, drawing his head and shoulders to the side. In this position he rolled over and over a couple of times, and then, with a quick jerk at the right moment, he got his body the rest of the way round.",
+        "And none too soon, for the next moment his feet drove into the outcropping, his legs doubled up, and the wind was driven from his stomach with the abruptness of the stop.",
+        "There was much snow down his neck and up his sleeves. At once and with unconcern he shook this out, only to discover, when he looked up to where he must climb again, that he had lost his nerve. He was shaking as if with a palsy, and sick and faint from a frightful nausea.",
+        "Fully ten minutes passed by ere he could master these sensations and summon sufficient strength for the weary climb. His legs hurt him and he was limping, and he was conscious of a sore place in his back, where he had fallen on the ax.",
+        "In an hour he had regained the point of his tumble, and was contemplating the slide, which so suddenly steepened. It was plain to him that he could not go up with hands and feet alone, and he was beginning to lose his nerve again when he remembered the ax.",
+        "Reaching upward the distance of a step, he brushed away the snow, and in the frozen gravel and crumbled rock of the slide chopped a shallow resting-place for his foot. Then he came up a step, reached forward, and repeated the manoeuver, And so, step by step, foot-hole by foot-hole, a tiny speck of toiling life poised like a fly on the mighty face of Moosehide Mountain, he fought his upward way.",
+        "Twilight was beginning to fall when he gained the head of the slide and drew himself into the rocky bottom of the gully. At this point the shoulder of the mountain began to bend back toward the crest, and in addition to its being less steep, the rocks afforded better hand-hold and foot-hold. The worst was over, and the best yet to come!",
+        "The gully opened out into a miniature basin, in which a floor of soil had been deposited, out of which, in turn, a tiny grove of pines had sprung. The trees were all dead, dry and seasoned, having long since exhausted the thin skin of earth."
+      ]
+    },
+    {
+      "chapter_idx": 2,
+      "title_zh": "第 2 讲: 命运初显",
+      "title_en": "Part 2: Destiny Unfolds",
+      "pairs": [
+        {
+          "zh": "克莱用他经验老道的双眼地扫了一眼这木材，估计至少能砍出五十捆柴来。远处，溪谷又渐渐合拢，再一次变成了一片光秃秃的石头地。四周都是光秃秃的岩石，所以这里的树木逃过了人们的眼睛，倒也不怎么奇怪。要想发现它们只能像他一样——爬到它们后面去。",
+          "en": "Clay ran his experienced eye over the timber, and estimated that it would chop up into fifty cords at least. Beyond, the gully closed in and became barren rock again. On every hand was barren rock, so the wonder was small that the trees had escaped the eyes of men. They were only to be discovered as he had discovered them—by climbimg after them."
+        },
+        {
+          "zh": "他继续往上爬，当他到达鹿皮山的山顶时，皎洁的月光已经出来迎接他了。在他脚下一千英尺的地方，道森的灯光闪耀着。",
+          "en": "He continued the ascent, and the white moon greeted him when he came out upon the crest of Moosehide Mountain. At his feet, a thousand feet below, sparkled the lights of Dawson."
+        },
+        {
+          "zh": "但那一侧下坡的路太过陡峭，在朦胧的月光下走起来也危险，所以他选择了稍缓的北侧下山。几个小时后他到达了锡沃斯村落的育空河，又沿着河上的雪道回到了他将狗留下的地方。在那儿他看见了斯旺森，他正心急如焚地等着他下来呢。",
+          "en": "But the descent on that side was precipitate and dangerous in the uncertain moonshine, and he elected to go down the mountain by its gentler northern flank. In a couple of hours he reached the Yukon at the Siwash village, and took the river-trail back to where he had left the dogs. There he found Swanson, with a fire going, waiting for him to come down."
+        },
+        {
+          "zh": "尽管斯旺森尽情地笑话了他一通，不过，大约一周之后，道森就有五十捆柴以每捆四十美元的价格卖了出去，那可都是他和斯旺森卖出去的。",
+          "en": "And though Swanson had a hearty laugh at his expense, nevertheless, a week or so later, in Dawson, there were fifty cords of wood sold at forty dollars a cord, and it was he and Swanson who sold them."
+        },
+        {
+          "zh": "光脸熊",
+          "en": "Bald-Face"
+        },
+        {
+          "zh": "在把这个故事投给安吉斯之前，杰克·伦敦已经向大约十几家期刊投了稿。《光脸熊》是个关于山坡灰熊的故事，这种熊的后腿比前腿长一倍。",
+          "en": "Jack London submitted this story to nearly a dozen periodicals before giving it to the Aegis. Bald-Face is a bear yarn about a side-hill grizzly whose down-hill-side legs are twice as long as the uphill-side legs."
+        },
+        {
+          "zh": "“说起熊——”",
+          "en": "\"Talkin' of bear—”"
+        },
+        {
+          "zh": "克朗代克的国王顿了一下，若有所思，旅馆门廊里的人们急忙把椅子拉近了些。",
+          "en": "The Klondike King paused meditatively, and the group on the hotel porch hitched their chairs up closer."
+        },
+        {
+          "zh": "“说起熊，”他接着说道，“现在北方有各种各样的熊。比如，就在这小小的佩利河上，到了夏天，它们密密麻麻地来到河边，捕食河里的大麻哈鱼。在距离此地一天行程的范围内，你看不见一个印第安人或者白人敢靠近。而兰帕特山上有一种奇特的熊，叫‘山坡灰熊’。它之所以被叫做山坡灰熊，是因为自灭世洪水以来，它就在山坡上游走，后腿比前腿长一倍。它要是恼了，跑得比长耳大野兔还快。可怕吧？它逮住过你吗？上帝保佑，希望没有。你只需要沿着另一条路绕着山坡向下跑就行了。你瞧，这样就使熊先生突然成了长腿在上、短腿在下了。没错，它是个强大而又奇怪的家伙，但这不是我开头想说的。",
+          "en": "\"Talkin' of bear,\" he went on, \"now up in the Northern Country there are various kinds. On the Little Pelly, for instance, they come down that thick in the summer to feed on the salmon that you can't get an Indian or white man to go nigher than a day's journey to the place. And up in the Rampart Mountains there's a curious kind of bear called the 'side-hill grizzly.’ That's because he's traveled on the side-hills ever since the Flood, and the two legs on the down-hill side are twice as long as the two on the up-hill. And he can out-run a jack rabbit when he gets steam up. Dangerous? Catch you? Bless you, no. All a man has to do is to circle down the hill and run the other way. You see, that throws mister bear's long legs up the hill and the short ones down. Yes, he's a mighty peculiar creature, but that wasn't what I started in to tell about."
+        },
+        {
+          "zh": "“在育空河还有一种熊，腿倒是正常的。这种熊叫光脸灰熊，又大又厉害。只有愚蠢的白人才想着要猎杀它。印第安人可理智多了。但关于光脸熊，有一点你得记住：它绝不会给活物让路。要是你看见它过来了，要是你还疼惜自己的皮肉，你就得给它让路。不然的话，你肯定就有麻烦了。就算是在路上碰见耶和华本人，光脸熊也不会让一英寸。哦，它是个自私的家伙，相信我的话。可我不得不知道这些。来村子之前，我对熊一无所知，只是在孩童时代见过一大群黄褐色的动物，还有那种小的黑色的动物。那些动物倒没什么可怕的。",
+          "en": "\"They've got another kind of bear up on the Yukon, and his legs are all right, too. He's called the bald-face grizzly, and he's jest as big as he is bad. It's only the fool white men that think of hunting him. Indians got too much sense. But there's one thing about the bald-face that a man has to learn: he never gives the trail to mortal creature. If you see him comin’, and you value your skin, you get out of his path. If you don't, there's bound to be trouble. If the bald-face met Jehovah Himself on the trail, he'd not give him an inch. O, he's a selfish beggar, take my word for it. But I had to learn all this. Didn't know anything about bear when I went into the country, exceptin' when I was a youngster I'd seen a heap of cinnamons and that little black kind. And they was nothin' to be scared at."
+        },
+        {
+          "zh": "“我们在申请的土地上安定下来后，我上山去找一块合适的桦木做斧头柄。可是找块合适的很不容易，我就一直找，找了快两个钟头。你看，我急于想找到一块，因为我正朝福克斯走去，在那儿我可以管老乔·吉借块木头。动身时，我往口袋里装了两块酵头饼干，还有一些肥腊肉，我怕自己会饿。告诉你，我没把它们吃完就到了午餐时间，这些刚好派上用场。",
+          "en": "\"Well, after we'd got settled down on our claim, I went up on the hill lookin' for a likely piece of birch to make an ax-handle out of. But it was pretty hard to find the right kind, and I kept a-goin' and kept a-goin' for nigh on two hours. Wasn't in no hurry to make my choice, you see, for I was headin' down to the Forks, where I was goin' to borrow a log-bit from Old Joe Gee. When I started, I'd put a couple of sour-dough biscuits and some sow-belly in my pocket in case I might get hungry. And I'm tellin' you that lunch came in right handy before I was done with it."
+        },
+        {
+          "zh": "“不久以后，我偶然发现了一个再合适不过的小桦木苗，就长在一丛加拿大短叶松当中。我正要抡起斧头去砍时，恰巧看了一眼山下。一只大熊正往山上爬呢，它四脚着地，大摇大摆，直冲我的方向过来了。那是一只光脸熊，可那时候我对这种熊一点也不了解。",
+          "en": "\"Bime-by I hit upon the likeliest little birch saplin’, right in the middle of a clump of jack pine. Jest as I raised my hand-ax I happened to cast my eyes down the hill. There was a big bear comin' up, swingin' along on all fours, right in my direction. It was a bald-face, but little I knew then about such kind."
+        },
+        {
+          "zh": "“‘看我吓吓它。’我心想。于是我躲到了树林里。",
+          "en": "“'Jest watch me scare him, ' I says to myself, and I stayed out of sight in the trees."
+        },
+        {
+          "zh": "“一直等它爬出大约一百英尺远，我才跑到空地上。",
+          "en": "\"Well, I waited till he was about a hundred feet off, then out I runs into the open."
+        },
+        {
+          "zh": "“‘嗷！嗷！’我对着它大叫，以为它会像链状闪电似的跑掉呢。",
+          "en": "“'Oof! oof!' I hollered at him, expectin' to see him turn tail like chain lightning."
+        },
+        {
+          "zh": "“跑掉？它一抬头，看好了就朝我冲来了。",
+          "en": "\"Turn tail? He jest throwed up his head for one good look and came a comin'."
+        },
+        {
+          "zh": "“‘嗷！嗷！’我叫的声音更大了。可它还是冲过来了。",
+          "en": "“'Oof! oof!' I hollered, louder'n ever. But he jest came a comin’."
+        },
+        {
+          "zh": "“‘你自己找的！’我恼怒地想道，‘我会叫你滚到山涧里。’",
+          "en": "“'Consarn you!' I says to myself, gettin' mad. 'I'll make you jump the trail. ’"
+        },
+        {
+          "zh": "“于是我抓起帽子，一边挥舞着帽子，一边呼喊着，顺着小路迎了上去。一大棵兰伯氏松被风刮倒了，大约齐胸高，就拦在路上。我在树后边停了下来，但老光脸熊还是直冲了过来。那时我才觉得害怕。它站起来想越过树干，我像科曼切族印第安人那样呼喊着，一把把帽子扔到它脸上。紧接着我撒腿就跑。",
+          "en": "\"So I grabs my hat, and wavin' and hollerin' starts down the trail to meet him. A big sugar pine had gone down in a windfall and lay about breast high. I stops jest behind it, old bald-face comin' all the time. It was jest then that fear came to me. I yelled like a Comanche Indian as he raised up to come over the log, and fired my hat full in his face. Then I lit out."
+        },
+        {
+          "zh": "“哎呀！我绕过树就往山下跑，跑得像220码竞速一样快，老光脸熊还是步步紧跟。山下是块宽敞开阔的平地，距离树林四分之一英里，地上满是黑礁砾。我知道我要是脚一滑就完了，可我只到了山顶，然后就消失在了烟雾中。这只恶魔一样的老光脸熊喘着粗气，愤怒地紧追着我。它半路伸出爪子抓我，正抓到我软帮鹿皮鞋的后跟。告诉你，我那时候脑子可不慢。我知道它占了上风，我绝不可能获胜，所以我从口袋里掏出不多的午餐，扔到了空中。",
+          "en": "\"Say! I rounded the end of that log and put down the hill at a two-twenty clip, old bald-face reachin' for me at every jump. At the bottom was a broad, open flat, quarter of a mile to timber and full of nigger-heads. I knew if ever I slipped I was a goner, but I hit only the high places till you couldn't a-seen my trail for smoke. And the old devil snortin' along hot after me. Midway across, he reached for me, jest strikin' the heel of my moccasin with his claw. Tell you I was doin' some tall thinkin' jest then. I knew he had the wind of me and I could never make the brush, so I pulled my little lunch out of my pocket and dropped it on the fly."
+        },
+        {
+          "zh": "“我一直跑到树林里才回头去看，那时它正嚼着饼干，样子不太雅观。大家想想它离我有多么近。我没松一口气。真的没有，诸位！我只是一个劲地跑，这是我唯一想的事。但我刚来到转弯处，告诉你，我真的刚转了弯就看见，眼前路中间，朝着我的方向，又来了一只光脸熊！",
+          "en": "\"Never looked back till I hit the timber, and then he was mouthing the biscuits in a way which wasn't nice to see, considerin' how close he'd been to me. I never slacked up. No, sir! Jest kept hittin' the trail for all there was in me. But jest as I came around a bend, heelin' it right lively I tell you, what'd I see in middle of the trail before me, and comin' my way, but another bald-face!"
+        },
+        {
+          "zh": "“‘嗷！’它看到我，大吼一声，接着就冲了过来。",
+          "en": "“'Whoof!' he says when he spotted me, and he came a-runnin."
+        },
+        {
+          "zh": "“我立马往回跑，跑得比来的时候还要快一倍。这只光脸熊喘着气，在后面追我，这样子让我完全忘了还有另一只。我知道的第一件事是，我看到它似乎在悠闲地散步，很可能在想我是怎么了，我是不是和我的午饭一样好吃。哎呀！它看到我时，看起来真高兴。接着它就向我冲了过来。",
+          "en": "\"Instanter I was about and hittin' the back trail twice as fast as I'd come. The way this one was puffin' after me, I'd clean forgot all about the other bald-face. First thing I knew I seen him mosying along kind of easy, wonderin' most likely what had become of me, and if I tasted as good as my lunch. Say! when he seen me he looked real pleased. And then he came a-jumpin' for me."
+        },
+        {
+          "zh": "“‘嗷！’它嚎叫着。",
+          "en": "“'Whoof!' he says."
+        },
+        {
+          "zh": "“‘嗷！’我身后的那只也嚎叫着。",
+          "en": "“'Whoof !' says the one behind me."
+        },
+        {
+          "zh": "“我一下子跳到路边，藏在灌木丛里，四肢着地，就像个野人那样。那时我完全疯了，以为整个村子都是光脸熊。我知道的第二件事是——我在野生黑莓丛里突然撞到了什么东西。那个东西扇了我一巴掌，接着就向我靠近。又一只光脸熊！当时当地，我断定自己肯定完了。可我下定决心拼到底，最糟糕的不过就是，你会看到熊暴跳着、嚎叫着把我扯了。",
+          "en": "\"Bang I goes, slap off the trail sideways, a-plungin' and a-clawin through the brush like a wild man. By this time I was clean crazed; thought the whole country was full of bald-faces. Next thing I knows—whop, I comes up against something in a tangle of wild blackberry bushes. Then that something hits me a slap and closes in on me. Another bald-face! And then and there I knew I was gone for sure. But I made up to die game, and of all the rampin' and roarin' and rippin' and tearin' you ever see, that was the worst."
+        },
+        {
+          "zh": "“‘我的上帝！哦，天哪！’那个东西说道。我一看，原来我撞上的是个人，天国啊。",
+          "en": "“'My God! O, my wife!' it says. And I looked and it was a man I was hammering into kingdom come."
+        },
+        {
+          "zh": "“‘我还以为你是熊呢。’我对他说。",
+          "en": "“'Thought you was a bear,' says I."
+        },
+        {
+          "zh": "“他稍稍喘了一口气，看看我。然后他说道：‘我也以为你是熊呢。’",
+          "en": "\"He kind of caught his breath and looked at me. Then he says, 'Same here.'"
+        },
+        {
+          "zh": "“看来他也被一只光脸熊追赶，躲在黑莓丛中。我们就这样误会了彼此。",
+          "en": "\"Seemed as though he'd been chased by a bald-face, too, and had hid in the blackberries. So that's how we mistook each other."
+        },
+        {
+          "zh": "“可那时路上喧闹得厉害，我们没时间解释刚才发生的事情。当天下午我们就和乔·吉一块儿，带着几只来复枪，做好了充分准备回去杀熊。也许你不会相信，可当我们回到那里时，那两只光脸熊都躺在地上死了。你知道，我跳到路边后，它们就碰到了一起，谁也不肯给谁让路。于是它们就打算决一雌雄。",
+          "en": "\"But by that time the racket on the trail was something terrible, and we didn't wait to explain matters. That afternoon we got Joe Gee and some rifles and came back loaded for bear. Mebbe you won't believe me, but when we got to the spot, there was the two bald-faces lyin' dead. You see, when I jumped out, they came together, and each refused to give trail to the other. So they fought it out."
+        },
+        {
+          "zh": "“说起熊，正像我说的那样——”",
+          "en": "\"Talkin' of bear. As I was sayin’—”"
+        },
+        {
+          "zh": "彩虹的尽头",
+          "en": "At the Rainbow's End"
+        },
+        {
+          "zh": "一",
+          "en": "I"
+        },
+        {
+          "zh": "蒙塔纳·基德丢弃了他的“皮护腿套裤”和墨西哥马刺，抖掉了脚上的爱达荷山地的尘土，他这样做有两个原因。首先，稳固、冷静、严肃的道德文明的入侵摧毁了西方养牛场的原始状态，上流社会开始对他这种人冷眼相待。其次，其所在的种族在某一伟大的时刻已经奋起，并将其边境地区向后推进了数千英里。因此，伴随着无意识的远见，成熟的社会为年轻的成员们让出了空间。的确，新的领地几乎全部是荒芜的。但是这数十万平方英里寒冷的地域至少给那些在家乡感到窒息的人们提供了喘息的空间。",
+          "en": "It was for two reasons that Montana Kid discarded his \"chaps\" and Mexican spurs, and shook the dust of the Idaho ranges from his feet. In the first place, the encroachments of a steady, sober, and sternly moral civilization had destroyed the primeval status of the western cattle ranges, and refined society turned the cold eye of disfavor upon him and his ilk. In the second place, in one of its cyclopean moments the race had arisen and shoved back its frontier several thousand miles. Thus, with unconscious foresight, did mature society make room for its adolescent members. True, the new territory was mostly barren; but its several hundred thousand square miles of frigidity at least gave breathing space to those who else would have suffocated at home."
+        }
+      ],
+      "zh_paragraphs": [
+        "克莱用他经验老道的双眼地扫了一眼这木材，估计至少能砍出五十捆柴来。远处，溪谷又渐渐合拢，再一次变成了一片光秃秃的石头地。四周都是光秃秃的岩石，所以这里的树木逃过了人们的眼睛，倒也不怎么奇怪。要想发现它们只能像他一样——爬到它们后面去。",
+        "他继续往上爬，当他到达鹿皮山的山顶时，皎洁的月光已经出来迎接他了。在他脚下一千英尺的地方，道森的灯光闪耀着。",
+        "但那一侧下坡的路太过陡峭，在朦胧的月光下走起来也危险，所以他选择了稍缓的北侧下山。几个小时后他到达了锡沃斯村落的育空河，又沿着河上的雪道回到了他将狗留下的地方。在那儿他看见了斯旺森，他正心急如焚地等着他下来呢。",
+        "尽管斯旺森尽情地笑话了他一通，不过，大约一周之后，道森就有五十捆柴以每捆四十美元的价格卖了出去，那可都是他和斯旺森卖出去的。",
+        "光脸熊",
+        "在把这个故事投给安吉斯之前，杰克·伦敦已经向大约十几家期刊投了稿。《光脸熊》是个关于山坡灰熊的故事，这种熊的后腿比前腿长一倍。",
         "“说起熊——”",
         "克朗代克的国王顿了一下，若有所思，旅馆门廊里的人们急忙把椅子拉近了些。",
         "“说起熊，”他接着说道，“现在北方有各种各样的熊。比如，就在这小小的佩利河上，到了夏天，它们密密麻麻地来到河边，捕食河里的大麻哈鱼。在距离此地一天行程的范围内，你看不见一个印第安人或者白人敢靠近。而兰帕特山上有一种奇特的熊，叫‘山坡灰熊’。它之所以被叫做山坡灰熊，是因为自灭世洪水以来，它就在山坡上游走，后腿比前腿长一倍。它要是恼了，跑得比长耳大野兔还快。可怕吧？它逮住过你吗？上帝保佑，希望没有。你只需要沿着另一条路绕着山坡向下跑就行了。你瞧，这样就使熊先生突然成了长腿在上、短腿在下了。没错，它是个强大而又奇怪的家伙，但这不是我开头想说的。",
@@ -181,15 +408,21 @@
         "“说起熊，正像我说的那样——”",
         "彩虹的尽头",
         "一",
-        "蒙塔纳·基德丢弃了他的“皮护腿套裤”和墨西哥马刺，抖掉了脚上的爱达荷山地的尘土，他这样做有两个原因。首先，稳固、冷静、严肃的道德文明的入侵摧毁了西方养牛场的原始状态，上流社会开始对他这种人冷眼相待。其次，其所在的种族在某一伟大的时刻已经奋起，并将其边境地区向后推进了数千英里。因此，伴随着无意识的远见，成熟的社会为年轻的成员们让出了空间。的确，新的领地几乎全部是荒芜的。但是这数十万平方英里寒冷的地域至少给那些在家乡感到窒息的人们提供了喘息的空间。",
-        "蒙塔纳·基德就是这样的人。他前往海岸，其急迫程度可能只有治安官手下的几个人可以解释。他虽钱不多，却很有勇气，成功地从普吉特海湾的一个港口乘船出发，设法从统舱内晕船和食物造成的意外苦难中存活了下来。在这年春季的一天，当他登上戴依海滩时，他的脸色相当灰黄、憔悴，但他仍然是那个不服输的自己。在狗、食物、装备的花费和两个互相对立的政府的海关苛税之间，他很快认识到，北方地区不是穷人的圣地。所以他到处寻找快速的收成。在海滩和关口之间分散着成千上万狂热的朝圣者。蒙塔纳·基德来到这些朝圣者中播种。开始时，他在一个用松木板搭的赌博小屋中发法罗牌。但讨厌的是，他情非得已突然给一个人的生命画上了句号，不得不沿着小路继续前行。之后他垄断了马掌钉市场，马掌钉按照法定货币的票面价值销售——四个法定货币为一美元。但一桩突如其来的、约一百个桶的委托买卖打破了行情，他迫不得已亏本卖出自己储备的马掌钉。那以后，他定居在希普·坎普，组织了一些专业的行李搬运工，一天之内就使运费猛升到了运一磅十美分。搬运工们为了表示对他的感激之情，时常玩他摆出的法罗牌戏和轮盘赌。虽然收入被骗走了，他们却觉得高兴。但是他的营利意识变得太强了，搬运工们也忍不下去了。于是一天晚上他们突然袭击了他，烧毁了小屋，瓜分了庄家的赌本，让身无分文的他沿着小路离开。",
-        "霉运和蒙塔纳·基德如影相随。他和几个靠得住的同伙接洽，经由危险陌生的小路，越境经营威士忌酒生意。结果他失去了印第安向导，就连第一套装备也被骑警没收了。诸多其他的厄运使蒙塔纳·基德内心痛苦、行为放荡。他连续二十小时不停地恐吓营地，以庆祝自己抵达莱克本尼特，。随后，矿工们集会，控制了蒙塔纳·基德，并命令他离开。他对这群人毕恭毕敬。由于慌张地从命，他一不小心尾随了另一人带领的狗队。这跟在气候更温和的地区盗马没什么两样，所以他穿过本尼特，沿着塔吉什走，只到达了那边的高地，并在离北方足有一百英里远的地方第一次扎营。",
-        "那时碰巧春天即将来临，道森的许多主要市民都趁着最后的冰面尚未融化前往南方。他遇见了这些市民，和他们攀谈，并且记下了他们的名字和财产，接着就继续前行了。他记性不错，想象力也丰富，但缺乏诚实的美德。",
-        "二",
-        "道森人总是渴望得到新消息，他们看到蒙塔纳·基德的雪橇往育空方向走，就都出来到冰面上见他。不，他不读任何报纸，不知道达兰特是否已经被绞死了，也不知道谁赢了感恩节的比赛，没听说美国和西班牙是否已经打起来了，不晓得谁是德赖弗斯。但是奥布赖恩呢?难道他们没有听说过？哎呀，奥布赖恩在怀特霍斯溺水身亡。而斯特卡·查利是党派中唯一得以逃脱的人。乔·拉杜呢？在五指半岛，他的两条腿被冻伤，然后截肢了。还有杰克·多尔顿呢？他和众人在“海狮群岛”被炸死了。贝特尔斯呢？他在西摩海峡的“卡特桑吉娜”遇难——三百个人中只有二十个幸免于难。斯威夫特沃特·比尔呢？他和他护送的歌剧团中的六位女成员通过了莱克莱芭基易碎的冰面。沃尔什长官呢？他和所有人还有八套雪橇都在三十里失踪了。德弗罗呢？德弗罗是谁？哦，那个情报员！他在马什湖被印第安人枪毙了。",
-        "事情就是这样。这个消息传开了。人们用肩膀挤进去探问朋友和伙伴的情况，转而又被挤出来。他们对这种不敬的行为深感震惊。到蒙塔纳·基德登上河岸的时候，他被数百名穿皮衣的矿工围住。当他经过兵营时，他走在队伍正中。在歌剧院，他是一群情绪激动的人们的核心，每个人都努力争取机会去探问某个缺席的伙伴的情况。他被邀请到各处去喝茶。克朗代克地区从未像这样张开双臂欢迎茶。所有道森人都发出疑惑的哼哼声。在道森的历史上，这样一连串的大灾难从未发生过。春季时去南方的名人都被杀掉了。住在小木屋里的人都从屋里搬了出来。狂暴的人们急忙沿着小溪和峡谷顺流而下，来找这个讲述此种灾难故事的人。贝特尔斯的俄国混血妻子朝壁炉走去，伤心欲绝地前倾后仰，不时把白色木灰用力扔在她乌油油的头发上。兵营在悲伤之中呼地降了半旗。道森人为死者哀悼。"
+        "蒙塔纳·基德丢弃了他的“皮护腿套裤”和墨西哥马刺，抖掉了脚上的爱达荷山地的尘土，他这样做有两个原因。首先，稳固、冷静、严肃的道德文明的入侵摧毁了西方养牛场的原始状态，上流社会开始对他这种人冷眼相待。其次，其所在的种族在某一伟大的时刻已经奋起，并将其边境地区向后推进了数千英里。因此，伴随着无意识的远见，成熟的社会为年轻的成员们让出了空间。的确，新的领地几乎全部是荒芜的。但是这数十万平方英里寒冷的地域至少给那些在家乡感到窒息的人们提供了喘息的空间。"
       ],
       "en_paragraphs": [
+        "Clay ran his experienced eye over the timber, and estimated that it would chop up into fifty cords at least. Beyond, the gully closed in and became barren rock again. On every hand was barren rock, so the wonder was small that the trees had escaped the eyes of men. They were only to be discovered as he had discovered them—by climbimg after them.",
+        "He continued the ascent, and the white moon greeted him when he came out upon the crest of Moosehide Mountain. At his feet, a thousand feet below, sparkled the lights of Dawson.",
+        "But the descent on that side was precipitate and dangerous in the uncertain moonshine, and he elected to go down the mountain by its gentler northern flank. In a couple of hours he reached the Yukon at the Siwash village, and took the river-trail back to where he had left the dogs. There he found Swanson, with a fire going, waiting for him to come down.",
+        "And though Swanson had a hearty laugh at his expense, nevertheless, a week or so later, in Dawson, there were fifty cords of wood sold at forty dollars a cord, and it was he and Swanson who sold them.",
+        "Bald-Face",
+        "Jack London submitted this story to nearly a dozen periodicals before giving it to the Aegis. Bald-Face is a bear yarn about a side-hill grizzly whose down-hill-side legs are twice as long as the uphill-side legs.",
+        "\"Talkin' of bear—”",
+        "The Klondike King paused meditatively, and the group on the hotel porch hitched their chairs up closer.",
+        "\"Talkin' of bear,\" he went on, \"now up in the Northern Country there are various kinds. On the Little Pelly, for instance, they come down that thick in the summer to feed on the salmon that you can't get an Indian or white man to go nigher than a day's journey to the place. And up in the Rampart Mountains there's a curious kind of bear called the 'side-hill grizzly.’ That's because he's traveled on the side-hills ever since the Flood, and the two legs on the down-hill side are twice as long as the two on the up-hill. And he can out-run a jack rabbit when he gets steam up. Dangerous? Catch you? Bless you, no. All a man has to do is to circle down the hill and run the other way. You see, that throws mister bear's long legs up the hill and the short ones down. Yes, he's a mighty peculiar creature, but that wasn't what I started in to tell about.",
+        "\"They've got another kind of bear up on the Yukon, and his legs are all right, too. He's called the bald-face grizzly, and he's jest as big as he is bad. It's only the fool white men that think of hunting him. Indians got too much sense. But there's one thing about the bald-face that a man has to learn: he never gives the trail to mortal creature. If you see him comin’, and you value your skin, you get out of his path. If you don't, there's bound to be trouble. If the bald-face met Jehovah Himself on the trail, he'd not give him an inch. O, he's a selfish beggar, take my word for it. But I had to learn all this. Didn't know anything about bear when I went into the country, exceptin' when I was a youngster I'd seen a heap of cinnamons and that little black kind. And they was nothin' to be scared at.",
+        "\"Well, after we'd got settled down on our claim, I went up on the hill lookin' for a likely piece of birch to make an ax-handle out of. But it was pretty hard to find the right kind, and I kept a-goin' and kept a-goin' for nigh on two hours. Wasn't in no hurry to make my choice, you see, for I was headin' down to the Forks, where I was goin' to borrow a log-bit from Old Joe Gee. When I started, I'd put a couple of sour-dough biscuits and some sow-belly in my pocket in case I might get hungry. And I'm tellin' you that lunch came in right handy before I was done with it.",
+        "\"Bime-by I hit upon the likeliest little birch saplin’, right in the middle of a clump of jack pine. Jest as I raised my hand-ax I happened to cast my eyes down the hill. There was a big bear comin' up, swingin' along on all fours, right in my direction. It was a bald-face, but little I knew then about such kind.",
         "“'Jest watch me scare him, ' I says to myself, and I stayed out of sight in the trees.",
         "\"Well, I waited till he was about a hundred feet off, then out I runs into the open.",
         "“'Oof! oof!' I hollered at him, expectin' to see him turn tail like chain lightning.",
@@ -211,169 +444,163 @@
         "\"But by that time the racket on the trail was something terrible, and we didn't wait to explain matters. That afternoon we got Joe Gee and some rifles and came back loaded for bear. Mebbe you won't believe me, but when we got to the spot, there was the two bald-faces lyin' dead. You see, when I jumped out, they came together, and each refused to give trail to the other. So they fought it out.",
         "\"Talkin' of bear. As I was sayin’—”",
         "At the Rainbow's End",
-        "It was for two reasons that Montana Kid discarded his \"chaps\" and Mexican spurs, and shook the dust of the Idaho ranges from his feet. In the first place, the encroachments of a steady, sober, and sternly moral civilization had destroyed the primeval status of the western cattle ranges, and refined society turned the cold eye of disfavor upon him and his ilk. In the second place, in one of its cyclopean moments the race had arisen and shoved back its frontier several thousand miles. Thus, with unconscious foresight, did mature society make room for its adolescent members. True, the new territory was mostly barren; but its several hundred thousand square miles of frigidity at least gave breathing space to those who else would have suffocated at home.",
-        "Montana Kid was such a one. Heading for the sea-coast, with a haste several sheriff's posses might possibly have explained, and with more nerve than coin of the realm, he succeeded in shipping from a Puget Sound port, and managed to survive the contingent miseries of steerage sea-sickness and steerage grub. He was rather sallow and drawn, but still his own indomitable self, when he landed on the Dyea beach one day in the spring of the year. Between the cost of dogs, grub, and outfits, and the customs exactions of the two clashing governments, it speedily penetrated to his understanding that the Northland was anything save a poor man's Mecca. So he cast about him in search of quick harvests. Between the beach and the passes were scattered many thousands of passionate pilgrims. These pilgrims Montana Kid proceeded to farm. At first he dealt faro in a pine-board gambling shack; but disagreeable necessity forced him to drop a sudden period into a man's life, and to move on up trail. Then he effected a corner in horseshoe nails, and they circulated at par with legal tender, four to the dollar, till an unexpected consignment of a hundred barrels or so broke the market and forced him to disgorge his stock at a loss. After that he located at Sheep Camp, organized the professional packers, and jumped the freight ten cents a pound in a single day. In token of their gratitude, the packers patronized his faro and roulette layouts and were mulcted cheerfully of their earnings. But his commercialism was of too lusty a growth to be long endured; so they rushed him one night, burned his shanty, divided the bank, and headed him up the trail with empty pockets.",
-        "Ill-luck was his running mate. He engaged with responsible parties to run whisky across the line by way of precarious and unknown trails, lost his Indian guides, and had the very first outfit confiscated by the Mounted Police. Numerous other misfortunes tended to make him bitter of heart and wanton of action, and he celebrated his arrival at Lake Bennett by terrorizing the camp for twenty straight hours. Then a miners' meeting took him in hand, and commanded him to make himself scarce. He had a wholesome respect for such assemblages, and he obeyed in such haste that he inadvertently removed himself at the tail-end of another man's dog team. This was equivalent to horse-stealing in a more mellow clime, so he hit only the high places across Bennett and down Tagish, and made his first camp a full hundred miles to the north.",
-        "Now it happened that the break of spring was at hand, and many of the principal citizens of Dawson were travelling south on the last ice. These he met and talked with, noted their names and possessions, and passed on. He had a good memory, also a fair imagination; nor was veracity one of his virtues.",
-        "Dawson, always eager for news, beheld Montana Kid's sled heading down the Yukon, and went out on the ice to meet him. No, he hadn't any newspapers; didn't know whether Durrant was hanged yet, nor who had won the Thanksgiving game; hadn't heard whether the United States and Spain had gone to fighting; didn't know who Dreyfus was; but O'Brien? Hadn't they heard? O'Brien, why, he was drowned in the White Horse; Sitka Charley the only one of the party who escaped. Joe Ladue? Both legs frozen and amputated at the Five Fingers. And Jack Dalton? Blown up on the \"Sea Lion\" with all hands. And Bettles? Wrecked on the \"Carthagina,\" in Seymour Narrows,—twenty survivors out of three hundred. And Swiftwater Bill? Gone through the rotten ice of Lake LeBarge with six female members of the opera troupe he was convoying. Governor Walsh? Lost with all hands and eight sleds on the Thirty Mile. Devereaux? Who was Devereaux? Oh, the courier! Shot by Indians on Lake Marsh.",
-        "So it went. The word was passed along. Men shouldered in to ask after friends and partners, and in turn were shouldered out, too stunned for blasphemy. By the time Montana Kid gained the bank he was surrounded by several hundred fur-clad miners. When he passed the Barracks he was the centre of a procession. At the Opera House he was the nucleus of an excited mob, each member struggling for a chance to ask after some absent comrade. On every side he was being invited to drink. Never before had the Klondike thus opened its arms to a che-cha-qua. All Dawson was humming. Such a series of catastrophes had never occurred in its history. Every man of note who had gone south in the spring had been wiped out. The cabins vomited forth their occupants. Wild-eyed men hurried down from the creeks and gulches to seek out this man who had told a tale of such disaster. The Russian half-breed wife of Bettles sought the fireplace, inconsolable, and rocked back and forth, and ever and anon flung white wood-ashes upon her raven hair. The flag at the Barracks flopped dismally at half-mast. Dawson mourned its dead.",
-        "Why Montana Kid did this thing no man may know. Nor beyond the fact that the truth was not in him, can explanation be hazarded. But for five whole days he plunged the land in wailing and sorrow, and for five whole days he was the only man in the Klondike. The country gave him its best of bed and board. The saloons granted him the freedom of their bars. Men sought him continuously. The high officials bowed down to him for further information, and he was feasted at the Barracks by Constantine and his brother officers. And then, one day, Devereaux, the government courier, halted his tired dogs before the gold commissioner's office. Dead? Who said so? Give him a moose steak and he'd show them how dead he was. Why, Governor Walsh was in camp on the Little Salmon, and O'Brien coming in on the first water. Dead? Give him a moose steak and he'd show them.",
-        "And forthwith Dawson hummed. The Barracks' flag rose to the masthead, and Bettles' wife washed herself and put on clean raiment. The community subtly signified its desire that Montana Kid obliterate himself from the landscape. And Montana Kid obliterated; as usual, at the tail-end of some one else's dog team. Dawson rejoiced when he headed down the Yukon, and wished him godspeed to the ultimate destination of the case-hardened sinner. After that the owner of the dogs bestirred himself, made complaint to Constantine, and from him received the loan of a policeman.",
-        "With Circle City in prospect and the last ice crumbling under his runners, Montana Kid took advantage of the lengthening days and travelled his dogs late and early. Further, he had but little doubt that the owner of the dogs in question had taken his trail, and he wished to make American territory before the river broke. But by the afternoon of the third day it became evident that he had lost in his race with spring. The Yukon was growling and straining at its fetters. Long detours became necessary, for the trail had begun to fall through into the swift current beneath, while the ice, in constant unrest, was thundering apart in great gaping fissures. Through these and through countless airholes, the water began to sweep across the surface of the ice, and by the time he pulled into a woodchopper's cabin on the point of an island, the dogs were being rushed off their feet and were swimming more often than not. He was greeted sourly by the two residents, but he unharnessed and proceeded to cook up.",
-        "Donald and Davy were fair specimens of frontier inefficients. Canadian-born, city-bred Scots, in a foolish moment they had resigned their counting-house desks, drawn upon their savings, and gone Klondiking. And now they were feeling the rough edge of the country. Grubless, spiritless, with a lust for home in their hearts, they had been staked by the P. C. Company to cut wood for its steamers, with the promise at the end of a passage home. Disregarding the possibilities of the ice-run, they had fittingly demonstrated their inefficiency by their choice of the island on which they located. Montana Kid, though possessing little knowledge of the break-up of a great river, looked about him dubiously, and cast yearning glances at the distant bank where the towering bluffs promised immunity from all the ice of the Northland.",
-        "\"That's where she'll jam,\" he remarked to himself.",
-        "Half a dozen sleds, evidently bound up-stream to Dawson, were splashing through the chill water to the tail of the island. Travel on the river was passing from the precarious to the impossible, and it was nip and tuck with them till they gained the island and came up the path of the wood-choppers toward the cabin. One of them, snow-blind, towed helplessly at the rear of a sled. Husky young fellows they were, rough-garmented and trail-worn, yet Montana Kid had met the breed before and knew at once that it was not his kind.",
-        "\"Hello! How's things up Dawson-way?\" queried the foremost, passing his eye over Donald and Davy and settling it upon the Kid.",
-        "A first meeting in the wilderness is not characterized by formality. The talk quickly became general, and the news of the Upper and Lower Countries was swapped equitably back and forth. But the little the newcomers had was soon over with, for they had wintered at Minook, a thousand miles below, where nothing was doing. Montana Kid, however, was fresh from Salt Water, and they annexed him while they pitched camp, swamping him with questions concerning the outside, from which they had been cut off for a twelvemonth."
+        "I",
+        "It was for two reasons that Montana Kid discarded his \"chaps\" and Mexican spurs, and shook the dust of the Idaho ranges from his feet. In the first place, the encroachments of a steady, sober, and sternly moral civilization had destroyed the primeval status of the western cattle ranges, and refined society turned the cold eye of disfavor upon him and his ilk. In the second place, in one of its cyclopean moments the race had arisen and shoved back its frontier several thousand miles. Thus, with unconscious foresight, did mature society make room for its adolescent members. True, the new territory was mostly barren; but its several hundred thousand square miles of frigidity at least gave breathing space to those who else would have suffocated at home."
       ]
     },
     {
-      "chapter_idx": 2,
-      "title_zh": "第 2 讲: 命运初显",
-      "title_en": "Part 2: Destiny Unfolds",
+      "chapter_idx": 3,
+      "title_zh": "第 3 讲: 剧情渐进",
+      "title_en": "Part 3: Rising Drama",
       "pairs": [
         {
+          "zh": "蒙塔纳·基德就是这样的人。他前往海岸，其急迫程度可能只有治安官手下的几个人可以解释。他虽钱不多，却很有勇气，成功地从普吉特海湾的一个港口乘船出发，设法从统舱内晕船和食物造成的意外苦难中存活了下来。在这年春季的一天，当他登上戴依海滩时，他的脸色相当灰黄、憔悴，但他仍然是那个不服输的自己。在狗、食物、装备的花费和两个互相对立的政府的海关苛税之间，他很快认识到，北方地区不是穷人的圣地。所以他到处寻找快速的收成。在海滩和关口之间分散着成千上万狂热的朝圣者。蒙塔纳·基德来到这些朝圣者中播种。开始时，他在一个用松木板搭的赌博小屋中发法罗牌。但讨厌的是，他情非得已突然给一个人的生命画上了句号，不得不沿着小路继续前行。之后他垄断了马掌钉市场，马掌钉按照法定货币的票面价值销售——四个法定货币为一美元。但一桩突如其来的、约一百个桶的委托买卖打破了行情，他迫不得已亏本卖出自己储备的马掌钉。那以后，他定居在希普·坎普，组织了一些专业的行李搬运工，一天之内就使运费猛升到了运一磅十美分。搬运工们为了表示对他的感激之情，时常玩他摆出的法罗牌戏和轮盘赌。虽然收入被骗走了，他们却觉得高兴。但是他的营利意识变得太强了，搬运工们也忍不下去了。于是一天晚上他们突然袭击了他，烧毁了小屋，瓜分了庄家的赌本，让身无分文的他沿着小路离开。",
+          "en": "Montana Kid was such a one. Heading for the sea-coast, with a haste several sheriff's posses might possibly have explained, and with more nerve than coin of the realm, he succeeded in shipping from a Puget Sound port, and managed to survive the contingent miseries of steerage sea-sickness and steerage grub. He was rather sallow and drawn, but still his own indomitable self, when he landed on the Dyea beach one day in the spring of the year. Between the cost of dogs, grub, and outfits, and the customs exactions of the two clashing governments, it speedily penetrated to his understanding that the Northland was anything save a poor man's Mecca. So he cast about him in search of quick harvests. Between the beach and the passes were scattered many thousands of passionate pilgrims. These pilgrims Montana Kid proceeded to farm. At first he dealt faro in a pine-board gambling shack; but disagreeable necessity forced him to drop a sudden period into a man's life, and to move on up trail. Then he effected a corner in horseshoe nails, and they circulated at par with legal tender, four to the dollar, till an unexpected consignment of a hundred barrels or so broke the market and forced him to disgorge his stock at a loss. After that he located at Sheep Camp, organized the professional packers, and jumped the freight ten cents a pound in a single day. In token of their gratitude, the packers patronized his faro and roulette layouts and were mulcted cheerfully of their earnings. But his commercialism was of too lusty a growth to be long endured; so they rushed him one night, burned his shanty, divided the bank, and headed him up the trail with empty pockets."
+        },
+        {
+          "zh": "霉运和蒙塔纳·基德如影相随。他和几个靠得住的同伙接洽，经由危险陌生的小路，越境经营威士忌酒生意。结果他失去了印第安向导，就连第一套装备也被骑警没收了。诸多其他的厄运使蒙塔纳·基德内心痛苦、行为放荡。他连续二十小时不停地恐吓营地，以庆祝自己抵达莱克本尼特，。随后，矿工们集会，控制了蒙塔纳·基德，并命令他离开。他对这群人毕恭毕敬。由于慌张地从命，他一不小心尾随了另一人带领的狗队。这跟在气候更温和的地区盗马没什么两样，所以他穿过本尼特，沿着塔吉什走，只到达了那边的高地，并在离北方足有一百英里远的地方第一次扎营。",
+          "en": "Ill-luck was his running mate. He engaged with responsible parties to run whisky across the line by way of precarious and unknown trails, lost his Indian guides, and had the very first outfit confiscated by the Mounted Police. Numerous other misfortunes tended to make him bitter of heart and wanton of action, and he celebrated his arrival at Lake Bennett by terrorizing the camp for twenty straight hours. Then a miners' meeting took him in hand, and commanded him to make himself scarce. He had a wholesome respect for such assemblages, and he obeyed in such haste that he inadvertently removed himself at the tail-end of another man's dog team. This was equivalent to horse-stealing in a more mellow clime, so he hit only the high places across Bennett and down Tagish, and made his first camp a full hundred miles to the north."
+        },
+        {
+          "zh": "那时碰巧春天即将来临，道森的许多主要市民都趁着最后的冰面尚未融化前往南方。他遇见了这些市民，和他们攀谈，并且记下了他们的名字和财产，接着就继续前行了。他记性不错，想象力也丰富，但缺乏诚实的美德。",
+          "en": "Now it happened that the break of spring was at hand, and many of the principal citizens of Dawson were travelling south on the last ice. These he met and talked with, noted their names and possessions, and passed on. He had a good memory, also a fair imagination; nor was veracity one of his virtues."
+        },
+        {
+          "zh": "二",
+          "en": "II"
+        },
+        {
+          "zh": "道森人总是渴望得到新消息，他们看到蒙塔纳·基德的雪橇往育空方向走，就都出来到冰面上见他。不，他不读任何报纸，不知道达兰特是否已经被绞死了，也不知道谁赢了感恩节的比赛，没听说美国和西班牙是否已经打起来了，不晓得谁是德赖弗斯。但是奥布赖恩呢?难道他们没有听说过？哎呀，奥布赖恩在怀特霍斯溺水身亡。而斯特卡·查利是党派中唯一得以逃脱的人。乔·拉杜呢？在五指半岛，他的两条腿被冻伤，然后截肢了。还有杰克·多尔顿呢？他和众人在“海狮群岛”被炸死了。贝特尔斯呢？他在西摩海峡的“卡特桑吉娜”遇难——三百个人中只有二十个幸免于难。斯威夫特沃特·比尔呢？他和他护送的歌剧团中的六位女成员通过了莱克莱芭基易碎的冰面。沃尔什长官呢？他和所有人还有八套雪橇都在三十里失踪了。德弗罗呢？德弗罗是谁？哦，那个情报员！他在马什湖被印第安人枪毙了。",
+          "en": "Dawson, always eager for news, beheld Montana Kid's sled heading down the Yukon, and went out on the ice to meet him. No, he hadn't any newspapers; didn't know whether Durrant was hanged yet, nor who had won the Thanksgiving game; hadn't heard whether the United States and Spain had gone to fighting; didn't know who Dreyfus was; but O'Brien? Hadn't they heard? O'Brien, why, he was drowned in the White Horse; Sitka Charley the only one of the party who escaped. Joe Ladue? Both legs frozen and amputated at the Five Fingers. And Jack Dalton? Blown up on the \"Sea Lion\" with all hands. And Bettles? Wrecked on the \"Carthagina,\" in Seymour Narrows,—twenty survivors out of three hundred. And Swiftwater Bill? Gone through the rotten ice of Lake LeBarge with six female members of the opera troupe he was convoying. Governor Walsh? Lost with all hands and eight sleds on the Thirty Mile. Devereaux? Who was Devereaux? Oh, the courier! Shot by Indians on Lake Marsh."
+        },
+        {
+          "zh": "事情就是这样。这个消息传开了。人们用肩膀挤进去探问朋友和伙伴的情况，转而又被挤出来。他们对这种不敬的行为深感震惊。到蒙塔纳·基德登上河岸的时候，他被数百名穿皮衣的矿工围住。当他经过兵营时，他走在队伍正中。在歌剧院，他是一群情绪激动的人们的核心，每个人都努力争取机会去探问某个缺席的伙伴的情况。他被邀请到各处去喝茶。克朗代克地区从未像这样张开双臂欢迎茶。所有道森人都发出疑惑的哼哼声。在道森的历史上，这样一连串的大灾难从未发生过。春季时去南方的名人都被杀掉了。住在小木屋里的人都从屋里搬了出来。狂暴的人们急忙沿着小溪和峡谷顺流而下，来找这个讲述此种灾难故事的人。贝特尔斯的俄国混血妻子朝壁炉走去，伤心欲绝地前倾后仰，不时把白色木灰用力扔在她乌油油的头发上。兵营在悲伤之中呼地降了半旗。道森人为死者哀悼。",
+          "en": "So it went. The word was passed along. Men shouldered in to ask after friends and partners, and in turn were shouldered out, too stunned for blasphemy. By the time Montana Kid gained the bank he was surrounded by several hundred fur-clad miners. When he passed the Barracks he was the centre of a procession. At the Opera House he was the nucleus of an excited mob, each member struggling for a chance to ask after some absent comrade. On every side he was being invited to drink. Never before had the Klondike thus opened its arms to a che-cha-qua. All Dawson was humming. Such a series of catastrophes had never occurred in its history. Every man of note who had gone south in the spring had been wiped out. The cabins vomited forth their occupants. Wild-eyed men hurried down from the creeks and gulches to seek out this man who had told a tale of such disaster. The Russian half-breed wife of Bettles sought the fireplace, inconsolable, and rocked back and forth, and ever and anon flung white wood-ashes upon her raven hair. The flag at the Barracks flopped dismally at half-mast. Dawson mourned its dead."
+        },
+        {
           "zh": "没人会知道为什么蒙塔纳·基德要这么做。事实上真理不在他那里，解释也没什么风险。但是整整五天，他使这片土地悲伤地呜咽。整整五天，他是克朗代克唯一的男人。乡村给他提供最好的膳宿。他可以自由出入酒吧。人们不断地寻找蒙塔纳·基德。一些高官为得到更多的消息而向他卑躬屈膝，而且他在兵营得到了康斯坦丁及其老战友的款待。接着，有一天，政府的情报员徳弗罗，在行政长官金色的办公室前停住了他那些疲惫的狗。死了？谁说的？给他一份麋鹿肉排，他就会告诉他们他是怎么死的。哎呀，沃尔什长官在小萨蒙地区露营，奥布赖恩会在下第一场雨时过来。死了？给他一份麋鹿肉排，他就会告诉他们。",
-          "en": "A shrieking split, suddenly lifting itself above the general uproar on the river, drew everybody to the bank. The surface water had increased in depth, and the ice, assailed from above and below, was struggling to tear itself from the grip of the shores. Fissures reverberated into life before their eyes, and the air was filled with multitudinous crackling, crisp and sharp, like the sound that goes up on a clear day from the firing line."
+          "en": "Why Montana Kid did this thing no man may know. Nor beyond the fact that the truth was not in him, can explanation be hazarded. But for five whole days he plunged the land in wailing and sorrow, and for five whole days he was the only man in the Klondike. The country gave him its best of bed and board. The saloons granted him the freedom of their bars. Men sought him continuously. The high officials bowed down to him for further information, and he was feasted at the Barracks by Constantine and his brother officers. And then, one day, Devereaux, the government courier, halted his tired dogs before the gold commissioner's office. Dead? Who said so? Give him a moose steak and he'd show them how dead he was. Why, Governor Walsh was in camp on the Little Salmon, and O'Brien coming in on the first water. Dead? Give him a moose steak and he'd show them."
         },
         {
           "zh": "道森人立马哼了起来。兵营的旗子升到了杆顶，贝特尔斯的妻子洗完澡，换上了干净的衣服。社区巧妙地表明了它的要求：蒙塔纳·基德要从这片土地上消失。蒙塔纳·基德消失了，如往常一样，消失在另一个人的狗队的末尾。道森人很高兴蒙塔纳·基德前往育空，并希望他一路顺风，到达那无情的罪人的最终目的地。自那之后，狗的主人忙碌起来，他向康斯坦丁诉苦，并从他那里借用了一个警察。",
-          "en": "\"Why, blime me, if it ain't Montana Kid!\" exclaimed one of the men whom the Kid was just placing upon his feet at the top of the bank. He wore the scarlet tunic of the Mounted Police and jocularly raised his right hand in salute."
+          "en": "And forthwith Dawson hummed. The Barracks' flag rose to the masthead, and Bettles' wife washed herself and put on clean raiment. The community subtly signified its desire that Montana Kid obliterate himself from the landscape. And Montana Kid obliterated; as usual, at the tail-end of some one else's dog team. Dawson rejoiced when he headed down the Yukon, and wished him godspeed to the ultimate destination of the case-hardened sinner. After that the owner of the dogs bestirred himself, made complaint to Constantine, and from him received the loan of a policeman."
         },
         {
           "zh": "三",
-          "en": "\"Got a warrant for you, Kid,\" he continued, drawing a bedraggled paper from his breast pocket, \"an' I 'ope as you'll come along peaceable.”"
+          "en": "III"
         },
         {
           "zh": "环形城在望，加上最后一层冰块要在他的滑板之下碎裂，蒙塔纳·基德就利用这些白昼渐渐变长的日子，一直驱狗前行。另外，他几乎确定，存有疑问的狗的主人已经上路。他希望能够在河冰破裂之前到达美国的领土。但到第三天下午，很明显他已经输掉了与春天的赛跑。育空河对着它的桎梏怒吼，想要摆脱它。必须绕道远行了，因为向来不平静的冰吼叫着裂开了大缝隙，冰下湍急的水流开始漫上路面。通过这些裂缝和数不清的冰窟窿，水开始蔓延到冰面。蒙塔纳·基德向岛的岬角一个伐木者的小木屋驶去，这使他的狗也变得过分紧张，不时地游几下。他受到那两位居民刻薄的迎接，不过他还是解下了狗的套具，开始谋划。",
-          "en": "Montana Kid looked at the chaotic river and shrugged his shoulders, and the policeman, following his glance, smiled."
+          "en": "With Circle City in prospect and the last ice crumbling under his runners, Montana Kid took advantage of the lengthening days and travelled his dogs late and early. Further, he had but little doubt that the owner of the dogs in question had taken his trail, and he wished to make American territory before the river broke. But by the afternoon of the third day it became evident that he had lost in his race with spring. The Yukon was growling and straining at its fetters. Long detours became necessary, for the trail had begun to fall through into the swift current beneath, while the ice, in constant unrest, was thundering apart in great gaping fissures. Through these and through countless airholes, the water began to sweep across the surface of the ice, and by the time he pulled into a woodchopper's cabin on the point of an island, the dogs were being rushed off their feet and were swimming more often than not. He was greeted sourly by the two residents, but he unharnessed and proceeded to cook up."
         },
         {
           "zh": "唐纳德和戴维都是边境地区无能者的典型。他们是生于加拿大、长于城市的苏格兰人，一时犯傻从账房辞了职，动用积蓄去了克朗代克。现在他们感受着在这个乡村生活的艰辛。他们饥肠辘辘，无精打采，非常想回家。他们受到P.C.公司的资助，为它的汽船伐木，公司承诺最后会给他们回家的路费。他们选择呆在这座岛上伐木，没考虑过可能有冰汛——这也恰恰体现了他们的无能。虽然对大河解冻这种事了解不多，蒙塔纳·基德还是怀疑地四下观看，并不时向往地看一眼远处的河岸。那里高耸的峭壁可能会逃过所有北方地区冰块的侵袭。",
-          "en": "\"Where are the dogs?\" his companion asked."
+          "en": "Donald and Davy were fair specimens of frontier inefficients. Canadian-born, city-bred Scots, in a foolish moment they had resigned their counting-house desks, drawn upon their savings, and gone Klondiking. And now they were feeling the rough edge of the country. Grubless, spiritless, with a lust for home in their hearts, they had been staked by the P. C. Company to cut wood for its steamers, with the promise at the end of a passage home. Disregarding the possibilities of the ice-run, they had fittingly demonstrated their inefficiency by their choice of the island on which they located. Montana Kid, though possessing little knowledge of the break-up of a great river, looked about him dubiously, and cast yearning glances at the distant bank where the towering bluffs promised immunity from all the ice of the Northland."
         },
         {
           "zh": "喂饱自己和狗之后，蒙塔纳·基德点燃烟斗，出去溜达，以对形势有更深入的了解。这座岛和周围的河流都处在高地。就是在这座岛上，唐纳德和戴维建造了他们的小木屋，堆积了许多成捆的木头。远处的河岸在足足一英里开外。岛和近处河岸之间有一个约一百码宽的秘密通道。第一眼看到这些时，蒙塔纳·基德很想带着他的狗逃到大陆。但经过更为仔细的检视后，他发现高处有一股急流涌出。在下面，河流突然转向了西方。在这个转弯处，河流伸出的部分散布着一些迂曲的小岛。",
-          "en": "\"Gentlemen,\" interrupted the policeman, \"this 'ere mate o' mine is Jack Sutherland, owner of Twenty-Two Eldorado—”"
+          "en": "After feeding himself and dogs, he lighted his pipe and strolled out to get a better idea of the situation. The island, like all its river brethren, stood higher at the upper end, and it was here that Donald and Davy had built their cabin and piled many cords of wood. The far shore was a full mile away, while between the island and the near shore lay a back-channel perhaps a hundred yards across. At first sight of this, Montana Kid was tempted to take his dogs and escape to the mainland, but on closer inspection he discovered a rapid current flooding on top. Below, the river twisted sharply to the west, and in this turn its breast was studded by a maze of tiny islands."
         },
         {
           "zh": "“它会在那儿堵住的。”他自言自语。",
-          "en": "\"Not Sutherland of '92?\" broke in the snow-blinded Minook man, groping feebly toward him."
+          "en": "\"That's where she'll jam,\" he remarked to himself."
         },
         {
           "zh": "六个明显会逆流驶向道森的雪橇，被寒冷的河水拍打着冲到小岛的末端去了。在河上行驶先是很危险，到最后就变成不可能的任务。河流和他们在角逐中一直不相上下，直至他们到了这个岛并踏上伐木者去往小木屋的小道。其中有个人患了雪盲症，在一个雪橇的尾部被拖着无助地前行。这些年轻的小伙子都曾体力健壮，现在却穿着粗衣，筋疲力尽。而蒙塔纳·基德以前曾见过这种人，立马知道他们和他不是一类人。",
-          "en": "\"The same.\" Sutherland gripped his hand."
+          "en": "Half a dozen sleds, evidently bound up-stream to Dawson, were splashing through the chill water to the tail of the island. Travel on the river was passing from the precarious to the impossible, and it was nip and tuck with them till they gained the island and came up the path of the wood-choppers toward the cabin. One of them, snow-blind, towed helplessly at the rear of a sled. Husky young fellows they were, rough-garmented and trail-worn, yet Montana Kid had met the breed before and knew at once that it was not his kind."
         },
         {
           "zh": "“你好！道森的情况怎么样呀？”走在最前面的人询问道。他瞥了一眼唐纳德和戴维，最后把目光定在基德身上。",
-          "en": "\"And you?\""
+          "en": "\"Hello! How's things up Dawson-way?\" queried the foremost, passing his eye over Donald and Davy and settling it upon the Kid."
         },
         {
           "zh": "他们在荒野的第一次见面十分自然。他们很快就聊开了，相互分享、谈论着南北方乡村的种种消息。但是，新来的人知道的那点儿事很快就说完了，因为他们是在下面一千英里处的米诺克过的冬，那地方没发生过什么事。然而，蒙塔纳·基德刚从咸水湖来。在搭帐篷的时候，他们争相问他无数关于外界的事情，因为他们已经有一年没与外界联系了。",
-          "en": "\"Oh, I'm after your time, but I remember you in my freshman year,—you were doing P. G. work then. Boys,\" he called, turning half about, \"this is Sutherland, Jack Sutherland, erstwhile full-back on the 'Varsity. Come up, you gold-chasers, and fall upon him! Sutherland, this is Greenwich,—played quarter two seasons back.”"
+          "en": "A first meeting in the wilderness is not characterized by formality. The talk quickly became general, and the news of the Upper and Lower Countries was swapped equitably back and forth. But the little the newcomers had was soon over with, for they had wintered at Minook, a thousand miles below, where nothing was doing. Montana Kid, however, was fresh from Salt Water, and they annexed him while they pitched camp, swamping him with questions concerning the outside, from which they had been cut off for a twelvemonth."
         },
         {
           "zh": "突然，一声尖锐的破裂声盖过了河上所有的嘈杂声。每个人都退到了岸上。表层的水越来越深，遭受上下双向攻击的冰块挣扎着摆脱河岸的束缚。他们眼睁睁地看着冰面的裂缝越来越大。空中充斥着各种各样的爆裂声，就像是晴日里射击线那儿发出的枪响一样，干脆而尖利。",
-          "en": "\"Yes, I read of the game,\" Sutherland said, shaking hands. \"And I remember that big run of yours for the first touchdown.\""
+          "en": "A shrieking split, suddenly lifting itself above the general uproar on the river, drew everybody to the bank. The surface water had increased in depth, and the ice, assailed from above and below, was struggling to tear itself from the grip of the shores. Fissures reverberated into life before their eyes, and the air was filled with multitudinous crackling, crisp and sharp, like the sound that goes up on a clear day from the firing line."
         },
         {
           "zh": "在河的上游，两个人正赶着狗队，在一块无遮掩的冰面上向他们全速驶来。但是正当他们在看时，这两个人遇到了冰面融化的水，划着水开始艰难地前行。在后面，他们刚刚迅速驶过的地方，冰块破裂并翻了过去。河水从这个裂口涌出，漫过了他们的腰间，淹没了雪橇。狗和雪橇间扭成了九十度角，和一团快沉没的缠绕物纠结在一起。但是，他们停了下来不再逃，好给狗逃脱的机会。他们在一片冰凉的混乱中慌忙摸索，用鞘刀砍那些耽搁他们的缰绳。然后，他们穿过漩涡和碎冰，努力向河岸前进。他们处在不断碰撞的碎物中，而最先作出迅速反应、营救他们的正是基德。",
-          "en": "Greenwich flushed darkly under his tanned skin and awkwardly made room for another."
+          "en": "From up the river two men were racing a dog team toward them on an uncovered stretch of ice. But even as they looked, the pair struck the water and began to flounder through. Behind, where their feet had sped the moment before, the ice broke up and turned turtle. Through this opening the river rushed out upon them to their waists, burying the sled and swinging the dogs off at right angles in a drowning tangle. But the men stopped their flight to give the animals a fighting chance, and they groped hurriedly in the cold confusion, slashing at the detaining traces with their sheath-knives. Then they fought their way to the bank through swirling water and grinding ice, where, foremost in leaping to the rescue among the jarring fragments, was the Kid."
         },
         {
           "zh": "“唉呀，老天爷！真是多亏了蒙塔纳·基德！”其中一人叫喊着，基德刚刚把他安置到河岸的最高处。他穿着骑警的鲜红色紧身短上衣，打趣地举起右手敬礼。",
-          "en": "\"And here's Matthews,—Berkeley man. And we've got some Eastern cracks knocking about, too. Come up, you Princeton men! Come up! This is Sutherland, Jack Sutherland!”"
+          "en": "\"Why, blime me, if it ain't Montana Kid!\" exclaimed one of the men whom the Kid was just placing upon his feet at the top of the bank. He wore the scarlet tunic of the Mounted Police and jocularly raised his right hand in salute."
         },
         {
           "zh": "“基德，给你一张逮捕令，”他从胸前的口袋里取出一张破旧不堪的纸，继续说道，“并且希望你一切顺利。”",
-          "en": "Then they fell upon him heavily, carried him into camp, and supplied him with dry clothes and numerous mugs of black tea."
+          "en": "\"Got a warrant for you, Kid,\" he continued, drawing a bedraggled paper from his breast pocket, \"an' I 'ope as you'll come along peaceable.”"
         },
         {
           "zh": "蒙塔纳·基德看着那条混乱的河，耸了耸肩。警察顺着他的目光看去，微笑着。",
-          "en": "Donald and Davy, overlooked, had retired to their nightly game of crib. Montana Kid followed them with the policeman."
+          "en": "Montana Kid looked at the chaotic river and shrugged his shoulders, and the policeman, following his glance, smiled."
         },
         {
           "zh": "“狗在哪儿？”他的同伴问道。",
-          "en": "\"Here, get into some dry togs,\" he said, pulling them from out his scanty kit. \"Guess you'll have to bunk with me, too.”"
+          "en": "\"Where are the dogs?\" his companion asked."
         },
         {
           "zh": "警察打断道：“先生们，这是我朋友，杰克·萨瑟兰，他有二十二座黄金城——”",
-          "en": "\"Well, I say, you're a good 'un,\" the policeman remarked as he pulled on the other man's socks. \"Sorry I've got to take you back to Dawson, but I only 'ope they won't be 'ard on you.”"
+          "en": "\"Gentlemen,\" interrupted the policeman, \"this 'ere mate o' mine is Jack Sutherland, owner of Twenty-Two Eldorado—”"
         },
         {
           "zh": "“不是92届的那个萨瑟兰吗？”那个患雪盲症的米诺克人无力地摸索着向他走来，打断道。",
-          "en": "\"Not so fast.\" The Kid smiled curiously. \"We ain't under way yet. When I go I'm going down river, and I guess the chances are you'll go along.”"
+          "en": "\"Not Sutherland of '92?\" broke in the snow-blinded Minook man, groping feebly toward him."
         },
         {
           "zh": "“是同一个人。”萨瑟兰握紧他的手。",
-          "en": "\"Not if I know myself—”"
+          "en": "\"The same.\" Sutherland gripped his hand."
         },
         {
           "zh": "“那你呢？”",
-          "en": "\"Come on outside, and I'll show you, then. These damn fools,\" thrusting a thumb over his shoulder at the two Scots, \"played smash when they located here. Fill your pipe, first—this is pretty good plug—and enjoy yourself while you can. You haven't many smokes before you.”"
+          "en": "\"And you?\""
         },
         {
           "zh": "“哦，我在你后面几届。但在大一时我就记得你——那时你正在攻读研究生的课程。伙计们，”他半转身喊道，“这是萨瑟兰，杰克·萨瑟兰，以前在大学时是后卫。过来，你们这些淘金者，过来见见他！萨瑟兰，这是格林尼治——两个赛季前打四分卫。”",
-          "en": "The policeman went with him wonderingly, while Donald and Davy dropped their cards and followed. The Minook men noticed Montana Kid pointing now up the river, now down, and came over."
+          "en": "\"Oh, I'm after your time, but I remember you in my freshman year,—you were doing P. G. work then. Boys,\" he called, turning half about, \"this is Sutherland, Jack Sutherland, erstwhile full-back on the 'Varsity. Come up, you gold-chasers, and fall upon him! Sutherland, this is Greenwich,—played quarter two seasons back.”"
         },
         {
           "zh": "“哦，我知道那场比赛。”萨瑟兰一边说着，一边和他握了握手。“我还记得你第一次持球触地得分所成功运用的持球跑动打法。”",
-          "en": "\"What's up?\" Sutherland demanded."
+          "en": "\"Yes, I read of the game,\" Sutherland said, shaking hands. \"And I remember that big run of yours for the first touchdown.\""
         },
         {
           "zh": "格林尼治棕褐色的脸涨成了猪肝色，笨拙地给别人让了让地方。",
-          "en": "\"Nothing much.\" Nonchalance sat well upon the Kid. \"Just a case of raising hell and putting a chunk under. See that bend down there? That's where she'll jam millions of tons of ice. Then she'll jam in the bends up above, millions of tons. Upper jam breaks first, lower jam holds, pouf!” He dramatically swept the island with his hand. \"Millions of tons,\" he added reflectively."
+          "en": "Greenwich flushed darkly under his tanned skin and awkwardly made room for another."
         },
         {
           "zh": "“这是马修斯——伯克利人。我们中还有一些来自东部地区漂泊的运动好手。过来，普林斯顿人！过来！这是萨瑟兰，杰克·萨瑟兰！”",
-          "en": "\"And what of the woodpiles?\" Davy questioned."
+          "en": "\"And here's Matthews,—Berkeley man. And we've got some Eastern cracks knocking about, too. Come up, you Princeton men! Come up! This is Sutherland, Jack Sutherland!”"
         },
         {
           "zh": "然后他们一哄而上，把他带回帐篷，给他拿了些干衣服，端上好几大杯红茶。",
-          "en": "The Kid repeated his sweeping gestures and Davy wailed, \"The labor of months! It canna be! Na, na, lad, it canna be. I doot not it's a jowk. Ay, say that it is,\" he appealed."
+          "en": "Then they fell upon him heavily, carried him into camp, and supplied him with dry clothes and numerous mugs of black tea."
         },
         {
           "zh": "被忽视的唐纳德和戴维回屋玩起了他们每晚都玩的克里比奇牌戏。蒙塔纳·基德和警察尾随在他们之后。",
-          "en": "But when the Kid laughed harshly and turned on his heel, Davy flung himself upon the piles and began frantically to toss the cordwood back from the bank."
+          "en": "Donald and Davy, overlooked, had retired to their nightly game of crib. Montana Kid followed them with the policeman."
         },
         {
           "zh": "他从自己为数不多的衣服中抽出几件，说道：“给，换上这些干衣服。我想你也不得不和我将就着睡了。”",
-          "en": "\"Lend a hand, Donald!\" he cried. \"Can ye no lend a hand? 'T is the labor of months and the passage home!”"
+          "en": "\"Here, get into some dry togs,\" he said, pulling them from out his scanty kit. \"Guess you'll have to bunk with me, too.”"
         },
         {
           "zh": "“哎呀，我说，你这人真不错。”警察一边穿着基德的袜子，一边说道，“很抱歉我得把你带回道森，但是我希望他们不会对你过分严厉。”",
-          "en": "Donald caught him by the arm and shook him, but he tore free. \"Did ye no hear, man? Millions of tons, and the island shall be sweepit clean.\""
+          "en": "\"Well, I say, you're a good 'un,\" the policeman remarked as he pulled on the other man's socks. \"Sorry I've got to take you back to Dawson, but I only 'ope they won't be 'ard on you.”"
         },
         {
           "zh": "“别这么快啊。”基德古怪地微笑。“我们还没开始呢。我走的时候会往下游走，我想你可能也要一起走。”",
-          "en": "\"Straighten yersel' up, man,\" said Donald. \"It's a bit fashed ye are.”"
-        },
-        {
-          "zh": "“我自己也不太清楚——”",
-          "en": "But Davy fell upon the cordwood. Donald stalked back to the cabin, buckled on his money belt and Davy's, and went out to the point of the island where the ground was highest and where a huge pine towered above its fellows."
-        },
-        {
-          "zh": "“跟我到外面来吧，我指给你看。”他将拇指伸过肩，指着那两个苏格兰人，说道：“这些该死的蠢人，定居在这儿的时候破了产。首先，填满你的烟斗——这烟草相当好——只管尽情享受吧。你不怎么抽嘛。”",
-          "en": "The men before the cabin heard the ringing of his axe and smiled. Greenwich returned from across the island with the word that they were penned in. It was impossible to cross the back-channel. The blind Minook man began to sing, and the rest joined in with—"
-        },
-        {
-          "zh": "警察好奇地和他一起抽。唐纳德和戴维也丢下牌，和他们一起抽了起来。从米诺克来的人们注意到蒙塔纳·基德时而指指河上游，时而又指指下游，便走了过来。",
-          "en": "\"Wonder if it's true? Does it seem so to you? Seems to me he's lying—Oh, I wonder if it's true?”"
-        },
-        {
-          "zh": "“怎么了？”萨瑟兰问道。",
-          "en": "\"It's ay sinfu’,\" Davy moaned, lifting his head and watching them dance in the slanting rays of the sun. \"And my guid wood a' going to waste.”"
-        },
-        {
-          "zh": "“没什么。”基德显得漠不关心。“只不过是大麻烦要来了。看到那儿的弯曲处了吗？那里会堆积上百万吨冰块。然后会有上百万吨在上面的那些弯曲处堆积。上面的冰块最先断裂，下面的能撑上一会儿，噗！”他用手夸张地比划了一下整个岛。“上百万吨啊。”他沉思着，又添上这么一句。",
-          "en": "\"Oh, I wonder if it's true,\" was flaunted back."
-        },
-        {
-          "zh": "戴维问道：“那些木料堆会怎样呢？”",
-          "en": "The noise of the river ceased suddenly. A strange calm wrapped about them. The ice had ripped from the shores and was floating higher on the surface of the river, which was rising. Up it came, swift and silent, for twenty feet, till the huge cakes rubbed softly against the crest of the bank. The tail of the island, being lower, was overrun. Then, without effort, the white flood started down-stream. But the sound increased with the momentum, and soon the whole island was shaking and quivering with the shock of the grinding bergs. Under pressure, the mighty cakes, weighing hundreds of tons, were shot into the air like peas. The frigid anarchy increased its riot, and the men had to shout into one another's ears to be heard. Occasionally the racket from the back channel could be heard above the tumult. The island shuddered with the impact of an enormous cake which drove in squarely upon its point. It ripped a score of pines out by the roots, then swinging around and over, lifted its muddy base from the bottom of the river and bore down upon the cabin, slicing the bank and trees away like a gigantic knife. It seemed barely to graze the corner of the cabin, but the cribbed logs tilted up like matches, and the structure, like a toy house, fell backward in ruin."
+          "en": "\"Not so fast.\" The Kid smiled curiously. \"We ain't under way yet. When I go I'm going down river, and I guess the chances are you'll go along.”"
         }
       ],
       "zh_paragraphs": [
+        "蒙塔纳·基德就是这样的人。他前往海岸，其急迫程度可能只有治安官手下的几个人可以解释。他虽钱不多，却很有勇气，成功地从普吉特海湾的一个港口乘船出发，设法从统舱内晕船和食物造成的意外苦难中存活了下来。在这年春季的一天，当他登上戴依海滩时，他的脸色相当灰黄、憔悴，但他仍然是那个不服输的自己。在狗、食物、装备的花费和两个互相对立的政府的海关苛税之间，他很快认识到，北方地区不是穷人的圣地。所以他到处寻找快速的收成。在海滩和关口之间分散着成千上万狂热的朝圣者。蒙塔纳·基德来到这些朝圣者中播种。开始时，他在一个用松木板搭的赌博小屋中发法罗牌。但讨厌的是，他情非得已突然给一个人的生命画上了句号，不得不沿着小路继续前行。之后他垄断了马掌钉市场，马掌钉按照法定货币的票面价值销售——四个法定货币为一美元。但一桩突如其来的、约一百个桶的委托买卖打破了行情，他迫不得已亏本卖出自己储备的马掌钉。那以后，他定居在希普·坎普，组织了一些专业的行李搬运工，一天之内就使运费猛升到了运一磅十美分。搬运工们为了表示对他的感激之情，时常玩他摆出的法罗牌戏和轮盘赌。虽然收入被骗走了，他们却觉得高兴。但是他的营利意识变得太强了，搬运工们也忍不下去了。于是一天晚上他们突然袭击了他，烧毁了小屋，瓜分了庄家的赌本，让身无分文的他沿着小路离开。",
+        "霉运和蒙塔纳·基德如影相随。他和几个靠得住的同伙接洽，经由危险陌生的小路，越境经营威士忌酒生意。结果他失去了印第安向导，就连第一套装备也被骑警没收了。诸多其他的厄运使蒙塔纳·基德内心痛苦、行为放荡。他连续二十小时不停地恐吓营地，以庆祝自己抵达莱克本尼特，。随后，矿工们集会，控制了蒙塔纳·基德，并命令他离开。他对这群人毕恭毕敬。由于慌张地从命，他一不小心尾随了另一人带领的狗队。这跟在气候更温和的地区盗马没什么两样，所以他穿过本尼特，沿着塔吉什走，只到达了那边的高地，并在离北方足有一百英里远的地方第一次扎营。",
+        "那时碰巧春天即将来临，道森的许多主要市民都趁着最后的冰面尚未融化前往南方。他遇见了这些市民，和他们攀谈，并且记下了他们的名字和财产，接着就继续前行了。他记性不错，想象力也丰富，但缺乏诚实的美德。",
+        "二",
+        "道森人总是渴望得到新消息，他们看到蒙塔纳·基德的雪橇往育空方向走，就都出来到冰面上见他。不，他不读任何报纸，不知道达兰特是否已经被绞死了，也不知道谁赢了感恩节的比赛，没听说美国和西班牙是否已经打起来了，不晓得谁是德赖弗斯。但是奥布赖恩呢?难道他们没有听说过？哎呀，奥布赖恩在怀特霍斯溺水身亡。而斯特卡·查利是党派中唯一得以逃脱的人。乔·拉杜呢？在五指半岛，他的两条腿被冻伤，然后截肢了。还有杰克·多尔顿呢？他和众人在“海狮群岛”被炸死了。贝特尔斯呢？他在西摩海峡的“卡特桑吉娜”遇难——三百个人中只有二十个幸免于难。斯威夫特沃特·比尔呢？他和他护送的歌剧团中的六位女成员通过了莱克莱芭基易碎的冰面。沃尔什长官呢？他和所有人还有八套雪橇都在三十里失踪了。德弗罗呢？德弗罗是谁？哦，那个情报员！他在马什湖被印第安人枪毙了。",
+        "事情就是这样。这个消息传开了。人们用肩膀挤进去探问朋友和伙伴的情况，转而又被挤出来。他们对这种不敬的行为深感震惊。到蒙塔纳·基德登上河岸的时候，他被数百名穿皮衣的矿工围住。当他经过兵营时，他走在队伍正中。在歌剧院，他是一群情绪激动的人们的核心，每个人都努力争取机会去探问某个缺席的伙伴的情况。他被邀请到各处去喝茶。克朗代克地区从未像这样张开双臂欢迎茶。所有道森人都发出疑惑的哼哼声。在道森的历史上，这样一连串的大灾难从未发生过。春季时去南方的名人都被杀掉了。住在小木屋里的人都从屋里搬了出来。狂暴的人们急忙沿着小溪和峡谷顺流而下，来找这个讲述此种灾难故事的人。贝特尔斯的俄国混血妻子朝壁炉走去，伤心欲绝地前倾后仰，不时把白色木灰用力扔在她乌油油的头发上。兵营在悲伤之中呼地降了半旗。道森人为死者哀悼。",
         "没人会知道为什么蒙塔纳·基德要这么做。事实上真理不在他那里，解释也没什么风险。但是整整五天，他使这片土地悲伤地呜咽。整整五天，他是克朗代克唯一的男人。乡村给他提供最好的膳宿。他可以自由出入酒吧。人们不断地寻找蒙塔纳·基德。一些高官为得到更多的消息而向他卑躬屈膝，而且他在兵营得到了康斯坦丁及其老战友的款待。接着，有一天，政府的情报员徳弗罗，在行政长官金色的办公室前停住了他那些疲惫的狗。死了？谁说的？给他一份麋鹿肉排，他就会告诉他们他是怎么死的。哎呀，沃尔什长官在小萨蒙地区露营，奥布赖恩会在下第一场雨时过来。死了？给他一份麋鹿肉排，他就会告诉他们。",
         "道森人立马哼了起来。兵营的旗子升到了杆顶，贝特尔斯的妻子洗完澡，换上了干净的衣服。社区巧妙地表明了它的要求：蒙塔纳·基德要从这片土地上消失。蒙塔纳·基德消失了，如往常一样，消失在另一个人的狗队的末尾。道森人很高兴蒙塔纳·基德前往育空，并希望他一路顺风，到达那无情的罪人的最终目的地。自那之后，狗的主人忙碌起来，他向康斯坦丁诉苦，并从他那里借用了一个警察。",
         "三",
@@ -402,16 +629,27 @@
         "被忽视的唐纳德和戴维回屋玩起了他们每晚都玩的克里比奇牌戏。蒙塔纳·基德和警察尾随在他们之后。",
         "他从自己为数不多的衣服中抽出几件，说道：“给，换上这些干衣服。我想你也不得不和我将就着睡了。”",
         "“哎呀，我说，你这人真不错。”警察一边穿着基德的袜子，一边说道，“很抱歉我得把你带回道森，但是我希望他们不会对你过分严厉。”",
-        "“别这么快啊。”基德古怪地微笑。“我们还没开始呢。我走的时候会往下游走，我想你可能也要一起走。”",
-        "“我自己也不太清楚——”",
-        "“跟我到外面来吧，我指给你看。”他将拇指伸过肩，指着那两个苏格兰人，说道：“这些该死的蠢人，定居在这儿的时候破了产。首先，填满你的烟斗——这烟草相当好——只管尽情享受吧。你不怎么抽嘛。”",
-        "警察好奇地和他一起抽。唐纳德和戴维也丢下牌，和他们一起抽了起来。从米诺克来的人们注意到蒙塔纳·基德时而指指河上游，时而又指指下游，便走了过来。",
-        "“怎么了？”萨瑟兰问道。",
-        "“没什么。”基德显得漠不关心。“只不过是大麻烦要来了。看到那儿的弯曲处了吗？那里会堆积上百万吨冰块。然后会有上百万吨在上面的那些弯曲处堆积。上面的冰块最先断裂，下面的能撑上一会儿，噗！”他用手夸张地比划了一下整个岛。“上百万吨啊。”他沉思着，又添上这么一句。",
-        "戴维问道：“那些木料堆会怎样呢？”"
+        "“别这么快啊。”基德古怪地微笑。“我们还没开始呢。我走的时候会往下游走，我想你可能也要一起走。”"
       ],
       "en_paragraphs": [
+        "Montana Kid was such a one. Heading for the sea-coast, with a haste several sheriff's posses might possibly have explained, and with more nerve than coin of the realm, he succeeded in shipping from a Puget Sound port, and managed to survive the contingent miseries of steerage sea-sickness and steerage grub. He was rather sallow and drawn, but still his own indomitable self, when he landed on the Dyea beach one day in the spring of the year. Between the cost of dogs, grub, and outfits, and the customs exactions of the two clashing governments, it speedily penetrated to his understanding that the Northland was anything save a poor man's Mecca. So he cast about him in search of quick harvests. Between the beach and the passes were scattered many thousands of passionate pilgrims. These pilgrims Montana Kid proceeded to farm. At first he dealt faro in a pine-board gambling shack; but disagreeable necessity forced him to drop a sudden period into a man's life, and to move on up trail. Then he effected a corner in horseshoe nails, and they circulated at par with legal tender, four to the dollar, till an unexpected consignment of a hundred barrels or so broke the market and forced him to disgorge his stock at a loss. After that he located at Sheep Camp, organized the professional packers, and jumped the freight ten cents a pound in a single day. In token of their gratitude, the packers patronized his faro and roulette layouts and were mulcted cheerfully of their earnings. But his commercialism was of too lusty a growth to be long endured; so they rushed him one night, burned his shanty, divided the bank, and headed him up the trail with empty pockets.",
+        "Ill-luck was his running mate. He engaged with responsible parties to run whisky across the line by way of precarious and unknown trails, lost his Indian guides, and had the very first outfit confiscated by the Mounted Police. Numerous other misfortunes tended to make him bitter of heart and wanton of action, and he celebrated his arrival at Lake Bennett by terrorizing the camp for twenty straight hours. Then a miners' meeting took him in hand, and commanded him to make himself scarce. He had a wholesome respect for such assemblages, and he obeyed in such haste that he inadvertently removed himself at the tail-end of another man's dog team. This was equivalent to horse-stealing in a more mellow clime, so he hit only the high places across Bennett and down Tagish, and made his first camp a full hundred miles to the north.",
+        "Now it happened that the break of spring was at hand, and many of the principal citizens of Dawson were travelling south on the last ice. These he met and talked with, noted their names and possessions, and passed on. He had a good memory, also a fair imagination; nor was veracity one of his virtues.",
+        "II",
+        "Dawson, always eager for news, beheld Montana Kid's sled heading down the Yukon, and went out on the ice to meet him. No, he hadn't any newspapers; didn't know whether Durrant was hanged yet, nor who had won the Thanksgiving game; hadn't heard whether the United States and Spain had gone to fighting; didn't know who Dreyfus was; but O'Brien? Hadn't they heard? O'Brien, why, he was drowned in the White Horse; Sitka Charley the only one of the party who escaped. Joe Ladue? Both legs frozen and amputated at the Five Fingers. And Jack Dalton? Blown up on the \"Sea Lion\" with all hands. And Bettles? Wrecked on the \"Carthagina,\" in Seymour Narrows,—twenty survivors out of three hundred. And Swiftwater Bill? Gone through the rotten ice of Lake LeBarge with six female members of the opera troupe he was convoying. Governor Walsh? Lost with all hands and eight sleds on the Thirty Mile. Devereaux? Who was Devereaux? Oh, the courier! Shot by Indians on Lake Marsh.",
+        "So it went. The word was passed along. Men shouldered in to ask after friends and partners, and in turn were shouldered out, too stunned for blasphemy. By the time Montana Kid gained the bank he was surrounded by several hundred fur-clad miners. When he passed the Barracks he was the centre of a procession. At the Opera House he was the nucleus of an excited mob, each member struggling for a chance to ask after some absent comrade. On every side he was being invited to drink. Never before had the Klondike thus opened its arms to a che-cha-qua. All Dawson was humming. Such a series of catastrophes had never occurred in its history. Every man of note who had gone south in the spring had been wiped out. The cabins vomited forth their occupants. Wild-eyed men hurried down from the creeks and gulches to seek out this man who had told a tale of such disaster. The Russian half-breed wife of Bettles sought the fireplace, inconsolable, and rocked back and forth, and ever and anon flung white wood-ashes upon her raven hair. The flag at the Barracks flopped dismally at half-mast. Dawson mourned its dead.",
+        "Why Montana Kid did this thing no man may know. Nor beyond the fact that the truth was not in him, can explanation be hazarded. But for five whole days he plunged the land in wailing and sorrow, and for five whole days he was the only man in the Klondike. The country gave him its best of bed and board. The saloons granted him the freedom of their bars. Men sought him continuously. The high officials bowed down to him for further information, and he was feasted at the Barracks by Constantine and his brother officers. And then, one day, Devereaux, the government courier, halted his tired dogs before the gold commissioner's office. Dead? Who said so? Give him a moose steak and he'd show them how dead he was. Why, Governor Walsh was in camp on the Little Salmon, and O'Brien coming in on the first water. Dead? Give him a moose steak and he'd show them.",
+        "And forthwith Dawson hummed. The Barracks' flag rose to the masthead, and Bettles' wife washed herself and put on clean raiment. The community subtly signified its desire that Montana Kid obliterate himself from the landscape. And Montana Kid obliterated; as usual, at the tail-end of some one else's dog team. Dawson rejoiced when he headed down the Yukon, and wished him godspeed to the ultimate destination of the case-hardened sinner. After that the owner of the dogs bestirred himself, made complaint to Constantine, and from him received the loan of a policeman.",
+        "III",
+        "With Circle City in prospect and the last ice crumbling under his runners, Montana Kid took advantage of the lengthening days and travelled his dogs late and early. Further, he had but little doubt that the owner of the dogs in question had taken his trail, and he wished to make American territory before the river broke. But by the afternoon of the third day it became evident that he had lost in his race with spring. The Yukon was growling and straining at its fetters. Long detours became necessary, for the trail had begun to fall through into the swift current beneath, while the ice, in constant unrest, was thundering apart in great gaping fissures. Through these and through countless airholes, the water began to sweep across the surface of the ice, and by the time he pulled into a woodchopper's cabin on the point of an island, the dogs were being rushed off their feet and were swimming more often than not. He was greeted sourly by the two residents, but he unharnessed and proceeded to cook up.",
+        "Donald and Davy were fair specimens of frontier inefficients. Canadian-born, city-bred Scots, in a foolish moment they had resigned their counting-house desks, drawn upon their savings, and gone Klondiking. And now they were feeling the rough edge of the country. Grubless, spiritless, with a lust for home in their hearts, they had been staked by the P. C. Company to cut wood for its steamers, with the promise at the end of a passage home. Disregarding the possibilities of the ice-run, they had fittingly demonstrated their inefficiency by their choice of the island on which they located. Montana Kid, though possessing little knowledge of the break-up of a great river, looked about him dubiously, and cast yearning glances at the distant bank where the towering bluffs promised immunity from all the ice of the Northland.",
+        "After feeding himself and dogs, he lighted his pipe and strolled out to get a better idea of the situation. The island, like all its river brethren, stood higher at the upper end, and it was here that Donald and Davy had built their cabin and piled many cords of wood. The far shore was a full mile away, while between the island and the near shore lay a back-channel perhaps a hundred yards across. At first sight of this, Montana Kid was tempted to take his dogs and escape to the mainland, but on closer inspection he discovered a rapid current flooding on top. Below, the river twisted sharply to the west, and in this turn its breast was studded by a maze of tiny islands.",
+        "\"That's where she'll jam,\" he remarked to himself.",
+        "Half a dozen sleds, evidently bound up-stream to Dawson, were splashing through the chill water to the tail of the island. Travel on the river was passing from the precarious to the impossible, and it was nip and tuck with them till they gained the island and came up the path of the wood-choppers toward the cabin. One of them, snow-blind, towed helplessly at the rear of a sled. Husky young fellows they were, rough-garmented and trail-worn, yet Montana Kid had met the breed before and knew at once that it was not his kind.",
+        "\"Hello! How's things up Dawson-way?\" queried the foremost, passing his eye over Donald and Davy and settling it upon the Kid.",
+        "A first meeting in the wilderness is not characterized by formality. The talk quickly became general, and the news of the Upper and Lower Countries was swapped equitably back and forth. But the little the newcomers had was soon over with, for they had wintered at Minook, a thousand miles below, where nothing was doing. Montana Kid, however, was fresh from Salt Water, and they annexed him while they pitched camp, swamping him with questions concerning the outside, from which they had been cut off for a twelvemonth.",
         "A shrieking split, suddenly lifting itself above the general uproar on the river, drew everybody to the bank. The surface water had increased in depth, and the ice, assailed from above and below, was struggling to tear itself from the grip of the shores. Fissures reverberated into life before their eyes, and the air was filled with multitudinous crackling, crisp and sharp, like the sound that goes up on a clear day from the firing line.",
+        "From up the river two men were racing a dog team toward them on an uncovered stretch of ice. But even as they looked, the pair struck the water and began to flounder through. Behind, where their feet had sped the moment before, the ice broke up and turned turtle. Through this opening the river rushed out upon them to their waists, burying the sled and swinging the dogs off at right angles in a drowning tangle. But the men stopped their flight to give the animals a fighting chance, and they groped hurriedly in the cold confusion, slashing at the detaining traces with their sheath-knives. Then they fought their way to the bank through swirling water and grinding ice, where, foremost in leaping to the rescue among the jarring fragments, was the Kid.",
         "\"Why, blime me, if it ain't Montana Kid!\" exclaimed one of the men whom the Kid was just placing upon his feet at the top of the bank. He wore the scarlet tunic of the Mounted Police and jocularly raised his right hand in salute.",
         "\"Got a warrant for you, Kid,\" he continued, drawing a bedraggled paper from his breast pocket, \"an' I 'ope as you'll come along peaceable.”",
         "Montana Kid looked at the chaotic river and shrugged his shoulders, and the policeman, following his glance, smiled.",
@@ -428,125 +666,138 @@
         "Donald and Davy, overlooked, had retired to their nightly game of crib. Montana Kid followed them with the policeman.",
         "\"Here, get into some dry togs,\" he said, pulling them from out his scanty kit. \"Guess you'll have to bunk with me, too.”",
         "\"Well, I say, you're a good 'un,\" the policeman remarked as he pulled on the other man's socks. \"Sorry I've got to take you back to Dawson, but I only 'ope they won't be 'ard on you.”",
-        "\"Not so fast.\" The Kid smiled curiously. \"We ain't under way yet. When I go I'm going down river, and I guess the chances are you'll go along.”",
-        "\"Not if I know myself—”",
-        "\"Come on outside, and I'll show you, then. These damn fools,\" thrusting a thumb over his shoulder at the two Scots, \"played smash when they located here. Fill your pipe, first—this is pretty good plug—and enjoy yourself while you can. You haven't many smokes before you.”",
-        "The policeman went with him wonderingly, while Donald and Davy dropped their cards and followed. The Minook men noticed Montana Kid pointing now up the river, now down, and came over.",
-        "\"What's up?\" Sutherland demanded.",
-        "\"Nothing much.\" Nonchalance sat well upon the Kid. \"Just a case of raising hell and putting a chunk under. See that bend down there? That's where she'll jam millions of tons of ice. Then she'll jam in the bends up above, millions of tons. Upper jam breaks first, lower jam holds, pouf!” He dramatically swept the island with his hand. \"Millions of tons,\" he added reflectively.",
-        "\"And what of the woodpiles?\" Davy questioned.",
-        "The Kid repeated his sweeping gestures and Davy wailed, \"The labor of months! It canna be! Na, na, lad, it canna be. I doot not it's a jowk. Ay, say that it is,\" he appealed.",
-        "But when the Kid laughed harshly and turned on his heel, Davy flung himself upon the piles and began frantically to toss the cordwood back from the bank.",
-        "\"Lend a hand, Donald!\" he cried. \"Can ye no lend a hand? 'T is the labor of months and the passage home!”",
-        "Donald caught him by the arm and shook him, but he tore free. \"Did ye no hear, man? Millions of tons, and the island shall be sweepit clean.\"",
-        "\"Straighten yersel' up, man,\" said Donald. \"It's a bit fashed ye are.”",
-        "But Davy fell upon the cordwood. Donald stalked back to the cabin, buckled on his money belt and Davy's, and went out to the point of the island where the ground was highest and where a huge pine towered above its fellows.",
-        "The men before the cabin heard the ringing of his axe and smiled. Greenwich returned from across the island with the word that they were penned in. It was impossible to cross the back-channel. The blind Minook man began to sing, and the rest joined in with—",
-        "\"Wonder if it's true? Does it seem so to you? Seems to me he's lying—Oh, I wonder if it's true?”",
-        "\"It's ay sinfu’,\" Davy moaned, lifting his head and watching them dance in the slanting rays of the sun. \"And my guid wood a' going to waste.”",
-        "\"Oh, I wonder if it's true,\" was flaunted back.",
-        "The noise of the river ceased suddenly. A strange calm wrapped about them. The ice had ripped from the shores and was floating higher on the surface of the river, which was rising. Up it came, swift and silent, for twenty feet, till the huge cakes rubbed softly against the crest of the bank. The tail of the island, being lower, was overrun. Then, without effort, the white flood started down-stream. But the sound increased with the momentum, and soon the whole island was shaking and quivering with the shock of the grinding bergs. Under pressure, the mighty cakes, weighing hundreds of tons, were shot into the air like peas. The frigid anarchy increased its riot, and the men had to shout into one another's ears to be heard. Occasionally the racket from the back channel could be heard above the tumult. The island shuddered with the impact of an enormous cake which drove in squarely upon its point. It ripped a score of pines out by the roots, then swinging around and over, lifted its muddy base from the bottom of the river and bore down upon the cabin, slicing the bank and trees away like a gigantic knife. It seemed barely to graze the corner of the cabin, but the cribbed logs tilted up like matches, and the structure, like a toy house, fell backward in ruin."
+        "\"Not so fast.\" The Kid smiled curiously. \"We ain't under way yet. When I go I'm going down river, and I guess the chances are you'll go along.”"
       ]
     },
     {
-      "chapter_idx": 3,
-      "title_zh": "第 3 讲: 剧情渐进",
-      "title_en": "Part 3: Rising Drama",
+      "chapter_idx": 4,
+      "title_zh": "第 4 讲: 冲突交织",
+      "title_en": "Part 4: Entwined Conflicts",
       "pairs": [
         {
+          "zh": "“我自己也不太清楚——”",
+          "en": "\"Not if I know myself—”"
+        },
+        {
+          "zh": "“跟我到外面来吧，我指给你看。”他将拇指伸过肩，指着那两个苏格兰人，说道：“这些该死的蠢人，定居在这儿的时候破了产。首先，填满你的烟斗——这烟草相当好——只管尽情享受吧。你不怎么抽嘛。”",
+          "en": "\"Come on outside, and I'll show you, then. These damn fools,\" thrusting a thumb over his shoulder at the two Scots, \"played smash when they located here. Fill your pipe, first—this is pretty good plug—and enjoy yourself while you can. You haven't many smokes before you.”"
+        },
+        {
+          "zh": "警察好奇地和他一起抽。唐纳德和戴维也丢下牌，和他们一起抽了起来。从米诺克来的人们注意到蒙塔纳·基德时而指指河上游，时而又指指下游，便走了过来。",
+          "en": "The policeman went with him wonderingly, while Donald and Davy dropped their cards and followed. The Minook men noticed Montana Kid pointing now up the river, now down, and came over."
+        },
+        {
+          "zh": "“怎么了？”萨瑟兰问道。",
+          "en": "\"What's up?\" Sutherland demanded."
+        },
+        {
+          "zh": "“没什么。”基德显得漠不关心。“只不过是大麻烦要来了。看到那儿的弯曲处了吗？那里会堆积上百万吨冰块。然后会有上百万吨在上面的那些弯曲处堆积。上面的冰块最先断裂，下面的能撑上一会儿，噗！”他用手夸张地比划了一下整个岛。“上百万吨啊。”他沉思着，又添上这么一句。",
+          "en": "\"Nothing much.\" Nonchalance sat well upon the Kid. \"Just a case of raising hell and putting a chunk under. See that bend down there? That's where she'll jam millions of tons of ice. Then she'll jam in the bends up above, millions of tons. Upper jam breaks first, lower jam holds, pouf!” He dramatically swept the island with his hand. \"Millions of tons,\" he added reflectively."
+        },
+        {
+          "zh": "戴维问道：“那些木料堆会怎样呢？”",
+          "en": "\"And what of the woodpiles?\" Davy questioned."
+        },
+        {
           "zh": "基德重复了比划的手势。戴维哀诉道：“这可是几个月的劳动成果啊！不能发生这种事！不，不，老弟，绝对不能。我不知道刚才是你讲了个笑话。哎，快说它是个笑话啊。”他恳求道。",
-          "en": "\"The labor of months! The labor of months, and the passage home!\" Davy wailed, while Montana Kid and the policeman dragged him backward from the woodpiles."
+          "en": "The Kid repeated his sweeping gestures and Davy wailed, \"The labor of months! It canna be! Na, na, lad, it canna be. I doot not it's a jowk. Ay, say that it is,\" he appealed."
         },
         {
           "zh": "但是，基德发出刺耳的笑声，转过了身。戴维一下子瘫坐在木堆上，开始疯狂地把岸上的木材扔回去。",
-          "en": "\"You'll 'ave plenty o' hoppertunity all in good time for yer passage 'ome,\" the policeman growled, clouting him alongside the head and sending him flying into safety."
+          "en": "But when the Kid laughed harshly and turned on his heel, Davy flung himself upon the piles and began frantically to toss the cordwood back from the bank."
         },
         {
           "zh": "“帮我一把啊，唐纳德！”他喊道，“你难道会坐视不管吗？这可是几个月来的劳动成果啊，还有回家的路费！”",
-          "en": "Donald, from the top of the pine, saw the devastating berg sweep away the cordwood and disappear down-stream. As though satisfied with this damage, the ice-flood quickly dropped to its old level and began to slacken its pace. The noise likewise eased down, and the others could hear Donald shouting from his eyrie to look down-stream. As forecast, the jam had come among the islands in the bend, and the ice was piling up in a great barrier which stretched from shore to shore. The river came to a standstill, and the water finding no outlet began to rise. It rushed up till the island was awash, the men splashing around up to their knees, and the dogs swimming to the ruins of the cabin. At this stage it abruptly became stationary, with no perceptible rise or fall."
+          "en": "\"Lend a hand, Donald!\" he cried. \"Can ye no lend a hand? 'T is the labor of months and the passage home!”"
         },
         {
           "zh": "唐纳德拽住了他的胳膊，摇晃着他，但是戴维挣脱了。“伙计，难道你没听见吗？上百万吨，还有整个岛都会被淹没。”",
-          "en": "Montana Kid shook his head. \"It's jammed above, and no more's coming down.”"
+          "en": "Donald caught him by the arm and shook him, but he tore free. \"Did ye no hear, man? Millions of tons, and the island shall be sweepit clean.\""
         },
         {
           "zh": "“伙计，振作一点儿，”唐纳德说道，“你有点儿太过烦恼了。”",
-          "en": "\"And the gamble is, which jam will break first,\" Sutherland added."
+          "en": "\"Straighten yersel' up, man,\" said Donald. \"It's a bit fashed ye are.”"
         },
         {
           "zh": "但是，戴维还是瘫坐在木材堆上。唐纳德高视阔步走回小木屋，扣上他还有戴维的藏着钱的腰带，走出来，来到岛的岬角。那儿地势最高，还有一棵非常高大的松树，周围的松树都不及它。",
-          "en": "\"Exactly,\" the Kid affirmed. \"If the upper jam breaks first, we haven't a chance. Nothing will stand before it.”"
+          "en": "But Davy fell upon the cordwood. Donald stalked back to the cabin, buckled on his money belt and Davy's, and went out to the point of the island where the ground was highest and where a huge pine towered above its fellows."
         },
         {
           "zh": "小木屋前的人们听着他斧子的声响，微笑着。格林尼治从岛的另一端回来，说他们都被困住了。要穿过秘密通道是不可能的。那个患雪盲症的米诺克人开始唱歌，其他人也跟着和——",
-          "en": "The Minook men turned away in silence, but soon \"Rumsky Ho\" floated upon the quiet air, followed by \"The Orange and the Black.\" Room was made in the circle for Montana Kid and the policeman, and they quickly caught the ringing rhythm of the choruses as they drifted on from song to song."
+          "en": "The men before the cabin heard the ringing of his axe and smiled. Greenwich returned from across the island with the word that they were penned in. It was impossible to cross the back-channel. The blind Minook man began to sing, and the rest joined in with—"
         },
         {
           "zh": "“这是不是真的？在你们看来是真的吗？在我看来，是他在撒谎——啊，我想知道，这是不是真的呢？”",
-          "en": "\"Oh, Donald, will ye no lend a hand?\" Davy sobbed at the foot of the tree into which his comrade had climbed. \"Oh, Donald, man, will ye no lend a hand?\" he sobbed again, his hands bleeding from vain attempts to scale the slippery trunk."
+          "en": "\"Wonder if it's true? Does it seem so to you? Seems to me he's lying—Oh, I wonder if it's true?”"
         },
         {
           "zh": "戴维抬起头，看着他们在斜阳的光辉下跳舞，悲叹道：“这真是罪恶。我的木材都要白费了。”",
-          "en": "But Donald had fixed his gaze up river, and now his voice rang out, vibrant with fear:—"
+          "en": "\"It's ay sinfu’,\" Davy moaned, lifting his head and watching them dance in the slanting rays of the sun. \"And my guid wood a' going to waste.”"
         },
         {
           "zh": "“啊，我想知道这是不是真的。”歌声炫耀似的回应他。",
-          "en": "\"God Almichty, here she comes!\""
+          "en": "\"Oh, I wonder if it's true,\" was flaunted back."
         },
         {
           "zh": "河上的喧闹声骤然停止了。一种异常的平静包围着他们。冰挣脱了河岸，在渐渐涨高的河面上越漂越高。它来了，快速而无声地漂了二十英尺。然后，如蛋糕一样的巨大冰块轻轻地触碰到河岸的顶端。岛的末端，由于地势较低，被淹没了。接着，白茫茫的洪水开始毫不费力地侵袭下游。但是，随着势头不断增强，声响也越来越大。很快，嘎吱作响的冰块使整座岛都开始摇晃、颤抖。在压力之下，几百吨重的、如蛋糕一般的巨大冰块，像豌豆一样崩裂到空中。这种冰冷的混乱状态越来越严重，人们要想让对方听见自己说的话，得朝着他的耳朵大喊才行。偶尔能在混乱之中听见从秘密通道传来的嘈杂声。一块巨大的“蛋糕”正好打到岛的岬角上，整个岛都因此震动。二十棵松树被连根拔起，在河面上旋转漂荡，浑浊的河底也被洪水掀翻上来。洪水一步步向小木屋逼近，像一把巨大的刀在削着河岸和树木。看起来洪水几乎没有碰到小木屋的角落，但是屋中的原木却像火柴似的上倾，小木屋就像个玩具房子一样向后倒塌，成了废墟。",
-          "en": "Standing knee-deep in the icy water, the Minook men, with Montana Kid and the policeman, gripped hands and raised their voices in the terrible, \"Battle Hymn of the Republic.\" But the words were drowned in the advancing roar."
+          "en": "The noise of the river ceased suddenly. A strange calm wrapped about them. The ice had ripped from the shores and was floating higher on the surface of the river, which was rising. Up it came, swift and silent, for twenty feet, till the huge cakes rubbed softly against the crest of the bank. The tail of the island, being lower, was overrun. Then, without effort, the white flood started down-stream. But the sound increased with the momentum, and soon the whole island was shaking and quivering with the shock of the grinding bergs. Under pressure, the mighty cakes, weighing hundreds of tons, were shot into the air like peas. The frigid anarchy increased its riot, and the men had to shout into one another's ears to be heard. Occasionally the racket from the back channel could be heard above the tumult. The island shuddered with the impact of an enormous cake which drove in squarely upon its point. It ripped a score of pines out by the roots, then swinging around and over, lifted its muddy base from the bottom of the river and bore down upon the cabin, slicing the bank and trees away like a gigantic knife. It seemed barely to graze the corner of the cabin, but the cribbed logs tilted up like matches, and the structure, like a toy house, fell backward in ruin."
         },
         {
           "zh": "“几个月的劳动成果啊！几个月的劳动成果，还有回家的路费！”戴维哀诉着，蒙塔纳·基德和警察把他从木料堆那儿拽了回来。",
-          "en": "And to Donald was vouchsafed a sight such as no man may see and live. A great wall of white flung itself upon the island. Trees, dogs, men, were blotted out, as though the hand of God had wiped the face of nature clean. This much he saw, then swayed an instant longer in his lofty perch and hurtled far out into the frozen hell."
+          "en": "\"The labor of months! The labor of months, and the passage home!\" Davy wailed, while Montana Kid and the policeman dragged him backward from the woodpiles."
         },
         {
           "zh": "“你还会有很多好机会能很快挣到回家的路费。”警察怒吼着，猛地扇了戴维一耳光，很快把他送到了安全的地方。",
-          "en": ""
+          "en": "\"You'll 'ave plenty o' hoppertunity all in good time for yer passage 'ome,\" the policeman growled, clouting him alongside the head and sending him flying into safety."
         },
         {
           "zh": "唐纳德从松树的顶端看着毁灭性的冰块把木材卷走并在下游消失。对这场灾难，冰凌洪水似乎已经满足了，于是降到了之前的水位，并开始放慢速度。嘈杂声也变小了。其他人能够听见唐纳德在高处大声喊着，让大家往下游看。正如预测的那样，小岛的弯曲处堵住了，冰块在一个巨大的障碍处堆积起来，这障碍处从一个河岸延伸到另一个河岸。河流停了下来，找不到出口的河水开始上涨。河水一直快速上涨，直至岛被淹没。人们趟着没膝的水，那些狗游向了小木屋的废墟。河水到达这个水位的时候，突然不动了，让人觉察不到涨落。",
-          "en": ""
+          "en": "Donald, from the top of the pine, saw the devastating berg sweep away the cordwood and disappear down-stream. As though satisfied with this damage, the ice-flood quickly dropped to its old level and began to slacken its pace. The noise likewise eased down, and the others could hear Donald shouting from his eyrie to look down-stream. As forecast, the jam had come among the islands in the bend, and the ice was piling up in a great barrier which stretched from shore to shore. The river came to a standstill, and the water finding no outlet began to rise. It rushed up till the island was awash, the men splashing around up to their knees, and the dogs swimming to the ruins of the cabin. At this stage it abruptly became stationary, with no perceptible rise or fall."
         },
         {
           "zh": "蒙塔纳·基德摇了摇头。“上面堵住了，不会再有冰块下来了。”",
-          "en": ""
+          "en": "Montana Kid shook his head. \"It's jammed above, and no more's coming down.”"
         },
         {
           "zh": "萨瑟兰补充道：“不确定的是哪个堵塞口会先破裂。”",
-          "en": ""
+          "en": "\"And the gamble is, which jam will break first,\" Sutherland added."
         },
         {
           "zh": "“一点儿没错。”基德肯定地说，“如果是上面的堵塞口先破裂，我们就没机会了。一切都会被摧毁。”",
-          "en": ""
+          "en": "\"Exactly,\" the Kid affirmed. \"If the upper jam breaks first, we haven't a chance. Nothing will stand before it.”"
         },
         {
           "zh": "那些米诺克人默默地离开了，但是不一会儿《拉莫斯基赫尔》的歌声就在寂静的空中浮起，紧跟着的是《橙色和黑色》。人们在蒙塔纳·基德和警察周围围成了一个圈，一首歌一首歌地唱下去，很快就抓住了合唱中清晰的韵律。",
-          "en": ""
+          "en": "The Minook men turned away in silence, but soon \"Rumsky Ho\" floated upon the quiet air, followed by \"The Orange and the Black.\" Room was made in the circle for Montana Kid and the policeman, and they quickly caught the ringing rhythm of the choruses as they drifted on from song to song."
         },
         {
           "zh": "“啊，唐纳德，你不愿帮忙吗？”戴维在树下哭诉，就是刚才他的同伴爬上去的那棵树。“啊，唐纳德，伙计，你不愿帮忙吗？”他又哭诉起来，试图顺着滑溜溜的树干爬上去，却是徒劳，双手都流血了。",
-          "en": ""
+          "en": "\"Oh, Donald, will ye no lend a hand?\" Davy sobbed at the foot of the tree into which his comrade had climbed. \"Oh, Donald, man, will ye no lend a hand?\" he sobbed again, his hands bleeding from vain attempts to scale the slippery trunk."
         },
         {
           "zh": "然而唐纳德凝视着河流，突然声音颤抖，其中夹杂着恐惧，大声喊道：",
-          "en": ""
+          "en": "But Donald had fixed his gaze up river, and now his voice rang out, vibrant with fear:—"
         },
         {
           "zh": "“万能的上帝，它又来了！”",
-          "en": ""
+          "en": "\"God Almichty, here she comes!\""
         },
         {
           "zh": "米诺克人、基德和那个警察站在及膝的冰水里，握紧了手，惊恐地提高了音调，唱着《共和国战歌》。但是，洪水逼近的咆哮声淹没了他们的歌声。",
-          "en": ""
+          "en": "Standing knee-deep in the icy water, the Minook men, with Montana Kid and the policeman, gripped hands and raised their voices in the terrible, \"Battle Hymn of the Republic.\" But the words were drowned in the advancing roar."
         },
         {
           "zh": "唐纳德看到了这样的景象——人们再也看不见东西，也无法生存。一股白浪像一面巨大的墙一样猛地向小岛扑过来。树木、狗和人们都被淹没了，好像是上帝伸手把自然的脸擦净了。唐纳德看了这么多，在那高处的位置上摇摆了片刻之后，便纵身跳进了那个冰封的地狱。",
-          "en": ""
+          "en": "And to Donald was vouchsafed a sight such as no man may see and live. A great wall of white flung itself upon the island. Trees, dogs, men, were blotted out, as though the hand of God had wiped the face of nature clean. This much he saw, then swayed an instant longer in his lofty perch and hurtled far out into the frozen hell."
         }
       ],
       "zh_paragraphs": [
+        "“我自己也不太清楚——”",
+        "“跟我到外面来吧，我指给你看。”他将拇指伸过肩，指着那两个苏格兰人，说道：“这些该死的蠢人，定居在这儿的时候破了产。首先，填满你的烟斗——这烟草相当好——只管尽情享受吧。你不怎么抽嘛。”",
+        "警察好奇地和他一起抽。唐纳德和戴维也丢下牌，和他们一起抽了起来。从米诺克来的人们注意到蒙塔纳·基德时而指指河上游，时而又指指下游，便走了过来。",
+        "“怎么了？”萨瑟兰问道。",
+        "“没什么。”基德显得漠不关心。“只不过是大麻烦要来了。看到那儿的弯曲处了吗？那里会堆积上百万吨冰块。然后会有上百万吨在上面的那些弯曲处堆积。上面的冰块最先断裂，下面的能撑上一会儿，噗！”他用手夸张地比划了一下整个岛。“上百万吨啊。”他沉思着，又添上这么一句。",
+        "戴维问道：“那些木料堆会怎样呢？”",
         "基德重复了比划的手势。戴维哀诉道：“这可是几个月的劳动成果啊！不能发生这种事！不，不，老弟，绝对不能。我不知道刚才是你讲了个笑话。哎，快说它是个笑话啊。”他恳求道。",
         "但是，基德发出刺耳的笑声，转过了身。戴维一下子瘫坐在木堆上，开始疯狂地把岸上的木材扔回去。",
         "“帮我一把啊，唐纳德！”他喊道，“你难道会坐视不管吗？这可是几个月来的劳动成果啊，还有回家的路费！”",
@@ -572,6 +823,23 @@
         "唐纳德看到了这样的景象——人们再也看不见东西，也无法生存。一股白浪像一面巨大的墙一样猛地向小岛扑过来。树木、狗和人们都被淹没了，好像是上帝伸手把自然的脸擦净了。唐纳德看了这么多，在那高处的位置上摇摆了片刻之后，便纵身跳进了那个冰封的地狱。"
       ],
       "en_paragraphs": [
+        "\"Not if I know myself—”",
+        "\"Come on outside, and I'll show you, then. These damn fools,\" thrusting a thumb over his shoulder at the two Scots, \"played smash when they located here. Fill your pipe, first—this is pretty good plug—and enjoy yourself while you can. You haven't many smokes before you.”",
+        "The policeman went with him wonderingly, while Donald and Davy dropped their cards and followed. The Minook men noticed Montana Kid pointing now up the river, now down, and came over.",
+        "\"What's up?\" Sutherland demanded.",
+        "\"Nothing much.\" Nonchalance sat well upon the Kid. \"Just a case of raising hell and putting a chunk under. See that bend down there? That's where she'll jam millions of tons of ice. Then she'll jam in the bends up above, millions of tons. Upper jam breaks first, lower jam holds, pouf!” He dramatically swept the island with his hand. \"Millions of tons,\" he added reflectively.",
+        "\"And what of the woodpiles?\" Davy questioned.",
+        "The Kid repeated his sweeping gestures and Davy wailed, \"The labor of months! It canna be! Na, na, lad, it canna be. I doot not it's a jowk. Ay, say that it is,\" he appealed.",
+        "But when the Kid laughed harshly and turned on his heel, Davy flung himself upon the piles and began frantically to toss the cordwood back from the bank.",
+        "\"Lend a hand, Donald!\" he cried. \"Can ye no lend a hand? 'T is the labor of months and the passage home!”",
+        "Donald caught him by the arm and shook him, but he tore free. \"Did ye no hear, man? Millions of tons, and the island shall be sweepit clean.\"",
+        "\"Straighten yersel' up, man,\" said Donald. \"It's a bit fashed ye are.”",
+        "But Davy fell upon the cordwood. Donald stalked back to the cabin, buckled on his money belt and Davy's, and went out to the point of the island where the ground was highest and where a huge pine towered above its fellows.",
+        "The men before the cabin heard the ringing of his axe and smiled. Greenwich returned from across the island with the word that they were penned in. It was impossible to cross the back-channel. The blind Minook man began to sing, and the rest joined in with—",
+        "\"Wonder if it's true? Does it seem so to you? Seems to me he's lying—Oh, I wonder if it's true?”",
+        "\"It's ay sinfu’,\" Davy moaned, lifting his head and watching them dance in the slanting rays of the sun. \"And my guid wood a' going to waste.”",
+        "\"Oh, I wonder if it's true,\" was flaunted back.",
+        "The noise of the river ceased suddenly. A strange calm wrapped about them. The ice had ripped from the shores and was floating higher on the surface of the river, which was rising. Up it came, swift and silent, for twenty feet, till the huge cakes rubbed softly against the crest of the bank. The tail of the island, being lower, was overrun. Then, without effort, the white flood started down-stream. But the sound increased with the momentum, and soon the whole island was shaking and quivering with the shock of the grinding bergs. Under pressure, the mighty cakes, weighing hundreds of tons, were shot into the air like peas. The frigid anarchy increased its riot, and the men had to shout into one another's ears to be heard. Occasionally the racket from the back channel could be heard above the tumult. The island shuddered with the impact of an enormous cake which drove in squarely upon its point. It ripped a score of pines out by the roots, then swinging around and over, lifted its muddy base from the bottom of the river and bore down upon the cabin, slicing the bank and trees away like a gigantic knife. It seemed barely to graze the corner of the cabin, but the cribbed logs tilted up like matches, and the structure, like a toy house, fell backward in ruin.",
         "\"The labor of months! The labor of months, and the passage home!\" Davy wailed, while Montana Kid and the policeman dragged him backward from the woodpiles.",
         "\"You'll 'ave plenty o' hoppertunity all in good time for yer passage 'ome,\" the policeman growled, clouting him alongside the head and sending him flying into safety.",
         "Donald, from the top of the pine, saw the devastating berg sweep away the cordwood and disappear down-stream. As though satisfied with this damage, the ice-flood quickly dropped to its old level and began to slacken its pace. The noise likewise eased down, and the others could hear Donald shouting from his eyrie to look down-stream. As forecast, the jam had come among the islands in the bend, and the ice was piling up in a great barrier which stretched from shore to shore. The river came to a standstill, and the water finding no outlet began to rise. It rushed up till the island was awash, the men splashing around up to their knees, and the dogs swimming to the ruins of the cabin. At this stage it abruptly became stationary, with no perceptible rise or fall.",

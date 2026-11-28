@@ -4,149 +4,16 @@
   "title_en": "威尼斯商人",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "total_chapters": 6,
+  "total_chapters": 4,
   "chapters": [
     {
       "chapter_idx": 1,
-      "title_zh": "剧中人物",
-      "title_en": "DRAMATIS PERSONAE",
-      "pairs": [
-        {
-          "zh": "# 剧中人物",
-          "en": "# DRAMATIS PERSONAE"
-        },
-        {
-          "zh": "威尼斯公爵",
-          "en": "THE DUKE OF VENICE"
-        },
-        {
-          "zh": "摩洛哥亲王/阿拉贡亲王 鲍西娅的求婚者",
-          "en": "THE PRINCE OF MOROCCO, suitor to Portia"
-        },
-        {
-          "zh": "安东尼奥 威尼斯商人",
-          "en": "THE PRINCE OF ARRAGON, suitor to Portia"
-        },
-        {
-          "zh": "巴萨尼奥 安东尼奥的朋友",
-          "en": "ANTONIO, a merchant of Venice"
-        },
-        {
-          "zh": "萨莱尼奥/萨拉里诺/葛莱西安诺 安东尼奥和巴萨尼奥的朋友",
-          "en": "BASSANIO, his friend"
-        },
-        {
-          "zh": "罗兰佐 杰西卡的恋人",
-          "en": "SALANIO, friend to Antonio and Bassanio"
-        },
-        {
-          "zh": "夏洛克 犹太富翁",
-          "en": "SALARINO, friend to Antonio and Bassanio"
-        },
-        {
-          "zh": "杜伯尔 犹太人，夏洛克的朋友",
-          "en": "GRATIANO, friend to Antonio and Bassanio"
-        },
-        {
-          "zh": "朗斯洛特·高波 小丑，夏洛克的仆人",
-          "en": "LORENZO, in love with Jessica"
-        },
-        {
-          "zh": "老高波 朗斯洛特的父亲",
-          "en": "SHYLOCK, a rich Jew"
-        },
-        {
-          "zh": "里奥那多 巴萨尼奥的仆人",
-          "en": "TUBAL, a Jew, his friend"
-        },
-        {
-          "zh": "鲍尔萨泽/斯丹法诺 鲍西娅的仆人",
-          "en": "LAUNCELOT GOBBO, a clown, servant to Shylock"
-        },
-        {
-          "zh": "鲍西娅 富家嗣女",
-          "en": "OLD GOBBO, father to Launcelot"
-        },
-        {
-          "zh": "尼莉莎 鲍西娅的侍女",
-          "en": "LEONARDO, servant to Bassanio"
-        },
-        {
-          "zh": "杰西卡 夏洛克的女儿",
-          "en": "BALTHASAR, servant to Portia"
-        },
-        {
-          "zh": "威尼斯众士绅，法庭官吏，狱吏，鲍西娅家中的仆人及其他侍从",
-          "en": "STEPHANO, servant to Portia"
-        },
-        {
-          "zh": "",
-          "en": "PORTIA, a rich heiress"
-        },
-        {
-          "zh": "",
-          "en": "NERISSA, her waiting-maid"
-        },
-        {
-          "zh": "",
-          "en": "JESSICA, daughter to Shylock"
-        },
-        {
-          "zh": "",
-          "en": "Magnifcoes of Venice, Offcers of the Court of Justice, Gaoler, Servants to Portia, and other Attendants"
-        }
-      ],
-      "zh_paragraphs": [
-        "# 剧中人物",
-        "威尼斯公爵",
-        "摩洛哥亲王/阿拉贡亲王 鲍西娅的求婚者",
-        "安东尼奥 威尼斯商人",
-        "巴萨尼奥 安东尼奥的朋友",
-        "萨莱尼奥/萨拉里诺/葛莱西安诺 安东尼奥和巴萨尼奥的朋友",
-        "罗兰佐 杰西卡的恋人",
-        "夏洛克 犹太富翁",
-        "杜伯尔 犹太人，夏洛克的朋友",
-        "朗斯洛特·高波 小丑，夏洛克的仆人",
-        "老高波 朗斯洛特的父亲",
-        "里奥那多 巴萨尼奥的仆人",
-        "鲍尔萨泽/斯丹法诺 鲍西娅的仆人",
-        "鲍西娅 富家嗣女",
-        "尼莉莎 鲍西娅的侍女",
-        "杰西卡 夏洛克的女儿",
-        "威尼斯众士绅，法庭官吏，狱吏，鲍西娅家中的仆人及其他侍从"
-      ],
-      "en_paragraphs": [
-        "# DRAMATIS PERSONAE",
-        "THE DUKE OF VENICE",
-        "THE PRINCE OF MOROCCO, suitor to Portia",
-        "THE PRINCE OF ARRAGON, suitor to Portia",
-        "ANTONIO, a merchant of Venice",
-        "BASSANIO, his friend",
-        "SALANIO, friend to Antonio and Bassanio",
-        "SALARINO, friend to Antonio and Bassanio",
-        "GRATIANO, friend to Antonio and Bassanio",
-        "LORENZO, in love with Jessica",
-        "SHYLOCK, a rich Jew",
-        "TUBAL, a Jew, his friend",
-        "LAUNCELOT GOBBO, a clown, servant to Shylock",
-        "OLD GOBBO, father to Launcelot",
-        "LEONARDO, servant to Bassanio",
-        "BALTHASAR, servant to Portia",
-        "STEPHANO, servant to Portia",
-        "PORTIA, a rich heiress",
-        "NERISSA, her waiting-maid",
-        "JESSICA, daughter to Shylock",
-        "Magnifcoes of Venice, Offcers of the Court of Justice, Gaoler, Servants to Portia, and other Attendants"
-      ]
-    },
-    {
-      "chapter_idx": 2,
       "title_zh": "第一幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 广场",
       "title_en": "ACT 1.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro",
       "pairs": [
         {
-          "zh": "# 第一幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 广场",
-          "en": "# ACT 1.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro"
+          "zh": "第一幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 广场",
+          "en": "ACT 1.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro"
         },
         {
           "zh": "安东尼奥、萨拉里诺及萨莱尼奥上。",
@@ -170,203 +37,203 @@
         },
         {
           "zh": "安东尼奥 不，相信我，感谢我的命运，我的买卖的成败，并不完全寄托在一艘船上，更不是倚赖着一处地方；我的全部财产，也不会因为这一年的盈亏而受到影响，所以我的货物并不能使我忧愁。",
-          "en": "And such a want-wit sadness makes of me"
+          "en": "I am to learn；"
         },
         {
           "zh": "萨拉里诺 啊，那么您是在恋爱了。",
-          "en": "That I have much ado to know myself."
+          "en": "And such a want-wit sadness makes of me"
         },
         {
           "zh": "安东尼奥 呸！哪儿的话！",
-          "en": "SALARINO. Your mind is tossing on the ocean；"
+          "en": "That I have much ado to know myself."
         },
         {
           "zh": "萨拉里诺 也不是在恋爱吗？那么让我们说，您因为不快乐，所以忧愁；这就像瞧您笑笑跳跳，就说您因为不忧愁，所以才快乐一样，再简单不过了。凭二脸神雅努斯1起誓，老天造下人来，真是无奇不有：有的人老是眯着眼睛笑，好像鹦鹉见了一个吹风笛的人一样；有的人终日皱着眉头，即使涅斯托2发誓说那笑话很可笑，他也不肯露一露他的牙齿，装出一个笑容来。",
-          "en": "There where your argosies, with portly sail—"
+          "en": "SALARINO. Your mind is tossing on the ocean；"
         },
         {
           "zh": "巴萨尼奥、罗兰佐及葛莱西安诺上。",
-          "en": "Like signiors and rich burghers on the food，"
+          "en": "There where your argosies, with portly sail—"
         },
         {
           "zh": "萨莱尼奥 您的一位最尊贵的朋友，巴萨尼奥，跟葛莱西安诺、罗兰佐都来了。再见，您现在有了更好的同伴，我们可以少陪啦。",
-          "en": "Or as it were the pageants of the sea—"
+          "en": "Like signiors and rich burghers on the food，"
         },
         {
           "zh": "萨拉里诺 倘不是因为您的好朋友来了，我一定要叫您快乐了才走。",
-          "en": "Do overpeer the petty traffckers，"
+          "en": "Or as it were the pageants of the sea—"
         },
         {
           "zh": "安东尼奥 你们的友谊是我十分看重的，照我看来，恐怕还是你们自己有事，所以借着这个机会想抽身离去吧？",
-          "en": "That curtsy to them, do them reverence，"
+          "en": "Do overpeer the petty traffckers，"
         },
         {
           "zh": "萨拉里诺 早安，各位大爷。",
-          "en": "As they fy by them with their woven wings."
+          "en": "That curtsy to them, do them reverence，"
         },
         {
           "zh": "巴萨尼奥 两位先生，咱们什么时候再聚在一起谈谈笑笑？你们近来跟我十分疏远，这是为了什么呢？",
-          "en": "SALANIO. Believe me, sir, had I such venture forth，"
+          "en": "As they fy by them with their woven wings."
         },
         {
           "zh": "萨拉里诺 您什么时候有空，我们一定奉陪。（萨拉里诺、萨莱尼奥下）",
-          "en": "The better part of my affections would"
+          "en": "SALANIO. Believe me, sir, had I such venture forth，"
         },
         {
           "zh": "罗兰佐 巴萨尼奥大爷，您现在已经找到安东尼奥。我们也要少陪啦，可是请您千万别忘记吃饭的时候在什么地方会面。",
-          "en": "Be with my hopes abroad. I should be still"
+          "en": "The better part of my affections would"
         },
         {
           "zh": "巴萨尼奥 我一定不失约。",
-          "en": "Plucking the grass to know where sits the wind，"
+          "en": "Be with my hopes abroad. I should be still"
         },
         {
           "zh": "葛莱西安诺 安东尼奥先生，您的脸色不大好，您把世间的事情看得太认真了。相信我，您近来真的大大地变了一个人啦。",
-          "en": "Peering in maps for ports, and piers, and roads；"
+          "en": "Plucking the grass to know where sits the wind，"
         },
         {
           "zh": "安东尼奥 葛莱西安诺，我把这世界不过看作一个世界，每一个人必须在这舞台上扮演一个角色，我扮演的是一个悲哀的角色。",
-          "en": "And every object that might make me fear"
+          "en": "Peering in maps for ports, and piers, and roads；"
         },
         {
           "zh": "葛莱西安诺 让我扮演一个小丑吧，让我在嘻嘻哈哈的欢笑声中不知不觉地老去；宁可用酒温暖我的肠胃，不要用折磨自己的呻吟冰冷我的心。为什么一个身体里面流着热血的人，要那么正襟危坐，就像他祖宗爷爷的石膏像一样呢？明明醒着的时候，为什么偏要像睡去了一般？为什么动不动翻脸生气，把自己气出了一场黄疸病来？我告诉你吧，安东尼奥——因为我爱你，所以我才对你说这样的话：世界上有一种人，他们的脸上装出一副心如止水的神气，故意表示他们的冷静，好让人家称赞他们一声“智慧深沉，思想渊博”；他们的神气之间，好像说：“我的说话都是纶音天语，我要是一张开嘴唇来，不许有一只狗乱叫！”啊，我的安东尼奥，我看透了这一种人，他们只是因为不说话，才博得了智慧的名声；可是我可以确定说一句，要是他们说起话来，听见的人，谁都会骂他们是傻瓜的。等有机会的时候，我再告诉你关于这种人的笑话吧；可是请你千万别再用悲哀做钓饵，去钓这种无聊的名誉了。来，好罗兰佐，回头见；等我吃完了饭，再来向你结束我的劝告。",
-          "en": "Misfortune to my ventures, out of doubt"
+          "en": "And every object that might make me fear"
         },
         {
           "zh": "罗兰佐 好，咱们在吃饭的时候再见吧。我大概也就是他所说的那种以不说话为聪明的人，因为葛莱西安诺不让我有说话的机会。",
-          "en": "Would make me sad."
+          "en": "Misfortune to my ventures, out of doubt"
         },
         {
           "zh": "葛莱西安诺 嘿，你只要再跟我两年，就会连你自己说话的声音也听不出来。",
-          "en": "SALARINO. My wind, cooling my broth"
+          "en": "Would make me sad."
         },
         {
           "zh": "安东尼奥 再见，我会把自己慢慢儿训练得多说话一点儿的。",
-          "en": "Would blow me to an ague, when I thought"
+          "en": "SALARINO. My wind, cooling my broth"
         },
         {
           "zh": "葛莱西安诺 那就再好不过了；只有干牛舌和没人要的老处女，才是应该沉默的。（葛莱西安诺、罗兰佐下）",
-          "en": "What harm a wind too great might do at sea."
+          "en": "Would blow me to an ague, when I thought"
         },
         {
           "zh": "安东尼奥 他说的这一番话有些什么意思？",
-          "en": "But I should think of shallows and of fats，"
+          "en": "What harm a wind too great might do at sea."
         },
         {
           "zh": "巴萨尼奥 葛莱西安诺比全威尼斯城里无论哪一个人都更会拉上一大堆废话。他的道理就像藏在两桶砻糠里的两粒麦子，你必须费去整天工夫才能够把它们找到，可是找到了它们以后，你又会觉得费这许多气力找它们出来，是一点儿也不值得的。",
-          "en": "And see my wealthy Andrew dock'd in sand，"
+          "en": "I should not see the sandy hour-glass run"
         },
         {
           "zh": "安东尼奥 好，您答应今天告诉我您立誓要去秘密拜访的那位姑娘的名字，现在请您告诉我吧。",
-          "en": "Vailing her high top lower than her ribs"
+          "en": "But I should think of shallows and of fats，"
         },
         {
           "zh": "巴萨尼奥 安东尼奥，您知道我怎样为了维持我外强中干的体面，把一份微薄的资产消耗殆尽的情形，您是知道得很清楚的；对于因为家道中落而造成的生活上的紧缩，现在我倒也不以为意；我最大的烦恼，是怎样可以摆脱我背上这一重重由于浪费而积欠下来的债务。无论在钱财方面或是友谊方面，安东尼奥，我欠您的债都是顶多的；因为你我交情深厚，我才敢大胆把我心里所打算的怎样了清这一切债务的计划全部告诉您。",
-          "en": "To kiss her burial. Should I go to church"
+          "en": "And see my wealthy Andrew dock'd in sand，"
         },
         {
           "zh": "安东尼奥 好巴萨尼奥，请您告诉我吧。只要您的计划跟您向来的立身行事一样光明正大，那么我的钱囊可以让您任意取用，我自己也可以供您驱使；我愿意用我所有的力量，帮助您达到目的。",
-          "en": "And see the holy edifce of stone，"
+          "en": "Vailing her high top lower than her ribs"
         },
         {
           "zh": "巴萨尼奥 我在学校里练习射箭的时候，每次把一支箭射得不知去向，便用另一支箭向着同一方向射过去，眼睛看准了它掉在什么地方，这样往往可以把那失去的箭也找回来。我提起这一件儿童时代的往事作为譬喻，因为我将要对您说的话，完全是一种很天真的思想。我欠了您很多的债，而且像一个不听话的孩子一样，把借来的钱一起挥霍完了；可是您要是愿意向着您放射第一支箭的方向，再把您的第二支箭射过去，那么这一回我一定会把目标看准，即使不把两支箭一起找回来，至少也可以把第二支箭交还给您，让我仍旧对于您先前给我的援助做一个知恩图报的负债者。",
-          "en": "And not bethink me straight of dangerous rocks，"
+          "en": "To kiss her burial. Should I go to church"
         },
         {
           "zh": "安东尼奥 您是知道我的为人的，现在您用这种比喻的话来试探我的友谊，不过是浪费时间罢了；要是您怀疑我不肯尽力相助，那就要比把我所有的钱一起花掉还要对不起我。所以您只要对我说我应该怎么做，如果您知道哪件事是我的力量所能办到的，我一定会给您办到。您说吧。",
-          "en": "Which, touching but my gentle vessel's side，"
+          "en": "And see the holy edifce of stone，"
         },
         {
           "zh": "巴萨尼奥 在贝尔蒙特有一位富家的嗣女，生得非常美貌，尤其值得称道的是，她有非常卓越的德行；从她的眼睛里，我有时接到她脉脉含情的流盼。她的名字叫鲍西娅，比起古代凯图3的女儿、勃鲁托斯的贤妻鲍西娅4来，毫无逊色。这广大的世界也没有漠视她的好处，四方的风从每一处海岸上带来了声名藉藉的求婚者；她光亮的长发就像是传说中的金羊毛，把她所住的贝尔蒙特变作了神话中的王国，引诱着无数的伊阿宋5前来追求她。啊，我的安东尼奥！只要我有相当的财力，可以和他们中间无论哪一个人匹敌，那么我觉得我有充分的把握，一定会达到愿望的。",
-          "en": "Would scatter all her spices on the stream，"
+          "en": "And not bethink me straight of dangerous rocks，"
         },
         {
           "zh": "安东尼奥 你知道我的全部财产都在海上；我现在既没有钱，也没有可以变换做一笔现款的货物。所以我们还是去试一试我的信用，看它在威尼斯城里有些什么效力吧；我一定凭着我这一点儿面子，尽力供给你到贝尔蒙特去见那位美貌的鲍西娅。走，我们两人就去分头打听什么地方可以借到钱，我就用我的信用做担保，或者用我自己的名义给你借下来。（同下）",
-          "en": "Enrobe the roaring waters with my silks，"
+          "en": "Which, touching but my gentle vessel's side，"
         },
         {
           "zh": "鲍西娅及尼莉莎上。",
-          "en": "And, in a word, but even now worth this，"
+          "en": "Would scatter all her spices on the stream，"
         },
         {
           "zh": "鲍西娅 真的，尼莉莎，我这小小的身体已经厌倦了这个广大的世界了。",
-          "en": "And now worth nothing?Shall I have the thought"
+          "en": "Enrobe the roaring waters with my silks，"
         },
         {
           "zh": "尼莉莎 好小姐，您的不幸要是跟您的好运气一样大，那么难怪您会厌倦这个世界的；可是照我的愚见看来，吃得太饱的人，跟挨着饿不吃东西的人，一样是会害病的，所以中庸之道才是最大的幸福：富贵催人生白发，布衣蔬食易长年。",
-          "en": "To think on this, and shall I lack the thought"
+          "en": "And, in a word, but even now worth this，"
         },
         {
           "zh": "鲍西娅 很好的句子。",
-          "en": "That such a thing bechanc'd would make me sad?"
+          "en": "And now worth nothing?Shall I have the thought"
         },
         {
           "zh": "尼莉莎 要是能够照着它去做，那就更好了。",
-          "en": "But tell not me；I know Antonio"
+          "en": "To think on this, and shall I lack the thought"
         },
         {
           "zh": "鲍西娅 倘使做一件事情，就跟知道什么事情是应该做的一样容易，那么小教堂都要变成大礼拜堂，穷人的草屋都要变成王侯的宫殿了。一个好的说教师才会遵从他自己的训诲；我可以教训二十个人，吩咐他们应该做些什么事，可是要我做这二十个人中间的一个，履行我自己的教训，我就要敬谢不敏了。理智可以制定法律来约束感情，可是热情激动起来，就会把冷酷的法令蔑弃不顾：年轻人是一只不受拘束的野兔，它会跳过老年人所设立的理智的藩篱。可是我这样大发议论，是不会帮助我选择一个丈夫的。唉，说什么选择！我既不能选择我所中意的人，又不能拒绝我所憎厌的人，一个活着的女儿的意志，却要被一个死了的父亲的遗嘱所钳制。尼莉莎，像我这样不能选择，也不能拒绝，不是太叫人难堪了吗？",
-          "en": "Is sad to think upon his merchandise."
+          "en": "That such a thing bechanc'd would make me sad?"
         },
         {
           "zh": "尼莉莎 老太爷生前道高德重，大凡有道君子临终之时，必有神悟；他既然定下这抽签取决的方法，叫谁能够在这金、银、铅三匣之中选中了他预定的一只，便可以跟您匹配成亲，那么能够选中的人，一定是值得您倾心相爱的。可是在这些已经到来向您求婚的王孙公子中间，您对于哪一个最有好感呢？",
-          "en": "ANTONIO. Believe me, no；I thank my fortune for it，"
+          "en": "But tell not me；I know Antonio"
         },
         {
           "zh": "鲍西娅 请你列举他们的名字，当你提到什么人的时候，我就对他下几句评语；凭着我的评语，你就可以知道我对他们各人的印象。",
-          "en": "My ventures are not in one bottom trusted，"
+          "en": "Is sad to think upon his merchandise."
         },
         {
           "zh": "尼莉莎 第一个是那不勒斯的亲王。",
-          "en": "Nor to one place；nor is my whole estate"
+          "en": "ANTONIO. Believe me, no；I thank my fortune for it，"
         },
         {
           "zh": "鲍西娅 嗯，他真是一匹小马；他不讲话则已，讲起话来，老是说他的马怎么怎么；他因为能够自己替他的马装上蹄铁，算是一种天大的本领。我很有点儿疑心他的母亲大人是跟铁匠有过勾搭的。",
-          "en": "Upon the fortune of this present year；"
+          "en": "My ventures are not in one bottom trusted，"
         },
         {
           "zh": "尼莉莎 还有那位巴拉廷伯爵6呢？",
-          "en": "Therefore my merchandise makes me not sad."
+          "en": "Nor to one place；nor is my whole estate"
         },
         {
           "zh": "鲍西娅 他一天到晚皱着眉头，好像说，“你要是不爱我，随你的便。”他听见笑话也不露一丝笑容。我看他年纪轻轻，就这么愁眉苦脸，到老来只好一天到晚痛哭流涕了。我宁愿嫁给一个骷髅，也不愿嫁给这两个中间的任何一个；上帝保佑我不要落在这两个人手里！",
-          "en": "SALARINO. Why, then you are in love."
+          "en": "Upon the fortune of this present year；"
         },
         {
           "zh": "尼莉莎 您说那位法国贵族勒·滂先生怎样？",
-          "en": "ANTONIO. Fie, fe！"
+          "en": "Therefore my merchandise makes me not sad."
         },
         {
           "zh": "鲍西娅 既然上帝造下他来，就算他是个人吧。凭良心说，我知道讥笑人家是一桩罪过，可是他！嘿！他的马比那不勒斯亲王那一匹好一点，他皱眉头的坏脾气也胜过那位巴拉廷伯爵。什么人的坏处他都有一点儿，可是一点儿没有他自己的特色；听见画眉鸟唱歌，他就会手舞足蹈；见了自己的影子，也会跟它比剑。我倘然嫁给他，等于嫁给二十个丈夫，要是他瞧不起我，我会原谅他，因为即使他爱我爱到发狂，我也是永远不会报答他的。",
-          "en": "SALARINO. Not in love neither?Then let us say you are sad"
+          "en": "SALARINO. Why, then you are in love."
         },
         {
           "zh": "尼莉莎 那么您说那个英国的少年男爵，福康勃立琪呢？",
-          "en": "Because you are not merry；and'twere as easy"
+          "en": "ANTONIO. Fie, fe！"
         },
         {
           "zh": "鲍西娅 你知道我没有对他说过一句话，因为我的话他听不懂，他的话我也听不懂；他不会说拉丁话、法国话、意大利话；至于我的英国话的高明程度，你是可以替我出席法庭作证的。他的模样倒还长得不错，可是唉！谁高兴跟一个哑巴做手势谈话呀？他的装束多么古怪！我想他的紧身衣是在意大利买的，他的长筒袜是在法国买的，他的软帽是在德国买的，至于他的行为举止，那是他从四面八方学来的。",
-          "en": "For you to laugh and leap and say you are merry，"
+          "en": "SALARINO. Not in love neither?Then let us say you are sad"
         },
         {
           "zh": "尼莉莎 您觉得他的邻居，那位苏格兰贵族怎样？",
-          "en": "Because you are not sad. Now, by two-headed Janus，"
+          "en": "Because you are not merry；and'twere as easy"
         },
         {
           "zh": "鲍西娅 他很懂得礼尚往来的睦邻之道，因为那个英国人曾经赏给他一记耳光，他就发誓说“一有机会，立即奉还”；我想那法国人是他的保人，他已经签署契约，声明将来加倍报偿哩。",
-          "en": "Nature hath fram'd strange fellows in her time："
+          "en": "For you to laugh and leap and say you are merry，"
         },
         {
           "zh": "尼莉莎 您看那位德国少爷，萨克逊公爵的侄子怎样？",
-          "en": "Some that will evermore peep through their eyes，"
+          "en": "Because you are not sad. Now, by two-headed Janus，"
         },
         {
           "zh": "鲍西娅 他在早上清醒的时候，就已经很坏了，一到下午喝醉了酒，尤其坏透；当他顶好的时候，叫他是个人还有点不够资格，当他顶坏的时候，他简直比畜生好不了多少。要是最不幸的祸事降临到我身上，我也希望永远不要跟他在一起。",
-          "en": "And laugh like parrots at a bag-piper；"
+          "en": "Nature hath fram'd strange fellows in her time："
         }
       ],
       "zh_paragraphs": [
-        "# 第一幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 广场",
+        "第一幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 广场",
         "安东尼奥、萨拉里诺及萨莱尼奥上。",
         "安东尼奥 真的，我不知道我为什么这样闷闷不乐。你们说你们见我这样子，也觉得很厌烦，这真叫我厌烦。可是我怎么会让忧愁沾上了身，这种忧愁究竟是怎么一种东西，它是从什么地方产生的，我却全不知道；忧愁已经使我变成了一个傻子，我简直有点自己也不懂得自己起来了。",
         "萨拉里诺 您的心是跟着您那些扯着满帆的大船在海洋上簸荡着呢；它们就像水上的达官富绅，炫示着它们的豪华，那些小商船向它们点头敬礼，它们却睬也不睬地凌风直驶。",
@@ -423,12 +290,13 @@
         "鲍西娅 他在早上清醒的时候，就已经很坏了，一到下午喝醉了酒，尤其坏透；当他顶好的时候，叫他是个人还有点不够资格，当他顶坏的时候，他简直比畜生好不了多少。要是最不幸的祸事降临到我身上，我也希望永远不要跟他在一起。"
       ],
       "en_paragraphs": [
-        "# ACT 1.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro",
+        "ACT 1.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro",
         "[Enter ANTONIO, SALARINO, and SALANIO.]",
         "ANTONIO. In sooth, I know not why I am so sad；",
         "It wearies me；you say it wearies you；",
         "But how I caught it, found it, or came by it，",
         "What stuff'tis made of, whereof it is born，",
+        "I am to learn；",
         "And such a want-wit sadness makes of me",
         "That I have much ado to know myself.",
         "SALARINO. Your mind is tossing on the ocean；",
@@ -449,6 +317,7 @@
         "SALARINO. My wind, cooling my broth",
         "Would blow me to an ague, when I thought",
         "What harm a wind too great might do at sea.",
+        "I should not see the sandy hour-glass run",
         "But I should think of shallows and of fats，",
         "And see my wealthy Andrew dock'd in sand，",
         "Vailing her high top lower than her ribs",
@@ -475,19 +344,17 @@
         "Because you are not merry；and'twere as easy",
         "For you to laugh and leap and say you are merry，",
         "Because you are not sad. Now, by two-headed Janus，",
-        "Nature hath fram'd strange fellows in her time：",
-        "Some that will evermore peep through their eyes，",
-        "And laugh like parrots at a bag-piper；"
+        "Nature hath fram'd strange fellows in her time："
       ]
     },
     {
-      "chapter_idx": 3,
+      "chapter_idx": 2,
       "title_zh": "第二幕第一场 贝尔蒙特 鲍西娅家中一室第二场 威尼斯 街道第三场 同前 夏洛克家中一室第四场 同前",
       "title_en": "ACT 2.SCENE 1.Belmont.A room in PORTIA’s house.SCE",
       "pairs": [
         {
-          "zh": "# 第二幕第一场 贝尔蒙特 鲍西娅家中一室第二场 威尼斯 街道第三场 同前 夏洛克家中一室第四场 同前",
-          "en": "# ACT 2.SCENE 1.Belmont.A room in PORTIA’s house.SCE"
+          "zh": "第二幕第一场 贝尔蒙特 鲍西娅家中一室第二场 威尼斯 街道第三场 同前 夏洛克家中一室第四场 同前",
+          "en": "ACT 2.SCENE 1.Belmont.A room in PORTIA’s house.SCE"
         },
         {
           "zh": "喇叭奏花腔。摩洛哥亲王率侍从，鲍西娅、尼莉莎及婢仆等同上。",
@@ -523,191 +390,191 @@
         },
         {
           "zh": "朗斯洛特·高波上。",
-          "en": "Hath fear'd the valiant；by my love, I swear"
+          "en": "I tell thee, lady, this aspect of mine"
         },
         {
           "zh": "朗斯洛特 要是我从我的主人（这个犹太人）的家里逃走，我的良心是一定要责备我的。可是魔鬼拉着我的臂膀，引诱着我，对我说：“高波，朗斯洛特·高波，好朗斯洛特，拔起你的腿来，开步，走！”我的良心说：“不，留心，老实的朗斯洛特；留心，老实的高波！”或者就是这么说：“老实的朗斯洛特·高波，别逃跑；用你的脚跟把逃跑的念头踢得远远的。”好，那个大胆的魔鬼却劝我卷起铺盖滚蛋；“去呀，”魔鬼说：“去呀！看在老天的面上，提起勇气来，跑吧！”好，我的良心挽住我心里的脖子，很聪明地对我说：“朗斯洛特，我的老实朋友，你是一个老实人的儿子。”——或者还不如说一个老实妇人的儿子，因为我的父亲的确有点儿不大那个，有点儿很丢脸的坏脾气——好，我的良心说：“朗斯洛特，别动！”魔鬼说：“动！”我的良心说：“别动！”“良心，”我说，“你说得不错；”“魔鬼，”我说，“你说得有理。”要是听良心的话，我就应该留在我的主人（那犹太人）家里，上帝恕我这样说，他也是个魔鬼；要是从犹太人的地方逃走，那么我就要听从魔鬼的话，对不住，他本身就是魔鬼。可是我说，那犹太人一定就是魔鬼的化身；凭良心说话，我的良心劝我留在犹太人地方，未免良心太狠。还是魔鬼的话说得像个朋友。我要跑，魔鬼；我的脚跟听从着你的指挥；我一定要逃跑。",
-          "en": "The best-regarded virgins of our clime"
+          "en": "Hath fear'd the valiant；by my love, I swear"
         },
         {
           "zh": "老高波携篮上。",
-          "en": "Have lov'd it too. I would not change this hue，"
+          "en": "The best-regarded virgins of our clime"
         },
         {
           "zh": "老高波 年轻的先生，请问一声，到犹太老爷的家里怎么走？",
-          "en": "Except to steal your thoughts, my gentle queen."
+          "en": "Have lov'd it too. I would not change this hue，"
         },
         {
           "zh": "朗斯洛特 （旁白）天啊！这是我的亲生父亲，他的眼睛因为有八九分盲，所以不认识我。待我把他戏弄一下。",
-          "en": "PORTIA. In terms of choice I am not solely led"
+          "en": "Except to steal your thoughts, my gentle queen."
         },
         {
           "zh": "朗斯洛特 你在转下一个弯的时候，往右手边转过去；临了一次转弯的时候，往左手边转过去；再下一次转弯的时候，什么手也不用转，曲曲弯弯地转下去，就转到那犹太人的家里了。",
-          "en": "By nice direction of a maiden's eyes；"
+          "en": "PORTIA. In terms of choice I am not solely led"
         },
         {
           "zh": "老高波 哎哟，这条路可不容易走哩！您知道不知道有一个住在他家里的朗斯洛特，现在还在不在他家里？",
-          "en": "Besides, the lottery of my destiny"
+          "en": "By nice direction of a maiden's eyes；"
         },
         {
           "zh": "朗斯洛特 你说的是朗斯洛特少爷吧？（旁白）瞧我的吧，现在我要诱他流起眼泪来了。——你说的是朗斯洛特少爷吗？",
-          "en": "Bars me the right of voluntary choosing；"
+          "en": "Besides, the lottery of my destiny"
         },
         {
           "zh": "老高波 不是什么少爷，先生，他是一个穷人的儿子；他的父亲，不是我说一句，是个老老实实的穷光蛋，多谢上帝，他还活得好好的。",
-          "en": "But, if my father had not scanted me"
+          "en": "Bars me the right of voluntary choosing；"
         },
         {
           "zh": "朗斯洛特 好，不要管他的父亲是个什么人，咱们讲的是朗斯洛特少爷。",
-          "en": "And hedg'd me by his wit, to yield myself"
+          "en": "But, if my father had not scanted me"
         },
         {
           "zh": "老高波 他是您少爷的朋友，他就叫朗斯洛特。",
-          "en": "His wife who wins me by that means I told you，"
+          "en": "And hedg'd me by his wit, to yield myself"
         },
         {
           "zh": "朗斯洛特 对不住，老人家，所以我要问你，你说的是朗斯洛特少爷吗？",
-          "en": "Yourself, renowned Prince, then stood as fair"
+          "en": "His wife who wins me by that means I told you，"
         },
         {
           "zh": "老高波 是朗斯洛特，少爷。",
-          "en": "As any comer I have look'd on yet"
+          "en": "Yourself, renowned Prince, then stood as fair"
         },
         {
           "zh": "朗斯洛特 所以就是朗斯洛特少爷。老人家，你别提起朗斯洛特少爷啦；因为这位年轻的少爷，根据天命气数鬼神这一类阴阳怪气的说法，是已经去世啦，或者说得明白一点儿，是已经归天啦。",
-          "en": "For my affection."
+          "en": "As any comer I have look'd on yet"
         },
         {
           "zh": "老高波 哎哟，天哪！这孩子是我老年的拐杖，我唯一的靠傍哩。",
-          "en": "PRINCE OF MOROCCO. Even for that I thank you："
+          "en": "For my affection."
         },
         {
           "zh": "朗斯洛特 （旁白）我难道像一根棒儿，或是一根柱子吗？——爸爸，您不认识我吗？",
-          "en": "Therefore, I pray you, lead me to the caskets"
+          "en": "PRINCE OF MOROCCO. Even for that I thank you："
         },
         {
           "zh": "老高波 唉，我不认识您，年轻的少爷；可是请您告诉我，我的孩子——上帝安息他的灵魂！——究竟是活着还是死了？",
-          "en": "To try my fortune. By this scimitar，—"
+          "en": "Therefore, I pray you, lead me to the caskets"
         },
         {
           "zh": "朗斯洛特 您不认识我吗，爸爸？",
-          "en": "That slew the Sophy and a Persian prince，"
+          "en": "To try my fortune. By this scimitar，—"
         },
         {
           "zh": "老高波 唉，少爷，我是个瞎子；我不认识您。",
-          "en": "That won three felds of Sultan Solyman，—"
+          "en": "That slew the Sophy and a Persian prince，"
         },
         {
           "zh": "朗斯洛特 噢，真的，您就是眼睛明亮，也许也会不认识我，只有聪明的父亲才会知道他自己的儿子。好，老人家，让我告诉您关于您儿子的消息吧。请您给我祝福；真理总会显露出来，杀人的凶手总会给人捉住；儿子虽然会暂时躲了过去，事实到最后总是瞒不过的。",
-          "en": "I would outstare the sternest eyes that look，"
+          "en": "That won three felds of Sultan Solyman，—"
         },
         {
           "zh": "老高波 少爷，请您站起来。我相信您一定不会是朗斯洛特，我的孩子。",
-          "en": "Outbrave the heart most daring on the earth，"
+          "en": "I would outstare the sternest eyes that look，"
         },
         {
           "zh": "朗斯洛特 废话少说，请您给我祝福：我是朗斯洛特，从前是您的孩子，现在是您的儿子，将来也还是您的小子。",
-          "en": "Pluck the young sucking cubs from the she-bear，"
+          "en": "Outbrave the heart most daring on the earth，"
         },
         {
           "zh": "老高波 我不能想象您是我的儿子。",
-          "en": "Yea, mock the lion when he roars for prey，"
+          "en": "Pluck the young sucking cubs from the she-bear，"
         },
         {
           "zh": "朗斯洛特 那我倒不知道应该怎样想法了；可是我的确是在犹太人家里当仆人的朗斯洛特，我也相信您的妻子玛格蕾就是我的母亲。",
-          "en": "To win thee, lady. But, alas the while！"
+          "en": "Yea, mock the lion when he roars for prey，"
         },
         {
           "zh": "老高波 她的名字果真是玛格蕾。你倘然真的就是朗斯洛特，那么你是我的亲生骨肉了。上帝果然灵圣！你长了多长的一把胡子啦！你脸上的毛，比我那拖车子的马儿道平尾巴上的毛还多呐！",
-          "en": "If Hercules and Lichas play at dice"
+          "en": "To win thee, lady. But, alas the while！"
         },
         {
           "zh": "朗斯洛特 这样看起来，那么道平的尾巴一定是越长越短了，我还清楚地记得，上一次我看见它的时候，它尾巴上的毛比我脸上的毛多得多哩。",
-          "en": "Which is the better man, the greater throw"
+          "en": "If Hercules and Lichas play at dice"
         },
         {
           "zh": "老高波 上帝啊！你怎么变了样子啦！你跟主人合得来吗？我给他带了点儿礼物来了。你们现在合得来吗？",
-          "en": "May turn by fortune from the weaker hand："
+          "en": "Which is the better man, the greater throw"
         },
         {
           "zh": "朗斯洛特 合得来，合得来；可是从我自己这一方面讲，我既然已经决定逃跑，那么非到跑了一程路之后，我是绝不会停止下来的。我的主人是个十足的犹太人，给他礼物？还是给他一根上吊的绳子吧！我替他做事情，把身体都饿瘦了；您可以用我的肋骨摸出我的每一根手指来。爸爸，您来了我很高兴。把您的礼物送给一位巴萨尼奥大爷吧，他是会赏漂亮的新衣服给用人穿的。我要是不能服侍他，我宁愿跑到地球的尽头去。啊，运气真好！正是他来了。到他跟前去，爸爸。我要是再继续服侍这个犹太人，连我自己都要变作犹太人了。",
-          "en": "So is Alcides beaten by his page；"
+          "en": "May turn by fortune from the weaker hand："
         },
         {
           "zh": "巴萨尼奥率里奥那多及其他侍从上。",
-          "en": "And so may I, blind Fortune leading me，"
+          "en": "So is Alcides beaten by his page；"
         },
         {
           "zh": "巴萨尼奥 你们就这样做吧，可是要赶快点儿，晚饭顶迟必须在五点钟预备好。这几封信替我分别送出；叫裁缝把制服做起来；回头再请葛莱西安诺立刻到我的寓所里来。（一仆下）",
-          "en": "Miss that which one unworthier may attain，"
+          "en": "And so may I, blind Fortune leading me，"
         },
         {
           "zh": "朗斯洛特 上去，爸爸。",
-          "en": "And die with grieving."
+          "en": "Miss that which one unworthier may attain，"
         },
         {
           "zh": "老高波 上帝保佑大爷！",
-          "en": "PORTIA. You must take your chance，"
+          "en": "And die with grieving."
         },
         {
           "zh": "巴萨尼奥 谢谢你，有什么事？",
-          "en": "And either not attempt to choose at all，"
+          "en": "PORTIA. You must take your chance，"
         },
         {
           "zh": "老高波 大爷，这个是我的儿子，一个苦命的孩子——",
-          "en": "Or swear before you choose, if you choose wrong，"
+          "en": "And either not attempt to choose at all，"
         },
         {
           "zh": "朗斯洛特 不是苦命的孩子，大爷，我是犹太富翁的跟班，不瞒大爷说，我想要——我的父亲可以给我证明——",
-          "en": "Never to speak to lady afterward"
+          "en": "Or swear before you choose, if you choose wrong，"
         },
         {
           "zh": "老高波 大爷，正像人家说的，他一心一意地想要侍候——",
-          "en": "In way of marriage；therefore be advis'd."
+          "en": "Never to speak to lady afterward"
         },
         {
           "zh": "朗斯洛特 总而言之一句话，我本来是侍候那个犹太人的，可是我很想要——我的父亲可以给我证明——",
-          "en": "PRINCE OF MOROCCO. Nor will not；come, bring me unto my chance."
+          "en": "In way of marriage；therefore be advis'd."
         },
         {
           "zh": "老高波 不瞒大爷说，他的主人跟他有点儿意见不合——",
-          "en": "PORTIA. First, forward to the temple：after dinner"
+          "en": "PRINCE OF MOROCCO. Nor will not；come, bring me unto my chance."
         },
         {
           "zh": "朗斯洛特 干脆一句话，实实在在说，这犹太人欺侮了我，他叫我——我的父亲是个老头子，我希望他可以替我向您证明——",
-          "en": "Your hazard shall be made."
+          "en": "PORTIA. First, forward to the temple：after dinner"
         },
         {
           "zh": "老高波 我这儿有一盘烹好的鸽子送给大爷，我要请求大爷一件事——",
-          "en": "PRINCE OF MOROCCO. Good fortune then！"
+          "en": "Your hazard shall be made."
         },
         {
           "zh": "朗斯洛特 废话少说，这请求是关于我的事情，这位老实的老人家可以告诉您；不是我说一句，我这父亲虽然是个老头子，却是个苦人儿。",
-          "en": "To make me blest or cursed'st among men！"
+          "en": "PRINCE OF MOROCCO. Good fortune then！"
         },
         {
           "zh": "巴萨尼奥 让一个人说话，你们究竟要什么？",
-          "en": "[Cornets, and exeunt.]"
+          "en": "To make me blest or cursed'st among men！"
         },
         {
           "zh": "朗斯洛特 侍候您，大爷。",
-          "en": "[Enter LAUNCELOT GOBBO.]"
+          "en": "[Cornets, and exeunt.]"
         },
         {
           "zh": "老高波 正是这一件事，大爷。",
-          "en": "LAUNCELOT. Certainly my conscience will serve me to run from this Jew my master.The fiend is at mine elbow and tempts me, saying to me‘Gobbo, Launcelot Gobbo, good Launcelot'or‘good Gobbo'or‘good Launcelot Gobbo, use your legs, take the start, run away.'My conscience says‘No；take heed, honest Launcelot, take heed, honest Gobbo'or, as aforesaid，‘honest Launcelot Gobbo, do not run；scorn running with thy heels.'Well, the most courageous fend bids me pack.‘Via！’says the fend；‘away！’says the fend.‘For the heavens, rouse up a brave mind，’says the fend‘and run.’Well, my conscience, hanging about the neck of my heart, says very wisely to me‘My honest friend Launcelot, being an honest man’s son’—or rather‘an honest woman’s son’；—for indeed my father did something smack, something grow to, he had a kind of taste；—well, my conscience says‘Launcelot, budge not.’‘Budge，’says the fend.‘Budge not，’says my conscience.‘Conscience，’say I，‘you counsel well.’‘Fiend，’say I，‘you counsel well.’To be ruled by my conscience, I should stay with the Jew my master, who, God bless the mark！is a kind of devil；and, to run away from the Jew, I should be ruled by the fend, who, saving your reverence！is the devil himself.Certainly the Jew is the very devil incarnal；and, in my conscience, my conscience is but a kind of hard conscience, to offer to counsel me to stay with the Jew.The fend gives the more friendly counsel：I will run, fend；my heels are at your commandment；I will run."
+          "en": "[Enter LAUNCELOT GOBBO.]"
         },
         {
           "zh": "巴萨尼奥 我认识你；我可以答应你的要求；你的主人夏洛克今天曾经向我说起，要把你举荐给我。可是你不去侍候一个有钱的犹太人，反要来做一个穷绅士的跟班，恐怕没有什么好处吧。",
-          "en": "[Enter OLD GOBBO, with a basket.]"
+          "en": "LAUNCELOT. Certainly my conscience will serve me to run from this Jew my master.The fiend is at mine elbow and tempts me, saying to me‘Gobbo, Launcelot Gobbo, good Launcelot'or‘good Gobbo'or‘good Launcelot Gobbo, use your legs, take the start, run away.'My conscience says‘No；take heed, honest Launcelot, take heed, honest Gobbo'or, as aforesaid，‘honest Launcelot Gobbo, do not run；scorn running with thy heels.'Well, the most courageous fend bids me pack.‘Via！’says the fend；‘away！’says the fend.‘For the heavens, rouse up a brave mind，’says the fend‘and run.’Well, my conscience, hanging about the neck of my heart, says very wisely to me‘My honest friend Launcelot, being an honest man’s son’—or rather‘an honest woman’s son’；—for indeed my father did something smack, something grow to, he had a kind of taste；—well, my conscience says‘Launcelot, budge not.’‘Budge，’says the fend.‘Budge not，’says my conscience.‘Conscience，’say I，‘you counsel well.’‘Fiend，’say I，‘you counsel well.’To be ruled by my conscience, I should stay with the Jew my master, who, God bless the mark！is a kind of devil；and, to run away from the Jew, I should be ruled by the fend, who, saving your reverence！is the devil himself.Certainly the Jew is the very devil incarnal；and, in my conscience, my conscience is but a kind of hard conscience, to offer to counsel me to stay with the Jew.The fend gives the more friendly counsel：I will run, fend；my heels are at your commandment；I will run."
         },
         {
           "zh": "朗斯洛特 大爷，一句老古话刚好说着我的主人夏洛克跟您：他有的是钱，您有的是上帝的恩惠。",
-          "en": "GOBBO. Master young man, you, I pray you；which is the way to Master Jew's?"
+          "en": "[Enter OLD GOBBO, with a basket.]"
         }
       ],
       "zh_paragraphs": [
-        "# 第二幕第一场 贝尔蒙特 鲍西娅家中一室第二场 威尼斯 街道第三场 同前 夏洛克家中一室第四场 同前",
+        "第二幕第一场 贝尔蒙特 鲍西娅家中一室第二场 威尼斯 街道第三场 同前 夏洛克家中一室第四场 同前",
         "喇叭奏花腔。摩洛哥亲王率侍从，鲍西娅、尼莉莎及婢仆等同上。",
         "摩洛哥亲王 不要因为我的肤色而憎厌我；我是骄阳的近邻，我这一身黝黑的制服，便是它威焰的赐予。给我到终年不见阳光、冰山雪柱的北极找一个最白皙皎好的人来，让我们刺血察验对您的爱情，看看究竟是他的血红还是我的血红。我告诉您，小姐，我这副容貌曾经吓破了勇士的肝胆；可是凭着我的爱情起誓，我们国土里最有声誉的少女也曾为它害过相思。我不愿变更我的肤色，除非为了取得您的欢心。我温柔的女王！",
         "鲍西娅 讲到选择这件事，我倒并不单单凭信一双善于挑剔的少女的眼睛，而且我的命运由抽签决定，自己也没有任意取舍的权力；可是我的父亲倘不曾用他的远见把我束缚住了，使我只能委身于按照他所规定的方法赢得我的男子，那么您，声名卓著的王子，您的容貌在我的心目之中，并不比我已经看到的那些求婚者有什么逊色。",
@@ -764,7 +631,7 @@
         "朗斯洛特 大爷，一句老古话刚好说着我的主人夏洛克跟您：他有的是钱，您有的是上帝的恩惠。"
       ],
       "en_paragraphs": [
-        "# ACT 2.SCENE 1.Belmont.A room in PORTIA’s house.SCE",
+        "ACT 2.SCENE 1.Belmont.A room in PORTIA’s house.SCE",
         "[Flourish of cornets. Enter the PRINCE of MOROCCO, and his Followers；PORTIA, NERISSA, and Others of her Train.]",
         "PRINCE OF MOROCCO. Mislike me not for my complexion，",
         "The shadow'd livery of the burnish'd sun，",
@@ -773,6 +640,7 @@
         "Where Phoebus'fre scarce thaws the icicles，",
         "And let us make incision for your love",
         "To prove whose blood is reddest, his or mine.",
+        "I tell thee, lady, this aspect of mine",
         "Hath fear'd the valiant；by my love, I swear",
         "The best-regarded virgins of our clime",
         "Have lov'd it too. I would not change this hue，",
@@ -817,238 +685,237 @@
         "[Cornets, and exeunt.]",
         "[Enter LAUNCELOT GOBBO.]",
         "LAUNCELOT. Certainly my conscience will serve me to run from this Jew my master.The fiend is at mine elbow and tempts me, saying to me‘Gobbo, Launcelot Gobbo, good Launcelot'or‘good Gobbo'or‘good Launcelot Gobbo, use your legs, take the start, run away.'My conscience says‘No；take heed, honest Launcelot, take heed, honest Gobbo'or, as aforesaid，‘honest Launcelot Gobbo, do not run；scorn running with thy heels.'Well, the most courageous fend bids me pack.‘Via！’says the fend；‘away！’says the fend.‘For the heavens, rouse up a brave mind，’says the fend‘and run.’Well, my conscience, hanging about the neck of my heart, says very wisely to me‘My honest friend Launcelot, being an honest man’s son’—or rather‘an honest woman’s son’；—for indeed my father did something smack, something grow to, he had a kind of taste；—well, my conscience says‘Launcelot, budge not.’‘Budge，’says the fend.‘Budge not，’says my conscience.‘Conscience，’say I，‘you counsel well.’‘Fiend，’say I，‘you counsel well.’To be ruled by my conscience, I should stay with the Jew my master, who, God bless the mark！is a kind of devil；and, to run away from the Jew, I should be ruled by the fend, who, saving your reverence！is the devil himself.Certainly the Jew is the very devil incarnal；and, in my conscience, my conscience is but a kind of hard conscience, to offer to counsel me to stay with the Jew.The fend gives the more friendly counsel：I will run, fend；my heels are at your commandment；I will run.",
-        "[Enter OLD GOBBO, with a basket.]",
-        "GOBBO. Master young man, you, I pray you；which is the way to Master Jew's?"
+        "[Enter OLD GOBBO, with a basket.]"
       ]
     },
     {
-      "chapter_idx": 4,
+      "chapter_idx": 3,
       "title_zh": "第三幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 街道第四场 贝尔蒙特 鲍西",
-      "title_en": "ACT 3.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro",
+      "title_en": "ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th",
       "pairs": [
         {
-          "zh": "# 第三幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 街道第四场 贝尔蒙特 鲍西",
-          "en": "# ACT 3.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro"
+          "zh": "第三幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 街道第四场 贝尔蒙特 鲍西",
+          "en": "ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th"
         },
         {
           "zh": "萨莱尼奥及萨拉里诺上。",
-          "en": "[Enter SALANIO and SALARINO.]"
+          "en": "[Enter the DUKE：the Magnificoes；ANTONIO, BASSANIO, GRATIANO, SALARINO, SALANIO, and Others.]"
         },
         {
           "zh": "萨莱尼奥 交易所里有什么消息？",
-          "en": "SALANIO. Now, what news on the Rialto?"
+          "en": "DUKE. What, is Antonio here?"
         },
         {
           "zh": "萨拉里诺 他们都在那里说安东尼奥有一艘满装着货物的船在海峡里倾覆了；那地方的名字好像是古德温，是一处很危险的沙滩，听说有许多大船的残骸埋葬在那里，要是那些传闻之辞是确实可靠的话。",
-          "en": "SALARINO. Why, yet it lives there unchecked that Antonio hath a ship of rich lading wrack'd on the narrow seas；the Goodwins, I think they call the place, a very dangerous flat and fatal, where the carcasses of many a tall ship lie buried, as they say, if my gossip Report be an honest woman of her word."
+          "en": "ANTONIO. Ready, so please your Grace."
         },
         {
           "zh": "萨莱尼奥 我但愿那些谣言就像那些吃饱了饭没事做，嚼嚼生姜，或者一把鼻涕一把眼泪地假装为了她第三个丈夫死去而痛哭的婆子们所说的鬼话一样靠不住。可是那的确是事实——不说啰里啰唆的废话，也不说枝枝节节的闲话——这位善良的安东尼奥，正直的安东尼奥——啊，我希望我有一个可以充分形容他的好处的字眼！——",
-          "en": "SALARINO. Come, the full stop."
+          "en": "DUKE. I am sorry for thee；thou art come to answer"
         },
         {
           "zh": "萨拉里诺 好了，好了，别说下去了吧。",
-          "en": "SALANIO. Ha！What sayest thou?Why, the end is, he hath lost a ship."
+          "en": "A stony adversary, an inhuman wretch，"
         },
         {
           "zh": "萨莱尼奥 嘿！你说什么！总归一句话，他损失了一艘船。",
-          "en": "SALARINO. I would it might prove the end of his losses."
+          "en": "Uncapable of pity, void and empty"
         },
         {
           "zh": "萨拉里诺 但愿这是他最后一次的损失。",
-          "en": "SALANIO. Let me say‘amen'betimes, lest the devil cross my prayer, for here he comes in the likeness of a Jew."
+          "en": "From any dram of mercy."
         },
         {
           "zh": "萨莱尼奥 让我赶快喊“阿门”，免得给魔鬼打断了我的祷告，因为他已经扮成一个犹太人的样子来啦。",
-          "en": "[Enter SHYLOCK.]"
+          "en": "ANTONIO. I have heard"
         },
         {
           "zh": "夏洛克上。",
-          "en": "How now, Shylock！What news among the merchants?"
+          "en": "Your Grace hath ta'en great pains to qualify"
         },
         {
           "zh": "萨莱尼奥 啊，夏洛克！商人中间有什么消息？",
-          "en": "SHYLOCK. You knew, none so well, none so well as you, of my daughter's fight."
+          "en": "His rigorous course；but since he stands obdurate，"
         },
         {
           "zh": "夏洛克 有什么消息！我的女儿逃走啦，这件事情你知道得比谁都详细。",
-          "en": "SALARINO. That's certain；I, for my part, knew the tailor that made the wings she few withal."
+          "en": "And that no lawful means can carry me"
         },
         {
           "zh": "萨拉里诺 那当然啦，就是我也知道她飞走的那对翅膀是哪一个裁缝替她做的。",
-          "en": "SALANIO. And Shylock, for his own part, knew the bird wasfedged；and then it is the complexion of them all to leave the dam."
+          "en": "Out of his envy's reach, I do oppose"
         },
         {
           "zh": "萨莱尼奥 夏洛克自己也何尝不知道，她羽毛已长，当然要离开娘家啦。",
-          "en": "SHYLOCK. She is damned for it."
+          "en": "My patience to his fury, and am arm'd"
         },
         {
           "zh": "夏洛克 她干出这种不要脸的事来，死了一定要下地狱。",
-          "en": "SALARINO. That's certain, if the devil may be her judge."
+          "en": "To suffer with a quietness of spirit"
         },
         {
           "zh": "萨拉里诺 倘然魔鬼做她的判官，那是当然的事情。",
-          "en": "SHYLOCK. My own fesh and blood to rebel！"
+          "en": "The very tyranny and rage of his."
         },
         {
           "zh": "夏洛克 我自己的骨肉跟我过不去！",
-          "en": "SALANIO. Out upon it, old carrion！Rebels it at these years?"
+          "en": "DUKE. Go one, and call the Jew into the court."
         },
         {
           "zh": "萨莱尼奥 说什么，老东西，活到这么大年纪，还跟你自己过不去？",
-          "en": "SHYLOCK. I say my daughter is my fesh and my blood."
+          "en": "SALARINO. He is ready at the door；he comes, my lord."
         },
         {
           "zh": "夏洛克 我是说我的女儿是我自己的血肉。",
-          "en": "SALARINO. There is more difference between thy fesh and hers than between jet and ivory；more between your bloods than there is between red wine and Rhenish.But tell us, do you hear whether Antonio have had any loss at sea or no?"
+          "en": "[Enter SHYLOCK.]"
         },
         {
           "zh": "萨拉里诺 你的肉跟她的肉比起来，比黑炭和象牙还差得远，你的血跟她的血比起来，比红葡萄酒和白葡萄酒还差得远。可是告诉我们，你听没听见人家说起安东尼奥在海上遭到了损失？",
-          "en": "SHYLOCK. There I have another bad match：a bankrupt, a prodigal, who dare scarce show his head on the Rialto；a beggar, that used to come so smug upon the mart；let him look to his bond：he was wont to call me usurer；let him look to his bond：he was wont to lend money for a Christian courtesy；let him look to his bond."
+          "en": "DUKE. Make room, and let him stand before our face."
         },
         {
           "zh": "夏洛克 说起他，又是我的一桩倒霉事。这个败家精，这个破落户，他不敢在交易所里露一露脸，他平常到市场上来，穿得多么齐整，现在可变成一个叫花子啦。让他留心他的借约吧；他老是骂我盘剥取利；让他留心他的借约吧；他是本着基督徒的精神，放债从来不取利息的；让他留心他的借约吧。",
-          "en": "SALARINO. Why, I am sure, if he forfeit, thou wilt not take his fesh：what's that good for?"
+          "en": "Shylock, the world thinks, and I think so too，"
         },
         {
           "zh": "萨拉里诺 我相信要是他不能按约偿还借款，你一定不会要他的肉的；那有什么用处呢？",
-          "en": "SHYLOCK. To bait fish withal：if it will feed nothing else, it will feed my revenge.He hath disgrac'd me and hind'red me half a million；laugh'd at my losses, mock'd at my gains, scorned my nation, thwarted my bargains, cooled my friends, heated mine enemies.And what's his reason?I am a Jew.Hath not a Jew eyes?Hath not a Jew hands, organs, dimensions, senses, affections, passions, fed with the same food, hurt with the same weapons, subject to the same diseases, healed by the same means, warmed and cooled by the same winter and summer, as a Christian is?If you prick us, do we not bleed?If you tickle us, do we not laugh?If you poison us, do we not die?And if you wrong us, shall we not revenge?If we are like you in the rest, we will resemble you in that.If a Jew wrong a Christian, what is his humility?Revenge.If a Christian wrong a Jew, what should his sufferance be by Christian example?Why， ；revenge.The villainy you teach me I will execute；and it shall go hard but I will better the instruction."
+          "en": "That thou but leadest this fashion of thy malice"
         },
         {
           "zh": "夏洛克 拿来钓鱼也好；即使他的肉不中吃，至少也可以出出我这一口气。他曾经羞辱过我，夺去我几十万块钱的生意，讥笑着我的亏蚀，挖苦着我的盈余，侮蔑我的民族，破坏我的买卖，离间我的朋友，煽动我的仇敌；他的理由是什么？只因为我是一个犹太人。难道犹太人没有眼睛吗？难道犹太人没有五官四肢，没有知觉，没有感情，没有血气吗？他不是吃着同样的食物，同样的武器可以伤害他，同样的医药可以疗治他，冬天同样会冷，夏天同样会热，就像一个基督徒一样吗？你们要是用刀剑刺我们，我们不是也会出血的吗？你们要是搔我们的痒，我们不是也会笑起来的吗？你们要是用毒药谋害我们，我们不是也会死的吗？那么要是你们欺侮了我们，我们难道不会复仇吗？要是在别的地方我们都跟你们一样，那么在这一点上也是彼此相同的。要是一个犹太人欺侮了一个基督徒，那基督徒应该怎样表现他的忍让？报仇呀！要是一个基督徒欺侮了一个犹太人，那么照着基督徒的榜样，那犹太人应该怎样？报仇呀！你们已经把残虐的手段教给我，我一定会照着你们的教训实行，而且还要加倍奉敬哩。",
-          "en": "[Enter a Servant.]"
+          "en": "To the last hour of act；and then，'tis thought，"
         },
         {
           "zh": "一仆人上。",
-          "en": "SERVANT. Gentlemen, my master Antonio is at his house, and desires to speak with you both."
+          "en": "Thou'lt show thy mercy and remorse, more strange"
         },
         {
           "zh": "仆人 两位先生，我家主人安东尼奥在家里要请两位过去谈谈。",
-          "en": "SALARINO. We have been up and down to seek him."
+          "en": "Than is thy strange apparent cruelty；"
         },
         {
           "zh": "萨拉里诺 我们正在到处找他呢。",
-          "en": "[Enter TUBAL.]"
+          "en": "And where thou now exacts the penalty，—"
         },
         {
           "zh": "杜伯尔上。",
-          "en": "SALANIO. Here comes another of the tribe：a third cannot be match'd, unless the devil himself turn Jew."
+          "en": "Which is a pound of this poor merchant's fesh，—"
         },
         {
           "zh": "萨莱尼奥 又是一个他的族中人来啦；世上再也找不到第三个像他们这样的人，除非魔鬼自己也变成了犹太人。（萨莱尼奥、萨拉里诺及仆下）",
-          "en": "[Exeunt SALANIO, SALARINO, and Servant.]"
+          "en": "Thou wilt not only loose the forfeiture，"
         },
         {
           "zh": "夏洛克 啊，杜伯尔！热那亚有什么消息？你有没有找到我的女儿？",
-          "en": "SHYLOCK. How now, Tubal！what news from Genoa?Hast thou found my daughter?"
+          "en": "But, touch'd with human gentleness and love，"
         },
         {
           "zh": "杜伯尔 我所到的地方，往往听见人家说起她，可是总找不到她。",
-          "en": "TUBAL. I often came where I did hear of her, but cannot fnd her."
+          "en": "Forgive a moiety of the principal，"
         },
         {
           "zh": "夏洛克 哎呀，糟糕！糟糕！糟糕！我在法兰克福出两千块钱买来的那颗金钢钻也丢啦！诅咒到现在才降落到咱们民族头上，我到现在才觉得它的厉害。那一颗金钢钻就是两千块钱，还有别的贵重的贵重的珠宝。我希望我的女儿死在我的脚下，那些珠宝都挂在她的耳朵上；我希望她就在我的脚下入土安葬，那些银钱都放在她的棺材里！不知道他们的下落吗？哼，我不知道为了寻访他们，又花去了多少钱。你这你这——损失上再加损失！贼子偷了这么多走了，还要花这么多去寻访贼子，结果仍旧是一无所得，出不了这一口怨气。只有我一个人倒霉，只有我一个人叹气，只有我一个人流眼泪！",
-          "en": "SHYLOCK. Why there, there, there, there！A diamond gone, cost me two thousand ducats in Frankfort！The curse never fell upon our nation till now；I never felt it till now.Two thousand ducats in that, and other precious, precious jewels.I would my daughter were dead at my foot, and the jewels in her ear；would she were hearsed at my foot, and the ducats in her coffin！No news of them?Why, so：and I know not what's spent in the search.Why, thou—loss upon loss！The thief gone with so much, and so much to find the thief；and no satisfaction, no revenge；nor no ill luck stirring but what lights on my shoulders；no sighs but of my breathing；no tears but of my shedding."
+          "en": "Glancing an eye of pity on his losses，"
         },
         {
           "zh": "杜伯尔 倒霉的不单是你一个人。我在热那亚听人家说，安东尼奥——",
-          "en": "TUBAL. Yes, other men have ill luck too.Antonio, as I heard in Genoa，—"
+          "en": "That have of late so huddled on his back，"
         },
         {
           "zh": "夏洛克 什么？什么？什么？他也倒了霉吗？他也倒了霉吗？",
-          "en": "SHYLOCK. What, what, what?Ill luck, ill luck?"
+          "en": "Enow to press a royal merchant down，"
         },
         {
           "zh": "杜伯尔 ——有一艘从特里坡利斯来的大船，在途中触礁。",
-          "en": "TUBAL.—hath an argosy cast away, coming from Tripolis."
+          "en": "And pluck commiseration of his state"
         },
         {
           "zh": "夏洛克 谢谢上帝！谢谢上帝！是真的吗？是真的吗？",
-          "en": "SHYLOCK. I thank God！I thank God！Is it true, is it true?"
+          "en": "From brassy bosoms and rough hearts of fint，"
         },
         {
           "zh": "杜伯尔 我曾经跟几个从那船上出险的水手谈过话。",
-          "en": "TUBAL. I spoke with some of the sailors that escaped the wrack."
+          "en": "From stubborn Turks and Tartars, never train'd"
         },
         {
           "zh": "夏洛克 谢谢你，好杜伯尔。好消息，好消息！哈哈！什么地方？在热那亚吗？",
-          "en": "SHYLOCK. I thank thee, good Tubal.Good news, good news！ha, ha！Where?in Genoa?"
+          "en": "To offces of tender courtesy."
         },
         {
           "zh": "杜伯尔 听说你的女儿在热那亚一个晚上花去八十块钱。",
-          "en": "TUBAL. Your daughter spent in Genoa, as I heard, one night, fourscore ducats."
+          "en": "We all expect a gentle answer, Jew."
         },
         {
           "zh": "夏洛克 你把一把刀戳进我的心里！我再也瞧不见我的银子啦！一下子就是八十块钱！八十块钱！",
-          "en": "SHYLOCK. Thou stick'st a dagger in me：I shall never see my gold again：fourscore ducats at a sitting！Fourscore ducats！"
+          "en": "SHYLOCK. I have possess'd your Grace of what I purpose，"
         },
         {
           "zh": "杜伯尔 有几个安东尼奥的债主跟我同路到威尼斯来，他们肯定地说他这次一定要破产。",
-          "en": "TUBAL. There came divers of Antonio's creditors in my company to Venice that swear he cannot choose but break."
+          "en": "And by our holy Sabbath have I sworn"
         },
         {
           "zh": "夏洛克 我很高兴。我要摆布摆布他；我要叫他知道些厉害。我很高兴。",
-          "en": "SHYLOCK. I am very glad of it；I'll plague him, I'll torture him；I am glad of it."
+          "en": "To have the due and forfeit of my bond."
         },
         {
           "zh": "杜伯尔 有一个人给我看一个指环，说是你女儿拿它向他买一只猴子的。",
-          "en": "TUBAL. One of them showed me a ring that he had of your daughter for a monkey."
+          "en": "If you deny it, let the danger light"
         },
         {
           "zh": "夏洛克 该死该死！杜伯尔，你提起这件事，真叫我心里难过；那是我的绿玉指环，是我的妻子莉娅在我们没有结婚的时候送给我的；即使人家把一大群猴子来跟我交换，我也不愿把它给人。",
-          "en": "SHYLOCK. Out upon her！Thou torturest me, Tubal：It was my turquoise；I had it of Leah when I was a bachelor；I would not have given it for a wilderness of monkeys."
+          "en": "Upon your charter and your city's freedom."
         },
         {
           "zh": "杜伯尔 可是安东尼奥这次一定完了。",
-          "en": "TUBAL. But Antonio is certainly undone."
+          "en": "You'll ask me why I rather choose to have"
         },
         {
           "zh": "夏洛克 对了，这是真的，一点儿不错。去，杜伯尔，现在距离借约满期还有半个月，你先给我到衙门里走动走动，花费几个钱。要是他违了约，我要挖出他的心来；即使他不在威尼斯，我也不怕他逃出我的掌心。去，去，杜伯尔，咱们在会堂里见面。好杜伯尔，去吧；会堂里再见，杜伯尔。（各下）",
-          "en": "SHYLOCK. Nay, that's true；that's very true.Go, Tubal, fee me an offcer；bespeak him a fortnight before.I will have the heart of him, if he forfeit；for, were he out of Venice, I can make what merchandise I will.Go, Tubal, and meet me at our synagogue；go, good Tubal；at our synagogue, Tubal."
+          "en": "A weight of carrion fesh than to receive"
         },
         {
           "zh": "巴萨尼奥、鲍西娅、葛莱西安诺、尼莉莎及侍从等上。",
-          "en": "[Exeunt.]"
+          "en": "Three thousand ducats. I'll not answer that，"
         },
         {
           "zh": "鲍西娅 请您不要太急，停一两天再选吧；因为要是您选得不对，咱们就不能再在一块儿，所以请您暂时缓一下吧。我心里仿佛有一种什么感觉——可是那不是爱情——告诉我我不愿失去您；您一定也知道，嫌憎是不会向人说这种话的。一个女孩儿家本来不该信口说话，可是唯恐您不能懂得我的意思，我真想留您在这儿住上一两个月，然后再让您为我而冒险一试。我可以教您怎样选才不会有错；可是这样我就要违犯了誓言，那是断断不可的；然而那样您也许会选错；要是您选错了，您一定会使我起了一个有罪的愿望，懊悔我不该为了不敢背誓而忍心让您失望。顶可恼的是您这一双眼睛，它们已经瞧透了我的心，把我分成两半：半个我是您的，还有那半个我也是您的——不，我的意思是说那半个我是我的，可是既然是我的，也就是您的，所以整个儿的我都是您的。唉！都是这些无聊的世俗礼法，使人们不能享受他们合法的权利；所以我虽然是您的，却又不是您的。要是结果果真如此，作孽的是命运，不是我。我说得太啰唆了，可是我的目的是要尽量拖延时间，不放您马上去选择。",
-          "en": "[Enter BASSANIO, PORTIA, GRATIANO, NERISSA, and Attendants.]"
+          "en": "But say it is my humour：is it answer'd?"
         },
         {
           "zh": "巴萨尼奥 让我选吧；我现在这样提心吊胆，才像给人拷问一样受罪呢。",
-          "en": "PORTIA. I pray you tarry；pause a day or two"
+          "en": "What if my house be troubled with a rat，"
         },
         {
           "zh": "鲍西娅 给人拷问，巴萨尼奥！那么你给我招认出来，在你的爱情之中，隐藏着什么奸谋？",
-          "en": "Before you hazard；for, in choosing wrong，"
+          "en": "And I be pleas'd to give ten thousand ducats"
         },
         {
           "zh": "巴萨尼奥 没有什么奸谋，我只是有点怀疑忧惧，但恐我的痴心化为徒劳；奸谋跟我的爱情正像冰炭一样，是无法相容的。",
-          "en": "I lose your company；therefore forbear a while."
+          "en": "To have it ban'd?What, are you answer'd yet?"
         },
         {
           "zh": "鲍西娅 嗯，可是我怕你是因为受不住拷问的痛苦，才说这样的话。",
-          "en": "There's something tells me, but it is not love，"
+          "en": "Some men there are love not a gaping pig；"
         },
         {
           "zh": "巴萨尼奥 您要是答应赦我一死，我愿意招认真情。",
-          "en": "Hate counsels not in such a quality."
+          "en": "Some that are mad if they behold a cat；"
         },
         {
           "zh": "鲍西娅 好，赦你一死，你招认吧。",
-          "en": "But lest you should not understand me well，—"
+          "en": "And others, when the bagpipe sings i'the nose，"
         },
         {
           "zh": "巴萨尼奥 “爱”便是我所能招认的一切，多谢我的刑官，您教给我怎样免罪的答话了！可是让我去瞧瞧那几个匣子，试试我的运气吧。",
-          "en": "And yet a maiden hath no tongue but thought，—"
+          "en": "Cannot contain their urine；for affection，"
         },
         {
           "zh": "鲍西娅 那么去吧！在那三个匣子中间，有一个里面锁着我的小像，您要是真的爱我，您会把我找出来的。尼莉莎，你跟其余的人都站开些。在他选择的时候，把音乐奏起来，要是他失败了，好让他像天鹅一样在音乐声中死去。把这比喻说得更确当一些，我的眼睛就是他葬身的清流。也许他会胜利的，那么那音乐又像什么呢？那时候音乐就像忠心的臣子俯伏迎迓新加冕的君王的时候所吹奏的号角，又像是黎明时分送进正在做着好梦的新郎的耳中，催他起来举行婚礼的甜柔的琴韵。现在他去了，他沉毅的姿态，就像少年赫拉克勒斯奋身前去，在特洛伊人的呼叫声中，把他们祭献给海怪的处女拯救出来一样，可是他心里却藏着更多的爱情；我站在这儿作牺牲，她们站在旁边，就像泪眼模糊的特洛伊妇女们，出来看这场争斗的结果。去吧，赫拉克勒斯！我的生命悬在你手里，但愿你安然生还，我这观战的人心中，比你上场作战的人还要惊恐万倍！",
-          "en": "Before you venture for me. I could teach you"
+          "en": "Mistress of passion, sways it to the mood"
         }
       ],
       "zh_paragraphs": [
-        "# 第三幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 街道第四场 贝尔蒙特 鲍西",
+        "第三幕第一场 威尼斯 街道第二场 贝尔蒙特 鲍西娅家中一室第三场 威尼斯 街道第四场 贝尔蒙特 鲍西",
         "萨莱尼奥及萨拉里诺上。",
         "萨莱尼奥 交易所里有什么消息？",
         "萨拉里诺 他们都在那里说安东尼奥有一艘满装着货物的船在海峡里倾覆了；那地方的名字好像是古德温，是一处很危险的沙滩，听说有许多大船的残骸埋葬在那里，要是那些传闻之辞是确实可靠的话。",
@@ -1105,348 +972,7 @@
         "鲍西娅 那么去吧！在那三个匣子中间，有一个里面锁着我的小像，您要是真的爱我，您会把我找出来的。尼莉莎，你跟其余的人都站开些。在他选择的时候，把音乐奏起来，要是他失败了，好让他像天鹅一样在音乐声中死去。把这比喻说得更确当一些，我的眼睛就是他葬身的清流。也许他会胜利的，那么那音乐又像什么呢？那时候音乐就像忠心的臣子俯伏迎迓新加冕的君王的时候所吹奏的号角，又像是黎明时分送进正在做着好梦的新郎的耳中，催他起来举行婚礼的甜柔的琴韵。现在他去了，他沉毅的姿态，就像少年赫拉克勒斯奋身前去，在特洛伊人的呼叫声中，把他们祭献给海怪的处女拯救出来一样，可是他心里却藏着更多的爱情；我站在这儿作牺牲，她们站在旁边，就像泪眼模糊的特洛伊妇女们，出来看这场争斗的结果。去吧，赫拉克勒斯！我的生命悬在你手里，但愿你安然生还，我这观战的人心中，比你上场作战的人还要惊恐万倍！"
       ],
       "en_paragraphs": [
-        "# ACT 3.SCENE 1.Venice.A street.SCENE 2.Belmont.A ro",
-        "[Enter SALANIO and SALARINO.]",
-        "SALANIO. Now, what news on the Rialto?",
-        "SALARINO. Why, yet it lives there unchecked that Antonio hath a ship of rich lading wrack'd on the narrow seas；the Goodwins, I think they call the place, a very dangerous flat and fatal, where the carcasses of many a tall ship lie buried, as they say, if my gossip Report be an honest woman of her word.",
-        "SALARINO. Come, the full stop.",
-        "SALANIO. Ha！What sayest thou?Why, the end is, he hath lost a ship.",
-        "SALARINO. I would it might prove the end of his losses.",
-        "SALANIO. Let me say‘amen'betimes, lest the devil cross my prayer, for here he comes in the likeness of a Jew.",
-        "[Enter SHYLOCK.]",
-        "How now, Shylock！What news among the merchants?",
-        "SHYLOCK. You knew, none so well, none so well as you, of my daughter's fight.",
-        "SALARINO. That's certain；I, for my part, knew the tailor that made the wings she few withal.",
-        "SALANIO. And Shylock, for his own part, knew the bird wasfedged；and then it is the complexion of them all to leave the dam.",
-        "SHYLOCK. She is damned for it.",
-        "SALARINO. That's certain, if the devil may be her judge.",
-        "SHYLOCK. My own fesh and blood to rebel！",
-        "SALANIO. Out upon it, old carrion！Rebels it at these years?",
-        "SHYLOCK. I say my daughter is my fesh and my blood.",
-        "SALARINO. There is more difference between thy fesh and hers than between jet and ivory；more between your bloods than there is between red wine and Rhenish.But tell us, do you hear whether Antonio have had any loss at sea or no?",
-        "SHYLOCK. There I have another bad match：a bankrupt, a prodigal, who dare scarce show his head on the Rialto；a beggar, that used to come so smug upon the mart；let him look to his bond：he was wont to call me usurer；let him look to his bond：he was wont to lend money for a Christian courtesy；let him look to his bond.",
-        "SALARINO. Why, I am sure, if he forfeit, thou wilt not take his fesh：what's that good for?",
-        "SHYLOCK. To bait fish withal：if it will feed nothing else, it will feed my revenge.He hath disgrac'd me and hind'red me half a million；laugh'd at my losses, mock'd at my gains, scorned my nation, thwarted my bargains, cooled my friends, heated mine enemies.And what's his reason?I am a Jew.Hath not a Jew eyes?Hath not a Jew hands, organs, dimensions, senses, affections, passions, fed with the same food, hurt with the same weapons, subject to the same diseases, healed by the same means, warmed and cooled by the same winter and summer, as a Christian is?If you prick us, do we not bleed?If you tickle us, do we not laugh?If you poison us, do we not die?And if you wrong us, shall we not revenge?If we are like you in the rest, we will resemble you in that.If a Jew wrong a Christian, what is his humility?Revenge.If a Christian wrong a Jew, what should his sufferance be by Christian example?Why， ；revenge.The villainy you teach me I will execute；and it shall go hard but I will better the instruction.",
-        "[Enter a Servant.]",
-        "SERVANT. Gentlemen, my master Antonio is at his house, and desires to speak with you both.",
-        "SALARINO. We have been up and down to seek him.",
-        "[Enter TUBAL.]",
-        "SALANIO. Here comes another of the tribe：a third cannot be match'd, unless the devil himself turn Jew.",
-        "[Exeunt SALANIO, SALARINO, and Servant.]",
-        "SHYLOCK. How now, Tubal！what news from Genoa?Hast thou found my daughter?",
-        "TUBAL. I often came where I did hear of her, but cannot fnd her.",
-        "SHYLOCK. Why there, there, there, there！A diamond gone, cost me two thousand ducats in Frankfort！The curse never fell upon our nation till now；I never felt it till now.Two thousand ducats in that, and other precious, precious jewels.I would my daughter were dead at my foot, and the jewels in her ear；would she were hearsed at my foot, and the ducats in her coffin！No news of them?Why, so：and I know not what's spent in the search.Why, thou—loss upon loss！The thief gone with so much, and so much to find the thief；and no satisfaction, no revenge；nor no ill luck stirring but what lights on my shoulders；no sighs but of my breathing；no tears but of my shedding.",
-        "TUBAL. Yes, other men have ill luck too.Antonio, as I heard in Genoa，—",
-        "SHYLOCK. What, what, what?Ill luck, ill luck?",
-        "TUBAL.—hath an argosy cast away, coming from Tripolis.",
-        "SHYLOCK. I thank God！I thank God！Is it true, is it true?",
-        "TUBAL. I spoke with some of the sailors that escaped the wrack.",
-        "SHYLOCK. I thank thee, good Tubal.Good news, good news！ha, ha！Where?in Genoa?",
-        "TUBAL. Your daughter spent in Genoa, as I heard, one night, fourscore ducats.",
-        "SHYLOCK. Thou stick'st a dagger in me：I shall never see my gold again：fourscore ducats at a sitting！Fourscore ducats！",
-        "TUBAL. There came divers of Antonio's creditors in my company to Venice that swear he cannot choose but break.",
-        "SHYLOCK. I am very glad of it；I'll plague him, I'll torture him；I am glad of it.",
-        "TUBAL. One of them showed me a ring that he had of your daughter for a monkey.",
-        "SHYLOCK. Out upon her！Thou torturest me, Tubal：It was my turquoise；I had it of Leah when I was a bachelor；I would not have given it for a wilderness of monkeys.",
-        "TUBAL. But Antonio is certainly undone.",
-        "SHYLOCK. Nay, that's true；that's very true.Go, Tubal, fee me an offcer；bespeak him a fortnight before.I will have the heart of him, if he forfeit；for, were he out of Venice, I can make what merchandise I will.Go, Tubal, and meet me at our synagogue；go, good Tubal；at our synagogue, Tubal.",
-        "[Exeunt.]",
-        "[Enter BASSANIO, PORTIA, GRATIANO, NERISSA, and Attendants.]",
-        "PORTIA. I pray you tarry；pause a day or two",
-        "Before you hazard；for, in choosing wrong，",
-        "I lose your company；therefore forbear a while.",
-        "There's something tells me, but it is not love，",
-        "Hate counsels not in such a quality.",
-        "But lest you should not understand me well，—",
-        "And yet a maiden hath no tongue but thought，—",
-        "Before you venture for me. I could teach you"
-      ]
-    },
-    {
-      "chapter_idx": 5,
-      "title_zh": "第四幕第一场 威尼斯 法庭第二场 同前 街道",
-      "title_en": "ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th",
-      "pairs": [
-        {
-          "zh": "# 第四幕第一场 威尼斯 法庭第二场 同前 街道",
-          "en": "# ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th"
-        },
-        {
-          "zh": "公爵、众绅士、安东尼奥、巴萨尼奥、葛莱西安诺、萨拉里诺、萨莱尼奥及余人等同上。",
-          "en": "[Enter the DUKE：the Magnificoes；ANTONIO, BASSANIO, GRATIANO, SALARINO, SALANIO, and Others.]"
-        },
-        {
-          "zh": "公爵 安东尼奥有没有来？",
-          "en": "DUKE. What, is Antonio here?"
-        },
-        {
-          "zh": "安东尼奥 有，殿下。",
-          "en": "ANTONIO. Ready, so please your Grace."
-        },
-        {
-          "zh": "公爵 我很替你难过；你是来跟一个心如铁石的对手当庭质对，一个不懂得怜悯、没有一丝慈悲心的不近人情的恶汉。",
-          "en": "DUKE. I am sorry for thee；thou art come to answer"
-        },
-        {
-          "zh": "安东尼奥 听说殿下曾经用尽力量劝他不要过为已甚，可是他一味坚持，不肯略作让步。既然没有合法的手段可以使我脱离他怨毒的掌握，我只有用默忍迎受他的愤怒，安心等待着他残暴的处置。",
-          "en": "A stony adversary, an inhuman wretch，"
-        },
-        {
-          "zh": "公爵 来人，传那犹太人到庭。",
-          "en": "Uncapable of pity, void and empty"
-        },
-        {
-          "zh": "萨拉里诺 他在门口等着；他来了，殿下。",
-          "en": "From any dram of mercy."
-        },
-        {
-          "zh": "夏洛克上。",
-          "en": "ANTONIO. I have heard"
-        },
-        {
-          "zh": "公爵 大家让开些，让他站在我的面前。夏洛克，人家都以为你不过故意装出这一副凶恶的姿态，到了最后关头，就会显出你的仁慈恻隐来，比你现在这种表面上的残酷更加出人意料；现在你虽然坚持着照约处罚，一定要从这个不幸的商人身上割下一磅肉来，但是到了那时候，你不但愿意放弃这一种处罚，而且因为受到良心上的感动，说不定还会豁免他一部分的欠款。人家都是这样说，我也是这样猜想着。你看他最近接连遭逢的巨大损失，足以使无论怎样富有的商人倾家荡产，即使铁石一样的心肠，从来不知道人类同情的野蛮人，也不能不对他的境遇产生怜悯。犹太人，我们都在等候你一句温和的回答。",
-          "en": "Your Grace hath ta'en great pains to qualify"
-        },
-        {
-          "zh": "夏洛克 我的意思已经向殿下告禀过了；我也已经指着我们的圣安息日起誓，一定要照约执行处罚；要是殿下不准许我的请求，那就是蔑视宪章，我要到京城里去上告，要求撤销贵邦的特权。您要是问我为什么不愿接受三千块钱，宁愿拿一块腐烂的臭肉，那我可没有什么理由可以回答您，我只能说我喜欢这样，这算不算一个回答？要是我的屋子里有了耗子，我高兴出一万块钱叫人把它们赶掉，谁管得了我？这不是回答了您吗？有的人不爱看张开嘴的猪，有的人瞧见一头猫就要发脾气，还有人听见人家吹风笛的声音，就忍不住要小便；因为一个人的感情完全受着喜恶的支配，谁也做不了自己的主。现在我就这样回答您：为什么有人受不住一只张开嘴的猪，有人受不住一只有益无害的猫，还有人受不住咿咿唔唔的风笛的声音，这些都是毫无充分的理由的，只是因为天生的癖性，使他们一受到刺激，就会情不自禁地现出丑相来；所以我不能举什么理由，也不愿举什么理由，除了因为我对于安东尼奥抱着久积的仇恨和深刻的反感，所以才会向他进行这一场对于我自己并没有好处的诉讼。现在您不是已经得到我的回答了吗？",
-          "en": "His rigorous course；but since he stands obdurate，"
-        },
-        {
-          "zh": "巴萨尼奥 你这冷酷无情的家伙，这样的回答可不能作为你残忍的辩解。",
-          "en": "And that no lawful means can carry me"
-        },
-        {
-          "zh": "夏洛克 我的回答本来也不是为了要讨你的欢喜。",
-          "en": "Out of his envy's reach, I do oppose"
-        },
-        {
-          "zh": "巴萨尼奥 难道人们对于他们所不喜欢的东西，都一定要置之死地吗？",
-          "en": "My patience to his fury, and am arm'd"
-        },
-        {
-          "zh": "夏洛克 哪一个人会恨他所不愿意杀死的东西？",
-          "en": "To suffer with a quietness of spirit"
-        },
-        {
-          "zh": "巴萨尼奥 初次的冒犯，不应该就引为仇恨。",
-          "en": "The very tyranny and rage of his."
-        },
-        {
-          "zh": "夏洛克 什么！你愿意给毒蛇咬两次吗？",
-          "en": "DUKE. Go one, and call the Jew into the court."
-        },
-        {
-          "zh": "安东尼奥 请你想一想，你现在跟这个犹太人讲理，就像站在海滩上，叫那大海的怒涛减低它奔腾的威力，责问豺狼为什么害母羊为了失去它的羔羊而哀啼，或是叫那山上的松柏，在受到天风吹拂的时候，不要摇头摆脑，发出簌簌的声音。要是你能够叫这个犹太人的心变软——世上还有什么东西比它更硬呢？——那么还有什么难事不可以做到？所以我请你不用再跟他商量什么条件，也不用替我想什么办法，让我痛痛快快地受到判决，满足这犹太人的心愿吧。",
-          "en": "SALARINO. He is ready at the door；he comes, my lord."
-        },
-        {
-          "zh": "巴萨尼奥 借了你三千块钱，现在拿六千块钱还你好不好？",
-          "en": "[Enter SHYLOCK.]"
-        },
-        {
-          "zh": "夏洛克 即使这六千块钱中间的每一块钱都可以分作六份，每一份都可以变成一块钱，我也不要它们；我只要照约处罚。",
-          "en": "DUKE. Make room, and let him stand before our face."
-        },
-        {
-          "zh": "公爵 你这样没有一点儿慈悲之心，将来怎么能够希望人家对你慈悲呢？",
-          "en": "Shylock, the world thinks, and I think so too，"
-        },
-        {
-          "zh": "夏洛克 我又不干错事，怕什么刑罚？你们买了许多奴隶，把他们当作驴狗骡马一样看待，叫他们做种种卑贱的工作，因为他们是你们出钱买来的。我可不可以对你们说，让他们自由，叫他们跟你们的子女结婚？为什么他们要在重担之下流着血汗呢？让他们的床铺得跟你们的床同样柔软，让他们的舌头也尝尝你们所吃的东西吧。你们会回答说：“这些奴隶是我们所有的。”所以我也可以回答你们：我向他要求的这一磅肉，是我出了很大的代价买来的；它是我的所有，我一定要把它拿到手里。您要是拒绝了我，那么你们的法律根本就是骗人的东西！我现在等候着判决，请快些回答我，我可不可以拿到这一磅肉？",
-          "en": "That thou but leadest this fashion of thy malice"
-        },
-        {
-          "zh": "公爵 我已经差人去请培拉里奥，一位有学问的博士，来替我们审判这件案子了；要是他今天不来，我可以有权宣布延期判决。",
-          "en": "To the last hour of act；and then，'tis thought，"
-        },
-        {
-          "zh": "萨拉里诺 殿下，外面有一个使者刚从帕度亚来，带着这位博士的书信，等候着殿下的召唤。",
-          "en": "Thou'lt show thy mercy and remorse, more strange"
-        },
-        {
-          "zh": "公爵 把信拿来给我；叫那使者进来。",
-          "en": "Than is thy strange apparent cruelty；"
-        },
-        {
-          "zh": "巴萨尼奥 高兴起来吧，安东尼奥！喂，老兄，不要灰心！这犹太人可以把我的肉、我的血、我的骨头、我的一切都拿去，可是我决不让你为了我的缘故流一滴血。",
-          "en": "And where thou now exacts the penalty，—"
-        },
-        {
-          "zh": "安东尼奥 我是羊群里一头不中用的病羊，死是我的应分，最软弱的果子最先落到地上，让我也就这样结束了我的一生吧。你应当继续活下去，巴萨尼奥；我的墓志铭除了你以外，是没有人写得好的。",
-          "en": "Which is a pound of this poor merchant's fesh，—"
-        },
-        {
-          "zh": "尼莉莎扮律师书记上。",
-          "en": "Thou wilt not only loose the forfeiture，"
-        },
-        {
-          "zh": "公爵 你是从帕度亚培拉里奥那里来的吗？",
-          "en": "But, touch'd with human gentleness and love，"
-        },
-        {
-          "zh": "尼莉莎 是，殿下。培拉里奥叫我向殿下致意。（呈上一信）",
-          "en": "Forgive a moiety of the principal，"
-        },
-        {
-          "zh": "巴萨尼奥 你这样使劲儿磨着刀干吗？",
-          "en": "Glancing an eye of pity on his losses，"
-        },
-        {
-          "zh": "夏洛克 从那破产的家伙身上割下那磅肉来。",
-          "en": "That have of late so huddled on his back，"
-        },
-        {
-          "zh": "葛莱西安诺 狠心的犹太人，你的刀不应该放在你的靴底磨，应该放在你的灵魂里磨，那样才磨得锐利；就是刽子手的钢刀，也赶不上你刻毒的心肠厉害。难道什么恳求都不能打动你吗？",
-          "en": "Enow to press a royal merchant down，"
-        },
-        {
-          "zh": "夏洛克 不能，无论你说得多么婉转动听，都没有用。",
-          "en": "And pluck commiseration of his state"
-        },
-        {
-          "zh": "葛莱西安诺 万恶不赦的狗，看你死后不下地狱！让你这种东西活在世上，真是公道不生眼睛。你简直使我的信仰发生动摇，相信起毕达哥拉斯18所说畜生的灵魂可以转生人体的议论来了；你的前生一定是一只豺狼，因为吃了人给人捉住吊死，它那凶恶的灵魂就从绞架上逃了出来，钻进了你那老娘腌臜的胎里，因为你的性情正像豺狼一样残暴贪婪。",
-          "en": "From brassy bosoms and rough hearts of fint，"
-        },
-        {
-          "zh": "夏洛克 除非你能够把我这一张契约上的印章骂掉，否则像你这样拉开了喉咙直嚷，不过白白伤了你的肺，何苦来呢？好兄弟，我劝你还是修养修养你的脑子吧，免得它将来一起毁坏得不可收拾。我在这儿要求法律的裁判。",
-          "en": "From stubborn Turks and Tartars, never train'd"
-        },
-        {
-          "zh": "公爵 培拉里奥在这封信上介绍一位年轻有学问的博士出席我们的法庭。他在什么地方？",
-          "en": "To offces of tender courtesy."
-        },
-        {
-          "zh": "尼莉莎 他就在这儿附近等着您的答复，不知道殿下准不准许他进来？",
-          "en": "We all expect a gentle answer, Jew."
-        },
-        {
-          "zh": "公爵 非常欢迎。来，你们去三四个人，恭恭敬敬地领他到这儿来。现在让我们把培拉里奥的来信当庭宣读。",
-          "en": "SHYLOCK. I have possess'd your Grace of what I purpose，"
-        },
-        {
-          "zh": "书记（读）“尊翰到时，鄙人抱疾方剧；适有一青年博士鲍尔萨泽君自罗马来此，致其慰问，因与详讨犹太人与安东尼奥一案，徧稽群籍，折衷是非，遂恳其为鄙人庖代，以应殿下之召。凡鄙人对此案所具意见，此君已深悉无遗；其学问才识，虽穷极赞辞，亦不足道其万一，务希勿以其年少而忽之，盖如此少年老成之士，实鄙人生平所仅见也。倘蒙延纳，必能不辱使命。敬祈钧裁。”",
-          "en": "And by our holy Sabbath have I sworn"
-        },
-        {
-          "zh": "公爵 你们已经听到了博学的培拉里奥的来信，这来的大概就是那位博士了。",
-          "en": "To have the due and forfeit of my bond."
-        },
-        {
-          "zh": "鲍西娅扮律师上。",
-          "en": "If you deny it, let the danger light"
-        },
-        {
-          "zh": "公爵 把您的手给我。足下是从培拉里奥老前辈那儿来的吗？",
-          "en": "Upon your charter and your city's freedom."
-        },
-        {
-          "zh": "鲍西娅 正是，殿下。",
-          "en": "You'll ask me why I rather choose to have"
-        },
-        {
-          "zh": "公爵 欢迎欢迎；请上坐。您有没有明了今天我们在这儿审理的这件案子的两方面的争点？",
-          "en": "A weight of carrion fesh than to receive"
-        },
-        {
-          "zh": "鲍西娅 我对于这件案子的详细情形已经完全知道了。这哪一个是那商人，哪一个是犹太人？",
-          "en": "Three thousand ducats. I'll not answer that，"
-        },
-        {
-          "zh": "公爵 安东尼奥，夏洛克，你们两人都上来。",
-          "en": "But say it is my humour：is it answer'd?"
-        },
-        {
-          "zh": "鲍西娅 你的名字就叫夏洛克吗？",
-          "en": "What if my house be troubled with a rat，"
-        },
-        {
-          "zh": "夏洛克 夏洛克是我的名字。",
-          "en": "And I be pleas'd to give ten thousand ducats"
-        },
-        {
-          "zh": "鲍西娅 你这场官司打得倒也奇怪，可是按照威尼斯的法律，你的控诉是可以成立的。（向安东尼奥）你的生死现在操在他的手里，是不是？",
-          "en": "To have it ban'd?What, are you answer'd yet?"
-        },
-        {
-          "zh": "安东尼奥 他是这样说的。",
-          "en": "Some men there are love not a gaping pig；"
-        },
-        {
-          "zh": "鲍西娅 你承认这借约吗？",
-          "en": "Some that are mad if they behold a cat；"
-        },
-        {
-          "zh": "安东尼奥 我承认。",
-          "en": "And others, when the bagpipe sings i'the nose，"
-        },
-        {
-          "zh": "鲍西娅 那么犹太人应该慈悲一点儿。",
-          "en": "Cannot contain their urine；for affection，"
-        },
-        {
-          "zh": "夏洛克 为什么我应该慈悲一点儿？把您的理由告诉我。",
-          "en": "Mistress of passion, sways it to the mood"
-        }
-      ],
-      "zh_paragraphs": [
-        "# 第四幕第一场 威尼斯 法庭第二场 同前 街道",
-        "公爵、众绅士、安东尼奥、巴萨尼奥、葛莱西安诺、萨拉里诺、萨莱尼奥及余人等同上。",
-        "公爵 安东尼奥有没有来？",
-        "安东尼奥 有，殿下。",
-        "公爵 我很替你难过；你是来跟一个心如铁石的对手当庭质对，一个不懂得怜悯、没有一丝慈悲心的不近人情的恶汉。",
-        "安东尼奥 听说殿下曾经用尽力量劝他不要过为已甚，可是他一味坚持，不肯略作让步。既然没有合法的手段可以使我脱离他怨毒的掌握，我只有用默忍迎受他的愤怒，安心等待着他残暴的处置。",
-        "公爵 来人，传那犹太人到庭。",
-        "萨拉里诺 他在门口等着；他来了，殿下。",
-        "夏洛克上。",
-        "公爵 大家让开些，让他站在我的面前。夏洛克，人家都以为你不过故意装出这一副凶恶的姿态，到了最后关头，就会显出你的仁慈恻隐来，比你现在这种表面上的残酷更加出人意料；现在你虽然坚持着照约处罚，一定要从这个不幸的商人身上割下一磅肉来，但是到了那时候，你不但愿意放弃这一种处罚，而且因为受到良心上的感动，说不定还会豁免他一部分的欠款。人家都是这样说，我也是这样猜想着。你看他最近接连遭逢的巨大损失，足以使无论怎样富有的商人倾家荡产，即使铁石一样的心肠，从来不知道人类同情的野蛮人，也不能不对他的境遇产生怜悯。犹太人，我们都在等候你一句温和的回答。",
-        "夏洛克 我的意思已经向殿下告禀过了；我也已经指着我们的圣安息日起誓，一定要照约执行处罚；要是殿下不准许我的请求，那就是蔑视宪章，我要到京城里去上告，要求撤销贵邦的特权。您要是问我为什么不愿接受三千块钱，宁愿拿一块腐烂的臭肉，那我可没有什么理由可以回答您，我只能说我喜欢这样，这算不算一个回答？要是我的屋子里有了耗子，我高兴出一万块钱叫人把它们赶掉，谁管得了我？这不是回答了您吗？有的人不爱看张开嘴的猪，有的人瞧见一头猫就要发脾气，还有人听见人家吹风笛的声音，就忍不住要小便；因为一个人的感情完全受着喜恶的支配，谁也做不了自己的主。现在我就这样回答您：为什么有人受不住一只张开嘴的猪，有人受不住一只有益无害的猫，还有人受不住咿咿唔唔的风笛的声音，这些都是毫无充分的理由的，只是因为天生的癖性，使他们一受到刺激，就会情不自禁地现出丑相来；所以我不能举什么理由，也不愿举什么理由，除了因为我对于安东尼奥抱着久积的仇恨和深刻的反感，所以才会向他进行这一场对于我自己并没有好处的诉讼。现在您不是已经得到我的回答了吗？",
-        "巴萨尼奥 你这冷酷无情的家伙，这样的回答可不能作为你残忍的辩解。",
-        "夏洛克 我的回答本来也不是为了要讨你的欢喜。",
-        "巴萨尼奥 难道人们对于他们所不喜欢的东西，都一定要置之死地吗？",
-        "夏洛克 哪一个人会恨他所不愿意杀死的东西？",
-        "巴萨尼奥 初次的冒犯，不应该就引为仇恨。",
-        "夏洛克 什么！你愿意给毒蛇咬两次吗？",
-        "安东尼奥 请你想一想，你现在跟这个犹太人讲理，就像站在海滩上，叫那大海的怒涛减低它奔腾的威力，责问豺狼为什么害母羊为了失去它的羔羊而哀啼，或是叫那山上的松柏，在受到天风吹拂的时候，不要摇头摆脑，发出簌簌的声音。要是你能够叫这个犹太人的心变软——世上还有什么东西比它更硬呢？——那么还有什么难事不可以做到？所以我请你不用再跟他商量什么条件，也不用替我想什么办法，让我痛痛快快地受到判决，满足这犹太人的心愿吧。",
-        "巴萨尼奥 借了你三千块钱，现在拿六千块钱还你好不好？",
-        "夏洛克 即使这六千块钱中间的每一块钱都可以分作六份，每一份都可以变成一块钱，我也不要它们；我只要照约处罚。",
-        "公爵 你这样没有一点儿慈悲之心，将来怎么能够希望人家对你慈悲呢？",
-        "夏洛克 我又不干错事，怕什么刑罚？你们买了许多奴隶，把他们当作驴狗骡马一样看待，叫他们做种种卑贱的工作，因为他们是你们出钱买来的。我可不可以对你们说，让他们自由，叫他们跟你们的子女结婚？为什么他们要在重担之下流着血汗呢？让他们的床铺得跟你们的床同样柔软，让他们的舌头也尝尝你们所吃的东西吧。你们会回答说：“这些奴隶是我们所有的。”所以我也可以回答你们：我向他要求的这一磅肉，是我出了很大的代价买来的；它是我的所有，我一定要把它拿到手里。您要是拒绝了我，那么你们的法律根本就是骗人的东西！我现在等候着判决，请快些回答我，我可不可以拿到这一磅肉？",
-        "公爵 我已经差人去请培拉里奥，一位有学问的博士，来替我们审判这件案子了；要是他今天不来，我可以有权宣布延期判决。",
-        "萨拉里诺 殿下，外面有一个使者刚从帕度亚来，带着这位博士的书信，等候着殿下的召唤。",
-        "公爵 把信拿来给我；叫那使者进来。",
-        "巴萨尼奥 高兴起来吧，安东尼奥！喂，老兄，不要灰心！这犹太人可以把我的肉、我的血、我的骨头、我的一切都拿去，可是我决不让你为了我的缘故流一滴血。",
-        "安东尼奥 我是羊群里一头不中用的病羊，死是我的应分，最软弱的果子最先落到地上，让我也就这样结束了我的一生吧。你应当继续活下去，巴萨尼奥；我的墓志铭除了你以外，是没有人写得好的。",
-        "尼莉莎扮律师书记上。",
-        "公爵 你是从帕度亚培拉里奥那里来的吗？",
-        "尼莉莎 是，殿下。培拉里奥叫我向殿下致意。（呈上一信）",
-        "巴萨尼奥 你这样使劲儿磨着刀干吗？",
-        "夏洛克 从那破产的家伙身上割下那磅肉来。",
-        "葛莱西安诺 狠心的犹太人，你的刀不应该放在你的靴底磨，应该放在你的灵魂里磨，那样才磨得锐利；就是刽子手的钢刀，也赶不上你刻毒的心肠厉害。难道什么恳求都不能打动你吗？",
-        "夏洛克 不能，无论你说得多么婉转动听，都没有用。",
-        "葛莱西安诺 万恶不赦的狗，看你死后不下地狱！让你这种东西活在世上，真是公道不生眼睛。你简直使我的信仰发生动摇，相信起毕达哥拉斯18所说畜生的灵魂可以转生人体的议论来了；你的前生一定是一只豺狼，因为吃了人给人捉住吊死，它那凶恶的灵魂就从绞架上逃了出来，钻进了你那老娘腌臜的胎里，因为你的性情正像豺狼一样残暴贪婪。",
-        "夏洛克 除非你能够把我这一张契约上的印章骂掉，否则像你这样拉开了喉咙直嚷，不过白白伤了你的肺，何苦来呢？好兄弟，我劝你还是修养修养你的脑子吧，免得它将来一起毁坏得不可收拾。我在这儿要求法律的裁判。",
-        "公爵 培拉里奥在这封信上介绍一位年轻有学问的博士出席我们的法庭。他在什么地方？",
-        "尼莉莎 他就在这儿附近等着您的答复，不知道殿下准不准许他进来？",
-        "公爵 非常欢迎。来，你们去三四个人，恭恭敬敬地领他到这儿来。现在让我们把培拉里奥的来信当庭宣读。",
-        "书记（读）“尊翰到时，鄙人抱疾方剧；适有一青年博士鲍尔萨泽君自罗马来此，致其慰问，因与详讨犹太人与安东尼奥一案，徧稽群籍，折衷是非，遂恳其为鄙人庖代，以应殿下之召。凡鄙人对此案所具意见，此君已深悉无遗；其学问才识，虽穷极赞辞，亦不足道其万一，务希勿以其年少而忽之，盖如此少年老成之士，实鄙人生平所仅见也。倘蒙延纳，必能不辱使命。敬祈钧裁。”",
-        "公爵 你们已经听到了博学的培拉里奥的来信，这来的大概就是那位博士了。",
-        "鲍西娅扮律师上。",
-        "公爵 把您的手给我。足下是从培拉里奥老前辈那儿来的吗？",
-        "鲍西娅 正是，殿下。",
-        "公爵 欢迎欢迎；请上坐。您有没有明了今天我们在这儿审理的这件案子的两方面的争点？",
-        "鲍西娅 我对于这件案子的详细情形已经完全知道了。这哪一个是那商人，哪一个是犹太人？",
-        "公爵 安东尼奥，夏洛克，你们两人都上来。",
-        "鲍西娅 你的名字就叫夏洛克吗？",
-        "夏洛克 夏洛克是我的名字。",
-        "鲍西娅 你这场官司打得倒也奇怪，可是按照威尼斯的法律，你的控诉是可以成立的。（向安东尼奥）你的生死现在操在他的手里，是不是？",
-        "安东尼奥 他是这样说的。",
-        "鲍西娅 你承认这借约吗？",
-        "安东尼奥 我承认。",
-        "鲍西娅 那么犹太人应该慈悲一点儿。",
-        "夏洛克 为什么我应该慈悲一点儿？把您的理由告诉我。"
-      ],
-      "en_paragraphs": [
-        "# ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th",
+        "ACT 4.SCENE 1.Venice.A court of justice.SCENE 2.Th",
         "[Enter the DUKE：the Magnificoes；ANTONIO, BASSANIO, GRATIANO, SALARINO, SALANIO, and Others.]",
         "DUKE. What, is Antonio here?",
         "ANTONIO. Ready, so please your Grace.",
@@ -1504,290 +1030,290 @@
       ]
     },
     {
-      "chapter_idx": 6,
-      "title_zh": "第五幕第一场 贝尔蒙特 通至鲍西娅住宅的林荫路",
+      "chapter_idx": 4,
+      "title_zh": "第四幕第一场 威尼斯 法庭第二场 同前 街道",
       "title_en": "ACT 5.SCENE 1.Belmont.The avenue to PORTIA’s house",
       "pairs": [
         {
-          "zh": "# 第五幕第一场 贝尔蒙特 通至鲍西娅住宅的林荫路",
-          "en": "# ACT 5.SCENE 1.Belmont.The avenue to PORTIA’s house"
+          "zh": "第四幕第一场 威尼斯 法庭第二场 同前 街道",
+          "en": "ACT 5.SCENE 1.Belmont.The avenue to PORTIA’s house"
         },
         {
-          "zh": "罗兰佐及杰西卡上。",
+          "zh": "公爵、众绅士、安东尼奥、巴萨尼奥、葛莱西安诺、萨拉里诺、萨莱尼奥及余人等同上。",
           "en": "[Enter LORENZO and JESSICA.]"
         },
         {
-          "zh": "罗兰佐 好皎洁的月色！微风轻轻地吻着树枝，不发出一点儿声响；我想正是在这样一个夜里，特洛伊罗斯登上了特洛伊的城墙，遥望着克瑞西达所寄身的希腊人的营幕，发出他内心深处的悲叹。",
+          "zh": "公爵 安东尼奥有没有来？",
           "en": "LORENZO. The moon shines bright：in such a night as this，"
         },
         {
-          "zh": "杰西卡 正是在这样一个夜里，提斯柏心惊胆战地踩着霜露，去赴她情人的约会，因为看见了一头狮子的影子，吓得远远逃走。",
+          "zh": "安东尼奥 有，殿下。",
           "en": "When the sweet wind did gently kiss the trees，"
         },
         {
-          "zh": "罗兰佐 正是在这样一个夜里，狄多手里执着柳枝，站在辽阔的海滨，招她的爱人回到迦太基来。",
+          "zh": "公爵 我很替你难过；你是来跟一个心如铁石的对手当庭质对，一个不懂得怜悯、没有一丝慈悲心的不近人情的恶汉。",
           "en": "And they did make no noise, in such a night，"
         },
         {
-          "zh": "杰西卡 正是在这样一个夜里，美狄亚采集了灵芝仙草，使衰迈的埃宋返老还童。21",
+          "zh": "安东尼奥 听说殿下曾经用尽力量劝他不要过为已甚，可是他一味坚持，不肯略作让步。既然没有合法的手段可以使我脱离他怨毒的掌握，我只有用默忍迎受他的愤怒，安心等待着他残暴的处置。",
           "en": "Troilus methinks mounted the Troyan walls，"
         },
         {
-          "zh": "罗兰佐 正是在这样一个夜里，杰西卡从犹太富翁的家里逃了出来，跟着一个不中用的情郎从威尼斯一直走到贝尔蒙特。",
+          "zh": "公爵 来人，传那犹太人到庭。",
           "en": "And sigh'd his soul toward the Grecian tents，"
         },
         {
-          "zh": "杰西卡 正是在这样一个夜里，年轻的罗兰佐发誓说他爱她，用许多忠诚的誓言偷去了她的灵魂，可是没有一句话是真的。",
+          "zh": "萨拉里诺 他在门口等着；他来了，殿下。",
           "en": "Where Cressid lay that night."
         },
         {
-          "zh": "罗兰佐 正是在这样一个夜里，可爱的杰西卡像一个小泼妇似的，信口毁谤他的情人，可是他饶恕了她。",
+          "zh": "夏洛克上。",
           "en": "JESSICA. In such a night"
         },
         {
-          "zh": "杰西卡 倘不是有人来了，我可以搬弄出比你所知道的更多的夜的典故来，可是听！这不是一个人的脚步声吗？",
+          "zh": "公爵 大家让开些，让他站在我的面前。夏洛克，人家都以为你不过故意装出这一副凶恶的姿态，到了最后关头，就会显出你的仁慈恻隐来，比你现在这种表面上的残酷更加出人意料；现在你虽然坚持着照约处罚，一定要从这个不幸的商人身上割下一磅肉来，但是到了那时候，你不但愿意放弃这一种处罚，而且因为受到良心上的感动，说不定还会豁免他一部分的欠款。人家都是这样说，我也是这样猜想着。你看他最近接连遭逢的巨大损失，足以使无论怎样富有的商人倾家荡产，即使铁石一样的心肠，从来不知道人类同情的野蛮人，也不能不对他的境遇产生怜悯。犹太人，我们都在等候你一句温和的回答。",
+          "en": "Did Thisby fearfully o'ertrip the dew，"
+        },
+        {
+          "zh": "夏洛克 我的意思已经向殿下告禀过了；我也已经指着我们的圣安息日起誓，一定要照约执行处罚；要是殿下不准许我的请求，那就是蔑视宪章，我要到京城里去上告，要求撤销贵邦的特权。您要是问我为什么不愿接受三千块钱，宁愿拿一块腐烂的臭肉，那我可没有什么理由可以回答您，我只能说我喜欢这样，这算不算一个回答？要是我的屋子里有了耗子，我高兴出一万块钱叫人把它们赶掉，谁管得了我？这不是回答了您吗？有的人不爱看张开嘴的猪，有的人瞧见一头猫就要发脾气，还有人听见人家吹风笛的声音，就忍不住要小便；因为一个人的感情完全受着喜恶的支配，谁也做不了自己的主。现在我就这样回答您：为什么有人受不住一只张开嘴的猪，有人受不住一只有益无害的猫，还有人受不住咿咿唔唔的风笛的声音，这些都是毫无充分的理由的，只是因为天生的癖性，使他们一受到刺激，就会情不自禁地现出丑相来；所以我不能举什么理由，也不愿举什么理由，除了因为我对于安东尼奥抱着久积的仇恨和深刻的反感，所以才会向他进行这一场对于我自己并没有好处的诉讼。现在您不是已经得到我的回答了吗？",
           "en": "And saw the lion's shadow ere himself，"
         },
         {
-          "zh": "斯丹法诺上。",
+          "zh": "巴萨尼奥 你这冷酷无情的家伙，这样的回答可不能作为你残忍的辩解。",
           "en": "And ran dismay'd away."
         },
         {
-          "zh": "罗兰佐 谁在这静悄悄的深夜里跑得这么快？",
+          "zh": "夏洛克 我的回答本来也不是为了要讨你的欢喜。",
           "en": "LORENZO. In such a night"
         },
         {
-          "zh": "斯丹法诺 一个朋友。",
+          "zh": "巴萨尼奥 难道人们对于他们所不喜欢的东西，都一定要置之死地吗？",
           "en": "Stood Dido with a willow in her hand"
         },
         {
-          "zh": "罗兰佐 一个朋友！什么朋友？请问朋友尊姓大名？",
+          "zh": "夏洛克 哪一个人会恨他所不愿意杀死的东西？",
           "en": "Upon the wild sea-banks, and waft her love"
         },
         {
-          "zh": "斯丹法诺 我的名字是斯丹法诺，我来向你们报个信，我家女主人在天明以前，就要到贝尔蒙特来了；她一路上看见圣十字架，便停步下来，长跪祷告，祈求着婚姻的美满。",
+          "zh": "巴萨尼奥 初次的冒犯，不应该就引为仇恨。",
           "en": "To come again to Carthage."
         },
         {
-          "zh": "罗兰佐 谁陪她一起来？",
+          "zh": "夏洛克 什么！你愿意给毒蛇咬两次吗？",
           "en": "Medea gather'd the enchanted herbs"
         },
         {
-          "zh": "斯丹法诺 没有什么人，只是一个修道的隐士和她的侍女。请问我家主人有没有回来？",
+          "zh": "安东尼奥 请你想一想，你现在跟这个犹太人讲理，就像站在海滩上，叫那大海的怒涛减低它奔腾的威力，责问豺狼为什么害母羊为了失去它的羔羊而哀啼，或是叫那山上的松柏，在受到天风吹拂的时候，不要摇头摆脑，发出簌簌的声音。要是你能够叫这个犹太人的心变软——世上还有什么东西比它更硬呢？——那么还有什么难事不可以做到？所以我请你不用再跟他商量什么条件，也不用替我想什么办法，让我痛痛快快地受到判决，满足这犹太人的心愿吧。",
           "en": "That did renew old Æson."
         },
         {
-          "zh": "罗兰佐 他没有回来，我们也没有听到他的消息。可是，杰西卡，我们进去吧；让我们按照礼节，准备一些欢迎这屋子的女主人的仪式。",
+          "zh": "巴萨尼奥 借了你三千块钱，现在拿六千块钱还你好不好？",
+          "en": "Did Jessica steal from the wealthy Jew，"
+        },
+        {
+          "zh": "夏洛克 即使这六千块钱中间的每一块钱都可以分作六份，每一份都可以变成一块钱，我也不要它们；我只要照约处罚。",
           "en": "And with an unthrift love did run from Venice"
         },
         {
-          "zh": "朗斯洛特上。",
+          "zh": "公爵 你这样没有一点儿慈悲之心，将来怎么能够希望人家对你慈悲呢？",
           "en": "As far as Belmont."
         },
         {
-          "zh": "朗斯洛特 索拉！索拉！哦哈呵！索拉！索拉！",
+          "zh": "夏洛克 我又不干错事，怕什么刑罚？你们买了许多奴隶，把他们当作驴狗骡马一样看待，叫他们做种种卑贱的工作，因为他们是你们出钱买来的。我可不可以对你们说，让他们自由，叫他们跟你们的子女结婚？为什么他们要在重担之下流着血汗呢？让他们的床铺得跟你们的床同样柔软，让他们的舌头也尝尝你们所吃的东西吧。你们会回答说：“这些奴隶是我们所有的。”所以我也可以回答你们：我向他要求的这一磅肉，是我出了很大的代价买来的；它是我的所有，我一定要把它拿到手里。您要是拒绝了我，那么你们的法律根本就是骗人的东西！我现在等候着判决，请快些回答我，我可不可以拿到这一磅肉？",
+          "en": "Did young Lorenzo swear he lov'd her well，"
+        },
+        {
+          "zh": "公爵 我已经差人去请培拉里奥，一位有学问的博士，来替我们审判这件案子了；要是他今天不来，我可以有权宣布延期判决。",
           "en": "Stealing her soul with many vows of faith，—"
         },
         {
-          "zh": "罗兰佐 谁在那儿嚷？",
+          "zh": "萨拉里诺 殿下，外面有一个使者刚从帕度亚来，带着这位博士的书信，等候着殿下的召唤。",
           "en": "And ne'er a true one."
         },
         {
-          "zh": "朗斯洛特 索拉！你看见罗兰佐大爷吗？罗兰佐大爷！索拉！索拉！",
+          "zh": "公爵 把信拿来给我；叫那使者进来。",
+          "en": "Did pretty Jessica, like a little shrew，"
+        },
+        {
+          "zh": "巴萨尼奥 高兴起来吧，安东尼奥！喂，老兄，不要灰心！这犹太人可以把我的肉、我的血、我的骨头、我的一切都拿去，可是我决不让你为了我的缘故流一滴血。",
           "en": "Slander her love, and he forgave it her."
         },
         {
-          "zh": "罗兰佐 别嚷啦，朋友；他就在这儿。",
+          "zh": "安东尼奥 我是羊群里一头不中用的病羊，死是我的应分，最软弱的果子最先落到地上，让我也就这样结束了我的一生吧。你应当继续活下去，巴萨尼奥；我的墓志铭除了你以外，是没有人写得好的。",
           "en": "JESSICA. I would out-night you, did no body come；"
         },
         {
-          "zh": "朗斯洛特 索拉！哪儿？哪儿？",
+          "zh": "尼莉莎扮律师书记上。",
           "en": "But, hark, I hear the footing of a man."
         },
         {
-          "zh": "罗兰佐 这儿。",
+          "zh": "公爵 你是从帕度亚培拉里奥那里来的吗？",
           "en": "[Enter STEPHANO.]"
         },
         {
-          "zh": "朗斯洛特 对他说我家主人差一个人带了许多好消息来了；他在天明以前就要回家来啦。（下）",
+          "zh": "尼莉莎 是，殿下。培拉里奥叫我向殿下致意。（呈上一信）",
           "en": "LORENZO. Who comes so fast in silence of the night?"
         },
         {
-          "zh": "罗兰佐 亲爱的，我们进去，等着他们回来吧。不，还是不用进去。我的朋友斯丹法诺，请你进去通知家里的人，你们的女主人就要来啦，叫他们准备好乐器到门外来迎接。（斯丹法诺下）月光多么恬静地睡在山坡上！我们就在这儿坐下来，让音乐的声音悄悄送到我们的耳边；柔和的静寂和夜色，是最足以衬托出音乐的甜美的。坐下来，杰西卡，瞧，天宇中嵌满了多少灿烂的金钹；你所看见的每一颗微小的天体，在转动的时候都会发出天使般的歌声，永远应和着嫩眼的天婴的妙唱。在永生的灵魂里也有这一种音乐，可是当它套上这一具泥土制成的俗恶易朽的皮囊以后，我们便再也听不见了。",
+          "zh": "巴萨尼奥 你这样使劲儿磨着刀干吗？",
           "en": "STEPHANO. A friend."
         },
         {
-          "zh": "众乐工上。",
+          "zh": "夏洛克 从那破产的家伙身上割下那磅肉来。",
           "en": "LORENZO. A friend！What friend?Your name, I pray you, friend?"
         },
         {
-          "zh": "罗兰佐 来啊！奏起一支圣歌来唤醒黛安娜22女神；用最温柔的节奏倾注到你们女主人的耳中，让她被乐声吸引着回来。（音乐）",
+          "zh": "葛莱西安诺 狠心的犹太人，你的刀不应该放在你的靴底磨，应该放在你的灵魂里磨，那样才磨得锐利；就是刽子手的钢刀，也赶不上你刻毒的心肠厉害。难道什么恳求都不能打动你吗？",
           "en": "STEPHANO. Stephano is my name, and I bring word"
         },
         {
-          "zh": "杰西卡 我听见了柔和的音乐，总觉得有些惆怅。",
+          "zh": "夏洛克 不能，无论你说得多么婉转动听，都没有用。",
           "en": "My mistress will before the break of day"
         },
         {
-          "zh": "罗兰佐 这是因为你有一个敏感的灵魂。你只要看一群野性未驯的小马，逞着它们奔放的血气，乱跳狂奔，高声嘶叫，倘然偶尔听到一声喇叭，或是任何乐调，就会一齐立定，它们狂野的眼光，因为中了音乐的魔力，变成温和的注视。所以诗人会选出俄耳甫斯23用音乐感动木石、平息风浪的故事，因为无论怎样坚硬顽固狂暴的事物，音乐都可以立刻改变它们的性质；灵魂里没有音乐，或是听了甜蜜和谐的乐声而不会感动的人，都是善于为非作恶、使奸弄诈的；他们的灵魂像黑夜一样昏沉，他们的感情像鬼域24一样幽暗；这种人是不可信任的。听这音乐！",
+          "zh": "葛莱西安诺 万恶不赦的狗，看你死后不下地狱！让你这种东西活在世上，真是公道不生眼睛。你简直使我的信仰发生动摇，相信起毕达哥拉斯18所说畜生的灵魂可以转生人体的议论来了；你的前生一定是一只豺狼，因为吃了人给人捉住吊死，它那凶恶的灵魂就从绞架上逃了出来，钻进了你那老娘腌臜的胎里，因为你的性情正像豺狼一样残暴贪婪。",
           "en": "Be here at Belmont；she doth stray about"
         },
         {
-          "zh": "鲍西娅及尼莉莎自远处上。",
+          "zh": "夏洛克 除非你能够把我这一张契约上的印章骂掉，否则像你这样拉开了喉咙直嚷，不过白白伤了你的肺，何苦来呢？好兄弟，我劝你还是修养修养你的脑子吧，免得它将来一起毁坏得不可收拾。我在这儿要求法律的裁判。",
           "en": "By holy crosses, where she kneels and prays"
         },
         {
-          "zh": "鲍西娅 那灯光是从我家里发出来的。一支小小的蜡烛，它的光照耀得多么远！一件善事也正像这支蜡烛一样，在这罪恶的世界上发出广大的光辉。",
+          "zh": "公爵 培拉里奥在这封信上介绍一位年轻有学问的博士出席我们的法庭。他在什么地方？",
           "en": "For happy wedlock hours."
         },
         {
-          "zh": "尼莉莎 月光明亮的时候，我们就瞧不见灯光。",
+          "zh": "尼莉莎 他就在这儿附近等着您的答复，不知道殿下准不准许他进来？",
           "en": "LORENZO. Who comes with her?"
         },
         {
-          "zh": "鲍西娅 小小的荣耀也正是这样给更大的光荣所掩。国王出巡的时候，摄政的威权未尝不像一个君主，可是一到国王回来，他的威权就归于乌有，正像溪涧中的细流注入大海一样。音乐！听！",
+          "zh": "公爵 非常欢迎。来，你们去三四个人，恭恭敬敬地领他到这儿来。现在让我们把培拉里奥的来信当庭宣读。",
           "en": "STEPHANO. None but a holy hermit and her maid."
         },
         {
-          "zh": "尼莉莎 小姐，这是我们家里的音乐。",
+          "zh": "书记（读）“尊翰到时，鄙人抱疾方剧；适有一青年博士鲍尔萨泽君自罗马来此，致其慰问，因与详讨犹太人与安东尼奥一案，徧稽群籍，折衷是非，遂恳其为鄙人庖代，以应殿下之召。凡鄙人对此案所具意见，此君已深悉无遗；其学问才识，虽穷极赞辞，亦不足道其万一，务希勿以其年少而忽之，盖如此少年老成之士，实鄙人生平所仅见也。倘蒙延纳，必能不辱使命。敬祈钧裁。”",
           "en": "I pray you, is my master yet return'd?"
         },
         {
-          "zh": "鲍西娅 没有比较，就显不出长处；我觉得它比在白天好听得多哪。",
+          "zh": "公爵 你们已经听到了博学的培拉里奥的来信，这来的大概就是那位博士了。",
           "en": "LORENZO. He is not, nor we have not heard from him."
         },
         {
-          "zh": "尼莉莎 小姐，那是因为晚上比白天静寂的缘故。",
+          "zh": "鲍西娅扮律师上。",
           "en": "But go we in, I pray thee, Jessica，"
         },
         {
-          "zh": "鲍西娅 没有欣赏的人时，乌鸦的歌声也就和云雀一样；要是夜莺在白天杂在群鹅的聒噪里歌唱，人家绝不以为它比鹪鹩唱得更美。多少事情因为逢到有利的环境，才能够达到尽善的境界，博得一声恰当的赞赏！喂，静下来！月亮正在拥着她的情郎酣睡，不肯就醒来呢。（音乐停止）",
+          "zh": "公爵 把您的手给我。足下是从培拉里奥老前辈那儿来的吗？",
           "en": "And ceremoniously let us prepare"
         },
         {
-          "zh": "罗兰佐 要是我没有听错，这分明是鲍西娅的声音。",
+          "zh": "鲍西娅 正是，殿下。",
           "en": "Some welcome for the mistress of the house."
         },
         {
-          "zh": "鲍西娅 我的声音太难听，所以一下子就给他听出来了，正像瞎子能够辨认杜鹃一样。",
+          "zh": "公爵 欢迎欢迎；请上坐。您有没有明了今天我们在这儿审理的这件案子的两方面的争点？",
           "en": "[Enter LAUNCELOT.]"
         },
         {
-          "zh": "罗兰佐 好夫人，欢迎您回家来！",
+          "zh": "鲍西娅 我对于这件案子的详细情形已经完全知道了。这哪一个是那商人，哪一个是犹太人？",
           "en": "LAUNCELOT. Sola, sola！wo ha, ho！sola, sola！"
         },
         {
-          "zh": "鲍西娅 我们在外边为我们的丈夫祈祷平安，希望他们能够因我们的祈祷而多福，他们已经回来了吗？",
+          "zh": "公爵 安东尼奥，夏洛克，你们两人都上来。",
           "en": "LORENZO. Who calls?"
         },
         {
-          "zh": "罗兰佐 夫人，他们还没有回来。可是刚才有人来送过信，说他们就要回来了。",
+          "zh": "鲍西娅 你的名字就叫夏洛克吗？",
           "en": "LAUNCELOT. Sola！Did you see Master Lorenzo?Master"
         },
         {
-          "zh": "鲍西娅 进去，尼莉莎，吩咐我的仆人们，叫他们就当我们两人没有出去过一样。罗兰佐，您也给我保守秘密；杰西卡，您也不要多说。（喇叭声）",
+          "zh": "夏洛克 夏洛克是我的名字。",
           "en": "Lorenzo！Sola, sola！"
         },
         {
-          "zh": "罗兰佐 您的丈夫回来啦，我听见他的喇叭的声音。我们不是搬嘴弄舌的人，夫人，您放心好了。",
+          "zh": "鲍西娅 你这场官司打得倒也奇怪，可是按照威尼斯的法律，你的控诉是可以成立的。（向安东尼奥）你的生死现在操在他的手里，是不是？",
           "en": "LORENZO. Leave holloaing, man.Here！"
         },
         {
-          "zh": "鲍西娅 这样的夜色就像一个昏沉的白昼，不过略微惨淡点儿；没有太阳的白天，瞧上去也不过如此。",
+          "zh": "安东尼奥 他是这样说的。",
           "en": "LAUNCELOT. Sola！Where?where?"
         },
         {
-          "zh": "巴萨尼奥、安东尼奥、葛莱西安诺及侍从等上。",
+          "zh": "鲍西娅 你承认这借约吗？",
           "en": "LORENZO. Here！"
         },
         {
-          "zh": "巴萨尼奥 要是您在没有太阳的地方走路，我们就可以和地球那一面的人共同享有着白昼。",
+          "zh": "安东尼奥 我承认。",
           "en": "LAUNCELOT. Tell him there's a post come from my master with his horn full of good news；my master will be here ere morning."
         },
         {
-          "zh": "鲍西娅 让我发出光辉，可是不要让我像光一样轻浮；因为一个轻浮的妻子，是会使丈夫的心头沉重的，我决不愿意巴萨尼奥为了我而心头沉重。可是一切都是上帝做主！欢迎您回家来，夫君！",
+          "zh": "鲍西娅 那么犹太人应该慈悲一点儿。",
           "en": "[Exit.]"
         },
         {
-          "zh": "巴萨尼奥 谢谢您，夫人。请您欢迎我这位朋友；这就是安东尼奥，我曾经受过他无穷的恩惠。",
+          "zh": "夏洛克 为什么我应该慈悲一点儿？把您的理由告诉我。",
           "en": "LORENZO. Sweet soul, let's in, and there expect their coming."
-        },
-        {
-          "zh": "鲍西娅 他的确使您受惠无穷，因为我听说您曾经使他受累无穷呢。",
-          "en": "And yet no matter；why should we go in?"
-        },
-        {
-          "zh": "安东尼奥 没有什么，现在一切都已经圆满解决了。",
-          "en": "My friend Stephano, signify, I pray you，"
-        },
-        {
-          "zh": "鲍西娅 先生，我们非常欢迎您的光临；可是口头的空言不能表示诚意，所以一切客套的话，我都不说了。",
-          "en": "Within the house, your mistress is at hand；"
-        },
-        {
-          "zh": "葛莱西安诺 （向尼莉莎）我凭着那边的月亮起誓，你冤枉了我，我真的把它送给了那法官的书记。好人，你既然把这件事情看得这么重，那么我但愿拿了去的人是个割掉了鸡巴的。",
-          "en": "And bring your music forth into the air."
         }
       ],
       "zh_paragraphs": [
-        "# 第五幕第一场 贝尔蒙特 通至鲍西娅住宅的林荫路",
-        "罗兰佐及杰西卡上。",
-        "罗兰佐 好皎洁的月色！微风轻轻地吻着树枝，不发出一点儿声响；我想正是在这样一个夜里，特洛伊罗斯登上了特洛伊的城墙，遥望着克瑞西达所寄身的希腊人的营幕，发出他内心深处的悲叹。",
-        "杰西卡 正是在这样一个夜里，提斯柏心惊胆战地踩着霜露，去赴她情人的约会，因为看见了一头狮子的影子，吓得远远逃走。",
-        "罗兰佐 正是在这样一个夜里，狄多手里执着柳枝，站在辽阔的海滨，招她的爱人回到迦太基来。",
-        "杰西卡 正是在这样一个夜里，美狄亚采集了灵芝仙草，使衰迈的埃宋返老还童。21",
-        "罗兰佐 正是在这样一个夜里，杰西卡从犹太富翁的家里逃了出来，跟着一个不中用的情郎从威尼斯一直走到贝尔蒙特。",
-        "杰西卡 正是在这样一个夜里，年轻的罗兰佐发誓说他爱她，用许多忠诚的誓言偷去了她的灵魂，可是没有一句话是真的。",
-        "罗兰佐 正是在这样一个夜里，可爱的杰西卡像一个小泼妇似的，信口毁谤他的情人，可是他饶恕了她。",
-        "杰西卡 倘不是有人来了，我可以搬弄出比你所知道的更多的夜的典故来，可是听！这不是一个人的脚步声吗？",
-        "斯丹法诺上。",
-        "罗兰佐 谁在这静悄悄的深夜里跑得这么快？",
-        "斯丹法诺 一个朋友。",
-        "罗兰佐 一个朋友！什么朋友？请问朋友尊姓大名？",
-        "斯丹法诺 我的名字是斯丹法诺，我来向你们报个信，我家女主人在天明以前，就要到贝尔蒙特来了；她一路上看见圣十字架，便停步下来，长跪祷告，祈求着婚姻的美满。",
-        "罗兰佐 谁陪她一起来？",
-        "斯丹法诺 没有什么人，只是一个修道的隐士和她的侍女。请问我家主人有没有回来？",
-        "罗兰佐 他没有回来，我们也没有听到他的消息。可是，杰西卡，我们进去吧；让我们按照礼节，准备一些欢迎这屋子的女主人的仪式。",
-        "朗斯洛特上。",
-        "朗斯洛特 索拉！索拉！哦哈呵！索拉！索拉！",
-        "罗兰佐 谁在那儿嚷？",
-        "朗斯洛特 索拉！你看见罗兰佐大爷吗？罗兰佐大爷！索拉！索拉！",
-        "罗兰佐 别嚷啦，朋友；他就在这儿。",
-        "朗斯洛特 索拉！哪儿？哪儿？",
-        "罗兰佐 这儿。",
-        "朗斯洛特 对他说我家主人差一个人带了许多好消息来了；他在天明以前就要回家来啦。（下）",
-        "罗兰佐 亲爱的，我们进去，等着他们回来吧。不，还是不用进去。我的朋友斯丹法诺，请你进去通知家里的人，你们的女主人就要来啦，叫他们准备好乐器到门外来迎接。（斯丹法诺下）月光多么恬静地睡在山坡上！我们就在这儿坐下来，让音乐的声音悄悄送到我们的耳边；柔和的静寂和夜色，是最足以衬托出音乐的甜美的。坐下来，杰西卡，瞧，天宇中嵌满了多少灿烂的金钹；你所看见的每一颗微小的天体，在转动的时候都会发出天使般的歌声，永远应和着嫩眼的天婴的妙唱。在永生的灵魂里也有这一种音乐，可是当它套上这一具泥土制成的俗恶易朽的皮囊以后，我们便再也听不见了。",
-        "众乐工上。",
-        "罗兰佐 来啊！奏起一支圣歌来唤醒黛安娜22女神；用最温柔的节奏倾注到你们女主人的耳中，让她被乐声吸引着回来。（音乐）",
-        "杰西卡 我听见了柔和的音乐，总觉得有些惆怅。",
-        "罗兰佐 这是因为你有一个敏感的灵魂。你只要看一群野性未驯的小马，逞着它们奔放的血气，乱跳狂奔，高声嘶叫，倘然偶尔听到一声喇叭，或是任何乐调，就会一齐立定，它们狂野的眼光，因为中了音乐的魔力，变成温和的注视。所以诗人会选出俄耳甫斯23用音乐感动木石、平息风浪的故事，因为无论怎样坚硬顽固狂暴的事物，音乐都可以立刻改变它们的性质；灵魂里没有音乐，或是听了甜蜜和谐的乐声而不会感动的人，都是善于为非作恶、使奸弄诈的；他们的灵魂像黑夜一样昏沉，他们的感情像鬼域24一样幽暗；这种人是不可信任的。听这音乐！",
-        "鲍西娅及尼莉莎自远处上。",
-        "鲍西娅 那灯光是从我家里发出来的。一支小小的蜡烛，它的光照耀得多么远！一件善事也正像这支蜡烛一样，在这罪恶的世界上发出广大的光辉。",
-        "尼莉莎 月光明亮的时候，我们就瞧不见灯光。",
-        "鲍西娅 小小的荣耀也正是这样给更大的光荣所掩。国王出巡的时候，摄政的威权未尝不像一个君主，可是一到国王回来，他的威权就归于乌有，正像溪涧中的细流注入大海一样。音乐！听！",
-        "尼莉莎 小姐，这是我们家里的音乐。",
-        "鲍西娅 没有比较，就显不出长处；我觉得它比在白天好听得多哪。",
-        "尼莉莎 小姐，那是因为晚上比白天静寂的缘故。",
-        "鲍西娅 没有欣赏的人时，乌鸦的歌声也就和云雀一样；要是夜莺在白天杂在群鹅的聒噪里歌唱，人家绝不以为它比鹪鹩唱得更美。多少事情因为逢到有利的环境，才能够达到尽善的境界，博得一声恰当的赞赏！喂，静下来！月亮正在拥着她的情郎酣睡，不肯就醒来呢。（音乐停止）",
-        "罗兰佐 要是我没有听错，这分明是鲍西娅的声音。",
-        "鲍西娅 我的声音太难听，所以一下子就给他听出来了，正像瞎子能够辨认杜鹃一样。",
-        "罗兰佐 好夫人，欢迎您回家来！",
-        "鲍西娅 我们在外边为我们的丈夫祈祷平安，希望他们能够因我们的祈祷而多福，他们已经回来了吗？",
-        "罗兰佐 夫人，他们还没有回来。可是刚才有人来送过信，说他们就要回来了。",
-        "鲍西娅 进去，尼莉莎，吩咐我的仆人们，叫他们就当我们两人没有出去过一样。罗兰佐，您也给我保守秘密；杰西卡，您也不要多说。（喇叭声）",
-        "罗兰佐 您的丈夫回来啦，我听见他的喇叭的声音。我们不是搬嘴弄舌的人，夫人，您放心好了。",
-        "鲍西娅 这样的夜色就像一个昏沉的白昼，不过略微惨淡点儿；没有太阳的白天，瞧上去也不过如此。",
-        "巴萨尼奥、安东尼奥、葛莱西安诺及侍从等上。",
-        "巴萨尼奥 要是您在没有太阳的地方走路，我们就可以和地球那一面的人共同享有着白昼。",
-        "鲍西娅 让我发出光辉，可是不要让我像光一样轻浮；因为一个轻浮的妻子，是会使丈夫的心头沉重的，我决不愿意巴萨尼奥为了我而心头沉重。可是一切都是上帝做主！欢迎您回家来，夫君！",
-        "巴萨尼奥 谢谢您，夫人。请您欢迎我这位朋友；这就是安东尼奥，我曾经受过他无穷的恩惠。",
-        "鲍西娅 他的确使您受惠无穷，因为我听说您曾经使他受累无穷呢。",
-        "安东尼奥 没有什么，现在一切都已经圆满解决了。",
-        "鲍西娅 先生，我们非常欢迎您的光临；可是口头的空言不能表示诚意，所以一切客套的话，我都不说了。",
-        "葛莱西安诺 （向尼莉莎）我凭着那边的月亮起誓，你冤枉了我，我真的把它送给了那法官的书记。好人，你既然把这件事情看得这么重，那么我但愿拿了去的人是个割掉了鸡巴的。"
+        "第四幕第一场 威尼斯 法庭第二场 同前 街道",
+        "公爵、众绅士、安东尼奥、巴萨尼奥、葛莱西安诺、萨拉里诺、萨莱尼奥及余人等同上。",
+        "公爵 安东尼奥有没有来？",
+        "安东尼奥 有，殿下。",
+        "公爵 我很替你难过；你是来跟一个心如铁石的对手当庭质对，一个不懂得怜悯、没有一丝慈悲心的不近人情的恶汉。",
+        "安东尼奥 听说殿下曾经用尽力量劝他不要过为已甚，可是他一味坚持，不肯略作让步。既然没有合法的手段可以使我脱离他怨毒的掌握，我只有用默忍迎受他的愤怒，安心等待着他残暴的处置。",
+        "公爵 来人，传那犹太人到庭。",
+        "萨拉里诺 他在门口等着；他来了，殿下。",
+        "夏洛克上。",
+        "公爵 大家让开些，让他站在我的面前。夏洛克，人家都以为你不过故意装出这一副凶恶的姿态，到了最后关头，就会显出你的仁慈恻隐来，比你现在这种表面上的残酷更加出人意料；现在你虽然坚持着照约处罚，一定要从这个不幸的商人身上割下一磅肉来，但是到了那时候，你不但愿意放弃这一种处罚，而且因为受到良心上的感动，说不定还会豁免他一部分的欠款。人家都是这样说，我也是这样猜想着。你看他最近接连遭逢的巨大损失，足以使无论怎样富有的商人倾家荡产，即使铁石一样的心肠，从来不知道人类同情的野蛮人，也不能不对他的境遇产生怜悯。犹太人，我们都在等候你一句温和的回答。",
+        "夏洛克 我的意思已经向殿下告禀过了；我也已经指着我们的圣安息日起誓，一定要照约执行处罚；要是殿下不准许我的请求，那就是蔑视宪章，我要到京城里去上告，要求撤销贵邦的特权。您要是问我为什么不愿接受三千块钱，宁愿拿一块腐烂的臭肉，那我可没有什么理由可以回答您，我只能说我喜欢这样，这算不算一个回答？要是我的屋子里有了耗子，我高兴出一万块钱叫人把它们赶掉，谁管得了我？这不是回答了您吗？有的人不爱看张开嘴的猪，有的人瞧见一头猫就要发脾气，还有人听见人家吹风笛的声音，就忍不住要小便；因为一个人的感情完全受着喜恶的支配，谁也做不了自己的主。现在我就这样回答您：为什么有人受不住一只张开嘴的猪，有人受不住一只有益无害的猫，还有人受不住咿咿唔唔的风笛的声音，这些都是毫无充分的理由的，只是因为天生的癖性，使他们一受到刺激，就会情不自禁地现出丑相来；所以我不能举什么理由，也不愿举什么理由，除了因为我对于安东尼奥抱着久积的仇恨和深刻的反感，所以才会向他进行这一场对于我自己并没有好处的诉讼。现在您不是已经得到我的回答了吗？",
+        "巴萨尼奥 你这冷酷无情的家伙，这样的回答可不能作为你残忍的辩解。",
+        "夏洛克 我的回答本来也不是为了要讨你的欢喜。",
+        "巴萨尼奥 难道人们对于他们所不喜欢的东西，都一定要置之死地吗？",
+        "夏洛克 哪一个人会恨他所不愿意杀死的东西？",
+        "巴萨尼奥 初次的冒犯，不应该就引为仇恨。",
+        "夏洛克 什么！你愿意给毒蛇咬两次吗？",
+        "安东尼奥 请你想一想，你现在跟这个犹太人讲理，就像站在海滩上，叫那大海的怒涛减低它奔腾的威力，责问豺狼为什么害母羊为了失去它的羔羊而哀啼，或是叫那山上的松柏，在受到天风吹拂的时候，不要摇头摆脑，发出簌簌的声音。要是你能够叫这个犹太人的心变软——世上还有什么东西比它更硬呢？——那么还有什么难事不可以做到？所以我请你不用再跟他商量什么条件，也不用替我想什么办法，让我痛痛快快地受到判决，满足这犹太人的心愿吧。",
+        "巴萨尼奥 借了你三千块钱，现在拿六千块钱还你好不好？",
+        "夏洛克 即使这六千块钱中间的每一块钱都可以分作六份，每一份都可以变成一块钱，我也不要它们；我只要照约处罚。",
+        "公爵 你这样没有一点儿慈悲之心，将来怎么能够希望人家对你慈悲呢？",
+        "夏洛克 我又不干错事，怕什么刑罚？你们买了许多奴隶，把他们当作驴狗骡马一样看待，叫他们做种种卑贱的工作，因为他们是你们出钱买来的。我可不可以对你们说，让他们自由，叫他们跟你们的子女结婚？为什么他们要在重担之下流着血汗呢？让他们的床铺得跟你们的床同样柔软，让他们的舌头也尝尝你们所吃的东西吧。你们会回答说：“这些奴隶是我们所有的。”所以我也可以回答你们：我向他要求的这一磅肉，是我出了很大的代价买来的；它是我的所有，我一定要把它拿到手里。您要是拒绝了我，那么你们的法律根本就是骗人的东西！我现在等候着判决，请快些回答我，我可不可以拿到这一磅肉？",
+        "公爵 我已经差人去请培拉里奥，一位有学问的博士，来替我们审判这件案子了；要是他今天不来，我可以有权宣布延期判决。",
+        "萨拉里诺 殿下，外面有一个使者刚从帕度亚来，带着这位博士的书信，等候着殿下的召唤。",
+        "公爵 把信拿来给我；叫那使者进来。",
+        "巴萨尼奥 高兴起来吧，安东尼奥！喂，老兄，不要灰心！这犹太人可以把我的肉、我的血、我的骨头、我的一切都拿去，可是我决不让你为了我的缘故流一滴血。",
+        "安东尼奥 我是羊群里一头不中用的病羊，死是我的应分，最软弱的果子最先落到地上，让我也就这样结束了我的一生吧。你应当继续活下去，巴萨尼奥；我的墓志铭除了你以外，是没有人写得好的。",
+        "尼莉莎扮律师书记上。",
+        "公爵 你是从帕度亚培拉里奥那里来的吗？",
+        "尼莉莎 是，殿下。培拉里奥叫我向殿下致意。（呈上一信）",
+        "巴萨尼奥 你这样使劲儿磨着刀干吗？",
+        "夏洛克 从那破产的家伙身上割下那磅肉来。",
+        "葛莱西安诺 狠心的犹太人，你的刀不应该放在你的靴底磨，应该放在你的灵魂里磨，那样才磨得锐利；就是刽子手的钢刀，也赶不上你刻毒的心肠厉害。难道什么恳求都不能打动你吗？",
+        "夏洛克 不能，无论你说得多么婉转动听，都没有用。",
+        "葛莱西安诺 万恶不赦的狗，看你死后不下地狱！让你这种东西活在世上，真是公道不生眼睛。你简直使我的信仰发生动摇，相信起毕达哥拉斯18所说畜生的灵魂可以转生人体的议论来了；你的前生一定是一只豺狼，因为吃了人给人捉住吊死，它那凶恶的灵魂就从绞架上逃了出来，钻进了你那老娘腌臜的胎里，因为你的性情正像豺狼一样残暴贪婪。",
+        "夏洛克 除非你能够把我这一张契约上的印章骂掉，否则像你这样拉开了喉咙直嚷，不过白白伤了你的肺，何苦来呢？好兄弟，我劝你还是修养修养你的脑子吧，免得它将来一起毁坏得不可收拾。我在这儿要求法律的裁判。",
+        "公爵 培拉里奥在这封信上介绍一位年轻有学问的博士出席我们的法庭。他在什么地方？",
+        "尼莉莎 他就在这儿附近等着您的答复，不知道殿下准不准许他进来？",
+        "公爵 非常欢迎。来，你们去三四个人，恭恭敬敬地领他到这儿来。现在让我们把培拉里奥的来信当庭宣读。",
+        "书记（读）“尊翰到时，鄙人抱疾方剧；适有一青年博士鲍尔萨泽君自罗马来此，致其慰问，因与详讨犹太人与安东尼奥一案，徧稽群籍，折衷是非，遂恳其为鄙人庖代，以应殿下之召。凡鄙人对此案所具意见，此君已深悉无遗；其学问才识，虽穷极赞辞，亦不足道其万一，务希勿以其年少而忽之，盖如此少年老成之士，实鄙人生平所仅见也。倘蒙延纳，必能不辱使命。敬祈钧裁。”",
+        "公爵 你们已经听到了博学的培拉里奥的来信，这来的大概就是那位博士了。",
+        "鲍西娅扮律师上。",
+        "公爵 把您的手给我。足下是从培拉里奥老前辈那儿来的吗？",
+        "鲍西娅 正是，殿下。",
+        "公爵 欢迎欢迎；请上坐。您有没有明了今天我们在这儿审理的这件案子的两方面的争点？",
+        "鲍西娅 我对于这件案子的详细情形已经完全知道了。这哪一个是那商人，哪一个是犹太人？",
+        "公爵 安东尼奥，夏洛克，你们两人都上来。",
+        "鲍西娅 你的名字就叫夏洛克吗？",
+        "夏洛克 夏洛克是我的名字。",
+        "鲍西娅 你这场官司打得倒也奇怪，可是按照威尼斯的法律，你的控诉是可以成立的。（向安东尼奥）你的生死现在操在他的手里，是不是？",
+        "安东尼奥 他是这样说的。",
+        "鲍西娅 你承认这借约吗？",
+        "安东尼奥 我承认。",
+        "鲍西娅 那么犹太人应该慈悲一点儿。",
+        "夏洛克 为什么我应该慈悲一点儿？把您的理由告诉我。"
       ],
       "en_paragraphs": [
-        "# ACT 5.SCENE 1.Belmont.The avenue to PORTIA’s house",
+        "ACT 5.SCENE 1.Belmont.The avenue to PORTIA’s house",
         "[Enter LORENZO and JESSICA.]",
         "LORENZO. The moon shines bright：in such a night as this，",
         "When the sweet wind did gently kiss the trees，",
@@ -1796,6 +1322,7 @@
         "And sigh'd his soul toward the Grecian tents，",
         "Where Cressid lay that night.",
         "JESSICA. In such a night",
+        "Did Thisby fearfully o'ertrip the dew，",
         "And saw the lion's shadow ere himself，",
         "And ran dismay'd away.",
         "LORENZO. In such a night",
@@ -1804,10 +1331,13 @@
         "To come again to Carthage.",
         "Medea gather'd the enchanted herbs",
         "That did renew old Æson.",
+        "Did Jessica steal from the wealthy Jew，",
         "And with an unthrift love did run from Venice",
         "As far as Belmont.",
+        "Did young Lorenzo swear he lov'd her well，",
         "Stealing her soul with many vows of faith，—",
         "And ne'er a true one.",
+        "Did pretty Jessica, like a little shrew，",
         "Slander her love, and he forgave it her.",
         "JESSICA. I would out-night you, did no body come；",
         "But, hark, I hear the footing of a man.",
@@ -1837,11 +1367,7 @@
         "LORENZO. Here！",
         "LAUNCELOT. Tell him there's a post come from my master with his horn full of good news；my master will be here ere morning.",
         "[Exit.]",
-        "LORENZO. Sweet soul, let's in, and there expect their coming.",
-        "And yet no matter；why should we go in?",
-        "My friend Stephano, signify, I pray you，",
-        "Within the house, your mistress is at hand；",
-        "And bring your music forth into the air."
+        "LORENZO. Sweet soul, let's in, and there expect their coming."
       ]
     }
   ]

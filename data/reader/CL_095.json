@@ -4,255 +4,16 @@
   "title_en": "哈姆雷特",
   "category": "综合名篇大系",
   "author": "经典大师",
-  "total_chapters": 6,
+  "total_chapters": 4,
   "chapters": [
     {
       "chapter_idx": 1,
-      "title_zh": "哈姆雷特剧中人物地 点",
-      "title_en": "HamletDRAMATIS PERSONAESCENE",
-      "pairs": [
-        {
-          "zh": "# 哈姆雷特剧中人物地 点",
-          "en": "# HamletDRAMATIS PERSONAESCENE"
-        },
-        {
-          "zh": "剧中人物",
-          "en": "DRAMATIS PERSONAE"
-        },
-        {
-          "zh": "克劳狄斯",
-          "en": "Claudius, King of Denmark"
-        },
-        {
-          "zh": "丹麦国王",
-          "en": "Hamlet, son to the former, and nephew to the present king"
-        },
-        {
-          "zh": "哈姆雷特",
-          "en": "Polonius, Lord Chamberlain"
-        },
-        {
-          "zh": "前王之子，今王之侄",
-          "en": "Horatio, friend to Hamlet"
-        },
-        {
-          "zh": "福丁布拉斯",
-          "en": "Laertes, son to Polonius"
-        },
-        {
-          "zh": "挪威王子",
-          "en": "Voltemand, courtier"
-        },
-        {
-          "zh": "霍拉旭",
-          "en": "Cornelius, courtier"
-        },
-        {
-          "zh": "哈姆雷特之友",
-          "en": "Rosencrantz, courtier"
-        },
-        {
-          "zh": "波洛尼厄斯",
-          "en": "Guildenstern, courtier"
-        },
-        {
-          "zh": "御前大臣",
-          "en": "Osric, courtier"
-        },
-        {
-          "zh": "雷欧提斯",
-          "en": "A Gentleman, courtier"
-        },
-        {
-          "zh": "波洛尼厄斯之子",
-          "en": "A Priest"
-        },
-        {
-          "zh": "伏提曼德",
-          "en": "Marcellus, soldier"
-        },
-        {
-          "zh": "朝臣",
-          "en": "Bernardo, soldier"
-        },
-        {
-          "zh": "考尼律斯",
-          "en": "Francisco, soldier"
-        },
-        {
-          "zh": "罗森格兰兹",
-          "en": "Reynaldo, servant to Polonius"
-        },
-        {
-          "zh": "吉尔登斯吞",
-          "en": "The Players"
-        },
-        {
-          "zh": "奥斯里克",
-          "en": "Two Clowns, grave-diggers"
-        },
-        {
-          "zh": "一侍臣",
-          "en": "Fortinbras, Prince of Norway"
-        },
-        {
-          "zh": "马西勒斯",
-          "en": "A Captain"
-        },
-        {
-          "zh": "军官",
-          "en": "English Ambassadors"
-        },
-        {
-          "zh": "勃那多",
-          "en": "Gertrude, Queen of Denmark, and mother to Hamlet"
-        },
-        {
-          "zh": "弗兰西斯科",
-          "en": "Ophelia, daughter to Polonius"
-        },
-        {
-          "zh": "兵士",
-          "en": "Ghost of Hamlet’s Father"
-        },
-        {
-          "zh": "雷纳尔多",
-          "en": "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants."
-        },
-        {
-          "zh": "波洛尼厄斯之仆",
-          "en": "Elsinore"
-        },
-        {
-          "zh": "一队长",
-          "en": ""
-        },
-        {
-          "zh": "英格兰使臣",
-          "en": ""
-        },
-        {
-          "zh": "众伶人",
-          "en": ""
-        },
-        {
-          "zh": "二小丑",
-          "en": ""
-        },
-        {
-          "zh": "掘坟墓者",
-          "en": ""
-        },
-        {
-          "zh": "格特鲁德",
-          "en": ""
-        },
-        {
-          "zh": "丹麦王后，哈姆雷特之母",
-          "en": ""
-        },
-        {
-          "zh": "奥菲利娅",
-          "en": ""
-        },
-        {
-          "zh": "波洛尼厄斯之女",
-          "en": ""
-        },
-        {
-          "zh": "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
-          "en": ""
-        },
-        {
-          "zh": "哈姆雷特父亲的鬼魂",
-          "en": ""
-        },
-        {
-          "zh": "艾尔西诺",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 哈姆雷特剧中人物地 点",
-        "剧中人物",
-        "克劳狄斯",
-        "丹麦国王",
-        "哈姆雷特",
-        "前王之子，今王之侄",
-        "福丁布拉斯",
-        "挪威王子",
-        "霍拉旭",
-        "哈姆雷特之友",
-        "波洛尼厄斯",
-        "御前大臣",
-        "雷欧提斯",
-        "波洛尼厄斯之子",
-        "伏提曼德",
-        "朝臣",
-        "考尼律斯",
-        "罗森格兰兹",
-        "吉尔登斯吞",
-        "奥斯里克",
-        "一侍臣",
-        "马西勒斯",
-        "军官",
-        "勃那多",
-        "弗兰西斯科",
-        "兵士",
-        "雷纳尔多",
-        "波洛尼厄斯之仆",
-        "一队长",
-        "英格兰使臣",
-        "众伶人",
-        "二小丑",
-        "掘坟墓者",
-        "格特鲁德",
-        "丹麦王后，哈姆雷特之母",
-        "奥菲利娅",
-        "波洛尼厄斯之女",
-        "贵族、贵妇、军官、兵士、教士、水手、使者及侍从等",
-        "哈姆雷特父亲的鬼魂",
-        "艾尔西诺"
-      ],
-      "en_paragraphs": [
-        "# HamletDRAMATIS PERSONAESCENE",
-        "DRAMATIS PERSONAE",
-        "Claudius, King of Denmark",
-        "Hamlet, son to the former, and nephew to the present king",
-        "Polonius, Lord Chamberlain",
-        "Horatio, friend to Hamlet",
-        "Laertes, son to Polonius",
-        "Voltemand, courtier",
-        "Cornelius, courtier",
-        "Rosencrantz, courtier",
-        "Guildenstern, courtier",
-        "Osric, courtier",
-        "A Gentleman, courtier",
-        "A Priest",
-        "Marcellus, soldier",
-        "Bernardo, soldier",
-        "Francisco, soldier",
-        "Reynaldo, servant to Polonius",
-        "The Players",
-        "Two Clowns, grave-diggers",
-        "Fortinbras, Prince of Norway",
-        "A Captain",
-        "English Ambassadors",
-        "Gertrude, Queen of Denmark, and mother to Hamlet",
-        "Ophelia, daughter to Polonius",
-        "Ghost of Hamlet’s Father",
-        "Lords, Ladies, Officers, Soldiers, Sailors, Messengers, Attendants.",
-        "Elsinore"
-      ]
-    },
-    {
-      "chapter_idx": 2,
       "title_zh": "第一幕第一场 艾尔西诺 城堡前的露台第二场 城堡中的大厅第三场 波洛尼厄斯家中一室第四场 露台第五场",
       "title_en": "ACT I.Scene I. A platform before the Castle.Scene",
       "pairs": [
         {
-          "zh": "# 第一幕第一场 艾尔西诺 城堡前的露台第二场 城堡中的大厅第三场 波洛尼厄斯家中一室第四场 露台第五场",
-          "en": "# ACT I.Scene I. A platform before the Castle.Scene"
+          "zh": "第一幕第一场 艾尔西诺 城堡前的露台第二场 城堡中的大厅第三场 波洛尼厄斯家中一室第四场 露台第五场",
+          "en": "ACT I.Scene I. A platform before the Castle.Scene"
         },
         {
           "zh": "第一幕",
@@ -472,7 +233,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第一幕第一场 艾尔西诺 城堡前的露台第二场 城堡中的大厅第三场 波洛尼厄斯家中一室第四场 露台第五场",
+        "第一幕第一场 艾尔西诺 城堡前的露台第二场 城堡中的大厅第三场 波洛尼厄斯家中一室第四场 露台第五场",
         "第一幕",
         "弗兰西斯科立台上守望。勃那多自对面上。",
         "勃那多 那边是谁？",
@@ -529,7 +290,7 @@
         "霍拉旭 那是扰乱我们心灵之眼的一点微尘。从前在富强繁盛的罗马，当那雄才大略的尤利乌斯·恺撒驾崩以前不久的时候，披着殓衾的死人都从坟墓里走出来，在街道上啾啾鬼语，拖着火尾、喷着血露的星辰在白昼陨落，支配潮汐的月亮被吞蚀得像一个没有起色的病人；这一类预报重大变故的征兆，在我们国内也已经屡次出现了，可是不要响！瞧！瞧！它又来了！"
       ],
       "en_paragraphs": [
-        "# ACT I.Scene I. A platform before the Castle.Scene",
+        "ACT I.Scene I. A platform before the Castle.Scene",
         "ACT I.",
         "Francisco at his post. Enter to him Bernardo.",
         "Ber. Who’s there?",
@@ -587,13 +348,13 @@
       ]
     },
     {
-      "chapter_idx": 3,
+      "chapter_idx": 2,
       "title_zh": "第二幕第一场 波洛尼厄斯家中一室第二场 城堡中一室",
       "title_en": "ACT II.Scene I. A room in the house of Polonius.Sc",
       "pairs": [
         {
-          "zh": "# 第二幕第一场 波洛尼厄斯家中一室第二场 城堡中一室",
-          "en": "# ACT II.Scene I. A room in the house of Polonius.Sc"
+          "zh": "第二幕第一场 波洛尼厄斯家中一室第二场 城堡中一室",
+          "en": "ACT II.Scene I. A room in the house of Polonius.Sc"
         },
         {
           "zh": "第二幕",
@@ -813,7 +574,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第二幕第一场 波洛尼厄斯家中一室第二场 城堡中一室",
+        "第二幕第一场 波洛尼厄斯家中一室第二场 城堡中一室",
         "第二幕",
         "波洛尼厄斯及雷纳尔多上。",
         "波洛尼厄斯 把这些钱和这封信交给他，雷纳尔多。",
@@ -870,7 +631,7 @@
         "波洛尼厄斯 请陛下先接见了钦使；我的消息留作为茶余饭后的话题吧。"
       ],
       "en_paragraphs": [
-        "# ACT II.Scene I. A room in the house of Polonius.Sc",
+        "ACT II.Scene I. A room in the house of Polonius.Sc",
         "ACT II.",
         "Enter Polonius and Reynaldo.",
         "Pol. Give him this money and these notes, Reynaldo.",
@@ -928,13 +689,13 @@
       ]
     },
     {
-      "chapter_idx": 4,
+      "chapter_idx": 3,
       "title_zh": "第三幕第一场 城堡中的一室第二场 城堡中的厅堂第三场 城堡中的一室第四场 王后寝宫",
       "title_en": "ACT III.Scene I. A room in the Castle.Scene II. Ha",
       "pairs": [
         {
-          "zh": "# 第三幕第一场 城堡中的一室第二场 城堡中的厅堂第三场 城堡中的一室第四场 王后寝宫",
-          "en": "# ACT III.Scene I. A room in the Castle.Scene II. Ha"
+          "zh": "第三幕第一场 城堡中的一室第二场 城堡中的厅堂第三场 城堡中的一室第四场 王后寝宫",
+          "en": "ACT III.Scene I. A room in the Castle.Scene II. Ha"
         },
         {
           "zh": "第三幕",
@@ -1154,7 +915,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第三幕第一场 城堡中的一室第二场 城堡中的厅堂第三场 城堡中的一室第四场 王后寝宫",
+        "第三幕第一场 城堡中的一室第二场 城堡中的厅堂第三场 城堡中的一室第四场 王后寝宫",
         "第三幕",
         "国王，王后，波洛尼厄斯，奥菲利娅，罗森格兰兹及吉尔登斯吞上。",
         "国王 你们不能用迂回婉转的方法，探出他为什么这样神魂颠倒，让紊乱而危险的疯狂困扰他的安静的生活吗？",
@@ -1211,7 +972,7 @@
         "甲伶 我希望我们在这方面已经相当纠正过来了。"
       ],
       "en_paragraphs": [
-        "# ACT III.Scene I. A room in the Castle.Scene II. Ha",
+        "ACT III.Scene I. A room in the Castle.Scene II. Ha",
         "ACT III.",
         "Enter King, Queen, Polonius, Ophelia, Rosencrantz, Guildenstern.",
         "King. And can you by no drift of circumstance",
@@ -1269,13 +1030,13 @@
       ]
     },
     {
-      "chapter_idx": 5,
+      "chapter_idx": 4,
       "title_zh": "第四幕第一场 城堡中的一室第二场 城堡中的另一室第三场 城堡中另一室第四场 丹麦原野第五场 艾尔西诺",
       "title_en": "ACT IV.Scene I. A room in the Castle.Scene II. A p",
       "pairs": [
         {
-          "zh": "# 第四幕第一场 城堡中的一室第二场 城堡中的另一室第三场 城堡中另一室第四场 丹麦原野第五场 艾尔西诺",
-          "en": "# ACT IV.Scene I. A room in the Castle.Scene II. A p"
+          "zh": "第四幕第一场 城堡中的一室第二场 城堡中的另一室第三场 城堡中另一室第四场 丹麦原野第五场 艾尔西诺",
+          "en": "ACT IV.Scene I. A room in the Castle.Scene II. A p"
         },
         {
           "zh": "第四幕",
@@ -1495,7 +1256,7 @@
         }
       ],
       "zh_paragraphs": [
-        "# 第四幕第一场 城堡中的一室第二场 城堡中的另一室第三场 城堡中另一室第四场 丹麦原野第五场 艾尔西诺",
+        "第四幕第一场 城堡中的一室第二场 城堡中的另一室第三场 城堡中另一室第四场 丹麦原野第五场 艾尔西诺",
         "第四幕",
         "国王、王后、罗森格兰兹及吉尔登斯吞上。",
         "国王 这些长吁短叹之中，都含着深长的意义，我们必须设法探索出来。你的儿子呢？",
@@ -1552,7 +1313,7 @@
         "哈姆雷特 到英格兰去！"
       ],
       "en_paragraphs": [
-        "# ACT IV.Scene I. A room in the Castle.Scene II. A p",
+        "ACT IV.Scene I. A room in the Castle.Scene II. A p",
         "ACT IV.",
         "Enter King and Queen, with Rosencrantz and Guildenstern.",
         "King. There’s matter in these sighs. These profound heaves",
@@ -1607,347 +1368,6 @@
         "Enter Hamlet.",
         "Ham. Safely stow’d.",
         "Gentlemen. [Within.] Hamlet! Lord Hamlet!"
-      ]
-    },
-    {
-      "chapter_idx": 6,
-      "title_zh": "第五幕第一场 墓地第二场 城堡中的厅堂",
-      "title_en": "ACT V.Scene I. A churchyard.Scene II. A hall in th",
-      "pairs": [
-        {
-          "zh": "# 第五幕第一场 墓地第二场 城堡中的厅堂",
-          "en": "# ACT V.Scene I. A churchyard.Scene II. A hall in th"
-        },
-        {
-          "zh": "第五幕",
-          "en": "ACT V."
-        },
-        {
-          "zh": "二小丑携锄锹等上。",
-          "en": "Enter two clowns, with spades and pickaxes."
-        },
-        {
-          "zh": "甲丑 她存心自己脱离人世，却要照基督徒的仪式下葬吗？",
-          "en": "Clown. Is she to be buried in Christian burial, that wilfully seeks her own salvation?"
-        },
-        {
-          "zh": "乙丑 我对你说是的，所以你赶快把她的坟掘好吧；验尸官已经验明她的死状，宣布应该按照基督徒的仪式把她下葬。",
-          "en": "Other. I tell thee she is, and therefore make her grave straight. The crowner hath sat on her, and finds it Christian burial."
-        },
-        {
-          "zh": "甲丑 这可奇了，难道她是因为自卫而跳下水里的吗？",
-          "en": "Clown. How can that be, unless she drown’d herself in her own defence?"
-        },
-        {
-          "zh": "乙丑 他们验明是这样的。",
-          "en": "Other. Why, ’tis found so."
-        },
-        {
-          "zh": "甲丑 那一定是自杀了，不可能有别的原因。因为问题是这样的：要是我有意投水自杀，那必须成立一个行为；一个行为可以分为三部分，那就是干，行，做；所以，她是有意投水自杀的。",
-          "en": "Clown. It must be se offendendo, it cannot be else. For here lies the point: if I drown myself wittingly, it argues an act; and an act hath three branches; it is to act, to do, and to perform; argal, she drown’d herself wittingly."
-        },
-        {
-          "zh": "乙丑 唉，你听我说——",
-          "en": "Other. Nay, but hear you, goodman delver!"
-        },
-        {
-          "zh": "甲丑 让我说完。这儿是水；好。这儿站着人；好。要是这个人跑到这个水里，把他自己淹死了，那么，不管他自己愿不愿意，总是他自己跑下去的；你听见了没有？可是要是那水走到他的身上把他淹死了，那就不是他自己把自己淹死；所以，对于他自己的死无罪的人，并没有杀害他自己的生命。",
-          "en": "Clown. Give me leave. Here lies the water; good; here stands the man; good; if the man go to this water and drown himself, it is, will he nill he, he goes; mark you that? But if the water come to him and drown him, he drowns not himself. Argal, he that is not guilty of his own death, shortens not his own life."
-        },
-        {
-          "zh": "乙丑 法律上是这样说的吗？",
-          "en": "Other. But is this law?"
-        },
-        {
-          "zh": "甲丑 嗯，是的，这是验尸官的验尸法。",
-          "en": "Clown. Ay marry is ’t, crowner’s quest law."
-        },
-        {
-          "zh": "乙丑 说一句老实话，要是这个死的不是一位贵家女子，他们绝不会按照基督徒的仪式把她下葬的。",
-          "en": "Other. Will you ha’the truth on ’t? If this had not been a gentlewoman, she should have been buried out o’Christian burial."
-        },
-        {
-          "zh": "甲丑 对了，你说得有理；有财有势的人，就是要投河上吊，比起他们同教的基督徒来也可以格外通融，世上的事情真是太不公平了！来，我的锄头。古时候没有什么绅士，只有一些种地的，开沟的，掘坟的人；他们都继承着亚当的行业。",
-          "en": "Clown. Why, there thou say’st! And the more pity that great folk should have count’nance in this world to drown or hang themselves, more than their even Christen. Come, my spade; there is no ancient gentlemen but gard’ners, ditchers and grave-makers; they hold up Adam’s profession."
-        },
-        {
-          "zh": "乙丑 亚当也算是世家？",
-          "en": "Other. Was he a gentleman?"
-        },
-        {
-          "zh": "甲丑 当然，他在创立家业方面很有一套呢！",
-          "en": "Clown. He was the first that ever bore arms."
-        },
-        {
-          "zh": "乙丑 他有一套？",
-          "en": "Other. Why, he had none."
-        },
-        {
-          "zh": "甲丑 怎么？你是个异教徒吗？你有没有读过《圣经》？《圣经》上说：“亚当掘地。”没有一套，能够掘地吗？让我再问你一个问题；要是你回答得不对，那么你就承认你自己——",
-          "en": "Clown. What, art a heathen? How dost thou understand the Scripture? The Scripture says Adam digg’d. Could he dig without arms? I’ll put another question to thee; if thou answerest me not to the purpose, confess thyself—"
-        },
-        {
-          "zh": "乙丑 你问吧。",
-          "en": "Other. Go to."
-        },
-        {
-          "zh": "甲丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
-          "en": "Clown. What is he that builds stronger than either the mason, the shipwright, or the carpenter?"
-        },
-        {
-          "zh": "乙丑 造绞架的人；因为一千个在它上面悬挂过的人都已经先后死去，它还是站在那儿动都不动。",
-          "en": "Other. The gallows-maker; for that frame outlives a thousand tenants."
-        },
-        {
-          "zh": "甲丑 我很喜欢你的聪明，真的。绞架是很合适的；可是它怎么是合适的？它对于那些有罪的人是合适的。你说绞架造得比教堂还坚固，说这样的话是罪过的；所以，绞架对于你是合适的。来，重新说过。",
-          "en": "Clown. I like thy wit well in good faith. The gallows does well. But how does it well? It does well to those that do ill. Now, thou dost ill to say the gallows is built stronger than the church. Argal, the gallows may do well to thee. To ’t again, come."
-        },
-        {
-          "zh": "乙丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
-          "en": "Other. Who builds stronger than a mason, a shipwright, or a carpenter?"
-        },
-        {
-          "zh": "甲丑 嗯，你回答了这个问题，我就让你下工。",
-          "en": "Clown. Ay, tell me that, and unyoke."
-        },
-        {
-          "zh": "乙丑 呃，现在我知道了。",
-          "en": "Other. Marry, now I can tell."
-        },
-        {
-          "zh": "甲丑 说吧。",
-          "en": "Clown. To ’t."
-        },
-        {
-          "zh": "乙丑 真的，我可回答不出来。",
-          "en": "Other. Mass, I cannot tell."
-        },
-        {
-          "zh": "哈姆雷特及霍拉旭上；立远处。",
-          "en": "Enter Hamlet and Horatio afar off."
-        },
-        {
-          "zh": "甲丑 别绞尽你的脑汁了，懒驴子是打死也走不快的；下回有人问你这个问题的时候，你就对他说：“掘坟的人。”因为他造的房子是可以一直住到世界末日的。去，到酒店里去给我倒一杯酒来。",
-          "en": "Clown. Cudgel thy brains no more about it, for your dull ass will not mend his pace with beating; and when you are ask’d this question next, say ‘a grave-maker’. The houses he makes lasts till doomsday: go, get thee to yaughan; fetch me a stoup of liquor."
-        },
-        {
-          "zh": "（乙丑下。甲丑且掘且歌）",
-          "en": "Exit Second Clown."
-        },
-        {
-          "zh": "年轻时候最爱偷情，",
-          "en": "Clown digs and sings."
-        },
-        {
-          "zh": "觉得那事很有趣味；",
-          "en": "In youth when I did love, did love,"
-        },
-        {
-          "zh": "规规矩矩学做好人，",
-          "en": "Methought it was very sweet;"
-        },
-        {
-          "zh": "在我看来太无意义。",
-          "en": "To contract, O! the time for a my behove,"
-        },
-        {
-          "zh": "哈姆雷特 这家伙难道对于他的工作一点没有什么感觉，在掘坟的时候还会唱歌吗？",
-          "en": "O methought there was nothing meet."
-        },
-        {
-          "zh": "霍拉旭 他做惯了这种事，所以不以为意。",
-          "en": "Ham. Has this fellow no feeling of his business, that he sings at grave-making?"
-        },
-        {
-          "zh": "哈姆雷特 正是；不大劳动的手，它的感觉要比较灵敏一些。",
-          "en": "Hor. Custom hath made it in him a Property of easiness."
-        },
-        {
-          "zh": "甲丑 （唱）",
-          "en": "Ham. ’Tis e’en so; the hand of little employment hath the daintier sense."
-        },
-        {
-          "zh": "谁料如今岁月潜移，",
-          "en": "Clown. [Sings.] But age with his stealing steps"
-        },
-        {
-          "zh": "老景催人急于星火，",
-          "en": "Hath clawed me in his clutch,"
-        },
-        {
-          "zh": "两腿挺直，一命归西，",
-          "en": "And hath shipped me intil the land,"
-        },
-        {
-          "zh": "世上原来不曾有我。（掷起一骷髅）",
-          "en": "As if I had never been such."
-        },
-        {
-          "zh": "哈姆雷特 那个骷髅里面曾经有一条舌头，它还会唱歌哩；瞧这家伙把它摔在地上，好像它是第一个杀人凶手该隐[1]的颚骨似的！它也许是一个政客的头颅，现在却让这蠢货把它丢来踢去；也许他生前是个偷天换日的好手，你看是不是？",
-          "en": "Throws up a skull."
-        },
-        {
-          "zh": "霍拉旭 也许是的，殿下。",
-          "en": "Ham. That skull had a tongue in it, and could sing once: how the knave jowls it to the ground, as if ’twere Cain’s jaw-bone, that did the first murther: it might be the pate of a politician, which this ass now o’erreaches; one that would circumvent god, might it not?"
-        },
-        {
-          "zh": "哈姆雷特 也许是一个朝臣，他会说：“早安，大人！您好，大人！”也许他就是某大人，嘴里称赞某大人的马好，心里却想把它讨了来，你看是不是？",
-          "en": "Hor. It might, my lord."
-        },
-        {
-          "zh": "霍拉旭 是，殿下。",
-          "en": "Ham. Or of a courtier, which could say, good morrow, sweet lord: how dost thou, good lord? This might be my lord such-a-one, that prais’d my lord such-a-one’s horse, when he meant to beg it; might it not?"
-        },
-        {
-          "zh": "哈姆雷特 啊，正是；现在却让蛆虫伴寝，他的下巴也脱掉了，一柄工役的锄头可以在他头上敲来敲去。从这种变化上，我们大可看透了生命的无常。难道这些枯骨生前受了那么多的教养，死后却只好给人家当木块一般抛着玩吗？想起来我的骨头都痛了。",
-          "en": "Hor. Ay, my lord."
-        },
-        {
-          "zh": "锄头一柄，铁铲一把，",
-          "en": "Ham. Why e’en so: and now my lady Worm’s, chapless, and knock’d about the mazzard with a sexton’s spade; here’s fine revolution, if we had the trick to see’t. Did these bones cost no more the breeding but to play at loggets with ’em? Mine ache to think on’t."
-        },
-        {
-          "zh": "殓衾一方掩面遮身；",
-          "en": "Clown. [Sings.] A pick-haxe and a spade, a spade,"
-        },
-        {
-          "zh": "挖松泥土深深掘下，",
-          "en": "For and a shrouding sheet;"
-        },
-        {
-          "zh": "掘了个坑招待客人。（掷起另一骷髅）",
-          "en": "O a Pit of clay for to be made,"
-        },
-        {
-          "zh": "哈姆雷特 又是一个；谁知道那不会是一个律师的骷髅？他的玩弄刀笔的手段，颠倒黑白的雄辩，现在都到哪儿去了？为什么他让这个放肆的家伙用龌龊的铁铲敲他的脑壳，不去控告他一个殴打罪？哼！这家伙生前也许曾经买下许多地产，开口闭口用那些条文、具结、罚款、证据、赔偿一类的名词吓人；现在他的脑壳里塞满了泥土，这就算是他所取得的罚款和最后的赔偿了吗？除了两张契约大小的一方地面以外，谁能替他证明他究竟有多少地产？这一撮黄土，就是他所有的一切了吗，吓？",
-          "en": "For such a guest is meet."
-        },
-        {
-          "zh": "霍拉旭 这就是他所有的一切了，殿下。",
-          "en": "Throws up another skull."
-        },
-        {
-          "zh": "哈姆雷特 契约纸不是羊皮做的吗？",
-          "en": "Hor. Not a jot more, my lord."
-        },
-        {
-          "zh": "霍拉旭 是的，殿下，也有用小牛皮做的。",
-          "en": "Ham. Is not parchment made of sheep-skins?"
-        }
-      ],
-      "zh_paragraphs": [
-        "# 第五幕第一场 墓地第二场 城堡中的厅堂",
-        "第五幕",
-        "二小丑携锄锹等上。",
-        "甲丑 她存心自己脱离人世，却要照基督徒的仪式下葬吗？",
-        "乙丑 我对你说是的，所以你赶快把她的坟掘好吧；验尸官已经验明她的死状，宣布应该按照基督徒的仪式把她下葬。",
-        "甲丑 这可奇了，难道她是因为自卫而跳下水里的吗？",
-        "乙丑 他们验明是这样的。",
-        "甲丑 那一定是自杀了，不可能有别的原因。因为问题是这样的：要是我有意投水自杀，那必须成立一个行为；一个行为可以分为三部分，那就是干，行，做；所以，她是有意投水自杀的。",
-        "乙丑 唉，你听我说——",
-        "甲丑 让我说完。这儿是水；好。这儿站着人；好。要是这个人跑到这个水里，把他自己淹死了，那么，不管他自己愿不愿意，总是他自己跑下去的；你听见了没有？可是要是那水走到他的身上把他淹死了，那就不是他自己把自己淹死；所以，对于他自己的死无罪的人，并没有杀害他自己的生命。",
-        "乙丑 法律上是这样说的吗？",
-        "甲丑 嗯，是的，这是验尸官的验尸法。",
-        "乙丑 说一句老实话，要是这个死的不是一位贵家女子，他们绝不会按照基督徒的仪式把她下葬的。",
-        "甲丑 对了，你说得有理；有财有势的人，就是要投河上吊，比起他们同教的基督徒来也可以格外通融，世上的事情真是太不公平了！来，我的锄头。古时候没有什么绅士，只有一些种地的，开沟的，掘坟的人；他们都继承着亚当的行业。",
-        "乙丑 亚当也算是世家？",
-        "甲丑 当然，他在创立家业方面很有一套呢！",
-        "乙丑 他有一套？",
-        "甲丑 怎么？你是个异教徒吗？你有没有读过《圣经》？《圣经》上说：“亚当掘地。”没有一套，能够掘地吗？让我再问你一个问题；要是你回答得不对，那么你就承认你自己——",
-        "乙丑 你问吧。",
-        "甲丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
-        "乙丑 造绞架的人；因为一千个在它上面悬挂过的人都已经先后死去，它还是站在那儿动都不动。",
-        "甲丑 我很喜欢你的聪明，真的。绞架是很合适的；可是它怎么是合适的？它对于那些有罪的人是合适的。你说绞架造得比教堂还坚固，说这样的话是罪过的；所以，绞架对于你是合适的。来，重新说过。",
-        "乙丑 谁造出的东西比泥水匠，船匠或是木匠更坚固？",
-        "甲丑 嗯，你回答了这个问题，我就让你下工。",
-        "乙丑 呃，现在我知道了。",
-        "甲丑 说吧。",
-        "乙丑 真的，我可回答不出来。",
-        "哈姆雷特及霍拉旭上；立远处。",
-        "甲丑 别绞尽你的脑汁了，懒驴子是打死也走不快的；下回有人问你这个问题的时候，你就对他说：“掘坟的人。”因为他造的房子是可以一直住到世界末日的。去，到酒店里去给我倒一杯酒来。",
-        "（乙丑下。甲丑且掘且歌）",
-        "年轻时候最爱偷情，",
-        "觉得那事很有趣味；",
-        "规规矩矩学做好人，",
-        "在我看来太无意义。",
-        "哈姆雷特 这家伙难道对于他的工作一点没有什么感觉，在掘坟的时候还会唱歌吗？",
-        "霍拉旭 他做惯了这种事，所以不以为意。",
-        "哈姆雷特 正是；不大劳动的手，它的感觉要比较灵敏一些。",
-        "甲丑 （唱）",
-        "谁料如今岁月潜移，",
-        "老景催人急于星火，",
-        "两腿挺直，一命归西，",
-        "世上原来不曾有我。（掷起一骷髅）",
-        "哈姆雷特 那个骷髅里面曾经有一条舌头，它还会唱歌哩；瞧这家伙把它摔在地上，好像它是第一个杀人凶手该隐[1]的颚骨似的！它也许是一个政客的头颅，现在却让这蠢货把它丢来踢去；也许他生前是个偷天换日的好手，你看是不是？",
-        "霍拉旭 也许是的，殿下。",
-        "哈姆雷特 也许是一个朝臣，他会说：“早安，大人！您好，大人！”也许他就是某大人，嘴里称赞某大人的马好，心里却想把它讨了来，你看是不是？",
-        "霍拉旭 是，殿下。",
-        "哈姆雷特 啊，正是；现在却让蛆虫伴寝，他的下巴也脱掉了，一柄工役的锄头可以在他头上敲来敲去。从这种变化上，我们大可看透了生命的无常。难道这些枯骨生前受了那么多的教养，死后却只好给人家当木块一般抛着玩吗？想起来我的骨头都痛了。",
-        "锄头一柄，铁铲一把，",
-        "殓衾一方掩面遮身；",
-        "挖松泥土深深掘下，",
-        "掘了个坑招待客人。（掷起另一骷髅）",
-        "哈姆雷特 又是一个；谁知道那不会是一个律师的骷髅？他的玩弄刀笔的手段，颠倒黑白的雄辩，现在都到哪儿去了？为什么他让这个放肆的家伙用龌龊的铁铲敲他的脑壳，不去控告他一个殴打罪？哼！这家伙生前也许曾经买下许多地产，开口闭口用那些条文、具结、罚款、证据、赔偿一类的名词吓人；现在他的脑壳里塞满了泥土，这就算是他所取得的罚款和最后的赔偿了吗？除了两张契约大小的一方地面以外，谁能替他证明他究竟有多少地产？这一撮黄土，就是他所有的一切了吗，吓？",
-        "霍拉旭 这就是他所有的一切了，殿下。",
-        "哈姆雷特 契约纸不是羊皮做的吗？",
-        "霍拉旭 是的，殿下，也有用小牛皮做的。"
-      ],
-      "en_paragraphs": [
-        "# ACT V.Scene I. A churchyard.Scene II. A hall in th",
-        "ACT V.",
-        "Enter two clowns, with spades and pickaxes.",
-        "Clown. Is she to be buried in Christian burial, that wilfully seeks her own salvation?",
-        "Other. I tell thee she is, and therefore make her grave straight. The crowner hath sat on her, and finds it Christian burial.",
-        "Clown. How can that be, unless she drown’d herself in her own defence?",
-        "Other. Why, ’tis found so.",
-        "Clown. It must be se offendendo, it cannot be else. For here lies the point: if I drown myself wittingly, it argues an act; and an act hath three branches; it is to act, to do, and to perform; argal, she drown’d herself wittingly.",
-        "Other. Nay, but hear you, goodman delver!",
-        "Clown. Give me leave. Here lies the water; good; here stands the man; good; if the man go to this water and drown himself, it is, will he nill he, he goes; mark you that? But if the water come to him and drown him, he drowns not himself. Argal, he that is not guilty of his own death, shortens not his own life.",
-        "Other. But is this law?",
-        "Clown. Ay marry is ’t, crowner’s quest law.",
-        "Other. Will you ha’the truth on ’t? If this had not been a gentlewoman, she should have been buried out o’Christian burial.",
-        "Clown. Why, there thou say’st! And the more pity that great folk should have count’nance in this world to drown or hang themselves, more than their even Christen. Come, my spade; there is no ancient gentlemen but gard’ners, ditchers and grave-makers; they hold up Adam’s profession.",
-        "Other. Was he a gentleman?",
-        "Clown. He was the first that ever bore arms.",
-        "Other. Why, he had none.",
-        "Clown. What, art a heathen? How dost thou understand the Scripture? The Scripture says Adam digg’d. Could he dig without arms? I’ll put another question to thee; if thou answerest me not to the purpose, confess thyself—",
-        "Other. Go to.",
-        "Clown. What is he that builds stronger than either the mason, the shipwright, or the carpenter?",
-        "Other. The gallows-maker; for that frame outlives a thousand tenants.",
-        "Clown. I like thy wit well in good faith. The gallows does well. But how does it well? It does well to those that do ill. Now, thou dost ill to say the gallows is built stronger than the church. Argal, the gallows may do well to thee. To ’t again, come.",
-        "Other. Who builds stronger than a mason, a shipwright, or a carpenter?",
-        "Clown. Ay, tell me that, and unyoke.",
-        "Other. Marry, now I can tell.",
-        "Clown. To ’t.",
-        "Other. Mass, I cannot tell.",
-        "Enter Hamlet and Horatio afar off.",
-        "Clown. Cudgel thy brains no more about it, for your dull ass will not mend his pace with beating; and when you are ask’d this question next, say ‘a grave-maker’. The houses he makes lasts till doomsday: go, get thee to yaughan; fetch me a stoup of liquor.",
-        "Exit Second Clown.",
-        "Clown digs and sings.",
-        "In youth when I did love, did love,",
-        "Methought it was very sweet;",
-        "To contract, O! the time for a my behove,",
-        "O methought there was nothing meet.",
-        "Ham. Has this fellow no feeling of his business, that he sings at grave-making?",
-        "Hor. Custom hath made it in him a Property of easiness.",
-        "Ham. ’Tis e’en so; the hand of little employment hath the daintier sense.",
-        "Clown. [Sings.] But age with his stealing steps",
-        "Hath clawed me in his clutch,",
-        "And hath shipped me intil the land,",
-        "As if I had never been such.",
-        "Throws up a skull.",
-        "Ham. That skull had a tongue in it, and could sing once: how the knave jowls it to the ground, as if ’twere Cain’s jaw-bone, that did the first murther: it might be the pate of a politician, which this ass now o’erreaches; one that would circumvent god, might it not?",
-        "Hor. It might, my lord.",
-        "Ham. Or of a courtier, which could say, good morrow, sweet lord: how dost thou, good lord? This might be my lord such-a-one, that prais’d my lord such-a-one’s horse, when he meant to beg it; might it not?",
-        "Hor. Ay, my lord.",
-        "Ham. Why e’en so: and now my lady Worm’s, chapless, and knock’d about the mazzard with a sexton’s spade; here’s fine revolution, if we had the trick to see’t. Did these bones cost no more the breeding but to play at loggets with ’em? Mine ache to think on’t.",
-        "Clown. [Sings.] A pick-haxe and a spade, a spade,",
-        "For and a shrouding sheet;",
-        "O a Pit of clay for to be made,",
-        "For such a guest is meet.",
-        "Throws up another skull.",
-        "Hor. Not a jot more, my lord.",
-        "Ham. Is not parchment made of sheep-skins?"
       ]
     }
   ]

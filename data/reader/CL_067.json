@@ -12,10 +12,6 @@
       "title_en": "1",
       "pairs": [
         {
-          "zh": "# 1",
-          "en": "# 1"
-        },
-        {
           "zh": "仆人",
           "en": "Servant"
         },
@@ -145,7 +141,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 1",
         "仆人",
         "请对您的仆人开恩吧，我的女王！",
         "女王",
@@ -180,7 +175,6 @@
         "你将是我花园里的园丁。"
       ],
       "en_paragraphs": [
-        "# 1",
         "Servant",
         "HAVE mercy upon your servant, my queen!",
         "Queen",
@@ -207,10 +201,6 @@
       "title_zh": "2",
       "title_en": "2",
       "pairs": [
-        {
-          "zh": "# 2",
-          "en": "# 2"
-        },
         {
           "zh": "“啊，诗人，夜晚渐临；你的头发已经变白。",
           "en": "“AH, poet, the evening draws near; your hair is turning grey."
@@ -317,7 +307,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 2",
         "“啊，诗人，夜晚渐临；你的头发已经变白。",
         "你在孤寂的沉思中听到了来生的消息吗？”",
         "“是夜晚了。”诗人说，“夜虽已晚，",
@@ -346,7 +335,6 @@
         "我的头发变白了又该怎样呢？”"
       ],
       "en_paragraphs": [
-        "# 2",
         "“AH, poet, the evening draws near; your hair is turning grey.",
         "“Do you in your lonely musing hear the message of the hereafter?”",
         "“It is evening,” the poet said, “and I am listening because some one may call from the village, late though it be. “I watch if young straying hearts meet together, and two pairs of eager eyes beg for music to break their silence and speak for them.",
@@ -365,128 +353,9 @@
     },
     {
       "chapter_idx": 3,
-      "title_zh": "3",
-      "title_en": "3",
-      "pairs": [
-        {
-          "zh": "# 3",
-          "en": "# 3"
-        },
-        {
-          "zh": "早晨我把网撒在海里。",
-          "en": "IN the morning I cast my net into the sea."
-        },
-        {
-          "zh": "我从沉黑的深渊拉出奇形奇美的东西——",
-          "en": "I dragged up from the dark abyss things of strange aspect and strange beauty—some shone like a smile, some glistened like tears, and some were flushed like the cheeks of a bride."
-        },
-        {
-          "zh": "有些微笑般地发亮，",
-          "en": "When with the day's burden I went home, my love was sitting in the garden idly tearing the leaves of a flower."
-        },
-        {
-          "zh": "有些眼泪般地闪光，",
-          "en": "I hesitated for a moment, and then placed at her feet all that I had dragged up, and stood silent."
-        },
-        {
-          "zh": "有的晕红得像新娘的双颊。",
-          "en": "She glanced at them and said, “What strange things are these? I know not of what use they are!”"
-        },
-        {
-          "zh": "当我携带着这一天的担负回到家里的时候，",
-          "en": "I bowed my head in shame and thought, “I have not fought for these, I did not buy them in the market; they are not fit gifts for her.”"
-        },
-        {
-          "zh": "我爱正坐在园里悠闲地扯着花叶。",
-          "en": "Then the whole night through I flung them one by one into the street."
-        },
-        {
-          "zh": "我沉吟了一会儿，",
-          "en": "In the morning travellers came; they picked them up and carried them into far countries."
-        },
-        {
-          "zh": "就把我捞得的一切放在她的脚前，沉默地站着。",
-          "en": ""
-        },
-        {
-          "zh": "她瞥了一眼说：“这是些什么怪东西？",
-          "en": ""
-        },
-        {
-          "zh": "我不知道这些东西有什么用处！”",
-          "en": ""
-        },
-        {
-          "zh": "我羞愧得低了头，心想：",
-          "en": ""
-        },
-        {
-          "zh": "“我并没有为这些东西去奋斗，",
-          "en": ""
-        },
-        {
-          "zh": "也不是从市场里买来的；",
-          "en": ""
-        },
-        {
-          "zh": "这不是一些配送给她的礼物。”",
-          "en": ""
-        },
-        {
-          "zh": "整夜的工夫我把这些东西一件一件地丢到街上。",
-          "en": ""
-        },
-        {
-          "zh": "早晨行路的人来了；",
-          "en": ""
-        },
-        {
-          "zh": "他们把这些拾起带到远方去了。",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 3",
-        "早晨我把网撒在海里。",
-        "我从沉黑的深渊拉出奇形奇美的东西——",
-        "有些微笑般地发亮，",
-        "有些眼泪般地闪光，",
-        "有的晕红得像新娘的双颊。",
-        "当我携带着这一天的担负回到家里的时候，",
-        "我爱正坐在园里悠闲地扯着花叶。",
-        "我沉吟了一会儿，",
-        "就把我捞得的一切放在她的脚前，沉默地站着。",
-        "她瞥了一眼说：“这是些什么怪东西？",
-        "我不知道这些东西有什么用处！”",
-        "我羞愧得低了头，心想：",
-        "“我并没有为这些东西去奋斗，",
-        "也不是从市场里买来的；",
-        "这不是一些配送给她的礼物。”",
-        "整夜的工夫我把这些东西一件一件地丢到街上。",
-        "早晨行路的人来了；",
-        "他们把这些拾起带到远方去了。"
-      ],
-      "en_paragraphs": [
-        "# 3",
-        "IN the morning I cast my net into the sea.",
-        "I dragged up from the dark abyss things of strange aspect and strange beauty—some shone like a smile, some glistened like tears, and some were flushed like the cheeks of a bride.",
-        "When with the day's burden I went home, my love was sitting in the garden idly tearing the leaves of a flower.",
-        "I hesitated for a moment, and then placed at her feet all that I had dragged up, and stood silent.",
-        "She glanced at them and said, “What strange things are these? I know not of what use they are!”",
-        "I bowed my head in shame and thought, “I have not fought for these, I did not buy them in the market; they are not fit gifts for her.”",
-        "Then the whole night through I flung them one by one into the street.",
-        "In the morning travellers came; they picked them up and carried them into far countries."
-      ]
-    },
-    {
-      "chapter_idx": 4,
       "title_zh": "4",
       "title_en": "4",
       "pairs": [
-        {
-          "zh": "# 4",
-          "en": "# 4"
-        },
         {
           "zh": "我真烦，为什么他们把我的房子盖在通向市镇的路边呢？",
           "en": "AH me, why did they build my house by the road to the market town?"
@@ -617,7 +486,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 4",
         "我真烦，为什么他们把我的房子盖在通向市镇的路边呢？",
         "他们把满载的船只拴在我的树上。",
         "他们任意地来去游逛。",
@@ -652,7 +520,6 @@
         "我从黑暗中望着他的脸。梦幻的时间过去了。"
       ],
       "en_paragraphs": [
-        "# 4",
         "AH me, why did they build my house by the road to the market town?",
         "They moor their laden boats near my trees.",
         "They come and go and wander at their will.",
@@ -677,407 +544,10 @@
       ]
     },
     {
-      "chapter_idx": 5,
-      "title_zh": "5",
-      "title_en": "5",
-      "pairs": [
-        {
-          "zh": "# 5",
-          "en": "# 5"
-        },
-        {
-          "zh": "我心绪不宁。我渴望着遥远的事物。",
-          "en": "I AM restless. I am athirst for faraway things."
-        },
-        {
-          "zh": "我的灵魂在极想中走出，",
-          "en": "My soul goes out in a longing to touch the skirt of the dim distance."
-        },
-        {
-          "zh": "要去摸触幽暗的远处的边缘。",
-          "en": "O Great Beyond, O the keen call of thy flute!"
-        },
-        {
-          "zh": "啊，“伟大的来生”，",
-          "en": "I forget, I ever forget, that I have no wings to fly, that I am bound in this spot evermore."
-        },
-        {
-          "zh": "啊，你笛声的高亢的呼唤！",
-          "en": "I am eager and wakeful, I am a stranger in a strange land."
-        },
-        {
-          "zh": "我忘却了，我总是忘却了，",
-          "en": "Thy breath comes to me whispering an impossible hope."
-        },
-        {
-          "zh": "我没有奋飞的翅翼，我永远在这地点系住。",
-          "en": "Thy tongue is known to my heart as its very own."
-        },
-        {
-          "zh": "我切望而又清醒，我是一个异乡的异客。",
-          "en": "O Far-to-seek, O the keen call of thy flute!"
-        },
-        {
-          "zh": "你的气息向我低语出一个不可能的希望。",
-          "en": "I forget, I ever forget, that I know not the way, that I have not the winged horse."
-        },
-        {
-          "zh": "我的心懂得你的语言，就像它懂得自己的语言一样。",
-          "en": "I am listless, I am a wanderer in my heart."
-        },
-        {
-          "zh": "啊，“遥远的寻求”，",
-          "en": "In the sunny haze of the languid hours, what vast vision of thine takes shape in the blue of the sky!"
-        },
-        {
-          "zh": "我不认得路，我也没有生翼的马。",
-          "en": "O Farthest end, O the keen call of thy flute!"
-        },
-        {
-          "zh": "我心绪不宁，我是自己心中的流浪者。",
-          "en": "I forget, I ever forget, that the gates are shut everywhere in the house where I dwell alone!"
-        },
-        {
-          "zh": "在疲倦时光的日霭中，你广大的幻像在天空的蔚蓝中显现！",
-          "en": ""
-        },
-        {
-          "zh": "啊，“最远的尽头”，",
-          "en": ""
-        },
-        {
-          "zh": "在我独居的房子里，所有的门户都是紧闭的！",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 5",
-        "我心绪不宁。我渴望着遥远的事物。",
-        "我的灵魂在极想中走出，",
-        "要去摸触幽暗的远处的边缘。",
-        "啊，“伟大的来生”，",
-        "啊，你笛声的高亢的呼唤！",
-        "我忘却了，我总是忘却了，",
-        "我没有奋飞的翅翼，我永远在这地点系住。",
-        "我切望而又清醒，我是一个异乡的异客。",
-        "你的气息向我低语出一个不可能的希望。",
-        "我的心懂得你的语言，就像它懂得自己的语言一样。",
-        "啊，“遥远的寻求”，",
-        "我不认得路，我也没有生翼的马。",
-        "我心绪不宁，我是自己心中的流浪者。",
-        "在疲倦时光的日霭中，你广大的幻像在天空的蔚蓝中显现！",
-        "啊，“最远的尽头”，",
-        "在我独居的房子里，所有的门户都是紧闭的！"
-      ],
-      "en_paragraphs": [
-        "# 5",
-        "I AM restless. I am athirst for faraway things.",
-        "My soul goes out in a longing to touch the skirt of the dim distance.",
-        "O Great Beyond, O the keen call of thy flute!",
-        "I forget, I ever forget, that I have no wings to fly, that I am bound in this spot evermore.",
-        "I am eager and wakeful, I am a stranger in a strange land.",
-        "Thy breath comes to me whispering an impossible hope.",
-        "Thy tongue is known to my heart as its very own.",
-        "O Far-to-seek, O the keen call of thy flute!",
-        "I forget, I ever forget, that I know not the way, that I have not the winged horse.",
-        "I am listless, I am a wanderer in my heart.",
-        "In the sunny haze of the languid hours, what vast vision of thine takes shape in the blue of the sky!",
-        "O Farthest end, O the keen call of thy flute!",
-        "I forget, I ever forget, that the gates are shut everywhere in the house where I dwell alone!"
-      ]
-    },
-    {
-      "chapter_idx": 6,
-      "title_zh": "6",
-      "title_en": "6",
-      "pairs": [
-        {
-          "zh": "# 6",
-          "en": "# 6"
-        },
-        {
-          "zh": "驯养的鸟在笼里，自由的鸟在林中。",
-          "en": "THE tame bird was in a cage, the free bird was in the forest."
-        },
-        {
-          "zh": "时间到了，他们相会，这是命中注定的。",
-          "en": "They met when the time came, it was a decree of fate."
-        },
-        {
-          "zh": "自由的鸟说：",
-          "en": "The free bird cries, “O my love, let us fly to wood.”"
-        },
-        {
-          "zh": "“啊，我爱，让我们飞到林中去吧。”",
-          "en": "The cage bird whispers, “Come hither, let us both live in the cage.”"
-        },
-        {
-          "zh": "笼中的鸟低声说：",
-          "en": "Says the free bird, “Among bars, where is there room to spread one's wings?”"
-        },
-        {
-          "zh": "“到这里来吧，让我俩都住在笼里。”",
-          "en": "“Alas,” cries the cage bird, “I should not know where to sit perched in the sky.”"
-        },
-        {
-          "zh": "“在栅栏中间，哪有展翅的余地呢？”",
-          "en": "The free bird cries, “My darling, sing the songs of the woodlands.”"
-        },
-        {
-          "zh": "“可怜啊，”笼中的鸟说，",
-          "en": "The cage bird says, “Sit by my side, I'll teach you the speech of the learned.”"
-        },
-        {
-          "zh": "“在天空中我不晓得到哪里去栖息。”",
-          "en": "The forest bird cries, “No, ah no! Songs can never be taught.”"
-        },
-        {
-          "zh": "自由的鸟叫唤说：",
-          "en": "The cage bird says, “Alas for me, I know not the songs of the woodlands.”"
-        },
-        {
-          "zh": "“我的宝贝，唱起林野之歌吧。”",
-          "en": "Their love is intense with longing, but they never can fly wing to wing."
-        },
-        {
-          "zh": "笼中的鸟说：",
-          "en": "Through the bars of the cage they look, and vain is their wish to know each other."
-        },
-        {
-          "zh": "“坐在我旁边吧，我要教你说学者的语言。”",
-          "en": "They flutter their wings in yearning, and sing, “Come closer, my love!”"
-        },
-        {
-          "zh": "“不，不！歌曲是不能传授的。”",
-          "en": "The free bird cries, “It cannot be, I fear the closed doors of the cage.”"
-        },
-        {
-          "zh": "“可怜的我啊，我不会唱林野之歌。”",
-          "en": "The cage bird whispers, “Alas, my wings are powerless and dead.”"
-        },
-        {
-          "zh": "他们的爱情因渴望而更加热烈，",
-          "en": ""
-        },
-        {
-          "zh": "但是他们永不能比翼双飞。",
-          "en": ""
-        },
-        {
-          "zh": "他们隔栏相望，",
-          "en": ""
-        },
-        {
-          "zh": "而他们相知的愿望是虚空的。",
-          "en": ""
-        },
-        {
-          "zh": "他们在依恋中振翼，唱说：",
-          "en": ""
-        },
-        {
-          "zh": "“靠近些吧，我爱！”",
-          "en": ""
-        },
-        {
-          "zh": "“这是做不到的，我怕这笼子的紧闭的门。”",
-          "en": ""
-        },
-        {
-          "zh": "笼里的鸟低声说：",
-          "en": ""
-        },
-        {
-          "zh": "“我的翅翼是无力的，而且已经死去了。”",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 6",
-        "驯养的鸟在笼里，自由的鸟在林中。",
-        "时间到了，他们相会，这是命中注定的。",
-        "自由的鸟说：",
-        "“啊，我爱，让我们飞到林中去吧。”",
-        "笼中的鸟低声说：",
-        "“到这里来吧，让我俩都住在笼里。”",
-        "“在栅栏中间，哪有展翅的余地呢？”",
-        "“可怜啊，”笼中的鸟说，",
-        "“在天空中我不晓得到哪里去栖息。”",
-        "自由的鸟叫唤说：",
-        "“我的宝贝，唱起林野之歌吧。”",
-        "笼中的鸟说：",
-        "“坐在我旁边吧，我要教你说学者的语言。”",
-        "“不，不！歌曲是不能传授的。”",
-        "“可怜的我啊，我不会唱林野之歌。”",
-        "他们的爱情因渴望而更加热烈，",
-        "但是他们永不能比翼双飞。",
-        "他们隔栏相望，",
-        "而他们相知的愿望是虚空的。",
-        "他们在依恋中振翼，唱说：",
-        "“靠近些吧，我爱！”",
-        "“这是做不到的，我怕这笼子的紧闭的门。”",
-        "笼里的鸟低声说：",
-        "“我的翅翼是无力的，而且已经死去了。”"
-      ],
-      "en_paragraphs": [
-        "# 6",
-        "THE tame bird was in a cage, the free bird was in the forest.",
-        "They met when the time came, it was a decree of fate.",
-        "The free bird cries, “O my love, let us fly to wood.”",
-        "The cage bird whispers, “Come hither, let us both live in the cage.”",
-        "Says the free bird, “Among bars, where is there room to spread one's wings?”",
-        "“Alas,” cries the cage bird, “I should not know where to sit perched in the sky.”",
-        "The free bird cries, “My darling, sing the songs of the woodlands.”",
-        "The cage bird says, “Sit by my side, I'll teach you the speech of the learned.”",
-        "The forest bird cries, “No, ah no! Songs can never be taught.”",
-        "The cage bird says, “Alas for me, I know not the songs of the woodlands.”",
-        "Their love is intense with longing, but they never can fly wing to wing.",
-        "Through the bars of the cage they look, and vain is their wish to know each other.",
-        "They flutter their wings in yearning, and sing, “Come closer, my love!”",
-        "The free bird cries, “It cannot be, I fear the closed doors of the cage.”",
-        "The cage bird whispers, “Alas, my wings are powerless and dead.”"
-      ]
-    },
-    {
-      "chapter_idx": 7,
-      "title_zh": "7",
-      "title_en": "7",
-      "pairs": [
-        {
-          "zh": "# 7",
-          "en": "# 7"
-        },
-        {
-          "zh": "啊，母亲，年轻的王子要从我们门前走过——",
-          "en": "O MOTHER, the young Prince is to pass by our door, —how can I attend to my work this morning?"
-        },
-        {
-          "zh": "今天早晨我哪有心思干活呢？",
-          "en": "Show me how to braid up my hair; tell me what garment to put on."
-        },
-        {
-          "zh": "教给我怎样绾发；",
-          "en": "Why do you look at me amazed, mother?"
-        },
-        {
-          "zh": "告诉我应该穿哪件衣裳。",
-          "en": "I know well he will not glance up once at my window; I know he will pass out of my sight in the twinkling of an eye; only the vanishing strain of the flute will come sobbing to me from afar."
-        },
-        {
-          "zh": "你为什么惊讶地望着我呢，母亲？",
-          "en": "But the young Prince will pass by our door, and I will put on my best for the moment."
-        },
-        {
-          "zh": "我深知他不会仰视我的窗户；",
-          "en": "O mother, the young Prince did pass by our door, and the morning sun flashed from his chariot."
-        },
-        {
-          "zh": "我知道一刹那间他就要走出我的视线；",
-          "en": "I swept aside the veil from my face, I tore the ruby chain from my neck and flung it in his path."
-        },
-        {
-          "zh": "只有那残曳的笛声将从远处向我呜咽。",
-          "en": "I know well he did not pick up my chain; I know it was crushed under his wheels leaving a red stain upon the dust, and no one knows what my gift was nor to whom."
-        },
-        {
-          "zh": "但是那年轻的王子将从我们门前走过，",
-          "en": "But the young Prince did pass by our door, and I flung the jewel from my breast before his path."
-        },
-        {
-          "zh": "这时节我要穿上我最好的衣裳。",
-          "en": ""
-        },
-        {
-          "zh": "啊，母亲，年轻的王子已经从我们门前走过了，",
-          "en": ""
-        },
-        {
-          "zh": "从他的车辇里射出朝日的金光。",
-          "en": ""
-        },
-        {
-          "zh": "我从脸上掠开面纱，我从颈上扯下红玉的颈环，",
-          "en": ""
-        },
-        {
-          "zh": "扔在他走来的路上。",
-          "en": ""
-        },
-        {
-          "zh": "我深知他没有拾起我的颈环；",
-          "en": ""
-        },
-        {
-          "zh": "我知道它在他的轮下碾碎了，",
-          "en": ""
-        },
-        {
-          "zh": "在尘土上留下了红斑，",
-          "en": ""
-        },
-        {
-          "zh": "没有人晓得我的礼物是什么样子，",
-          "en": ""
-        },
-        {
-          "zh": "也不知道是谁给的。",
-          "en": ""
-        },
-        {
-          "zh": "但是那年轻的王子曾经从我们门前走过，",
-          "en": ""
-        },
-        {
-          "zh": "我也曾经把我胸前的珍宝丢在他走来的路上了。",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 7",
-        "啊，母亲，年轻的王子要从我们门前走过——",
-        "今天早晨我哪有心思干活呢？",
-        "教给我怎样绾发；",
-        "告诉我应该穿哪件衣裳。",
-        "你为什么惊讶地望着我呢，母亲？",
-        "我深知他不会仰视我的窗户；",
-        "我知道一刹那间他就要走出我的视线；",
-        "只有那残曳的笛声将从远处向我呜咽。",
-        "但是那年轻的王子将从我们门前走过，",
-        "这时节我要穿上我最好的衣裳。",
-        "啊，母亲，年轻的王子已经从我们门前走过了，",
-        "从他的车辇里射出朝日的金光。",
-        "我从脸上掠开面纱，我从颈上扯下红玉的颈环，",
-        "扔在他走来的路上。",
-        "我深知他没有拾起我的颈环；",
-        "我知道它在他的轮下碾碎了，",
-        "在尘土上留下了红斑，",
-        "没有人晓得我的礼物是什么样子，",
-        "也不知道是谁给的。",
-        "但是那年轻的王子曾经从我们门前走过，",
-        "我也曾经把我胸前的珍宝丢在他走来的路上了。"
-      ],
-      "en_paragraphs": [
-        "# 7",
-        "O MOTHER, the young Prince is to pass by our door, —how can I attend to my work this morning?",
-        "Show me how to braid up my hair; tell me what garment to put on.",
-        "Why do you look at me amazed, mother?",
-        "I know well he will not glance up once at my window; I know he will pass out of my sight in the twinkling of an eye; only the vanishing strain of the flute will come sobbing to me from afar.",
-        "But the young Prince will pass by our door, and I will put on my best for the moment.",
-        "O mother, the young Prince did pass by our door, and the morning sun flashed from his chariot.",
-        "I swept aside the veil from my face, I tore the ruby chain from my neck and flung it in his path.",
-        "I know well he did not pick up my chain; I know it was crushed under his wheels leaving a red stain upon the dust, and no one knows what my gift was nor to whom.",
-        "But the young Prince did pass by our door, and I flung the jewel from my breast before his path."
-      ]
-    },
-    {
-      "chapter_idx": 8,
+      "chapter_idx": 4,
       "title_zh": "8",
       "title_en": "8",
       "pairs": [
-        {
-          "zh": "# 8",
-          "en": "# 8"
-        },
         {
           "zh": "当我床前的灯熄灭了，我和晨鸟一同醒起。",
           "en": "WHEN the lamp went out by my bed I woke up with the early birds."
@@ -1164,7 +634,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 8",
         "当我床前的灯熄灭了，我和晨鸟一同醒起。",
         "我在散发上戴上新鲜的花串，坐在洞开的窗前。",
         "那年轻的行人在玫瑰色的朝霭中从大路上来了。",
@@ -1188,7 +657,6 @@
         "“她就是我，失望的行人，她就是我。”"
       ],
       "en_paragraphs": [
-        "# 8",
         "WHEN the lamp went out by my bed I woke up with the early birds.",
         "I sat at my open window with a fresh wreath on my loose hair.",
         "The young traveller came along the road in the rosy mist of the morning.",
@@ -1208,92 +676,10 @@
       ]
     },
     {
-      "chapter_idx": 9,
-      "title_zh": "9",
-      "title_en": "9",
-      "pairs": [
-        {
-          "zh": "# 9",
-          "en": "# 9"
-        },
-        {
-          "zh": "当我在夜里独赴幽会的时候，鸟儿不叫，",
-          "en": "WHEN I go alone at night to my love-tryst, birds do not sing, the wind does not stir, the houses on both sides of the street stand silent."
-        },
-        {
-          "zh": "风儿不吹，街道两旁的房屋沉默地站立着。",
-          "en": "It is my own anklets that grow loud at every step and I am ashamed."
-        },
-        {
-          "zh": "是我自己的脚镯越走越响使我羞怯。",
-          "en": "When I sit on my balcony and listen for his footsteps, leaves do not rustle on the trees, and the water is still in the river, like the sword on the knees of a sentry fallen asleep."
-        },
-        {
-          "zh": "当我站在凉台上倾听他的足音，树叶不摇，",
-          "en": "It is my own heart that beats wildly—I do not know how to quiet it."
-        },
-        {
-          "zh": "河水静止像熟睡的哨兵膝上的刀剑。",
-          "en": "When my love comes and sits by my side, when my body trembles and my eyelids droop, the night darkens, the wind blows out the lamp, and the clouds draw veils over the stars."
-        },
-        {
-          "zh": "是我自己的心在狂跳——我不知道怎样使它宁静。",
-          "en": "It is the jewel at my own breast that shines and gives light. I do not know how to hide it."
-        },
-        {
-          "zh": "当我爱来了，坐在我身旁，",
-          "en": ""
-        },
-        {
-          "zh": "当我的身躯震颤，我的眼睫下垂，",
-          "en": ""
-        },
-        {
-          "zh": "夜更深了，风吹灯灭，云片在繁星上曳过轻纱。",
-          "en": ""
-        },
-        {
-          "zh": "是我自己胸前的珍宝放出光明。",
-          "en": ""
-        },
-        {
-          "zh": "我不知道怎样把它遮起。",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 9",
-        "当我在夜里独赴幽会的时候，鸟儿不叫，",
-        "风儿不吹，街道两旁的房屋沉默地站立着。",
-        "是我自己的脚镯越走越响使我羞怯。",
-        "当我站在凉台上倾听他的足音，树叶不摇，",
-        "河水静止像熟睡的哨兵膝上的刀剑。",
-        "是我自己的心在狂跳——我不知道怎样使它宁静。",
-        "当我爱来了，坐在我身旁，",
-        "当我的身躯震颤，我的眼睫下垂，",
-        "夜更深了，风吹灯灭，云片在繁星上曳过轻纱。",
-        "是我自己胸前的珍宝放出光明。",
-        "我不知道怎样把它遮起。"
-      ],
-      "en_paragraphs": [
-        "# 9",
-        "WHEN I go alone at night to my love-tryst, birds do not sing, the wind does not stir, the houses on both sides of the street stand silent.",
-        "It is my own anklets that grow loud at every step and I am ashamed.",
-        "When I sit on my balcony and listen for his footsteps, leaves do not rustle on the trees, and the water is still in the river, like the sword on the knees of a sentry fallen asleep.",
-        "It is my own heart that beats wildly—I do not know how to quiet it.",
-        "When my love comes and sits by my side, when my body trembles and my eyelids droop, the night darkens, the wind blows out the lamp, and the clouds draw veils over the stars.",
-        "It is the jewel at my own breast that shines and gives light. I do not know how to hide it."
-      ]
-    },
-    {
-      "chapter_idx": 10,
+      "chapter_idx": 5,
       "title_zh": "10",
       "title_en": "10",
       "pairs": [
-        {
-          "zh": "# 10",
-          "en": "# 10"
-        },
         {
           "zh": "放下你的工作吧，我的新娘。听，客人来了。",
           "en": "LET your work be, bride. Listen, the guest has come."
@@ -1396,7 +782,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 10",
         "放下你的工作吧，我的新娘。听，客人来了。",
         "你听见没有，他在轻轻地摇动那拴门的链子？",
         "小心不要让你的脚镯响出声音，",
@@ -1424,7 +809,6 @@
         "放下你的工作吧。"
       ],
       "en_paragraphs": [
-        "# 10",
         "LET your work be, bride. Listen, the guest has come.",
         "Do you hear, he is gently shaking the chain which fastens the door?",
         "See that your anklets make no loud noise, and that your step is not over-hurried at meeting him.",
@@ -1445,225 +829,81 @@
       ]
     },
     {
-      "chapter_idx": 11,
-      "title_zh": "11",
+      "chapter_idx": 6,
+      "title_zh": "12",
       "title_en": "11",
       "pairs": [
         {
-          "zh": "# 11",
-          "en": "# 11"
-        },
-        {
-          "zh": "你就这样地来吧；不要在梳妆上挨延了。",
+          "zh": "若是你要忙着把水瓶灌满，来吧，到我的湖上来吧。",
           "en": "COME as you are; do not loiter over your toilet."
         },
         {
-          "zh": "即使你的辫发松散，即使你的发缝没有分直，",
+          "zh": "湖水将回绕在你的脚边，潺潺地说出它的秘密。",
           "en": "If your braided hair has loosened, if the parting of your hair be not straight, if the ribbons of your bodice be not fastened, do not mind."
         },
         {
-          "zh": "即使你衷衣的丝带没有系好，都不要管它。",
+          "zh": "沙滩上有了欲来的雨云的阴影，",
           "en": "Come as you are; do not loiter over your toilet."
         },
         {
-          "zh": "来吧，用快步踏过草坪。",
+          "zh": "云雾低垂在丛树的绿线上，像你眉上的浓发。",
           "en": "Come, with quick steps over the grass."
         },
         {
-          "zh": "即使露水沾掉了你脚上的红粉，",
+          "zh": "我深深地熟悉你脚步的韵律，它在我心中敲击。",
           "en": "If the raddle come from your feet because of the dew, if the rings of bells upon your feet slacken, if pearls drop out of your chain, do not mind."
         },
         {
-          "zh": "即使你踝上的铃串褪松，",
+          "zh": "来吧，到我的湖上来吧，如果你必须把水瓶灌满。",
           "en": "Do you see the clouds wrapping the sky?"
         },
         {
-          "zh": "即使你链上的珠儿脱落，都不要管它。",
+          "zh": "如果你想懒散闲坐，让你的水瓶飘浮在水面，",
           "en": "Flocks of cranes fly up from the further river-bank and fitful gusts of wind rush over the heath."
         },
         {
-          "zh": "来吧，用快步踏过草坪吧。",
+          "zh": "来吧，到我的湖上来吧。",
           "en": "The anxious cattle run to their stalls in the village."
         },
         {
-          "zh": "你没看见云雾遮住天空吗？",
+          "zh": "草坡碧绿，野花多得数不清。",
           "en": "In vain you light your toilet lamp—it flickers and goes out in the wind."
         },
         {
-          "zh": "鹤群从远远的河岸飞起，",
+          "zh": "你的思想将从你乌黑的眼眸中飞出，",
           "en": "Who can know that your eyelids have not been touched with lamp-black? For your eyes are darker than rain-clouds."
         },
         {
-          "zh": "狂风吹过常青的灌木。",
+          "zh": "像鸟儿飞出窝巢。",
           "en": "In vain you light your toilet lamp—it goes out."
         },
         {
-          "zh": "惊牛奔向村里的栅棚。",
+          "zh": "你的披纱将褪落到脚上。",
           "en": "If the wreath is not woven, who cares; if the wrist-chain has not been linked, let it be."
         },
         {
-          "zh": "你徒然点上晚妆的灯火——",
+          "zh": "来吧，如果你要闲坐，到我的湖上来吧。",
           "en": "The sky is overcast with clouds—it is late."
         },
         {
-          "zh": "它颤摇着在风中熄灭了。",
-          "en": ""
-        },
-        {
-          "zh": "谁能看出你眼睫上没有涂上乌烟？",
-          "en": ""
-        },
-        {
-          "zh": "因为你的眼睛比雨云还黑。",
-          "en": ""
-        },
-        {
-          "zh": "它熄灭了。",
-          "en": ""
-        },
-        {
-          "zh": "你就这样地来吧，不要在梳妆上挨延了。",
-          "en": ""
-        },
-        {
-          "zh": "即使花环没有穿好，谁管它呢；",
-          "en": ""
-        },
-        {
-          "zh": "即使手镯没有扣上，让它去吧。",
-          "en": ""
-        },
-        {
-          "zh": "天空被阴云塞满了——",
-          "en": ""
-        },
-        {
-          "zh": "时间已晚。",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "# 11",
-        "你就这样地来吧；不要在梳妆上挨延了。",
-        "即使你的辫发松散，即使你的发缝没有分直，",
-        "即使你衷衣的丝带没有系好，都不要管它。",
-        "来吧，用快步踏过草坪。",
-        "即使露水沾掉了你脚上的红粉，",
-        "即使你踝上的铃串褪松，",
-        "即使你链上的珠儿脱落，都不要管它。",
-        "来吧，用快步踏过草坪吧。",
-        "你没看见云雾遮住天空吗？",
-        "鹤群从远远的河岸飞起，",
-        "狂风吹过常青的灌木。",
-        "惊牛奔向村里的栅棚。",
-        "你徒然点上晚妆的灯火——",
-        "它颤摇着在风中熄灭了。",
-        "谁能看出你眼睫上没有涂上乌烟？",
-        "因为你的眼睛比雨云还黑。",
-        "它熄灭了。",
-        "你就这样地来吧，不要在梳妆上挨延了。",
-        "即使花环没有穿好，谁管它呢；",
-        "即使手镯没有扣上，让它去吧。",
-        "天空被阴云塞满了——",
-        "时间已晚。"
-      ],
-      "en_paragraphs": [
-        "# 11",
-        "COME as you are; do not loiter over your toilet.",
-        "If your braided hair has loosened, if the parting of your hair be not straight, if the ribbons of your bodice be not fastened, do not mind.",
-        "Come as you are; do not loiter over your toilet.",
-        "Come, with quick steps over the grass.",
-        "If the raddle come from your feet because of the dew, if the rings of bells upon your feet slacken, if pearls drop out of your chain, do not mind.",
-        "Do you see the clouds wrapping the sky?",
-        "Flocks of cranes fly up from the further river-bank and fitful gusts of wind rush over the heath.",
-        "The anxious cattle run to their stalls in the village.",
-        "In vain you light your toilet lamp—it flickers and goes out in the wind.",
-        "Who can know that your eyelids have not been touched with lamp-black? For your eyes are darker than rain-clouds.",
-        "In vain you light your toilet lamp—it goes out.",
-        "If the wreath is not woven, who cares; if the wrist-chain has not been linked, let it be.",
-        "The sky is overcast with clouds—it is late."
-      ]
-    },
-    {
-      "chapter_idx": 12,
-      "title_zh": "12",
-      "title_en": "12",
-      "pairs": [
-        {
-          "zh": "# 12",
-          "en": "# 12"
-        },
-        {
-          "zh": "若是你要忙着把水瓶灌满，来吧，到我的湖上来吧。",
-          "en": "IF you would be busy and fill your pitcher, come, O come to my lake."
-        },
-        {
-          "zh": "湖水将回绕在你的脚边，潺潺地说出它的秘密。",
-          "en": "The water will cling round your feet and babble its secret."
-        },
-        {
-          "zh": "沙滩上有了欲来的雨云的阴影，",
-          "en": "The shadow of the coming rain is on the sands, and the clouds hang low upon the blue lines of the trees like the heavy hair above your eyebrows."
-        },
-        {
-          "zh": "云雾低垂在丛树的绿线上，像你眉上的浓发。",
-          "en": "I know well the rhythm of your steps, they are beating in my heart."
-        },
-        {
-          "zh": "我深深地熟悉你脚步的韵律，它在我心中敲击。",
-          "en": "Come, O come to my lake, if you must fill your pitcher."
-        },
-        {
-          "zh": "来吧，到我的湖上来吧，如果你必须把水瓶灌满。",
-          "en": "If you would be idle and sit listless and let your pitcher float on the water, come, O come to my lake."
-        },
-        {
-          "zh": "如果你想懒散闲坐，让你的水瓶飘浮在水面，",
-          "en": "The grassy slope is green, and the wild flowers beyond number."
-        },
-        {
-          "zh": "来吧，到我的湖上来吧。",
-          "en": "Your thoughts will stray out of your dark eyes like birds from their nests."
-        },
-        {
-          "zh": "草坡碧绿，野花多得数不清。",
-          "en": "Your veil will drop to your feet."
-        },
-        {
-          "zh": "你的思想将从你乌黑的眼眸中飞出，",
-          "en": "Come, O come to my lake if you must sit idle."
-        },
-        {
-          "zh": "像鸟儿飞出窝巢。",
-          "en": "If you would leave off your play and dive in the water, come, O come to my lake."
-        },
-        {
-          "zh": "你的披纱将褪落到脚上。",
-          "en": "The waves will stand a-tiptoe to kiss your neck and whisper in your ears."
-        },
-        {
-          "zh": "来吧，如果你要闲坐，到我的湖上来吧。",
-          "en": "Come, O come to my lake, if you would dive in the water."
-        },
-        {
           "zh": "如果你想撇下嬉游跳进水里，来吧，到我的湖上来吧。",
-          "en": "If you must be mad and leap to your death, come, O come to my lake."
+          "en": ""
         },
         {
           "zh": "把你的蔚蓝的丝巾留在岸上；",
-          "en": "It is cool and fathomlessly deep."
+          "en": ""
         },
         {
           "zh": "蔚蓝的水将没过你，盖住你。",
-          "en": "It is dark like a sleep that is dreamless."
+          "en": ""
         },
         {
           "zh": "水波将蹑足来吻你的颈项，在你耳边低语。",
-          "en": "There in its depths nights and days are one, and songs are silence."
+          "en": ""
         },
         {
           "zh": "来吧，如果你想跳进水里，到我的湖上来吧。",
-          "en": "Come, O come to my lake, if you would plunge to your death."
+          "en": ""
         },
         {
           "zh": "如果你想发狂而投入死亡，来吧，到我的湖上来吧。",
@@ -1687,7 +927,6 @@
         }
       ],
       "zh_paragraphs": [
-        "# 12",
         "若是你要忙着把水瓶灌满，来吧，到我的湖上来吧。",
         "湖水将回绕在你的脚边，潺潺地说出它的秘密。",
         "沙滩上有了欲来的雨云的阴影，",
@@ -1713,7 +952,150 @@
         "来吧，如果你想投入死亡，到我的湖上来吧。"
       ],
       "en_paragraphs": [
-        "# 12",
+        "COME as you are; do not loiter over your toilet.",
+        "If your braided hair has loosened, if the parting of your hair be not straight, if the ribbons of your bodice be not fastened, do not mind.",
+        "Come as you are; do not loiter over your toilet.",
+        "Come, with quick steps over the grass.",
+        "If the raddle come from your feet because of the dew, if the rings of bells upon your feet slacken, if pearls drop out of your chain, do not mind.",
+        "Do you see the clouds wrapping the sky?",
+        "Flocks of cranes fly up from the further river-bank and fitful gusts of wind rush over the heath.",
+        "The anxious cattle run to their stalls in the village.",
+        "In vain you light your toilet lamp—it flickers and goes out in the wind.",
+        "Who can know that your eyelids have not been touched with lamp-black? For your eyes are darker than rain-clouds.",
+        "In vain you light your toilet lamp—it goes out.",
+        "If the wreath is not woven, who cares; if the wrist-chain has not been linked, let it be.",
+        "The sky is overcast with clouds—it is late."
+      ]
+    },
+    {
+      "chapter_idx": 7,
+      "title_zh": "42",
+      "title_en": "12",
+      "pairs": [
+        {
+          "zh": "啊，疯狂的、头号的醉汉！",
+          "en": "IF you would be busy and fill your pitcher, come, O come to my lake."
+        },
+        {
+          "zh": "如果你踢开门户在大众面前装疯；",
+          "en": "The water will cling round your feet and babble its secret."
+        },
+        {
+          "zh": "如果你在一夜倒空囊橐，对慎重轻蔑地弹着指头；",
+          "en": "The shadow of the coming rain is on the sands, and the clouds hang low upon the blue lines of the trees like the heavy hair above your eyebrows."
+        },
+        {
+          "zh": "如果你走着奇怪的道路，和无益的东西游戏，",
+          "en": "I know well the rhythm of your steps, they are beating in my heart."
+        },
+        {
+          "zh": "不理会韵律和理性；",
+          "en": "Come, O come to my lake, if you must fill your pitcher."
+        },
+        {
+          "zh": "如果你在风暴前扯起船帆，你把船舵折成两半，",
+          "en": "If you would be idle and sit listless and let your pitcher float on the water, come, O come to my lake."
+        },
+        {
+          "zh": "那么我就要跟随你，伙伴，喝得烂醉走向堕落灭亡。",
+          "en": "The grassy slope is green, and the wild flowers beyond number."
+        },
+        {
+          "zh": "我在稳重聪明的街坊中间虚度了日日夜夜。",
+          "en": "Your thoughts will stray out of your dark eyes like birds from their nests."
+        },
+        {
+          "zh": "过多的知识使我白了头发，过多的观察使我眼力模糊。",
+          "en": "Your veil will drop to your feet."
+        },
+        {
+          "zh": "多年来我积攒了许多零碎的东西；",
+          "en": "Come, O come to my lake if you must sit idle."
+        },
+        {
+          "zh": "把这些东西摔碎，在上面跳舞，把它们散掷到风中去吧。",
+          "en": "If you would leave off your play and dive in the water, come, O come to my lake."
+        },
+        {
+          "zh": "因为我知道喝得烂醉而堕落灭亡，是最高的智慧。",
+          "en": "Let your blue mantle lie on the shore; the blue water will cover you and hide you."
+        },
+        {
+          "zh": "让一切歪曲的顾虑消亡吧，让我无望地迷失了路途。",
+          "en": "The waves will stand a-tiptoe to kiss your neck and whisper in your ears."
+        },
+        {
+          "zh": "让一阵旋风吹来，把我连船锚一齐卷走。",
+          "en": "Come, O come to my lake, if you would dive in the water."
+        },
+        {
+          "zh": "世界上住着高尚的人，劳动的人，有用又聪明。",
+          "en": "If you must be mad and leap to your death, come, O come to my lake."
+        },
+        {
+          "zh": "有的人很从容地走在前头，有的人庄重地走在后面。",
+          "en": "It is cool and fathomlessly deep."
+        },
+        {
+          "zh": "让他们快乐繁荣吧，让我傻呆地无用吧。",
+          "en": "It is dark like a sleep that is dreamless."
+        },
+        {
+          "zh": "因为我知道喝得烂醉而堕落灭亡，是一切工作的结局。",
+          "en": "There in its depths nights and days are one, and songs are silence."
+        },
+        {
+          "zh": "我此刻誓将一切的要求，让给正人君子。",
+          "en": "Come, O come to my lake, if you would plunge to your death."
+        },
+        {
+          "zh": "我抛弃我学识的自豪和是非的判断。",
+          "en": ""
+        },
+        {
+          "zh": "我打碎记忆的瓶壶，挥洒最后的眼泪。",
+          "en": ""
+        },
+        {
+          "zh": "以红果酒的泡沫来洗澡，使我欢笑发出光辉。",
+          "en": ""
+        },
+        {
+          "zh": "我暂且撕裂温恭和认真的标志。",
+          "en": ""
+        },
+        {
+          "zh": "我将发誓做一个无用的人，喝得烂醉而堕落灭亡下去。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "啊，疯狂的、头号的醉汉！",
+        "如果你踢开门户在大众面前装疯；",
+        "如果你在一夜倒空囊橐，对慎重轻蔑地弹着指头；",
+        "如果你走着奇怪的道路，和无益的东西游戏，",
+        "不理会韵律和理性；",
+        "如果你在风暴前扯起船帆，你把船舵折成两半，",
+        "那么我就要跟随你，伙伴，喝得烂醉走向堕落灭亡。",
+        "我在稳重聪明的街坊中间虚度了日日夜夜。",
+        "过多的知识使我白了头发，过多的观察使我眼力模糊。",
+        "多年来我积攒了许多零碎的东西；",
+        "把这些东西摔碎，在上面跳舞，把它们散掷到风中去吧。",
+        "因为我知道喝得烂醉而堕落灭亡，是最高的智慧。",
+        "让一切歪曲的顾虑消亡吧，让我无望地迷失了路途。",
+        "让一阵旋风吹来，把我连船锚一齐卷走。",
+        "世界上住着高尚的人，劳动的人，有用又聪明。",
+        "有的人很从容地走在前头，有的人庄重地走在后面。",
+        "让他们快乐繁荣吧，让我傻呆地无用吧。",
+        "因为我知道喝得烂醉而堕落灭亡，是一切工作的结局。",
+        "我此刻誓将一切的要求，让给正人君子。",
+        "我抛弃我学识的自豪和是非的判断。",
+        "我打碎记忆的瓶壶，挥洒最后的眼泪。",
+        "以红果酒的泡沫来洗澡，使我欢笑发出光辉。",
+        "我暂且撕裂温恭和认真的标志。",
+        "我将发誓做一个无用的人，喝得烂醉而堕落灭亡下去。"
+      ],
+      "en_paragraphs": [
         "IF you would be busy and fill your pitcher, come, O come to my lake.",
         "The water will cling round your feet and babble its secret.",
         "The shadow of the coming rain is on the sands, and the clouds hang low upon the blue lines of the trees like the heavy hair above your eyebrows.",
@@ -1725,6 +1107,7 @@
         "Your veil will drop to your feet.",
         "Come, O come to my lake if you must sit idle.",
         "If you would leave off your play and dive in the water, come, O come to my lake.",
+        "Let your blue mantle lie on the shore; the blue water will cover you and hide you.",
         "The waves will stand a-tiptoe to kiss your neck and whisper in your ears.",
         "Come, O come to my lake, if you would dive in the water.",
         "If you must be mad and leap to your death, come, O come to my lake.",
@@ -1732,6 +1115,812 @@
         "It is dark like a sleep that is dreamless.",
         "There in its depths nights and days are one, and songs are silence.",
         "Come, O come to my lake, if you would plunge to your death."
+      ]
+    },
+    {
+      "chapter_idx": 8,
+      "title_zh": "63",
+      "title_en": "14",
+      "pairs": [
+        {
+          "zh": "行路人，你必须走吗？",
+          "en": "I WAS walking by the road, I do not know why, when the noonday was past and bamboo branches rustled in the wind."
+        },
+        {
+          "zh": "夜是静寂的，黑暗在树林上昏睡。",
+          "en": "The prone shadows with their out-stretched arms clung to the feet of the hurrying light."
+        },
+        {
+          "zh": "我们的凉台上灯火辉煌，繁花鲜美，",
+          "en": "The koels were weary of their songs."
+        },
+        {
+          "zh": "青春的眼睛还清醒着。",
+          "en": "I was walking by the road, I do not know why."
+        },
+        {
+          "zh": "你离开的时间到了吗？",
+          "en": "The hut by the side of the water is shaded by an overhanging tree."
+        },
+        {
+          "zh": "我们不曾用恳求的手臂来抱住你的双足。",
+          "en": "Some one was busy with her work, and her bangles made music in the corner."
+        },
+        {
+          "zh": "你的门开着。你的立在门外的马，也已上了鞍鞯。",
+          "en": "I stood before this hut, I know not why."
+        },
+        {
+          "zh": "如果我们想拦住你的去路，也只是用我们的歌曲。",
+          "en": "The narrow winding road crosses many a mustard field, and many a mango forest."
+        },
+        {
+          "zh": "如果我们曾想挽留你，也只是用我们的眼睛。",
+          "en": "It passes by the temple of the village and the market at the river landing-place."
+        },
+        {
+          "zh": "行路人，我们没有希望留住你，我们只有眼泪。",
+          "en": "I stopped by this hut, I do not know why."
+        },
+        {
+          "zh": "在你眼里发光的是什么样的不灭之火？",
+          "en": "Years ago it was a day of breezy March when the murmur of the spring was languorous, and mango blossoms were dropping on the dust."
+        },
+        {
+          "zh": "在你血管中奔流的是什么样的不宁的热力？",
+          "en": "The rippling water leapt and licked the brass vessel that stood on the landing-step."
+        },
+        {
+          "zh": "从黑暗中有什么召唤在引动你？",
+          "en": "I think of that day of breezy March, I do not know why."
+        },
+        {
+          "zh": "你从天上的星星中，念到什么可怕的咒语，",
+          "en": "Shadows are deepening and cattle returning to their folds."
+        },
+        {
+          "zh": "就是黑夜沉默而异样地走进你心中时",
+          "en": "The light is grey upon the lonely meadows, and the villagers are waiting for the ferry at the bank."
+        },
+        {
+          "zh": "带来的那个密封的秘密的消息？",
+          "en": "I slowly return upon my steps, I do not know why."
+        },
+        {
+          "zh": "如果你不喜欢那热闹的集会，如果你需要安静，",
+          "en": ""
+        },
+        {
+          "zh": "困乏的心啊，我们就吹灭灯火，停止琴声。",
+          "en": ""
+        },
+        {
+          "zh": "我们将在风叶声中静坐在黑暗里，",
+          "en": ""
+        },
+        {
+          "zh": "倦乏的月亮将在你窗上洒上苍白的光辉。",
+          "en": ""
+        },
+        {
+          "zh": "啊，行路人，是什么不眠的精灵从中夜的心中和你接触了呢？",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "行路人，你必须走吗？",
+        "夜是静寂的，黑暗在树林上昏睡。",
+        "我们的凉台上灯火辉煌，繁花鲜美，",
+        "青春的眼睛还清醒着。",
+        "你离开的时间到了吗？",
+        "我们不曾用恳求的手臂来抱住你的双足。",
+        "你的门开着。你的立在门外的马，也已上了鞍鞯。",
+        "如果我们想拦住你的去路，也只是用我们的歌曲。",
+        "如果我们曾想挽留你，也只是用我们的眼睛。",
+        "行路人，我们没有希望留住你，我们只有眼泪。",
+        "在你眼里发光的是什么样的不灭之火？",
+        "在你血管中奔流的是什么样的不宁的热力？",
+        "从黑暗中有什么召唤在引动你？",
+        "你从天上的星星中，念到什么可怕的咒语，",
+        "就是黑夜沉默而异样地走进你心中时",
+        "带来的那个密封的秘密的消息？",
+        "如果你不喜欢那热闹的集会，如果你需要安静，",
+        "困乏的心啊，我们就吹灭灯火，停止琴声。",
+        "我们将在风叶声中静坐在黑暗里，",
+        "倦乏的月亮将在你窗上洒上苍白的光辉。",
+        "啊，行路人，是什么不眠的精灵从中夜的心中和你接触了呢？"
+      ],
+      "en_paragraphs": [
+        "I WAS walking by the road, I do not know why, when the noonday was past and bamboo branches rustled in the wind.",
+        "The prone shadows with their out-stretched arms clung to the feet of the hurrying light.",
+        "The koels were weary of their songs.",
+        "I was walking by the road, I do not know why.",
+        "The hut by the side of the water is shaded by an overhanging tree.",
+        "Some one was busy with her work, and her bangles made music in the corner.",
+        "I stood before this hut, I know not why.",
+        "The narrow winding road crosses many a mustard field, and many a mango forest.",
+        "It passes by the temple of the village and the market at the river landing-place.",
+        "I stopped by this hut, I do not know why.",
+        "Years ago it was a day of breezy March when the murmur of the spring was languorous, and mango blossoms were dropping on the dust.",
+        "The rippling water leapt and licked the brass vessel that stood on the landing-step.",
+        "I think of that day of breezy March, I do not know why.",
+        "Shadows are deepening and cattle returning to their folds.",
+        "The light is grey upon the lonely meadows, and the villagers are waiting for the ferry at the bank.",
+        "I slowly return upon my steps, I do not know why."
+      ]
+    },
+    {
+      "chapter_idx": 9,
+      "title_zh": "66",
+      "title_en": "17",
+      "pairs": [
+        {
+          "zh": "一个流浪的疯子在寻找点金石。",
+          "en": "THE yellow bird sings in their tree and makes my heart dance with gladness."
+        },
+        {
+          "zh": "他褐黄的头发乱蓬蓬地蒙着尘土，身体瘦得像个影子。",
+          "en": "We both live in the same village, and that is our one piece of joy."
+        },
+        {
+          "zh": "他双唇紧闭，就像他的紧闭的心门。",
+          "en": "Her pair of pet lambs come to graze in the shade of our garden trees."
+        },
+        {
+          "zh": "他的烧红的眼睛就像萤火虫的灯亮在寻找他的爱侣。",
+          "en": "If they stray into our barley field, I take them up in my arms."
+        },
+        {
+          "zh": "无边的海在他面前怒吼。",
+          "en": "The name of our village is Khanjanā, and Anjanā they call our river."
+        },
+        {
+          "zh": "喧哗的波浪，在不停地谈论那隐藏的珠宝，",
+          "en": "My name is known to all the village, and her name is Ranjanā."
+        },
+        {
+          "zh": "嘲笑那不懂得它们的意思的愚人。",
+          "en": "Only one field lies between us."
+        },
+        {
+          "zh": "也许现在他不再有希望了，",
+          "en": "Bees that have hived in our grove go to seek honey in theirs."
+        },
+        {
+          "zh": "但是他不肯休息，",
+          "en": "Flowers launched from their landing-stairs come floating by the stream where we bathe."
+        },
+        {
+          "zh": "因为寻求变成他的生命——",
+          "en": "Baskets of dried kusm flowers come from their fields to our market."
+        },
+        {
+          "zh": "就像海洋永远向天伸臂要求不可得到的东西——",
+          "en": "The lane that winds to their house is fragrant in the spring with mango flowers."
+        },
+        {
+          "zh": "就像星辰绕着圈走，",
+          "en": "When their linseed is ripe for harvest the hemp is in bloom in our field."
+        },
+        {
+          "zh": "却要寻找一个永不能到达的目标——",
+          "en": "The stars that smile on their cottage send us the same twinkling look."
+        },
+        {
+          "zh": "在那寂寞的海边，那头发垢乱的疯子，",
+          "en": "The rain that floods their tank makes glad our kadam forest."
+        },
+        {
+          "zh": "也仍旧徘徊着寻找点金石。",
+          "en": ""
+        },
+        {
+          "zh": "有一天，一个村童走上来问：",
+          "en": ""
+        },
+        {
+          "zh": "“告诉我，你腰上的那条金链是从",
+          "en": ""
+        },
+        {
+          "zh": "哪里来的呢？”",
+          "en": ""
+        },
+        {
+          "zh": "疯子吓了一跳——",
+          "en": ""
+        },
+        {
+          "zh": "那条本来是铁的链子真的变成金的了；",
+          "en": ""
+        },
+        {
+          "zh": "这不是一场梦，",
+          "en": ""
+        },
+        {
+          "zh": "但是他不知道是什么时候变成的。",
+          "en": ""
+        },
+        {
+          "zh": "他狂乱地敲着自己的前额——",
+          "en": ""
+        },
+        {
+          "zh": "什么时候，啊，什么时候在他的不知不觉之中得到成功了呢？",
+          "en": ""
+        },
+        {
+          "zh": "拾起小石去碰碰那条链子，",
+          "en": ""
+        },
+        {
+          "zh": "然后不看看变化与否，又把它扔掉，这已成了习惯；",
+          "en": ""
+        },
+        {
+          "zh": "就是这样，这疯子找到了又失掉了那块点金石。",
+          "en": ""
+        },
+        {
+          "zh": "太阳西沉，天空灿金。",
+          "en": ""
+        },
+        {
+          "zh": "疯子沿着自己的脚印走回，去寻找他失去的珍宝。",
+          "en": ""
+        },
+        {
+          "zh": "他气力尽消，身体弯曲，",
+          "en": ""
+        },
+        {
+          "zh": "他的心像连根拔起的树一样，",
+          "en": ""
+        },
+        {
+          "zh": "萎垂在尘土里了。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "一个流浪的疯子在寻找点金石。",
+        "他褐黄的头发乱蓬蓬地蒙着尘土，身体瘦得像个影子。",
+        "他双唇紧闭，就像他的紧闭的心门。",
+        "他的烧红的眼睛就像萤火虫的灯亮在寻找他的爱侣。",
+        "无边的海在他面前怒吼。",
+        "喧哗的波浪，在不停地谈论那隐藏的珠宝，",
+        "嘲笑那不懂得它们的意思的愚人。",
+        "也许现在他不再有希望了，",
+        "但是他不肯休息，",
+        "因为寻求变成他的生命——",
+        "就像海洋永远向天伸臂要求不可得到的东西——",
+        "就像星辰绕着圈走，",
+        "却要寻找一个永不能到达的目标——",
+        "在那寂寞的海边，那头发垢乱的疯子，",
+        "也仍旧徘徊着寻找点金石。",
+        "有一天，一个村童走上来问：",
+        "“告诉我，你腰上的那条金链是从",
+        "哪里来的呢？”",
+        "疯子吓了一跳——",
+        "那条本来是铁的链子真的变成金的了；",
+        "这不是一场梦，",
+        "但是他不知道是什么时候变成的。",
+        "他狂乱地敲着自己的前额——",
+        "什么时候，啊，什么时候在他的不知不觉之中得到成功了呢？",
+        "拾起小石去碰碰那条链子，",
+        "然后不看看变化与否，又把它扔掉，这已成了习惯；",
+        "就是这样，这疯子找到了又失掉了那块点金石。",
+        "太阳西沉，天空灿金。",
+        "疯子沿着自己的脚印走回，去寻找他失去的珍宝。",
+        "他气力尽消，身体弯曲，",
+        "他的心像连根拔起的树一样，",
+        "萎垂在尘土里了。"
+      ],
+      "en_paragraphs": [
+        "THE yellow bird sings in their tree and makes my heart dance with gladness.",
+        "We both live in the same village, and that is our one piece of joy.",
+        "Her pair of pet lambs come to graze in the shade of our garden trees.",
+        "If they stray into our barley field, I take them up in my arms.",
+        "The name of our village is Khanjanā, and Anjanā they call our river.",
+        "My name is known to all the village, and her name is Ranjanā.",
+        "Only one field lies between us.",
+        "Bees that have hived in our grove go to seek honey in theirs.",
+        "Flowers launched from their landing-stairs come floating by the stream where we bathe.",
+        "Baskets of dried kusm flowers come from their fields to our market.",
+        "The lane that winds to their house is fragrant in the spring with mango flowers.",
+        "When their linseed is ripe for harvest the hemp is in bloom in our field.",
+        "The stars that smile on their cottage send us the same twinkling look.",
+        "The rain that floods their tank makes glad our kadam forest."
+      ]
+    },
+    {
+      "chapter_idx": 10,
+      "title_zh": "68",
+      "title_en": "42",
+      "pairs": [
+        {
+          "zh": "没有人永远活着，兄弟，没有东西可以经久。",
+          "en": "O MAD, superbly drunk;"
+        },
+        {
+          "zh": "把这紧记在心及时行乐吧。",
+          "en": "If you kick open your doors and play the fool in public;"
+        },
+        {
+          "zh": "我们的生命不是那个旧的负担，",
+          "en": "If you empty your bag in a night, and snap your fingers at prudence;"
+        },
+        {
+          "zh": "我们的道路不是那条长的旅程。",
+          "en": "If you walk in curious paths and play with useless things;"
+        },
+        {
+          "zh": "一个单独的诗人，不必去唱一支旧歌。",
+          "en": "Reck not rhyme or reason;"
+        },
+        {
+          "zh": "花儿萎谢；但是戴花的人不必永远悲伤。",
+          "en": "If unfurling your sails before the storm you snap the rudder in two,"
+        },
+        {
+          "zh": "弟兄，把这个紧记在心及时行乐吧。",
+          "en": "Then I will follow you, comrade, and be drunken and go to the dogs."
+        },
+        {
+          "zh": "必须有一段完全的停歇，",
+          "en": "I have wasted my days and nights in the company of steady wise neighbours."
+        },
+        {
+          "zh": "好把“圆满”编进音乐。",
+          "en": "Much knowing has turned my hair grey, and much watching has made my sight dim."
+        },
+        {
+          "zh": "生命向它的黄昏下落，为了沉浸于金影之中。",
+          "en": "For years I have gathered and heaped up scraps and fragments of things:"
+        },
+        {
+          "zh": "必须从游戏中把“爱”召回，去饮忧伤之酒，再去生于泪天。",
+          "en": "Crush them and dance upon them, and scatter them all to the winds."
+        },
+        {
+          "zh": "弟兄，把这紧记在心及时行乐吧。",
+          "en": "For I know 'tis the height of wisdom to be drunken and go to the dogs."
+        },
+        {
+          "zh": "我们忙去采花，怕被过路的风偷走。",
+          "en": "Let all crooked scruples vanish, let me hopelessly lose my way."
+        },
+        {
+          "zh": "去夺取稍纵即逝的接吻，使我们血液奔流双目发光。",
+          "en": "Let a gust of wild giddiness come and sweep me away from my anchors."
+        },
+        {
+          "zh": "我们的生命是热切的，愿望是强烈的，",
+          "en": "The world is peopled with worthies, and workers, useful and clever."
+        },
+        {
+          "zh": "因为时间在敲着离别之钟。",
+          "en": "There are men who are easily first, and men who come decently after."
+        },
+        {
+          "zh": "我们没有时间去把握一件事物，",
+          "en": "Let them be happy and prosper, and let me be foolishly futile."
+        },
+        {
+          "zh": "揉碎它又把它丢在地上。",
+          "en": "For I know 'tis the end of all works to be drunken and go to the dogs."
+        },
+        {
+          "zh": "时间急速地走过，把梦幻藏在裙底。",
+          "en": "I swear to surrender this moment all claims to the ranks of the decent."
+        },
+        {
+          "zh": "我们的生命是短促的，只有几天恋爱的工夫。",
+          "en": "I let go my pride of learning and judgment of right and of wrong."
+        },
+        {
+          "zh": "若是为工作和劳役，生命就变得无尽的漫长。",
+          "en": "I'll shatter memory's vessel, scattering the last drop of tears."
+        },
+        {
+          "zh": "美对我们是甜柔的，",
+          "en": "With the foam of the berry-red wine I will bathe and brighten my laughter."
+        },
+        {
+          "zh": "因为她和我们生命的快速调子应节舞蹈。",
+          "en": "The badge of the civil and staid I'll tear into shreds for the nonce."
+        },
+        {
+          "zh": "知识对我们是宝贵的，",
+          "en": "I'll take the holy vow to be worthless, to be drunken and go to the dogs."
+        },
+        {
+          "zh": "因为我们永不会有时间去完成它。",
+          "en": ""
+        },
+        {
+          "zh": "一切都在永生的天上做完。",
+          "en": ""
+        },
+        {
+          "zh": "但是大地的幻象的花朵，",
+          "en": ""
+        },
+        {
+          "zh": "却被死亡保持得永远新鲜。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "没有人永远活着，兄弟，没有东西可以经久。",
+        "把这紧记在心及时行乐吧。",
+        "我们的生命不是那个旧的负担，",
+        "我们的道路不是那条长的旅程。",
+        "一个单独的诗人，不必去唱一支旧歌。",
+        "花儿萎谢；但是戴花的人不必永远悲伤。",
+        "弟兄，把这个紧记在心及时行乐吧。",
+        "必须有一段完全的停歇，",
+        "好把“圆满”编进音乐。",
+        "生命向它的黄昏下落，为了沉浸于金影之中。",
+        "必须从游戏中把“爱”召回，去饮忧伤之酒，再去生于泪天。",
+        "弟兄，把这紧记在心及时行乐吧。",
+        "我们忙去采花，怕被过路的风偷走。",
+        "去夺取稍纵即逝的接吻，使我们血液奔流双目发光。",
+        "我们的生命是热切的，愿望是强烈的，",
+        "因为时间在敲着离别之钟。",
+        "我们没有时间去把握一件事物，",
+        "揉碎它又把它丢在地上。",
+        "时间急速地走过，把梦幻藏在裙底。",
+        "我们的生命是短促的，只有几天恋爱的工夫。",
+        "若是为工作和劳役，生命就变得无尽的漫长。",
+        "美对我们是甜柔的，",
+        "因为她和我们生命的快速调子应节舞蹈。",
+        "知识对我们是宝贵的，",
+        "因为我们永不会有时间去完成它。",
+        "一切都在永生的天上做完。",
+        "但是大地的幻象的花朵，",
+        "却被死亡保持得永远新鲜。"
+      ],
+      "en_paragraphs": [
+        "O MAD, superbly drunk;",
+        "If you kick open your doors and play the fool in public;",
+        "If you empty your bag in a night, and snap your fingers at prudence;",
+        "If you walk in curious paths and play with useless things;",
+        "Reck not rhyme or reason;",
+        "If unfurling your sails before the storm you snap the rudder in two,",
+        "Then I will follow you, comrade, and be drunken and go to the dogs.",
+        "I have wasted my days and nights in the company of steady wise neighbours.",
+        "Much knowing has turned my hair grey, and much watching has made my sight dim.",
+        "For years I have gathered and heaped up scraps and fragments of things:",
+        "Crush them and dance upon them, and scatter them all to the winds.",
+        "For I know 'tis the height of wisdom to be drunken and go to the dogs.",
+        "Let all crooked scruples vanish, let me hopelessly lose my way.",
+        "Let a gust of wild giddiness come and sweep me away from my anchors.",
+        "The world is peopled with worthies, and workers, useful and clever.",
+        "There are men who are easily first, and men who come decently after.",
+        "Let them be happy and prosper, and let me be foolishly futile.",
+        "For I know 'tis the end of all works to be drunken and go to the dogs.",
+        "I swear to surrender this moment all claims to the ranks of the decent.",
+        "I let go my pride of learning and judgment of right and of wrong.",
+        "I'll shatter memory's vessel, scattering the last drop of tears.",
+        "With the foam of the berry-red wine I will bathe and brighten my laughter.",
+        "The badge of the civil and staid I'll tear into shreds for the nonce.",
+        "I'll take the holy vow to be worthless, to be drunken and go to the dogs."
+      ]
+    },
+    {
+      "chapter_idx": 11,
+      "title_zh": "71",
+      "title_en": "66",
+      "pairs": [
+        {
+          "zh": "白日未尽，河岸上的市集未散。",
+          "en": "A WANDERING madman was seeking the touchstone, with matted locks, tawny and dust-laden, and body worn to a shadow, his lips tight-pressed, like the shut-up doors of his heart, his burning eyes like the lamp of a glow-worm seeking its mate."
+        },
+        {
+          "zh": "我只恐我的时间浪掷了，我的最后一文钱也丢掉了。",
+          "en": "Before him the endless ocean roared."
+        },
+        {
+          "zh": "但是，没有，我的兄弟，我还有些剩余。",
+          "en": "The garrulous waves ceaselessly talked of hidden treasures, mocking the ignorance that knew not their meaning."
+        },
+        {
+          "zh": "命运并没有把我的一切都骗走。",
+          "en": "Maybe he now had no hope remaining, yet he would not rest, for the search had become his life, —"
+        },
+        {
+          "zh": "买卖做完了。",
+          "en": "Just as the ocean for ever lifts its arms to the sky for the unattainable—"
+        },
+        {
+          "zh": "两边的手续费都收过了，该是我回家的时候了。",
+          "en": "Just as the stars go in circles, yet seeking a goal that can never be reached—"
+        },
+        {
+          "zh": "但是，看门的，你要你的辛苦钱吗？",
+          "en": "Even so on the lonely shore, the madman with dusty tawny locks still roamed in search of the touchstone."
+        },
+        {
+          "zh": "别怕，我还有点剩余。",
+          "en": "One day a village boy came up and asked, “Tell me, where did you come at this golden chain about your waist?”"
+        },
+        {
+          "zh": "风声宣布着风暴的威胁。",
+          "en": "The madman started—the chain that once was iron was verily gold; it was not a dream, but he did not know when it had changed."
+        },
+        {
+          "zh": "西方低垂的云影预报着恶兆。",
+          "en": "He struck his forehead wildly—where, O where had he without knowing it, achieved success?"
+        },
+        {
+          "zh": "静默的河水在等候着狂风。",
+          "en": "It had grown into a habit, to pick up pebbles and touch the chain, and to throw them away without looking to see if a change had come; thus the madman found and lost the touchstone."
+        },
+        {
+          "zh": "我怕被黑夜赶上，急忙过河。",
+          "en": "The sun was sinking low in the west, the sky was of gold."
+        },
+        {
+          "zh": "啊，船夫，你要收费！",
+          "en": "The madman returned on his footsteps to seek anew the lost treasure, with his strength gone, his body bent, and his heart in the dust, like a tree uprooted."
+        },
+        {
+          "zh": "是的，兄弟，我还有些剩余。",
+          "en": ""
+        },
+        {
+          "zh": "路边树下坐着一个乞丐。",
+          "en": ""
+        },
+        {
+          "zh": "可怜啊，他含着羞怯的希望看着我的脸！",
+          "en": ""
+        },
+        {
+          "zh": "他以为我富足地携带着一天的利润。",
+          "en": ""
+        },
+        {
+          "zh": "是的，兄弟，我还有点剩余。",
+          "en": ""
+        },
+        {
+          "zh": "夜色愈深，路上静寂。萤火在草间闪烁。",
+          "en": ""
+        },
+        {
+          "zh": "谁以悄悄的蹑步在跟着我？",
+          "en": ""
+        },
+        {
+          "zh": "啊，我知道，你想掠夺我的一切获得。我必不使你失望！",
+          "en": ""
+        },
+        {
+          "zh": "因为我还有些剩余。",
+          "en": ""
+        },
+        {
+          "zh": "夜半到家。我两手空空。",
+          "en": ""
+        },
+        {
+          "zh": "你带着切望的眼睛，在门前等我，无眠而静默。",
+          "en": ""
+        },
+        {
+          "zh": "像一只羞怯的鸟，你满怀热爱地飞到我胸前。",
+          "en": ""
+        },
+        {
+          "zh": "哎，哎，我的神，我还有许多剩余。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "白日未尽，河岸上的市集未散。",
+        "我只恐我的时间浪掷了，我的最后一文钱也丢掉了。",
+        "但是，没有，我的兄弟，我还有些剩余。",
+        "命运并没有把我的一切都骗走。",
+        "买卖做完了。",
+        "两边的手续费都收过了，该是我回家的时候了。",
+        "但是，看门的，你要你的辛苦钱吗？",
+        "别怕，我还有点剩余。",
+        "风声宣布着风暴的威胁。",
+        "西方低垂的云影预报着恶兆。",
+        "静默的河水在等候着狂风。",
+        "我怕被黑夜赶上，急忙过河。",
+        "啊，船夫，你要收费！",
+        "是的，兄弟，我还有些剩余。",
+        "路边树下坐着一个乞丐。",
+        "可怜啊，他含着羞怯的希望看着我的脸！",
+        "他以为我富足地携带着一天的利润。",
+        "是的，兄弟，我还有点剩余。",
+        "夜色愈深，路上静寂。萤火在草间闪烁。",
+        "谁以悄悄的蹑步在跟着我？",
+        "啊，我知道，你想掠夺我的一切获得。我必不使你失望！",
+        "因为我还有些剩余。",
+        "夜半到家。我两手空空。",
+        "你带着切望的眼睛，在门前等我，无眠而静默。",
+        "像一只羞怯的鸟，你满怀热爱地飞到我胸前。",
+        "哎，哎，我的神，我还有许多剩余。"
+      ],
+      "en_paragraphs": [
+        "A WANDERING madman was seeking the touchstone, with matted locks, tawny and dust-laden, and body worn to a shadow, his lips tight-pressed, like the shut-up doors of his heart, his burning eyes like the lamp of a glow-worm seeking its mate.",
+        "Before him the endless ocean roared.",
+        "The garrulous waves ceaselessly talked of hidden treasures, mocking the ignorance that knew not their meaning.",
+        "Maybe he now had no hope remaining, yet he would not rest, for the search had become his life, —",
+        "Just as the ocean for ever lifts its arms to the sky for the unattainable—",
+        "Just as the stars go in circles, yet seeking a goal that can never be reached—",
+        "Even so on the lonely shore, the madman with dusty tawny locks still roamed in search of the touchstone.",
+        "One day a village boy came up and asked, “Tell me, where did you come at this golden chain about your waist?”",
+        "The madman started—the chain that once was iron was verily gold; it was not a dream, but he did not know when it had changed.",
+        "He struck his forehead wildly—where, O where had he without knowing it, achieved success?",
+        "It had grown into a habit, to pick up pebbles and touch the chain, and to throw them away without looking to see if a change had come; thus the madman found and lost the touchstone.",
+        "The sun was sinking low in the west, the sky was of gold.",
+        "The madman returned on his footsteps to seek anew the lost treasure, with his strength gone, his body bent, and his heart in the dust, like a tree uprooted."
+      ]
+    },
+    {
+      "chapter_idx": 12,
+      "title_zh": "72",
+      "title_en": "68",
+      "pairs": [
+        {
+          "zh": "用了几天的苦工，我盖起一座庙宇。",
+          "en": "NONE lives for ever, brother, and nothing lasts for long. Keep that in mind and rejoice."
+        },
+        {
+          "zh": "这庙里没有门窗，墙壁是用层石厚厚地垒起的。",
+          "en": "Our life is not the one old burden, our path is not the one long journey."
+        },
+        {
+          "zh": "我忘掉一切，我躲避大千世界，",
+          "en": "One sole poet has not to sing one aged song."
+        },
+        {
+          "zh": "我神注目夺地凝视着我安放在龛里的偶像。",
+          "en": "The flower fades and dies; but he who wears the flower has not to mourn for it for ever."
+        },
+        {
+          "zh": "里面永远是黑夜，",
+          "en": "Brother, keep that in mind and rejoice."
+        },
+        {
+          "zh": "以香油的灯盏来照明。",
+          "en": "There must come a full pause to weave perfection into music."
+        },
+        {
+          "zh": "不断的香烟，把我的心缭绕在沉重的螺旋里。",
+          "en": "Life droops toward its sunset to be drowned in the golden shadows."
+        },
+        {
+          "zh": "我彻夜不眠，",
+          "en": "Love must be called from its play to drink sorrow and be borne to the heaven of tears."
+        },
+        {
+          "zh": "用扭曲混乱的线条在墙上刻画出一些奇异的图形——",
+          "en": "We hasten to gather our flowers lest they are plundered by the passing winds."
+        },
+        {
+          "zh": "生翼的马，人面的花，四肢像蛇的女人。",
+          "en": "It quickens our blood and brightens our eyes to snatch kisses that would vanish if we delayed."
+        },
+        {
+          "zh": "我不在任何地方留下一线之路，",
+          "en": "Our life is eager, our desires are keen, for time tolls the bell of parting."
+        },
+        {
+          "zh": "使鸟的歌声，叶的细语，或村镇的喧嚣得以进入。",
+          "en": "There is not time for us to clasp a thing and crush it and fling it away to the dust."
+        },
+        {
+          "zh": "在沉黑的仰顶上，",
+          "en": "The hours trip rapidly away, hiding their dreams in their skirts."
+        },
+        {
+          "zh": "唯一的声音是我礼赞的回响。",
+          "en": "Our life is short; it yields but a few days for love."
+        },
+        {
+          "zh": "我的心思变得强烈而镇定，",
+          "en": "Were it for work and drudgery it would be endlessly long."
+        },
+        {
+          "zh": "像一个尖尖的火焰。",
+          "en": "Beauty is sweet to us, because she dances to the same fleeting tune with our lives."
+        },
+        {
+          "zh": "我的感官在狂欢中昏晕。",
+          "en": "Knowledge is precious to us, because we shall never have time to complete it."
+        },
+        {
+          "zh": "我不知时间如何度过，",
+          "en": "All is done and finished in the eternal Heaven."
+        },
+        {
+          "zh": "直到巨雷震劈了这座庙宇，一阵剧痛刺穿我的心。",
+          "en": "But earth's flowers of illusion are kept eternally fresh by death."
+        },
+        {
+          "zh": "灯火显得苍白而羞愧；",
+          "en": ""
+        },
+        {
+          "zh": "墙上的刻画像是被锁住的梦，",
+          "en": ""
+        },
+        {
+          "zh": "无意义地瞪视着，",
+          "en": ""
+        },
+        {
+          "zh": "仿佛要躲藏起来。",
+          "en": ""
+        },
+        {
+          "zh": "我看着龛上的偶像，我看见它微笑了，",
+          "en": ""
+        },
+        {
+          "zh": "和神的活生生的接触，它活了起来。",
+          "en": ""
+        },
+        {
+          "zh": "被我囚禁的黑夜，展起翅来飞逝了。",
+          "en": ""
+        }
+      ],
+      "zh_paragraphs": [
+        "用了几天的苦工，我盖起一座庙宇。",
+        "这庙里没有门窗，墙壁是用层石厚厚地垒起的。",
+        "我忘掉一切，我躲避大千世界，",
+        "我神注目夺地凝视着我安放在龛里的偶像。",
+        "里面永远是黑夜，",
+        "以香油的灯盏来照明。",
+        "不断的香烟，把我的心缭绕在沉重的螺旋里。",
+        "我彻夜不眠，",
+        "用扭曲混乱的线条在墙上刻画出一些奇异的图形——",
+        "生翼的马，人面的花，四肢像蛇的女人。",
+        "我不在任何地方留下一线之路，",
+        "使鸟的歌声，叶的细语，或村镇的喧嚣得以进入。",
+        "在沉黑的仰顶上，",
+        "唯一的声音是我礼赞的回响。",
+        "我的心思变得强烈而镇定，",
+        "像一个尖尖的火焰。",
+        "我的感官在狂欢中昏晕。",
+        "我不知时间如何度过，",
+        "直到巨雷震劈了这座庙宇，一阵剧痛刺穿我的心。",
+        "灯火显得苍白而羞愧；",
+        "墙上的刻画像是被锁住的梦，",
+        "无意义地瞪视着，",
+        "仿佛要躲藏起来。",
+        "我看着龛上的偶像，我看见它微笑了，",
+        "和神的活生生的接触，它活了起来。",
+        "被我囚禁的黑夜，展起翅来飞逝了。"
+      ],
+      "en_paragraphs": [
+        "NONE lives for ever, brother, and nothing lasts for long. Keep that in mind and rejoice.",
+        "Our life is not the one old burden, our path is not the one long journey.",
+        "One sole poet has not to sing one aged song.",
+        "The flower fades and dies; but he who wears the flower has not to mourn for it for ever.",
+        "Brother, keep that in mind and rejoice.",
+        "There must come a full pause to weave perfection into music.",
+        "Life droops toward its sunset to be drowned in the golden shadows.",
+        "Love must be called from its play to drink sorrow and be borne to the heaven of tears.",
+        "We hasten to gather our flowers lest they are plundered by the passing winds.",
+        "It quickens our blood and brightens our eyes to snatch kisses that would vanish if we delayed.",
+        "Our life is eager, our desires are keen, for time tolls the bell of parting.",
+        "There is not time for us to clasp a thing and crush it and fling it away to the dust.",
+        "The hours trip rapidly away, hiding their dreams in their skirts.",
+        "Our life is short; it yields but a few days for love.",
+        "Were it for work and drudgery it would be endlessly long.",
+        "Beauty is sweet to us, because she dances to the same fleeting tune with our lives.",
+        "Knowledge is precious to us, because we shall never have time to complete it.",
+        "All is done and finished in the eternal Heaven.",
+        "But earth's flowers of illusion are kept eternally fresh by death."
       ]
     }
   ]
