@@ -1,0 +1,33 @@
+{
+  "title": "世界名著超维度语料库与本体知识库总汇 (World Classics Master Corpus & Ontology Base)",
+  "overview": {
+    "total_works": 302,
+    "total_zh_chars": 27956107,
+    "total_en_words": 14602855,
+    "collections": [
+      {
+        "collection_name": "双语译林文库 世界名著",
+        "publisher": "译林出版社",
+        "works_count": 108,
+        "zh_chars": 13518490,
+        "en_words": 6953258,
+        "format": "中英文全本分别建制",
+        "storage_dir": "data/extracted/"
+      },
+      {
+        "collection_name": "外研社双语读库",
+        "publisher": "外语教学与研究出版社",
+        "sub_series": [
+          "社会文化书系(61本)",
+          "悬疑冒险书系(67本)",
+          "情感故事书系(66本)"
+        ],
+        "works_count": 194,
+        "zh_chars": 14437617,
+        "en_words": 7649597,
+        "format": "段落级中英双语对齐与分章",
+        "storage_dir": "data/extracted_fltrp/"
+      }
+    ]
+  }
+}

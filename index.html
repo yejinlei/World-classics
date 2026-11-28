@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世界名著本体论与超维度双语语料库 | World Classics Ontology</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- ECharts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <span class="text-2xl text-amber-400"><i class="fa-solid fa-feather-pointed"></i></span>
+        <div>
+          <h1 class="text-lg font-bold tracking-tight text-white font-cinzel">World Classics Ontology</h1>
+          <p class="text-[10px] text-amber-400/90 font-mono tracking-wider uppercase">世界名著 4×7×N 超维度本体知识平台</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex space-x-1 lg:space-x-2">
+        <button class="nav-tab active px-3 py-2 text-sm font-medium transition" data-tab="dashboard">
+          <i class="fa-solid fa-chart-pie mr-1.5"></i>数据大屏
+        </button>
+        <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="ontology">
+          <i class="fa-solid fa-network-wired mr-1.5"></i>4×7×N本体论
+        </button>
+        <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="catalog">
+          <i class="fa-solid fa-book-bookmark mr-1.5"></i>302册名著书库
+        </button>
+        <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="reader">
+          <i class="fa-solid fa-book-open-reader mr-1.5"></i>双语阅读器
+        </button>
+        <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="ttl">
+          <i class="fa-solid fa-code mr-1.5"></i>TTL本体规范
+        </button>
+      </nav>
+
+      <div class="flex items-center space-x-3">
+        <a href="https://github.com" target="_blank" class="p-2 text-slate-400 hover:text-white transition rounded-full hover:bg-slate-800 text-lg" title="GitHub Repository">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- KPI Metric Hero Banner -->
+  <section class="border-b border-slate-800/80 bg-slate-950/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass-panel p-4 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 flex items-center justify-between mb-1">
+            <span>世界文学经典</span>
+            <i class="fa-solid fa-books text-amber-400"></i>
+          </div>
+          <div class="text-2xl lg:text-3xl font-bold font-cinzel text-white" id="kpi-total-books">302</div>
+          <div class="text-[11px] text-amber-400/80 mt-1">译林 108 册 + 外研社 194 册</div>
+        </div>
+
+        <div class="glass-panel p-4 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 flex items-center justify-between mb-1">
+            <span>中文纯正文字数</span>
+            <i class="fa-solid fa-language text-blue-400"></i>
+          </div>
+          <div class="text-2xl lg:text-3xl font-bold font-mono text-white" id="kpi-total-zh">27,956,107</div>
+          <div class="text-[11px] text-blue-400/80 mt-1">约 2,800 万纯净汉字</div>
+        </div>
+
+        <div class="glass-panel p-4 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 flex items-center justify-between mb-1">
+            <span>英文纯正文词数</span>
+            <i class="fa-solid fa-globe text-purple-400"></i>
+          </div>
+          <div class="text-2xl lg:text-3xl font-bold font-mono text-white" id="kpi-total-en">14,602,855</div>
+          <div class="text-[11px] text-purple-400/80 mt-1">约 1,460 万全本词汇</div>
+        </div>
+
+        <div class="glass-panel p-4 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 flex items-center justify-between mb-1">
+            <span>本体架构维度</span>
+            <i class="fa-solid fa-cube text-emerald-400"></i>
+          </div>
+          <div class="text-2xl lg:text-3xl font-bold font-cinzel text-white">4 × 7 × N</div>
+          <div class="text-[11px] text-emerald-400/80 mt-1">4大存在域 / 28核心分面</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Areas -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- Tab 1: Dashboard -->
+    <div id="tab-dashboard" class="tab-content space-y-8">
+      <div class="glass-panel p-6 rounded-2xl">
+        <h2 class="text-xl font-bold text-white font-cinzel mb-2">世界名著双语超级文库概览</h2>
+        <p class="text-sm text-slate-400 leading-relaxed max-w-4xl">
+          本项目构建了一套融合文学哲学、叙事学与知识工程的 <strong>4×7×N 超维度本体论</strong>，并将
+          《双语译林文库(108册)》与《外研社双语读库(194册)》共计 302 册世界级经典名著进行全量纯文本解构与双语篇章对齐。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-panel p-6 rounded-2xl">
+          <h3 class="text-base font-bold text-slate-200 mb-4 flex items-center">
+            <i class="fa-solid fa-chart-pie text-amber-400 mr-2"></i>出版系列与书目构成分布
+          </h3>
+          <div id="chart-publisher" style="height: 320px;"></div>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl">
+          <h3 class="text-base font-bold text-slate-200 mb-4 flex items-center">
+            <i class="fa-solid fa-chart-simple text-indigo-400 mr-2"></i>代表作中英文规模对照 (Top 8)
+          </h3>
+          <div id="chart-length" style="height: 320px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Ontology Explorer -->
+    <div id="tab-ontology" class="tab-content hidden space-y-6">
+      <div class="glass-panel p-6 rounded-2xl">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h2 class="text-xl font-bold text-white font-cinzel">4×7×N 超维度世界名著本体架构</h2>
+            <p class="text-sm text-slate-400 mt-1">
+              四大存在域（发生、构型、叙事、超越）× 28个文论核心分面，支持 W3C OWL / RDF 形式化推理。
+            </p>
+          </div>
+          <div>
+            <a href="ontology/world_classics_4x7.ttl" download class="inline-flex items-center px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs transition">
+              <i class="fa-solid fa-download mr-1.5"></i>下载 OWL/TTL 本体规范
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div id="ontology-cards-container" class="space-y-6">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- Tab 3: Catalog -->
+    <div id="tab-catalog" class="tab-content hidden space-y-6">
+      <div class="glass-panel p-6 rounded-2xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-xl font-bold text-white font-cinzel">世界名著经典书库 (302 册)</h2>
+            <p class="text-sm text-slate-400 mt-0.5" id="catalog-count-badge">加载中...</p>
+          </div>
+          
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="relative">
+              <input type="text" id="catalog-search" placeholder="搜索书名、作者、译者..." 
+                class="w-64 pl-9 pr-4 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition">
+              <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-xs"></i>
+            </div>
+
+            <select id="catalog-series-filter" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 transition">
+              <option value="all">全套书系 (302册)</option>
+              <option value="yilin">译林文库 (108册)</option>
+              <option value="fltrp_soc">外研社·社会文化 (61册)</option>
+              <option value="fltrp_adv">外研社·悬疑冒险 (67册)</option>
+              <option value="fltrp_emo">外研社·情感故事 (66册)</option>
+            </select>
+
+            <select id="catalog-sort" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 transition">
+              <option value="default">默认编号排序</option>
+              <option value="zh_chars_desc">中文字数从多到少</option>
+              <option value="en_words_desc">英文词数从多到少</option>
+              <option value="title">书名拼音排序</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book Cards Grid -->
+      <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Pagination -->
+      <div id="catalog-pagination" class="flex justify-center items-center gap-2 py-4"></div>
+    </div>
+
+    <!-- Tab 4: Reader -->
+    <div id="tab-reader" class="tab-content hidden space-y-6">
+      <div class="glass-panel p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-white font-cinzel">名著双语沉浸式阅读器</h2>
+          <p class="text-sm text-slate-400 mt-0.5">段落级中英双语对齐，感受文学原著与典雅翻译之美。</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <select id="reader-book-select" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400">
+            <option value="YL_002">月亮与六便士 - 毛姆 (第一章)</option>
+            <option value="YL_001">小妇人 - 奥尔科特 (第一章)</option>
+            <option value="FL_悬疑_015">福尔摩斯历险记 - 柯南·道尔 (精选)</option>
+            <option value="YL_100">傲慢与偏见 - 简·奥斯汀 (第一章)</option>
+            <option value="YL_102">动物庄园 - 乔治·奥威尔 (第一章)</option>
+          </select>
+
+          <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-700">
+            <button onclick="setReaderMode('bilingual')" id="btn-mode-bilingual" class="reader-mode-btn px-3 py-1 rounded text-xs font-semibold bg-amber-500 text-slate-950 transition">双语对照</button>
+            <button onclick="setReaderMode('zh')" id="btn-mode-zh" class="reader-mode-btn px-3 py-1 rounded text-xs font-semibold bg-slate-800 text-slate-300 transition">中文纯读</button>
+            <button onclick="setReaderMode('en')" id="btn-mode-en" class="reader-mode-btn px-3 py-1 rounded text-xs font-semibold bg-slate-800 text-slate-300 transition">英文纯读</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-panel p-6 rounded-2xl min-h-[500px]" id="reader-content-body">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- Tab 5: TTL Specification -->
+    <div id="tab-ttl" class="tab-content hidden space-y-6">
+      <div class="glass-panel p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-white font-cinzel">W3C OWL / RDF Turtle 本体规范源码</h2>
+          <p class="text-sm text-slate-400 mt-0.5">本体路径：<span class="font-mono text-amber-300">ontology/world_classics_4x7.ttl</span></p>
+        </div>
+        <a href="ontology/world_classics_4x7.ttl" download class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs transition inline-flex items-center">
+          <i class="fa-solid fa-file-arrow-down mr-1.5"></i>下载 .TTL 文件
+        </a>
+      </div>
+
+      <div class="glass-panel p-6 rounded-2xl">
+        <pre class="bg-slate-950 p-4 rounded-xl text-xs font-mono text-slate-300 overflow-x-auto leading-relaxed border border-slate-800 max-h-[600px] overflow-y-auto">
+@prefix wco: &lt;http://w3id.org/world-classics/ontology#&gt; .
+@prefix lrm: &lt;http://iflastandards.info/ns/lrm/lrmoo/&gt; .
+@prefix crm: &lt;http://www.cidoc-crm.org/cidoc-crm/&gt; .
+@prefix schema: &lt;http://schema.org/&gt; .
+@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix dc: &lt;http://purl.org/dc/elements/1.1/&gt; .
+
+&lt;http://w3id.org/world-classics/ontology#&gt; a owl:Ontology ;
+    dc:title "World Classics 4x7xN Multidimensional Ontology (世界名著 4x7xN 超维度本体)" ;
+    dc:description "Formal ontology for World Classics literature combining literary theory, narratology, and digital humanities." ;
+    owl:versionInfo "1.0.0" .
+
+### 1. 顶层核心类 (Top-level Classes)
+wco:ClassicWork a owl:Class ;
+    rdfs:subClassOf lrm:F1_Work, schema:Book ;
+    rdfs:label "世界名著作品 (Classic Work)" .
+
+wco:ClassicExpression a owl:Class ;
+    rdfs:subClassOf lrm:F2_Expression ;
+    rdfs:label "文本表达形态 (Expression)" .
+
+wco:FictionalCharacter a owl:Class ;
+    rdfs:label "虚构人物 (Fictional Character)" .
+
+wco:NarrativeEvent a owl:Class ;
+    rdfs:subClassOf crm:E5_Event ;
+    rdfs:label "叙事事件 (Narrative Event)" .
+
+### 2. 四大领域核心属性 (4 Domains Properties)
+# Domain 1: 发生域
+wco:hasAuthor a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wco:Author .
+wco:createdEra a owl:DatatypeProperty ; rdfs:domain wco:ClassicWork ; rdfs:range xsd:string .
+
+# Domain 2: 构型域
+wco:charCount a owl:DatatypeProperty ; rdfs:range xsd:integer .
+wco:wordCount a owl:DatatypeProperty ; rdfs:range xsd:integer .
+
+# Domain 3: 叙事世界域
+wco:hasCharacter a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wco:FictionalCharacter .
+wco:involvesEvent a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wco:NarrativeEvent .
+
+# Domain 4: 超越与接受域
+wco:manifestsTheme a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wco:LiteraryTheme .
+wco:alludesTo a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wco:ClassicWork .
+        </pre>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Modal for Book Detail -->
+  <div id="book-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm hidden">
+    <div class="glass-panel w-full max-w-2xl rounded-2xl p-6 border border-slate-700 shadow-2xl relative">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+        <h3 class="text-lg font-bold text-white font-cinzel" id="modal-book-title">书目本体映射详情</h3>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white text-lg p-1">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modal-book-content"></div>
+      <div class="mt-4 pt-3 border-t border-slate-800 flex justify-end">
+        <button onclick="closeModal()" class="px-4 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-white">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="glass-nav border-t border-slate-800/80 py-6 text-center text-xs text-slate-500 mt-auto">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-cinzel text-slate-400 mb-1">World Classics Multidimensional Ontology Platform</p>
+      <p>完全无服务器架构 (Serverless) · 部署于 GitHub Pages · 开源数字人文项目</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

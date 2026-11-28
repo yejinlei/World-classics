@@ -1,0 +1,150 @@
+@prefix wco: <http://w3id.org/world-classics/ontology#> .
+@prefix lrm: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix schema: <http://schema.org/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<http://w3id.org/world-classics/ontology#> a owl:Ontology ;
+    dc:title "World Classics 4x7xN Multidimensional Ontology (世界名著 4x7xN 超维度本体)" ;
+    dc:description "Formal ontology for World Classics literature combining literary theory, narratology, and digital humanities." ;
+    owl:versionInfo "1.0.0" .
+
+#################################################################
+#    1. 顶层核心类 (Top-level Classes)
+#################################################################
+
+wco:ClassicWork a owl:Class ;
+    rdfs:subClassOf lrm:F1_Work, schema:Book ;
+    rdfs:label "世界名著作品 (Classic Work)" ;
+    rdfs:comment "世界文学经典作品的抽象本体节点" .
+
+wco:ClassicExpression a owl:Class ;
+    rdfs:subClassOf lrm:F2_Expression ;
+    rdfs:label "文本表达形态 (Expression)" ;
+    rdfs:comment "具体语言版本的表达，如中文译本、英文原版等" .
+
+wco:LiteraryAgent a owl:Class ;
+    rdfs:subClassOf crm:E39_Actor ;
+    rdfs:label "文学行动主体 (Literary Agent)" .
+
+wco:Author a owl:Class ;
+    rdfs:subClassOf wco:LiteraryAgent ;
+    rdfs:label "原作者 (Author)" .
+
+wco:Translator a owl:Class ;
+    rdfs:subClassOf wco:LiteraryAgent ;
+    rdfs:label "译者 (Translator)" .
+
+wco:FictionalCharacter a owl:Class ;
+    rdfs:label "虚构人物 (Fictional Character)" ;
+    rdfs:comment "作品故事世界中具有行动能力的人物" .
+
+wco:NarrativeEvent a owl:Class ;
+    rdfs:subClassOf crm:E5_Event ;
+    rdfs:label "叙事事件 (Narrative Event)" ;
+    rdfs:comment "推动小说情节演进的核心冲突与事件" .
+
+wco:LiteraryTheme a owl:Class ;
+    rdfs:label "文学主题 (Literary Theme)" ;
+    rdfs:comment "作品探讨的母题、思潮与形而上哲学命题" .
+
+wco:CharacterRelationship a owl:Class ;
+    rdfs:label "动态人物关系 (Character Relationship)" ;
+    rdfs:comment "重构建模的人物动态情感与社会关系" .
+
+#################################################################
+#    2. 四大领域核心属性 (4 Domains Properties)
+#################################################################
+
+### === Domain 1: 发生域 (D1: Genesis Domain) ===
+wco:hasAuthor a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:Author ;
+    rdfs:label "原作者" .
+
+wco:hasTranslator a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range wco:Translator ;
+    rdfs:label "译者" .
+
+wco:createdEra a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range xsd:string ;
+    rdfs:label "创作时代/年代" .
+
+wco:belongsToMovement a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range xsd:string ;
+    rdfs:label "文学思潮/流派 (如浪漫主义、现代主义)" .
+
+### === Domain 2: 构型域 (D2: Configuration Domain) ===
+wco:hasExpression a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:ClassicExpression ;
+    rdfs:label "包含文本表达" .
+
+wco:language a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range xsd:string ;
+    rdfs:label "语种 (zh / en)" .
+
+wco:charCount a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range xsd:integer ;
+    rdfs:label "字符数 (中文字数)" .
+
+wco:wordCount a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range xsd:integer ;
+    rdfs:label "词数 (英文词数)" .
+
+wco:chapterCount a owl:DatatypeProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range xsd:integer ;
+    rdfs:label "章节数量" .
+
+### === Domain 3: 叙事实体与世界域 (D3: Narrative Domain) ===
+wco:hasCharacter a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:FictionalCharacter ;
+    rdfs:label "登场人物" .
+
+wco:involvesEvent a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:NarrativeEvent ;
+    rdfs:label "核心情节事件" .
+
+wco:sourceCharacter a owl:ObjectProperty ;
+    rdfs:domain wco:CharacterRelationship ;
+    rdfs:range wco:FictionalCharacter ;
+    rdfs:label "关系主体" .
+
+wco:targetCharacter a owl:ObjectProperty ;
+    rdfs:domain wco:CharacterRelationship ;
+    rdfs:range wco:FictionalCharacter ;
+    rdfs:label "关系客体" .
+
+wco:relationType a owl:DatatypeProperty ;
+    rdfs:domain wco:CharacterRelationship ;
+    rdfs:range xsd:string ;
+    rdfs:label "关系类型 (亲属、恋人、政敌、导师等)" .
+
+### === Domain 4: 跨越与超越域 (D4: Transcendence Domain) ===
+wco:manifestsTheme a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:LiteraryTheme ;
+    rdfs:label "表现思想主题" .
+
+wco:alludesTo a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:ClassicWork ;
+    rdfs:label "互文引用/致敬" .
+
+wco:hasAdaptation a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range owl:Thing ;
+    rdfs:label "衍生改编作品 (电影、戏剧等)" .

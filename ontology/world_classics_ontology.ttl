@@ -1,0 +1,242 @@
+@prefix wco: <http://ontology.world-classics.org/wco#> .
+@prefix lrm: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<http://ontology.world-classics.org/wco#> a owl:Ontology ;
+    dc:title "World Classics 4x7xN Comprehensive Ontology (WCO)" ;
+    dc:description "Formalized ontology for world classics literature covering production, text, storyworld, and reception." ;
+    owl:versionInfo "1.0.0" .
+
+#################################################################
+# D1: 文学生产与创作者域 (Production & Agent Domain)
+#################################################################
+
+### F1.1 创作者身份与谱系
+wco:LiteraryAgent a owl:Class ;
+    rdfs:subClassOf foaf:Agent ;
+    rdfs:label "文学主体"@zh, "Literary Agent"@en .
+
+wco:Author a owl:Class ;
+    rdfs:subClassOf wco:LiteraryAgent, foaf:Person ;
+    rdfs:label "作者"@zh, "Author"@en .
+
+wco:Translator a owl:Class ;
+    rdfs:subClassOf wco:LiteraryAgent, foaf:Person ;
+    rdfs:label "译者"@zh, "Translator"@en .
+
+### F1.2 创作生命期与编年
+wco:LifeTrajectoryEvent a owl:Class ;
+    rdfs:subClassOf crm:E5_Event ;
+    rdfs:label "创作者生命事件"@zh, "Life Trajectory Event"@en .
+
+wco:CreativePhase a owl:Class ;
+    rdfs:label "创作时期"@zh, "Creative Phase"@en .
+
+### F1.3 思想渊源与师承网
+wco:LiteraryCircle a owl:Class ;
+    rdfs:subClassOf foaf:Group ;
+    rdfs:label "文学社团/派系圈子"@zh, "Literary Circle"@en .
+
+wco:influencedBy a owl:ObjectProperty ;
+    rdfs:domain wco:LiteraryAgent ;
+    rdfs:range wco:LiteraryAgent ;
+    rdfs:label "思想受影响于"@zh .
+
+wco:belongsToCircle a owl:ObjectProperty ;
+    rdfs:domain wco:LiteraryAgent ;
+    rdfs:range wco:LiteraryCircle .
+
+### F1.4 时代背景与历史场域
+wco:HistoricalEra a owl:Class ;
+    rdfs:label "历史时代与社会思潮背景"@zh .
+
+wco:reflectsEra a owl:ObjectProperty ;
+    rdfs:range wco:HistoricalEra .
+
+### F1.5 文学流派与美学纲领
+wco:LiteraryMovement a owl:Class ;
+    rdfs:label "文学流派"@zh, "Literary Movement"@en .
+
+wco:adheresToMovement a owl:ObjectProperty ;
+    rdfs:domain wco:Author ;
+    rdfs:range wco:LiteraryMovement .
+
+### F1.6 赞助与出版生态
+wco:Publisher a owl:Class ;
+    rdfs:subClassOf foaf:Organization ;
+    rdfs:label "出版机构"@zh .
+
+wco:CensorshipEvent a owl:Class ;
+    rdfs:subClassOf crm:E5_Event ;
+    rdfs:label "审查事件"@zh .
+
+### F1.7 创作者精神与心理动力
+wco:PsychologicalDriver a owl:Class ;
+    rdfs:label "心理动力/创伤原型"@zh .
+
+#################################################################
+# D2: 文本载体与形式结构域 (Textual Form Domain)
+#################################################################
+
+### F2.1 书目抽象层级 (FRBR/LRM)
+wco:ClassicWork a owl:Class ;
+    rdfs:subClassOf lrm:F1_Work ;
+    rdfs:label "世界名著(概念作)"@zh, "Classic Work"@en .
+
+wco:ClassicExpression a owl:Class ;
+    rdfs:subClassOf lrm:F2_Expression ;
+    rdfs:label "名著表达形态(特定语种/译本)"@zh .
+
+wco:ClassicManifestation a owl:Class ;
+    rdfs:subClassOf lrm:F3_Manifestation ;
+    rdfs:label "名著出版载体(特定版本)"@zh .
+
+### F2.2 文本构型与微观构件
+wco:TextualComponent a owl:Class ;
+    rdfs:label "文本结构构件"@zh .
+
+wco:Chapter a owl:Class ;
+    rdfs:subClassOf wco:TextualComponent ;
+    rdfs:label "章节"@zh .
+
+wco:Paragraph a owl:Class ;
+    rdfs:subClassOf wco:TextualComponent ;
+    rdfs:label "段落"@zh .
+
+### F2.3 文学体裁谱系
+wco:LiteraryGenre a owl:Class ;
+    rdfs:label "文学体裁"@zh .
+
+### F2.4 语体风格与修辞计量
+wco:StylisticMetric a owl:Class ;
+    rdfs:label "风格计量特征"@zh .
+
+### F2.5 媒介形态与版本源流
+wco:isRevisionOf a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicExpression ;
+    rdfs:range wco:ClassicExpression .
+
+### F2.6 语言形式与平行对齐
+wco:BilingualAlignment a owl:Class ;
+    rdfs:label "双语对齐元组"@zh .
+
+wco:alignedWith a owl:ObjectProperty, owl:SymmetricProperty ;
+    rdfs:domain wco:TextualComponent ;
+    rdfs:range wco:TextualComponent ;
+    rdfs:label "双语/多版本平行对齐"@zh .
+
+### F2.7 伴随文本与副文本 (Paratext)
+wco:Paratext a owl:Class ;
+    rdfs:label "副文本"@zh .
+
+#################################################################
+# D3: 叙事世界与虚拟宇宙域 (Storyworld Domain)
+#################################################################
+
+### F3.1 人物原型与本体特征
+wco:FictionalCharacter a owl:Class ;
+    rdfs:label "虚构人物"@zh, "Fictional Character"@en .
+
+wco:hasCharacter a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:FictionalCharacter .
+
+### F3.2 动态角色关系网 (Reified Relationship)
+wco:CharacterRelation a owl:Class ;
+    rdfs:label "动态人物关系实体"@zh .
+
+wco:relSource a owl:ObjectProperty ;
+    rdfs:domain wco:CharacterRelation ;
+    rdfs:range wco:FictionalCharacter .
+
+wco:relTarget a owl:ObjectProperty ;
+    rdfs:domain wco:CharacterRelation ;
+    rdfs:range wco:FictionalCharacter .
+
+wco:relationType a owl:DatatypeProperty ;
+    rdfs:domain wco:CharacterRelation ;
+    rdfs:range xsd:string .
+
+### F3.3 空间设定与拓扑地理
+wco:SettingLocation a owl:Class ;
+    rdfs:label "故事场景与地理空间"@zh .
+
+### F3.4 叙事时间与时间构型
+wco:NarrativeTime a owl:Class ;
+    rdfs:label "叙事时间形态"@zh .
+
+### F3.5 事件流与情节因果链
+wco:StoryEvent a owl:Class ;
+    rdfs:subClassOf crm:E5_Event ;
+    rdfs:label "情节事件"@zh .
+
+wco:causesEvent a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:domain wco:StoryEvent ;
+    rdfs:range wco:StoryEvent ;
+    rdfs:label "引发后续事件"@zh .
+
+### F3.6 叙述学视角
+wco:NarrativePerspective a owl:Class ;
+    rdfs:label "叙述视角"@zh .
+
+### F3.7 核心母题与戏剧冲突
+wco:Motif a owl:Class ;
+    rdfs:label "文学母题"@zh, "Motif"@en .
+
+wco:embodiesMotif a owl:ObjectProperty ;
+    rdfs:domain wco:StoryEvent ;
+    rdfs:range wco:Motif .
+
+#################################################################
+# D4: 思想接受与互文流变域 (Reception & Intertextuality)
+#################################################################
+
+### F4.1 哲学内核与核心命题
+wco:PhilosophicalTheme a owl:Class ;
+    rdfs:label "哲学主题"@zh .
+
+wco:manifestsTheme a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:PhilosophicalTheme .
+
+### F4.2 伦理困境与价值冲突
+wco:EthicalDilemma a owl:Class ;
+    rdfs:label "伦理困境"@zh .
+
+### F4.3 意象系统与象征网
+wco:SymbolicImagery a owl:Class ;
+    rdfs:label "象征意象"@zh .
+
+### F4.4 互文性与典故渊源
+wco:alludesTo a owl:ObjectProperty ;
+    rdfs:domain wco:ClassicWork ;
+    rdfs:range wco:ClassicWork ;
+    rdfs:label "互文引用/用典"@zh .
+
+wco:parodies a owl:ObjectProperty ;
+    rdfs:subPropertyOf wco:alludesTo ;
+    rdfs:label "戏仿/解构"@zh .
+
+### F4.5 跨媒介改编与衍生
+wco:Adaptation a owl:Class ;
+    rdfs:label "跨媒介改编作品"@zh .
+
+wco:adaptedFrom a owl:ObjectProperty ;
+    rdfs:domain wco:Adaptation ;
+    rdfs:range wco:ClassicWork .
+
+### F4.6 文学批评与经典化历程
+wco:LiteraryCriticism a owl:Class ;
+    rdfs:label "文学批评"@zh .
+
+### F4.7 翻译变异与跨文化传播
+wco:TranslationShift a owl:Class ;
+    rdfs:label "翻译转换与跨文化变异"@zh .

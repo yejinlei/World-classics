@@ -1,0 +1,974 @@
+[
+  {
+    "book_id": 1,
+    "title": "小妇人",
+    "folder": "001_小妇人",
+    "zh_chapters": 51,
+    "zh_chars": 339076,
+    "en_chapters": 50,
+    "en_words": 187262
+  },
+  {
+    "book_id": 2,
+    "title": "月亮与六便士",
+    "folder": "002_月亮与六便士",
+    "zh_chapters": 61,
+    "zh_chars": 155702,
+    "en_chapters": 60,
+    "en_words": 70935
+  },
+  {
+    "book_id": 3,
+    "title": "面纱",
+    "folder": "003_面纱",
+    "zh_chapters": 85,
+    "zh_chars": 139775,
+    "en_chapters": 84,
+    "en_words": 72738
+  },
+  {
+    "book_id": 4,
+    "title": "美丽新世界",
+    "folder": "004_美丽新世界",
+    "zh_chapters": 19,
+    "zh_chars": 135768,
+    "en_chapters": 19,
+    "en_words": 63749
+  },
+  {
+    "book_id": 5,
+    "title": "没有女人的男人们：海明威短篇小说选",
+    "folder": "005_没有女人的男人们：海明威短篇小说选",
+    "zh_chapters": 18,
+    "zh_chars": 86906,
+    "en_chapters": 16,
+    "en_words": 37202
+  },
+  {
+    "book_id": 6,
+    "title": "流动的盛宴",
+    "folder": "006_流动的盛宴",
+    "zh_chapters": 6,
+    "zh_chars": 97031,
+    "en_chapters": 5,
+    "en_words": 45993
+  },
+  {
+    "book_id": 7,
+    "title": "股票大作手回忆录",
+    "folder": "007_股票大作手回忆录",
+    "zh_chapters": 26,
+    "zh_chars": 177739,
+    "en_chapters": 24,
+    "en_words": 99241
+  },
+  {
+    "book_id": 8,
+    "title": "心是孤独的猎手",
+    "folder": "008_心是孤独的猎手",
+    "zh_chapters": 5,
+    "zh_chars": 210789,
+    "en_chapters": 4,
+    "en_words": 114243
+  },
+  {
+    "book_id": 9,
+    "title": "非洲的百万富翁",
+    "folder": "009_非洲的百万富翁",
+    "zh_chapters": 15,
+    "zh_chars": 135288,
+    "en_chapters": 13,
+    "en_words": 60651
+  },
+  {
+    "book_id": 10,
+    "title": "钟形罩",
+    "folder": "010_钟形罩",
+    "zh_chapters": 21,
+    "zh_chars": 122042,
+    "en_chapters": 21,
+    "en_words": 69723
+  },
+  {
+    "book_id": 11,
+    "title": "一个陌生女人的来信：茨威格中短篇小说选",
+    "folder": "011_一个陌生女人的来信：茨威格中短篇小说选",
+    "zh_chapters": 4,
+    "zh_chars": 186978,
+    "en_chapters": 4,
+    "en_words": 95103
+  },
+  {
+    "book_id": 12,
+    "title": "从地球到月球",
+    "folder": "012_从地球到月球",
+    "zh_chapters": 30,
+    "zh_chars": 79645,
+    "en_chapters": 29,
+    "en_words": 37959
+  },
+  {
+    "book_id": 13,
+    "title": "曼斯菲尔德庄园",
+    "folder": "013_曼斯菲尔德庄园",
+    "zh_chapters": 55,
+    "zh_chars": 293106,
+    "en_chapters": 54,
+    "en_words": 159347
+  },
+  {
+    "book_id": 14,
+    "title": "炉边蟋蟀",
+    "folder": "014_炉边蟋蟀",
+    "zh_chapters": 5,
+    "zh_chars": 64782,
+    "en_chapters": 4,
+    "en_words": 29384
+  },
+  {
+    "book_id": 15,
+    "title": "夜色温柔",
+    "folder": "015_夜色温柔",
+    "zh_chapters": 5,
+    "zh_chars": 240755,
+    "en_chapters": 5,
+    "en_words": 107831
+  },
+  {
+    "book_id": 16,
+    "title": "魔法师的外甥",
+    "folder": "016_魔法师的外甥",
+    "zh_chapters": 17,
+    "zh_chars": 74397,
+    "en_chapters": 15,
+    "en_words": 41345
+  },
+  {
+    "book_id": 17,
+    "title": "狮子、女巫与魔衣柜",
+    "folder": "017_狮子、女巫与魔衣柜",
+    "zh_chapters": 21,
+    "zh_chars": 69245,
+    "en_chapters": 19,
+    "en_words": 34806
+  },
+  {
+    "book_id": 18,
+    "title": "能言马与男孩",
+    "folder": "018_能言马与男孩",
+    "zh_chapters": 18,
+    "zh_chars": 91289,
+    "en_chapters": 16,
+    "en_words": 48456
+  },
+  {
+    "book_id": 19,
+    "title": "凯斯宾王子",
+    "folder": "019_凯斯宾王子",
+    "zh_chapters": 18,
+    "zh_chars": 81504,
+    "en_chapters": 16,
+    "en_words": 45094
+  },
+  {
+    "book_id": 20,
+    "title": "黎明踏浪号",
+    "folder": "020_黎明踏浪号",
+    "zh_chapters": 4,
+    "zh_chars": 93414,
+    "en_chapters": 4,
+    "en_words": 52356
+  },
+  {
+    "book_id": 21,
+    "title": "银椅",
+    "folder": "021_银椅",
+    "zh_chapters": 18,
+    "zh_chars": 98473,
+    "en_chapters": 16,
+    "en_words": 51479
+  },
+  {
+    "book_id": 22,
+    "title": "最后一战",
+    "folder": "022_最后一战",
+    "zh_chapters": 18,
+    "zh_chars": 79341,
+    "en_chapters": 16,
+    "en_words": 43389
+  },
+  {
+    "book_id": 23,
+    "title": "书屋环游记",
+    "folder": "023_书屋环游记",
+    "zh_chapters": 14,
+    "zh_chars": 98425,
+    "en_chapters": 13,
+    "en_words": 41184
+  },
+  {
+    "book_id": 24,
+    "title": "返老还童：菲茨杰拉德短篇小说选",
+    "folder": "024_返老还童：菲茨杰拉德短篇小说选",
+    "zh_chapters": 12,
+    "zh_chars": 230499,
+    "en_chapters": 12,
+    "en_words": 109748
+  },
+  {
+    "book_id": 25,
+    "title": "摸彩：雪莉·杰克逊短篇小说选",
+    "folder": "025_摸彩：雪莉·杰克逊短篇小说选",
+    "zh_chapters": 26,
+    "zh_chars": 232919,
+    "en_chapters": 23,
+    "en_words": 107022
+  },
+  {
+    "book_id": 26,
+    "title": "林肯传",
+    "folder": "026_林肯传",
+    "zh_chapters": 7,
+    "zh_chars": 159068,
+    "en_chapters": 5,
+    "en_words": 83278
+  },
+  {
+    "book_id": 27,
+    "title": "聪明的消遣：毛姆谈英国文学",
+    "folder": "027_聪明的消遣：毛姆谈英国文学",
+    "zh_chapters": 11,
+    "zh_chars": 126559,
+    "en_chapters": 8,
+    "en_words": 66193
+  },
+  {
+    "book_id": 28,
+    "title": "特斯拉自传",
+    "folder": "028_特斯拉自传",
+    "zh_chapters": 9,
+    "zh_chars": 49732,
+    "en_chapters": 6,
+    "en_words": 24993
+  },
+  {
+    "book_id": 29,
+    "title": "剧院风情",
+    "folder": "029_剧院风情",
+    "zh_chapters": 33,
+    "zh_chars": 152304,
+    "en_chapters": 30,
+    "en_words": 85503
+  },
+  {
+    "book_id": 30,
+    "title": "一个想象力丰富的女人：哈代短篇小说选",
+    "folder": "030_一个想象力丰富的女人：哈代短篇小说选",
+    "zh_chapters": 13,
+    "zh_chars": 160871,
+    "en_chapters": 13,
+    "en_words": 84848
+  },
+  {
+    "book_id": 31,
+    "title": "邦斯舅舅",
+    "folder": "031_邦斯舅舅",
+    "zh_chapters": 4,
+    "zh_chars": 193186,
+    "en_chapters": 4,
+    "en_words": 112078
+  },
+  {
+    "book_id": 32,
+    "title": "王子与贫儿",
+    "folder": "032_王子与贫儿",
+    "zh_chapters": 38,
+    "zh_chars": 138273,
+    "en_chapters": 36,
+    "en_words": 62928
+  },
+  {
+    "book_id": 33,
+    "title": "老实人",
+    "folder": "033_老实人",
+    "zh_chapters": 32,
+    "zh_chars": 59721,
+    "en_chapters": 31,
+    "en_words": 34405
+  },
+  {
+    "book_id": 34,
+    "title": "长腿叔叔",
+    "folder": "034_长腿叔叔",
+    "zh_chapters": 5,
+    "zh_chars": 67814,
+    "en_chapters": 2,
+    "en_words": 37061
+  },
+  {
+    "book_id": 35,
+    "title": "欧也妮·葛朗台",
+    "folder": "035_欧也妮·葛朗台",
+    "zh_chapters": 5,
+    "zh_chars": 112620,
+    "en_chapters": 4,
+    "en_words": 65300
+  },
+  {
+    "book_id": 36,
+    "title": "永不凋谢的紫罗兰——英美爱情诗歌选",
+    "folder": "036_永不凋谢的紫罗兰——英美爱情诗歌选",
+    "zh_chapters": 153,
+    "zh_chars": 61201,
+    "en_chapters": 146,
+    "en_words": 19032
+  },
+  {
+    "book_id": 37,
+    "title": "豪夫童话",
+    "folder": "037_豪夫童话",
+    "zh_chapters": 4,
+    "zh_chars": 228379,
+    "en_chapters": 4,
+    "en_words": 130616
+  },
+  {
+    "book_id": 38,
+    "title": "伤心咖啡馆之歌",
+    "folder": "038_伤心咖啡馆之歌",
+    "zh_chapters": 11,
+    "zh_chars": 90207,
+    "en_chapters": 8,
+    "en_words": 43343
+  },
+  {
+    "book_id": 39,
+    "title": "青鸟",
+    "folder": "039_青鸟",
+    "zh_chapters": 12,
+    "zh_chars": 60700,
+    "en_chapters": 12,
+    "en_words": 32392
+  },
+  {
+    "book_id": 40,
+    "title": "坎特维尔的幽灵——奥斯卡·王尔德短篇小说选",
+    "folder": "040_坎特维尔的幽灵——奥斯卡·王尔德短篇小说选",
+    "zh_chapters": 8,
+    "zh_chars": 77309,
+    "en_chapters": 8,
+    "en_words": 39337
+  },
+  {
+    "book_id": 41,
+    "title": "彼得兔的故事",
+    "folder": "041_彼得兔的故事",
+    "zh_chapters": 30,
+    "zh_chars": 81772,
+    "en_chapters": 30,
+    "en_words": 41923
+  },
+  {
+    "book_id": 42,
+    "title": "热爱生命：杰克·伦敦短篇小说选",
+    "folder": "042_热爱生命：杰克·伦敦短篇小说选",
+    "zh_chapters": 10,
+    "zh_chars": 111108,
+    "en_chapters": 8,
+    "en_words": 48858
+  },
+  {
+    "book_id": 43,
+    "title": "老屋子",
+    "folder": "043_老屋子",
+    "zh_chapters": 29,
+    "zh_chars": 77266,
+    "en_chapters": 29,
+    "en_words": 42724
+  },
+  {
+    "book_id": 44,
+    "title": "莎士比亚十四行诗集",
+    "folder": "044_莎士比亚十四行诗集",
+    "zh_chapters": 158,
+    "zh_chars": 36033,
+    "en_chapters": 156,
+    "en_words": 17522
+  },
+  {
+    "book_id": 45,
+    "title": "生活的真相：毛姆短篇小说选",
+    "folder": "045_生活的真相：毛姆短篇小说选",
+    "zh_chapters": 12,
+    "zh_chars": 153091,
+    "en_chapters": 12,
+    "en_words": 84023
+  },
+  {
+    "book_id": 46,
+    "title": "高老头",
+    "folder": "046_高老头",
+    "zh_chapters": 13,
+    "zh_chars": 159277,
+    "en_chapters": 2,
+    "en_words": 103068
+  },
+  {
+    "book_id": 47,
+    "title": "波兰吹号手",
+    "folder": "047_波兰吹号手",
+    "zh_chapters": 25,
+    "zh_chars": 104929,
+    "en_chapters": 24,
+    "en_words": 59865
+  },
+  {
+    "book_id": 48,
+    "title": "居里夫人的故事",
+    "folder": "048_居里夫人的故事",
+    "zh_chapters": 22,
+    "zh_chars": 73759,
+    "en_chapters": 21,
+    "en_words": 42188
+  },
+  {
+    "book_id": 49,
+    "title": "格林童话",
+    "folder": "049_格林童话",
+    "zh_chapters": 50,
+    "zh_chars": 120392,
+    "en_chapters": 50,
+    "en_words": 79124
+  },
+  {
+    "book_id": 50,
+    "title": "死魂灵",
+    "folder": "050_死魂灵",
+    "zh_chapters": 20,
+    "zh_chars": 243164,
+    "en_chapters": 18,
+    "en_words": 117418
+  },
+  {
+    "book_id": 51,
+    "title": "睡谷的传说：欧文奇幻短篇小说选",
+    "folder": "051_睡谷的传说：欧文奇幻短篇小说选",
+    "zh_chapters": 9,
+    "zh_chars": 84882,
+    "en_chapters": 8,
+    "en_words": 44417
+  },
+  {
+    "book_id": 52,
+    "title": "彩虹鸽",
+    "folder": "052_彩虹鸽",
+    "zh_chapters": 23,
+    "zh_chars": 67526,
+    "en_chapters": 23,
+    "en_words": 38017
+  },
+  {
+    "book_id": 53,
+    "title": "伊索寓言",
+    "folder": "053_伊索寓言",
+    "zh_chapters": 286,
+    "zh_chars": 67075,
+    "en_chapters": 284,
+    "en_words": 38157
+  },
+  {
+    "book_id": 54,
+    "title": "涡堤孩",
+    "folder": "054_涡堤孩",
+    "zh_chapters": 23,
+    "zh_chars": 46687,
+    "en_chapters": 21,
+    "en_words": 27952
+  },
+  {
+    "book_id": 55,
+    "title": "西尔维娅·普拉斯诗集",
+    "folder": "055_西尔维娅·普拉斯诗集",
+    "zh_chapters": 59,
+    "zh_chars": 50746,
+    "en_chapters": 56,
+    "en_words": 12887
+  },
+  {
+    "book_id": 56,
+    "title": "刀锋",
+    "folder": "056_刀锋",
+    "zh_chapters": 10,
+    "zh_chars": 230279,
+    "en_chapters": 8,
+    "en_words": 117368
+  },
+  {
+    "book_id": 57,
+    "title": "黑暗的心",
+    "folder": "057_黑暗的心",
+    "zh_chapters": 5,
+    "zh_chars": 73119,
+    "en_chapters": 4,
+    "en_words": 35090
+  },
+  {
+    "book_id": 58,
+    "title": "马丁·伊登",
+    "folder": "058_马丁·伊登",
+    "zh_chapters": 51,
+    "zh_chars": 263417,
+    "en_chapters": 50,
+    "en_words": 138396
+  },
+  {
+    "book_id": 59,
+    "title": "如何享受人生，享受工作",
+    "folder": "059_如何享受人生，享受工作",
+    "zh_chapters": 26,
+    "zh_chars": 88928,
+    "en_chapters": 25,
+    "en_words": 51691
+  },
+  {
+    "book_id": 60,
+    "title": "列那狐",
+    "folder": "060_列那狐",
+    "zh_chapters": 47,
+    "zh_chars": 45838,
+    "en_chapters": 45,
+    "en_words": 46551
+  },
+  {
+    "book_id": 61,
+    "title": "牧师的黑面纱：霍桑短篇小说集",
+    "folder": "061_牧师的黑面纱：霍桑短篇小说集",
+    "zh_chapters": 12,
+    "zh_chars": 127051,
+    "en_chapters": 12,
+    "en_words": 64531
+  },
+  {
+    "book_id": 62,
+    "title": "小约翰",
+    "folder": "062_小约翰",
+    "zh_chapters": 20,
+    "zh_chars": 88096,
+    "en_chapters": 14,
+    "en_words": 35785
+  },
+  {
+    "book_id": 63,
+    "title": "阴谋与爱情",
+    "folder": "063_阴谋与爱情",
+    "zh_chapters": 48,
+    "zh_chars": 71643,
+    "en_chapters": 44,
+    "en_words": 34597
+  },
+  {
+    "book_id": 64,
+    "title": "弗兰肯斯坦",
+    "folder": "064_弗兰肯斯坦",
+    "zh_chapters": 33,
+    "zh_chars": 143038,
+    "en_chapters": 29,
+    "en_words": 66959
+  },
+  {
+    "book_id": 65,
+    "title": "乞力马扎罗的雪：海明威短篇小说选",
+    "folder": "065_乞力马扎罗的雪：海明威短篇小说选",
+    "zh_chapters": 29,
+    "zh_chars": 204864,
+    "en_chapters": 26,
+    "en_words": 96767
+  },
+  {
+    "book_id": 66,
+    "title": "物种起源",
+    "folder": "066_物种起源",
+    "zh_chapters": 19,
+    "zh_chars": 247393,
+    "en_chapters": 17,
+    "en_words": 149983
+  },
+  {
+    "book_id": 67,
+    "title": "园丁集",
+    "folder": "067_园丁集",
+    "zh_chapters": 87,
+    "zh_chars": 27644,
+    "en_chapters": 88,
+    "en_words": 13221
+  },
+  {
+    "book_id": 68,
+    "title": "吉檀迦利",
+    "folder": "068_吉檀迦利",
+    "zh_chapters": 104,
+    "zh_chars": 24691,
+    "en_chapters": 105,
+    "en_words": 12268
+  },
+  {
+    "book_id": 69,
+    "title": "小勋爵",
+    "folder": "069_小勋爵",
+    "zh_chapters": 19,
+    "zh_chars": 114577,
+    "en_chapters": 17,
+    "en_words": 58394
+  },
+  {
+    "book_id": 70,
+    "title": "木偶奇遇记",
+    "folder": "070_木偶奇遇记",
+    "zh_chapters": 39,
+    "zh_chars": 70910,
+    "en_chapters": 37,
+    "en_words": 35236
+  },
+  {
+    "book_id": 71,
+    "title": "丛林故事",
+    "folder": "071_丛林故事",
+    "zh_chapters": 38,
+    "zh_chars": 236098,
+    "en_chapters": 33,
+    "en_words": 124311
+  },
+  {
+    "book_id": 72,
+    "title": "一个青年艺术家的画像",
+    "folder": "072_一个青年艺术家的画像",
+    "zh_chapters": 7,
+    "zh_chars": 185878,
+    "en_chapters": 7,
+    "en_words": 84896
+  },
+  {
+    "book_id": 73,
+    "title": "像爱丽丝的小镇",
+    "folder": "073_像爱丽丝的小镇",
+    "zh_chapters": 16,
+    "zh_chars": 217678,
+    "en_chapters": 15,
+    "en_words": 117072
+  },
+  {
+    "book_id": 74,
+    "title": "少年维特的烦恼",
+    "folder": "074_少年维特的烦恼",
+    "zh_chapters": 8,
+    "zh_chars": 86563,
+    "en_chapters": 5,
+    "en_words": 42299
+  },
+  {
+    "book_id": 75,
+    "title": "泪与笑",
+    "folder": "075_泪与笑",
+    "zh_chapters": 92,
+    "zh_chars": 90970,
+    "en_chapters": 94,
+    "en_words": 44734
+  },
+  {
+    "book_id": 76,
+    "title": "伍尔夫读书笔记",
+    "folder": "076_伍尔夫读书笔记",
+    "zh_chapters": 20,
+    "zh_chars": 121947,
+    "en_chapters": 19,
+    "en_words": 48786
+  },
+  {
+    "book_id": 77,
+    "title": "鹅妈妈的故事",
+    "folder": "077_鹅妈妈的故事",
+    "zh_chapters": 10,
+    "zh_chars": 26779,
+    "en_chapters": 10,
+    "en_words": 15703
+  },
+  {
+    "book_id": 78,
+    "title": "论人类不平等的起源和基础",
+    "folder": "078_论人类不平等的起源和基础",
+    "zh_chapters": 9,
+    "zh_chars": 72992,
+    "en_chapters": 8,
+    "en_words": 35571
+  },
+  {
+    "book_id": 79,
+    "title": "失落的世界",
+    "folder": "079_失落的世界",
+    "zh_chapters": 17,
+    "zh_chars": 144430,
+    "en_chapters": 17,
+    "en_words": 75444
+  },
+  {
+    "book_id": 80,
+    "title": "金手指",
+    "folder": "080_金手指",
+    "zh_chapters": 28,
+    "zh_chars": 172159,
+    "en_chapters": 26,
+    "en_words": 84512
+  },
+  {
+    "book_id": 81,
+    "title": "曼殊斐尔小说集",
+    "folder": "081_曼殊斐尔小说集",
+    "zh_chapters": 13,
+    "zh_chars": 55974,
+    "en_chapters": 8,
+    "en_words": 22464
+  },
+  {
+    "book_id": 82,
+    "title": "诺桑觉寺",
+    "folder": "082_诺桑觉寺",
+    "zh_chapters": 5,
+    "zh_chars": 139696,
+    "en_chapters": 5,
+    "en_words": 80499
+  },
+  {
+    "book_id": 83,
+    "title": "小公主",
+    "folder": "083_小公主",
+    "zh_chapters": 21,
+    "zh_chars": 125340,
+    "en_chapters": 20,
+    "en_words": 72314
+  },
+  {
+    "book_id": 84,
+    "title": "柳林风声",
+    "folder": "084_柳林风声",
+    "zh_chapters": 16,
+    "zh_chars": 115150,
+    "en_chapters": 13,
+    "en_words": 58360
+  },
+  {
+    "book_id": 85,
+    "title": "奥兹国历险记",
+    "folder": "085_奥兹国历险记",
+    "zh_chapters": 28,
+    "zh_chars": 63706,
+    "en_chapters": 28,
+    "en_words": 38804
+  },
+  {
+    "book_id": 86,
+    "title": "莎乐美",
+    "folder": "086_莎乐美",
+    "zh_chapters": 4,
+    "zh_chars": 21302,
+    "en_chapters": 3,
+    "en_words": 10236
+  },
+  {
+    "book_id": 87,
+    "title": "怪医杜立德",
+    "folder": "087_怪医杜立德",
+    "zh_chapters": 24,
+    "zh_chars": 42759,
+    "en_chapters": 22,
+    "en_words": 22393
+  },
+  {
+    "book_id": 88,
+    "title": "黑骏马",
+    "folder": "088_黑骏马",
+    "zh_chapters": 56,
+    "zh_chars": 98771,
+    "en_chapters": 54,
+    "en_words": 59066
+  },
+  {
+    "book_id": 89,
+    "title": "猎人笔记",
+    "folder": "089_猎人笔记",
+    "zh_chapters": 30,
+    "zh_chars": 263489,
+    "en_chapters": 27,
+    "en_words": 137005
+  },
+  {
+    "book_id": 90,
+    "title": "哈克贝利·费恩历险记",
+    "folder": "090_哈克贝利·费恩历险记",
+    "zh_chapters": 47,
+    "zh_chars": 241753,
+    "en_chapters": 47,
+    "en_words": 110155
+  },
+  {
+    "book_id": 91,
+    "title": "小鹿斑比",
+    "folder": "091_小鹿斑比",
+    "zh_chapters": 29,
+    "zh_chars": 81341,
+    "en_chapters": 28,
+    "en_words": 40752
+  },
+  {
+    "book_id": 92,
+    "title": "汤姆·索亚历险记",
+    "folder": "092_汤姆·索亚历险记",
+    "zh_chapters": 40,
+    "zh_chars": 134730,
+    "en_chapters": 38,
+    "en_words": 60619
+  },
+  {
+    "book_id": 93,
+    "title": "仲夏夜之梦",
+    "folder": "093_仲夏夜之梦",
+    "zh_chapters": 10,
+    "zh_chars": 39076,
+    "en_chapters": 8,
+    "en_words": 16462
+  },
+  {
+    "book_id": 94,
+    "title": "威尼斯商人",
+    "folder": "094_威尼斯商人",
+    "zh_chapters": 10,
+    "zh_chars": 49497,
+    "en_chapters": 8,
+    "en_words": 21297
+  },
+  {
+    "book_id": 95,
+    "title": "哈姆雷特",
+    "folder": "095_哈姆雷特",
+    "zh_chapters": 7,
+    "zh_chars": 69027,
+    "en_chapters": 7,
+    "en_words": 31633
+  },
+  {
+    "book_id": 96,
+    "title": "简爱",
+    "folder": "096_简爱",
+    "zh_chapters": 41,
+    "zh_chars": 348044,
+    "en_chapters": 43,
+    "en_words": 185062
+  },
+  {
+    "book_id": 97,
+    "title": "了不起的盖茨比",
+    "folder": "097_了不起的盖茨比",
+    "zh_chapters": 12,
+    "zh_chars": 109478,
+    "en_chapters": 10,
+    "en_words": 46073
+  },
+  {
+    "book_id": 98,
+    "title": "小王子",
+    "folder": "098_小王子",
+    "zh_chapters": 30,
+    "zh_chars": 34057,
+    "en_chapters": 29,
+    "en_words": 15819
+  },
+  {
+    "book_id": 99,
+    "title": "野性的呼唤",
+    "folder": "099_野性的呼唤",
+    "zh_chapters": 4,
+    "zh_chars": 62526,
+    "en_chapters": 4,
+    "en_words": 27800
+  },
+  {
+    "book_id": 100,
+    "title": "傲慢与偏见",
+    "folder": "100_傲慢与偏见",
+    "zh_chapters": 67,
+    "zh_chars": 230729,
+    "en_chapters": 66,
+    "en_words": 121783
+  },
+  {
+    "book_id": 101,
+    "title": "假如给我三天光明",
+    "folder": "101_假如给我三天光明",
+    "zh_chapters": 6,
+    "zh_chars": 121644,
+    "en_chapters": 5,
+    "en_words": 41247
+  },
+  {
+    "book_id": 102,
+    "title": "动物庄园",
+    "folder": "102_动物庄园",
+    "zh_chapters": 13,
+    "zh_chars": 57775,
+    "en_chapters": 13,
+    "en_words": 30091
+  },
+  {
+    "book_id": 103,
+    "title": "一九八四",
+    "folder": "103_一九八四",
+    "zh_chapters": 31,
+    "zh_chars": 185198,
+    "en_chapters": 26,
+    "en_words": 106100
+  },
+  {
+    "book_id": 104,
+    "title": "墙上的斑点——伍尔夫短篇小说选",
+    "folder": "104_墙上的斑点——伍尔夫短篇小说选",
+    "zh_chapters": 18,
+    "zh_chars": 162547,
+    "en_chapters": 17,
+    "en_words": 78167
+  },
+  {
+    "book_id": 105,
+    "title": "摩尔·弗兰德斯",
+    "folder": "105_摩尔·弗兰德斯",
+    "zh_chapters": 4,
+    "zh_chars": 210504,
+    "en_chapters": 4,
+    "en_words": 131914
+  },
+  {
+    "book_id": 106,
+    "title": "波莉安娜",
+    "folder": "106_波莉安娜",
+    "zh_chapters": 35,
+    "zh_chars": 113061,
+    "en_chapters": 34,
+    "en_words": 55502
+  },
+  {
+    "book_id": 107,
+    "title": "公主的月亮：詹姆斯·瑟伯童话集",
+    "folder": "107_公主的月亮：詹姆斯·瑟伯童话集",
+    "zh_chapters": 7,
+    "zh_chars": 112644,
+    "en_chapters": 6,
+    "en_words": 47673
+  },
+  {
+    "book_id": 108,
+    "title": "走出非洲",
+    "folder": "108_走出非洲",
+    "zh_chapters": 9,
+    "zh_chars": 221151,
+    "en_chapters": 6,
+    "en_words": 108113
+  }
+]

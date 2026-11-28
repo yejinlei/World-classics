@@ -1,0 +1,18 @@
+# Ignore large binary ebooks
+books/*.epub
+books/*.mobi
+books/*.azw3
+books/**/*.epub
+books/**/*.mobi
+
+# Ignore full extracted thousands of raw text files for clean git repo
+data/extracted/
+data/extracted_fltrp/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local system files
+.DS_Store
+Thumbs.db
