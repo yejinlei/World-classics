@@ -1,6 +1,6 @@
 # World Classics Multidimensional Ontology (世界名著 4×7×N 超维度本体知识平台)
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-brightgreen?logo=github)](https://<your-username>.github.io/<your-repo>/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-brightgreen?logo=github)](https://yejinlei.github.io/World-classics/)
 [![W3C OWL](https://img.shields.io/badge/Ontology-W3C%20OWL%20%2F%20TTL-blue)](ontology/world_classics_4x7.ttl)
 [![Corpus Scale](https://img.shields.io/badge/Corpus-302%20Classics%20%7C%2028M%20Words-amber)](data/master_corpus_manifest.json)
 [![Architecture](https://img.shields.io/badge/Serverless-Pure%20Static%20SPA-purple)](#)
