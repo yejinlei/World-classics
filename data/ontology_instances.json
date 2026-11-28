@@ -1,0 +1,2270 @@
+[
+  {
+    "@id": "wco:Work_001",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小妇人"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 339076,
+      "f2_1_en_word_count": 187262,
+      "f2_2_zh_chapter_count": 51,
+      "f2_2_en_chapter_count": 50,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_002",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "月亮与六便士"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 155702,
+      "f2_1_en_word_count": 70935,
+      "f2_2_zh_chapter_count": 61,
+      "f2_2_en_chapter_count": 60,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_003",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "面纱"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 139775,
+      "f2_1_en_word_count": 72738,
+      "f2_2_zh_chapter_count": 85,
+      "f2_2_en_chapter_count": 84,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_004",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "美丽新世界"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 135768,
+      "f2_1_en_word_count": 63749,
+      "f2_2_zh_chapter_count": 19,
+      "f2_2_en_chapter_count": 19,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_005",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "没有女人的男人们：海明威短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 86906,
+      "f2_1_en_word_count": 37202,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_006",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "流动的盛宴"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 97031,
+      "f2_1_en_word_count": 45993,
+      "f2_2_zh_chapter_count": 6,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_007",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "股票大作手回忆录"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 177739,
+      "f2_1_en_word_count": 99241,
+      "f2_2_zh_chapter_count": 26,
+      "f2_2_en_chapter_count": 24,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_008",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "心是孤独的猎手"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 210789,
+      "f2_1_en_word_count": 114243,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_009",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "非洲的百万富翁"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 135288,
+      "f2_1_en_word_count": 60651,
+      "f2_2_zh_chapter_count": 15,
+      "f2_2_en_chapter_count": 13,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_010",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "钟形罩"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 122042,
+      "f2_1_en_word_count": 69723,
+      "f2_2_zh_chapter_count": 21,
+      "f2_2_en_chapter_count": 21,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_011",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一个陌生女人的来信：茨威格中短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 186978,
+      "f2_1_en_word_count": 95103,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_012",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "从地球到月球"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 79645,
+      "f2_1_en_word_count": 37959,
+      "f2_2_zh_chapter_count": 30,
+      "f2_2_en_chapter_count": 29,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_013",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "曼斯菲尔德庄园"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 293106,
+      "f2_1_en_word_count": 159347,
+      "f2_2_zh_chapter_count": 55,
+      "f2_2_en_chapter_count": 54,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_014",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "炉边蟋蟀"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 64782,
+      "f2_1_en_word_count": 29384,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_015",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "夜色温柔"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 240755,
+      "f2_1_en_word_count": 107831,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_016",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "魔法师的外甥"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 74397,
+      "f2_1_en_word_count": 41345,
+      "f2_2_zh_chapter_count": 17,
+      "f2_2_en_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_017",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "狮子、女巫与魔衣柜"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 69245,
+      "f2_1_en_word_count": 34806,
+      "f2_2_zh_chapter_count": 21,
+      "f2_2_en_chapter_count": 19,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_018",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "能言马与男孩"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 91289,
+      "f2_1_en_word_count": 48456,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_019",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "凯斯宾王子"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 81504,
+      "f2_1_en_word_count": 45094,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_020",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黎明踏浪号"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 93414,
+      "f2_1_en_word_count": 52356,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_021",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "银椅"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 98473,
+      "f2_1_en_word_count": 51479,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_022",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "最后一战"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 79341,
+      "f2_1_en_word_count": 43389,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_023",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "书屋环游记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 98425,
+      "f2_1_en_word_count": 41184,
+      "f2_2_zh_chapter_count": 14,
+      "f2_2_en_chapter_count": 13,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_024",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "返老还童：菲茨杰拉德短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 230499,
+      "f2_1_en_word_count": 109748,
+      "f2_2_zh_chapter_count": 12,
+      "f2_2_en_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_025",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "摸彩：雪莉·杰克逊短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 232919,
+      "f2_1_en_word_count": 107022,
+      "f2_2_zh_chapter_count": 26,
+      "f2_2_en_chapter_count": 23,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_026",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "林肯传"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 159068,
+      "f2_1_en_word_count": 83278,
+      "f2_2_zh_chapter_count": 7,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_027",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "聪明的消遣：毛姆谈英国文学"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 126559,
+      "f2_1_en_word_count": 66193,
+      "f2_2_zh_chapter_count": 11,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_028",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "特斯拉自传"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 49732,
+      "f2_1_en_word_count": 24993,
+      "f2_2_zh_chapter_count": 9,
+      "f2_2_en_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_029",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "剧院风情"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 152304,
+      "f2_1_en_word_count": 85503,
+      "f2_2_zh_chapter_count": 33,
+      "f2_2_en_chapter_count": 30,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_030",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一个想象力丰富的女人：哈代短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 160871,
+      "f2_1_en_word_count": 84848,
+      "f2_2_zh_chapter_count": 13,
+      "f2_2_en_chapter_count": 13,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_031",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "邦斯舅舅"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 193186,
+      "f2_1_en_word_count": 112078,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_032",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "王子与贫儿"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 138273,
+      "f2_1_en_word_count": 62928,
+      "f2_2_zh_chapter_count": 38,
+      "f2_2_en_chapter_count": 36,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_033",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "老实人"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 59721,
+      "f2_1_en_word_count": 34405,
+      "f2_2_zh_chapter_count": 32,
+      "f2_2_en_chapter_count": 31,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_034",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "长腿叔叔"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 67814,
+      "f2_1_en_word_count": 37061,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 2,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_035",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "欧也妮·葛朗台"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 112620,
+      "f2_1_en_word_count": 65300,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_036",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "永不凋谢的紫罗兰——英美爱情诗歌选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 61201,
+      "f2_1_en_word_count": 19032,
+      "f2_2_zh_chapter_count": 153,
+      "f2_2_en_chapter_count": 146,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_037",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "豪夫童话"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 228379,
+      "f2_1_en_word_count": 130616,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_038",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伤心咖啡馆之歌"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 90207,
+      "f2_1_en_word_count": 43343,
+      "f2_2_zh_chapter_count": 11,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_039",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "青鸟"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 60700,
+      "f2_1_en_word_count": 32392,
+      "f2_2_zh_chapter_count": 12,
+      "f2_2_en_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_040",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "坎特维尔的幽灵——奥斯卡·王尔德短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 77309,
+      "f2_1_en_word_count": 39337,
+      "f2_2_zh_chapter_count": 8,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_041",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "彼得兔的故事"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 81772,
+      "f2_1_en_word_count": 41923,
+      "f2_2_zh_chapter_count": 30,
+      "f2_2_en_chapter_count": 30,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_042",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "热爱生命：杰克·伦敦短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 111108,
+      "f2_1_en_word_count": 48858,
+      "f2_2_zh_chapter_count": 10,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_043",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "老屋子"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 77266,
+      "f2_1_en_word_count": 42724,
+      "f2_2_zh_chapter_count": 29,
+      "f2_2_en_chapter_count": 29,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_044",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "莎士比亚十四行诗集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 36033,
+      "f2_1_en_word_count": 17522,
+      "f2_2_zh_chapter_count": 158,
+      "f2_2_en_chapter_count": 156,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_045",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "生活的真相：毛姆短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 153091,
+      "f2_1_en_word_count": 84023,
+      "f2_2_zh_chapter_count": 12,
+      "f2_2_en_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_046",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "高老头"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 159277,
+      "f2_1_en_word_count": 103068,
+      "f2_2_zh_chapter_count": 13,
+      "f2_2_en_chapter_count": 2,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_047",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "波兰吹号手"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 104929,
+      "f2_1_en_word_count": 59865,
+      "f2_2_zh_chapter_count": 25,
+      "f2_2_en_chapter_count": 24,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_048",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "居里夫人的故事"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 73759,
+      "f2_1_en_word_count": 42188,
+      "f2_2_zh_chapter_count": 22,
+      "f2_2_en_chapter_count": 21,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_049",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "格林童话"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 120392,
+      "f2_1_en_word_count": 79124,
+      "f2_2_zh_chapter_count": 50,
+      "f2_2_en_chapter_count": 50,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_050",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "死魂灵"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 243164,
+      "f2_1_en_word_count": 117418,
+      "f2_2_zh_chapter_count": 20,
+      "f2_2_en_chapter_count": 18,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_051",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "睡谷的传说：欧文奇幻短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 84882,
+      "f2_1_en_word_count": 44417,
+      "f2_2_zh_chapter_count": 9,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_052",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "彩虹鸽"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 67526,
+      "f2_1_en_word_count": 38017,
+      "f2_2_zh_chapter_count": 23,
+      "f2_2_en_chapter_count": 23,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_053",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伊索寓言"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 67075,
+      "f2_1_en_word_count": 38157,
+      "f2_2_zh_chapter_count": 286,
+      "f2_2_en_chapter_count": 284,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_054",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "涡堤孩"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 46687,
+      "f2_1_en_word_count": 27952,
+      "f2_2_zh_chapter_count": 23,
+      "f2_2_en_chapter_count": 21,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_055",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "西尔维娅·普拉斯诗集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 50746,
+      "f2_1_en_word_count": 12887,
+      "f2_2_zh_chapter_count": 59,
+      "f2_2_en_chapter_count": 56,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_056",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "刀锋"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 230279,
+      "f2_1_en_word_count": 117368,
+      "f2_2_zh_chapter_count": 10,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_057",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黑暗的心"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 73119,
+      "f2_1_en_word_count": 35090,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_058",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "马丁·伊登"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 263417,
+      "f2_1_en_word_count": 138396,
+      "f2_2_zh_chapter_count": 51,
+      "f2_2_en_chapter_count": 50,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_059",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "如何享受人生，享受工作"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88928,
+      "f2_1_en_word_count": 51691,
+      "f2_2_zh_chapter_count": 26,
+      "f2_2_en_chapter_count": 25,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_060",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "列那狐"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 45838,
+      "f2_1_en_word_count": 46551,
+      "f2_2_zh_chapter_count": 47,
+      "f2_2_en_chapter_count": 45,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_061",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "牧师的黑面纱：霍桑短篇小说集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 127051,
+      "f2_1_en_word_count": 64531,
+      "f2_2_zh_chapter_count": 12,
+      "f2_2_en_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_062",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小约翰"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88096,
+      "f2_1_en_word_count": 35785,
+      "f2_2_zh_chapter_count": 20,
+      "f2_2_en_chapter_count": 14,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_063",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "阴谋与爱情"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 71643,
+      "f2_1_en_word_count": 34597,
+      "f2_2_zh_chapter_count": 48,
+      "f2_2_en_chapter_count": 44,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_064",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "弗兰肯斯坦"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 143038,
+      "f2_1_en_word_count": 66959,
+      "f2_2_zh_chapter_count": 33,
+      "f2_2_en_chapter_count": 29,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_065",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "乞力马扎罗的雪：海明威短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 204864,
+      "f2_1_en_word_count": 96767,
+      "f2_2_zh_chapter_count": 29,
+      "f2_2_en_chapter_count": 26,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_066",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "物种起源"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 247393,
+      "f2_1_en_word_count": 149983,
+      "f2_2_zh_chapter_count": 19,
+      "f2_2_en_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_067",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "园丁集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 27644,
+      "f2_1_en_word_count": 13221,
+      "f2_2_zh_chapter_count": 87,
+      "f2_2_en_chapter_count": 88,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_068",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "吉檀迦利"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 24691,
+      "f2_1_en_word_count": 12268,
+      "f2_2_zh_chapter_count": 104,
+      "f2_2_en_chapter_count": 105,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_069",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小勋爵"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 114577,
+      "f2_1_en_word_count": 58394,
+      "f2_2_zh_chapter_count": 19,
+      "f2_2_en_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_070",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "木偶奇遇记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 70910,
+      "f2_1_en_word_count": 35236,
+      "f2_2_zh_chapter_count": 39,
+      "f2_2_en_chapter_count": 37,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_071",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "丛林故事"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 236098,
+      "f2_1_en_word_count": 124311,
+      "f2_2_zh_chapter_count": 38,
+      "f2_2_en_chapter_count": 33,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_072",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一个青年艺术家的画像"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 185878,
+      "f2_1_en_word_count": 84896,
+      "f2_2_zh_chapter_count": 7,
+      "f2_2_en_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_073",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "像爱丽丝的小镇"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 217678,
+      "f2_1_en_word_count": 117072,
+      "f2_2_zh_chapter_count": 16,
+      "f2_2_en_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_074",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "少年维特的烦恼"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 86563,
+      "f2_1_en_word_count": 42299,
+      "f2_2_zh_chapter_count": 8,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_075",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "泪与笑"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 90970,
+      "f2_1_en_word_count": 44734,
+      "f2_2_zh_chapter_count": 92,
+      "f2_2_en_chapter_count": 94,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_076",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伍尔夫读书笔记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 121947,
+      "f2_1_en_word_count": 48786,
+      "f2_2_zh_chapter_count": 20,
+      "f2_2_en_chapter_count": 19,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_077",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "鹅妈妈的故事"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 26779,
+      "f2_1_en_word_count": 15703,
+      "f2_2_zh_chapter_count": 10,
+      "f2_2_en_chapter_count": 10,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_078",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "论人类不平等的起源和基础"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 72992,
+      "f2_1_en_word_count": 35571,
+      "f2_2_zh_chapter_count": 9,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_079",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "失落的世界"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 144430,
+      "f2_1_en_word_count": 75444,
+      "f2_2_zh_chapter_count": 17,
+      "f2_2_en_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_080",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "金手指"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 172159,
+      "f2_1_en_word_count": 84512,
+      "f2_2_zh_chapter_count": 28,
+      "f2_2_en_chapter_count": 26,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_081",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "曼殊斐尔小说集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 55974,
+      "f2_1_en_word_count": 22464,
+      "f2_2_zh_chapter_count": 13,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_082",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "诺桑觉寺"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 139696,
+      "f2_1_en_word_count": 80499,
+      "f2_2_zh_chapter_count": 5,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_083",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小公主"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 125340,
+      "f2_1_en_word_count": 72314,
+      "f2_2_zh_chapter_count": 21,
+      "f2_2_en_chapter_count": 20,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_084",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "柳林风声"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 115150,
+      "f2_1_en_word_count": 58360,
+      "f2_2_zh_chapter_count": 16,
+      "f2_2_en_chapter_count": 13,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_085",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "奥兹国历险记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 63706,
+      "f2_1_en_word_count": 38804,
+      "f2_2_zh_chapter_count": 28,
+      "f2_2_en_chapter_count": 28,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_086",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "莎乐美"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 21302,
+      "f2_1_en_word_count": 10236,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 3,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_087",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "怪医杜立德"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 42759,
+      "f2_1_en_word_count": 22393,
+      "f2_2_zh_chapter_count": 24,
+      "f2_2_en_chapter_count": 22,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_088",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黑骏马"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 98771,
+      "f2_1_en_word_count": 59066,
+      "f2_2_zh_chapter_count": 56,
+      "f2_2_en_chapter_count": 54,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_089",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "猎人笔记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 263489,
+      "f2_1_en_word_count": 137005,
+      "f2_2_zh_chapter_count": 30,
+      "f2_2_en_chapter_count": 27,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_090",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "哈克贝利·费恩历险记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 241753,
+      "f2_1_en_word_count": 110155,
+      "f2_2_zh_chapter_count": 47,
+      "f2_2_en_chapter_count": 47,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_091",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小鹿斑比"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 81341,
+      "f2_1_en_word_count": 40752,
+      "f2_2_zh_chapter_count": 29,
+      "f2_2_en_chapter_count": 28,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_092",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "汤姆·索亚历险记"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 134730,
+      "f2_1_en_word_count": 60619,
+      "f2_2_zh_chapter_count": 40,
+      "f2_2_en_chapter_count": 38,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_093",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "仲夏夜之梦"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 39076,
+      "f2_1_en_word_count": 16462,
+      "f2_2_zh_chapter_count": 10,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_094",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "威尼斯商人"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 49497,
+      "f2_1_en_word_count": 21297,
+      "f2_2_zh_chapter_count": 10,
+      "f2_2_en_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_095",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "哈姆雷特"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 69027,
+      "f2_1_en_word_count": 31633,
+      "f2_2_zh_chapter_count": 7,
+      "f2_2_en_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_096",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "简爱"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 348044,
+      "f2_1_en_word_count": 185062,
+      "f2_2_zh_chapter_count": 41,
+      "f2_2_en_chapter_count": 43,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_097",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "了不起的盖茨比"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 109478,
+      "f2_1_en_word_count": 46073,
+      "f2_2_zh_chapter_count": 12,
+      "f2_2_en_chapter_count": 10,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_098",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小王子"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 34057,
+      "f2_1_en_word_count": 15819,
+      "f2_2_zh_chapter_count": 30,
+      "f2_2_en_chapter_count": 29,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_099",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "野性的呼唤"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 62526,
+      "f2_1_en_word_count": 27800,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_100",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "傲慢与偏见"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 230729,
+      "f2_1_en_word_count": 121783,
+      "f2_2_zh_chapter_count": 67,
+      "f2_2_en_chapter_count": 66,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_101",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "假如给我三天光明"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 121644,
+      "f2_1_en_word_count": 41247,
+      "f2_2_zh_chapter_count": 6,
+      "f2_2_en_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_102",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "动物庄园"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 57775,
+      "f2_1_en_word_count": 30091,
+      "f2_2_zh_chapter_count": 13,
+      "f2_2_en_chapter_count": 13,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_103",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一九八四"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 185198,
+      "f2_1_en_word_count": 106100,
+      "f2_2_zh_chapter_count": 31,
+      "f2_2_en_chapter_count": 26,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_104",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "墙上的斑点——伍尔夫短篇小说选"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 162547,
+      "f2_1_en_word_count": 78167,
+      "f2_2_zh_chapter_count": 18,
+      "f2_2_en_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_105",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "摩尔·弗兰德斯"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 210504,
+      "f2_1_en_word_count": 131914,
+      "f2_2_zh_chapter_count": 4,
+      "f2_2_en_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_106",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "波莉安娜"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113061,
+      "f2_1_en_word_count": 55502,
+      "f2_2_zh_chapter_count": 35,
+      "f2_2_en_chapter_count": 34,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_107",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "公主的月亮：詹姆斯·瑟伯童话集"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 112644,
+      "f2_1_en_word_count": 47673,
+      "f2_2_zh_chapter_count": 7,
+      "f2_2_en_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:Work_108",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "走出非洲"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 221151,
+      "f2_1_en_word_count": 108113,
+      "f2_2_zh_chapter_count": 9,
+      "f2_2_en_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  }
+]

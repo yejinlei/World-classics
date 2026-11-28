@@ -64,7 +64,7 @@
             <i class="fa-solid fa-books text-amber-400"></i>
           </div>
           <div class="text-2xl lg:text-3xl font-bold font-cinzel text-white" id="kpi-total-books">302</div>
-          <div class="text-[11px] text-amber-400/80 mt-1">译林 108 册 + 外研社 194 册</div>
+          <div class="text-[11px] text-amber-400/80 mt-1">四大文学大系经典著作</div>
         </div>
 
         <div class="glass-panel p-4 rounded-xl border border-slate-800">
@@ -105,15 +105,15 @@
       <div class="glass-panel p-6 rounded-2xl">
         <h2 class="text-xl font-bold text-white font-cinzel mb-2">世界名著双语超级文库概览</h2>
         <p class="text-sm text-slate-400 leading-relaxed max-w-4xl">
-          本项目构建了一套融合文学哲学、叙事学与知识工程的 <strong>4×7×N 超维度本体论</strong>，并将
-          《双语译林文库(108册)》与《外研社双语读库(194册)》共计 302 册世界级经典名著进行全量纯文本解构与双语篇章对齐。
+          本项目构建了一套融合文学哲学理论、叙事学与知识工程的 <strong>4×7×N 超维度本体论</strong>，收录
+          302 册世界级经典名著，进行全量纯文本解构与段落级双语对照。
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="glass-panel p-6 rounded-2xl">
           <h3 class="text-base font-bold text-slate-200 mb-4 flex items-center">
-            <i class="fa-solid fa-chart-pie text-amber-400 mr-2"></i>出版系列与书目构成分布
+            <i class="fa-solid fa-chart-pie text-amber-400 mr-2"></i>四大文学大系构成分布
           </h3>
           <div id="chart-publisher" style="height: 320px;"></div>
         </div>
@@ -161,17 +161,17 @@
           
           <div class="flex flex-wrap items-center gap-3">
             <div class="relative">
-              <input type="text" id="catalog-search" placeholder="搜索书名、作者、译者..." 
+              <input type="text" id="catalog-search" placeholder="搜索书名、作者..." 
                 class="w-64 pl-9 pr-4 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition">
               <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-xs"></i>
             </div>
 
             <select id="catalog-series-filter" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 transition">
-              <option value="all">全套书系 (302册)</option>
-              <option value="yilin">译林文库 (108册)</option>
-              <option value="fltrp_soc">外研社·社会文化 (61册)</option>
-              <option value="fltrp_adv">外研社·悬疑冒险 (67册)</option>
-              <option value="fltrp_emo">外研社·情感故事 (66册)</option>
+              <option value="all">全套大系 (302册)</option>
+              <option value="comp">综合名篇大系 (108册)</option>
+              <option value="soc">社会文化大系 (61册)</option>
+              <option value="adv">悬疑冒险大系 (67册)</option>
+              <option value="emo">情感故事大系 (66册)</option>
             </select>
 
             <select id="catalog-sort" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400 transition">
@@ -198,16 +198,16 @@
       <div class="glass-panel p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h2 class="text-xl font-bold text-white font-cinzel">名著双语沉浸式阅读器</h2>
-          <p class="text-sm text-slate-400 mt-0.5">段落级中英双语对齐，感受文学原著与典雅翻译之美。</p>
+          <p class="text-sm text-slate-400 mt-0.5">段落级中英双语对齐，感受文学原著与跨语种文本之美。</p>
         </div>
 
         <div class="flex items-center gap-3">
           <select id="reader-book-select" class="py-2 px-3 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-amber-400">
-            <option value="YL_002">月亮与六便士 - 毛姆 (第一章)</option>
-            <option value="YL_001">小妇人 - 奥尔科特 (第一章)</option>
-            <option value="FL_悬疑_015">福尔摩斯历险记 - 柯南·道尔 (精选)</option>
-            <option value="YL_100">傲慢与偏见 - 简·奥斯汀 (第一章)</option>
-            <option value="YL_102">动物庄园 - 乔治·奥威尔 (第一章)</option>
+            <option value="CL_002">月亮与六便士 - 毛姆 (第一章)</option>
+            <option value="CL_001">小妇人 - 奥尔科特 (第一章)</option>
+            <option value="CL_悬疑冒险_015">福尔摩斯历险记 - 柯南·道尔 (精选)</option>
+            <option value="CL_100">傲慢与偏见 - 简·奥斯汀 (第一章)</option>
+            <option value="CL_102">动物庄园 - 乔治·奥威尔 (第一章)</option>
           </select>
 
           <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-700">
@@ -250,7 +250,7 @@
 &lt;http://w3id.org/world-classics/ontology#&gt; a owl:Ontology ;
     dc:title "World Classics 4x7xN Multidimensional Ontology (世界名著 4x7xN 超维度本体)" ;
     dc:description "Formal ontology for World Classics literature combining literary theory, narratology, and digital humanities." ;
-    owl:versionInfo "1.0.0" .
+    owl:versionInfo "1.1.0" .
 
 ### 1. 顶层核心类 (Top-level Classes)
 wco:ClassicWork a owl:Class ;

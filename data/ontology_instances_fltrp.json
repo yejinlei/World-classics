@@ -1,0 +1,4464 @@
+[
+  {
+    "@id": "wco:FLTRP_社会文化书系_001",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "巴巴拉少校",
+      "f1_1_title_en": "Major Barbara",
+      "f1_2_author_zh": "乔治·萧伯纳（爱尔兰）  著",
+      "f1_2_author_en": "George Bernard Shaw"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 65486,
+      "f2_1_en_word_count": 32618,
+      "f2_2_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_002",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "悲观论集：英汉对照",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 58909,
+      "f2_1_en_word_count": 30152,
+      "f2_2_chapter_count": 26,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_003",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "本杰明·富兰克林自传",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 114108,
+      "f2_1_en_word_count": 64893,
+      "f2_2_chapter_count": 14,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_004",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "博兹札记：场景",
+      "f1_1_title_en": "Sketches by Boz-Scences",
+      "f1_2_author_zh": "查尔斯·狄更斯（英）  著",
+      "f1_2_author_en": "Charles Dickens"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 110017,
+      "f2_1_en_word_count": 62062,
+      "f2_2_chapter_count": 28,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_005",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "博兹札记：我们的教区",
+      "f1_1_title_en": "Sketches by Boz: Our Parish",
+      "f1_2_author_zh": "查尔斯·狄更斯（英）  著",
+      "f1_2_author_en": "Charles Dickens"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 30850,
+      "f2_1_en_word_count": 17754,
+      "f2_2_chapter_count": 10,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_006",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "第一哲学沉思录",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 53057,
+      "f2_1_en_word_count": 71,
+      "f2_2_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_007",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "都柏林人",
+      "f1_1_title_en": "Dubliners",
+      "f1_2_author_zh": "詹姆斯·乔伊斯（英） 著",
+      "f1_2_author_en": "James Joyce"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 128348,
+      "f2_1_en_word_count": 67596,
+      "f2_2_chapter_count": 18,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_008",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "法律之路",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 16622,
+      "f2_1_en_word_count": 71,
+      "f2_2_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_009",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "妇女再研究",
+      "f1_1_title_en": "Another Study of Woman",
+      "f1_2_author_zh": "（法）巴尔扎克 著",
+      "f1_2_author_en": "Honore de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 27408,
+      "f2_1_en_word_count": 14759,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_010",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "高尔吉亚篇",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 64409,
+      "f2_1_en_word_count": 35765,
+      "f2_2_chapter_count": 9,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_011",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "高老头",
+      "f1_1_title_en": "Father Goriot",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 183896,
+      "f2_1_en_word_count": 103062,
+      "f2_2_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_012",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "给这最后来的",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 58478,
+      "f2_1_en_word_count": 30387,
+      "f2_2_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_013",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "公墓里的妓女及其他",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29881,
+      "f2_1_en_word_count": 17370,
+      "f2_2_chapter_count": 11,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_014",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "公务员",
+      "f1_1_title_en": "Bureaucracy",
+      "f1_2_author_zh": "巴尔扎克（法）  著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 143426,
+      "f2_1_en_word_count": 75066,
+      "f2_2_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_015",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "公主",
+      "f1_1_title_en": "The Princess",
+      "f1_2_author_zh": "D. H. 劳伦斯（英）  著",
+      "f1_2_author_en": "D. H. Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29389,
+      "f2_1_en_word_count": 15741,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_016",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "古物陈列室",
+      "f1_1_title_en": "The Collection of Antiquities",
+      "f1_2_author_zh": "巴尔扎克（法)  著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 95960,
+      "f2_1_en_word_count": 54969,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_017",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "关于财富的形成与分配的思考",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 45108,
+      "f2_1_en_word_count": 23250,
+      "f2_2_chapter_count": 211,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_018",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "会饮篇",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 41627,
+      "f2_1_en_word_count": 72,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_019",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "局外人",
+      "f1_1_title_en": "The Outsider",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Albert Camus"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 55078,
+      "f2_1_en_word_count": 35646,
+      "f2_2_chapter_count": 18,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_020",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "觉醒",
+      "f1_1_title_en": "The Awakening",
+      "f1_2_author_zh": "凯特·肖邦（美）  著",
+      "f1_2_author_en": "Kate Chopin"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88527,
+      "f2_1_en_word_count": 49717,
+      "f2_2_chapter_count": 42,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_021",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "卡门",
+      "f1_1_title_en": "Carmen",
+      "f1_2_author_zh": "（法）普罗斯珀·梅里美 著",
+      "f1_2_author_en": "Prosper Mérimée"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 39866,
+      "f2_1_en_word_count": 23964,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_022",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "凯尔特的薄暮",
+      "f1_1_title_en": "The Celtic Twilight",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "William Butler Yeats"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 66127,
+      "f2_1_en_word_count": 39391,
+      "f2_2_chapter_count": 45,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_023",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "懒人闲思录",
+      "f1_1_title_en": "Idle Thoughts of an Idle Fellow",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Jerome K. Jerome"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 82414,
+      "f2_1_en_word_count": 41568,
+      "f2_2_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_024",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "猎人笔记",
+      "f1_1_title_en": "A Sportsman's Sketches",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 251359,
+      "f2_1_en_word_count": 136605,
+      "f2_2_chapter_count": 27,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_025",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "流动的盛宴",
+      "f1_1_title_en": "A Moveable Feast",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Ernest Hemingway"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 84318,
+      "f2_1_en_word_count": 46118,
+      "f2_2_chapter_count": 23,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_026",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "论灵魂",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 66078,
+      "f2_1_en_word_count": 32341,
+      "f2_2_chapter_count": 75,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_027",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "论人类不平等的起源和基础",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 50284,
+      "f2_1_en_word_count": 26307,
+      "f2_2_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_028",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "论生成与消亡",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 50759,
+      "f2_1_en_word_count": 26244,
+      "f2_2_chapter_count": 54,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_029",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "漫游东西世界",
+      "f1_1_title_en": "Roving East and Roving West",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "E. V. Lucas"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 70465,
+      "f2_1_en_word_count": 36467,
+      "f2_2_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_030",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "某某人的行李",
+      "f1_1_title_en": "Somebody's Luggage",
+      "f1_2_author_zh": "查尔斯·狄更斯（英）  著",
+      "f1_2_author_en": "Charles Dickens"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 35354,
+      "f2_1_en_word_count": 19289,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_031",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "农民",
+      "f1_1_title_en": "Peasants",
+      "f1_2_author_zh": "安东·契诃夫（俄）  著",
+      "f1_2_author_en": "Anton Chekhov"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 21636,
+      "f2_1_en_word_count": 12941,
+      "f2_2_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_032",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "漂亮朋友",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 97608,
+      "f2_1_en_word_count": 51370,
+      "f2_2_chapter_count": 21,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_033",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "普通法",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 198956,
+      "f2_1_en_word_count": 72,
+      "f2_2_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_034",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "塞文山驴伴之旅",
+      "f1_1_title_en": "Travels with a Donkey in the Cévennes",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Robert Louis Stevenson"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 65045,
+      "f2_1_en_word_count": 34079,
+      "f2_2_chapter_count": 21,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_035",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "商业性质概论",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 95266,
+      "f2_1_en_word_count": 53322,
+      "f2_2_chapter_count": 85,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_036",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "神秘的杰作",
+      "f1_1_title_en": "The Hidden Masterpiece",
+      "f1_2_author_zh": "巴尔扎克（法）  著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 18365,
+      "f2_1_en_word_count": 10200,
+      "f2_2_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_037",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "实用主义",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 107567,
+      "f2_1_en_word_count": 51985,
+      "f2_2_chapter_count": 26,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_038",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "式样哲学",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22851,
+      "f2_1_en_word_count": 72,
+      "f2_2_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_039",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "势利者集",
+      "f1_1_title_en": "The Book of Snobs",
+      "f1_2_author_zh": "威廉·梅克庇斯·萨克雷（英） 著",
+      "f1_2_author_en": "William Makepeace Thackeray"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 123111,
+      "f2_1_en_word_count": 62565,
+      "f2_2_chapter_count": 47,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_040",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "四季随笔",
+      "f1_1_title_en": "The Private Papers of Henry Ryecroft",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "George Gissing"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 112221,
+      "f2_1_en_word_count": 61587,
+      "f2_2_chapter_count": 8,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_041",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "琐事集",
+      "f1_1_title_en": "All Trivia",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Logan Pearsall Smith"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 77378,
+      "f2_1_en_word_count": 39825,
+      "f2_2_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_042",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "谈谈方法",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 38147,
+      "f2_1_en_word_count": 22945,
+      "f2_2_chapter_count": 20,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_043",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "童年",
+      "f1_1_title_en": "Childhood",
+      "f1_2_author_zh": "列夫·托尔斯泰（俄）  著",
+      "f1_2_author_en": "Lyev Tolstoy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 63059,
+      "f2_1_en_word_count": 38771,
+      "f2_2_chapter_count": 31,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_044",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "外遇",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 15703,
+      "f2_1_en_word_count": 8770,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_045",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "文艺复兴",
+      "f1_1_title_en": "The Renaissance",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Walter Pater"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 95374,
+      "f2_1_en_word_count": 52342,
+      "f2_2_chapter_count": 12,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_046",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "我的童年",
+      "f1_1_title_en": "My Childhood",
+      "f1_2_author_zh": "马克西姆·高尔基（俄）  著",
+      "f1_2_author_en": "Maxim Gorky"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 137639,
+      "f2_1_en_word_count": 81145,
+      "f2_2_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_047",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "我的知识之路",
+      "f1_1_title_en": "Autobiography of John Stuart Mill",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "John Stuart Mill"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 129100,
+      "f2_1_en_word_count": 75142,
+      "f2_2_chapter_count": 10,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_048",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "雾都孤儿",
+      "f1_1_title_en": "Oliver Twist",
+      "f1_2_author_zh": "查尔斯•狄更斯（英）  著",
+      "f1_2_author_en": "Charles Dickens"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 293381,
+      "f2_1_en_word_count": 158106,
+      "f2_2_chapter_count": 57,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_049",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小城畸人",
+      "f1_1_title_en": "Winesburg,Ohio",
+      "f1_2_author_zh": "舍伍德·安德森 (美)  著",
+      "f1_2_author_en": "Sherwood Anderson"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113934,
+      "f2_1_en_word_count": 69762,
+      "f2_2_chapter_count": 24,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_050",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "修辞学：英汉对照",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 138971,
+      "f2_1_en_word_count": 65028,
+      "f2_2_chapter_count": 130,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_051",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "寻找精神家园",
+      "f1_1_title_en": "Letters to a Spiritual Seeker",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Henry David Thoreau"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 87178,
+      "f2_1_en_word_count": 43352,
+      "f2_2_chapter_count": 55,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_052",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一个自己的房间",
+      "f1_1_title_en": "A Room of One's Own",
+      "f1_2_author_zh": "弗吉尼亚•伍尔夫（英）  著",
+      "f1_2_author_en": "Virginia Woolf"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 68721,
+      "f2_1_en_word_count": 37758,
+      "f2_2_chapter_count": 9,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_053",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伊利亚随笔集（一）",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 27386,
+      "f2_1_en_word_count": 14961,
+      "f2_2_chapter_count": 9,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_054",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伊利亚随笔集（二）",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 28871,
+      "f2_1_en_word_count": 15908,
+      "f2_2_chapter_count": 9,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_055",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "悠游度过一天的24小时",
+      "f1_1_title_en": "How to Live on Twenty-Four Hours a Day",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Arnold Bennett"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19393,
+      "f2_1_en_word_count": 11356,
+      "f2_2_chapter_count": 15,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_056",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "远大前程",
+      "f1_1_title_en": "Great Expectations",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "Charles Dickens"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 338846,
+      "f2_1_en_word_count": 184387,
+      "f2_2_chapter_count": 62,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_057",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "真理的意义",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 106710,
+      "f2_1_en_word_count": 85,
+      "f2_2_chapter_count": 22,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_058",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "政府论．上卷",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88013,
+      "f2_1_en_word_count": 678,
+      "f2_2_chapter_count": 17,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_059",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "政府论．下卷",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 93737,
+      "f2_1_en_word_count": 678,
+      "f2_2_chapter_count": 25,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_060",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "芝麻与百合",
+      "f1_1_title_en": "Sesame and Lilies",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "John Ruskin"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 166251,
+      "f2_1_en_word_count": 92260,
+      "f2_2_chapter_count": 23,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_社会文化书系_061",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "自然的概念",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 104658,
+      "f2_1_en_word_count": 77,
+      "f2_2_chapter_count": 16,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_001",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "80天环游世界",
+      "f1_1_title_en": "Around the World in 80 Days",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Jules Verne"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113312,
+      "f2_1_en_word_count": 63078,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_002",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "艾丽丝漫游奇境记",
+      "f1_1_title_en": "Alice's Adventures in Wonderland",
+      "f1_2_author_zh": "刘易斯·卡罗尔（英） &nbsp;著",
+      "f1_2_author_en": "Lewis Carroll"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 47553,
+      "f2_1_en_word_count": 26475,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_003",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "艾伦·特罗",
+      "f1_1_title_en": "Aaron Trow",
+      "f1_2_author_zh": "安东尼·特罗洛普（英） &nbsp;著",
+      "f1_2_author_en": "Anthony Trollope"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 18576,
+      "f2_1_en_word_count": 12106,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_004",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "爱的力量",
+      "f1_1_title_en": "The Power of Love",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 24873,
+      "f2_1_en_word_count": 13541,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_005",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "悲情人生",
+      "f1_1_title_en": "Misfortunes",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 38619,
+      "f2_1_en_word_count": 20588,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_006",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "彼得·潘",
+      "f1_1_title_en": "Peter Pan",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Sir James Matthew Barrie"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 87778,
+      "f2_1_en_word_count": 47334,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_007",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "变形记",
+      "f1_1_title_en": "The Metamorphosis",
+      "f1_2_author_zh": "卡夫卡（奥） &nbsp;著",
+      "f1_2_author_en": "Franz Kafka"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 35170,
+      "f2_1_en_word_count": 21944,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_008",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "船员轶事",
+      "f1_1_title_en": "Anecdotes in the Boat",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 13226,
+      "f2_1_en_word_count": 7066,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_009",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "从地球到月球",
+      "f1_1_title_en": "From the Earth to the Moon",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Jules Verne"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 71190,
+      "f2_1_en_word_count": 40318,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_010",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "地下城",
+      "f1_1_title_en": "The Underground City",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Jules Verne"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 76278,
+      "f2_1_en_word_count": 43726,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_011",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "弗兰克斯坦",
+      "f1_1_title_en": "Frankenstein (The Modern Prometheus)",
+      "f1_2_author_zh": "玛丽·沃斯通克拉夫特·雪莱（英） &nbsp;著",
+      "f1_2_author_en": "Mary Wollstonecraft Shelley"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 126377,
+      "f2_1_en_word_count": 74994,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_012",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "扶乩",
+      "f1_1_title_en": "PLANCHETTE",
+      "f1_2_author_zh": "（美）杰克·伦敦&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 30154,
+      "f2_1_en_word_count": 15766,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_013",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "福尔摩斯归来",
+      "f1_1_title_en": "THE RETURN OF SHERLOCK HOLMES",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Sir Arthur Conan Doyle"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 188939,
+      "f2_1_en_word_count": 112180,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_014",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "福尔摩斯回忆录",
+      "f1_1_title_en": "THE MEMOIRS OF SHERLOCK HOLMES",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Sir Arthur Conan Doyle"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 152196,
+      "f2_1_en_word_count": 88048,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_015",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "福尔摩斯历险记",
+      "f1_1_title_en": "THE ADVENTURES OF SHERLOCK HOLMES",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Sir Arthur Conan Doyle"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 182353,
+      "f2_1_en_word_count": 104729,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_016",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "歌利亚",
+      "f1_1_title_en": "Goliah",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 16460,
+      "f2_1_en_word_count": 9418,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_017",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "格列佛游记",
+      "f1_1_title_en": "Gulliver's Travels",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Jonathan Swift"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 166714,
+      "f2_1_en_word_count": 102362,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_018",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黑人渔夫萨姆历险记",
+      "f1_1_title_en": "The Adventure of Sam, the Black Fisherman",
+      "f1_2_author_zh": "华盛顿·欧文（美）著",
+      "f1_2_author_en": "Washington Irving"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19968,
+      "f2_1_en_word_count": 11590,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_019",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "红房子旅馆",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22827,
+      "f2_1_en_word_count": 13006,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_020",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黄泉歧路",
+      "f1_1_title_en": "Two Ways of Death",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19749,
+      "f2_1_en_word_count": 11514,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_021",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "金银岛",
+      "f1_1_title_en": "Treasure Island",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Robert Louis Stevenson"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 115442,
+      "f2_1_en_word_count": 68466,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_022",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "掘金者",
+      "f1_1_title_en": "The Money Diggers",
+      "f1_2_author_zh": "华盛顿·欧文（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Washington Irving"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 27669,
+      "f2_1_en_word_count": 15977,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_023",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "坎特维尔的幽灵",
+      "f1_1_title_en": "The Canterville Ghost",
+      "f1_2_author_zh": "奥斯卡·王尔德（英） &nbsp;著",
+      "f1_2_author_en": "Oscar Wilde"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19536,
+      "f2_1_en_word_count": 11324,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_024",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "老人与海",
+      "f1_1_title_en": "The Old Man and the Sea",
+      "f1_2_author_zh": "欧内斯特·海明威（美） &nbsp;著",
+      "f1_2_author_en": "Ernest Hemingway"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 44450,
+      "f2_1_en_word_count": 26615,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_025",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "利欲熏心",
+      "f1_1_title_en": "Self-interest",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 42560,
+      "f2_1_en_word_count": 23486,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_026",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "鲁滨孙漂流记",
+      "f1_1_title_en": "Robinson Crusoe",
+      "f1_2_author_zh": "（英）丹尼尔·笛福 著",
+      "f1_2_author_en": "Daniel Defoe"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 195453,
+      "f2_1_en_word_count": 121050,
+      "f2_2_chapter_count": 7,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_027",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "绿野仙踪",
+      "f1_1_title_en": "The Wizard of Oz",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Lyman Frank Baum"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 66013,
+      "f2_1_en_word_count": 39533,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_028",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "螺丝在拧紧",
+      "f1_1_title_en": "The Turn of the Screw",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Henry James"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 69381,
+      "f2_1_en_word_count": 39510,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_029",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "马丁·伊登",
+      "f1_1_title_en": "The Double",
+      "f1_2_author_zh": "陀思妥耶夫斯基（俄） &nbsp;著",
+      "f1_2_author_en": "Fyodor Dostoyevsk"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113213,
+      "f2_1_en_word_count": 61018,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_030",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "毛猿",
+      "f1_1_title_en": "The Hairy Ape",
+      "f1_2_author_zh": "尤金·奥尼尔（美）著",
+      "f1_2_author_en": "Eugene O'Neill"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 34419,
+      "f2_1_en_word_count": 15456,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_031",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "没有被斗败的人",
+      "f1_1_title_en": "The Undefeated",
+      "f1_2_author_zh": "欧内斯特•海明威（美） &nbsp;著",
+      "f1_2_author_en": "Ernest Hemingway"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19382,
+      "f2_1_en_word_count": 10461,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_032",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "玫瑰对柏树做了什么",
+      "f1_1_title_en": "What the Rose did to the Cypress",
+      "f1_2_author_zh": "（英）安德鲁·朗格&nbsp;著",
+      "f1_2_author_en": "Andrew Lang"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 21486,
+      "f2_1_en_word_count": 13550,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_033",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "墨西哥人",
+      "f1_1_title_en": "The Mexican",
+      "f1_2_author_zh": "（美）杰克·伦敦&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 18749,
+      "f2_1_en_word_count": 9358,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_034",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "内河航行记",
+      "f1_1_title_en": "An Inland Voyage",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Robert Louis Stevenson"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 67338,
+      "f2_1_en_word_count": 36106,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_035",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "男人和酒",
+      "f1_1_title_en": "Man with Wine",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 12853,
+      "f2_1_en_word_count": 6672,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_036",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "讴歌生命",
+      "f1_1_title_en": "An Ode to Life",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 43116,
+      "f2_1_en_word_count": 24345,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_037",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "叛逃者",
+      "f1_1_title_en": "Apostates",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 35525,
+      "f2_1_en_word_count": 19932,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_038",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "匹诺曹历险记",
+      "f1_1_title_en": "The Adventures of Pinocchi",
+      "f1_2_author_zh": "卡洛•克洛迪（意） &nbsp;著",
+      "f1_2_author_en": "Carlo Collodi"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 70425,
+      "f2_1_en_word_count": 40769,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_039",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "普鲁士军官",
+      "f1_1_title_en": "The Prussian Officer",
+      "f1_2_author_zh": "（英）Ｄ. Ｈ. 劳伦斯&nbsp;著",
+      "f1_2_author_en": "D. H. Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 16131,
+      "f2_1_en_word_count": 9037,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_040",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "人心险恶",
+      "f1_1_title_en": "The Darkness of Human Heart",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 8173,
+      "f2_1_en_word_count": 4155,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_041",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "人与自然",
+      "f1_1_title_en": "Confronting Nature",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 12882,
+      "f2_1_en_word_count": 7195,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_042",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "入侵",
+      "f1_1_title_en": "The Invasion",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 21526,
+      "f2_1_en_word_count": 12615,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_043",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "三个火枪手",
+      "f1_1_title_en": "The Three Musketeers",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Alexandre Dumas"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 278350,
+      "f2_1_en_word_count": 153985,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_044",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "蛇蝎美人",
+      "f1_1_title_en": "Femme Fatale",
+      "f1_2_author_zh": "杰克·伦敦 （美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 14013,
+      "f2_1_en_word_count": 7732,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_045",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "石榴屋童话集",
+      "f1_1_title_en": "A House of Pomegranates",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Oscar Wilde"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 54309,
+      "f2_1_en_word_count": 33095,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_046",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "弑亲及其他",
+      "f1_1_title_en": "A Parricide and Others",
+      "f1_2_author_zh": "莫泊桑（法）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22780,
+      "f2_1_en_word_count": 12727,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_047",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "兽亦有情",
+      "f1_1_title_en": "Animals of Feeling",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 13864,
+      "f2_1_en_word_count": 7669,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_048",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "双面人心",
+      "f1_1_title_en": "Schizophrenia",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 53844,
+      "f2_1_en_word_count": 30533,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_049",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "双重人格",
+      "f1_1_title_en": "The Double",
+      "f1_2_author_zh": "陀思妥耶夫斯基（俄） &nbsp;著",
+      "f1_2_author_en": "Fyodor Dostoyevsk"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113213,
+      "f2_1_en_word_count": 61018,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_050",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "汤姆·索亚历险记",
+      "f1_1_title_en": "The Adventures of Tom Sawyer",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Mark Twain"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 126732,
+      "f2_1_en_word_count": 71633,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_051",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "汤姆·索耶在国外",
+      "f1_1_title_en": "Tom Sawyer Abroad",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Mark Twain"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 56345,
+      "f2_1_en_word_count": 33794,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_052",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "铁蹄",
+      "f1_1_title_en": "The Iron Heel",
+      "f1_2_author_zh": "杰克·伦敦（美）著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 155603,
+      "f2_1_en_word_count": 86587,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_053",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "王子与贫儿",
+      "f1_1_title_en": "The Prince and the Pauper",
+      "f1_2_author_zh": "马克·吐温（美） &nbsp;著",
+      "f1_2_author_en": "Mark Twain"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 113690,
+      "f2_1_en_word_count": 65865,
+      "f2_2_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_054",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "小王子",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29234,
+      "f2_1_en_word_count": 17264,
+      "f2_2_chapter_count": 31,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_055",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "新型加速剂",
+      "f1_1_title_en": "The New Accelerator",
+      "f1_2_author_zh": "赫伯特·乔治·威尔斯（英） &nbsp;著",
+      "f1_2_author_en": "Herbert George Wells"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 10293,
+      "f2_1_en_word_count": 5429,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_056",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "血字的研究·四签名",
+      "f1_1_title_en": "A Study in Scarlet·The Sign of the Four",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Sir Arthur Conan Doyle"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 150807,
+      "f2_1_en_word_count": 86612,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_057",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "野性的呼唤",
+      "f1_1_title_en": "The Call of the Wild",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 58815,
+      "f2_1_en_word_count": 31846,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_058",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一位神经质先生所说的奇异故事",
+      "f1_1_title_en": "Strange Stories by a Nervous Gentleman",
+      "f1_2_author_zh": "（美）华盛顿·欧文&nbsp;&nbsp;著",
+      "f1_2_author_en": "Washington Irving"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 23408,
+      "f2_1_en_word_count": 13655,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_059",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "伊凡·伊里奇之死",
+      "f1_1_title_en": "The Death of Ivan Ilych",
+      "f1_2_author_zh": "列夫·托尔斯泰（俄） &nbsp;著",
+      "f1_2_author_en": "Leo Tolstoy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 39470,
+      "f2_1_en_word_count": 22329,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_060",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "意大利强盗",
+      "f1_1_title_en": "The Italian Banditti",
+      "f1_2_author_zh": "华盛顿·欧文（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Washington Irving"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 47183,
+      "f2_1_en_word_count": 28189,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_061",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "因为爱情",
+      "f1_1_title_en": "Because of Love",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 37856,
+      "f2_1_en_word_count": 20576,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_062",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "战乱那些事儿",
+      "f1_1_title_en": "In Time of War",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22382,
+      "f2_1_en_word_count": 12007,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_063",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "战争岁月",
+      "f1_1_title_en": "War Years",
+      "f1_2_author_zh": "莫泊桑（法）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 31350,
+      "f2_1_en_word_count": 17627,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_064",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "志士英雄",
+      "f1_1_title_en": "Great Men",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 14793,
+      "f2_1_en_word_count": 7963,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_065",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "致命黄金",
+      "f1_1_title_en": "The Fatal Gold",
+      "f1_2_author_zh": "杰克·伦敦（美）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 20905,
+      "f2_1_en_word_count": 12192,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_066",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "走投无路",
+      "f1_1_title_en": "End of the Tether",
+      "f1_2_author_zh": "外研社编译组 译",
+      "f1_2_author_en": "Joseph Conrad"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 94295,
+      "f2_1_en_word_count": 54294,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_悬疑冒险书系_067",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "最后一块净土",
+      "f1_1_title_en": "The Last Good Country",
+      "f1_2_author_zh": "欧内斯特·海明威（美） &nbsp;著",
+      "f1_2_author_en": "Ernest Hemingway"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 35123,
+      "f2_1_en_word_count": 18680,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_001",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "阿斯本文稿",
+      "f1_1_title_en": "The Aspern Papers",
+      "f1_2_author_zh": "（美）亨利·詹姆斯&nbsp;&nbsp;著",
+      "f1_2_author_en": "Henry James"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 66111,
+      "f2_1_en_word_count": 38800,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_002",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "爱",
+      "f1_1_title_en": "Love",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 33049,
+      "f2_1_en_word_count": 19366,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_003",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "爱的教育",
+      "f1_1_title_en": "Cuore",
+      "f1_2_author_zh": "（意）艾德蒙多·德亚米契斯&nbsp;著",
+      "f1_2_author_en": "Edmondo De Amicis"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 152050,
+      "f2_1_en_word_count": 96518,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_004",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "巴彻斯特养老院",
+      "f1_1_title_en": "The Warden",
+      "f1_2_author_zh": "（英）安东尼·特罗洛普&nbsp;著",
+      "f1_2_author_en": "Anthony Trollope"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 123637,
+      "f2_1_en_word_count": 71858,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_005",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "白猿",
+      "f1_1_title_en": "The White Monkey",
+      "f1_2_author_zh": "（英）约翰·高尔斯华绥&nbsp;著",
+      "f1_2_author_en": "John Galsworthy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 184127,
+      "f2_1_en_word_count": 87281,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_006",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "被遗弃的女人",
+      "f1_1_title_en": "The Deserted Woman",
+      "f1_2_author_zh": "（法）巴尔扎克&nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29522,
+      "f2_1_en_word_count": 16889,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_007",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "不过是插曲罢了",
+      "f1_1_title_en": "A Mere Interlude",
+      "f1_2_author_zh": "（英）托马斯•哈代 著",
+      "f1_2_author_en": "Thomas Hardy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 20491,
+      "f2_1_en_word_count": 12426,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_008",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "查泰莱夫人的情人",
+      "f1_1_title_en": "Lady Chatterley's Lover",
+      "f1_2_author_zh": "D. H. 劳伦斯（英）&nbsp;&nbsp;著",
+      "f1_2_author_en": "D. H. Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 224973,
+      "f2_1_en_word_count": 116940,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_009",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "茶花女",
+      "f1_1_title_en": "LA&nbsp;DAME&nbsp;AUX&nbsp;CAMÉLIAS",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Alexandre Dumasfils"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 122014,
+      "f2_1_en_word_count": 70594,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_010",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "初恋",
+      "f1_1_title_en": "First Love",
+      "f1_2_author_zh": "屠格涅夫（俄） &nbsp;著",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 42530,
+      "f2_1_en_word_count": 24054,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_011",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "春潮",
+      "f1_1_title_en": "The Torrents of Spring",
+      "f1_2_author_zh": "屠格涅夫（俄） &nbsp;著",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88304,
+      "f2_1_en_word_count": 48756,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_012",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "达洛维夫人",
+      "f1_1_title_en": "Mrs. Dalloway",
+      "f1_2_author_zh": "弗吉尼亚•伍尔夫（英） &nbsp;著",
+      "f1_2_author_en": "Virginia Woolf"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 120452,
+      "f2_1_en_word_count": 63386,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_013",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "戴西·米勒",
+      "f1_1_title_en": "",
+      "f1_2_author_zh": "",
+      "f1_2_author_en": ""
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 38840,
+      "f2_1_en_word_count": 21647,
+      "f2_2_chapter_count": 6,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_014",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "德卡迪央王妃的秘密",
+      "f1_1_title_en": "The Secrets of the Princess de Cadignan",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 39087,
+      "f2_1_en_word_count": 20419,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_015",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "发明家的苦难（《幻灭第三部》）",
+      "f1_1_title_en": "Eve and David",
+      "f1_2_author_zh": "巴尔扎克（法） &nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 122329,
+      "f2_1_en_word_count": 71853,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_016",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "菲朵镇轶事",
+      "f1_1_title_en": "An Episode of Fiddletown",
+      "f1_2_author_zh": "（美）布雷特·哈特&nbsp;著",
+      "f1_2_author_en": "Bret Harte"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29438,
+      "f2_1_en_word_count": 15969,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_017",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "弗朗西斯·麦康伯短暂的幸福生活",
+      "f1_1_title_en": "The Short Happy Life of Francis Macomber",
+      "f1_2_author_zh": "欧内斯特•海明威（美） &#160;著",
+      "f1_2_author_en": "Ernest Hemingway"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22664,
+      "f2_1_en_word_count": 11669,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_018",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "父母亲",
+      "f1_1_title_en": "Parents",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 12451,
+      "f2_1_en_word_count": 7449,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_019",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "孤单",
+      "f1_1_title_en": "When Someone Is Alone",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19510,
+      "f2_1_en_word_count": 11964,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_020",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "贵族之家",
+      "f1_1_title_en": "A House of Gentlefolk",
+      "f1_2_author_zh": "屠格列夫（俄） &nbsp;著",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 117959,
+      "f2_1_en_word_count": 61781,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_021",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "果树园小夜曲",
+      "f1_1_title_en": "Kilmeny of the Orchard",
+      "f1_2_author_zh": "（加）露西·莫德·蒙哥马利&nbsp;著",
+      "f1_2_author_en": "Lucy Maud Montgomery"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 70417,
+      "f2_1_en_word_count": 40083,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_022",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "海浪",
+      "f1_1_title_en": "The Waves",
+      "f1_2_author_zh": "弗吉尼亚•伍尔夫（英） &nbsp;著",
+      "f1_2_author_en": "Virginia Woolf"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 148804,
+      "f2_1_en_word_count": 77038,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_023",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "黑郁金香",
+      "f1_1_title_en": "The Black Tulip",
+      "f1_2_author_zh": "大仲马（法） &nbsp;著",
+      "f1_2_author_en": "Alexandre Dumas"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 125253,
+      "f2_1_en_word_count": 73588,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_024",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "红字",
+      "f1_1_title_en": "The Scarlet Letter",
+      "f1_2_author_zh": "外研社编译组&nbsp;译",
+      "f1_2_author_en": "Nathaniel Hawthorne"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 115438,
+      "f2_1_en_word_count": 69754,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_025",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "狐狸",
+      "f1_1_title_en": "The Fox",
+      "f1_2_author_zh": "D. H. 劳伦斯（英） &nbsp;著",
+      "f1_2_author_en": "D. H. Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 52332,
+      "f2_1_en_word_count": 27090,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_026",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "婚约",
+      "f1_1_title_en": "A Marriage Contract",
+      "f1_2_author_zh": "巴尔扎克（法） &nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 90191,
+      "f2_1_en_word_count": 49236,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_027",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "简·爱",
+      "f1_1_title_en": "Jane Eyre",
+      "f1_2_author_zh": "夏洛蒂·勃朗特（英） &nbsp;著",
+      "f1_2_author_en": "Charlotte Brontë"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 320847,
+      "f2_1_en_word_count": 184797,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_028",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "教师",
+      "f1_1_title_en": "The Professor",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Charlotte Brontë"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 158553,
+      "f2_1_en_word_count": 87626,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_029",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "老福赛特的印第安之夏",
+      "f1_1_title_en": "Indian Summer of A Forsyte",
+      "f1_2_author_zh": "（英）约翰•高尔斯华绥 著",
+      "f1_2_author_en": "John Galsworthy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 33423,
+      "f2_1_en_word_count": 18597,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_030",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "老姑娘",
+      "f1_1_title_en": "An Old Maid",
+      "f1_2_author_zh": "巴尔扎克 &nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 88114,
+      "f2_1_en_word_count": 48182,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_031",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "莉齐•利",
+      "f1_1_title_en": "Lizzie Leigh",
+      "f1_2_author_zh": "（英）伊丽莎白•盖斯凯尔&nbsp;著",
+      "f1_2_author_en": "Elizabeth Gaskell"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 23144,
+      "f2_1_en_word_count": 12752,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_032",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "Pierre and Jean 两兄弟",
+      "f1_1_title_en": "Pierre and Jean",
+      "f1_2_author_zh": "（法）莫泊桑 著",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 79664,
+      "f2_1_en_word_count": 45727,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_033",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "了不起的盖茨比",
+      "f1_1_title_en": "The Great Gatsby",
+      "f1_2_author_zh": "F. 斯科特·菲茨杰拉德（美） &nbsp;著",
+      "f1_2_author_en": "F. Scott Fitzgerald"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 96173,
+      "f2_1_en_word_count": 48254,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_034",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "吝啬鬼",
+      "f1_1_title_en": "The Miser",
+      "f1_2_author_zh": "莫里哀（法） &nbsp;著",
+      "f1_2_author_en": "Molière"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 38934,
+      "f2_1_en_word_count": 22494,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_035",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "罗亭",
+      "f1_1_title_en": "Rudin",
+      "f1_2_author_zh": "屠格涅夫（俄） &nbsp;著",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 86099,
+      "f2_1_en_word_count": 45417,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_036",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "秘密花园",
+      "f1_1_title_en": "The Secret Garden",
+      "f1_2_author_zh": "弗朗西斯·霍奇森·伯内特（美）  著",
+      "f1_2_author_en": "Frances Hodgson Burnett"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 134390,
+      "f2_1_en_word_count": 80754,
+      "f2_2_chapter_count": 30,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_037",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "魔沼",
+      "f1_1_title_en": "The Devil's Pool",
+      "f1_2_author_zh": "乔治·桑（法） &nbsp;著",
+      "f1_2_author_en": "George Sand"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 44475,
+      "f2_1_en_word_count": 27819,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_038",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "木木",
+      "f1_1_title_en": "Mumu",
+      "f1_2_author_zh": "屠格涅夫（俄） &nbsp;著",
+      "f1_2_author_en": "Ivan Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 20279,
+      "f2_1_en_word_count": 11499,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_039",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "欧仁妮·葛朗台",
+      "f1_1_title_en": "Eugenie Grandet",
+      "f1_2_author_zh": "巴尔扎克（法） &nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 117206,
+      "f2_1_en_word_count": 65496,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_040",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "平凡人和他的妻子",
+      "f1_1_title_en": "The Plain Man and His Wife",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Arnold Bennett"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 29716,
+      "f2_1_en_word_count": 17557,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_041",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "苹果树",
+      "f1_1_title_en": "The Apple Tree",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "John Galsworthy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 37959,
+      "f2_1_en_word_count": 19700,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_042",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "骑马而去的女子",
+      "f1_1_title_en": "The Woman Who Rode Away",
+      "f1_2_author_zh": "D.H.劳伦斯 &nbsp;著",
+      "f1_2_author_en": "David Herbert Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 24540,
+      "f2_1_en_word_count": 14522,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_043",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "前夜",
+      "f1_1_title_en": "On the Eve",
+      "f1_2_author_zh": "（俄）屠格涅夫&nbsp;著",
+      "f1_2_author_en": "Ivan Sergeevich Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 111653,
+      "f2_1_en_word_count": 56390,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_044",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "情为何物",
+      "f1_1_title_en": "Between Mars and Venus",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 27311,
+      "f2_1_en_word_count": 15664,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_045",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "屈身求爱",
+      "f1_1_title_en": "She Stoops to Conquer",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Oliver Goldsmith"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 46366,
+      "f2_1_en_word_count": 22193,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_046",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "拳赛",
+      "f1_1_title_en": "The Game",
+      "f1_2_author_zh": "（美）杰克·伦敦&nbsp;著",
+      "f1_2_author_en": "Jack London"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 28111,
+      "f2_1_en_word_count": 15240,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_047",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "Persuasion",
+      "f1_1_title_en": "Persuasion",
+      "f1_2_author_zh": "烟台大学编译组 &nbsp;译",
+      "f1_2_author_en": "Jane Austen"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 148080,
+      "f2_1_en_word_count": 83223,
+      "f2_2_chapter_count": 27,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_048",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "三人同舟",
+      "f1_1_title_en": "Three Men in a Boat",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Jerome K. Jerome"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 112438,
+      "f2_1_en_word_count": 66224,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_049",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "莎乐美",
+      "f1_1_title_en": "Salome",
+      "f1_2_author_zh": "外研社编译组 &nbsp;译",
+      "f1_2_author_en": "Oscar Wilde"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19995,
+      "f2_1_en_word_count": 11725,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_050",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "上帝的儿女都有翅膀",
+      "f1_1_title_en": "All God's Childern Got Wings",
+      "f1_2_author_zh": "福建农林大学编译组 &nbsp;译",
+      "f1_2_author_en": "Eugene O'Neill"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 26442,
+      "f2_1_en_word_count": 12301,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_051",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "少年维特之烦恼",
+      "f1_1_title_en": "The Sorrows of Young Werther",
+      "f1_2_author_zh": "歌德（德）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Johann Wolfgang von Goethe"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 71176,
+      "f2_1_en_word_count": 42333,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_052",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "Mrs. Skaggs' Husbands",
+      "f1_1_title_en": "Mrs. Skaggs' Husbands",
+      "f1_2_author_zh": "弗朗西斯·布雷特·哈特（美）  著",
+      "f1_2_author_en": "Francis Bret Harte"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 22752,
+      "f2_1_en_word_count": 11627,
+      "f2_2_chapter_count": 5,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_053",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "泰利耶公馆及其他",
+      "f1_1_title_en": "The Maison Tellier and Others",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 32312,
+      "f2_1_en_word_count": 18897,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_054",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "萎缩的胳臂",
+      "f1_1_title_en": "The Withered Arm",
+      "f1_2_author_zh": "托马斯·哈代（英） &nbsp;著",
+      "f1_2_author_en": "Thomas Hardy"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 19402,
+      "f2_1_en_word_count": 10601,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_055",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "掀起的面纱",
+      "f1_1_title_en": "The Lifted Veil",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "George Eliot"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 30641,
+      "f2_1_en_word_count": 17578,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_056",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "乡村医生",
+      "f1_1_title_en": "The Country Doctor",
+      "f1_2_author_zh": "巴尔扎克（法） &nbsp;著",
+      "f1_2_author_en": "Honoré de Balzac"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 162381,
+      "f2_1_en_word_count": 99877,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_057",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "项链及其他",
+      "f1_1_title_en": "The Necklace and Others",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 35597,
+      "f2_1_en_word_count": 20831,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_058",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "The Diary of a Nobody",
+      "f1_1_title_en": "The Diary of a Nobody",
+      "f1_2_author_zh": "外研社编译组  译",
+      "f1_2_author_en": "George Grossmith &amp; Weedon Grossmith"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 73409,
+      "f2_1_en_word_count": 41952,
+      "f2_2_chapter_count": 27,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_059",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "雅各布的房间",
+      "f1_1_title_en": "Jacob's Room",
+      "f1_2_author_zh": "弗吉尼亚·伍尔夫（英） &nbsp;著",
+      "f1_2_author_en": "Virginia Woolf"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 108066,
+      "f2_1_en_word_count": 54594,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_060",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "烟",
+      "f1_1_title_en": "Smoke",
+      "f1_2_author_zh": "（俄）屠格涅夫&nbsp;著",
+      "f1_2_author_en": "Ivan Sergeevich Turgenev"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 114879,
+      "f2_1_en_word_count": 63708,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_061",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一个陌生女人的来信",
+      "f1_1_title_en": "Letter from an Unknown Woman",
+      "f1_2_author_zh": "斯蒂芬•茨威格（奥） &nbsp;著",
+      "f1_2_author_en": "Stephan Zweig"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 25244,
+      "f2_1_en_word_count": 14390,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_062",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一生",
+      "f1_1_title_en": "The History of a Heart",
+      "f1_2_author_zh": "莫泊桑（法）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 98799,
+      "f2_1_en_word_count": 57407,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_063",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "一声叹息",
+      "f1_1_title_en": "A Sigh of Nobody",
+      "f1_2_author_zh": "外研社编译组&nbsp;&nbsp;译",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 10151,
+      "f2_1_en_word_count": 5613,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_064",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "意外",
+      "f1_1_title_en": "The Unexpected",
+      "f1_2_author_zh": "莫泊桑（法）&nbsp;&nbsp;著",
+      "f1_2_author_en": "Guy de Maupassant"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 46738,
+      "f2_1_en_word_count": 26691,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_065",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "英格兰，我的英格兰",
+      "f1_1_title_en": "England, My England",
+      "f1_2_author_zh": "D. H. 劳伦斯（英） &nbsp;著",
+      "f1_2_author_en": "D. H. Lawrence"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 24025,
+      "f2_1_en_word_count": 12907,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  },
+  {
+    "@id": "wco:FLTRP_情感故事书系_066",
+    "@type": "wco:ClassicWork",
+    "d1_genesis": {
+      "f1_1_title_zh": "追求至美的艺术家",
+      "f1_1_title_en": "THE ARTIST OF THE BEAUTIFUL",
+      "f1_2_author_zh": "（美）约翰•高尔斯华绥&nbsp;著",
+      "f1_2_author_en": "Nathaniel Hawthorne"
+    },
+    "d2_configuration": {
+      "f2_1_zh_char_count": 16785,
+      "f2_1_en_word_count": 9472,
+      "f2_2_chapter_count": 4,
+      "f2_7_is_bilingual": true
+    },
+    "d3_narrative": {
+      "f3_1_character_network_ready": false,
+      "f3_3_event_flow_ready": false
+    },
+    "d4_transcendence": {
+      "f4_7_translation_bilingual_aligned": true
+    }
+  }
+]

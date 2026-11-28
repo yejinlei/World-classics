@@ -1,9 +1,5 @@
-# Ignore large binary ebooks
-books/*.epub
-books/*.mobi
-books/*.azw3
-books/**/*.epub
-books/**/*.mobi
+# Ignore raw binary ebooks
+books/
 
 # Ignore full extracted thousands of raw text files for clean git repo
 data/extracted/

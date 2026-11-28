@@ -11,7 +11,7 @@
 <http://w3id.org/world-classics/ontology#> a owl:Ontology ;
     dc:title "World Classics 4x7xN Multidimensional Ontology (世界名著 4x7xN 超维度本体)" ;
     dc:description "Formal ontology for World Classics literature combining literary theory, narratology, and digital humanities." ;
-    owl:versionInfo "1.0.0" .
+    owl:versionInfo "1.1.0" .
 
 #################################################################
 #    1. 顶层核心类 (Top-level Classes)
@@ -25,7 +25,7 @@ wco:ClassicWork a owl:Class ;
 wco:ClassicExpression a owl:Class ;
     rdfs:subClassOf lrm:F2_Expression ;
     rdfs:label "文本表达形态 (Expression)" ;
-    rdfs:comment "具体语言版本的表达，如中文译本、英文原版等" .
+    rdfs:comment "具体语言版本的表达，如中文版、英文原版等" .
 
 wco:LiteraryAgent a owl:Class ;
     rdfs:subClassOf crm:E39_Actor ;
@@ -34,10 +34,6 @@ wco:LiteraryAgent a owl:Class ;
 wco:Author a owl:Class ;
     rdfs:subClassOf wco:LiteraryAgent ;
     rdfs:label "原作者 (Author)" .
-
-wco:Translator a owl:Class ;
-    rdfs:subClassOf wco:LiteraryAgent ;
-    rdfs:label "译者 (Translator)" .
 
 wco:FictionalCharacter a owl:Class ;
     rdfs:label "虚构人物 (Fictional Character)" ;
@@ -65,11 +61,6 @@ wco:hasAuthor a owl:ObjectProperty ;
     rdfs:domain wco:ClassicWork ;
     rdfs:range wco:Author ;
     rdfs:label "原作者" .
-
-wco:hasTranslator a owl:ObjectProperty ;
-    rdfs:domain wco:ClassicExpression ;
-    rdfs:range wco:Translator ;
-    rdfs:label "译者" .
 
 wco:createdEra a owl:DatatypeProperty ;
     rdfs:domain wco:ClassicWork ;
