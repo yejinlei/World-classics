@@ -510,14 +510,12 @@ async function loadAndRenderReader(bookId) {
     </div>
   `;
   
-  if (g_cachedReaderData[bookId]) {
-    updateChapterDropdown();
-    renderCurrentReaderContent();
-    return;
-  }
-  
+  // Force bypass memory and disk cache
   try {
-    const res = await fetch(`data/reader/${bookId}.json?v=${Date.now()}`);
+    const res = await fetch(`data/reader/${bookId}.json?_t=${Date.now()}_${Math.random()}`, {
+      cache: "no-store",
+      headers: { "Cache-Control": "no-cache, no-store, must-revalidate" }
+    });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     g_cachedReaderData[bookId] = data;
@@ -937,5 +935,12 @@ function searchAndReadBook(keyword) {
       input.value = keyword;
       input.dispatchEvent(new Event("input"));
     }
+  }
+}
+
+function forceRefreshReaderData() {
+  g_cachedReaderData = {};
+  if (g_currentReaderBookId) {
+    loadAndRenderReader(g_currentReaderBookId);
   }
 }
