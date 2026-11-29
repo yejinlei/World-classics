@@ -57,7 +57,7 @@ const DEFAULT_ADVANCED_STATS = {
       "children": [
         {
           "name": "大不列颠与爱尔兰文学圈",
-          "value": 383
+          "value": 370   // @REASON 与 books_web.json total_works 同步，实际由 ECharts dataset 覆盖
         }
       ]
     }
@@ -3153,10 +3153,10 @@ const DEFAULT_ADVANCED_STATS = {
 };
 
 const DEFAULT_ONTOLOGY_STATS = {
-  "total_books": 383,
-  "total_zh_words": 30455054,
-  "total_en_words": 19755007,
-  "total_aligned_pairs": 234673,
+  "total_books": 370,
+  "total_zh_words": 9644408,
+  "total_en_words": 5421779,
+  "total_aligned_pairs": 183226,
   "total_ontology_nodes": 650,
   "total_ontology_edges": 1780,
   "genres": [
@@ -3571,9 +3571,9 @@ async function loadData() {
     const json = await res.json();
     g_booksData = json.books || [];
     
-    document.getElementById("kpi-total-books").textContent = json.total_works || 383;
-    document.getElementById("kpi-total-zh").textContent = (json.total_zh_chars || 30455054).toLocaleString();
-    document.getElementById("kpi-total-en").textContent = (json.total_en_words || 19755007).toLocaleString();
+    document.getElementById("kpi-total-books").textContent = json.total_works || 370;
+    document.getElementById("kpi-total-zh").textContent = (json.total_zh_chars || 9644408).toLocaleString();
+    document.getElementById("kpi-total-en").textContent = (json.total_en_words || 5421779).toLocaleString();
     
     renderCharts();
     initOntologyDashboardCharts();
@@ -5302,7 +5302,7 @@ function renderAuthorsView() {
   const allAuthors = getAllAuthorsSummary();
   const totalStatEl = document.getElementById("authors-total-stat");
   if (totalStatEl) {
-    totalStatEl.textContent = `全库收录 ${allAuthors.length} 位世界文豪 · 383 册名著`;
+    totalStatEl.textContent = `全库收录 ${allAuthors.length} 位世界文豪 · 370 册名著`;
   }
 
   // 1. Render Featured Pills

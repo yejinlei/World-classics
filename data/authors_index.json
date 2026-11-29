@@ -14,16 +14,8 @@
    "slug": "jack-london",
    "name": "杰克·伦敦",
    "name_en": "Jack London",
-   "count": 26,
+   "count": 24,
    "years": "1876 – 1916",
-   "featured": true
-  },
-  {
-   "slug": "honore-de-balzac",
-   "name": "奥诺雷·德·巴尔扎克",
-   "name_en": "Honoré de Balzac",
-   "count": 16,
-   "years": "1799 – 1850",
    "featured": true
   },
   {
@@ -32,6 +24,14 @@
    "name_en": "Guy de Maupassant",
    "count": 16,
    "years": "1850 – 1893",
+   "featured": true
+  },
+  {
+   "slug": "honore-de-balzac",
+   "name": "奥诺雷·德·巴尔扎克",
+   "name_en": "Honoré de Balzac",
+   "count": 15,
+   "years": "1799 – 1850",
    "featured": true
   },
   {
@@ -51,35 +51,11 @@
    "featured": true
   },
   {
-   "slug": "ernest-hemingway",
-   "name": "欧内斯特·海明威",
-   "name_en": "Ernest Hemingway",
-   "count": 8,
-   "years": "1899 – 1961",
-   "featured": true
-  },
-  {
    "slug": "c-s-lewis",
    "name": "C. S. 刘易斯",
    "name_en": "C. S. Lewis",
    "count": 7,
    "years": "1898 – 1963",
-   "featured": true
-  },
-  {
-   "slug": "ivan-turgenev",
-   "name": "伊凡·屠格涅夫",
-   "name_en": "Ivan Turgenev",
-   "count": 7,
-   "years": "1818 – 1883",
-   "featured": true
-  },
-  {
-   "slug": "oscar-wilde",
-   "name": "奥斯卡·王尔德",
-   "name_en": "Oscar Wilde",
-   "count": 7,
-   "years": "1854 – 1900",
    "featured": true
   },
   {
@@ -91,11 +67,27 @@
    "featured": true
   },
   {
-   "slug": "mark-twain",
-   "name": "马克·吐温",
-   "name_en": "Mark Twain",
+   "slug": "ernest-hemingway",
+   "name": "欧内斯特·海明威",
+   "name_en": "Ernest Hemingway",
    "count": 7,
-   "years": "1835 – 1910",
+   "years": "1899 – 1961",
+   "featured": true
+  },
+  {
+   "slug": "ivan-turgenev",
+   "name": "伊凡·屠格涅夫",
+   "name_en": "Ivan Turgenev",
+   "count": 6,
+   "years": "1818 – 1883",
+   "featured": true
+  },
+  {
+   "slug": "oscar-wilde",
+   "name": "奥斯卡·王尔德",
+   "name_en": "Oscar Wilde",
+   "count": 6,
+   "years": "1854 – 1900",
    "featured": true
   },
   {
@@ -131,11 +123,11 @@
    "featured": true
   },
   {
-   "slug": "f-scott-fitzgerald",
-   "name": "F. 斯科特·菲茨杰拉德",
-   "name_en": "F. Scott Fitzgerald",
-   "count": 4,
-   "years": "1896 – 1940",
+   "slug": "mark-twain",
+   "name": "马克·吐温",
+   "name_en": "Mark Twain",
+   "count": 5,
+   "years": "1835 – 1910",
    "featured": true
   },
   {
@@ -147,11 +139,11 @@
    "featured": true
   },
   {
-   "slug": "jules-verne",
-   "name": "儒勒·凡尔纳",
-   "name_en": "Jules Verne",
-   "count": 4,
-   "years": "1828 – 1905",
+   "slug": "f-scott-fitzgerald",
+   "name": "F. 斯科特·菲茨杰拉德",
+   "name_en": "F. Scott Fitzgerald",
+   "count": 3,
+   "years": "1896 – 1940",
    "featured": true
   },
   {
@@ -160,6 +152,14 @@
    "name_en": "Aristotle",
    "count": 3,
    "years": "前384 – 前322",
+   "featured": true
+  },
+  {
+   "slug": "jules-verne",
+   "name": "儒勒·凡尔纳",
+   "name_en": "Jules Verne",
+   "count": 3,
+   "years": "1828 – 1905",
    "featured": true
   },
   {
@@ -323,14 +323,6 @@
    "featured": false
   },
   {
-   "slug": "antoine-de-saint-exupery",
-   "name": "安托万·德·圣-埃克苏佩里",
-   "name_en": "Antoine de Saint-Exupéry",
-   "count": 2,
-   "years": "1900 – 1944",
-   "featured": false
-  },
-  {
    "slug": "eugene-o-neill",
    "name": "尤金·奥尼尔",
    "name_en": "Eugene O'Neill",
@@ -464,14 +456,6 @@
    "name_en": "James Joyce",
    "count": 2,
    "years": "1882 – 1941",
-   "featured": false
-  },
-  {
-   "slug": "jean-jacques-rousseau",
-   "name": "让-雅克·卢梭",
-   "name_en": "Jean-Jacques Rousseau",
-   "count": 2,
-   "years": "1712 – 1778",
    "featured": false
   },
   {
@@ -800,6 +784,14 @@
    "name_en": "Andrew Lang",
    "count": 1,
    "years": "1844 – 1912",
+   "featured": false
+  },
+  {
+   "slug": "antoine-de-saint-exupery",
+   "name": "安托万·德·圣-埃克苏佩里",
+   "name_en": "Antoine de Saint-Exupéry",
+   "count": 1,
+   "years": "1900 – 1944",
    "featured": false
   },
   {
@@ -1168,6 +1160,14 @@
    "name_en": "James Thurber",
    "count": 1,
    "years": "1894 – 1961",
+   "featured": false
+  },
+  {
+   "slug": "jean-jacques-rousseau",
+   "name": "让-雅克·卢梭",
+   "name_en": "Jean-Jacques Rousseau",
+   "count": 1,
+   "years": "1712 – 1778",
    "featured": false
   },
   {

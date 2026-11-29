@@ -18,3 +18,14 @@ Thumbs.db
 
 # Local VS Code settings (user-specific)
 .vscode/
+
+# Backup & scratch artifacts (dedupe / align cleanup)
+data/*.bak
+data/*.json.bak
+data/reader/*.bak
+data/reader_bak_pre_align/
+data/_align_stats.json
+
+# Temp diagnostic / one-shot scripts (underscore prefix)
+scripts/_*.py
+scripts/_*.json
