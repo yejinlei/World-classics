@@ -323,6 +323,7 @@ async function loadData() {
     document.getElementById("kpi-total-en").textContent = (json.total_en_words || 14602855).toLocaleString();
     
     renderCharts();
+    initOntologyDashboardCharts();
     setupCatalogFilters();
     filterAndRenderCatalog();
     populateReaderSelect();
@@ -394,6 +395,8 @@ function renderCharts() {
     };
     g_chartInstance2.setOption(option2);
   }
+  // Immediately cascade render all ontology & advanced charts
+  initOntologyDashboardCharts();
 }
 
 function renderOntologyTree() {
@@ -1157,24 +1160,11 @@ let g_chartTreemap = null;
 let g_chartScatter = null;
 let g_chartForms = null;
 let g_dedicatedGraphChart = null;
-async function initOntologyDashboardCharts() {
+function initOntologyDashboardCharts() {
   if (typeof echarts === "undefined") return;
 
-  if (!g_ontologyStatsCache) {
-    try {
-      const res = await fetch(`data/ontology_stats.json?_t=${Date.now()}`);
-      if (res.ok) {
-        g_ontologyStatsCache = await res.json();
-      } else {
-        g_ontologyStatsCache = DEFAULT_ONTOLOGY_STATS;
-      }
-    } catch (e) {
-      console.warn("Using default ontology stats fallback:", e);
-      g_ontologyStatsCache = DEFAULT_ONTOLOGY_STATS;
-    }
-  }
-
-  const stats = g_ontologyStatsCache || DEFAULT_ONTOLOGY_STATS;
+  const stats = DEFAULT_ONTOLOGY_STATS;
+  const advStats = DEFAULT_ADVANCED_STATS;
   if (!stats) return;
 
   // Chart 1: Genres Bar
@@ -1324,7 +1314,6 @@ async function initOntologyDashboardCharts() {
   // ==========================================
   // Chart 5: Top 10 Literary Master Authors
   // ==========================================
-  const advStats = DEFAULT_ADVANCED_STATS;
   const domAuthors = document.getElementById("chart-top-authors");
   if (domAuthors && advStats && advStats.top_authors) {
     try {
@@ -1718,4 +1707,12 @@ window.addEventListener('resize', () => {
       try { c.resize(); } catch(e){}
     }
   });
+});
+
+
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    initOntologyDashboardCharts();
+    window.dispatchEvent(new Event('resize'));
+  }, 200);
 });
