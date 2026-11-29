@@ -9,12 +9,12 @@
   },
   "stats": {
     "authors": 162,
-    "books": 371,
-    "edges": 371,
-    "zh_chars": 29046368,
-    "zh_wan": 2904.6,
-    "en_words": 19041359,
-    "en_wan": 1904.1
+    "books": 370,
+    "edges": 370,
+    "zh_chars": 9644408,
+    "zh_wan": 964.4,
+    "en_words": 5421779,
+    "en_wan": 542.2
   },
   "facets": {
     "genre": [
@@ -116,7 +116,7 @@
     "region": [
       {
         "name": "大不列颠与爱尔兰文学圈",
-        "value": 371
+        "value": 370
       }
     ],
     "epoch": [
@@ -6041,19 +6041,6 @@
         "en_words": 21944
       },
       {
-        "id": "B:CL_莎士比亚_017",
-        "name": "雅典的泰门",
-        "name_en": "Timon of Athens",
-        "kind": "book",
-        "genre": "经典戏剧与抒情诗歌",
-        "theme": "金钱拜物与极端厌世",
-        "region": "大不列颠与爱尔兰文学圈",
-        "epoch": "文艺复兴与巴洛克 (14-17世纪)",
-        "form": "诗体戏剧",
-        "zh_chars": 35000,
-        "en_words": 22000
-      },
-      {
         "id": "B:CL_情感故事_057",
         "name": "项链及其他",
         "name_en": "The Necklace and Others",
@@ -9099,10 +9086,6 @@
       },
       {
         "source": "A:william-shakespeare",
-        "target": "B:CL_莎士比亚_017"
-      },
-      {
-        "source": "A:william-shakespeare",
         "target": "B:CL_莎士比亚_018"
       },
       {
@@ -11312,5 +11295,7 @@
       "death": 1942,
       "gender": "f"
     }
-  ]
+  ],
+  "nodes": [],
+  "edges": []
 }
