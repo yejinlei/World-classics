@@ -4419,11 +4419,40 @@ let g_chartTreemap = null;
 let g_chartScatter = null;
 let g_chartForms = null;
 let g_dedicatedGraphChart = null;
+// @REASON 动态聚合地域圈层 treemap：按 book.region 分组，每组取 Top 作者，真实反映分布而非硬编码单块
+function buildTreemapFromBooks() {
+  const base = DEFAULT_ADVANCED_STATS;
+  const books = (typeof g_booksData !== "undefined" && Array.isArray(g_booksData)) ? g_booksData : [];
+  if (!books.length) return base;
+  const byRegion = {};
+  books.forEach(b => {
+    const r = b.region || "其他文学圈";
+    if (!byRegion[r]) byRegion[r] = { value: 0, authors: {} };
+    byRegion[r].value += 1;
+    const a = b.author_zh || "佚名";
+    byRegion[r].authors[a] = (byRegion[r].authors[a] || 0) + 1;
+  });
+  const treemapData = [{
+    name: "世界文学版图",
+    children: Object.keys(byRegion)
+      .sort((a, b) => byRegion[b].value - byRegion[a].value)
+      .map(r => ({
+        name: r,
+        value: byRegion[r].value,
+        children: Object.keys(byRegion[r].authors)
+          .sort((a, b) => byRegion[r].authors[b] - byRegion[r].authors[a])
+          .slice(0, 6)
+          .map(a => ({ name: a, value: byRegion[r].authors[a] }))
+      }))
+  }];
+  return Object.assign({}, base, { treemap_data: treemapData });
+}
 function initOntologyDashboardCharts() {
   if (typeof echarts === "undefined") return;
 
   const stats = DEFAULT_ONTOLOGY_STATS;
-  const advStats = DEFAULT_ADVANCED_STATS;
+  // @REASON 动态构建 treemap 数据：从真实 books 按 region 聚合，避免硬编码单块（曾全部塌缩进大不列颠圈）
+  const advStats = buildTreemapFromBooks();
   if (!stats) return;
 
   // Chart 1: Genres Bar
