@@ -12,3 +12,6 @@ __pycache__/
 # Local system files
 .DS_Store
 Thumbs.db
+
+# Trae HTML share packages (IDE generated)
+.trae-html-share-packages/
