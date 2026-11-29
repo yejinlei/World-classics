@@ -3473,6 +3473,8 @@ function switchTab(tabId) {
     filterAndRenderCatalog();
   } else if (tabId === 'reader') {
     loadAndRenderReader(g_currentReaderBookId);
+  } else if (tabId === 'authors') {
+    renderAuthorsView();
   }
 }
 
@@ -4307,6 +4309,8 @@ function forceRefreshReaderData() {
   g_cachedReaderData = {};
   if (g_currentReaderBookId) {
     loadAndRenderReader(g_currentReaderBookId);
+  } else if (tabId === 'authors') {
+    renderAuthorsView();
   }
 }
 
@@ -4880,3 +4884,467 @@ window.addEventListener('load', () => {
     window.dispatchEvent(new Event('resize'));
   }, 200);
 });
+
+
+
+// ============================================================
+// Module: Authors Special Topics (作家专题系统)
+// ============================================================
+
+let g_currentSelectedAuthor = "威廉·莎士比亚";
+let g_authorsSearchTerm = "";
+
+// Detailed Ontological Profiles for Benchmark Literary Titans
+const FEATURED_AUTHOR_PROFILES = {
+  "威廉·莎士比亚": {
+    name_zh: "威廉·莎士比亚",
+    name_en: "William Shakespeare",
+    years: "1564 – 1616",
+    epoch: "文艺复兴与巴洛克 (16-17世纪)",
+    region: "大不列颠与爱尔兰文学圈",
+    genre: "伊丽莎白与詹姆斯一世时代经典戏剧、十四行诗",
+    avatar_color: "from-amber-500/30 to-amber-900/40 border-amber-500/50 text-amber-300",
+    icon: "fa-crown",
+    quote: "全世界是一个舞台，所有的男男女女不过是演员；他们有下场的时候，也有上场的时候。(All the world's a stage)",
+    bio: "人类文学史上最崇高的戏剧家与诗人，英国文艺复兴时期的文化巨人。其创作贯穿四大悲剧、四大喜剧、英国历史编年史与晚期传奇剧，以洞察幽微的人性解剖、宏大诗剧修辞与宇宙性的哲学沉思，铸就了世界戏剧艺术不可逾越的高峰。",
+    masterpieces: ["哈姆雷特", "麦克白", "李尔王", "奥瑟罗", "罗密欧与朱丽叶", "暴风雨", "威尼斯商人", "皆大欢喜", "第十二夜", "理查三世"]
+  },
+  "加夫列尔·加西亚·马尔克斯": {
+    name_zh: "加夫列尔·加西亚·马尔克斯",
+    name_en: "Gabriel García Márquez",
+    years: "1927 – 2014",
+    epoch: "20世纪下半叶 · 拉美文学爆炸",
+    region: "拉丁美洲西葡语文学圈",
+    genre: "魔幻现实主义 (Magic Realism)",
+    avatar_color: "from-emerald-500/30 to-teal-900/40 border-emerald-500/50 text-emerald-300",
+    icon: "fa-wand-magic-sparkles",
+    quote: "过去都是假的，回忆是一条没有归途的路，以往的一切春天都无法复原，唯有孤独永恒。(All that is left is solitude)",
+    bio: "诺贝尔文学奖得主，魔幻现实主义文学最伟大的代表作家。他以虚构的‘马孔多’神话小镇为微观宇宙，将古老神话、民间信仰、拉美百年战乱沧桑与光怪陆离的日常奇迹融为一体，开创了世界文学全新叙事范式。",
+    masterpieces: ["百年孤独 (One Hundred Years of Solitude)", "霍乱时期的爱情 (Love in the Time of Cholera)", "预知死亡纪事 (Chronicle of a Death Foretold)", "没人给他写信的上校 (No One Writes to the Colonel)"]
+  },
+  "奥诺雷·德·巴尔扎克": {
+    name_zh: "奥诺雷·德·巴尔扎克",
+    name_en: "Honoré de Balzac",
+    years: "1799 – 1850",
+    epoch: "19世纪现实主义高峰",
+    region: "法兰西与南欧文学圈",
+    genre: "批判现实主义 · 宏大社会编年史",
+    avatar_color: "from-blue-500/30 to-indigo-900/40 border-blue-500/50 text-blue-300",
+    icon: "fa-monument",
+    quote: "小说被认为是一个民族的秘史。(The novel is considered the private history of nations)",
+    bio: "法国批判现实主义文学鼻祖。他以惊人的毅力创作了由90余部独立而又相互串联的小说构成的宏伟巨著《人间喜剧》，如同百科全书般精准解剖了复辟王朝与七月王朝时期金钱对人性的侵蚀、贵族衰亡与资产阶级野心家的博弈。",
+    masterpieces: ["高老头", "欧也妮·葛朗台", "幻灭", "贝姨", "邦斯舅舅", "绝对之探求"]
+  },
+  "居伊·德·莫泊桑": {
+    name_zh: "居伊·德·莫泊桑",
+    name_en: "Guy de Maupassant",
+    years: "1850 – 1893",
+    epoch: "19世纪后半叶现实主义",
+    region: "法兰西与南欧文学圈",
+    genre: "心理现实主义 · 短篇小说艺术巅峰",
+    avatar_color: "from-purple-500/30 to-pink-900/40 border-purple-500/50 text-purple-300",
+    icon: "fa-gem",
+    quote: "人生不过是悲欢交织、希望与幻灭并存的一瞬。(Life, after all, is not as good or as bad as one believes)",
+    bio: "世界公认的‘短篇小说之王’，师从福楼拜。他以冷峻洗练的客观笔法、构思巧妙的意外结局以及对世态人情的敏锐透视，创作了近三百篇惊世短篇，深刻揭露资产阶级道德虚伪，同情底层平民的悲欢命运。",
+    masterpieces: ["羊脂球", "项链", "我的叔叔于勒", "一生", "漂亮朋友", "绳子"]
+  },
+  "查尔斯·狄更斯": {
+    name_zh: "查尔斯·狄更斯",
+    name_en: "Charles Dickens",
+    years: "1812 – 1870",
+    epoch: "19世纪维多利亚时代",
+    region: "大不列颠与爱尔兰文学圈",
+    genre: "维多利亚现实主义 · 人道主义社会批判",
+    avatar_color: "from-amber-600/30 to-yellow-950/40 border-amber-600/50 text-amber-200",
+    icon: "fa-landmark",
+    quote: "这是最好的时代，这是最坏的时代。(It was the best of times, it was the worst of times)",
+    bio: "维多利亚时代最负盛名的英国小说巨匠。他将深刻的社会正义感、对弱势群体孤儿幼童的深切同情，与无与伦比的幽默讽刺、夸张群像融于一炉，生动记录了工业革命浪潮中英国社会的璀璨与残酷。",
+    masterpieces: ["双城记", "大卫·科波菲尔", "远大前程", "雾都孤儿", "荒凉山庄", "艰难时世"]
+  },
+  "欧内斯特·海明威": {
+    name_zh: "欧内斯特·海明威",
+    name_en: "Ernest Hemingway",
+    years: "1899 – 1961",
+    epoch: "20世纪现代主义与两次大战",
+    region: "北美与跨大西洋文学圈",
+    genre: "现代主义 · 硬汉叙事 · 冰山理论",
+    avatar_color: "from-sky-500/30 to-cyan-950/40 border-sky-500/50 text-sky-300",
+    icon: "fa-anchor",
+    quote: "一个人可以被毁灭，但不能被打败。(A man can be destroyed but not defeated)",
+    bio: "诺贝尔文学奖得主，‘迷惘的一代’精神领袖。他确立了现代文学中极简冷峻的‘冰山原则’，以如骨骼般坚韧的句式，塑造了面对不可逆转的荒谬与死亡依然保持尊严与风度的硬汉图腾。",
+    masterpieces: ["老人与海", "太阳照常升起", "永别了，武器", "丧钟为谁而鸣", "乞力马扎罗的雪"]
+  },
+  "杰克·伦敦": {
+    name_zh: "杰克·伦敦",
+    name_en: "Jack London",
+    years: "1876 – 1916",
+    epoch: "19-20世纪之交自然主义",
+    region: "北美与跨大西洋文学圈",
+    genre: "荒野冒险 · 自然主义 · 原始生命哲学",
+    avatar_color: "from-orange-500/30 to-amber-950/40 border-orange-500/50 text-orange-300",
+    icon: "fa-paw",
+    quote: "宁可化作耀眼的流星，燃烧尽每一缕光华，也不愿做死寂的恒星，苟延残喘。(I would rather be ashes than dust)",
+    bio: "美国极具传奇色彩的自然主义作家。他亲历淘金热与海上航行，以充满原始力量的激越笔触，描写荒蛮极北雪原上人类与野兽在严酷生存法则下的搏斗，歌颂坚不可摧的生命意志与尊严。",
+    masterpieces: ["野性的呼唤", "白牙", "海狼", "马丁·伊登", "热爱生命", "生火"]
+  },
+  "弗吉尼亚·伍尔夫": {
+    name_zh: "弗吉尼亚·伍尔夫",
+    name_en: "Virginia Woolf",
+    years: "1882 – 1941",
+    epoch: "20世纪现代主义革新",
+    region: "大不列颠与爱尔兰文学圈",
+    genre: "现代主义 · 意识流先锋 · 女性主义批评",
+    avatar_color: "from-pink-500/30 to-rose-950/40 border-pink-500/50 text-pink-300",
+    icon: "fa-feather",
+    quote: "女人若想写小说，必须有钱，还要有一间属于自己的房间。(A woman must have money and a room of her own)",
+    bio: "现代主义文学旗手、布卢姆斯伯里学派核心。她革新了传统小说的外在情节结构，开创向内探求人类心理微澜与时间流动感知的‘意识流’技法，同时也是现代女性独立与文学自由的先驱思想者。",
+    masterpieces: ["达洛维夫人", "到灯塔去", "奥兰多", "一间自己的房间", "海浪"]
+  },
+  "奥斯卡·王尔德": {
+    name_zh: "奥斯卡·王尔德",
+    name_en: "Oscar Wilde",
+    years: "1854 – 1900",
+    epoch: "19世纪末唯美与世纪末",
+    region: "大不列颠与爱尔兰文学圈",
+    genre: "唯美主义 · 智巧讽刺喜剧 · 世纪末颓废派",
+    avatar_color: "from-fuchsia-500/30 to-purple-950/40 border-fuchsia-500/50 text-fuchsia-300",
+    icon: "fa-masks-theater",
+    quote: "我们都在阴沟里，但仍有人仰望星空。(We are all in the gutter, but some of us are looking at the stars)",
+    bio: "19世纪末唯美主义运动倡导者，以耀眼的机智、闪光的悖论警句闻名遐迩。其作品将形式之美提升至信仰高度，在轻巧璀璨的世俗喜剧和深沉哀婉的童话与自白中，洞穿上流社会的虚饰伪善。",
+    masterpieces: ["道林·格雷的画像", "快乐王子", "不可儿戏", "温夫人的扇子", "自私的巨人", "狱中记"]
+  },
+  "简·奥斯汀": {
+    name_zh: "简·奥斯汀",
+    name_en: "Jane Austen",
+    years: "1775 – 1817",
+    epoch: "18-19世纪摄政时期",
+    region: "大不列颠与爱尔兰文学圈",
+    genre: "世情小说 · 讽刺幽默 · 心理现实主义先驱",
+    avatar_color: "from-rose-400/30 to-red-950/40 border-rose-400/50 text-rose-300",
+    icon: "fa-heart",
+    quote: "傲慢让别人无法来爱我，偏见让我无法去爱别人。(Pride makes people unable to love me, and prejudice makes me unable to love others)",
+    bio: "英国小说史上不可多得的卓越女作家。她将视角聚焦于乡村庄园中绅士淑女的日常交往与婚姻抉择，以明快机智、不动声色的讽刺笔法和严谨典雅的语言结构，铸就了经久不衰的家庭世俗经典。",
+    masterpieces: ["傲慢与偏见", "理智与情感", "爱玛", "劝导", "曼斯菲尔德庄园", "诺桑觉寺"]
+  }
+};
+
+function getAllAuthorsSummary() {
+  if (!g_booksData || !g_booksData.length) return [];
+  const map = new Map();
+  
+  g_booksData.forEach(b => {
+    const author = b.author || b.author_zh || "未知作者";
+    if (!map.has(author)) {
+      map.set(author, {
+        name: author,
+        author_en: b.author_en || "",
+        count: 0,
+        zh_chars: 0,
+        en_words: 0,
+        books: [],
+        epoch: b.epoch || "经典时代",
+        region: b.region || "世界文学圈",
+        genre: b.genre || "经典名著"
+      });
+    }
+    const rec = map.get(author);
+    rec.count += 1;
+    rec.zh_chars += (b.zh_chars || 0);
+    rec.en_words += (b.en_words || 0);
+    rec.books.push(b);
+  });
+  
+  return Array.from(map.values()).sort((a, b) => b.count - a.count);
+}
+
+function renderAuthorsView() {
+  const allAuthors = getAllAuthorsSummary();
+  const totalStatEl = document.getElementById("authors-total-stat");
+  if (totalStatEl) {
+    totalStatEl.textContent = `全库收录 ${allAuthors.length} 位世界文豪 · 383 册名著`;
+  }
+
+  // 1. Render Featured Pills
+  renderAuthorsFeaturedPills(allAuthors);
+
+  // 2. Render Spotlight Card of current selected author
+  renderAuthorSpotlight(g_currentSelectedAuthor, allAuthors);
+
+  // 3. Render Works Grid of current author
+  renderAuthorWorksGrid(g_currentSelectedAuthor, allAuthors);
+
+  // 4. Render All Authors Matrix Directory
+  renderAllAuthorsMatrix(allAuthors);
+
+  // 5. Setup search listener if not already
+  setupAuthorsSearch(allAuthors);
+}
+
+function renderAuthorsFeaturedPills(allAuthors) {
+  const container = document.getElementById("authors-featured-pills");
+  if (!container) return;
+  container.innerHTML = "";
+
+  const featuredNames = [
+    "威廉·莎士比亚",
+    "加夫列尔·加西亚·马尔克斯",
+    "奥诺雷·德·巴尔扎克",
+    "居伊·德·莫泊桑",
+    "查尔斯·狄更斯",
+    "欧内斯特·海明威",
+    "杰克·伦敦",
+    "弗吉尼亚·伍尔夫",
+    "奥斯卡·王尔德",
+    "简·奥斯汀"
+  ];
+
+  featuredNames.forEach(name => {
+    const isSelected = (name === g_currentSelectedAuthor);
+    const rec = allAuthors.find(a => a.name === name);
+    const count = rec ? rec.count : (name.includes("马尔克斯") ? "专题" : 0);
+
+    const btn = document.createElement("button");
+    btn.className = `px-3 py-1.5 rounded-xl text-xs font-medium transition flex items-center gap-1.5 ${
+      isSelected 
+        ? "bg-amber-500 text-slate-950 font-bold shadow-md shadow-amber-500/20 ring-1 ring-amber-300" 
+        : "bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/60"
+    }`;
+    btn.innerHTML = `<i class="fa-solid fa-feather-pointed text-[10px] ${isSelected ? 'text-slate-950' : 'text-amber-400'}"></i>${name} <span class="px-1.5 py-0.2 rounded-full text-[10px] ${isSelected ? 'bg-slate-950/20 text-slate-950 font-black' : 'bg-slate-800 text-amber-300'} font-mono">${count}</span>`;
+    btn.onclick = () => selectAuthorSpecialTopic(name);
+    container.appendChild(btn);
+  });
+}
+
+function selectAuthorSpecialTopic(authorName) {
+  g_currentSelectedAuthor = authorName;
+  const allAuthors = getAllAuthorsSummary();
+  renderAuthorsFeaturedPills(allAuthors);
+  renderAuthorSpotlight(authorName, allAuthors);
+  renderAuthorWorksGrid(authorName, allAuthors);
+
+  const spotlightEl = document.getElementById("author-spotlight-card");
+  if (spotlightEl) {
+    spotlightEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function renderAuthorSpotlight(authorName, allAuthors) {
+  const container = document.getElementById("author-spotlight-card");
+  if (!container) return;
+
+  const profile = FEATURED_AUTHOR_PROFILES[authorName] || {
+    name_zh: authorName,
+    name_en: "World Classic Author",
+    years: "世界经典时代",
+    epoch: "世界文学发展史",
+    region: "全球经典文学圈",
+    genre: "经典文学创作",
+    avatar_color: "from-amber-500/30 to-slate-900/40 border-amber-500/40 text-amber-300",
+    icon: "fa-feather",
+    quote: "经典之所以为经典，在于它经久不息地叩问着人类永恒的情感与命运。",
+    bio: `${authorName} 是世界文学宝库中的杰出代表，其作品以卓越的文学造诣和深邃的思想内涵为全球世代读者所赞颂。`,
+    masterpieces: []
+  };
+
+  const rec = allAuthors.find(a => a.name === authorName);
+  const count = rec ? rec.count : 0;
+  const zh_chars = rec ? Math.round(rec.zh_chars / 10000) : 0;
+  const en_words = rec ? Math.round(rec.en_words / 10000) : 0;
+
+  let masterpiecesBadges = "";
+  if (profile.masterpieces && profile.masterpieces.length > 0) {
+    masterpiecesBadges = profile.masterpieces.map(m => `
+      <span class="px-2 py-0.5 rounded-md bg-slate-800/90 text-amber-300/90 border border-slate-700 text-xs">
+        《${m}》
+      </span>
+    `).join("");
+  }
+
+  container.innerHTML = `
+    <div class="flex flex-col lg:flex-row items-start justify-between gap-6">
+      <div class="flex items-start gap-4">
+        <div class="w-20 h-20 rounded-2xl bg-gradient-to-br ${profile.avatar_color} border flex items-center justify-center text-3xl shadow-xl flex-shrink-0">
+          <i class="fa-solid ${profile.icon}"></i>
+        </div>
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-2xl font-black text-white font-cinzel">${profile.name_zh}</h2>
+            <span class="text-xs text-amber-400 font-serif italic font-medium">(${profile.name_en})</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300 border border-slate-700">${profile.years}</span>
+          </div>
+          <p class="text-xs text-slate-400 flex flex-wrap gap-x-4 gap-y-1">
+            <span><i class="fa-solid fa-clock-rotate-left mr-1 text-slate-500"></i>纪元: <strong class="text-slate-200">${profile.epoch}</strong></span>
+            <span><i class="fa-solid fa-earth-americas mr-1 text-slate-500"></i>文化圈: <strong class="text-slate-200">${profile.region}</strong></span>
+            <span><i class="fa-solid fa-tag mr-1 text-slate-500"></i>主导流派: <strong class="text-amber-300">${profile.genre}</strong></span>
+          </p>
+          <div class="text-xs text-slate-300 italic pt-1 border-t border-slate-800/80 font-serif">
+            “${profile.quote}”
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Pill Box -->
+      <div class="flex items-center gap-3 bg-slate-900/90 border border-slate-800 rounded-xl p-3 self-stretch lg:self-center justify-around flex-shrink-0">
+        <div class="text-center px-2">
+          <div class="text-[10px] text-slate-500 uppercase font-mono">本库收录作品</div>
+          <div class="text-2xl font-black text-amber-400 font-cinzel">${count} <span class="text-xs font-sans text-slate-400 font-normal">部</span></div>
+        </div>
+        <div class="h-8 w-[1px] bg-slate-800"></div>
+        <div class="text-center px-2">
+          <div class="text-[10px] text-slate-500 uppercase font-mono">中文总规模</div>
+          <div class="text-2xl font-black text-sky-400 font-cinzel">${zh_chars} <span class="text-xs font-sans text-slate-400 font-normal">万字</span></div>
+        </div>
+        <div class="h-8 w-[1px] bg-slate-800"></div>
+        <div class="text-center px-2">
+          <div class="text-[10px] text-slate-500 uppercase font-mono">英文对齐词量</div>
+          <div class="text-2xl font-black text-purple-400 font-cinzel">${en_words} <span class="text-xs font-sans text-slate-400 font-normal">万词</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Biography narrative -->
+    <div class="mt-4 pt-3 border-t border-slate-800/60 text-xs text-slate-300 leading-relaxed font-sans">
+      ${profile.bio}
+    </div>
+
+    <!-- Representative Masterpieces Tag Row -->
+    ${masterpiecesBadges ? `
+      <div class="mt-3 flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-800/40">
+        <span class="text-[11px] text-slate-400 font-mono mr-1">代表作谱系:</span>
+        ${masterpiecesBadges}
+      </div>
+    ` : ''}
+  `;
+}
+
+function renderAuthorWorksGrid(authorName, allAuthors) {
+  const container = document.getElementById("author-works-grid");
+  const countEl = document.getElementById("author-works-count");
+  const headerEl = document.getElementById("author-works-header");
+  if (!container) return;
+
+  container.innerHTML = "";
+  if (headerEl) headerEl.textContent = `《${authorName}》专题藏书`;
+
+  const rec = allAuthors.find(a => a.name === authorName);
+  const works = rec ? rec.books : [];
+
+  if (countEl) {
+    countEl.textContent = `共 ${works.length} 部典藏`;
+  }
+
+  if (works.length === 0) {
+    // If author has no direct works loaded yet (e.g., Marquez special topic display)
+    container.innerHTML = `
+      <div class="col-span-full py-16 text-center text-slate-400 glass-panel rounded-2xl border border-dashed border-slate-700/80 space-y-3">
+        <i class="fa-solid fa-scroll text-3xl text-amber-400/80"></i>
+        <h4 class="text-base font-bold text-white font-cinzel">【${authorName}】文学专题典藏展区</h4>
+        <p class="text-xs text-slate-400 max-w-lg mx-auto">
+          本作家为世界文学大师，专区包含其文学纪元、流派演进与代表作导读。您可在本专题查阅其文学画像，或通过搜索栏探索其他馆藏大师！
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  works.forEach(b => {
+    const card = document.createElement("div");
+    card.className = "glass-panel p-5 rounded-xl border border-slate-800 hover:border-amber-500/50 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/5";
+    
+    const zh_c = Math.round(b.zh_chars || 0).toLocaleString();
+    const en_w = Math.round(b.en_words || 0).toLocaleString();
+    const ch_cnt = b.chapters || b.zh_chapters || 1;
+
+    card.innerHTML = `
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">${b.category || '世界名篇'}</span>
+          <span class="text-[10px] text-slate-500 font-mono">${b.id}</span>
+        </div>
+        <div>
+          <h4 class="text-base font-bold text-white group-hover:text-amber-400 transition font-cinzel">${b.title_zh}</h4>
+          <p class="text-xs text-slate-400 italic font-serif line-clamp-1">${b.title_en || ''}</p>
+        </div>
+        <div class="grid grid-cols-2 gap-2 p-2.5 rounded-lg bg-slate-900/60 border border-slate-800/80 text-[11px] font-mono">
+          <div><span class="text-slate-500">中文体量:</span> <span class="text-slate-200 font-medium">${zh_c}</span> 字</div>
+          <div><span class="text-slate-500">英文词量:</span> <span class="text-slate-200 font-medium">${en_w}</span> 词</div>
+          <div><span class="text-slate-500">编目幕/章:</span> <span class="text-amber-300 font-medium">${ch_cnt}</span> 幕/节</div>
+          <div><span class="text-slate-500">主题/流派:</span> <span class="text-indigo-300 truncate">${b.theme || b.genre || '经典'}</span></div>
+        </div>
+      </div>
+      <div class="pt-4 mt-3 border-t border-slate-800/80 flex items-center justify-between gap-2">
+        <button onclick="openInReader('${b.id}')" class="flex-1 py-1.5 px-3 rounded-lg bg-amber-500/20 hover:bg-amber-500 text-amber-300 hover:text-slate-950 text-xs font-semibold flex items-center justify-center gap-1.5 transition">
+          <i class="fa-solid fa-book-open"></i>双语阅读
+        </button>
+        <button onclick="inspectBookInGraph('${b.id}')" class="py-1.5 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition" title="在知识图谱中查看本体映射">
+          <i class="fa-solid fa-circle-nodes"></i>
+        </button>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+function renderAllAuthorsMatrix(allAuthors) {
+  const container = document.getElementById("all-authors-grid");
+  if (!container) return;
+  container.innerHTML = "";
+
+  const query = g_authorsSearchTerm.trim().toLowerCase();
+  const filtered = allAuthors.filter(a => {
+    if (!query) return true;
+    return a.name.toLowerCase().includes(query) || 
+           (a.author_en && a.author_en.toLowerCase().includes(query)) ||
+           (a.genre && a.genre.toLowerCase().includes(query));
+  });
+
+  filtered.forEach(a => {
+    const isCur = (a.name === g_currentSelectedAuthor);
+    const item = document.createElement("div");
+    item.className = `p-3 rounded-xl border cursor-pointer transition flex items-center justify-between gap-2 ${
+      isCur 
+        ? "bg-amber-500/20 border-amber-500 text-amber-300 shadow-md" 
+        : "bg-slate-900/60 hover:bg-slate-800/80 border-slate-800 hover:border-slate-600 text-slate-200"
+    }`;
+    item.onclick = () => selectAuthorSpecialTopic(a.name);
+
+    item.innerHTML = `
+      <div class="min-w-0 flex-1">
+        <div class="text-xs font-bold truncate ${isCur ? 'text-amber-300' : 'text-slate-200'}">${a.name}</div>
+        <div class="text-[10px] text-slate-500 truncate font-serif italic">${a.author_en || ''}</div>
+      </div>
+      <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold flex-shrink-0 ${isCur ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-amber-300'}">
+        ${a.count}部
+      </span>
+    `;
+    container.appendChild(item);
+  });
+}
+
+function setupAuthorsSearch(allAuthors) {
+  const input = document.getElementById("authors-search-input");
+  if (!input || input._hasListener) return;
+  input._hasListener = true;
+
+  input.addEventListener("input", (e) => {
+    g_authorsSearchTerm = e.target.value;
+    renderAllAuthorsMatrix(allAuthors);
+  });
+}
+
+function inspectBookInGraph(bookId) {
+  document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
+  document.querySelector('.nav-tab[data-tab="graph"]')?.classList.add("active");
+  switchTab("graph");
+  setTimeout(() => {
+    filterGraphByKeyword(bookId);
+  }, 300);
+}
+
+function navigateToAuthor(authorName) {
+  g_currentSelectedAuthor = authorName;
+  document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
+  document.querySelector('.nav-tab[data-tab="authors"]')?.classList.add("active");
+  switchTab("authors");
+  selectAuthorSpecialTopic(authorName);
+}

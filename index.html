@@ -25,7 +25,7 @@
   <!-- ECharts CDN -->
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
   <!-- Custom CSS with cache buster -->
-  <link rel="stylesheet" href="style.css?v=20261129_V20_SHAKESPEARE_FINAL">
+  <link rel="stylesheet" href="style.css?v=20261129_V22_AUTHORS_FEATURE">
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -52,9 +52,11 @@
         </button>
         <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="sparql">
           <i class="fa-solid fa-terminal mr-1.5"></i>SPARQL推理
+        </button>        <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="authors">
+          <i class="fa-solid fa-feather-pointed mr-1.5 text-amber-400"></i>作家专题
         </button>
         <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="catalog">
-          <i class="fa-solid fa-book-bookmark mr-1.5"></i>348册名著书库
+          <i class="fa-solid fa-book-bookmark mr-1.5"></i>383名著书库
         </button>
         <button class="nav-tab px-3 py-2 text-sm font-medium text-slate-300 hover:text-white transition" data-tab="reader">
           <i class="fa-solid fa-book-open-reader mr-1.5"></i>双语阅读器
@@ -469,7 +471,7 @@
       <div class="glass-panel p-6 rounded-2xl">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
-            <h2 class="text-xl font-bold text-white font-cinzel">世界名著经典书库 (302 册)</h2>
+            <h2 class="text-xl font-bold text-white font-cinzel">世界名著经典书库 (383 册)</h2>
             <p class="text-sm text-slate-400 mt-0.5" id="catalog-count-badge">加载中...</p>
           </div>
           
@@ -508,6 +510,76 @@
     </div>
 
     <!-- Tab 4: Reader -->
+    
+    <!-- Tab: Authors Special Topic View -->
+    <div id="tab-authors" class="tab-content hidden space-y-6">
+      <!-- Authors Header Panel -->
+      <div class="glass-panel p-6 rounded-2xl relative overflow-hidden">
+        <div class="absolute -right-8 -top-8 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                <i class="fa-solid fa-crown mr-1"></i>世界文豪巨匠展
+              </span>
+              <span class="text-xs text-slate-400 font-mono" id="authors-total-stat">收录 160+ 位文学大师</span>
+            </div>
+            <h2 class="text-2xl font-bold text-white font-cinzel">世界名著作家专题集</h2>
+            <p class="text-sm text-slate-400 mt-1">深度聚合莎士比亚全集、马尔克斯魔幻现实主义、巴尔扎克人间喜剧等文学巨匠创作专题与传世典藏</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="relative w-64">
+              <input type="text" id="authors-search-input" placeholder="检索作家姓名、流派..."
+                class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition">
+              <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-xs"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Authors Quick Filter Pills -->
+        <div class="mt-5 pt-4 border-t border-slate-800/80">
+          <p class="text-xs text-slate-400 font-mono mb-2 flex items-center gap-1.5">
+            <i class="fa-solid fa-fire text-amber-400"></i> 文豪专题快速导览:
+          </p>
+          <div class="flex flex-wrap gap-2" id="authors-featured-pills">
+            <!-- Dynamic pills rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Current Selected Author Spotlight Profile -->
+      <div id="author-spotlight-card" class="glass-panel p-6 rounded-2xl border border-amber-500/30 bg-gradient-to-br from-slate-900/90 via-slate-900/70 to-amber-950/20">
+        <!-- Spotlight details dynamically rendered by JS -->
+      </div>
+
+      <!-- Works in Collection of Current Author -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-bold text-white flex items-center font-cinzel">
+            <i class="fa-solid fa-book-journal-whills text-amber-400 mr-2"></i>
+            <span id="author-works-header">收录作品集</span>
+          </h3>
+          <span class="text-xs text-slate-400 font-mono" id="author-works-count">共 0 部</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="author-works-grid">
+          <!-- Dynamic works cards rendered by JS -->
+        </div>
+      </div>
+
+      <!-- All Authors Directory Grid -->
+      <div class="space-y-4 pt-6 border-t border-slate-800">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-bold text-white flex items-center font-cinzel">
+            <i class="fa-solid fa-users-viewfinder text-indigo-400 mr-2"></i>全库作家名录矩阵
+          </h3>
+          <span class="text-xs text-slate-400 font-mono">点击任意作家查看其专题作品集</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3" id="all-authors-grid">
+          <!-- Dynamic author matrix items rendered by JS -->
+        </div>
+      </div>
+    </div>
+
     <div id="tab-reader" class="tab-content hidden space-y-6">
       <div class="glass-panel p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
@@ -642,6 +714,6 @@ wco:alludesTo a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wc
     </div>
   </footer>
 
-  <script src="app.js?v=20261129_V20_SHAKESPEARE_FINAL"></script>
+  <script src="app.js?v=20261129_V22_AUTHORS_FEATURE"></script>
 </body>
 </html>
