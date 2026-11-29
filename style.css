@@ -417,8 +417,13 @@ body.theme-light .nav-tab.active {
   visibility: visible;
 }
 
-/* 标注面板弹层 */
-.annotation-panel { z-index: 80; }
+/* 标注面板弹层：fixed 定位，由 JS 计算位置（避免被视口底部裁剪） */
+.annotation-panel {
+  position: fixed;
+  z-index: 120;
+  left: 0;
+  top: 0;
+}
 .glass-panel {
   background: rgba(15,23,42,.92);
   backdrop-filter: blur(12px);

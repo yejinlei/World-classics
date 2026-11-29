@@ -4490,12 +4490,59 @@ function toggleAnnotationPanel() {
     renderAnnotationLegend();
     const btn = document.getElementById("btn-annotation-panel");
     if (btn) btn.classList.add("border-indigo-400", "text-indigo-200");
+    // 关键：把面板挂到 body 下，脱离带 backdrop-filter 的祖先
+    //（该祖先会创建 containing block，破坏 position:fixed 的视口锚定）
+    if (panel.parentElement !== document.body) {
+      document.body.appendChild(panel);
+    }
   } else {
     // 关闭面板：保持标注状态不变（用户可用清空按钮关闭）
     const btn = document.getElementById("btn-annotation-panel");
     if (btn) btn.classList.remove("border-indigo-400", "text-indigo-200");
   }
   panel.classList.toggle("hidden");
+
+  // 面板打开时，fixed 定位到按钮附近；视口下方空间不足则向上翻转
+  if (willShow) positionAnnotationPanel(panel);
+}
+
+// 将面板定位在「英注」按钮下方，若视口底部空间不足则向上展开；
+// 显式限制 max-height 并启用内部滚动，确保面板不超出视口
+function positionAnnotationPanel(panel) {
+  const btn = document.getElementById("btn-annotation-panel");
+  if (!btn) return;
+  // 显式 fixed 定位（兜底，不依赖外部 CSS，避免缓存导致 absolute 回落）
+  panel.style.position = 'fixed';
+  panel.style.left = '0';
+  panel.style.top = '0';
+  panel.style.maxHeight = '';
+  const b = btn.getBoundingClientRect();
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const gap = 8;
+
+  // 水平：面板右缘对齐按钮右缘，但不出视口
+  const pw = Math.min(panel.offsetWidth || 340, vw - 16);
+  let left = Math.min(b.right - pw, vw - pw - 8);
+  if (left < 8) left = 8;
+
+  // 面板高度：按内容自然高度，但不超过视口（超出则内部滚动）
+  // 先允许完整测量内容高度
+  panel.style.maxHeight = '';
+  panel.style.overflowY = '';
+  const contentH = panel.scrollHeight || 419;
+  const maxH = Math.min(vh - 16, contentH);
+  panel.style.maxHeight = maxH + 'px';
+  panel.style.overflowY = 'auto';
+
+  // 展开方向：按钮下方放得下则向下，否则向上翻转；最终 clamp 进视口
+  const availBelow = vh - b.bottom - gap - 8;
+  let top = (availBelow >= maxH) ? (b.bottom + gap) : Math.max(b.top - gap - maxH, 8);
+  top = Math.min(Math.max(top, 8), vh - maxH - 8);
+
+  panel.style.width = pw + 'px';
+  panel.style.left = left + 'px';
+  panel.style.top = top + 'px';
 }
 
 function renderAnnotationDims() {

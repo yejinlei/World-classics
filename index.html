@@ -638,9 +638,9 @@
             </button>
             <!-- Popover Panel -->
             <div id="annotation-panel"
-              class="annotation-panel hidden absolute right-0 top-full mt-2 w-[340px] z-50">
-              <div class="glass-panel rounded-xl border border-slate-700 shadow-2xl overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-2.5 border-b border-slate-800">
+              class="annotation-panel hidden w-[340px] z-50">
+              <div class="glass-panel rounded-xl border border-slate-700 shadow-2xl overflow-hidden flex flex-col">
+                <div class="flex items-center justify-between px-4 py-2.5 border-b border-slate-800 shrink-0">
                   <span class="text-sm font-bold text-slate-100 flex items-center gap-2">
                     <i class="fa-solid fa-highlighter text-indigo-400 text-xs"></i>英语标注控制区
                   </span>
@@ -650,10 +650,10 @@
                     <button onclick="toggleAnnotationPanel()" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-[11px] text-slate-400 transition" title="关闭">✕</button>
                   </div>
                 </div>
-                <div class="p-3 grid grid-cols-2 gap-x-2 gap-y-1" id="annotation-dims">
+                <div class="p-3 grid grid-cols-2 gap-x-2 gap-y-1 overflow-y-auto" id="annotation-dims">
                   <!-- 勾选项由 JS 动态渲染 -->
                 </div>
-                <div class="px-4 pb-3">
+                <div class="px-4 py-3 shrink-0 border-t border-slate-800/60">
                   <div class="text-[11px] text-slate-500 font-semibold mb-1.5">图例 · 悬停词查看详情</div>
                   <div id="annotation-legend" class="annotation-legend flex flex-wrap gap-x-3 gap-y-1.5"></div>
                 </div>
