@@ -4896,15 +4896,15 @@ function renderOntologyHomeFacets(ont) {
     { icon: "fa-wand-magic-sparkles", label: "叙事文体", items: (facets.form || []).slice(0, 5) }
   ];
   box.innerHTML = groups.map(g => `
-    <div class="bg-slate-900/50 border border-slate-700/60 rounded-xl p-3">
-      <div class="text-[11px] font-semibold text-cyan-300 mb-2 flex items-center">
+    <div class="bg-slate-900/50 border border-slate-700/60 rounded-xl p-3.5">
+      <div class="text-[13px] font-semibold text-cyan-300 mb-2.5 flex items-center">
         <i class="fa-solid ${g.icon} mr-1.5"></i>${g.label}
       </div>
-      <div class="flex flex-wrap gap-1.5">
-        ${g.items.map(it => `<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-800/80 text-slate-300 border border-slate-700/60" title="${it.name}：${it.value} 部">${it.name} <span class="text-cyan-400/90 font-mono">${it.value}</span></span>`).join("")}
+      <div class="flex flex-wrap gap-2">
+        ${g.items.map(it => `<span class="text-xs px-2.5 py-1 rounded-full bg-slate-800/80 text-slate-300 border border-slate-700/60" title="${it.name}：${it.value} 部">${it.name} <span class="text-cyan-400/90 font-mono">${it.value}</span></span>`).join("")}
       </div>
     </div>`).join("") + `
-    <div class="col-span-2 md:col-span-4 flex flex-wrap items-center gap-x-5 gap-y-1 text-[11px] text-slate-500 font-mono">
+    <div class="col-span-2 md:col-span-4 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs text-slate-500 font-mono">
       <span><i class="fa-solid fa-circle-nodes text-cyan-500/80 mr-1"></i>本体节点 ${(ont.graph.nodes || []).length}</span>
       <span><i class="fa-solid fa-link text-cyan-500/80 mr-1"></i>创作关系 ${(ont.graph.edges || []).length}</span>
       <span><i class="fa-solid fa-feather-pointed text-amber-500/80 mr-1"></i>作家 ${s.authors != null ? s.authors : "—"} 位</span>
