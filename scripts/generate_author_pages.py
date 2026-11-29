@@ -18,6 +18,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 AUTHORS_DIR = os.path.join(ROOT, "authors")
+ASSETS_DIR = os.path.join(ROOT, "assets", "portraits")   # @REASON 本地预生成肖像（download_portraits.py 产出）
 os.makedirs(AUTHORS_DIR, exist_ok=True)
 
 # ---------------- 数据加载 ----------------
@@ -100,6 +101,28 @@ def portrait_url(name_en, hint, birth, death, gender):
               "monochrome etching, fine cross-hatching, oval vignette, "
               "plain background, classic literature frontispiece") % (name_en, look, era)
     return IMG_API.format(prompt=urllib.parse.quote(prompt))
+
+
+# @REASON 修复"很多作者没有画像"：text_to_image 接口对带 Origin/Referer 的浏览器请求返回 403，
+#         页面直接引用该 URL 必然加载失败 → onerror 回退字形头像。
+#         方案：① 优先用 Wikipedia 真实缩略图（enriched.thumbnail，117 位，Wikimedia CDN 支持 CORS，
+#          浏览器实测可达 status=200/type=cors）→ ② 回退本地预生成肖像 assets/portraits/{slug}.jpg
+#          （download_portraits.py 用无来源头的 urllib 下载，规避 403）→ ③ 无则返回 None（字形头像）。
+# @CONSTRAINT 不编造：Wikimedia 缩略图是真实作者照片/画像；本地生成图须校验非占位图（见 download_portraits.py）。
+def resolve_portrait(rec):
+    """按 缩略图 → 本地生成 → None 的顺序返回可被浏览器加载的肖像 URL 与来源标注"""
+    # ① Wikipedia 真实缩略图（来自 enrich_authors.py 抓取，真实作者像，浏览器可达）
+    enriched = rec.get("enriched") or {}
+    thumb = (enriched.get("thumbnail") or "").strip()
+    if thumb and thumb.startswith("http"):
+        return {"url": thumb, "source": "wikipedia"}
+    # ② 本地预生成肖像（构建时下载，规避 text_to_image 的浏览器 403）
+    slug = rec.get("slug", "")
+    local = os.path.join(ASSETS_DIR, "%s.jpg" % slug)
+    if slug and os.path.isfile(local):
+        return {"url": "assets/portraits/%s.jpg" % slug, "source": "generated"}
+    # ③ 无可用画像
+    return {"url": None, "source": None}
 
 # ---------------- 按作家聚合（原始 author_zh 为分组键，与站内矩阵一致） ----------------
 groups = {}   # name -> {"books": [...], "name_en": ...}
@@ -381,7 +404,7 @@ def build_portrait_html(rec, url):
     if not url:
         return ('<div class="portrait-fallback">%s</div>'
                 '<div class="absolute bottom-0 inset-x-0 text-center text-[10px] text-slate-400 bg-slate-950/70 py-1">合集/生卒不详 · 字形头像</div>' % initial)
-    return ('<img src="%s" alt="%s" loading="lazy" '
+    return ('<img src="%s" alt="%s" '
             'onerror="this.style.display=\'none\';document.getElementById(\'portrait-fallback\').style.display=\'flex\'">'
             '<div id="portrait-fallback" class="portrait-fallback" style="display:none">%s</div>'
             % (esc(url), esc(rec["name_en"] or rec["raw"]), initial))
@@ -594,6 +617,8 @@ def render_page(rec, all_records):
     genre_txt = (prof or {}).get("genre") or "、".join(g for g, _ in rec["genres"][:2])
 
     url = portrait_url(rec["name_en"], (prof or {}).get("portrait_hint"), rec["birth"], rec["death"], rec["gender"])
+    # @REASON 优先真实画像：Wikipedia 缩略图 / 本地生成，避免 text_to_image 浏览器 403 导致的"无画像"
+    portrait = resolve_portrait(rec)
 
     data_json = json.dumps({
         "name_zh": rec["raw"], "name_en": rec["name_en"], "years": rec["years"],
@@ -622,7 +647,7 @@ def render_page(rec, all_records):
         "@@COUNT@@": str(len(rec["books"])),
         "@@ZH_WAN@@": str(fmt_wan(rec["zh_total"])),
         "@@EN_WAN@@": str(fmt_wan(rec["en_total"])),
-        "@@PORTRAIT_HTML@@": build_portrait_html(rec, url),
+        "@@PORTRAIT_HTML@@": build_portrait_html(rec, portrait["url"]),
         "@@BIO@@": bio_html,
         "@@CREATION_HTML@@": creation_html,
         "@@INFLUENCE_HTML@@": influence_html,
