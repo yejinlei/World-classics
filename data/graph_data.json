@@ -4829,6 +4829,804 @@
       "category": "创作者",
       "symbolSize": 26,
       "desc": "世界文学大师，代表作《一个陌生女人的来信》等。"
+    },
+    {
+      "id": "CL_小黑书_001",
+      "name": "贝尔科洛蕾夫人与神父",
+      "title_en": "Mrs Rosie and the Priest",
+      "author": "薄伽丘",
+      "author_en": "Giovanni Boccaccio",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_薄伽丘",
+      "name": "薄伽丘",
+      "name_en": "Giovanni Boccaccio",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《贝尔科洛蕾夫人与神父》等。"
+    },
+    {
+      "id": "CL_小黑书_002",
+      "name": "泄密的心",
+      "title_en": "The Tell-Tale Heart",
+      "author": "埃德加·爱伦·坡",
+      "author_en": "Edgar Allan Poe",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "AUTHOR_埃德加·爱伦·坡",
+      "name": "埃德加·爱伦·坡",
+      "name_en": "Edgar Allan Poe",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《泄密的心》等。"
+    },
+    {
+      "id": "CL_小黑书_003",
+      "name": "醋栗",
+      "title_en": "Gooseberries",
+      "author": "安东·契诃夫",
+      "author_en": "Anton Chekhov",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_004",
+      "name": "一个人需要许多土地吗？",
+      "title_en": "How Much Land Does a Man Need?",
+      "author": "列夫·托尔斯泰",
+      "author_en": "Leo Tolstoy",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_005",
+      "name": "一颗简单的心",
+      "title_en": "A Simple Heart",
+      "author": "居斯塔夫·福楼拜",
+      "author_en": "Gustave Flaubert",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_居斯塔夫·福楼拜",
+      "name": "居斯塔夫·福楼拜",
+      "name_en": "Gustave Flaubert",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《一颗简单的心》等。"
+    },
+    {
+      "id": "CL_小黑书_006",
+      "name": "傻子的一生",
+      "title_en": "A Fool's Life",
+      "author": "芥川龙之介",
+      "author_en": "Ryunosuke Akutagawa",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_芥川龙之介",
+      "name": "芥川龙之介",
+      "name_en": "Ryunosuke Akutagawa",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《傻子的一生》等。"
+    },
+    {
+      "id": "CL_小黑书_007",
+      "name": "樱花树下的清酒",
+      "title_en": "Sake Beneath the Cherry Blossoms",
+      "author": "吉田兼好",
+      "author_en": "Yoshida Kenko",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_吉田兼好",
+      "name": "吉田兼好",
+      "name_en": "Yoshida Kenko",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《樱花树下的清酒》等。"
+    },
+    {
+      "id": "CL_小黑书_008",
+      "name": "虎！虎！",
+      "title_en": "Tiger! Tiger!",
+      "author": "约瑟夫·鲁德亚德·吉卜林",
+      "author_en": "Rudyard Kipling",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "CL_小黑书_009",
+      "name": "给一个青年诗人的十封信",
+      "title_en": "Letters to a Young Poet",
+      "author": "莱内·马利亚·里尔克",
+      "author_en": "Rainer Maria Rilke",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_莱内·马利亚·里尔克",
+      "name": "莱内·马利亚·里尔克",
+      "name_en": "Rainer Maria Rilke",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《给一个青年诗人的十封信》等。"
+    },
+    {
+      "id": "CL_小黑书_010",
+      "name": "只有乏味的人会在早餐时才华横溢",
+      "title_en": "Only Dull People Are Brilliant at Breakfast",
+      "author": "奥斯卡·王尔德",
+      "author_en": "Oscar Wilde",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "CL_小黑书_011",
+      "name": "打火匣",
+      "title_en": "The Tinder Box",
+      "author": "汉斯·克里斯蒂安·安徒生",
+      "author_en": "Hans Christian Andersen",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "CL_小黑书_012",
+      "name": "被偷的白象",
+      "title_en": "The Stolen White Elephant",
+      "author": "马克·吐温",
+      "author_en": "Mark Twain",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "CL_小黑书_013",
+      "name": "无神论者做弥撒",
+      "title_en": "The Atheist's Mass",
+      "author": "奥诺雷·德·巴尔扎克",
+      "author_en": "Honoré de Balzac",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_014",
+      "name": "显微镜下的失误",
+      "title_en": "A Slip under the Microscope",
+      "author": "H. G. 威尔斯",
+      "author_en": "H. G. Wells",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "AUTHOR_H. G. 威尔斯",
+      "name": "H. G. 威尔斯",
+      "name_en": "H. G. Wells",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《显微镜下的失误》等。"
+    },
+    {
+      "id": "CL_小黑书_015",
+      "name": "明天",
+      "title_en": "To-morrow",
+      "author": "约瑟夫·康拉德",
+      "author_en": "Joseph Conrad",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "CL_小黑书_016",
+      "name": "夜晚在我周围变暗",
+      "title_en": "The Night is Darkening Round Me",
+      "author": "艾米莉·勃朗特",
+      "author_en": "Emily Brontë",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_艾米莉·勃朗特",
+      "name": "艾米莉·勃朗特",
+      "name_en": "Emily Brontë",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《夜晚在我周围变暗》等。"
+    },
+    {
+      "id": "CL_小黑书_017",
+      "name": "一种可怕的美诞生了",
+      "title_en": "A Terrible Beauty Is Born",
+      "author": "威廉·巴特勒·叶芝",
+      "author_en": "William Butler Yeats",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "CL_小黑书_018",
+      "name": "被视为艺术的谋杀案",
+      "title_en": "On Murder Considered as one of the Fine Arts",
+      "author": "托马斯·德·昆西",
+      "author_en": "Thomas De Quincey",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "AUTHOR_托马斯·德·昆西",
+      "name": "托马斯·德·昆西",
+      "name_en": "Thomas De Quincey",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《被视为艺术的谋杀案》等。"
+    },
+    {
+      "id": "CL_小黑书_019",
+      "name": "漂亮的卡桑德拉",
+      "title_en": "The Beautiful Cassandra",
+      "author": "简·奥斯汀",
+      "author_en": "Jane Austen",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_020",
+      "name": "温顺的女人",
+      "title_en": "A Gentle Creature",
+      "author": "费奥多尔·陀思妥耶夫斯基",
+      "author_en": "Fyodor Dostoevsky",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_费奥多尔·陀思妥耶夫斯基",
+      "name": "费奥多尔·陀思妥耶夫斯基",
+      "name_en": "Fyodor Dostoevsky",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《温顺的女人》等。"
+    },
+    {
+      "id": "CL_小黑书_021",
+      "name": "猫与维纳斯",
+      "title_en": "The Cat and the Venus",
+      "author": "让·德·拉·封丹",
+      "author_en": "Jean de La Fontaine",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_让·德·拉·封丹",
+      "name": "让·德·拉·封丹",
+      "name_en": "Jean de La Fontaine",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《猫与维纳斯》等。"
+    },
+    {
+      "id": "CL_小黑书_022",
+      "name": "黄昏之读",
+      "title_en": "The Signal-Man and Ghost Stories",
+      "author": "查尔斯·狄更斯",
+      "author_en": "Charles Dickens",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "CL_小黑书_023",
+      "name": "屠夫之狗与寓言故事",
+      "title_en": "Fables and Prophecies",
+      "author": "达·芬奇",
+      "author_en": "Leonardo da Vinci",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_达·芬奇",
+      "name": "达·芬奇",
+      "name_en": "Leonardo da Vinci",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《屠夫之狗与寓言故事》等。"
+    },
+    {
+      "id": "CL_小黑书_024",
+      "name": "亚瑟·萨维尔勋爵的罪行",
+      "title_en": "Lord Arthur Savile's Crime",
+      "author": "奥斯卡·王尔德",
+      "author_en": "Oscar Wilde",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "CL_小黑书_025",
+      "name": "我们为何为同一件事哭和笑",
+      "title_en": "Why We Cry and Laugh at the Same Thing",
+      "author": "米歇尔·德·蒙田",
+      "author_en": "Michel de Montaigne",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_米歇尔·德·蒙田",
+      "name": "米歇尔·德·蒙田",
+      "name_en": "Michel de Montaigne",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《我们为何为同一件事哭和笑》等。"
+    },
+    {
+      "id": "CL_小黑书_026",
+      "name": "我的生命是一杆上实弹的枪",
+      "title_en": "My Life had stood - a Loaded Gun",
+      "author": "艾米莉·狄金森",
+      "author_en": "Emily Dickinson",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_艾米莉·狄金森",
+      "name": "艾米莉·狄金森",
+      "name_en": "Emily Dickinson",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《我的生命是一杆上实弹的枪》等。"
+    },
+    {
+      "id": "CL_小黑书_027",
+      "name": "独自在黑夜的海滩上",
+      "title_en": "On the Beach at Night Alone",
+      "author": "沃尔特·惠特曼",
+      "author_en": "Walt Whitman",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_沃尔特·惠特曼",
+      "name": "沃尔特·惠特曼",
+      "name_en": "Walt Whitman",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《独自在黑夜的海滩上》等。"
+    },
+    {
+      "id": "CL_小黑书_028",
+      "name": "弗勒希小传",
+      "title_en": "Flush: A Biography",
+      "author": "弗吉尼亚·伍尔夫",
+      "author_en": "Virginia Woolf",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_029",
+      "name": "绿茶",
+      "title_en": "Green Tea",
+      "author": "谢里丹·勒法努",
+      "author_en": "Sheridan Le Fanu",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "AUTHOR_谢里丹·勒法努",
+      "name": "谢里丹·勒法努",
+      "name_en": "Sheridan Le Fanu",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《绿茶》等。"
+    },
+    {
+      "id": "CL_小黑书_030",
+      "name": "瑞普·凡·温克尔",
+      "title_en": "Rip Van Winkle",
+      "author": "华盛顿·欧文",
+      "author_en": "Washington Irving",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "CL_小黑书_031",
+      "name": "黑桃皇后",
+      "title_en": "The Queen of Spades",
+      "author": "亚历山大·普希金",
+      "author_en": "Alexander Pushkin",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "AUTHOR_亚历山大·普希金",
+      "name": "亚历山大·普希金",
+      "name_en": "Alexander Pushkin",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《黑桃皇后》等。"
+    },
+    {
+      "id": "CL_小黑书_032",
+      "name": "沙人",
+      "title_en": "The Sandman",
+      "author": "E. T. A. 霍夫曼",
+      "author_en": "E. T. A. Hoffmann",
+      "category": "经典著作",
+      "category_name": "悬疑冒险大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#8b5cf6"
+      }
+    },
+    {
+      "id": "AUTHOR_E. T. A. 霍夫曼",
+      "name": "E. T. A. 霍夫曼",
+      "name_en": "E. T. A. Hoffmann",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《沙人》等。"
+    },
+    {
+      "id": "CL_小黑书_033",
+      "name": "断篇残句，略记迷思",
+      "title_en": "Aphorisms and Reflections",
+      "author": "约翰·沃尔夫冈·冯·歌德",
+      "author_en": "Johann Wolfgang von Goethe",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "CL_小黑书_034",
+      "name": "怎奈唇寒口难开",
+      "title_en": "A Child's Dream of a Star",
+      "author": "查尔斯·狄更斯",
+      "author_en": "Charles Dickens",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_035",
+      "name": "我亲爱的父亲",
+      "title_en": "Letter to His Father",
+      "author": "弗兰茨·卡夫卡",
+      "author_en": "Franz Kafka",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "CL_小黑书_036",
+      "name": "在我面前摇晃着的，不是一把刀子吗？",
+      "title_en": "Is This a Dagger Which I See Before Me?",
+      "author": "威廉·莎士比亚",
+      "author_en": "William Shakespeare",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "CL_小黑书_037",
+      "name": "苏格拉底的申辩",
+      "title_en": "The Apology of Socrates",
+      "author": "柏拉图",
+      "author_en": "Plato",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "CL_小黑书_038",
+      "name": "鬼哭",
+      "title_en": "The Tales of Liao Zhai",
+      "author": "蒲松龄",
+      "author_en": "Pu Songling",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_蒲松龄",
+      "name": "蒲松龄",
+      "name_en": "Pu Songling",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《鬼哭》等。"
+    },
+    {
+      "id": "CL_小黑书_039",
+      "name": "黄色墙纸",
+      "title_en": "The Yellow Wall-Paper",
+      "author": "夏洛特·珀金斯·吉尔曼",
+      "author_en": "Charlotte Perkins Gilman",
+      "category": "经典著作",
+      "category_name": "情感故事大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#ec4899"
+      }
+    },
+    {
+      "id": "AUTHOR_夏洛特·珀金斯·吉尔曼",
+      "name": "夏洛特·珀金斯·吉尔曼",
+      "name_en": "Charlotte Perkins Gilman",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《黄色墙纸》等。"
+    },
+    {
+      "id": "CL_小黑书_040",
+      "name": "清算",
+      "title_en": "The Reckoning",
+      "author": "卡尔·马克思",
+      "author_en": "Karl Marx",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "AUTHOR_卡尔·马克思",
+      "name": "卡尔·马克思",
+      "name_en": "Karl Marx",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《清算》等。"
+    },
+    {
+      "id": "CL_小黑书_041",
+      "name": "地毯上的花纹",
+      "title_en": "The Figure in the Carpet",
+      "author": "亨利·詹姆斯",
+      "author_en": "Henry James",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_042",
+      "name": "蝴蝶漫天",
+      "title_en": "Flock of Butterflies",
+      "author": "松尾芭蕉",
+      "author_en": "Matsuo Basho",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_松尾芭蕉",
+      "name": "松尾芭蕉",
+      "name_en": "Matsuo Basho",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《蝴蝶漫天》等。"
+    },
+    {
+      "id": "CL_小黑书_043",
+      "name": "布里尔小姐",
+      "title_en": "Miss Brill",
+      "author": "凯瑟琳·曼斯菲尔德",
+      "author_en": "Katherine Mansfield",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "CL_小黑书_044",
+      "name": "七个被绞死的人",
+      "title_en": "The Seven Who Were Hanged",
+      "author": "列昂尼德·安德列耶夫",
+      "author_en": "Leonid Andreyev",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "AUTHOR_列昂尼德·安德列耶夫",
+      "name": "列昂尼德·安德列耶夫",
+      "name_en": "Leonid Andreyev",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《七个被绞死的人》等。"
+    },
+    {
+      "id": "CL_小黑书_045",
+      "name": "我为什么如此聪明",
+      "title_en": "Why I Am So Clever",
+      "author": "弗里德里希·尼采",
+      "author_en": "Friedrich Nietzsche",
+      "category": "经典著作",
+      "category_name": "社会文化大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "AUTHOR_弗里德里希·尼采",
+      "name": "弗里德里希·尼采",
+      "name_en": "Friedrich Nietzsche",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《我为什么如此聪明》等。"
+    },
+    {
+      "id": "CL_小黑书_046",
+      "name": "无理之诗",
+      "title_en": "The Owl and the Pussy-cat",
+      "author": "爱德华·利尔",
+      "author_en": "Edward Lear",
+      "category": "经典著作",
+      "category_name": "综合名篇大系",
+      "symbolSize": 20,
+      "itemStyle": {
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "id": "AUTHOR_爱德华·利尔",
+      "name": "爱德华·利尔",
+      "name_en": "Edward Lear",
+      "category": "创作者",
+      "symbolSize": 26,
+      "desc": "世界文学大师，代表作《无理之诗》等。"
     }
   ],
   "edges": [
@@ -15278,6 +16076,420 @@
     {
       "source": "AUTHOR_042",
       "target": "CL_情感故事_066",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_薄伽丘",
+      "target": "CL_小黑书_001",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_埃德加·爱伦·坡",
+      "target": "CL_小黑书_002",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_092",
+      "target": "CL_小黑书_003",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_101",
+      "target": "CL_小黑书_004",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_居斯塔夫·福楼拜",
+      "target": "CL_小黑书_005",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_芥川龙之介",
+      "target": "CL_小黑书_006",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_吉田兼好",
+      "target": "CL_小黑书_007",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_050",
+      "target": "CL_小黑书_008",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_莱内·马利亚·里尔克",
+      "target": "CL_小黑书_009",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_027",
+      "target": "CL_小黑书_010",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_030",
+      "target": "CL_小黑书_011",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_021",
+      "target": "CL_小黑书_012",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_020",
+      "target": "CL_小黑书_013",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_H. G. 威尔斯",
+      "target": "CL_小黑书_014",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_040",
+      "target": "CL_小黑书_015",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_艾米莉·勃朗特",
+      "target": "CL_小黑书_016",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_088",
+      "target": "CL_小黑书_017",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_托马斯·德·昆西",
+      "target": "CL_小黑书_018",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_011",
+      "target": "CL_小黑书_019",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_费奥多尔·陀思妥耶夫斯基",
+      "target": "CL_小黑书_020",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_让·德·拉·封丹",
+      "target": "CL_小黑书_021",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_012",
+      "target": "CL_小黑书_022",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_达·芬奇",
+      "target": "CL_小黑书_023",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_027",
+      "target": "CL_小黑书_024",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_米歇尔·德·蒙田",
+      "target": "CL_小黑书_025",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_艾米莉·狄金森",
+      "target": "CL_小黑书_026",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_沃尔特·惠特曼",
+      "target": "CL_小黑书_027",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_055",
+      "target": "CL_小黑书_028",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_谢里丹·勒法努",
+      "target": "CL_小黑书_029",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_036",
+      "target": "CL_小黑书_030",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_亚历山大·普希金",
+      "target": "CL_小黑书_031",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_E. T. A. 霍夫曼",
+      "target": "CL_小黑书_032",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_053",
+      "target": "CL_小黑书_033",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_012",
+      "target": "CL_小黑书_034",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_114",
+      "target": "CL_小黑书_035",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_031",
+      "target": "CL_小黑书_036",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_080",
+      "target": "CL_小黑书_037",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_蒲松龄",
+      "target": "CL_小黑书_038",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_夏洛特·珀金斯·吉尔曼",
+      "target": "CL_小黑书_039",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_卡尔·马克思",
+      "target": "CL_小黑书_040",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_118",
+      "target": "CL_小黑书_041",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_松尾芭蕉",
+      "target": "CL_小黑书_042",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_060",
+      "target": "CL_小黑书_043",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_列昂尼德·安德列耶夫",
+      "target": "CL_小黑书_044",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_弗里德里希·尼采",
+      "target": "CL_小黑书_045",
+      "relation": "创作了",
+      "lineStyle": {
+        "curveness": 0.15,
+        "color": "#10b981"
+      }
+    },
+    {
+      "source": "AUTHOR_爱德华·利尔",
+      "target": "CL_小黑书_046",
       "relation": "创作了",
       "lineStyle": {
         "curveness": 0.15,

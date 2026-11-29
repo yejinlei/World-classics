@@ -2994,3 +2994,375 @@
   wco:situatedInChronotope :CHRONO_VICTORIAN_LONDON ;
   wco:embodiesTheme :THEME_CLASS_LOVE ;
   wco:embodiesTheme :THEME_FEMALE_AWAKENING .
+
+# =========================================================================
+# 企鹅经典·小黑书中英双语典藏 (46部全新扩充三元组)
+# =========================================================================
+wco:CL_小黑书_001 a wco:ClassicWork ;
+    rdfs:label "贝尔科洛蕾夫人与神父"@zh , "Mrs Rosie and the Priest"@en ;
+    wco:writtenBy wco:Author_薄伽丘 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "现实主义"@zh ;
+    wco:exploresTheme "罪恶沉沦与灵魂救赎"@zh ;
+    wco:wordCountZH 22386 ;
+    wco:wordCountEN 14372 .
+wco:CL_小黑书_002 a wco:ClassicWork ;
+    rdfs:label "泄密的心"@zh , "The Tell-Tale Heart"@en ;
+    wco:writtenBy wco:Author_埃德加·爱伦·坡 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "哥特与心理悬疑"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 20685 ;
+    wco:wordCountEN 11884 .
+wco:CL_小黑书_003 a wco:ClassicWork ;
+    rdfs:label "醋栗"@zh , "Gooseberries"@en ;
+    wco:writtenBy wco:Author_安东·契诃夫 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "金钱至上与人性异化"@zh ;
+    wco:wordCountZH 29513 ;
+    wco:wordCountEN 16021 .
+wco:CL_小黑书_004 a wco:ClassicWork ;
+    rdfs:label "一个人需要许多土地吗？"@zh , "How Much Land Does a Man Need?"@en ;
+    wco:writtenBy wco:Author_列夫·托尔斯泰 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "现实主义"@zh ;
+    wco:exploresTheme "原始野性与生存意志"@zh ;
+    wco:wordCountZH 20251 ;
+    wco:wordCountEN 14421 .
+wco:CL_小黑书_005 a wco:ClassicWork ;
+    rdfs:label "一颗简单的心"@zh , "A Simple Heart"@en ;
+    wco:writtenBy wco:Author_居斯塔夫·福楼拜 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "纯真爱情与阶级门第"@zh ;
+    wco:wordCountZH 21891 ;
+    wco:wordCountEN 14699 .
+wco:CL_小黑书_006 a wco:ClassicWork ;
+    rdfs:label "傻子的一生"@zh , "A Fool's Life"@en ;
+    wco:writtenBy wco:Author_芥川龙之介 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 19314 ;
+    wco:wordCountEN 11825 .
+wco:CL_小黑书_007 a wco:ClassicWork ;
+    rdfs:label "樱花树下的清酒"@zh , "Sake Beneath the Cherry Blossoms"@en ;
+    wco:writtenBy wco:Author_吉田兼好 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 16982 ;
+    wco:wordCountEN 12105 .
+wco:CL_小黑书_008 a wco:ClassicWork ;
+    rdfs:label "虎！虎！"@zh , "Tiger! Tiger!"@en ;
+    wco:writtenBy wco:Author_约瑟夫·鲁德亚德·吉卜林 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "探险与荒野传奇"@zh ;
+    wco:exploresTheme "原始野性与生存意志"@zh ;
+    wco:wordCountZH 5641 ;
+    wco:wordCountEN 5772 .
+wco:CL_小黑书_009 a wco:ClassicWork ;
+    rdfs:label "给一个青年诗人的十封信"@zh , "Letters to a Young Poet"@en ;
+    wco:writtenBy wco:Author_莱内·马利亚·里尔克 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "女性觉醒与尊严反叛"@zh ;
+    wco:wordCountZH 23262 ;
+    wco:wordCountEN 12259 .
+wco:CL_小黑书_010 a wco:ClassicWork ;
+    rdfs:label "只有乏味的人会在早餐时才华横溢"@zh , "Only Dull People Are Brilliant at Breakfast"@en ;
+    wco:writtenBy wco:Author_奥斯卡·王尔德 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "唯美主义与现代主义"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 12132 ;
+    wco:wordCountEN 7317 .
+wco:CL_小黑书_011 a wco:ClassicWork ;
+    rdfs:label "打火匣"@zh , "The Tinder Box"@en ;
+    wco:writtenBy wco:Author_汉斯·克里斯蒂安·安徒生 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "纯真爱情与阶级门第"@zh ;
+    wco:wordCountZH 23209 ;
+    wco:wordCountEN 15173 .
+wco:CL_小黑书_012 a wco:ClassicWork ;
+    rdfs:label "被偷的白象"@zh , "The Stolen White Elephant"@en ;
+    wco:writtenBy wco:Author_马克·吐温 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "金钱至上与人性异化"@zh ;
+    wco:wordCountZH 23654 ;
+    wco:wordCountEN 12862 .
+wco:CL_小黑书_013 a wco:ClassicWork ;
+    rdfs:label "无神论者做弥撒"@zh , "The Atheist's Mass"@en ;
+    wco:writtenBy wco:Author_奥诺雷·德·巴尔扎克 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 23475 ;
+    wco:wordCountEN 13171 .
+wco:CL_小黑书_014 a wco:ClassicWork ;
+    rdfs:label "显微镜下的失误"@zh , "A Slip under the Microscope"@en ;
+    wco:writtenBy wco:Author_H._G._威尔斯 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "探险与荒野传奇"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 25736 ;
+    wco:wordCountEN 13955 .
+wco:CL_小黑书_015 a wco:ClassicWork ;
+    rdfs:label "明天"@zh , "To-morrow"@en ;
+    wco:writtenBy wco:Author_约瑟夫·康拉德 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "现实主义"@zh ;
+    wco:exploresTheme "原始野性与生存意志"@zh ;
+    wco:wordCountZH 21348 ;
+    wco:wordCountEN 10619 .
+wco:CL_小黑书_016 a wco:ClassicWork ;
+    rdfs:label "夜晚在我周围变暗"@zh , "The Night is Darkening Round Me"@en ;
+    wco:writtenBy wco:Author_艾米莉·勃朗特 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 12089 ;
+    wco:wordCountEN 6916 .
+wco:CL_小黑书_017 a wco:ClassicWork ;
+    rdfs:label "一种可怕的美诞生了"@zh , "A Terrible Beauty Is Born"@en ;
+    wco:writtenBy wco:Author_威廉·巴特勒·叶芝 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 6802 ;
+    wco:wordCountEN 6081 .
+wco:CL_小黑书_018 a wco:ClassicWork ;
+    rdfs:label "被视为艺术的谋杀案"@zh , "On Murder Considered as one of the Fine Arts"@en ;
+    wco:writtenBy wco:Author_托马斯·德·昆西 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "哥特与心理悬疑"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 23443 ;
+    wco:wordCountEN 11983 .
+wco:CL_小黑书_019 a wco:ClassicWork ;
+    rdfs:label "漂亮的卡桑德拉"@zh , "The Beautiful Cassandra"@en ;
+    wco:writtenBy wco:Author_简·奥斯汀 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "女性觉醒与尊严反叛"@zh ;
+    wco:wordCountZH 25072 ;
+    wco:wordCountEN 12533 .
+wco:CL_小黑书_020 a wco:ClassicWork ;
+    rdfs:label "温顺的女人"@zh , "A Gentle Creature"@en ;
+    wco:writtenBy wco:Author_费奥多尔·陀思妥耶夫斯基 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "罪恶沉沦与灵魂救赎"@zh ;
+    wco:wordCountZH 30770 ;
+    wco:wordCountEN 17384 .
+wco:CL_小黑书_021 a wco:ClassicWork ;
+    rdfs:label "猫与维纳斯"@zh , "The Cat and the Venus"@en ;
+    wco:writtenBy wco:Author_让·德·拉·封丹 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 2027 ;
+    wco:wordCountEN 5628 .
+wco:CL_小黑书_022 a wco:ClassicWork ;
+    rdfs:label "黄昏之读"@zh , "The Signal-Man and Ghost Stories"@en ;
+    wco:writtenBy wco:Author_查尔斯·狄更斯 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "哥特与心理悬疑"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 24054 ;
+    wco:wordCountEN 14255 .
+wco:CL_小黑书_023 a wco:ClassicWork ;
+    rdfs:label "屠夫之狗与寓言故事"@zh , "Fables and Prophecies"@en ;
+    wco:writtenBy wco:Author_达·芬奇 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 30167 ;
+    wco:wordCountEN 13858 .
+wco:CL_小黑书_024 a wco:ClassicWork ;
+    rdfs:label "亚瑟·萨维尔勋爵的罪行"@zh , "Lord Arthur Savile's Crime"@en ;
+    wco:writtenBy wco:Author_奥斯卡·王尔德 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "唯美主义与现代主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 22298 ;
+    wco:wordCountEN 12489 .
+wco:CL_小黑书_025 a wco:ClassicWork ;
+    rdfs:label "我们为何为同一件事哭和笑"@zh , "Why We Cry and Laugh at the Same Thing"@en ;
+    wco:writtenBy wco:Author_米歇尔·德·蒙田 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 18540 ;
+    wco:wordCountEN 12406 .
+wco:CL_小黑书_026 a wco:ClassicWork ;
+    rdfs:label "我的生命是一杆上实弹的枪"@zh , "My Life had stood - a Loaded Gun"@en ;
+    wco:writtenBy wco:Author_艾米莉·狄金森 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "女性觉醒与尊严反叛"@zh ;
+    wco:wordCountZH 3359 ;
+    wco:wordCountEN 2206 .
+wco:CL_小黑书_027 a wco:ClassicWork ;
+    rdfs:label "独自在黑夜的海滩上"@zh , "On the Beach at Night Alone"@en ;
+    wco:writtenBy wco:Author_沃尔特·惠特曼 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "原始野性与生存意志"@zh ;
+    wco:wordCountZH 17995 ;
+    wco:wordCountEN 8148 .
+wco:CL_小黑书_028 a wco:ClassicWork ;
+    rdfs:label "弗勒希小传"@zh , "Flush: A Biography"@en ;
+    wco:writtenBy wco:Author_弗吉尼亚·伍尔夫 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "女性觉醒与尊严反叛"@zh ;
+    wco:wordCountZH 67390 ;
+    wco:wordCountEN 34723 .
+wco:CL_小黑书_029 a wco:ClassicWork ;
+    rdfs:label "绿茶"@zh , "Green Tea"@en ;
+    wco:writtenBy wco:Author_谢里丹·勒法努 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "哥特与心理悬疑"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 23648 ;
+    wco:wordCountEN 12908 .
+wco:CL_小黑书_030 a wco:ClassicWork ;
+    rdfs:label "瑞普·凡·温克尔"@zh , "Rip Van Winkle"@en ;
+    wco:writtenBy wco:Author_华盛顿·欧文 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "探险与荒野传奇"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 27284 ;
+    wco:wordCountEN 14338 .
+wco:CL_小黑书_031 a wco:ClassicWork ;
+    rdfs:label "黑桃皇后"@zh , "The Queen of Spades"@en ;
+    wco:writtenBy wco:Author_亚历山大·普希金 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "浪漫主义"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 17622 ;
+    wco:wordCountEN 9620 .
+wco:CL_小黑书_032 a wco:ClassicWork ;
+    rdfs:label "沙人"@zh , "The Sandman"@en ;
+    wco:writtenBy wco:Author_E._T._A._霍夫曼 ;
+    wco:belongsToSeries "悬疑冒险大系"@zh ;
+    wco:hasLiteraryGenre "哥特与心理悬疑"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 25738 ;
+    wco:wordCountEN 13852 .
+wco:CL_小黑书_033 a wco:ClassicWork ;
+    rdfs:label "断篇残句，略记迷思"@zh , "Aphorisms and Reflections"@en ;
+    wco:writtenBy wco:Author_约翰·沃尔夫冈·冯·歌德 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 10917 ;
+    wco:wordCountEN 6247 .
+wco:CL_小黑书_034 a wco:ClassicWork ;
+    rdfs:label "怎奈唇寒口难开"@zh , "A Child's Dream of a Star"@en ;
+    wco:writtenBy wco:Author_查尔斯·狄更斯 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "批判现实主义"@zh ;
+    wco:exploresTheme "纯真爱情与阶级门第"@zh ;
+    wco:wordCountZH 4105 ;
+    wco:wordCountEN 953 .
+wco:CL_小黑书_035 a wco:ClassicWork ;
+    rdfs:label "我亲爱的父亲"@zh , "Letter to His Father"@en ;
+    wco:writtenBy wco:Author_弗兰茨·卡夫卡 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 28540 ;
+    wco:wordCountEN 15139 .
+wco:CL_小黑书_036 a wco:ClassicWork ;
+    rdfs:label "在我面前摇晃着的，不是一把刀子吗？"@zh , "Is This a Dagger Which I See Before Me?"@en ;
+    wco:writtenBy wco:Author_威廉·莎士比亚 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "经典戏剧与抒情诗歌"@zh ;
+    wco:exploresTheme "罪恶沉沦与灵魂救赎"@zh ;
+    wco:wordCountZH 25969 ;
+    wco:wordCountEN 13042 .
+wco:CL_小黑书_037 a wco:ClassicWork ;
+    rdfs:label "苏格拉底的申辩"@zh , "The Apology of Socrates"@en ;
+    wco:writtenBy wco:Author_柏拉图 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 24072 ;
+    wco:wordCountEN 11083 .
+wco:CL_小黑书_038 a wco:ClassicWork ;
+    rdfs:label "鬼哭"@zh , "The Tales of Liao Zhai"@en ;
+    wco:writtenBy wco:Author_蒲松龄 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "探险与荒野传奇"@zh ;
+    wco:exploresTheme "罪恶沉沦与灵魂救赎"@zh ;
+    wco:wordCountZH 23421 ;
+    wco:wordCountEN 11214 .
+wco:CL_小黑书_039 a wco:ClassicWork ;
+    rdfs:label "黄色墙纸"@zh , "The Yellow Wall-Paper"@en ;
+    wco:writtenBy wco:Author_夏洛特·珀金斯·吉尔曼 ;
+    wco:belongsToSeries "情感故事大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "女性觉醒与尊严反叛"@zh ;
+    wco:wordCountZH 23949 ;
+    wco:wordCountEN 13279 .
+wco:CL_小黑书_040 a wco:ClassicWork ;
+    rdfs:label "清算"@zh , "The Reckoning"@en ;
+    wco:writtenBy wco:Author_卡尔·马克思 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "金钱至上与人性异化"@zh ;
+    wco:wordCountZH 23616 ;
+    wco:wordCountEN 12557 .
+wco:CL_小黑书_041 a wco:ClassicWork ;
+    rdfs:label "地毯上的花纹"@zh , "The Figure in the Carpet"@en ;
+    wco:writtenBy wco:Author_亨利·詹姆斯 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 32995 ;
+    wco:wordCountEN 15602 .
+wco:CL_小黑书_042 a wco:ClassicWork ;
+    rdfs:label "蝴蝶漫天"@zh , "Flock of Butterflies"@en ;
+    wco:writtenBy wco:Author_松尾芭蕉 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 22294 ;
+    wco:wordCountEN 12388 .
+wco:CL_小黑书_043 a wco:ClassicWork ;
+    rdfs:label "布里尔小姐"@zh , "Miss Brill"@en ;
+    wco:writtenBy wco:Author_凯瑟琳·曼斯菲尔德 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "金色幻梦与时代幻灭"@zh ;
+    wco:wordCountZH 19260 ;
+    wco:wordCountEN 10525 .
+wco:CL_小黑书_044 a wco:ClassicWork ;
+    rdfs:label "七个被绞死的人"@zh , "The Seven Who Were Hanged"@en ;
+    wco:writtenBy wco:Author_列昂尼德·安德列耶夫 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "罪恶沉沦与灵魂救赎"@zh ;
+    wco:wordCountZH 54706 ;
+    wco:wordCountEN 29941 .
+wco:CL_小黑书_045 a wco:ClassicWork ;
+    rdfs:label "我为什么如此聪明"@zh , "Why I Am So Clever"@en ;
+    wco:writtenBy wco:Author_弗里德里希·尼采 ;
+    wco:belongsToSeries "社会文化大系"@zh ;
+    wco:hasLiteraryGenre "启蒙哲学与思想经典"@zh ;
+    wco:exploresTheme "理性求索与科技双刃剑"@zh ;
+    wco:wordCountZH 28854 ;
+    wco:wordCountEN 14521 .
+wco:CL_小黑书_046 a wco:ClassicWork ;
+    rdfs:label "无理之诗"@zh , "The Owl and the Pussy-cat"@en ;
+    wco:writtenBy wco:Author_爱德华·利尔 ;
+    wco:belongsToSeries "综合名篇大系"@zh ;
+    wco:hasLiteraryGenre "现代主义"@zh ;
+    wco:exploresTheme "荒诞与存在之思"@zh ;
+    wco:wordCountZH 11697 ;
+    wco:wordCountEN 6113 .
