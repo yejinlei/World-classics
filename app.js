@@ -1103,8 +1103,11 @@ let g_chartGenre = null;
 let g_chartTheme = null;
 let g_chartChrono = null;
 let g_chartEpoch = null;
+let g_chartTopAuthors = null;
+let g_chartTreemap = null;
+let g_chartScatter = null;
+let g_chartForms = null;
 let g_dedicatedGraphChart = null;
-
 async function initOntologyDashboardCharts() {
   if (typeof echarts === "undefined") return;
 
@@ -1276,9 +1279,9 @@ async function initOntologyDashboardCharts() {
   const domAuthors = document.getElementById("chart-top-authors");
   if (domAuthors && advStats && advStats.top_authors) {
     try {
-      if (!window.g_chartTopAuthors) window.g_chartTopAuthors = echarts.init(domAuthors);
+      if (!g_chartTopAuthors) g_chartTopAuthors = echarts.init(domAuthors);
       const authors = [...advStats.top_authors].reverse();
-      window.g_chartTopAuthors.setOption({
+      g_chartTopAuthors.setOption({
         backgroundColor: 'transparent',
         tooltip: {
           trigger: 'axis',
@@ -1321,7 +1324,7 @@ async function initOntologyDashboardCharts() {
           }
         }]
       });
-      window.g_chartTopAuthors.resize();
+      g_chartTopAuthors.resize();
     } catch(err) { console.error('Error rendering top authors chart:', err); }
   }
 
@@ -1331,8 +1334,8 @@ async function initOntologyDashboardCharts() {
   const domTreemap = document.getElementById("chart-geocultural-treemap");
   if (domTreemap && advStats && advStats.treemap_data) {
     try {
-      if (!window.g_chartTreemap) window.g_chartTreemap = echarts.init(domTreemap);
-      window.g_chartTreemap.setOption({
+      if (!g_chartTreemap) g_chartTreemap = echarts.init(domTreemap);
+      g_chartTreemap.setOption({
         backgroundColor: 'transparent',
         tooltip: {
           formatter: (p) => {
@@ -1373,7 +1376,7 @@ async function initOntologyDashboardCharts() {
           data: advStats.treemap_data
         }]
       });
-      window.g_chartTreemap.resize();
+      g_chartTreemap.resize();
     } catch(err) { console.error('Error rendering treemap chart:', err); }
   }
 
@@ -1383,8 +1386,8 @@ async function initOntologyDashboardCharts() {
   const domScatter = document.getElementById("chart-bilingual-scatter");
   if (domScatter && advStats && advStats.scatter_data) {
     try {
-      if (!window.g_chartScatter) window.g_chartScatter = echarts.init(domScatter);
-      window.g_chartScatter.setOption({
+      if (!g_chartScatter) g_chartScatter = echarts.init(domScatter);
+      g_chartScatter.setOption({
         backgroundColor: 'transparent',
         tooltip: {
           formatter: (p) => {
@@ -1423,7 +1426,7 @@ async function initOntologyDashboardCharts() {
           }
         }]
       });
-      window.g_chartScatter.resize();
+      g_chartScatter.resize();
     } catch(err) { console.error('Error rendering scatter chart:', err); }
   }
 
@@ -1433,8 +1436,8 @@ async function initOntologyDashboardCharts() {
   const domForms = document.getElementById("chart-literary-forms");
   if (domForms && advStats && advStats.forms_data) {
     try {
-      if (!window.g_chartForms) window.g_chartForms = echarts.init(domForms);
-      window.g_chartForms.setOption({
+      if (!g_chartForms) g_chartForms = echarts.init(domForms);
+      g_chartForms.setOption({
         backgroundColor: 'transparent',
         tooltip: { trigger: 'item', formatter: '{b}: {c} 部 ({d}%)' },
         legend: {
@@ -1474,7 +1477,7 @@ async function initOntologyDashboardCharts() {
           })
         }]
       });
-      window.g_chartForms.resize();
+      g_chartForms.resize();
     } catch(err) { console.error('Error rendering forms chart:', err); }
   }
 
@@ -1647,7 +1650,23 @@ function resetGraphFilter() {
 
 window.addEventListener('resize', () => {
   if (typeof echarts === 'undefined') return;
-  [g_chartGenre, g_chartTheme, g_chartChrono, g_chartEpoch, g_chartTopAuthors, g_chartTreemap, g_chartScatter, g_chartForms, g_dedicatedGraphChart, g_ontologyGraphChart].forEach(c => {
-    if (c) { try { c.resize(); } catch(e){} }
+  const allCharts = [
+    typeof g_chartInstance1 !== 'undefined' ? g_chartInstance1 : null,
+    typeof g_chartInstance2 !== 'undefined' ? g_chartInstance2 : null,
+    typeof g_chartGenre !== 'undefined' ? g_chartGenre : null,
+    typeof g_chartTheme !== 'undefined' ? g_chartTheme : null,
+    typeof g_chartChrono !== 'undefined' ? g_chartChrono : null,
+    typeof g_chartEpoch !== 'undefined' ? g_chartEpoch : null,
+    typeof g_chartTopAuthors !== 'undefined' ? g_chartTopAuthors : null,
+    typeof g_chartTreemap !== 'undefined' ? g_chartTreemap : null,
+    typeof g_chartScatter !== 'undefined' ? g_chartScatter : null,
+    typeof g_chartForms !== 'undefined' ? g_chartForms : null,
+    typeof g_dedicatedGraphChart !== 'undefined' ? g_dedicatedGraphChart : null,
+    typeof g_ontologyGraphChart !== 'undefined' ? g_ontologyGraphChart : null
+  ];
+  allCharts.forEach(c => {
+    if (c && typeof c.resize === 'function') {
+      try { c.resize(); } catch(e){}
+    }
   });
 });
