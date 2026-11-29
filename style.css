@@ -263,3 +263,323 @@ body.theme-light .nav-tab.active {
   color: #d97706 !important;
   border-bottom: 2px solid #d97706 !important;
 }
+
+/* =========================================================================
+   英语多维标注（4x7xN 的 N 维度）— 词性/时态/句式/词缀/短语/连接词/从句/专名/比较/情态
+   ========================================================================= */
+
+/* 标注基础：悬停词显示 tooltip */
+.ann {
+  cursor: help;
+  position: relative;
+  border-radius: 2px;
+  transition: background-color .12s ease;
+}
+.ann:hover {
+  filter: brightness(1.25);
+}
+
+/* 词性颜色（词内着色，低饱和底 + 彩色文字） */
+.ann-pos-noun     { color: #60a5fa; border-bottom: 1px dotted rgba(96,165,250,.6); }   /* 名词 · 蓝 */
+.ann-pos-verb     { color: #f87171; border-bottom: 1px dotted rgba(248,113,113,.6); }  /* 动词 · 红 */
+.ann-pos-adj      { color: #4ade80; border-bottom: 1px dotted rgba(74,222,128,.6); }   /* 形容词 · 绿 */
+.ann-pos-adv      { color: #c084fc; border-bottom: 1px dotted rgba(192,132,252,.6); }  /* 副词 · 紫 */
+.ann-pos-pron     { color: #22d3ee; border-bottom: 1px dotted rgba(34,211,238,.6); }   /* 代词 · 青 */
+.ann-pos-prep     { color: #fb923c; border-bottom: 1px dotted rgba(251,146,60,.6); }   /* 介词 · 橙 */
+.ann-pos-conj     { color: #f472b6; border-bottom: 1px dotted rgba(244,114,182,.6); }  /* 连词 · 玫红 */
+.ann-pos-det      { color: #94a3b8; border-bottom: 1px dotted rgba(148,163,184,.6); }  /* 限定词 · 灰 */
+.ann-pos-num      { color: #d6b25e; border-bottom: 1px dotted rgba(214,178,94,.6); }   /* 数词 · 棕金 */
+.ann-pos-interj   { color: #f9a8d4; border-bottom: 1px dotted rgba(249,168,212,.6); }  /* 感叹词 · 粉 */
+.ann-pos-prop     { color: #7dd3fc; border-bottom: 1px solid rgba(125,211,252,.8); }   /* 专有名词 */
+.ann-pos-aux      { color: #fbbf24; border-bottom: 1px dotted rgba(251,191,36,.6); }   /* 助动词 */
+
+/* 时态（统一黄橙系，深浅区分） */
+.ann-tense { color: #fbbf24; border-bottom: 2px solid rgba(251,191,36,.5); }
+
+/* 情态动词（琥珀） */
+.ann-modal { color: #f59e0b; border-bottom: 2px dashed rgba(245,158,11,.7); }
+
+/* 词根词缀（青绿下划线） */
+.ann-affix { border-bottom: 2px solid rgba(45,212,191,.9); }
+
+/* 固定短语（黄底高亮） */
+.ann-phrase {
+  background: rgba(250,204,21,.16);
+  color: #fde68a;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
+/* 逻辑连接词（玫红） */
+.ann-conjunct { color: #f472b6; border-bottom: 2px solid rgba(244,114,182,.8); }
+
+/* 从句引导词（青） */
+.ann-subordinator { color: #2dd4bf; border-bottom: 2px solid rgba(45,212,191,.8); }
+
+/* 专有名词（亮蓝实线） */
+.ann-proper { color: #93c5fd; border-bottom: 1px solid rgba(147,197,253,.9); }
+
+/* 比较级/最高级（紫红） */
+.ann-compare { color: #e879f9; border-bottom: 2px dotted rgba(232,121,249,.8); }
+
+/* 句式成分在词内的轻提示（配合句上方彩带，同色系） */
+.ann-role-subject    { background: rgba(59,130,246,.10); }
+.ann-role-predicate  { background: rgba(239,68,68,.10); }
+.ann-role-object     { background: rgba(16,185,129,.10); }
+.ann-role-complement { background: rgba(245,158,11,.10); }
+.ann-role-attribute  { background: rgba(168,85,247,.10); }
+.ann-role-adverbial  { background: rgba(236,72,153,.10); }
+.ann-role-clause     { background: rgba(20,184,166,.10); }
+
+/* 句子上方成分彩带 */
+.structure-sentence { position: relative; padding-top: 22px; }
+.structure-ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 18px;
+  align-items: center;
+  padding: 0 2px;
+  pointer-events: none;
+  opacity: .85;
+}
+.ribbon-seg {
+  flex: 0 0 auto;
+  height: 14px;
+  min-width: 26px;
+  border-radius: 3px 3px 0 0;
+  padding: 0 5px;
+  font-size: 9px;
+  line-height: 14px;
+  text-align: center;
+  color: #0f172a;
+  font-weight: 700;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(0,0,0,.25);
+  cursor: help;
+}
+
+/* 自建 tooltip：悬停 .ann 显示 data-tooltip */
+.ann[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15,23,42,.95);
+  color: #e2e8f0;
+  font-size: 10px;
+  line-height: 1.35;
+  padding: 4px 7px;
+  border-radius: 5px;
+  white-space: nowrap;
+  max-width: 260px;
+  white-space: normal;
+  box-shadow: 0 4px 12px rgba(0,0,0,.4);
+  border: 1px solid rgba(148,163,184,.25);
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .12s ease;
+  visibility: hidden;
+}
+.ann[data-tooltip]:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* 标注面板弹层 */
+.annotation-panel { z-index: 80; }
+.glass-panel {
+  background: rgba(15,23,42,.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* 勾选项 swatch 色块 */
+.ann-swatch {
+  display: inline-block;
+  width: 11px; height: 11px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.ann-swatch-pos          { background: linear-gradient(135deg,#60a5fa,#f87171); }
+.ann-swatch-pos-noun     { background: #60a5fa; }
+.ann-swatch-pos-verb     { background: #f87171; }
+.ann-swatch-pos-adj      { background: #4ade80; }
+.ann-swatch-pos-adv      { background: #c084fc; }
+.ann-swatch-pos-prep     { background: #fb923c; }
+.ann-swatch-pos-conj     { background: #f472b6; }
+.ann-swatch-tense        { background: #fbbf24; }
+.ann-swatch-structure    { background: linear-gradient(135deg,#3b82f6,#ec4899); }
+.ann-swatch-affix        { background: #2dd4bf; }
+.ann-swatch-phrase       { background: rgba(250,204,21,.85); }
+.ann-swatch-conjunct     { background: #f472b6; }
+.ann-swatch-subordinator { background: #2dd4bf; }
+.ann-swatch-proper       { background: #93c5fd; }
+.ann-swatch-compare      { background: #e879f9; }
+.ann-swatch-modal        { background: #f59e0b; }
+
+/* checkbox 自定义大小 */
+.ann-check { width: 14px; height: 14px; cursor: pointer; }
+
+/* 浅色主题适配 */
+body.theme-light .ann-pos-noun     { color: #1d4ed8; }
+body.theme-light .ann-pos-verb     { color: #b91c1c; }
+body.theme-light .ann-pos-adj      { color: #15803d; }
+body.theme-light .ann-pos-adv      { color: #7c3aed; }
+body.theme-light .ann-pos-pron     { color: #0e7490; }
+body.theme-light .ann-pos-prep     { color: #c2410c; }
+body.theme-light .ann-pos-conj     { color: #be185d; }
+body.theme-light .ann-pos-det      { color: #475569; }
+body.theme-light .ann-pos-num      { color: #a16207; }
+body.theme-light .ann-pos-prop     { color: #0369a1; }
+body.theme-light .ann-pos-aux      { color: #b45309; }
+body.theme-light .ann-tense        { color: #b45309; }
+body.theme-light .ann-modal        { color: #92400e; }
+body.theme-light .ann-phrase       { background: rgba(250,204,21,.3); color: #854d0e; }
+body.theme-light .ann-conjunct     { color: #be185d; }
+body.theme-light .ann-subordinator { color: #0f766e; }
+body.theme-light .ann-proper       { color: #1e40af; }
+body.theme-light .ann-compare      { color: #a21caf; }
+body.theme-light .ann[data-tooltip]::after {
+  background: rgba(255,255,255,.96);
+  color: #0f172a;
+  border-color: rgba(100,116,139,.3);
+}
+body.theme-light .glass-panel { background: rgba(255,255,255,.94); }
+
+/* =========================================================================
+   划词气泡（干净显示方案）：默认英文不常驻着色，鼠标划词弹出本句全部信息
+   ========================================================================= */
+
+/* 标注词：默认透明（不干扰阅读），鼠标划过时轻微高亮提示可交互 */
+.ann-word {
+  border-radius: 2px;
+  cursor: text;
+  transition: background-color .1s ease;
+}
+.ann-word:hover { background: rgba(99,102,241,.14); }
+body.theme-light .ann-word:hover { background: rgba(99,102,241,.12); }
+
+/* 词性极淡底色（默认开启词性时，仅作极浅提示，不挤占版面） */
+.ann-cue-noun     { background: rgba(96,165,250,.10); }
+.ann-cue-verb     { background: rgba(248,113,113,.10); }
+.ann-cue-adj      { background: rgba(74,222,128,.10); }
+.ann-cue-adv      { background: rgba(192,132,252,.10); }
+.ann-cue-pron     { background: rgba(34,211,238,.10); }
+.ann-cue-prep     { background: rgba(251,146,60,.10); }
+.ann-cue-conj     { background: rgba(244,114,182,.10); }
+.ann-cue-det      { background: rgba(148,163,184,.10); }
+.ann-cue-num      { background: rgba(214,178,94,.10); }
+.ann-cue-interj   { background: rgba(249,168,212,.10); }
+.ann-cue-prop     { background: rgba(125,211,252,.12); }
+.ann-cue-aux      { background: rgba(251,191,36,.12); }
+.ann-cue-modal    { background: rgba(245,158,11,.12); }
+.ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(251,191,36,.35); }
+body.theme-light .ann-cue-noun     { background: rgba(29,78,216,.08); }
+body.theme-light .ann-cue-verb     { background: rgba(185,28,28,.08); }
+body.theme-light .ann-cue-adj      { background: rgba(21,128,61,.08); }
+body.theme-light .ann-cue-adv      { background: rgba(124,58,237,.08); }
+body.theme-light .ann-cue-pron     { background: rgba(14,116,144,.08); }
+body.theme-light .ann-cue-prep     { background: rgba(194,65,12,.08); }
+body.theme-light .ann-cue-conj     { background: rgba(190,24,93,.08); }
+body.theme-light .ann-cue-det      { background: rgba(71,85,105,.08); }
+body.theme-light .ann-cue-prop     { background: rgba(3,105,161,.10); }
+body.theme-light .ann-cue-aux      { background: rgba(180,83,9,.10); }
+body.theme-light .ann-cue-modal    { background: rgba(146,64,14,.10); }
+body.theme-light .ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(180,83,9,.35); }
+
+/* 划词气泡：跟随鼠标的浮动卡片 */
+#annotation-bubble {
+  position: fixed;
+  z-index: 120;
+  max-width: min(420px, 92vw);
+  max-height: 62vh;
+  overflow-y: auto;
+  background: rgba(15,23,42,.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148,163,184,.28);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  padding: 10px 12px;
+  display: none;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body.theme-light #annotation-bubble {
+  background: rgba(255,255,255,.97);
+  border-color: rgba(100,116,139,.28);
+  box-shadow: 0 12px 40px rgba(15,23,42,.18);
+}
+.bubble-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e2e8f0;
+  line-height: 1.45;
+  padding-bottom: 7px;
+  margin-bottom: 7px;
+  border-bottom: 1px solid rgba(148,163,184,.2);
+}
+body.theme-light .bubble-title { color: #0f172a; }
+.b-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 3px 0;
+  border-bottom: 1px dashed rgba(148,163,184,.12);
+}
+.b-row:last-child { border-bottom: none; }
+.b-word {
+  flex: 0 0 auto;
+  min-width: 64px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #f8fafc;
+  font-family: "Georgia", serif;
+}
+body.theme-light .b-word { color: #0f172a; }
+.b-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  align-items: center;
+}
+.b-tag {
+  font-size: 10px;
+  line-height: 1.2;
+  padding: 2px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.b-pos       { background: rgba(96,165,250,.18);  color: #93c5fd; }
+.b-tense     { background: rgba(251,191,36,.18);  color: #fde68a; }
+.b-role      { background: rgba(236,72,153,.18);  color: #f9a8d4; }
+.b-phrase    { background: rgba(250,204,21,.18);  color: #fde68a; }
+.b-conjunct  { background: rgba(244,114,182,.18); color: #f9a8d4; }
+.b-subord    { background: rgba(45,212,191,.18);  color: #99f6e4; }
+.b-affix     { background: rgba(45,212,191,.14);  color: #99f6e4; }
+.b-modal     { background: rgba(245,158,11,.18);  color: #fcd34d; }
+.b-compare   { background: rgba(232,121,249,.18); color: #f5d0fe; }
+.b-proper    { background: rgba(147,197,253,.18); color: #bfdbfe; }
+.b-empty {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+  padding: 10px 0;
+}
+body.theme-light .b-pos       { background: rgba(29,78,216,.12);  color: #1d4ed8; }
+body.theme-light .b-tense     { background: rgba(180,83,9,.12);  color: #92400e; }
+body.theme-light .b-role      { background: rgba(190,24,93,.12);  color: #be185d; }
+body.theme-light .b-phrase    { background: rgba(202,138,4,.12);  color: #854d0e; }
+body.theme-light .b-conjunct  { background: rgba(190,24,93,.12);  color: #be185d; }
+body.theme-light .b-subord    { background: rgba(15,118,110,.12); color: #0f766e; }
+body.theme-light .b-affix     { background: rgba(15,118,110,.10); color: #0f766e; }
+body.theme-light .b-modal     { background: rgba(146,64,14,.12);  color: #92400e; }
+body.theme-light .b-compare   { background: rgba(162,28,175,.12); color: #a21caf; }
+body.theme-light .b-proper    { background: rgba(30,64,175,.12);  color: #1e40af; }
+body.theme-light .b-empty     { color: #64748b; }

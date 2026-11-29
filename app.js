@@ -3315,6 +3315,97 @@ let g_chartInstance1 = null;
 let g_chartInstance2 = null;
 let g_cachedReaderData = {}; // Cache loaded reader texts
 
+// =========================================================================
+// 英语多维标注引擎（4x7xN 的 N 维度）
+//   纯前端规则启发式，无外部词典/NLP 依赖。勾选控制区控制各维度开关。
+// =========================================================================
+let g_annotationEnabled = false;
+const g_annotationDims = {
+  pos: true, tense: true, structure: true, affix: false,
+  phrase: true, conjunct: true, subordinator: true,
+  proper: false, comparative: true, modal: true
+};
+
+// 维度定义（面板渲染 + 图例复用）
+const ANNOTATION_DIMS = [
+  { key: 'pos',           label: '词性',       desc: '名词/动词/形容词/副词/代词/介词/连词/冠词/数词/感叹' },
+  { key: 'tense',         label: '时态',       desc: '一般/进行/完成/完成进行/被动/将来' },
+  { key: 'structure',     label: '句式',       desc: '主语/谓语/宾语/定语/状语/从句 成分彩带' },
+  { key: 'affix',         label: '词根词缀',   desc: 'un-/re-/-tion/-ment/-able/-less/-ly/-ing/-ed 构词' },
+  { key: 'phrase',        label: '固定短语',   desc: 'give up / look after / in order to / not only...but also' },
+  { key: 'conjunct',      label: '逻辑连接词', desc: 'because/although/but/therefore/however 等' },
+  { key: 'subordinator',  label: '从句引导词', desc: 'that/which/who/where/if/when 等' },
+  { key: 'proper',        label: '专有名词',   desc: '大写人名/地名/机构名（非句首）' },
+  { key: 'comparative',   label: '比较级最高级', desc: '-er/-est、more/most' },
+  { key: 'modal',         label: '情态动词',   desc: 'can/could/may/might/must/shall/should/will/would' }
+];
+
+// ---- 词性表（常用高频词，规则 + 词表） ----
+const ANN_DETERMINERS = new Set(['the','a','an','this','that','these','those','my','your','his','her','its','our','their','some','any','each','every','either','neither','much','many','few','several','all','both','no','such','what','which','whose']);
+const ANN_PRONOUNS = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','mine','yours','hers','ours','theirs','who','whom','whoever','whomever','one','ones','someone','anyone','everyone','nobody','something','anything','everything','nothing','myself','yourself','himself','herself','itself','ourselves','themselves']);
+const ANN_PREPOSITIONS = new Set(['in','on','at','by','with','without','from','to','for','of','about','under','over','through','between','among','before','after','during','against','into','onto','upon','within','without','across','along','around','behind','below','beneath','beside','beyond','near','off','out','outside','past','since','till','toward','towards','until','up','down','per','via','despite','except','inside','unlike','like','as']);
+const ANN_CONJUNCTIONS = new Set(['and','but','or','nor','so','yet','for','both','either','neither','not']);
+const ANN_MODALS = new Set(['can','could','may','might','must','shall','should','will','would','ought','need','dare','used']);
+const ANN_AUX = new Set(['be','am','is','are','was','were','been','being','have','has','had','having','do','does','did','done']);
+// 常见不规则动词（原形/过去/过去分词）
+const ANN_IRREGULAR_VERBS = new Set(['go','went','gone','goes','get','got','gotten','make','made','take','took','taken','come','came','see','saw','seen','know','knew','known','think','thought','give','gave','given','find','found','tell','told','become','became','show','showed','shown','leave','left','feel','felt','put','bring','brought','begin','began','begun','keep','kept','hold','held','write','wrote','written','stand','stood','hear','heard','let','mean','meant','set','meet','met','run','ran','pay','paid','sit','sat','speak','spoke','spoken','lie','lay','lain','lead','led','read','grow','grew','grown','lose','lost','fall','fell','fallen','send','sent','build','built','understand','understood','draw','drew','drawn','break','broke','broken','spend','spent','cut','rise','rose','risen','drive','drove','driven','buy','bought','wear','wore','worn','choose','chose','chosen']);
+const ANN_ADVERBS = new Set(['very','quite','really','just','only','also','too','even','still','already','yet','never','always','often','sometimes','usually','rarely','seldom','here','there','now','then','soon','today','tomorrow','yesterday','again','together','away','back','almost','nearly','enough','hardly','barely','almost','not','no','so','very','more','most','less','least','well','much','how','when','where','why']);
+const ANN_ADJECTIVES = new Set(['good','bad','big','small','large','little','great','long','short','old','young','new','high','low','full','empty','rich','poor','happy','sad','glad','beautiful','pretty','fine','nice','kind','sweet','hard','soft','warm','cold','hot','bright','dark','clear','clean','deep','heavy','light','quick','slow','strong','weak','easy','difficult','important','possible','different','same','true','false','free','open','close','near','far','right','wrong','early','late','ready','sure','certain','whole','half','own','such','only','single','first','last','next','other','another','main','real','special','general','common','simple','perfect','strange','wonderful','lovely','famous','favorite','dear','brave','silent','quiet','loud','safe','dangerous','useful','careful','helpful','proud','sorry','glad','angry','afraid','tired','hungry','thirsty','asleep','awake','alone','lonely','alive','dead','present','absent','busy','free','cheap','expensive','modern','ancient','natural','human','private','public','local','foreign','international','final','golden','silver','red','blue','green','white','black','yellow','brown','pink','purple','orange','gray','grey']);
+
+// 常用名词补充（增强词性覆盖）
+const ANN_COMMON_NOUNS = new Set(['time','day','night','morning','evening','week','month','year','world','life','house','home','room','door','window','street','city','country','man','woman','child','boy','girl','people','person','friend','family','father','mother','brother','sister','hand','eye','head','face','heart','voice','word','book','letter','story','thing','way','place','part','name','number','question','answer','reason','fact','truth','mind','thought','dream','love','hope','fear','joy','sorrow','pain','money','food','water','fire','light','air','earth','sky','sun','moon','star','tree','flower','bird','animal','dog','cat','horse','ship','boat','car','train','road','bridge','garden','field','forest','sea','river','mountain','king','queen','lord','lady','prince','princess','friend','enemy','soldier','doctor','teacher','student','work','job','school','church','hospital','market','shop','office','war','peace','war','law','god','soul','spirit','fate','chance','luck','hour','minute','moment','century','history','art','music','color','matter','business','company','money','gold','silver','iron','stone','wood','paper','glass','wine','bread','fruit','gift','present','dress','coat','hat','shoe','table','chair','bed','candle','lamp','clock','bell','key','lock','letter','news','message','story','tale','play','game','rest','sleep','walk','run','ride','journey','trip','adventure','secret','mystery','wonder','pleasure','comfort','rest','trouble','danger','storm','rain','snow','wind','cloud','fog','ice','sight','sound','smell','taste','touch','strength','power','force','energy','spirit','courage','wisdom','kindness','beauty','truth','honor','duty','love','hate','pride','shame','guilt','sin','crime','punishment','reward','prize','favor','help','aid','support','care','attention','interest','hope','faith','trust','doubt','fear','surprise','wonder','dream','idea','plan','purpose','design','form','shape','figure','image','picture','painting','statue','temple','palace','castle','tower','wall','gate','path','track','mark','sign','note','tone','song','dance','feast','fete','wedding','funeral','birth','death','life','age','youth','childhood','manhood','fortune','wealth','poverty','sickness','health','strength','weakness','victory','defeat','battle','siege','conquest','empire','nation','race','tribe','clan','family','home','house','land','field','harvest','crop','bread','wine','oil','salt','silk','wool','leather','metal','copper','brass','gold','silver','jewel','pearl','ring','crown','sceptre','throne','sceptre','sword','shield','spear','bow','arrow','lance','armor','helmet','flag','banner','army','navy','fleet','soldier','officer','captain','general','king','queen','prince','princess','duke','earl','count','baron','knight','squire','page','servant','maid','cook','butler','coachman','groom','gardener','shepherd','farmer','merchant','trader','sailor','pirate','robber','thief','murderer','judge','lawyer','priest','monk','nun','bishop','cardinal','pope','saint','angel','devil','demon','spirit','ghost','wizard','witch','fairy','giant','dwarf','elf','goblin','dragon','unicorn','phoenix','lion','tiger','wolf','fox','bear','deer','rabbit','mouse','rat','snake','eagle','hawk','raven','dove','swan','goose','duck','hen','cock','rooster','cow','ox','sheep','goat','pig','donkey','mule','camel','elephant','monkey','ape','whale','dolphin','shark','fish','crab','shell','coral','pearl','island','peninsula','bay','gulf','cape','port','harbor','dock','wharf','quay','bridge','tunnel','canal','channel','strait','lake','pond','pool','spring','well','fountain','brook','stream','waterfall','cave','cliff','valley','hill','slope','ridge','peak','summit','pass','desert','oasis','plain','plateau','meadow','pasture','moor','marsh','swamp','jungle','forest','grove','orchard','vineyard','garden','park','lawn','hedge','fence','gate','wall','tower','castle','palace','manor','cottage','cabin','hut','tent','camp','village','town','city','capital','market','fair','festival','holiday','feast','banquet','ball','dance','concert','opera','theater','stage','curtain','scene','act','play','drama','comedy','tragedy','poem','verse','rhyme','song','music','instrument','flute','harp','lyre','drum','trumpet','organ','choir','voice','chorus','dance','step','rhythm','tune','melody','harmony']);
+
+// ---- 逻辑连接词：因果/转折/让步/并列/递进/条件 ----
+const ANN_CONJUNCTS = {
+  'because': ['because', '因果'], 'since': ['since', '因果'], 'as': ['as', '因果'], 'therefore': ['therefore', '因果'], 'so': ['so', '因果'], 'thus': ['thus', '因果'], 'hence': ['hence', '因果'], 'consequently': ['consequently', '因果'], 'accordingly': ['accordingly', '因果'], 'due': ['due to', '因果'],
+  'although': ['although', '转折'], 'though': ['though', '转折'], 'but': ['but', '转折'], 'yet': ['yet', '转折'], 'however': ['however', '转折'], 'nevertheless': ['nevertheless', '转折'], 'nonetheless': ['nonetheless', '转折'], 'whereas': ['whereas', '转折'], 'while': ['while', '转折'],
+  'despite': ['despite', '让步'], 'in': ['in spite of', '让步'],
+  'and': ['and', '并列'], 'or': ['or', '并列'], 'nor': ['nor', '并列'], 'also': ['also', '并列'], 'moreover': ['moreover', '递进'], 'furthermore': ['furthermore', '递进'], 'besides': ['besides', '递进'], 'additionally': ['additionally', '递进'],
+  'if': ['if', '条件'], 'unless': ['unless', '条件'], 'provided': ['provided', '条件'], 'supposing': ['supposing', '条件']
+};
+
+// ---- 从句引导词：定语/名词/状语 ----
+const ANN_SUBORDINATORS = {
+  'that': ['that', '名词性从句'], 'which': ['which', '定语从句'], 'who': ['who', '定语从句'], 'whom': ['whom', '定语从句'], 'whose': ['whose', '定语从句'], 'where': ['where', '定语/状语从句'], 'when': ['when', '时间状语/定语从句'], 'why': ['why', '原因/定语从句'],
+  'if': ['if', '条件状语从句'], 'unless': ['unless', '条件状语从句'], 'because': ['because', '原因状语从句'], 'since': ['since', '原因状语从句'], 'although': ['although', '让步状语从句'], 'though': ['though', '让步状语从句'], 'while': ['while', '时间/让步状语从句'], 'as': ['as', '方式/原因状语从句'], 'after': ['after', '时间状语从句'], 'before': ['before', '时间状语从句'], 'until': ['until', '时间状语从句'], 'once': ['once', '时间状语从句']
+};
+
+// ---- 固定短语（多词，用空格连接匹配） ----
+const ANN_PHRASES = [
+  ['give up','give up'], ['give in','give in'], ['look after','look after'], ['look for','look for'], ['look forward to','look forward to'],
+  ['put on','put on'], ['put off','put off'], ['take off','take off'], ['take care of','take care of'], ['take part in','take part in'],
+  ['get up','get up'], ['get on','get on'], ['get off','get off'], ['turn on','turn on'], ['turn off','turn off'],
+  ['in order to','in order to'], ['in order that','in order that'], ['so that','so that'], ['as soon as','as soon as'],
+  ['not only','not only'], ['but also','but also'], ['either...or','either...or'], ['neither...nor','neither...nor'],
+  ['at least','at least'], ['at most','at most'], ['at once','at once'], ['at present','at present'], ['at all','at all'],
+  ['on time','on time'], ['in time','in time'], ['by the way','by the way'], ['of course','of course'], ['for example','for example'],
+  ['in fact','in fact'], ['in front of','in front of'], ['in spite of','in spite of'], ['out of','out of'], ['because of','because of'],
+  ['a lot of','a lot of'], ['a little','a little'], ['a few','a few'], ['a number of','a number of'], ['a great deal of','a great deal of'],
+  ['be able to','be able to'], ['be going to','be going to'], ['have to','have to'], ['used to','used to'], ['ought to','ought to'],
+  ['as well','as well'], ['as well as','as well as'], ['such as','such as'], ['depend on','depend on'], ['belong to','belong to'],
+  ['listen to','listen to'], ['wait for','wait for'], ['arrive at','arrive at'], ['arrive in','arrive in'], ['laugh at','laugh at'],
+  ['according to','according to'], ['regardless of','regardless of'], ['instead of','instead of'], ['no matter','no matter'],
+  ['as if','as if'], ['as though','as though'], ['even if','even if'], ['even though','even though'], ['would rather','would rather']
+];
+
+// ---- 词根词缀规则 ----
+const ANN_AFFIX_RULES = [
+  [/^(un|dis|in|im|il|ir|non|re|pre|mis|over|under|sub|inter|super|anti|auto|semi|bi|tri|multi)-?(.+)$/, '$1+$2', '前缀'],
+  [/^(.+?)(tion|sion|ment|ness|ity|ence|ance|ship|hood|dom|ism|ist|er|or|ee|ant|ent)$/, '$1+$2', '后缀'],
+  [/^(.+?)(able|ible|ful|less|ous|ive|al|ic|ish|like|ly|ward|wards|wise|en)$/, '$1+$2', '后缀']
+];
+
+// ---- 句式成分颜色（彩带） ----
+const ANN_STRUCTURE_TYPES = [
+  { key: 'subject', label: '主语', color: '#3b82f6' },
+  { key: 'predicate', label: '谓语', color: '#ef4444' },
+  { key: 'object', label: '宾语', color: '#10b981' },
+  { key: 'complement', label: '表语', color: '#f59e0b' },
+  { key: 'attribute', label: '定语', color: '#a855f7' },
+  { key: 'adverbial', label: '状语', color: '#ec4899' },
+  { key: 'clause', label: '从句', color: '#14b8a6' },
+  { key: 'other', label: '其他', color: '#64748b' }
+];
 // 4x7xN Domains & Facets Definition
 const ONTOLOGY_DOMAINS = [
   {
@@ -4007,6 +4098,484 @@ function updateChapterDropdown() {
   });
 }
 
+// =========================================================================
+// 英语标注引擎实现（供 renderCurrentReaderContent 调用）
+// =========================================================================
+function isAnnotationOn(dim) { return g_annotationEnabled && g_annotationDims[dim]; }
+
+// 分词：正确保留空格与标点，返回 {word, lead}（word=词，lead=词前空白）
+// @REASON 修复旧版把空格 token 丢弃导致单词粘连（如 Youmustsurely）的 bug。
+function tokenizeEnglish(text) {
+  const tokens = [];
+  const re = /([A-Za-z]+(?:['-][A-Za-z]+)*|[.,;:!?"'()\[\]{}<>…—–-]+|\s+)/g;
+  let m;
+  while ((m = re.exec(text)) !== null) {
+    const tok = m[0];
+    if (/^\s+$/.test(tok)) {
+      if (tokens.length) tokens[tokens.length - 1].lead += tok;
+      else tokens.push({ word: '', lead: tok });
+      continue;
+    }
+    // 标点归并到前一词的尾部（紧跟词后）
+    if (/^[.,;:!?"'()\[\]{}<>…—–-]+$/.test(tok)) {
+      if (tokens.length && tokens[tokens.length - 1].word) tokens[tokens.length - 1].lead += tok;
+      else tokens.push({ word: tok, lead: '' });
+      continue;
+    }
+    tokens.push({ word: tok, lead: '' });
+  }
+  // 过滤掉纯空白占位项
+  return tokens.filter(t => t.word);
+}
+
+// 简单词性检测（启发式）
+function detectPos(word, lower, prevWord, nextWord) {
+  if (ANN_DETERMINERS.has(lower)) return 'det';
+  if (ANN_PRONOUNS.has(lower)) return 'pron';
+  if (ANN_MODALS.has(lower)) return 'modal';
+  if (ANN_AUX.has(lower)) return 'aux';
+  if (ANN_PREPOSITIONS.has(lower)) return 'prep';
+  if (ANN_CONJUNCTIONS.has(lower)) return 'conj';
+  if (ANN_CONJUNCTS[lower]) return 'conj';
+  if (ANN_SUBORDINATORS[lower]) return 'conj';
+  if (ANN_ADVERBS.has(lower)) return 'adv';
+  if (ANN_ADJECTIVES.has(lower)) return 'adj';
+  if (ANN_IRREGULAR_VERBS.has(lower)) return 'verb';
+  // 后缀推断
+  if (/ing$/.test(lower) && lower.length > 4 && !ANN_COMMON_NOUNS.has(lower)) return 'verb';
+  if (/ed$/.test(lower) && lower.length > 3 && !ANN_COMMON_NOUNS.has(lower)) return 'verb';
+  if (/ly$/.test(lower) && lower.length > 3) return 'adv';
+  if (/(tion|sion|ment|ness|ity|ship|hood|ance|ence)$/.test(lower)) return 'noun';
+  if (/(able|ible|ful|ous|ive|al|ic|ish|less)$/.test(lower)) return 'adj';
+  if (/\d+/.test(lower)) return 'num';
+  if (ANN_COMMON_NOUNS.has(lower)) return 'noun';
+  // 复数/单数还原
+  if (ANN_COMMON_NOUNS.has(lower.replace(/s$/, '')) || ANN_COMMON_NOUNS.has(lower.replace(/es$/, ''))) return 'noun';
+  // 大写非句首 → 专名
+  if (/^[A-Z]/.test(word) && !(prevWord && prevWord === '')) return 'prop';
+  return 'other';
+}
+
+// 时态检测（在单词序列上运行）
+function detectTense(tokens) {
+  const lower = tokens.map(t => (t.word || '').toLowerCase());
+  const results = new Array(tokens.length).fill(null);
+  // 找 be / have / do / will / modal + 动词
+  for (let i = 0; i < tokens.length; i++) {
+    const w = lower[i];
+    if (!w) continue;
+    if (w === 'will' || w === 'shall' || w === 'would' || w === 'should') {
+      results[i] = '将来时';
+      if (i+1 < tokens.length && isVerbToken(lower[i+1])) results[i+1] = '将来时';
+    } else if (ANN_MODALS.has(w) && w !== 'will' && w !== 'would' && w !== 'shall' && w !== 'should') {
+      results[i] = '情态';
+      if (i+1 < tokens.length && isVerbToken(lower[i+1])) results[i+1] = '情态';
+    } else if (w === 'have' || w === 'has' || w === 'had') {
+      results[i] = w === 'had' ? '过去完成时' : '现在完成时';
+      // 完成进行 / 完成被动
+      if (i+2 < tokens.length && lower[i+1] === 'been' && lower[i+2].endsWith('ing')) {
+        results[i+1] = results[i+2] = w === 'had' ? '过去完成进行时' : '现在完成进行时';
+      } else if (i+1 < tokens.length && lower[i+1] === 'been') {
+        results[i+1] = '被动语态';
+      } else if (i+1 < tokens.length && lower[i+1].endsWith('ed')) {
+        results[i+1] = w === 'had' ? '过去完成时' : '现在完成时';
+      }
+    } else if (w === 'be' || w === 'am' || w === 'is' || w === 'are' || w === 'was' || w === 'were') {
+      const past = (w === 'was' || w === 'were');
+      results[i] = past ? '过去进行时' : '现在进行时';
+      // be + doing → 进行时；be + done → 被动
+      if (i+1 < tokens.length) {
+        if (lower[i+1].endsWith('ing')) { results[i+1] = past ? '过去进行时' : '现在进行时'; }
+        else if (lower[i+1].endsWith('ed')) { results[i+1] = '被动语态'; }
+        else if (ANN_ADJECTIVES.has(lower[i+1]) || /able|ful|ous|ive/.test(lower[i+1])) { results[i+1] = '表语'; }
+      }
+    } else if ((w === 'do' || w === 'does' || w === 'did') && i+1 < tokens.length && isVerbToken(lower[i+1])) {
+      results[i] = w === 'did' ? '一般过去时' : '一般现在时';
+      results[i+1] = w === 'did' ? '一般过去时' : '一般现在时';
+    } else if (isVerbToken(w) && w.endsWith('s') && !w.endsWith('ss')) {
+      results[i] = '一般现在时(三单)';
+    }
+  }
+  return results;
+}
+
+function isVerbToken(w) {
+  if (ANN_COMMON_NOUNS.has(w)) return false;
+  return ANN_AUX.has(w) || ANN_MODALS.has(w) || ANN_IRREGULAR_VERBS.has(w) ||
+    /ing$|ed$|ize$|ise$|ify$|ate$|en$/.test(w) || w === 'be' || w === 'go' || w === 'goes' ||
+    w === 'do' || w === 'does' || w === 'did' || w === 'have' || w === 'has' || w === 'had';
+}
+
+// 词缀检测
+function detectAffix(word) {
+  const lower = word.toLowerCase();
+  for (const [re, repl, type] of ANN_AFFIX_RULES) {
+    if (re.test(lower) && lower.length > 4) {
+      const m = re.exec(lower);
+      return { prefix: m[1], root: m[2], type };
+    }
+  }
+  return null;
+}
+
+// 逻辑连接词检测
+function detectConjunct(lower) {
+  return ANN_CONJUNCTS[lower] || null;
+}
+
+// 从句引导词检测
+function detectSubordinator(lower) {
+  return ANN_SUBORDINATORS[lower] || null;
+}
+
+// 逻辑连接词检测（需多词上下文的项做特殊处理，避免单个介词误判）
+const ANN_CONJUNCT_MULTI = new Set(['in', 'due']);
+function detectConjunctSmart(lower, prevWord, nextWord) {
+  if (!ANN_CONJUNCTS[lower]) return null;
+  if (lower === 'in') {
+    // 仅当 in spite of / in order to 等短语时算连接词，否则是介词
+    if (nextWord === 'spite' || nextWord === 'order' || nextWord === 'fact') return ANN_CONJUNCTS['in'];
+    return null;
+  }
+  if (lower === 'due') {
+    if (nextWord === 'to') return ANN_CONJUNCTS['due'];
+    return null;
+  }
+  return ANN_CONJUNCTS[lower];
+}
+
+// 固定短语检测：在 token 序列上找连续匹配
+function detectPhrases(tokens) {
+  const matched = new Array(tokens.length).fill(null);
+  const words = tokens.map(t => (t.word || '').toLowerCase());
+  for (let i = 0; i < words.length; i++) {
+    for (const [phrase, label] of ANN_PHRASES) {
+      const parts = phrase.split(' ');
+      if (i + parts.length <= words.length) {
+        let ok = true;
+        for (let j = 0; j < parts.length; j++) {
+          if (words[i+j] !== parts[j]) { ok = false; break; }
+        }
+        if (ok) { matched[i] = label; for (let j=1;j<parts.length;j++) matched[i+j] = label; i += parts.length-1; break; }
+      }
+    }
+  }
+  return matched;
+}
+
+// 比较级/最高级检测
+const ANN_NON_COMPARATIVE = new Set(['after','under','over','her','ever','never','other','father','mother','brother','sister','water','winter','summer','matter','number','letter','better','dinner','power','flower','hour','our','their','there','where','here','were','very','river','paper','finger','shoulder','weather','whether','rather','gather','together','either','neither','order','corner','master','butter','differ','enter','offer','answer','hammer','thunder','wonder','tremble','people','little']);
+function detectComparative(lower, word) {
+  if (ANN_NON_COMPARATIVE.has(lower)) return null;
+  if (/(er|est)$/.test(lower) && lower.length > 3 && !ANN_NON_COMPARATIVE.has(lower)) return lower.endsWith('est') ? '最高级' : '比较级';
+  if (word === 'more' || word === 'most') return word === 'most' ? '最高级' : '比较级';
+  return null;
+}
+
+// 主谓宾定状启发式句法分析（用于彩带）
+function detectStructure(tokens) {
+  const words = tokens.map(t => (t.word || '').toLowerCase());
+  const n = words.length;
+  const role = new Array(n).fill('other');
+  if (!n) return role;
+
+  // 找谓语（第一个实义动词/be/情态/助）
+  let predIdx = -1;
+  for (let i = 0; i < n; i++) {
+    const w = words[i];
+    if (!w) continue;
+    if (ANN_AUX.has(w) || ANN_MODALS.has(w) || isVerbToken(w)) { predIdx = i; break; }
+  }
+  if (predIdx === -1) predIdx = 0;
+
+  // 从句引导词：从句起始（仅当出现在谓语之后，避免句首介词误判）
+  for (let i = 0; i < n; i++) {
+    if (i > predIdx && ANN_SUBORDINATORS[words[i]]) {
+      // 从句标记，其后到句末或下一个从句前为从句
+      role[i] = 'clause';
+      for (let j = i+1; j < n; j++) { if (role[j] === 'other') role[j] = 'clause'; }
+      break;
+    }
+  }
+
+  // 主语：句首到谓语前（冠词/形容词/名词/代词）
+  let subjEnd = predIdx;
+  for (let i = 0; i < predIdx; i++) {
+    if (!words[i]) continue;
+    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+    if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
+      role[i] = 'subject';
+    }
+  }
+
+  // 谓语
+  if (predIdx < n) {
+    role[predIdx] = 'predicate';
+    // 谓语区（助动词+主动词）
+    let j = predIdx + 1;
+    while (j < n && (ANN_AUX.has(words[j]) || ANN_MODALS.has(words[j]) || /ing$|ed$/.test(words[j]))) {
+      if (role[j] === 'other') role[j] = 'predicate';
+      j++;
+    }
+  }
+
+  // 宾语：谓语后第一个名词/代词（跳过冠词/形容词）
+  let objStart = predIdx + 1;
+  let foundObj = false;
+  for (let i = objStart; i < n; i++) {
+    if (!words[i] || role[i] === 'clause') continue;
+    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+    if (pos === 'det' || pos === 'adj') { role[i] = 'object'; continue; }
+    if (pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
+      role[i] = 'object'; foundObj = true;
+      // 宾语后的冠词/形容词也归宾语
+      let k = i+1;
+      while (k < n && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det')) {
+        role[k] = 'object'; k++;
+      }
+      break;
+    }
+    if (pos === 'prep') { role[i] = 'adverbial'; break; }
+  }
+
+  // 状语：介词短语 / 时间地点副词 / 谓语后的副词
+  for (let i = predIdx + 1; i < n; i++) {
+    if (!words[i] || role[i] !== 'other') continue;
+    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+    if (pos === 'prep') {
+      role[i] = 'adverbial';
+      let k = i+1;
+      while (k < n && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'noun' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'pron')) {
+        if (role[k] === 'other') role[k] = 'adverbial';
+        k++;
+      }
+    } else if (pos === 'adv' || pos === 'adv') {
+      role[i] = 'adverbial';
+    }
+  }
+
+  // 补语：be/感官动词后的形容词或名词
+  for (let i = predIdx + 1; i < n; i++) {
+    if (!words[i] || role[i] !== 'other') continue;
+    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+    if (pos === 'adj' && (ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be')) {
+      role[i] = 'complement';
+    }
+  }
+
+  return role;
+}
+
+// 收集单个词的各维度信息（返回结构化对象，供气泡与着色）
+function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phraseMap, structureMap) {
+  const info = { word, lower };
+  if (isAnnotationOn('pos')) {
+    const pos = detectPos(word, lower, prevWord, nextWord);
+    if (pos !== 'other') {
+      info.pos = pos;
+      info.posLabel = { noun:'名词', verb:'动词', adj:'形容词', adv:'副词', pron:'代词', prep:'介词', conj:'连词', det:'限定词', num:'数词', interj:'感叹词', prop:'专有名词', modal:'情态动词', aux:'助动词' }[pos] || pos;
+    }
+  }
+  if (isAnnotationOn('tense') && tenseMap[index]) info.tense = tenseMap[index];
+  if (isAnnotationOn('modal') && ANN_MODALS.has(lower)) info.modal = lower;
+  if (isAnnotationOn('affix')) {
+    const af = detectAffix(word);
+    if (af) info.affix = af.type + '：' + af.prefix + ' + ' + af.root;
+  }
+  if (isAnnotationOn('phrase') && phraseMap[index]) info.phrase = phraseMap[index];
+  if (isAnnotationOn('conjunct')) {
+    const cj = detectConjunctSmart(lower, prevWord, nextWord);
+    if (cj) info.conjunct = cj[1];
+  }
+  if (isAnnotationOn('subordinator')) {
+    const sub = detectSubordinator(lower);
+    if (sub) info.subordinator = sub[1];
+  }
+  if (isAnnotationOn('proper') && /^[A-Z]/.test(word) && prevWord && !/^[.!?]$/.test(prevWord) && !ANN_PRONOUNS.has(lower) && !ANN_DETERMINERS.has(lower)) {
+    info.proper = '专有名词';
+  }
+  if (isAnnotationOn('comparative')) {
+    const cmp = detectComparative(lower, word);
+    if (cmp) info.comparative = cmp;
+  }
+  if (isAnnotationOn('structure') && structureMap) {
+    const role = structureMap[index];
+    if (role && role !== 'other') info.role = role;
+  }
+  return info;
+}
+
+// 生成干净可读的英文 HTML（词不强制着色，供鼠标划词选中）
+// @REASON 改为干净渲染：词本身不着色，避免整段五颜六色导致版面混乱；
+//         各维度信息以 data-* 挂在词 span 上，由划词气泡读取展示。
+function annotateEnglish(text) {
+  if (!text) return '';
+  const tokens = tokenizeEnglish(text);
+  const words = tokens.map(t => (t.word || '').toLowerCase());
+  const tenseMap = detectTense(tokens);
+  const phraseMap = detectPhrases(tokens);
+  const structureMap = isAnnotationOn('structure') ? detectStructure(tokens) : null;
+
+  let html = '';
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    if (!tok.word) continue;
+    const lower = tok.word.toLowerCase();
+    const prevWord = i>0 ? (tokens[i-1].word||'').toLowerCase() : '';
+    const nextWord = i+1<tokens.length ? (tokens[i+1].word||'').toLowerCase() : '';
+    const info = collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap);
+
+    // data-* 供划词气泡
+    const dataAttrs = [];
+    if (info.pos) dataAttrs.push(`data-pos="${info.pos}" data-pos-label="${info.posLabel}"`);
+    if (info.tense) dataAttrs.push(`data-tense="${info.tense}"`);
+    if (info.modal) dataAttrs.push(`data-modal="${info.modal}"`);
+    if (info.affix) dataAttrs.push(`data-affix="${info.affix}"`);
+    if (info.phrase) dataAttrs.push(`data-phrase="${info.phrase}"`);
+    if (info.conjunct) dataAttrs.push(`data-conjunct="${info.conjunct}"`);
+    if (info.subordinator) dataAttrs.push(`data-subordinator="${info.subordinator}"`);
+    if (info.proper) dataAttrs.push(`data-proper="${info.proper}"`);
+    if (info.comparative) dataAttrs.push(`data-comparative="${info.comparative}"`);
+    if (info.role) dataAttrs.push(`data-role="${info.role}"`);
+
+    // 轻量着色：仅词性（默认开）用极淡底色，其余靠气泡。若用户全关词性则无着色。
+    let cls = 'ann-word';
+    if (isAnnotationOn('pos') && info.pos) cls += ' ann-cue-' + info.pos;
+    if (info.tense) cls += ' ann-cue-tense';
+
+    html += tok.lead + `<span class="${cls}" ${dataAttrs.join(' ')}>${tok.word}</span>`;
+  }
+  return html;
+}
+
+// 分析整句（按句切分），生成每个句子的完整信息表（供划词气泡）
+function analyzeSentences(text) {
+  const sentences = [];
+  // 按句末标点粗略切分（保留省略号/引号）
+  const parts = text.split(/(?<=[.!?…])\s+/).filter(s => s.trim());
+  for (const part of parts) {
+    const tokens = tokenizeEnglish(part);
+    if (!tokens.length) continue;
+    const words = tokens.map(t => (t.word || '').toLowerCase());
+    const tenseMap = detectTense(tokens);
+    const phraseMap = detectPhrases(tokens);
+    const structureMap = isAnnotationOn('structure') ? detectStructure(tokens) : null;
+    const wordInfos = [];
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (!tok.word) continue;
+      const lower = tok.word.toLowerCase();
+      const prevWord = i>0 ? (tokens[i-1].word||'').toLowerCase() : '';
+      const nextWord = i+1<tokens.length ? (tokens[i+1].word||'').toLowerCase() : '';
+      wordInfos.push(collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap));
+    }
+    if (wordInfos.length) sentences.push({ text: part, words: wordInfos });
+  }
+  return sentences;
+}
+
+// =========================================================================
+// 标注面板交互
+// =========================================================================
+function toggleAnnotationPanel() {
+  // 「英注」主开关：首次点击启用标注并弹出面板；再点关闭面板（标注保持开启，可通过面板内清空关闭）
+  const panel = document.getElementById("annotation-panel");
+  if (!panel) return;
+  const willShow = panel.classList.contains("hidden");
+
+  if (willShow) {
+    // 打开面板时默认启用标注（若尚未启用）
+    if (!g_annotationEnabled) setAnnotationEnabled(true);
+    renderAnnotationDims();
+    renderAnnotationLegend();
+    const btn = document.getElementById("btn-annotation-panel");
+    if (btn) btn.classList.add("border-indigo-400", "text-indigo-200");
+  } else {
+    // 关闭面板：保持标注状态不变（用户可用清空按钮关闭）
+    const btn = document.getElementById("btn-annotation-panel");
+    if (btn) btn.classList.remove("border-indigo-400", "text-indigo-200");
+  }
+  panel.classList.toggle("hidden");
+}
+
+function renderAnnotationDims() {
+  const box = document.getElementById("annotation-dims");
+  if (!box) return;
+  box.innerHTML = "";
+  ANNOTATION_DIMS.forEach(dim => {
+    const label = document.createElement("label");
+    label.className = "flex items-center gap-2 px-2 py-1 rounded hover:bg-slate-800/60 cursor-pointer text-xs text-slate-200 transition select-none";
+    label.innerHTML = `
+      <input type="checkbox" class="ann-check accent-indigo-500" data-dim="${dim.key}" ${g_annotationDims[dim.key] ? 'checked' : ''} onchange="setAnnotationDim('${dim.key}', this.checked)">
+      <span class="ann-swatch ann-swatch-${dim.key}"></span>
+      <span>${dim.label}</span>
+      <span class="text-slate-500 font-mono text-[10px] ml-auto">${dim.key}</span>
+    `;
+    label.title = dim.desc;
+    box.appendChild(label);
+  });
+}
+
+function setAnnotationDim(dim, on) {
+  if (!(dim in g_annotationDims)) return;
+  g_annotationDims[dim] = on;
+  renderAnnotationLegend();
+  syncAnnotationDot();
+  reRenderReader();
+}
+
+function setAllAnnotationDims(on) {
+  Object.keys(g_annotationDims).forEach(k => { g_annotationDims[k] = on; });
+  renderAnnotationDims();
+  renderAnnotationLegend();
+  syncAnnotationDot();
+  reRenderReader();
+}
+
+function setAnnotationEnabled(on) {
+  g_annotationEnabled = on;
+  const btn = document.getElementById("btn-annotation-panel");
+  if (btn) btn.classList.toggle("text-indigo-300", on);
+  const dot = document.getElementById("annotation-dot");
+  if (dot) dot.classList.toggle("hidden", !on);
+  reRenderReader();
+}
+
+function syncAnnotationDot() {
+  const dot = document.getElementById("annotation-dot");
+  if (dot) dot.classList.toggle("hidden", !g_annotationEnabled);
+}
+
+// 图例：按当前勾选维度展示子类颜色
+function renderAnnotationLegend() {
+  const box = document.getElementById("annotation-legend");
+  if (!box) return;
+  box.innerHTML = "";
+  const add = (cls, label) => {
+    const el = document.createElement("span");
+    el.className = "flex items-center gap-1 text-[10px] text-slate-400";
+    el.innerHTML = `<span class="ann-swatch ${cls}"></span>${label}`;
+    box.appendChild(el);
+  };
+  if (g_annotationDims.pos) {
+    add('ann-swatch-pos-noun','名词'); add('ann-swatch-pos-verb','动词'); add('ann-swatch-pos-adj','形容词');
+    add('ann-swatch-pos-adv','副词'); add('ann-swatch-pos-prep','介词'); add('ann-swatch-pos-conj','连词');
+  }
+  if (g_annotationDims.tense) add('ann-swatch-tense','时态');
+  if (g_annotationDims.structure) add('ann-swatch-structure','句式');
+  if (g_annotationDims.affix) add('ann-swatch-affix','词缀');
+  if (g_annotationDims.phrase) add('ann-swatch-phrase','短语');
+  if (g_annotationDims.conjunct) add('ann-swatch-conjunct','连接词');
+  if (g_annotationDims.subordinator) add('ann-swatch-subordinator','从句');
+  if (g_annotationDims.proper) add('ann-swatch-proper','专名');
+  if (g_annotationDims.comparative) add('ann-swatch-compare','比较级');
+  if (g_annotationDims.modal) add('ann-swatch-modal','情态');
+}
+
+function reRenderReader() {
+  renderCurrentReaderContent();
+}
+
 function renderCurrentReaderContent() {
   const container = document.getElementById("reader-content-body");
   if (!container) return;
@@ -4062,10 +4631,13 @@ function renderCurrentReaderContent() {
     pairs.forEach((p, pIdx) => {
       const zp = (p.zh || "").trim();
       const ep = (p.en || "").trim();
-      
+
       const isZhHeading = zp.startsWith('#') || zp.startsWith('第') && zp.length < 25;
       const isEnHeading = ep.startsWith('#') || ep.toUpperCase().startsWith('CHAPTER') && ep.length < 35;
-      
+
+      // 英文标注：干净渲染（词不着色），鼠标划词弹出本句全部信息气泡
+      const enAnnotated = g_annotationEnabled ? annotateEnglish(ep) : ep;
+
       if (isZhHeading || isEnHeading) {
         rowsHtml += `
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 mb-3">
@@ -4073,7 +4645,7 @@ function renderCurrentReaderContent() {
               ${zp.replace(/#\s*/g, '')}
             </div>
             <div class="reader-en text-amber-200 font-bold text-lg font-cinzel">
-              ${ep.replace(/#\s*/g, '')}
+              ${enAnnotated.replace(/#\s*/g, '')}
             </div>
           </div>
         `;
@@ -4084,8 +4656,8 @@ function renderCurrentReaderContent() {
             <div class="reader-zh leading-relaxed text-justify">
               ${zp}
             </div>
-            <div class="reader-en leading-relaxed text-justify">
-              ${ep}
+            <div class="reader-en leading-relaxed text-justify" data-en-annotatable data-raw-text="${escapeHtml(ep)}">
+              ${enAnnotated}
             </div>
           </div>
         `;
@@ -4110,14 +4682,121 @@ function renderCurrentReaderContent() {
           if (p.startsWith('#') || p.toUpperCase().startsWith('CHAPTER') && p.length < 35) {
             return `<h4 class="text-xl font-bold text-indigo-400 pt-4 pb-2 text-center font-cinzel border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
           }
-          return `<p>${p}</p>`;
+          // 英文纯读模式同样干净渲染，鼠标划词弹出本句全部信息气泡
+          const enAnnotated = g_annotationEnabled ? annotateEnglish(p) : p;
+          return `<p data-en-annotatable data-raw-text="${escapeHtml(p)}">${enAnnotated}</p>`;
         }).join("")}
       </div>
     `;
   }
   
   container.innerHTML = headerHtml + bodyHtml;
+
+  // 绑定「鼠标划词 → 弹出本句全部英语信息气泡」事件委托
+  if (g_annotationEnabled) {
+    attachAnnotationBubble(container);
+  }
 }
+
+// =========================================================================
+// 划词气泡：鼠标选中/划过某句，弹出该句所有词的词性/时态/句式/词缀/
+//            短语/连接词/从句/比较/情态 完整表格。默认英文干净显示。
+// =========================================================================
+let g_annotationBubble = null;
+
+function attachAnnotationBubble(container) {
+  const enBlocks = container.querySelectorAll('[data-en-annotatable]');
+  enBlocks.forEach(block => {
+    block.style.cursor = 'text';
+    block.addEventListener('mouseup', (e) => {
+      const sel = window.getSelection();
+      const text = sel ? sel.toString().trim() : '';
+      // 若用户划选了文字 → 展示该选中词/句的信息；否则展示所在句信息
+      const anchorNode = sel && sel.anchorNode ? (sel.anchorNode.parentElement || sel.anchorNode) : null;
+      const span = anchorNode && anchorNode.closest ? anchorNode.closest('.ann-word') : null;
+      showAnnotationBubble(e, block, text, span);
+    });
+    block.addEventListener('click', (e) => {
+      // 点击空白区域可关闭气泡
+      if (!window.getSelection().toString()) {
+        const span = e.target && e.target.closest ? e.target.closest('.ann-word') : null;
+        if (!span) hideAnnotationBubble();
+      }
+    });
+  });
+}
+
+function showAnnotationBubble(e, block, selectedText, clickedSpan) {
+  // 收集本块内的句子分析（按句切分）
+  const raw = block.dataset.rawText || block.textContent;
+  const sentences = analyzeSentences(raw);
+
+  // 确定要展示的句子：优先选中词所在句；否则整块首个有信息的句子
+  let targetSentence = null;
+  if (clickedSpan) {
+    const word = clickedSpan.textContent.trim().toLowerCase();
+    targetSentence = sentences.find(s => s.words.some(w => w.word.toLowerCase() === word));
+  }
+  if (!targetSentence && selectedText) {
+    const firstWord = selectedText.split(/\s+/)[0].toLowerCase();
+    targetSentence = sentences.find(s => s.words.some(w => w.word.toLowerCase() === firstWord));
+  }
+  if (!targetSentence) targetSentence = sentences[0];
+  if (!targetSentence) return;
+
+  renderBubble(targetSentence, e.clientX, e.clientY);
+}
+
+function renderBubble(sentence, x, y) {
+  if (!g_annotationBubble) {
+    g_annotationBubble = document.createElement('div');
+    g_annotationBubble.id = 'annotation-bubble';
+    document.body.appendChild(g_annotationBubble);
+  }
+  // 表格头
+  const header = `<div class="bubble-title">${escapeHtml(sentence.text.slice(0, 90))}${sentence.text.length>90?'…':''}</div>`;
+  // 词表
+  const rows = sentence.words.map(w => {
+    const parts = [];
+    if (w.posLabel) parts.push(`<span class="b-tag b-pos">${w.posLabel}</span>`);
+    if (w.tense) parts.push(`<span class="b-tag b-tense">${w.tense}</span>`);
+    if (w.role) parts.push(`<span class="b-tag b-role">${STRUCT_LABEL[w.role] || w.role}</span>`);
+    if (w.phrase) parts.push(`<span class="b-tag b-phrase">短语:${w.phrase}</span>`);
+    if (w.conjunct) parts.push(`<span class="b-tag b-conjunct">${w.conjunct}</span>`);
+    if (w.subordinator) parts.push(`<span class="b-tag b-subord">从句:${w.subordinator}</span>`);
+    if (w.affix) parts.push(`<span class="b-tag b-affix">${w.affix}</span>`);
+    if (w.modal) parts.push(`<span class="b-tag b-modal">情态</span>`);
+    if (w.comparative) parts.push(`<span class="b-tag b-compare">${w.comparative}</span>`);
+    if (w.proper) parts.push(`<span class="b-tag b-proper">专名</span>`);
+    if (!parts.length) return null;
+    return `<div class="b-row"><span class="b-word">${escapeHtml(w.word)}</span><span class="b-tags">${parts.join('')}</span></div>`;
+  }).filter(Boolean).join('');
+
+  g_annotationBubble.innerHTML = header + (rows || '<div class="b-empty">本句暂无可标注信息</div>');
+  g_annotationBubble.style.left = '0px';
+  g_annotationBubble.style.top = '0px';
+  g_annotationBubble.style.display = 'block';
+
+  // 定位：跟随鼠标，避免超出视口
+  const bw = g_annotationBubble.offsetWidth || 340;
+  const bh = g_annotationBubble.offsetHeight || 200;
+  let left = x + 14, top = y + 14;
+  if (left + bw > window.innerWidth - 8) left = Math.max(8, x - bw - 14);
+  if (top + bh > window.innerHeight - 8) top = Math.max(8, y - bh - 14);
+  g_annotationBubble.style.left = left + 'px';
+  g_annotationBubble.style.top = top + 'px';
+}
+
+function hideAnnotationBubble() {
+  if (g_annotationBubble) g_annotationBubble.style.display = 'none';
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+}
+
+// 结构化成分标签映射
+const STRUCT_LABEL = { subject:'主语', predicate:'谓语', object:'宾语', complement:'表语', attribute:'定语', adverbial:'状语', clause:'从句', other:'其他' };
 
 
 // =========================================================================
