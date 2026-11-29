@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 import re
+import datetime
 
 def update_index_html():
     with open("index.html", "r", encoding="utf-8") as f:
@@ -14,7 +15,10 @@ def update_index_html():
         html = html.replace("<head>", f"<head>\n{cache_meta}")
 
     # 2. Update CSS & JS version hash to bust all browser caches
-    version = "20261129_V20_SHAKESPEARE_FINAL"
+    # @CONSTRAINT 版本号必须自增生成，禁止写死（曾写死 V20 导致重跑时缓存版本降级）
+    # @REASON 从 index.html 现有 ?v= 中取最大序号 +1，保持 V{N} 命名演进
+    existing_v = [int(m) for m in re.findall(r'\?v=\d{8}_V(\d+)', html)]
+    version = f"{datetime.date.today():%Y%m%d}_V{(max(existing_v) + 1) if existing_v else 1}_INDEX_SYNC"
     html = re.sub(r'style\.css\?v=[^\"]+', f'style.css?v={version}', html)
     html = re.sub(r'app\.js\?v=[^\"]+', f'app.js?v={version}', html)
 

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 import json
 import re
+import datetime
 
 def main():
     with open("data/ontology_stats.json", "r", encoding="utf-8") as f:
@@ -28,7 +29,10 @@ def main():
         html_content = f.read()
         
     # Update version string to bust cache
-    new_version = "20261129_V17_SHAKESPEARE_383"
+    # @CONSTRAINT 版本号必须自增生成，禁止写死（曾写死 V17 导致重跑时缓存版本降级）
+    # @REASON 从 index.html 现有 ?v= 中取最大序号 +1，保持 V{N} 命名演进
+    existing_v = [int(m) for m in re.findall(r'\?v=\d{8}_V(\d+)', html_content)]
+    new_version = f"{datetime.date.today():%Y%m%d}_V{(max(existing_v) + 1) if existing_v else 1}_STATS_SYNC"
     html_content = re.sub(r'app\.js\?v=[a-zA-Z0-9_]+', f'app.js?v={new_version}', html_content)
     
     # Update numbers in index.html

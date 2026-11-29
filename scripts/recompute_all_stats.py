@@ -81,13 +81,23 @@ def main():
         "20世纪现代主义革新",
         "当代多元思潮"
     ]
+    # @REASON 细化时代名归一到 9 槽时间轴（仅统计口径，不改书目值）：
+    # v6 管线产生了 5 个细化时代名（共 46 册），不在 epoch_order 内，
+    # 旧逻辑静默丢弃，导致时代分布合计仅 337/383
+    EPOCH_ALIAS = {
+        "18世纪启蒙与古典": "启蒙运动与理性求索 (18世纪)",
+        "19世纪前期浪漫主义": "浪漫主义与民族觉醒",
+        "19世纪中后期现实主义巅峰": "19世纪现实主义高峰",
+        "世纪之交自然主义与世纪末": "19世纪末唯美与世纪末",
+        "20世纪现代主义与两次大战": "20世纪现代主义革新",
+    }
     epoch_counts = Counter()
     for b in books:
         ep = b.get("epoch")
         if not ep or ep == "19世纪黄金时代":
             ep = "19世纪现实主义高峰"
             b["epoch"] = ep
-        epoch_counts[ep] += 1
+        epoch_counts[EPOCH_ALIAS.get(ep, ep)] += 1
         
     epochs_data = [{"name": ep, "value": epoch_counts.get(ep, 0)} for ep in epoch_order]
     

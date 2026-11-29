@@ -3280,23 +3280,23 @@ const DEFAULT_ONTOLOGY_STATS = {
     },
     {
       "name": "启蒙运动与理性求索 (18世纪)",
-      "value": 0
+      "value": 10
     },
     {
       "name": "浪漫主义与民族觉醒",
-      "value": 0
+      "value": 8
     },
     {
       "name": "19世纪现实主义高峰",
-      "value": 302
+      "value": 320
     },
     {
       "name": "19世纪末唯美与世纪末",
-      "value": 0
+      "value": 4
     },
     {
       "name": "20世纪现代主义革新",
-      "value": 0
+      "value": 6
     },
     {
       "name": "当代多元思潮",
@@ -3484,9 +3484,9 @@ async function loadData() {
     const json = await res.json();
     g_booksData = json.books || [];
     
-    document.getElementById("kpi-total-books").textContent = json.total_works || 302;
-    document.getElementById("kpi-total-zh").textContent = (json.total_zh_chars || 27956107).toLocaleString();
-    document.getElementById("kpi-total-en").textContent = (json.total_en_words || 14602855).toLocaleString();
+    document.getElementById("kpi-total-books").textContent = json.total_works || 383;
+    document.getElementById("kpi-total-zh").textContent = (json.total_zh_chars || 30455054).toLocaleString();
+    document.getElementById("kpi-total-en").textContent = (json.total_en_words || 19755007).toLocaleString();
     
     renderCharts();
     initOntologyDashboardCharts();
@@ -3774,9 +3774,9 @@ function closeModal() {
   document.getElementById("book-modal")?.classList.add("hidden");
 }
 
-// ==================== 302 Books Full Reader Module ====================
+// ==================== 383 Books Full Reader Module ====================
 
-// Populate the select dropdown with all 302 books grouped by category
+// Populate the select dropdown with all 383 books grouped by category
 function populateReaderSelect() {
   const selector = document.getElementById("reader-book-select");
   if (!selector || !g_booksData.length) return;

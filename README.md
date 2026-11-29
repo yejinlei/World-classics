@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-brightgreen?logo=github)](https://yejinlei.github.io/World-classics/)
 [![W3C OWL](https://img.shields.io/badge/Ontology-W3C%20OWL%20%2F%20TTL-blue)](ontology/world_classics_4x7.ttl)
-[![Corpus Scale](https://img.shields.io/badge/Corpus-302%20Classics%20%7C%2028M%20Words-amber)](data/master_corpus_manifest.json)
+[![Corpus Scale](https://img.shields.io/badge/Corpus-383%20Classics%20%7C%2050M%20Words-amber)](data/master_corpus_manifest.json)
 [![Architecture](https://img.shields.io/badge/Serverless-Pure%20Static%20SPA-purple)](#)
 
 本项目是一个融合**文学哲学理论、叙事学、知识工程与数字人文**的大型开源知识图谱与语料平台。通过 $4 \times 7 \times N$ 超维度本体论，对世界文学经典进行了语义化形式建模，并提供了全静态、无服务器（Serverless）架构的交互式前端平台，支持一键部署到 **GitHub Pages**。
@@ -11,14 +11,14 @@
 
 ## 🌟 核心特色与数据规模
 
-* **📚 302 册世界名著完整语料底座**：
-  * **综合名篇大系**：108 册传世名作（毛姆、海明威、菲茨杰拉德、奥斯汀、马克·吐温等）。
-  * **社会文化大系**：61 册社科与思想名作（加缪、富兰克林、洛克、狄更斯等）。
-  * **悬疑冒险大系**：67 册探险与侦探经典（福尔摩斯、笛福、斯威夫特、卡罗尔等）。
-  * **情感故事大系**：66 册成长与情感史诗（歌德、勃朗特姐妹、劳伦斯、小仲马等）。
+* **📚 383 册世界名著完整语料底座**：
+  * **综合名篇大系**：132 册传世名作（毛姆、海明威、菲茨杰拉德、奥斯汀、马克·吐温等）。
+  * **社会文化大系**：85 册社科与思想名作（加缪、富兰克林、洛克、狄更斯等）。
+  * **悬疑冒险大系**：80 册探险与侦探经典（福尔摩斯、笛福、斯威夫特、卡罗尔等）。
+  * **情感故事大系**：86 册成长与情感史诗（歌德、勃朗特姐妹、劳伦斯、小仲马等）。
 * **📝 纯正文规模**：
-  * **中文字符数**：`27,956,107` 字（约 2800 万汉字纯正文）。
-  * **英文单词数**：`14,602,855` 词（约 1460 万词汇纯正文）。
+  * **中文字符数**：`30,455,054` 字（约 3,045 万汉字纯正文）。
+  * **英文单词数**：`19,755,007` 词（约 1,975 万词汇纯正文）。
   * 彻底去除所有出版标记、版权声明与译者冗余信息，回归纯粹的文学文本与双语对照。
 * **🌐 4×7×N 超维度本体**：
   * **四大存在域**：发生域（$D_1$）、构型域（$D_2$）、叙事世界域（$D_3$）、超越与接受域（$D_4$）。
