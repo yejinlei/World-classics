@@ -551,61 +551,112 @@ body.theme-light #annotation-bubble {
   border-bottom: 1px solid rgba(148,163,184,.2);
 }
 body.theme-light .bubble-title { color: #0f172a; }
-.b-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  padding: 3px 0;
-  border-bottom: 1px dashed rgba(148,163,184,.12);
-}
-.b-row:last-child { border-bottom: none; }
-.b-word {
-  flex: 0 0 auto;
-  min-width: 64px;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: #f8fafc;
-  font-family: "Georgia", serif;
-}
-body.theme-light .b-word { color: #0f172a; }
-.b-tags {
+/* 词性色块标签 + 词排成行（参考 Penn Treebank 风格） */
+.b-token-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 3px;
+  gap: 10px 8px;
+  align-items: flex-end;
+}
+.b-token {
+  display: inline-flex;
+  flex-direction: column;
   align-items: center;
+  gap: 2px;
+  min-width: 0;
 }
-.b-tag {
-  font-size: 10px;
-  line-height: 1.2;
-  padding: 2px 6px;
-  border-radius: 999px;
+.b-pos-tag {
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 4px;
+  letter-spacing: .03em;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  color: #0f172a;
+  box-shadow: 0 1px 2px rgba(0,0,0,.25);
   white-space: nowrap;
-  font-weight: 600;
 }
-.b-pos       { background: rgba(96,165,250,.18);  color: #93c5fd; }
-.b-tense     { background: rgba(251,191,36,.18);  color: #fde68a; }
-.b-role      { background: rgba(236,72,153,.18);  color: #f9a8d4; }
-.b-phrase    { background: rgba(250,204,21,.18);  color: #fde68a; }
-.b-conjunct  { background: rgba(244,114,182,.18); color: #f9a8d4; }
-.b-subord    { background: rgba(45,212,191,.18);  color: #99f6e4; }
-.b-affix     { background: rgba(45,212,191,.14);  color: #99f6e4; }
-.b-modal     { background: rgba(245,158,11,.18);  color: #fcd34d; }
-.b-compare   { background: rgba(232,121,249,.18); color: #f5d0fe; }
-.b-proper    { background: rgba(147,197,253,.18); color: #bfdbfe; }
+.b-word {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f8fafc;
+  font-family: "Georgia", serif;
+  line-height: 1.25;
+  text-align: center;
+  max-width: 90px;
+  overflow-wrap: break-word;
+}
+body.theme-light .b-word { color: #0f172a; }
+
+/* 词性 → 色块颜色（与词性色板一致，深色底用亮色块） */
+.pos-noun     { background: #60a5fa; }
+.pos-verb     { background: #f87171; }
+.pos-adj      { background: #4ade80; }
+.pos-adv      { background: #c084fc; }
+.pos-pron     { background: #22d3ee; }
+.pos-prep     { background: #fb923c; }
+.pos-conj     { background: #f472b6; }
+.pos-det      { background: #94a3b8; }
+.pos-num      { background: #d6b25e; }
+.pos-interj   { background: #f9a8d4; }
+.pos-prop     { background: #7dd3fc; }
+.pos-modal    { background: #f59e0b; }
+.pos-aux      { background: #fbbf24; }
+.pos-other    { background: #64748b; }
+body.theme-light .pos-noun     { background: #3b82f6; color: #fff; }
+body.theme-light .pos-verb     { background: #ef4444; color: #fff; }
+body.theme-light .pos-adj      { background: #22c55e; color: #fff; }
+body.theme-light .pos-adv      { background: #a855f7; color: #fff; }
+body.theme-light .pos-pron     { background: #06b6d4; color: #fff; }
+body.theme-light .pos-prep     { background: #f97316; color: #fff; }
+body.theme-light .pos-conj     { background: #ec4899; color: #fff; }
+body.theme-light .pos-det      { background: #64748b; color: #fff; }
+body.theme-light .pos-num      { background: #ca8a04; color: #fff; }
+body.theme-light .pos-interj   { background: #ec4899; color: #fff; }
+body.theme-light .pos-prop     { background: #0ea5e9; color: #fff; }
+body.theme-light .pos-modal    { background: #d97706; color: #fff; }
+body.theme-light .pos-aux      { background: #f59e0b; color: #fff; }
+body.theme-light .pos-other    { background: #64748b; color: #fff; }
+
+/* 词下方附加信息（时态/句式/短语等），加大字号醒目展示 */
+.b-extra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  justify-content: center;
+  max-width: 96px;
+}
+.bx {
+  font-size: 9px;
+  line-height: 1.2;
+  padding: 1px 4px;
+  border-radius: 3px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+.bx-tense     { background: rgba(251,191,36,.22);  color: #fde68a; font-size: 10px; }
+.bx-role      { background: rgba(236,72,153,.22);  color: #f9a8d4; }
+.bx-phrase    { background: rgba(250,204,21,.20);  color: #fde68a; }
+.bx-conjunct  { background: rgba(244,114,182,.22); color: #f9a8d4; }
+.bx-subord    { background: rgba(45,212,191,.22);  color: #99f6e4; }
+.bx-affix     { background: rgba(45,212,191,.16);  color: #99f6e4; }
+.bx-modal     { background: rgba(245,158,11,.22);  color: #fcd34d; font-size: 10px; }
+.bx-compare   { background: rgba(232,121,249,.22); color: #f5d0fe; }
+.bx-proper    { background: rgba(147,197,253,.22); color: #bfdbfe; }
+body.theme-light .bx-tense     { background: rgba(180,83,9,.14);  color: #92400e; }
+body.theme-light .bx-role      { background: rgba(190,24,93,.14);  color: #be185d; }
+body.theme-light .bx-phrase    { background: rgba(202,138,4,.14);  color: #854d0e; }
+body.theme-light .bx-conjunct  { background: rgba(190,24,93,.14);  color: #be185d; }
+body.theme-light .bx-subord    { background: rgba(15,118,110,.14); color: #0f766e; }
+body.theme-light .bx-affix     { background: rgba(15,118,110,.12); color: #0f766e; }
+body.theme-light .bx-modal     { background: rgba(146,64,14,.14);  color: #92400e; }
+body.theme-light .bx-compare   { background: rgba(162,28,175,.14); color: #a21caf; }
+body.theme-light .bx-proper    { background: rgba(30,64,175,.14);  color: #1e40af; }
 .b-empty {
   font-size: 12px;
   color: #94a3b8;
   text-align: center;
   padding: 10px 0;
 }
-body.theme-light .b-pos       { background: rgba(29,78,216,.12);  color: #1d4ed8; }
-body.theme-light .b-tense     { background: rgba(180,83,9,.12);  color: #92400e; }
-body.theme-light .b-role      { background: rgba(190,24,93,.12);  color: #be185d; }
-body.theme-light .b-phrase    { background: rgba(202,138,4,.12);  color: #854d0e; }
-body.theme-light .b-conjunct  { background: rgba(190,24,93,.12);  color: #be185d; }
-body.theme-light .b-subord    { background: rgba(15,118,110,.12); color: #0f766e; }
-body.theme-light .b-affix     { background: rgba(15,118,110,.10); color: #0f766e; }
-body.theme-light .b-modal     { background: rgba(146,64,14,.12);  color: #92400e; }
-body.theme-light .b-compare   { background: rgba(162,28,175,.12); color: #a21caf; }
-body.theme-light .b-proper    { background: rgba(30,64,175,.12);  color: #1e40af; }
 body.theme-light .b-empty     { color: #64748b; }

@@ -4771,32 +4771,45 @@ function highlightZhPair(enBlock) {
   }
 }
 
+// 词性 → Penn Treebank 风格缩写（用于气泡词上方色块标签）
+const POS_ABBR = { noun:'NN', verb:'VB', adj:'JJ', adv:'RB', pron:'PRP', prep:'IN', conj:'CC', det:'DT', num:'CD', interj:'UH', prop:'NNP', modal:'MD', aux:'AUX', other:'?' };
+
 function renderBubble(sentence, x, y) {
   if (!g_annotationBubble) {
     g_annotationBubble = document.createElement('div');
     g_annotationBubble.id = 'annotation-bubble';
     document.body.appendChild(g_annotationBubble);
+    // 点击气泡外部任意处 → 关闭气泡（冒泡阶段，检查目标是否在气泡内）
+    document.addEventListener('click', (ev) => {
+      if (!g_annotationBubble || g_annotationBubble.style.display === 'none') return;
+      if (!g_annotationBubble.contains(ev.target)) hideAnnotationBubble();
+    }, true);
   }
   // 表格头
   const header = `<div class="bubble-title">${escapeHtml(sentence.text.slice(0, 90))}${sentence.text.length>90?'…':''}</div>`;
-  // 词表
-  const rows = sentence.words.map(w => {
-    const parts = [];
-    if (w.posLabel) parts.push(`<span class="b-tag b-pos">${w.posLabel}</span>`);
-    if (w.tense) parts.push(`<span class="b-tag b-tense">${w.tense}</span>`);
-    if (w.role) parts.push(`<span class="b-tag b-role">${STRUCT_LABEL[w.role] || w.role}</span>`);
-    if (w.phrase) parts.push(`<span class="b-tag b-phrase">短语:${w.phrase}</span>`);
-    if (w.conjunct) parts.push(`<span class="b-tag b-conjunct">${w.conjunct}</span>`);
-    if (w.subordinator) parts.push(`<span class="b-tag b-subord">从句:${w.subordinator}</span>`);
-    if (w.affix) parts.push(`<span class="b-tag b-affix">${w.affix}</span>`);
-    if (w.modal) parts.push(`<span class="b-tag b-modal">情态</span>`);
-    if (w.comparative) parts.push(`<span class="b-tag b-compare">${w.comparative}</span>`);
-    if (w.proper) parts.push(`<span class="b-tag b-proper">专名</span>`);
-    if (!parts.length) return null;
-    return `<div class="b-row"><span class="b-word">${escapeHtml(w.word)}</span><span class="b-tags">${parts.join('')}</span></div>`;
+  // 词性色块 + 词 + 附加信息（时态/句式/短语等），词排成行可换行
+  const tokens = sentence.words.map(w => {
+    const posAbbr = w.pos ? (POS_ABBR[w.pos] || '?') : '';
+    const extras = [];
+    if (w.tense) extras.push(`<span class="bx bx-tense">${w.tense}</span>`);
+    if (w.role) extras.push(`<span class="bx bx-role">${STRUCT_LABEL[w.role] || w.role}</span>`);
+    if (w.phrase) extras.push(`<span class="bx bx-phrase">短语:${w.phrase}</span>`);
+    if (w.conjunct) extras.push(`<span class="bx bx-conjunct">${w.conjunct}</span>`);
+    if (w.subordinator) extras.push(`<span class="bx bx-subord">从句:${w.subordinator}</span>`);
+    if (w.affix) extras.push(`<span class="bx bx-affix">${w.affix}</span>`);
+    if (w.modal) extras.push(`<span class="bx bx-modal">情态</span>`);
+    if (w.comparative) extras.push(`<span class="bx bx-compare">${w.comparative}</span>`);
+    if (w.proper) extras.push(`<span class="bx bx-proper">专名</span>`);
+    if (!posAbbr && !extras.length) return null;
+    const tag = posAbbr ? `<span class="b-pos-tag pos-${w.pos || 'other'}">${posAbbr}</span>` : '<span class="b-pos-tag pos-other"></span>';
+    return `<div class="b-token" title="${escapeHtml(w.word)}">
+      ${tag}
+      <span class="b-word">${escapeHtml(w.word)}</span>
+      ${extras.length ? `<span class="b-extra">${extras.join('')}</span>` : ''}
+    </div>`;
   }).filter(Boolean).join('');
 
-  g_annotationBubble.innerHTML = header + (rows || '<div class="b-empty">本句暂无可标注信息</div>');
+  g_annotationBubble.innerHTML = header + (tokens ? `<div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>');
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
