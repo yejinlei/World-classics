@@ -3433,15 +3433,102 @@ function applyTheme(isLight) {
   // Trigger charts resize & redraw to fit new background
   setTimeout(() => {
     window.dispatchEvent(new Event('resize'));
-  }, 100);
+    // @REASON 本体网络的颜色（标签/连线）在构建时读取主题，切换后需重建 option
+    if (typeof renderOntologyHomeNetwork === "function" && g_ontologyCache) {
+      renderOntologyHomeNetwork();
+    }
+  }, 120);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   setupNavigation();
-  loadData();
+  loadAuthorsIndex();
+  loadAuthorsContent();
+  // @REASON 深链分享：books 数据就绪后再解析入口参数（?tab=&book=），避免 openInReader 早于书目加载
+  loadData().then(applyEntryParams);
   renderOntologyTree();
 });
+
+// ==================== 作家专辑二级页（authors/{slug}.html）接入 ====================
+// @REASON data/authors_index.json 由 scripts/generate_author_pages.py 生成，提供 162 位作家的
+//         slug 映射，用于导航二级下拉与矩阵卡片"专辑→"链接；fetch 失败时静默降级（不影响主站）。
+let g_authorsSlugMap = {}; // 作家名 -> 专辑页 slug
+
+async function loadAuthorsIndex() {
+  try {
+    const res = await fetch("data/authors_index.json");
+    const json = await res.json();
+    const authors = json.authors || [];
+    authors.forEach(a => { g_authorsSlugMap[a.name] = a.slug; });
+    renderAuthorsNavMenu(authors);
+    // @CONSTRAINT 索引 fetch 可能晚于专题页首次渲染，矩阵"专辑→"链接需在映射就绪后补渲染
+    if (g_activeTab === "authors") {
+      renderAllAuthorsMatrix(getAllAuthorsSummary());
+    }
+  } catch (err) {
+    console.error("Failed to load authors_index.json:", err);
+  }
+}
+
+function renderAuthorsNavMenu(authors) {
+  const menu = document.getElementById("authors-nav-menu");
+  const wrap = document.getElementById("authors-nav-wrap");
+  if (!menu) return;
+  menu.innerHTML = `
+    <button onclick="document.getElementById('authors-nav-menu').classList.add('hidden');switchTab('authors')" class="w-full text-left px-3 py-2 rounded-lg text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30 hover:bg-amber-500/25 transition mb-1">
+      <i class="fa-solid fa-table-cells-large mr-1.5"></i>作家专题总览
+    </button>
+    ${authors.map(a => `
+      <a href="authors/${a.slug}.html" class="flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg text-xs text-slate-300 hover:bg-slate-800/80 hover:text-amber-300 transition">
+        <span class="truncate">${a.name}${a.featured ? '<i class="fa-solid fa-crown text-[9px] text-amber-400 ml-1.5"></i>' : ''}</span>
+        <span class="text-[10px] text-slate-500 font-mono flex-shrink-0">${a.count}部</span>
+      </a>`).join("")}
+  `;
+  if (wrap && !wrap._menuBound) {
+    wrap._menuBound = true;
+    wrap.addEventListener("mouseenter", () => menu.classList.remove("hidden"));
+    wrap.addEventListener("mouseleave", () => menu.classList.add("hidden"));
+  }
+}
+
+// @REASON 编辑部手写档案外置为 data/authors_content.json（与作者专辑页同源），
+//         fetch 失败时降级保留 app.js 内嵌 FEATURED_AUTHOR_PROFILES 兜底。
+async function loadAuthorsContent() {
+  try {
+    const res = await fetch("data/authors_content.json");
+    const json = await res.json();
+    const merged = {};
+    Object.entries(json.profiles || {}).forEach(([name, p]) => {
+      merged[name] = { ...(FEATURED_AUTHOR_PROFILES_EMBEDDED[name] || {}), ...p };
+    });
+    if (Object.keys(merged).length) FEATURED_AUTHOR_PROFILES = merged;
+    // @CONSTRAINT 与 authors_index 同理：详细档案晚到时补渲染聚光灯卡
+    if (g_activeTab === "authors") {
+      renderAuthorSpotlight(g_currentSelectedAuthor, getAllAuthorsSummary());
+    }
+  } catch (err) {
+    console.error("Failed to load authors_content.json, fallback to embedded profiles:", err);
+  }
+}
+
+// @REASON 入口参数解析：?book=CL_xxx 直达双语阅读器，?tab=xxx 直达对应页签（可组合 ?tab=reader&book=）
+function applyEntryParams() {
+  const params = new URLSearchParams(location.search);
+  const book = params.get("book");
+  const tab = params.get("tab");
+  if (book && g_booksData.some(b => b.id === book)) {
+    openInReader(book);
+    return;
+  }
+  if (tab && document.getElementById(`tab-${tab}`)) {
+    document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
+    document.querySelector(`.nav-tab[data-tab="${tab}"]`)?.classList.add("active");
+    switchTab(tab);
+    const author = params.get("author");
+    if (tab === "authors" && author) selectAuthorSpecialTopic(author);
+  }
+}
 
 function setupNavigation() {
   document.querySelectorAll(".nav-tab").forEach(tab => {
@@ -3490,6 +3577,8 @@ async function loadData() {
     
     renderCharts();
     initOntologyDashboardCharts();
+    // @REASON 主页本体网络在数据就绪后渲染，forceLayout 迭代较重，延迟到首帧之后
+    setTimeout(() => renderOntologyHomeNetwork(), 0);
     setupCatalogFilters();
     filterAndRenderCatalog();
     populateReaderSelect();
@@ -4690,6 +4779,140 @@ function initOntologyDashboardCharts() {
 
 }
 
+// ==================== 主页「作者↔作品」本体知识网络 ====================
+// @REASON 由 scripts/build_ontology.py 生成的统一本体论 data/ontology.json 驱动，
+//         在主页以力导向网络呈现作者—作品拓扑与分面聚合；
+// @CONSTRAINT 数据缺失或 fetch 失败时静默降级，不破坏既有 dashboard 图表。
+let g_ontologyHomeChart = null;
+let g_ontologyCache = null;
+
+async function renderOntologyHomeNetwork() {
+  const dom = document.getElementById("chart-ontology-network");
+  if (!dom || typeof echarts === "undefined") return;
+
+  if (!g_ontologyCache) {
+    try {
+      const res = await fetch("data/ontology.json?_t=" + Date.now());
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      g_ontologyCache = await res.json();
+    } catch (err) {
+      console.error("Failed to load ontology.json:", err);
+      return;
+    }
+  }
+  const ont = g_ontologyCache;
+  if (!ont || !ont.graph || !ont.graph.nodes || !ont.facets) return;
+
+  const light = document.body.classList.contains("theme-light");
+  const txt = light ? "#1e293b" : "#e2e8f0";
+  const line = light ? "rgba(15,23,42,0.14)" : "rgba(148,163,184,0.16)";
+
+  const nodes = ont.graph.nodes;
+  const byId = {};
+  nodes.forEach(n => { byId[n.id] = n; });
+
+  // @REASON 作品节点过多会拖算力导向并压扁标签，按语料规模取前 N 部（book_nodes 已降序）
+  const MAX_BOOKS = 150;
+  const bookNodes = nodes.filter(n => n.kind === "book").slice(0, MAX_BOOKS);
+  const keepBooks = new Set(bookNodes.map(n => n.id));
+  const authorNodes = nodes.filter(n => n.kind === "author");
+  const usedAuthors = new Set();
+  const links = (ont.graph.edges || []).filter(e => {
+    if (!keepBooks.has(e.target)) return false;
+    usedAuthors.add(e.source);
+    return true;
+  }).map(e => ({ source: e.source, target: e.target }));
+  const visAuthors = authorNodes.filter(a => usedAuthors.has(a.id));
+
+  const data = visAuthors.map(a => ({
+    id: a.id, name: a.name, symbolSize: a.symbolSize || 18,
+    itemStyle: { color: a.featured ? "#f59e0b" : "#22d3ee" },
+    label: { show: !!a.featured || (a.works || 0) >= 6, formatter: a.name }
+  })).concat(bookNodes.map(b => ({
+    id: b.id, name: b.name, symbolSize: 6,
+    itemStyle: { color: "#64748b", opacity: 0.7 }
+  })));
+
+  const option = {
+    backgroundColor: "transparent",
+    tooltip: {
+      backgroundColor: light ? "rgba(248,250,252,0.96)" : "rgba(15,23,42,0.94)",
+      borderColor: line,
+      textStyle: { color: txt, fontSize: 12 },
+      formatter: (p) => {
+        if (p.dataType !== "node") return "";
+        const n = byId[p.data.id];
+        if (!n || n.kind !== "author") return p.data.name;
+        const works = n.works != null ? n.works : 0;
+        return "<b>" + n.name + "</b>" + (n.name_en ? " / " + n.name_en : "") +
+          "<br/>生卒：" + (n.years_full || n.years || "不详") +
+          "<br/>馆藏 " + works + " 部 · 点击前往专辑页";
+      }
+    },
+    series: [{
+      type: "graph",
+      layout: "force",
+      roam: true,
+      draggable: true,
+      data: data,
+      links: links,
+      force: { repulsion: 46, gravity: 0.06, edgeLength: [14, 48], friction: 0.16 },
+      label: { show: true, position: "right", distance: 3, fontSize: 10, color: txt, overflow: "truncate", width: 68 },
+      lineStyle: { color: line, width: 1, curveness: 0.08 },
+      emphasis: {
+        focus: "adjacency",
+        label: { show: true },
+        lineStyle: { width: 1.6, opacity: 0.9 }
+      }
+    }]
+  };
+
+  if (!g_ontologyHomeChart) {
+    g_ontologyHomeChart = echarts.init(dom);
+    // @CONSTRAINT 与全站 resize 约定一致：窗口变化/主题切换均需重绘
+    window.addEventListener("resize", () => { if (g_ontologyHomeChart) g_ontologyHomeChart.resize(); });
+  }
+  g_ontologyHomeChart.off("click");
+  g_ontologyHomeChart.setOption(option, true);
+  g_ontologyHomeChart.on("click", (params) => {
+    if (params.dataType !== "node") return;
+    const n = byId[params.data.id];
+    // @REASON 点击作者节点直跳其专辑二级页，形成主页→专辑→深链闭环
+    if (n && n.kind === "author" && n.slug) window.location.href = "authors/" + n.slug + ".html";
+  });
+
+  renderOntologyHomeFacets(ont);
+}
+
+function renderOntologyHomeFacets(ont) {
+  const box = document.getElementById("ontology-home-facets");
+  if (!box) return;
+  const s = ont.stats || {};
+  const facets = ont.facets || {};
+  const groups = [
+    { icon: "fa-masks-theater", label: "文学流派", items: (facets.genre || []).slice(0, 5) },
+    { icon: "fa-clock-rotate-left", label: "作者时代", items: (facets.era || []).slice(0, 5) },
+    { icon: "fa-compass", label: "题材母题", items: (facets.theme || []).slice(0, 5) },
+    { icon: "fa-wand-magic-sparkles", label: "叙事文体", items: (facets.form || []).slice(0, 5) }
+  ];
+  box.innerHTML = groups.map(g => `
+    <div class="bg-slate-900/50 border border-slate-700/60 rounded-xl p-3">
+      <div class="text-[11px] font-semibold text-cyan-300 mb-2 flex items-center">
+        <i class="fa-solid ${g.icon} mr-1.5"></i>${g.label}
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        ${g.items.map(it => `<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-800/80 text-slate-300 border border-slate-700/60" title="${it.name}：${it.value} 部">${it.name} <span class="text-cyan-400/90 font-mono">${it.value}</span></span>`).join("")}
+      </div>
+    </div>`).join("") + `
+    <div class="col-span-2 md:col-span-4 flex flex-wrap items-center gap-x-5 gap-y-1 text-[11px] text-slate-500 font-mono">
+      <span><i class="fa-solid fa-circle-nodes text-cyan-500/80 mr-1"></i>本体节点 ${(ont.graph.nodes || []).length}</span>
+      <span><i class="fa-solid fa-link text-cyan-500/80 mr-1"></i>创作关系 ${(ont.graph.edges || []).length}</span>
+      <span><i class="fa-solid fa-feather-pointed text-amber-500/80 mr-1"></i>作家 ${s.authors != null ? s.authors : "—"} 位</span>
+      <span><i class="fa-solid fa-book text-amber-500/80 mr-1"></i>名著 ${s.books != null ? s.books : "—"} 部</span>
+      <span><i class="fa-solid fa-language text-emerald-500/80 mr-1"></i>${s.zh_wan != null ? s.zh_wan : "—"} 万汉字 / ${s.en_wan != null ? s.en_wan : "—"} 万英文词</span>
+    </div>`;
+}
+
 async function initDedicatedGraphStudio() {
   const dom = document.getElementById("dedicated-graph-canvas");
   if (!dom || typeof echarts === "undefined") return;
@@ -4911,7 +5134,8 @@ let g_currentSelectedAuthor = "威廉·莎士比亚";
 let g_authorsSearchTerm = "";
 
 // Detailed Ontological Profiles for Benchmark Literary Titans
-const FEATURED_AUTHOR_PROFILES = {
+// @REASON 档案外置迁移：内嵌档案改名 EMBEDDED 作降级兜底，运行时优先合并 data/authors_content.json
+const FEATURED_AUTHOR_PROFILES_EMBEDDED = {
   "威廉·莎士比亚": {
     name_zh: "威廉·莎士比亚",
     name_en: "William Shakespeare",
@@ -5043,6 +5267,7 @@ const FEATURED_AUTHOR_PROFILES = {
     masterpieces: ["傲慢与偏见", "理智与情感", "爱玛", "劝导", "曼斯菲尔德庄园", "诺桑觉寺"]
   }
 };
+let FEATURED_AUTHOR_PROFILES = { ...FEATURED_AUTHOR_PROFILES_EMBEDDED };
 
 function getAllAuthorsSummary() {
   if (!g_booksData || !g_booksData.length) return [];
@@ -5324,11 +5549,20 @@ function renderAllAuthorsMatrix(allAuthors) {
     }`;
     item.onclick = () => selectAuthorSpecialTopic(a.name);
 
+    // @REASON 矩阵卡片增加"专辑→"深链，直达该作家独立二级页；stopPropagation 避免触发卡片选中
+    const slug = g_authorsSlugMap[a.name];
+    const albumLink = slug ? `
+      <a href="authors/${slug}.html" onclick="event.stopPropagation()" title="打开《${a.name}》作家专辑页"
+         class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold flex-shrink-0 bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500 hover:text-slate-950 transition">
+        专辑→
+      </a>` : "";
+
     item.innerHTML = `
       <div class="min-w-0 flex-1">
         <div class="text-xs font-bold truncate ${isCur ? 'text-amber-300' : 'text-slate-200'}">${a.name}</div>
         <div class="text-[10px] text-slate-500 truncate font-serif italic">${a.author_en || ''}</div>
       </div>
+      ${albumLink}
       <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold flex-shrink-0 ${isCur ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-amber-300'}">
         ${a.count}部
       </span>

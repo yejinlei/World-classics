@@ -1,0 +1,1302 @@
+{
+ "updated": "2026-11-29",
+ "total": 162,
+ "authors": [
+  {
+   "slug": "william-shakespeare",
+   "name": "威廉·莎士比亚",
+   "name_en": "William Shakespeare",
+   "count": 39,
+   "years": "1564 – 1616",
+   "featured": true
+  },
+  {
+   "slug": "jack-london",
+   "name": "杰克·伦敦",
+   "name_en": "Jack London",
+   "count": 26,
+   "years": "1876 – 1916",
+   "featured": true
+  },
+  {
+   "slug": "honore-de-balzac",
+   "name": "奥诺雷·德·巴尔扎克",
+   "name_en": "Honoré de Balzac",
+   "count": 16,
+   "years": "1799 – 1850",
+   "featured": true
+  },
+  {
+   "slug": "guy-de-maupassant",
+   "name": "居伊·德·莫泊桑",
+   "name_en": "Guy de Maupassant",
+   "count": 16,
+   "years": "1850 – 1893",
+   "featured": true
+  },
+  {
+   "slug": "w-somerset-maugham",
+   "name": "威廉·萨默塞特·毛姆",
+   "name_en": "W. Somerset Maugham",
+   "count": 9,
+   "years": "1874 – 1965",
+   "featured": true
+  },
+  {
+   "slug": "charles-dickens",
+   "name": "查尔斯·狄更斯",
+   "name_en": "Charles Dickens",
+   "count": 8,
+   "years": "1812 – 1870",
+   "featured": true
+  },
+  {
+   "slug": "ernest-hemingway",
+   "name": "欧内斯特·海明威",
+   "name_en": "Ernest Hemingway",
+   "count": 8,
+   "years": "1899 – 1961",
+   "featured": true
+  },
+  {
+   "slug": "c-s-lewis",
+   "name": "C. S. 刘易斯",
+   "name_en": "C. S. Lewis",
+   "count": 7,
+   "years": "1898 – 1963",
+   "featured": true
+  },
+  {
+   "slug": "ivan-turgenev",
+   "name": "伊凡·屠格涅夫",
+   "name_en": "Ivan Turgenev",
+   "count": 7,
+   "years": "1818 – 1883",
+   "featured": true
+  },
+  {
+   "slug": "oscar-wilde",
+   "name": "奥斯卡·王尔德",
+   "name_en": "Oscar Wilde",
+   "count": 7,
+   "years": "1854 – 1900",
+   "featured": true
+  },
+  {
+   "slug": "virginia-woolf",
+   "name": "弗吉尼亚·伍尔夫",
+   "name_en": "Virginia Woolf",
+   "count": 7,
+   "years": "1882 – 1941",
+   "featured": true
+  },
+  {
+   "slug": "mark-twain",
+   "name": "马克·吐温",
+   "name_en": "Mark Twain",
+   "count": 7,
+   "years": "1835 – 1910",
+   "featured": true
+  },
+  {
+   "slug": "jane-austen",
+   "name": "简·奥斯汀",
+   "name_en": "Jane Austen",
+   "count": 6,
+   "years": "1775 – 1817",
+   "featured": true
+  },
+  {
+   "slug": "d-h-lawrence",
+   "name": "D. H. 劳伦斯",
+   "name_en": "D. H. Lawrence",
+   "count": 5,
+   "years": "1885 – 1930",
+   "featured": true
+  },
+  {
+   "slug": "washington-irving",
+   "name": "华盛顿·欧文",
+   "name_en": "Washington Irving",
+   "count": 5,
+   "years": "1783 – 1859",
+   "featured": true
+  },
+  {
+   "slug": "arthur-conan-doyle",
+   "name": "阿瑟·柯南·道尔",
+   "name_en": "Arthur Conan Doyle",
+   "count": 5,
+   "years": "1859 – 1930",
+   "featured": true
+  },
+  {
+   "slug": "f-scott-fitzgerald",
+   "name": "F. 斯科特·菲茨杰拉德",
+   "name_en": "F. Scott Fitzgerald",
+   "count": 4,
+   "years": "1896 – 1940",
+   "featured": true
+  },
+  {
+   "slug": "henry-james",
+   "name": "亨利·詹姆斯",
+   "name_en": "Henry James",
+   "count": 4,
+   "years": "1843 – 1916",
+   "featured": true
+  },
+  {
+   "slug": "jules-verne",
+   "name": "儒勒·凡尔纳",
+   "name_en": "Jules Verne",
+   "count": 4,
+   "years": "1828 – 1905",
+   "featured": true
+  },
+  {
+   "slug": "aristotle",
+   "name": "亚里士多德",
+   "name_en": "Aristotle",
+   "count": 3,
+   "years": "前384 – 前322",
+   "featured": true
+  },
+  {
+   "slug": "charlotte-bronte",
+   "name": "夏洛蒂·勃朗特",
+   "name_en": "Charlotte Brontë",
+   "count": 3,
+   "years": "1816 – 1855",
+   "featured": true
+  },
+  {
+   "slug": "thomas-hardy",
+   "name": "托马斯·哈代",
+   "name_en": "Thomas Hardy",
+   "count": 3,
+   "years": "1840 – 1928",
+   "featured": true
+  },
+  {
+   "slug": "plato",
+   "name": "柏拉图",
+   "name_en": "Plato",
+   "count": 3,
+   "years": "约前427 – 前347",
+   "featured": true
+  },
+  {
+   "slug": "joseph-conrad",
+   "name": "约瑟夫·康拉德",
+   "name_en": "Joseph Conrad",
+   "count": 3,
+   "years": "1857 – 1924",
+   "featured": true
+  },
+  {
+   "slug": "johann-wolfgang-von-goethe",
+   "name": "约翰·沃尔夫冈·冯·歌德",
+   "name_en": "Johann Wolfgang von Goethe",
+   "count": 3,
+   "years": "1749 – 1832",
+   "featured": true
+  },
+  {
+   "slug": "john-galsworthy",
+   "name": "约翰·高尔斯华绥",
+   "name_en": "John Galsworthy",
+   "count": 3,
+   "years": "1867 – 1933",
+   "featured": true
+  },
+  {
+   "slug": "robert-louis-stevenson",
+   "name": "罗伯特·路易斯·史蒂文森",
+   "name_en": "Robert Louis Stevenson",
+   "count": 3,
+   "years": "1850 – 1894",
+   "featured": true
+  },
+  {
+   "slug": "maxim-gorky",
+   "name": "马克西姆·高尔基",
+   "name_en": "Maxim Gorky",
+   "count": 3,
+   "years": "1868 – 1936",
+   "featured": true
+  },
+  {
+   "slug": "daniel-defoe",
+   "name": "丹尼尔·笛福",
+   "name_en": "Daniel Defoe",
+   "count": 2,
+   "years": "1660 – 1731",
+   "featured": false
+  },
+  {
+   "slug": "george-orwell",
+   "name": "乔治·奥威尔",
+   "name_en": "George Orwell",
+   "count": 2,
+   "years": "1903 – 1950",
+   "featured": false
+  },
+  {
+   "slug": "alexandre-dumas",
+   "name": "亚历山大·仲马",
+   "name_en": "Alexandre Dumas",
+   "count": 2,
+   "years": "1802 – 1870",
+   "featured": false
+  },
+  {
+   "slug": "katherine-mansfield",
+   "name": "凯瑟琳·曼斯菲尔德",
+   "name_en": "Katherine Mansfield",
+   "count": 2,
+   "years": "1888 – 1923",
+   "featured": false
+  },
+  {
+   "slug": "leo-tolstoy",
+   "name": "列夫·托尔斯泰",
+   "name_en": "Leo Tolstoy",
+   "count": 2,
+   "years": "1828 – 1910",
+   "featured": false
+  },
+  {
+   "slug": "rene-descartes",
+   "name": "勒内·笛卡尔",
+   "name_en": "René Descartes",
+   "count": 2,
+   "years": "1596 – 1650",
+   "featured": false
+  },
+  {
+   "slug": "carson-mccullers",
+   "name": "卡森·麦卡勒斯",
+   "name_en": "Carson McCullers",
+   "count": 2,
+   "years": "1917 – 1967",
+   "featured": false
+  },
+  {
+   "slug": "oliver-wendell-holmes-jr",
+   "name": "奥利弗·温德尔·霍姆斯",
+   "name_en": "Oliver Wendell Holmes Jr.",
+   "count": 2,
+   "years": "1809 – 1894",
+   "featured": false
+  },
+  {
+   "slug": "william-butler-yeats",
+   "name": "威廉·巴特勒·叶芝",
+   "name_en": "William Butler Yeats",
+   "count": 2,
+   "years": "1865 – 1939",
+   "featured": false
+  },
+  {
+   "slug": "william-james",
+   "name": "威廉·詹姆斯",
+   "name_en": "William James",
+   "count": 2,
+   "years": "1842 – 1910",
+   "featured": false
+  },
+  {
+   "slug": "anton-chekhov",
+   "name": "安东·契诃夫",
+   "name_en": "Anton Chekhov",
+   "count": 2,
+   "years": "1860 – 1904",
+   "featured": false
+  },
+  {
+   "slug": "anthony-trollope",
+   "name": "安东尼·特罗洛普",
+   "name_en": "Anthony Trollope",
+   "count": 2,
+   "years": "1815 – 1882",
+   "featured": false
+  },
+  {
+   "slug": "antoine-de-saint-exupery",
+   "name": "安托万·德·圣-埃克苏佩里",
+   "name_en": "Antoine de Saint-Exupéry",
+   "count": 2,
+   "years": "1900 – 1944",
+   "featured": false
+  },
+  {
+   "slug": "eugene-o-neill",
+   "name": "尤金·奥尼尔",
+   "name_en": "Eugene O'Neill",
+   "count": 2,
+   "years": "1888 – 1953",
+   "featured": false
+  },
+  {
+   "slug": "ivan-turgenev-2",
+   "name": "屠格涅夫",
+   "name_en": "Ivan Turgenev",
+   "count": 2,
+   "years": "1818 – 1883",
+   "featured": true
+  },
+  {
+   "slug": "l-frank-baum",
+   "name": "弗兰克·鲍姆",
+   "name_en": "L. Frank Baum",
+   "count": 2,
+   "years": "1856 – 1919",
+   "featured": false
+  },
+  {
+   "slug": "franz-kafka",
+   "name": "弗兰茨·卡夫卡",
+   "name_en": "Franz Kafka",
+   "count": 2,
+   "years": "1883 – 1924",
+   "featured": false
+  },
+  {
+   "slug": "frances-hodgson-burnett",
+   "name": "弗朗西丝·霍奇森·伯内特",
+   "name_en": "Frances Hodgson Burnett",
+   "count": 2,
+   "years": "1849 – 1924",
+   "featured": false
+  },
+  {
+   "slug": "friedrich-schiller",
+   "name": "弗里德里希·席勒",
+   "name_en": "Friedrich Schiller",
+   "count": 2,
+   "years": "1759 – 1805",
+   "featured": false
+  },
+  {
+   "slug": "dale-carnegie",
+   "name": "戴尔·卡耐基",
+   "name_en": "Dale Carnegie",
+   "count": 2,
+   "years": "1888 – 1955",
+   "featured": false
+  },
+  {
+   "slug": "jerome-k-jerome",
+   "name": "杰罗姆·K·杰罗姆",
+   "name_en": "Jerome K. Jerome",
+   "count": 2,
+   "years": "1859 – 1927",
+   "featured": false
+  },
+  {
+   "slug": "charles-lamb",
+   "name": "查尔斯·兰姆",
+   "name_en": "Charles Lamb",
+   "count": 2,
+   "years": "1775 – 1834",
+   "featured": false
+  },
+  {
+   "slug": "hans-christian-andersen",
+   "name": "汉斯·克里斯蒂安·安徒生",
+   "name_en": "Hans Christian Andersen",
+   "count": 2,
+   "years": "1805 – 1875",
+   "featured": false
+  },
+  {
+   "slug": "rudyard-kipling",
+   "name": "约瑟夫·鲁德亚德·吉卜林",
+   "name_en": "Rudyard Kipling",
+   "count": 2,
+   "years": "1865 – 1936",
+   "featured": false
+  },
+  {
+   "slug": "john-locke",
+   "name": "约翰·洛克",
+   "name_en": "John Locke",
+   "count": 2,
+   "years": "1632 – 1704",
+   "featured": false
+  },
+  {
+   "slug": "john-ruskin",
+   "name": "约翰·罗斯金",
+   "name_en": "John Ruskin",
+   "count": 2,
+   "years": "1819 – 1900",
+   "featured": false
+  },
+  {
+   "slug": "nathaniel-hawthorne",
+   "name": "纳撒尼尔·霍桑",
+   "name_en": "Nathaniel Hawthorne",
+   "count": 2,
+   "years": "1804 – 1864",
+   "featured": false
+  },
+  {
+   "slug": "rabindranath-tagore",
+   "name": "罗宾德拉纳特·泰戈尔",
+   "name_en": "Rabindranath Tagore",
+   "count": 2,
+   "years": "1861 – 1941",
+   "featured": false
+  },
+  {
+   "slug": "sylvia-plath",
+   "name": "西尔维娅·普拉斯",
+   "name_en": "Sylvia Plath",
+   "count": 2,
+   "years": "1932 – 1963",
+   "featured": false
+  },
+  {
+   "slug": "james-joyce",
+   "name": "詹姆斯·乔伊斯",
+   "name_en": "James Joyce",
+   "count": 2,
+   "years": "1882 – 1941",
+   "featured": false
+  },
+  {
+   "slug": "jean-jacques-rousseau",
+   "name": "让-雅克·卢梭",
+   "name_en": "Jean-Jacques Rousseau",
+   "count": 2,
+   "years": "1712 – 1778",
+   "featured": false
+  },
+  {
+   "slug": "arnold-bennett",
+   "name": "阿诺德·贝内特",
+   "name_en": "Arnold Bennett",
+   "count": 2,
+   "years": "1867 – 1931",
+   "featured": false
+  },
+  {
+   "slug": "a-a-milne",
+   "name": "A. A. 米尔恩",
+   "name_en": "A. A. Milne",
+   "count": 1,
+   "years": "1882 – 1956",
+   "featured": false
+  },
+  {
+   "slug": "d-h-lawrence-2",
+   "name": "D.H.劳伦斯",
+   "name_en": "D. H. Lawrence",
+   "count": 1,
+   "years": "1885 – 1930",
+   "featured": true
+  },
+  {
+   "slug": "e-t-a-hoffmann",
+   "name": "E. T. A. 霍夫曼",
+   "name_en": "E. T. A. Hoffmann",
+   "count": 1,
+   "years": "1776 – 1822",
+   "featured": false
+  },
+  {
+   "slug": "e-v-lucas",
+   "name": "E. V. 卢卡斯",
+   "name_en": "E. V. Lucas",
+   "count": 1,
+   "years": "1868 – 1938",
+   "featured": false
+  },
+  {
+   "slug": "h-g-wells",
+   "name": "H. G. 威尔斯",
+   "name_en": "H. G. Wells",
+   "count": 1,
+   "years": "1866 – 1946",
+   "featured": false
+  },
+  {
+   "slug": "j-m-barrie",
+   "name": "J. M. 巴里",
+   "name_en": "J. M. Barrie",
+   "count": 1,
+   "years": "1860 – 1937",
+   "featured": false
+  },
+  {
+   "slug": "pierre-de-saint-cloud",
+   "name": "中世纪民间叙事",
+   "name_en": "Pierre de Saint-Cloud",
+   "count": 1,
+   "years": "生卒年不详",
+   "featured": false
+  },
+  {
+   "slug": "george-gissing",
+   "name": "乔治·吉辛",
+   "name_en": "George Gissing",
+   "count": 1,
+   "years": "1857 – 1903",
+   "featured": false
+  },
+  {
+   "slug": "george-grossmith-weedon-grossmith",
+   "name": "乔治·格罗史密斯 & 威登·格罗史密斯",
+   "name_en": "George Grossmith & Weedon Grossmith",
+   "count": 1,
+   "years": "生卒年不详",
+   "featured": false
+  },
+  {
+   "slug": "george-sand",
+   "name": "乔治·桑",
+   "name_en": "George Sand",
+   "count": 1,
+   "years": "1804 – 1876",
+   "featured": false
+  },
+  {
+   "slug": "george-bernard-shaw",
+   "name": "乔治·萧伯纳",
+   "name_en": "George Bernard Shaw",
+   "count": 1,
+   "years": "1856 – 1950",
+   "featured": false
+  },
+  {
+   "slug": "jonathan-swift",
+   "name": "乔纳森·斯威夫特",
+   "name_en": "Jonathan Swift",
+   "count": 1,
+   "years": "1667 – 1745",
+   "featured": false
+  },
+  {
+   "slug": "alexander-pushkin",
+   "name": "亚历山大·普希金",
+   "name_en": "Alexander Pushkin",
+   "count": 1,
+   "years": "1799 – 1837",
+   "featured": false
+  },
+  {
+   "slug": "henry-david-thoreau",
+   "name": "亨利·戴维·梭罗",
+   "name_en": "Henry David Thoreau",
+   "count": 1,
+   "years": "1817 – 1862",
+   "featured": false
+  },
+  {
+   "slug": "elizabeth-gaskell",
+   "name": "伊丽莎白•盖斯凯尔",
+   "name_en": "Elizabeth Gaskell",
+   "count": 1,
+   "years": "1810 – 1865",
+   "featured": false
+  },
+  {
+   "slug": "ian-fleming",
+   "name": "伊安·弗莱明",
+   "name_en": "Ian Fleming",
+   "count": 1,
+   "years": "1908 – 1964",
+   "featured": false
+  },
+  {
+   "slug": "aesop",
+   "name": "伊索",
+   "name_en": "Aesop",
+   "count": 1,
+   "years": "前620 – 前564",
+   "featured": false
+  },
+  {
+   "slug": "isak-dinesen",
+   "name": "伊萨克·迪内森",
+   "name_en": "Isak Dinesen",
+   "count": 1,
+   "years": "1885 – 1962",
+   "featured": false
+  },
+  {
+   "slug": "voltaire",
+   "name": "伏尔泰",
+   "name_en": "Voltaire",
+   "count": 1,
+   "years": "1694 – 1778",
+   "featured": false
+  },
+  {
+   "slug": "hugh-lofting",
+   "name": "休·洛夫廷",
+   "name_en": "Hugh Lofting",
+   "count": 1,
+   "years": "1886 – 1947",
+   "featured": false
+  },
+  {
+   "slug": "christopher-morley",
+   "name": "克里斯托弗·莫利",
+   "name_en": "Christopher Morley",
+   "count": 1,
+   "years": "1890 – 1957",
+   "featured": false
+  },
+  {
+   "slug": "nevil-shute",
+   "name": "内维尔·舒特",
+   "name_en": "Nevil Shute",
+   "count": 1,
+   "years": "1899 – 1960",
+   "featured": false
+  },
+  {
+   "slug": "kate-chopin",
+   "name": "凯特·肖邦",
+   "name_en": "Kate Chopin",
+   "count": 1,
+   "years": "1850 – 1904",
+   "featured": false
+  },
+  {
+   "slug": "leonid-andreyev",
+   "name": "列昂尼德·安德列耶夫",
+   "name_en": "Leonid Andreyev",
+   "count": 1,
+   "years": "1871 – 1919",
+   "featured": false
+  },
+  {
+   "slug": "lewis-carroll",
+   "name": "刘易斯·卡罗尔",
+   "name_en": "Lewis Carroll",
+   "count": 1,
+   "years": "1832 – 1898",
+   "featured": false
+  },
+  {
+   "slug": "karl-marx",
+   "name": "卡尔·马克思",
+   "name_en": "Karl Marx",
+   "count": 1,
+   "years": "1818 – 1883",
+   "featured": false
+  },
+  {
+   "slug": "carlo-collodi",
+   "name": "卡洛·科洛迪",
+   "name_en": "Carlo Collodi",
+   "count": 1,
+   "years": "1826 – 1890",
+   "featured": false
+  },
+  {
+   "slug": "carlo-collodi-2",
+   "name": "卡洛•克洛迪",
+   "name_en": "Carlo Collodi",
+   "count": 1,
+   "years": "1826 – 1890",
+   "featured": false
+  },
+  {
+   "slug": "yoshida-kenko",
+   "name": "吉田兼好",
+   "name_en": "Yoshida Kenko",
+   "count": 1,
+   "years": "1283 – 1350",
+   "featured": false
+  },
+  {
+   "slug": "edgar-allan-poe",
+   "name": "埃德加·爱伦·坡",
+   "name_en": "Edgar Allan Poe",
+   "count": 1,
+   "years": "1809 – 1849",
+   "featured": false
+  },
+  {
+   "slug": "edwin-lefevre",
+   "name": "埃德温·勒菲弗",
+   "name_en": "Edwin Lefèvre",
+   "count": 1,
+   "years": "1871 – 1943",
+   "featured": false
+  },
+  {
+   "slug": "eleanor-h-porter",
+   "name": "埃莉诺·霍奇曼·波特",
+   "name_en": "Eleanor H. Porter",
+   "count": 1,
+   "years": "1868 – 1920",
+   "featured": false
+  },
+  {
+   "slug": "eric-p-kelly",
+   "name": "埃里克·凯利",
+   "name_en": "Eric P. Kelly",
+   "count": 1,
+   "years": "1884 – 1960",
+   "featured": false
+  },
+  {
+   "slug": "charles-perrault",
+   "name": "夏尔·佩罗",
+   "name_en": "Charles Perrault",
+   "count": 1,
+   "years": "1628 – 1703",
+   "featured": false
+  },
+  {
+   "slug": "charlotte-perkins-gilman",
+   "name": "夏洛特·珀金斯·吉尔曼",
+   "name_en": "Charlotte Perkins Gilman",
+   "count": 1,
+   "years": "1860 – 1935",
+   "featured": false
+  },
+  {
+   "slug": "william-makepeace-thackeray",
+   "name": "威廉·梅克庇斯·萨克雷",
+   "name_en": "William Makepeace Thackeray",
+   "count": 1,
+   "years": "1811 – 1863",
+   "featured": false
+  },
+  {
+   "slug": "wilhelm-hauff",
+   "name": "威廉·豪夫",
+   "name_en": "Wilhelm Hauff",
+   "count": 1,
+   "years": "1802 – 1827",
+   "featured": false
+  },
+  {
+   "slug": "anne-robert-jacques-turgot",
+   "name": "安·罗伯特·雅克·杜尔哥",
+   "name_en": "Anne-Robert-Jacques Turgot",
+   "count": 1,
+   "years": "1727 – 1781",
+   "featured": false
+  },
+  {
+   "slug": "anna-sewell",
+   "name": "安娜·休厄尔",
+   "name_en": "Anna Sewell",
+   "count": 1,
+   "years": "1820 – 1878",
+   "featured": false
+  },
+  {
+   "slug": "andrew-lang",
+   "name": "安德鲁·朗格",
+   "name_en": "Andrew Lang",
+   "count": 1,
+   "years": "1844 – 1912",
+   "featured": false
+  },
+  {
+   "slug": "alexandre-dumas-fils",
+   "name": "小仲马",
+   "name_en": "Alexandre Dumas fils",
+   "count": 1,
+   "years": "1824 – 1895",
+   "featured": false
+  },
+  {
+   "slug": "nikolai-gogol",
+   "name": "尼古拉·果戈理",
+   "name_en": "Nikolai Gogol",
+   "count": 1,
+   "years": "1809 – 1852",
+   "featured": false
+  },
+  {
+   "slug": "nikola-tesla",
+   "name": "尼古拉·特斯拉",
+   "name_en": "Nikola Tesla",
+   "count": 1,
+   "years": "1856 – 1943",
+   "featured": false
+  },
+  {
+   "slug": "gustave-flaubert",
+   "name": "居斯塔夫·福楼拜",
+   "name_en": "Gustave Flaubert",
+   "count": 1,
+   "years": "1821 – 1880",
+   "featured": false
+  },
+  {
+   "slug": "bret-harte",
+   "name": "布雷特·哈特",
+   "name_en": "Bret Harte",
+   "count": 1,
+   "years": "1836 – 1902",
+   "featured": false
+  },
+  {
+   "slug": "francis-bret-harte",
+   "name": "弗朗西斯·布雷特·哈特",
+   "name_en": "Francis Bret Harte",
+   "count": 1,
+   "years": "1836 – 1902",
+   "featured": false
+  },
+  {
+   "slug": "frances-hodgson-burnett-2",
+   "name": "弗朗西斯·霍奇森·伯内特",
+   "name_en": "Frances Hodgson Burnett",
+   "count": 1,
+   "years": "1849 – 1924",
+   "featured": false
+  },
+  {
+   "slug": "friedrich-nietzsche",
+   "name": "弗里德里希·尼采",
+   "name_en": "Friedrich Nietzsche",
+   "count": 1,
+   "years": "1844 – 1900",
+   "featured": false
+  },
+  {
+   "slug": "friedrich-de-la-motte-fouque",
+   "name": "弗里德里希·德·拉·莫特·富凯",
+   "name_en": "Friedrich de la Motte Fouqué",
+   "count": 1,
+   "years": "1777 – 1843",
+   "featured": false
+  },
+  {
+   "slug": "frederik-van-eeden",
+   "name": "弗雷德里克·凡·伊登",
+   "name_en": "Frederik van Eeden",
+   "count": 1,
+   "years": "1860 – 1932",
+   "featured": false
+  },
+  {
+   "slug": "thomas-de-quincey",
+   "name": "托马斯·德·昆西",
+   "name_en": "Thomas De Quincey",
+   "count": 1,
+   "years": "1785 – 1859",
+   "featured": false
+  },
+  {
+   "slug": "stefan-zweig",
+   "name": "斯蒂芬·茨威格",
+   "name_en": "Stefan Zweig",
+   "count": 1,
+   "years": "1881 – 1942",
+   "featured": false
+  },
+  {
+   "slug": "stephan-zweig",
+   "name": "斯蒂芬•茨威格",
+   "name_en": "Stephan Zweig",
+   "count": 1,
+   "years": "1881 – 1942",
+   "featured": false
+  },
+  {
+   "slug": "prosper-merimee",
+   "name": "普罗斯珀·梅里美",
+   "name_en": "Prosper Mérimée",
+   "count": 1,
+   "years": "1803 – 1870",
+   "featured": false
+  },
+  {
+   "slug": "benjamin-franklin",
+   "name": "本杰明·富兰克林",
+   "name_en": "Benjamin Franklin",
+   "count": 1,
+   "years": "1706 – 1790",
+   "featured": false
+  },
+  {
+   "slug": "matsuo-basho",
+   "name": "松尾芭蕉",
+   "name_en": "Matsuo Basho",
+   "count": 1,
+   "years": "1644 – 1694",
+   "featured": false
+  },
+  {
+   "slug": "charles-darwin",
+   "name": "查尔斯·达尔文",
+   "name_en": "Charles Darwin",
+   "count": 1,
+   "years": "1809 – 1882",
+   "featured": false
+  },
+  {
+   "slug": "grant-allen",
+   "name": "格兰特·艾伦",
+   "name_en": "Grant Allen",
+   "count": 1,
+   "years": "1848 – 1899",
+   "featured": false
+  },
+  {
+   "slug": "brothers-grimm",
+   "name": "格林兄弟",
+   "name_en": "Brothers Grimm",
+   "count": 1,
+   "years": "生卒年不详",
+   "featured": false
+  },
+  {
+   "slug": "walter-pater",
+   "name": "沃尔特·佩特",
+   "name_en": "Walter Pater",
+   "count": 1,
+   "years": "1839 – 1894",
+   "featured": false
+  },
+  {
+   "slug": "walt-whitman",
+   "name": "沃尔特·惠特曼",
+   "name_en": "Walt Whitman",
+   "count": 1,
+   "years": "1819 – 1892",
+   "featured": false
+  },
+  {
+   "slug": "logan-pearsall-smith",
+   "name": "洛根·皮尔索尔·史密斯",
+   "name_en": "Logan Pearsall Smith",
+   "count": 1,
+   "years": "1865 – 1946",
+   "featured": false
+  },
+  {
+   "slug": "helen-keller",
+   "name": "海伦·凯勒",
+   "name_en": "Helen Keller",
+   "count": 1,
+   "years": "1880 – 1968",
+   "featured": false
+  },
+  {
+   "slug": "edward-lear",
+   "name": "爱德华·利尔",
+   "name_en": "Edward Lear",
+   "count": 1,
+   "years": "1812 – 1888",
+   "featured": false
+  },
+  {
+   "slug": "edward-carpenter",
+   "name": "爱德华·卡彭特",
+   "name_en": "Edward Carpenter",
+   "count": 1,
+   "years": "1844 – 1929",
+   "featured": false
+  },
+  {
+   "slug": "mary-wollstonecraft-shelley",
+   "name": "玛丽·沃斯通克拉夫特·雪莱",
+   "name_en": "Mary Wollstonecraft Shelley",
+   "count": 1,
+   "years": "1797 – 1851",
+   "featured": false
+  },
+  {
+   "slug": "mary-shelley",
+   "name": "玛丽·雪莱",
+   "name_en": "Mary Shelley",
+   "count": 1,
+   "years": "1797 – 1851",
+   "featured": false
+  },
+  {
+   "slug": "richard-cantillon",
+   "name": "理查德·坎蒂隆",
+   "name_en": "Richard Cantillon",
+   "count": 1,
+   "years": "1680 – 1734",
+   "featured": false
+  },
+  {
+   "slug": "beatrix-potter",
+   "name": "碧雅翠丝·波特",
+   "name_en": "Beatrix Potter",
+   "count": 1,
+   "years": "1866 – 1943",
+   "featured": false
+  },
+  {
+   "slug": "jean-webster",
+   "name": "简·韦伯斯特",
+   "name_en": "Jean Webster",
+   "count": 1,
+   "years": "1876 – 1916",
+   "featured": false
+  },
+  {
+   "slug": "michel-de-montaigne",
+   "name": "米歇尔·德·蒙田",
+   "name_en": "Michel de Montaigne",
+   "count": 1,
+   "years": "1533 – 1592",
+   "featured": false
+  },
+  {
+   "slug": "john-stuart-mill",
+   "name": "约翰·斯图尔特·密尔",
+   "name_en": "John Stuart Mill",
+   "count": 1,
+   "years": "1806 – 1873",
+   "featured": false
+  },
+  {
+   "slug": "kahlil-gibran",
+   "name": "纪伯伦·哈利勒·纪伯伦",
+   "name_en": "Kahlil Gibran",
+   "count": 1,
+   "years": "1883 – 1931",
+   "featured": false
+  },
+  {
+   "slug": "kenneth-grahame",
+   "name": "肯尼斯·格雷厄姆",
+   "name_en": "Kenneth Grahame",
+   "count": 1,
+   "years": "1859 – 1932",
+   "featured": false
+  },
+  {
+   "slug": "sherwood-anderson",
+   "name": "舍伍德·安德森",
+   "name_en": "Sherwood Anderson",
+   "count": 1,
+   "years": "1876 – 1941",
+   "featured": false
+  },
+  {
+   "slug": "emily-bronte",
+   "name": "艾米莉·勃朗特",
+   "name_en": "Emily Brontë",
+   "count": 1,
+   "years": "1818 – 1848",
+   "featured": false
+  },
+  {
+   "slug": "emily-dickinson",
+   "name": "艾米莉·狄金森",
+   "name_en": "Emily Dickinson",
+   "count": 1,
+   "years": "1830 – 1886",
+   "featured": false
+  },
+  {
+   "slug": "eve-curie",
+   "name": "艾芙·居里",
+   "name_en": "Ève Curie",
+   "count": 1,
+   "years": "1904 – 2007",
+   "featured": false
+  },
+  {
+   "slug": "ryunosuke-akutagawa",
+   "name": "芥川龙之介",
+   "name_en": "Ryunosuke Akutagawa",
+   "count": 1,
+   "years": "1892 – 1927",
+   "featured": false
+  },
+  {
+   "slug": "various-poets",
+   "name": "英美抒情诗人群星",
+   "name_en": "Various Poets",
+   "count": 1,
+   "years": "生卒年不详",
+   "featured": false
+  },
+  {
+   "slug": "moliere",
+   "name": "莫里哀",
+   "name_en": "Molière",
+   "count": 1,
+   "years": "1622 – 1673",
+   "featured": false
+  },
+  {
+   "slug": "maurice-maeterlinck",
+   "name": "莫里斯·梅特林克",
+   "name_en": "Maurice Maeterlinck",
+   "count": 1,
+   "years": "1862 – 1949",
+   "featured": false
+  },
+  {
+   "slug": "rainer-maria-rilke",
+   "name": "莱内·马利亚·里尔克",
+   "name_en": "Rainer Maria Rilke",
+   "count": 1,
+   "years": "1875 – 1926",
+   "featured": false
+  },
+  {
+   "slug": "pu-songling",
+   "name": "蒲松龄",
+   "name_en": "Pu Songling",
+   "count": 1,
+   "years": "1640 – 1715",
+   "featured": false
+  },
+  {
+   "slug": "giovanni-boccaccio",
+   "name": "薄伽丘",
+   "name_en": "Giovanni Boccaccio",
+   "count": 1,
+   "years": "1313 – 1375",
+   "featured": false
+  },
+  {
+   "slug": "james-thurber",
+   "name": "詹姆斯·瑟伯",
+   "name_en": "James Thurber",
+   "count": 1,
+   "years": "1894 – 1961",
+   "featured": false
+  },
+  {
+   "slug": "jean-de-la-fontaine",
+   "name": "让·德·拉·封丹",
+   "name_en": "Jean de La Fontaine",
+   "count": 1,
+   "years": "1621 – 1695",
+   "featured": false
+  },
+  {
+   "slug": "sheridan-le-fanu",
+   "name": "谢里丹·勒法努",
+   "name_en": "Sheridan Le Fanu",
+   "count": 1,
+   "years": "1814 – 1873",
+   "featured": false
+  },
+  {
+   "slug": "felix-salten",
+   "name": "费利克斯·萨尔腾",
+   "name_en": "Felix Salten",
+   "count": 1,
+   "years": "1869 – 1945",
+   "featured": false
+  },
+  {
+   "slug": "fyodor-dostoevsky",
+   "name": "费奥多尔·陀思妥耶夫斯基",
+   "name_en": "Fyodor Dostoevsky",
+   "count": 1,
+   "years": "1821 – 1881",
+   "featured": false
+  },
+  {
+   "slug": "herbert-george-wells",
+   "name": "赫伯特·乔治·威尔斯",
+   "name_en": "Herbert George Wells",
+   "count": 1,
+   "years": "1866 – 1946",
+   "featured": false
+  },
+  {
+   "slug": "herbert-spencer",
+   "name": "赫伯特·斯宾塞",
+   "name_en": "Herbert Spencer",
+   "count": 1,
+   "years": "1820 – 1903",
+   "featured": false
+  },
+  {
+   "slug": "louisa-may-alcott",
+   "name": "路易莎·梅·奥尔科特",
+   "name_en": "Louisa May Alcott",
+   "count": 1,
+   "years": "1832 – 1888",
+   "featured": false
+  },
+  {
+   "slug": "leonardo-da-vinci",
+   "name": "达·芬奇",
+   "name_en": "Leonardo da Vinci",
+   "count": 1,
+   "years": "1452 – 1519",
+   "featured": false
+  },
+  {
+   "slug": "dhan-gopal-mukerji",
+   "name": "达恩·戈帕尔·穆克吉",
+   "name_en": "Dhan Gopal Mukerji",
+   "count": 1,
+   "years": "1890 – 1936",
+   "featured": false
+  },
+  {
+   "slug": "arthur-schopenhauer",
+   "name": "阿图尔·叔本华",
+   "name_en": "Arthur Schopenhauer",
+   "count": 1,
+   "years": "1788 – 1860",
+   "featured": false
+  },
+  {
+   "slug": "alfred-north-whitehead",
+   "name": "阿尔弗雷德·诺思·怀特海",
+   "name_en": "Alfred North Whitehead",
+   "count": 1,
+   "years": "1861 – 1947",
+   "featured": false
+  },
+  {
+   "slug": "albert-camus",
+   "name": "阿尔贝·加缪",
+   "name_en": "Albert Camus",
+   "count": 1,
+   "years": "1913 – 1960",
+   "featured": false
+  },
+  {
+   "slug": "aldous-huxley",
+   "name": "阿道司·赫胥黎",
+   "name_en": "Aldous Huxley",
+   "count": 1,
+   "years": "1894 – 1963",
+   "featured": false
+  },
+  {
+   "slug": "fyodor-dostoyevsk",
+   "name": "陀思妥耶夫斯基",
+   "name_en": "Fyodor Dostoyevsk",
+   "count": 1,
+   "years": "1821 – 1881",
+   "featured": false
+  },
+  {
+   "slug": "shirley-jackson",
+   "name": "雪莉·杰克逊",
+   "name_en": "Shirley Jackson",
+   "count": 1,
+   "years": "1916 – 1965",
+   "featured": false
+  },
+  {
+   "slug": "lucy-maud-montgomery",
+   "name": "露西·莫德·蒙哥马利",
+   "name_en": "Lucy Maud Montgomery",
+   "count": 1,
+   "years": "1874 – 1942",
+   "featured": false
+  }
+ ]
+}

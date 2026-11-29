@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J. M. 巴里 · 作家专辑 | World Classics Ontology</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✒️</text></svg>">
+<script>
+(function(){var s=localStorage.getItem('world_classics_theme');if(s==='light'){document.documentElement.classList.add('theme-light');}})();
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+<link rel="stylesheet" href="../style.css?v=20261129_V23_LIGHT_THEME">
+<style>
+.portrait-frame{position:relative;width:100%;max-width:280px;aspect-ratio:1/1;border-radius:1rem;overflow:hidden;border:1px solid rgba(245,158,11,.45);box-shadow:0 8px 30px rgba(0,0,0,.45);background:#0f172a}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;filter:sepia(.15) contrast(1.05)}
+.portrait-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4.5rem;font-weight:700;color:#fbbf24;background:linear-gradient(135deg,#1e293b,#334155)}
+.tl-item{position:relative;padding-left:1.4rem;padding-bottom:1rem;border-left:2px solid rgba(245,158,11,.35)}
+.tl-item:before{content:"";position:absolute;left:-.42rem;top:.35rem;width:.75rem;height:.75rem;border-radius:9999px;background:#f59e0b}
+.tl-year{font-family:ui-monospace,monospace;color:#fbbf24;font-size:.8rem;letter-spacing:.05em}
+.chart-box{width:100%;height:320px}
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 glass-nav">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+      <a href="../index.html" class="flex items-center space-x-2 group">
+        <span class="text-2xl text-amber-400"><i class="fa-solid fa-feather-pointed"></i></span>
+        <div>
+          <h1 class="text-lg font-bold tracking-tight text-white font-cinzel group-hover:text-amber-300 transition">World Classics Ontology</h1>
+          <p class="text-[10px] text-amber-400/90 font-mono tracking-wider uppercase">世界名著 4×7×N 超维度本体知识平台</p>
+        </div>
+      </a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <select onchange="if(this.value)location.href=this.value+'.html'" class="bg-slate-800/80 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 max-w-[180px]" title="切换作家专辑">
+        <option value="">✍ 全部作家专辑</option>
+        <option value="william-shakespeare" >威廉·莎士比亚（39）</option>
+<option value="jack-london" >杰克·伦敦（26）</option>
+<option value="honore-de-balzac" >奥诺雷·德·巴尔扎克（16）</option>
+<option value="guy-de-maupassant" >居伊·德·莫泊桑（16）</option>
+<option value="w-somerset-maugham" >威廉·萨默塞特·毛姆（9）</option>
+<option value="charles-dickens" >查尔斯·狄更斯（8）</option>
+<option value="ernest-hemingway" >欧内斯特·海明威（8）</option>
+<option value="c-s-lewis" >C. S. 刘易斯（7）</option>
+<option value="ivan-turgenev" >伊凡·屠格涅夫（7）</option>
+<option value="oscar-wilde" >奥斯卡·王尔德（7）</option>
+<option value="virginia-woolf" >弗吉尼亚·伍尔夫（7）</option>
+<option value="mark-twain" >马克·吐温（7）</option>
+<option value="jane-austen" >简·奥斯汀（6）</option>
+<option value="d-h-lawrence" >D. H. 劳伦斯（5）</option>
+<option value="washington-irving" >华盛顿·欧文（5）</option>
+<option value="arthur-conan-doyle" >阿瑟·柯南·道尔（5）</option>
+<option value="f-scott-fitzgerald" >F. 斯科特·菲茨杰拉德（4）</option>
+<option value="henry-james" >亨利·詹姆斯（4）</option>
+<option value="jules-verne" >儒勒·凡尔纳（4）</option>
+<option value="aristotle" >亚里士多德（3）</option>
+<option value="charlotte-bronte" >夏洛蒂·勃朗特（3）</option>
+<option value="thomas-hardy" >托马斯·哈代（3）</option>
+<option value="plato" >柏拉图（3）</option>
+<option value="joseph-conrad" >约瑟夫·康拉德（3）</option>
+<option value="johann-wolfgang-von-goethe" >约翰·沃尔夫冈·冯·歌德（3）</option>
+<option value="john-galsworthy" >约翰·高尔斯华绥（3）</option>
+<option value="robert-louis-stevenson" >罗伯特·路易斯·史蒂文森（3）</option>
+<option value="maxim-gorky" >马克西姆·高尔基（3）</option>
+<option value="daniel-defoe" >丹尼尔·笛福（2）</option>
+<option value="george-orwell" >乔治·奥威尔（2）</option>
+<option value="alexandre-dumas" >亚历山大·仲马（2）</option>
+<option value="katherine-mansfield" >凯瑟琳·曼斯菲尔德（2）</option>
+<option value="leo-tolstoy" >列夫·托尔斯泰（2）</option>
+<option value="rene-descartes" >勒内·笛卡尔（2）</option>
+<option value="carson-mccullers" >卡森·麦卡勒斯（2）</option>
+<option value="oliver-wendell-holmes-jr" >奥利弗·温德尔·霍姆斯（2）</option>
+<option value="william-butler-yeats" >威廉·巴特勒·叶芝（2）</option>
+<option value="william-james" >威廉·詹姆斯（2）</option>
+<option value="anton-chekhov" >安东·契诃夫（2）</option>
+<option value="anthony-trollope" >安东尼·特罗洛普（2）</option>
+<option value="antoine-de-saint-exupery" >安托万·德·圣-埃克苏佩里（2）</option>
+<option value="eugene-o-neill" >尤金·奥尼尔（2）</option>
+<option value="ivan-turgenev-2" >屠格涅夫（2）</option>
+<option value="l-frank-baum" >弗兰克·鲍姆（2）</option>
+<option value="franz-kafka" >弗兰茨·卡夫卡（2）</option>
+<option value="frances-hodgson-burnett" >弗朗西丝·霍奇森·伯内特（2）</option>
+<option value="friedrich-schiller" >弗里德里希·席勒（2）</option>
+<option value="dale-carnegie" >戴尔·卡耐基（2）</option>
+<option value="jerome-k-jerome" >杰罗姆·K·杰罗姆（2）</option>
+<option value="charles-lamb" >查尔斯·兰姆（2）</option>
+<option value="hans-christian-andersen" >汉斯·克里斯蒂安·安徒生（2）</option>
+<option value="rudyard-kipling" >约瑟夫·鲁德亚德·吉卜林（2）</option>
+<option value="john-locke" >约翰·洛克（2）</option>
+<option value="john-ruskin" >约翰·罗斯金（2）</option>
+<option value="nathaniel-hawthorne" >纳撒尼尔·霍桑（2）</option>
+<option value="rabindranath-tagore" >罗宾德拉纳特·泰戈尔（2）</option>
+<option value="sylvia-plath" >西尔维娅·普拉斯（2）</option>
+<option value="james-joyce" >詹姆斯·乔伊斯（2）</option>
+<option value="jean-jacques-rousseau" >让-雅克·卢梭（2）</option>
+<option value="arnold-bennett" >阿诺德·贝内特（2）</option>
+<option value="a-a-milne" >A. A. 米尔恩（1）</option>
+<option value="d-h-lawrence-2" >D.H.劳伦斯（1）</option>
+<option value="e-t-a-hoffmann" >E. T. A. 霍夫曼（1）</option>
+<option value="e-v-lucas" >E. V. 卢卡斯（1）</option>
+<option value="h-g-wells" >H. G. 威尔斯（1）</option>
+<option value="j-m-barrie" selected>J. M. 巴里（1）</option>
+<option value="pierre-de-saint-cloud" >中世纪民间叙事（1）</option>
+<option value="george-gissing" >乔治·吉辛（1）</option>
+<option value="george-grossmith-weedon-grossmith" >乔治·格罗史密斯 &amp; 威登·格罗史密斯（1）</option>
+<option value="george-sand" >乔治·桑（1）</option>
+<option value="george-bernard-shaw" >乔治·萧伯纳（1）</option>
+<option value="jonathan-swift" >乔纳森·斯威夫特（1）</option>
+<option value="alexander-pushkin" >亚历山大·普希金（1）</option>
+<option value="henry-david-thoreau" >亨利·戴维·梭罗（1）</option>
+<option value="elizabeth-gaskell" >伊丽莎白•盖斯凯尔（1）</option>
+<option value="ian-fleming" >伊安·弗莱明（1）</option>
+<option value="aesop" >伊索（1）</option>
+<option value="isak-dinesen" >伊萨克·迪内森（1）</option>
+<option value="voltaire" >伏尔泰（1）</option>
+<option value="hugh-lofting" >休·洛夫廷（1）</option>
+<option value="christopher-morley" >克里斯托弗·莫利（1）</option>
+<option value="nevil-shute" >内维尔·舒特（1）</option>
+<option value="kate-chopin" >凯特·肖邦（1）</option>
+<option value="leonid-andreyev" >列昂尼德·安德列耶夫（1）</option>
+<option value="lewis-carroll" >刘易斯·卡罗尔（1）</option>
+<option value="karl-marx" >卡尔·马克思（1）</option>
+<option value="carlo-collodi" >卡洛·科洛迪（1）</option>
+<option value="carlo-collodi-2" >卡洛•克洛迪（1）</option>
+<option value="yoshida-kenko" >吉田兼好（1）</option>
+<option value="edgar-allan-poe" >埃德加·爱伦·坡（1）</option>
+<option value="edwin-lefevre" >埃德温·勒菲弗（1）</option>
+<option value="eleanor-h-porter" >埃莉诺·霍奇曼·波特（1）</option>
+<option value="eric-p-kelly" >埃里克·凯利（1）</option>
+<option value="charles-perrault" >夏尔·佩罗（1）</option>
+<option value="charlotte-perkins-gilman" >夏洛特·珀金斯·吉尔曼（1）</option>
+<option value="william-makepeace-thackeray" >威廉·梅克庇斯·萨克雷（1）</option>
+<option value="wilhelm-hauff" >威廉·豪夫（1）</option>
+<option value="anne-robert-jacques-turgot" >安·罗伯特·雅克·杜尔哥（1）</option>
+<option value="anna-sewell" >安娜·休厄尔（1）</option>
+<option value="andrew-lang" >安德鲁·朗格（1）</option>
+<option value="alexandre-dumas-fils" >小仲马（1）</option>
+<option value="nikolai-gogol" >尼古拉·果戈理（1）</option>
+<option value="nikola-tesla" >尼古拉·特斯拉（1）</option>
+<option value="gustave-flaubert" >居斯塔夫·福楼拜（1）</option>
+<option value="bret-harte" >布雷特·哈特（1）</option>
+<option value="francis-bret-harte" >弗朗西斯·布雷特·哈特（1）</option>
+<option value="frances-hodgson-burnett-2" >弗朗西斯·霍奇森·伯内特（1）</option>
+<option value="friedrich-nietzsche" >弗里德里希·尼采（1）</option>
+<option value="friedrich-de-la-motte-fouque" >弗里德里希·德·拉·莫特·富凯（1）</option>
+<option value="frederik-van-eeden" >弗雷德里克·凡·伊登（1）</option>
+<option value="thomas-de-quincey" >托马斯·德·昆西（1）</option>
+<option value="stefan-zweig" >斯蒂芬·茨威格（1）</option>
+<option value="stephan-zweig" >斯蒂芬•茨威格（1）</option>
+<option value="prosper-merimee" >普罗斯珀·梅里美（1）</option>
+<option value="benjamin-franklin" >本杰明·富兰克林（1）</option>
+<option value="matsuo-basho" >松尾芭蕉（1）</option>
+<option value="charles-darwin" >查尔斯·达尔文（1）</option>
+<option value="grant-allen" >格兰特·艾伦（1）</option>
+<option value="brothers-grimm" >格林兄弟（1）</option>
+<option value="walter-pater" >沃尔特·佩特（1）</option>
+<option value="walt-whitman" >沃尔特·惠特曼（1）</option>
+<option value="logan-pearsall-smith" >洛根·皮尔索尔·史密斯（1）</option>
+<option value="helen-keller" >海伦·凯勒（1）</option>
+<option value="edward-lear" >爱德华·利尔（1）</option>
+<option value="edward-carpenter" >爱德华·卡彭特（1）</option>
+<option value="mary-wollstonecraft-shelley" >玛丽·沃斯通克拉夫特·雪莱（1）</option>
+<option value="mary-shelley" >玛丽·雪莱（1）</option>
+<option value="richard-cantillon" >理查德·坎蒂隆（1）</option>
+<option value="beatrix-potter" >碧雅翠丝·波特（1）</option>
+<option value="jean-webster" >简·韦伯斯特（1）</option>
+<option value="michel-de-montaigne" >米歇尔·德·蒙田（1）</option>
+<option value="john-stuart-mill" >约翰·斯图尔特·密尔（1）</option>
+<option value="kahlil-gibran" >纪伯伦·哈利勒·纪伯伦（1）</option>
+<option value="kenneth-grahame" >肯尼斯·格雷厄姆（1）</option>
+<option value="sherwood-anderson" >舍伍德·安德森（1）</option>
+<option value="emily-bronte" >艾米莉·勃朗特（1）</option>
+<option value="emily-dickinson" >艾米莉·狄金森（1）</option>
+<option value="eve-curie" >艾芙·居里（1）</option>
+<option value="ryunosuke-akutagawa" >芥川龙之介（1）</option>
+<option value="various-poets" >英美抒情诗人群星（1）</option>
+<option value="moliere" >莫里哀（1）</option>
+<option value="maurice-maeterlinck" >莫里斯·梅特林克（1）</option>
+<option value="rainer-maria-rilke" >莱内·马利亚·里尔克（1）</option>
+<option value="pu-songling" >蒲松龄（1）</option>
+<option value="giovanni-boccaccio" >薄伽丘（1）</option>
+<option value="james-thurber" >詹姆斯·瑟伯（1）</option>
+<option value="jean-de-la-fontaine" >让·德·拉·封丹（1）</option>
+<option value="sheridan-le-fanu" >谢里丹·勒法努（1）</option>
+<option value="felix-salten" >费利克斯·萨尔腾（1）</option>
+<option value="fyodor-dostoevsky" >费奥多尔·陀思妥耶夫斯基（1）</option>
+<option value="herbert-george-wells" >赫伯特·乔治·威尔斯（1）</option>
+<option value="herbert-spencer" >赫伯特·斯宾塞（1）</option>
+<option value="louisa-may-alcott" >路易莎·梅·奥尔科特（1）</option>
+<option value="leonardo-da-vinci" >达·芬奇（1）</option>
+<option value="dhan-gopal-mukerji" >达恩·戈帕尔·穆克吉（1）</option>
+<option value="arthur-schopenhauer" >阿图尔·叔本华（1）</option>
+<option value="alfred-north-whitehead" >阿尔弗雷德·诺思·怀特海（1）</option>
+<option value="albert-camus" >阿尔贝·加缪（1）</option>
+<option value="aldous-huxley" >阿道司·赫胥黎（1）</option>
+<option value="fyodor-dostoyevsk" >陀思妥耶夫斯基（1）</option>
+<option value="shirley-jackson" >雪莉·杰克逊（1）</option>
+<option value="lucy-maud-montgomery" >露西·莫德·蒙哥马利（1）</option>
+      </select>
+      <a href="../index.html?tab=authors" class="px-3 py-1.5 text-xs rounded-lg bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30 transition"><i class="fa-solid fa-arrow-left mr-1"></i>返回专题</a>
+      <button id="theme-toggle-btn" onclick="toggleTheme()" class="p-2 text-slate-400 hover:text-amber-400 transition rounded-full hover:bg-slate-800 w-9 h-9 flex items-center justify-center" title="切换白天/黑夜主题">
+        <i id="theme-icon" class="fa-solid fa-sun text-amber-400"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+  <!-- 作者形象 + 基本信息 -->
+  <section class="flex flex-col md:flex-row gap-8 items-start">
+    <div class="portrait-frame shrink-0">
+      <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=vintage%20engraved%20book%20portrait%20of%20J.%20M.%20Barrie%2C%20man%2C%2019th%20century%20steel%20engraving%2C%20monochrome%20etching%2C%20fine%20cross-hatching%2C%20oval%20vignette%2C%20plain%20background%2C%20classic%20literature%20frontispiece&amp;image_size=square_hd" alt="J. M. Barrie" loading="lazy" onerror="this.style.display='none';document.getElementById('portrait-fallback').style.display='flex'"><div id="portrait-fallback" class="portrait-fallback" style="display:none">J</div>
+    </div>
+    <div class="flex-1 min-w-0">
+      <div class="flex items-center gap-3 flex-wrap">
+        <h2 class="text-3xl md:text-4xl font-bold text-white font-cinzel">J. M. 巴里</h2>
+        <span class="text-lg text-amber-300/90 italic">J. M. Barrie</span>
+      </div>
+      <p class="mt-2 text-slate-300 font-mono text-sm"><i class="fa-regular fa-calendar mr-1.5 text-amber-400"></i>1860 – 1937</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <span class="px-2.5 py-1 rounded-full text-xs bg-slate-800/80 border border-slate-700 text-slate-300"><i class="fa-solid fa-hourglass-half mr-1 text-amber-400"></i>19世纪现实主义高峰</span>
+        <span class="px-2.5 py-1 rounded-full text-xs bg-slate-800/80 border border-slate-700 text-slate-300"><i class="fa-solid fa-earth-americas mr-1 text-amber-400"></i>大不列颠与爱尔兰文学圈</span>
+        <span class="px-2.5 py-1 rounded-full text-xs bg-slate-800/80 border border-slate-700 text-slate-300"><i class="fa-solid fa-masks-theater mr-1 text-amber-400"></i>哥特与心理悬疑</span>
+      </div>
+      <blockquote class="mt-5 glass-panel rounded-xl border border-amber-500/30 p-4 text-slate-200 italic leading-relaxed">
+        <i class="fa-solid fa-quote-left text-amber-400/70 mr-2"></i>经典之所以为经典，在于它经久不息地叩问着人类永恒的情感与命运。
+      </blockquote>
+      <div class="mt-5 grid grid-cols-3 gap-3">
+        <div class="glass-panel rounded-xl border border-slate-800 p-3 text-center">
+          <div class="text-2xl font-bold text-amber-300">1</div><div class="text-xs text-slate-400 mt-1">馆藏作品（部）</div></div>
+        <div class="glass-panel rounded-xl border border-slate-800 p-3 text-center">
+          <div class="text-2xl font-bold text-amber-300">8.8</div><div class="text-xs text-slate-400 mt-1">中文语料（万字）</div></div>
+        <div class="glass-panel rounded-xl border border-slate-800 p-3 text-center">
+          <div class="text-2xl font-bold text-amber-300">4.7</div><div class="text-xs text-slate-400 mt-1">英文语料（万词）</div></div>
+      </div>
+    </div>
+  </section>
+  <!-- 传记与创作赏析 -->
+  <section class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+    <div class="glass-panel rounded-xl border border-slate-800 p-6 lg:col-span-2">
+      <h3 class="text-xl font-bold text-white mb-3"><i class="fa-solid fa-book-open-reader text-amber-400 mr-2"></i>生平传记</h3>
+      <p class="text-slate-300 leading-[1.9] text-[15px]"><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">詹姆斯·米兰达·斯图尔特·巴里（James Miranda Steuart Barry，约1789年—1865年7月25日）是一名英国陆军的的军事外科医生，出生于爱尔兰科克。巴里从爱丁堡大学医学院获得医学学位，曾在南非开普敦和大英帝国的许多地方服役。在退休之前，巴里的职位是负责军队医院的监察长（相当于准将），这是英国陆军中第二高的医疗职位等级。巴里不仅改善了受伤士兵的条件，也改善了当地居民的条件，还在非洲进行了第一次剖宫产手术，手术中母亲和孩子都活了下来。</p><details class="group mt-3"><summary class="cursor-pointer text-sm font-semibold text-amber-400/90 hover:text-amber-300 transition"><i class="fa-solid fa-chevron-right text-[10px] mr-1.5 transition group-open:rotate-90"></i>展开全文（35 段生平详情）</summary><div class="mt-3 space-y-3"><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">尽管巴里成年后作为一个男性来生活，但出生时名为玛格丽特·安·布克利（Margaret Ann Bulkley），童年时一直是女性。巴里在公共和私人生活中都是一个男人，至少部分原因是为了成为一名大学生并从事外科医生的职业，巴里的出生性别在死后才被公众和军人同事所知。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">== 早年生活 ==</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在对巴里早年生活的详细研究中，Michael Du Preez认为巴里1789年出生于爱尔兰科克，出生日期是根据Bulkley夫人在1805年1月14日的一封信中对她15岁的孩子描述推测的。其他各种来源的出生日期分别为1792年，1795年和1799年，但这些日期几乎肯定是巴里后来在官方文件中用来谎报年龄，来帮助自己假扮男人。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里是耶利米（Jeremiah）和玛丽-安·布克利（Mary-Ann Bulkley）的第二个孩子，出生后名为玛格丽特·安妮（Margaret Anne）。玛丽-安·布克利是著名的爱尔兰艺术家，也是伦敦皇家艺术学院的绘画教授詹姆斯·巴里的姐妹。耶利米·布克利在科克商船码头经营秤量房。然而，反天主教的情绪导致他被解雇。财务管理不善导致他因债务而进过监狱，玛丽-安和巴里也没有得到他的支持。第三个孩子出生并被命名为Juliana。尽管她被描述为巴里的妹妹，但也很可能是巴里因为童年性侵犯而生下的女儿，因为在处理巴里遗体的并发现巴里性别的女仆说巴里身上存在怀孕妊娠纹。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">十几岁的巴里在接受教育时希望成为一名家庭教师，但由于缺乏工作经验，巴里似乎很难找到任何合适的职位。巴里、玛丽-安·布克利和已故詹姆斯·巴里的一些有影响力、思想开明的朋友（弗朗西斯科·德·米兰达将军，后来成为巴里私人导师的Edward Fryer医生和家庭律师Daniel Reardon）共同策划让十几岁的巴里进入医学院。玛丽-安和巴里选中了爱丁堡大学，1809年11月30日乘船去利斯。因此，玛格丽特·安妮·布克利成为了已故爱尔兰浪漫主义画家詹姆斯·巴里的侄子詹姆斯·巴里，并在接下来的56年里一直使用这个名字。巴里在12月14日寄给Daniel Readon的一封信中，要求把寄给玛格丽特·布克利的信转寄给玛丽-安·布克利（巴里现在称之为“我的姑姑”），并提到“……对我姑姑来说，让一位先生在去一个陌生国家的船上来照顾她是非常有用的[原文如此]。”，…尽管这封信上署名“詹姆斯·巴里”，律师却不加区别地在信封背面写着“12月14日，布克利小姐”；这一关键性的证据使研究人员最终确认玛格丽特·布克利和詹姆斯·巴里是同一个人。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里于1809年11月抵达爱丁堡，作为一名“文学和医学学生”开始在医学院学习。巴里身材矮小，声音细腻，容貌娇嫩，皮肤光滑，许多人怀疑巴里是一个未过青春期的小男孩，大学理事会最初试图阻止巴里申请期末考试，因为巴里显得太过年轻。然而，Fryer医生和巴里舅舅的朋友Buchan伯爵劝说理事会让步，巴里在1812年获得了医学士学位。巴里随后搬回伦敦，报名参加了1812/1813秋季课程，成为盖伊医院和圣托马斯医院的学生，其老师包括Henry Cline和著名外科医生Astley Cooper。1813年7月2日，巴里成功通过了英国皇家外科医学院的考试。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">== 职业生涯 ==</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">加入军队后，巴里于1813年7月6日被委任为英国陆军的一名医院助理，在切尔西和普利茅斯的皇家军事医院担任职务，1815年12月7日晋升为部队助理外科医生，相当于中尉。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在这次军事训练之后，巴里于1816年被派往南非开普敦。通过Buchan勋爵巴里获得一封给开普殖民地总督中将Charles Henry Somerset勋爵的介绍信。在成功治疗Charles勋爵生病的女儿后，巴里受到了他们一家的欢迎，与总督保持着密切的友谊，并成为他的私人医生。1822年，Somerset任命巴里为殖民地医疗检查员，巴里的低军衔给他带来了巨大的责任。在开普敦工作的十多年，巴里实现了医疗的重大变革，其中包括改善卫生和供水系统，改善奴隶，囚犯和精神病患者的条件，以及为麻风病人提供庇护所。巴里还进行了已知的第一次成功的剖宫产手术，其中母亲和孩子都存活下来；这个孩子因为巴里的缘故而被命名为詹姆斯·巴里·穆尼克，这个名字传遍家族，后来的南非总理詹姆斯·巴里·穆尼克·赫尔佐格也因此得名。巴里还因为批评地方官员和他们处理医疗事务的方式而多了许多敌人，但与总督关系密切的优势意味着这些直言不讳的观点的影响通常会被平息。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里于1827年11月22日晋升为军队外科医生。巴里随后在1828年被派往毛里求斯。1829年，巴里冒着巨大的风险擅离职守回到英国，治疗生病的Somerset，一直呆在那里直到1831年Somerset去世。巴里随后被派往牙买加，然后在1836年来到圣赫勒拿。在圣赫勒拿，一次与军医同事的冲突导致巴里被捕，军事法庭以“不符合军官和绅士品格的行为”的罪名进行军事审判。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">1840年，巴里被派往西印度群岛的背风群岛和向风群岛，在那里专注于医疗，管理和改善部队的条件，并获得晋升为首席医疗官。1845年，巴里患上了黄热病，于10月请病假回到英格兰。病好后，巴里于1846年被派往马耳他。在这里，巴里因莫名其妙地在当地教会中为神职人员保留席位而受到严厉谴责，他不得不应对1850年爆发的霍乱疫情的威胁。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">1851年，巴里被派往克基拉岛，并于5月16日晋升为医院副总督察，相当于中校。巴里休假时临时访问了克里米亚 — 正式访问的请求被拒绝 — 在那里的Scutari医院和弗洛伦斯·南丁格尔发生了争执。最后，在1857年，巴里被派往加拿大，并于9月25日被授予当地医院监察长（相当于准将）。在那个位置上，巴里为囚犯和麻风病人以及士兵及其家人争取到更好的食物，卫生设施和适当的医疗服务。该地方军衔于1858年12月7日被确认为实质性军衔。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里来到大英帝国服役的每个地方，都改善了卫生条件以及普通士兵和其他代表性不足的群体的条件和饮食。巴里对不必要的痛苦感到愤怒，并采取严厉的，有时甚至是不加思索的办法，要求改善穷人和弱势群体的条件，这往往会激起官员和军官的愤怒；有几次巴里因这种行为的极端而被逮捕和降职。巴里的营养学观点非常严谨并与现代近似，采取彻底的素食主义并滴酒不沾，巴里非常注意与他人保持距离，但是却非常喜欢宠物，尤其宠爱其贵宾犬Psyche。剧作家Jean Binnie的广播剧《巴里医生》（英国广播公司，1982年）确认John Joseph Danson是巴里在南非雇佣的黑人仆人，他一直陪伴巴里直到巴里去世。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">== 去世 ==</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">尽管抗议这一决定，但由于健康状况不佳和年老，巴里于1859年7月19日被军队强行退役，并由David Dumbreck接替担任医院检察长。退休后巴里回到伦敦，于1865年7月25日死于痢疾。发现巴里生理性别的真相的女人的身份是有争议的，可能是女仆。这个女仆在没有得到工作报酬的情况下，以另一种方式寻求补偿；她拜访了巴里的医生D.R.McKinnon少校，少校签发了巴里被确认为男性的死亡证明。这位女仆声称巴里的身体是生物学上的女性，并且有迹象表明巴里曾经有过一个孩子。当McKinnon拒绝付钱给她时，她把这个故事告诉媒体，情况就公开了。通用登记处的George Graham和McKinnon医生之间在一次信函交流中讨论了这一问题。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">先生，</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">据我所知，1865年7月25日在玛格丽特街14号去世的监察长詹姆斯·巴里医生在去世后被发现是女性。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">当你提供关于他死因的证明时，我冒昧地问你我所听到的是否属实，以及你是否自己确定他是一个女人而且显然是一位母亲？</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">也许你可以拒绝回答这些问题；但我要求他们不要出版我自己要的信息。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">您忠实的仆人</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">George Graham</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">McKinnon的回应如下：</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">先生，</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在伦敦和西印度群岛，我多年来一直非常熟悉这位医生，我从未怀疑巴里医生是一位女士。我在他最后一次生病的时候照顾过他（以前是因为支气管炎和腹泻）。巴里医生去世后，有一位女士等着和我说话。她希望获得一些先决条件[原文如此，但必须是她的工作的特权“津贴”]，巴里死后出租房屋的女士拒绝给她。除此之外，她还说巴里医生是一位女性，我是一位医生却不知道这一点，她也不想让我照顾她。我告诉她，巴里医生是男性还是女性，这不关我的事，而且我认为可能不是，也就是说巴里可能是一个发育不全的男人。然后她说，她已经检查了尸体，是一个完整的女性，而且还有痕迹表明他很小的时候生了一个孩子。然后我问她是如何得出这个结论的。那个女人指着她肚子下半部分，说‘就是从这里的痕迹看出的。我是一个结了婚的女人，是九个孩子的母亲，我应该知道。’</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">这个女人似乎认为她已经知道了一个很大的秘密，并希望得到报酬。我告诉她，巴里医生的所有亲戚都已经死了，这不是我的秘密，我自己的印象是巴里医生是一个雌雄同体。但是，巴里医生是男性，女性还是雌雄同体，我不知道，我也没有任何发现这个的目的，因为我可以正确地宣誓身体的身份，我作为医院总检察长已经认识他很多年了。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">您忠诚的，</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">D.R. McKinnon</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">这件事公之于众后，许多人声称“自始至终都知道”。英国军队试图掩盖巴里的故事，在接下来的100年里封锁了巴里的所有记录。历史学家Isobel Rae在20世纪50年代获得了军队记录，并得出结论，画家詹姆斯·巴里确实是巴里的叔叔。巴里被葬在Kensal Green公墓中，名字叫詹姆斯·巴里，军衔齐全。有几位消息人士声称，一直照顾巴里的男仆返回牙买加，但他后来的经历未知。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">== 性别和个人生活 ==</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在一封信中，巴里责怪哥哥John Bulkley放弃了军队的法律研究，19岁的巴里写道：“我不是一个女孩，我会成为一名士兵！”。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里对医学的兴趣可能是受到已故叔叔詹姆斯·巴里思想开明的朋友们的鼓励，1809年，巴里在前往爱丁堡报读医科学生之前，就假定自己是男性。巴里身材矮小，体形瘦小，声音细腻，五官娇嫩，皮肤光滑，让其他人怀疑巴里不是男人，而是前青少年期的男孩。这一男性身份是通过外科训练和招募进入英国陆军来维持的，在军官级别上，英国军队不需要进行体检。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在巴里首次出国前往南非开普敦期间，巴里成为总督Charles Somerset勋爵及其家人的密友。有人认为Charles勋爵发现了巴里医生的秘密，这段关系不仅仅是友谊。1824年6月1日，他们的亲密关系导致了谣言，在开普敦的一个桥柱上短暂出现了一项指控，作者称“发现Charles勋爵在骚扰巴里医生”，这导致了法庭审判和调查，因为当时同性恋是严格违法的。尽管有这些指控，在Somerset知道巴里的性别的情况下，他并没有透露这一点。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">尽管巴里努力表现出男性气概，但见过巴里的人评价巴里很女性化，巴里有一种有些矛盾的名声——以不得体、不耐烦、爱争论和固执己见而著称，但也被认为有良好的医患关系和顶尖的专业技能。巴里的脾气和虚张声势导致了一场著名的与第21轻龙骑兵队的Josias Cloete上尉手枪决斗。巴里的枪法更好，子弹击中了Cloete的军帽，并打掉了它的尖顶。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">在克里米亚战争（1854–1856）期间，巴里与弗洛伦斯·南丁格尔产生争执。</p><p class="text-slate-300 leading-[1.9] text-[15px] mb-3">巴里永远不会允许任何人在其脱衣服时进入房间，并重复一项常规指示，“如果他去世，应采取严格的预防措施，以防止对他的尸体进行任何检查”以及“尸体应裹在[床单]中，无需进一步检查”，这表明巴里希望在生前与死后都隐藏自己的性别。一本LGBT杂志认为，这是巴里曾是一个跨性别的有力证据，因为“他的愿望是作为一个男人去死亡和被铭记。”</p></div></details><p class="text-[11px] text-slate-500 mt-3 pt-3 border-t border-slate-700/60"><i class="fa-solid fa-book-open mr-1"></i>生平资料引自维基百科词条「詹姆斯·巴里」</p></p>
+      
+      
+    </div>
+    <div class="glass-panel rounded-xl border border-slate-800 p-6">
+      <h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-hourglass-half text-amber-400 mr-2"></i>生平纪年</h3>
+      <div class="max-h-[430px] overflow-y-auto pr-2">
+        <div class="tl-item"><div class="tl-year">1860 年</div><div class="text-slate-300 text-sm leading-relaxed">出生</div></div>
+<div class="tl-item"><div class="tl-year">1937 年</div><div class="text-slate-300 text-sm leading-relaxed">逝世</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者一生及作品信息图 -->
+  <section class="mt-10">
+    <h3 class="text-xl font-bold text-white mb-1"><i class="fa-solid fa-chart-line text-amber-400 mr-2"></i>作者一生及作品信息图</h3>
+    <p class="text-slate-400 text-sm mb-4">基于馆藏语料与生平纪年自动生成；作品出版年份未收录，时间维度仅采用生卒年与生平里程碑。</p>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="glass-panel rounded-xl border border-slate-800 p-4"><h4 class="text-sm font-semibold text-slate-300 mb-2">生平时间轴</h4><div id="chart-timeline" class="chart-box"></div></div>
+      <div class="glass-panel rounded-xl border border-slate-800 p-4"><h4 class="text-sm font-semibold text-slate-300 mb-2">作品体量分布（中文万字）</h4><div id="chart-volume" class="chart-box"></div></div>
+      <div class="glass-panel rounded-xl border border-slate-800 p-4"><h4 class="text-sm font-semibold text-slate-300 mb-2">题材占比</h4><div id="chart-theme" class="chart-box"></div></div>
+      <div class="glass-panel rounded-xl border border-slate-800 p-4"><h4 class="text-sm font-semibold text-slate-300 mb-2">双语规模对比（万字 / 万词）</h4><div id="chart-bilingual" class="chart-box"></div></div>
+    </div>
+  </section>
+
+  <!-- 代表作 -->
+  <section class="mt-10">
+    <h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-star text-amber-400 mr-2"></i>代表作</h3>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1.5 rounded-full text-sm bg-amber-500/10 border border-amber-500/40 text-amber-200"><i class="fa-solid fa-crown mr-1.5 text-amber-400"></i>彼得·潘</span>
+    </div>
+  </section>
+
+  <!-- 馆藏作品 -->
+  <section class="mt-10">
+    <h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-book-bookmark text-amber-400 mr-2"></i>馆藏作品（1 部）</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <a href="../index.html?tab=reader&book=CL_悬疑冒险_006" class="glass-panel rounded-xl border border-slate-800 p-4 hover:border-amber-500/50 hover:-translate-y-0.5 transition block"><div class="flex items-start justify-between gap-2"><h4 class="text-white font-semibold leading-snug">彼得·潘</h4><i class="fa-solid fa-book-open text-amber-400/70 mt-1"></i></div><p class="text-xs text-slate-400 mt-1 italic">Peter Pan</p><div class="flex flex-wrap gap-1.5 mt-2"><span class="px-2 py-0.5 rounded-full text-[11px] bg-slate-800/80 border border-slate-700 text-slate-300">哥特与心理悬疑</span><span class="px-2 py-0.5 rounded-full text-[11px] bg-slate-800/80 border border-slate-700 text-slate-300">罪恶沉沦与灵魂救赎</span></div><div class="text-[11px] text-slate-500 mt-2 font-mono">中文 8.8 万字 · 英文 4.7 万词 · 点击进入双语阅读 →</div></a>
+    </div>
+  </section>
+
+  <!-- 全部作家索引 -->
+  <section class="mt-10 glass-panel rounded-xl border border-slate-800 p-6">
+    <h3 class="text-lg font-bold text-white mb-3"><i class="fa-solid fa-users text-amber-400 mr-2"></i>全部作家专辑索引</h3>
+    <div class="flex flex-wrap gap-2">
+      <a href="william-shakespeare.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·莎士比亚<span class="ml-1 text-slate-500">39</span></a>
+<a href="jack-london.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">杰克·伦敦<span class="ml-1 text-slate-500">26</span></a>
+<a href="honore-de-balzac.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">奥诺雷·德·巴尔扎克<span class="ml-1 text-slate-500">16</span></a>
+<a href="guy-de-maupassant.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">居伊·德·莫泊桑<span class="ml-1 text-slate-500">16</span></a>
+<a href="w-somerset-maugham.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·萨默塞特·毛姆<span class="ml-1 text-slate-500">9</span></a>
+<a href="charles-dickens.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">查尔斯·狄更斯<span class="ml-1 text-slate-500">8</span></a>
+<a href="ernest-hemingway.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">欧内斯特·海明威<span class="ml-1 text-slate-500">8</span></a>
+<a href="c-s-lewis.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">C. S. 刘易斯<span class="ml-1 text-slate-500">7</span></a>
+<a href="ivan-turgenev.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伊凡·屠格涅夫<span class="ml-1 text-slate-500">7</span></a>
+<a href="oscar-wilde.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">奥斯卡·王尔德<span class="ml-1 text-slate-500">7</span></a>
+<a href="virginia-woolf.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗吉尼亚·伍尔夫<span class="ml-1 text-slate-500">7</span></a>
+<a href="mark-twain.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">马克·吐温<span class="ml-1 text-slate-500">7</span></a>
+<a href="jane-austen.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">简·奥斯汀<span class="ml-1 text-slate-500">6</span></a>
+<a href="d-h-lawrence.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">D. H. 劳伦斯<span class="ml-1 text-slate-500">5</span></a>
+<a href="washington-irving.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">华盛顿·欧文<span class="ml-1 text-slate-500">5</span></a>
+<a href="arthur-conan-doyle.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿瑟·柯南·道尔<span class="ml-1 text-slate-500">5</span></a>
+<a href="f-scott-fitzgerald.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">F. 斯科特·菲茨杰拉德<span class="ml-1 text-slate-500">4</span></a>
+<a href="henry-james.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">亨利·詹姆斯<span class="ml-1 text-slate-500">4</span></a>
+<a href="jules-verne.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">儒勒·凡尔纳<span class="ml-1 text-slate-500">4</span></a>
+<a href="aristotle.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">亚里士多德<span class="ml-1 text-slate-500">3</span></a>
+<a href="charlotte-bronte.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">夏洛蒂·勃朗特<span class="ml-1 text-slate-500">3</span></a>
+<a href="thomas-hardy.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">托马斯·哈代<span class="ml-1 text-slate-500">3</span></a>
+<a href="plato.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">柏拉图<span class="ml-1 text-slate-500">3</span></a>
+<a href="joseph-conrad.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约瑟夫·康拉德<span class="ml-1 text-slate-500">3</span></a>
+<a href="johann-wolfgang-von-goethe.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约翰·沃尔夫冈·冯·歌德<span class="ml-1 text-slate-500">3</span></a>
+<a href="john-galsworthy.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约翰·高尔斯华绥<span class="ml-1 text-slate-500">3</span></a>
+<a href="robert-louis-stevenson.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">罗伯特·路易斯·史蒂文森<span class="ml-1 text-slate-500">3</span></a>
+<a href="maxim-gorky.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">马克西姆·高尔基<span class="ml-1 text-slate-500">3</span></a>
+<a href="daniel-defoe.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">丹尼尔·笛福<span class="ml-1 text-slate-500">2</span></a>
+<a href="george-orwell.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔治·奥威尔<span class="ml-1 text-slate-500">2</span></a>
+<a href="alexandre-dumas.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">亚历山大·仲马<span class="ml-1 text-slate-500">2</span></a>
+<a href="katherine-mansfield.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">凯瑟琳·曼斯菲尔德<span class="ml-1 text-slate-500">2</span></a>
+<a href="leo-tolstoy.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">列夫·托尔斯泰<span class="ml-1 text-slate-500">2</span></a>
+<a href="rene-descartes.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">勒内·笛卡尔<span class="ml-1 text-slate-500">2</span></a>
+<a href="carson-mccullers.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">卡森·麦卡勒斯<span class="ml-1 text-slate-500">2</span></a>
+<a href="oliver-wendell-holmes-jr.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">奥利弗·温德尔·霍姆斯<span class="ml-1 text-slate-500">2</span></a>
+<a href="william-butler-yeats.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·巴特勒·叶芝<span class="ml-1 text-slate-500">2</span></a>
+<a href="william-james.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·詹姆斯<span class="ml-1 text-slate-500">2</span></a>
+<a href="anton-chekhov.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安东·契诃夫<span class="ml-1 text-slate-500">2</span></a>
+<a href="anthony-trollope.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安东尼·特罗洛普<span class="ml-1 text-slate-500">2</span></a>
+<a href="antoine-de-saint-exupery.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安托万·德·圣-埃克苏佩里<span class="ml-1 text-slate-500">2</span></a>
+<a href="eugene-o-neill.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">尤金·奥尼尔<span class="ml-1 text-slate-500">2</span></a>
+<a href="ivan-turgenev-2.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">屠格涅夫<span class="ml-1 text-slate-500">2</span></a>
+<a href="l-frank-baum.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗兰克·鲍姆<span class="ml-1 text-slate-500">2</span></a>
+<a href="franz-kafka.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗兰茨·卡夫卡<span class="ml-1 text-slate-500">2</span></a>
+<a href="frances-hodgson-burnett.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗朗西丝·霍奇森·伯内特<span class="ml-1 text-slate-500">2</span></a>
+<a href="friedrich-schiller.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗里德里希·席勒<span class="ml-1 text-slate-500">2</span></a>
+<a href="dale-carnegie.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">戴尔·卡耐基<span class="ml-1 text-slate-500">2</span></a>
+<a href="jerome-k-jerome.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">杰罗姆·K·杰罗姆<span class="ml-1 text-slate-500">2</span></a>
+<a href="charles-lamb.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">查尔斯·兰姆<span class="ml-1 text-slate-500">2</span></a>
+<a href="hans-christian-andersen.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">汉斯·克里斯蒂安·安徒生<span class="ml-1 text-slate-500">2</span></a>
+<a href="rudyard-kipling.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约瑟夫·鲁德亚德·吉卜林<span class="ml-1 text-slate-500">2</span></a>
+<a href="john-locke.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约翰·洛克<span class="ml-1 text-slate-500">2</span></a>
+<a href="john-ruskin.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约翰·罗斯金<span class="ml-1 text-slate-500">2</span></a>
+<a href="nathaniel-hawthorne.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">纳撒尼尔·霍桑<span class="ml-1 text-slate-500">2</span></a>
+<a href="rabindranath-tagore.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">罗宾德拉纳特·泰戈尔<span class="ml-1 text-slate-500">2</span></a>
+<a href="sylvia-plath.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">西尔维娅·普拉斯<span class="ml-1 text-slate-500">2</span></a>
+<a href="james-joyce.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">詹姆斯·乔伊斯<span class="ml-1 text-slate-500">2</span></a>
+<a href="jean-jacques-rousseau.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">让-雅克·卢梭<span class="ml-1 text-slate-500">2</span></a>
+<a href="arnold-bennett.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿诺德·贝内特<span class="ml-1 text-slate-500">2</span></a>
+<a href="a-a-milne.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">A. A. 米尔恩<span class="ml-1 text-slate-500">1</span></a>
+<a href="d-h-lawrence-2.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">D.H.劳伦斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="e-t-a-hoffmann.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">E. T. A. 霍夫曼<span class="ml-1 text-slate-500">1</span></a>
+<a href="e-v-lucas.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">E. V. 卢卡斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="h-g-wells.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">H. G. 威尔斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="j-m-barrie.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-amber-500/15 border-amber-500/50 text-amber-200">J. M. 巴里<span class="ml-1 text-slate-500">1</span></a>
+<a href="pierre-de-saint-cloud.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">中世纪民间叙事<span class="ml-1 text-slate-500">1</span></a>
+<a href="george-gissing.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔治·吉辛<span class="ml-1 text-slate-500">1</span></a>
+<a href="george-grossmith-weedon-grossmith.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔治·格罗史密斯 &amp; 威登·格罗史密斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="george-sand.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔治·桑<span class="ml-1 text-slate-500">1</span></a>
+<a href="george-bernard-shaw.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔治·萧伯纳<span class="ml-1 text-slate-500">1</span></a>
+<a href="jonathan-swift.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">乔纳森·斯威夫特<span class="ml-1 text-slate-500">1</span></a>
+<a href="alexander-pushkin.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">亚历山大·普希金<span class="ml-1 text-slate-500">1</span></a>
+<a href="henry-david-thoreau.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">亨利·戴维·梭罗<span class="ml-1 text-slate-500">1</span></a>
+<a href="elizabeth-gaskell.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伊丽莎白•盖斯凯尔<span class="ml-1 text-slate-500">1</span></a>
+<a href="ian-fleming.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伊安·弗莱明<span class="ml-1 text-slate-500">1</span></a>
+<a href="aesop.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伊索<span class="ml-1 text-slate-500">1</span></a>
+<a href="isak-dinesen.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伊萨克·迪内森<span class="ml-1 text-slate-500">1</span></a>
+<a href="voltaire.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">伏尔泰<span class="ml-1 text-slate-500">1</span></a>
+<a href="hugh-lofting.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">休·洛夫廷<span class="ml-1 text-slate-500">1</span></a>
+<a href="christopher-morley.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">克里斯托弗·莫利<span class="ml-1 text-slate-500">1</span></a>
+<a href="nevil-shute.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">内维尔·舒特<span class="ml-1 text-slate-500">1</span></a>
+<a href="kate-chopin.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">凯特·肖邦<span class="ml-1 text-slate-500">1</span></a>
+<a href="leonid-andreyev.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">列昂尼德·安德列耶夫<span class="ml-1 text-slate-500">1</span></a>
+<a href="lewis-carroll.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">刘易斯·卡罗尔<span class="ml-1 text-slate-500">1</span></a>
+<a href="karl-marx.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">卡尔·马克思<span class="ml-1 text-slate-500">1</span></a>
+<a href="carlo-collodi.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">卡洛·科洛迪<span class="ml-1 text-slate-500">1</span></a>
+<a href="carlo-collodi-2.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">卡洛•克洛迪<span class="ml-1 text-slate-500">1</span></a>
+<a href="yoshida-kenko.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">吉田兼好<span class="ml-1 text-slate-500">1</span></a>
+<a href="edgar-allan-poe.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">埃德加·爱伦·坡<span class="ml-1 text-slate-500">1</span></a>
+<a href="edwin-lefevre.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">埃德温·勒菲弗<span class="ml-1 text-slate-500">1</span></a>
+<a href="eleanor-h-porter.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">埃莉诺·霍奇曼·波特<span class="ml-1 text-slate-500">1</span></a>
+<a href="eric-p-kelly.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">埃里克·凯利<span class="ml-1 text-slate-500">1</span></a>
+<a href="charles-perrault.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">夏尔·佩罗<span class="ml-1 text-slate-500">1</span></a>
+<a href="charlotte-perkins-gilman.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">夏洛特·珀金斯·吉尔曼<span class="ml-1 text-slate-500">1</span></a>
+<a href="william-makepeace-thackeray.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·梅克庇斯·萨克雷<span class="ml-1 text-slate-500">1</span></a>
+<a href="wilhelm-hauff.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">威廉·豪夫<span class="ml-1 text-slate-500">1</span></a>
+<a href="anne-robert-jacques-turgot.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安·罗伯特·雅克·杜尔哥<span class="ml-1 text-slate-500">1</span></a>
+<a href="anna-sewell.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安娜·休厄尔<span class="ml-1 text-slate-500">1</span></a>
+<a href="andrew-lang.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">安德鲁·朗格<span class="ml-1 text-slate-500">1</span></a>
+<a href="alexandre-dumas-fils.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">小仲马<span class="ml-1 text-slate-500">1</span></a>
+<a href="nikolai-gogol.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">尼古拉·果戈理<span class="ml-1 text-slate-500">1</span></a>
+<a href="nikola-tesla.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">尼古拉·特斯拉<span class="ml-1 text-slate-500">1</span></a>
+<a href="gustave-flaubert.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">居斯塔夫·福楼拜<span class="ml-1 text-slate-500">1</span></a>
+<a href="bret-harte.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">布雷特·哈特<span class="ml-1 text-slate-500">1</span></a>
+<a href="francis-bret-harte.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗朗西斯·布雷特·哈特<span class="ml-1 text-slate-500">1</span></a>
+<a href="frances-hodgson-burnett-2.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗朗西斯·霍奇森·伯内特<span class="ml-1 text-slate-500">1</span></a>
+<a href="friedrich-nietzsche.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗里德里希·尼采<span class="ml-1 text-slate-500">1</span></a>
+<a href="friedrich-de-la-motte-fouque.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗里德里希·德·拉·莫特·富凯<span class="ml-1 text-slate-500">1</span></a>
+<a href="frederik-van-eeden.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">弗雷德里克·凡·伊登<span class="ml-1 text-slate-500">1</span></a>
+<a href="thomas-de-quincey.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">托马斯·德·昆西<span class="ml-1 text-slate-500">1</span></a>
+<a href="stefan-zweig.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">斯蒂芬·茨威格<span class="ml-1 text-slate-500">1</span></a>
+<a href="stephan-zweig.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">斯蒂芬•茨威格<span class="ml-1 text-slate-500">1</span></a>
+<a href="prosper-merimee.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">普罗斯珀·梅里美<span class="ml-1 text-slate-500">1</span></a>
+<a href="benjamin-franklin.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">本杰明·富兰克林<span class="ml-1 text-slate-500">1</span></a>
+<a href="matsuo-basho.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">松尾芭蕉<span class="ml-1 text-slate-500">1</span></a>
+<a href="charles-darwin.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">查尔斯·达尔文<span class="ml-1 text-slate-500">1</span></a>
+<a href="grant-allen.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">格兰特·艾伦<span class="ml-1 text-slate-500">1</span></a>
+<a href="brothers-grimm.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">格林兄弟<span class="ml-1 text-slate-500">1</span></a>
+<a href="walter-pater.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">沃尔特·佩特<span class="ml-1 text-slate-500">1</span></a>
+<a href="walt-whitman.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">沃尔特·惠特曼<span class="ml-1 text-slate-500">1</span></a>
+<a href="logan-pearsall-smith.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">洛根·皮尔索尔·史密斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="helen-keller.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">海伦·凯勒<span class="ml-1 text-slate-500">1</span></a>
+<a href="edward-lear.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">爱德华·利尔<span class="ml-1 text-slate-500">1</span></a>
+<a href="edward-carpenter.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">爱德华·卡彭特<span class="ml-1 text-slate-500">1</span></a>
+<a href="mary-wollstonecraft-shelley.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">玛丽·沃斯通克拉夫特·雪莱<span class="ml-1 text-slate-500">1</span></a>
+<a href="mary-shelley.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">玛丽·雪莱<span class="ml-1 text-slate-500">1</span></a>
+<a href="richard-cantillon.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">理查德·坎蒂隆<span class="ml-1 text-slate-500">1</span></a>
+<a href="beatrix-potter.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">碧雅翠丝·波特<span class="ml-1 text-slate-500">1</span></a>
+<a href="jean-webster.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">简·韦伯斯特<span class="ml-1 text-slate-500">1</span></a>
+<a href="michel-de-montaigne.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">米歇尔·德·蒙田<span class="ml-1 text-slate-500">1</span></a>
+<a href="john-stuart-mill.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">约翰·斯图尔特·密尔<span class="ml-1 text-slate-500">1</span></a>
+<a href="kahlil-gibran.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">纪伯伦·哈利勒·纪伯伦<span class="ml-1 text-slate-500">1</span></a>
+<a href="kenneth-grahame.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">肯尼斯·格雷厄姆<span class="ml-1 text-slate-500">1</span></a>
+<a href="sherwood-anderson.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">舍伍德·安德森<span class="ml-1 text-slate-500">1</span></a>
+<a href="emily-bronte.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">艾米莉·勃朗特<span class="ml-1 text-slate-500">1</span></a>
+<a href="emily-dickinson.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">艾米莉·狄金森<span class="ml-1 text-slate-500">1</span></a>
+<a href="eve-curie.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">艾芙·居里<span class="ml-1 text-slate-500">1</span></a>
+<a href="ryunosuke-akutagawa.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">芥川龙之介<span class="ml-1 text-slate-500">1</span></a>
+<a href="various-poets.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">英美抒情诗人群星<span class="ml-1 text-slate-500">1</span></a>
+<a href="moliere.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">莫里哀<span class="ml-1 text-slate-500">1</span></a>
+<a href="maurice-maeterlinck.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">莫里斯·梅特林克<span class="ml-1 text-slate-500">1</span></a>
+<a href="rainer-maria-rilke.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">莱内·马利亚·里尔克<span class="ml-1 text-slate-500">1</span></a>
+<a href="pu-songling.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">蒲松龄<span class="ml-1 text-slate-500">1</span></a>
+<a href="giovanni-boccaccio.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">薄伽丘<span class="ml-1 text-slate-500">1</span></a>
+<a href="james-thurber.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">詹姆斯·瑟伯<span class="ml-1 text-slate-500">1</span></a>
+<a href="jean-de-la-fontaine.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">让·德·拉·封丹<span class="ml-1 text-slate-500">1</span></a>
+<a href="sheridan-le-fanu.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">谢里丹·勒法努<span class="ml-1 text-slate-500">1</span></a>
+<a href="felix-salten.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">费利克斯·萨尔腾<span class="ml-1 text-slate-500">1</span></a>
+<a href="fyodor-dostoevsky.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">费奥多尔·陀思妥耶夫斯基<span class="ml-1 text-slate-500">1</span></a>
+<a href="herbert-george-wells.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">赫伯特·乔治·威尔斯<span class="ml-1 text-slate-500">1</span></a>
+<a href="herbert-spencer.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">赫伯特·斯宾塞<span class="ml-1 text-slate-500">1</span></a>
+<a href="louisa-may-alcott.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">路易莎·梅·奥尔科特<span class="ml-1 text-slate-500">1</span></a>
+<a href="leonardo-da-vinci.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">达·芬奇<span class="ml-1 text-slate-500">1</span></a>
+<a href="dhan-gopal-mukerji.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">达恩·戈帕尔·穆克吉<span class="ml-1 text-slate-500">1</span></a>
+<a href="arthur-schopenhauer.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿图尔·叔本华<span class="ml-1 text-slate-500">1</span></a>
+<a href="alfred-north-whitehead.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿尔弗雷德·诺思·怀特海<span class="ml-1 text-slate-500">1</span></a>
+<a href="albert-camus.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿尔贝·加缪<span class="ml-1 text-slate-500">1</span></a>
+<a href="aldous-huxley.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">阿道司·赫胥黎<span class="ml-1 text-slate-500">1</span></a>
+<a href="fyodor-dostoyevsk.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">陀思妥耶夫斯基<span class="ml-1 text-slate-500">1</span></a>
+<a href="shirley-jackson.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">雪莉·杰克逊<span class="ml-1 text-slate-500">1</span></a>
+<a href="lucy-maud-montgomery.html" class="px-2.5 py-1 rounded-full text-xs border transition bg-slate-800/60 border-slate-700 text-slate-300 hover:border-amber-500/40 hover:text-amber-200">露西·莫德·蒙哥马利<span class="ml-1 text-slate-500">1</span></a>
+    </div>
+  </section>
+
+</main>
+<script>
+const AUTHOR_DATA = {"name_zh": "J. M. 巴里", "name_en": "J. M. Barrie", "years": "1860 – 1937", "birth": 1860, "death": 1937, "milestones": [], "themes": [["罪恶沉沦与灵魂救赎", 1]], "works": [{"id": "CL_悬疑冒险_006", "title_zh": "彼得·潘", "zh_chars": 87778, "en_words": 47334}]};
+
+function toggleTheme(){
+  var light = !document.documentElement.classList.contains('theme-light');
+  document.documentElement.classList.toggle('theme-light', light);
+  document.body.classList.toggle('theme-light', light);
+  localStorage.setItem('world_classics_theme', light ? 'light' : 'dark');
+  var icon = document.getElementById('theme-icon');
+  if (icon) icon.className = light ? 'fa-solid fa-moon text-indigo-500' : 'fa-solid fa-sun text-amber-400';
+  renderCharts();
+}
+(function(){
+  if (document.documentElement.classList.contains('theme-light')) {
+    document.body.classList.add('theme-light');
+    var icon = document.getElementById('theme-icon');
+    if (icon) icon.className = 'fa-solid fa-moon text-indigo-500';
+  }
+})();
+
+var CHARTS = {};
+function isLight(){ return document.documentElement.classList.contains('theme-light'); }
+function themeColors(){
+  return isLight()
+    ? { text:'#334155', sub:'#64748b', axis:'#cbd5e1', line:'#94a3b8',
+        pie:['#d97706','#0ea5e9','#8b5cf6','#10b981','#ef4444','#f59e0b','#6366f1','#14b8a6'] }
+    : { text:'#e2e8f0', sub:'#94a3b8', axis:'#475569', line:'#64748b',
+        pie:['#f59e0b','#38bdf8','#a78bfa','#34d399','#f87171','#fbbf24','#818cf8','#2dd4bf'] };
+}
+function yAxisFmt(v){ return v < 0 ? '前' + (-v) : '' + v; }
+
+function renderCharts(){
+  var c = themeColors();
+  var D = AUTHOR_DATA;
+  Object.keys(CHARTS).forEach(function(k){ if (CHARTS[k]) { CHARTS[k].dispose(); CHARTS[k] = null; } });
+
+  // 1. 生平时间轴：生卒跨度 markArea + 里程碑散点（支持公元前负年份）
+  var tlEl = document.getElementById('chart-timeline');
+  if (tlEl) {
+    CHARTS.tl = echarts.init(tlEl);
+    var pts = (D.milestones || []).map(function(m){ return [m.year, 1, m.text]; });
+    var minV = Math.min.apply(null, [D.birth, D.death].concat(pts.map(function(p){return p[0];})).filter(function(v){return v!=null;}));
+    var maxV = Math.max.apply(null, [D.birth, D.death].concat(pts.map(function(p){return p[0];})).filter(function(v){return v!=null;}));
+    if (!isFinite(minV)) { minV = 0; maxV = 1; }
+    var span = maxV - minV || 10;
+    CHARTS.tl.setOption({
+      tooltip: { trigger:'item', formatter: function(p){
+        if (p.seriesType === 'scatter') return yAxisFmt(p.data[0]) + ' 年<br/>' + p.data[2];
+        return p.name; } },
+      grid: { left:50, right:30, top:40, bottom:40 },
+      xAxis: { type:'value', min: Math.floor(minV - span*0.08), max: Math.ceil(maxV + span*0.08),
+        axisLabel: { color:c.sub, formatter: yAxisFmt }, axisLine:{ lineStyle:{ color:c.axis } },
+        splitLine:{ lineStyle:{ color: isLight()?'#e2e8f0':'#1e293b' } } },
+      yAxis: { type:'value', min:0, max:2, show:false },
+      series: [
+        { type:'line', data:[], markArea: (D.birth!=null && D.death!=null) ? {
+            itemStyle:{ color: isLight()?'rgba(245,158,11,.18)':'rgba(245,158,11,.12)' },
+            label:{ color:c.sub, formatter:'生卒跨度' },
+            data:[[{ xAxis:D.birth, name:'生卒跨度' },{ xAxis:D.death }]] } : undefined },
+        { type:'scatter', data: pts, symbolSize: 16,
+          itemStyle:{ color:'#f59e0b', borderColor: isLight()?'#fff':'#0f172a', borderWidth:2 },
+          label:{ show:true, position:'top', color:c.text, fontSize:11,
+            formatter: function(p){ return yAxisFmt(p.data[0]); } } }
+      ]
+    });
+  }
+
+  // 2. 作品体量分布（横向 bar，中文万字）
+  var volEl = document.getElementById('chart-volume');
+  if (volEl) {
+    CHARTS.vol = echarts.init(volEl);
+    var top = (D.works || []).slice().sort(function(a,b){ return b.zh_chars - a.zh_chars; }).slice(0, 8).reverse();
+    CHARTS.vol.setOption({
+      tooltip: { trigger:'axis', axisPointer:{ type:'shadow' },
+        formatter: function(ps){ var p = ps[0]; return p.name + '<br/>中文 ' + p.value + ' 万字'; } },
+      grid: { left:10, right:50, top:10, bottom:25, containLabel:true },
+      xAxis: { type:'value', axisLabel:{ color:c.sub }, splitLine:{ lineStyle:{ color: isLight()?'#e2e8f0':'#1e293b' } } },
+      yAxis: { type:'category', data: top.map(function(w){ return w.title_zh.length > 9 ? w.title_zh.slice(0,9)+'…' : w.title_zh; }),
+        axisLabel:{ color:c.text }, axisLine:{ lineStyle:{ color:c.axis } } },
+      series: [{ type:'bar', data: top.map(function(w){ return Math.round(w.zh_chars/1000)/10; }),
+        barMaxWidth: 22, itemStyle:{ color:'#f59e0b', borderRadius:[0,6,6,0] },
+        label:{ show:true, position:'right', color:c.sub, fontSize:11 } }]
+    });
+  }
+
+  // 3. 题材占比（pie）
+  var thEl = document.getElementById('chart-theme');
+  if (thEl) {
+    CHARTS.th = echarts.init(thEl);
+    CHARTS.th.setOption({
+      color: c.pie,
+      tooltip: { trigger:'item', formatter:'{b}<br/>{c} 部（{d}%）' },
+      legend: { bottom:0, textStyle:{ color:c.sub } },
+      series: [{ type:'pie', radius:['38%','66%'], center:['50%','45%'],
+        label:{ color:c.text, formatter:'{b}\n{d}%' },
+        data: (D.themes || []).map(function(t){ return { name:t[0], value:t[1] }; }),
+        itemStyle:{ borderColor: isLight()?'#f8fafc':'#0f172a', borderWidth:2 } }]
+    });
+  }
+
+  // 4. 双语规模对比（分组 bar）
+  var biEl = document.getElementById('chart-bilingual');
+  if (biEl) {
+    CHARTS.bi = echarts.init(biEl);
+    var top2 = (D.works || []).slice().sort(function(a,b){ return b.zh_chars - a.zh_chars; }).slice(0, 6);
+    CHARTS.bi.setOption({
+      tooltip: { trigger:'axis', axisPointer:{ type:'shadow' } },
+      legend: { textStyle:{ color:c.sub }, top:0 },
+      grid: { left:10, right:20, top:36, bottom:5, containLabel:true },
+      xAxis: { type:'category', data: top2.map(function(w){ return w.title_zh.length > 6 ? w.title_zh.slice(0,6)+'…' : w.title_zh; }),
+        axisLabel:{ color:c.text, interval:0, rotate:18, fontSize:10 }, axisLine:{ lineStyle:{ color:c.axis } } },
+      yAxis: { type:'value', axisLabel:{ color:c.sub }, splitLine:{ lineStyle:{ color: isLight()?'#e2e8f0':'#1e293b' } } },
+      series: [
+        { name:'中文（万字）', type:'bar', barMaxWidth:18, itemStyle:{ color:'#f59e0b', borderRadius:[4,4,0,0] },
+          data: top2.map(function(w){ return Math.round(w.zh_chars/1000)/10; }) },
+        { name:'英文（万词）', type:'bar', barMaxWidth:18, itemStyle:{ color:'#38bdf8', borderRadius:[4,4,0,0] },
+          data: top2.map(function(w){ return Math.round(w.en_words/1000)/10; }) }
+      ]
+    });
+  }
+}
+renderCharts();
+window.addEventListener('resize', function(){
+  Object.keys(CHARTS).forEach(function(k){ if (CHARTS[k]) CHARTS[k].resize(); });
+});
+
+</script>
+</body>
+</html>
