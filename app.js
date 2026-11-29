@@ -4073,9 +4073,10 @@ async function initOntologyGraph() {
     g_ontologyGraphChart.on("click", (params) => {
       if (params.dataType === "node") {
         const node = params.data;
-        if (node.category === 0 && node.id.startsWith("CL_")) { // 经典著作
+        if (node.category === 0 && /^work_/.test(node.id || "")) { // 经典著作 (真实 id 形如 work_CL_001)
+          const m = node.id.match(/work_(CL_\d+)/);
           if (confirm(`是否立即打开《${node.name}》的双语沉浸式阅读器？`)) {
-            openInReader(node.id);
+            openInReader(m ? m[1] : node.id);
           }
         }
       }
@@ -4090,7 +4091,7 @@ async function initOntologyGraph() {
 function renderGraphOption(graph) {
   if (!g_ontologyGraphChart || !graph) return;
 
-  const categories = graph.metadata.categories || [
+  const categories = graph.metadata?.categories || graph.categories || [
     { name: "经典著作" },
     { name: "创作者" },
     { name: "文学流派" },
@@ -4098,24 +4099,21 @@ function renderGraphOption(graph) {
     { name: "文学时空体" }
   ];
 
-  const catMap = {
-    "经典著作": 0,
-    "创作者": 1,
-    "文学流派": 2,
-    "核心主题": 3,
-    "文学时空体": 4
-  };
+  const catNameOf = idx => categories[idx] ? categories[idx].name : "实体";
 
   const formattedNodes = graph.nodes.map(n => ({
     id: n.id,
     name: n.name,
-    category: catMap[n.category] !== undefined ? catMap[n.category] : 0,
+    category: typeof n.category === "number" ? n.category : 0,
     symbolSize: n.symbolSize || 20,
     value: n.category,
+    raw: { ...n, category_name: catNameOf(n.category) },
     tooltip: {
-      formatter: `<strong>${n.name}</strong><br/><span style="color:#f59e0b">${n.category}</span>`
+      formatter: `<strong>${n.name}</strong><br/><span style="color:#f59e0b">${catNameOf(n.category)}</span>`
     }
   }));
+
+  const links = graph.links || graph.edges || [];
 
   const option = {
     backgroundColor: 'transparent',
@@ -4132,7 +4130,7 @@ function renderGraphOption(graph) {
         type: 'graph',
         layout: 'force',
         data: formattedNodes,
-        links: graph.edges,
+        links: links,
         categories: categories,
         roam: true,
         label: {
@@ -4727,22 +4725,27 @@ async function initDedicatedGraphStudio() {
 function renderDedicatedGraph(graph) {
   if (!g_dedicatedGraphChart || !graph) return;
 
-  const categories = graph.metadata.categories || [
+  // @CONSTRAINT graph_data.json 的真实结构: {categories:[{name}], nodes:[{id,name,category:0..5}], links:[{source,target}]}
+// 没有 metadata 包裹层、没有 edges 键、category 是数字而非中文名。三处都必须按此对齐，
+// 否则 force 布局拿不到 links -> 全部节点坍缩，画布表现为空白。
+const categories = graph.metadata?.categories || graph.categories || [
     { name: "经典著作" },
     { name: "创作者" },
     { name: "文学流派" },
     { name: "核心主题" },
     { name: "文学时空体" }
   ];
-
-  const catMap = { "经典著作": 0, "创作者": 1, "文学流派": 2, "核心主题": 3, "文学时空体": 4 };
+  // 6 个类目: 0 文学作品 / 1 原作者 / 2 文学流派 / 3 哲学母题 / 4 虚构人物 / 5 时空体
+  const catNameOf = idx => categories[idx] ? categories[idx].name : "实体";
+  // @REASON graph.edges 不存在，实际键为 links；保留 edges 以兼容旧数据
+  const links = graph.links || graph.edges || [];
 
   const formattedNodes = graph.nodes.map(n => ({
     id: n.id,
     name: n.name,
-    category: catMap[n.category] !== undefined ? catMap[n.category] : 0,
+    category: typeof n.category === "number" ? n.category : 0,
     symbolSize: n.symbolSize || 22,
-    raw: n
+    raw: { ...n, category_name: catNameOf(n.category) }
   }));
 
   g_dedicatedGraphChart.setOption({
@@ -4750,7 +4753,7 @@ function renderDedicatedGraph(graph) {
     tooltip: {
       formatter: (p) => {
         if (p.dataType === 'node') {
-          return `<strong>${p.data.name}</strong><br/><span style="color:#f59e0b">${p.data.raw.category}</span>`;
+          return `<strong>${p.data.name}</strong><br/><span style="color:#f59e0b">${p.data.raw.category_name || p.data.raw.category}</span>`;
         }
         return `${p.data.relation || '关联'}`;
       }
@@ -4766,7 +4769,7 @@ function renderDedicatedGraph(graph) {
       type: 'graph',
       layout: 'force',
       data: formattedNodes,
-      links: graph.edges,
+      links: links,
       categories: categories,
       roam: true,
       label: {
@@ -4802,14 +4805,18 @@ function inspectGraphNode(nodeData) {
   if (!inspector || !nodeData) return;
 
   const raw = nodeData.raw || {};
-  const isBook = raw.category === "经典著作" && raw.id.startsWith("CL_");
+  // @CONSTRAINT 节点 category 为数字 0..5，且作品节点无 author 字段，
+  // 真实 id 形如 work_CL_001。旧逻辑按字符串 "经典著作" 与 "CL_" 前缀判断恒为假。
+  const isBook = (raw.category === 0 || /^work_/.test(raw.id || ""));
+  const bookId = (raw.id || "").match(/work_(CL_\d+)/) ? RegExp.$1 :
+                (/^CL_\d+$/.test(raw.id || "") ? raw.id : null);
 
   if (badge) {
-    badge.textContent = raw.category || "实体";
+    badge.textContent = raw.category_name || "实体";
     badge.className = "px-2 py-0.5 rounded text-[10px] font-mono " + (
       isBook ? "bg-blue-500/20 text-blue-300" :
-      raw.category === "创作者" ? "bg-emerald-500/20 text-emerald-300" :
-      raw.category === "文学流派" ? "bg-amber-500/20 text-amber-300" : "bg-purple-500/20 text-purple-300"
+      raw.category === 1 ? "bg-emerald-500/20 text-emerald-300" :
+      raw.category === 2 ? "bg-amber-500/20 text-amber-300" : "bg-purple-500/20 text-purple-300"
     );
   }
 
@@ -4821,13 +4828,16 @@ function inspectGraphNode(nodeData) {
       </div>
   `;
 
-  if (isBook) {
+  if (isBook && bookId) {
+    // @REASON 作品节点无 author 字段，从 books_web 兜底查作者与篇目名
+    const bk = (typeof g_booksData !== "undefined" ? g_booksData : []).find(b => b.id === bookId) || {};
+    const author = raw.author || bk.author_zh || bk.author || "名家";
     html += `
       <div class="space-y-1.5 p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-[11px]">
-        <div><span class="text-slate-500">作者:</span> <strong class="text-slate-200">${raw.author || '名家'}</strong></div>
+        <div><span class="text-slate-500">作者:</span> <strong class="text-slate-200">${author}</strong></div>
         <div><span class="text-slate-500">大系:</span> <span class="text-amber-300">${raw.category_name || '经典名篇'}</span></div>
       </div>
-      <button onclick="openInReader('${raw.id}')" class="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-lg shadow-amber-500/20">
+      <button onclick="openInReader('${bookId}')" class="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-lg shadow-amber-500/20">
         <i class="fa-solid fa-book-open"></i>立即在双语阅读器中沉浸阅读
       </button>
     `;
@@ -4845,12 +4855,15 @@ function inspectGraphNode(nodeData) {
 
 function filterGraphByKeyword(kw) {
   if (!g_dedicatedGraphChart || !g_graphDataCache) return;
-  const filteredNodes = g_graphDataCache.nodes.filter(n => 
-    n.name.includes(kw) || n.category.includes(kw) || (n.category_name && n.category_name.includes(kw))
+  const filteredNodes = g_graphDataCache.nodes.filter(n =>
+    n.name.includes(kw) ||
+    (n.category_name && n.category_name.includes(kw)) ||
+    String(n.category).includes(kw)
   );
   const matchedIds = new Set(filteredNodes.map(n => n.id));
-  const filteredEdges = g_graphDataCache.edges.filter(e => matchedIds.has(e.source) || matchedIds.has(e.target));
-  renderDedicatedGraph({ metadata: g_graphDataCache.metadata, nodes: filteredNodes, edges: filteredEdges });
+  const allLinks = g_graphDataCache.links || g_graphDataCache.edges || [];
+  const filteredEdges = allLinks.filter(e => matchedIds.has(e.source) || matchedIds.has(e.target));
+  renderDedicatedGraph({ metadata: g_graphDataCache.metadata, categories: g_graphDataCache.categories, nodes: filteredNodes, links: filteredEdges, edges: filteredEdges });
 }
 
 function resetGraphFilter() {
