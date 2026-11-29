@@ -3567,7 +3567,8 @@ function switchTab(tabId) {
 
 async function loadData() {
   try {
-    const res = await fetch("data/books_web.json");
+    // @REASON cache-buster：避免浏览器缓存旧的 books_web.json（曾出现 371 vs 370 显示不一致）
+    const res = await fetch("data/books_web.json?v=" + encodeURIComponent(String(Date.now())));
     const json = await res.json();
     g_booksData = json.books || [];
     
