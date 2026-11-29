@@ -4745,6 +4745,30 @@ function showAnnotationBubble(e, block, selectedText, clickedSpan) {
   if (!targetSentence) return;
 
   renderBubble(targetSentence, e.clientX, e.clientY);
+  highlightZhPair(block);
+}
+
+// 双语对照模式下，划词英文句时同时定位并高亮左侧对应的中文句
+function highlightZhPair(enBlock) {
+  // 仅双语对照模式：英文块需位于 .reader-pair-card 内
+  const card = enBlock.closest('.reader-pair-card');
+  if (!card) return;
+  const zh = card.querySelector('.reader-zh');
+  if (!zh) return;
+
+  // 清除其他卡片的中文高亮
+  document.querySelectorAll('.reader-pair-card.ann-zh-focus').forEach(c => {
+    if (c !== card) c.classList.remove('ann-zh-focus');
+  });
+  card.classList.add('ann-zh-focus');
+
+  // 滚动定位到该中文句（避免遮挡气泡，用 block 而非 start 尽量居中）
+  const blockTop = zh.getBoundingClientRect().top;
+  const vh = window.innerHeight;
+  // 若已大致在视口内则不强制滚动
+  if (blockTop < 0 || blockTop > vh * 0.75) {
+    zh.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
 }
 
 function renderBubble(sentence, x, y) {
