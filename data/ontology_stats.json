@@ -1,14 +1,30 @@
 {
-  "total_books": 348,
-  "total_zh_words": 28978279,
-  "total_en_words": 15171242,
-  "total_aligned_pairs": 82839,
-  "total_ontology_nodes": 615,
-  "total_ontology_edges": 1637,
+  "total_books": 383,
+  "total_zh_words": 30455054,
+  "total_en_words": 19755007,
+  "total_aligned_pairs": 234673,
+  "total_ontology_nodes": 650,
+  "total_ontology_edges": 1780,
   "genres": [
     {
+      "name": "批判现实主义",
+      "value": 115
+    },
+    {
+      "name": "哥特与心理悬疑",
+      "value": 72
+    },
+    {
+      "name": "浪漫主义",
+      "value": 72
+    },
+    {
       "name": "现实主义",
-      "value": 305
+      "value": 64
+    },
+    {
+      "name": "经典戏剧与抒情诗歌",
+      "value": 36
     },
     {
       "name": "现代主义",
@@ -19,34 +35,30 @@
       "value": 9
     },
     {
-      "name": "批判现实主义",
-      "value": 7
-    },
-    {
-      "name": "浪漫主义",
-      "value": 6
-    },
-    {
-      "name": "哥特与心理悬疑",
-      "value": 5
-    },
-    {
       "name": "探险与荒野传奇",
       "value": 4
     },
     {
       "name": "唯美主义与现代主义",
       "value": 2
-    },
-    {
-      "name": "经典戏剧与抒情诗歌",
-      "value": 1
     }
   ],
   "themes": [
     {
       "name": "金色幻梦与时代幻灭",
-      "value": 308
+      "value": 114
+    },
+    {
+      "name": "罪恶沉沦与灵魂救赎",
+      "value": 72
+    },
+    {
+      "name": "纯真爱情与阶级门第",
+      "value": 69
+    },
+    {
+      "name": "金钱至上与人性异化",
+      "value": 64
     },
     {
       "name": "荒诞与存在之思",
@@ -57,30 +69,34 @@
       "value": 9
     },
     {
-      "name": "罪恶沉沦与灵魂救赎",
-      "value": 5
-    },
-    {
       "name": "女性觉醒与尊严反叛",
       "value": 5
     },
     {
       "name": "原始野性与生存意志",
       "value": 4
-    },
-    {
-      "name": "金钱至上与人性异化",
-      "value": 3
-    },
-    {
-      "name": "纯真爱情与阶级门第",
-      "value": 3
     }
   ],
   "chronotopes": [
     {
+      "name": "19世纪欧洲经典走廊",
+      "value": 108
+    },
+    {
+      "name": "雾都伦敦与阴暗古堡",
+      "value": 67
+    },
+    {
+      "name": "19世纪维多利亚庄园",
+      "value": 66
+    },
+    {
+      "name": "19世纪巴黎繁华都市",
+      "value": 61
+    },
+    {
       "name": "19世纪维多利亚英格兰",
-      "value": 318
+      "value": 16
     },
     {
       "name": "18世纪欧洲启蒙走廊",
@@ -93,40 +109,44 @@
     {
       "name": "浩瀚大洋与南海孤岛",
       "value": 5
-    },
-    {
-      "name": "1920年代爵士时代美利坚",
-      "value": 5
-    },
-    {
-      "name": "世纪之交中欧官僚迷宫",
-      "value": 4
-    },
-    {
-      "name": "19世纪法国巴黎与外省",
-      "value": 2
     }
   ],
   "epochs": [
     {
-      "name": "19世纪中后期现实主义巅峰",
-      "value": 320
+      "name": "古典希腊与罗马源流",
+      "value": 0
     },
     {
-      "name": "18世纪启蒙与古典",
-      "value": 10
+      "name": "中世纪神学与骑士传奇",
+      "value": 0
     },
     {
-      "name": "19世纪前期浪漫主义",
-      "value": 8
+      "name": "文艺复兴与巴洛克 (14-17世纪)",
+      "value": 35
     },
     {
-      "name": "20世纪现代主义与两次大战",
-      "value": 6
+      "name": "启蒙运动与理性求索 (18世纪)",
+      "value": 0
     },
     {
-      "name": "世纪之交自然主义与世纪末",
-      "value": 4
+      "name": "浪漫主义与民族觉醒",
+      "value": 0
+    },
+    {
+      "name": "19世纪现实主义高峰",
+      "value": 302
+    },
+    {
+      "name": "19世纪末唯美与世纪末",
+      "value": 0
+    },
+    {
+      "name": "20世纪现代主义革新",
+      "value": 0
+    },
+    {
+      "name": "当代多元思潮",
+      "value": 0
     }
   ]
 }

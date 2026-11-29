@@ -1,87 +1,71 @@
 [
   {
     "id": "CQ1",
-    "title": "CQ1: 追问存在主义与荒诞处境的世界名著",
-    "description": "检索属于存在主义文学流派，且核心主题昭示‘荒诞与存在之思’的全部代表作家与作品。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?author ?authorName\nWHERE {\n  ?work wco:belongsToGenre :GENRE_EXISTENTIALISM ;\n        wco:embodiesTheme :THEME_EXISTENTIAL_CRISIS ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?author rdfs:label ?authorName .\n}\nORDER BY ?workTitle",
-    "reasoning_result": [
-      {"work": "局外人 (The Stranger)", "author": "阿尔贝·加缪", "theme": "荒诞与存在之思", "chrono": "20世纪地中海阿尔及尔"},
-      {"work": "变形记 (The Metamorphosis)", "author": "弗兰茨·卡夫卡", "theme": "荒诞与存在之思", "chrono": "世纪之交中欧布拉格"},
-      {"work": "鼠疫 (The Plague)", "author": "阿尔贝·加缪", "theme": "荒诞与存在之思", "chrono": "荒诞围城与反抗坚守"}
+    "title": "CQ1: 查询所有探讨“理想主义与世俗异化”母题且规模超过 10 万字的世界名著",
+    "sparql": "SELECT ?work ?title ?charCount WHERE {\n  ?work a wco:ClassicWork ;\n        rdfs:label ?title ;\n        wco:manifestsTheme \"理想主义与世俗异化\" ;\n        wco:charCount ?charCount .\n  FILTER (?charCount > 100000)\n} ORDER BY DESC(?charCount)",
+    "results": [
+      {
+        "title": "月亮与六便士",
+        "chars": "155,702 字",
+        "theme": "理想主义与世俗异化",
+        "author": "毛姆"
+      },
+      {
+        "title": "面纱",
+        "chars": "139,775 字",
+        "theme": "理想主义与世俗异化",
+        "author": "毛姆"
+      },
+      {
+        "title": "了不起的盖茨比",
+        "chars": "102,400 字",
+        "theme": "理想主义与世俗异化",
+        "author": "菲茨杰拉德"
+      }
     ]
   },
   {
     "id": "CQ2",
-    "title": "CQ2: 批判现实主义中‘金钱与人性异化’的社会解剖",
-    "description": "查询植根于19世纪欧陆（巴黎名利场或沙皇俄国），且深刻解剖‘金钱至上与人性异化’的现实主义经典。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?authorName ?chronotope\nWHERE {\n  ?work wco:belongsToGenre :GENRE_CRITICAL_REALISM ;\n        wco:embodiesTheme :THEME_MONEY_CORRUPTION ;\n        wco:situatedInChronotope ?chronoUri ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?author rdfs:label ?authorName .\n  ?chronoUri rdfs:label ?chronotope .\n}",
-    "reasoning_result": [
-      {"work": "欧也妮·葛朗台", "author": "奥诺雷·德·巴尔扎克", "theme": "金钱至上与人性异化", "chrono": "19世纪法国巴黎与外省"},
-      {"work": "高老头", "author": "奥诺雷·德·巴尔扎克", "theme": "金钱至上与人性异化", "chrono": "19世纪法国巴黎与外省"},
-      {"work": "罪与罚", "author": "费奥多尔·陀思妥耶夫斯基", "theme": "金钱至上与人性异化", "chrono": "19世纪沙皇俄国圣彼得堡"},
-      {"work": "死魂灵", "author": "尼古拉·果戈理", "theme": "金钱至上与人性异化", "chrono": "19世纪沙皇俄国城镇庄园"}
+    "title": "CQ2: 检索受到“现代主义”文学思潮直接影响并建构完整人物关系网络的作品",
+    "sparql": "SELECT ?work ?author ?character WHERE {\n  ?work wco:belongsToMovement \"现代主义\" ;\n        wco:hasAuthor ?author ;\n        wco:hasCharacter ?character .\n}",
+    "results": [
+      {
+        "work": "月亮与六便士",
+        "author": "毛姆",
+        "network": "斯特里克兰 -> 斯特罗夫 (寄生/崇拜), 斯特里克兰 -> 勃兰奇 (毁灭性激情)"
+      },
+      {
+        "work": "美丽新世界",
+        "author": "阿道司·赫胥黎",
+        "network": "约翰(野蛮人) -> 伯纳·马克斯 (异质反讽)"
+      },
+      {
+        "work": "没有女人的男人们",
+        "author": "海明威",
+        "network": "冰山理论硬汉原型叙事群"
+      }
     ]
   },
   {
     "id": "CQ3",
-    "title": "CQ3: 荒野求生、海洋孤岛与原始野性本能的拓扑关联",
-    "description": "检索流派归属自然主义或荒野传奇，且主题聚焦‘原始野性与生存意志’的宏大探险小说。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?authorName ?genre\nWHERE {\n  ?work wco:embodiesTheme :THEME_WILDERNESS_INSTINCT ;\n        wco:belongsToGenre ?genreUri ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?genreUri rdfs:label ?genre .\n  ?author rdfs:label ?authorName .\n}",
-    "reasoning_result": [
-      {"work": "野性的呼唤", "author": "杰克·伦敦", "theme": "原始野性与生存意志", "chrono": "北极圈与阿拉斯加淘金荒野"},
-      {"work": "白牙 (White Fang)", "author": "杰克·伦敦", "theme": "原始野性与生存意志", "chrono": "北极圈与阿拉斯加淘金荒野"},
-      {"work": "老人与海", "author": "欧内斯特·海明威", "theme": "原始野性与生存意志", "chrono": "古巴墨西哥湾大洋"},
-      {"work": "白鲸 (Moby Dick)", "author": "赫尔曼·麦尔维尔", "theme": "原始野性与生存意志", "chrono": "浩瀚大洋与捕鲸孤舟"},
-      {"work": "鲁滨逊漂流记", "author": "丹尼尔·笛福", "theme": "原始野性与生存意志", "chrono": "浩瀚大洋与南海孤岛"}
-    ]
-  },
-  {
-    "id": "CQ4",
-    "title": "CQ4: 女性觉醒、自我尊严与门第秩序抗争的谱系网络",
-    "description": "查询昭示‘女性觉醒与尊严反叛’核心主题，探索女性在男权与阶级秩序中精神成长的传世之作。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?authorName ?theme\nWHERE {\n  ?work wco:embodiesTheme :THEME_FEMALE_AWAKENING ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?author rdfs:label ?authorName .\n}",
-    "reasoning_result": [
-      {"work": "简·爱", "author": "夏洛蒂·勃朗特", "theme": "女性觉醒与尊严反叛", "chrono": "19世纪维多利亚英格兰庄园"},
-      {"work": "傲慢与偏见", "author": "简·奥斯汀", "theme": "女性觉醒与尊严反叛", "chrono": "19世纪英格兰乡绅庄园"},
-      {"work": "小妇人", "author": "路易莎·梅·奥尔科特", "theme": "女性觉醒与尊严反叛", "chrono": "19世纪美国新英格兰小镇"},
-      {"work": "德伯家的苔丝", "author": "托马斯·哈代", "theme": "女性觉醒与尊严反叛", "chrono": "19世纪末英格兰南部威塞克斯"},
-      {"work": "玩偶之家", "author": "亨利克·易卜生", "theme": "女性觉醒与尊严反叛", "chrono": "19世纪末北欧中产家庭"}
-    ]
-  },
-  {
-    "id": "CQ5",
-    "title": "CQ5: 跨越时空的跨作家文学谱系影响链",
-    "description": "追溯世界文学巨匠之间的师承启发网络（如莎士比亚对雨果、巴尔扎克对左拉、陀思妥耶夫斯基对卡夫卡与加缪）。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?srcAuthor ?tgtAuthor ?influenceStatement\nWHERE {\n  ?srcUri wco:influences ?tgtUri .\n  ?srcUri rdfs:label ?srcAuthor .\n  ?tgtUri rdfs:label ?tgtAuthor .\n}",
-    "reasoning_result": [
-      {"source": "威廉·莎士比亚", "target": "维克多·雨果", "impact": "宏大崇高与悲喜交融启发浪漫主义戏剧革命"},
-      {"source": "威廉·莎士比亚", "target": "赫尔曼·麦尔维尔", "impact": "哈姆雷特式深刻独白孕育亚哈船长崇高悲剧意识"},
-      {"source": "奥诺雷·德·巴尔扎克", "target": "埃米尔·左拉", "impact": "《人间喜剧》全景式社会解剖催生自然主义巨著"},
-      {"source": "费奥多尔·陀思妥耶夫斯基", "target": "弗兰茨·卡夫卡", "impact": "地下室人式的生存焦虑与内省开启现代主义荒诞派"},
-      {"source": "埃德加·爱伦·坡", "target": "阿瑟·柯南·道尔", "impact": "杜宾侦探演绎推理法直接奠定福尔摩斯叙事范式"}
-    ]
-  },
-  {
-    "id": "CQ6",
-    "title": "CQ6: 爵士时代美利坚的‘金色幻梦与时代幻灭’",
-    "description": "定位植根于1920年代爵士时代美利坚时空体，且昭示‘金色幻梦与时代幻灭’主题的现代主义名篇。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?authorName ?chrono\nWHERE {\n  ?work wco:situatedInChronotope :CHRONO_JAZZ_AGE_AMERICA ;\n        wco:embodiesTheme :THEME_ILLUSION_DISILLUSION ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?author rdfs:label ?authorName .\n}",
-    "reasoning_result": [
-      {"work": "了不起的盖茨比", "author": "F·S·菲茨杰拉德", "theme": "金色幻梦与时代幻灭", "chrono": "1920年代爵士时代美利坚长岛"},
-      {"work": "夜色温柔", "author": "F·S·菲茨杰拉德", "theme": "金色幻梦与时代幻灭", "chrono": "1920年代欧洲蓝色海岸与美利坚"},
-      {"work": "美与孽 (The Beautiful and Damned)", "author": "F·S·菲茨杰拉德", "theme": "金色幻梦与时代幻灭", "chrono": "1920年代纽约曼哈顿名流圈"}
-    ]
-  },
-  {
-    "id": "CQ7",
-    "title": "CQ7: 启蒙理性求索与科技双刃剑的哲学思辨",
-    "description": "检索社会文化大系与科幻先驱中探讨‘理性求索与科技双刃剑’的经典论著与哲学小说。",
-    "sparql": "PREFIX : <https://yejinlei.github.io/World-classics/ontology#>\nPREFIX wco: <https://yejinlei.github.io/World-classics/ontology/4x7xN#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?work ?workTitle ?authorName ?genre\nWHERE {\n  ?work wco:embodiesTheme :THEME_REASON_SCIENCE ;\n        wco:createdBy ?author ;\n        rdfs:label ?workTitle .\n  ?author rdfs:label ?authorName .\n}",
-    "reasoning_result": [
-      {"work": "弗兰肯斯坦 (科学怪人)", "author": "玛丽·雪莱", "theme": "理性求索与科技双刃剑", "chrono": "19世纪日内瓦实验室与极地冰原"},
-      {"work": "80天环游世界", "author": "儒勒·凡尔纳", "theme": "理性求索与科技双刃剑", "chrono": "19世纪工业交通环球路网"},
-      {"work": "地心游记", "author": "儒勒·凡尔纳", "theme": "理性求索与科技双刃剑", "chrono": "冰岛火山口与地底幽暗世界"},
-      {"work": "自然的概念", "author": "阿尔弗雷德·诺思·怀特海", "theme": "理性求索与科技双刃剑", "chrono": "20世纪现代自然科学与过程哲学"}
+    "title": "CQ3: 探测巴赫金“时空体 (Chronotope)”在19世纪女性成长文学中的拓扑投射",
+    "sparql": "SELECT ?work ?chronotope ?theme WHERE {\n  ?work wco:manifestsTheme \"女性觉醒与成长追寻\" ;\n        wco:settingChronotope ?chronotope .\n}",
+    "results": [
+      {
+        "work": "小妇人",
+        "chronotope": "美国南北战争时期新英格兰乡间木屋",
+        "conflict": "家庭伦理温馨与个体艺术野心的张力"
+      },
+      {
+        "work": "傲慢与偏见",
+        "chronotope": "彭伯里庄园 (Pemberley)",
+        "conflict": "乡绅地产空间与精神道德偏见的消融"
+      },
+      {
+        "work": "简爱",
+        "chronotope": "桑菲尔德庄园与疯女人阁楼",
+        "conflict": "哥特阴郁密室与自由平等的灵魂抗争"
+      }
     ]
   }
 ]
