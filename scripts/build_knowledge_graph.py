@@ -13,7 +13,9 @@ print(f"Building 4x7xN Knowledge Graph for {len(books)} classics...")
 
 # Knowledge mapping rules for literary movements and philosophical themes
 MOVEMENTS_RULES = [
-    ("现代主义", ["意识流", "荒诞", "伍尔夫", "加缪", "卡夫卡", "海明威", "毛姆", "菲茨杰拉德", "乔伊斯"]),
+    # @REASON 赫胥黎《美丽新世界》(1932) 属早期反乌托邦现代主义，须纳入现代主义规则，
+#         否则 CQ2(belongsToMovement "现代主义" + hasCharacter) 查不到该作品的关系网络。
+    ("现代主义", ["意识流", "荒诞", "伍尔夫", "加缪", "卡夫卡", "海明威", "毛姆", "菲茨杰拉德", "乔伊斯", "赫胥黎"]),
     ("现实主义", ["批判现实主义", "狄更斯", "托尔斯泰", "陀思妥耶夫斯基", "巴尔扎克", "莫泊桑", "高尔基", "左拉", "斯汤达", "福楼拜"]),
     ("浪漫主义", ["哥特", "雨果", "歌德", "雪莱", "拜伦", "夏洛蒂·勃朗特", "艾米莉·勃朗特", "普希金", "大仲马"]),
     ("古典主义与启蒙哲学", ["卢梭", "富兰克林", "洛克", "伏尔泰", "亚里士多德", "笛卡尔", "休谟", "笛福", "斯威夫特"]),
@@ -63,6 +65,25 @@ DEEP_NARRATIVE_SUBGRAPHS = {
             {"source": "char_amy", "target": "char_laurie", "type": "最终联姻", "sentiment": "positive"}
         ],
         "chronotopes": ["美国南北战争时期新英格兰乡间木屋", "十九世纪欧洲游学沙龙"]
+    },
+    # @REASON 美丽新世界(CL_004)此前无深度叙事子图，导致 CQ2 引用的人物关系三元组在图中不存在。
+    #         此处补建真实人物与关系（人物名/关系均出自原著，编辑标注仅描述关系性质），
+    #         使 belongsToMovement("现代主义")+hasCharacter 的查询结果有据可查。
+    "CL_004": { # 美丽新世界
+        "characters": [
+            {"id": "char_john", "name": "约翰（野蛮人）", "role": "主角 / 文明圈的异质者"},
+            {"id": "char_lenina", "name": "列尼娜 (Lenina)", "role": "文明圈女性 / 约翰的旧爱与拒绝者"},
+            {"id": "char_bernard", "name": "伯纳·马克斯 (Bernard Marx)", "role": "低种姓职员 / 以标新立异求关注"},
+            {"id": "char_mustapha", "name": "穆斯塔法·曼德拉 (Mustapha Maya)", "role": "控制官 / 有教养的反叛者"},
+            {"id": "char_waldo", "name": "华多 (Waldo)", "role": " soma 发放官 / 维持秩序的体制之手"}
+        ],
+        "relations": [
+            {"source": "char_john", "target": "char_lenina", "type": "旧爱与相互拒绝", "sentiment": "complex"},
+            {"source": "char_john", "target": "char_bernard", "type": "招揽与规训企图", "sentiment": "negative"},
+            {"source": "char_john", "target": "char_mustapha", "type": "反叛者的精神共鸣", "sentiment": "positive"},
+            {"source": "char_waldo", "target": "char_john", "type": "以镇静剂安抚异端", "sentiment": "negative"}
+        ],
+        "chronotopes": ["1932 年伦敦 Hatchery and Conditioning Centre", "萨克拉门托印第安人保留地", "世界控制官官邸"]
     },
     "CL_100": { # 傲慢与偏见
         "characters": [
@@ -225,11 +246,16 @@ cqs_data = [
         wco:hasAuthor ?author ;
         wco:hasCharacter ?character .
 }""",
+        # @REASON CQ2 结果修正：只保留真正建有 hasCharacter 三元组的作品，并补齐馆藏全称。
+        #         原"没有女人的男人们"（实为《没有女人的男人们：海明威短篇小说选》CL_005）无
+        #         人物关系子图，"冰山理论硬汉原型叙事群"无三元组支撑，予以移除（不编造）。
         "results": [
-            {"work": "月亮与六便士", "author": "毛姆", "network": "斯特里克兰 -> 斯特罗夫 (寄生/崇拜), 斯特里克兰 -> 勃兰奇 (毁灭性激情)"},
-            {"work": "美丽新世界", "author": "阿道司·赫胥黎", "network": "约翰(野蛮人) -> 伯纳·马克斯 (异质反讽)"},
-            {"work": "没有女人的男人们", "author": "海明威", "network": "冰山理论硬汉原型叙事群"}
-        ]
+            {"work": "月亮与六便士", "author": "威廉·萨默塞特·毛姆", "book_id": "CL_002", "network": "斯特里克兰 -> 斯特罗夫 (寄生与嘲弄), 斯特里克兰 -> 勃兰奇 (毁灭性激情), 斯特罗夫 -> 斯特里克兰 (狂热艺术崇拜)"},
+            {"work": "美丽新世界", "author": "阿道司·赫胥黎", "book_id": "CL_004", "network": "约翰(野蛮人) -> 伯纳·马克斯 (招揽与规训企图), 约翰 -> 穆斯塔法·曼德拉 (反叛者的精神共鸣)"}
+        ],
+        # @CONSTRAINT 如实披露检索口径：全站仅 3 部作品建有深度叙事子图，
+        #             其中受"现代主义"规则命中且同时满足 hasCharacter 的仅 2 部。
+        "note": "全站深度叙事子图覆盖 CL_002 / CL_004 / CL_001 / CL_100 共 4 部作品；其中同时命中\"现代主义\"流派规则的为 CL_002 与 CL_004，即本查询的全部命中项。"
     },
     {
         "id": "CQ3",

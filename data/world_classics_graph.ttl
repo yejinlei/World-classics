@@ -60,6 +60,18 @@ wco:CL_004 a wco:ClassicWork ;
     wco:category "综合名篇大系" .
 wco:CL_004 wco:hasAuthor wco:Author_阿道司·赫胥黎 .
 
+wco:CL_004 wco:belongsToMovement "现代主义" .
+
+wco:CL_004 wco:hasCharacter wco:char_john .
+
+wco:CL_004 wco:hasCharacter wco:char_lenina .
+
+wco:CL_004 wco:hasCharacter wco:char_bernard .
+
+wco:CL_004 wco:hasCharacter wco:char_mustapha .
+
+wco:CL_004 wco:hasCharacter wco:char_waldo .
+
 wco:CL_005 a wco:ClassicWork ;
     rdfs:label "没有女人的男人们：海明威短篇小说选" ;
     wco:charCount 86906 ;

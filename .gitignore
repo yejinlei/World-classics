@@ -15,3 +15,6 @@ Thumbs.db
 
 # Trae HTML share packages (IDE generated)
 .trae-html-share-packages/
+
+# Local VS Code settings (user-specific)
+.vscode/
