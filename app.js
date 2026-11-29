@@ -4209,7 +4209,7 @@ function renderCQList() {
         <i class="fa-solid fa-chevron-right text-[10px] text-slate-500"></i>
       </div>
       <h4 class="text-xs font-bold leading-snug">${q.title}</h4>
-      <p class="text-[11px] text-slate-400 mt-1 line-clamp-2">${q.description}</p>
+      <p class="text-[11px] text-slate-400 mt-1 line-clamp-2">${q.description || `${q.results ? q.results.length : 0} 个推理命中实体`}</p>
     `;
     container.appendChild(card);
   });
@@ -4241,13 +4241,13 @@ function executeCurrentSparql() {
   if (!resultBody) return;
 
   const q = g_cqDataCache[g_currentActiveCQIndex];
-  if (!q || !q.reasoning_result) {
+  if (!q || !(q.results || q.reasoning_result)) {
     resultBody.innerHTML = '<div class="py-10 text-center text-slate-500">该查询暂无推理匹配结果。</div>';
     if (countEl) countEl.textContent = "0 个命中实体";
     return;
   }
 
-  const results = q.reasoning_result;
+  const results = q.results || q.reasoning_result;
   if (countEl) countEl.textContent = `${results.length} 个命中推理实体`;
 
   // Render Table
@@ -4255,10 +4255,10 @@ function executeCurrentSparql() {
     <table class="w-full text-left text-xs text-slate-300">
       <thead class="bg-slate-900/80 uppercase font-mono text-[10px] text-amber-400/90 border-b border-slate-800">
         <tr>
-          <th class="py-2.5 px-3">实体名称</th>
-          <th class="py-2.5 px-3">作者 / 源节点</th>
-          <th class="py-2.5 px-3">本体流派 / 主题</th>
-          <th class="py-2.5 px-3">时空体 / 影响特征</th>
+          <th class="py-2.5 px-3">作品 / 命中实体</th>
+          <th class="py-2.5 px-3">作者</th>
+          <th class="py-2.5 px-3">主题 / 母题</th>
+          <th class="py-2.5 px-3">规模 / 拓扑特征</th>
           <th class="py-2.5 px-3 text-right">操作</th>
         </tr>
       </thead>
@@ -4266,10 +4266,13 @@ function executeCurrentSparql() {
   `;
 
   results.forEach(row => {
-    const title = row.work || row.source || "名作";
+    const title = row.title || row.work || row.source || "名作";
     const author = row.author || row.target || "名家";
     const theme = row.theme || "文学流派传承";
-    const chrono = row.chrono || row.impact || "经典时空";
+    // @AI_GUARD 同一结果集中存在三种行结构，须按字段存在性兜底取值
+    // CQ1: {title, chars, theme, author} / CQ2: {work, author, network} / CQ3: {work, chronotope, conflict}
+    const chrono = [row.chars, row.chronotope, row.network, row.conflict, row.impact, row.chrono]
+      .filter(Boolean).join(" · ") || "经典时空";
 
     tableHtml += `
       <tr class="hover:bg-slate-800/40 transition">
@@ -4309,7 +4312,7 @@ function forceRefreshReaderData() {
   g_cachedReaderData = {};
   if (g_currentReaderBookId) {
     loadAndRenderReader(g_currentReaderBookId);
-  } else if (tabId === 'authors') {
+  } else if (g_activeTab === 'authors') {
     renderAuthorsView();
   }
 }
