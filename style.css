@@ -21,6 +21,7 @@ body {
     radial-gradient(circle at 85% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 45%);
   background-attachment: fixed;
   overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .font-cinzel {
@@ -38,6 +39,7 @@ body {
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--card-border);
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .glass-nav {
@@ -45,6 +47,7 @@ body {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 /* Custom Scrollbar */
@@ -86,16 +89,6 @@ body {
 
 /* Pair Card Hover */
 .reader-pair-card {
-  transition: all 0.2s ease-in-out;
-  border-bottom: 1px solid rgba(51, 65, 85, 0.4);
-}
-.reader-pair-card:hover {
-  background: rgba(30, 41, 59, 0.45);
-  border-radius: 0.75rem;
-}
-
-/* Enhanced Bilingual Paragraph Card for English Learning */
-.reader-pair-card {
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   border: 1px solid rgba(255, 255, 255, 0.05);
   position: relative;
@@ -122,4 +115,122 @@ body {
   position: absolute;
   top: 0.4rem;
   left: 0.5rem;
+}
+
+/* =========================================================================
+   Light Theme (白天/明亮优雅羊皮纸模式)
+   ========================================================================= */
+
+body.theme-light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --card-border: rgba(226, 232, 240, 0.9);
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  background-color: #f8fafc;
+  color: #0f172a;
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(217, 119, 6, 0.06) 0%, transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(99, 102, 241, 0.05) 0%, transparent 45%);
+}
+
+body.theme-light .glass-nav {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+
+body.theme-light .glass-panel {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.04);
+}
+
+body.theme-light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+body.theme-light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+body.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Light Theme Color Overrides for Tailwind classes */
+body.theme-light .text-white {
+  color: #0f172a !important;
+}
+
+body.theme-light .text-slate-200 {
+  color: #1e293b !important;
+}
+
+body.theme-light .text-slate-300 {
+  color: #334155 !important;
+}
+
+body.theme-light .text-slate-400 {
+  color: #64748b !important;
+}
+
+body.theme-light .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+body.theme-light .bg-slate-900,
+body.theme-light .bg-slate-950,
+body.theme-light .bg-slate-950\/40,
+body.theme-light .bg-slate-950\/80 {
+  background-color: #ffffff !important;
+}
+
+body.theme-light .border-slate-800,
+body.theme-light .border-slate-800\/80,
+body.theme-light .border-slate-700 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Light Theme Reader Styles */
+body.theme-light .reader-zh {
+  color: #0f172a !important;
+}
+
+body.theme-light .reader-en {
+  color: #334155 !important;
+}
+
+body.theme-light .reader-pair-card {
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  background: #ffffff;
+}
+
+body.theme-light .reader-pair-card:hover {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+body.theme-light .reader-pair-card.active-focus {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.7);
+}
+
+/* Light Theme Inputs and Selects */
+body.theme-light select,
+body.theme-light input {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light .nav-tab {
+  color: #475569;
+}
+body.theme-light .nav-tab:hover {
+  color: #0f172a;
+}
+body.theme-light .nav-tab.active {
+  color: #d97706 !important;
+  border-bottom: 2px solid #d97706 !important;
 }

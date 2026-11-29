@@ -224,7 +224,56 @@ const ONTOLOGY_DOMAINS = [
 ];
 
 // Initialize app
+
+// =========================================================================
+// Day/Night Theme Management (白天/黑夜主题切换)
+// =========================================================================
+
+function initTheme() {
+  const saved = localStorage.getItem('world_classics_theme');
+  const isLight = saved === 'light';
+  applyTheme(isLight);
+}
+
+function toggleTheme() {
+  const isCurrentLight = document.body.classList.contains('theme-light') || document.documentElement.classList.contains('theme-light');
+  const nextIsLight = !isCurrentLight;
+  applyTheme(nextIsLight);
+  localStorage.setItem('world_classics_theme', nextIsLight ? 'light' : 'dark');
+}
+
+function applyTheme(isLight) {
+  const icon = document.getElementById('theme-icon');
+  const btn = document.getElementById('theme-toggle-btn');
+  
+  if (isLight) {
+    document.body.classList.add('theme-light');
+    document.documentElement.classList.add('theme-light');
+    if (icon) {
+      icon.className = 'fa-solid fa-moon text-indigo-500';
+    }
+    if (btn) {
+      btn.title = '当前为白天模式，点击切换至黑夜深邃主题';
+    }
+  } else {
+    document.body.classList.remove('theme-light');
+    document.documentElement.classList.remove('theme-light');
+    if (icon) {
+      icon.className = 'fa-solid fa-sun text-amber-400';
+    }
+    if (btn) {
+      btn.title = '当前为黑夜模式，点击切换至白天典雅主题';
+    }
+  }
+
+  // Trigger charts resize & redraw to fit new background
+  setTimeout(() => {
+    window.dispatchEvent(new Event('resize'));
+  }, 100);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initTheme();
   setupNavigation();
   loadData();
   renderOntologyTree();

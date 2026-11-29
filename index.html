@@ -6,6 +6,14 @@
   <title>世界名著本体论与超维度双语语料库 | World Classics Ontology</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
   
+    <script>
+    (function() {
+      const saved = localStorage.getItem('world_classics_theme');
+      if (saved === 'light') {
+        document.documentElement.classList.add('theme-light');
+      }
+    })();
+  </script>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- FontAwesome CDN -->
@@ -13,7 +21,7 @@
   <!-- ECharts CDN -->
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
   <!-- Custom CSS with cache buster -->
-  <link rel="stylesheet" href="style.css?v=20261129_SYNTAX_FIXED">
+  <link rel="stylesheet" href="style.css?v=20261129_V14_THEME_SWITCH">
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -52,7 +60,10 @@
         </button>
       </nav>
 
-      <div class="flex items-center space-x-3">
+      <div class="flex items-center space-x-2">
+        <button id="theme-toggle-btn" onclick="toggleTheme()" class="p-2 text-slate-400 hover:text-amber-400 transition rounded-full hover:bg-slate-800 text-lg flex items-center justify-center w-9 h-9" title="切换白天/黑夜主题">
+          <i id="theme-icon" class="fa-solid fa-sun text-amber-400"></i>
+        </button>
         <a href="https://github.com/yejinlei/World-classics" target="_blank" class="p-2 text-slate-400 hover:text-white transition rounded-full hover:bg-slate-800 text-lg" title="GitHub Repository">
           <i class="fa-brands fa-github"></i>
         </a>
@@ -627,6 +638,6 @@ wco:alludesTo a owl:ObjectProperty ; rdfs:domain wco:ClassicWork ; rdfs:range wc
     </div>
   </footer>
 
-  <script src="app.js?v=20261129_V13_NO_REF_ERROR"></script>
+  <script src="app.js?v=20261129_V14_THEME_SWITCH"></script>
 </body>
 </html>
