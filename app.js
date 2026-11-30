@@ -5485,11 +5485,12 @@ function renderBubble(sentence, x, y) {
     </div>`;
   }
 
-  g_annotationBubble.innerHTML = header + typeBar + segBar + (tokens ? `
-    <div class="b-token-row">
+  // 信息块自上而下：1关系(弧线) → 2句子(类型栏) → 3句子结构 → 4句子成分 → 5词性
+  g_annotationBubble.innerHTML = header + `
+    <div class="b-dep-wrap">
       <svg class="b-dep-svg" xmlns="http://www.w3.org/2000/svg"></svg>
-      ${tokens}
-    </div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
+    </div>` + typeBar + segBar + (tokens ? `
+    <div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
@@ -5514,25 +5515,26 @@ function hideAnnotationBubble() {
   if (g_annotationBubble) g_annotationBubble.style.display = 'none';
 }
 
-// 画依存弧线：弧线直接落在每个词顶部，向上拱起（穿过成分色带区）
+// 画依存弧线：弧线在最顶部独立区（关系），垂线从弧线端点延伸到词顶
 function drawDepArcs(bubble, links) {
+  const wrap = bubble.querySelector('.b-dep-wrap');
   const svg = bubble.querySelector('.b-dep-svg');
-  if (!svg) return;
+  if (!wrap || !svg) return;
   const row = bubble.querySelector('.b-token-row');
   if (!row) return;
 
   const tokens = Array.from(row.querySelectorAll('.b-token'));
-  const rr = row.getBoundingClientRect();
+  const wr = wrap.getBoundingClientRect();
   const centers = tokens.map(t => {
     const w = t.querySelector('.b-word');
     const r = (w || t).getBoundingClientRect();
-    // 词本体中心 x / 词本体顶 y，相对 token-row
-    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top };
+    // 词本体中心 x / 词本体顶 y，相对弧线区 wrap（垂线延伸到词顶）
+    return { x: r.left - wr.left + r.width / 2, y: r.top - wr.top };
   });
 
-  // SVG 绝对定位覆盖整个 token 区；弧线画在词上方（z-index 高于色带）
-  const svgW = row.clientWidth;
-  const svgH = row.clientHeight;
+  // SVG 弧线区：高 60px；overflow visible 让垂线延伸到词顶（穿过句子类型栏）
+  const svgH = 60;
+  const svgW = wrap.clientWidth;
   svg.setAttribute('width', svgW);
   svg.setAttribute('height', svgH);
   svg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
@@ -5556,11 +5558,12 @@ function drawDepArcs(bubble, links) {
   sorted.forEach(item => {
     const { link, a, b, span } = item;
     const x1 = a.x, x2 = b.x;
-    const baseY = Math.max(a.y, b.y) - 1;                // 弧线端点：较低词顶上方1px
-    const peak = baseY - 22 - Math.min(span * 0.10, 24); // 拱更高，弧身拱出色带区
+    const baseY = svgH - 2;                                // 弧线端点：SVG 底部
+    const peak = baseY - 20 - Math.min(span * 0.10, 24);   // 拱高
     const midX = (x1 + x2) / 2;
     const midY = peak;
 
+    // 弧线
     const path = document.createElementNS(NS, 'path');
     path.setAttribute('d', `M ${x1} ${baseY} Q ${midX} ${midY} ${x2} ${baseY}`);
     path.setAttribute('fill', 'none');
@@ -5568,6 +5571,20 @@ function drawDepArcs(bubble, links) {
     path.setAttribute('stroke-width', '1.4');
     path.setAttribute('opacity', '0.9');
     svg.appendChild(path);
+
+    // 垂线：从弧线端点垂直延伸到词顶（SVG overflow visible 显示超出部分）
+    [a, b].forEach(pt => {
+      const line = document.createElementNS(NS, 'line');
+      line.setAttribute('x1', pt.x);
+      line.setAttribute('y1', baseY);
+      line.setAttribute('x2', pt.x);
+      line.setAttribute('y2', pt.y + 2);
+      line.setAttribute('stroke', link.color || lineColor);
+      line.setAttribute('stroke-width', '1');
+      line.setAttribute('opacity', '0.7');
+      line.setAttribute('stroke-dasharray', '3 2');
+      svg.appendChild(line);
+    });
 
     // 关系标签：弧线峰值上方；与已占位标签重叠则上移错开
     const halfW = (link.label.length * 9) / 2;
