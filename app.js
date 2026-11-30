@@ -5568,8 +5568,9 @@ function drawDepArcs(bubble, links) {
   sorted.forEach(item => {
     const { link, a, b, span } = item;
     const x1 = a.x, x2 = b.x;
-    const baseY = Math.max(a.y, b.y) - 1;                 // 弧线端点：较低词顶上方1px
-    const peak = baseY - 16 - Math.min(span * 0.10, 18);  // 拱高（在 token 顶部 padding 内）
+    // 弧线在成分色带上方：端点=色带顶（词顶 - 23：色带高15+gap4+间隙），弧线完全拱在色带上，不遮挡
+    const baseY = Math.max(a.y, b.y) - 23;
+    const peak = baseY - 14 - Math.min(span * 0.10, 16);  // 拱高（在顶部 padding 内）
     const midX = (x1 + x2) / 2;
     const midY = peak;
 
@@ -5583,7 +5584,7 @@ function drawDepArcs(bubble, links) {
 
     // 关系标签：弧线峰值上方；与已占位标签重叠则上移错开
     const halfW = (link.label.length * 9) / 2;
-    let ly = Math.max(4, midY - 4);
+    let ly = Math.max(5, midY - 4);
     while (overlap(ly, halfW, midX)) ly -= 9;
     used.push({ y: ly, x: midX, halfW });
 
