@@ -410,18 +410,22 @@ body.theme-light .bubble-title { color: #0f172a; }
   z-index: 1;
 }
 .b-token-row {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   gap: 10px 8px;
   align-items: flex-start; /* 词顶对齐，成分标签在词上方 */
   padding-top: 0;
 }
-/* 依存弧线区：token-row 内首行，占满宽，弧线独立于词区 */
+/* 依存弧线：绝对定位覆盖 token 区，弧线直接落在词顶，向上拱起（z-index 高于成分色带） */
 .b-dep-svg {
-  flex: 0 0 100%;
-  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: 46px;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
 }
 .b-token {
   display: inline-flex;

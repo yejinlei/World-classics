@@ -5514,7 +5514,7 @@ function hideAnnotationBubble() {
   if (g_annotationBubble) g_annotationBubble.style.display = 'none';
 }
 
-// 画依存弧线：测量各词中心，绘制弧线（from→to）+ 关系标签
+// 画依存弧线：弧线直接落在每个词顶部，向上拱起（穿过成分色带区）
 function drawDepArcs(bubble, links) {
   const svg = bubble.querySelector('.b-dep-svg');
   if (!svg) return;
@@ -5522,17 +5522,17 @@ function drawDepArcs(bubble, links) {
   if (!row) return;
 
   const tokens = Array.from(row.querySelectorAll('.b-token'));
-  const sr = svg.getBoundingClientRect();
+  const rr = row.getBoundingClientRect();
   const centers = tokens.map(t => {
     const w = t.querySelector('.b-word');
     const r = (w || t).getBoundingClientRect();
-    // 词本体中心 x / 词本体顶 y，相对 SVG
-    return { x: r.left - sr.left + r.width / 2, y: r.top - sr.top };
+    // 词本体中心 x / 词本体顶 y，相对 token-row
+    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top };
   });
 
-  // SVG 是 token-row 内首行（flex 0 0 100%），弧线区独立于词区，不重叠
-  const svgH = 46;
+  // SVG 绝对定位覆盖整个 token 区；弧线画在词上方（z-index 高于色带）
   const svgW = row.clientWidth;
+  const svgH = row.clientHeight;
   svg.setAttribute('width', svgW);
   svg.setAttribute('height', svgH);
   svg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
@@ -5542,15 +5542,15 @@ function drawDepArcs(bubble, links) {
   const lineColor = '#64748b';
   const labelColor = '#94a3b8';
 
-  // 弧线起点在 SVG 底部（紧贴词区顶部），向上拱起；跨距越大拱越高
-  const baseY = svgH - 3;
+  // 弧线端点：词本体顶（baseY），向上拱起；跨距越大拱越高
   links.forEach(link => {
     const a = centers[link.from];
     const b = centers[link.to];
     if (!a || !b) return;
     const x1 = a.x, x2 = b.x;
     const span = Math.abs(x2 - x1);
-    const peak = baseY - 14 - Math.min(span * 0.10, 18); // 峰值
+    const baseY = Math.max(a.y, b.y) - 1;               // 较低词顶上方1px
+    const peak = baseY - 16 - Math.min(span * 0.10, 20); // 峰值
     const midX = (x1 + x2) / 2;
     const midY = peak;
     const path = document.createElementNS(NS, 'path');
@@ -5564,7 +5564,7 @@ function drawDepArcs(bubble, links) {
     // 关系标签：弧线中点上方
     const label = document.createElementNS(NS, 'text');
     label.setAttribute('x', midX);
-    label.setAttribute('y', Math.max(8, midY - 3));
+    label.setAttribute('y', Math.max(9, midY - 3));
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('fill', link.color || labelColor);
     label.setAttribute('font-size', '9');
