@@ -4299,6 +4299,8 @@ function detectStructure(tokens) {
   for (let i = 0; i < n; i++) {
     const w = words[i];
     if (!w) continue;
+    // 并列连词（and/but/or/nor）不是谓语
+    if (ANN_COORDINATORS.has(w)) continue;
     if (ANN_AUX.has(w) || ANN_MODALS.has(w) || isVerbToken(w)) { predIdx = i; break; }
   }
   if (predIdx === -1) predIdx = 0;
@@ -4322,14 +4324,28 @@ function detectStructure(tokens) {
   let subjEnd = predIdx;
   // 记录介词短语范围：遇到介词则跳过其后的 det/adj/noun/pron（到谓语前）
   let skipPrep = false;
+  // 句首时间名词短语作状语（All day / day / night / morning / week / year...），非主语
+  const TIME_NOUNS = new Set(['day','days','night','nights','morning','afternoon','evening','week','weeks','month','months','year','years','today','tomorrow','yesterday','now','then']);
+  let timePhraseOpen = false;
   for (let i = 0; i < predIdx; i++) {
     if (!words[i]) continue;
     const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'prep') { skipPrep = true; continue; }
+    if (pos === 'prep') { skipPrep = true; timePhraseOpen = false; continue; }
     if (skipPrep) {
       // 介词短语内：det/adj/noun/pron 都跳过；遇非短语成分（如代词主语）结束跳过
       if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'prop' || pos === 'num') continue;
       skipPrep = false; // 介词短语结束，继续正常判断
+    }
+    // 句首时间名词短语（All day / day / night...）：标状语而非主语
+    if (TIME_NOUNS.has(words[i])) {
+      timePhraseOpen = true;
+      role[i] = 'adverbial';
+      continue;
+    }
+    if (timePhraseOpen) {
+      // 时间短语延续（det/adj/名词/所有格 All/this/last/next + 时间名词）
+      if (pos === 'det' || pos === 'adj' || pos === 'noun') { role[i] = 'adverbial'; continue; }
+      timePhraseOpen = false; // 时间短语结束
     }
     if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
       role[i] = 'subject';
@@ -4370,7 +4386,22 @@ function detectStructure(tokens) {
       }
       break;
     }
-    if (pos === 'prep') { role[i] = 'adverbial'; break; }
+    if (pos === 'prep') {
+      // of 表所属：定语（修饰前面名词，如 "the appearance of a girl"），非状语
+      if (words[i] === 'of') {
+        role[i] = 'attribute';
+        // 后续名词/冠词/形容词也归定语（of 短语整体）
+        let k = i+1;
+        while (k < n && role[k] === 'other') {
+          const pk = detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'');
+          if (pk === 'det' || pk === 'adj' || pk === 'noun' || pk === 'prop' || pk === 'num') { role[k] = 'attribute'; k++; }
+          else break;
+        }
+      } else {
+        role[i] = 'adverbial';
+      }
+      break;
+    }
   }
 
   // 状语：介词短语 / 时间地点副词 / 谓语后的副词
@@ -4389,9 +4420,12 @@ function detectStructure(tokens) {
     }
   }
 
-  // 补语：be/感官动词后的形容词或名词
+  // 补语：be/感官动词后的形容词或名词（排除 each other / one another 中的 other）
   for (let i = predIdx + 1; i < n; i++) {
     if (!words[i] || role[i] !== 'other') continue;
+    // each other / one another：other 是相互代词宾语，不标表语
+    const prevWord = i > 0 ? words[i-1] : '';
+    if (words[i] === 'other' && (prevWord === 'each' || prevWord === 'one')) continue;
     const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
     if (pos === 'adj' && (ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be')) {
       role[i] = 'complement';
@@ -5312,9 +5346,16 @@ function classifyRoleDetail(words, role, startIdx, endIdx) {
     const TIME_WORDS = /^(noon|night|morning|afternoon|evening|midnight|dawn|dusk|o'clock|\d{1,2}(:\d{2})?\s*(am|pm)?|today|tomorrow|yesterday|week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|spring|summer|autumn|fall|winter)$/i;
     if (ADV_TIME_PREP.has(head) && (TIME_WORDS.test(rest) || ADV_WORDS_TIME.has(rest.trim()))) return '时间状语';
     if (/^(for|since)$/.test(head) && /\b(days?|weeks?|months?|years?|hours?|minutes?|seconds?|ages?|long)\b/.test(rest)) return '时间状语';
+    // at + 动名词（at doing sth）= 在做某事时：时间状语（优先于地点）
+    if (/^at$/i.test(head) && /\b\w+ing\b/.test(rest)) return '时间状语';
     if (ADV_PLACE_PREP.has(head)) return '地点状语';
     if (ADV_TIME_PREP.has(head)) return '时间状语';
-    if (/^(because\s+of|due\s+to|owing\s+to|thanks\s+to|for|as)$/.test(head)) return '原因状语';
+    if (/^(because\s+of|due\s+to|owing\s+to|thanks\s+to|as)$/.test(head)) return '原因状语';
+    // for：+reason/reasons/sake→原因；否则→目的状语（for the dogs=为了狗）
+    if (/^for$/i.test(head)) {
+      if (/\b(reason|reasons|sake|good|benefit)\b/.test(rest)) return '原因状语';
+      return '目的状语';
+    }
     if (/^(in\s+order\s+to|so\s+as\s+to|to)$/.test(head)) return '目的状语';
     if (/^(in\s+case|if|unless|on\s+condition\s+that)$/.test(head)) return '条件状语';
     if (/^(despite|in\s+spite\s+of)$/.test(head)) return '让步状语';
@@ -5648,6 +5689,16 @@ function drawDepArcs(bubble, links) {
     path.setAttribute('stroke-width', '1.4');
     path.setAttribute('opacity', '0.9');
     svg.appendChild(path);
+
+    // 箭头：在 b 端（被修饰词，to 方向），指向下方（修饰方向 = 修饰语 → 被修饰词）
+    const dir = x2 >= x1 ? 1 : -1;
+    const tipX = x2, tipY = baseY + 5;           // 箭头尖（朝词方向）
+    const wingL = 3.2, wingY = baseY - 1.5;      // 两翼宽度
+    const arrow = document.createElementNS(NS, 'polygon');
+    arrow.setAttribute('points', `${tipX},${tipY} ${tipX - wingL},${wingY} ${tipX + wingL},${wingY}`);
+    arrow.setAttribute('fill', link.color || lineColor);
+    arrow.setAttribute('opacity', '0.9');
+    svg.appendChild(arrow);
 
     // 关系标签：弧线峰值上方；与已占位标签重叠则上移错开
     const halfW = (link.label.length * 9) / 2;
