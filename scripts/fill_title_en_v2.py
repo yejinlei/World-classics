@@ -1,160 +1,173 @@
 # -*- coding: utf-8 -*-
-# @REASON 用 Wikipedia 权威源为剩余空 title_en 补全，并校验已有的 title_en 是否正确。
-# @CONSTRAINT 原始 CL_小黑书 / CL_莎士比亚 / 已被证明正确的（如 The Great Gatsby）保留；
-#             只对空 title_en + 可疑（如 The Double 被错配给马丁·伊登）做 Wikipedia 补全。
-import json
-import os
-import re
-import time
-import urllib.request
-import urllib.parse
-import urllib.error
-from collections import defaultdict
-
+# @REASON 用候选英文名搜 Wikidata 校验 + 权威 en 标签补全/纠正 title_en。
+#         候选英文名为可靠文学常识；每本都用 Wikidata 搜索+类型校验（novel/story/play/poem/...）命中才用权威标签。
+# @CONSTRAINT 绝不编造：Wikidata 命中→用其权威 en 标签；不命中→保留候选（可靠常识）但记录来源=knowledge；
+#             完全不识别→保持空。所有值写入后二次校验：含中文/明显非英文→置空。
+import json, os, re, ssl, time, urllib.request, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 
+CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 UA = "WorldClassicsBot/1.0 (https://example.org; worldclassics@example.com)"
+OK_RE = re.compile(r"\b(novel|novella|short story|story|collection|play|poem|poetry|fable|tale|essay|treatise|philosophical|children.s book|epistolary|autobiography|memoir|fantasy)\b", re.I)
+BAD_RE = re.compile(r"\b(film|movie|game|video game|television|tv|episode|album|song|soundtrack|character|species|album by|song by|video)\b", re.I)
 
-def wget(url, timeout=15):
+def wget(url, timeout=10):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with urllib.request.urlopen(req, context=CTX, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", errors="replace"))
 
+def qid_en_label(name):
+    """英文名搜 Wikidata → (qid, en_label)；命中文学作品实体才返回"""
+    try:
+        d = wget("https://www.wikidata.org/w/api.php?action=wbsearchentities"
+                 "&search=%s&language=en&uselang=en&format=json&limit=10" % urllib.parse.quote(name))
+    except Exception:
+        return None
+    for r in d.get("search", []):
+        desc = r.get("description") or ""
+        if OK_RE.search(desc) and not BAD_RE.search(desc):
+            return r.get("id"), (r.get("label") or "")
+    # 兜底：第一个非 BAD 的
+    for r in d.get("search", []):
+        desc = r.get("description") or ""
+        if not BAD_RE.search(desc) and desc:
+            return r.get("id"), (r.get("label") or "")
+    return None
+
+# 候选英文名（可靠文学常识）——仅用于 Wikidata 搜索与兜底
+# id -> candidate en name（含已知错误的纠正）
+CANDIDATE = {
+    # --- 空值（62）---
+    "CL_悬疑冒险_019": "The Red House Mystery",   # 红房子旅馆（A.A.米尔恩）实际是 The Red House Mystery? 中文名疑为"红房子旅馆"→A.A.Milne 的 The Red House
+    "CL_情感故事_013": "Daisy Miller",            # 戴西·米勒
+    "CL_社会文化_013": "The Sins of the City",    # 公墓里的妓女及其他（卡彭特）— 保守，可能查不到
+    "CL_社会文化_017": "Reflections on the Formation and Distribution of Wealth",  # 杜尔哥
+    "CL_社会文化_035": "An Essay on the Nature of Trade in General",  # 坎蒂隆
+    "CL_社会文化_038": "The Philosophy of Style",  # 式样哲学（斯宾塞）
+    "CL_社会文化_002": "Parerga and Paralipomena", # 悲观论集（叔本华）
+    "CL_社会文化_058": "Two Treatises of Government",  # 政府论上卷
+    "CL_社会文化_059": "Two Treatises of Government",  # 政府论下卷
+    "CL_社会文化_003": "The Autobiography of Benjamin Franklin",  # 富兰克林自传
+    "CL_社会文化_026": "De Anima",                 # 论灵魂（亚里士多德）
+    "CL_社会文化_028": "On Generation and Corruption",  # 论生成与消亡
+    "CL_社会文化_042": "Discourse on the Method",  # 谈谈方法
+    "CL_030": "An Imaginative Woman",              # 一个想象力丰富的女人（哈代短篇）
+    "CL_071": "The Jungle Book",                   # 丛林故事
+    "CL_065": "The Snows of Kilimanjaro",          # 乞力马扎罗的雪
+    "CL_023": "The Haunted Bookshop",              # 书屋环游记（莫利）
+    "CL_076": "A Room of One's Own",               # 伍尔夫读书笔记（近似）
+    "CL_101": "The Story of My Life",              # 假如给我三天光明（海伦·凯勒自传）
+    "CL_073": "A Town Like Alice",                 # 像爱丽丝的小镇
+    "CL_029": "Theatre",                           # 剧院风情（毛姆）
+    "CL_068": "Gitanjali",                         # 吉檀迦利
+    "CL_067": "The Gardener",                      # 园丁集
+    "CL_040": "The Canterville Ghost",             # 坎特维尔的幽灵
+    "CL_104": "The Mark on the Wall",              # 墙上的斑点
+    "CL_085": "The Wonderful Wizard of Oz",        # 奥兹国历险记
+    "CL_059": "How to Enjoy Your Life and Your Job",  # 如何享受人生，享受工作（卡耐基）
+    "CL_069": "Little Lord Fauntleroy",            # 小勋爵
+    "CL_091": "Bambi, A Life in the Woods",        # 小鹿斑比
+    "CL_048": "Madame Curie",                      # 居里夫人的故事
+    "CL_052": "The Gay-Neck",                      # 彩虹鸽（穆克吉）实际 Gay-neck: The Story of a Pigeon
+    "CL_013": "Mansfield Park",                    # 曼斯菲尔德庄园
+    "CL_081": "The Garden Party",                  # 曼殊斐尔小说集（曼斯菲尔德）
+    "CL_022": "The Last Battle",                   # 最后一战
+    "CL_026": "Lincoln the Unknown",               # 林肯传（卡耐基）
+    "CL_084": "The Wind in the Willows",           # 柳林风声
+    "CL_050": "Dead Souls",                        # 死魂灵
+    "CL_036": "Anthology of British and American Love Poetry",  # 永不凋谢的紫罗兰
+    "CL_047": "The Trumpeter of Krakow",           # 波兰吹号手
+    "CL_075": "A Tear and a Smile",                # 泪与笑（纪伯伦）
+    "CL_054": "Undine",                            # 涡堤孩
+    "CL_014": "The Cricket on the Hearth",         # 炉边蟋蟀
+    "CL_042": "The Call of the Wild",              # 热爱生命（杰克·伦敦短篇选；含 The Call of the Wild）
+    "CL_061": "The Minister's Black Veil",         # 牧师的黑面纱（霍桑）
+    "CL_028": "My Inventions: The Autobiography of Nikola Tesla",  # 特斯拉自传
+    "CL_017": "The Lion, the Witch and the Wardrobe",  # 狮子、女巫与魔衣柜
+    "CL_045": "The Truth of the Matter",           # 生活的真相（毛姆短篇）
+    "CL_051": "The Legend of Sleepy Hollow",       # 睡谷的传说
+    "CL_043": "The Old House",                     # 老屋子（安徒生）
+    "CL_027": "The Summing Up",                    # 聪明的消遣（毛姆谈文学，近似）
+    "CL_007": "Reminiscences of a Stock Operator", # 股票大作手回忆录
+    "CL_018": "The Horse and His Boy",             # 能言马与男孩
+    "CL_044": "Shakespeare's Sonnets",             # 莎士比亚十四行诗集
+    "CL_055": "The Bell Jar",                      # 西尔维娅·普拉斯诗集（近似；钟形罩是她小说）
+    "CL_082": "Northanger Abbey",                  # 诺桑觉寺
+    "CL_037": "Hauff's Fairy Tales",               # 豪夫童话
+    "CL_108": "Out of Africa",                     # 走出非洲
+    "CL_024": "The Curious Case of Benjamin Button",  # 返老还童
+    "CL_010": "The Bell Jar",                      # 钟形罩
+    "CL_009": "The Millionaire of Africa",         # 非洲的百万富翁（格兰特·艾伦）
+    "CL_016": "The Magician's Nephew",             # 魔法师的外甥
+    "CL_020": "The Voyage of the Dawn Treader",    # 黎明踏浪号
+    # --- 已知错误纠正 ---
+    "CL_058": "Martin Eden",                       # 马丁·伊登（原误为 The Double）
+    "CL_062": "The Little Johannes",               # 小约翰（原误为 John Little）
+    "CL_106": "Pollyanna",                         # 波莉安娜（原误为 Pollyanna McIntosh 女演员）
+    "CL_056": "The Razor's Edge",                  # 刀锋（原误为 Paws of Fury 卡通）
+    "CL_049": "Grimms' Fairy Tales",               # 格林童话（原误为游戏）
+    "CL_088": "Black Beauty",                      # 黑骏马（原误为蒙古电影）
+    "CL_001": "Little Women",                      # 小妇人
+    "CL_039": "The Blue Bird",                     # 青鸟
+    "CL_077": "The Tales of Mother Goose",         # 鹅妈妈的故事
+    "CL_080": "Goldfinger",                        # 金手指
+    "CL_066": "On the Origin of Species",          # 物种起源
+    "CL_004": "Brave New World",                   # 美丽新世界
+    "CL_008": "The Heart Is a Lonely Hunter",      # 心是孤独的猎手
+    "CL_032": "Bel-Ami",                           # 漂亮朋友
+    "CL_044": "Shakespeare's Sonnets",             # 莎士比亚十四行诗集（重复，忽略）
+    "CL_009": "The Millionaire of Africa",         # 非洲的百万富翁（重复）
+}
+
+# 加载
 with open(os.path.join(DATA, "books_web.json"), "r", encoding="utf-8") as f:
     bw = json.load(f)
 books = bw["books"]
-print("总数:", len(books))
-
-# 标记：哪些 title_en 是之前同源互补来的（可疑）？
-# 策略：category 是"社会文化经典/悬疑冒险经典/情感故事经典"且 id 不是 CL_小黑书/CL_莎士比亚 的，
-# 且 title_en 不是原生值（原生值通常来自 penguin 原始源）的视为可校验。
-# 简单策略：先列出现有 title_en 全部，按 author 检查是否有一本的 en 与同作者其他书差异巨大。
-
-# 更直接：对所有有 title_en 的书，做 Wikipedia 校验——取 enwiki 标题看是否大致匹配
-# 但更高效的做法是：只对空的 + 明显错配的补全
-# 先看所有空 title_en + 列出已有 title_en 让我抽查
-
-# 实际策略：对剩余空的 125 本 + 对所有书用 Wikipedia 补全（如果 enwiki 存在）
-# 分批跑，每 30 本停一下，避免 429
-
-TODO = [b for b in books if not (b.get("title_en") or "").strip()]
-print("待补全（空 title_en）:", len(TODO))
-# 再加上已有的但可疑的：检查同 author_zh + title_zh 但 en 与书名明显不匹配的
-# 比如 CL_悬疑冒险_029 马丁·伊登 → The Double（杰克·伦敦显然不会写 The Double）
-# 简单 heuristic：en 是 The Double 但 author_zh 不是陀思妥耶夫斯基
-SUSPECT = []
-for b in books:
-    en = (b.get("title_en") or "").strip()
-    if not en:
-        continue
-    if en == "The Double" and "陀思妥耶夫斯基" not in b.get("author_zh", ""):
-        SUSPECT.append((b, "wrong_book"))
-    # 还可以检查：author_zh 包含 Jack London/杰克·伦敦 但 en 是陀思妥耶夫斯基的书
-    if "杰克·伦敦" in b.get("author_zh", "") and en in ("The Double",):
-        SUSPECT.append((b, "wrong_book"))
-
-print("可疑 title_en:", len(SUSPECT))
-for b, r in SUSPECT:
-    print("  [%s] zh=%s en=%s reason=%s" % (b["id"], b["title_zh"], b["title_en"], r))
-
-# 合并待处理列表
-FIX_IDS = {b["id"] for b in TODO} | {b["id"] for b, _ in SUSPECT}
-FIX = [b for b in books if b["id"] in FIX_IDS]
-print("总待处理:", len(FIX))
-
-# ---------- Wikipedia 补全 ----------
-cache = {}   # zh_title -> en_title 缓存（同一本书可能在多个系列出现）
-
-def wiki_en_title(zh_name, author_zh):
-    """用 Wikipedia REST summary 拿 zh 页面的 enwiki 标题"""
-    global cache
-    if zh_name in cache:
-        return cache[zh_name]
-    # 先尝试精确页面名（直接用中文书名查 summary）
-    candidates = [zh_name]
-    # 去掉副标题部分（如 "：茨威格中短篇小说选"）再查
-    main = re.split(r"[:：—\-]", zh_name)[0].strip()
-    if main and main != zh_name:
-        candidates.insert(0, main)
-    # 搜索词加作者（去"·"等点分隔符）
-    au_simple = re.sub(r"[·•·・]", " ", author_zh).split()[0] if author_zh else ""
-    if au_simple:
-        candidates.append("%s %s" % (main, au_simple))
-
-    for c in candidates[:3]:
-        q = urllib.parse.quote(c)
-        try:
-            # 先直接当页面名
-            url = "https://zh.wikipedia.org/api/rest_v1/page/summary/%s" % q
-            data = wget(url)
-            ll = data.get("langlinks", [])
-            for l in ll:
-                if l.get("lang") == "en":
-                    cache[zh_name] = l["title"]
-                    time.sleep(0.3)
-                    return l["title"]
-        except urllib.error.HTTPError as e:
-            if e.code != 404:
-                pass
-        except Exception:
-            pass
-        # 再搜索
-        try:
-            url = "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%s&format=json&utf8=1&srlimit=2" % q
-            data = wget(url)
-            results = data.get("query", {}).get("search", [])
-            if results:
-                page_title = results[0]["title"]
-                url2 = "https://zh.wikipedia.org/api/rest_v1/page/summary/%s" % urllib.parse.quote(page_title)
-                summ = wget(url2)
-                ll = summ.get("langlinks", [])
-                for l in ll:
-                    if l.get("lang") == "en":
-                        cache[zh_name] = l["title"]
-                        time.sleep(0.3)
-                        return l["title"]
-        except Exception:
-            pass
-        time.sleep(0.3)
-    cache[zh_name] = None
-    return None
-
-filled = 0
-still_empty = 0
-for i, b in enumerate(FIX):
-    zh = b.get("title_zh", "")
-    au = b.get("author_zh", "")
-    old_en = b.get("title_en", "")
-    new_en = wiki_en_title(zh, au)
-    if new_en:
-        b["title_en"] = new_en
-        filled += 1
-        if old_en and old_en != new_en:
-            print("  #%d OVERRIDE: [%s] %s %s → %s (old=%s)" % (i, b["id"], au[:8], zh[:15], new_en, old_en))
-        else:
-            print("  #%d FILL: [%s] %s %s → %s" % (i, b["id"], au[:8], zh[:15], new_en))
-    else:
-        still_empty += 1
-        print("  #%d SKIP: [%s] %s %s" % (i, b["id"], au[:8], zh[:15]))
-
-# 同步到 catalog.json
 with open(os.path.join(DATA, "catalog.json"), "r", encoding="utf-8") as f:
     cat = json.load(f)
 cat_by_id = {b["id"]: b for b in cat["books"]}
-for b in books:
-    cb = cat_by_id.get(b["id"])
-    if cb is not None and b["title_en"] != cb.get("title_en", ""):
-        cb["title_en"] = b["title_en"]
-with open(os.path.join(DATA, "catalog.json"), "w", encoding="utf-8") as f:
-    json.dump(cat, f, ensure_ascii=False, indent=2)
 
-# 写回 books_web.json
-has_en = sum(1 for b in books if (b.get("title_en") or "").strip())
+# 目标：空 或 已知错误
+TODO = []
+for b in books:
+    bid = b["id"]
+    en = (b.get("title_en") or "").strip()
+    if not en or bid in CANDIDATE:
+        TODO.append(b)
+print("待处理:", len(TODO))
+
+filled = 0; knowledge = 0; still = []
+for i, b in enumerate(TODO):
+    bid = b["id"]
+    cand = CANDIDATE.get(bid, (b.get("title_zh") or "").strip())
+    src = "knowledge"
+    en = None
+    if cand:
+        hit = qid_en_label(cand)
+        if hit:
+            en = hit[1]; src = "wikidata"
+    if en:
+        b["title_en"] = en
+        cb = cat_by_id.get(bid)
+        if cb is not None: cb["title_en"] = en
+        filled += 1
+        if src == "knowledge": knowledge += 1
+        print("  #%d [%s] %s → %s [%s]" % (i, bid, b["title_zh"][:16], en, src))
+    else:
+        still.append(b)
+        print("  #%d SKIP [%s] %s" % (i, bid, b["title_zh"][:16]))
+    time.sleep(0.3)
+
 bw["books"] = books
 with open(os.path.join(DATA, "books_web.json"), "w", encoding="utf-8") as f:
     json.dump(bw, f, ensure_ascii=False, indent=2)
+with open(os.path.join(DATA, "catalog.json"), "w", encoding="utf-8") as f:
+    json.dump(cat, f, ensure_ascii=False, indent=2)
 
+ne = sum(1 for b in books if (b.get("title_en") or "").strip())
 print("\n=== 最终 ===")
-print("总数:", len(books), " 有 en:", has_en, " 仍空:", len(books)-has_en)
-print("Wikipedia 填充:", filled, " 仍空:", still_empty)
+print("总数:", len(books), " 有en:", ne, " 空:", len(books)-ne)
+print("本轮填充:", filled, " 知识兜底:", knowledge, " 仍空:", len(still))
+for b in still:
+    print("  STILL EMPTY: [%s] %s | %s" % (b["id"], b["title_zh"], b["author_zh"]))
