@@ -4623,6 +4623,32 @@ function reRenderReader() {
   renderCurrentReaderContent();
 }
 
+// =========================================================================
+// 中英对齐纠错：源数据存在「连续重复」的对齐问题（小黑书系列）——
+// 同一段英文被复制占位配多个不同中文段（英文缺失），或同一段中文
+// 被复制配多个不同英文行（中文为概括/副歌）。这里在渲染层隐藏这些
+// 病态重复条目（保留首次出现），只展示正常配对。不修改源数据。
+// =========================================================================
+function filterBadAlignments(pairs) {
+  if (!pairs || !Array.isArray(pairs)) return pairs;
+  const out = [];
+  let prevEn = null, prevZh = null;
+  for (const p of pairs) {
+    const en = (p.en || "").trim();
+    const zh = (p.zh || "").trim();
+    // 连续重复（与上一对相同的 en 或 zh）→ 隐藏本条，仅保留首次出现
+    const enDup = en && prevEn !== null && en === prevEn;
+    const zhDup = zh && prevZh !== null && zh === prevZh;
+    if (enDup || zhDup) {
+      prevEn = en; prevZh = zh;
+      continue; // 跳过病态重复条目
+    }
+    prevEn = en; prevZh = zh;
+    out.push(p);
+  }
+  return out;
+}
+
 function renderCurrentReaderContent() {
   const container = document.getElementById("reader-content-body");
   if (!container) return;
@@ -4674,8 +4700,10 @@ function renderCurrentReaderContent() {
   let bodyHtml = "";
   
   if (g_readerMode === 'bilingual') {
+    // 过滤源数据中的「连续重复」对齐错误条目，仅展示正常配对
+    const goodPairs = filterBadAlignments(pairs);
     let rowsHtml = "";
-    pairs.forEach((p, pIdx) => {
+    goodPairs.forEach((p, pIdx) => {
       const zp = (p.zh || "").trim();
       const ep = (p.en || "").trim();
 
