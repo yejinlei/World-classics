@@ -3349,6 +3349,8 @@ const ANN_PREPOSITIONS = new Set(['in','on','at','by','with','without','from','t
 const ANN_CONJUNCTIONS = new Set(['and','but','or','nor','so','yet','for','both','either','neither','not']);
 const ANN_MODALS = new Set(['can','could','may','might','must','shall','should','will','would','ought','need','dare','used']);
 const ANN_AUX = new Set(['be','am','is','are','was','were','been','being','have','has','had','having','do','does','did','done']);
+// 系动词/感官动词：后接形容词作表语（complement），而非宾语
+const ANN_LINK_VERBS = new Set(['be','am','is','are','was','were','been','being','seem','seems','seemed','appear','appears','appeared','become','becomes','became','remain','remains','remained','stay','stays','stayed','grow','grows','grew','turn','turns','turned','feel','feels','felt','look','looks','looked','smell','smells','smelled','taste','tastes','tasted','sound','sounds','sounded','keep','keeps','kept','prove','proves','proved']);
 // 常见不规则动词（原形/过去/过去分词）
 const ANN_IRREGULAR_VERBS = new Set(['go','went','gone','goes','get','got','gotten','make','made','take','took','taken','come','came','see','saw','seen','know','knew','known','think','thought','give','gave','given','find','found','tell','told','become','became','show','showed','shown','leave','left','feel','felt','put','bring','brought','begin','began','begun','keep','kept','hold','held','write','wrote','written','stand','stood','hear','heard','let','mean','meant','set','meet','met','run','ran','pay','paid','sit','sat','speak','spoke','spoken','lie','lay','lain','lead','led','read','grow','grew','grown','lose','lost','fall','fell','fallen','send','sent','build','built','understand','understood','draw','drew','drawn','break','broke','broken','spend','spent','cut','rise','rose','risen','drive','drove','driven','buy','bought','wear','wore','worn','choose','chose','chosen']);
 const ANN_ADVERBS = new Set(['very','quite','really','just','only','also','too','even','still','already','yet','never','always','often','sometimes','usually','rarely','seldom','here','there','now','then','soon','today','tomorrow','yesterday','again','together','away','back','almost','nearly','enough','hardly','barely','almost','not','no','so','very','more','most','less','least','well','much','how','when','where','why']);
@@ -4309,11 +4311,19 @@ function detectStructure(tokens) {
     }
   }
 
-  // 主语：句首到谓语前（冠词/形容词/名词/代词）
+  // 主语：句首到谓语前（冠词/形容词/名词/代词；跳过句首介词短语如 "Upon the night"）
   let subjEnd = predIdx;
+  // 记录介词短语范围：遇到介词则跳过其后的 det/adj/noun/pron（到谓语前）
+  let skipPrep = false;
   for (let i = 0; i < predIdx; i++) {
     if (!words[i]) continue;
     const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+    if (pos === 'prep') { skipPrep = true; continue; }
+    if (skipPrep) {
+      // 介词短语内：det/adj/noun/pron 都跳过；遇非短语成分（如代词主语）结束跳过
+      if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'prop' || pos === 'num') continue;
+      skipPrep = false; // 介词短语结束，继续正常判断
+    }
     if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
       role[i] = 'subject';
     }
@@ -4333,16 +4343,23 @@ function detectStructure(tokens) {
   // 宾语：谓语后第一个名词/代词（跳过冠词/形容词）
   let objStart = predIdx + 1;
   let foundObj = false;
+  // 谓语是否为系动词（be/感官动词）：系动词后形容词→表语(complement)
+  const isCopulaPred = ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be' || ANN_LINK_VERBS.has(words[predIdx]);
   for (let i = objStart; i < n; i++) {
     if (!words[i] || role[i] === 'clause') continue;
     const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'det' || pos === 'adj') { role[i] = 'object'; continue; }
+    if (pos === 'det' || pos === 'adj') {
+      // 系动词后的形容词：表语（不标宾语，也不把后接名词当宾语的一部分）
+      if (isCopulaPred && pos === 'adj') { role[i] = 'complement'; continue; }
+      role[i] = 'object'; continue;
+    }
     if (pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
       role[i] = 'object'; foundObj = true;
-      // 宾语后的冠词/形容词也归宾语
+      // 宾语后的冠词/形容词也归宾语（但系动词后不再有宾语，形容词应仍为表语）
       let k = i+1;
       while (k < n && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det')) {
-        role[k] = 'object'; k++;
+        if (!isCopulaPred) role[k] = 'object';
+        k++;
       }
       break;
     }
@@ -5190,12 +5207,20 @@ function buildDepLinks(words) {
     }
   }
 
-  // 4) 副词 → 最近动词（状语修饰）
+  // 4) 副词 → 最近被修饰词（状语修饰）：优先最近形容词（如 usually cautious），否则最近动词
   for (let i = 0; i < n; i++) {
     if (posOf(i) === 'adv') {
-      let j = i + 1;
-      while (j < n && posOf(j) !== 'verb') j++;
-      if (j < n) add(i, j, '状中', '#fb923c');
+      // 最近形容词
+      let ja = i + 1;
+      while (ja < n && posOf(ja) !== 'adj') ja++;
+      // 最近动词
+      let jv = i + 1;
+      while (jv < n && posOf(jv) !== 'verb') jv++;
+      // 选更近者；形容词距离<=动词距离则修饰形容词
+      let j = -1;
+      if (ja < n && (jv >= n || (ja - i) <= (jv - i))) j = ja;
+      else if (jv < n) j = jv;
+      if (j >= 0) add(i, j, '状中', '#fb923c');
     }
   }
 
