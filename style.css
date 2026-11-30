@@ -367,8 +367,8 @@ body.theme-light .ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(180,83,9,.3
 #annotation-bubble {
   position: fixed;
   z-index: 120;
-  max-width: min(560px, 94vw);
-  max-height: 68vh;
+  max-width: min(760px, 96vw);
+  max-height: 92vh;
   overflow-y: auto;
   overscroll-behavior: contain; /* 长句气泡内滚动不穿透到页面 */
   background: rgba(15,23,42,.96);
@@ -387,7 +387,7 @@ body.theme-light #annotation-bubble {
   box-shadow: 0 12px 40px rgba(15,23,42,.18);
 }
 .bubble-title {
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   color: #e2e8f0;
   line-height: 1.5;
@@ -455,12 +455,22 @@ body.theme-light .bubble-title { color: #0f172a; }
   letter-spacing: .02em;
   white-space: nowrap;
 }
+/* 状语/从句细分标签：色带内右侧小字，比主标签淡 */
+.b-role-detail {
+  font-size: 8.5px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  opacity: .85;
+  padding-left: 2px;
+}
 .b-role-bar.role-none { background: transparent; box-shadow: none; }
 /* 空占位：保持与成分色带同高，保证词顶对齐，但不显示灰条 */
 .b-role-bar.b-role-bar-empty { background: transparent; box-shadow: none; visibility: hidden; }
 .b-role-group.has-role { background: rgba(148,163,184,.05); border-radius: 6px; padding: 3px 6px 4px; }
 .b-pos-tag {
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 800;
   line-height: 1;
   padding: 2.5px 5px;
@@ -472,7 +482,7 @@ body.theme-light .bubble-title { color: #0f172a; }
   white-space: nowrap;
 }
 .b-word {
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
   color: #f8fafc;
   font-family: "Georgia", serif;
@@ -551,20 +561,20 @@ body.theme-light .pos-other    { background: #64748b; color: #fff; }
   max-width: 96px;
 }
 .bx {
-  font-size: 10px;
+  font-size: 9px;
   line-height: 1.2;
   padding: 1.5px 5px;
   border-radius: 3px;
   white-space: nowrap;
   font-weight: 700;
 }
-.bx-tense     { background: rgba(251,191,36,.22);  color: #fde68a; font-size: 11px; }
+.bx-tense     { background: rgba(251,191,36,.22);  color: #fde68a; font-size: 10px; }
 .bx-role      { background: rgba(236,72,153,.22);  color: #f9a8d4; }
 .bx-phrase    { background: rgba(250,204,21,.20);  color: #fde68a; }
 .bx-conjunct  { background: rgba(244,114,182,.22); color: #f9a8d4; }
 .bx-subord    { background: rgba(45,212,191,.22);  color: #99f6e4; }
 .bx-affix     { background: rgba(45,212,191,.16);  color: #99f6e4; }
-.bx-modal     { background: rgba(245,158,11,.22);  color: #fcd34d; font-size: 11px; }
+.bx-modal     { background: rgba(245,158,11,.22);  color: #fcd34d; font-size: 10px; }
 .bx-compare   { background: rgba(232,121,249,.22); color: #f5d0fe; }
 .bx-proper    { background: rgba(147,197,253,.22); color: #bfdbfe; }
 body.theme-light .bx-tense     { background: rgba(180,83,9,.14);  color: #92400e; }
@@ -594,7 +604,7 @@ body.theme-light .b-empty     { color: #64748b; }
   border-radius: 7px;
   margin-bottom: 9px;
   border: 1px solid transparent;
-  font-size: 11px;
+  font-size: 10px;
 }
 .st-label {
   font-weight: 800;

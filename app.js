@@ -5214,6 +5214,90 @@ function buildDepLinks(words) {
 }
 
 // =========================================================================
+// 状语 / 从句 细分标签（用户："状语的话，要写明什么状语，从句的话要写明什么从句"）
+// classifyRoleDetail(words, role, startIdx, endIdx) → 中文细分字符串或 ''
+// =========================================================================
+const ADV_TIME_PREP = new Set(['in','on','at','before','after','during','since','until','till','by','for','from','past','to']);
+const ADV_PLACE_PREP = new Set(['in','on','at','beside','near','next','under','over','behind','between','among','around','through','across','along','into','out','off','above','below','beyond','inside','outside','toward','towards']);
+const ADV_WORDS_TIME = new Set(['now','then','today','tomorrow','yesterday','tonight','soon','recently','later','early','already','yet','still','just','always','usually','often','sometimes','seldom','rarely','never','frequently','occasionally','again','once','twice']);
+const ADV_WORDS_PLACE = new Set(['here','there','everywhere','nowhere','anywhere','somewhere','away','nearby','outside','inside','abroad','home','upstairs','downstairs']);
+const ADV_WORDS_MANNER = new Set(['well','quickly','slowly','carefully','easily','happily','sadly','loudly','quietly','hard','fast','together','alone','thus','somehow','anyhow','otherwise']);
+const ADV_WORDS_DEGREE = new Set(['very','quite','rather','too','so','much','more','most','less','least','enough','hardly','scarcely','nearly','almost','completely','totally','extremely','absolutely','fully','entirely']);
+const ADV_WORDS_REASON = new Set(['accordingly','therefore','thus','hence','consequently']);
+const ADV_WORDS_CONCESS = new Set(['though','although','nevertheless','nonetheless','still','yet','however']);
+const ADV_WORDS_COND = new Set(['if','otherwise','else']);
+// 从句细分：引导词 → 从句类型（参考 ANN_SUBORDINATORS 的第二项）
+function classifyRoleDetail(words, role, startIdx, endIdx) {
+  if (!words || !role) return '';
+  const segWords = [];
+  for (let i = startIdx; i <= endIdx && i < words.length; i++) {
+    if (words[i] && words[i].word) segWords.push(words[i].word.toLowerCase());
+  }
+  if (!segWords.length) return '';
+  const head = segWords[0] || '';
+  const joined = segWords.join(' ');
+
+  if (role === 'clause') {
+    // 从句细分：按引导词
+    if (/^(that)$/.test(head)) return '名词性从句';
+    if (/^(whether)$/.test(head)) return '名词性从句';
+    if (/^(if)$/.test(head)) return '条件状语从句';   // if=如果（更常见）；"是否"名词性从句难仅凭词判断
+    if (/^(which|who|whom|whose)$/.test(head)) return '定语从句';
+    if (/^(where|wherever)$/.test(head)) return '地点状语从句';
+    if (/^(when|whenever)$/.test(head)) return '时间状语从句';
+    if (/^(why)$/.test(head)) return '原因状语从句';
+    if (/^(because)$/.test(head)) return '原因状语从句';
+    if (/^(since|as)$/.test(head)) return '原因状语从句';
+    if (/^(although|though|even\s+though|even\s+if|while)$/.test(head)) return '让步状语从句';
+    if (/^(unless|in\s+case|provided|supposing)$/.test(head)) return '条件状语从句';
+    if (/^(after|before|until|till|once|as\s+soon\s+as)$/.test(head)) return '时间状语从句';
+    if (/^(so\s+that|in\s+order\s+that)\b/.test(joined)) return '目的状语从句';
+    if (/^(so|such)\b/.test(head)) return '结果状语从句';
+    if (/^(than|as)$/.test(head)) return '比较状语从句';
+    // 通用：含 that/which/who → 定语；否则状语
+    if (/\b(which|who|whom|whose)\b/.test(joined)) return '定语从句';
+    if (/\bthat\b/.test(joined)) return '名词性从句';
+    return '状语从句';
+  }
+
+  if (role === 'adverbial') {
+    // 多词短语优先（because of / due to / in order to / in spite of 等，允许后接宾语）
+    if (/^(because\s+of|due\s+to|owing\s+to|thanks\s+to)\b/.test(joined)) return '原因状语';
+    if (/^(in\s+order\s+to|so\s+as\s+to)\b/.test(joined)) return '目的状语';
+    if (/^(in\s+spite\s+of|despite)\b/.test(joined)) return '让步状语';
+    if (/^(on\s+condition\s+that|in\s+case)\b/.test(joined)) return '条件状语';
+    // 副词状语（按词义）
+    if (ADV_WORDS_TIME.has(head)) return '时间状语';
+    if (ADV_WORDS_PLACE.has(head)) return '地点状语';
+    if (ADV_WORDS_MANNER.has(head)) return '方式状语';
+    if (ADV_WORDS_DEGREE.has(head)) return '程度状语';
+    if (ADV_WORDS_REASON.has(head)) return '原因状语';
+    if (ADV_WORDS_CONCESS.has(head)) return '让步状语';
+    if (ADV_WORDS_COND.has(head)) return '条件状语';
+    if (/^(very|quite|rather|too|so|much|more|most|less|enough|hardly|scarcely|nearly|almost|completely|totally|extremely|absolutely|fully|entirely)$/.test(head)) return '程度状语';
+    // 介词短语：看介词决定（时间/地点介词需结合后续词，如 at noon=时间 vs at school=地点）
+    const rest = segWords.slice(1).join(' ');
+    const TIME_WORDS = /^(noon|night|morning|afternoon|evening|midnight|dawn|dusk|o'clock|\d{1,2}(:\d{2})?\s*(am|pm)?|today|tomorrow|yesterday|week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|spring|summer|autumn|fall|winter)$/i;
+    if (ADV_TIME_PREP.has(head) && (TIME_WORDS.test(rest) || ADV_WORDS_TIME.has(rest.trim()))) return '时间状语';
+    if (/^(for|since)$/.test(head) && /\b(days?|weeks?|months?|years?|hours?|minutes?|seconds?|ages?|long)\b/.test(rest)) return '时间状语';
+    if (ADV_PLACE_PREP.has(head)) return '地点状语';
+    if (ADV_TIME_PREP.has(head)) return '时间状语';
+    if (/^(because\s+of|due\s+to|owing\s+to|thanks\s+to|for|as)$/.test(head)) return '原因状语';
+    if (/^(in\s+order\s+to|so\s+as\s+to|to)$/.test(head)) return '目的状语';
+    if (/^(in\s+case|if|unless|on\s+condition\s+that)$/.test(head)) return '条件状语';
+    if (/^(despite|in\s+spite\s+of)$/.test(head)) return '让步状语';
+    if (/^(than|as|like)$/.test(head)) return '比较状语';
+    if (/^(by|with|without|through|in\s+a|in\s+an)$/.test(head)) return '方式状语';
+    if (/^(about|concerning|regarding|on|over)$/.test(head)) return '方面状语';
+    // 副词以 -ly 结尾（方式）
+    if (/ly$/.test(head) && !ADV_WORDS_DEGREE.has(head)) return '方式状语';
+    return '状语';
+  }
+
+  return '';
+}
+
+// =========================================================================
 // 句子结构分段色块（满足用户"复合句/并列句用色块呈现如何复合/并列、
 //              从句在色块上叠加标记"的需求）
 // 返回 HTML 字符串，注入气泡的句子类型栏下方。
@@ -5374,8 +5458,12 @@ function renderBubble(sentence, x, y) {
     }
   }
   const tokens = groups.map(g => {
+    const startIdx = g.items[0].idx;
+    const endIdx = g.items[g.items.length - 1].idx;
+    const detail = classifyRoleDetail(wordsArr, g.role, startIdx, endIdx);
+    const detailTag = detail ? `<span class="b-role-detail">${detail}</span>` : '';
     const label = g.role
-      ? `<div class="b-role-bar role-${g.role}"><span class="b-role-tag">${STRUCT_LABEL[g.role] || g.role}</span></div>`
+      ? `<div class="b-role-bar role-${g.role}"><span class="b-role-tag">${STRUCT_LABEL[g.role] || g.role}</span>${detailTag}</div>`
       : '<div class="b-role-bar role-none b-role-bar-empty"></div>';  // 空占位保持顶对齐，但不显示灰条
     const cols = g.items.map(({ w, idx }) => buildTokenCol(w, idx)).join('');
     return `<div class="b-role-group${g.role ? ' has-role' : ''}" data-role="${g.role || 'none'}">${label}<div class="b-role-group-words">${cols}</div></div>`;
