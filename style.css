@@ -415,7 +415,7 @@ body.theme-light .bubble-title { color: #0f172a; }
   flex-wrap: wrap;
   gap: 10px 8px;
   align-items: flex-start; /* 词顶对齐，成分标签在词上方 */
-  padding-top: 0;
+  padding-top: 48px; /* 顶部留弧线空间（弧线拱高最高约46px） */
 }
 /* 依存弧线：绝对定位覆盖 token 区，弧线直接落在词顶，向上拱起（z-index 高于成分色带） */
 .b-dep-svg {

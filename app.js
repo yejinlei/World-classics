@@ -5542,17 +5542,25 @@ function drawDepArcs(bubble, links) {
   const lineColor = '#64748b';
   const labelColor = '#94a3b8';
 
-  // 弧线端点：词本体顶（baseY），向上拱起；跨距越大拱越高
-  links.forEach(link => {
-    const a = centers[link.from];
-    const b = centers[link.to];
-    if (!a || !b) return;
+  // 弧线分层：跨度大的先画（低拱、标签低），跨度小的后画（高拱、标签高），天然错开防重叠
+  const sorted = links.map(link => {
+    const a = centers[link.from], b = centers[link.to];
+    if (!a || !b) return null;
+    return { link, a, b, span: Math.abs(a.x - b.x) };
+  }).filter(Boolean).sort((p, q) => q.span - p.span);
+
+  // 已占用的标签 y 区间（贪心防重叠：标签冲突则上移）
+  const used = [];
+  const overlap = (y, halfW, midX) => used.some(u => Math.abs(y - u.y) < 9 && Math.abs(midX - u.x) < u.halfW + halfW + 4);
+
+  sorted.forEach(item => {
+    const { link, a, b, span } = item;
     const x1 = a.x, x2 = b.x;
-    const span = Math.abs(x2 - x1);
-    const baseY = Math.max(a.y, b.y) - 1;               // 较低词顶上方1px
-    const peak = baseY - 16 - Math.min(span * 0.10, 20); // 峰值
+    const baseY = Math.max(a.y, b.y) - 1;                // 弧线端点：较低词顶上方1px
+    const peak = baseY - 22 - Math.min(span * 0.10, 24); // 拱更高，弧身拱出色带区
     const midX = (x1 + x2) / 2;
     const midY = peak;
+
     const path = document.createElementNS(NS, 'path');
     path.setAttribute('d', `M ${x1} ${baseY} Q ${midX} ${midY} ${x2} ${baseY}`);
     path.setAttribute('fill', 'none');
@@ -5561,10 +5569,15 @@ function drawDepArcs(bubble, links) {
     path.setAttribute('opacity', '0.9');
     svg.appendChild(path);
 
-    // 关系标签：弧线中点上方
+    // 关系标签：弧线峰值上方；与已占位标签重叠则上移错开
+    const halfW = (link.label.length * 9) / 2;
+    let ly = Math.max(9, midY - 5);
+    while (overlap(ly, halfW, midX)) ly -= 10;
+    used.push({ y: ly, x: midX, halfW });
+
     const label = document.createElementNS(NS, 'text');
     label.setAttribute('x', midX);
-    label.setAttribute('y', Math.max(9, midY - 3));
+    label.setAttribute('y', ly);
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('fill', link.color || labelColor);
     label.setAttribute('font-size', '9');
