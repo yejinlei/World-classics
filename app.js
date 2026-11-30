@@ -5485,12 +5485,12 @@ function renderBubble(sentence, x, y) {
     </div>`;
   }
 
-  // 信息块自上而下：1关系(弧线) → 2句子(类型栏) → 3句子结构 → 4句子成分 → 5词性
-  g_annotationBubble.innerHTML = header + `
-    <div class="b-dep-wrap">
+  // 信息块自上而下：1句子(类型栏) → 2句子结构 → 3关系(弧线,词上方) → 4句子成分 → 5词性
+  g_annotationBubble.innerHTML = header + typeBar + segBar + (tokens ? `
+    <div class="b-token-row">
       <svg class="b-dep-svg" xmlns="http://www.w3.org/2000/svg"></svg>
-    </div>` + typeBar + segBar + (tokens ? `
-    <div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
+      ${tokens}
+    </div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
@@ -5515,26 +5515,25 @@ function hideAnnotationBubble() {
   if (g_annotationBubble) g_annotationBubble.style.display = 'none';
 }
 
-// 画依存弧线：弧线在最顶部独立区（关系），垂线从弧线端点延伸到词顶
+// 画依存弧线：弧线在词上方，端点落词顶；仅连接同一行内的词（跨行不画，避免长句跨行弧线乱）
 function drawDepArcs(bubble, links) {
-  const wrap = bubble.querySelector('.b-dep-wrap');
   const svg = bubble.querySelector('.b-dep-svg');
-  if (!wrap || !svg) return;
+  if (!svg) return;
   const row = bubble.querySelector('.b-token-row');
   if (!row) return;
 
   const tokens = Array.from(row.querySelectorAll('.b-token'));
-  const wr = wrap.getBoundingClientRect();
+  const rr = row.getBoundingClientRect();
   const centers = tokens.map(t => {
     const w = t.querySelector('.b-word');
     const r = (w || t).getBoundingClientRect();
-    // 词本体中心 x / 词本体顶 y，相对弧线区 wrap（垂线延伸到词顶）
-    return { x: r.left - wr.left + r.width / 2, y: r.top - wr.top };
+    // 词本体中心 x / 词本体顶 y，相对 token-row
+    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top };
   });
 
-  // SVG 弧线区：高 60px；overflow visible 让垂线延伸到词顶（穿过句子类型栏）
-  const svgH = 60;
-  const svgW = wrap.clientWidth;
+  // SVG 绝对定位覆盖 token 区（含顶部 padding 弧线空间）
+  const svgW = row.clientWidth;
+  const svgH = row.clientHeight;
   svg.setAttribute('width', svgW);
   svg.setAttribute('height', svgH);
   svg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
@@ -5544,26 +5543,36 @@ function drawDepArcs(bubble, links) {
   const lineColor = '#64748b';
   const labelColor = '#94a3b8';
 
-  // 弧线分层：跨度大的先画（低拱、标签低），跨度小的后画（高拱、标签高），天然错开防重叠
+  // 按词顶 y 分组（同一视觉行）：行间容差 12px
+  const rowOf = y => {
+    // 找出与该 y 相近的行基准
+    const bases = [...new Set(centers.map(c => Math.round(c.y / 12) * 12))].sort((p, q) => p - q);
+    let best = bases[0], bd = Infinity;
+    for (const b of bases) { const d = Math.abs(b - y); if (d < bd) { bd = d; best = b; } }
+    return best;
+  };
+
+  // 弧线分层：同行的按跨度降序画（低拱标签低），天然错开
   const sorted = links.map(link => {
     const a = centers[link.from], b = centers[link.to];
     if (!a || !b) return null;
+    const ra = rowOf(a.y), rb = rowOf(b.y);
+    if (ra !== rb) return null; // 跨行不画弧
     return { link, a, b, span: Math.abs(a.x - b.x) };
   }).filter(Boolean).sort((p, q) => q.span - p.span);
 
-  // 已占用的标签 y 区间（贪心防重叠：标签冲突则上移）
+  // 已占用的标签 y 区间（贪心防重叠）
   const used = [];
   const overlap = (y, halfW, midX) => used.some(u => Math.abs(y - u.y) < 9 && Math.abs(midX - u.x) < u.halfW + halfW + 4);
 
   sorted.forEach(item => {
     const { link, a, b, span } = item;
     const x1 = a.x, x2 = b.x;
-    const baseY = svgH - 2;                                // 弧线端点：SVG 底部
-    const peak = baseY - 20 - Math.min(span * 0.10, 24);   // 拱高
+    const baseY = Math.max(a.y, b.y) - 1;                 // 弧线端点：较低词顶上方1px
+    const peak = baseY - 16 - Math.min(span * 0.10, 18);  // 拱高（在 token 顶部 padding 内）
     const midX = (x1 + x2) / 2;
     const midY = peak;
 
-    // 弧线
     const path = document.createElementNS(NS, 'path');
     path.setAttribute('d', `M ${x1} ${baseY} Q ${midX} ${midY} ${x2} ${baseY}`);
     path.setAttribute('fill', 'none');
@@ -5572,24 +5581,10 @@ function drawDepArcs(bubble, links) {
     path.setAttribute('opacity', '0.9');
     svg.appendChild(path);
 
-    // 垂线：从弧线端点垂直延伸到词顶（SVG overflow visible 显示超出部分）
-    [a, b].forEach(pt => {
-      const line = document.createElementNS(NS, 'line');
-      line.setAttribute('x1', pt.x);
-      line.setAttribute('y1', baseY);
-      line.setAttribute('x2', pt.x);
-      line.setAttribute('y2', pt.y + 2);
-      line.setAttribute('stroke', link.color || lineColor);
-      line.setAttribute('stroke-width', '1');
-      line.setAttribute('opacity', '0.7');
-      line.setAttribute('stroke-dasharray', '3 2');
-      svg.appendChild(line);
-    });
-
     // 关系标签：弧线峰值上方；与已占位标签重叠则上移错开
     const halfW = (link.label.length * 9) / 2;
-    let ly = Math.max(9, midY - 5);
-    while (overlap(ly, halfW, midX)) ly -= 10;
+    let ly = Math.max(4, midY - 4);
+    while (overlap(ly, halfW, midX)) ly -= 9;
     used.push({ y: ly, x: midX, halfW });
 
     const label = document.createElementNS(NS, 'text');
@@ -5597,7 +5592,7 @@ function drawDepArcs(bubble, links) {
     label.setAttribute('y', ly);
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('fill', link.color || labelColor);
-    label.setAttribute('font-size', '9');
+    label.setAttribute('font-size', '8.5');
     label.setAttribute('font-weight', '700');
     label.textContent = link.label;
     svg.appendChild(label);
