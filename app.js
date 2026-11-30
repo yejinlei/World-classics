@@ -4625,9 +4625,13 @@ function reRenderReader() {
 
 // =========================================================================
 // 中英对齐纠错：源数据存在「连续重复」的对齐问题（小黑书系列）——
-// 同一段英文被复制占位配多个不同中文段（英文缺失），或同一段中文
-// 被复制配多个不同英文行（中文为概括/副歌）。这里在渲染层隐藏这些
-// 病态重复条目（保留首次出现），只展示正常配对。不修改源数据。
+// 同一段英文被复制占位配多个不同中文段（英文缺失/占位）。渲染层隐藏
+// 这类病态重复条目（保留首次出现），只展示正常配对。不修改源数据。
+//
+// 规则（避免过度隐藏完整正文）：
+//  - en 重复（en === prevEn）：英文缺失占位（或整对重复）→ 隐藏
+//  - zh 重复但 en 不同：保留 en（可见全部英文诗行/段落；zh 重复只是
+//    中文概括/注释/副歌，或合法角色提示如“旁白”），不隐藏
 // =========================================================================
 function filterBadAlignments(pairs) {
   if (!pairs || !Array.isArray(pairs)) return pairs;
@@ -4636,13 +4640,13 @@ function filterBadAlignments(pairs) {
   for (const p of pairs) {
     const en = (p.en || "").trim();
     const zh = (p.zh || "").trim();
-    // 连续重复（与上一对相同的 en 或 zh）→ 隐藏本条，仅保留首次出现
     const enDup = en && prevEn !== null && en === prevEn;
-    const zhDup = zh && prevZh !== null && zh === prevZh;
-    if (enDup || zhDup) {
+    if (enDup) {
+      // 英文重复（缺失占位）或整对重复 → 隐藏本条
       prevEn = en; prevZh = zh;
-      continue; // 跳过病态重复条目
+      continue;
     }
+    // zh 重复但 en 不同：保留 en（不隐藏），仅更新前值
     prevEn = en; prevZh = zh;
     out.push(p);
   }
