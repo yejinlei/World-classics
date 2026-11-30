@@ -5339,17 +5339,12 @@ function renderBubble(sentence, x, y) {
   //   上   = 句子成分标签（主语/谓语/宾语/定/状/补/从句）— 词上方
   //   中   = 词本体
   //   下   = 词性色块（NN/VB/JJ/RB…）+ 附加信息（短语/连接词/从句/词缀/比较/专名）
-  const tokens = sentence.words.map((w, idx) => {
+  // 连续相同成分的词合并为一条横贯色带（"连成一块"）：相邻同成分标签不再孤立。
+  const buildTokenCol = (w, idx) => {
     const posAbbr = w.pos ? (POS_ABBR[w.pos] || '?') : '';
-    // 句子成分（上方，用成分专属颜色）
-    const roleTag = (w.role && w.role !== 'other')
-      ? `<span class="b-role-tag role-${w.role}">${STRUCT_LABEL[w.role] || w.role}</span>`
-      : '<span class="b-role-tag role-none"></span>';
-    // 词性色块（下方，词类）
     const posTag = posAbbr
       ? `<span class="b-pos-tag pos-${w.pos || 'other'}">${posAbbr}</span>`
       : '<span class="b-pos-tag pos-other"></span>';
-    // 词下方附加信息（短语/连接词/从句/词缀/比较/情态/专名）
     const extras = [];
     if (w.phrase) extras.push(`<span class="bx bx-phrase">短语:${escapeHtml(w.phrase)}</span>`);
     if (w.conjunct) extras.push(`<span class="bx bx-conjunct">${escapeHtml(w.conjunct)}</span>`);
@@ -5359,11 +5354,31 @@ function renderBubble(sentence, x, y) {
     if (w.comparative) extras.push(`<span class="bx bx-compare">${escapeHtml(w.comparative)}</span>`);
     if (w.proper) extras.push(`<span class="bx bx-proper">专名</span>`);
     return `<div class="b-token" data-idx="${idx}" title="${escapeHtml(w.word)}">
-      ${roleTag}
       <span class="b-word">${escapeHtml(w.word)}</span>
       ${posTag}
       ${extras.length ? `<span class="b-extra">${extras.join('')}</span>` : ''}
     </div>`;
+  };
+
+  // 按连续成分分组：返回 [{role, words:[{w,idx}]}]
+  const groups = [];
+  const wordsArr = sentence.words;
+  for (let i = 0; i < wordsArr.length; i++) {
+    const w = wordsArr[i];
+    const role = (w.role && w.role !== 'other') ? w.role : '';
+    const last = groups[groups.length - 1];
+    if (last && last.role === role) {
+      last.items.push({ w, idx: i });
+    } else {
+      groups.push({ role, items: [{ w, idx: i }] });
+    }
+  }
+  const tokens = groups.map(g => {
+    const label = g.role
+      ? `<div class="b-role-bar role-${g.role}"><span class="b-role-tag">${STRUCT_LABEL[g.role] || g.role}</span></div>`
+      : '<div class="b-role-bar role-none b-role-bar-empty"></div>';  // 空占位保持顶对齐，但不显示灰条
+    const cols = g.items.map(({ w, idx }) => buildTokenCol(w, idx)).join('');
+    return `<div class="b-role-group${g.role ? ' has-role' : ''}" data-role="${g.role || 'none'}">${label}<div class="b-role-group-words">${cols}</div></div>`;
   }).join('');
 
   // ── 第四部分：时态 / 语态（单独解释区，词→时态/语态清单）──
