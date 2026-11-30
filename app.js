@@ -4408,8 +4408,14 @@ function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phras
 // 生成干净可读的英文 HTML（词不强制着色，供鼠标划词选中）
 // @REASON 改为干净渲染：词本身不着色，避免整段五颜六色导致版面混乱；
 //         各维度信息以 data-* 挂在词 span 上，由划词气泡读取展示。
+// @PERF 按 text 缓存结果（同一段落不重复分词/检测），勾选维度变化时缓存失效。
+const g_annotateCache = new Map(); // key: text|dims → html
 function annotateEnglish(text) {
   if (!text) return '';
+  const dimKey = Object.keys(g_annotationDims).map(k => g_annotationDims[k] ? '1' : '0').join('');
+  const key = text + '\u0000' + dimKey;
+  const cached = g_annotateCache.get(key);
+  if (cached !== undefined) return cached;
   const tokens = tokenizeEnglish(text);
   const words = tokens.map(t => (t.word || '').toLowerCase());
   const tenseMap = detectTense(tokens);
@@ -4445,11 +4451,22 @@ function annotateEnglish(text) {
 
     html += tok.lead + `<span class="${cls}" ${dataAttrs.join(' ')}>${tok.word}</span>`;
   }
+  g_annotateCache.set(key, html);
+  if (g_annotateCache.size > 500) { // 防无限增长：只保留最近插入的
+    const firstKey = g_annotateCache.keys().next().value;
+    if (firstKey !== undefined) g_annotateCache.delete(firstKey);
+  }
   return html;
 }
 
 // 分析整句（按句切分），生成每个句子的完整信息表（供划词气泡）
+// @PERF 按 text 缓存句子分析结果（划词时对同一段落不重复切分/检测）
+const g_sentenceCache = new Map(); // key: text|dims → sentences[]
 function analyzeSentences(text) {
+  const dimKey = Object.keys(g_annotationDims).map(k => g_annotationDims[k] ? '1' : '0').join('');
+  const key = text + '\u0000' + dimKey;
+  const cached = g_sentenceCache.get(key);
+  if (cached !== undefined) return cached;
   const sentences = [];
   // 按句末标点粗略切分（保留省略号/引号）
   const parts = text.split(/(?<=[.!?…])\s+/).filter(s => s.trim());
@@ -4470,6 +4487,11 @@ function analyzeSentences(text) {
       wordInfos.push(collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap));
     }
     if (wordInfos.length) sentences.push({ text: part, words: wordInfos });
+  }
+  g_sentenceCache.set(key, sentences);
+  if (g_sentenceCache.size > 300) {
+    const firstKey = g_sentenceCache.keys().next().value;
+    if (firstKey !== undefined) g_sentenceCache.delete(firstKey);
   }
   return sentences;
 }
@@ -4568,7 +4590,8 @@ function setAnnotationDim(dim, on) {
   g_annotationDims[dim] = on;
   renderAnnotationLegend();
   syncAnnotationDot();
-  reRenderReader();
+  // 只重渲染英文列（勾选维度变化无需重建整页）
+  refreshEnglishColumns();
 }
 
 function setAllAnnotationDims(on) {
@@ -4576,7 +4599,7 @@ function setAllAnnotationDims(on) {
   renderAnnotationDims();
   renderAnnotationLegend();
   syncAnnotationDot();
-  reRenderReader();
+  refreshEnglishColumns();
 }
 
 function setAnnotationEnabled(on) {
@@ -4585,7 +4608,8 @@ function setAnnotationEnabled(on) {
   if (btn) btn.classList.toggle("text-indigo-300", on);
   const dot = document.getElementById("annotation-dot");
   if (dot) dot.classList.toggle("hidden", !on);
-  reRenderReader();
+  // 开/关英注只重渲染英文列，不重建整页（保滚动位置）
+  refreshEnglishColumns();
 }
 
 function syncAnnotationDot() {
@@ -4619,6 +4643,33 @@ function renderAnnotationLegend() {
   if (g_annotationDims.modal) add('ann-swatch-modal','情态');
 }
 
+// 只重渲染阅读器中的英文列（.reader-en / [data-en-annotatable]），
+// 不重建整个阅读器 DOM。用于开/关「英注」或切换勾选维度时，
+// 避免整页闪动与滚动位置丢失。
+// @REASON 性能/体验：原实现每次 renderCurrentReaderContent() 全量重建，
+//          切换勾选会导致阅读器闪烁。这里仅重标注英文容器内容。
+function refreshEnglishColumns() {
+  if (!g_annotationEnabled) {
+    // 关闭英注：恢复原始英文文本
+    document.querySelectorAll('[data-en-annotatable]').forEach(el => {
+      const raw = el.dataset.rawText;
+      if (raw !== undefined) el.innerHTML = raw;
+    });
+    return;
+  }
+  document.querySelectorAll('[data-en-annotatable]').forEach(el => {
+    const raw = el.dataset.rawText;
+    if (raw === undefined) return;
+    // 仅重标注纯文本（去掉首部 # 标题符号逻辑由渲染时处理）
+    const annotated = annotateEnglish(raw);
+    el.innerHTML = annotated;
+  });
+  // 若英注是渲染后才开启（首渲染时 g_annotationEnabled=false 未绑定），
+  // 这里确保委托监听生效，避免“先开英注再划词不弹气泡”。
+  const c = document.getElementById("reader-content-body");
+  if (c) attachAnnotationBubble(c);
+}
+
 function reRenderReader() {
   renderCurrentReaderContent();
 }
@@ -4633,8 +4684,12 @@ function reRenderReader() {
 //  - zh 重复但 en 不同：保留 en（可见全部英文诗行/段落；zh 重复只是
 //    中文概括/注释/副歌，或合法角色提示如“旁白”），不隐藏
 // =========================================================================
+// @PERF 按 pairs 数组引用缓存结果（同一章节多次渲染/切换不重复扫描）
+const g_alignCache = new WeakMap();
 function filterBadAlignments(pairs) {
   if (!pairs || !Array.isArray(pairs)) return pairs;
+  const cached = g_alignCache.get(pairs);
+  if (cached) return cached;
   const out = [];
   let prevEn = null, prevZh = null;
   for (const p of pairs) {
@@ -4650,6 +4705,7 @@ function filterBadAlignments(pairs) {
     prevEn = en; prevZh = zh;
     out.push(p);
   }
+  g_alignCache.set(pairs, out);
   return out;
 }
 
@@ -4783,20 +4839,28 @@ function renderCurrentReaderContent() {
 // =========================================================================
 let g_annotationBubble = null;
 
+// 事件委托：在阅读器容器上只绑一次 mouseup，用 e.target.closest 定位
+// 被划词的英文块。避免每次渲染对每个 block 逐块绑定（监听器泄漏 + 冗余）。
+// @REASON 性能：renderCurrentReaderContent 每次重建 DOM，旧 block 的监听器
+//          随元素 GC；但逐 block 绑定会造成 N 个监听器，改为容器级委托只需 1 个。
+let g_readerBubbleBound = false;
 function attachAnnotationBubble(container) {
-  const enBlocks = container.querySelectorAll('[data-en-annotatable]');
-  enBlocks.forEach(block => {
-    block.style.cursor = 'text';
-    block.addEventListener('mouseup', (e) => {
-      const sel = window.getSelection();
-      const text = sel ? sel.toString().trim() : '';
-      // 仅当确实划选了文字或点击到具体词时才弹出气泡；点击空白处只关闭不弹出
-      const anchorNode = sel && sel.anchorNode ? (sel.anchorNode.parentElement || sel.anchorNode) : null;
-      const span = anchorNode && anchorNode.closest ? anchorNode.closest('.ann-word') : null;
-      if (!text && !span) return; // 无选区且未点到词 → 不弹
-      showAnnotationBubble(e, block, text, span);
-    });
+  if (g_readerBubbleBound) return; // 已委托绑定，无需重复
+  g_readerBubbleBound = true;
+  // 委托：mousedown 先于 mouseup，点击空白处由 document 级监听关闭气泡
+  container.addEventListener('mouseup', (e) => {
+    const block = e.target && e.target.closest ? e.target.closest('[data-en-annotatable]') : null;
+    if (!block) return;
+    const sel = window.getSelection();
+    const text = sel ? sel.toString().trim() : '';
+    // 仅当确实划选了文字或点击到具体词时才弹出气泡；点击空白处只关闭不弹出
+    const anchorNode = sel && sel.anchorNode ? (sel.anchorNode.parentElement || sel.anchorNode) : null;
+    const span = anchorNode && anchorNode.closest ? anchorNode.closest('.ann-word') : null;
+    if (!text && !span) return; // 无选区且未点到词 → 不弹
+    showAnnotationBubble(e, block, text, span);
   });
+  // 容器内容会随渲染重建，但容器元素本身不变，委托监听持续有效。
+  // 用样式表设置 cursor:text 更简单，不再逐 block 设置。
 }
 
 function showAnnotationBubble(e, block, selectedText, clickedSpan) {
