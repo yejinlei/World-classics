@@ -5486,10 +5486,19 @@ function renderBubble(sentence, x, y) {
   }
 
   g_annotationBubble.innerHTML = header + typeBar + segBar + (tokens ? `
-    <div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
+    <div class="b-token-row">
+      <svg class="b-dep-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+      ${tokens}
+    </div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
+
+  // 依存弧线：修饰关系（形容词→名词、副词→动词、介词→宾语、主语/宾语→谓语等）
+  if (sentence && Array.isArray(sentence.words) && sentence.words.length > 1) {
+    const depLinks = buildDepLinks(sentence.words);
+    if (depLinks.length) drawDepArcs(g_annotationBubble, depLinks);
+  }
 
   // 定位：跟随鼠标，避免超出视口
   const bw = g_annotationBubble.offsetWidth || 340;
@@ -5513,48 +5522,53 @@ function drawDepArcs(bubble, links) {
   if (!row) return;
 
   const tokens = Array.from(row.querySelectorAll('.b-token'));
+  const sr = svg.getBoundingClientRect();
   const centers = tokens.map(t => {
-    const r = t.getBoundingClientRect();
-    const rr = row.getBoundingClientRect();
-    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top }; // 词顶 y（相对行）
+    const w = t.querySelector('.b-word');
+    const r = (w || t).getBoundingClientRect();
+    // 词本体中心 x / 词本体顶 y，相对 SVG
+    return { x: r.left - sr.left + r.width / 2, y: r.top - sr.top };
   });
 
-  // SVG 高度按弧线峰值动态调整：峰值在词顶上方 ~26px
-  const svgH = 76;
+  // SVG 是 token-row 内首行（flex 0 0 100%），弧线区独立于词区，不重叠
+  const svgH = 46;
+  const svgW = row.clientWidth;
+  svg.setAttribute('width', svgW);
   svg.setAttribute('height', svgH);
-  svg.setAttribute('viewBox', `0 0 ${row.clientWidth} ${svgH}`);
+  svg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
   svg.innerHTML = '';
 
   const NS = 'http://www.w3.org/2000/svg';
   const lineColor = '#64748b';
   const labelColor = '#94a3b8';
 
+  // 弧线起点在 SVG 底部（紧贴词区顶部），向上拱起；跨距越大拱越高
+  const baseY = svgH - 3;
   links.forEach(link => {
     const a = centers[link.from];
     const b = centers[link.to];
     if (!a || !b) return;
-    // 弧线从词顶向上拱起；from/to 若相邻则小拱，跨词则大拱
     const x1 = a.x, x2 = b.x;
-    const baseY = a.y - 3;              // 弧线起点（词顶上方3px）
-    const peak = baseY - 26 - Math.min(Math.abs(x2 - x1) * 0.12, 12); // 峰值越高（跨距越大）
+    const span = Math.abs(x2 - x1);
+    const peak = baseY - 14 - Math.min(span * 0.10, 18); // 峰值
     const midX = (x1 + x2) / 2;
     const midY = peak;
     const path = document.createElementNS(NS, 'path');
     path.setAttribute('d', `M ${x1} ${baseY} Q ${midX} ${midY} ${x2} ${baseY}`);
     path.setAttribute('fill', 'none');
     path.setAttribute('stroke', link.color || lineColor);
-    path.setAttribute('stroke-width', '1.2');
-    path.setAttribute('opacity', '0.85');
+    path.setAttribute('stroke-width', '1.4');
+    path.setAttribute('opacity', '0.9');
     svg.appendChild(path);
 
     // 关系标签：弧线中点上方
     const label = document.createElementNS(NS, 'text');
     label.setAttribute('x', midX);
-    label.setAttribute('y', midY - 3);
+    label.setAttribute('y', Math.max(8, midY - 3));
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('fill', link.color || labelColor);
-    label.setAttribute('font-size', '9.5');
-    label.setAttribute('font-weight', '600');
+    label.setAttribute('font-size', '9');
+    label.setAttribute('font-weight', '700');
     label.textContent = link.label;
     svg.appendChild(label);
   });
