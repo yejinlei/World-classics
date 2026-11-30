@@ -3320,6 +3320,8 @@ let g_cachedReaderData = {}; // Cache loaded reader texts
 //   纯前端规则启发式，无外部词典/NLP 依赖。勾选控制区控制各维度开关。
 // =========================================================================
 let g_annotationEnabled = false;
+// compromise NLP 是否可用（CDN 加载失败时 false，回退启发式）
+const g_nlpReady = typeof window !== 'undefined' && !!window.nlp && !window.__nlpFailed;
 const g_annotationDims = {
   pos: true, tense: true, structure: true, affix: false,
   phrase: true, conjunct: true, subordinator: true,
@@ -4201,9 +4203,18 @@ function detectTense(tokens) {
 
 function isVerbToken(w) {
   if (ANN_COMMON_NOUNS.has(w)) return false;
-  return ANN_AUX.has(w) || ANN_MODALS.has(w) || ANN_IRREGULAR_VERBS.has(w) ||
-    /ing$|ed$|ize$|ise$|ify$|ate$|en$/.test(w) || w === 'be' || w === 'go' || w === 'goes' ||
-    w === 'do' || w === 'does' || w === 'did' || w === 'have' || w === 'has' || w === 'had';
+  // 直接命中：助动词/情态词/不规则动词/规则词尾
+  if (ANN_AUX.has(w) || ANN_MODALS.has(w) || ANN_IRREGULAR_VERBS.has(w) ||
+      /ing$|ed$|ize$|ise$|ify$|ate$|en$/.test(w) ||
+      w === 'be' || w === 'do' || w === 'have') return true;
+  // 第三人称单数：回查不规则动词原形（comes→come, goes→go, does→do, has→have）
+  if (/s$/.test(w) && !w.endsWith('ss') && !w.endsWith('is')) {
+    const b1 = w.slice(0, -1);       // comes→come, wants→want
+    const b2 = w.endsWith('es') ? w.slice(0, -2) : b1; // goes→go, does→do
+    if (ANN_IRREGULAR_VERBS.has(b1) || ANN_IRREGULAR_VERBS.has(b2)) return true;
+    if (ANN_AUX.has(b1) || ANN_AUX.has(b2) || ANN_MODALS.has(b1) || ANN_MODALS.has(b2)) return true;
+  }
+  return false;
 }
 
 // 词缀检测
@@ -4366,17 +4377,167 @@ function detectStructure(tokens) {
   return role;
 }
 
+// =========================================================================
+// 句子类型检测：简单句 / 并列句 / 复合句 / 倒装句各子类
+// 返回 { type: 'simple'|'compound'|'complex'|'inverted', label, sub: [子类] }
+// 子类（倒装）：一般疑问、特殊疑问、选择疑问、反意疑问、there 引导、
+//              here/now/then 引导、so/neither/nor 引导、状语从句倒装、
+//              副词/状语引导、其他倒装
+// =========================================================================
+function detectSentenceType(tokens) {
+  if (!tokens || !tokens.length) return null;
+  const words = tokens.map(t => (t.word || '').toLowerCase());
+  const n = words.length;
+  if (!n) return null;
+
+  const subs = [];
+
+  // 疑问词集（特殊疑问句）
+  const WH = new Set(['what','which','who','whom','whose','when','where','why','how']);
+  // 助动词/情态词（含否定缩写：isn't/aren't/wasn't/weren't/hasn't/haven't/didn't/doesn't/don't/won't/can't/shouldn't/wouldn't/couldn't/mustn't）
+  const auxOf = w => {
+    if (!w) return false;
+    if (ANN_AUX.has(w) || ANN_MODALS.has(w)) return true;
+    // 否定缩写：去撇号后回查（isn't→isnt→is）
+    const core = w.replace(/'/g, '').replace(/n't$/, '');
+    return ANN_AUX.has(core) || ANN_MODALS.has(core);
+  };
+  const endsQuestion = /[?]$/.test(tokens[n-1].word || '');
+  // 选择疑问：句中/句末有 or 且句末问号
+  const hasOr = words.slice(1).includes('or') && endsQuestion;
+
+  // 找出谓语（第一个动词/be/助/情态）
+  let predIdx = -1;
+  for (let i = 0; i < n; i++) {
+    if (auxOf(words[i]) || isVerbToken(words[i])) { predIdx = i; break; }
+  }
+  if (predIdx === -1) predIdx = 0;
+
+  const first = words[0];
+  const second = words[1] || '';
+  const last = words[n-1];
+  const secondLast = words[n-2] || '';
+  const thirdLast = words[n-3] || '';
+  const isThere = first === 'there';
+  const isHereNowThen = (first === 'here' || first === 'now' || first === 'then');
+
+  // ---- 倒装（谓语提到主语之前）----
+  let inverted = false;
+  // 反意疑问句：句末 "... , 助动词 + 主语 + ?"（如 ... isn't it? / ... does he?）
+  // 特征：句末问号 + 倒数第二/三是助/情态（缩略或否定），且该助词前有逗号
+  if (endsQuestion && n >= 4 && (auxOf(secondLast) || auxOf(thirdLast))) {
+    inverted = true; subs.push('反意疑问句');
+  }
+  // 选择疑问句：句中 or + 句末问号（优先于一般疑问判断）
+  else if (hasOr) {
+    inverted = true; subs.push('选择疑问句');
+  }
+  // 一般疑问句：助/情态/be 在句首（无 WH）
+  else if (!WH.has(first) && auxOf(first)) {
+    inverted = true;
+    subs.push('一般疑问句');
+  }
+  // 特殊疑问句：WH + 助/情态/be + 主语（或 WH + be 紧邻）
+  else if (WH.has(first)) {
+    if (auxOf(second) || auxOf(words[2] || '')) {
+      inverted = true;
+      subs.push('特殊疑问句');
+    }
+  }
+  else if (isThere) {
+    // there be 引导
+    if (isVerbToken(words[1] || '')) { inverted = true; subs.push('there 引导'); }
+  } else if (isHereNowThen) {
+    // here/now/then + be/动词 + 主语（here 也可与 be 连用）
+    if (isVerbToken(words[1] || '')) { inverted = true; subs.push((first==='here'?'here':first==='now'?'now':'then') + ' 引导'); }
+  } else if (first === 'so' || first === 'neither' || first === 'nor') {
+    // so/neither/nor + 助/情态/be + 主语（"我也是"倒装）
+    if (isVerbToken(words[1] || '')) { inverted = true; subs.push('so/neither/nor 引导'); }
+  } else if (ANN_PREPOSITIONS.has(first)) {
+    // 状语（介词短语）+ 谓语 + 主语：介词开头，短语内是名词/限定，之后紧跟谓语，再后是主语
+    let pIdx = 1;
+    while (pIdx < n && !isVerbToken(words[pIdx]) && !auxOf(words[pIdx])) pIdx++;
+    // 介词短语后找到谓语，且谓语后面还有词（主语在谓语后）→ 倒装
+    if (pIdx < n && (isVerbToken(words[pIdx]) || auxOf(words[pIdx])) && pIdx + 1 < n) {
+      inverted = true; subs.push('状语引导');
+    }
+  } else if (ANN_ADVERBS.has(first) && (isVerbToken(words[1] || '') || auxOf(words[1] || ''))) {
+    // 副词/状语引导：副词 + 谓语 + 主语（如 Here comes..., Then began...）
+    inverted = true; subs.push('副词/状语引导');
+  }
+
+  // ---- 结构类型：从句 → 复合；并列连词 → 并列；否则简单 ----
+  // 倒装句优先（疑问句等），不受从句/并列干扰
+  let type = 'simple', label = '简单句';
+  if (!inverted) {
+    const hasSub = words.some(w => ANN_SUBORDINATORS[w]);
+    const hasCoord = words.some(w => ANN_CONJUNCTIONS.has(w) && (w === 'and' || w === 'but' || w === 'or' || w === 'nor'));
+    if (hasSub && !(hasCoord)) { type = 'complex'; label = '复合句'; }
+    else if (hasCoord) { type = 'compound'; label = '并列句'; }
+  } else {
+    type = 'inverted'; label = '倒装句';
+  }
+  // 子类去重
+  const uniq = [...new Set(subs)];
+
+  // 倒装细节：谓语位置（实际句中的谓词索引）+ 主语应处位置（谓语后第一个非谓词）
+  let predPos = -1, subjPos = -1;
+  if (inverted) {
+    predPos = predIdx; // 谓语实际位置（提前到主语前）
+    // 主语：谓语后第一个名词/代词/专名
+    for (let i = predIdx + 1; i < n; i++) {
+      const w = words[i];
+      if (w && (ANN_PRONOUNS.has(w) || ANN_COMMON_NOUNS.has(w) || ANN_DETERMINERS.has(w) || detectPos(tokens[i].word, w, i>0?words[i-1]:'', i+1<n?words[i+1]:'') === 'noun' || detectPos(tokens[i].word, w, i>0?words[i-1]:'', i+1<n?words[i+1]:'') === 'prop')) { subjPos = i; break; }
+    }
+  }
+
+  return { type, label, sub: uniq, inverted, predPos, subjPos };
+}
+
 // 收集单个词的各维度信息（返回结构化对象，供气泡与着色）
-function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phraseMap, structureMap) {
+function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phraseMap, structureMap, nlpInfo) {
   const info = { word, lower };
+  const nlpPos = nlpInfo && nlpInfo.wordPos && nlpInfo.wordPos[index];
+  const nlpVerb = nlpInfo && nlpInfo.verbInfo && nlpInfo.verbInfo[index];
   if (isAnnotationOn('pos')) {
-    const pos = detectPos(word, lower, prevWord, nextWord);
+    // NLP 词性优先，回退启发式
+    const pos = nlpPos || detectPos(word, lower, prevWord, nextWord);
     if (pos !== 'other') {
       info.pos = pos;
       info.posLabel = { noun:'名词', verb:'动词', adj:'形容词', adv:'副词', pron:'代词', prep:'介词', conj:'连词', det:'限定词', num:'数词', interj:'感叹词', prop:'专有名词', modal:'情态动词', aux:'助动词' }[pos] || pos;
     }
   }
-  if (isAnnotationOn('tense') && tenseMap[index]) info.tense = tenseMap[index];
+  // 时态：NLP 动词信息优先（含完成/进行/被动/否定/系动词），回退启发式 tenseMap
+  if (isAnnotationOn('tense')) {
+    if (nlpVerb) {
+      const form = nlpVerb.form || '';
+      const lowerForm = form.toLowerCase();
+      const tenseZh = { 'present':'现在', 'past':'过去', 'future':'将来', 'presentperfect':'现在完成', 'pastperfect':'过去完成', 'futureperfect':'将来完成', 'conditional':'条件' };
+      // 从 form 提取时态关键字（present/past/future），供中文映射
+      const tKeyMatch = lowerForm.match(/(present|past|future)/);
+      const tKey = tKeyMatch ? tKeyMatch[1] : '';
+      const baseTense = tenseZh[tKey] || '';
+      // 被动优先：passive-past / passive-present / passive-future
+      if (lowerForm.startsWith('passive')) {
+        info.tense = (baseTense || nlpVerb.tense || '') + '时（被动语态）';
+      } else if (lowerForm.includes('perfect') && lowerForm.includes('progressive')) {
+        info.tense = (baseTense || '') + '完成进行时';
+      } else if (lowerForm.includes('perfect')) {
+        info.tense = (baseTense || '') + '完成时';
+      } else if (lowerForm.includes('progressive')) {
+        info.tense = (baseTense || '') + '进行时';
+      } else if (lowerForm.includes('modal')) {
+        info.tense = '情态动词原形';
+      } else {
+        info.tense = (baseTense || nlpVerb.tense || '') + '时';
+      }
+      if (nlpVerb.passive && !info.tense.includes('被动')) info.tense += '（被动）';
+      if (nlpVerb.negative) info.tense += '（否定）';
+      if (nlpVerb.copula) info.tense += '系动词';
+    } else if (tenseMap[index]) {
+      info.tense = tenseMap[index];
+    }
+  }
   if (isAnnotationOn('modal') && ANN_MODALS.has(lower)) info.modal = lower;
   if (isAnnotationOn('affix')) {
     const af = detectAffix(word);
@@ -4405,6 +4566,77 @@ function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phras
   return info;
 }
 
+// =========================================================================
+// compromise NLP 增强：对整段英文一次性分析，返回每词词性 + 动词时态/语态/否定
+// 仅在 g_nlpReady 时调用；失败/异常时返回 null（调用方回退启发式）
+// =========================================================================
+const NLP_POS_MAP = {
+  'Noun': 'noun', 'Singular': 'noun', 'Plural': 'noun', 'ProperNoun': 'prop',
+  'Verb': 'verb', 'PastTense': 'verb', 'PresentTense': 'verb', 'FutureTense': 'verb',
+  'Gerund': 'verb', 'Infinitive': 'verb', 'PastParticiple': 'verb',
+  'Adjective': 'adj', 'Comparable': 'adj', 'Superlative': 'adj',
+  'Adverb': 'adv', 'Preposition': 'prep', 'Conjunction': 'conj',
+  'Pronoun': 'pron', 'Determiner': 'det', 'QuestionWord': 'other',
+  'Modal': 'modal', 'Auxiliary': 'aux', 'Value': 'num', 'Number': 'num',
+  'Expression': 'interj', 'Possessive': 'pron', 'Negative': 'other'
+};
+function analyzeWithNlp(text) {
+  if (!g_nlpReady || typeof window.nlp !== 'function') return null;
+  try {
+    const doc = window.nlp(text);
+    const result = { wordPos: {}, verbInfo: {} };
+    // 词级：terms 每词 tags
+    const docJson = doc.json()[0];
+    if (docJson && docJson.terms) {
+      docJson.terms.forEach((t, idx) => {
+        const tags = t.tags || [];
+        let pos = null;
+        // 优先常见词性，再回退首标签
+        for (const key of Object.keys(NLP_POS_MAP)) {
+          if (tags.includes(key)) { pos = NLP_POS_MAP[key]; break; }
+        }
+        if (!pos && tags.length) pos = NLP_POS_MAP[tags[0]] || 'other';
+        // 专名（大写、非句首启发由 detectPos 处理，此处 Noun→noun 即可）
+        if (pos) result.wordPos[idx] = pos;
+      });
+    }
+    // 动词级：时态/语态/否定/助动词
+    try {
+      doc.verbs().json().forEach(v => {
+        const vb = v.verb || {};
+        const idx = findWordIndex(text, vb.root || v.verb);
+        if (idx >= 0) {
+          result.verbInfo[idx] = {
+            tense: vb.grammar ? (vb.grammar.tense || '') : '',
+            form: vb.grammar ? (vb.grammar.form || '') : '',
+            passive: !!(vb.grammar && vb.grammar.passive),
+            negative: !!vb.negative,
+            copula: !!(vb.grammar && vb.grammar.copula),
+            progressive: !!(vb.grammar && vb.grammar.progressive)
+          };
+        }
+      });
+    } catch (e) {}
+    return result;
+  } catch (e) { return null; }
+}
+// 在文本中查找词根首次出现的位置索引（近似：按 token 词匹配）
+function findWordIndex(text, target) {
+  if (!target) return -1;
+  const toks = tokenizeEnglish(text);
+  const tl = target.toLowerCase();
+  for (let i = 0; i < toks.length; i++) {
+    if ((toks[i].word || '').toLowerCase() === tl) return i;
+  }
+  // 回退：词干匹配（reading→read）
+  const stem = tl.replace(/ing$/, '').replace(/ed$/, '');
+  for (let i = 0; i < toks.length; i++) {
+    const w = (toks[i].word || '').toLowerCase();
+    if (w === tl || w === stem || w.startsWith(stem) || stem.startsWith(w.replace(/ing$/, '').replace(/ed$/, ''))) return i;
+  }
+  return -1;
+}
+
 // 生成干净可读的英文 HTML（词不强制着色，供鼠标划词选中）
 // @REASON 改为干净渲染：词本身不着色，避免整段五颜六色导致版面混乱；
 //         各维度信息以 data-* 挂在词 span 上，由划词气泡读取展示。
@@ -4421,6 +4653,8 @@ function annotateEnglish(text) {
   const tenseMap = detectTense(tokens);
   const phraseMap = detectPhrases(tokens);
   const structureMap = isAnnotationOn('structure') ? detectStructure(tokens) : null;
+  // NLP 增强：优先用 compromise 词性/时态覆盖启发式
+  const nlpInfo = g_nlpReady ? analyzeWithNlp(text) : null;
 
   let html = '';
   for (let i = 0; i < tokens.length; i++) {
@@ -4429,7 +4663,7 @@ function annotateEnglish(text) {
     const lower = tok.word.toLowerCase();
     const prevWord = i>0 ? (tokens[i-1].word||'').toLowerCase() : '';
     const nextWord = i+1<tokens.length ? (tokens[i+1].word||'').toLowerCase() : '';
-    const info = collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap);
+    const info = collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap, nlpInfo);
 
     // data-* 供划词气泡
     const dataAttrs = [];
@@ -4477,6 +4711,7 @@ function analyzeSentences(text) {
     const tenseMap = detectTense(tokens);
     const phraseMap = detectPhrases(tokens);
     const structureMap = isAnnotationOn('structure') ? detectStructure(tokens) : null;
+    const nlpInfo = g_nlpReady ? analyzeWithNlp(part) : null;
     const wordInfos = [];
     for (let i = 0; i < tokens.length; i++) {
       const tok = tokens[i];
@@ -4484,9 +4719,13 @@ function analyzeSentences(text) {
       const lower = tok.word.toLowerCase();
       const prevWord = i>0 ? (tokens[i-1].word||'').toLowerCase() : '';
       const nextWord = i+1<tokens.length ? (tokens[i+1].word||'').toLowerCase() : '';
-      wordInfos.push(collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap));
+      wordInfos.push(collectWordInfo(tok.word, lower, prevWord, nextWord, i, tenseMap, phraseMap, structureMap, nlpInfo));
     }
-    if (wordInfos.length) sentences.push({ text: part, words: wordInfos });
+    if (wordInfos.length) {
+      // 句子类型检测（简单/并列/复合/倒装子类）
+      const st = detectSentenceType(tokens);
+      sentences.push({ text: part, words: wordInfos, sentType: st });
+    }
   }
   g_sentenceCache.set(key, sentences);
   if (g_sentenceCache.size > 300) {
@@ -4974,6 +5213,96 @@ function buildDepLinks(words) {
   return links;
 }
 
+// =========================================================================
+// 句子结构分段色块（满足用户"复合句/并列句用色块呈现如何复合/并列、
+//              从句在色块上叠加标记"的需求）
+// 返回 HTML 字符串，注入气泡的句子类型栏下方。
+// 设计：
+//   - 并列连词 (and/but/or/nor) 切分并列分句 → 同色（绿）
+//   - 从句引导词 / role=clause 切分从句段     → 青（叠加"从句"标签）
+//   - 主句段                                   → 按句子类型主色
+//   - 倒装句整体用橙色虚线风格
+// =========================================================================
+function buildSegmentBar(sentence) {
+  const words = sentence.words || [];
+  const n = words.length;
+  if (!n) return '';
+  const st = sentence.sentType || {};
+  const COORD = new Set(['and', 'but', 'or', 'nor']);
+  const SUBORD = ANN_SUBORDINATORS;
+
+  // 每词所属类别：'main' | 'coord' | 'clause'
+  const kind = new Array(n).fill('main');
+  const isBoundary = new Array(n).fill(false);
+  isBoundary[0] = true;
+
+  for (let i = 0; i < n; i++) {
+    const w = words[i];
+    if (!w) continue;
+    const lower = (w.lower || w.word || '').toLowerCase();
+    const isSub = !!(w.subordinator || w.role === 'clause' || SUBORD[lower]);
+    const isCoord = COORD.has(lower);
+    if (isSub) {
+      isBoundary[i] = true;
+      kind[i] = 'clause';
+    } else if (isCoord) {
+      // 并列连词独立成连接段：其前后各开新分句，连词自身不属任一分句
+      isBoundary[i] = true;
+      kind[i] = 'link';
+      if (i + 1 < n) { isBoundary[i + 1] = true; }
+    }
+  }
+
+  // 前向扫描：为每个词分配分段 id
+  const segId = new Array(n).fill(0);
+  let cur = 0;
+  for (let i = 0; i < n; i++) {
+    if (isBoundary[i]) cur++;
+    segId[i] = cur;
+  }
+
+  // 每段的主导类别
+  const segKind = {};
+  for (let i = 0; i < n; i++) {
+    const id = segId[i];
+    if (!(id in segKind)) segKind[id] = kind[i];
+    else if (kind[i] !== 'main' && segKind[id] === 'main') segKind[id] = kind[i];
+  }
+  // 并列句：所有分句统一绿色（"并列关系同色"），但连接词段保持独立样式
+  if (st.type === 'compound') {
+    for (const id in segKind) { if (segKind[id] !== 'link') segKind[id] = 'coord'; }
+  }
+
+  // 按分段聚合文本
+  const segs = [];
+  for (let i = 0; i < n; i++) {
+    const id = segId[i];
+    if (!segs[id]) segs[id] = { kind: segKind[id] || 'main', text: [] };
+    segs[id].text.push(words[i].word || '');
+  }
+
+  // 主句段的颜色基准（按句子类型）
+  const mainCls = st.type === 'inverted' ? 'sg-inverted'
+                : st.type === 'complex' ? 'sg-main'
+                : st.type === 'compound' ? 'sg-coord'
+                : 'sg-main';
+
+  const blocks = segs.filter(Boolean).map(sg => {
+    let cls = sg.kind === 'clause' ? 'sg-clause'
+            : sg.kind === 'coord' ? 'sg-coord'
+            : sg.kind === 'link' ? 'sg-link'
+            : mainCls;
+    let tag = '';
+    if (sg.kind === 'clause') tag = '<span class="sg-tag sg-tag-clause">从句</span>';
+    else if (sg.kind === 'coord' && st.type === 'compound') tag = '<span class="sg-tag sg-tag-coord">并列</span>';
+    else if (sg.kind === 'link') tag = '<span class="sg-tag sg-tag-link">连</span>';
+    else if (st.inverted && sg.kind === 'main') tag = '<span class="sg-tag sg-tag-inv">倒装</span>';
+    return `<span class="s-seg ${cls}">${tag}<span class="sg-text">${escapeHtml(sg.text.join(' '))}</span></span>`;
+  }).join('');
+
+  return `<div class="s-seg-bar">${blocks}</div>`;
+}
+
 function renderBubble(sentence, x, y) {
   if (!g_annotationBubble) {
     g_annotationBubble = document.createElement('div');
@@ -4988,46 +5317,76 @@ function renderBubble(sentence, x, y) {
       hideAnnotationBubble();
     }, true);
   }
-  // 表格头
+  // ── 第一部分：句子类型（整句底色区分：简单/并列/复合 + 倒装子类）──
+  const st = sentence.sentType;
+  let typeBar = '';
+  if (st) {
+    const typeCls = 'st-' + st.type;
+    const subHtml = (st.sub || []).map(s => `<span class="st-sub">${escapeHtml(s)}</span>`).join('');
+    typeBar = `<div class="s-type-bar ${typeCls}">
+      <span class="st-label">${escapeHtml(st.label)}</span>${subHtml}
+    </div>`;
+  }
+
+  // 表格头（句子原文）
   const header = `<div class="bubble-title">${escapeHtml(sentence.text.slice(0, 90))}${sentence.text.length>90?'…':''}</div>`;
-  // 依存弧线数据（词上方弧线 + 关系标签）
-  const depLinks = buildDepLinks(sentence.words);
-  // 词性色块 + 词 + 附加信息（时态/句式/短语等），词排成行可换行；
-  // data-idx 供画弧线时定位词中心。弧线画在独立的 SVG 层（词上方）。
+
+  // ── 句子结构分段色块（主句 / 并列分句 / 从句，从句在色块上叠加标记）──
+  const segBar = buildSegmentBar(sentence);
+
+  // ── 第二、三部分：句子成分（上方标签）+ 词类（下方色块）──
+  // 每个词：
+  //   上   = 句子成分标签（主语/谓语/宾语/定/状/补/从句）— 词上方
+  //   中   = 词本体
+  //   下   = 词性色块（NN/VB/JJ/RB…）+ 附加信息（短语/连接词/从句/词缀/比较/专名）
   const tokens = sentence.words.map((w, idx) => {
     const posAbbr = w.pos ? (POS_ABBR[w.pos] || '?') : '';
+    // 句子成分（上方，用成分专属颜色）
+    const roleTag = (w.role && w.role !== 'other')
+      ? `<span class="b-role-tag role-${w.role}">${STRUCT_LABEL[w.role] || w.role}</span>`
+      : '<span class="b-role-tag role-none"></span>';
+    // 词性色块（下方，词类）
+    const posTag = posAbbr
+      ? `<span class="b-pos-tag pos-${w.pos || 'other'}">${posAbbr}</span>`
+      : '<span class="b-pos-tag pos-other"></span>';
+    // 词下方附加信息（短语/连接词/从句/词缀/比较/情态/专名）
     const extras = [];
-    if (w.tense) extras.push(`<span class="bx bx-tense">${w.tense}</span>`);
-    if (w.role) extras.push(`<span class="bx bx-role">${STRUCT_LABEL[w.role] || w.role}</span>`);
-    if (w.phrase) extras.push(`<span class="bx bx-phrase">短语:${w.phrase}</span>`);
-    if (w.conjunct) extras.push(`<span class="bx bx-conjunct">${w.conjunct}</span>`);
-    if (w.subordinator) extras.push(`<span class="bx bx-subord">从句:${w.subordinator}</span>`);
-    if (w.affix) extras.push(`<span class="bx bx-affix">${w.affix}</span>`);
+    if (w.phrase) extras.push(`<span class="bx bx-phrase">短语:${escapeHtml(w.phrase)}</span>`);
+    if (w.conjunct) extras.push(`<span class="bx bx-conjunct">${escapeHtml(w.conjunct)}</span>`);
+    if (w.subordinator) extras.push(`<span class="bx bx-subord">从句:${escapeHtml(w.subordinator)}</span>`);
+    if (w.affix) extras.push(`<span class="bx bx-affix">${escapeHtml(w.affix)}</span>`);
     if (w.modal) extras.push(`<span class="bx bx-modal">情态</span>`);
-    if (w.comparative) extras.push(`<span class="bx bx-compare">${w.comparative}</span>`);
+    if (w.comparative) extras.push(`<span class="bx bx-compare">${escapeHtml(w.comparative)}</span>`);
     if (w.proper) extras.push(`<span class="bx bx-proper">专名</span>`);
-    const tag = posAbbr ? `<span class="b-pos-tag pos-${w.pos || 'other'}">${posAbbr}</span>` : '<span class="b-pos-tag pos-other"></span>';
     return `<div class="b-token" data-idx="${idx}" title="${escapeHtml(w.word)}">
-      ${tag}
+      ${roleTag}
       <span class="b-word">${escapeHtml(w.word)}</span>
+      ${posTag}
       ${extras.length ? `<span class="b-extra">${extras.join('')}</span>` : ''}
     </div>`;
   }).join('');
 
-  const hasDep = depLinks.length > 0;
-  g_annotationBubble.innerHTML = header + (tokens ? `
-    <div class="b-dep-wrap${hasDep ? ' has-dep' : ''}">
-      <svg class="b-dep-svg" width="100%" height="60" aria-hidden="true"></svg>
-      <div class="b-token-row">${tokens}</div>
-    </div>` : '<div class="b-empty">本句暂无可标注信息</div>');
+  // ── 第四部分：时态 / 语态（单独解释区，词→时态/语态清单）──
+  const tvItems = [];
+  sentence.words.forEach(w => {
+    if (!w.word) return;
+    if (w.tense) tvItems.push(`<span class="tv-item tv-tense">${escapeHtml(w.word)}<i>→</i>${escapeHtml(w.tense)}</span>`);
+    if (w.modal) tvItems.push(`<span class="tv-item tv-modal">${escapeHtml(w.word)}<i>→</i>情态动词</span>`);
+    if (w.comparative) tvItems.push(`<span class="tv-item tv-compare">${escapeHtml(w.word)}<i>→</i>${escapeHtml(w.comparative)}</span>`);
+  });
+  let tenseSec = '';
+  if (tvItems.length) {
+    tenseSec = `<div class="tense-sec">
+      <div class="sec-title">时态 / 语态</div>
+      <div class="tense-items">${tvItems.join('')}</div>
+    </div>`;
+  }
+
+  g_annotationBubble.innerHTML = header + typeBar + segBar + (tokens ? `
+    <div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>') + tenseSec;
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
-
-  // 画依存弧线：等 DOM 渲染后测量各词中心点，SVG 画弧线 + 关系标签
-  if (hasDep) {
-    requestAnimationFrame(() => drawDepArcs(g_annotationBubble, depLinks));
-  }
 
   // 定位：跟随鼠标，避免超出视口
   const bw = g_annotationBubble.offsetWidth || 340;
@@ -5058,7 +5417,7 @@ function drawDepArcs(bubble, links) {
   });
 
   // SVG 高度按弧线峰值动态调整：峰值在词顶上方 ~26px
-  const svgH = 64;
+  const svgH = 76;
   svg.setAttribute('height', svgH);
   svg.setAttribute('viewBox', `0 0 ${row.clientWidth} ${svgH}`);
   svg.innerHTML = '';

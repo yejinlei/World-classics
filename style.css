@@ -279,118 +279,6 @@ body.theme-light .nav-tab.active {
   filter: brightness(1.25);
 }
 
-/* 词性颜色（词内着色，低饱和底 + 彩色文字） */
-.ann-pos-noun     { color: #60a5fa; border-bottom: 1px dotted rgba(96,165,250,.6); }   /* 名词 · 蓝 */
-.ann-pos-verb     { color: #f87171; border-bottom: 1px dotted rgba(248,113,113,.6); }  /* 动词 · 红 */
-.ann-pos-adj      { color: #4ade80; border-bottom: 1px dotted rgba(74,222,128,.6); }   /* 形容词 · 绿 */
-.ann-pos-adv      { color: #c084fc; border-bottom: 1px dotted rgba(192,132,252,.6); }  /* 副词 · 紫 */
-.ann-pos-pron     { color: #22d3ee; border-bottom: 1px dotted rgba(34,211,238,.6); }   /* 代词 · 青 */
-.ann-pos-prep     { color: #fb923c; border-bottom: 1px dotted rgba(251,146,60,.6); }   /* 介词 · 橙 */
-.ann-pos-conj     { color: #f472b6; border-bottom: 1px dotted rgba(244,114,182,.6); }  /* 连词 · 玫红 */
-.ann-pos-det      { color: #94a3b8; border-bottom: 1px dotted rgba(148,163,184,.6); }  /* 限定词 · 灰 */
-.ann-pos-num      { color: #d6b25e; border-bottom: 1px dotted rgba(214,178,94,.6); }   /* 数词 · 棕金 */
-.ann-pos-interj   { color: #f9a8d4; border-bottom: 1px dotted rgba(249,168,212,.6); }  /* 感叹词 · 粉 */
-.ann-pos-prop     { color: #7dd3fc; border-bottom: 1px solid rgba(125,211,252,.8); }   /* 专有名词 */
-.ann-pos-aux      { color: #fbbf24; border-bottom: 1px dotted rgba(251,191,36,.6); }   /* 助动词 */
-
-/* 时态（统一黄橙系，深浅区分） */
-.ann-tense { color: #fbbf24; border-bottom: 2px solid rgba(251,191,36,.5); }
-
-/* 情态动词（琥珀） */
-.ann-modal { color: #f59e0b; border-bottom: 2px dashed rgba(245,158,11,.7); }
-
-/* 词根词缀（青绿下划线） */
-.ann-affix { border-bottom: 2px solid rgba(45,212,191,.9); }
-
-/* 固定短语（黄底高亮） */
-.ann-phrase {
-  background: rgba(250,204,21,.16);
-  color: #fde68a;
-  border-radius: 3px;
-  padding: 0 1px;
-}
-
-/* 逻辑连接词（玫红） */
-.ann-conjunct { color: #f472b6; border-bottom: 2px solid rgba(244,114,182,.8); }
-
-/* 从句引导词（青） */
-.ann-subordinator { color: #2dd4bf; border-bottom: 2px solid rgba(45,212,191,.8); }
-
-/* 专有名词（亮蓝实线） */
-.ann-proper { color: #93c5fd; border-bottom: 1px solid rgba(147,197,253,.9); }
-
-/* 比较级/最高级（紫红） */
-.ann-compare { color: #e879f9; border-bottom: 2px dotted rgba(232,121,249,.8); }
-
-/* 句式成分在词内的轻提示（配合句上方彩带，同色系） */
-.ann-role-subject    { background: rgba(59,130,246,.10); }
-.ann-role-predicate  { background: rgba(239,68,68,.10); }
-.ann-role-object     { background: rgba(16,185,129,.10); }
-.ann-role-complement { background: rgba(245,158,11,.10); }
-.ann-role-attribute  { background: rgba(168,85,247,.10); }
-.ann-role-adverbial  { background: rgba(236,72,153,.10); }
-.ann-role-clause     { background: rgba(20,184,166,.10); }
-
-/* 句子上方成分彩带 */
-.structure-sentence { position: relative; padding-top: 22px; }
-.structure-ribbon {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 3px;
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 18px;
-  align-items: center;
-  padding: 0 2px;
-  pointer-events: none;
-  opacity: .85;
-}
-.ribbon-seg {
-  flex: 0 0 auto;
-  height: 14px;
-  min-width: 26px;
-  border-radius: 3px 3px 0 0;
-  padding: 0 5px;
-  font-size: 9px;
-  line-height: 14px;
-  text-align: center;
-  color: #0f172a;
-  font-weight: 700;
-  letter-spacing: .02em;
-  white-space: nowrap;
-  box-shadow: 0 1px 2px rgba(0,0,0,.25);
-  cursor: help;
-}
-
-/* 自建 tooltip：悬停 .ann 显示 data-tooltip */
-.ann[data-tooltip]::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  bottom: calc(100% + 4px);
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(15,23,42,.95);
-  color: #e2e8f0;
-  font-size: 10px;
-  line-height: 1.35;
-  padding: 4px 7px;
-  border-radius: 5px;
-  white-space: nowrap;
-  max-width: 260px;
-  white-space: normal;
-  box-shadow: 0 4px 12px rgba(0,0,0,.4);
-  border: 1px solid rgba(148,163,184,.25);
-  z-index: 60;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity .12s ease;
-  visibility: hidden;
-}
-.ann[data-tooltip]:hover::after {
-  opacity: 1;
-  visibility: visible;
-}
-
 /* 标注面板弹层：fixed 定位，由 JS 计算位置（避免被视口底部裁剪） */
 .annotation-panel {
   position: fixed;
@@ -432,29 +320,6 @@ body.theme-light .nav-tab.active {
 .ann-check { width: 14px; height: 14px; cursor: pointer; }
 
 /* 浅色主题适配 */
-body.theme-light .ann-pos-noun     { color: #1d4ed8; }
-body.theme-light .ann-pos-verb     { color: #b91c1c; }
-body.theme-light .ann-pos-adj      { color: #15803d; }
-body.theme-light .ann-pos-adv      { color: #7c3aed; }
-body.theme-light .ann-pos-pron     { color: #0e7490; }
-body.theme-light .ann-pos-prep     { color: #c2410c; }
-body.theme-light .ann-pos-conj     { color: #be185d; }
-body.theme-light .ann-pos-det      { color: #475569; }
-body.theme-light .ann-pos-num      { color: #a16207; }
-body.theme-light .ann-pos-prop     { color: #0369a1; }
-body.theme-light .ann-pos-aux      { color: #b45309; }
-body.theme-light .ann-tense        { color: #b45309; }
-body.theme-light .ann-modal        { color: #92400e; }
-body.theme-light .ann-phrase       { background: rgba(250,204,21,.3); color: #854d0e; }
-body.theme-light .ann-conjunct     { color: #be185d; }
-body.theme-light .ann-subordinator { color: #0f766e; }
-body.theme-light .ann-proper       { color: #1e40af; }
-body.theme-light .ann-compare      { color: #a21caf; }
-body.theme-light .ann[data-tooltip]::after {
-  background: rgba(255,255,255,.96);
-  color: #0f172a;
-  border-color: rgba(100,116,139,.3);
-}
 body.theme-light .glass-panel { background: rgba(255,255,255,.94); }
 
 /* =========================================================================
@@ -505,6 +370,7 @@ body.theme-light .ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(180,83,9,.3
   max-width: min(560px, 94vw);
   max-height: 68vh;
   overflow-y: auto;
+  overscroll-behavior: contain; /* 长句气泡内滚动不穿透到页面 */
   background: rgba(15,23,42,.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -546,15 +412,15 @@ body.theme-light .bubble-title { color: #0f172a; }
 .b-token-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 10px;
-  align-items: flex-end;
-  padding-top: 36px; /* 为词上方弧线留出空间 */
+  gap: 14px 10px;
+  align-items: flex-start; /* 词顶对齐，成分标签在词上方 */
+  padding-top: 34px; /* 为词上方弧线 + 成分标签留出空间 */
 }
 .b-token {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 3px;
   min-width: 0;
 }
 .b-pos-tag {
@@ -580,6 +446,35 @@ body.theme-light .bubble-title { color: #0f172a; }
   overflow-wrap: break-word;
 }
 body.theme-light .b-word { color: #0f172a; }
+
+/* ── 句子成分标签（词上方）：主/谓/宾/定/状/补/从句，各自专属颜色 ── */
+.b-role-tag {
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  color: #0f172a;
+  box-shadow: 0 1px 2px rgba(0,0,0,.22);
+}
+.role-subject    { background: #60a5fa; }   /* 主语 蓝 */
+.role-predicate  { background: #f87171; }   /* 谓语 红 */
+.role-object     { background: #34d399; }   /* 宾语 绿 */
+.role-complement { background: #fbbf24; }   /* 表语/补语 黄 */
+.role-attribute  { background: #c084fc; }   /* 定语 紫 */
+.role-adverbial  { background: #fb923c; }   /* 状语 橙 */
+.role-clause     { background: #2dd4bf; }   /* 从句 青 */
+.role-none       { background: rgba(148,163,184,.35); }
+body.theme-light .role-subject    { background: #3b82f6; color: #fff; }
+body.theme-light .role-predicate  { background: #ef4444; color: #fff; }
+body.theme-light .role-object     { background: #10b981; color: #fff; }
+body.theme-light .role-complement { background: #d97706; color: #fff; }
+body.theme-light .role-attribute  { background: #a855f7; color: #fff; }
+body.theme-light .role-adverbial  { background: #f97316; color: #fff; }
+body.theme-light .role-clause     { background: #0d9488; color: #fff; }
+body.theme-light .role-none       { background: rgba(100,116,139,.35); }
 
 /* 词性 → 色块颜色（与词性色板一致，深色底用亮色块） */
 .pos-noun     { background: #60a5fa; }
@@ -652,3 +547,133 @@ body.theme-light .bx-proper    { background: rgba(30,64,175,.14);  color: #1e40a
   padding: 10px 0;
 }
 body.theme-light .b-empty     { color: #64748b; }
+
+/* ── 第一部分：句子类型栏（整句底色区分简单/并列/复合 + 倒装子类）── */
+.s-type-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  margin-bottom: 9px;
+  border: 1px solid transparent;
+  font-size: 11px;
+}
+.st-label {
+  font-weight: 800;
+  letter-spacing: .03em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  color: #0f172a;
+  box-shadow: 0 1px 2px rgba(0,0,0,.2);
+}
+.st-sub {
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255,255,255,.16);
+  color: #e2e8f0;
+  border: 1px dashed rgba(255,255,255,.28);
+}
+/* 句子类型 → 底色区分（简单/并列/复合/倒装） */
+.st-simple   { background: rgba(59,130,246,.18); border-color: rgba(59,130,246,.45); }
+.st-simple   .st-label { background: #3b82f6; }
+.st-compound { background: rgba(16,185,129,.18); border-color: rgba(16,185,129,.45); }
+.st-compound .st-label { background: #10b981; }
+.st-complex  { background: rgba(168,85,247,.18); border-color: rgba(168,85,247,.45); }
+.st-complex  .st-label { background: #a855f7; }
+/* 倒装：在类型底上再叠橙色描边 */
+.s-type-bar.inverted { border-style: dashed; }
+body.theme-light .st-sub { color: #334155; background: rgba(15,23,42,.06); border-color: rgba(15,23,42,.18); }
+body.theme-light .st-simple   { background: rgba(59,130,246,.10); }
+body.theme-light .st-compound { background: rgba(16,185,129,.10); }
+body.theme-light .st-complex  { background: rgba(168,85,247,.10); }
+
+/* ── 句子结构分段色块（并列分句同色 / 从句叠加标记 / 倒装区分）── */
+.s-seg-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 9px;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.s-seg {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  color: #e2e8f0;
+  min-width: 30px;
+}
+.s-seg .sg-text { overflow-wrap: anywhere; }
+.sg-main   { background: rgba(59,130,246,.20); border-color: rgba(59,130,246,.40); }   /* 主句 蓝 */
+.sg-clause { background: rgba(45,212,191,.22); border-color: rgba(45,212,191,.45); }   /* 从句 青 */
+.sg-coord  { background: rgba(16,185,129,.22); border-color: rgba(16,185,129,.45); }   /* 并列分句 绿 */
+.sg-link   { background: rgba(244,114,182,.22); border-color: rgba(244,114,182,.45); }   /* 并列连词 粉 */
+.sg-inverted { background: rgba(245,158,11,.22); border-color: rgba(245,158,11,.5); border-style: dashed; } /* 倒装 橙虚线 */
+.sg-tag {
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: .03em;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #0f172a;
+  white-space: nowrap;
+  flex: none;
+  box-shadow: 0 1px 2px rgba(0,0,0,.2);
+}
+.sg-tag-clause { background: #2dd4bf; }
+.sg-tag-coord  { background: #34d399; }
+.sg-tag-link   { background: #f472b6; }
+.sg-tag-inv    { background: #fbbf24; }
+body.theme-light .s-seg { color: #334155; }
+body.theme-light .sg-main   { background: rgba(59,130,246,.10); border-color: rgba(59,130,246,.30); }
+body.theme-light .sg-clause { background: rgba(15,118,110,.12); border-color: rgba(15,118,110,.35); }
+body.theme-light .sg-coord  { background: rgba(16,185,129,.10); border-color: rgba(16,185,129,.30); }
+body.theme-light .sg-link   { background: rgba(190,24,93,.10); border-color: rgba(190,24,93,.30); }
+body.theme-light .sg-inverted { background: rgba(217,119,6,.12); border-color: rgba(217,119,6,.35); }
+
+/* ── 第四部分：时态 / 语态解释区 ── */
+.tense-sec {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(148,163,184,.22);
+}
+.sec-title {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+body.theme-light .sec-title { color: #64748b; }
+.tense-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.tv-item {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.tv-item i {
+  font-style: normal;
+  opacity: .6;
+  margin: 0 2px;
+}
+.tv-tense   { background: rgba(251,191,36,.20); color: #fde68a; }
+.tv-modal   { background: rgba(245,158,11,.22); color: #fcd34d; }
+.tv-compare { background: rgba(232,121,249,.20); color: #f5d0fe; }
+body.theme-light .tv-tense   { background: rgba(180,83,9,.14);  color: #92400e; }
+body.theme-light .tv-modal   { background: rgba(146,64,14,.14); color: #92400e; }
+body.theme-light .tv-compare { background: rgba(162,28,175,.14); color: #a21caf; }
