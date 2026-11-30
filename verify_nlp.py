@@ -78,6 +78,8 @@ async def main():
                 text: b.innerText.slice(0, 600),
                 posTags: b.querySelectorAll('.b-pos-tag').length,
                 tokens: b.querySelectorAll('.b-token').length,
+                roleGroups: b.querySelectorAll('.b-role-group.has-role').length,
+                roleBars: b.querySelectorAll('.b-role-bar').length,
                 segs: b.querySelectorAll('.s-seg').length,
                 hasTense: /完成进行时|进行时|被动|否定|现在时|过去时/.test(b.innerText)
             };

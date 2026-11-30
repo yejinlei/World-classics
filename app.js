@@ -3352,9 +3352,11 @@ const ANN_AUX = new Set(['be','am','is','are','was','were','been','being','have'
 // 系动词/感官动词：后接形容词作表语（complement），而非宾语
 const ANN_LINK_VERBS = new Set(['be','am','is','are','was','were','been','being','seem','seems','seemed','appear','appears','appeared','become','becomes','became','remain','remains','remained','stay','stays','stayed','grow','grows','grew','turn','turns','turned','feel','feels','felt','look','looks','looked','smell','smells','smelled','taste','tastes','tasted','sound','sounds','sounded','keep','keeps','kept','prove','proves','proved']);
 // 并列连词
-const ANN_COORDINATORS = new Set(['and','but','or','nor','yet','so']);
+const ANN_COORDINATORS = new Set(['and','but','or','nor','yet']);
+// 结果副词（so/thus/therefore/hence）：状语，不作并列连词边界
+const ANN_RESULT_ADVERBS = new Set(['so','thus','therefore','hence','consequently']);
 // 常见不规则动词（原形/过去/过去分词）
-const ANN_IRREGULAR_VERBS = new Set(['go','went','gone','goes','get','got','gotten','make','made','take','took','taken','come','came','see','saw','seen','know','knew','known','think','thought','give','gave','given','find','found','tell','told','become','became','show','showed','shown','leave','left','feel','felt','put','bring','brought','begin','began','begun','keep','kept','hold','held','write','wrote','written','stand','stood','hear','heard','let','mean','meant','set','meet','met','run','ran','pay','paid','sit','sat','speak','spoke','spoken','lie','lay','lain','lead','led','read','grow','grew','grown','lose','lost','fall','fell','fallen','send','sent','build','built','understand','understood','draw','drew','drawn','break','broke','broken','spend','spent','cut','rise','rose','risen','drive','drove','driven','buy','bought','wear','wore','worn','choose','chose','chosen']);
+const ANN_IRREGULAR_VERBS = new Set(['go','went','gone','goes','get','got','gotten','make','made','take','took','taken','come','came','see','saw','seen','know','knew','known','think','thought','give','gave','given','find','found','tell','told','become','became','show','showed','shown','leave','left','feel','felt','put','bring','brought','begin','began','begun','keep','kept','hold','held','write','wrote','written','stand','stood','hear','heard','let','mean','meant','set','meet','met','run','ran','pay','paid','sit','sat','speak','spoke','spoken','lie','lay','lain','lead','led','read','grow','grew','grown','lose','lost','fall','fell','fallen','send','sent','build','built','understand','understood','draw','drew','drawn','break','broke','broken','spend','spent','cut','rise','rose','risen','drive','drove','driven','buy','bought','wear','wore','worn','choose','chose','chosen','say','said','says','shake','shook','shaken','win','won','fight','fought','catch','caught','teach','taught','sleep','slept','sweep','swept','deal','dealt','sell','sold','tell','told','swim','swam','swum','sing','sang','sung','ring','rang','rung','drink','drank','drunk','begin','began','begun','swear','swore','sworn','tear','tore','torn','bear','bore','borne','wear','wore','worn','fly','flew','flown','throw','threw','thrown','blow','blew','blown','draw','drew','drawn','steal','stole','stolen','forget','forgot','forgotten','forgive','forgave','forgiven','hide','hid','hidden','ride','rode','ridden','arise','arose','arisen','eat','ate','eaten','beat','beat','beaten','freeze','froze','frozen','wake','woke','woken','shake','shook','shaken','strike','struck','seek','sought','think','thought','teach','taught','bring','brought','buy','bought','fight','fought','catch','caught','feed','fed','bleed','bled','breed','bred','speed','sped','spell','spelt','smell','smelt','burn','burnt','learn','learnt','spoil','spoilt','dream','dreamt','lean','leant','leap','leapt','kneel','knelt','light','lit','shine','shone','slide','slid','spit','spat','split','spread','sweat','sweat','weep','wept','dig','dug','hang','hung','sting','stung','swing','swung','stick','stuck','fling','flung','cling','clung','spin','spun','wind','wound','bind','bound','find','found','grind','ground','stand','stood','understand','understood','withdraw','withdrew','withdrawn','overcome','overcame','overcome','become','became','become','outdo','outdid','outdone','undo','undid','undone','relay','relaid','relaid','lay','laid','laid','pay','paid','paid']);
 const ANN_ADVERBS = new Set(['very','quite','really','just','only','also','too','even','still','already','yet','never','always','often','sometimes','usually','rarely','seldom','here','there','now','then','soon','today','tomorrow','yesterday','again','together','away','back','almost','nearly','enough','hardly','barely','almost','not','no','so','very','more','most','less','least','well','much','how','when','where','why']);
 const ANN_ADJECTIVES = new Set(['good','bad','big','small','large','little','great','long','short','old','young','new','high','low','full','empty','rich','poor','happy','sad','glad','beautiful','pretty','fine','nice','kind','sweet','hard','soft','warm','cold','hot','bright','dark','clear','clean','deep','heavy','light','quick','slow','strong','weak','easy','difficult','important','possible','different','same','true','false','free','open','close','near','far','right','wrong','early','late','ready','sure','certain','whole','half','own','such','only','single','first','last','next','other','another','main','real','special','general','common','simple','perfect','strange','wonderful','lovely','famous','favorite','dear','brave','silent','quiet','loud','safe','dangerous','useful','careful','helpful','proud','sorry','glad','angry','afraid','tired','hungry','thirsty','asleep','awake','alone','lonely','alive','dead','present','absent','busy','free','cheap','expensive','modern','ancient','natural','human','private','public','local','foreign','international','final','golden','silver','red','blue','green','white','black','yellow','brown','pink','purple','orange','gray','grey']);
 
@@ -4159,6 +4161,13 @@ function detectPos(word, lower, prevWord, nextWord) {
   if (ANN_COMMON_NOUNS.has(lower.replace(/s$/, '')) || ANN_COMMON_NOUNS.has(lower.replace(/es$/, ''))) return 'noun';
   // 大写非句首 → 专名
   if (/^[A-Z]/.test(word) && !(prevWord && prevWord === '')) return 'prop';
+  // 默认名词兜底：未收录的普通名词（winter/men/presents/...），排除明显的
+  // 动词/形容词/副词后缀特征，避免误判为谓语。
+  if (lower.length > 2 &&
+      !/ing$|ed$|ize$|ise$|ify$|ate$|ly$|able$|ible$|ful$|ous$|ive$|ish$|less$/.test(lower) &&
+      !ANN_IRREGULAR_VERBS.has(lower)) {
+    return 'noun';
+  }
   return 'other';
 }
 
@@ -4209,8 +4218,11 @@ function isVerbToken(w) {
   if (ANN_COMMON_NOUNS.has(w)) return false;
   // 直接命中：助动词/情态词/不规则动词/规则词尾
   if (ANN_AUX.has(w) || ANN_MODALS.has(w) || ANN_IRREGULAR_VERBS.has(w) ||
-      /ing$|ed$|ize$|ise$|ify$|ate$|en$/.test(w) ||
+      /ing$|ed$|ize$|ise$|ify$|ate$/.test(w) ||
       w === 'be' || w === 'do' || w === 'have') return true;
+  // 常见 -en 结尾的过去分词（broken/taken/given/written/...），但排除 when/then/open 等非动词
+  if (/en$/.test(w) && !['when','then','open','green','between','often','even','heaven','garden','listen','children','men','women','golden','silver','wooden','woolen'].includes(w) &&
+      ANN_IRREGULAR_VERBS.has(w.replace(/en$/, ''))) return true;
   // 第三人称单数：回查不规则动词原形（comes→come, goes→go, does→do, has→have）
   if (/s$/.test(w) && !w.endsWith('ss') && !w.endsWith('is')) {
     const b1 = w.slice(0, -1);       // comes→come, wants→want
@@ -4287,149 +4299,279 @@ function detectComparative(lower, word) {
   return null;
 }
 
+// 判断词 i 是否为【限定动词形式】（实义谓语），过滤：
+// (a) ing/ed 结尾且后接名词/代词 → 分词形容词（altered tone / broken window），非谓语
+// (b) ing 形式且前词（跳过 not/to）是实义谓语 → 动名词（proposed not having...），非谓语
+function isFiniteVerbFormAt(tokens, words, i, start, end) {
+  const w = words[i];
+  if (!w) return false;
+  if (!isVerbToken(w)) return false;
+  // (a) 分词形容词
+  if (/ing$|ed$/.test(w)) {
+    const nx = i+1 < end ? words[i+1] : '';
+    const nxPos = i+1 < end ? detectPos(tokens[i+1].word, nx, w, i+2<end?words[i+2]:'') : '';
+    if (nx && (nxPos === 'noun' || nxPos === 'prop' || nxPos === 'pron')) return false;
+  }
+  // (b) 动名词（前词为实义谓语；助动词/情态后的 ing 是进行时，保留）
+  if (/ing$/.test(w)) {
+    let pv = '';
+    for (let q = i-1; q >= start; q--) {
+      const pq = words[q];
+      if (!pq) continue;
+      if (pq === 'not' || pq === 'to' || pq === 'n\'t' || pq === "n't") continue;
+      pv = pq; break;
+    }
+    if (pv && isVerbToken(pv) && !ANN_AUX.has(pv) && !ANN_MODALS.has(pv)) return false;
+  }
+  return true;
+}
+
+// 在单个分句区间 [start, end) 内分析主谓宾定状补，写入 role 数组。
+// 支持一个区间内出现多个谓语（如 "Meg said.../the reason.../she thinks..." 无逗号连接）。
+// 采用【谓语锚点】策略：每个实义谓语独立划定主语/宾语/状语范围。
+// 两遍扫描：第一遍标谓词组+回溯主语，第二遍标宾语/补语/状语（不吞并已标主语）。
+function analyzeClauseRange(tokens, words, role, start, end) {
+  const n = tokens.length;
+  if (start >= end) return;
+
+  // 收集本区间内所有谓语候选（实义动词/be/助/情态；跳过并列连词、从句引导词）
+  const preds = [];
+  const isFiniteVerbForm = (i) => isFiniteVerbFormAt(tokens, words, i, start, end);
+  for (let i = start; i < end; i++) {
+    const w = words[i];
+    if (!w) continue;
+    if (ANN_COORDINATORS.has(w)) continue;
+    if (ANN_SUBORDINATORS[w]) continue;
+    if (isFiniteVerbForm(i)) preds.push(i);
+  }
+  if (!preds.length) return;
+
+  // 谓语分组：助动词+主动词视为同一谓语组（如 "is going to be" / "can make" / "ought not to spend"）
+  // 规则：若 preds[i] 与其后 preds[i+1] 之间只隔 助动词/情态/否定/介词(短语to)/ing/ed 词，则归一组。
+  const groups = []; // 每组 [startPred, endPred]（endPred 为组内最后一个谓语）
+  let curStart = preds[0], curEnd = preds[0];
+  for (let k = 1; k < preds.length; k++) {
+    const gap = preds[k] - curEnd; // 间隔词数
+    // 间隔内词是否都是助动词/情态/否定/介词(to)/进行/过去分词（同一动词短语）
+    let auxOnly = true;
+    for (let g = curEnd + 1; g < preds[k]; g++) {
+      const gw = words[g];
+      if (!gw) continue;
+      if (ANN_AUX.has(gw) || ANN_MODALS.has(gw) || gw === 'not' || gw === 'to' || /ing$|ed$/.test(gw)) continue;
+      auxOnly = false; break;
+    }
+    if (auxOnly && gap <= 3) { curEnd = preds[k]; }
+    else { groups.push([curStart, curEnd]); curStart = preds[k]; curEnd = preds[k]; }
+  }
+  groups.push([curStart, curEnd]);
+
+  // ── 第一遍：标记谓词组 + 回溯主语（不吞并下一分句的主语）──
+  for (let gi = 0; gi < groups.length; gi++) {
+    const gStart = groups[gi][0];
+    const gEnd = groups[gi][1]; // 组内最后一个谓语（含助动词）
+    const predIdx = gStart;
+    // 谓词组范围：从组第一个谓语到组最后一个谓语及其后随助动词/分词
+    // to 是不定式标记，跟随动词标谓语（is going to be → is/going/to/be 全谓语）
+    const isVerbParticle = (w) => (w === 'not' || w === 'n\'t' || w === "n't");
+    role[gStart] = 'predicate';
+    for (let i = gStart+1; i <= gEnd; i++) {
+      if (isVerbParticle(words[i])) continue;
+      if (role[i] !== 'other' && role[i] !== 'clause') continue; // 覆盖从句段的谓语
+      role[i] = 'predicate';
+    }
+    let jj = gEnd + 1;
+    while (jj < end && (ANN_AUX.has(words[jj]) || ANN_MODALS.has(words[jj]) || /ing$|ed$/.test(words[jj]))) {
+      if (role[jj] === 'other' || role[jj] === 'clause') role[jj] = 'predicate';
+      jj++;
+    }
+
+    // 主语：本组谓语前、上一组谓语后之间的主语区
+    const subjStart = (gi === 0) ? start : (groups[gi-1][1] + 1);
+    let skipPrep = false;
+    const TIME_NOUNS = new Set(['day','days','night','nights','morning','afternoon','evening','week','weeks','month','months','year','years','today','tomorrow','yesterday','now','then']);
+    let timePhraseOpen = false;
+    for (let i = subjStart; i < gStart; i++) {
+      if (!words[i] || role[i] === 'predicate') continue;
+      const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+      // 动名词短语作宾语（proposed not having any presents）：having 及其后的名词是上一谓词的宾语，
+      // 不是本谓词的主语。
+      if (/ing$/.test(words[i])) {
+        let pv = '';
+        for (let q = i-1; q >= start; q--) {
+          const pq = words[q];
+          if (!pq) continue;
+          if (pq === 'not' || pq === 'to' || pq === 'n\'t' || pq === "n't") continue;
+          pv = pq; break;
+        }
+        if (pv && isVerbToken(pv) && !ANN_AUX.has(pv) && !ANN_MODALS.has(pv)) {
+          // 动名词本身及其宾语标 object
+          if (role[i] === 'other' || role[i] === 'clause') role[i] = 'object';
+          let k = i+1;
+          while (k < gStart && (role[k] === 'other' || role[k] === 'clause')) {
+            const pk = detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'');
+            if (pk === 'det' || pk === 'adj' || pk === 'noun' || pk === 'pron' || pk === 'prop' || pk === 'num') { role[k] = 'object'; k++; }
+            else break;
+          }
+          continue;
+        }
+      }
+      if (pos === 'prep') { skipPrep = true; timePhraseOpen = false; continue; }
+      if (skipPrep) {
+        // 介词宾语内的限定词/形容词/名词/分词形容词（in an altered tone / of the people）都跳过
+        if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'prop' || pos === 'num' || /ing$|ed$/.test(words[i])) continue;
+        skipPrep = false;
+      }
+      if (TIME_NOUNS.has(words[i])) {
+        const nxt = i+1 < end ? words[i+1] : '';
+        const nxtPos = i+1 < end ? detectPos(tokens[i+1].word, nxt, words[i], i+2<end?words[i+2]:'') : '';
+        const isTimePhraseHead = (nxt && TIME_NOUNS.has(nxt)) || nxtPos === 'noun';
+        if (isTimePhraseHead) { timePhraseOpen = true; role[i] = 'adverbial'; continue; }
+        role[i] = 'adverbial';
+        continue;
+      }
+      if (timePhraseOpen) {
+        if (pos === 'det' || pos === 'adj' || pos === 'noun') { role[i] = 'adverbial'; continue; }
+        timePhraseOpen = false;
+      }
+      // 主语：det/adj/名词/代词/专名/数词（在谓语前；从句引导词本身除外）
+      if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
+        if (role[i] === 'other' || role[i] === 'clause') {
+          if (ANN_SUBORDINATORS[words[i]]) continue; // 引导词保持 clause
+          role[i] = 'subject';
+        }
+      }
+    }
+  }
+
+  // ── 第二遍：宾语/补语/状语（跳过已标 subject/predicate/adverbial，不吞并）──
+  for (let gi = 0; gi < groups.length; gi++) {
+    const gStart = groups[gi][0];
+    const gEnd = groups[gi][1];
+    const predIdx = gStart;
+    const objEnd = (gi + 1 < groups.length) ? groups[gi+1][0] : end;
+    const isCopulaPred = ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be' || ANN_LINK_VERBS.has(words[predIdx]);
+    for (let i = gEnd + 1; i < objEnd; i++) {
+      if (!words[i] || role[i] === 'predicate') continue;
+      if (role[i] === 'adverbial' || role[i] === 'subject') continue; // 已标状语/主语
+      const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+      if (pos === 'det' || pos === 'adj') {
+        if (isCopulaPred && (pos === 'adj' || pos === 'det')) { role[i] = 'complement'; continue; }
+        if (role[i] === 'other' || role[i] === 'clause') role[i] = 'object';
+        continue;
+      }
+      if (pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
+        if (isCopulaPred) { role[i] = 'complement'; continue; } // be 后名词表语
+        if (role[i] === 'other' || role[i] === 'clause') role[i] = 'object';
+        let k = i+1;
+        while (k < objEnd && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det')) {
+          if (!isCopulaPred && (role[k] === 'other' || role[k] === 'clause')) role[k] = 'object';
+          k++;
+        }
+        continue; // 不 break，允许多个宾语（and 连接并列宾语由边界处理）
+      }
+      if (pos === 'prep') {
+        if (words[i] === 'of') {
+          if (role[i] === 'other' || role[i] === 'clause') role[i] = 'attribute';
+          let k = i+1;
+          while (k < objEnd && (role[k] === 'other' || role[k] === 'clause')) {
+            const pk = detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'');
+            if (pk === 'det' || pk === 'adj' || pk === 'noun' || pk === 'prop' || pk === 'num') { role[k] = 'attribute'; k++; }
+            else break;
+          }
+        } else if (role[i] === 'other' || role[i] === 'clause') {
+          role[i] = 'adverbial';
+          let k = i+1;
+          while (k < objEnd && (role[k] === 'other' || role[k] === 'clause') && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'noun' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'pron' || /ing$|ed$/.test(words[k]))) {
+            role[k] = 'adverbial'; k++;
+          }
+        }
+      }
+    }
+
+    // 状语：谓语后、宾语前的副词（方式/时间/程度），以及结果副词（so/thus/therefore/hence）
+    for (let i = gEnd + 1; i < objEnd; i++) {
+      if (!words[i] || (role[i] !== 'other' && role[i] !== 'clause')) continue;
+      const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+      if (pos === 'adv') { role[i] = 'adverbial'; continue; }
+      if (pos === 'conj' && ANN_RESULT_ADVERBS.has(words[i])) role[i] = 'adverbial';
+    }
+
+    // 补语：be/感官动词后的形容词（排除 each other / one another）
+    for (let i = gEnd + 1; i < objEnd; i++) {
+      if (!words[i] || role[i] !== 'other') continue;
+      const prevWord = i > 0 ? words[i-1] : '';
+      if (words[i] === 'other' && (prevWord === 'each' || prevWord === 'one')) continue;
+      const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
+      if (pos === 'adj' && (ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be')) {
+        role[i] = 'complement';
+      }
+    }
+  }
+}
+
 // 主谓宾定状启发式句法分析（用于彩带）
+// 支持复合/并列句：按分句边界（分号；并列连词 and/but/or/nor；从句引导词）
+// 拆成多个分句，逐分句独立分析主谓宾定状补，避免只分析第一分句导致
+// 后续分句（如 "Meg said... / the reason Mother proposed..."）无成分色带。
 function detectStructure(tokens) {
   const words = tokens.map(t => (t.word || '').toLowerCase());
   const n = words.length;
   const role = new Array(n).fill('other');
   if (!n) return role;
 
-  // 找谓语（第一个实义动词/be/情态/助）
-  let predIdx = -1;
-  for (let i = 0; i < n; i++) {
-    const w = words[i];
-    if (!w) continue;
-    // 并列连词（and/but/or/nor）不是谓语
-    if (ANN_COORDINATORS.has(w)) continue;
-    if (ANN_AUX.has(w) || ANN_MODALS.has(w) || isVerbToken(w)) { predIdx = i; break; }
-  }
-  if (predIdx === -1) predIdx = 0;
-
-  // 从句引导词：从句起始（仅当出现在谓语之后，避免句首介词误判）
-  // 从句范围：引导词起，到下一个并列连词/从句引导词/句末为止（不无限延伸到句末）
-  for (let i = 0; i < n; i++) {
-    if (i > predIdx && ANN_SUBORDINATORS[words[i]]) {
+  // ── 先标注从句范围（role='clause'），从句内部仍递归分析主谓宾定状补 ──
+  // 从句引导词起，到下一个从句引导词/并列连词/分号/句末为止。
+  for (let i = 1; i < n; i++) {
+    if (ANN_SUBORDINATORS[words[i]]) {
       let end = n;
       for (let j = i+1; j < n; j++) {
         const wj = words[j];
-        if (ANN_SUBORDINATORS[wj] || ANN_COORDINATORS.has(wj)) { end = j; break; }
+        if (ANN_SUBORDINATORS[wj] || ANN_COORDINATORS.has(wj) || wj === ';' || wj === '…') { end = j; break; }
       }
       role[i] = 'clause';
       for (let j = i+1; j < end; j++) { if (role[j] === 'other') role[j] = 'clause'; }
-      i = end - 1; // 跳到从句段末尾继续扫描
+      i = end - 1;
     }
   }
 
-  // 主语：句首到谓语前（冠词/形容词/名词/代词；跳过句首介词短语如 "Upon the night"）
-  let subjEnd = predIdx;
-  // 记录介词短语范围：遇到介词则跳过其后的 det/adj/noun/pron（到谓语前）
-  let skipPrep = false;
-  // 句首时间名词短语作状语（All day / day / night / morning / week / year...），非主语
-  const TIME_NOUNS = new Set(['day','days','night','nights','morning','afternoon','evening','week','weeks','month','months','year','years','today','tomorrow','yesterday','now','then']);
-  let timePhraseOpen = false;
-  for (let i = 0; i < predIdx; i++) {
-    if (!words[i]) continue;
-    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'prep') { skipPrep = true; timePhraseOpen = false; continue; }
-    if (skipPrep) {
-      // 介词短语内：det/adj/noun/pron 都跳过；遇非短语成分（如代词主语）结束跳过
-      if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'prop' || pos === 'num') continue;
-      skipPrep = false; // 介词短语结束，继续正常判断
-    }
-    // 句首时间名词短语（All day / day / night...）：标状语而非主语
-    if (TIME_NOUNS.has(words[i])) {
-      timePhraseOpen = true;
-      role[i] = 'adverbial';
-      continue;
-    }
-    if (timePhraseOpen) {
-      // 时间短语延续（det/adj/名词/所有格 All/this/last/next + 时间名词）
-      if (pos === 'det' || pos === 'adj' || pos === 'noun') { role[i] = 'adverbial'; continue; }
-      timePhraseOpen = false; // 时间短语结束
-    }
-    if (pos === 'det' || pos === 'adj' || pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
-      role[i] = 'subject';
-    }
+  // ── 找所有谓语（每个分句一个主谓结构）──
+  // 用【动词锚点】：所有实义动词/be/助/情态中，排除：从句引导词（when/while/as/... 在从句中作连词）、
+  // 并列连词、以及作为其他动词助动词的（will/can/may... 后接动词的只留最后一个）。
+  // 用 isFiniteVerbFormAt 过滤分词形容词/动名词（altered/having 非谓语）。
+  const predCandidates = [];
+  for (let i = 0; i < n; i++) {
+    const w = words[i];
+    if (!w) continue;
+    if (ANN_COORDINATORS.has(w)) continue;
+    // 从句引导词（when/while/as/...）虽像动词（when→en），但作连词非谓语
+    if (ANN_SUBORDINATORS[w]) continue;
+    if (isFiniteVerbFormAt(tokens, words, i, 0, n)) predCandidates.push(i);
   }
 
-  // 谓语
-  if (predIdx < n) {
-    role[predIdx] = 'predicate';
-    // 谓语区（助动词+主动词）
-    let j = predIdx + 1;
-    while (j < n && (ANN_AUX.has(words[j]) || ANN_MODALS.has(words[j]) || /ing$|ed$/.test(words[j]))) {
-      if (role[j] === 'other') role[j] = 'predicate';
-      j++;
-    }
+  // 分句边界集合：分号；句号类；并列连词；从句引导词；且每个谓语候选也是锚点
+  const boundaries = new Set([0, n]);
+  for (let i = 1; i < n; i++) {
+    const w = words[i];
+    if (!w) continue;
+    if (w === ';' || w === '…' || w === '.' || w === '!' || w === '?') { boundaries.add(i); boundaries.add(i+1); }
+    else if (ANN_COORDINATORS.has(w) && i > 1) { boundaries.add(i); boundaries.add(i+1); }
+    else if (ANN_SUBORDINATORS[w]) { boundaries.add(i); }
   }
+  // 谓语候选：把每个谓语作为分句中心，分句起点=前一边界，终点=下一边界。
+  // 但若同一分句内出现多个谓语（助动词+主动词、并列动词短语），需合并到同一分句。
+  // 做法：谓语候选排序后，若两谓语之间只有助动词/情态/ing/ed 词（同一动词短语），合并。
 
-  // 宾语：谓语后第一个名词/代词（跳过冠词/形容词）
-  let objStart = predIdx + 1;
-  let foundObj = false;
-  // 谓语是否为系动词（be/感官动词）：系动词后形容词→表语(complement)
-  const isCopulaPred = ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be' || ANN_LINK_VERBS.has(words[predIdx]);
-  for (let i = objStart; i < n; i++) {
-    if (!words[i] || role[i] === 'clause') continue;
-    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'det' || pos === 'adj') {
-      // 系动词后的形容词：表语（不标宾语，也不把后接名词当宾语的一部分）
-      if (isCopulaPred && pos === 'adj') { role[i] = 'complement'; continue; }
-      role[i] = 'object'; continue;
-    }
-    if (pos === 'noun' || pos === 'pron' || pos === 'prop' || pos === 'num') {
-      role[i] = 'object'; foundObj = true;
-      // 宾语后的冠词/形容词也归宾语（但系动词后不再有宾语，形容词应仍为表语）
-      let k = i+1;
-      while (k < n && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det')) {
-        if (!isCopulaPred) role[k] = 'object';
-        k++;
-      }
-      break;
-    }
-    if (pos === 'prep') {
-      // of 表所属：定语（修饰前面名词，如 "the appearance of a girl"），非状语
-      if (words[i] === 'of') {
-        role[i] = 'attribute';
-        // 后续名词/冠词/形容词也归定语（of 短语整体）
-        let k = i+1;
-        while (k < n && role[k] === 'other') {
-          const pk = detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'');
-          if (pk === 'det' || pk === 'adj' || pk === 'noun' || pk === 'prop' || pk === 'num') { role[k] = 'attribute'; k++; }
-          else break;
-        }
-      } else {
-        role[i] = 'adverbial';
-      }
-      break;
-    }
-  }
-
-  // 状语：介词短语 / 时间地点副词 / 谓语后的副词
-  for (let i = predIdx + 1; i < n; i++) {
-    if (!words[i] || role[i] !== 'other') continue;
-    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'prep') {
-      role[i] = 'adverbial';
-      let k = i+1;
-      while (k < n && (detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'det' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'noun' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'adj' || detectPos(tokens[k].word, words[k], words[k-1], k+1<n?words[k+1]:'') === 'pron')) {
-        if (role[k] === 'other') role[k] = 'adverbial';
-        k++;
-      }
-    } else if (pos === 'adv' || pos === 'adv') {
-      role[i] = 'adverbial';
-    }
-  }
-
-  // 补语：be/感官动词后的形容词或名词（排除 each other / one another 中的 other）
-  for (let i = predIdx + 1; i < n; i++) {
-    if (!words[i] || role[i] !== 'other') continue;
-    // each other / one another：other 是相互代词宾语，不标表语
-    const prevWord = i > 0 ? words[i-1] : '';
-    if (words[i] === 'other' && (prevWord === 'each' || prevWord === 'one')) continue;
-    const pos = detectPos(tokens[i].word, words[i], i>0?words[i-1]:'', i+1<n?words[i+1]:'');
-    if (pos === 'adj' && (ANN_AUX.has(words[predIdx]) || words[predIdx] === 'be')) {
-      role[i] = 'complement';
-    }
+  const bset = [...boundaries].filter(b => b >= 0 && b <= n).sort((a, b2) => a - b2);
+  // 相邻边界之间的谓语候选（每段 0..多个）
+  // 逐段分析
+  for (let bi = 0; bi < bset.length - 1; bi++) {
+    const segStart = bset[bi];
+    const segEnd = bset[bi+1];
+    if (segEnd - segStart < 1) continue;
+    // 段内谓语候选
+    const segPreds = predCandidates.filter(p => p >= segStart && p < segEnd);
+    if (!segPreds.length) continue;
+    analyzeClauseRange(tokens, words, role, segStart, segEnd);
   }
 
   return role;
@@ -4558,8 +4700,14 @@ function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phras
   const nlpPos = nlpInfo && nlpInfo.wordPos && nlpInfo.wordPos[index];
   const nlpVerb = nlpInfo && nlpInfo.verbInfo && nlpInfo.verbInfo[index];
   if (isAnnotationOn('pos')) {
-    // NLP 词性优先，回退启发式
-    const pos = nlpPos || detectPos(word, lower, prevWord, nextWord);
+    // NLP 词性优先，回退启发式。
+    // 修正：NLP 把名词误判为动词（如 "any presents" 的 presents→VB），
+    // 但启发式明确判为名词/限定/代词/数词/专名时，以启发式为准。
+    const detPos = detectPos(word, lower, prevWord, nextWord);
+    let pos = nlpPos || detPos;
+    if (nlpPos === 'verb' && (detPos === 'noun' || detPos === 'prop' || detPos === 'det' || detPos === 'pron' || detPos === 'num')) {
+      pos = detPos;
+    }
     if (pos !== 'other') {
       info.pos = pos;
       info.posLabel = { noun:'名词', verb:'动词', adj:'形容词', adv:'副词', pron:'代词', prep:'介词', conj:'连词', det:'限定词', num:'数词', interj:'感叹词', prop:'专有名词', modal:'情态动词', aux:'助动词' }[pos] || pos;
@@ -4567,28 +4715,52 @@ function collectWordInfo(word, lower, prevWord, nextWord, index, tenseMap, phras
   }
   // 时态：NLP 动词信息优先（含完成/进行/被动/否定/系动词），回退启发式 tenseMap
   if (isAnnotationOn('tense')) {
-    if (nlpVerb) {
+    // 名词被 NLP 误判为动词时（any presents→VB），抑制其动词时态
+    const effPos = info.pos;
+    const nlpVerbUsable = nlpVerb && !(effPos === 'noun' || effPos === 'prop' || effPos === 'det' || effPos === 'pron' || effPos === 'num' || effPos === 'adj' || effPos === 'adv');
+    if (nlpVerbUsable) {
       const form = nlpVerb.form || '';
       const lowerForm = form.toLowerCase();
-      const tenseZh = { 'present':'现在', 'past':'过去', 'future':'将来', 'presentperfect':'现在完成', 'pastperfect':'过去完成', 'futureperfect':'将来完成', 'conditional':'条件' };
-      // 从 form 提取时态关键字（present/past/future），供中文映射
-      const tKeyMatch = lowerForm.match(/(present|past|future)/);
-      const tKey = tKeyMatch ? tKeyMatch[1] : '';
-      const baseTense = tenseZh[tKey] || '';
-      // 被动优先：passive-past / passive-present / passive-future
-      if (lowerForm.startsWith('passive')) {
-        info.tense = (baseTense || nlpVerb.tense || '') + '时（被动语态）';
-      } else if (lowerForm.includes('perfect') && lowerForm.includes('progressive')) {
-        info.tense = (baseTense || '') + '完成进行时';
-      } else if (lowerForm.includes('perfect')) {
-        info.tense = (baseTense || '') + '完成时';
-      } else if (lowerForm.includes('progressive')) {
-        info.tense = (baseTense || '') + '进行时';
-      } else if (lowerForm.includes('modal')) {
-        info.tense = '情态动词原形';
-      } else {
-        info.tense = (baseTense || nlpVerb.tense || '') + '时';
+      // form → 中文时态（含 compromise 特殊 form：gerund-phrase / auxiliary-future / modal-infinitive）
+      const FORM_TENSE_ZH = {
+        'simple-present': '一般现在时', 'simple-past': '一般过去时', 'simple-future': '一般将来时',
+        'present-progressive': '现在进行时', 'past-progressive': '过去进行时', 'future-progressive': '将来进行时',
+        'present-perfect': '现在完成时', 'past-perfect': '过去完成时', 'future-perfect': '将来完成时',
+        'present-perfect-progressive': '现在完成进行时', 'past-perfect-progressive': '过去完成进行时',
+        'future-perfect-progressive': '将来完成进行时',
+        'passive-present': '现在时（被动语态）', 'passive-past': '过去时（被动语态）', 'passive-future': '将来时（被动语态）',
+        'auxiliary-future': '一般将来时', 'auxiliary-present': '现在时', 'auxiliary-past': '过去时',
+        'gerund-phrase': '现在分词', 'infinitive-phrase': '不定式',
+        'modal-infinitive': '情态动词原形', 'modal-past': '情态动词过去时', 'modal-present': '情态动词现在时'
+      };
+      const tenseZh = { 'present':'现在', 'past':'过去', 'future':'将来' };
+      // 优先完整 form 映射；否则从 form 提取 present/past/future 做中文映射
+      let tenseLabel = FORM_TENSE_ZH[lowerForm];
+      if (!tenseLabel) {
+        const tKeyMatch = lowerForm.match(/(present|past|future)/);
+        const tKey = tKeyMatch ? tKeyMatch[1] : '';
+        const baseTense = tenseZh[tKey] || '';
+        if (lowerForm.startsWith('passive')) {
+          tenseLabel = (baseTense || '') + '时（被动语态）';
+        } else if (lowerForm.includes('perfect') && lowerForm.includes('progressive')) {
+          tenseLabel = (baseTense || '') + '完成进行时';
+        } else if (lowerForm.includes('perfect')) {
+          tenseLabel = (baseTense || '') + '完成时';
+        } else if (lowerForm.includes('progressive')) {
+          tenseLabel = (baseTense || '') + '进行时';
+        } else if (lowerForm.includes('modal')) {
+          tenseLabel = '情态动词原形';
+        } else if (baseTense) {
+          tenseLabel = baseTense + '时';
+        }
       }
+      // 无法从 form 得到时态时，用 compromise 的 tense 字段（PresentTense/PastTense/FutureTense）
+      if (!tenseLabel) {
+        const tRaw = nlpVerb.tense || '';
+        const tMap = { 'PresentTense':'现在时', 'PastTense':'过去时', 'FutureTense':'将来时', 'ConditionalTense':'条件时' };
+        tenseLabel = tMap[tRaw] || (tRaw ? tRaw : '');
+      }
+      info.tense = tenseLabel;
       if (nlpVerb.passive && !info.tense.includes('被动')) info.tense += '（被动）';
       if (nlpVerb.negative) info.tense += '（否定）';
       if (nlpVerb.copula) info.tense += '系动词';
@@ -4646,19 +4818,36 @@ function analyzeWithNlp(text) {
     // 词级：terms 每词 tags
     const docJson = doc.json()[0];
     if (docJson && docJson.terms) {
-      docJson.terms.forEach((t, idx) => {
-        const tags = t.tags || [];
+      // 关键：compromise 会把缩写（can't/don't）拆成 2 个 term（can't + 空 Negative），
+      // 直接按 term 索引映射会导致后续所有词性错位（much→VB、we→CC…）。
+      // 因此按【词文本】双向对齐：为每个 token 顺序匹配 compromise term，跳过空 term。
+      // 注意：collectWordInfo 的 index 是【完整 token 数组】索引（含标点/空词 token），
+      //       因此这里遍历完整 tokens，仅对含词 token 匹配 term 并记录其完整索引。
+      const toks = tokenizeEnglish(text);
+      const terms = docJson.terms;
+      let ptr = 0; // compromise term 游标
+      for (let ti = 0; ti < toks.length && ptr < terms.length; ti++) {
+        const tw = (toks[ti].word || '').toLowerCase().replace(/[^a-z']/g, '');
+        if (!tw) continue;
+        // 从当前游标向后找文本匹配的 term（跳过空 Negative / 标点 term）
+        let found = -1;
+        for (let j = ptr; j < terms.length; j++) {
+          const tn = ((terms[j].normal || terms[j].text) || '').toLowerCase().replace(/[^a-z']/g, '');
+          if (!tn) continue;
+          if (tn === tw) { found = j; break; }
+        }
+        if (found < 0) continue; // 未找到对应 term，该词回退启发式
+        const tags = terms[found].tags || [];
         let pos = null;
-        // 优先常见词性，再回退首标签
         for (const key of Object.keys(NLP_POS_MAP)) {
           if (tags.includes(key)) { pos = NLP_POS_MAP[key]; break; }
         }
         if (!pos && tags.length) pos = NLP_POS_MAP[tags[0]] || 'other';
-        // 专名（大写、非句首启发由 detectPos 处理，此处 Noun→noun 即可）
-        if (pos) result.wordPos[idx] = pos;
-      });
+        if (pos) result.wordPos[ti] = pos; // key 为完整 token 索引（与 detectStructure/collectWordInfo 一致）
+        ptr = found + 1;
+      }
     }
-    // 动词级：时态/语态/否定/助动词
+    // 动词级：时态/语态/否定/助动词（按词根对齐到 token 索引）
     try {
       doc.verbs().json().forEach(v => {
         const vb = v.verb || {};
@@ -5198,6 +5387,32 @@ function buildDepLinks(words) {
   for (let i = 0; i < n; i++) if (roleOf(i) === 'predicate') { pred = i; break; }
   if (pred === -1) for (let i = 0; i < n; i++) if (posOf(i) === 'verb') { pred = i; break; }
 
+  // 每个词对应的【本分句谓语】索引（复合/并列句分句各自汇聚）
+  // 分句边界：分号；并列连词；从句引导词；句号类
+  const BOUND = new Set([';', '.', '!', '?', '…', 'and', 'but', 'or', 'nor']);
+  const SUBORD = new Set(Object.keys(ANN_SUBORDINATORS || {}));
+  const isBound = i => {
+    const w = (words[i] && words[i].word || '').toLowerCase();
+    return BOUND.has(w) || SUBORD.has(w);
+  };
+  // 每个词 → 所属分句的谓语索引（向前/向后找最近 predicate，不跨分界）
+  const predFor = new Array(n).fill(-1);
+  for (let i = 0; i < n; i++) {
+    if (roleOf(i) === 'predicate') { predFor[i] = i; continue; }
+    // 向前找最近 predicate（不跨分界）
+    for (let j = i - 1; j >= 0; j--) {
+      if (isBound(j) && j !== i) break;
+      if (roleOf(j) === 'predicate') { predFor[i] = j; break; }
+    }
+    if (predFor[i] === -1) {
+      for (let j = i + 1; j < n; j++) {
+        if (isBound(j)) break;
+        if (roleOf(j) === 'predicate') { predFor[i] = j; break; }
+      }
+    }
+  }
+  const predOf = i => predFor[i] >= 0 ? predFor[i] : pred;
+
   const add = (from, to, label, color) => {
     if (from < 0 || to < 0 || from >= n || to >= n || from === to) return;
     // 避免重复（同 from/to/label）
@@ -5205,15 +5420,17 @@ function buildDepLinks(words) {
     links.push({ from, to, label, color });
   };
 
-  // 1) 主语 / 宾语 / 补语 / 状语 / 从句 → 谓语（弧线汇聚到谓语）
+  // 1) 主语 / 宾语 / 补语 / 状语 / 从句 → 谓语（弧线汇聚到各自分句的谓语）
   for (let i = 0; i < n; i++) {
     const r = roleOf(i);
     if (!r || r === 'predicate') continue;
-    if (r === 'subject')  add(i, pred, '名词主语', '#60a5fa');
-    else if (r === 'object')    add(i, pred, '直接宾语', '#c084fc');
-    else if (r === 'complement')add(i, pred, '表语', '#4ade80');
-    else if (r === 'adverbial') add(i, pred, '状语', '#fb923c');
-    else if (r === 'clause')    add(i, pred, '从句', '#f472b6');
+    const pd = predOf(i);
+    if (pd < 0) continue;
+    if (r === 'subject')  add(i, pd, '名词主语', '#60a5fa');
+    else if (r === 'object')    add(i, pd, '直接宾语', '#c084fc');
+    else if (r === 'complement')add(i, pd, '表语', '#4ade80');
+    else if (r === 'adverbial') add(i, pd, '状语', '#fb923c');
+    else if (r === 'clause')    add(i, pd, '从句', '#f472b6');
   }
 
   // 2) 修饰词（限定词/形容词/名词作定语）→ 下一个名词/专名中心词（复合名词/修饰）
@@ -5296,8 +5513,27 @@ const ADV_WORDS_COND = new Set(['if','otherwise','else']);
 function classifyRoleDetail(words, role, startIdx, endIdx) {
   if (!words || !role) return '';
   const segWords = [];
+  // 介词短语（in/at/on/for/with...）的宾语可能在下一个不同 role 的词（如 in an altered tone，
+  // altered 被标 none 断开）。为准确判断状语类型，向后延展到下一个动词/宾语边界。
+  const firstW = (words[startIdx] && words[startIdx].word) ? words[startIdx].word.toLowerCase() : '';
+  const PREP_HEADS = new Set(['in','at','on','for','with','without','by','through','of','over','under','from','to','about','into','after','before','during','between','among','across','beyond','within','upon','despite','since','until']);
+  const extendForPrep = PREP_HEADS.has(firstW);
   for (let i = startIdx; i <= endIdx && i < words.length; i++) {
     if (words[i] && words[i].word) segWords.push(words[i].word.toLowerCase());
+  }
+  if (extendForPrep) {
+    for (let i = endIdx + 1; i < words.length; i++) {
+      const r = role[i];
+      const rw = (words[i] && words[i].word) ? words[i].word.toLowerCase() : '';
+      // 遇到新动词/从句/谓语/宾语边界则停（名词、形容词、冠词、介词宾语纳入）
+      if (r === 'predicate' || r === 'clause' || r === 'adverbial' && segWords.length > 2) break;
+      if (r === 'subject') break;
+      if (words[i] && words[i].word) segWords.push(words[i].word.toLowerCase());
+      // 纳入名词宾语后停
+      const p2 = detectPos(words[i].word, rw, segWords.length>1?segWords[segWords.length-2]:'', i+1<words.length?words[i+1].word.toLowerCase():'');
+      if (p2 === 'noun' || p2 === 'prop') break;
+      if (segWords.length > 6) break;
+    }
   }
   if (!segWords.length) return '';
   const head = segWords[0] || '';
@@ -5344,6 +5580,19 @@ function classifyRoleDetail(words, role, startIdx, endIdx) {
     // 介词短语：看介词决定（时间/地点介词需结合后续词，如 at noon=时间 vs at school=地点）
     const rest = segWords.slice(1).join(' ');
     const TIME_WORDS = /^(noon|night|morning|afternoon|evening|midnight|dawn|dusk|o'clock|\d{1,2}(:\d{2})?\s*(am|pm)?|today|tomorrow|yesterday|week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|spring|summer|autumn|fall|winter)$/i;
+    // for：+reason/reasons/sake→原因；+时长(minute/day/week...)→时间状语；
+    //     否则→目的状语（for the dogs=为了狗）——需在时间判断前
+    if (/^for$/i.test(head)) {
+      if (/\b(reason|reasons|sake|good|benefit)\b/.test(rest)) return '原因状语';
+      if (/\b(minutes?|seconds?|hours?|days?|weeks?|months?|years?|ages?|long|awhile|moment|while)\b/.test(rest)) return '时间状语';
+      // for + 人称代词/泛指 = 对象状语（for everyone / for us / for them / for all）
+      if (/\b(everyone|everybody|every|all|people|us|them|me|you|him|her|ourselves|themselves|anyone|anybody|someone|somebody|each)\b/.test(rest)) return '对象状语';
+      return '目的状语';
+    }
+    // in a/an + (tone|voice|way|manner|...)= 方式状语（in a soft voice）
+    if (/^in$/i.test(head) && /\b(tone|voice|way|manner|fashion|style|spirit|mood|tune|key)\b/.test(rest)) return '方式状语';
+    // with/without/through/by = 方式状语
+    if (/^(by|with|without|through)$/i.test(head)) return '方式状语';
     if (ADV_TIME_PREP.has(head) && (TIME_WORDS.test(rest) || ADV_WORDS_TIME.has(rest.trim()))) return '时间状语';
     if (/^(for|since)$/.test(head) && /\b(days?|weeks?|months?|years?|hours?|minutes?|seconds?|ages?|long)\b/.test(rest)) return '时间状语';
     // at + 动名词（at doing sth）= 在做某事时：时间状语（优先于地点）
