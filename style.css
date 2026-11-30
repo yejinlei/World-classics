@@ -86,6 +86,10 @@ body {
   font-size: 1.04rem;
   color: #e2e8f0 !important;
 }
+/* 句与句上下间隔加大（用户：句与句上下间隔再加大一点点） */
+.reader-en p[data-en-annotatable] {
+  margin-bottom: 0.85rem; /* 原约 0.5rem，加大 */
+}
 
 /* Pair Card Hover */
 .reader-pair-card {

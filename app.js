@@ -5524,11 +5524,44 @@ function drawDepArcs(bubble, links) {
 
   const tokens = Array.from(row.querySelectorAll('.b-token'));
   const rr = row.getBoundingClientRect();
-  const centers = tokens.map(t => {
+
+  // 每个 token 的组：最近 .b-role-group（成分色带块）父级；无组的词自成一组
+  const groupOfToken = t => {
+    let g = t.closest('.b-role-group');
+    if (g) return g;
+    return t; // 无组：自身为组
+  };
+
+  // 组中心：组内所有词本体中心 x / 组顶 y 的平均（相对 token-row）
+  const groupMap = new Map(); // key=组DOM, {x,y,minX,maxX,count}
+  tokens.forEach(t => {
+    const g = groupOfToken(t);
     const w = t.querySelector('.b-word');
     const r = (w || t).getBoundingClientRect();
-    // 词本体中心 x / 词本体顶 y，相对 token-row
-    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top };
+    const cx = r.left - rr.left + r.width / 2;
+    const cy = r.top - rr.top;
+    if (!groupMap.has(g)) groupMap.set(g, { x: 0, y: 0, n: 0, minX: cx, maxX: cx });
+    const gm = groupMap.get(g);
+    gm.x += cx; gm.y += cy; gm.n++;
+    gm.minX = Math.min(gm.minX, cx); gm.maxX = Math.max(gm.maxX, cx);
+  });
+  groupMap.forEach(gm => { gm.x /= gm.n; gm.y /= gm.n; });
+  const groupOfTokenIndex = t => {
+    const g = groupOfToken(t);
+    return groupMap.get(g) || { x: 0, y: 0 };
+  };
+  const centers = tokens.map(groupOfTokenIndex);
+
+  // 聚合为组级弧线：from组 → to组 + label 一条（去重），端点=组中心
+  const grouped = [];
+  const seen = new Set();
+  links.forEach(link => {
+    const a = centers[link.from], b = centers[link.to];
+    if (!a || !b) return;
+    const key = `${link.from}-${link.to}-${link.label}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    grouped.push({ link, a, b, span: Math.abs(a.x - b.x) });
   });
 
   // SVG 绝对定位覆盖 token 区（含顶部 padding 弧线空间）
@@ -5553,12 +5586,11 @@ function drawDepArcs(bubble, links) {
   };
 
   // 弧线分层：同行的按跨度降序画（低拱标签低），天然错开
-  const sorted = links.map(link => {
-    const a = centers[link.from], b = centers[link.to];
-    if (!a || !b) return null;
+  const sorted = grouped.map(item => {
+    const { a, b } = item;
     const ra = rowOf(a.y), rb = rowOf(b.y);
     if (ra !== rb) return null; // 跨行不画弧
-    return { link, a, b, span: Math.abs(a.x - b.x) };
+    return item;
   }).filter(Boolean).sort((p, q) => q.span - p.span);
 
   // 已占用的标签 y 区间（贪心防重叠）
