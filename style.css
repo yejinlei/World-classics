@@ -107,32 +107,6 @@ body {
   box-shadow: 0 0 25px rgba(245, 158, 11, 0.2);
 }
 
-/* 划词英文时，同步高亮左侧中文句 */
-.reader-pair-card.ann-zh-focus {
-  background: rgba(56, 189, 248, 0.07);
-  border-color: rgba(56, 189, 248, 0.5);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.15), 0 6px 24px rgba(0, 0, 0, 0.25);
-}
-.reader-pair-card.ann-zh-focus .reader-zh {
-  background: rgba(56, 189, 248, 0.12);
-  border-radius: 6px;
-  padding: 2px 6px;
-  margin: -2px -6px;
-  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.35);
-  color: #7dd3fc;
-  transition: background-color .25s ease, color .25s ease;
-}
-body.theme-light .reader-pair-card.ann-zh-focus {
-  background: rgba(2, 132, 199, 0.08);
-  border-color: rgba(2, 132, 199, 0.5);
-  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.15), 0 6px 24px rgba(15, 23, 42, 0.12);
-}
-body.theme-light .reader-pair-card.ann-zh-focus .reader-zh {
-  background: rgba(2, 132, 199, 0.12);
-  box-shadow: inset 0 0 0 1px rgba(2, 132, 199, 0.35);
-  color: #075985;
-}
-
 .para-num-badge {
   user-select: none;
   font-family: 'JetBrains Mono', monospace;
@@ -528,8 +502,8 @@ body.theme-light .ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(180,83,9,.3
 #annotation-bubble {
   position: fixed;
   z-index: 120;
-  max-width: min(420px, 92vw);
-  max-height: 62vh;
+  max-width: min(560px, 94vw);
+  max-height: 68vh;
   overflow-y: auto;
   background: rgba(15,23,42,.96);
   backdrop-filter: blur(12px);
@@ -537,7 +511,7 @@ body.theme-light .ann-cue-tense    { box-shadow: inset 0 -2px 0 rgba(180,83,9,.3
   border: 1px solid rgba(148,163,184,.28);
   border-radius: 12px;
   box-shadow: 0 12px 40px rgba(0,0,0,.5);
-  padding: 10px 12px;
+  padding: 14px 16px;
   display: none;
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -547,21 +521,34 @@ body.theme-light #annotation-bubble {
   box-shadow: 0 12px 40px rgba(15,23,42,.18);
 }
 .bubble-title {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   color: #e2e8f0;
-  line-height: 1.45;
-  padding-bottom: 7px;
-  margin-bottom: 7px;
+  line-height: 1.5;
+  padding-bottom: 9px;
+  margin-bottom: 9px;
   border-bottom: 1px solid rgba(148,163,184,.2);
 }
 body.theme-light .bubble-title { color: #0f172a; }
 /* 词性色块标签 + 词排成行（参考 Penn Treebank 风格） */
+.b-dep-wrap {
+  position: relative;
+  padding-top: 4px;
+}
+.b-dep-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
 .b-token-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 8px;
+  gap: 12px 10px;
   align-items: flex-end;
+  padding-top: 36px; /* 为词上方弧线留出空间 */
 }
 .b-token {
   display: inline-flex;
@@ -571,10 +558,10 @@ body.theme-light .bubble-title { color: #0f172a; }
   min-width: 0;
 }
 .b-pos-tag {
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 800;
   line-height: 1;
-  padding: 2px 4px;
+  padding: 2.5px 5px;
   border-radius: 4px;
   letter-spacing: .03em;
   font-family: "JetBrains Mono", ui-monospace, monospace;
@@ -583,13 +570,13 @@ body.theme-light .bubble-title { color: #0f172a; }
   white-space: nowrap;
 }
 .b-word {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   color: #f8fafc;
   font-family: "Georgia", serif;
-  line-height: 1.25;
+  line-height: 1.3;
   text-align: center;
-  max-width: 90px;
+  max-width: 110px;
   overflow-wrap: break-word;
 }
 body.theme-light .b-word { color: #0f172a; }
@@ -633,20 +620,20 @@ body.theme-light .pos-other    { background: #64748b; color: #fff; }
   max-width: 96px;
 }
 .bx {
-  font-size: 9px;
+  font-size: 10px;
   line-height: 1.2;
-  padding: 1px 4px;
+  padding: 1.5px 5px;
   border-radius: 3px;
   white-space: nowrap;
   font-weight: 700;
 }
-.bx-tense     { background: rgba(251,191,36,.22);  color: #fde68a; font-size: 10px; }
+.bx-tense     { background: rgba(251,191,36,.22);  color: #fde68a; font-size: 11px; }
 .bx-role      { background: rgba(236,72,153,.22);  color: #f9a8d4; }
 .bx-phrase    { background: rgba(250,204,21,.20);  color: #fde68a; }
 .bx-conjunct  { background: rgba(244,114,182,.22); color: #f9a8d4; }
 .bx-subord    { background: rgba(45,212,191,.22);  color: #99f6e4; }
 .bx-affix     { background: rgba(45,212,191,.16);  color: #99f6e4; }
-.bx-modal     { background: rgba(245,158,11,.22);  color: #fcd34d; font-size: 10px; }
+.bx-modal     { background: rgba(245,158,11,.22);  color: #fcd34d; font-size: 11px; }
 .bx-compare   { background: rgba(232,121,249,.22); color: #f5d0fe; }
 .bx-proper    { background: rgba(147,197,253,.22); color: #bfdbfe; }
 body.theme-light .bx-tense     { background: rgba(180,83,9,.14);  color: #92400e; }

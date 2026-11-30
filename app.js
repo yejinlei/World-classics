@@ -4758,17 +4758,11 @@ function attachAnnotationBubble(container) {
     block.addEventListener('mouseup', (e) => {
       const sel = window.getSelection();
       const text = sel ? sel.toString().trim() : '';
-      // 若用户划选了文字 → 展示该选中词/句的信息；否则展示所在句信息
+      // 仅当确实划选了文字或点击到具体词时才弹出气泡；点击空白处只关闭不弹出
       const anchorNode = sel && sel.anchorNode ? (sel.anchorNode.parentElement || sel.anchorNode) : null;
       const span = anchorNode && anchorNode.closest ? anchorNode.closest('.ann-word') : null;
+      if (!text && !span) return; // 无选区且未点到词 → 不弹
       showAnnotationBubble(e, block, text, span);
-    });
-    block.addEventListener('click', (e) => {
-      // 点击空白区域可关闭气泡
-      if (!window.getSelection().toString()) {
-        const span = e.target && e.target.closest ? e.target.closest('.ann-word') : null;
-        if (!span) hideAnnotationBubble();
-      }
     });
   });
 }
@@ -4792,50 +4786,119 @@ function showAnnotationBubble(e, block, selectedText, clickedSpan) {
   if (!targetSentence) return;
 
   renderBubble(targetSentence, e.clientX, e.clientY);
-  highlightZhPair(block);
-}
-
-// 双语对照模式下，划词英文句时同时定位并高亮左侧对应的中文句
-function highlightZhPair(enBlock) {
-  // 仅双语对照模式：英文块需位于 .reader-pair-card 内
-  const card = enBlock.closest('.reader-pair-card');
-  if (!card) return;
-  const zh = card.querySelector('.reader-zh');
-  if (!zh) return;
-
-  // 清除其他卡片的中文高亮
-  document.querySelectorAll('.reader-pair-card.ann-zh-focus').forEach(c => {
-    if (c !== card) c.classList.remove('ann-zh-focus');
-  });
-  card.classList.add('ann-zh-focus');
-
-  // 滚动定位到该中文句（避免遮挡气泡，用 block 而非 start 尽量居中）
-  const blockTop = zh.getBoundingClientRect().top;
-  const vh = window.innerHeight;
-  // 若已大致在视口内则不强制滚动
-  if (blockTop < 0 || blockTop > vh * 0.75) {
-    zh.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
 }
 
 // 词性 → Penn Treebank 风格缩写（用于气泡词上方色块标签）
 const POS_ABBR = { noun:'NN', verb:'VB', adj:'JJ', adv:'RB', pron:'PRP', prep:'IN', conj:'CC', det:'DT', num:'CD', interj:'UH', prop:'NNP', modal:'MD', aux:'AUX', other:'?' };
+
+// 依存关系弧线：基于词性/成分角色，为句子生成弧线（from→to 词索引 + 关系标签）
+// 近似截图的中文依存句法风格（词上方弧线标注"名词主语/直接宾语/复合名词"等）
+function buildDepLinks(words) {
+  const links = [];
+  const n = words.length;
+  if (n < 2) return links;
+  const roleOf = i => words[i] && words[i].role;
+  const posOf = i => words[i] && words[i].pos;
+
+  // 找谓语（成分 role=predicate，否则第一个动词）
+  let pred = -1;
+  for (let i = 0; i < n; i++) if (roleOf(i) === 'predicate') { pred = i; break; }
+  if (pred === -1) for (let i = 0; i < n; i++) if (posOf(i) === 'verb') { pred = i; break; }
+
+  const add = (from, to, label, color) => {
+    if (from < 0 || to < 0 || from >= n || to >= n || from === to) return;
+    // 避免重复（同 from/to/label）
+    if (links.some(l => l.from === from && l.to === to && l.label === label)) return;
+    links.push({ from, to, label, color });
+  };
+
+  // 1) 主语 / 宾语 / 补语 / 状语 / 从句 → 谓语（弧线汇聚到谓语）
+  for (let i = 0; i < n; i++) {
+    const r = roleOf(i);
+    if (!r || r === 'predicate') continue;
+    if (r === 'subject')  add(i, pred, '名词主语', '#60a5fa');
+    else if (r === 'object')    add(i, pred, '直接宾语', '#c084fc');
+    else if (r === 'complement')add(i, pred, '表语', '#4ade80');
+    else if (r === 'adverbial') add(i, pred, '状语', '#fb923c');
+    else if (r === 'clause')    add(i, pred, '从句', '#f472b6');
+  }
+
+  // 2) 修饰词（限定词/形容词/名词作定语）→ 下一个名词/专名中心词（复合名词/修饰）
+  for (let i = 0; i < n; i++) {
+    const p = posOf(i);
+    if (p === 'det' || p === 'adj' || p === 'num') {
+      // 找右侧最近的 noun/prop 中心词
+      let j = i + 1;
+      while (j < n && (posOf(j) === 'det' || posOf(j) === 'adj')) j++;
+      if (j < n && (posOf(j) === 'noun' || posOf(j) === 'prop')) {
+        add(i, j, p === 'det' ? '限定' : '修饰', '#22d3ee');
+      }
+    }
+    // 名词前连续名词/专名 → 复合名词（后一名词为中心）
+    if (p === 'noun' || p === 'prop') {
+      let j = i + 1;
+      while (j < n && (posOf(j) === 'noun' || posOf(j) === 'prop')) {
+        add(i, j, '复合名词', '#7dd3fc');
+        j++;
+      }
+    }
+  }
+
+  // 3) 介词 → 其宾语名词（介词短语）
+  for (let i = 0; i < n; i++) {
+    if (posOf(i) === 'prep') {
+      let j = i + 1;
+      while (j < n && (posOf(j) === 'det' || posOf(j) === 'adj')) j++;
+      if (j < n && (posOf(j) === 'noun' || posOf(j) === 'prop')) {
+        add(i, j, '介词宾语', '#f59e0b');
+      }
+    }
+  }
+
+  // 4) 副词 → 最近动词（状语修饰）
+  for (let i = 0; i < n; i++) {
+    if (posOf(i) === 'adv') {
+      let j = i + 1;
+      while (j < n && posOf(j) !== 'verb') j++;
+      if (j < n) add(i, j, '状中', '#fb923c');
+    }
+  }
+
+  // 5) 并列连词 → 连接两侧（连接）
+  for (let i = 0; i < n; i++) {
+    if (posOf(i) === 'conj') {
+      let left = i - 1, right = i + 1;
+      while (left >= 0 && (posOf(left) === 'det' || posOf(left) === 'adj')) left--;
+      while (right < n && (posOf(right) === 'det' || posOf(right) === 'adj')) right++;
+      if (left >= 0) add(i, left, '连接', '#f472b6');
+      if (right < n) add(i, right, '并列连词', '#f472b6');
+    }
+  }
+
+  return links;
+}
 
 function renderBubble(sentence, x, y) {
   if (!g_annotationBubble) {
     g_annotationBubble = document.createElement('div');
     g_annotationBubble.id = 'annotation-bubble';
     document.body.appendChild(g_annotationBubble);
-    // 点击气泡外部任意处 → 关闭气泡（冒泡阶段，检查目标是否在气泡内）
-    document.addEventListener('click', (ev) => {
+    // 鼠标点击任意区域（含气泡内）→ 关闭气泡。
+    // 用 mousedown 而非 click：mousedown 发生在 mouseup 之前，
+    // 下一次点击能正常关闭，而本次划词的 mousedown 在弹出前不会误关。
+    document.addEventListener('mousedown', (ev) => {
       if (!g_annotationBubble || g_annotationBubble.style.display === 'none') return;
-      if (!g_annotationBubble.contains(ev.target)) hideAnnotationBubble();
+      // 点击气泡本身也关闭（用户要求"点击任意区域气泡消失"）
+      hideAnnotationBubble();
     }, true);
   }
   // 表格头
   const header = `<div class="bubble-title">${escapeHtml(sentence.text.slice(0, 90))}${sentence.text.length>90?'…':''}</div>`;
-  // 词性色块 + 词 + 附加信息（时态/句式/短语等），词排成行可换行
-  const tokens = sentence.words.map(w => {
+  // 依存弧线数据（词上方弧线 + 关系标签）
+  const depLinks = buildDepLinks(sentence.words);
+  // 词性色块 + 词 + 附加信息（时态/句式/短语等），词排成行可换行；
+  // data-idx 供画弧线时定位词中心。弧线画在独立的 SVG 层（词上方）。
+  const tokens = sentence.words.map((w, idx) => {
     const posAbbr = w.pos ? (POS_ABBR[w.pos] || '?') : '';
     const extras = [];
     if (w.tense) extras.push(`<span class="bx bx-tense">${w.tense}</span>`);
@@ -4847,19 +4910,28 @@ function renderBubble(sentence, x, y) {
     if (w.modal) extras.push(`<span class="bx bx-modal">情态</span>`);
     if (w.comparative) extras.push(`<span class="bx bx-compare">${w.comparative}</span>`);
     if (w.proper) extras.push(`<span class="bx bx-proper">专名</span>`);
-    if (!posAbbr && !extras.length) return null;
     const tag = posAbbr ? `<span class="b-pos-tag pos-${w.pos || 'other'}">${posAbbr}</span>` : '<span class="b-pos-tag pos-other"></span>';
-    return `<div class="b-token" title="${escapeHtml(w.word)}">
+    return `<div class="b-token" data-idx="${idx}" title="${escapeHtml(w.word)}">
       ${tag}
       <span class="b-word">${escapeHtml(w.word)}</span>
       ${extras.length ? `<span class="b-extra">${extras.join('')}</span>` : ''}
     </div>`;
-  }).filter(Boolean).join('');
+  }).join('');
 
-  g_annotationBubble.innerHTML = header + (tokens ? `<div class="b-token-row">${tokens}</div>` : '<div class="b-empty">本句暂无可标注信息</div>');
+  const hasDep = depLinks.length > 0;
+  g_annotationBubble.innerHTML = header + (tokens ? `
+    <div class="b-dep-wrap${hasDep ? ' has-dep' : ''}">
+      <svg class="b-dep-svg" width="100%" height="60" aria-hidden="true"></svg>
+      <div class="b-token-row">${tokens}</div>
+    </div>` : '<div class="b-empty">本句暂无可标注信息</div>');
   g_annotationBubble.style.left = '0px';
   g_annotationBubble.style.top = '0px';
   g_annotationBubble.style.display = 'block';
+
+  // 画依存弧线：等 DOM 渲染后测量各词中心点，SVG 画弧线 + 关系标签
+  if (hasDep) {
+    requestAnimationFrame(() => drawDepArcs(g_annotationBubble, depLinks));
+  }
 
   // 定位：跟随鼠标，避免超出视口
   const bw = g_annotationBubble.offsetWidth || 340;
@@ -4873,6 +4945,61 @@ function renderBubble(sentence, x, y) {
 
 function hideAnnotationBubble() {
   if (g_annotationBubble) g_annotationBubble.style.display = 'none';
+}
+
+// 画依存弧线：测量各词中心，绘制弧线（from→to）+ 关系标签
+function drawDepArcs(bubble, links) {
+  const svg = bubble.querySelector('.b-dep-svg');
+  if (!svg) return;
+  const row = bubble.querySelector('.b-token-row');
+  if (!row) return;
+
+  const tokens = Array.from(row.querySelectorAll('.b-token'));
+  const centers = tokens.map(t => {
+    const r = t.getBoundingClientRect();
+    const rr = row.getBoundingClientRect();
+    return { x: r.left - rr.left + r.width / 2, y: r.top - rr.top }; // 词顶 y（相对行）
+  });
+
+  // SVG 高度按弧线峰值动态调整：峰值在词顶上方 ~26px
+  const svgH = 64;
+  svg.setAttribute('height', svgH);
+  svg.setAttribute('viewBox', `0 0 ${row.clientWidth} ${svgH}`);
+  svg.innerHTML = '';
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const lineColor = '#64748b';
+  const labelColor = '#94a3b8';
+
+  links.forEach(link => {
+    const a = centers[link.from];
+    const b = centers[link.to];
+    if (!a || !b) return;
+    // 弧线从词顶向上拱起；from/to 若相邻则小拱，跨词则大拱
+    const x1 = a.x, x2 = b.x;
+    const baseY = a.y - 3;              // 弧线起点（词顶上方3px）
+    const peak = baseY - 26 - Math.min(Math.abs(x2 - x1) * 0.12, 12); // 峰值越高（跨距越大）
+    const midX = (x1 + x2) / 2;
+    const midY = peak;
+    const path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', `M ${x1} ${baseY} Q ${midX} ${midY} ${x2} ${baseY}`);
+    path.setAttribute('fill', 'none');
+    path.setAttribute('stroke', link.color || lineColor);
+    path.setAttribute('stroke-width', '1.2');
+    path.setAttribute('opacity', '0.85');
+    svg.appendChild(path);
+
+    // 关系标签：弧线中点上方
+    const label = document.createElementNS(NS, 'text');
+    label.setAttribute('x', midX);
+    label.setAttribute('y', midY - 3);
+    label.setAttribute('text-anchor', 'middle');
+    label.setAttribute('fill', link.color || labelColor);
+    label.setAttribute('font-size', '9.5');
+    label.setAttribute('font-weight', '600');
+    label.textContent = link.label;
+    svg.appendChild(label);
+  });
 }
 
 function escapeHtml(s) {
