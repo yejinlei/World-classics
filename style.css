@@ -417,7 +417,7 @@ body.theme-light .bubble-title { color: #0f172a; }
   position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 8px;
+  gap: 46px 8px; /* 行间垂直间距加大：每行词上方有独立弧线空间，弧线不跨行重叠 */
   align-items: flex-start; /* 词顶对齐，成分标签在词上方 */
   padding-top: 56px; /* 弧线(上方) + 成分色带(词上方) 空间，弧线不遮挡色带 */
 }

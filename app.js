@@ -3351,6 +3351,8 @@ const ANN_MODALS = new Set(['can','could','may','might','must','shall','should',
 const ANN_AUX = new Set(['be','am','is','are','was','were','been','being','have','has','had','having','do','does','did','done']);
 // 系动词/感官动词：后接形容词作表语（complement），而非宾语
 const ANN_LINK_VERBS = new Set(['be','am','is','are','was','were','been','being','seem','seems','seemed','appear','appears','appeared','become','becomes','became','remain','remains','remained','stay','stays','stayed','grow','grows','grew','turn','turns','turned','feel','feels','felt','look','looks','looked','smell','smells','smelled','taste','tastes','tasted','sound','sounds','sounded','keep','keeps','kept','prove','proves','proved']);
+// 并列连词
+const ANN_COORDINATORS = new Set(['and','but','or','nor','yet','so']);
 // 常见不规则动词（原形/过去/过去分词）
 const ANN_IRREGULAR_VERBS = new Set(['go','went','gone','goes','get','got','gotten','make','made','take','took','taken','come','came','see','saw','seen','know','knew','known','think','thought','give','gave','given','find','found','tell','told','become','became','show','showed','shown','leave','left','feel','felt','put','bring','brought','begin','began','begun','keep','kept','hold','held','write','wrote','written','stand','stood','hear','heard','let','mean','meant','set','meet','met','run','ran','pay','paid','sit','sat','speak','spoke','spoken','lie','lay','lain','lead','led','read','grow','grew','grown','lose','lost','fall','fell','fallen','send','sent','build','built','understand','understood','draw','drew','drawn','break','broke','broken','spend','spent','cut','rise','rose','risen','drive','drove','driven','buy','bought','wear','wore','worn','choose','chose','chosen']);
 const ANN_ADVERBS = new Set(['very','quite','really','just','only','also','too','even','still','already','yet','never','always','often','sometimes','usually','rarely','seldom','here','there','now','then','soon','today','tomorrow','yesterday','again','together','away','back','almost','nearly','enough','hardly','barely','almost','not','no','so','very','more','most','less','least','well','much','how','when','where','why']);
@@ -4302,12 +4304,17 @@ function detectStructure(tokens) {
   if (predIdx === -1) predIdx = 0;
 
   // 从句引导词：从句起始（仅当出现在谓语之后，避免句首介词误判）
+  // 从句范围：引导词起，到下一个并列连词/从句引导词/句末为止（不无限延伸到句末）
   for (let i = 0; i < n; i++) {
     if (i > predIdx && ANN_SUBORDINATORS[words[i]]) {
-      // 从句标记，其后到句末或下一个从句前为从句
+      let end = n;
+      for (let j = i+1; j < n; j++) {
+        const wj = words[j];
+        if (ANN_SUBORDINATORS[wj] || ANN_COORDINATORS.has(wj)) { end = j; break; }
+      }
       role[i] = 'clause';
-      for (let j = i+1; j < n; j++) { if (role[j] === 'other') role[j] = 'clause'; }
-      break;
+      for (let j = i+1; j < end; j++) { if (role[j] === 'other') role[j] = 'clause'; }
+      i = end - 1; // 跳到从句段末尾继续扫描
     }
   }
 
@@ -5345,24 +5352,27 @@ function buildSegmentBar(sentence) {
   const isBoundary = new Array(n).fill(false);
   isBoundary[0] = true;
 
+  // 边界只在真正的分句边界：从句引导词、并列连词、句首
+  // （不逐词判 role==='clause'，避免长复合句碎裂成几十块）
   for (let i = 0; i < n; i++) {
     const w = words[i];
     if (!w) continue;
     const lower = (w.lower || w.word || '').toLowerCase();
-    const isSub = !!(w.subordinator || w.role === 'clause' || SUBORD[lower]);
+    const isSub = !!(w.subordinator || SUBORD[lower]);
     const isCoord = COORD.has(lower);
     if (isSub) {
       isBoundary[i] = true;
       kind[i] = 'clause';
+      // 从句引导词后：本段为从句，直到下一边界（连词/从句引导词）再断开
     } else if (isCoord) {
-      // 并列连词独立成连接段：其前后各开新分句，连词自身不属任一分句
       isBoundary[i] = true;
       kind[i] = 'link';
-      if (i + 1 < n) { isBoundary[i + 1] = true; }
+      if (i + 1 < n) isBoundary[i + 1] = true;
     }
   }
 
-  // 前向扫描：为每个词分配分段 id
+  // 从句段延续：从句引导词到下一个边界之间保持 clause（不再在中间断开）
+  // 前向扫描分配分段 id（边界处递增）
   const segId = new Array(n).fill(0);
   let cur = 0;
   for (let i = 0; i < n; i++) {
@@ -5370,7 +5380,7 @@ function buildSegmentBar(sentence) {
     segId[i] = cur;
   }
 
-  // 每段的主导类别
+  // 段主导类别：段内首个非 main 的类别优先
   const segKind = {};
   for (let i = 0; i < n; i++) {
     const id = segId[i];
