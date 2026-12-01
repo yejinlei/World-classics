@@ -5878,12 +5878,14 @@ function drawDepArcs(bubble, links) {
   const centers = tokens.map(groupOfTokenIndex);
 
   // 聚合为组级弧线：from组 → to组 + label 一条（去重），端点=组中心
+  // 同一成分组内多个词会映射到同一组中心，若按词索引去重会导致
+  // 多条完全重叠的弧线 + 重复标签。改为按【组坐标 + 标签】去重。
   const grouped = [];
   const seen = new Set();
   links.forEach(link => {
     const a = centers[link.from], b = centers[link.to];
     if (!a || !b) return;
-    const key = `${link.from}-${link.to}-${link.label}`;
+    const key = `${a.x.toFixed(1)}-${a.y.toFixed(1)}-${b.x.toFixed(1)}-${b.y.toFixed(1)}-${link.label}`;
     if (seen.has(key)) return;
     seen.add(key);
     grouped.push({ link, a, b, span: Math.abs(a.x - b.x) });
