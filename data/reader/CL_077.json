@@ -16,6 +16,10 @@
      "en": "Little Red Riding Hood"
     },
     {
+     "zh": "从前有一个乡下小姑娘，谁也没有她漂亮可爱。她的妈妈很宠爱她，而她的姥姥比她的妈妈更爱她。善良的姥姥在她生日那天送给她一顶小红帽，这小红帽给她戴上非常合适，于是大家都喊她小红帽。",
+     "en": "Once upon a time there was a little village girl，the prettiest that had ever been seen．Her mother doted on her．Her grandmother was even fonder，and made her a little red hood，which became her so well that everywhere she went by the name of Little Red Riding Hood．"
+    },
+    {
      "zh": "有一天，她的妈妈做了些糕饼，对她说：",
      "en": "One day her mother,who had just made and baked some cakes,said to her:"
     },
@@ -26,6 +30,10 @@
     {
      "zh": "小红帽立刻到她姥姥家里去，她姥姥住在另一个村庄里。",
      "en": "Little Red Riding Hood set off at once for the house of her grandmother,who lived in another village."
+    },
+    {
+     "zh": "在经过一片树林时，她遇见了一只狡猾的老灰狼，老灰狼很想吃小红帽。可是它不敢，因为树林里有几个樵夫。它问她到哪儿去。可怜的小红帽不知道停下来听一只狼说话是危险的，对它说：",
+     "en": "On her way through a wood she met old Father Wolf．He would have very much liked to eat her，but dared not do so on account of some woodcutters who were in the forest．He asked her where she was going．The poor child，not knowing that it was dangerous to stop and listen to a wolf，said："
     },
     {
      "zh": "“我去看望我的姥姥，带给她糕饼和一小罐黄油，这是我妈妈送她的。”",
@@ -44,12 +52,20 @@
      "en": "\"Who is there?\""
     },
     {
+     "zh": "“是你的外孙女，小红帽，”狼学着小红帽的声音说，“带着糕饼和一小罐黄油来给你，是我妈妈送你的。”",
+     "en": "“It is your little granddaughter，Red Riding Hood，” said the Wolf，disguising his voice，“and I bring you a cake and a little pot of butter as a present from my mother．”"
+    },
+    {
      "zh": "那善良的姥姥因为有点儿不舒服，睡在床上，对它说：",
      "en": "The worthy grandmother was in bed,not being very well,and cried out to him:"
     },
     {
      "zh": "“拔了小栓子，门闩便下来了。”",
      "en": "\"Pull out the peg and the latch will fall.\""
+    },
+    {
+     "zh": "狼拔了小栓子，门便开了。它扑向那善良的妇人，把她吃得干干净净，因为它已经有三天多没有吃东西了。随后它便把门关上，睡在姥姥的床上，等候小红帽到来。",
+     "en": "The Wolf drew out the peg and the door flew open．Then he sprang upon the poor old lady and ate her up in less than no time，for he had been more than three days without food．After that he shut the door，lay down in the grandmother's bed，and waited for Little Red Riding Hood．"
     },
     {
      "zh": "过了一会儿，小红帽便来敲门了：笃，笃，笃。",
@@ -205,7 +221,8 @@
     "“The better to eat you with！”",
     "With these words the wicked Wolf leaped upon Little Red Riding Hood and gobbled her up．",
     ""
-   ]
+   ],
+   "pairs_count": 33
   },
   {
    "chapter_idx": 2,
@@ -253,6 +270,10 @@
      "en": "\"For my supper,\" she announced,\"I will eat little Day.\""
     },
     {
+     "zh": "他不说什么，决定照上一次的法子骗她。他去找小白昼，看见他手里拿着一把花剑正和一只大猴子打闹，虽然他只有三岁。他把他带到妻子那儿，藏在他姐姐藏着的地方，然后烧了一只很嫩的小山羊代替小白昼，这道菜被那妖精看作美味珍品。",
+     "en": "The steward made no answer，being determined to trick her as he had done previously．He went in search of little Day，whom he found with a tiny foil in his hand，making brave passes—though he was but three years old—at a big monkey．He carried him off to his wife，who stowed him away in hiding with little Dawn．To the ogress the steward served up，in place of Day，a young kid so tender that she found it surpassingly delicious．"
+    },
+    {
      "zh": "一切都很平顺地过去了，可是有一晚，那恶母后又对御厨总管说：",
      "en": "So far,so good.But there came an evening when this evil queen again addressed the steward."
     },
@@ -263,6 +284,10 @@
     {
      "zh": "他立刻带她到自己的住所去，让她在那儿和她的孩子们拥抱哭泣。他去烧了一只红母鹿，让恶母后在晚餐的时候吃，她就跟真的吃青年王后一样津津有味地吃掉了那只红母鹿。",
      "en": "Without more ado he led her to his quarters,and leaving her there to embrace and weep over her children,proceeded to cook a hind with such art that the queen mother ate it for her supper with as much appetite as if it had indeed been the young queen."
+    },
+    {
+     "zh": "她对自己的暴行很满意，并且打算等国王回来时，告诉他说，有几只凶猛的豺狼已经把王后——他的妻子和他的两个孩子吃了。",
+     "en": "The queen mother felt well satisfied with her cruel deeds，and planned to tell the king，on his return，that savage wolves had devoured his consort and his children．"
     }
    ],
    "zh_paragraphs": [
@@ -378,7 +403,8 @@
     "The poor steward was overcome by compassion．“No，no，Madam，” he declared．“You shall not die，but you shall certainly see your children again．That will be in my quarters，where I have hidden them．I shall make the queen eat a young hind in place of you，and thus trick her once more．”",
     "Without more ado he led her to his quarters，and leaving her there to embrace and weep over her children，proceeded to cook a hind with such art that the queen mother ate it for her supper with as much appetite as if it had indeed been the young queen．",
     "The queen mother felt well satisfied with her cruel deeds，and planned to tell the king，on his return，that savage wolves had devoured his consort and his children．"
-   ]
+   ],
+   "pairs_count": 15
   },
   {
    "chapter_idx": 3,
@@ -426,8 +452,16 @@
      "en": "But she was puzzled to know how to provide a coachman."
     },
     {
+     "zh": "“让我去看看，另外一只捕鼠器里可能有老鼠，我们可以把它变成马夫。”",
+     "en": "“I will go and see，” said Cinderella，“if there is not a rat in the rattrap．We could make a coachman of him．”"
+    },
+    {
      "zh": "“你说得不错，”教母说，“你去看看。”",
      "en": "\"Quite right,\" said her godmother,\"go and see.\""
+    },
+    {
+     "zh": "灰姑娘把另外一只捕鼠器拿过来，里面有三只大老鼠。那仙女从中选了一只。因为那只大老鼠有许多胡须，教母用仙杖一点，它就变成了一个肥胖的马夫，长着一嘴的胡子。",
+     "en": "Cinderella brought in the rattrap，which contained three big rats．The fairy chose one specially on account of his elegant whiskers．As soon as she had touched him he turned into a fat coachman with the finest moustachios that ever were seen．"
     },
     {
      "zh": "“到花园里去，”随后她又说，“在水缸背后你可以找到六只蜥蜴，把它们拿来给我。”",
@@ -587,7 +621,8 @@
     "The young girl enjoyed herself so much that she forgot her godmother's bidding completely，and when the first stroke of midnight fell upon her ears，she thought it was no more than eleven o'clock．She rose and fled as nimbly as a fawn．The prince followed her，but could not catch her．She let fall one of her glass slippers，however，and this the prince picked up with tender care．",
     "When Cinderella reached home she was out of breath，without coach，without lackeys，and in her shabby clothes．Nothing remained of all her splendid clothes save one of the little slippers，the fellow to the one which she had let fall．",
     "Inquiries were made of the palace doorkeepers as to whether they had seen a princess go out，but they declared they had seen no one leave except a young girl，very ill-clad，who looked more like a peasant than a young lady．"
-   ]
+   ],
+   "pairs_count": 24
   },
   {
    "chapter_idx": 4,
@@ -597,6 +632,10 @@
     {
      "zh": "穿长靴的猫",
      "en": "Puss in Boots"
+    },
+    {
+     "zh": "从前有个磨粉匠死后，留给他的三个儿子一份遗产，这份产业一共只有他的磨坊、他的驴子和他的猫。",
+     "en": "A certain miller had three sons，and when he died the sole worldly goods which he bequeathed to them were his mill，his ass，and his cat．"
     },
     {
      "zh": "三个儿子立刻就把它们分了，没有公证人，也没有代理人，什么人也没有请。要是请那些人，他们一下子就会把这份可怜的遗产吃光的。",
@@ -609,6 +648,10 @@
     {
      "zh": "有一天，猫知道国王要和他的女儿——世界上最美丽的公主到河滨去郊游，它就对主人说：",
      "en": "There came a day when he learned that the king intended to take his daughter,who was the most beautiful princess in the world,for an excursion along the river bank."
+    },
+    {
+     "zh": "“假如你肯听我的话，你的运气就来了。你只要到河里去洗个澡，那地方我会指示给你的，别的事让我来处理。”",
+     "en": "“If you will do as I tell you，” said Puss to his master，“your fortune is made．You have only to go and bathe in the river at the spot which I shall point out to you．Leave the rest to me．”"
     },
     {
      "zh": "那位被称作卡拉拔的侯爵听了猫的话，照着去做了，也不知将来怎样。",
@@ -639,8 +682,16 @@
      "en": "\"You have inherited a fine estate,\" the king remarked to Carabas."
     },
     {
+     "zh": "“你看，陛下，”侯爵回答，“这草地每年可以出产许多的草。”",
+     "en": "“As you see for yourself，Sire，” replied the marquis；“this is a meadow which never fails to yield an abundant crop each year．”"
+    },
+    {
      "zh": "那猫继续向前走，来到一些割麦的人前面，对他们说：",
      "en": "Still traveling ahead,the cat came upon some harvesters."
+    },
+    {
+     "zh": "“你们这些割麦的好百姓，假如你们不对国王说这些麦子都是卡拉拔侯爵的，他将要把你们斩成肉酱。”",
+     "en": "“Listen，my good fellows，” said he，“if you do not declare that every one of these fields belongs to the marquis of Carabas，you will all be chopped up into little bits like mincemeat．”"
     },
     {
      "zh": "不久国王来了，想知道他所看见的这些麦子是谁的。",
@@ -675,12 +726,20 @@
      "en": "No sooner did Puss see it than he pounced on it and ate it."
     },
     {
+     "zh": "不久国王经过这座精美的城堡，很想进去。那只猫听见了吊桥上辚辚的车声，便跑上去迎接他们，并且向国王说：",
+     "en": "Presently the king came along，and noticing the ogre's beautiful mansion desired to visit it．The cat heard the rumble of the coach as it crossed the castle drawbridge，and running out to the courtyard cried to the king："
+    },
+    {
      "zh": "“欢迎陛下来到卡拉拔侯爵的城堡！”",
      "en": "\"Welcome,your Majesty,to the castle of the marquis of Carabas!\""
     },
     {
      "zh": "“卡拉拔侯爵，你做不做我的女婿，这完全随你自己。”",
      "en": "\"It rests with you,marquis,whether you will be my son-in-law.\""
+    },
+    {
+     "zh": "侯爵深深地向国王行了几个礼，领受了国王赐给他的恩典，当天就和公主结了婚。",
+     "en": "The marquis，bowing very low，accepted the honor which the king bestowed upon him．The very same day he married the princess．"
     },
     {
      "zh": "那只猫已经成了大勋爵，除了高兴时捉捉耗子玩以外，再也不去捉耗子了。",
@@ -796,7 +855,8 @@
     "“It rests with you，marquis，whether you will be my son-in-law．”",
     "The marquis，bowing very low，accepted the honor which the king bestowed upon him．The very same day he married the princess．",
     "Puss became a personage of great importance，and gave up hunting mice，except for amusement．"
-   ]
+   ],
+   "pairs_count": 29
   },
   {
    "chapter_idx": 5,
@@ -981,7 +1041,8 @@
     "Now the ogre had seven daughters who as yet were only children．These little ogresses all had the most lovely complexions，for，like their father，they ate fresh meat．But they had little round grey eyes，crooked noses，and very large mouths，with long and exceedingly sharp teeth，set far apart．They were not so very wicked at present，but they showed great promise，for already they were in the habit of killing little children to suck their blood．",
     "They had gone to bed early，and were all seven in a great bed，each with a crown of gold upon her head．In the same room there was another bed，equally large．Into this the ogre's wife put the seven little boys，and then went to sleep herself beside her husband．",
     "Little Tom Thumb was fearful lest the ogre should suddenly regret that he had not cut the throats of himself and his brothers the evening before．Having noticed that the ogre's daughters all had golden crowns upon their heads，he got up in the middle of the night and softly placed his own cap and those of his brothers on their heads．Before doing so，he carefully removed the crowns of gold，putting them on his own and his brothers' heads．In this way，if the ogre were to feel like slaughtering them that night he would mistake the girls for the boys，and vice versa．"
-   ]
+   ],
+   "pairs_count": 16
   },
   {
    "chapter_idx": 6,
@@ -991,6 +1052,10 @@
     {
      "zh": "仙女",
      "en": "The Fairy"
+    },
+    {
+     "zh": "从前有一位寡妇，她有两个女儿：大女儿的脾气和容貌都与母亲很像很像，别人只要一看见她，就等于看见她的母亲。她们两人都叫人讨厌，而且又很骄傲，别人简直不能和她们在一起生活。",
+     "en": "Once upon a time there lived a widow with two daughters．The elder was often mistaken for her mother，so like her was she both in nature and in looks；parent and child being so disagreeable and arrogant that no one could live with them．"
     },
     {
      "zh": "小女儿待人忠厚，性格正直，跟她父亲一模一样，她是别人从来没有见过的最美丽的姑娘。",
@@ -1019,6 +1084,10 @@
     {
      "zh": "可怜的小女儿说这些话的时候，她的嘴里吐出两朵玫瑰花、两颗珍珠、两颗大金刚钻。",
      "en": "As she spoke these words there fell from her mouth two roses,two pearls,and two diamonds."
+    },
+    {
+     "zh": "“咦，我看见什么了？”那母亲惊奇地说，“我想这是从你嘴里吐出来的珍珠和宝石吧，我的女儿？”这是她第一次叫她女儿。",
+     "en": "“What's this？” cried her mother；“did I see pearls and diamonds dropping out of your mouth？What does this mean，dear daughter？”（This was the first time she had ever addressed her daughter affectionately．）"
     },
     {
      "zh": "那可怜的女孩老老实实地把事情的经过讲给她听，一面说，一面又吐出无数的宝石来。",
@@ -1094,7 +1163,8 @@
     "As she spoke the prince saw four or five pearls and as many diamonds fall from her mouth．He begged her to tell him how this came about，and she told him the whole story．",
     "The king's son fell in love with her，and reflecting that such a gift as had been bestowed upon her was worth more than any dowry which another maiden might bring him，he took her to the palace of his royal father，and there married her．",
     "As for the sister，she made herself so hateful that even her mother drove her out of the house．Nowhere could the wretched girl find anyone who would take her in，and at last she lay down in the forest and died．"
-   ]
+   ],
+   "pairs_count": 14
   },
   {
    "chapter_idx": 7,
@@ -1108,6 +1178,10 @@
     {
      "zh": "从前有一位王后，生了一个丑陋的儿子。他的丑陋，几乎使人们疑心他不是一个人。在他生下来那一天，来了一位仙女，一口咬定说会有人爱他的，说他将来长大时一定很聪明。她甚至还说，他得了她所送的礼物，还能够把他的聪明分给他最爱的人。",
      "en": "Once upon a time there was a queen who bore a son so ugly and misshapen that for some time it was doubtful if he would have human form at all.But a fairy who was present at his birth promised that he should have plenty of brains,and added that by virtue of the gift which she had just bestowed upon him he would be able to impart to the person whom he should love best the same degree of intelligence which he possessed himself."
+    },
+    {
+     "zh": "这些话使可怜的王后稍微得到些安慰，她因为生下这样可怕的一只猴子，实在很痛苦。仙女的话不错，这孩子能说话以后不久，就说了许多美丽动听的话。他聪明伶俐，一举一动使人喜爱。",
+     "en": "This somewhat consoled the poor queen，who was greatly disappointed at having brought into the world such a hideous brat．And indeed，no sooner did the child begin to speak than his sayings proved to be full of shrewdness，while all that he did was somehow so clever that he charmed everyone．"
     },
     {
      "zh": "我忘记说了，他生下时，头上生着一小撮突起的头发，像一个鸡冠，因此大家都称他为卷毛角吕盖——吕盖是他的姓。",
@@ -1152,6 +1226,10 @@
     {
      "zh": "“如果是这样，”卷毛角吕盖说，“那我就快乐了。你能使我变成世界上最可爱的人。”",
      "en": "\"In no way,\" replied the princess;\"I like exceedingly all that you have displayed of the qualities you mention.\""
+    },
+    {
+     "zh": "“怎样才能变成功呢？”公主问道。",
+     "en": "“In that case，” said Ricky of the Tuft，“happiness will be mine，for it lies in your power to make me the most attractive of men．”"
     },
     {
      "zh": "卷毛角吕盖说：“假使你十分爱我，而且希望这事成功，你就一定能办成。况且，小姐，你对这件事可以不必怀疑。要知道当初那位仙女，在我降生的时候赐给我一种权力，让我送给我所爱的人以聪明智慧，她也给了你一种权力，你可以送给你所爱的人以美丽，大概你也很愿意把美丽送给我吧。”",
@@ -1279,7 +1357,8 @@
     "However that may be，the princess promised to marry him on the spot，provided only that he could obtain the consent of her royal father．",
     "The king knew Ricky of the Tuft to be a prince both wise and witty，and on learning of his daughter's regard for him，he accepted him with pleasure as a son-in-law．",
     "The wedding took place upon the morrow，just as Ricky of the Tuft had foreseen，and in accordance with the arrangements he had long ago put in train．"
-   ]
+   ],
+   "pairs_count": 19
   },
   {
    "chapter_idx": 8,
@@ -1331,6 +1410,10 @@
      "en": "When the poor girl was alone,she called her sister to her and said:"
     },
     {
+     "zh": "“安娜（这是她姐姐的名字），我求你到屋顶上去，瞧瞧咱们的两个哥哥来了没有。他们曾跟我约定，今天要来。你瞧到他们，立即发出暗号，催他们再快一点儿。”",
+     "en": "“Sister Anne”—for that was her name—“go up，I implore you，to the top of the tower，and see if my brothers are not approaching．They promised that they would come and visit me today．If you see them，make signs to them to hasten．”"
+    },
+    {
      "zh": "安娜爬到屋顶上去。可怜那即将被害的妻子不断对姐姐叫嚷：",
      "en": "Sister Anne went up to the top of the tower,and the poor unhappy girl cried out to her from time to time:"
     },
@@ -1363,6 +1446,10 @@
      "en": "And at the same moment she cried in a whisper:"
     },
     {
+     "zh": "“就来，就来。”",
+     "en": "“Come down at once，I say，” shouted Blue Beard，“or I will come upstairs myself．”"
+    },
+    {
      "zh": "年轻的妻子答应过后，又朝姐姐喊道：",
      "en": "\"I am coming,\" replied his wife."
     },
@@ -1379,6 +1466,10 @@
      "en": "\"Is it my brothers?\""
     },
     {
+     "zh": "“哎哟，不对。”安娜姐姐回道，“是一群羊！”",
+     "en": "“Alas，sister，no；it is but a flock of sheep．”"
+    },
+    {
      "zh": "“你下来不下来？”蓝胡子吆喝道。",
      "en": "\"Do you refuse to come down?\" roared Blue Beard."
     },
@@ -1389,6 +1480,10 @@
     {
      "zh": "年轻的妻子回答后，又喊道：",
      "en": "Once more she cried:"
+    },
+    {
+     "zh": "“看到啦！有两位骑士来了。不过他们离咱们这儿还远着呢！感谢老天爷！”她高兴地嚷了起来，“那是我们的两个哥哥。我必须想法子发出求救信号，催他们快点儿来。”",
+     "en": "“I see，” replied her sister，“two horsemen who come this way，but they are as yet a long way off....Heaven be praised，” she exclaimed a moment later，“they are my brothers....I am signaling to them all I can to hasten．”"
     },
     {
      "zh": "蓝胡子的号叫声更大了，响得整个房子都在抖动。不幸的妻子吓得面无人色，走下楼来，扑到丈夫脚跟前，头发披到肩上，淌着眼泪。",
@@ -1510,7 +1605,8 @@
     "“No！no！” he cried；“commend your soul to Heaven．” And raising his arm—",
     "At this very moment there came so loud a knocking at the gate that Blue Beard stopped short．The gate was opened，and two horsemen dashed in，who drew their swords and rode straight at Blue Beard．The latter recognized them as the brothers of his wife—one of them a dragoon，and the other a musketeer—and fled instantly in an effort to escape．But the two brothers were so close upon him that they caught him ere he could gain the first flight of steps．They plunged their swords through his body and left him dead．The poor woman was nearly as dead as her husband，and had not the strength to rise and embrace her brothers．",
     "It was found that Blue Beard had no heirs，and that consequently his wife became mistress of all his wealth．She devoted a portion to arranging a marriage between her sister Anne and a young gentleman with whom the latter had been for some time in love，while another portion purchased a captain's commission for each of her brothers．The rest formed a dowry for her own marriage with a very worthy man，who banished from her mind all memory of the evil days she had spent with Blue Beard．"
-   ]
+   ],
+   "pairs_count": 32
   }
  ],
  "author_en": "Charles Perrault",

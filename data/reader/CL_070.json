@@ -95,7 +95,8 @@
     "“Stop it！Oh，stop it！Ha，ha，ha！You tickle my stomach．”",
     "This time poor Mastro Cherry fell as if shot．When he opened his eyes，he found himself sitting on the floor．",
     "His face had changed；fright had turned even the tip of his nose from red to deepest purple．"
-   ]
+   ],
+   "pairs_count": 8
   },
   {
    "chapter_idx": 2,
@@ -111,8 +112,16 @@
      "en": "\"Come in,\" said the carpenter,not having an atom of strength left with which to stand up."
     },
     {
+     "zh": "听到这话，门开了，一个短小精悍的小老头走了进来，他的名字叫杰佩托，但街坊四邻的男孩子们都叫他“玉米粥”，因为他常戴的黄色假发正好是黄玉米那样的颜色。",
+     "en": "At the words，the door opened and a dapper little old man came in．His name was Geppetto，but to the boys of the neighborhood he was Polendina，(1)on account of the wig he always wore which was just the color of yellow corn．"
+    },
+    {
      "zh": "杰佩托脾气很坏。谁要是叫他玉米粥，谁就会倒霉。他会变得像野兽一样狂暴，谁也平息不了他的怒气。",
      "en": "Geppetto had a very bad temper.Woe to the one who called him Polendina!He became as wild as a beast and no one could soothe him."
+    },
+    {
+     "zh": "“你好，安东尼奥师傅，”杰佩托说，“你在地上干什么？”",
+     "en": "“Good day，Mastro Antonio，” said Geppetto．“What are you doing on the floor？”"
     },
     {
      "zh": "“我在教蚂蚁识字。”",
@@ -135,8 +144,16 @@
      "en": "\"Let's hear it.\""
     },
     {
+     "zh": "“我想给自己做一个漂亮的牵线木偶，它一定会非常奇妙，是一个会跳舞、会击剑、会翻跟头的牵线木偶。我想带着它周游世界，为自己挣一口面包和一杯酒。你觉得怎么样？”",
+     "en": "“I thought of making myself a beautiful wooden Marionette．It must be wonderful，one that will be able to dance，fence，and turn somersaults．With it I intend to go around the world，to earn my crust of bread and cup of wine．What do you think of it？”"
+    },
+    {
      "zh": "“好啊，玉米粥！”还是那个小小的声音喊道，没人知道那个声音是从哪儿来的。",
      "en": "\"Bravo,Polendina!\" cried the same tiny voice which came from no one knew where."
+    },
+    {
+     "zh": "听到有人喊自己玉米粥，杰佩托师傅脸色变得像红辣椒似的。他面向木匠，气呼呼地说道：",
+     "en": "On hearing himself called Polendina，Mastro Geppetto turned the color of a red pepper and，facing the carpenter，said to him angrily："
     },
     {
      "zh": "“你为什么要侮辱我？”",
@@ -185,6 +202,10 @@
     {
      "zh": "两个小老头各自又戴上了自己的假发，握了握手，发誓要做一辈子的好朋友。",
      "en": "The two little old men,each with his own wig back on his own head,shook hands and swore to be good friends for the rest of their lives."
+    },
+    {
+     "zh": "“那好啊，杰佩托师傅，”木匠说，表明自己没有任何恶意，“你想要我为你效什么劳呢？”",
+     "en": "“Well then，Mastro Geppetto，” said the carpenter，to show he bore him no ill will，“what is it you want？”"
     },
     {
      "zh": "“我想要一段木头做一个牵线木偶，你愿意给我吗？”",
@@ -237,6 +258,10 @@
     {
      "zh": "听到木匠第三次叫他玉米粥，杰佩托气昏了头，扑向木匠。于是，他们就狠狠地厮打起来。",
      "en": "On hearing himself called Polendina for the third time,Geppetto lost his head with rage and threw himself upon the carpenter.Then and there they gave each other a sound thrashing."
+    },
+    {
+     "zh": "打完这架后，安东尼奥师傅的鼻子上多了两道抓痕，杰佩托的上衣丢了两颗纽扣。因此，他们打了个平手，又握了握手，发誓要做一辈子的好朋友。",
+     "en": "After this fight，Mastro Antonio had two more scratches on his nose，and Geppetto had two buttons missing from his coat．Thus having settled their accounts，they shook hands and swore to be good friends for the rest of their lives．"
     },
     {
      "zh": "随后，杰佩托抱起那截好木头，谢过安东尼奥师傅，一瘸一拐地向家里走去。",
@@ -342,7 +367,8 @@
     "Then Geppetto took the fine piece of wood，thanked Mastro Antonio，and limped away toward home．",
     "————————————————————",
     "(1) Cornmeal mush．"
-   ]
+   ],
+   "pairs_count": 41
   },
   {
    "chapter_idx": 3,
@@ -352,6 +378,10 @@
     {
      "zh": "杰佩托一回到家，就做成了木偶，把他称为匹诺曹。这个木偶最初的一些恶作剧。",
      "en": "As soon as he gets home,Geppetto fashions the Marionette and calls it Pinocchio.The first pranks of the Marionette."
+    },
+    {
+     "zh": "尽管杰佩托的房子很小，但整洁舒适。这是底层的一间小屋，楼梯下有一扇小窗。家具简单得不能再简单了：一把很旧的椅子，一张摇摇晃晃的床，一张摇摇欲坠的桌子。放满燃木的壁炉画在门对面的墙上，火上面画着一口锅，锅里放满了东西，一直在欢快地沸腾着，冒出来的热气看上去像真的一样。",
+     "en": "Little as Geppetto's house was，it was neat and comfortable．It was a small room on the ground floor，with a tiny window under the stairway．The furniture could not have been much simpler：a very old chair，a rickety old bed，and a tumble-down table．A fireplace full of burning logs was painted on the wall opposite the door．Over the fire，there was painted a pot full of something which kept boiling happily away and sending up clouds of what looked like real steam．"
     },
     {
      "zh": "一到家里，杰佩托就拿起工具，动手把那截木头刻成了一个木偶。",
@@ -416,6 +446,10 @@
     {
      "zh": "小老头想拽匹诺曹的耳朵，他找来找去，发现竟忘了给木偶做耳朵，诸位想想他是多么惊讶吧！",
      "en": "The Carabineer grabbed him by the nose(it was an extremely long one and seemed made on purpose for that very thing)and returned him to Mastro Geppetto."
+    },
+    {
+     "zh": "杰佩托所能做的就是抓住匹诺曹的脖颈，把他带回家。他一边这样做，一边晃了木偶两三次，生气地对他说：“现在我们回家，等到家后，我们再算这笔账！”",
+     "en": "The little old man wanted to pull Pinocchio's ears．Think how he felt when，upon searching for them，he discovered that he had forgotten to make them！"
     },
     {
      "zh": "听了这话，匹诺曹扑倒在地，一步也不肯再走了。人们一个个地围住他们俩，众说纷纭。",
@@ -513,7 +547,8 @@
     "What happened after this is an almost unbelievable story，but you may read it，dear children，in the chapters that follow．",
     "————————————————————",
     "(1) A military policeman．"
-   ]
+   ],
+   "pairs_count": 21
   },
   {
    "chapter_idx": 4,
@@ -553,6 +588,10 @@
      "en": "\"I am the Talking Cricket and I have been living in this room for more than one hundred years.\""
     },
     {
+     "zh": "“我要给你讲完一个大道理，”蟋蟀回答说，“再离开这个地方。”",
+     "en": "“Today，however，this room is mine，” said the Marionette，“and if you wish to do me a favor，get out now，and don't turn around even once．”"
+    },
+    {
      "zh": "“那就讲讲，然后快走。”",
      "en": "\"I refuse to leave this spot,\" answered the Cricket,\"until I have told you a great truth.\""
     },
@@ -565,6 +604,10 @@
      "en": "\"Woe to boys who refuse to obey their parents and run away from home!They will never be happy in this world,and when they are older they will be very sorry for it.\""
     },
     {
+     "zh": "“可怜的小傻瓜！难道你不知道，要是这样下去，你就会变成一头大蠢驴，成为所有人的笑柄吗？”",
+     "en": "“Sing on，Cricket mine，as you please．What I know is，that tomorrow，at dawn，I leave this place forever．If I stay here the same thing will happen to me which happens to all other boys and girls．They are sent to school，and whether they want to or not，they must study．As for me，let me tell you，I hate to study！It's much more fun，I think，to chase after butterflies，climb trees，and steal birds' nests．”"
+    },
+    {
      "zh": "“别说了，你这丑蟋蟀！”匹诺曹叫道。",
      "en": "\"Poor little silly!Don't you know that if you go on like that,you will grow into a perfect donkey and that you'll be the laughingstock of everyone?\""
     },
@@ -575,6 +618,10 @@
     {
      "zh": "“是什么呢？”",
      "en": "\"If you do not like going to school,why don't you at least learn a trade,so that you can earn an honest living?\""
+    },
+    {
+     "zh": "“那就是吃、喝、睡、玩，然后从早逛到晚。”",
+     "en": "“Shall I tell you something？” asked Pinocchio，who was beginning to lose patience．“Of all the trades in the world，there is only one that really suits me．”"
     },
     {
      "zh": "“匹诺曹，为了你自己好，让我告诉你，”会说话的蟋蟀还是那么心平气和地说，“那些以此为业的人，最后常常不是进医院就是进牢房。”",
@@ -652,7 +699,8 @@
     "At these last words，Pinocchio jumped up in a fury，took a hammer from the bench，and threw it with all his strength at the Talking Cricket．",
     "Perhaps he did not think he would strike it．But，sad to relate，my dear children，he did hit the Cricket，straight on its head．",
     "With a last weak “cri-cri-cri” the poor Cricket fell from the wall，dead！"
-   ]
+   ],
+   "pairs_count": 20
   },
   {
    "chapter_idx": 5,
@@ -697,7 +745,8 @@
     "The poor Marionette stood as if turned to stone，with wide eyes，open mouth，and the empty halves of the egg-shell in his hands．When he came to himself，he began to cry and shriek at the top of his lungs，stamping his feet on the ground and wailing all the while：",
     "“The Talking Cricket was right！If I had not run away from home and if Father were here now，I should not be dying of hunger．Oh，how horrible it is to be hungry！”",
     "And as his stomach kept grumbling more than ever and he had nothing to quiet it with，he thought of going out for a walk to the near-by village，in the hope of finding some charitable person who might give him a bit of bread．"
-   ]
+   ],
+   "pairs_count": 1
   },
   {
    "chapter_idx": 6,
@@ -780,7 +829,8 @@
     "“Who is it？” he called，yawning and rubbing his eyes．",
     "“It is I，” answered a voice．",
     "It was the voice of Geppetto．"
-   ]
+   ],
+   "pairs_count": 9
   },
   {
    "chapter_idx": 7,
@@ -792,12 +842,20 @@
      "en": "Geppetto returns home and gives his own breakfast to the Marionette."
     },
     {
+     "zh": "可怜的匹诺曹仍然半睡半醒，还没有发现他的两只脚已经被烧没了。一听到爸爸的声音，他就跳下凳子要去开门，但是，他踉踉跄跄头朝前栽倒在了地板上。",
+     "en": "The poor Marionette，who was still half asleep，had not yet found out that his two feet were burned and gone．As soon as he heard his Father's voice，he jumped up from his seat to open the door，but，as he did so，he staggered and fell headlong to the floor．"
+    },
+    {
      "zh": "他倒下时发出的声音，就像是一袋木头从一座房子的五层楼上落下来似的。",
      "en": "In falling,he made as much noise as a sack of wood falling from the fifth story of a house."
     },
     {
      "zh": "“给我开门！”杰佩托从街上叫道。",
      "en": "\"Open the door for me!\" Geppetto shouted from the street."
+    },
+    {
+     "zh": "“爸爸，亲爱的爸爸，我开不了门。”木偶绝望地回答说，又是号哭，又是在地上打滚。",
+     "en": "“Father，dear Father，I can't，” answered the Marionette in despair，crying and rolling on the floor．"
     },
     {
      "zh": "“你为什么开不了？”",
@@ -820,12 +878,24 @@
      "en": "Geppetto,thinking that all these tears and cries were only other pranks of the Marionette,climbed up the side of the house and went in through the window."
     },
     {
+     "zh": "起先，杰佩托非常生气，但当看到匹诺曹躺在地上，真的没有脚时，他伤心难过极了。杰佩托把匹诺曹从地板上扶起来，爱抚和拥抱他，眼泪顺着脸颊滚滚而下，他哭着说：",
+     "en": "At first he was very angry，but on seeing Pinocchio stretched out on the floor and really without feet，he felt very sad and sorrowful．Picking him up from the floor，he fondled and caressed him，talking to him while the tears ran down his cheeks："
+    },
+    {
      "zh": "“我的小匹诺曹，我亲爱的小匹诺曹！你是怎么烧掉了自己的脚啊？”",
      "en": "\"My little Pinocchio,my dear little Pinocchio!How did you burn your feet?\""
     },
     {
+     "zh": "“爸爸，我不知道，但相信我，这是一个可怕的夜晚，我一辈子都会记住的。电闪雷鸣——我很饿，当时，会说话的蟋蟀对我说：‘你自作自受；你很坏。’我对它说：‘小心，蟋蟀。’它对我说：‘你是木偶，有一个木头脑袋。’我拿起锤子扔向它，把它砸死了。这是它自己的过错，因为我并不想砸死它。然后，我把煎锅放在炭火上，想做煎蛋卷，我敲破蛋壳，但小鸡跑出来说：‘再见！代我向你的家人问好。’我越来越饿，就走出去，一个戴着睡帽的老头将头探出窗外，泼了我一身水。我回到家里，把脚放在脚炉上想烤干，因为我仍然很饿，所以就倒头睡着了。现在我的脚没有了，但我的饥饿感却没有消失！噢！——噢！——噢！”",
+     "en": "“I don't know，Father，but believe me，the night has been a terrible one and I shall remember it as long as I live．The thunder was so noisy and the lightning so bright—and I was hungry．And then the Talking Cricket said to me，‘You deserve it；you were bad；’ and I said to him，‘Careful，Cricket；’ and he said to me，‘You are a Marionette and you have a wooden head；’ and I threw the hammer at him and killed him．It was his own fault，for I didn't want to kill him．And I put the pan on the coals，but the Chick flew away and said，‘I'll see you again！Remember me to the family．’ And my hunger grew，and I went out，and the old man with a nightcap looked out of the window and threw water on me，and I came home and put my feet on the stove to dry them because I was still hungry，and I fell asleep and now my feet are gone but my hunger isn't！Oh！—Oh！—Oh！”"
+    },
+    {
      "zh": "这时，可怜的匹诺曹开始哭叫起来，哭声非常响亮，方圆几里都能听得到。",
      "en": "And poor Pinocchio began to scream and cry so loudly that he could be heard for miles around."
+    },
+    {
+     "zh": "杰佩托听他乱七八糟说了这么多，只听明白一点，就是木偶很饿。他为他感到难过，就从口袋里掏出三个梨，递给他，说道：",
+     "en": "Geppetto，who had understood nothing of all that jumbled talk，except that the Marionette was hungry，felt sorry for him，and pulling three pears out of his pocket，offered them to him，saying："
     },
     {
      "zh": "“这三个梨是我的早饭，但我很高兴送给你。吃吧，不要哭了。”",
@@ -842,6 +912,10 @@
     {
      "zh": "匹诺曹转眼就吃掉了一个梨。他正要扔掉梨核，杰佩托却抓住了他的手臂说：“噢，不，不要扔掉！这个世界上的所有东西都会有用的。”",
      "en": "Pinocchio ate one pear in a twinkling and started to throw the core away,but Geppetto held his arm."
+    },
+    {
+     "zh": "“梨核我可是不会吃的！”匹诺曹生气地叫道。",
+     "en": "“Oh，no，don't throw it away！Everything in this world may be of some use！”"
     },
     {
      "zh": "“谁知道呢！”杰佩托心平气和地重复道。",
@@ -947,7 +1021,8 @@
     "At first he made a wry face，but，one after another，the skins and the cores disappeared．",
     "“Ah！Now I feel fine！” he said after eating the last one．",
     "“You see，” observed Geppetto，“that I was right when I told you that one must not be too fussy and too dainty about food．My dear，we never know what life may have in store for us！”"
-   ]
+   ],
+   "pairs_count": 27
   },
   {
    "chapter_idx": 8,
@@ -961,6 +1036,10 @@
     {
      "zh": "木偶一缓解饥饿，就开始嘟嘟囔囔哭着想要一双新脚。",
      "en": "The Marionette,as soon as his hunger was appeased,started to grumble and cry that he wanted a new pair of feet."
+    },
+    {
+     "zh": "但是，为了惩罚他搞了恶作剧，杰佩托师傅整个上午都没有管他。吃过饭后，他对木偶说：",
+     "en": "But Mastro Geppetto，in order to punish him for his mischief，let him alone the whole morning．After dinner he said to him："
     },
     {
      "zh": "“我为什么要给你再做一双脚呢？难道是为了看着你又一次从家里跑出去？”",
@@ -1005,6 +1084,10 @@
     {
      "zh": "“非常正确。”木偶答道，“可是，为了上学，我还需要一件重要的东西。”",
      "en": "\"Truly,\" answered Geppetto.\"But remember that fine clothes do not make the man unless they be neat and clean.\""
+    },
+    {
+     "zh": "“什么东西？”",
+     "en": "“Very true，” answered Pinocchio，“but，in order to go to school，I still need something very important．”"
     },
     {
      "zh": "“识字课本。”",
@@ -1124,7 +1207,8 @@
     "“Why did you sell your coat？”",
     "“It was too warm．”",
     "Pinocchio understood the answer in a twinkling，and，unable to restrain his tears，he jumped on his father's neck and kissed him over and over．"
-   ]
+   ],
+   "pairs_count": 26
   },
   {
    "chapter_idx": 9,
@@ -1160,6 +1244,10 @@
      "en": "\"I'd like to read,but somehow I can't today.\""
     },
     {
+     "zh": "“表演什么时候开始？”",
+     "en": "“Oh，really？Then I'll read it to you．Know，then，that written in letters of fire I see the words：GREAT MARIONETTE THEATER．”"
+    },
+    {
      "zh": "“现在就要开始了。”",
      "en": "\"When did the show start?\""
     },
@@ -1182,6 +1270,10 @@
     {
      "zh": "“四便士，我把这件外套卖给你。”",
      "en": "\"Will you give me four pennies until tomorrow?\""
+    },
+    {
+     "zh": "“我要一件花纸外套做什么？要是下雨，那我就无法再脱下来了。”",
+     "en": "“I'd give them to you gladly，” answered the other，poking fun at him，“but just now I can't give them to you．”"
     },
     {
      "zh": "“你想买我的鞋吗？”",
@@ -1275,7 +1367,8 @@
     "“I am a boy and I buy nothing from boys，” said the little fellow with far more common sense than the Marionette．",
     "“I'll give you four pennies for your A-B-C book，” said a ragpicker who stood by．",
     "Then and there，the book changed hands．And to think that poor old Geppetto sat at home in his shirt sleeves，shivering with cold，having sold his coat to buy that little book for his son！"
-   ]
+   ],
+   "pairs_count": 21
   },
   {
    "chapter_idx": 10,
@@ -1372,7 +1465,8 @@
     "“Bring that Marionette to me！He looks as if he were made of well-seasoned wood．He'll make a fine fire for this spit．”",
     "Harlequin and Pulcinella hesitated a bit．Then，frightened by a look from their master，they left the kitchen to obey him．A few minutes later they returned，carrying poor Pinocchio，who was wriggling and squirming like an eel and crying pitifully：",
     "“Father，save me！I don't want to die！I don't want to die！”"
-   ]
+   ],
+   "pairs_count": 9
   },
   {
    "chapter_idx": 11,
@@ -1400,6 +1494,10 @@
      "en": "Fire Eater yelled at them in a hoarse voice:"
     },
     {
+     "zh": "“这儿没有什么先生！”",
+     "en": "“Take Harlequin，tie him，and throw him on the fire．I want my lamb well done！”"
+    },
+    {
      "zh": "“可怜可怜他吧，好心的先生！”",
      "en": "Think how poor Harlequin felt!He was so scared that his legs doubled up under him and he fell to the floor."
     },
@@ -1422,6 +1520,10 @@
     {
      "zh": "这些勇敢的话说得动人心扉，使其他的木偶都哭了起来。就连那两个也是木头做的宪兵也像婴儿一样哭了起来。",
      "en": "\"Have pity,your Excellency!\""
+    },
+    {
+     "zh": "吞火者起先像一块冰似的又冷又硬，但后来，他渐渐心软了，开始打起了喷嚏。打了四五个喷嚏后，他张开大大的怀抱，对匹诺曹说道：“你是一个勇敢的孩子！到我的怀抱里来，亲我一下！”",
+     "en": "On hearing himself addressed as your Excellency，the Director of the Marionette Theater sat up very straight in his chair，stroked his long beard，and becoming suddenly kind and compassionate，smiled proudly as he said to Pinocchio："
     },
     {
      "zh": "匹诺曹跑到他的身边，像一只松鼠似的顺着他的长黑胡子匆匆往上爬，然后在吞火者的鼻尖上深情地吻了一下。",
@@ -1505,7 +1607,8 @@
     "“Has pardon been granted to me？” asked poor Harlequin with a voice that was hardly a breath．",
     "“Pardon is yours！” answered Fire Eater；and sighing and wagging his head，he added：“Well，tonight I shall have to eat my lamb only half cooked，but beware the next time，Marionettes．”",
     "At the news that pardon had been given，the Marionettes ran to the stage and，turning on all the lights，they danced and sang till dawn．"
-   ]
+   ],
+   "pairs_count": 15
   },
   {
    "chapter_idx": 12,
@@ -1563,6 +1666,10 @@
     {
      "zh": "“可怜的爸爸！可是，从今以后，要是情况允许的话，他就不再受苦了！”",
      "en": "\"He was in his shirt sleeves trembling with cold.\""
+    },
+    {
+     "zh": "“为什么？”",
+     "en": "“Poor Father！But，after today，God willing，he will suffer no longer．”"
     },
     {
      "zh": "“因为我已经发财了。”",
@@ -1766,7 +1873,8 @@
     "“Two thousand！” repeated the Cat．",
     "“But how can they possibly become so many？” asked Pinocchio wonderingly．",
     "“I'll explain，” said the Fox．“You must know that，just outside the City of Simple Simons，there is a blessed field called the Field of Wonders．In this field you dig a hole and in the hole you bury a gold piece．After covering up the hole with earth you water it well，sprinkle a bit of salt on it，and go to bed．During the night，the gold piece sprouts，grows，blossoms，and next morning you find a beautiful tree，that is loaded with gold pieces．”"
-   ]
+   ],
+   "pairs_count": 36
   }
  ],
  "author_en": "Carlo Collodi",

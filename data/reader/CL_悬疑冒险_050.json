@@ -20,6 +20,10 @@
      "en": "\"What's gone with that boy,I wonder?You TOM!\""
     },
     {
+     "zh": "马克·吐温的第一部作品是《卡拉维拉斯郡著名的跳蛙》，于1865年发表在《纽约周六报刊》上，受到读者的欢迎。1867年马克·吐温在欧洲和中东旅游。这一游导致了《傻子旅行》的诞生。1872年，马克·吐温出版了第二部旅行文学著作《艰苦岁月》作为《傻子旅行》的续集。马克·吐温之后的两本著作均是关于他在密西西比河上的经历。《密西西比河的旧日时光》本是一系列在《大西洋月刊》连载的小品，在1875年结集出版。之后马克·吐温写了《汤姆·索亚历险记》《王子与贫儿》《哈克贝利·费恩历险记》等作品。",
+     "en": "The old lady pulled her spectacles down and looked over them about the room；then she put them up and looked out under them.She seldom or never looked through them for so small a thing as a boy；they were her state pair,the pride of her heart,and were built for“style，”not service—she could have seen through a pair of stove lids just as well.She looked perplexed for a moment,and then said,not fiercely,but still loud enough for the furniture to hear："
+    },
+    {
      "zh": "《汤姆·索亚历险记》是马克·吐温的代表作，发表于1876年。小说主人公汤姆·索亚天真活泼，不喜欢学校呆板枯燥的教育，并极度厌恶牧师骗人的鬼话。他不堪忍受束缚个性、枯燥乏味的生活，幻想干一番英雄事业。小说通过主人公的冒险经历，对美国虚伪庸俗的社会习俗、伪善的宗教仪式和刻板陈腐的学校教育进行了讽刺和批判，以欢快的笔调描写了少年儿童自由活泼的心灵。《汤姆·索亚历险记》以其浓厚的深具地方特色的幽默和对人物的敏锐观察，一跃成为最伟大的儿童文学作品之一。",
      "en": "\"Well,I lay if I get hold of you I'll-\""
     },
@@ -161,7 +165,8 @@
     "“I can.”",
     "“You can't.”",
     "“Can！”"
-   ]
+   ],
+   "pairs_count": 10
   },
   {
    "chapter_idx": 2,
@@ -219,6 +224,10 @@
     {
      "zh": "鞭子被举得老高，眼看大祸就要临头。",
      "en": "\"Ship up to back!Ting-a-ling-ling!\"His arms straightened and stiffened down his sides."
+    },
+    {
+     "zh": "“哟！瞧你背后，姨妈！”",
+     "en": "“Set her back on the stabboard！Ting-a-ling-ling！Chow！ch-chow-wow！Chow！”His right hand,meantime,describing stately circles,for it was representing a forty-foot wheel."
     },
     {
      "zh": "老太太以为有什么险情，慌忙转过身，撩起裙子，小家伙借机拔腿就跑，纵身跳过高高的栅栏，眨眼间不见了踪影。",
@@ -450,7 +459,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 43
   },
   {
    "chapter_idx": 3,
@@ -645,7 +655,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 22
   },
   {
    "chapter_idx": 4,
@@ -846,7 +857,8 @@
     "Tom was tugging at a buttonhole and looking sheepish.He blushed,now,and his eyes fell.Mr.Walters'heart sank within him.He said to himself,it is not possible that the boy can answer the simplest question—why did the Judge ask him?Yet he felt obliged to speak up and say：",
     "“Answer the gentleman,Thomas—don't be afraid.”",
     "Tom still hung fire."
-   ]
+   ],
+   "pairs_count": 20
   },
   {
    "chapter_idx": 5,
@@ -991,7 +1003,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 6
   },
   {
    "chapter_idx": 6,
@@ -1148,7 +1161,8 @@
     "“Where'd you get the blue ticket?”",
     "“Bought it off'n Ben Rogers two weeks ago for a hoopstick.”",
     "“Say—what is dead cats good for,Huck?”"
-   ]
+   ],
+   "pairs_count": 9
   },
   {
    "chapter_idx": 7,
@@ -1473,7 +1487,8 @@
     "“You turn your face away so you can't see,and then I will.But you mustn't ever tell anybody—will you,Tom?Now you won't,will you?”",
     "“No,indeed,indeed I won't.Now,Becky.”",
     "He turned his face away.She bent timidly around till her breath stirred his curls and whispered，“I—love—you！”"
-   ]
+   ],
+   "pairs_count": 51
   },
   {
    "chapter_idx": 8,
@@ -1722,7 +1737,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 32
   },
   {
    "chapter_idx": 9,
@@ -1979,7 +1995,8 @@
     "“Lord,how is this,Joe?”he said.",
     "“It's a dirty business，”said Joe,without moving.",
     "“What did you do it for?”"
-   ]
+   ],
+   "pairs_count": 34
   },
   {
    "chapter_idx": 10,
@@ -2312,7 +2329,8 @@
     "Tom choked off and whispered：",
     "“Look,Hucky,look！He's got his back to us！”",
     "Hucky looked,with joy in his heart."
-   ]
+   ],
+   "pairs_count": 53
   },
   {
    "chapter_idx": 11,
@@ -2565,7 +2583,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 33
   },
   {
    "chapter_idx": 12,
@@ -2764,7 +2783,8 @@
     "",
     "",
     ""
-   ]
+   ],
+   "pairs_count": 29
   }
  ],
  "author_en": "Mark Twain",

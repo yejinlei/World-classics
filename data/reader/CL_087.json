@@ -20,6 +20,10 @@
      "en": "\"You are ridiculous,\"said his sister,and walked out of the room."
     },
     {
+     "zh": "于是，随着时间的推移，医生得到的动物越来越多了，而来找他看病的人却越来越少了。到了最后，他连一个病人也没有留住，除了一个卖猫食的，因为这个人对任何动物都不在乎。可是，卖猫食的并不是很富有，而且每年只病一次，就是圣诞节时他会付给医生六便士，买一瓶药。",
+     "en": "So，as time went on，the Doctor got more and more animals，and the people who came to see him got less and less．Till at last he had no one left—except the Cat's-meat-Man，who didn't mind any kind of animals．But the Cat's-meat-Man wasn't very rich and he only got sick once a year—at Christmas time，when he used to give the Doctor sixpence for a bottle of medicine．"
+    },
+    {
      "zh": "每年六便士可不够生活，即使在很久以前的那些日子也不够；要不是医生在存钱箱里存了一些钱，谁也不知道会发生什么情况。",
      "en": "Sixpence a year wasn't enough to live on-even in those days long ago;and if the Doctor hadn't had some money saved up in his money-box,no one knows what would have happened."
     },
@@ -63,7 +67,8 @@
     "Then he sold his piano，and let the mice live in a bureau drawer．But the money he got for that too began to go，so he sold the brown suit he wore on Sundays and went on becoming poorer and poorer．",
     "And now，when he walked down the street in his high hat，people would say to one another，“There goes John Dolittle，M．D．！There was a time when he was the best-known doctor in the West Country—Look at him now—He hasn't any money and his stockings are full of holes！”",
     "But the dogs and the cats and the children still ran up and followed him through the town—the same as they had done when he was rich．"
-   ]
+   ],
+   "pairs_count": 6
   },
   {
    "chapter_idx": 2,
@@ -83,6 +88,10 @@
      "en": "\"I knew that parrots can talk,\"said the Doctor."
     },
     {
+     "zh": "“噢，我们鹦鹉能说两种语言：人语和鸟语。”波利尼西亚自豪地说，“如果我说：‘波利想吃饼干，’你就会明白我的意思。不过，你听听这个：卡─卡，噢─矣，菲─菲？”",
+     "en": "“Oh，we parrots can talk in two languages—people's language and bird language，”said Polynesia proudly．“If I say，‘Polly wants a cracker，’you understand me．But hear this：Ka-ka oi-ee，fee-fee？”"
+    },
+    {
      "zh": "“天哪！”医生嚷道，“那是什么意思？”",
      "en": "\"Good gracious!\"cried the Doctor.\"What does that mean?\""
     },
@@ -93,6 +102,10 @@
     {
      "zh": "“在我看来，它好像是在挠耳朵吧。”医生说。",
      "en": "\"Looks to me as though he were scratching his ear,\"said the Doctor."
+    },
+    {
+     "zh": "“可是，动物们并不总是用嘴巴说话，”鹦鹉扬了扬眉，高声说道，“它们用耳朵，用爪子，用尾巴，用所有的一切说话。有时，它们不想发出声音。你看见它在向上抽动一边的鼻子了吗？”",
+     "en": "“But animals don't always speak with their mouths，”said the parrot in a high voice，raising her eyebrows．“They talk with their ears，with their feet，with their tails—with everything．Sometimes they don't WANT to make a noise．Do you see now the way he's twitching up one side of his nose？”"
     },
     {
      "zh": "“那是什么意思？”医生问道。",
@@ -111,12 +124,24 @@
      "en": "\"Certainly,\"said the Doctor.\"Green ones you shall have.\""
     },
     {
+     "zh": "“先生，你知道，问题是，”医生打开前门要送那匹犁马出去时，马又说道，“问题是，人人都以为自己能给动物看病，只是因为动物们不发牢骚。事实上，跟当一个好的人医相比，当一个真正的好兽医，需要人要聪明得多。我那个农夫的儿子以为他对马了如指掌。我希望你能看到他，他的脸胖得看上去就像没有眼睛似的，脑袋像薯虫那样大。上星期，他一心想往我身上抹芥子膏。”",
+     "en": "“You know，the trouble is，Sir，”said the plow horse as the Doctor opened the front door to let him out，“the trouble is that ANYBODY thinks he can doctor animals，just because the animals don't complain．As a matter of fact it takes a much cleverer man to be a really good animal doctor than it does to be a good people's doctor．My farmer's boy thinks he knows all about horses．I wish you could see him．His face is so fat he looks as though he had no eyes，and he has got as much brain as a potato bug．He tried to put a mustard plaster on me last week．”"
+    },
+    {
      "zh": "“最终抹哪儿了？”医生问道。",
      "en": "\"Where did he put it?\"asked the Doctor."
     },
     {
+     "zh": "“噢，哪儿也没有抹到，”马说，“他只是想那样干。我一下子就把他踢进了鸭塘。”",
+     "en": "“Oh，he didn't put it anywhere—on me，”said the horse．“He only tried to．I kicked him into the duck pond．”"
+    },
+    {
      "zh": "“好，好！”医生说。",
      "en": "\"Well,well!\"said the Doctor."
+    },
+    {
+     "zh": "“我通常都很安静，”马说，“对人很有耐心，不会大惊小怪。可是，那个兽医给我吃错了药，这就够我受的了。这个红脸笨蛋还来戏弄我，我再也忍不下去了。”",
+     "en": "“I'm a pretty quiet creature as a rule，”said the horse，“very patient with people，don't make much fuss．But it was bad enough to have that vet giving me the wrong medicine．And when that red-faced booby started to monkey with me，I just couldn't bear it anymore．”"
     },
     {
      "zh": "“你把那个男孩伤得厉害吗？”医生问道。",
@@ -242,7 +267,8 @@
     "“I was thinking about people，”said Polynesia．“People make me sick．They think they're so wonderful．The world has been going on now for thousands of years，hasn't it？And the only thing in animal language that PEOPLE have learned to understand is that when a dog wags his tail he means‘I'm glad！’It's funny，isn't it？You are the very first man to talk like us．Oh，sometimes people annoy me dreadfully—such airs they put on—talking about‘the dumb animals．’DUMB！Huh！Why I knew a macaw once who could say‘Good morning！’in seven different ways without once opening his mouth．He could talk every language—and Greek．An old professor with a gray beard bought him．But he didn't stay．He said the old man didn't talk Greek right，and he couldn't stand listening to him teach the language wrong．I often wonder what's become of him．That bird knew more geography than people will ever know．PEOPLE！Golly！I suppose if people ever learn to fly—like any common hedge sparrow—we shall never hear the end of it！”",
     "“You're a wise old bird，”said the Doctor．“How old are you really？I know that parrots and elephants sometimes live to be very，very old．”",
     "“I can never be quite sure of my age，”said Polynesia．“It's either a hundred and eighty-three or a hundred and eighty-two．But I know that when I first came here from Africa，King Charles was still hiding in the oak tree—because I saw him．He looked scared to death．”"
-   ]
+   ],
+   "pairs_count": 22
   },
   {
    "chapter_idx": 3,
@@ -313,7 +339,8 @@
     "Then the animals made a vegetable and flower stall outside the garden gate and sold radishes and roses to the people that passed by along the road．",
     "But still they didn't seem to make enough money to pay all the bills—and still the Doctor wouldn't worry．When the parrot came to him and told him that the fishmonger wouldn't give them any more fish，he said，“Never mind．So long as the hens lay eggs and the cow gives milk we can have omelettes and junket．And there are plenty of vegetables left in the garden．The Winter is still a long way off．Don't fuss．That was the trouble with Sarah—she would fuss．I wonder how Sarah's getting on．An excellent woman—in some ways．Well，well！”",
     "But the snow came earlier than usual that year．And although the old lame horse hauled in plenty of wood from the forest outside the town，so they could have a big fire in the kitchen，most of the vegetables in the garden were gone，and the rest were covered with snow．And many of the animals were really hungry．"
-   ]
+   ],
+   "pairs_count": 4
   },
   {
    "chapter_idx": 4,
@@ -345,6 +372,10 @@
      "en": "\"There WAS,\"said the owl.\"But you spent it on a rattle for that badger's baby when he was teething.\""
     },
     {
+     "zh": "“是吗？”医生说，“噢，哎呀！真是的，钱是一个多么讨厌的东西！噢，别担心。也许我可以去海边借条船，这样我们就可以去非洲了。我以前认识一位水手，他带小孩来我这儿看过麻疹。也许他会把船借给我们，因为他小孩的病好了。”",
+     "en": "“Did I？”said the Doctor．“Dear me，dear me！What a nuisance money is，to be sure！Well，never mind．Perhaps if I go down to the seaside I shall be able to borrow a boat that will take us to Africa．I knew a seaman once who brought his baby to me with measles．Maybe he'll lend us his boat—the baby got well．”"
+    },
+    {
      "zh": "于是，第二天一早，医生就去了海边。回来时，他告诉动物们，没问题，那位水手愿意把船借给他们。",
      "en": "So early the next morning the Doctor went down to the seashore.And when he came back he told the animals it was all right-the sailor was going to lend them the boat."
     },
@@ -353,20 +384,40 @@
      "en": "Then the crocodile and the monkey and the parrot were very glad and began to sing,because they were going back to Africa,their real home."
     },
     {
+     "zh": "医生说：“我只能带上你们仨，加上小狗吉普、鸭子嘎嘎、小猪珈珈和猫头鹰秃秃。剩下的，像睡鼠、麝香鼠和蝙蝠，它们必须回到出生的田间，直到我们再回到家来。不过，因为它们中的大多数都冬眠，所以对此都不介意。再说，去非洲对它们也不是什么好事儿。”",
+     "en": "And the Doctor said，“I shall only be able to take you three—with Jip the dog，Dab-Dab the duck，Gub-Gub the pig，and the owl，Too-Too．The rest of the animals，like the dormice and the water voles and the bats，they will have to go back and live in the fields where they were born till we come home again．But as most of them sleep through the winter，they won't mind that．And besides，it wouldn't be good for them to go to Africa．”"
+    },
+    {
      "zh": "以前有过多次远洋航行经验的鹦鹉叮嘱医生上船务必携带的所有东西。",
      "en": "So then the parrot,who had been on long sea voyages before,began telling the Doctor all the things he would have to take with him on the ship."
+    },
+    {
+     "zh": "“务必带上充足的硬饼干，”它说，“也就是人们所谓的‘压缩饼干’。还必须带上罐装牛肉和一只锚。”",
+     "en": "“You must have plenty of pilot bread，”she said，“‘hardtack’they call it．And you must have beef in cans—and an anchor．”"
     },
     {
      "zh": "“我料想船上会有船锚。”医生说。",
      "en": "\"I expect the ship will have its own anchor,\"said the Doctor."
     },
     {
+     "zh": "“啊，要确定，”波利尼西亚说，“因为这很重要。要是没有锚，船就停不下来。还需要一只铃铛。”",
+     "en": "“Well，make sure，”said Polynesia．“Because it's very important．You can't stop if you haven't got an anchor．And you'll need a bell．”"
+    },
+    {
      "zh": "“要那干什么？”医生问道。",
      "en": "\"What's that for?\"asked the Doctor."
     },
     {
+     "zh": "“靠它来计时。”鹦鹉说，“每半小时摇一次铃，这样你就知道几点钟了。还要带好多好多的绳子，海上航行绳子总是能派上用场的。”",
+     "en": "“To tell the time by，”said the parrot．“You go and ring it every half hour，and then you know what time it is．And bring a whole lot of rope—it always comes in handy on voyages．”"
+    },
+    {
      "zh": "然后，它们就开始琢磨到哪儿弄钱去买所有这些必需的东西。",
      "en": "Then they began to wonder where they were going to get the money from to buy all the things they needed."
+    },
+    {
+     "zh": "“噢，讨厌！又是钱！”医生叫道，“天哪！我很高兴去非洲。到了那儿，我们就什么也不需要了！我去问问杂货店老板，看他是否愿意等到我们回来时再还他钱。不，得让水手去问他。”",
+     "en": "“Oh，bother it！Money again，”cried the Doctor．“Goodness！I shall be glad to get to Africa where we don't have to have any！I'll go and ask the grocer if he will wait for his money till I get back．No，I'll send the sailor to ask him．”"
     },
     {
      "zh": "水手去见了杂货店老板。不一会儿，他就带着他们想要的所有东西回来了。",
@@ -512,7 +563,8 @@
     "They were just going to start on their journey，when the Doctor said he would have to go back and ask the sailor the way to Africa．",
     "But the swallow said she had been to that continent many times and would show them how to get there．",
     "So the Doctor told Chee-Chee to pull up the anchor and the voyage began．"
-   ]
+   ],
+   "pairs_count": 31
   },
   {
    "chapter_idx": 5,
@@ -536,6 +588,10 @@
      "en": "But Chee-Chee and Gub-Gub did not know how to swim."
     },
     {
+     "zh": "“拿绳子来！”波利尼西亚说，“我说过，绳子迟早用得上。鸭子哪儿去了？嘎嘎，过来。你拽着绳子这一头，飞上岸去，把它拴到一棵棕榈树上；我们在船上抓紧绳子的另一头。然后，那些不会游泳的可以顺着绳子爬到陆地上去。这就是人们所谓的‘救生索’。”",
+     "en": "“Get the rope！”said Polynesia．“I told you it would come in handy．Where's that duck？Come here，Dab-Dab．Take this end of the rope，fly to the shore and tie it onto a palm-tree；and we'll hold the other end on the ship here．Then those that can't swim must climb along the rope till they reach the land．That's what you call a‘life-line．’”"
+    },
+    {
      "zh": "最终，他们全都安全上岸，有的是游过来的，有的是飞过来的；那些顺绳子爬过来的还把医生的行李箱和手提包带了过来。",
      "en": "So they all got safely to the shore-some swimming,some flying;and those that climbed along the rope brought the Doctor's trunk and handbag with them."
     },
@@ -552,12 +608,20 @@
      "en": "When the sun came out next morning they went down to the sandy beach to dry themselves."
     },
     {
+     "zh": "“亲爱的老非洲，”波利尼西亚感叹道，“回来真好！请想一下吧——明天就是我离开它一百六十九年了！它一点儿都没有变！同样的棕榈树，同样的红土地，同样的黑蚂蚁！还是家乡好啊！”",
+     "en": "“Dear old Africa！”sighed Polynesia．“It's good to get back．Just think—it'll be a hundred and sixty-nine years tomorrow since I was here！And it hasn't changed a bit！Same old palm trees，same old red earth，same old black ants！There's no place like home！”"
+    },
+    {
      "zh": "动物们注意到，鹦鹉热泪盈眶。再次看到了故乡，它真是太高兴了。",
      "en": "And the others noticed she had tears in her eyes-she was so pleased to see her old home once again."
     },
     {
      "zh": "“你在这儿干什么？”鸭子问，“不是吩咐你留在泥塘镇的吗？”",
      "en": "\"What are you doing here?\"asked the duck.\"You were told to stay behind in Puddleby.\""
+    },
+    {
+     "zh": "“我不想被撇下。”小白鼠说，“我想看看非洲是什么样子。我那儿有亲戚。我就藏在行李中，跟压缩饼干一起被带上了船。船沉时，我害怕极了，因为我游不远。我尽力地游啊游，但是很快就筋疲力尽了，我以为自己要沉下去了。这时，老头儿的帽子恰好漂了过来，我就爬了进去，我不想被淹死啊。”",
+     "en": "“I didn't want to be left behind，”said the mouse．“I wanted to see what Africa was like—I have relatives there．So I hid in the baggage and was brought onto the ship with the hard tack．When the ship sank I was terribly frightened because I cannot swim far．I swam as long as I could，but I soon got all exhausted and thought I was going to sink．And then，just at that moment，the old man's hat came floating by，and I got into it because I did not want to be drowned．”"
     },
     {
      "zh": "鸭子把帽子连同里面的小白鼠一起带上了岸，交给了医生。大家都围过来看。",
@@ -568,8 +632,16 @@
      "en": "\"That's what you call a'stowaway,'\"said the parrot."
     },
     {
+     "zh": "很快，他们在行李箱里找了一处地方，这样小白鼠就可以舒舒服服地旅行了。猴子奇奇突然说道：“嘘！我听到丛林里有脚步声！”",
+     "en": "Presently，when they were looking for a place in the trunk where the white mouse could travel comfortably，the monkey，Chee-Chee，suddenly said，“Sh！I hear footsteps in the jungle！”"
+    },
+    {
      "zh": "他们全都不再说话，侧耳倾听。不大一会儿，一个黑人从树林里走了出来，问他们在那儿干什么。",
      "en": "They all stopped talking and listened.And soon a black man came down out of the woods and asked them what they were doing there."
+    },
+    {
+     "zh": "“我叫约翰·杜立德，是医学博士，”医生说，“是被请来非洲给患病的猴子们治病的。”",
+     "en": "“My name is John Dolittle—M．D．，”said the Doctor．“I have been asked to come to Africa to cure the monkeys who are sick．”"
     },
     {
      "zh": "“你们全都必须交由国王发落。”黑人说。",
@@ -578,6 +650,10 @@
     {
      "zh": "“什么国王？”医生问，他不想浪费任何时间。",
      "en": "\"What king?\"asked the Doctor,who didn't want to waste any time."
+    },
+    {
+     "zh": "“乔里金基的国王，”黑人回答说，“所有这些土地都属于他，所有的外地人都必须交给他处理。跟我走一趟吧。”",
+     "en": "“The King of the Jolliginki，”the man answered．“All these lands belong to him；and all strangers must be brought before him．Follow me．”"
     },
     {
      "zh": "他们收拾行李，跟着那个人向丛林里走去。",
@@ -663,7 +739,8 @@
     "“What king？”asked the Doctor，who didn't want to waste any time．",
     "“The King of the Jolliginki，”the man answered．“All these lands belong to him；and all strangers must be brought before him．Follow me．”",
     "So they gathered up their baggage and went off，following the man through the jungle．"
-   ]
+   ],
+   "pairs_count": 22
   },
   {
    "chapter_idx": 6,
@@ -675,8 +752,16 @@
      "en": "WHEN they had gone a little way through the thick forest they came to a wide,clear space,and they saw the King's palace which was made of mud."
     },
     {
+     "zh": "这儿是国王、厄门特鲁德王后和他们的儿子邦波王子居住的地方。王子外出到河里钓鲑鱼去了。国王和王后正坐在宫殿门前的一把伞下面。厄门特鲁德王后已经睡着了。",
+     "en": "This was where the King lived with his Queen，Ermintrude，and their son，Prince Bumpo．The Prince was away fishing for salmon in the river．But the King and Queen were sitting under an umbrella before the palace door．And Queen Ermintrude was asleep．"
+    },
+    {
      "zh": "医生走向宫殿。国王问他有什么事儿。医生把他来非洲的原因告诉了国王。",
      "en": "When the Doctor had come up to the palace the King asked him his business,and the Doctor told him why he had come to Africa."
+    },
+    {
+     "zh": "“不允许你从我的国土上经过。”国王说，“许多年前，有一个白人上岸来。我当时对他非常友好。可是，他却掘土挖金，为谋取象牙，杀死了所有大象，然后偷偷坐船跑了，甚至连声谢谢都没说。从那以后，我绝不再让一个白人从乔里金基的国土上通过。”",
+     "en": "“You may not travel through my lands，”said the King．“Many years ago a white man came to these shores；and I was very kind to him．But after he had dug holes in the ground to get the gold，and killed all the elephants to get their ivory tusks，he went away secretly in his ship—without so much as saying‘Thank you．’Never again shall a white man travel through the lands of Jolliginki．”"
     },
     {
      "zh": "说完，国王转身对站在旁边的几个黑人说道：“把这个巫医和他所有的动物统统带走，锁到最结实的牢房里去。”",
@@ -723,12 +808,24 @@
      "en": "\"Stop laughing and come here at once,so I can see you,\"said the King."
     },
     {
+     "zh": "“愚蠢的国王！”波利尼西亚回答说，“你忘了你是在跟世界上最了不起的人——医学博士约翰·杜立德说话吗？你当然看不见我了。我已经让自己隐身。我无所不能。你现在听着：我今天晚上是来警告你的。如果你不让我和我的动物们从你的王国经过，我就让你和你的所有臣民都像猴子一样生病。我只要抬抬小手指，就能让人康复，或者教人生病。你马上派你的士兵去把牢门打开，否则等不到明天太阳爬上乔里金基的山顶，你就会得流行性腮腺炎。”",
+     "en": "“Foolish King！”answered Polynesia．“Have you forgotten that you are talking to John Dolittle，M．D．—the most wonderful man on earth？Of course you cannot see me．I have made myself invisible．There is nothing I cannot do．Now listen：I have come here tonight to warn you．If you don't let me and my animals travel through your kingdom，I will make you and all your people sick like the monkeys．For I can make people well，and I can make people ill—just by raising my little finger．Send your soldiers at once to open the dungeon door，or you shall have mumps before the morning sun has risen on the hills of Jolliginki．”"
+    },
+    {
      "zh": "这时，国王浑身哆嗦，他开始胆战心惊起来。",
      "en": "Then the King began to tremble and was very much afraid."
     },
     {
+     "zh": "“医生，”他哭道，“我一定按你吩咐的去办。请不要抬小手指！”说着，他翻身下床，跑去叫士兵们打开牢门。",
+     "en": "“Doctor，”he cried，“it shall be as you say．Do not raise your little finger，please！”And he jumped out of bed and ran to tell the soldiers to open the prison door．"
+    },
+    {
      "zh": "他一走，波利尼西亚就悄悄下楼，从餐具室的窗户离开王宫。",
      "en": "As soon as he was gone,Polynesia crept downstairs and left the palace by the pantry window."
+    },
+    {
+     "zh": "可是，王后用钥匙开后门进来时，正巧看见鹦鹉飞出那扇破窗。国王回来睡觉时，她就把自己看到的情景告诉了他。",
+     "en": "But the Queen，who was just letting herself in at the backdoor with a latchkey，saw the parrot getting out through the broken glass．And when the King came back to bed，she told him what she had seen．"
     },
     {
      "zh": "国王这才明白自己上当了，他大为恼火，马上转身奔回牢房。",
@@ -808,7 +905,8 @@
     "But the Queen，who was just letting herself in at the backdoor with a latchkey，saw the parrot getting out through the broken glass．And when the King came back to bed，she told him what she had seen．",
     "Then the King understood that he had been tricked，and he was dreadfully angry．He hurried back to the prison at once．",
     "But he was too late．The door stood open．The dungeon was empty．The Doctor and all his animals were gone．"
-   ]
+   ],
+   "pairs_count": 21
   },
   {
    "chapter_idx": 7,
@@ -844,6 +942,10 @@
      "en": "The big monkey carrying Gub-Gub was coming along behind slowly,and he saw the Captain of the army sneaking through the trees.So he hurried after the Doctor and told him to run."
     },
     {
+     "zh": "大家拼命跑了起来，比以往任何时候都卖力，尾随其后的国王的手下也开始跑了起来，卫队长跑得最猛。",
+     "en": "Then they all ran harder than they had ever run in their lives，and the King's men，coming after them，began to run too，and the Captain ran hardest of all．"
+    },
+    {
      "zh": "突然，医生绊在医药包上，摔倒在了泥里。卫队长想，这下他保准能抓住医生。",
      "en": "Then the Doctor tripped over his medicine bag and fell down in the mud,and the Captain thought he would surely catch him this time."
     },
@@ -852,8 +954,16 @@
      "en": "The Doctor began to wonder what they were going to make a bridge out of,and he gazed around to see if they had any boards hidden any-place."
     },
     {
+     "zh": "可是，当他掉头再看悬崖上时，只见跨河之上已经为他搭好了一座吊桥，是活生生的猴子搭成的！他刚才一转身的工夫，猴子们快如闪电，相互抓住对方的手脚，用身体搭成了这座桥。",
+     "en": "But when he looked back at the cliff，there，hanging across the river，was a bridge all ready for him—made of living monkeys！For while his back was turned，the monkeys—quick as a flash—had made themselves into a bridge，just by holding hands and feet．"
+    },
+    {
      "zh": "那只大猴子对医生喊道：“过！过！——你们大家——快过！”",
      "en": "And the big one shouted to the Doctor,\"Walk over!Walk over-all of you-hurry!\""
+    },
+    {
+     "zh": "珈珈有点儿害怕，不敢从那么高、高得让人眩晕的地方，踩着这么窄的桥过河。不过，它还是安然无恙地过去了，剩下的也都过去了。",
+     "en": "Gub-Gub was a bit scared，walking on such a narrow bridge at that dizzy height above the river．But he got over all right，and so did all of them．"
     },
     {
      "zh": "约翰·杜立德最后一个过桥。他刚走到对岸，国王的卫队就冲到了悬崖边。",
@@ -862,6 +972,10 @@
     {
      "zh": "国王的卫兵们挥舞拳头，气得大喊大叫。他们知道自己来得太晚了。医生和他的所有动物已经安全抵达了猴国，“桥”也被拽到了对岸。",
      "en": "Then they shook their fists and yelled with rage.For they saw they were too late.The Doctor and all his animals were safe in the Land of the Monkeys and the bridge was pulled across to the other side."
+    },
+    {
+     "zh": "这时，奇奇转身对医生说：“好多大探险家以及有着花白胡子的博物学家们都曾一连几个星期躲在丛林里，等看猴子们玩那个把戏。我们从来没有让一个白人看过。你是第一个看见这著名‘猴桥’的白人。”",
+     "en": "Then Chee-Chee turned to the Doctor and said，“Many great explorers and gray-bearded naturalists have lain long weeks hidden in the jungle waiting to see the monkeys do that trick．But we never let a white man get a glimpse of it before．You are the first to see the famous‘Bridge of Apes．’”"
     },
     {
      "zh": "听了这话，医生感到非常开心。",
@@ -943,7 +1057,8 @@
     "Then they shook their fists and yelled with rage．For they saw they were too late．The Doctor and all his animals were safe in the Land of the Monkeys and the bridge was pulled across to the other side．",
     "Then Chee-Chee turned to the Doctor and said，“Many great explorers and gray-bearded naturalists have lain long weeks hidden in the jungle waiting to see the monkeys do that trick．But we never let a white man get a glimpse of it before．You are the first to see the famous‘Bridge of Apes．’”",
     "And the Doctor felt very pleased．"
-   ]
+   ],
+   "pairs_count": 17
   },
   {
    "chapter_idx": 8,
@@ -959,8 +1074,16 @@
      "en": "Then he had another house made-a big one,with a lot of beds in it;and he put all the sick ones in this house."
     },
     {
+     "zh": "然而，有这么多猴子得病，却没有足够多的健康猴子来护理。于是，他就给其他动物——比如，狮子、豹子和羚羊——捎信儿，让它们过来帮忙护理。",
+     "en": "But so many were sick，there were not enough well ones to do the nursing．So he sent messages to the other animals，like the lions and the leopards and the antelopes，to come and help with the nursing．"
+    },
+    {
      "zh": "可是，狮子王是一个非常骄傲的家伙。它来到医生放满床的大病房，怒气冲冲、一脸不屑的样子。",
      "en": "But the Leader of the Lions was a very proud creature.And when he came to the Doctor's big house full of beds he seemed angry and scornful."
+    },
+    {
+     "zh": "“先生，你竟敢要求我？”它怒视着医生，“你竟敢要求我——我这个兽中之王来伺候这么多的脏猴子？哎呀，我甚至都不愿意把它们当饭后的零食吃哩！”",
+     "en": "“Do you dare to ask me，sir？”he said，glaring at the Doctor．“Do you dare to ask me—ME，THE KING OF BEASTS，to wait on a lot of dirty monkeys？Why，I wouldn't even eat them between meals！”"
     },
     {
      "zh": "狮子看上去十分可怕，但是医生努力装出不怕它的样子。",
@@ -1044,7 +1167,8 @@
     "Then the Doctor was very happy，for all the lions and the leopards and the antelopes and the giraffes and the zebras—all the animals of the forests and the mountains and the plains—came to help him in his work．There were so many of them that he had to send some away，and only kept the cleverest．",
     "And now very soon，the monkeys began to get better．At the end of a week the big house full of beds was half empty．And at the end of the second week the last monkey had got well．",
     "Then the Doctor's work was done，and he was so tired he went to bed and slept for three days without even turning over．"
-   ]
+   ],
+   "pairs_count": 12
   },
   {
    "chapter_idx": 9,
@@ -1096,12 +1220,20 @@
      "en": "But Chee-Chee told them that all these things would be too heavy to carry so far and would go bad before half was eaten."
     },
     {
+     "zh": "“如果你们真想让他高兴，”它说，“送给他一只动物。你们放心，他会善待这只动物。送给他一只动物园里没有的珍稀动物。”",
+     "en": "“If you want to please him，”he said，“give him an animal．You may be sure he will be kind to it．Give him some rare animal they have not got in the menageries．”"
+    },
+    {
      "zh": "猴子们问它：“什么是动物园？”",
      "en": "And the monkeys asked him,\"What are MENAGERIES?\""
     },
     {
      "zh": "奇奇对它们解释说，在白人的国家里，动物园就是把动物放进笼子、让人参观的地方。",
      "en": "Then Chee-Chee explained to them that menageries were places in the Land of the White Men,where animals were put in cages for people to come and look at."
+    },
+    {
+     "zh": "猴子们听了，无不震惊，纷纷说道：“这些人像没有思想的小孩子——既愚蠢又可笑。唏！它说的是牢房。”",
+     "en": "And the monkeys were very shocked and said to one another，“These Men are like thoughtless young ones—stupid and easily amused．Sh！It is a prison he means．”"
     },
     {
      "zh": "于是，它们又问奇奇，应该送给医生什么珍稀动物，才是那些白人以前从未见过的。",
@@ -1118,6 +1250,10 @@
     {
      "zh": "另一个又问：“他们有霍加皮吗？”",
      "en": "And another asked,\"Have they an okapi?\""
+    },
+    {
+     "zh": "奇奇说：“有。比利时有。五年前，那位手风琴艺人带我去过那儿，在一个叫安特卫普的大城市里有一只霍加皮。”",
+     "en": "But Chee-Chee said，“Yes．In Belgium，where my organ-grinder took me five years ago，they had an okapi in a big city they call Antwerp．”"
     },
     {
      "zh": "又一只猴子问道：“他们有‘推我拉你’吗？”",
@@ -1187,7 +1323,8 @@
     "But Chee-Chee said，“Yes．In Belgium，where my organ-grinder took me five years ago，they had an okapi in a big city they call Antwerp．”",
     "And another asked，“Have they a pushmi-pullyu？”",
     "Then Chee-Chee said，“No．No White Man has ever seen a pushmi-pullyu．Let us give him that．”"
-   ]
+   ],
+   "pairs_count": 21
   },
   {
    "chapter_idx": 10,
@@ -1197,6 +1334,10 @@
     {
      "zh": "它们沿着河岸没走多远，便看到有一个地方草长得又高又密；它们猜它就在那儿。",
      "en": "Then they went along the bank of the river a little way and they saw a place where the grass was high and thick,and they guessed that he was in there."
+    },
+    {
+     "zh": "于是，猴子们全体手拉手，在高草四周围成了一个大圆圈。那只推我拉你听到它们过来，想冲破猴子的包围圈，但是怎么也冲不出去。看到自己逃也没用，它就索性坐了下来，等着看它们想干什么。",
+     "en": "So they all joined hands and made a great circle around the high grass．The pushmi-pullyu heard them coming，and he tried hard to break through the ring of monkeys．But he couldn't do it．When he saw that it was no use trying to escape，he sat down and waited to see what they wanted．"
     },
     {
      "zh": "猴子们问它愿不愿意随杜立德医生去白人国，让人参观。",
@@ -1219,6 +1360,10 @@
      "en": "So the monkeys traveled back with the pushmi-pullyu.And when they came to where the Doctor's little house of grass was,they knocked on the door."
     },
     {
+     "zh": "鸭子正在里面装行李箱，说道：“进来！”",
+     "en": "The duck，who was packing the trunk，said，“Come in！”"
+    },
+    {
      "zh": "奇奇豪情满怀地带着那只动物走了进去，让医生瞧。",
      "en": "And Chee-Chee very proudly took the animal inside and showed him to the Doctor."
     },
@@ -1235,8 +1380,16 @@
      "en": "\"It doesn't look to me as though it had any,\"said Jip,the dog."
     },
     {
+     "zh": "“医生，这就是推我拉你，”奇奇说，“非洲丛林里最稀罕的动物，世界上唯一的双头兽！带它回去，你可就发财了。人们掏多少钱都愿意来看它。”",
+     "en": "“This，Doctor，”said Chee-Chee，“is the pushmi-pullyu—the rarest animal of the African jungles，the only two-headed beast in the world！Take him home with you and your fortune's made．People will pay any money to see him．”"
+    },
+    {
      "zh": "“可是，我一点儿都不需要钱。”医生说。",
      "en": "\"But I don't want any money,\"said the Doctor."
+    },
+    {
+     "zh": "“不，你需要。”鸭子嘎嘎说，“难道你不记得咱们在泥塘镇是怎样省吃俭用，才付清肉店账钱的吗？还有，你不是说过要赔给水手一条新船吗？怎么赔？——除非咱们有钱去买。”",
+     "en": "“Yes，you do，”said Dab-Dab，the duck．“Don't you remember how we had to pinch and scrape to pay the butcher's bill in Puddleby？And how are you going to get the sailor the new boat you spoke of，unless we have the money to buy it？”"
     },
     {
      "zh": "“我准备给他造一条船。”医生说。",
@@ -1324,7 +1477,8 @@
     "And even to this day，in the heart of the jungle，that stone still is there．And monkey mothers，passing through the forest with their families，still point down at it from the branches and whisper to their children，“Sh！There it is—look—where the Good White Man sat and ate food with us in the Year of the Great Sickness！”",
     "Then，when the party was over，the Doctor and his pets started out to go back to the seashore．",
     "And all the monkeys went with him as far as the edge of their country，carrying his trunk and bags，to see him off．"
-   ]
+   ],
+   "pairs_count": 18
   },
   {
    "chapter_idx": 11,
@@ -1344,12 +1498,20 @@
      "en": "They were all very unhappy."
     },
     {
+     "zh": "“真烦。”医生说，“我真的必须赶回泥塘镇。如果不快点儿赶回家，那个可怜的水手会以为我偷走了他的船……不知道那些铰链拴没拴牢。”",
+     "en": "“This is a great nuisance，”said the Doctor．“I really must get back to Puddleby．That poor sailor will think I've stolen his ship if I don't get home soon…．I wonder if those hinges are loose．”"
+    },
+    {
      "zh": "门很结实，锁得也很牢。几乎没有逃出去的机会。珈珈又开始哭了起来。",
      "en": "But the door was very strong and firmly locked.There seemed no chance of getting out.Then Gub-Gub began to cry again."
     },
     {
      "zh": "在这期间，波利尼西亚还卧在后宫花园的那棵树上。它一声不吭，眨着眼睛。",
      "en": "All this time Polynesia was still sitting in the tree in the palace-garden.She was saying nothing and blinking her eyes."
+    },
+    {
+     "zh": "这种情况出现在波利尼西亚身上，往往标志着形势非常不妙。每当它默默无语，光眨眼睛时，便说明有人一直在找麻烦，它正在想法摆平。谁要找波利尼西亚或它的朋友麻烦，以后十有八九总会后悔。",
+     "en": "This was always a very bad sign with Polynesia．Whenever she said nothing and blinked her eyes，it meant that somebody had been making trouble，and she was thinking out some way to put things right．People who made trouble for Polynesia or her friends were nearly always sorry for it afterwards．"
     },
     {
      "zh": "波利尼西亚突然看见奇奇在树丛中飞来荡去，在寻找医生。奇奇也发现了它，随即来到它藏身的树上，询问医生的下落。",
@@ -1445,7 +1607,8 @@
     "“In thy father's prison，”said the parrot，“there lies a famous wizard，John Dolittle by name．Many things he knows of medicine and magic，and mighty deeds has he performed．Yet thy kingly father leaves him languishing long and lingering hours．Go to him，brave Bumpo，secretly，when the sun has set．And behold，thou shalt be made the whitest prince that ever won fair lady！I have said enough．I must now go back to Fairyland．Farewell！”",
     "“Farewell！”cried the Prince．“A thousand thanks，good Tripsitinka！”",
     "And he sat down on the seat again with a smile upon his face，waiting for the sun to set．"
-   ]
+   ],
+   "pairs_count": 14
   },
   {
    "chapter_idx": 12,
@@ -1469,6 +1632,10 @@
      "en": "The Prince leaned down and put his face in-right up to the ears."
     },
     {
+     "zh": "他浸了好长时间，长得连医生似乎都忐忑不安起来，这条腿站站，那条腿站站，看看刚才用来混合的所有药瓶，又反复念念上面的标签。牢房里弥漫着一种强烈的味道，就像烧牛皮纸的气味。",
+     "en": "He held it there a long time—so long that the Doctor seemed to get dreadfully anxious and fidgety，standing first on one leg and then on the other，looking at all the bottles he had used for the mixture，and reading the labels on them again and again．A strong smell filled the prison，like the smell of brown paper burning．"
+    },
+    {
      "zh": "最后，王子从盆里抬起头来，大口大口地喘着气。动物们都惊叫起来。",
      "en": "At last the Prince lifted his face up out of the basin,breathing very hard.And all the animals cried out in surprise."
     },
@@ -1479,6 +1646,10 @@
     {
      "zh": "“我感觉对不起邦波王子。”医生说。",
      "en": "\"I feel sorry about Bumpo,\"said the Doctor."
+    },
+    {
+     "zh": "“我担心用的那种药维持不了多久。等他明天早上醒来时，十有八九还会像原来一样黑。正因为这样，我才不乐意把镜子留给他。不过，也许他会一直白下去——以前我从来没有用过那种混合剂。说实话，看到效果那么好，我自己也非常吃惊。可是，我不得不试一把，对吧？也许下半辈子我可以不给国王擦厨房了。那个厨房真脏！——我从牢房的窗户就能看到。唉，唉！可怜的邦波！”",
+     "en": "“I am afraid that medicine I used will never last．Most likely he will be as black as ever when he wakes up in the morning—that's one reason why I didn't like to leave the mirror with him．But then again，he MIGHT stay white—I had never used that mixture before．To tell the truth，I was surprised，myself，that it worked so well．But I had to do something，didn't I？I couldn't possibly scrub the King's kitchen for the rest of my life．It was such a dirty kitchen！I could see it from the prison window．Well，well！Poor Bumpo！”"
     },
     {
      "zh": "“噢，他当然知道我们只是跟他开玩笑。”鹦鹉说。",
@@ -1580,7 +1751,8 @@
     "And presently all these birds came down close，skimming over the water and the land；and the night sky was left clear above，and the moon shone as before．Still never a call nor a cry nor a song they made—no sound but this great rustling of feathers which grew greater now than ever．When they began to settle on the sands，along the ropes of the ship—anywhere and everywhere except the trees—the Doctor could see that they had blue wings and white breasts and very short，feathered legs．As soon as they had all found a place to sit，suddenly，there was no noise left anywhere．All was quiet．All was still．",
     "And in the silent moonlight John Dolittle spoke：“I had no idea that we had been in Africa so long．It will be nearly summer when we get home．For these are the swallows going back．Swallows，I thank you for waiting for us．It is very thoughtful of you．Now we need not be afraid that we will lose our way upon the sea…．Pull up the anchor and set the sail！”",
     "When the ship moved out upon the water，those who stayed behind，Chee-Chee，Polynesia and the crocodile，grew terribly sad．For never in their lives had they known anyone they liked so well as Doctor John Dolittle of Puddleby-on-the-Marsh．And after they had called good-bye to him again and again and again，they still stood there upon the rocks，crying bitterly and waving till the ship was out of sight．"
-   ]
+   ],
+   "pairs_count": 12
   }
  ],
  "author_en": "Hugh Lofting",

@@ -12,6 +12,10 @@
    "title_en": "Part 1: The Beginning",
    "pairs": [
     {
+     "zh": "希律王的宫殿里有一个巨型高台，高台设在宴会厅之上。几名士兵斜倚在露台上。他们右边是一个大大的阶梯，左后方是一口老旧的水井，周围围着生了锈的铜墙。皓月当空。",
+     "en": "［A great terrace in the Palace of Herod，set above the banqueting-hall．Some soldiers are leaning over the balcony．To the right there is a gigantic staircase，to the left，at the back，an old cistern surrounded by a wall of green bronze．The moon is shining very brightly．］"
+    },
+    {
      "zh": "年轻叙利亚军官",
      "en": "THE YOUNG SYRIAN"
     },
@@ -44,8 +48,16 @@
      "en": "Why do they dispute about their religion?"
     },
     {
+     "zh": "谁知道啊。他们总这样。好比，法利赛人说天使是存在的，可撒都该人却坚称天使是不存在的。",
+     "en": "I cannot tell．They are always doing it．The Pharisees，for instance，say that there are angels，and the Sadducees declare that angels do not exist．"
+    },
+    {
      "zh": "依我看，争论这样的事实在是可笑。",
      "en": "I think it is ridiculous to dispute about such things."
+    },
+    {
+     "zh": "你一直盯着她看，这样太过了。用这般眼光盯着一个人看，是很危险的。可能有不好的事情要发生。",
+     "en": "You are always looking at her．You look at her too much．It is dangerous to look at people in such fashion．Something terrible may happen．"
     },
     {
      "zh": "今晚，她真的好美。",
@@ -98,6 +110,10 @@
     {
      "zh": "是的，她就是希罗底——陛下之妻。",
      "en": "Yes;that is Herodias,the Tetrarch's wife."
+    },
+    {
+     "zh": "陛下对酒情有独钟。他有三种酒，很是特别。一种有着恺撒的袍子一样的紫色，产自萨摩斯拉斯岛。",
+     "en": "The Tetrarch is very fond of wine．He has wine of three sorts．One which is brought from the Island of Samothrace，and is purple like the cloak of Caesar．"
     },
     {
      "zh": "我从没见过恺撒。",
@@ -197,7 +213,8 @@
     "The Black Cape",
     "THE NUBIAN",
     "The gods of my country are very fond of blood．Twice in the year we sacrifice to them young men and maidens： fifty young men and a hundred maidens．But I am afraid that we never give them quite enough，for they are very harsh to us．"
-   ]
+   ],
+   "pairs_count": 32
   },
   {
    "chapter_idx": 2,
@@ -225,8 +242,16 @@
      "en": "THE VOICE OF IOKANAAN"
     },
     {
+     "zh": "继我之后出现的那个人，将会更加强大。我于他而言，连给他解鞋带的资格都没有。他降临之时，凄清之地将被欢乐填满，他们会像盛开的玫瑰。盲眼之人可重见天日，失聪的耳朵将能听见声音，连吃奶的孩童都敢去龙穴探险，还敢拽着狮子的鬃毛领它前行。",
+     "en": "After me shall come another mightier than I．I am not worthy so much as to unloose the latchet of his shoes．When he cometh the solitary places shall be glad．They shall blossom like the rose．The eyes of the blind shall see the day，and the ears of the deaf shall be opened．The sucking child shall put his hand upon the dragon's lair，he shall lead the lions by their manes．"
+    },
+    {
      "zh": "让他安静点儿。他总说些荒诞不经的事。",
      "en": "Make him be silent.He is always saying ridiculous things."
+    },
+    {
+     "zh": "不要这样。他是位圣人，为人也很温和有礼。每天当我给他送去吃的，他都会对我说谢谢。",
+     "en": "No，no．He is a holy man．He is very gentle，too．Every day when I give him to eat he thanks me．"
     },
     {
      "zh": "他是谁？",
@@ -249,6 +274,10 @@
      "en": "Whence comes he?"
     },
     {
+     "zh": "他从沙漠来，在那里以蝗虫和野蜂蜜为食。他身穿骆驼的皮毛，腰上缠着皮带，样子看上去很是糟糕。但是，他拥有众多的追随者，甚至还有些门徒。",
+     "en": "From the desert，where he fed on locusts and wild honey．He was clothed in camel's hair，and round his loins he had a leathern belt．He was very terrible to look upon．A great multitude used to follow him．He even had disciples．"
+    },
+    {
      "zh": "他宣讲些什么？",
      "en": "What is he talking of?"
     },
@@ -263,6 +292,10 @@
     {
      "zh": "不行。陛下下令禁止了。",
      "en": "No.The Tetrarch has forbidden it."
+    },
+    {
+     "zh": "公主用她的扇子遮住了脸！她的双手美丽洁白，正在摇动，好像翩翩飞舞着回巢的鸽子。它们犹如白色蝴蝶。对，它们就是像白色蝴蝶。",
+     "en": "The Princess has hidden her face behind her fan！Her little white hands are fluttering like doves that fly to their dove-cots．They are like white butterflies．They are just like white butterflies．"
     },
     {
      "zh": "孔雀裙子",
@@ -281,8 +314,16 @@
      "en": "An old cistern!That must be a poisonous place in which to dwell!"
     },
     {
+     "zh": "噢，不然。比如，陛下的兄弟，他的兄长——希罗底王后的前任丈夫，曾被囚禁在那里十二年，而他并没有死在里面。十二年后，他们只好绞杀了他。",
+     "en": "Oh no！For instance，the Tetrarch's brother，his elder brother，the first husband of Herodias the Queen，was imprisoned there for twelve years．It did not kill him．At the end of the twelve years he had to be strangled．"
+    },
+    {
      "zh": "绞杀？谁有胆去执行啊？",
      "en": "Strangled?Who dared to do that?"
+    },
+    {
+     "zh": "（指向行刑人，那是个壮硕的黑人）那边那个人，他叫那阿曼。",
+     "en": "［Pointing to the Executioner，a huge negro．］That man yonder，Naaman．"
     },
     {
      "zh": "他不会害怕吗？",
@@ -386,7 +427,8 @@
     "Yet it is a terrible thing to strangle a king．",
     "Why？Kings have but one neek，like other folk．",
     "I think it terrible．"
-   ]
+   ],
+   "pairs_count": 33
   },
   {
    "chapter_idx": 3,
@@ -394,8 +436,16 @@
    "title_en": "Part 3: Rising Drama",
    "pairs": [
     {
+     "zh": "公主站起身了！她离开桌子了！她看上去很不开心。啊，她正朝这边走来。是的，她在向我们走过来。她怎么这么苍白？我从没见她的脸色如此苍白过。",
+     "en": "The Princess is getting up！She is leaving the table！She looks very troubled．Ah，she is coming this way．Yes，she is coming towards us．How pale she is！Never have I seen her so pale．"
+    },
+    {
      "zh": "不要盯着她看。求你了，不要看她了。",
      "en": "Do not look at her.I pray you not to look at her."
+    },
+    {
+     "zh": "她好似一只鸽子，找不到回巢的路了……她好似一朵水仙，在风中摇摆颤抖……她好似一朵银色的花。",
+     "en": "She is like a dove that has strayed．．．She is like a narcissus trembling in the wind… She is like a silver flower．"
     },
     {
      "zh": "莎乐美出场。",
@@ -406,8 +456,16 @@
      "en": "SALOME"
     },
     {
+     "zh": "我不想待在那里了，真是坐不下去了！陛下那鼹鼠似的眼睛，眼皮跳动着，一直看着我。他为什么要这样？他是我母亲的丈夫啊，却那样看着我，多么怪异！我不明白那意味着什么。其实，我太知道他在想什么了。",
+     "en": "I will not stay．I cannot stay．Why does the Tetrarch look at me all the while with his mole's eyes under his shaking eyelids？It is strange that the husband of my mother looks at me like that．I know not what it means．Of a truth I know it too well．"
+    },
+    {
      "zh": "公主，您真的要离开宴会吗？",
      "en": "You have left the feast,Princess?"
+    },
+    {
+     "zh": "这儿的空气多好啊！到了这儿我才能喘口气！宴席那儿，那些来自耶路撒冷的犹太人，为了宗教上的繁文缛节争论不休，简直要把彼此都撕碎了；还有些野蛮的家伙一个劲儿地往肚里灌酒，酒都被他们洒到地上了；还有那些来自斯米尔纳的希腊人，把眼睛和脸颊涂得花里胡哨，把头发弄得一卷一卷地缠在一起；还有那些埃及人，沉默却很狡诈，戴着翡翠长指甲，穿着赤褐色的斗篷；那些罗马人呢，野蛮且低俗，张嘴就是粗鲁的暗语。啊！我很讨厌罗马人！他们本来粗俗无奇，却要自诩为高尚的贵族。",
+     "en": "How sweet is the air here！I can breathe here！Within there are Jews from Jerusalem who are tearing each other in pieces over their foolish ceremonies，and barbarians who drink and drink and spill their wine on the pavement，and Greeks from Smyrna with painted eyes and painted cheeks，and frizzed hair curled in columns，and Egyptians silent and subtle，with long nails of jade and russet cloaks，and Romans brutal and coarse，with their uncouth jargon．Ah！How I loathe the Romans！They are rough and common，and they give themselves the airs of noble lords．"
     },
     {
      "zh": "您要坐会儿吗？公主。",
@@ -498,6 +556,10 @@
      "en": "What answer may I give the Tetrarch from the Princess?"
     },
     {
+     "zh": "巴勒斯坦的土地，抽打你的棒子已经折断。但是莫要欢喜啊，因为蛇的后代将衍生出长得像蜥蜴一样的怪物。它一旦出世，将会毁灭空中的飞鸟。",
+     "en": "Rejoice not，O land of Palestine，because the rod of him who smote thee is broken．For from the seed of the serpent shall come a basilisk，and that which is born of it shall devour the birds．"
+    },
+    {
      "zh": "这声音好奇异！我想和他说说话。",
      "en": "What a strange voice!I would speak with him."
     }
@@ -575,13 +637,18 @@
     "What answer may I give the Tetrarch from the Princess？",
     "Rejoice not，O land of Palestine，because the rod of him who smote thee is broken．For from the seed of the serpent shall come a basilisk，and that which is born of it shall devour the birds．",
     "What a strange voice！I would speak with him．"
-   ]
+   ],
+   "pairs_count": 32
   },
   {
    "chapter_idx": 4,
    "title_zh": "第 4 讲: 冲突交织",
    "title_en": "Part 4: Entwined Conflicts",
    "pairs": [
+    {
+     "zh": "公主，恐怕不行。陛下不允许任何人与他交谈，甚至连大祭司都不行。",
+     "en": "I fear it may not be，Princess．The Tetrarch does not suffer any one to speak with him．He has even forbidden the high priest to speak with him．"
+    },
     {
      "zh": "我渴望与他交谈。",
      "en": "I desire to speak with him."
@@ -605,6 +672,10 @@
     {
      "zh": "我们不敢，公主。",
      "en": "We dare not,Princess."
+    },
+    {
+     "zh": "（走到水井前，向下看去）那底下好黑呀。住在这样一个黑洞里，肯定很恐怖！它就像一个墓穴……（转向士兵）你们听不见我说什么吗？把先知放出来。我要见到他。",
+     "en": "［Approaching the cistern and looking down into it．］How black it is，down there！It must be terrible to be in so black a hole！It is like a tomb… ［To the soldiers．］Did you not hear me？Bring out the prophet．I would look on him．"
     },
     {
      "zh": "公主，我请求您，不要命令我做这件事。",
@@ -633,6 +704,10 @@
     {
      "zh": "约翰",
      "en": "IOKANAAN"
+    },
+    {
+     "zh": "那个将憎恶装满杯子的人，现在在哪儿？他在哪里，那个有朝一日要身穿银袍，陈尸众人面前的人在哪儿？把他带上前来，这样他才能够倾听荒废之地和王宫中的哭泣之声。",
+     "en": "Where is he whose cup of abominations is now full？Where is he，who in a robe of silver shall one day die in the face of all the people？Bid him come forth，that he may hear the voice of him who hath cried in the waste places and in the houses of kings．"
     },
     {
      "zh": "他是在说谁？",
@@ -736,7 +811,8 @@
     "Where is she who gave herself unto the Captains of Assyria，who have baldricks on their loins，and crowns of many colours on their heads？Where is she who hath given herself to the young men of the Egyptians，who are clothed in fine linen and hyacinth，whose shields are of gold，whose helmets are of silver，whose bodies are mighty？Go，bid her rise up from the bed of her abominations，from the bed of her incestuousness，that she may hear the words of him who prepareth the way of the Lord，that she may repent her of her iniquities．Though she will not repent，but will stick fast in her abominations，go bid her come，for the fan of the Lord is in his hand．",
     "John and Salome",
     "Ah，but he is terrible，he is terrible！"
-   ]
+   ],
+   "pairs_count": 23
   },
   {
    "chapter_idx": 5,
@@ -877,7 +953,8 @@
     "Suffer me to kiss thy mouth，Iokanaan．",
     "Art thou not afraid，daughter of Herodias？Did I not tell thee that I had heard in the palace the beating of the wings of the angel of death，and hath he not come，the angel of death？",
     "Suffer me to kiss thy mouth．"
-   ]
+   ],
+   "pairs_count": 15
   },
   {
    "chapter_idx": 6,
@@ -891,6 +968,10 @@
     {
      "zh": "他进到水井里。",
      "en": "Cursed be thou!Daughter of an incestuous mother,be thou accursed!"
+    },
+    {
+     "zh": "我要亲吻你的嘴，约翰，我要亲吻你的嘴。",
+     "en": "I will not look at thee．Thou art accursed，Salome，thou art accursed．［He goes down into the cistern］"
     },
     {
      "zh": "我们应该把尸体移到别的地方去。陛下除了自己亲自赐死的人的尸体，不愿意看见别的死尸。",
@@ -1038,7 +1119,8 @@
     "His father was a king．I drave him from his kingdom．And of his mother，who was a queen，you made a slave，Herodias．So he was here as my guest，as it were，and for that reason I made him my captain．I am sorry he is dead．Ho！Why have you left the body here？It must be taken to some other place．I will not look at it，-away with it！",
     "［They take away the body．］It is cold here．There is a wind blowing．Is there not a wind blowing？",
     "NO；there is no wind．"
-   ]
+   ],
+   "pairs_count": 21
   },
   {
    "chapter_idx": 7,
@@ -1106,6 +1188,10 @@
      "en": "You see in what regard she holds you."
     },
     {
+     "zh": "让他安静些！我不想听到他的声音。这个人总是对我恶言相向。",
+     "en": "Bring me——What is it that I desire？I forget．Ah！Ah！I remember．"
+    },
+    {
      "zh": "他没说什么反对你的话。而且，他可是伟大的先知。",
      "en": "Behold the time is come!That which I foretold has come to pass.The day that I spake of is at hand."
     },
@@ -1116,6 +1202,10 @@
     {
      "zh": "他没什么可让我害怕的。我谁都不怕。",
      "en": "He has said nothing against you.Besides,he is a very great prophet."
+    },
+    {
+     "zh": "我说了，你就是怕他。要是你不怕他，为什么犹太人吵嚷了六个月，你还是不肯把他交给他们？",
+     "en": "I do not believe in prophets．Can a man tell what will come to pass？No man knows it．Also he is for ever insulting me．But I think you are afraid of him… I know well that you are afraid of him．"
     },
     {
      "zh": "犹太人一",
@@ -1223,7 +1313,8 @@
     "Verily，no man knoweth if Elias the prophet did indeed see God．Peradventure it was but the shadow of God that he saw．",
     "A THIRD JEW",
     "God is at no time hidden．He showeth himself at all times and in all places．God is in what is evil even as he is in what is good．"
-   ]
+   ],
+   "pairs_count": 28
   },
   {
    "chapter_idx": 8,
@@ -1233,6 +1324,10 @@
     {
      "zh": "犹太人五",
      "en": "A FOORTH JEW"
+    },
+    {
+     "zh": "没有人知道上帝是如何显灵的，他的方法很是神秘。或许，我们称之为恶的其实是善的，而我们称为善的其实却是恶的。无论是什么我们都无从知晓。在上帝的强大意志面前，我们不得不低下头顺从。他可以轻而易举地击毁我们自认为的强大，因为任何人在他面前都微不足道。",
+     "en": "Thou shouldst not say that．It is a very dangerous doctrine．It is a doctrine that cometh from Alexandria，where men teach the philosophy of the Greeks．And the Greeks are Gentiles．They are not even circumcised．"
     },
     {
      "zh": "你说得对。上帝很是可怕。不管强的还是弱的，他都一并摧毁，就好像人们捣碎臼里的谷物。即便如此，你绝不会看见上帝。先知伊利亚之后，再没有人见过上帝。",
@@ -1408,7 +1503,8 @@
     "Nay；they were lepers．But He hath healed blind people also，and He was seen on a mountain talking with angels．",
     "A SADDUCEE",
     "Angels do not exist．"
-   ]
+   ],
+   "pairs_count": 27
   }
  ],
  "author_en": "Oscar Wilde",
