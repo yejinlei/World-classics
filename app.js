@@ -4360,6 +4360,13 @@ function analyzeClauseRange(tokens, words, role, start, end) {
       if (ANN_AUX.has(gw) || ANN_MODALS.has(gw) || gw === 'not' || gw === 'to' || /ing$|ed$/.test(gw)) continue;
       auxOnly = false; break;
     }
+    // 相邻无间隔词（gap<=1）：只有【前词为助动词/情态】时才视为同一动词短语（can make）。
+    // 两个独立实义动词紧邻（shone brightened / said she）属不同分句，不合并。
+    if (gap <= 1) {
+      const prevW = words[curEnd];
+      const prevIsAux = prevW && (ANN_AUX.has(prevW) || ANN_MODALS.has(prevW) || prevW === 'not' || /ing$|ed$/.test(prevW));
+      if (!prevIsAux) auxOnly = false;
+    }
     if (auxOnly && gap <= 3) { curEnd = preds[k]; }
     else { groups.push([curStart, curEnd]); curStart = preds[k]; curEnd = preds[k]; }
   }
