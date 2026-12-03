@@ -5185,16 +5185,22 @@ function filterBadAlignments(pairs) {
   if (cached) return cached;
   const out = [];
   let prevEn = null, prevZh = null;
+  // 章内同 zh 异 en 错配过滤：一条 zh 错配到多个 en（如剧情简介被反复配对）时，
+  // 只保留首次出现的配对，隐藏后续同 zh 但不同 en 的错配条目。
+  // 同 zh 同 en（完全重复）保留——可能是剧本台词合理重演。
+  const zhFirstEn = new Map();
   for (const p of pairs) {
     const en = (p.en || "").trim();
     const zh = (p.zh || "").trim();
     const enDup = en && prevEn !== null && en === prevEn;
-    if (enDup) {
-      // 英文重复（缺失占位）或整对重复 → 隐藏本条
+    const zhMismatch = zh && zhFirstEn.has(zh) && zhFirstEn.get(zh) !== en;
+    if (enDup || zhMismatch) {
+      // 英文连续重复，或同 zh 异 en 错配 → 隐藏本条
+      if (zh && !zhFirstEn.has(zh)) zhFirstEn.set(zh, en);
       prevEn = en; prevZh = zh;
       continue;
     }
-    // zh 重复但 en 不同：保留 en（不隐藏），仅更新前值
+    if (zh && !zhFirstEn.has(zh)) zhFirstEn.set(zh, en);
     prevEn = en; prevZh = zh;
     out.push(p);
   }
