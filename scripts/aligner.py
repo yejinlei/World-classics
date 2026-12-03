@@ -15,6 +15,45 @@ def is_dialog(s):
     s = (s or "").strip()
     return s.startswith(("\u201c", "\"", "\u2018", "'"))
 
+def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, INF):
+    """给定 K 的 DP 对齐。返回 (dp, 可达)。"""
+    nz, ne = len(zp), len(ep)
+    dp = [[INF]*(ne+1) for _ in range(nz+1)]
+    dp[0][0] = 0.0
+    for i in range(nz+1):
+        for j in range(ne+1):
+            if dp[i][j] >= INF:
+                continue
+            if i+1 <= nz and j+1 <= ne:
+                zr = zl[i]/Z; er = el[j]/E
+                if zr > 0 and er > 0:
+                    ratio = max(zr/er, er/zr)
+                    cost = abs(math.log(ratio))
+                    if zd[i] and ed[j] and ratio < 3.0:
+                        cost *= 0.3
+                    nd = dp[i][j] + cost
+                    if nd < dp[i+1][j+1]:
+                        dp[i+1][j+1] = nd
+            for k in range(2, K+1):
+                if i+1 <= nz and j+k <= ne:
+                    zr = zl[i]/Z; er = (ec[j+k]-ec[j])/E
+                    if zr > 0 and er > 0:
+                        ratio = max(zr/er, er/zr)
+                        cost = abs(math.log(ratio)) + 0.35 + 0.15*(k-2)
+                        nd = dp[i][j] + cost
+                        if nd < dp[i+1][j+k]:
+                            dp[i+1][j+k] = nd
+                if i+k <= nz and j+1 <= ne:
+                    zr = (zc[i+k]-zc[i])/Z; er = el[j]/E
+                    if zr > 0 and er > 0:
+                        ratio = max(zr/er, er/zr)
+                        cost = abs(math.log(ratio)) + 0.35 + 0.15*(k-2)
+                        nd = dp[i][j] + cost
+                        if nd < dp[i+k][j+1]:
+                            dp[i+k][j+1] = nd
+    return dp, dp[nz][ne] < INF
+
+
 def align(zp, ep):
     nz, ne = len(zp), len(ep)
     if nz == 0 or ne == 0:
@@ -26,40 +65,17 @@ def align(zp, ep):
     for v in el: ec.append(ec[-1] + v)
     Z = zc[-1]; E = ec[-1]
     INF = float('inf')
-    dp = [[INF]*(ne+1) for _ in range(nz+1)]
-    dp[0][0] = 0.0
     zd = [is_dialog(x) for x in zp]
     ed = [is_dialog(x) for x in ep]
-    for i in range(nz+1):
-        for j in range(ne+1):
-            if dp[i][j] >= INF: continue
-            # 1:1
-            if i+1 <= nz and j+1 <= ne:
-                zr = zl[i]/Z; er = el[j]/E
-                if zr > 0 and er > 0:
-                    ratio = max(zr/er, er/zr)
-                    cost = abs(math.log(ratio))
-                    if zd[i] and ed[j] and ratio < 3.0:
-                        cost *= 0.3
-                    nd = dp[i][j] + cost
-                    if nd < dp[i+1][j+1]: dp[i+1][j+1] = nd
-            # 1:2 / 2:1（仅非锚点段）
-            if i < nz and j < ne and not (zd[i] or ed[j]):
-                if i+1 <= nz and j+2 <= ne:
-                    zr = zl[i]/Z; er = (el[j]+el[j+1])/E
-                    if zr > 0 and er > 0:
-                        ratio = max(zr/er, er/zr)
-                        cost = abs(math.log(ratio)) + 0.5
-                        nd = dp[i][j] + cost
-                        if nd < dp[i+1][j+2]: dp[i+1][j+2] = nd
-                if i+2 <= nz and j+1 <= ne:
-                    zr = (zl[i]+zl[i+1])/Z; er = el[j]/E
-                    if zr > 0 and er > 0:
-                        ratio = max(zr/er, er/zr)
-                        cost = abs(math.log(ratio)) + 0.5
-                        nd = dp[i][j] + cost
-                        if nd < dp[i+2][j+1]: dp[i+2][j+1] = nd
-    if dp[nz][ne] >= INF:
+    # K 自适应：普通书 1:1/1:2/2:1 够用；戏剧/诗行式（zh/en 段落数悬殊）才需大 K。
+    # 若 K=2 不可达（如 zh 一段 vs en 多句诗行），则升级 K=6 重算。
+    ratio_n = max(nz, ne) / min(nz, ne) if min(nz, ne) > 0 else 1.0
+    K = 6 if ratio_n > 1.9 else 2
+    dp, reach = _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, INF)
+    if not reach and K != 6:
+        dp, reach = _align_k(zp, ep, 6, zl, el, zc, ec, Z, E, zd, ed, INF)
+        K = 6
+    if not reach:
         return []
     path = []
     i, j = nz, ne
@@ -73,18 +89,22 @@ def align(zp, ep):
                 if zd[i-1] and ed[j-1] and ratio < 3.0: cost *= 0.3
                 if abs(dp[i][j] - (dp[i-1][j-1] + cost)) < 1e-6:
                     path.append((i-1, i, j-1, j)); i -= 1; j -= 1; found = True
-        if not found and i >= 1 and j >= 2 and not (zd[i-1] or ed[j-2]):
-            zr = zl[i-1]/Z; er = (el[j-2]+el[j-1])/E
-            if zr > 0 and er > 0:
-                ratio = max(zr/er, er/zr); cost = abs(math.log(ratio)) + 0.5
-                if abs(dp[i][j] - (dp[i-1][j-2] + cost)) < 1e-6:
-                    path.append((i-1, i, j-2, j)); i -= 1; j -= 2; found = True
-        if not found and i >= 2 and j >= 1 and not (zd[i-2] or ed[j-1]):
-            zr = (zl[i-2]+zl[i-1])/Z; er = el[j-1]/E
-            if zr > 0 and er > 0:
-                ratio = max(zr/er, er/zr); cost = abs(math.log(ratio)) + 0.5
-                if abs(dp[i][j] - (dp[i-2][j-1] + cost)) < 1e-6:
-                    path.append((i-2, i, j-1, j)); i -= 2; j -= 1; found = True
+        for k in range(2, K+1):
+            if found: break
+            if i >= 1 and j >= k:
+                zr = zl[i-1]/Z; er = (ec[j]-ec[j-k])/E
+                if zr > 0 and er > 0:
+                    ratio = max(zr/er, er/zr)
+                    cost = abs(math.log(ratio)) + 0.35 + 0.15*(k-2)
+                    if abs(dp[i][j] - (dp[i-1][j-k] + cost)) < 1e-6:
+                        path.append((i-1, i, j-k, j)); i -= 1; j -= k; found = True
+            if i >= k and j >= 1:
+                zr = (zc[i]-zc[i-k])/Z; er = el[j-1]/E
+                if zr > 0 and er > 0:
+                    ratio = max(zr/er, er/zr)
+                    cost = abs(math.log(ratio)) + 0.35 + 0.15*(k-2)
+                    if abs(dp[i][j] - (dp[i-k][j-1] + cost)) < 1e-6:
+                        path.append((i-k, i, j-1, j)); i -= k; j -= 1; found = True
         if not found:
             if i > 0 and j > 0:
                 path.append((i-1, i, j-1, j)); i -= 1; j -= 1
