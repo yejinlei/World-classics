@@ -1,322 +1,3514 @@
 {
-  "id": "CL_小黑书_034",
-  "title_zh": "怎奈唇寒口难开",
-  "title_en": "A Child's Dream of a Star",
-  "category": "社会文化大系",
-  "author": "查尔斯·狄更斯",
-  "total_chapters": 2,
-  "chapters": [
+ "id": "CL_小黑书_034",
+ "title_zh": "怎奈唇寒口难开",
+ "title_en": "A Child's Dream of a Star",
+ "category": "社会文化大系",
+ "author": "查尔斯·狄更斯",
+ "total_chapters": 2,
+ "chapters": [
+  {
+   "chapter_idx": 1,
+   "title_zh": "第 1 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 1: A Child's Dream of a Star Selection",
+   "pairs": [
     {
-      "chapter_idx": 1,
-      "title_zh": "第 1 讲: 缘起与序章",
-      "title_en": "Part 1: The Beginning",
-      "pairs": [
-        {
-          "zh": "第二天（9月24日，礼拜二），我写好旅行日记并把背包修理好的时候已经下午两点钟了，因为我决定以后背着包赶路，不再费事地带着篮子了；半个小时后我动身前往梅尔夸森树林边上一个叫主教的谢拉尔的地方。有人告诉我，一个人走去那儿要花一个半小时；而我想，让一个被驴子拖累的人花上四个小时走完同样的路程，应该算不上过于野心勃勃吧。",
-          "en": "The next day (Tuesday, September 24th), it was two o'clock in the afternoon before I got my journal written up and my knapsack repaired, for I was determined to carry my knapsack in the future and have no more ado with baskets; and half an hour afterwards I set out for Le Cheylard l'Evêque, a place on the borders of the forest of Mercoire. A man, I was told, should walk there in an hour and a half; and I thought it scarce too ambitious to suppose that a man encumbered with a donkey might cover the same distance in four hours."
-        },
-        {
-          "zh": "离开朗戈涅，我踏上了长长的上山路，一路上大雨或冰雹轮番袭来；风虽慢条斯理，但踌躇满志，越刮越紧；漫天的乌云自北方飞卷而来，一路追赶着我。有的带来阵阵急雨，下个不停，有的聚成块块阴霾，发着光亮，预示着行将飘落的雪花。我很快走出了阿列河流域已经开垦的盆地，远离了那些犁地的耕牛，和诸如此类的乡间景色。荒地、石南丛生的沼泽、岩石、松树驻守的小道，以及被秋天染得黄灿灿的白桦林，还有散布其间素面朝天的小茅屋，以及荒凉的旷野——这些便是乡间的特色。一重峦壑跟着又一重峦壑；一条条绿草丛生、遍布碎石的牛羊小道纵横交错，一会儿分出三四条小路，一会儿消失在沼泽深处的洼地中，又间或出现在山坡上或树林边。",
-          "en": "All the way up the long hill from Langogne it rained and hailed alternately; the wind kept freshening steadily, although slowly; plentiful hurrying clouds—some dragging veils of straight rain-shower, others massed and luminous as though promising snow—careered out of the north and followed me along my way. I was soon out of the cultivated basin of the Allier, and away from the ploughing oxen, and such-like sights of the country. Moor, heathery marsh, tracts of rock and pines, woods of birch all jewelled with the autumn yellow, here and there a few naked cottages and bleak fields—these were the characters of the country. Hill and valley followed valley and hill; the little green and stony cattle-tracks wandered in and out of one another, split into three or four, died away in marshy hollows, and began again sporadically on hillsides or at the borders of a wood."
-        },
-        {
-          "zh": "这里没有直通谢拉尔的大路，而要想在这崎岖的乡间，在这时断时续的迷宫似的小径中找到一条出路，可绝非易事。我到萨涅鲁斯时肯定已经四点了，然后，因为有了一个确定的出发地点，我高高兴兴地继续上路了。两小时后，暮色迅速降临，风也暂时止住了。我从一片转了很久的冷杉林中钻出，发现出现在眼前的并不是自己想要找的村子，而是另一片乱山中的沼泽滩。我之前听到过前面有牲口铃铛的响声；现在，从树林的枝蔓中走出来后，我看到将近一打的母牛和大概同样多的黑影，我猜那是一群孩子，尽管薄雾夸大了他们的身影，让人几乎认不出来了。他们静静地一个跟着一个，不停地转着圈，一会儿牵着手，一会儿又围着圈分散开，互致敬意。孩子们的舞蹈，通常会引发人们天真、生动的暇想；然而，在黄昏的沼泽上，它看起来却怪诞诡谲。即使是我，虽然曾仔细研读过斯宾塞的著作，瞬间也感到某种突如其来的静默袭上心头。随后，我用刺棒赶小乖向前走，努力引领她穿过空地，就像在掌控一叶不羁的扁舟。走在小路上的时候，她顺着自己的心意固执地向前跑，好像顺风而行的小船；但是一旦走上一块草地，或走在石南丛中，这畜生就发起癫来。迷路的旅人那种绕着圈子到处找路的习惯在她身上达到了狂热的程度，即使要在一片空地上走出像样的直线，我也要使出浑身解数去驱赶她。",
-          "en": "There was no direct road to Cheylard, and it was no easy affair to make a passage in this uneven country and through this intermittent labyrinth of tracks. It must have been about four when I struck Sagnerousse, and went on my way rejoicing in a sure point of departure. Two hours afterwards, the dusk rapidly falling, in a lull of the wind, I issued from a fir-wood where I had long been wandering, and found, not the looked-for village, but another marish bottom among rough-and-tumble hills. For some time past I had heard the ringing of cattle-bells ahead; and now, as I came out of the skirts of the wood, I saw near upon a dozen cows and perhaps as many more black figures, which I conjectured to be children, although the mist had almost unrecognisably exaggerated their forms. These were all silently following each other round and round in a circle, now taking hands, now breaking up with chains and reverences. A dance of children appeals to very innocent and lively thoughts; but, at nightfall on the marshes, the thing was eerie and fantastic to behold. Even I, who am well enough read in Herbert Spencer1, felt a sort of silence fall for an instant on my mind. The next, I was pricking Modestine forward, and guiding her like an unruly ship through the open. In a path, she went doggedly ahead of her own accord, as before a fair wind; but once on the turf or among heather, and the brute became demented. The tendency of lost travellers to go round in a circle was developed in her to the degree of passion, and it took all the steering I had in me to keep even a decently straight course through a single field."
-        },
-        {
-          "zh": "正当我东弯西拐地拼命在沼泽中穿行时，孩子们和牲口开始四散开来，最后只剩下两个女孩。我于是去向这两个女孩问路。乡下人一般不太愿意向旅人指路。曾经有一个老家伙，看到我向他走去，居然回到房子里，还关上了门；哪怕我上去拍打他的房门，叫破了喉咙，他也还是充耳不闻。还有一个人，给我指了路，但我后来发现我理解错了他说的话。可就算这样，他也只是得意地看着我误入歧途，却一声不吭。他完全不在乎我是否会迷路，是否会因此整夜在山里彷徨游荡！至于这两个女孩，她们是一对无礼又狡猾的小荡妇，满脑子恶作剧的念头。一个向我吐舌头，另一个让我跟着牛群走；她们咯咯傻笑，还相互用肘部轻推对方。那条热沃当的狼在这个地区吞吃了大概一百个孩子；我现在开始理解他的做法了。",
-          "en": "While I was thus desperately tacking through the bog, children and cattle began to disperse, until only a pair of girls remained behind. From these I sought direction on my path. The peasantry in general were but little disposed to counsel a wayfarer. One old devil simply retired into his house, and barricaded the door on my approach; and I might beat and shout myself hoarse, he turned a deaf ear. Another, having given me a direction which, as I found afterwards, I had misunderstood, complacently watched me going wrong without adding a sign. He did not care a stalk of parsley if I wandered all night upon the hills! As for these two girls, they were a pair of impudent sly sluts, with not a thought but mischief. One put out her tongue at me, the other bade me follow the cows; and they both giggled and jogged each other's elbows. The Beast of Gévaudan ate about a hundred children of this district; I began to think of him with sympathy."
-        },
-        {
-          "zh": "离开那两个女孩后，我继续在沼泽中跋涉，又走进一片树林，然后踏上一条路标明确的大路。夜色越来越浓了。小乖突然开始嗅出了危险的气息，自动调整步伐，从那以后再也没给我带来麻烦。这是我第一次发现这小家伙还有点儿头脑。与此同时，风又刮得急了，又一阵暴雨从北方急驰而来。在树林另一边，我看到，暮色中透出几扇红窗。这是富齐伊村，山坡上的白桦林边上有三户人家。我在这儿找到了一位和善可亲的老人家，他在雨中陪我走了一段，好把我安全地送上去谢拉尔的大路。他不肯要任何报酬，而是挥动着高高举起的手，好像受到他人威胁似的，还用纯粹的当地土话，不断地尖叫着拒绝。",
-          "en": "Leaving the girls, I pushed on through the bog, and got into another wood and upon a well-marked road. It grew darker and darker. Modestine, suddenly beginning to smell mischief, bettered the pace of her own accord, and from that time forward gave me no trouble. It was the first sign of intelligence I had occasion to remark in her. At the same time, the wind freshened into half a gale, and another heavy discharge of rain came flying up out of the north. At the other side of the wood I sighted some red windows in the dusk. This was the hamlet of Fouzilhic; three houses on a hillside, near a wood of birches. Here I found a delightful old man, who came a little way with me in the rain to put me safely on the road for Cheylard. He would hear of no reward; but shook his hands above his head almost as if in menace, and refused volubly and shrilly, in unmitigated patois."
-        },
-        {
-          "zh": "最终似乎一切顺利。我的脑海中出现了晚餐和炉火，心情也变得愉悦起来。可是，唉，我万万没想到自己即将陷入又一个更加凄惨的境地！突然，夜幕倏地一下子完全拉下来了。我曾经多次在黑夜里身处野外，但却没有哪一次的夜晚比今夜更黑。影影绰绰的石块，模模糊糊的久经践踏的小径，还有蒙蒙眬眬的一团树影，像是黑夜中的黑夜——这就是我所能辨认出的一切。头上的天空是纯粹的一片漆黑；人眼甚至无法看到天上的云团怎样飞过。只要把手伸出一臂开外，就完全看不清哪儿是手，哪儿是路了；还有我的刺棒，伸出同样的距离，它看起来就和草地或天空融为一体了。",
-          "en": "All seemed right at last. My thoughts began to turn upon dinner and a fireside, and my heart was agreeably softened in my bosom. Alas, and I was on the brink of new and greater miseries! Suddenly, at a single swoop, the night fell. I have been abroad in many a black night, but never in a blacker. A glimmer of rocks, a glimmer of the track where it was well beaten, a certain f leecy density, or night within night, for a tree—this was all that I could discriminate. The sky was simply darkness overhead; even the flying clouds pursued their way invisibly to human eyesight. I could not distinguish my hand at arm's-length from the track, nor my goad, at the same distance, from the meadows or the sky."
-        },
-        {
-          "zh": "很快，我走的大路就像其他乡间的路一样开始分岔，它在一处布满岩石的草地上分成了三四条小路。因为小乖看起来特别迷恋这种踏出来的小路，因此，我试着利用她的直觉来走出这种困境。但是一头蠢驴的直觉，光听名字就该料想得到是怎样的了；足足半分钟的时间，她都在巨石间吃力地转来转去，正如我们料想的那样，完全不知所措。如果我带了足够的食物和水，早就应该露营了；但因为这段路并不长，所以我没有带酒，也没有为自己准备面包，只为我的雌性朋友带了大概一磅多一点儿。更糟的是，由于下雨，我和小乖浑身上下都湿透了。即使如此，如果能找到些水的话，我也将不顾一切立即在此露营。但是，除了正在下着的雨水，我完全找不到一点水。我决定返回富齐伊村，请一位向导带我再往前走一点——“借你指路的手稍稍前进一程。”",
-          "en": "Soon the road that I was following split, after the fashion of the country, into three or four in a piece of rocky meadow. Since Modestine had shown such a fancy for beaten roads, I tried her instinct in this predicament. But the instinct of an ass is what might be expected from the name; in half a minute she was clambering round and round among some boulders, as lost a donkey as you would wish to see. I should have camped long before had I been properly provided; but as this was to be so short a stage, I had brought no wine, no bread for myself, and little over a pound for my lady friend. Add to this, that I and Modestine were both handsomely wetted by the showers. But now, if I could have found some water, I should have camped at once in spite of all. Water, however, being entirely absent, except in the form of rain, I determined to return to Fouzilhic, and ask a guide a little farther on my way—\"a little farther lend thy guiding hand.\"2"
-        },
-        {
-          "zh": "想起来容易，做起来就难了。在这狂风呼啸的黑夜里，除了风向，我无法确定任何东西。我逆风而行；道路消失了，我在田野中穿行而过，一会儿走入大片的沼泽中，一会儿又被小乖越不过去的障碍挡住，直到我又一次看到一些红色窗扇。这次窗户的格局与上次的不同。这里不是富齐伊村，而是富齐阿村，离富齐伊不远的一个小村，但村民们的态度却迥异。我把小乖拴在路旁，自己摸着黑往前走，不是被石头绊得跌跌撞撞，就是陷入及膝的沼泽中，最后终于来到村子的入口。第一所亮着灯火的房子里有一个妇女，她不愿为我开门。她在门里冲着我喊道，她一个人住，又是个瘸子，什么也做不了；但如果我去隔壁，那里有个男人，如果他愿意的话，可以帮得到我。",
-          "en": "The thing was easy to decide, hard to accomplish. In this sensible roaring blackness I was sure of nothing but the direction of the wind. To this I set my face; the road had disappeared, and I went across country, now in marshy opens, now baffled by walls unscalable to Modestine, until I came once more in sight of some red windows. This time they were differently disposed. It was not Fouzilhic, but Fouzilhac, a hamlet little distant from the other in space, but worlds away in the spirit of its inhabitants. I tied Modestine to a gate, and groped forward, stumbling among rocks, plunging mid-leg in bog, until I gained the entrance of the village. In the first lighted house there was a woman who would not open to me. She could do nothing, she cried to me through the door, being alone and lame; but if I would apply at the next house, there was a man who could help me if he had a mind."
-        },
-        {
-          "zh": "在隔壁，一个男人、两个妇女和一个女孩涌到门口，还提了两盏灯笼，来好好审视我这位旅行者。这男人长得倒不像坏人，但有一副狡黠的笑容。他倚着门柱，听我讲述我的情况。我所需要的只是一位能把我带到谢拉尔的向导。",
-          "en": "They came to the next door in force, a man, two women, and a girl, and brought a pair of lanterns to examine the wayfarer. The man was not ill-looking, but had a shifty smile. He leaned against the doorpost, and heard me state my case. All I asked was a guide as far as Cheylard."
-        },
-        {
-          "zh": "“现在，你看，天黑了。”他说。",
-          "en": "\"C'est que, voyez-vous, il fait noir,\" said he."
-        },
-        {
-          "zh": "我告诉他这正是我寻求帮助的原因。",
-          "en": "I told him that was just my reason for requiring help."
-        },
-        {
-          "zh": "“我知道，”他说，一副不情愿的模样，“可这，很麻烦呀。”",
-          "en": "\"I understand that,\" said he, looking uncomfortable; \"Mais—c'est—de la peine.”"
-        },
-        {
-          "zh": "我愿意付钱，我说。他摇摇头。我出到十法郎；可他还是摇头。“你开价吧。”我说。",
-          "en": "I was willing to pay, I said. He shook his head. I rose as high as ten francs; but he continued to shake his head. \"Name your own price, then,\" said I."
-        },
-        {
-          "zh": "“不是那么回事儿，”他最后说，明显很为难，“但是我不会出门的——maisjenesortiraipasdelaporte（但是我不会出门的）。”",
-          "en": "\"Ce n'est pas ca,\" he said at length, and with evident difficulty; \"but I am not going to cross the door—mais je ne sortirai pas de la porte.”"
-        },
-        {
-          "zh": "我有点发恼，问他他认为我该怎么办。",
-          "en": "I grew a little warm, and asked him what he proposed that I should do."
-        },
-        {
-          "zh": "“到了谢拉尔后，你还要去哪儿？”他不答反问。",
-          "en": "\"Where are you going beyond Cheylard?\" he asked by way of answer."
-        },
-        {
-          "zh": "“那不关你的事，”我回答，因为我可不想再纵容他残忍的好奇心了，“这又不会对我眼下的困境有任何改变。”",
-          "en": "\"That is no affair of yours,\" I returned, for I was not going to indulge his bestial curiosity; \"it changes nothing in my present predicament.\""
-        },
-        {
-          "zh": "“是呀，”他大笑着承认，“是这么回事。你从哪儿来的呀？”",
-          "en": "\"C'est vrai,ca,\" he acknowledged, with a laugh; \"Oui, c'est vrai. Et d'ou venez-vous?”"
-        },
-        {
-          "zh": "教养再好的人兴许也要发火了。",
-          "en": "A better man than I might have felt nettled."
-        },
-        {
-          "zh": "“啊，”我说，“我不会回答你任何问题了，所以你也不必费神再问了。我现在已经够迟了；我需要帮助。如果你自己不愿给我带路，最起码帮我找个愿意的人吧。”",
-          "en": "\"O,\" said I, \"I am not going to answer any of your questions, so you may spare yourself the trouble of putting them. I am late enough already; I want help. If you will not guide me yourself, at least help me to find some one else who will.\""
-        },
-        {
-          "zh": "“等一下，”他突然叫道，“你不就是白天那个穿过草地的人吗？”",
-          "en": "\"Hold on,\" he cried suddenly. \"Was it not you who passed in the meadow while it was still day?\""
-        },
-        {
-          "zh": "“是的，是的，”女孩说，我刚刚没认出她来，“就是那位先生；我让他跟着牛走。”",
-          "en": "\"Yes, yes,\" said the girl, whom I had not hitherto recognised; \"it was monsieur; I told him to follow the cow.\""
-        },
-        {
-          "zh": "“而你，小姐，”我说，“你是位爱捣蛋的小丑。”",
-          "en": "\"As for you, mademoiselle,\" said I, \"you are a farceuse.\""
-        },
-        {
-          "zh": "“那么，”男人接着说，“你到底怎么走的？现在还在这里转悠？”",
-          "en": "\"And,\" added the man, \"what the devil have you done to be still here?\""
-        },
-        {
-          "zh": "到底怎么回事，真是！但我就是还在这儿。",
-          "en": "What the devil, indeed! But there I was."
-        },
-        {
-          "zh": "“重要的是，”我说道，“结束这一切。”然后又提议他应该帮我找一个向导。",
-          "en": "\"The great thing,\" said I, \"is to make an end of it\"; and once more proposed that he should help me to find a guide."
-        },
-        {
-          "zh": "“天色，”他又说，“天色太黑了。”",
-          "en": "\"C'est que,\" he said again, \"C'est que-il fait noir.”"
-        },
-        {
-          "zh": "“很好。”我说，“提一个灯笼就是了。”",
-          "en": "\"Very well,\" said I; \"take one of your lanterns.\""
-        },
-        {
-          "zh": "“不行，”他叫道，他的思绪又倒回去，又躲回到他之前的借口背后，“我不会出门的。”",
-          "en": "\"No,\" he cried, drawing a thought backward, and again intrenching himself behind one of his former phrases; \"I will not cross the door.\""
-        },
-        {
-          "zh": "我看着他。在他脸上，真实的的恐惧与真实的的羞愧在交锋；他可怜地微笑着，伸出舌头舔舔嘴唇，像一个做了错事被抓到的男孩。我大概想了一下自己目前的处境，问他我该怎么办。",
-          "en": "I looked at him. I saw unaffected terror struggling on his face with unaffected shame; he was smiling pitifully and wetting his lip with his tongue, like a detected schoolboy. I drew a brief picture of my state, and asked him what I was to do."
-        },
-        {
-          "zh": "“我不知道。”他说，“我不会出门的。”",
-          "en": "\"I don't know,\" he said; \"I will not cross the door.\""
-        },
-        {
-          "zh": "他怕的是热沃当之狼，一点儿没错。",
-          "en": "Here was the Beast of Gévaudan, and no mistake."
-        },
-        {
-          "zh": "“先生，”我说，用我最威严的态度，“你是一个懦夫。”",
-          "en": "\"Sir,\" said I, with my most commanding manners, \"you are a coward.\""
-        },
-        {
-          "zh": "说完，我背转身，离开了这一大家子。他们立刻退回到他们的堡垒中；那扇经典的门重新关上了，但门关上前，我听到一阵笑声。“野蛮的女儿，必有其更野蛮的父亲。”还是让我用复数来说吧：一群热沃当之狼。",
-          "en": "And with that I turned my back upon the family party, who hastened to retire within their fortifications; and the famous door was closed again, but not till I had overheard the sound of laughter. Filia barbara pater barbarior. Let me say it in the plural: the Beasts of Gévaudan."
-        },
-        {
-          "zh": "那两盏灯笼有些照花了我的眼，我深一脚浅一脚地在石块和垃圾堆之间痛苦地穿行。村中所有其他房屋都是一片漆黑寂静。尽管我不停地敲着这家那户的门，却得不到任何应答。真是糟糕透顶，我一边诅咒，一边离开了富齐阿。雨已经停了，风还是越刮越紧，开始吹干我的上衣和裤子。“很好，”我想，“不管有没有水，我都必须露营了。”但首先要回去牵小乖。我很确定，我在黑暗中摸索了足有二十分钟才找到我的小母驴；而且，要不是那块不太友好的沼泽的帮忙，让我又跌倒了一次，我可能到天亮还在找她呢。我下面要做的是去树林里避风，因为风刮得又冷又凶。在这个树木繁茂的地区，为何我却花了好久才找到一片树林，这是我这天探险的又一个难解之谜；但我发誓，我花了将近一个小时才找到了它。",
-          "en": "The lanterns had somewhat dazzled me, and I ploughed distressfully among stones and rubbish-heaps. All the other houses in the village were both dark and silent; and though I knocked at here and there a door, my knocking was unanswered. It was a bad business; I gave up Fouzilhac with my curses. The rain had stopped, and the wind, which still kept rising, began to dry my coat and trousers. \"Very well,\" thought I, \"water or no water, I must camp.\" But the first thing was to return to Modestine. I am pretty sure I was twenty minutes groping for my lady in the dark; and if it had not been for the unkindly services of the bog, into which I once more stumbled, I might have still been groping for her at the dawn. My next business was to gain the shelter of a wood, for the wind was cold as well as boisterous. How, in this well-wooded district, I should have been so long in finding one, is another of the insoluble mysteries of this day's adventures; but I will take my oath that I put near an hour to the discovery."
-        }
-      ],
-      "zh_paragraphs": [
-        "第二天（9月24日，礼拜二），我写好旅行日记并把背包修理好的时候已经下午两点钟了，因为我决定以后背着包赶路，不再费事地带着篮子了；半个小时后我动身前往梅尔夸森树林边上一个叫主教的谢拉尔的地方。有人告诉我，一个人走去那儿要花一个半小时；而我想，让一个被驴子拖累的人花上四个小时走完同样的路程，应该算不上过于野心勃勃吧。",
-        "离开朗戈涅，我踏上了长长的上山路，一路上大雨或冰雹轮番袭来；风虽慢条斯理，但踌躇满志，越刮越紧；漫天的乌云自北方飞卷而来，一路追赶着我。有的带来阵阵急雨，下个不停，有的聚成块块阴霾，发着光亮，预示着行将飘落的雪花。我很快走出了阿列河流域已经开垦的盆地，远离了那些犁地的耕牛，和诸如此类的乡间景色。荒地、石南丛生的沼泽、岩石、松树驻守的小道，以及被秋天染得黄灿灿的白桦林，还有散布其间素面朝天的小茅屋，以及荒凉的旷野——这些便是乡间的特色。一重峦壑跟着又一重峦壑；一条条绿草丛生、遍布碎石的牛羊小道纵横交错，一会儿分出三四条小路，一会儿消失在沼泽深处的洼地中，又间或出现在山坡上或树林边。",
-        "这里没有直通谢拉尔的大路，而要想在这崎岖的乡间，在这时断时续的迷宫似的小径中找到一条出路，可绝非易事。我到萨涅鲁斯时肯定已经四点了，然后，因为有了一个确定的出发地点，我高高兴兴地继续上路了。两小时后，暮色迅速降临，风也暂时止住了。我从一片转了很久的冷杉林中钻出，发现出现在眼前的并不是自己想要找的村子，而是另一片乱山中的沼泽滩。我之前听到过前面有牲口铃铛的响声；现在，从树林的枝蔓中走出来后，我看到将近一打的母牛和大概同样多的黑影，我猜那是一群孩子，尽管薄雾夸大了他们的身影，让人几乎认不出来了。他们静静地一个跟着一个，不停地转着圈，一会儿牵着手，一会儿又围着圈分散开，互致敬意。孩子们的舞蹈，通常会引发人们天真、生动的暇想；然而，在黄昏的沼泽上，它看起来却怪诞诡谲。即使是我，虽然曾仔细研读过斯宾塞的著作，瞬间也感到某种突如其来的静默袭上心头。随后，我用刺棒赶小乖向前走，努力引领她穿过空地，就像在掌控一叶不羁的扁舟。走在小路上的时候，她顺着自己的心意固执地向前跑，好像顺风而行的小船；但是一旦走上一块草地，或走在石南丛中，这畜生就发起癫来。迷路的旅人那种绕着圈子到处找路的习惯在她身上达到了狂热的程度，即使要在一片空地上走出像样的直线，我也要使出浑身解数去驱赶她。",
-        "正当我东弯西拐地拼命在沼泽中穿行时，孩子们和牲口开始四散开来，最后只剩下两个女孩。我于是去向这两个女孩问路。乡下人一般不太愿意向旅人指路。曾经有一个老家伙，看到我向他走去，居然回到房子里，还关上了门；哪怕我上去拍打他的房门，叫破了喉咙，他也还是充耳不闻。还有一个人，给我指了路，但我后来发现我理解错了他说的话。可就算这样，他也只是得意地看着我误入歧途，却一声不吭。他完全不在乎我是否会迷路，是否会因此整夜在山里彷徨游荡！至于这两个女孩，她们是一对无礼又狡猾的小荡妇，满脑子恶作剧的念头。一个向我吐舌头，另一个让我跟着牛群走；她们咯咯傻笑，还相互用肘部轻推对方。那条热沃当的狼在这个地区吞吃了大概一百个孩子；我现在开始理解他的做法了。",
-        "离开那两个女孩后，我继续在沼泽中跋涉，又走进一片树林，然后踏上一条路标明确的大路。夜色越来越浓了。小乖突然开始嗅出了危险的气息，自动调整步伐，从那以后再也没给我带来麻烦。这是我第一次发现这小家伙还有点儿头脑。与此同时，风又刮得急了，又一阵暴雨从北方急驰而来。在树林另一边，我看到，暮色中透出几扇红窗。这是富齐伊村，山坡上的白桦林边上有三户人家。我在这儿找到了一位和善可亲的老人家，他在雨中陪我走了一段，好把我安全地送上去谢拉尔的大路。他不肯要任何报酬，而是挥动着高高举起的手，好像受到他人威胁似的，还用纯粹的当地土话，不断地尖叫着拒绝。",
-        "最终似乎一切顺利。我的脑海中出现了晚餐和炉火，心情也变得愉悦起来。可是，唉，我万万没想到自己即将陷入又一个更加凄惨的境地！突然，夜幕倏地一下子完全拉下来了。我曾经多次在黑夜里身处野外，但却没有哪一次的夜晚比今夜更黑。影影绰绰的石块，模模糊糊的久经践踏的小径，还有蒙蒙眬眬的一团树影，像是黑夜中的黑夜——这就是我所能辨认出的一切。头上的天空是纯粹的一片漆黑；人眼甚至无法看到天上的云团怎样飞过。只要把手伸出一臂开外，就完全看不清哪儿是手，哪儿是路了；还有我的刺棒，伸出同样的距离，它看起来就和草地或天空融为一体了。",
-        "很快，我走的大路就像其他乡间的路一样开始分岔，它在一处布满岩石的草地上分成了三四条小路。因为小乖看起来特别迷恋这种踏出来的小路，因此，我试着利用她的直觉来走出这种困境。但是一头蠢驴的直觉，光听名字就该料想得到是怎样的了；足足半分钟的时间，她都在巨石间吃力地转来转去，正如我们料想的那样，完全不知所措。如果我带了足够的食物和水，早就应该露营了；但因为这段路并不长，所以我没有带酒，也没有为自己准备面包，只为我的雌性朋友带了大概一磅多一点儿。更糟的是，由于下雨，我和小乖浑身上下都湿透了。即使如此，如果能找到些水的话，我也将不顾一切立即在此露营。但是，除了正在下着的雨水，我完全找不到一点水。我决定返回富齐伊村，请一位向导带我再往前走一点——“借你指路的手稍稍前进一程。”",
-        "想起来容易，做起来就难了。在这狂风呼啸的黑夜里，除了风向，我无法确定任何东西。我逆风而行；道路消失了，我在田野中穿行而过，一会儿走入大片的沼泽中，一会儿又被小乖越不过去的障碍挡住，直到我又一次看到一些红色窗扇。这次窗户的格局与上次的不同。这里不是富齐伊村，而是富齐阿村，离富齐伊不远的一个小村，但村民们的态度却迥异。我把小乖拴在路旁，自己摸着黑往前走，不是被石头绊得跌跌撞撞，就是陷入及膝的沼泽中，最后终于来到村子的入口。第一所亮着灯火的房子里有一个妇女，她不愿为我开门。她在门里冲着我喊道，她一个人住，又是个瘸子，什么也做不了；但如果我去隔壁，那里有个男人，如果他愿意的话，可以帮得到我。",
-        "在隔壁，一个男人、两个妇女和一个女孩涌到门口，还提了两盏灯笼，来好好审视我这位旅行者。这男人长得倒不像坏人，但有一副狡黠的笑容。他倚着门柱，听我讲述我的情况。我所需要的只是一位能把我带到谢拉尔的向导。",
-        "“现在，你看，天黑了。”他说。",
-        "我告诉他这正是我寻求帮助的原因。",
-        "“我知道，”他说，一副不情愿的模样，“可这，很麻烦呀。”",
-        "我愿意付钱，我说。他摇摇头。我出到十法郎；可他还是摇头。“你开价吧。”我说。",
-        "“不是那么回事儿，”他最后说，明显很为难，“但是我不会出门的——maisjenesortiraipasdelaporte（但是我不会出门的）。”",
-        "我有点发恼，问他他认为我该怎么办。",
-        "“到了谢拉尔后，你还要去哪儿？”他不答反问。",
-        "“那不关你的事，”我回答，因为我可不想再纵容他残忍的好奇心了，“这又不会对我眼下的困境有任何改变。”",
-        "“是呀，”他大笑着承认，“是这么回事。你从哪儿来的呀？”",
-        "教养再好的人兴许也要发火了。",
-        "“啊，”我说，“我不会回答你任何问题了，所以你也不必费神再问了。我现在已经够迟了；我需要帮助。如果你自己不愿给我带路，最起码帮我找个愿意的人吧。”",
-        "“等一下，”他突然叫道，“你不就是白天那个穿过草地的人吗？”",
-        "“是的，是的，”女孩说，我刚刚没认出她来，“就是那位先生；我让他跟着牛走。”",
-        "“而你，小姐，”我说，“你是位爱捣蛋的小丑。”",
-        "“那么，”男人接着说，“你到底怎么走的？现在还在这里转悠？”",
-        "到底怎么回事，真是！但我就是还在这儿。",
-        "“重要的是，”我说道，“结束这一切。”然后又提议他应该帮我找一个向导。",
-        "“天色，”他又说，“天色太黑了。”",
-        "“很好。”我说，“提一个灯笼就是了。”",
-        "“不行，”他叫道，他的思绪又倒回去，又躲回到他之前的借口背后，“我不会出门的。”",
-        "我看着他。在他脸上，真实的的恐惧与真实的的羞愧在交锋；他可怜地微笑着，伸出舌头舔舔嘴唇，像一个做了错事被抓到的男孩。我大概想了一下自己目前的处境，问他我该怎么办。",
-        "“我不知道。”他说，“我不会出门的。”",
-        "他怕的是热沃当之狼，一点儿没错。",
-        "“先生，”我说，用我最威严的态度，“你是一个懦夫。”",
-        "说完，我背转身，离开了这一大家子。他们立刻退回到他们的堡垒中；那扇经典的门重新关上了，但门关上前，我听到一阵笑声。“野蛮的女儿，必有其更野蛮的父亲。”还是让我用复数来说吧：一群热沃当之狼。",
-        "那两盏灯笼有些照花了我的眼，我深一脚浅一脚地在石块和垃圾堆之间痛苦地穿行。村中所有其他房屋都是一片漆黑寂静。尽管我不停地敲着这家那户的门，却得不到任何应答。真是糟糕透顶，我一边诅咒，一边离开了富齐阿。雨已经停了，风还是越刮越紧，开始吹干我的上衣和裤子。“很好，”我想，“不管有没有水，我都必须露营了。”但首先要回去牵小乖。我很确定，我在黑暗中摸索了足有二十分钟才找到我的小母驴；而且，要不是那块不太友好的沼泽的帮忙，让我又跌倒了一次，我可能到天亮还在找她呢。我下面要做的是去树林里避风，因为风刮得又冷又凶。在这个树木繁茂的地区，为何我却花了好久才找到一片树林，这是我这天探险的又一个难解之谜；但我发誓，我花了将近一个小时才找到了它。"
-      ],
-      "en_paragraphs": [
-        "The next day (Tuesday, September 24th), it was two o'clock in the afternoon before I got my journal written up and my knapsack repaired, for I was determined to carry my knapsack in the future and have no more ado with baskets; and half an hour afterwards I set out for Le Cheylard l'Evêque, a place on the borders of the forest of Mercoire. A man, I was told, should walk there in an hour and a half; and I thought it scarce too ambitious to suppose that a man encumbered with a donkey might cover the same distance in four hours.",
-        "All the way up the long hill from Langogne it rained and hailed alternately; the wind kept freshening steadily, although slowly; plentiful hurrying clouds—some dragging veils of straight rain-shower, others massed and luminous as though promising snow—careered out of the north and followed me along my way. I was soon out of the cultivated basin of the Allier, and away from the ploughing oxen, and such-like sights of the country. Moor, heathery marsh, tracts of rock and pines, woods of birch all jewelled with the autumn yellow, here and there a few naked cottages and bleak fields—these were the characters of the country. Hill and valley followed valley and hill; the little green and stony cattle-tracks wandered in and out of one another, split into three or four, died away in marshy hollows, and began again sporadically on hillsides or at the borders of a wood.",
-        "There was no direct road to Cheylard, and it was no easy affair to make a passage in this uneven country and through this intermittent labyrinth of tracks. It must have been about four when I struck Sagnerousse, and went on my way rejoicing in a sure point of departure. Two hours afterwards, the dusk rapidly falling, in a lull of the wind, I issued from a fir-wood where I had long been wandering, and found, not the looked-for village, but another marish bottom among rough-and-tumble hills. For some time past I had heard the ringing of cattle-bells ahead; and now, as I came out of the skirts of the wood, I saw near upon a dozen cows and perhaps as many more black figures, which I conjectured to be children, although the mist had almost unrecognisably exaggerated their forms. These were all silently following each other round and round in a circle, now taking hands, now breaking up with chains and reverences. A dance of children appeals to very innocent and lively thoughts; but, at nightfall on the marshes, the thing was eerie and fantastic to behold. Even I, who am well enough read in Herbert Spencer1, felt a sort of silence fall for an instant on my mind. The next, I was pricking Modestine forward, and guiding her like an unruly ship through the open. In a path, she went doggedly ahead of her own accord, as before a fair wind; but once on the turf or among heather, and the brute became demented. The tendency of lost travellers to go round in a circle was developed in her to the degree of passion, and it took all the steering I had in me to keep even a decently straight course through a single field.",
-        "While I was thus desperately tacking through the bog, children and cattle began to disperse, until only a pair of girls remained behind. From these I sought direction on my path. The peasantry in general were but little disposed to counsel a wayfarer. One old devil simply retired into his house, and barricaded the door on my approach; and I might beat and shout myself hoarse, he turned a deaf ear. Another, having given me a direction which, as I found afterwards, I had misunderstood, complacently watched me going wrong without adding a sign. He did not care a stalk of parsley if I wandered all night upon the hills! As for these two girls, they were a pair of impudent sly sluts, with not a thought but mischief. One put out her tongue at me, the other bade me follow the cows; and they both giggled and jogged each other's elbows. The Beast of Gévaudan ate about a hundred children of this district; I began to think of him with sympathy.",
-        "Leaving the girls, I pushed on through the bog, and got into another wood and upon a well-marked road. It grew darker and darker. Modestine, suddenly beginning to smell mischief, bettered the pace of her own accord, and from that time forward gave me no trouble. It was the first sign of intelligence I had occasion to remark in her. At the same time, the wind freshened into half a gale, and another heavy discharge of rain came flying up out of the north. At the other side of the wood I sighted some red windows in the dusk. This was the hamlet of Fouzilhic; three houses on a hillside, near a wood of birches. Here I found a delightful old man, who came a little way with me in the rain to put me safely on the road for Cheylard. He would hear of no reward; but shook his hands above his head almost as if in menace, and refused volubly and shrilly, in unmitigated patois.",
-        "All seemed right at last. My thoughts began to turn upon dinner and a fireside, and my heart was agreeably softened in my bosom. Alas, and I was on the brink of new and greater miseries! Suddenly, at a single swoop, the night fell. I have been abroad in many a black night, but never in a blacker. A glimmer of rocks, a glimmer of the track where it was well beaten, a certain f leecy density, or night within night, for a tree—this was all that I could discriminate. The sky was simply darkness overhead; even the flying clouds pursued their way invisibly to human eyesight. I could not distinguish my hand at arm's-length from the track, nor my goad, at the same distance, from the meadows or the sky.",
-        "Soon the road that I was following split, after the fashion of the country, into three or four in a piece of rocky meadow. Since Modestine had shown such a fancy for beaten roads, I tried her instinct in this predicament. But the instinct of an ass is what might be expected from the name; in half a minute she was clambering round and round among some boulders, as lost a donkey as you would wish to see. I should have camped long before had I been properly provided; but as this was to be so short a stage, I had brought no wine, no bread for myself, and little over a pound for my lady friend. Add to this, that I and Modestine were both handsomely wetted by the showers. But now, if I could have found some water, I should have camped at once in spite of all. Water, however, being entirely absent, except in the form of rain, I determined to return to Fouzilhic, and ask a guide a little farther on my way—\"a little farther lend thy guiding hand.\"2",
-        "The thing was easy to decide, hard to accomplish. In this sensible roaring blackness I was sure of nothing but the direction of the wind. To this I set my face; the road had disappeared, and I went across country, now in marshy opens, now baffled by walls unscalable to Modestine, until I came once more in sight of some red windows. This time they were differently disposed. It was not Fouzilhic, but Fouzilhac, a hamlet little distant from the other in space, but worlds away in the spirit of its inhabitants. I tied Modestine to a gate, and groped forward, stumbling among rocks, plunging mid-leg in bog, until I gained the entrance of the village. In the first lighted house there was a woman who would not open to me. She could do nothing, she cried to me through the door, being alone and lame; but if I would apply at the next house, there was a man who could help me if he had a mind.",
-        "They came to the next door in force, a man, two women, and a girl, and brought a pair of lanterns to examine the wayfarer. The man was not ill-looking, but had a shifty smile. He leaned against the doorpost, and heard me state my case. All I asked was a guide as far as Cheylard.",
-        "\"C'est que, voyez-vous, il fait noir,\" said he.",
-        "I told him that was just my reason for requiring help.",
-        "\"I understand that,\" said he, looking uncomfortable; \"Mais—c'est—de la peine.”",
-        "I was willing to pay, I said. He shook his head. I rose as high as ten francs; but he continued to shake his head. \"Name your own price, then,\" said I.",
-        "\"Ce n'est pas ca,\" he said at length, and with evident difficulty; \"but I am not going to cross the door—mais je ne sortirai pas de la porte.”",
-        "I grew a little warm, and asked him what he proposed that I should do.",
-        "\"Where are you going beyond Cheylard?\" he asked by way of answer.",
-        "\"That is no affair of yours,\" I returned, for I was not going to indulge his bestial curiosity; \"it changes nothing in my present predicament.\"",
-        "\"C'est vrai,ca,\" he acknowledged, with a laugh; \"Oui, c'est vrai. Et d'ou venez-vous?”",
-        "A better man than I might have felt nettled.",
-        "\"O,\" said I, \"I am not going to answer any of your questions, so you may spare yourself the trouble of putting them. I am late enough already; I want help. If you will not guide me yourself, at least help me to find some one else who will.\"",
-        "\"Hold on,\" he cried suddenly. \"Was it not you who passed in the meadow while it was still day?\"",
-        "\"Yes, yes,\" said the girl, whom I had not hitherto recognised; \"it was monsieur; I told him to follow the cow.\"",
-        "\"As for you, mademoiselle,\" said I, \"you are a farceuse.\"",
-        "\"And,\" added the man, \"what the devil have you done to be still here?\"",
-        "What the devil, indeed! But there I was.",
-        "\"The great thing,\" said I, \"is to make an end of it\"; and once more proposed that he should help me to find a guide.",
-        "\"C'est que,\" he said again, \"C'est que-il fait noir.”",
-        "\"Very well,\" said I; \"take one of your lanterns.\"",
-        "\"No,\" he cried, drawing a thought backward, and again intrenching himself behind one of his former phrases; \"I will not cross the door.\"",
-        "I looked at him. I saw unaffected terror struggling on his face with unaffected shame; he was smiling pitifully and wetting his lip with his tongue, like a detected schoolboy. I drew a brief picture of my state, and asked him what I was to do.",
-        "\"I don't know,\" he said; \"I will not cross the door.\"",
-        "Here was the Beast of Gévaudan, and no mistake.",
-        "\"Sir,\" said I, with my most commanding manners, \"you are a coward.\"",
-        "And with that I turned my back upon the family party, who hastened to retire within their fortifications; and the famous door was closed again, but not till I had overheard the sound of laughter. Filia barbara pater barbarior. Let me say it in the plural: the Beasts of Gévaudan.",
-        "The lanterns had somewhat dazzled me, and I ploughed distressfully among stones and rubbish-heaps. All the other houses in the village were both dark and silent; and though I knocked at here and there a door, my knocking was unanswered. It was a bad business; I gave up Fouzilhac with my curses. The rain had stopped, and the wind, which still kept rising, began to dry my coat and trousers. \"Very well,\" thought I, \"water or no water, I must camp.\" But the first thing was to return to Modestine. I am pretty sure I was twenty minutes groping for my lady in the dark; and if it had not been for the unkindly services of the bog, into which I once more stumbled, I might have still been groping for her at the dawn. My next business was to gain the shelter of a wood, for the wind was cold as well as boisterous. How, in this well-wooded district, I should have been so long in finding one, is another of the insoluble mysteries of this day's adventures; but I will take my oath that I put near an hour to the discovery."
-      ]
+     "zh": "友人赠衣衫",
+     "en": "In my new robe"
     },
     {
-      "chapter_idx": 2,
-      "title_zh": "第 2 讲: 命运初显",
-      "title_en": "Part 2: Destiny Unfolds",
-      "pairs": [
-        {
-          "zh": "最终，一些黑色的树影出现在我的左侧，然后，那些树木徒然穿过大路在我的正前方形成了一个黑沉沉的洞穴。我称它为洞穴丝毫没有夸张；在这些枝枝蔓蔓形成的拱门下面穿行，就像进入地牢里一样。我四处摸索着，直到我的手触到了一根结实的树枝，就把小乖拴在它上面。这时小乖已经筋疲力尽、浑身透湿，没精打采极了。我卸下行李，把它沿着路边的墙放好，解开睡袋皮带的扣子。我很清楚灯笼在哪里；但是蜡烛呢？我在杂乱无章的物品里摸索了半天。然后，就在我这样搜寻着的时候，突然我触到了酒精灯。得救了！用这个也不错。狂风在林间呼啸着，全无止息的迹象。在方圆半英里的树林里，我听得到树枝被摇撼得颠簸不已，树叶在风中上下翻飞；但我的露营之地不但像深坑般漆黑一团，而且还是很好的遮护之处。擦了第二根火柴之后，灯芯就点着了。灯光暗淡摇曳，却把我和外面的世界隔绝开来，还衬得周围的夜色愈见漆黑。",
-          "en": "At last black trees began to show upon my left, and, suddenly crossing the road, made a cave of unmitigated blackness right in front. I call it a cave without exaggeration; to pass below that arch of leaves was like entering a dungeon. I felt about until my hand encountered a stout branch, and to this I tied Modestine, a haggard, drenched, desponding donkey. Then I lowered my pack, laid it along the wall on the margin of the road, and unbuckled the straps. I knew well enough where the lantern was; but where were the candles? I groped and groped among the tumbled articles, and, while I was thus groping, suddenly I touched the spirit-lamp. Salvation! This would serve my turn as well. The wind roared unwearyingly among the trees; I could hear the boughs tossing and the leaves churning through half a mile of forest; yet the scene of my encampment was not only as black as the pit, but admirably sheltered. At the second match the wick caught flame. The light was both livid and shifting; but it cut me off from the universe, and doubled the darkness of the surrounding night."
-        },
-        {
-          "zh": "我把小乖拴得更舒服一点，掰碎半块黑面包作她的晚餐，留着另外半块作早餐。然后把可能用得着的东西放在我触手可及之处，脱下湿漉漉的靴子和绑腿，把它们裹在雨衣里，把背包整好，放在睡袋的袋盖下面作枕头，慢慢钻入睡袋里，用带子把自己绑得像个小婴儿似的。我打开一听大红肠罐头，又撕下一块巧克力蛋糕，这就是我所有的食物了。这听起来似乎很令人作呕，但我就像吃夹肉面包一样，把它们一口一口吃完了。唯一能够让我拿来冲下这些令人反胃食物的是纯白兰地：它本身就是难以下咽的饮料。但是我实在饿极了。我美美地享用完晚餐，又抽了一根我平生抽过的最好的香烟。接着我把一块石头放进我的草帽里，拉下皮帽子的帽沿遮住脖子和眼睛，把我的左轮手枪放在手边，舒舒服服地蜷缩进这些羊皮中间。",
-          "en": "I tied Modestine more conveniently for herself, and broke up half the black bread for her supper, reserving the other half against the morning. Then I gathered what I should want within reach, took off my wet boots and gaiters, which I wrapped in my waterproof, arranged my knapsack for a pillow under the flap of my sleeping-bag, insinuated my limbs into the interior, and buckled myself in like a bambino. I opened a tin of Bologna sausage and broke a cake of chocolate, and that was all I had to eat. It may sound offensive, but I ate them together, bite by bite, by way of bread and meat. All I had to wash down this revolting mixture was neat brandy: a revolting beverage in itself. But I was rare and hungry; ate well, and smoked one of the best cigarettes in my experience. Then I put a stone in my straw hat, pulled the flap of my fur cap over my neck and eyes, put my revolver ready to my hand, and snuggled well down among the sheepskins."
-        },
-        {
-          "zh": "我一开始还怀疑自己是否有睡意，因为我感到心跳得比平常要快，好像怀着一种自己还不熟悉的愉快的兴奋感。但我的上眼皮一触到下眼皮，就有一种奇妙的胶水在它们中间跳跃，它们就再也分不开了。林间的风声是我的催眠曲。有时连续几分钟这风声都像是平滑稳定的急流，既不增强，也不减弱；有时又会突然暴涨，急剧迸放，仿佛撞击着的巨浪，然后下午残留在树叶上的大颗雨滴，就会噼里啪啦地拍打在我全身上下。夜复一夜，在故乡我自己的卧室里，我曾仔细聆听这使人心烦意乱的风林协奏曲；但不知是因为树林的不同，还是所处的地形不同，抑或是因为我身在野外，处于这风声之中，总之事实却是，热沃当的林中之风唱出的是不同的曲调。我静静地倾听着，倾听着；与此同时，睡意渐渐俘获了我的身体，麻痹了我的思想和感觉；但陷入睡眠的最后一瞬，我仍在努力聆听、辨认，在最后的一丝清明中，我还在惊讶于耳中那陌生的嘈杂之声。",
-          "en": "I questioned at first if I were sleepy, for I felt my heart beating faster than usual, as if with an agreeable excitement to which my mind remained a stranger. But as soon as my eyelids touched, that subtle glue leaped between them, and they would no more come separate. The wind among the trees was my lullaby. Sometimes it sounded for minutes together with a steady, even rush, not rising nor abating; and again it would swell and burst like a great crashing breaker, and the trees would patter me all over with big drops from the rain of the afternoon. Night after night, in my own bedroom in the country, I have given ear to this perturbing concert of the wind among the woods; but whether it was a difference in the trees, or the lie of the ground, or because I was myself outside and in the midst of it, the fact remains that the wind sang to a different tune among these woods of Gévaudan. I hearkened and hearkened; and meanwhile sleep took gradual possession of my body and subdued my thoughts and senses; but still my last waking effort was to listen and distinguish, and my last conscious state was one of wonder at the foreign clamour in my ears."
-        },
-        {
-          "zh": "我在黑夜里醒来了两次——一次是睡袋下面的一块石头硌醒了我，另一次是可怜的好脾气的小乖生起气来，不停地用蹄子刨土跺地——我短暂地清醒了一下，看到头上有一两点星光，一簇簇枝叶的边缘像花边一样嵌在夜空中。我第三次醒来时（9月25日，礼拜三），整个世界沐浴在一片蓝光之中，这是黎明的前兆。我看到叶子在风中不停地摇曳，大路像一条长长的缎带；转过头来，小乖拴在一棵山毛榉上，半边身子站在路上，态度无比乖顺。我又闭上了眼睛，开始回想夜间的经历。我惊讶地发现，尽管风狂雨骤，我过得还是很轻松愉快的。如果我不是被迫在这晦暗的夜晚摸黑露营的话，让我烦恼不已的那块石头也不会出现在那里；而且，除了我的脚在睡袋中的一堆杂物中碰到了灯笼，或是佩拉的《荒漠中的牧师》第二卷，我也没有感到其他的不便之处；不仅如此，我丝毫没有感觉到寒冷，而且还在不寻常的惬意和清醒的意识中醒来。",
-          "en": "Twice in the course of the dark hours—once when a stone galled me underneath the sack, and again when the poor patient Modestine, growing angry, pawed and stamped upon the road—I was recalled for a brief while to consciousness, and saw a star or two overhead, and the lace-like edge of the foliage against the sky. When I awoke for the third time (Wednesday, September 25th), the world was flooded with a blue light, the mother of the dawn. I saw the leaves labouring in the wind and the ribbon of the road; and, on turning my head, there was Modestine tied to a beech, and standing half across the path in an attitude of inimitable patience. I closed my eyes again, and set to thinking over the experience of the night. I was surprised to find how easy and pleasant it had been, even in this tempestuous weather. The stone which annoyed me would not have been there, had I not been forced to camp blindfold in the opaque night; and I had felt no other inconvenience, except when my feet encountered the lantern or the second volume of Peyrat's Pastors of the Desert3 among the mixed contents of my sleeping-bag; nay, more, I had felt not a touch of cold, and awakened with unusually lightsome and clear sensations."
-        },
-        {
-          "zh": "带着这份惬意清醒，我振作精神，重新穿上靴子和绑腿。然后，掰碎剩下的面包喂了小乖，又四处走走，看我到底是在世界的哪个角落醒来的。被留在伊萨卡岛上的尤利西斯，因为女神而心神不宁，绝不像我现在这般因迷路而愉快。我一生渴求探险，那种完全冷静理智的探险，就像那些早期英勇的航行者经历的那样。因此早晨发现自己在热沃当任意一个林边角落醒来，——不辨南北，就像世界上出现的第一个人那样对周围的一切那样陌生，堪称一个历经陆地“漂流”的“鲁宾逊”——等于是实现了我的一部分幻想。我身处一小片白桦林的边缘，林间掺杂着几棵山毛榉树；白桦林后面邻着一片冷杉林；而前面，树木不再聚集成林，稀稀落落地散入一个绿草如茵的浅浅山谷。那里四周都是些光秃秃的山头，近观或是远眺，会发现有的山在近处，有的在远处，但没有一座明显兀立于其他山头。大风把树的枝叶都吹拢在一起，白桦林点点金黄的秋叶在风中瑟瑟发抖。头顶上空飘荡着丝丝缕缕的雾气，在风儿的追赶下飞扬着，忽隐忽现，有时还像杂技演员般翻着筋斗。这时天气恶劣，空气冷峭逼人。趁手指还没被冻僵，我赶紧吃了些巧克力，灌下一口白兰地，还抽了一根烟。我吃喝完毕，整好行囊并把它缚在驮鞍上，这时，东方才依稀现出了几缕晨光。我们在路上没走几步，就看到，虽然太阳还没出来，但金灿灿的光芒已经照亮了东方天边云雾中绵延的群山。",
-          "en": "With that, I shook myself, got once more into my boots and gaiters, and, breaking up the rest of the bread for Modestine, strolled about to see in what part of the world I had awakened. Ulysses, left on Ithaca4 and with a mind unsettled by the goddess, was not more pleasantly astray. I have been after an adventure all my life, a pure dispassionate adventure, such as befell early and heroic voyagers; and thus to be found by morning in a random woodside nook in Gévaudan—not knowing north from south, as strange to my surroundings as the first man upon the earth, an inland castaway—was to find a fraction of my day-dreams realised. I was on the skirts of a little wood of birch, sprinkled with a few beeches; behind, it adjoined another wood of fir; and in front, it broke up and went down in open order into a shallow and meadowy dale. All around there were bare hilltops, some near, some far away, as the perspective closed or opened, but none apparently much higher than the rest. The wind huddled the trees. The golden specks of autumn in the birches tossed shiveringly. Overhead the sky was full of strings and shreds of vapour, flying, vanishing, reappearing, and turning about an axis like tumblers, as the wind hounded them through heaven. It was wild weather and famishing cold. I ate some chocolate, swallowed a mouthful of brandy, and smoked a cigarette before the cold should have time to disable my fingers. And by the time I had got all this done, and had made my pack and bound it on the pack-saddle, the day was tiptoe on the threshold of the east. We had not gone many steps along the lane, before the sun, still invisible to me, sent a glow of gold over some cloud mountains that lay ranged along the eastern sky."
-        },
-        {
-          "zh": "狂风自我们身后吹来，猛烈地吹着我们向前走。我把自己严密地扣在大衣里，怀着愉快的心情和大家一起走着。忽然，在一个转角处，富齐伊村又一次出现在我的眼前。不光如此，还有那位前夜护送了我很远的老人家，一看到我，就跑出了他的屋子，手惊恐地高高举着。",
-          "en": "The wind had us on the stern, and hurried us bitingly forward. I buttoned myself into my coat, and walked on in a pleasant frame of mind with all men, when suddenly, at a corner, there was Fouzilhic once more in front of me. Nor only that, but there was the old gentleman who had escorted me so far the night before, running out of his house at sight of me, with hands upraised in horror."
-        },
-        {
-          "zh": "“可怜的孩子！”他喊道，“这是怎么回事？”",
-          "en": "\"My poor boy!\" he cried, \"what does this mean?\""
-        },
-        {
-          "zh": "我告诉他事情的经过。他像磨坊里的拍板那样拍打着他苍老的双手，觉得自己就那样放我走真是太轻率了；但一听到富齐阿村的那个男人，这位老人立刻表现得义愤填膺，神情沮丧。",
-          "en": "I told him what had happened. He beat his old hands like clappers in a mill, to think how lightly he had let me go; but when he heard of the man of Fouzilhac, anger and depression seized upon his mind."
-        },
-        {
-          "zh": "“这次，至少，”他说，“不会再走错路了。”",
-          "en": "\"This time, at least,\" said he, \"there shall be no mistake.\""
-        },
-        {
-          "zh": "于是他就一瘸一拐地向前走，因为他风湿病非常严重。我们走了大概半英里，直到我的目的地，谢拉尔，出现在我们的视野里。",
-          "en": "And he limped along, for he was very rheumatic, for about half a mile, and until I was almost within sight of Cheylard, the destination I had."
-        },
-        {
-          "zh": "(1)赫伯特·斯宾塞（1820—1903），英国实证主义哲学家。",
-          "en": ""
-        },
-        {
-          "zh": "(2)“借你指路的手稍稍前进一程”，弥尔顿（1608—1674）所著剧诗《力士参孙》的第一行诗句加以变化。",
-          "en": ""
-        },
-        {
-          "zh": "(3)《荒漠中的牧师》，拿破仑·佩拉（1809—1881）所著，讲述了从1685年撤销“南特法令”到1789年法国大革命期间法国南部新教徒的起义史。",
-          "en": ""
-        },
-        {
-          "zh": "(4)留在伊萨卡岛上的尤利西斯，《奥德赛》中主人公尤利西斯历经艰险回到伊萨卡岛上的家中后，仍然想要出去探险。",
-          "en": ""
-        }
-      ],
-      "zh_paragraphs": [
-        "最终，一些黑色的树影出现在我的左侧，然后，那些树木徒然穿过大路在我的正前方形成了一个黑沉沉的洞穴。我称它为洞穴丝毫没有夸张；在这些枝枝蔓蔓形成的拱门下面穿行，就像进入地牢里一样。我四处摸索着，直到我的手触到了一根结实的树枝，就把小乖拴在它上面。这时小乖已经筋疲力尽、浑身透湿，没精打采极了。我卸下行李，把它沿着路边的墙放好，解开睡袋皮带的扣子。我很清楚灯笼在哪里；但是蜡烛呢？我在杂乱无章的物品里摸索了半天。然后，就在我这样搜寻着的时候，突然我触到了酒精灯。得救了！用这个也不错。狂风在林间呼啸着，全无止息的迹象。在方圆半英里的树林里，我听得到树枝被摇撼得颠簸不已，树叶在风中上下翻飞；但我的露营之地不但像深坑般漆黑一团，而且还是很好的遮护之处。擦了第二根火柴之后，灯芯就点着了。灯光暗淡摇曳，却把我和外面的世界隔绝开来，还衬得周围的夜色愈见漆黑。",
-        "我把小乖拴得更舒服一点，掰碎半块黑面包作她的晚餐，留着另外半块作早餐。然后把可能用得着的东西放在我触手可及之处，脱下湿漉漉的靴子和绑腿，把它们裹在雨衣里，把背包整好，放在睡袋的袋盖下面作枕头，慢慢钻入睡袋里，用带子把自己绑得像个小婴儿似的。我打开一听大红肠罐头，又撕下一块巧克力蛋糕，这就是我所有的食物了。这听起来似乎很令人作呕，但我就像吃夹肉面包一样，把它们一口一口吃完了。唯一能够让我拿来冲下这些令人反胃食物的是纯白兰地：它本身就是难以下咽的饮料。但是我实在饿极了。我美美地享用完晚餐，又抽了一根我平生抽过的最好的香烟。接着我把一块石头放进我的草帽里，拉下皮帽子的帽沿遮住脖子和眼睛，把我的左轮手枪放在手边，舒舒服服地蜷缩进这些羊皮中间。",
-        "我一开始还怀疑自己是否有睡意，因为我感到心跳得比平常要快，好像怀着一种自己还不熟悉的愉快的兴奋感。但我的上眼皮一触到下眼皮，就有一种奇妙的胶水在它们中间跳跃，它们就再也分不开了。林间的风声是我的催眠曲。有时连续几分钟这风声都像是平滑稳定的急流，既不增强，也不减弱；有时又会突然暴涨，急剧迸放，仿佛撞击着的巨浪，然后下午残留在树叶上的大颗雨滴，就会噼里啪啦地拍打在我全身上下。夜复一夜，在故乡我自己的卧室里，我曾仔细聆听这使人心烦意乱的风林协奏曲；但不知是因为树林的不同，还是所处的地形不同，抑或是因为我身在野外，处于这风声之中，总之事实却是，热沃当的林中之风唱出的是不同的曲调。我静静地倾听着，倾听着；与此同时，睡意渐渐俘获了我的身体，麻痹了我的思想和感觉；但陷入睡眠的最后一瞬，我仍在努力聆听、辨认，在最后的一丝清明中，我还在惊讶于耳中那陌生的嘈杂之声。",
-        "我在黑夜里醒来了两次——一次是睡袋下面的一块石头硌醒了我，另一次是可怜的好脾气的小乖生起气来，不停地用蹄子刨土跺地——我短暂地清醒了一下，看到头上有一两点星光，一簇簇枝叶的边缘像花边一样嵌在夜空中。我第三次醒来时（9月25日，礼拜三），整个世界沐浴在一片蓝光之中，这是黎明的前兆。我看到叶子在风中不停地摇曳，大路像一条长长的缎带；转过头来，小乖拴在一棵山毛榉上，半边身子站在路上，态度无比乖顺。我又闭上了眼睛，开始回想夜间的经历。我惊讶地发现，尽管风狂雨骤，我过得还是很轻松愉快的。如果我不是被迫在这晦暗的夜晚摸黑露营的话，让我烦恼不已的那块石头也不会出现在那里；而且，除了我的脚在睡袋中的一堆杂物中碰到了灯笼，或是佩拉的《荒漠中的牧师》第二卷，我也没有感到其他的不便之处；不仅如此，我丝毫没有感觉到寒冷，而且还在不寻常的惬意和清醒的意识中醒来。",
-        "带着这份惬意清醒，我振作精神，重新穿上靴子和绑腿。然后，掰碎剩下的面包喂了小乖，又四处走走，看我到底是在世界的哪个角落醒来的。被留在伊萨卡岛上的尤利西斯，因为女神而心神不宁，绝不像我现在这般因迷路而愉快。我一生渴求探险，那种完全冷静理智的探险，就像那些早期英勇的航行者经历的那样。因此早晨发现自己在热沃当任意一个林边角落醒来，——不辨南北，就像世界上出现的第一个人那样对周围的一切那样陌生，堪称一个历经陆地“漂流”的“鲁宾逊”——等于是实现了我的一部分幻想。我身处一小片白桦林的边缘，林间掺杂着几棵山毛榉树；白桦林后面邻着一片冷杉林；而前面，树木不再聚集成林，稀稀落落地散入一个绿草如茵的浅浅山谷。那里四周都是些光秃秃的山头，近观或是远眺，会发现有的山在近处，有的在远处，但没有一座明显兀立于其他山头。大风把树的枝叶都吹拢在一起，白桦林点点金黄的秋叶在风中瑟瑟发抖。头顶上空飘荡着丝丝缕缕的雾气，在风儿的追赶下飞扬着，忽隐忽现，有时还像杂技演员般翻着筋斗。这时天气恶劣，空气冷峭逼人。趁手指还没被冻僵，我赶紧吃了些巧克力，灌下一口白兰地，还抽了一根烟。我吃喝完毕，整好行囊并把它缚在驮鞍上，这时，东方才依稀现出了几缕晨光。我们在路上没走几步，就看到，虽然太阳还没出来，但金灿灿的光芒已经照亮了东方天边云雾中绵延的群山。",
-        "狂风自我们身后吹来，猛烈地吹着我们向前走。我把自己严密地扣在大衣里，怀着愉快的心情和大家一起走着。忽然，在一个转角处，富齐伊村又一次出现在我的眼前。不光如此，还有那位前夜护送了我很远的老人家，一看到我，就跑出了他的屋子，手惊恐地高高举着。",
-        "“可怜的孩子！”他喊道，“这是怎么回事？”",
-        "我告诉他事情的经过。他像磨坊里的拍板那样拍打着他苍老的双手，觉得自己就那样放我走真是太轻率了；但一听到富齐阿村的那个男人，这位老人立刻表现得义愤填膺，神情沮丧。",
-        "“这次，至少，”他说，“不会再走错路了。”",
-        "于是他就一瘸一拐地向前走，因为他风湿病非常严重。我们走了大概半英里，直到我的目的地，谢拉尔，出现在我们的视野里。",
-        "(1)赫伯特·斯宾塞（1820—1903），英国实证主义哲学家。",
-        "(2)“借你指路的手稍稍前进一程”，弥尔顿（1608—1674）所著剧诗《力士参孙》的第一行诗句加以变化。",
-        "(3)《荒漠中的牧师》，拿破仑·佩拉（1809—1881）所著，讲述了从1685年撤销“南特法令”到1789年法国大革命期间法国南部新教徒的起义史。",
-        "(4)留在伊萨卡岛上的尤利西斯，《奥德赛》中主人公尤利西斯历经艰险回到伊萨卡岛上的家中后，仍然想要出去探险。"
-      ],
-      "en_paragraphs": [
-        "At last black trees began to show upon my left, and, suddenly crossing the road, made a cave of unmitigated blackness right in front. I call it a cave without exaggeration; to pass below that arch of leaves was like entering a dungeon. I felt about until my hand encountered a stout branch, and to this I tied Modestine, a haggard, drenched, desponding donkey. Then I lowered my pack, laid it along the wall on the margin of the road, and unbuckled the straps. I knew well enough where the lantern was; but where were the candles? I groped and groped among the tumbled articles, and, while I was thus groping, suddenly I touched the spirit-lamp. Salvation! This would serve my turn as well. The wind roared unwearyingly among the trees; I could hear the boughs tossing and the leaves churning through half a mile of forest; yet the scene of my encampment was not only as black as the pit, but admirably sheltered. At the second match the wick caught flame. The light was both livid and shifting; but it cut me off from the universe, and doubled the darkness of the surrounding night.",
-        "I tied Modestine more conveniently for herself, and broke up half the black bread for her supper, reserving the other half against the morning. Then I gathered what I should want within reach, took off my wet boots and gaiters, which I wrapped in my waterproof, arranged my knapsack for a pillow under the flap of my sleeping-bag, insinuated my limbs into the interior, and buckled myself in like a bambino. I opened a tin of Bologna sausage and broke a cake of chocolate, and that was all I had to eat. It may sound offensive, but I ate them together, bite by bite, by way of bread and meat. All I had to wash down this revolting mixture was neat brandy: a revolting beverage in itself. But I was rare and hungry; ate well, and smoked one of the best cigarettes in my experience. Then I put a stone in my straw hat, pulled the flap of my fur cap over my neck and eyes, put my revolver ready to my hand, and snuggled well down among the sheepskins.",
-        "I questioned at first if I were sleepy, for I felt my heart beating faster than usual, as if with an agreeable excitement to which my mind remained a stranger. But as soon as my eyelids touched, that subtle glue leaped between them, and they would no more come separate. The wind among the trees was my lullaby. Sometimes it sounded for minutes together with a steady, even rush, not rising nor abating; and again it would swell and burst like a great crashing breaker, and the trees would patter me all over with big drops from the rain of the afternoon. Night after night, in my own bedroom in the country, I have given ear to this perturbing concert of the wind among the woods; but whether it was a difference in the trees, or the lie of the ground, or because I was myself outside and in the midst of it, the fact remains that the wind sang to a different tune among these woods of Gévaudan. I hearkened and hearkened; and meanwhile sleep took gradual possession of my body and subdued my thoughts and senses; but still my last waking effort was to listen and distinguish, and my last conscious state was one of wonder at the foreign clamour in my ears.",
-        "Twice in the course of the dark hours—once when a stone galled me underneath the sack, and again when the poor patient Modestine, growing angry, pawed and stamped upon the road—I was recalled for a brief while to consciousness, and saw a star or two overhead, and the lace-like edge of the foliage against the sky. When I awoke for the third time (Wednesday, September 25th), the world was flooded with a blue light, the mother of the dawn. I saw the leaves labouring in the wind and the ribbon of the road; and, on turning my head, there was Modestine tied to a beech, and standing half across the path in an attitude of inimitable patience. I closed my eyes again, and set to thinking over the experience of the night. I was surprised to find how easy and pleasant it had been, even in this tempestuous weather. The stone which annoyed me would not have been there, had I not been forced to camp blindfold in the opaque night; and I had felt no other inconvenience, except when my feet encountered the lantern or the second volume of Peyrat's Pastors of the Desert3 among the mixed contents of my sleeping-bag; nay, more, I had felt not a touch of cold, and awakened with unusually lightsome and clear sensations.",
-        "With that, I shook myself, got once more into my boots and gaiters, and, breaking up the rest of the bread for Modestine, strolled about to see in what part of the world I had awakened. Ulysses, left on Ithaca4 and with a mind unsettled by the goddess, was not more pleasantly astray. I have been after an adventure all my life, a pure dispassionate adventure, such as befell early and heroic voyagers; and thus to be found by morning in a random woodside nook in Gévaudan—not knowing north from south, as strange to my surroundings as the first man upon the earth, an inland castaway—was to find a fraction of my day-dreams realised. I was on the skirts of a little wood of birch, sprinkled with a few beeches; behind, it adjoined another wood of fir; and in front, it broke up and went down in open order into a shallow and meadowy dale. All around there were bare hilltops, some near, some far away, as the perspective closed or opened, but none apparently much higher than the rest. The wind huddled the trees. The golden specks of autumn in the birches tossed shiveringly. Overhead the sky was full of strings and shreds of vapour, flying, vanishing, reappearing, and turning about an axis like tumblers, as the wind hounded them through heaven. It was wild weather and famishing cold. I ate some chocolate, swallowed a mouthful of brandy, and smoked a cigarette before the cold should have time to disable my fingers. And by the time I had got all this done, and had made my pack and bound it on the pack-saddle, the day was tiptoe on the threshold of the east. We had not gone many steps along the lane, before the sun, still invisible to me, sent a glow of gold over some cloud mountains that lay ranged along the eastern sky.",
-        "The wind had us on the stern, and hurried us bitingly forward. I buttoned myself into my coat, and walked on in a pleasant frame of mind with all men, when suddenly, at a corner, there was Fouzilhic once more in front of me. Nor only that, but there was the old gentleman who had escorted me so far the night before, running out of his house at sight of me, with hands upraised in horror.",
-        "\"My poor boy!\" he cried, \"what does this mean?\"",
-        "I told him what had happened. He beat his old hands like clappers in a mill, to think how lightly he had let me go; but when he heard of the man of Fouzilhac, anger and depression seized upon his mind.",
-        "\"This time, at least,\" said he, \"there shall be no mistake.\"",
-        "And he limped along, for he was very rheumatic, for about half a mile, and until I was almost within sight of Cheylard, the destination I had."
-      ]
+     "zh": "形似谁人已难辨",
+     "en": "this morning - someone else."
+    },
+    {
+     "zh": "今晨春光艳",
+     "en": "Fields, mountains of Hubaku, in"
+    },
+    {
+     "zh": "誰やらが",
+     "en": "nine days - spring."
+    },
+    {
+     "zh": "かたちに似たり",
+     "en": "Year by year， the monkey's mask"
+    },
+    {
+     "zh": "今朝の春",
+     "en": "reveals the monkey."
+    },
+    {
+     "zh": "春色悄然至",
+     "en": "New Year - the Basho - Tosei"
+    },
+    {
+     "zh": "新年才过仅九日",
+     "en": "hermitage a - buzz with haiku."
+    },
+    {
+     "zh": "野山还寒时",
+     "en": "New Year - feeling broody"
+    },
+    {
+     "zh": "春たちて",
+     "en": "from late autumn."
+    },
+    {
+     "zh": "まだ九日の野山哉",
+     "en": "Spring come - New Year's"
+    },
+    {
+     "zh": "一年复一年",
+     "en": "gourd stuffed，five quarts"
+    },
+    {
+     "zh": "猿猴亦着新装现",
+     "en": "of last year's rice."
+    },
+    {
+     "zh": "仍是猿猴面",
+     "en": "Old pond Ieap - splash -"
+    },
+    {
+     "zh": "年々や",
+     "en": "a frog."
+    },
+    {
+     "zh": "猿に着せたる",
+     "en": "Spring night， cherry -"
+    },
+    {
+     "zh": "猿の面",
+     "en": "blossom dawn."
+    },
+    {
+     "zh": "整装待发句",
+     "en": "Wearing straw cloaks，"
+    },
+    {
+     "zh": "松尾桃青应有志",
+     "en": "with spring saints greet each other."
+    },
+    {
+     "zh": "寒舍春光至",
+     "en": "Spring's exodus -"
+    },
+    {
+     "zh": "発句なり",
+     "en": "birds shriek，"
+    },
+    {
+     "zh": "松尾桃青宿の春",
+     "en": "fish eyes blink tears."
+    },
+    {
+     "zh": "喧闹年夜去",
+     "en": "Ploughing the field"
+    },
+    {
+     "zh": "冷冷清清元旦来",
+     "en": "for cherry - hemp - storm echoes."
+    },
+    {
+     "zh": "晚秋暮徘徊",
+     "en": "Spring rain -"
+    },
+    {
+     "zh": "元日や",
+     "en": "under trees"
+    },
+    {
+     "zh": "思えばさびし",
+     "en": "a crystal stream."
+    },
+    {
+     "zh": "秋の暮",
+     "en": "Monks'feet clomping"
+    },
+    {
+     "zh": "春寒料峭中",
+     "en": "through icy dark，"
+    },
+    {
+     "zh": "新年又至时光匆",
+     "en": "drawing sweet water. Spring moon -"
+    },
+    {
+     "zh": "陈米有五升",
+     "en": "flower face in mist."
+    },
+    {
+     "zh": "春立つや",
+     "en": "Spring rain -"
+    },
+    {
+     "zh": "新年ふるき",
+     "en": "they rouse me，"
+    },
+    {
+     "zh": "米五升",
+     "en": "old sluggard."
+    },
+    {
+     "zh": "古池明如镜",
+     "en": "Ebb tide - willows"
+    },
+    {
+     "zh": "一只青蛙跃水中",
+     "en": "dip to mud. Sparrows in eaves，"
+    },
+    {
+     "zh": "悠然有回声",
+     "en": "mice in ceiling -"
+    },
+    {
+     "zh": "古池や",
+     "en": "celestial music."
+    },
+    {
+     "zh": "蛙飛び込む",
+     "en": "Dark night -"
+    },
+    {
+     "zh": "水の音",
+     "en": "plover crying"
+    },
+    {
+     "zh": "春宵不眠夜",
+     "en": "for its nest."
+    },
+    {
+     "zh": "樱花盛开香满庭",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "不觉天已明",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "春の夜は",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "桜に明けて",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "しまひけり",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "身着丐服人",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "怀才不遇难辨认",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "花开又一春",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "薦を着て",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "誰人います花の春",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "伴春踏旅程",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "鸟泣鱼咽路难行",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "满眼泪朦胧行春や",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "鳥啼魚の目は泪",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "耕田劳作声",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "万物复苏春意浓",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "樱麻郁葱葱",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "畑打つ音や嵐の",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "春雨纷纷落",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "涓涓如丝树下流",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "清泉贵如油春雨の",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "こしたにつたふ",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "清水哉汲水净心灵",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "庙堂冰冷苦行僧",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "寒夜脚步声",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "水とりや",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "氷の僧の沓の音",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "明月当空照",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "高朋满座美人笑",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "无人更妖娆名月や",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "座に美しき",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "顔もなし",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "大梦不觉晓",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "不知谁人来嬉闹",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "春雨落潇潇",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "不精さや",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "搔き起されし",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "春の雨青柳岸边立",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "枝繁叶茂扎入泥",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "潮涨潮落去青柳の",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "泥にしだるる",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "潮干かな",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "雏雀吱吱叫",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "一窝幼鼠在旁闹",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "各自乐逍遥雀子と",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "声鳴きかはす",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "鼠の巣",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "漫漫寒夜中",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "一羽白鸻风中鸣",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "归巢难寻踪",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "闇の夜や",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "巣をまどはして",
+     "en": "Over skylark's song"
+    },
+    {
+     "zh": "鳴く鵆",
+     "en": "Over skylark's song"
     }
-  ]
+   ],
+   "zh_paragraphs": [
+    "友人赠衣衫",
+    "形似谁人已难辨",
+    "今晨春光艳",
+    "誰やらが",
+    "かたちに似たり",
+    "今朝の春",
+    "春色悄然至",
+    "新年才过仅九日",
+    "野山还寒时",
+    "春たちて",
+    "まだ九日の野山哉",
+    "一年复一年",
+    "猿猴亦着新装现",
+    "仍是猿猴面",
+    "年々や",
+    "猿に着せたる",
+    "猿の面",
+    "整装待发句",
+    "松尾桃青应有志",
+    "寒舍春光至",
+    "発句なり",
+    "松尾桃青宿の春",
+    "喧闹年夜去",
+    "冷冷清清元旦来",
+    "晚秋暮徘徊",
+    "元日や",
+    "思えばさびし",
+    "秋の暮",
+    "春寒料峭中",
+    "新年又至时光匆",
+    "陈米有五升",
+    "春立つや",
+    "新年ふるき",
+    "米五升",
+    "古池明如镜",
+    "一只青蛙跃水中",
+    "悠然有回声",
+    "古池や",
+    "蛙飛び込む",
+    "水の音",
+    "春宵不眠夜",
+    "樱花盛开香满庭",
+    "不觉天已明",
+    "春の夜は",
+    "桜に明けて",
+    "しまひけり",
+    "身着丐服人",
+    "怀才不遇难辨认",
+    "花开又一春",
+    "薦を着て",
+    "誰人います花の春",
+    "伴春踏旅程",
+    "鸟泣鱼咽路难行",
+    "满眼泪朦胧行春や",
+    "鳥啼魚の目は泪",
+    "耕田劳作声",
+    "万物复苏春意浓",
+    "樱麻郁葱葱",
+    "畑打つ音や嵐の",
+    "春雨纷纷落",
+    "涓涓如丝树下流",
+    "清泉贵如油春雨の",
+    "こしたにつたふ",
+    "清水哉汲水净心灵",
+    "庙堂冰冷苦行僧",
+    "寒夜脚步声",
+    "水とりや",
+    "氷の僧の沓の音",
+    "明月当空照",
+    "高朋满座美人笑",
+    "无人更妖娆名月や",
+    "座に美しき",
+    "顔もなし",
+    "大梦不觉晓",
+    "不知谁人来嬉闹",
+    "春雨落潇潇",
+    "不精さや",
+    "搔き起されし",
+    "春の雨青柳岸边立",
+    "枝繁叶茂扎入泥",
+    "潮涨潮落去青柳の",
+    "泥にしだるる",
+    "潮干かな",
+    "雏雀吱吱叫",
+    "一窝幼鼠在旁闹",
+    "各自乐逍遥雀子と",
+    "声鳴きかはす",
+    "鼠の巣",
+    "漫漫寒夜中",
+    "一羽白鸻风中鸣",
+    "归巢难寻踪",
+    "闇の夜や",
+    "巣をまどはして",
+    "鳴く鵆"
+   ],
+   "en_paragraphs": [
+    "In my new robe",
+    "this morning - someone else.",
+    "Fields, mountains of Hubaku, in",
+    "nine days - spring.",
+    "Year by year， the monkey's mask",
+    "reveals the monkey.",
+    "New Year - the Basho - Tosei",
+    "hermitage a - buzz with haiku.",
+    "New Year - feeling broody",
+    "from late autumn.",
+    "Spring come - New Year's",
+    "gourd stuffed，five quarts",
+    "of last year's rice.",
+    "Old pond Ieap - splash -",
+    "a frog.",
+    "Spring night， cherry -",
+    "blossom dawn.",
+    "Wearing straw cloaks，",
+    "with spring saints greet each other.",
+    "Spring's exodus -",
+    "birds shriek，",
+    "fish eyes blink tears.",
+    "Ploughing the field",
+    "for cherry - hemp - storm echoes.",
+    "Spring rain -",
+    "under trees",
+    "a crystal stream.",
+    "Monks'feet clomping",
+    "through icy dark，",
+    "drawing sweet water. Spring moon -",
+    "flower face in mist.",
+    "Spring rain -",
+    "they rouse me，",
+    "old sluggard.",
+    "Ebb tide - willows",
+    "dip to mud. Sparrows in eaves，",
+    "mice in ceiling -",
+    "celestial music.",
+    "Dark night -",
+    "plover crying",
+    "for its nest.",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song",
+    "Over skylark's song"
+   ]
+  },
+  {
+   "chapter_idx": 2,
+   "title_zh": "第 2 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 2: A Child's Dream of a Star Selection",
+   "pairs": [
+    {
+     "zh": "云雀闹枝头",
+     "en": "Noh cry"
+    },
+    {
+     "zh": "击掌和歌待开口",
+     "en": "of pheasant. How terrible"
+    },
+    {
+     "zh": "雉鸡叫声高",
+     "en": "the pheasant's call -"
+    },
+    {
+     "zh": "雲雀鳴く",
+     "en": "snake - eater."
+    },
+    {
+     "zh": "中の拍子や",
+     "en": "Hozo mountain - pass"
+    },
+    {
+     "zh": "雉子の声",
+     "en": "soars"
+    },
+    {
+     "zh": "雉鸡欲食蛇",
+     "en": "higher than the skylark."
+    },
+    {
+     "zh": "老鼠怕猫是传说",
+     "en": "Bush - warbler dots"
+    },
+    {
+     "zh": "凶狠叫咯咯",
+     "en": "the rice - ball"
+    },
+    {
+     "zh": "蛇食ふと",
+     "en": "drying on the porch."
+    },
+    {
+     "zh": "聞けばおそろし",
+     "en": "Bucking the oven"
+    },
+    {
+     "zh": "雉子の声",
+     "en": "gap - cat"
+    },
+    {
+     "zh": "山高有险峰",
+     "en": "yowls in heat."
+    },
+    {
+     "zh": "云雀飞舞半空中",
+     "en": "Now cat's done"
+    },
+    {
+     "zh": "平步青云梦",
+     "en": "mewing, bedroom's"
+    },
+    {
+     "zh": "雲雀より",
+     "en": "touched by moonlight."
+    },
+    {
+     "zh": "空にやすらふ",
+     "en": "Do not forget the plum， blooming"
+    },
+    {
+     "zh": "黄莺宿房檐",
+     "en": "in the thicket."
+    },
+    {
+     "zh": "不知年糕晒下边",
+     "en": "Spring air - woven moon"
+    },
+    {
+     "zh": "一坨鸟粪添",
+     "en": "and plum scent."
+    },
+    {
+     "zh": "餅に糞する",
+     "en": "Mountain path -"
+    },
+    {
+     "zh": "縁の先",
+     "en": "sun rising"
+    },
+    {
+     "zh": "花猫有糟糠",
+     "en": "through plum scent."
+    },
+    {
+     "zh": "围着灶台来回忙",
+     "en": "Another haiku? Yet more cherry blossoms -"
+    },
+    {
+     "zh": "温柔又善良",
+     "en": "not my face."
+    },
+    {
+     "zh": "猫の妻",
+     "en": "Sleeping willow -"
+    },
+    {
+     "zh": "竃の崩れより",
+     "en": "soul of"
+    },
+    {
+     "zh": "通ひけり",
+     "en": "the nightingale."
+    },
+    {
+     "zh": "猫儿不再闹",
+     "en": "Behind the virgins'"
+    },
+    {
+     "zh": "寂静夜色春来到",
+     "en": "quarters， one blossoming plum."
+    },
+    {
+     "zh": "朦胧月光照",
+     "en": "First cherry budding"
+    },
+    {
+     "zh": "猫の恋",
+     "en": "by peach blossoms."
+    },
+    {
+     "zh": "やむとき閨の",
+     "en": "Red plum blossoms："
+    },
+    {
+     "zh": "洒泪送君归",
+     "en": "where behind the"
+    },
+    {
+     "zh": "勿忘草中一剪梅",
+     "en": "bead - screen's love?"
+    },
+    {
+     "zh": "盼君早日回",
+     "en": "Pretending to drink"
+    },
+    {
+     "zh": "忘るなよ薮の中なる",
+     "en": "sake from my fan，"
+    },
+    {
+     "zh": "梅の花冬去春已归",
+     "en": "sprinkled with cherry petals."
+    },
+    {
+     "zh": "明月高悬照寒梅",
+     "en": "If I'd the knack"
+    },
+    {
+     "zh": "窗外夜色美",
+     "en": "I'd sing like"
+    },
+    {
+     "zh": "春もやや",
+     "en": "cherry flakes falling."
+    },
+    {
+     "zh": "気色ととのふ",
+     "en": "Striding ten, twelve"
+    },
+    {
+     "zh": "月と梅梅花香满山",
+     "en": "miles in search of"
+    },
+    {
+     "zh": "忽见旭日已高悬",
+     "en": "cherry wreaths - how glorious."
+    },
+    {
+     "zh": "曲径路盘桓",
+     "en": "Under the cherry -"
+    },
+    {
+     "zh": "梅が香に",
+     "en": "blossom soup，"
+    },
+    {
+     "zh": "のつと日の出る",
+     "en": "blossom salad."
+    },
+    {
+     "zh": "山路哉",
+     "en": "Reeling withsake"
+    },
+    {
+     "zh": "吾辈已老去",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "青春不再强作句",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "初樱何处觅",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "顔に似ぬ",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "発句も出でよ",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "黄莺落枝头",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "忽如一梦去神游",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "矫柳荡悠悠",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "魂にねむるか",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "伊势有神宫",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "一株老梅立院中",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "花开亦孤伶",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "御子良子の",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "一もとゆかし",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "梅の花桃花烂漫开",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "一簇初樱丛中来",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "争奇斗艳哉",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "咲き乱す",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "桃の中より",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "红梅满庭芳",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "玉帘低垂在闺房",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "美人可无恙",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "紅梅や",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "見ぬ恋作る",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "舞扇饮酒乐",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "一瓣樱花杯中落",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "如诗又如歌",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "扇にて",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "酒くむかげや",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "ちる櫻",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "如有好嗓音",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "举杯开怀歌一曲",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "樱花散落去",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "声よくば",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "謡はうものを",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "桜散る",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "早春去赏樱",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "五里六里更远行",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "一路踏歌声",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "櫻狩りきどくや日々に",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "五里六里",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "赏樱树下坐",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "似云似霞动心魄",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "花雨纷纷落",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "木のもとに",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "汁も膾も桜かな",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "赏樱着奇装",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "身穿羽织佩刀郎",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "细看是女将",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "花に酔へり",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "羽織着て刀",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "さす女",
+     "en": "and cherry blossoms，"
+    },
+    {
+     "zh": "朱门花锦绣",
+     "en": "and cherry blossoms，"
+    }
+   ],
+   "zh_paragraphs": [
+    "云雀闹枝头",
+    "击掌和歌待开口",
+    "雉鸡叫声高",
+    "雲雀鳴く",
+    "中の拍子や",
+    "雉子の声",
+    "雉鸡欲食蛇",
+    "老鼠怕猫是传说",
+    "凶狠叫咯咯",
+    "蛇食ふと",
+    "聞けばおそろし",
+    "雉子の声",
+    "山高有险峰",
+    "云雀飞舞半空中",
+    "平步青云梦",
+    "雲雀より",
+    "空にやすらふ",
+    "黄莺宿房檐",
+    "不知年糕晒下边",
+    "一坨鸟粪添",
+    "餅に糞する",
+    "縁の先",
+    "花猫有糟糠",
+    "围着灶台来回忙",
+    "温柔又善良",
+    "猫の妻",
+    "竃の崩れより",
+    "通ひけり",
+    "猫儿不再闹",
+    "寂静夜色春来到",
+    "朦胧月光照",
+    "猫の恋",
+    "やむとき閨の",
+    "洒泪送君归",
+    "勿忘草中一剪梅",
+    "盼君早日回",
+    "忘るなよ薮の中なる",
+    "梅の花冬去春已归",
+    "明月高悬照寒梅",
+    "窗外夜色美",
+    "春もやや",
+    "気色ととのふ",
+    "月と梅梅花香满山",
+    "忽见旭日已高悬",
+    "曲径路盘桓",
+    "梅が香に",
+    "のつと日の出る",
+    "山路哉",
+    "吾辈已老去",
+    "青春不再强作句",
+    "初樱何处觅",
+    "顔に似ぬ",
+    "発句も出でよ",
+    "黄莺落枝头",
+    "忽如一梦去神游",
+    "矫柳荡悠悠",
+    "魂にねむるか",
+    "伊势有神宫",
+    "一株老梅立院中",
+    "花开亦孤伶",
+    "御子良子の",
+    "一もとゆかし",
+    "梅の花桃花烂漫开",
+    "一簇初樱丛中来",
+    "争奇斗艳哉",
+    "咲き乱す",
+    "桃の中より",
+    "红梅满庭芳",
+    "玉帘低垂在闺房",
+    "美人可无恙",
+    "紅梅や",
+    "見ぬ恋作る",
+    "舞扇饮酒乐",
+    "一瓣樱花杯中落",
+    "如诗又如歌",
+    "扇にて",
+    "酒くむかげや",
+    "ちる櫻",
+    "如有好嗓音",
+    "举杯开怀歌一曲",
+    "樱花散落去",
+    "声よくば",
+    "謡はうものを",
+    "桜散る",
+    "早春去赏樱",
+    "五里六里更远行",
+    "一路踏歌声",
+    "櫻狩りきどくや日々に",
+    "五里六里",
+    "赏樱树下坐",
+    "似云似霞动心魄",
+    "花雨纷纷落",
+    "木のもとに",
+    "汁も膾も桜かな",
+    "赏樱着奇装",
+    "身穿羽织佩刀郎",
+    "细看是女将",
+    "花に酔へり",
+    "羽織着て刀",
+    "さす女",
+    "朱门花锦绣"
+   ],
+   "en_paragraphs": [
+    "Noh cry",
+    "of pheasant. How terrible",
+    "the pheasant's call -",
+    "snake - eater.",
+    "Hozo mountain - pass",
+    "soars",
+    "higher than the skylark.",
+    "Bush - warbler dots",
+    "the rice - ball",
+    "drying on the porch.",
+    "Bucking the oven",
+    "gap - cat",
+    "yowls in heat.",
+    "Now cat's done",
+    "mewing, bedroom's",
+    "touched by moonlight.",
+    "Do not forget the plum， blooming",
+    "in the thicket.",
+    "Spring air - woven moon",
+    "and plum scent.",
+    "Mountain path -",
+    "sun rising",
+    "through plum scent.",
+    "Another haiku? Yet more cherry blossoms -",
+    "not my face.",
+    "Sleeping willow -",
+    "soul of",
+    "the nightingale.",
+    "Behind the virgins'",
+    "quarters， one blossoming plum.",
+    "First cherry budding",
+    "by peach blossoms.",
+    "Red plum blossoms：",
+    "where behind the",
+    "bead - screen's love?",
+    "Pretending to drink",
+    "sake from my fan，",
+    "sprinkled with cherry petals.",
+    "If I'd the knack",
+    "I'd sing like",
+    "cherry flakes falling.",
+    "Striding ten, twelve",
+    "miles in search of",
+    "cherry wreaths - how glorious.",
+    "Under the cherry -",
+    "blossom soup，",
+    "blossom salad.",
+    "Reeling withsake",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，",
+    "and cherry blossoms，"
+   ]
+  },
+  {
+   "chapter_idx": 3,
+   "title_zh": "第 3 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 3: A Child's Dream of a Star Selection",
+   "pairs": [
+    {
+     "zh": "吾有糙米与浊酒",
+     "en": "a sworded woman inhaori."
+    },
+    {
+     "zh": "君有几多愁",
+     "en": "Boozy on blossoms -"
+    },
+    {
+     "zh": "花にうき世",
+     "en": "dark rice， whitesake."
+    },
+    {
+     "zh": "我が酒白く飯黒し",
+     "en": "Come out, bat -"
+    },
+    {
+     "zh": "蝙蝠飞出巢",
+     "en": "birds, earth itself"
+    },
+    {
+     "zh": "早春时节任游翱",
+     "en": "hauled off by flowers."
+    },
+    {
+     "zh": "世间浮华鸟",
+     "en": "Waterfall garlands -"
+    },
+    {
+     "zh": "蝙蝠も",
+     "en": "tell"
+    },
+    {
+     "zh": "出でよ浮世の",
+     "en": "that to revellers."
+    },
+    {
+     "zh": "華に鳥",
+     "en": "Traveller sleeps -"
+    },
+    {
+     "zh": "对饮溪流边",
+     "en": "a sick wild duck reels"
+    },
+    {
+     "zh": "千杯不醉语绵绵",
+     "en": "through cold night."
+    },
+    {
+     "zh": "急瀑浪花溅",
+     "en": "Be careful where"
+    },
+    {
+     "zh": "酒のみに",
+     "en": "you aim，"
+    },
+    {
+     "zh": "語らんかゝる",
+     "en": "peaches of Fushimi."
+    },
+    {
+     "zh": "瀧の花",
+     "en": "Sparrows"
+    },
+    {
+     "zh": "病雁寒夜落",
+     "en": "in rape - field，"
+    },
+    {
+     "zh": "长夜难眠辗转侧",
+     "en": "blossom - viewing."
+    },
+    {
+     "zh": "旅途知寂寞",
+     "en": "Cold white azalea -"
+    },
+    {
+     "zh": "病雁の",
+     "en": "lone nun"
+    },
+    {
+     "zh": "夜寒に落ちて",
+     "en": "under thatched roof."
+    },
+    {
+     "zh": "旅寝哉",
+     "en": "Draining thesake"
+    },
+    {
+     "zh": "早春二月里",
+     "en": "cask - behold，"
+    },
+    {
+     "zh": "伏见桃花露欲滴",
+     "en": "a gallon flower - vase."
+    },
+    {
+     "zh": "可曾沾我衣わがきぬに",
+     "en": "On my knees, hugging"
+    },
+    {
+     "zh": "ふしみの桃の",
+     "en": "roots, I grieve"
+    },
+    {
+     "zh": "雫せよ",
+     "en": "for Priest Tando."
+    },
+    {
+     "zh": "菜田花如海",
+     "en": "Taros sprouting"
+    },
+    {
+     "zh": "燕雀成群飞舞来",
+     "en": "at the gate，"
+    },
+    {
+     "zh": "赏花笑开怀",
+     "en": "young creepers."
+    },
+    {
+     "zh": "菜畠に花見顔なる",
+     "en": "Wen I bend low"
+    },
+    {
+     "zh": "尼僧居草庵",
+     "en": "enough, purseweed"
+    },
+    {
+     "zh": "遁入佛门无杂念",
+     "en": "beneath my fence."
+    },
+    {
+     "zh": "空守白杜鹃",
+     "en": "Aged - eating"
+    },
+    {
+     "zh": "独り尼藁屋すげなし",
+     "en": "laver, my teeth"
+    },
+    {
+     "zh": "白躑躅美酒有两升",
+     "en": "grind sand."
+    },
+    {
+     "zh": "一醉方休全喝净",
+     "en": "Cherry blossoms - lights"
+    },
+    {
+     "zh": "酒樽作花瓶",
+     "en": "of years past."
+    },
+    {
+     "zh": "呑み明けて花生にせん",
+     "en": "Squalls shake the Basho"
+    },
+    {
+     "zh": "二升樽",
+     "en": "tree - all"
+    },
+    {
+     "zh": "花儿已落地叶落归根香已去",
+     "en": "night my basin echoes rain."
+    },
+    {
+     "zh": "默默悼别离地に倒れ",
+     "en": "On the dead limb"
+    },
+    {
+     "zh": "根に寄り花の",
+     "en": "squats a crow -"
+    },
+    {
+     "zh": "別れかな",
+     "en": "autumn night."
+    },
+    {
+     "zh": "早春田未耕",
+     "en": "Kiyotaki river -"
+    },
+    {
+     "zh": "采集荠菜有男丁",
+     "en": "pine needles wildfire"
+    },
+    {
+     "zh": "乡间更闲情古畑や",
+     "en": "on the crest."
+    },
+    {
+     "zh": "なづな摘みゆく",
+     "en": "Parting， straw - clutching"
+    },
+    {
+     "zh": "男ども",
+     "en": "for support."
+    },
+    {
+     "zh": "定睛细观察",
+     "en": "Yellow rose petals"
+    },
+    {
+     "zh": "墙边一簇荠菜花",
+     "en": "thunder - a waterfall."
+    },
+    {
+     "zh": "洁白又无瑕",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "よく見れば",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "薺花咲く",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "垣根かな",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "人老牙齿松",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "一颗沙粒海苔中",
+     "en": "a waterfall. a waterfall."
+    },
+    {
+     "zh": "默默度余生",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "衰ひや",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "歯に喰ひ当てし",
+     "en": "a waterfall. a waterfall."
+    },
+    {
+     "zh": "海苔の砂",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "繁花开满天",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "又到樱花吐新艳",
+     "en": "a waterfall. a waterfall."
+    },
+    {
+     "zh": "思绪更万千",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "さまざまの",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "こと思ひ出す",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "屋漏逢夜雨",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "风吹芭蕉声声急",
+     "en": "a waterfall. a waterfall."
+    },
+    {
+     "zh": "水滴落盥里",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "芭蕉野分",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "盥に雨を",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "聞く夜かな",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "枯木落昏鸦",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "悠然自得叫嘎嘎",
+     "en": "a waterfall. a waterfall."
+    },
+    {
+     "zh": "深秋满天霞",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "枯朶に",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "烏のとまりけり",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "秋の暮",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "清泷波浪涌",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "滔滔不绝有回声",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "松叶浮水中",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "清滝や",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "波に散り込む",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "青松葉",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "麦穗沉甸甸",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "用力紧握在手间",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "离别难上难",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "麦の穂を",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "力につかむ",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "別れかな",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "棣棠花落去",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "纷纷扬扬如烟雨",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "瀑布水声急",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "ほろほろと",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "山吹ちるか",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "瀧の音",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "石山白石白",
+     "en": "a waterfall."
+    },
+    {
+     "zh": "秋风更比白石白",
+     "en": "a waterfall."
+    }
+   ],
+   "zh_paragraphs": [
+    "吾有糙米与浊酒",
+    "君有几多愁",
+    "花にうき世",
+    "我が酒白く飯黒し",
+    "蝙蝠飞出巢",
+    "早春时节任游翱",
+    "世间浮华鸟",
+    "蝙蝠も",
+    "出でよ浮世の",
+    "華に鳥",
+    "对饮溪流边",
+    "千杯不醉语绵绵",
+    "急瀑浪花溅",
+    "酒のみに",
+    "語らんかゝる",
+    "瀧の花",
+    "病雁寒夜落",
+    "长夜难眠辗转侧",
+    "旅途知寂寞",
+    "病雁の",
+    "夜寒に落ちて",
+    "旅寝哉",
+    "早春二月里",
+    "伏见桃花露欲滴",
+    "可曾沾我衣わがきぬに",
+    "ふしみの桃の",
+    "雫せよ",
+    "菜田花如海",
+    "燕雀成群飞舞来",
+    "赏花笑开怀",
+    "菜畠に花見顔なる",
+    "尼僧居草庵",
+    "遁入佛门无杂念",
+    "空守白杜鹃",
+    "独り尼藁屋すげなし",
+    "白躑躅美酒有两升",
+    "一醉方休全喝净",
+    "酒樽作花瓶",
+    "呑み明けて花生にせん",
+    "二升樽",
+    "花儿已落地叶落归根香已去",
+    "默默悼别离地に倒れ",
+    "根に寄り花の",
+    "別れかな",
+    "早春田未耕",
+    "采集荠菜有男丁",
+    "乡间更闲情古畑や",
+    "なづな摘みゆく",
+    "男ども",
+    "定睛细观察",
+    "墙边一簇荠菜花",
+    "洁白又无瑕",
+    "よく見れば",
+    "薺花咲く",
+    "垣根かな",
+    "人老牙齿松",
+    "一颗沙粒海苔中",
+    "默默度余生",
+    "衰ひや",
+    "歯に喰ひ当てし",
+    "海苔の砂",
+    "繁花开满天",
+    "又到樱花吐新艳",
+    "思绪更万千",
+    "さまざまの",
+    "こと思ひ出す",
+    "屋漏逢夜雨",
+    "风吹芭蕉声声急",
+    "水滴落盥里",
+    "芭蕉野分",
+    "盥に雨を",
+    "聞く夜かな",
+    "枯木落昏鸦",
+    "悠然自得叫嘎嘎",
+    "深秋满天霞",
+    "枯朶に",
+    "烏のとまりけり",
+    "秋の暮",
+    "清泷波浪涌",
+    "滔滔不绝有回声",
+    "松叶浮水中",
+    "清滝や",
+    "波に散り込む",
+    "青松葉",
+    "麦穗沉甸甸",
+    "用力紧握在手间",
+    "离别难上难",
+    "麦の穂を",
+    "力につかむ",
+    "別れかな",
+    "棣棠花落去",
+    "纷纷扬扬如烟雨",
+    "瀑布水声急",
+    "ほろほろと",
+    "山吹ちるか",
+    "瀧の音",
+    "石山白石白",
+    "秋风更比白石白"
+   ],
+   "en_paragraphs": [
+    "a sworded woman inhaori.",
+    "Boozy on blossoms -",
+    "dark rice， whitesake.",
+    "Come out, bat -",
+    "birds, earth itself",
+    "hauled off by flowers.",
+    "Waterfall garlands -",
+    "tell",
+    "that to revellers.",
+    "Traveller sleeps -",
+    "a sick wild duck reels",
+    "through cold night.",
+    "Be careful where",
+    "you aim，",
+    "peaches of Fushimi.",
+    "Sparrows",
+    "in rape - field，",
+    "blossom - viewing.",
+    "Cold white azalea -",
+    "lone nun",
+    "under thatched roof.",
+    "Draining thesake",
+    "cask - behold，",
+    "a gallon flower - vase.",
+    "On my knees, hugging",
+    "roots, I grieve",
+    "for Priest Tando.",
+    "Taros sprouting",
+    "at the gate，",
+    "young creepers.",
+    "Wen I bend low",
+    "enough, purseweed",
+    "beneath my fence.",
+    "Aged - eating",
+    "laver, my teeth",
+    "grind sand.",
+    "Cherry blossoms - lights",
+    "of years past.",
+    "Squalls shake the Basho",
+    "tree - all",
+    "night my basin echoes rain.",
+    "On the dead limb",
+    "squats a crow -",
+    "autumn night.",
+    "Kiyotaki river -",
+    "pine needles wildfire",
+    "on the crest.",
+    "Parting， straw - clutching",
+    "for support.",
+    "Yellow rose petals",
+    "thunder - a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall. a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall. a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall. a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall. a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall. a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall.",
+    "a waterfall."
+   ]
+  },
+  {
+   "chapter_idx": 4,
+   "title_zh": "第 4 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 4: A Child's Dream of a Star Selection",
+   "pairs": [
+    {
+     "zh": "风吹石更白",
+     "en": "Witer than stones"
+    },
+    {
+     "zh": "石山の",
+     "en": "of Stone Mountain -"
+    },
+    {
+     "zh": "石より白し",
+     "en": "autumn wind."
+    },
+    {
+     "zh": "秋の風",
+     "en": "Sparrow, spare"
+    },
+    {
+     "zh": "牛虻在采蜜",
+     "en": "the horsefly"
+    },
+    {
+     "zh": "一群麻雀欲偷袭",
+     "en": "dallying in flowers. Drizzly June -"
+    },
+    {
+     "zh": "相煎何太急",
+     "en": "long hair, face"
+    },
+    {
+     "zh": "花に遊ぶ",
+     "en": "sickly white."
+    },
+    {
+     "zh": "虻な喰ひそ",
+     "en": "Nara's Buddhas，"
+    },
+    {
+     "zh": "发须蓬乱长",
+     "en": "one by one -"
+    },
+    {
+     "zh": "蜗居草庵容颜苍",
+     "en": "essence of asters."
+    },
+    {
+     "zh": "五月雨茫茫",
+     "en": "Darkening waves -"
+    },
+    {
+     "zh": "髪はえて容顔蒼し",
+     "en": "cry of wild ducks，"
+    },
+    {
+     "zh": "五月雨",
+     "en": "faintly white."
+    },
+    {
+     "zh": "奈良多古寺",
+     "en": "Faceless - bones"
+    },
+    {
+     "zh": "风曳重阳菊飘香",
+     "en": "scattered in the field，"
+    },
+    {
+     "zh": "幽然入佛堂",
+     "en": "wind cuts my flesh."
+    },
+    {
+     "zh": "菊の香や",
+     "en": "Were cuckoo"
+    },
+    {
+     "zh": "奈良には古き",
+     "en": "vanishes - an island."
+    },
+    {
+     "zh": "仏たち",
+     "en": "Winter downpour -"
+    },
+    {
+     "zh": "海上暮色降",
+     "en": "even the monkey"
+    },
+    {
+     "zh": "野鸭声声叫哀伤",
+     "en": "needs a raincoat."
+    },
+    {
+     "zh": "一片白茫茫",
+     "en": "June clouds，"
+    },
+    {
+     "zh": "海暮れて",
+     "en": "at ease on"
+    },
+    {
+     "zh": "鴨のこゑ",
+     "en": "Arashiyama peak."
+    },
+    {
+     "zh": "ほのかに白し",
+     "en": "Butterfly - wings curve into"
+    },
+    {
+     "zh": "立志去远行",
+     "en": "white poppy. Summer wraps -"
+    },
+    {
+     "zh": "曝尸荒野何足惧",
+     "en": "is there no end"
+    },
+    {
+     "zh": "一路顶秋风",
+     "en": "to lice?"
+    },
+    {
+     "zh": "野ざらしを",
+     "en": "First winter rain -"
+    },
+    {
+     "zh": "心に風の",
+     "en": "I plod on，"
+    },
+    {
+     "zh": "しむ身哉",
+     "en": "Traveller, my name."
+    },
+    {
+     "zh": "杜鹃去远游",
+     "en": "How quiet -"
+    },
+    {
+     "zh": "极目渐逝天尽头",
+     "en": "locust - shrill pierces rock."
+    },
+    {
+     "zh": "海岛空幽幽",
+     "en": "Wild mallow fringing"
+    },
+    {
+     "zh": "ほととぎす",
+     "en": "the wood，"
+    },
+    {
+     "zh": "消え行く方や嶋一ツ",
+     "en": "plucked by my horse."
+    },
+    {
+     "zh": "初冬遇阵雨",
+     "en": "Futami friends, farewell -"
+    },
+    {
+     "zh": "猿猴亦欲穿蓑衣",
+     "en": "clam torn from shell，"
+    },
+    {
+     "zh": "寒风阵阵里",
+     "en": "I follow autumn."
+    },
+    {
+     "zh": "初時雨",
+     "en": "Firefly - viewing -"
+    },
+    {
+     "zh": "猿も小蓑を",
+     "en": "drunken steersman，"
+    },
+    {
+     "zh": "欲しげなり",
+     "en": "drunken boat."
+    },
+    {
+     "zh": "六月艳阳天",
+     "en": "Dewy shoul ers"
+    },
+    {
+     "zh": "峰峦叠翠水潺潺",
+     "en": "of my pa er robe -"
+    },
+    {
+     "zh": "白云罩岚山",
+     "en": "heat - waves."
+    },
+    {
+     "zh": "六月や峰に雲置く",
+     "en": "Poet grieving over shivering"
+    },
+    {
+     "zh": "白芥子花开蝴蝶飞舞翩翩来",
+     "en": "monkeys, what of this child"
+    },
+    {
+     "zh": "不辨花蝶白白芥子に",
+     "en": "cast out in autumn wind?"
+    },
+    {
+     "zh": "羽もぐ蝶の",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "形見かな",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "转瞬已春天",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "去年夏衣置一边",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "虱虫未摘完",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "いまだ虱を",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "とりつくさず",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "称我旅人好",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "徒有虚名添烦恼",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "初冬雨潇潇",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "旅人と",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "我名よばれん",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "初しぐれ",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "山中古寺静",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "万籁俱寂悄无声",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "蝉鸣入岩中",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "閑さや",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "岩にしみ入る",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "蝉の声",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "木槿开道旁",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "信马由缰细端详",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "马儿偷吃忙",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "道の辺の",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "木槿は馬に",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "喰はれけり",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "文蛤掰两瓣",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "骨肉分离难割断",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "离别在秋天",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "ふたみにわかれ",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "行秋ぞ",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "乘舟观萤火",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "船夫醉酒强摇桨",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "忐忑心里慌",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "蛍見や",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "船頭酔うて",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "おぼつかな",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "纸衣披肩头",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "寒冬已过冷飕飕",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "何时把衣收",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "かげろふの",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "我が肩に立つ",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "紙子かな",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "哀猿在哭泣",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "生离死别弃子啼",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "怎奈秋风急",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "猿を聞く",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "人捨子に秋の",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "風いかに",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "农家子弟强",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "终日劳作碾稻忙",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "举头明月光",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "賎の子や",
+     "en": "Poor boy - leaves"
+    },
+    {
+     "zh": "いねすりかけて",
+     "en": "Poor boy - leaves"
+    }
+   ],
+   "zh_paragraphs": [
+    "风吹石更白",
+    "石山の",
+    "石より白し",
+    "秋の風",
+    "牛虻在采蜜",
+    "一群麻雀欲偷袭",
+    "相煎何太急",
+    "花に遊ぶ",
+    "虻な喰ひそ",
+    "发须蓬乱长",
+    "蜗居草庵容颜苍",
+    "五月雨茫茫",
+    "髪はえて容顔蒼し",
+    "五月雨",
+    "奈良多古寺",
+    "风曳重阳菊飘香",
+    "幽然入佛堂",
+    "菊の香や",
+    "奈良には古き",
+    "仏たち",
+    "海上暮色降",
+    "野鸭声声叫哀伤",
+    "一片白茫茫",
+    "海暮れて",
+    "鴨のこゑ",
+    "ほのかに白し",
+    "立志去远行",
+    "曝尸荒野何足惧",
+    "一路顶秋风",
+    "野ざらしを",
+    "心に風の",
+    "しむ身哉",
+    "杜鹃去远游",
+    "极目渐逝天尽头",
+    "海岛空幽幽",
+    "ほととぎす",
+    "消え行く方や嶋一ツ",
+    "初冬遇阵雨",
+    "猿猴亦欲穿蓑衣",
+    "寒风阵阵里",
+    "初時雨",
+    "猿も小蓑を",
+    "欲しげなり",
+    "六月艳阳天",
+    "峰峦叠翠水潺潺",
+    "白云罩岚山",
+    "六月や峰に雲置く",
+    "白芥子花开蝴蝶飞舞翩翩来",
+    "不辨花蝶白白芥子に",
+    "羽もぐ蝶の",
+    "形見かな",
+    "转瞬已春天",
+    "去年夏衣置一边",
+    "虱虫未摘完",
+    "いまだ虱を",
+    "とりつくさず",
+    "称我旅人好",
+    "徒有虚名添烦恼",
+    "初冬雨潇潇",
+    "旅人と",
+    "我名よばれん",
+    "初しぐれ",
+    "山中古寺静",
+    "万籁俱寂悄无声",
+    "蝉鸣入岩中",
+    "閑さや",
+    "岩にしみ入る",
+    "蝉の声",
+    "木槿开道旁",
+    "信马由缰细端详",
+    "马儿偷吃忙",
+    "道の辺の",
+    "木槿は馬に",
+    "喰はれけり",
+    "文蛤掰两瓣",
+    "骨肉分离难割断",
+    "离别在秋天",
+    "ふたみにわかれ",
+    "行秋ぞ",
+    "乘舟观萤火",
+    "船夫醉酒强摇桨",
+    "忐忑心里慌",
+    "蛍見や",
+    "船頭酔うて",
+    "おぼつかな",
+    "纸衣披肩头",
+    "寒冬已过冷飕飕",
+    "何时把衣收",
+    "かげろふの",
+    "我が肩に立つ",
+    "紙子かな",
+    "哀猿在哭泣",
+    "生离死别弃子啼",
+    "怎奈秋风急",
+    "猿を聞く",
+    "人捨子に秋の",
+    "風いかに",
+    "农家子弟强",
+    "终日劳作碾稻忙",
+    "举头明月光",
+    "賎の子や",
+    "いねすりかけて"
+   ],
+   "en_paragraphs": [
+    "Witer than stones",
+    "of Stone Mountain -",
+    "autumn wind.",
+    "Sparrow, spare",
+    "the horsefly",
+    "dallying in flowers. Drizzly June -",
+    "long hair, face",
+    "sickly white.",
+    "Nara's Buddhas，",
+    "one by one -",
+    "essence of asters.",
+    "Darkening waves -",
+    "cry of wild ducks，",
+    "faintly white.",
+    "Faceless - bones",
+    "scattered in the field，",
+    "wind cuts my flesh.",
+    "Were cuckoo",
+    "vanishes - an island.",
+    "Winter downpour -",
+    "even the monkey",
+    "needs a raincoat.",
+    "June clouds，",
+    "at ease on",
+    "Arashiyama peak.",
+    "Butterfly - wings curve into",
+    "white poppy. Summer wraps -",
+    "is there no end",
+    "to lice?",
+    "First winter rain -",
+    "I plod on，",
+    "Traveller, my name.",
+    "How quiet -",
+    "locust - shrill pierces rock.",
+    "Wild mallow fringing",
+    "the wood，",
+    "plucked by my horse.",
+    "Futami friends, farewell -",
+    "clam torn from shell，",
+    "I follow autumn.",
+    "Firefly - viewing -",
+    "drunken steersman，",
+    "drunken boat.",
+    "Dewy shoul ers",
+    "of my pa er robe -",
+    "heat - waves.",
+    "Poet grieving over shivering",
+    "monkeys, what of this child",
+    "cast out in autumn wind?",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves",
+    "Poor boy - leaves"
+   ]
+  },
+  {
+   "chapter_idx": 5,
+   "title_zh": "第 5 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 5: A Child's Dream of a Star Selection",
+   "pairs": [
+    {
+     "zh": "月をみる",
+     "en": "moon - viewing"
+    },
+    {
+     "zh": "醒来去起舞！",
+     "en": "for rice - grinding."
+    },
+    {
+     "zh": "吾欲与君以沫濡",
+     "en": "Wake, butterfly -"
+    },
+    {
+     "zh": "蝴蝶睡花中起きよ起きよ",
+     "en": "it's late, we've miles"
+    },
+    {
+     "zh": "我が友にせん",
+     "en": "to go together. Violets -"
+    },
+    {
+     "zh": "寝る胡蝶",
+     "en": "how precious on"
+    },
+    {
+     "zh": "山路错盘旋",
+     "en": "a mountain path."
+    },
+    {
+     "zh": "忽见一簇紫罗兰",
+     "en": "Gulping June rains, swollen"
+    },
+    {
+     "zh": "优雅立路边",
+     "en": "Mogami river."
+    },
+    {
+     "zh": "山路来て",
+     "en": "Early autumn -"
+    },
+    {
+     "zh": "何やらゆかし",
+     "en": "rice field, ocean，"
+    },
+    {
+     "zh": "すみれ草",
+     "en": "one green."
+    },
+    {
+     "zh": "初夏五月雨",
+     "en": "Bright moon：I"
+    },
+    {
+     "zh": "汇聚成河入海去",
+     "en": "stroll around the pond -"
+    },
+    {
+     "zh": "最上川流急五月雨を",
+     "en": "hey, dawn has come."
+    },
+    {
+     "zh": "集めて早し",
+     "en": "Storming over"
+    },
+    {
+     "zh": "最上川初秋望大海",
+     "en": "Lake Nio, whirlwinds"
+    },
+    {
+     "zh": "沧海桑田醉心间",
+     "en": "of cherry blossoms."
+    },
+    {
+     "zh": "绿连天海间初秋や",
+     "en": "From moon - wreathed"
+    },
+    {
+     "zh": "海も青田も",
+     "en": "bamboo grove，"
+    },
+    {
+     "zh": "一みどり",
+     "en": "cuckoo song."
+    },
+    {
+     "zh": "明月映池中",
+     "en": "Visiting tombs，"
+    },
+    {
+     "zh": "如醉如痴观美景",
+     "en": "white - hairs bow"
+    },
+    {
+     "zh": "不觉天已明",
+     "en": "over canes."
+    },
+    {
+     "zh": "名月や池をめぐりて",
+     "en": "Skylark on moor -"
+    },
+    {
+     "zh": "夜もすがら",
+     "en": "sweet song"
+    },
+    {
+     "zh": "花瓣水中落",
+     "en": "of non - attachment. Clouds -"
+    },
+    {
+     "zh": "四方八面风吹过湖面起清波",
+     "en": "a chance to dodge"
+    },
+    {
+     "zh": "四方より",
+     "en": "moon - viewing."
+    },
+    {
+     "zh": "花吹き入れて",
+     "en": "Birth of art -"
+    },
+    {
+     "zh": "鳰の波杜鹃声声鸣",
+     "en": "song of rice planters，"
+    },
+    {
+     "zh": "夜色沉沉竹林盛",
+     "en": "chorus from nowhere."
+    },
+    {
+     "zh": "月光透竹影",
+     "en": "Unknown spring -"
+    },
+    {
+     "zh": "ほとゝぎす",
+     "en": "plum blossom"
+    },
+    {
+     "zh": "大竹藪を",
+     "en": "behind the mirror."
+    },
+    {
+     "zh": "もる月夜客乡扫墓回",
+     "en": "Over Benkei's temple，"
+    },
+    {
+     "zh": "白发苍苍拐杖拄",
+     "en": "flashing Yoshitune’s"
+    },
+    {
+     "zh": "只有情如故",
+     "en": "sword - May carp."
+    },
+    {
+     "zh": "家はみな",
+     "en": "Cormorant fishing："
+    },
+    {
+     "zh": "杖に白髪の",
+     "en": "how stirring，"
+    },
+    {
+     "zh": "墓参り",
+     "en": "how saddening."
+    },
+    {
+     "zh": "天高地无边",
+     "en": "Skylark sings all"
+    },
+    {
+     "zh": "云雀翻飞任盘旋",
+     "en": "day, and day"
+    },
+    {
+     "zh": "啼鸣声连连",
+     "en": "not long enough."
+    },
+    {
+     "zh": "原中や",
+     "en": "Year's end -"
+    },
+    {
+     "zh": "ものにもつかず",
+     "en": "still in straw hat"
+    },
+    {
+     "zh": "啼く雲雀",
+     "en": "and sandals."
+    },
+    {
+     "zh": "圆月云里藏",
+     "en": "Moonlit plum tree -"
+    },
+    {
+     "zh": "时隐时现醉心房",
+     "en": "wait， spring will come."
+    },
+    {
+     "zh": "赏月到天亮",
+     "en": "Snowy morning -"
+    },
+    {
+     "zh": "雲をりをり",
+     "en": "one crow"
+    },
+    {
+     "zh": "人をやすめる",
+     "en": "one crow"
+    },
+    {
+     "zh": "月見かな",
+     "en": "one crow"
+    },
+    {
+     "zh": "风流哪里来",
+     "en": "one crow"
+    },
+    {
+     "zh": "劳动歌声最精彩",
+     "en": "one crow one crow"
+    },
+    {
+     "zh": "插秧更欢快",
+     "en": "one crow"
+    },
+    {
+     "zh": "風流の",
+     "en": "one crow"
+    },
+    {
+     "zh": "初めや奥の",
+     "en": "one crow"
+    },
+    {
+     "zh": "田植歌",
+     "en": "one crow"
+    },
+    {
+     "zh": "寻常人不见",
+     "en": "one crow"
+    },
+    {
+     "zh": "一方圆镜春色艳",
+     "en": "one crow one crow"
+    },
+    {
+     "zh": "梅花藏背面",
+     "en": "one crow"
+    },
+    {
+     "zh": "人も見ぬ",
+     "en": "one crow"
+    },
+    {
+     "zh": "春や鏡の",
+     "en": "one crow"
+    },
+    {
+     "zh": "裏の梅",
+     "en": "one crow"
+    },
+    {
+     "zh": "僧侣有背箱",
+     "en": "one crow"
+    },
+    {
+     "zh": "五月鲤鱼旗飘扬",
+     "en": "one crow one crow"
+    },
+    {
+     "zh": "长刀显锋芒",
+     "en": "one crow"
+    },
+    {
+     "zh": "笈も太刀も",
+     "en": "one crow"
+    },
+    {
+     "zh": "五月に飾れ",
+     "en": "one crow"
+    },
+    {
+     "zh": "鸬鹚捕鱼忙",
+     "en": "one crow"
+    },
+    {
+     "zh": "观者欢笑在一旁",
+     "en": "one crow one crow"
+    },
+    {
+     "zh": "鹈船添惆怅",
+     "en": "one crow"
+    },
+    {
+     "zh": "おもしろうて",
+     "en": "one crow"
+    },
+    {
+     "zh": "やがてかなしき",
+     "en": "one crow"
+    },
+    {
+     "zh": "鵜舟哉",
+     "en": "one crow"
+    },
+    {
+     "zh": "天长洗碧空",
+     "en": "one crow"
+    },
+    {
+     "zh": "云雀声声叫不停",
+     "en": "one crow"
+    },
+    {
+     "zh": "日久更传情",
+     "en": "one crow"
+    },
+    {
+     "zh": "永き日も",
+     "en": "one crow"
+    },
+    {
+     "zh": "囀り足らぬ",
+     "en": "one crow"
+    },
+    {
+     "zh": "ひばり哉",
+     "en": "one crow"
+    },
+    {
+     "zh": "年老已迟暮",
+     "en": "one crow"
+    },
+    {
+     "zh": "头戴斗笠难敌暑",
+     "en": "one crow"
+    },
+    {
+     "zh": "脚蹬草鞋酷",
+     "en": "one crow"
+    },
+    {
+     "zh": "年暮ぬ",
+     "en": "one crow"
+    },
+    {
+     "zh": "笠きて草鞋",
+     "en": "one crow"
+    },
+    {
+     "zh": "はきながら",
+     "en": "one crow"
+    },
+    {
+     "zh": "梅花香飘漫",
+     "en": "one crow"
+    },
+    {
+     "zh": "春风料峭二月天",
+     "en": "one crow"
+    },
+    {
+     "zh": "怎奈刺骨寒",
+     "en": "one crow"
+    },
+    {
+     "zh": "梅が香に",
+     "en": "one crow"
+    },
+    {
+     "zh": "追ひもどさるる",
+     "en": "one crow"
+    },
+    {
+     "zh": "寒さかな",
+     "en": "one crow"
+    },
+    {
+     "zh": "令人生厌鸟",
+     "en": "one crow"
+    },
+    {
+     "zh": "寒冬清晨嘎嘎叫",
+     "en": "one crow"
+    },
+    {
+     "zh": "雪映乌鸦俏",
+     "en": "one crow"
+    },
+    {
+     "zh": "ひごろ憎き",
+     "en": "one crow"
+    },
+    {
+     "zh": "烏も雪の",
+     "en": "one crow"
+    }
+   ],
+   "zh_paragraphs": [
+    "月をみる",
+    "醒来去起舞！",
+    "吾欲与君以沫濡",
+    "蝴蝶睡花中起きよ起きよ",
+    "我が友にせん",
+    "寝る胡蝶",
+    "山路错盘旋",
+    "忽见一簇紫罗兰",
+    "优雅立路边",
+    "山路来て",
+    "何やらゆかし",
+    "すみれ草",
+    "初夏五月雨",
+    "汇聚成河入海去",
+    "最上川流急五月雨を",
+    "集めて早し",
+    "最上川初秋望大海",
+    "沧海桑田醉心间",
+    "绿连天海间初秋や",
+    "海も青田も",
+    "一みどり",
+    "明月映池中",
+    "如醉如痴观美景",
+    "不觉天已明",
+    "名月や池をめぐりて",
+    "夜もすがら",
+    "花瓣水中落",
+    "四方八面风吹过湖面起清波",
+    "四方より",
+    "花吹き入れて",
+    "鳰の波杜鹃声声鸣",
+    "夜色沉沉竹林盛",
+    "月光透竹影",
+    "ほとゝぎす",
+    "大竹藪を",
+    "もる月夜客乡扫墓回",
+    "白发苍苍拐杖拄",
+    "只有情如故",
+    "家はみな",
+    "杖に白髪の",
+    "墓参り",
+    "天高地无边",
+    "云雀翻飞任盘旋",
+    "啼鸣声连连",
+    "原中や",
+    "ものにもつかず",
+    "啼く雲雀",
+    "圆月云里藏",
+    "时隐时现醉心房",
+    "赏月到天亮",
+    "雲をりをり",
+    "人をやすめる",
+    "月見かな",
+    "风流哪里来",
+    "劳动歌声最精彩",
+    "插秧更欢快",
+    "風流の",
+    "初めや奥の",
+    "田植歌",
+    "寻常人不见",
+    "一方圆镜春色艳",
+    "梅花藏背面",
+    "人も見ぬ",
+    "春や鏡の",
+    "裏の梅",
+    "僧侣有背箱",
+    "五月鲤鱼旗飘扬",
+    "长刀显锋芒",
+    "笈も太刀も",
+    "五月に飾れ",
+    "鸬鹚捕鱼忙",
+    "观者欢笑在一旁",
+    "鹈船添惆怅",
+    "おもしろうて",
+    "やがてかなしき",
+    "鵜舟哉",
+    "天长洗碧空",
+    "云雀声声叫不停",
+    "日久更传情",
+    "永き日も",
+    "囀り足らぬ",
+    "ひばり哉",
+    "年老已迟暮",
+    "头戴斗笠难敌暑",
+    "脚蹬草鞋酷",
+    "年暮ぬ",
+    "笠きて草鞋",
+    "はきながら",
+    "梅花香飘漫",
+    "春风料峭二月天",
+    "怎奈刺骨寒",
+    "梅が香に",
+    "追ひもどさるる",
+    "寒さかな",
+    "令人生厌鸟",
+    "寒冬清晨嘎嘎叫",
+    "雪映乌鸦俏",
+    "ひごろ憎き",
+    "烏も雪の"
+   ],
+   "en_paragraphs": [
+    "moon - viewing",
+    "for rice - grinding.",
+    "Wake, butterfly -",
+    "it's late, we've miles",
+    "to go together. Violets -",
+    "how precious on",
+    "a mountain path.",
+    "Gulping June rains, swollen",
+    "Mogami river.",
+    "Early autumn -",
+    "rice field, ocean，",
+    "one green.",
+    "Bright moon：I",
+    "stroll around the pond -",
+    "hey, dawn has come.",
+    "Storming over",
+    "Lake Nio, whirlwinds",
+    "of cherry blossoms.",
+    "From moon - wreathed",
+    "bamboo grove，",
+    "cuckoo song.",
+    "Visiting tombs，",
+    "white - hairs bow",
+    "over canes.",
+    "Skylark on moor -",
+    "sweet song",
+    "of non - attachment. Clouds -",
+    "a chance to dodge",
+    "moon - viewing.",
+    "Birth of art -",
+    "song of rice planters，",
+    "chorus from nowhere.",
+    "Unknown spring -",
+    "plum blossom",
+    "behind the mirror.",
+    "Over Benkei's temple，",
+    "flashing Yoshitune’s",
+    "sword - May carp.",
+    "Cormorant fishing：",
+    "how stirring，",
+    "how saddening.",
+    "Skylark sings all",
+    "day, and day",
+    "not long enough.",
+    "Year's end -",
+    "still in straw hat",
+    "and sandals.",
+    "Moonlit plum tree -",
+    "wait， spring will come.",
+    "Snowy morning -",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow",
+    "one crow"
+   ]
+  },
+  {
+   "chapter_idx": 6,
+   "title_zh": "第 6 讲: 怎奈唇寒口难开 精选",
+   "title_en": "Part 6: A Child's Dream of a Star Selection",
+   "pairs": [
+    {
+     "zh": "草枕且垫头",
+     "en": "after another."
+    },
+    {
+     "zh": "虚无奢华欲何求",
+     "en": "Come, see real"
+    },
+    {
+     "zh": "无虑又无忧",
+     "en": "flowers"
+    },
+    {
+     "zh": "まことの華見",
+     "en": "of this painful world. Morning - glory -"
+    },
+    {
+     "zh": "しても来よ牵牛花落去",
+     "en": "it, too，"
+    },
+    {
+     "zh": "昔日故友薄情谊",
+     "en": "turns from me. Travel - weary，"
+    },
+    {
+     "zh": "孤苦伶仃泣是も又我",
+     "en": "I seek lodging -"
+    },
+    {
+     "zh": "友ならず日行千里路",
+     "en": "ah, wisteria."
+    },
+    {
+     "zh": "疲惫难捱寻憩处",
+     "en": "Come, let's go snow - viewing"
+    },
+    {
+     "zh": "紫藤香如故草臥て",
+     "en": "till we're buried."
+    },
+    {
+     "zh": "宿かる比や",
+     "en": "Chrysanthemum"
+    },
+    {
+     "zh": "藤の花雪后初晴天",
+     "en": "silence - monk"
+    },
+    {
+     "zh": "如痴如癫更尽欢",
+     "en": "sips his morning tea. Crow's"
+    },
+    {
+     "zh": "哪怕跌路边",
+     "en": "abandoned nest， a plum tree."
+    },
+    {
+     "zh": "いざ行む",
+     "en": "Melon"
+    },
+    {
+     "zh": "雪見にころぶ",
+     "en": "in morning dew， mud - fresh."
+    },
+    {
+     "zh": "所まで清晨寺院静",
+     "en": "Wintry day，"
+    },
+    {
+     "zh": "僧侣幽幽在品茗",
+     "en": "on my horse a frozen shadow."
+    },
+    {
+     "zh": "菊花香满庭朝茶飲む",
+     "en": "Summer moon -"
+    },
+    {
+     "zh": "僧静かなり菊の花",
+     "en": "clapping hands，"
+    },
+    {
+     "zh": "久别故乡鸦",
+     "en": "I herald dawn. Drenched bush - clover，"
+    },
+    {
+     "zh": "旧巢春来梅开花",
+     "en": "passers - by - both beautiful."
+    },
+    {
+     "zh": "何时能回家古巣は梅に",
+     "en": "Harsh sound -"
+    },
+    {
+     "zh": "なりにけり晨露润万物",
+     "en": "hail spattering"
+    },
+    {
+     "zh": "清凉微风扫酷暑",
+     "en": "my traveller's hat. Lips too chilled"
+    },
+    {
+     "zh": "玫珑瓜上土朝露や",
+     "en": "for prattle -"
+    },
+    {
+     "zh": "撫でて涼しき瓜の土",
+     "en": "autumn wind."
+    },
+    {
+     "zh": "天寒地又冻",
+     "en": "Not one traveller braves this road -"
+    },
+    {
+     "zh": "骑马赶路急匆匆",
+     "en": "autumn night. Withered grass，"
+    },
+    {
+     "zh": "斜阳映人影冬の日や",
+     "en": "under piling"
+    },
+    {
+     "zh": "馬上に凍る影法師",
+     "en": "heat - waves."
+    },
+    {
+     "zh": "击掌拜神灵",
+     "en": "Phew -"
+    },
+    {
+     "zh": "明月高悬夏夜晴",
+     "en": "dace - guts scent"
+    },
+    {
+     "zh": "流水有回声",
+     "en": "waterweed."
+    },
+    {
+     "zh": "手を打てば木魂に明くる",
+     "en": "June rain，"
+    },
+    {
+     "zh": "夏の月任凭雨沾身",
+     "en": "hollyhocks turning"
+    },
+    {
+     "zh": "别有风情赏花人",
+     "en": "where sun should be. Journey's end -"
+    },
+    {
+     "zh": "胡枝子情深",
+     "en": "still alive, this autumn evening."
+    },
+    {
+     "zh": "濡れて行くや",
+     "en": "How cold - leek tips"
+    },
+    {
+     "zh": "人もをかしき",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "雨の萩雹打桧木笠",
+     "en": "washed white."
+    },
+    {
+     "zh": "声声震耳风来急",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "仲夏及时雨",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "いかめしき音や霰の",
+     "en": "washed white."
+    },
+    {
+     "zh": "檜木笠欲抒胸中意",
+     "en": "washed white."
+    },
+    {
+     "zh": "怎奈唇寒口难开",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "秋风阵阵来",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "物いへば唇寒し",
+     "en": "washed white."
+    },
+    {
+     "zh": "穐の風一路静无人",
+     "en": "washed white."
+    },
+    {
+     "zh": "寂寥秋色草木深",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "知音何处寻この道を",
+     "en": "washed white."
+    },
+    {
+     "zh": "行く人なしに",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "秋の暮枯草风中摇",
+     "en": "washed white."
+    },
+    {
+     "zh": "漫漫荒野艳阳照",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "一二寸不倒枯芝や",
+     "en": "washed white."
+    },
+    {
+     "zh": "やゝかげろふの",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "一二寸腥臭阵阵舞",
+     "en": "washed white."
+    },
+    {
+     "zh": "鸭舌草上鱼已腐",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "掩鼻快行步なまぐさし",
+     "en": "washed white."
+    },
+    {
+     "zh": "小菜葱が上の",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "鮠の腸葵花向日垂",
+     "en": "washed white."
+    },
+    {
+     "zh": "不见日光亦追随",
+     "en": "washed white."
+    },
+    {
+     "zh": "五月雨霏霏",
+     "en": "washed white."
+    },
+    {
+     "zh": "日の道や葵傾く",
+     "en": "washed white."
+    },
+    {
+     "zh": "五月雨人生苦里度",
+     "en": "washed white."
+    },
+    {
+     "zh": "向死而生不停步",
+     "en": "washed white."
+    },
+    {
+     "zh": "转瞬秋已暮しにもせぬ",
+     "en": "washed white."
+    },
+    {
+     "zh": "旅寝の果よ秋の暮",
+     "en": "washed white."
+    },
+    {
+     "zh": "洗葱到河边",
+     "en": "washed white."
+    },
+    {
+     "zh": "水寒葱白更鲜艳",
+     "en": "washed white."
+    },
+    {
+     "zh": "严冬赋诗赞葱白く",
+     "en": "washed white."
+    },
+    {
+     "zh": "洗ひたてたる寒さ哉",
+     "en": "washed white."
+    },
+    {
+     "zh": "承蒙企鹅兰登之托，本人翻译了松尾芭蕉俳句集《怎奈唇寒口难开》一书。虽然有三十余载的日语从业经历和十几年的长期驻日工作、生活积累，但翻译俳句，本人还是初出茅庐，也不失为有益的尝试。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "首先这本书因版权原因，原译本[由卢西恩·斯特雷克（Lucien Stryk）译于1985年]为英语，书名为Lips too chilled，出版社的编辑按英语去翻查了日语原著（岩波书店1962年版的《芭蕉句集》），我再由日语原文翻译成中文。在此过程中发现英译本可能因为语言体系的差别，很难准确表达出原意，大多是直译过来的，所以给查找原文带来了一定难度。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "第二，由于俳句用日语诵读时，会表现为575的自然韵律，即一首由17个假名[1]组成的正常俳句，分别会在5、7、5的假名处自然断句（受措辞或语法结构的影响，部分俳句会出现增字或减字的情况）。且日语中的单词可以一词多义、一字多音，所以一首俳句也可能只有三个词汇，但意蕴较深，这也是俳句的魅力所在。如同中国的写意画虽草草几笔，但会给人带来无限遐想。而松尾芭蕉在日本被奉为俳圣，他的“古池や蛙飛び込む水の音”（见本书第4页）更是成为俳句之冠。由于中日文化的差异，如果简单直译则读者很难悟出其中意境，而完全意译又会脱离575的格式，失去俳句的原本特色，且目前在国内出版的俳句集大多不是575的格式。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "在试译过程中我与编辑反复沟通、斟酌，决定仍以575的格式译出。这样，不但给翻译工作带来一定难度，还要尽可能如诗歌般押韵，需要一定的创作性。为此我参考了大量有关松尾芭蕉的俳句注释、创作背景，并结合在日本的生活经历尝试进行再创作，逐步适应后有了渐入佳境之感，感觉这样译既不破坏原结构，又能将原作中的意境转达给读者，还有译者的发挥空间，不失为俳句汉译的一种积极探索。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "第三，由于英译本的问题，经查有个别句子不是芭蕉的原作，我们进行了调换。同时为更便于读者理解正确的原意，我们将日文原文一并刊出，请读者参考、指正。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "另外，在这里我还要特别感谢责任编辑和译审给予的非常有价值的意见和建议，本书同样包含了她们的心血和汗水。",
+     "en": "washed white. washed white."
+    },
+    {
+     "zh": "[1]日文所用的字母。有平假名、片假名两种字体。—译者注",
+     "en": "washed white. washed white."
+    }
+   ],
+   "zh_paragraphs": [
+    "草枕且垫头",
+    "虚无奢华欲何求",
+    "无虑又无忧",
+    "まことの華見",
+    "しても来よ牵牛花落去",
+    "昔日故友薄情谊",
+    "孤苦伶仃泣是も又我",
+    "友ならず日行千里路",
+    "疲惫难捱寻憩处",
+    "紫藤香如故草臥て",
+    "宿かる比や",
+    "藤の花雪后初晴天",
+    "如痴如癫更尽欢",
+    "哪怕跌路边",
+    "いざ行む",
+    "雪見にころぶ",
+    "所まで清晨寺院静",
+    "僧侣幽幽在品茗",
+    "菊花香满庭朝茶飲む",
+    "僧静かなり菊の花",
+    "久别故乡鸦",
+    "旧巢春来梅开花",
+    "何时能回家古巣は梅に",
+    "なりにけり晨露润万物",
+    "清凉微风扫酷暑",
+    "玫珑瓜上土朝露や",
+    "撫でて涼しき瓜の土",
+    "天寒地又冻",
+    "骑马赶路急匆匆",
+    "斜阳映人影冬の日や",
+    "馬上に凍る影法師",
+    "击掌拜神灵",
+    "明月高悬夏夜晴",
+    "流水有回声",
+    "手を打てば木魂に明くる",
+    "夏の月任凭雨沾身",
+    "别有风情赏花人",
+    "胡枝子情深",
+    "濡れて行くや",
+    "人もをかしき",
+    "雨の萩雹打桧木笠",
+    "声声震耳风来急",
+    "仲夏及时雨",
+    "いかめしき音や霰の",
+    "檜木笠欲抒胸中意",
+    "怎奈唇寒口难开",
+    "秋风阵阵来",
+    "物いへば唇寒し",
+    "穐の風一路静无人",
+    "寂寥秋色草木深",
+    "知音何处寻この道を",
+    "行く人なしに",
+    "秋の暮枯草风中摇",
+    "漫漫荒野艳阳照",
+    "一二寸不倒枯芝や",
+    "やゝかげろふの",
+    "一二寸腥臭阵阵舞",
+    "鸭舌草上鱼已腐",
+    "掩鼻快行步なまぐさし",
+    "小菜葱が上の",
+    "鮠の腸葵花向日垂",
+    "不见日光亦追随",
+    "五月雨霏霏",
+    "日の道や葵傾く",
+    "五月雨人生苦里度",
+    "向死而生不停步",
+    "转瞬秋已暮しにもせぬ",
+    "旅寝の果よ秋の暮",
+    "洗葱到河边",
+    "水寒葱白更鲜艳",
+    "严冬赋诗赞葱白く",
+    "洗ひたてたる寒さ哉",
+    "承蒙企鹅兰登之托，本人翻译了松尾芭蕉俳句集《怎奈唇寒口难开》一书。虽然有三十余载的日语从业经历和十几年的长期驻日工作、生活积累，但翻译俳句，本人还是初出茅庐，也不失为有益的尝试。",
+    "首先这本书因版权原因，原译本[由卢西恩·斯特雷克（Lucien Stryk）译于1985年]为英语，书名为Lips too chilled，出版社的编辑按英语去翻查了日语原著（岩波书店1962年版的《芭蕉句集》），我再由日语原文翻译成中文。在此过程中发现英译本可能因为语言体系的差别，很难准确表达出原意，大多是直译过来的，所以给查找原文带来了一定难度。",
+    "第二，由于俳句用日语诵读时，会表现为575的自然韵律，即一首由17个假名[1]组成的正常俳句，分别会在5、7、5的假名处自然断句（受措辞或语法结构的影响，部分俳句会出现增字或减字的情况）。且日语中的单词可以一词多义、一字多音，所以一首俳句也可能只有三个词汇，但意蕴较深，这也是俳句的魅力所在。如同中国的写意画虽草草几笔，但会给人带来无限遐想。而松尾芭蕉在日本被奉为俳圣，他的“古池や蛙飛び込む水の音”（见本书第4页）更是成为俳句之冠。由于中日文化的差异，如果简单直译则读者很难悟出其中意境，而完全意译又会脱离575的格式，失去俳句的原本特色，且目前在国内出版的俳句集大多不是575的格式。",
+    "在试译过程中我与编辑反复沟通、斟酌，决定仍以575的格式译出。这样，不但给翻译工作带来一定难度，还要尽可能如诗歌般押韵，需要一定的创作性。为此我参考了大量有关松尾芭蕉的俳句注释、创作背景，并结合在日本的生活经历尝试进行再创作，逐步适应后有了渐入佳境之感，感觉这样译既不破坏原结构，又能将原作中的意境转达给读者，还有译者的发挥空间，不失为俳句汉译的一种积极探索。",
+    "第三，由于英译本的问题，经查有个别句子不是芭蕉的原作，我们进行了调换。同时为更便于读者理解正确的原意，我们将日文原文一并刊出，请读者参考、指正。",
+    "另外，在这里我还要特别感谢责任编辑和译审给予的非常有价值的意见和建议，本书同样包含了她们的心血和汗水。",
+    "[1]日文所用的字母。有平假名、片假名两种字体。—译者注"
+   ],
+   "en_paragraphs": [
+    "after another.",
+    "Come, see real",
+    "flowers",
+    "of this painful world. Morning - glory -",
+    "it, too，",
+    "turns from me. Travel - weary，",
+    "I seek lodging -",
+    "ah, wisteria.",
+    "Come, let's go snow - viewing",
+    "till we're buried.",
+    "Chrysanthemum",
+    "silence - monk",
+    "sips his morning tea. Crow's",
+    "abandoned nest， a plum tree.",
+    "Melon",
+    "in morning dew， mud - fresh.",
+    "Wintry day，",
+    "on my horse a frozen shadow.",
+    "Summer moon -",
+    "clapping hands，",
+    "I herald dawn. Drenched bush - clover，",
+    "passers - by - both beautiful.",
+    "Harsh sound -",
+    "hail spattering",
+    "my traveller's hat. Lips too chilled",
+    "for prattle -",
+    "autumn wind.",
+    "Not one traveller braves this road -",
+    "autumn night. Withered grass，",
+    "under piling",
+    "heat - waves.",
+    "Phew -",
+    "dace - guts scent",
+    "waterweed.",
+    "June rain，",
+    "hollyhocks turning",
+    "where sun should be. Journey's end -",
+    "still alive, this autumn evening.",
+    "How cold - leek tips",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white. washed white.",
+    "washed white. washed white."
+   ]
+  }
+ ]
 }
