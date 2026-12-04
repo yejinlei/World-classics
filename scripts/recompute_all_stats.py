@@ -1,12 +1,53 @@
 # -*- coding: utf-8 -*-
-import json
+import json, os, re
 from collections import Counter
+
+def _scan_reader_stats():
+    """直接从 data/reader/*.json 统计每册实时中文字数、英文词数、章节数与对齐 pairs。"""
+    stats = {}
+    reader_dir = "data/reader"
+    for fn in sorted(os.listdir(reader_dir)):
+        if not fn.endswith(".json"):
+            continue
+        bid = fn[:-5]
+        d = json.load(open(os.path.join(reader_dir, fn), encoding="utf-8"))
+        chs = d.get("chapters") or []
+        pairs = 0
+        zh_c = 0
+        en_w = 0
+        for ch in chs:
+            ps = ch.get("pairs") or []
+            pairs += len(ps)
+            for p in ps:
+                z = p.get("zh") or ""
+                e = p.get("en") or ""
+                zh_c += len(re.sub(r"[\s\u3000]", "", z))
+                en_w += len(re.findall(r"[A-Za-z]+", e))
+        stats[bid] = {
+            "zh_chars": zh_c,
+            "en_words": en_w,
+            "chapters": len(chs),
+            "pairs": pairs,
+        }
+    return stats
 
 def main():
     with open("data/books_web.json", "r", encoding="utf-8") as f:
         books_web = json.load(f)
     books = books_web["books"]
-    
+
+    reader_stats = _scan_reader_stats()
+    total_aligned_pairs = sum(v["pairs"] for v in reader_stats.values())
+    for b in books:
+        rs = reader_stats.get(b.get("id"))
+        if rs:
+            b["zh_chars"] = rs["zh_chars"]
+            b["en_words"] = rs["en_words"]
+            b["chapters"] = rs["chapters"]
+            b["zh_chapters"] = rs["chapters"]
+            b["en_chapters"] = rs["chapters"]
+            b["total_pairs"] = rs["pairs"]
+
     total_books = len(books)
     total_zh = sum(b.get("zh_chars", 0) for b in books)
     total_en = sum(b.get("en_words", 0) for b in books)
@@ -161,21 +202,43 @@ def main():
     forms_data = [{"name": k, "value": v} for k, v in form_counts.most_common()]
     
     # Save back updated books_web.json with normalized ontology tags
+    books_web["total_works"] = total_books
+    books_web["total_zh_chars"] = total_zh
+    books_web["total_en_words"] = total_en
+    books_web["total_aligned_pairs"] = total_aligned_pairs
     books_web["books"] = books
     with open("data/books_web.json", "w", encoding="utf-8") as f:
         json.dump(books_web, f, ensure_ascii=False, indent=2)
         
     with open("data/catalog.json", "r", encoding="utf-8") as f:
         cat = json.load(f)
+    if "metadata" in cat and isinstance(cat["metadata"], dict):
+        cat["metadata"]["total_books"] = total_books
+        cat["metadata"]["total_zh_chars"] = total_zh
+        cat["metadata"]["total_en_words"] = total_en
+        cat["metadata"]["total_aligned_pairs"] = total_aligned_pairs
     cat["books"] = books
     with open("data/catalog.json", "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False, indent=2)
+
+    if os.path.isfile("data/ontology.json"):
+        with open("data/ontology.json", "r", encoding="utf-8") as f:
+            ont = json.load(f)
+        if "stats" in ont and isinstance(ont["stats"], dict):
+            ont["stats"]["books"] = total_books
+            ont["stats"]["edges"] = total_books
+            ont["stats"]["zh_chars"] = total_zh
+            ont["stats"]["zh_wan"] = round(total_zh / 10000.0, 1)
+            ont["stats"]["en_words"] = total_en
+            ont["stats"]["en_wan"] = round(total_en / 10000.0, 1)
+        with open("data/ontology.json", "w", encoding="utf-8") as f:
+            json.dump(ont, f, ensure_ascii=False, indent=2)
         
     ontology_stats = {
         "total_books": total_books,
         "total_zh_words": total_zh,
         "total_en_words": total_en,
-        "total_aligned_pairs": 82839 + 151834,
+        "total_aligned_pairs": total_aligned_pairs,
         "total_ontology_nodes": 650,
         "total_ontology_edges": 1780,
         "genres": genres_data,
@@ -195,9 +258,10 @@ def main():
     with open("data/advanced_dashboard_stats.json", "w", encoding="utf-8") as f:
         json.dump(adv_stats, f, ensure_ascii=False, indent=2)
         
-    print(f"=== 全部 383 册统计重算完成 ===")
+    print(f"=== 全部 {total_books} 册统计重算完成 ===")
     print(f"总册数: {total_books}")
-    print(f"中文总汉字: {total_zh:,}")
+    print(f"双语对齐总对数: {total_aligned_pairs:,}")
+    print(f"中文总字符: {total_zh:,}")
     print(f"英文总单词: {total_en:,}")
     print(f"Top 5 作者:", top_authors[:5])
     print(f"Top 5 流派:", genres_data[:5])
