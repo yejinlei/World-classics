@@ -12,12 +12,12 @@ def main():
     with open("app.js", "r", encoding="utf-8") as f:
         app_js = f.read()
         
-    # Replace DEFAULT_ONTOLOGY_STATS
-    onto_str = "const DEFAULT_ONTOLOGY_STATS = " + json.dumps(onto_stats, ensure_ascii=False, indent=2) + ";"
+    # Replace DEFAULT_ONTOLOGY_STATS (compact single-line to reduce app.js size)
+    onto_str = "const DEFAULT_ONTOLOGY_STATS = " + json.dumps(onto_stats, ensure_ascii=False, separators=(",", ":")) + ";"
     app_js = re.sub(r'const DEFAULT_ONTOLOGY_STATS = \{.*?\};', onto_str, app_js, flags=re.DOTALL)
     
-    # Replace DEFAULT_ADVANCED_STATS
-    adv_str = "const DEFAULT_ADVANCED_STATS = " + json.dumps(adv_stats, ensure_ascii=False, indent=2) + ";"
+    # Replace DEFAULT_ADVANCED_STATS (compact single-line to reduce app.js size)
+    adv_str = "const DEFAULT_ADVANCED_STATS = " + json.dumps(adv_stats, ensure_ascii=False, separators=(",", ":")) + ";"
     app_js = re.sub(r'const DEFAULT_ADVANCED_STATS = \{.*?\};', adv_str, app_js, flags=re.DOTALL)
     
     with open("app.js", "w", encoding="utf-8") as f:
