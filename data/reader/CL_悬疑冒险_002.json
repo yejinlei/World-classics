@@ -8,11 +8,11 @@
  "chapters": [
   {
    "chapter_idx": 1,
-   "title_zh": "__START__",
-   "title_en": "CHAPTER I",
+   "title_zh": "第 1 章",
+   "title_en": "CHAPTER I  Down the Rabbit-Hole",
    "pairs": [
     {
-     "zh": "正文第一章  掉入兔子",
+     "zh": "第一章  掉入兔子",
      "en": "CHAPTER I  Down the Rabbit-Hole"
     },
     {
@@ -85,7 +85,7 @@
     }
    ],
    "zh_paragraphs": [
-    "正文第一章  掉入兔子",
+    "第一章  掉入兔子",
     "艾丽丝开始厌烦跟姐姐一起坐在岸边无事可做了；有一两次，她瞥了瞥姐姐正在读的书，但是书里既没有插图，也没有对话，艾丽丝想：“一本没有插图和对话的书有什么用呢？”",
     "因此她心里盘算着（她竭尽所能地认真考虑，因为炎热的天气让她感到非常困倦迷糊），编一个雏菊花环的乐趣是否值得劳烦她爬起来去摘雏菊呢？她正想着，突然，一只长着粉红眼睛的白色兔子贴着她跑了过去。",
     "那并没有什么特别稀奇的；艾丽丝听到兔子自顾自地说“哎呀！哎呀！我要迟到啦！”时，她也没有感到特别奇怪。（艾丽丝后来回想起来，觉得她当时本应该对此感到很惊奇，可那时一切看起来都那么自然）；但当那只兔子竟然从马甲口袋里掏出一块怀表，看了看，然后又匆忙赶路的时候，艾丽丝跳了起来，因为她突然想起来，她从没见过穿着有口袋的马甲的兔子，也没见过从马甲口袋中掏出怀表来的兔子。艾丽丝带着强烈的好奇心跟着那只兔子穿过田野，幸运的是她刚好看到它突然一跃，跳进了树篱下面的一个巨大的兔子洞。紧接着艾丽丝也跟着跳了下去，丝毫没考虑她到底该怎么再出来。",
@@ -127,8 +127,8 @@
   },
   {
    "chapter_idx": 2,
-   "title_zh": "第二章",
-   "title_en": "CHAPTER II",
+   "title_zh": "第二章  眼泪池塘",
+   "title_en": "CHAPTER II  The Pool of Tears",
    "pairs": [
     {
      "zh": "第二章  眼泪池塘",
@@ -144,7 +144,7 @@
     },
     {
      "zh": "壁炉前挨着壁炉围栏的地毯上艾丽丝的右脚先生 收（附上艾丽丝的爱）",
-     "en": "ALICE'S RIGHT FOOT,ESQ. HEARTHRUG, NEAR THE FENDER, (WITH ALICE'S LOVE).Oh dear, what nonsense I'm talking!\""
+     "en": "ALICE'S RIGHT FOOT,ESQ. HEARTHRUG, NEAR THE FENDER, (WITH ALICE'S LOVE). Oh dear, what nonsense I'm talking!\""
     },
     {
      "zh": "噢，天哪，我在胡言乱语些什么呀！”就在此时她的头撞上了大厅的屋顶；实际上她现在的身高已经超出九英尺了，她立刻拿起小金钥匙，匆匆向花园的门走去。",
@@ -267,7 +267,7 @@
     "CHAPTER II  The Pool of Tears",
     "\"Curiouser and curiouser!\" cried Alice (She was so much surprised, that for the moment she quite forgot how to speak good English); \"now I'm opening out like the largest telescope that ever was! Good-bye, feet!” (for when she looked down at her feet, they seemed to be almost out of sight, they were getting so far off). \"Oh, my poor little feet, I wonder who will put on your shoes and stockings for you now, dears? I'm sure—I—shan't be able! I shall be a great deal too far off to trouble myself about you; you must manage the best way you can; —but I must be kind to them,\" thought Alice, \"or perhaps they won't walk the way I want to go! Let me see: I'll give them a new pair of boots every Christmas.\"",
     "And she went on planning to herself how she would manage it. \"They must go by the carrier,\" she thought; \"and how funny it'll seem, sending presents to one's own feet! And how odd the directions will look!",
-    "ALICE'S RIGHT FOOT,ESQ. HEARTHRUG, NEAR THE FENDER, (WITH ALICE'S LOVE).Oh dear, what nonsense I'm talking!\"",
+    "ALICE'S RIGHT FOOT,ESQ. HEARTHRUG, NEAR THE FENDER, (WITH ALICE'S LOVE). Oh dear, what nonsense I'm talking!\"",
     "Just then her head struck against the roof of the hall; in fact she was now more than nine feet high, and she at once took up the little golden key and hurried off to the garden door.",
     "Poor Alice! It was as much as she could do, lying down on one side, to look through into the garden with one eye; but to get through was more hopeless than ever; she sat down and began to cry again.",
     "\"You ought to be ashamed of yourself,\" said Alice, \"a great girl like you,\" (she might well say this), \"to go on crying in this way! Stop this moment, I tell you!\" But she went on all the same, shedding gallons of tears, until there was a large pool all round her, about four inches deep and reaching half down the hall.",
@@ -294,8 +294,8 @@
   },
   {
    "chapter_idx": 3,
-   "title_zh": "第三章",
-   "title_en": "CHAPTER III",
+   "title_zh": "第三章  一场会议式赛跑和一个长长的故事",
+   "title_en": "CHAPTER III  A Caucus-Race and a Long Tale",
    "pairs": [
     {
      "zh": "第三章  一场会议式赛跑和一个长长的故事",
@@ -599,8 +599,8 @@
   },
   {
    "chapter_idx": 4,
-   "title_zh": "第四章",
-   "title_en": "CHAPTER IV",
+   "title_zh": "第四章  兔子派遣小比尔进屋",
+   "title_en": "CHAPTER IV  The Rabbit Sends in a Little Bill",
    "pairs": [
     {
      "zh": "第四章  兔子派遣小比尔进屋",
@@ -700,51 +700,79 @@
     },
     {
      "zh": "她等了一会，没再听到什么；最后传来小车轮的辘辘滚动声以及很多人一起说话的嘈杂声；她听到谁说：“另一个梯子在哪里？——哎呀，我只带了一个来；比尔带着另一个——比尔！拿过来，老弟！——过来，把它们架在这个角落——不行，先把它们绑在一起——它们还不到一半高呢——噢！它们能行的；别挑刺啦——这边，比尔！抓住这条绳子——屋顶承受得住吗？——小心那块松动的石板瓦片——啊，它掉下来了！低头！”（一声巨响）——“好吧，那是谁干的？”——我想是比尔——谁可以下到烟囱里去？——不，我不去！你去！——我才不干那个呢！——应该让比尔下去——过来，比尔！主人说让你下到烟囱里去！”",
-     "en": "She waited for some time without hearing anything more; at last came a rumbling of little cartwheels, and the sound of a good many voices all talking together; she made out the words: \"Where's the other ladder? —Why, I hadn't to bring but one; Bill's got the other—Bill! fetch it here, lad! —Here, put 'em up at this corner—No, tie 'em together first—they don't reach half high enough yet—Oh! they'll do well enough; don't be particular— Here, Bill! catch hold of this rope—Will the roof bear? —Mind that loose slate—Oh, it's coming down! Heads below!\" (a loud crash)—“Now, who did that? —It was Bill, I fancy—Who's to go down the chimney? —Nay, I shan't! YOU do it! —That I won't, then! —Bill's to go down—Here, Bill! the master says you're to go down the chimney!\"\"Oh! So Bill's got to come down the chimney, has he?\" said Alice to herself. \"Shy, they seem to put everything upon Bill! I wouldn't be in Bill's place for a good deal; this fireplace is narrow, to be sure; but I THINK I can kick a little!\""
+     "en": "She waited for some time without hearing anything more; at last came a rumbling of little cartwheels, and the sound of a good many voices all talking together; she made out the words: \"Where's the other ladder? —Why, I hadn't to bring but one; Bill's got the other—Bill! fetch it here, lad! —Here, put 'em up at this corner—No, tie 'em together first—they don't reach half high enough yet—Oh! they'll do well enough; don't be particular— Here, Bill! catch hold of this rope—Will the roof bear? —Mind that loose slate—Oh, it's coming down! Heads below!\" (a loud crash)—“Now, who did that? —It was Bill, I fancy—Who's to go down the chimney? —Nay, I shan't! YOU do it! —That I won't, then! —Bill's to go down—Here, Bill! the master says you're to go down the chimney!\""
     },
     {
      "zh": "“啊！这么说比尔要从烟囱下来了，是吗？”艾丽丝自语道。“真不知羞，他们好像把什么事都推到比尔身上！我打死也不愿当比尔这个角色；这个壁炉真的很窄，但是我想可以稍稍踢一下！”",
-     "en": "She drew her foot as far down the chimney as she could, and waited till she heard a little animal (she couldn't guess of what sort it was) scratching and scrambling about in the chimney close above her; then, saying to herself \"This is Bill,\" she gave one sharp kick, and waited to see what would happen next."
+     "en": "\"Oh! So Bill's got to come down the chimney, has he?\" said Alice to herself. \"Shy, they seem to put everything upon Bill! I wouldn't be in Bill's place for a good deal; this fireplace is narrow, to be sure; but I THINK I can kick a little!\""
     },
     {
      "zh": "她尽力沿着烟囱把脚往下拉，然后一直等到她听见一只小动物（她猜不出到底是什么）在烟囱里离她很近的地方又抓又爬；这时，艾丽丝一面告诉自己“这就是比尔”，一面猛地踢了一脚，然后等着看下一步会发生什么。",
-     "en": "The first thing she heard was a general chorus of \"There goes Bill!\" then the Rabbit's voice along—\"Catch him, you by the hedge!\" then silence, and then another confusion of voices—“Hold up his head—Brandy now—Don't choke him—How was it, old fellow? What happened to you? Tell us all about it!”"
+     "en": "She drew her foot as far down the chimney as she could, and waited till she heard a little animal (she couldn't guess of what sort it was) scratching and scrambling about in the chimney close above her; then, saying to herself \"This is Bill,\" she gave one sharp kick, and waited to see what would happen next."
     },
     {
      "zh": "首先她听到大家齐声喊：“比尔出来啦！”接着是兔子的声音：“接住他，你，篱笆旁边的那个！”然后是沉寂，接着又是一片嘈杂：“扶起他的头——现在拿白兰地来——别呛着他——怎么样了，老兄？你碰到什么了？全都告诉我们吧！”",
-     "en": "Last came a little feeble, squeaking voice, (\"That's Bill,\" thought Alice,) \"Well, I hardly know—No more, thank ye; I'm better now—but I'm a deal too flustered to tell you—all I know is, something comes at me like a Jack-in-the-box, and up I goes like a sky-rocket!”\"So you did, old fellow!\" said the others."
+     "en": "The first thing she heard was a general chorus of \"There goes Bill!\" then the Rabbit's voice along—\"Catch him, you by the hedge!\" then silence, and then another confusion of voices—“Hold up his head—Brandy now—Don't choke him—How was it, old fellow? What happened to you? Tell us all about it!”"
     },
     {
      "zh": "最后传来的是一个虚弱的吱吱声，（“那是比尔。”艾丽丝想。）“唉，我也不太清楚——不要了，谢谢；我现在好些了——但是我太紧张了，说不清楚——我只知道，有个什么东西像盒子里的玩偶人一样向我冲过来，然后我就像火箭一样飞上去了！”",
-     "en": "\"We must burn the house down!\" said the Rabbit's voice; and Alice called out as loud as she could, \"If you do,I'll set Dinah at you!\"There was a dead silence instantly, and Alice thought to herself, \"I wonder what they WILL do next! If they had any sense, they'd take the roof off.\" After a minute or two, they began moving about again, and Alice heard the Rabbit say, \"A barrowful will do, to begin with.\""
+     "en": "Last came a little feeble, squeaking voice, (\"That's Bill,\" thought Alice,) \"Well, I hardly know—No more, thank ye; I'm better now—but I'm a deal too flustered to tell you—all I know is, something comes at me like a Jack-in-the-box, and up I goes like a sky-rocket!”"
     },
     {
-     "zh": "“确实像火箭，老兄！”其他人说。“我们必须把房子烧掉！”这是兔子的声音；于是艾丽丝尽量大声地喊道：“如果你们烧掉房子，我就让黛娜去咬你们！",
-     "en": "\"A barrowful of WHAT?\" thought Alice; but she had not long to doubt, for the next moment a shower of little pebbles came rattling in at the window, and some of them hit her in the face. \"I'll put a stop to this,\" she said to herself, and shouted out, \"You'd better not do that again!\" which produced another dead silence."
+     "zh": "“确实像火箭，老兄！”其他人说。",
+     "en": "\"So you did, old fellow!\" said the others."
+    },
+    {
+     "zh": "“我们必须把房子烧掉！”这是兔子的声音；于是艾丽丝尽量大声地喊道：“如果你们烧掉房子，我就让黛娜去咬你们！",
+     "en": "\"We must burn the house down!\" said the Rabbit's voice; and Alice called out as loud as she could, \"If you do,I'll set Dinah at you!\""
     },
     {
      "zh": "外面立即陷入死一般的沉寂，艾丽丝自忖：“不知道他们接下来会干什么！”如果他们稍微有点见识，就该把屋顶拆掉。”过了一两分钟，他们又开始到处走动了，艾丽丝听见兔子说：“一开始用一推车就够了。”",
-     "en": "Alice noticed with some surprise that the pebbles were all turning into little cakes as they lay on the floor, and a bright idea came into her head. \"If I eat one of these cakes,\" she thought, \"it's sure to make SOME change in my size; and as it can't possibly make me larger, it must make me smaller, I suppose.\"So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle. They all made a rush at Alice the moment she appeared; but she ran off as hard as she could, and soon found herself safe in a thick wood."
+     "en": "There was a dead silence instantly, and Alice thought to herself, \"I wonder what they WILL do next! If they had any sense, they'd take the roof off.\" After a minute or two, they began moving about again, and Alice heard the Rabbit say, \"A barrowful will do, to begin with.\""
     },
     {
      "zh": "“一推车什么呢？”艾丽丝揣测着；但不一会她就明白了，因为紧接着小鹅卵石像暴雨一样噼里啪啦地砸进窗户，有一些还打在了她脸上。“我得阻止他们这么做，”她对自己说，然后大声喊道：“你们最好别再这么干了！”这一声喊叫过后，外面又是死一样的沉寂。",
-     "en": "\"The first thing I've got to do,\" said Alice to herself, as she wandered about in the wood, \"is to grow to my right size again; and the second thing is to find my way into that lovely garden. I think that will be the best plan.\"It sounded an excellent plan, no doubt, and very neatly and simply arranged; the only difficulty was, that she had not the smallest idea how to set about it; and while she was peering about anxiously among the trees, a little sharp bark just over her head made her look up in a great hurry."
+     "en": "\"A barrowful of WHAT?\" thought Alice; but she had not long to doubt, for the next moment a shower of little pebbles came rattling in at the window, and some of them hit her in the face. \"I'll put a stop to this,\" she said to herself, and shouted out, \"You'd better not do that again!\" which produced another dead silence."
     },
     {
      "zh": "艾丽丝有些惊奇地注意到，那些小鹅卵石一掉在地板上，就都变成了小糕饼，她脑中突然灵光一现。“如果我吃掉一块糕饼，”她想，“它肯定会让我的尺寸发生某种改变；显然它不可能把我变得更大了，那我想它肯定会把我变小。”",
-     "en": "An enormous puppy was looking down at her with large round eyes, and feebly stretching out one paw, trying to touch her. \"Poor little thing!\" said Alice, in a coaxing tone, and she tried hard to whistle to it; but she was terribly frightened all the time at the thought that it might be hungry, in which case it would be very likely to eat her up in spite of all her coaxing."
+     "en": "Alice noticed with some surprise that the pebbles were all turning into little cakes as they lay on the floor, and a bright idea came into her head. \"If I eat one of these cakes,\" she thought, \"it's sure to make SOME change in my size; and as it can't possibly make me larger, it must make me smaller, I suppose.\""
     },
     {
      "zh": "于是她吞下一块饼干，然后很高兴地发现自己立即开始缩小了。她刚刚缩小到能穿过门，就跑出了房子，然后发现一大群小动物和小鸟们等在外面。那只可怜的小蜥蜴，比尔，呆在中间，由两只豚鼠搀扶着，他们正从一个瓶子里倒出什么东西来喂他。艾丽丝一出现，他们就都冲了上去；但是她拼命地跑，很快她就发现自己安全地到了一片茂密的树林里。",
-     "en": "Hardly knowing what she did, she picked up a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at once, with a yelp of delight, and rushed at the stick, and made believe to worry it; then Alice dodged behind a great thistle, to keep herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its hurry to get hold of it; then Alice, thinking it was very like having a game of play with a cart-horse, and expecting every moment to be trampled under its feet, ran round the thistle again; then the puppy began a series of short charges at the stick, running a very little way forwards each time and a long way back, and barking hoarsely all the while, till at last it sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut.This seemed to Alice a good opportunity for making her escape; so she set off at once, and ran till she was quite tired and out of breath, and till the puppy's bark sounded quite faint in the distance."
+     "en": "So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle. They all made a rush at Alice the moment she appeared; but she ran off as hard as she could, and soon found herself safe in a thick wood."
     },
     {
      "zh": "“首先我要做的，”艾丽丝一边在林中徘徊，一边对自己说，“就是让自己再变回正常大小；然后我要找到通往那个美丽花园的路。我觉得这是最好的计划了。”",
-     "en": "\"And yet what a dear little puppy it was!\" said Alice, as she leant against a buttercup to rest herself, and fanned herself with one of the leaves: \"I should have liked teaching it tricks very much, if—if I'd only been the right size to do it! Oh dear! I'd nearly forgotten that I've got to grow up again! Let me see—how IS it to be managed? I suppose I ought to eat or drink something or other; but the great question is, what?”"
+     "en": "\"The first thing I've got to do,\" said Alice to herself, as she wandered about in the wood, \"is to grow to my right size again; and the second thing is to find my way into that lovely garden. I think that will be the best plan.\""
     },
     {
      "zh": "无疑，这听起来是个极好的计划，而且安排得十分简单明了；唯一的困难是，她根本不知道如何着手去做；正当她在树丛中焦急地东张西望时，她头顶正上方传来了一声尖利的吠叫，她赶紧抬头看。",
-     "en": "The great question certainly was, what? Alice looked all round her at the flowers and the blades of grass, but she did not see anything that looked like the right thing to eat or drink under the circumstances. There was a large mushroom growing near her, about the same height as herself; and when she had looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look and see what was on the top of it.She stretched herself up on tiptoe, and peeped over the edge of the mushroom, and her eyes immediately met those of a large caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not the smallest notice of her or of anything else."
+     "en": "It sounded an excellent plan, no doubt, and very neatly and simply arranged; the only difficulty was, that she had not the smallest idea how to set about it; and while she was peering about anxiously among the trees, a little sharp bark just over her head made her look up in a great hurry."
+    },
+    {
+     "zh": "一只庞大的幼犬正用又大又圆的眼睛俯视着她，还轻轻地伸出一只爪子，想碰碰她。“可怜的小东西！”艾丽丝哄着它，同时还试着向它吹口哨；但一想到它可能是饿了，她就吓得要死，若是那样的话，不管艾丽丝怎么哄它，它还是很有可能把她吃掉。",
+     "en": "An enormous puppy was looking down at her with large round eyes, and feebly stretching out one paw, trying to touch her. \"Poor little thing!\" said Alice, in a coaxing tone, and she tried hard to whistle to it; but she was terribly frightened all the time at the thought that it might be hungry, in which case it would be very likely to eat her up in spite of all her coaxing."
+    },
+    {
+     "zh": "艾丽丝几乎不知道自己做了些什么，她捡起一根小树枝，伸向小狗；这时小狗立即伸开腿跳向空中，高兴地边叫边冲向树枝，做出要撕咬的样子；于是，艾丽丝躲到一片巨大的蓟丛后面，免得自己被小狗撞倒；她刚出现在另一边，小狗又向树枝急匆匆地冲过来想咬住树枝，结果跌了个跟头；艾丽丝觉得这很像跟一匹拉货车的马玩游戏，每一刻都可能被它踩在脚下，于是她又围着蓟丛跑了起来；接着小狗开始对树枝发起了一连串的冲锋，每次向前冲一点点，再后退很远，同时一直刺耳地吠着，最后，它在很远的地方气喘吁吁地坐下来，舌头吊在嘴巴外面，一双大眼睛半闭着。",
+     "en": "Hardly knowing what she did, she picked up a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at once, with a yelp of delight, and rushed at the stick, and made believe to worry it; then Alice dodged behind a great thistle, to keep herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its hurry to get hold of it; then Alice, thinking it was very like having a game of play with a cart-horse, and expecting every moment to be trampled under its feet, ran round the thistle again; then the puppy began a series of short charges at the stick, running a very little way forwards each time and a long way back, and barking hoarsely all the while, till at last it sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut."
+    },
+    {
+     "zh": "这对艾丽丝来说似乎是个逃跑的好时机；于是她立即跑掉了，一直跑到她累得喘不过气来，远处小狗的叫声听起来也相当微弱了。",
+     "en": "This seemed to Alice a good opportunity for making her escape; so she set off at once, and ran till she was quite tired and out of breath, and till the puppy's bark sounded quite faint in the distance."
+    },
+    {
+     "zh": "“但是，它是一只多么可爱的小狗啊！”艾丽丝靠着一棵毛茛休息，用一片毛茛叶扇着风说：“我真想教它玩些小把戏，如果——如果我大小正常的话！噢，天哪！我差点忘了自己得想办法再长大！让我想想——怎样才能做到呢？我猜得吃点或者喝点什么；但是最大的问题是，有什么可吃可喝的呢？",
+     "en": "\"And yet what a dear little puppy it was!\" said Alice, as she leant against a buttercup to rest herself, and fanned herself with one of the leaves: \"I should have liked teaching it tricks very much, if—if I'd only been the right size to do it! Oh dear! I'd nearly forgotten that I've got to grow up again! Let me see—how IS it to be managed? I suppose I ought to eat or drink something or other; but the great question is, what?”"
+    },
+    {
+     "zh": "最大的问题当然是，又有什么可吃可喝呢？艾丽丝把周围的花花草草瞅了个遍，但是没有看到当下有什么看起来可以吃或者喝的东西。在她身旁长着一个硕大的蘑菇，几乎和她一般高；她在蘑菇的下面、两边和后面来回看了看，然后，她想起来或许还该看看它上面有什么。",
+     "en": "The great question certainly was, what? Alice looked all round her at the flowers and the blades of grass, but she did not see anything that looked like the right thing to eat or drink under the circumstances. There was a large mushroom growing near her, about the same height as herself; and when she had looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look and see what was on the top of it."
+    },
+    {
+     "zh": "她挺直身体，踮起脚尖，越过蘑菇边缘窥视着，她的目光立即与一只大毛毛虫的眼光相遇了，毛毛虫抱着胳膊坐在蘑菇顶端，安静地吸着一根长长的水烟筒，根本没注意到她或别的任何东西。",
+     "en": "She stretched herself up on tiptoe, and peeped over the edge of the mushroom, and her eyes immediately met those of a large caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not the smallest notice of her or of anything else."
     }
    ],
    "zh_paragraphs": [
@@ -777,13 +805,20 @@
     "她尽力沿着烟囱把脚往下拉，然后一直等到她听见一只小动物（她猜不出到底是什么）在烟囱里离她很近的地方又抓又爬；这时，艾丽丝一面告诉自己“这就是比尔”，一面猛地踢了一脚，然后等着看下一步会发生什么。",
     "首先她听到大家齐声喊：“比尔出来啦！”接着是兔子的声音：“接住他，你，篱笆旁边的那个！”然后是沉寂，接着又是一片嘈杂：“扶起他的头——现在拿白兰地来——别呛着他——怎么样了，老兄？你碰到什么了？全都告诉我们吧！”",
     "最后传来的是一个虚弱的吱吱声，（“那是比尔。”艾丽丝想。）“唉，我也不太清楚——不要了，谢谢；我现在好些了——但是我太紧张了，说不清楚——我只知道，有个什么东西像盒子里的玩偶人一样向我冲过来，然后我就像火箭一样飞上去了！”",
-    "“确实像火箭，老兄！”其他人说。“我们必须把房子烧掉！”这是兔子的声音；于是艾丽丝尽量大声地喊道：“如果你们烧掉房子，我就让黛娜去咬你们！",
+    "“确实像火箭，老兄！”其他人说。",
+    "“我们必须把房子烧掉！”这是兔子的声音；于是艾丽丝尽量大声地喊道：“如果你们烧掉房子，我就让黛娜去咬你们！",
     "外面立即陷入死一般的沉寂，艾丽丝自忖：“不知道他们接下来会干什么！”如果他们稍微有点见识，就该把屋顶拆掉。”过了一两分钟，他们又开始到处走动了，艾丽丝听见兔子说：“一开始用一推车就够了。”",
     "“一推车什么呢？”艾丽丝揣测着；但不一会她就明白了，因为紧接着小鹅卵石像暴雨一样噼里啪啦地砸进窗户，有一些还打在了她脸上。“我得阻止他们这么做，”她对自己说，然后大声喊道：“你们最好别再这么干了！”这一声喊叫过后，外面又是死一样的沉寂。",
     "艾丽丝有些惊奇地注意到，那些小鹅卵石一掉在地板上，就都变成了小糕饼，她脑中突然灵光一现。“如果我吃掉一块糕饼，”她想，“它肯定会让我的尺寸发生某种改变；显然它不可能把我变得更大了，那我想它肯定会把我变小。”",
     "于是她吞下一块饼干，然后很高兴地发现自己立即开始缩小了。她刚刚缩小到能穿过门，就跑出了房子，然后发现一大群小动物和小鸟们等在外面。那只可怜的小蜥蜴，比尔，呆在中间，由两只豚鼠搀扶着，他们正从一个瓶子里倒出什么东西来喂他。艾丽丝一出现，他们就都冲了上去；但是她拼命地跑，很快她就发现自己安全地到了一片茂密的树林里。",
     "“首先我要做的，”艾丽丝一边在林中徘徊，一边对自己说，“就是让自己再变回正常大小；然后我要找到通往那个美丽花园的路。我觉得这是最好的计划了。”",
-    "无疑，这听起来是个极好的计划，而且安排得十分简单明了；唯一的困难是，她根本不知道如何着手去做；正当她在树丛中焦急地东张西望时，她头顶正上方传来了一声尖利的吠叫，她赶紧抬头看。"
+    "无疑，这听起来是个极好的计划，而且安排得十分简单明了；唯一的困难是，她根本不知道如何着手去做；正当她在树丛中焦急地东张西望时，她头顶正上方传来了一声尖利的吠叫，她赶紧抬头看。",
+    "一只庞大的幼犬正用又大又圆的眼睛俯视着她，还轻轻地伸出一只爪子，想碰碰她。“可怜的小东西！”艾丽丝哄着它，同时还试着向它吹口哨；但一想到它可能是饿了，她就吓得要死，若是那样的话，不管艾丽丝怎么哄它，它还是很有可能把她吃掉。",
+    "艾丽丝几乎不知道自己做了些什么，她捡起一根小树枝，伸向小狗；这时小狗立即伸开腿跳向空中，高兴地边叫边冲向树枝，做出要撕咬的样子；于是，艾丽丝躲到一片巨大的蓟丛后面，免得自己被小狗撞倒；她刚出现在另一边，小狗又向树枝急匆匆地冲过来想咬住树枝，结果跌了个跟头；艾丽丝觉得这很像跟一匹拉货车的马玩游戏，每一刻都可能被它踩在脚下，于是她又围着蓟丛跑了起来；接着小狗开始对树枝发起了一连串的冲锋，每次向前冲一点点，再后退很远，同时一直刺耳地吠着，最后，它在很远的地方气喘吁吁地坐下来，舌头吊在嘴巴外面，一双大眼睛半闭着。",
+    "这对艾丽丝来说似乎是个逃跑的好时机；于是她立即跑掉了，一直跑到她累得喘不过气来，远处小狗的叫声听起来也相当微弱了。",
+    "“但是，它是一只多么可爱的小狗啊！”艾丽丝靠着一棵毛茛休息，用一片毛茛叶扇着风说：“我真想教它玩些小把戏，如果——如果我大小正常的话！噢，天哪！我差点忘了自己得想办法再长大！让我想想——怎样才能做到呢？我猜得吃点或者喝点什么；但是最大的问题是，有什么可吃可喝的呢？",
+    "最大的问题当然是，又有什么可吃可喝呢？艾丽丝把周围的花花草草瞅了个遍，但是没有看到当下有什么看起来可以吃或者喝的东西。在她身旁长着一个硕大的蘑菇，几乎和她一般高；她在蘑菇的下面、两边和后面来回看了看，然后，她想起来或许还该看看它上面有什么。",
+    "她挺直身体，踮起脚尖，越过蘑菇边缘窥视着，她的目光立即与一只大毛毛虫的眼光相遇了，毛毛虫抱着胳膊坐在蘑菇顶端，安静地吸着一根长长的水烟筒，根本没注意到她或别的任何东西。"
    ],
    "en_paragraphs": [
     "CHAPTER IV  The Rabbit Sends in a Little Bill",
@@ -810,24 +845,31 @@
     "\"Sure, it does, yer honour; but it's an arm for all that.\"",
     "\"Well, it's got no business there, at any rate; go and take it away!\"",
     "There was a long silence after this, and Alice could only hear whispers now and then; such as, \"Sure, I don't like it, yer honour, at all, at all!\" \"Do as I tell you, you coward!\" and at last she spread out her hand again, and made another snatch in the air. This time there were TWO little shrieks, and more sounds of broken glass. \"What a number of cucumber-frames there must be!\" thought Alice. \"I wonder what they'll do next! As for pulling me out of the window, I only wish they COULD! I'm sure I don't want to stay in here any longer!\"",
-    "She waited for some time without hearing anything more; at last came a rumbling of little cartwheels, and the sound of a good many voices all talking together; she made out the words: \"Where's the other ladder? —Why, I hadn't to bring but one; Bill's got the other—Bill! fetch it here, lad! —Here, put 'em up at this corner—No, tie 'em together first—they don't reach half high enough yet—Oh! they'll do well enough; don't be particular— Here, Bill! catch hold of this rope—Will the roof bear? —Mind that loose slate—Oh, it's coming down! Heads below!\" (a loud crash)—“Now, who did that? —It was Bill, I fancy—Who's to go down the chimney? —Nay, I shan't! YOU do it! —That I won't, then! —Bill's to go down—Here, Bill! the master says you're to go down the chimney!\"\"Oh! So Bill's got to come down the chimney, has he?\" said Alice to herself. \"Shy, they seem to put everything upon Bill! I wouldn't be in Bill's place for a good deal; this fireplace is narrow, to be sure; but I THINK I can kick a little!\"",
+    "She waited for some time without hearing anything more; at last came a rumbling of little cartwheels, and the sound of a good many voices all talking together; she made out the words: \"Where's the other ladder? —Why, I hadn't to bring but one; Bill's got the other—Bill! fetch it here, lad! —Here, put 'em up at this corner—No, tie 'em together first—they don't reach half high enough yet—Oh! they'll do well enough; don't be particular— Here, Bill! catch hold of this rope—Will the roof bear? —Mind that loose slate—Oh, it's coming down! Heads below!\" (a loud crash)—“Now, who did that? —It was Bill, I fancy—Who's to go down the chimney? —Nay, I shan't! YOU do it! —That I won't, then! —Bill's to go down—Here, Bill! the master says you're to go down the chimney!\"",
+    "\"Oh! So Bill's got to come down the chimney, has he?\" said Alice to herself. \"Shy, they seem to put everything upon Bill! I wouldn't be in Bill's place for a good deal; this fireplace is narrow, to be sure; but I THINK I can kick a little!\"",
     "She drew her foot as far down the chimney as she could, and waited till she heard a little animal (she couldn't guess of what sort it was) scratching and scrambling about in the chimney close above her; then, saying to herself \"This is Bill,\" she gave one sharp kick, and waited to see what would happen next.",
     "The first thing she heard was a general chorus of \"There goes Bill!\" then the Rabbit's voice along—\"Catch him, you by the hedge!\" then silence, and then another confusion of voices—“Hold up his head—Brandy now—Don't choke him—How was it, old fellow? What happened to you? Tell us all about it!”",
-    "Last came a little feeble, squeaking voice, (\"That's Bill,\" thought Alice,) \"Well, I hardly know—No more, thank ye; I'm better now—but I'm a deal too flustered to tell you—all I know is, something comes at me like a Jack-in-the-box, and up I goes like a sky-rocket!”\"So you did, old fellow!\" said the others.",
-    "\"We must burn the house down!\" said the Rabbit's voice; and Alice called out as loud as she could, \"If you do,I'll set Dinah at you!\"There was a dead silence instantly, and Alice thought to herself, \"I wonder what they WILL do next! If they had any sense, they'd take the roof off.\" After a minute or two, they began moving about again, and Alice heard the Rabbit say, \"A barrowful will do, to begin with.\"",
+    "Last came a little feeble, squeaking voice, (\"That's Bill,\" thought Alice,) \"Well, I hardly know—No more, thank ye; I'm better now—but I'm a deal too flustered to tell you—all I know is, something comes at me like a Jack-in-the-box, and up I goes like a sky-rocket!”",
+    "\"So you did, old fellow!\" said the others.",
+    "\"We must burn the house down!\" said the Rabbit's voice; and Alice called out as loud as she could, \"If you do,I'll set Dinah at you!\"",
+    "There was a dead silence instantly, and Alice thought to herself, \"I wonder what they WILL do next! If they had any sense, they'd take the roof off.\" After a minute or two, they began moving about again, and Alice heard the Rabbit say, \"A barrowful will do, to begin with.\"",
     "\"A barrowful of WHAT?\" thought Alice; but she had not long to doubt, for the next moment a shower of little pebbles came rattling in at the window, and some of them hit her in the face. \"I'll put a stop to this,\" she said to herself, and shouted out, \"You'd better not do that again!\" which produced another dead silence.",
-    "Alice noticed with some surprise that the pebbles were all turning into little cakes as they lay on the floor, and a bright idea came into her head. \"If I eat one of these cakes,\" she thought, \"it's sure to make SOME change in my size; and as it can't possibly make me larger, it must make me smaller, I suppose.\"So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle. They all made a rush at Alice the moment she appeared; but she ran off as hard as she could, and soon found herself safe in a thick wood.",
-    "\"The first thing I've got to do,\" said Alice to herself, as she wandered about in the wood, \"is to grow to my right size again; and the second thing is to find my way into that lovely garden. I think that will be the best plan.\"It sounded an excellent plan, no doubt, and very neatly and simply arranged; the only difficulty was, that she had not the smallest idea how to set about it; and while she was peering about anxiously among the trees, a little sharp bark just over her head made her look up in a great hurry.",
+    "Alice noticed with some surprise that the pebbles were all turning into little cakes as they lay on the floor, and a bright idea came into her head. \"If I eat one of these cakes,\" she thought, \"it's sure to make SOME change in my size; and as it can't possibly make me larger, it must make me smaller, I suppose.\"",
+    "So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle. They all made a rush at Alice the moment she appeared; but she ran off as hard as she could, and soon found herself safe in a thick wood.",
+    "\"The first thing I've got to do,\" said Alice to herself, as she wandered about in the wood, \"is to grow to my right size again; and the second thing is to find my way into that lovely garden. I think that will be the best plan.\"",
+    "It sounded an excellent plan, no doubt, and very neatly and simply arranged; the only difficulty was, that she had not the smallest idea how to set about it; and while she was peering about anxiously among the trees, a little sharp bark just over her head made her look up in a great hurry.",
     "An enormous puppy was looking down at her with large round eyes, and feebly stretching out one paw, trying to touch her. \"Poor little thing!\" said Alice, in a coaxing tone, and she tried hard to whistle to it; but she was terribly frightened all the time at the thought that it might be hungry, in which case it would be very likely to eat her up in spite of all her coaxing.",
-    "Hardly knowing what she did, she picked up a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at once, with a yelp of delight, and rushed at the stick, and made believe to worry it; then Alice dodged behind a great thistle, to keep herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its hurry to get hold of it; then Alice, thinking it was very like having a game of play with a cart-horse, and expecting every moment to be trampled under its feet, ran round the thistle again; then the puppy began a series of short charges at the stick, running a very little way forwards each time and a long way back, and barking hoarsely all the while, till at last it sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut.This seemed to Alice a good opportunity for making her escape; so she set off at once, and ran till she was quite tired and out of breath, and till the puppy's bark sounded quite faint in the distance.",
+    "Hardly knowing what she did, she picked up a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at once, with a yelp of delight, and rushed at the stick, and made believe to worry it; then Alice dodged behind a great thistle, to keep herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its hurry to get hold of it; then Alice, thinking it was very like having a game of play with a cart-horse, and expecting every moment to be trampled under its feet, ran round the thistle again; then the puppy began a series of short charges at the stick, running a very little way forwards each time and a long way back, and barking hoarsely all the while, till at last it sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut.",
+    "This seemed to Alice a good opportunity for making her escape; so she set off at once, and ran till she was quite tired and out of breath, and till the puppy's bark sounded quite faint in the distance.",
     "\"And yet what a dear little puppy it was!\" said Alice, as she leant against a buttercup to rest herself, and fanned herself with one of the leaves: \"I should have liked teaching it tricks very much, if—if I'd only been the right size to do it! Oh dear! I'd nearly forgotten that I've got to grow up again! Let me see—how IS it to be managed? I suppose I ought to eat or drink something or other; but the great question is, what?”",
-    "The great question certainly was, what? Alice looked all round her at the flowers and the blades of grass, but she did not see anything that looked like the right thing to eat or drink under the circumstances. There was a large mushroom growing near her, about the same height as herself; and when she had looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look and see what was on the top of it.She stretched herself up on tiptoe, and peeped over the edge of the mushroom, and her eyes immediately met those of a large caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not the smallest notice of her or of anything else."
+    "The great question certainly was, what? Alice looked all round her at the flowers and the blades of grass, but she did not see anything that looked like the right thing to eat or drink under the circumstances. There was a large mushroom growing near her, about the same height as herself; and when she had looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look and see what was on the top of it.",
+    "She stretched herself up on tiptoe, and peeped over the edge of the mushroom, and her eyes immediately met those of a large caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not the smallest notice of her or of anything else."
    ]
   },
   {
    "chapter_idx": 5,
-   "title_zh": "第五章",
-   "title_en": "CHAPTER V",
+   "title_zh": "第五章  毛毛虫的建议",
+   "title_en": "CHAPTER V  Advice from a Caterpillar",
    "pairs": [
     {
      "zh": "第五章  毛毛虫的建议",
@@ -1293,8 +1335,8 @@
   },
   {
    "chapter_idx": 6,
-   "title_zh": "第六章",
-   "title_en": "CHAPTER VI",
+   "title_zh": "第六章  猪和胡椒粉",
+   "title_en": "CHAPTER VI  Pig and Pepper",
    "pairs": [
     {
      "zh": "第六章  猪和胡椒粉",
@@ -1430,7 +1472,7 @@
     },
     {
      "zh": "艾丽丝非常不安地瞟了一眼厨师，看看她是否领会了公爵夫人的指示并准备执行；但是厨师忙着搅汤，好像根本没在听，于是她又继续说：“二十四个小时，我想，或者是十二个小时？我——”",
-     "en": "\"Talking of axes,\" said the Duchess, \"chop off her head!\"Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: \"Twenty-four hours, I THINK; or is it twelve? I—”"
+     "en": "\"Talking of axes,\" said the Duchess, \"chop off her head!\" Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: \"Twenty-four hours, I THINK; or is it twelve? I—”"
     },
     {
      "zh": "“啊，别烦我，”公爵夫人说，“我从来都受不了数字！”她说话的同时又开始照顾孩子了，还唱起了一种催眠曲，并且每唱到一句歌词的末尾都狠狠地摇晃一下孩子：",
@@ -1733,7 +1775,7 @@
     "\"Oh, PLEASE mind what you're doing!\" cried Alice, jumping up and down in an agony of terror. \"Oh, there goes his PRECIOUS nose\"; as an unusually large saucepan flew close by it, and very nearly carried it off.",
     "\"If everybody minded their own business,\" the Duchess said in a hoarse growl, \"the world would go round a deal faster than it does.\"",
     "\"Which would NOT be an advantage,\" said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge. \"Just think of what work it would make with the day and night! You see the earth takes twenty-four hours to turn round on its axis—”",
-    "\"Talking of axes,\" said the Duchess, \"chop off her head!\"Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: \"Twenty-four hours, I THINK; or is it twelve? I—”",
+    "\"Talking of axes,\" said the Duchess, \"chop off her head!\" Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: \"Twenty-four hours, I THINK; or is it twelve? I—”",
     "\"Oh, don't bother ME,\" said the Duchess; \"I never could abide figures!\" And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:",
     "\"Speak roughly to your little boy, And beat him when he sneezes; He only does it to annoy, Because he knows it teases.\"",
     "CHORUS.",
@@ -1784,260 +1826,376 @@
   },
   {
    "chapter_idx": 7,
-   "title_zh": "三",
-   "title_en": "CHAPTER VII",
+   "title_zh": "第七章  疯狂的茶会",
+   "title_en": "CHAPTER VII  A Mad Tea-Party",
    "pairs": [
     {
-     "zh": "三月兔接过表沮丧地看了看，然后把它浸泡在茶杯里，又看了看，但是除了刚才的那句话，他想不出更好的应对之辞了，就又说：“这是最好的黄油，你知道的。”",
-     "en": "CHAPTER VII  A Mad Tea-PartyThere was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it; a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. \"Very uncomfortable for the Dormouse,\" thought Alice; \"only, as it's asleep, I suppose it doesn't mind.\""
+     "zh": "第七章  疯狂的茶会",
+     "en": "CHAPTER VII  A Mad Tea-Party"
     },
     {
-     "zh": "艾丽丝好奇地越过他的肩膀看去。“多么有趣的表啊！”她说。“它只显示日期而不显示钟点！”",
+     "zh": "房前的树下摆放着一张桌子，三月兔和帽商正坐在桌旁喝茶；一只睡鼠坐在他们中间，睡得很熟，另外两个家伙将胳膊肘放在它身上，把它当作垫子，并且在它的头顶上方聊天。“这只睡鼠会非常不舒服的，”艾丽丝心想，“不过它睡着了，我想它不会介意吧。”",
+     "en": "There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it; a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. \"Very uncomfortable for the Dormouse,\" thought Alice; \"only, as it's asleep, I suppose it doesn't mind.\""
+    },
+    {
+     "zh": "桌子很大，但他们三个却都挤在桌子一角。“没有地方了！没有地方了！”他们一看到艾丽丝走过来就大声嚷道。",
      "en": "The table was a large one, but the three were all crowded together at one corner of it: \"No room! No room!\" they cried out when they saw Alice coming."
     },
     {
-     "zh": "“为什么会这样呢？”帽商喃喃低语。“你的表会显示年份吗？”",
+     "zh": "“这里还有很大一块地方呢！”艾丽丝愤慨地说，并在桌子一端的大扶手椅上坐了下来。",
      "en": "\"There's PLENTY of room!\" said Alice indignantly, and she sat down in a large arm-chair at one end of the table."
     },
     {
-     "zh": "“当然不会，”艾丽丝非常迅速地回答说，“但那是因为一年的时间很长。”",
-     "en": "\"Have some wine,\" the March Hare said in an encouraging tone.Alice looked all round the table, but there was nothing on it but tea. \"I don't see any wine,\" she remarked."
+     "zh": "“喝点酒吧。”三月兔用热情洋溢的口吻说。",
+     "en": "\"Have some wine,\" the March Hare said in an encouraging tone."
     },
     {
-     "zh": "“这也正是我的表不显示钟点的原因啊。”帽商说。",
-     "en": "\"There isn't any,\" said the March Hare.\"Then it wasn't very civil of you to offer it,\" said Alice angrily."
+     "zh": "艾丽丝扫视了一下桌子，上面只有茶，别无他物。“我没有看到酒啊。”她说。",
+     "en": "Alice looked all round the table, but there was nothing on it but tea. \"I don't see any wine,\" she remarked."
     },
     {
-     "zh": "艾丽丝感到很迷惑。帽商的话听起来毫无意义，但又的的确确是用英语说的。“我不太懂你的话。”她尽可能礼貌地说。",
-     "en": "\"It wasn't very civil of you to sit down without being invited,\" said the March Hare.\"I didn't know it was YOUR table,\" said Alice; \"it's laid for a great many more than three.\""
+     "zh": "“一点也没有。”三月兔说。",
+     "en": "\"There isn't any,\" said the March Hare."
     },
     {
-     "zh": "“睡鼠又睡着了。”帽商说道，然后倒了一点热茶在睡鼠的鼻子上。",
+     "zh": "“那你还说让我喝酒就不太礼貌了。”艾丽丝气愤地说。",
+     "en": "\"Then it wasn't very civil of you to offer it,\" said Alice angrily."
+    },
+    {
+     "zh": "“你没有被邀请就坐下，也不太礼貌啊。”三月兔答道。",
+     "en": "\"It wasn't very civil of you to sit down without being invited,\" said the March Hare."
+    },
+    {
+     "zh": "“我不知道这是你的桌子，”艾丽丝说，“它是为很多人准备的，而不仅仅是你们三个人。”",
+     "en": "\"I didn't know it was YOUR table,\" said Alice; \"it's laid for a great many more than three.\""
+    },
+    {
+     "zh": "“你该剪头发了。”帽商说。他非常好奇地看了艾丽丝好一会，这是他的第一句话。",
      "en": "\"Your hair wants cutting,\" said the Hatter. He had been looking at Alice for some time with great curiosity, and this was his first speech."
     },
     {
-     "zh": "睡鼠不耐烦地晃了晃脑袋，闭着眼睛说：“当然，当然，我也正要这么说呢。”",
-     "en": "\"You should learn not to make personal remarks,\" Alice said with some severity; \"it's very rude.\"The Hatter opened his eyes very wide on hearing this; but all he SAID was, \"Why is a raven like a writing-desk?”"
+     "zh": "“你应该学会不要随意评价他人，”艾丽丝有点严肃地说，“这样很粗鲁。”",
+     "en": "\"You should learn not to make personal remarks,\" Alice said with some severity; \"it's very rude.\""
     },
     {
-     "zh": "“你猜出来那个谜语了吗？”帽商再次转向艾丽丝问。",
+     "zh": "帽商听到这些睁大了眼睛，但是他只说了一句：“为什么大乌鸦会像一张写字台呢？”",
+     "en": "The Hatter opened his eyes very wide on hearing this; but all he SAID was, \"Why is a raven like a writing-desk?”"
+    },
+    {
+     "zh": "“好吧，现在我们应该找点乐趣了！”艾丽丝想。“我很开心他们已经开始出谜语了。我相信自己能够猜出来。”她大声补充道。",
      "en": "\"Come, we shall have some fun now!\" thought Alice. \"I'm glad they've begun asking riddles. —I believe I can guess that,\" she added aloud."
     },
     {
-     "zh": "“没有，我放弃了，”艾丽丝回应道,“答案是什么？”",
-     "en": "\"Do you mean that you think you can find out the answer to it?\" said the March Hare.\"Exactly so,\" said Alice."
+     "zh": "“你的意思是你认为自己能够找出答案？”三月兔问道。",
+     "en": "\"Do you mean that you think you can find out the answer to it?\" said the March Hare."
     },
     {
-     "zh": "“我一点头绪都没有。”帽商说。",
+     "zh": "“确实如此。”艾丽丝回答说。",
+     "en": "\"Exactly so,\" said Alice."
+    },
+    {
+     "zh": "“那么，你应该说说你是怎么想的。”三月兔继续说道。",
      "en": "\"Then you should say what you mean,\" the March Hare went on."
     },
     {
-     "zh": "“我也是。”三月兔说。",
+     "zh": "“我会说的，”艾丽丝急忙答道，“至少——至少我想的和我说的——是一回事，你知道。”",
      "en": "\"I do,\" Alice hastily replied; \"at least—at least I mean what I say—that's the same thing, you know.\""
     },
     {
-     "zh": "艾丽丝疲倦地叹了口气。“我认为，如果你有时间，可以去做些更好的事情，”她说，“而不是把它浪费在问一些没有答案的谜语上。”",
-     "en": "\"Not the same thing a bit!\" said the Hatter. \"You might just as well say that 'I see what I eat' is the same thing as 'I eat what I see'!\"\"You might just as well say,\" added the March Hare, \"that 'I like what I get' is the same thing as 'I get what I like'!\""
+     "zh": "“根本不是一回事！”帽商说。“估计你也会说‘我看我吃的’与‘我吃我看的’是一回事！”",
+     "en": "\"Not the same thing a bit!\" said the Hatter. \"You might just as well say that 'I see what I eat' is the same thing as 'I eat what I see'!\""
     },
     {
-     "zh": "“如果你像我这么了解时间的话，”帽商说，“你就不会再说浪费‘它'了。而是管时间叫‘他’。”",
+     "zh": "“你还会说，”三月兔补充道，“‘我喜欢我拥有的’与‘我拥有我喜欢的’是一回事！”",
+     "en": "\"You might just as well say,\" added the March Hare, \"that 'I like what I get' is the same thing as 'I get what I like'!\""
+    },
+    {
+     "zh": "“你也会说，”睡鼠像是在说梦话一样补充道，“‘当我睡觉时我呼吸’和‘当我呼吸时我睡觉’是一回事！”",
      "en": "\"You might just as well say,\" added the Dormouse, who seemed to be talking in his sleep, \"that 'I breathe when I sleep' is the same thing as 'I sleep when I breathe'!\""
     },
     {
-     "zh": "“我不明白你的话是什么意思。”艾丽丝说。",
+     "zh": "“这对你来讲是一样的。”帽商说，然后谈话到此就中断了，大家坐在那里沉默了一会，这时艾丽丝思考着所有她能够记起的关于大乌鸦和写字台的事情，但是想起来的不多。",
      "en": "\"It IS the same thing with you,\" said the Hatter, and here the conversation dropped, and the party sat silent for a minute, while Alice thought over all she could remember about ravens and writing-desks, which wasn't much."
     },
     {
-     "zh": "“你当然不明白！”帽商轻蔑地晃着脑袋说。",
+     "zh": "帽商第一个打破了沉默。“今天是这个月的几号啊？”他转向艾丽丝问道，又从口袋里掏出了一只表，不安地看着它，并且不时地摇晃一下，放在耳边听听。",
      "en": "The Hatter was the first to break the silence. \"What day of the month is it?\" he said, turning to Alice; he had taken his watch out of his pocket, and was looking at it uneasily, shaking it every now and then, and holding it to his ear."
     },
     {
-     "zh": "“我敢说你从来没跟时间说过话！”",
+     "zh": "艾丽丝思索了一会，然后回答说：“四号。”",
      "en": "Alice considered a little, and then said \"The fourth.\""
     },
     {
-     "zh": "“也许没有，”艾丽丝小心地回答，“但我知道当我学习音乐时，必须得按时间打拍子。”",
-     "en": "\"Two days wrong!\" sighed the Hatter. \"I told you butter wouldn't suit the works!\" he added looking angrily at the March Hare.\"It was the BEST butter,\" the March Hare meekly replied."
+     "zh": "“错了两天！”帽商叹了口气说。“我告诉过你，不应该在里面放黄油的！”他生气地瞪着三月兔又说了一句。",
+     "en": "\"Two days wrong!\" sighed the Hatter. \"I told you butter wouldn't suit the works!\" he added looking angrily at the March Hare."
     },
     {
-     "zh": "“啊！这样啊。”帽商说。“他不能挨打的。如果你现在跟他好好相处，他会和钟表一起，做几乎任何你喜欢的事情。比如，假设现在是早晨九点，正是开始上课的时间；你只要悄悄告诉时间一声，钟表瞬间会转到一点半，就到了午饭时间！”",
-     "en": "\"Yes, but some crumbs must have got in as well,\" the Hatter grumbled: \"you shouldn't have put it in with the bread-knife.”The March Hare took the watch and looked at it gloomily; then he dipped it into his cup of tea, and looked at it again; but he could think of nothing better to say than his first remark, \"It was the BEST butter, you know.\""
+     "zh": "“这是最好的黄油。”三月兔温顺地答道。",
+     "en": "\"It was the BEST butter,\" the March Hare meekly replied."
     },
     {
-     "zh": "（“我真希望就是这样。”三月兔低声自忖。）",
+     "zh": "“是的，但是一定有些面包屑也掉进去了，”帽商抱怨说，“你不应该用切面包的刀往里放黄油。”",
+     "en": "\"Yes, but some crumbs must have got in as well,\" the Hatter grumbled: \"you shouldn't have put it in with the bread-knife.”"
+    },
+    {
+     "zh": "三月兔接过表沮丧地看了看，然后把它浸泡在茶杯里，又看了看，但是除了刚才的那句话，他想不出更好的应对之辞了，就又说：“这是最好的黄油，你知道的。”",
+     "en": "The March Hare took the watch and looked at it gloomily; then he dipped it into his cup of tea, and looked at it again; but he could think of nothing better to say than his first remark, \"It was the BEST butter, you know.\""
+    },
+    {
+     "zh": "艾丽丝好奇地越过他的肩膀看去。",
      "en": "Alice had been looking over his shoulder with some curiosity."
     },
     {
-     "zh": "“那当然很棒，”艾丽丝若有所思地说，“但是那时——我还不饿，你知道。”",
+     "zh": "“多么有趣的表啊！”她说。“它只显示日期而不显示钟点！”",
      "en": "\"What a funny watch!\" she remarked. \"It tells the day of the month, and doesn't tell what o'clock it is!\""
     },
     {
-     "zh": "“可能一开始不饿，”帽商说，“但只要你愿意，你可以让它一直停留在一点半。”",
-     "en": "\"Why should it?\" muttered the Hatter. \"Does YOUR watch tell you what year it is?\"\"Of course not,\" Alice replied very readily: \"but that's because it stays the same year for such a long time together.\""
+     "zh": "“为什么会这样呢？”帽商喃喃低语。“你的表会显示年份吗？”",
+     "en": "\"Why should it?\" muttered the Hatter. \"Does YOUR watch tell you what year it is?\""
     },
     {
-     "zh": "“你就是这样做的吗？”艾丽丝问。",
+     "zh": "“当然不会，”艾丽丝非常迅速地回答说，“但那是因为一年的时间很长。”",
+     "en": "\"Of course not,\" Alice replied very readily: \"but that's because it stays the same year for such a long time together.\""
+    },
+    {
+     "zh": "“这也正是我的表不显示钟点的原因啊。”帽商说。",
      "en": "\"Which is just the case with MINE,\" said the Hatter."
     },
     {
-     "zh": "帽商悲恸地摇摇头。“我可没有这样做！”他回答。“我们在去年三月吵架了——就在他发疯之前，你知道——”（他用茶匙指着三月兔。）“——在红心皇后举办的盛大音乐会上，我这样演唱：",
-     "en": "Alice felt dreadfully puzzled. The Hatter's remark seemed to have no sort of meaning in it, and yet it was certainly English. \"I don't quite understand you,\" she said, as politely as she could.\"The Dormouse is asleep again,\" said the Hatter, and he poured a little hot tea upon its nose."
+     "zh": "艾丽丝感到很迷惑。帽商的话听起来毫无意义，但又的的确确是用英语说的。“我不太懂你的话。”她尽可能礼貌地说。",
+     "en": "Alice felt dreadfully puzzled. The Hatter's remark seemed to have no sort of meaning in it, and yet it was certainly English. \"I don't quite understand you,\" she said, as politely as she could."
     },
     {
-     "zh": "‘一闪一闪小蝙蝠！我对你是如此好奇!'你也许听过这首歌吧？”",
+     "zh": "“睡鼠又睡着了。”帽商说道，然后倒了一点热茶在睡鼠的鼻子上。",
+     "en": "\"The Dormouse is asleep again,\" said the Hatter, and he poured a little hot tea upon its nose."
+    },
+    {
+     "zh": "睡鼠不耐烦地晃了晃脑袋，闭着眼睛说：“当然，当然，我也正要这么说呢。”",
      "en": "The Dormouse shook its head impatiently, and said, without opening its eyes, \"Of course, of course; just what I was going to remark myself.\""
     },
     {
-     "zh": "“我听过类似的歌。”艾丽丝回答。",
+     "zh": "“你猜出来那个谜语了吗？”帽商再次转向艾丽丝问。",
      "en": "\"Have you guessed the riddle yet?\" the Hatter said, turning to Alice again."
     },
     {
-     "zh": "“歌曲接下来这样唱，你知道，”帽商继续说，“这样：",
-     "en": "\"No, I give it up,\" Alice replied: \"what's the answer?\"\"I haven't the slightest idea,\" said the Hatter."
+     "zh": "“没有，我放弃了，”艾丽丝回应道,“答案是什么？”",
+     "en": "\"No, I give it up,\" Alice replied: \"what's the answer?\""
     },
     {
-     "zh": "‘高高飞翔在天上，就像茶盘在空中。一闪一闪——’”",
-     "en": "\"Nor I,\" said the March Hare.Alice sighed wearily. \"I think you might do something better with the time,\" she said, \"than waste it in asking riddles that have no answers.\""
+     "zh": "“我一点头绪都没有。”帽商说。",
+     "en": "\"I haven't the slightest idea,\" said the Hatter."
     },
     {
-     "zh": "这时睡鼠扭动身体，开始在梦中唱：“一闪一闪——”它拖着声音一直唱下去，他们不得不捏捏它，让它停下来。",
-     "en": "\"If you knew Time as well as I do,\" said the Hatter, \"you wouldn't talk about wasting IT. It's HIM.\"\"I don't know what you mean,\" said Alice."
+     "zh": "“我也是。”三月兔说。",
+     "en": "\"Nor I,\" said the March Hare."
     },
     {
-     "zh": "“啊，第一段还没有唱完，”帽商说，“皇后就跳起来大声叫道：‘他在谋杀时间！砍掉他的脑袋！’”",
-     "en": "\"Of course you don't!\" the Hatter said, tossing his head contemptuously.\"I dare say you never even spoke to Time!\""
+     "zh": "艾丽丝疲倦地叹了口气。“我认为，如果你有时间，可以去做些更好的事情，”她说，“而不是把它浪费在问一些没有答案的谜语上。”",
+     "en": "Alice sighed wearily. \"I think you might do something better with the time,\" she said, \"than waste it in asking riddles that have no answers.\""
     },
     {
-     "zh": "“真是残忍啊！”艾丽丝惊叫着说。",
+     "zh": "“如果你像我这么了解时间的话，”帽商说，“你就不会再说浪费‘它'了。而是管时间叫‘他’。”",
+     "en": "\"If you knew Time as well as I do,\" said the Hatter, \"you wouldn't talk about wasting IT. It's HIM.\""
+    },
+    {
+     "zh": "“我不明白你的话是什么意思。”艾丽丝说。",
+     "en": "\"I don't know what you mean,\" said Alice."
+    },
+    {
+     "zh": "“你当然不明白！”帽商轻蔑地晃着脑袋说。",
+     "en": "\"Of course you don't!\" the Hatter said, tossing his head contemptuously."
+    },
+    {
+     "zh": "“我敢说你从来没跟时间说过话！”",
+     "en": "\"I dare say you never even spoke to Time!\""
+    },
+    {
+     "zh": "“也许没有，”艾丽丝小心地回答，“但我知道当我学习音乐时，必须得按时间打拍子。”",
      "en": "\"Perhaps not,\" Alice cautiously replied: \"but I know I have to beat time when I learn music.\""
     },
     {
-     "zh": "“从此以后，”帽商继续用一种幽怨的口吻说，“他再也不按我说的去做了！现在他一直停留在六点钟。”",
+     "zh": "“啊！这样啊。”帽商说。“他不能挨打的。如果你现在跟他好好相处，他会和钟表一起，做几乎任何你喜欢的事情。比如，假设现在是早晨九点，正是开始上课的时间；你只要悄悄告诉时间一声，钟表瞬间会转到一点半，就到了午饭时间！”",
      "en": "\"Ah! that accounts for it,\" said the Hatter. \"He won't stand beating. Now, if you only kept on good terms with him, he'd do almost anything you liked with the clock. For instance, suppose it were nine o'clock in the morning, just time to begin lessons; you'd only have to whisper a hint to Time, and round goes the clock in a twinkling! Half-past one, time for dinner!”"
     },
     {
-     "zh": "艾丽丝突然有了一个聪明的想法。“正因为如此，这里才放着这么多的茶具吗？”她问道。",
-     "en": "(\"I only wish it was,\" the March Hare said to itself in a whisper.)\"That would be grand, certainly,\" said Alice thoughtfully: \"but then—I shouldn't be hungry for it, you know.\""
+     "zh": "（“我真希望就是这样。”三月兔低声自忖。）",
+     "en": "(\"I only wish it was,\" the March Hare said to itself in a whisper.)"
     },
     {
-     "zh": "“是的，确实如此，”帽商叹了口气说，“一直是喝茶时间，以致于我们没空来清洗这些茶具。”",
-     "en": "\"Not at first, perhaps,\" said the Hatter: \"but you could keep it to half-past one as long as you liked.”\"Is that the way YOU manage?\" Alice asked."
+     "zh": "“那当然很棒，”艾丽丝若有所思地说，“但是那时——我还不饿，你知道。”",
+     "en": "\"That would be grand, certainly,\" said Alice thoughtfully: \"but then—I shouldn't be hungry for it, you know.\""
     },
     {
-     "zh": "“我想，那之后你们就一直围着桌子转着喝茶？”艾丽丝问。",
+     "zh": "“可能一开始不饿，”帽商说，“但只要你愿意，你可以让它一直停留在一点半。”",
+     "en": "\"Not at first, perhaps,\" said the Hatter: \"but you could keep it to half-past one as long as you liked.”"
+    },
+    {
+     "zh": "“你就是这样做的吗？”艾丽丝问。",
+     "en": "\"Is that the way YOU manage?\" Alice asked."
+    },
+    {
+     "zh": "帽商悲恸地摇摇头。“我可没有这样做！”他回答。“我们在去年三月吵架了——就在他发疯之前，你知道——”（他用茶匙指着三月兔。）“——在红心皇后举办的盛大音乐会上，我这样演唱：",
      "en": "The Hatter shook his head mournfully. \"Not I!\" he replied. \"We quarrelled last March—just before HE went mad, you know—” (pointing with his tea spoon at the March Hare,) “—it was at the great concert given by the Queen of Hearts, and I had to sing:"
     },
     {
-     "zh": "“的确如此，”帽商说，“茶具用脏了我们就转。”",
-     "en": "'Twinkle, twinkle, little bat! How I wonder what you're at!'You know the song, perhaps?”"
+     "zh": "‘一闪一闪小蝙蝠！我对你是如此好奇!'",
+     "en": "'Twinkle, twinkle, little bat! How I wonder what you're at!'"
     },
     {
-     "zh": "“当你们再次转到起点时怎么办呢？”艾丽丝冒险追问道。",
-     "en": "\"I've heard something like it,\" said Alice.\"It goes on, you know,\" the Hatter continued, \"in this way: —"
+     "zh": "你也许听过这首歌吧？”",
+     "en": "You know the song, perhaps?”"
     },
     {
-     "zh": "“我建议咱们换个话题。”三月兔边打哈欠边打断了谈话。“我厌倦这个话题了。我建议由这位年轻姑娘来给大家讲个故事。",
-     "en": "'Up above the world you fly, Like a tea-tray in the sky. Twinkle, twinkle—'\"Here the Dormouse shook itself, and began singing in its sleep \"Twinkle, twinkle, twinkle, twinkle—” and went on so long that they had to pinch it to make it stop."
+     "zh": "“我听过类似的歌。”艾丽丝回答。",
+     "en": "\"I've heard something like it,\" said Alice."
     },
     {
-     "zh": "“恐怕我一个也讲不出来。”艾丽丝说，这个建议使她相当惊恐。",
+     "zh": "“歌曲接下来这样唱，你知道，”帽商继续说，“这样：",
+     "en": "\"It goes on, you know,\" the Hatter continued, \"in this way: —"
+    },
+    {
+     "zh": "‘高高飞翔在天上，就像茶盘在空中。一闪一闪——’”",
+     "en": "'Up above the world you fly, Like a tea-tray in the sky. Twinkle, twinkle—'\""
+    },
+    {
+     "zh": "这时睡鼠扭动身体，开始在梦中唱：“一闪一闪——”它拖着声音一直唱下去，他们不得不捏捏它，让它停下来。",
+     "en": "Here the Dormouse shook itself, and began singing in its sleep \"Twinkle, twinkle, twinkle, twinkle—” and went on so long that they had to pinch it to make it stop."
+    },
+    {
+     "zh": "“啊，第一段还没有唱完，”帽商说，“皇后就跳起来大声叫道：‘他在谋杀时间！砍掉他的脑袋！’”",
      "en": "\"Well, I'd hardly finished the first verse,\" said the Hatter, \"when the Queen jumped up and bawled out, 'He's murdering the time! Off with his head!'\""
     },
     {
-     "zh": "“那么，睡鼠来一个吧！”他们一起喊道，“醒醒吧，睡鼠！”他们在两边同时拧它。",
-     "en": "\"How dreadfully savage!\" exclaimed Alice.\"And ever since that,\" the Hatter went on in a mournful tone, \"he won't do a thing I ask! It's always six o'clock now.\""
+     "zh": "“真是残忍啊！”艾丽丝惊叫着说。",
+     "en": "\"How dreadfully savage!\" exclaimed Alice."
     },
     {
-     "zh": "睡鼠慢慢地睁开眼睛。“我没有睡着，”它用沙哑微弱的声音说，“你们说的每句话我都听到了。”",
-     "en": "A bright idea came into Alice's head. \"Is that the reason so many tea-things are put out here?\" she asked.\"Yes, that's it,\" said the Hatter with a sigh: \"it's always tea-time, and we've no time to wash the things between whiles.\""
+     "zh": "“从此以后，”帽商继续用一种幽怨的口吻说，“他再也不按我说的去做了！现在他一直停留在六点钟。”",
+     "en": "\"And ever since that,\" the Hatter went on in a mournful tone, \"he won't do a thing I ask! It's always six o'clock now.\""
     },
     {
-     "zh": "“给我们讲个故事吧！”三月兔说。",
+     "zh": "艾丽丝突然有了一个聪明的想法。“正因为如此，这里才放着这么多的茶具吗？”她问道。",
+     "en": "A bright idea came into Alice's head. \"Is that the reason so many tea-things are put out here?\" she asked."
+    },
+    {
+     "zh": "“是的，确实如此，”帽商叹了口气说，“一直是喝茶时间，以致于我们没空来清洗这些茶具。”",
+     "en": "\"Yes, that's it,\" said the Hatter with a sigh: \"it's always tea-time, and we've no time to wash the things between whiles.\""
+    },
+    {
+     "zh": "“我想，那之后你们就一直围着桌子转着喝茶？”艾丽丝问。",
      "en": "\"Then you keep moving round, I suppose?\" said Alice."
     },
     {
-     "zh": "“是啊，请讲一个吧！”艾丽丝请求说。",
+     "zh": "“的确如此，”帽商说，“茶具用脏了我们就转。”",
      "en": "\"Exactly so,\" said the Hatter: \"as the things get used up.\""
     },
     {
-     "zh": "“并且要尽快，”帽商补充了一句说，“不然，故事还没讲完，你就又睡着了。”",
+     "zh": "“当你们再次转到起点时怎么办呢？”艾丽丝冒险追问道。",
      "en": "\"But what happens when you come to the beginning again?\" Alice ventured to ask."
     },
     {
-     "zh": "“从前，有三个小姐妹，”睡鼠匆忙地开始讲起来，“她们分别叫埃尔西、莱西和蒂莉；她们住在一口井的井底——”",
+     "zh": "“我建议咱们换个话题。”三月兔边打哈欠边打断了谈话。“我厌倦这个话题了。我建议由这位年轻姑娘来给大家讲个故事。",
      "en": "\"Suppose we change the subject,\" the March Hare interrupted, yawning. \"I'm getting tired of this. I vote the young lady tells us a story.\""
     },
     {
-     "zh": "“她们靠什么生存呢？”艾丽丝问道，她对和吃喝有关的问题总是很感兴趣。",
+     "zh": "“恐怕我一个也讲不出来。”艾丽丝说，这个建议使她相当惊恐。",
      "en": "\"I'm afraid I don't know one,\" said Alice, rather alarmed at the proposal."
     },
     {
-     "zh": "“她们靠糖蜜生存。”睡鼠想了一两分钟后回答说。",
+     "zh": "“那么，睡鼠来一个吧！”他们一起喊道，“醒醒吧，睡鼠！”他们在两边同时拧它。",
      "en": "\"Then the Dormouse shall!\" they both cried. \"Wake up, Dormouse!\" And they pinched it on both sides at once."
     },
     {
-     "zh": "“她们不能只吃糖蜜，你知道，”艾丽丝温柔地说，“那样她们会生病的。”",
+     "zh": "睡鼠慢慢地睁开眼睛。“我没有睡着，”它用沙哑微弱的声音说，“你们说的每句话我都听到了。”",
      "en": "The Dormouse slowly opened his eyes. \"I wasn't asleep,\" he said in a hoarse, feeble voice: \"I heard every word you fellows were saying.\""
     },
     {
-     "zh": "“她们确实生病了，”睡鼠说，“而且病得很严重。”",
-     "en": "\"Tell us a story!\" said the March Hare.\"Yes, please do!\" pleaded Alice."
+     "zh": "“给我们讲个故事吧！”三月兔说。",
+     "en": "\"Tell us a story!\" said the March Hare."
     },
     {
-     "zh": "艾丽丝试图去想象，这种非同一般的生活方式会是什么样子，但是她想象不出来，因此她继续问：“她们为什么要住在井底呢？”",
-     "en": "\"And be quick about it,\" added the Hatter, \"or you'll be asleep again before it's done.\"\"Once upon a time there were three little sisters,\" the Dormouse began in a great hurry; \"and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—”"
+     "zh": "“是啊，请讲一个吧！”艾丽丝请求说。",
+     "en": "\"Yes, please do!\" pleaded Alice."
     },
     {
-     "zh": "“再多喝点茶吧。”三月兔热情地对艾丽丝说。",
+     "zh": "“并且要尽快，”帽商补充了一句说，“不然，故事还没讲完，你就又睡着了。”",
+     "en": "\"And be quick about it,\" added the Hatter, \"or you'll be asleep again before it's done.\""
+    },
+    {
+     "zh": "“从前，有三个小姐妹，”睡鼠匆忙地开始讲起来，“她们分别叫埃尔西、莱西和蒂莉；她们住在一口井的井底——”",
+     "en": "\"Once upon a time there were three little sisters,\" the Dormouse began in a great hurry; \"and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—”"
+    },
+    {
+     "zh": "“她们靠什么生存呢？”艾丽丝问道，她对和吃喝有关的问题总是很感兴趣。",
      "en": "\"What did they live on?\" said Alice, who always took a great interest in questions of eating and drinking."
     },
     {
-     "zh": "“我一点都还没喝呢，”艾丽丝生气地说，“因此我没法再多喝点。”",
+     "zh": "“她们靠糖蜜生存。”睡鼠想了一两分钟后回答说。",
      "en": "\"They lived on treacle,\" said the Dormouse, after thinking a minute or two."
     },
     {
-     "zh": "“你的意思是你没法再少喝点了，”帽商说，“多喝点比一点不喝要容易得多。”",
+     "zh": "“她们不能只吃糖蜜，你知道，”艾丽丝温柔地说，“那样她们会生病的。”",
      "en": "\"They couldn't have done that, you know,\" Alice gently remarked; \"they'd have been ill.\""
     },
     {
-     "zh": "“又没有人问你。”艾丽丝说。",
+     "zh": "“她们确实生病了，”睡鼠说，“而且病得很严重。”",
      "en": "\"So they were,\" said the Dormouse; \"VERY ill.\""
     },
     {
+     "zh": "艾丽丝试图去想象，这种非同一般的生活方式会是什么样子，但是她想象不出来，因此她继续问：“她们为什么要住在井底呢？”",
+     "en": "Alice tried to fancy to herself what such an extraordinary ways of living would be like, but it puzzled her too much, so she went on: \"But why did they live at the bottom of a well?\""
+    },
+    {
+     "zh": "“再多喝点茶吧。”三月兔热情地对艾丽丝说。",
+     "en": "\"Take some more tea,\" the March Hare said to Alice, very earnestly."
+    },
+    {
+     "zh": "“我一点都还没喝呢，”艾丽丝生气地说，“因此我没法再多喝点。”",
+     "en": "\"I've had nothing yet,\" Alice replied in an offended tone, \"so I can't take more.\""
+    },
+    {
+     "zh": "“你的意思是你没法再少喝点了，”帽商说，“多喝点比一点不喝要容易得多。”",
+     "en": "\"You mean you can't take LESS,\" said the Hatter: \"it's very easy to take MORE than nothing.\""
+    },
+    {
+     "zh": "“又没有人问你。”艾丽丝说。",
+     "en": "\"Nobody asked YOUR opinion,\" said Alice."
+    },
+    {
      "zh": "“刚才还说我随意评价别人，现在又是谁在妄加评论呢？”帽商洋洋自得地说。",
-     "en": "Alice tried to fancy to herself what such an extraordinary ways of living would be like, but it puzzled her too much, so she went on: \"But why did they live at the bottom of a well?\"\"Take some more tea,\" the March Hare said to Alice, very earnestly."
+     "en": "\"Who's making personal remarks now?\" the Hatter asked triumphantly."
     },
     {
      "zh": "艾丽丝不知道该如何回答，因此她喝了点茶，吃了一些黄油面包，然后转向睡鼠，重复了一遍她的问题，“她们为什么要住在井底呢？”",
-     "en": "\"I've had nothing yet,\" Alice replied in an offended tone, \"so I can't take more.\"\"You mean you can't take LESS,\" said the Hatter: \"it's very easy to take MORE than nothing.\""
+     "en": "Alice did not quite know what to say to this; so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question. \"Why did they live at the bottom of a well?\""
     },
     {
      "zh": "睡鼠又想了一两分钟，然后说：“那是一口蜜糖井。”",
-     "en": "\"Nobody asked YOUR opinion,\" said Alice.\"Who's making personal remarks now?\" the Hatter asked triumphantly."
+     "en": "The Dormouse again took a minute or two to think about it, and then said, \"It was a treacle-well.”"
     },
     {
      "zh": "“世上哪会有这种井啊！”艾丽丝真的开始生气了，但是帽商和三月兔不断地发出“嘘！嘘！”的声音。 睡鼠愠怒地说：“如果你不礼貌点，你就自己讲完这个故事吧。”",
-     "en": "Alice did not quite know what to say to this; so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question. \"Why did they live at the bottom of a well?\"The Dormouse again took a minute or two to think about it, and then said, \"It was a treacle-well.”"
-    },
-    {
-     "zh": "“不，还是请您继续讲吧！”艾丽丝非常恭顺地说,“我再也不会打断您了。我想可能真有一口那样的井吧。”",
      "en": "\"There's no such thing!\" Alice was beginning very angrily, but the Hatter and the March Hare went \"Sh! Sh!\" and the Dormouse sulkily remarked, \"If you can't be civil, you'd better finish the story for yourself.\""
     },
     {
-     "zh": "“确实有那样的井！”睡鼠十分生气地说。不管怎样，他还是答应继续讲下去。“这三个小姐妹——她们正在学画画，你知道——”",
+     "zh": "“不，还是请您继续讲吧！”艾丽丝非常恭顺地说,“我再也不会打断您了。我想可能真有一口那样的井吧。”",
      "en": "\"No, please go on!\" Alice said very humbly; \"I won't interrupt again. I dare say there may be ONE.\""
     },
     {
-     "zh": "“她们画什么啊？”艾丽丝问道，她已经完全忘记她刚才的保证了。",
+     "zh": "“确实有那样的井！”睡鼠十分生气地说。不管怎样，他还是答应继续讲下去。“这三个小姐妹——她们正在学画画，你知道——”",
      "en": "\"One, indeed!\" said the Dormouse indignantly. However, he consented to go on. \"And so these three little sisters—they were learning to draw, you know—”"
     },
     {
-     "zh": "“画蜜糖。”睡鼠这次不假思索地回答。",
+     "zh": "“她们画什么啊？”艾丽丝问道，她已经完全忘记她刚才的保证了。",
      "en": "\"What did they draw?\" said Alice, quite forgetting her promise."
     },
     {
+     "zh": "“画蜜糖。”睡鼠这次不假思索地回答。",
+     "en": "\"Treacle,\" said the Dormouse, without considering at all this time."
+    },
+    {
      "zh": "“我想要一个干净的杯子，”帽商打断说，“让我们都移动一个位子吧。”",
-     "en": "\"Treacle,\" said the Dormouse, without considering at all this time.\"I want a clean cup,\" interrupted the Hatter: \"let's all move one place on.\""
+     "en": "\"I want a clean cup,\" interrupted the Hatter: \"let's all move one place on.\""
     },
     {
      "zh": "他边说边挪动位子，睡鼠紧跟其后；三月兔挪到了睡鼠之前的位子上，艾丽丝极不情愿地挪到三月兔的位子上。只有帽商一个人从换位中得到了好处；艾丽丝的位子比换位之前更差，因为三月兔刚刚将牛奶壶打翻在盘子里了。",
@@ -2105,8 +2263,36 @@
     }
    ],
    "zh_paragraphs": [
+    "第七章  疯狂的茶会",
+    "房前的树下摆放着一张桌子，三月兔和帽商正坐在桌旁喝茶；一只睡鼠坐在他们中间，睡得很熟，另外两个家伙将胳膊肘放在它身上，把它当作垫子，并且在它的头顶上方聊天。“这只睡鼠会非常不舒服的，”艾丽丝心想，“不过它睡着了，我想它不会介意吧。”",
+    "桌子很大，但他们三个却都挤在桌子一角。“没有地方了！没有地方了！”他们一看到艾丽丝走过来就大声嚷道。",
+    "“这里还有很大一块地方呢！”艾丽丝愤慨地说，并在桌子一端的大扶手椅上坐了下来。",
+    "“喝点酒吧。”三月兔用热情洋溢的口吻说。",
+    "艾丽丝扫视了一下桌子，上面只有茶，别无他物。“我没有看到酒啊。”她说。",
+    "“一点也没有。”三月兔说。",
+    "“那你还说让我喝酒就不太礼貌了。”艾丽丝气愤地说。",
+    "“你没有被邀请就坐下，也不太礼貌啊。”三月兔答道。",
+    "“我不知道这是你的桌子，”艾丽丝说，“它是为很多人准备的，而不仅仅是你们三个人。”",
+    "“你该剪头发了。”帽商说。他非常好奇地看了艾丽丝好一会，这是他的第一句话。",
+    "“你应该学会不要随意评价他人，”艾丽丝有点严肃地说，“这样很粗鲁。”",
+    "帽商听到这些睁大了眼睛，但是他只说了一句：“为什么大乌鸦会像一张写字台呢？”",
+    "“好吧，现在我们应该找点乐趣了！”艾丽丝想。“我很开心他们已经开始出谜语了。我相信自己能够猜出来。”她大声补充道。",
+    "“你的意思是你认为自己能够找出答案？”三月兔问道。",
+    "“确实如此。”艾丽丝回答说。",
+    "“那么，你应该说说你是怎么想的。”三月兔继续说道。",
+    "“我会说的，”艾丽丝急忙答道，“至少——至少我想的和我说的——是一回事，你知道。”",
+    "“根本不是一回事！”帽商说。“估计你也会说‘我看我吃的’与‘我吃我看的’是一回事！”",
+    "“你还会说，”三月兔补充道，“‘我喜欢我拥有的’与‘我拥有我喜欢的’是一回事！”",
+    "“你也会说，”睡鼠像是在说梦话一样补充道，“‘当我睡觉时我呼吸’和‘当我呼吸时我睡觉’是一回事！”",
+    "“这对你来讲是一样的。”帽商说，然后谈话到此就中断了，大家坐在那里沉默了一会，这时艾丽丝思考着所有她能够记起的关于大乌鸦和写字台的事情，但是想起来的不多。",
+    "帽商第一个打破了沉默。“今天是这个月的几号啊？”他转向艾丽丝问道，又从口袋里掏出了一只表，不安地看着它，并且不时地摇晃一下，放在耳边听听。",
+    "艾丽丝思索了一会，然后回答说：“四号。”",
+    "“错了两天！”帽商叹了口气说。“我告诉过你，不应该在里面放黄油的！”他生气地瞪着三月兔又说了一句。",
+    "“这是最好的黄油。”三月兔温顺地答道。",
+    "“是的，但是一定有些面包屑也掉进去了，”帽商抱怨说，“你不应该用切面包的刀往里放黄油。”",
     "三月兔接过表沮丧地看了看，然后把它浸泡在茶杯里，又看了看，但是除了刚才的那句话，他想不出更好的应对之辞了，就又说：“这是最好的黄油，你知道的。”",
-    "艾丽丝好奇地越过他的肩膀看去。“多么有趣的表啊！”她说。“它只显示日期而不显示钟点！”",
+    "艾丽丝好奇地越过他的肩膀看去。",
+    "“多么有趣的表啊！”她说。“它只显示日期而不显示钟点！”",
     "“为什么会这样呢？”帽商喃喃低语。“你的表会显示年份吗？”",
     "“当然不会，”艾丽丝非常迅速地回答说，“但那是因为一年的时间很长。”",
     "“这也正是我的表不显示钟点的原因啊。”帽商说。",
@@ -2129,7 +2315,8 @@
     "“可能一开始不饿，”帽商说，“但只要你愿意，你可以让它一直停留在一点半。”",
     "“你就是这样做的吗？”艾丽丝问。",
     "帽商悲恸地摇摇头。“我可没有这样做！”他回答。“我们在去年三月吵架了——就在他发疯之前，你知道——”（他用茶匙指着三月兔。）“——在红心皇后举办的盛大音乐会上，我这样演唱：",
-    "‘一闪一闪小蝙蝠！我对你是如此好奇!'你也许听过这首歌吧？”",
+    "‘一闪一闪小蝙蝠！我对你是如此好奇!'",
+    "你也许听过这首歌吧？”",
     "“我听过类似的歌。”艾丽丝回答。",
     "“歌曲接下来这样唱，你知道，”帽商继续说，“这样：",
     "‘高高飞翔在天上，就像茶盘在空中。一闪一闪——’”",
@@ -2186,47 +2373,69 @@
     "她发现她再次走进了那个长长的大厅，旁边是那张小玻璃桌子。“这次我会好好应付的。”她自言自语地说着，拿起那把小金钥匙，打开了通向花园的门。然后她开始小心地啃蘑菇(她先前藏了一块在口袋里)，直到她缩到大约一英尺那么高。然后，她穿过那个小走廊，最后——她发现自己来到了那个美丽的花园，周围是开满了鲜艳花儿的花圃和清凉的喷泉。"
    ],
    "en_paragraphs": [
-    "CHAPTER VII  A Mad Tea-PartyThere was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it; a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. \"Very uncomfortable for the Dormouse,\" thought Alice; \"only, as it's asleep, I suppose it doesn't mind.\"",
+    "CHAPTER VII  A Mad Tea-Party",
+    "There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it; a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. \"Very uncomfortable for the Dormouse,\" thought Alice; \"only, as it's asleep, I suppose it doesn't mind.\"",
     "The table was a large one, but the three were all crowded together at one corner of it: \"No room! No room!\" they cried out when they saw Alice coming.",
     "\"There's PLENTY of room!\" said Alice indignantly, and she sat down in a large arm-chair at one end of the table.",
-    "\"Have some wine,\" the March Hare said in an encouraging tone.Alice looked all round the table, but there was nothing on it but tea. \"I don't see any wine,\" she remarked.",
-    "\"There isn't any,\" said the March Hare.\"Then it wasn't very civil of you to offer it,\" said Alice angrily.",
-    "\"It wasn't very civil of you to sit down without being invited,\" said the March Hare.\"I didn't know it was YOUR table,\" said Alice; \"it's laid for a great many more than three.\"",
+    "\"Have some wine,\" the March Hare said in an encouraging tone.",
+    "Alice looked all round the table, but there was nothing on it but tea. \"I don't see any wine,\" she remarked.",
+    "\"There isn't any,\" said the March Hare.",
+    "\"Then it wasn't very civil of you to offer it,\" said Alice angrily.",
+    "\"It wasn't very civil of you to sit down without being invited,\" said the March Hare.",
+    "\"I didn't know it was YOUR table,\" said Alice; \"it's laid for a great many more than three.\"",
     "\"Your hair wants cutting,\" said the Hatter. He had been looking at Alice for some time with great curiosity, and this was his first speech.",
-    "\"You should learn not to make personal remarks,\" Alice said with some severity; \"it's very rude.\"The Hatter opened his eyes very wide on hearing this; but all he SAID was, \"Why is a raven like a writing-desk?”",
+    "\"You should learn not to make personal remarks,\" Alice said with some severity; \"it's very rude.\"",
+    "The Hatter opened his eyes very wide on hearing this; but all he SAID was, \"Why is a raven like a writing-desk?”",
     "\"Come, we shall have some fun now!\" thought Alice. \"I'm glad they've begun asking riddles. —I believe I can guess that,\" she added aloud.",
-    "\"Do you mean that you think you can find out the answer to it?\" said the March Hare.\"Exactly so,\" said Alice.",
+    "\"Do you mean that you think you can find out the answer to it?\" said the March Hare.",
+    "\"Exactly so,\" said Alice.",
     "\"Then you should say what you mean,\" the March Hare went on.",
     "\"I do,\" Alice hastily replied; \"at least—at least I mean what I say—that's the same thing, you know.\"",
-    "\"Not the same thing a bit!\" said the Hatter. \"You might just as well say that 'I see what I eat' is the same thing as 'I eat what I see'!\"\"You might just as well say,\" added the March Hare, \"that 'I like what I get' is the same thing as 'I get what I like'!\"",
+    "\"Not the same thing a bit!\" said the Hatter. \"You might just as well say that 'I see what I eat' is the same thing as 'I eat what I see'!\"",
+    "\"You might just as well say,\" added the March Hare, \"that 'I like what I get' is the same thing as 'I get what I like'!\"",
     "\"You might just as well say,\" added the Dormouse, who seemed to be talking in his sleep, \"that 'I breathe when I sleep' is the same thing as 'I sleep when I breathe'!\"",
     "\"It IS the same thing with you,\" said the Hatter, and here the conversation dropped, and the party sat silent for a minute, while Alice thought over all she could remember about ravens and writing-desks, which wasn't much.",
     "The Hatter was the first to break the silence. \"What day of the month is it?\" he said, turning to Alice; he had taken his watch out of his pocket, and was looking at it uneasily, shaking it every now and then, and holding it to his ear.",
     "Alice considered a little, and then said \"The fourth.\"",
-    "\"Two days wrong!\" sighed the Hatter. \"I told you butter wouldn't suit the works!\" he added looking angrily at the March Hare.\"It was the BEST butter,\" the March Hare meekly replied.",
-    "\"Yes, but some crumbs must have got in as well,\" the Hatter grumbled: \"you shouldn't have put it in with the bread-knife.”The March Hare took the watch and looked at it gloomily; then he dipped it into his cup of tea, and looked at it again; but he could think of nothing better to say than his first remark, \"It was the BEST butter, you know.\"",
+    "\"Two days wrong!\" sighed the Hatter. \"I told you butter wouldn't suit the works!\" he added looking angrily at the March Hare.",
+    "\"It was the BEST butter,\" the March Hare meekly replied.",
+    "\"Yes, but some crumbs must have got in as well,\" the Hatter grumbled: \"you shouldn't have put it in with the bread-knife.”",
+    "The March Hare took the watch and looked at it gloomily; then he dipped it into his cup of tea, and looked at it again; but he could think of nothing better to say than his first remark, \"It was the BEST butter, you know.\"",
     "Alice had been looking over his shoulder with some curiosity.",
     "\"What a funny watch!\" she remarked. \"It tells the day of the month, and doesn't tell what o'clock it is!\"",
-    "\"Why should it?\" muttered the Hatter. \"Does YOUR watch tell you what year it is?\"\"Of course not,\" Alice replied very readily: \"but that's because it stays the same year for such a long time together.\"",
+    "\"Why should it?\" muttered the Hatter. \"Does YOUR watch tell you what year it is?\"",
+    "\"Of course not,\" Alice replied very readily: \"but that's because it stays the same year for such a long time together.\"",
     "\"Which is just the case with MINE,\" said the Hatter.",
-    "Alice felt dreadfully puzzled. The Hatter's remark seemed to have no sort of meaning in it, and yet it was certainly English. \"I don't quite understand you,\" she said, as politely as she could.\"The Dormouse is asleep again,\" said the Hatter, and he poured a little hot tea upon its nose.",
+    "Alice felt dreadfully puzzled. The Hatter's remark seemed to have no sort of meaning in it, and yet it was certainly English. \"I don't quite understand you,\" she said, as politely as she could.",
+    "\"The Dormouse is asleep again,\" said the Hatter, and he poured a little hot tea upon its nose.",
     "The Dormouse shook its head impatiently, and said, without opening its eyes, \"Of course, of course; just what I was going to remark myself.\"",
     "\"Have you guessed the riddle yet?\" the Hatter said, turning to Alice again.",
-    "\"No, I give it up,\" Alice replied: \"what's the answer?\"\"I haven't the slightest idea,\" said the Hatter.",
-    "\"Nor I,\" said the March Hare.Alice sighed wearily. \"I think you might do something better with the time,\" she said, \"than waste it in asking riddles that have no answers.\"",
-    "\"If you knew Time as well as I do,\" said the Hatter, \"you wouldn't talk about wasting IT. It's HIM.\"\"I don't know what you mean,\" said Alice.",
-    "\"Of course you don't!\" the Hatter said, tossing his head contemptuously.\"I dare say you never even spoke to Time!\"",
+    "\"No, I give it up,\" Alice replied: \"what's the answer?\"",
+    "\"I haven't the slightest idea,\" said the Hatter.",
+    "\"Nor I,\" said the March Hare.",
+    "Alice sighed wearily. \"I think you might do something better with the time,\" she said, \"than waste it in asking riddles that have no answers.\"",
+    "\"If you knew Time as well as I do,\" said the Hatter, \"you wouldn't talk about wasting IT. It's HIM.\"",
+    "\"I don't know what you mean,\" said Alice.",
+    "\"Of course you don't!\" the Hatter said, tossing his head contemptuously.",
+    "\"I dare say you never even spoke to Time!\"",
     "\"Perhaps not,\" Alice cautiously replied: \"but I know I have to beat time when I learn music.\"",
     "\"Ah! that accounts for it,\" said the Hatter. \"He won't stand beating. Now, if you only kept on good terms with him, he'd do almost anything you liked with the clock. For instance, suppose it were nine o'clock in the morning, just time to begin lessons; you'd only have to whisper a hint to Time, and round goes the clock in a twinkling! Half-past one, time for dinner!”",
-    "(\"I only wish it was,\" the March Hare said to itself in a whisper.)\"That would be grand, certainly,\" said Alice thoughtfully: \"but then—I shouldn't be hungry for it, you know.\"",
-    "\"Not at first, perhaps,\" said the Hatter: \"but you could keep it to half-past one as long as you liked.”\"Is that the way YOU manage?\" Alice asked.",
+    "(\"I only wish it was,\" the March Hare said to itself in a whisper.)",
+    "\"That would be grand, certainly,\" said Alice thoughtfully: \"but then—I shouldn't be hungry for it, you know.\"",
+    "\"Not at first, perhaps,\" said the Hatter: \"but you could keep it to half-past one as long as you liked.”",
+    "\"Is that the way YOU manage?\" Alice asked.",
     "The Hatter shook his head mournfully. \"Not I!\" he replied. \"We quarrelled last March—just before HE went mad, you know—” (pointing with his tea spoon at the March Hare,) “—it was at the great concert given by the Queen of Hearts, and I had to sing:",
-    "'Twinkle, twinkle, little bat! How I wonder what you're at!'You know the song, perhaps?”",
-    "\"I've heard something like it,\" said Alice.\"It goes on, you know,\" the Hatter continued, \"in this way: —",
-    "'Up above the world you fly, Like a tea-tray in the sky. Twinkle, twinkle—'\"Here the Dormouse shook itself, and began singing in its sleep \"Twinkle, twinkle, twinkle, twinkle—” and went on so long that they had to pinch it to make it stop.",
+    "'Twinkle, twinkle, little bat! How I wonder what you're at!'",
+    "You know the song, perhaps?”",
+    "\"I've heard something like it,\" said Alice.",
+    "\"It goes on, you know,\" the Hatter continued, \"in this way: —",
+    "'Up above the world you fly, Like a tea-tray in the sky. Twinkle, twinkle—'\"",
+    "Here the Dormouse shook itself, and began singing in its sleep \"Twinkle, twinkle, twinkle, twinkle—” and went on so long that they had to pinch it to make it stop.",
     "\"Well, I'd hardly finished the first verse,\" said the Hatter, \"when the Queen jumped up and bawled out, 'He's murdering the time! Off with his head!'\"",
-    "\"How dreadfully savage!\" exclaimed Alice.\"And ever since that,\" the Hatter went on in a mournful tone, \"he won't do a thing I ask! It's always six o'clock now.\"",
-    "A bright idea came into Alice's head. \"Is that the reason so many tea-things are put out here?\" she asked.\"Yes, that's it,\" said the Hatter with a sigh: \"it's always tea-time, and we've no time to wash the things between whiles.\"",
+    "\"How dreadfully savage!\" exclaimed Alice.",
+    "\"And ever since that,\" the Hatter went on in a mournful tone, \"he won't do a thing I ask! It's always six o'clock now.\"",
+    "A bright idea came into Alice's head. \"Is that the reason so many tea-things are put out here?\" she asked.",
+    "\"Yes, that's it,\" said the Hatter with a sigh: \"it's always tea-time, and we've no time to wash the things between whiles.\"",
     "\"Then you keep moving round, I suppose?\" said Alice.",
     "\"Exactly so,\" said the Hatter: \"as the things get used up.\"",
     "\"But what happens when you come to the beginning again?\" Alice ventured to ask.",
@@ -2234,21 +2443,28 @@
     "\"I'm afraid I don't know one,\" said Alice, rather alarmed at the proposal.",
     "\"Then the Dormouse shall!\" they both cried. \"Wake up, Dormouse!\" And they pinched it on both sides at once.",
     "The Dormouse slowly opened his eyes. \"I wasn't asleep,\" he said in a hoarse, feeble voice: \"I heard every word you fellows were saying.\"",
-    "\"Tell us a story!\" said the March Hare.\"Yes, please do!\" pleaded Alice.",
-    "\"And be quick about it,\" added the Hatter, \"or you'll be asleep again before it's done.\"\"Once upon a time there were three little sisters,\" the Dormouse began in a great hurry; \"and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—”",
+    "\"Tell us a story!\" said the March Hare.",
+    "\"Yes, please do!\" pleaded Alice.",
+    "\"And be quick about it,\" added the Hatter, \"or you'll be asleep again before it's done.\"",
+    "\"Once upon a time there were three little sisters,\" the Dormouse began in a great hurry; \"and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—”",
     "\"What did they live on?\" said Alice, who always took a great interest in questions of eating and drinking.",
     "\"They lived on treacle,\" said the Dormouse, after thinking a minute or two.",
     "\"They couldn't have done that, you know,\" Alice gently remarked; \"they'd have been ill.\"",
     "\"So they were,\" said the Dormouse; \"VERY ill.\"",
-    "Alice tried to fancy to herself what such an extraordinary ways of living would be like, but it puzzled her too much, so she went on: \"But why did they live at the bottom of a well?\"\"Take some more tea,\" the March Hare said to Alice, very earnestly.",
-    "\"I've had nothing yet,\" Alice replied in an offended tone, \"so I can't take more.\"\"You mean you can't take LESS,\" said the Hatter: \"it's very easy to take MORE than nothing.\"",
-    "\"Nobody asked YOUR opinion,\" said Alice.\"Who's making personal remarks now?\" the Hatter asked triumphantly.",
-    "Alice did not quite know what to say to this; so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question. \"Why did they live at the bottom of a well?\"The Dormouse again took a minute or two to think about it, and then said, \"It was a treacle-well.”",
+    "Alice tried to fancy to herself what such an extraordinary ways of living would be like, but it puzzled her too much, so she went on: \"But why did they live at the bottom of a well?\"",
+    "\"Take some more tea,\" the March Hare said to Alice, very earnestly.",
+    "\"I've had nothing yet,\" Alice replied in an offended tone, \"so I can't take more.\"",
+    "\"You mean you can't take LESS,\" said the Hatter: \"it's very easy to take MORE than nothing.\"",
+    "\"Nobody asked YOUR opinion,\" said Alice.",
+    "\"Who's making personal remarks now?\" the Hatter asked triumphantly.",
+    "Alice did not quite know what to say to this; so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question. \"Why did they live at the bottom of a well?\"",
+    "The Dormouse again took a minute or two to think about it, and then said, \"It was a treacle-well.”",
     "\"There's no such thing!\" Alice was beginning very angrily, but the Hatter and the March Hare went \"Sh! Sh!\" and the Dormouse sulkily remarked, \"If you can't be civil, you'd better finish the story for yourself.\"",
     "\"No, please go on!\" Alice said very humbly; \"I won't interrupt again. I dare say there may be ONE.\"",
     "\"One, indeed!\" said the Dormouse indignantly. However, he consented to go on. \"And so these three little sisters—they were learning to draw, you know—”",
     "\"What did they draw?\" said Alice, quite forgetting her promise.",
-    "\"Treacle,\" said the Dormouse, without considering at all this time.\"I want a clean cup,\" interrupted the Hatter: \"let's all move one place on.\"",
+    "\"Treacle,\" said the Dormouse, without considering at all this time.",
+    "\"I want a clean cup,\" interrupted the Hatter: \"let's all move one place on.\"",
     "He moved on as he spoke, and the Dormouse followed him; the March Hare moved into the Dormouse's place, and Alice rather unwillingly took the place of the March Hare. The Hatter was the only one who got any advantage from the change; and Alice was a good deal worse off than before, as the March Hare had just upset the milk-jug into his plate.",
     "Alice did not wish to offend the Dormouse again, so she began very cautiously: \"But I don't understand. Where did they draw the treacle from?\"",
     "\"You can draw water out of a water-well,\" said the Hatter; \"so I should think you could draw treacle out of a treacle-well—eh, stupid?”",
@@ -2269,8 +2485,8 @@
   },
   {
    "chapter_idx": 8,
-   "title_zh": "第八章",
-   "title_en": "CHAPTER VIII",
+   "title_zh": "第八章  皇后的槌球场",
+   "title_en": "CHAPTER VIII  The Queen's Croquet-Ground",
    "pairs": [
     {
      "zh": "第八章  皇后的槌球场",
@@ -2718,8 +2934,8 @@
   },
   {
    "chapter_idx": 9,
-   "title_zh": "第九章",
-   "title_en": "CHAPTER IX",
+   "title_zh": "第九章  假甲鱼的故事",
+   "title_en": "CHAPTER IX  The Mock Turtle's Story",
    "pairs": [
     {
      "zh": "第九章  假甲鱼的故事",
@@ -3287,8 +3503,8 @@
   },
   {
    "chapter_idx": 10,
-   "title_zh": "第十章",
-   "title_en": "CHAPTER X",
+   "title_zh": "第十章  龙虾方阵舞",
+   "title_en": "CHAPTER X  The Lobster Quadrille",
    "pairs": [
     {
      "zh": "第十章  龙虾方阵舞",
@@ -3492,7 +3708,7 @@
     },
     {
      "zh": "“你的意思是不是‘带着什么目的去’（英语中purpose“目的”和porpoise“海豚”音近）？”艾丽丝说。",
-     "en": "\"Of course not,\" said the Mock Turtle: \"why, if a fish came to ME, and told me he was going a journey, I should say 'With what porpoise?'\"\"Don't you mean 'purpose'?\" said Alice."
+     "en": "\"Of course not,\" said the Mock Turtle: \"why, if a fish came to ME, and told me he was going a journey, I should say 'With what porpoise?'\" \"Don't you mean 'purpose'?\" said Alice."
     },
     {
      "zh": "“我说的是什么就是什么意思。”假甲鱼不快地说。狮身鹰首兽接着说：“快点，给我们讲一些你的经历吧。”",
@@ -3759,7 +3975,7 @@
     "\"If I'd been the whiting,\" said Alice, whose thoughts were still running on the song, \"I'd have said to the porpoise, 'Keep back, please; we don't want YOU with us!'\"",
     "\"They were obliged to have him with them,\" the Mock Turtle said: \"no wise fish would go anywhere without a porpoise.\"",
     "\"Wouldn't it really?\" said Alice in a tone of great surprise.",
-    "\"Of course not,\" said the Mock Turtle: \"why, if a fish came to ME, and told me he was going a journey, I should say 'With what porpoise?'\"\"Don't you mean 'purpose'?\" said Alice.",
+    "\"Of course not,\" said the Mock Turtle: \"why, if a fish came to ME, and told me he was going a journey, I should say 'With what porpoise?'\" \"Don't you mean 'purpose'?\" said Alice.",
     "\"I mean what I say,\" the Mock Turtle replied in an offended tone. And the Gryphon added \"Come, let's hear some of YOUR adventures.\"",
     "\"I could tell you my adventures—beginning from this morning,\" said Alice a little timidly: \"but it's no use going back to yesterday, because I was a different person then.\"",
     "\"Explain all that,\" said the Mock Turtle.",
@@ -3796,8 +4012,8 @@
   },
   {
    "chapter_idx": 11,
-   "title_zh": "第十一章",
-   "title_en": "CHAPTER XI",
+   "title_zh": "第十一章  谁偷了果馅饼",
+   "title_en": "CHAPTER XI  Who Stole the Tarts?",
    "pairs": [
     {
      "zh": "第十一章  谁偷了果馅饼",
@@ -4257,72 +4473,116 @@
   },
   {
    "chapter_idx": 12,
-   "title_zh": "一",
-   "title_en": "CHAPTER XII",
+   "title_zh": "第十二章  艾丽丝的证据",
+   "title_en": "CHAPTER XII  Alice's Evidence",
    "pairs": [
     {
-     "zh": "一些陪审员写下“重要”，另一些写下“不重要”。艾丽丝能看到这些，因为她离得很近，能够看到他们石板上的东西。“但是，这一点都不重要。”她自忖着。",
-     "en": "CHAPTER XII  Alice's Evidence\"Here!\" cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before. \"Oh, I BEG your pardon!\" she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die."
+     "zh": "第十二章  艾丽丝的证据",
+     "en": "CHAPTER XII  Alice's Evidence"
     },
     {
-     "zh": "这时，一直忙着在他的笔记本上写着什么的国王高声喊道：“肃静！”然后，他看着本子念道：“根据第四十二条法规，所有身高超过一英里的人都得离开法庭。”",
-     "en": "\"The trial cannot proceed,\" said the King in a very grave voice, \"until all the jurymen are back in their proper places—ALL,\" he repeated with great emphasis, looking hard at Alice as he said do.Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; \"not that it signifies much,\" she said to herself; \"I should think it would be QUITE as much use in the trial one way up as the other.\""
+     "zh": "“我在这里！”艾丽丝喊道，她完全忘记了在刚才那混乱的几分钟里，她已经长得很高大了。她跳起来时太慌张了，裙边掀翻了陪审团坐席，将陪审员都掀到下面观众的头上去了。他们在那里爬来爬去，这使她想起了一周前她偶然打翻一缸金鱼的情景。“噢，请你们谅解！”她极其惊恐地大声叫道，并且尽可能快地将他们扶起来，因为金鱼事件一直在她脑海中浮现，使她隐约感到应该马上把陪审员们捡起来，放回陪审团席位上，不然他们就会死掉。",
+     "en": "\"Here!\" cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before. \"Oh, I BEG your pardon!\" she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die."
     },
     {
-     "zh": "所有人都看着艾丽丝。",
+     "zh": "“审判暂停”，国王严肃地说，“直到所有的陪审员都返回自己的位置——所有的陪审员。”他一再强调这一点，并严厉地瞪着艾丽丝。",
+     "en": "\"The trial cannot proceed,\" said the King in a very grave voice, \"until all the jurymen are back in their proper places—ALL,\" he repeated with great emphasis, looking hard at Alice as he said do."
+    },
+    {
+     "zh": "艾丽丝看了看陪审团坐席，看见自己匆忙之中竟然把蜥蜴头朝下放在座位上，这个可怜的小家伙完全不能动弹，只是悲伤地在空中摇着尾巴。她马上把他拿起来放正，“幸好没有什么大碍，”她自言自语道，“我应该想到，他会像其他陪审员一样发挥作用的。”",
+     "en": "Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; \"not that it signifies much,\" she said to herself; \"I should think it would be QUITE as much use in the trial one way up as the other.\""
+    },
+    {
+     "zh": "陪审员们刚从被掀翻在地的震惊中恢复了些，他们一找到石板和铅笔，把它们重新拿回到手里，就开始勤劳地工作起来，把刚才发生的事情记录了下来。只有蜥蜴除外，他似乎还没有回过神来，只是张着嘴巴，两眼紧盯着法庭的屋顶。",
      "en": "As soon as the jury had a little recovered from the shock of being upset, and their slates and pencils had been found and handed back to them, they set to work very diligently to write out a history of the accident, all except the Lizard, who seemed too much overcome to do anything but sit with its mouth open, gazing up into the roof of the court."
     },
     {
+     "zh": "“关于这件事情，你都知道什么？”国王问艾丽丝。",
+     "en": "\"What do you know about this business?\" the King said to Alice."
+    },
+    {
+     "zh": "“什么也不知道。”艾丽丝回答。",
+     "en": "\"Nothing,\" said Alice."
+    },
+    {
+     "zh": "“任何事情都不知道？”国王追问。",
+     "en": "\"Nothing WHATEVER?\" persisted the King."
+    },
+    {
+     "zh": "“什么也不知道。”艾丽丝回答说。",
+     "en": "\"Nothing whatever,\" said Alice."
+    },
+    {
+     "zh": "“这很重要。”国王对陪审团说。他们刚要把这点记在石板上，白兔打断说：“不重要，陛下的意思是，当然不重要。”他用非常尊敬的口吻说道，但是一边说，一边向国王挤眉弄眼。",
+     "en": "\"That's very important,\" the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: \"UNimportant, your Majesty means, of course,\" he said in a very respectful tone, but frowning and making faces at him as he spoke."
+    },
+    {
+     "zh": "“当然，我的意思是一点也不重要。”国王慌忙说道，然后继续自己低声嘟囔：“重要——不重要——不重要——重要——”就像他是在推敲哪个词听起来更好似的。",
+     "en": "\"UNimportant, of course, I meant,\" the King hastily said, and went on to himself in an undertone, \"important—unimportant— unimportant—important—” as if he were trying which word sounded best."
+    },
+    {
+     "zh": "一些陪审员写下“重要”，另一些写下“不重要”。艾丽丝能看到这些，因为她离得很近，能够看到他们石板上的东西。“但是，这一点都不重要。”她自忖着。",
+     "en": "Some of the jury wrote it down \"important,\" and some \"unimportant.\" Alice could see this, as she was near enough to look over their slates; \"but it doesn't matter a bit,\" she thought to herself."
+    },
+    {
+     "zh": "这时，一直忙着在他的笔记本上写着什么的国王高声喊道：“肃静！”然后，他看着本子念道：“根据第四十二条法规，所有身高超过一英里的人都得离开法庭。”",
+     "en": "At this moment the King, who had been for some time busily writing in his note-book, cackled out \"Silence!\" and read out from his book, \"Rule Forty-two. ALL PERSONS MORE THAN A MILE HIGH TO LEAVE THE COURT.”"
+    },
+    {
+     "zh": "所有人都看着艾丽丝。",
+     "en": "Everybody looked at Alice."
+    },
+    {
      "zh": "“我没有一英里那么高。”艾丽丝说。",
-     "en": "\"What do you know about this business?\" the King said to Alice.\"Nothing,\" said Alice."
+     "en": "\"I'M not a mile high,\" said Alice."
     },
     {
      "zh": "“你有那么高。”国王说。",
-     "en": "\"Nothing WHATEVER?\" persisted the King.\"Nothing whatever,\" said Alice."
-    },
-    {
-     "zh": "“几乎快有两英里高了。”皇后又补充了一句说。",
-     "en": "\"That's very important,\" the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: \"UNimportant, your Majesty means, of course,\" he said in a very respectful tone, but frowning and making faces at him as he spoke.\"UNimportant, of course, I meant,\" the King hastily said, and went on to himself in an undertone, \"important—unimportant— unimportant—important—” as if he were trying which word sounded best."
-    },
-    {
-     "zh": "“好吧，但是，无论如何我都不走，”艾丽丝说，“而且，那不是正式法规；那是你刚刚才临时想出来的。”",
-     "en": "Some of the jury wrote it down \"important,\" and some \"unimportant.\" Alice could see this, as she was near enough to look over their slates; \"but it doesn't matter a bit,\" she thought to herself.At this moment the King, who had been for some time busily writing in his note-book, cackled out \"Silence!\" and read out from his book, \"Rule Forty-two. ALL PERSONS MORE THAN A MILE HIGH TO LEAVE THE COURT.”"
-    },
-    {
-     "zh": "“这是这本书中最古老的法规。”国王说。",
-     "en": "Everybody looked at Alice.\"I'M not a mile high,\" said Alice."
-    },
-    {
-     "zh": "“那它就应该是第一条。”艾丽丝说。",
      "en": "\"You are,\" said the King."
     },
     {
-     "zh": "国王脸色苍白，快速地合上了笔记本。“请考虑裁决。”国王用低沉而颤抖的声音对陪审团说。",
-     "en": "\"Nearly two miles high,\" added the Queen.\"Well, I shan't go, at any rate,\" said Alice: \"besides, that's not a regular rule; you invented it just now.\""
+     "zh": "“几乎快有两英里高了。”皇后又补充了一句说。",
+     "en": "\"Nearly two miles high,\" added the Queen."
     },
     {
-     "zh": "“这儿还有更多的证据呢，国王陛下，”白兔赶紧跳出来说道，“这张纸是刚捡到的。”",
+     "zh": "“好吧，但是，无论如何我都不走，”艾丽丝说，“而且，那不是正式法规；那是你刚刚才临时想出来的。”",
+     "en": "\"Well, I shan't go, at any rate,\" said Alice: \"besides, that's not a regular rule; you invented it just now.\""
+    },
+    {
+     "zh": "“这是这本书中最古老的法规。”国王说。",
      "en": "\"It's the oldest rule in the book,\" said the King."
     },
     {
-     "zh": "“上面有什么？”皇后问。",
+     "zh": "“那它就应该是第一条。”艾丽丝说。",
      "en": "\"Then it ought to be Number One,\" said Alice."
     },
     {
+     "zh": "国王脸色苍白，快速地合上了笔记本。“请考虑裁决。”国王用低沉而颤抖的声音对陪审团说。",
+     "en": "The King turned pale, and shut his note-book hastily. \"Consider your verdict,\" he said to the jury, in a low, trembling voice."
+    },
+    {
+     "zh": "“这儿还有更多的证据呢，国王陛下，”白兔赶紧跳出来说道，“这张纸是刚捡到的。”",
+     "en": "\"There's more evidence to come yet, please your Majesty,\" said the White Rabbit, jumping up in a great hurry; \"this paper has just been picked up.\""
+    },
+    {
+     "zh": "“上面有什么？”皇后问。",
+     "en": "\"What's in it?\" said the Queen."
+    },
+    {
      "zh": "“我还没有打开呢，”白兔说，“不过，它看起来像是一封信，是罪犯写给——写给某人的。”",
-     "en": "The King turned pale, and shut his note-book hastily. \"Consider your verdict,\" he said to the jury, in a low, trembling voice.\"There's more evidence to come yet, please your Majesty,\" said the White Rabbit, jumping up in a great hurry; \"this paper has just been picked up.\""
+     "en": "\"I haven't opened it yet,\" said the White Rabbit, \"but it seems to be a letter, written by the prisoner to—to somebody.”"
     },
     {
      "zh": "“肯定是这样，”国王说，“除非它不是写给任何人的，但是，你知道，这就不合情理了。”",
-     "en": "\"What's in it?\" said the Queen.\"I haven't opened it yet,\" said the White Rabbit, \"but it seems to be a letter, written by the prisoner to—to somebody.”"
-    },
-    {
-     "zh": "“它是写给谁的？”有一位陪审员问。",
      "en": "\"It must have been that,\" said the King, \"unless it was written to nobody, which isn't usual, you know.\""
     },
     {
+     "zh": "“它是写给谁的？”有一位陪审员问。",
+     "en": "\"Who is it directed to?\" said one of the jurymen."
+    },
+    {
      "zh": "“它没有说写给谁，”白兔说，“事实上，纸的外面什么也没有写。”他一边说一边打开纸，接着说：“这根本不是一封信，而是一首诗。”",
-     "en": "\"Who is it directed to?\" said one of the jurymen.\"It isn't directed at all,\" said the White Rabbit; \"in fact, there's nothing written on the OUTSIDE.\" He unfolded the paper as he spoke, and added \"It isn't a letter, after all; it's a set of verses.\""
+     "en": "\"It isn't directed at all,\" said the White Rabbit; \"in fact, there's nothing written on the OUTSIDE.\" He unfolded the paper as he spoke, and added \"It isn't a letter, after all; it's a set of verses.\""
     },
     {
      "zh": "“是罪犯的笔迹吗？”另外一位陪审员问。",
@@ -4486,6 +4746,17 @@
     }
    ],
    "zh_paragraphs": [
+    "第十二章  艾丽丝的证据",
+    "“我在这里！”艾丽丝喊道，她完全忘记了在刚才那混乱的几分钟里，她已经长得很高大了。她跳起来时太慌张了，裙边掀翻了陪审团坐席，将陪审员都掀到下面观众的头上去了。他们在那里爬来爬去，这使她想起了一周前她偶然打翻一缸金鱼的情景。“噢，请你们谅解！”她极其惊恐地大声叫道，并且尽可能快地将他们扶起来，因为金鱼事件一直在她脑海中浮现，使她隐约感到应该马上把陪审员们捡起来，放回陪审团席位上，不然他们就会死掉。",
+    "“审判暂停”，国王严肃地说，“直到所有的陪审员都返回自己的位置——所有的陪审员。”他一再强调这一点，并严厉地瞪着艾丽丝。",
+    "艾丽丝看了看陪审团坐席，看见自己匆忙之中竟然把蜥蜴头朝下放在座位上，这个可怜的小家伙完全不能动弹，只是悲伤地在空中摇着尾巴。她马上把他拿起来放正，“幸好没有什么大碍，”她自言自语道，“我应该想到，他会像其他陪审员一样发挥作用的。”",
+    "陪审员们刚从被掀翻在地的震惊中恢复了些，他们一找到石板和铅笔，把它们重新拿回到手里，就开始勤劳地工作起来，把刚才发生的事情记录了下来。只有蜥蜴除外，他似乎还没有回过神来，只是张着嘴巴，两眼紧盯着法庭的屋顶。",
+    "“关于这件事情，你都知道什么？”国王问艾丽丝。",
+    "“什么也不知道。”艾丽丝回答。",
+    "“任何事情都不知道？”国王追问。",
+    "“什么也不知道。”艾丽丝回答说。",
+    "“这很重要。”国王对陪审团说。他们刚要把这点记在石板上，白兔打断说：“不重要，陛下的意思是，当然不重要。”他用非常尊敬的口吻说道，但是一边说，一边向国王挤眉弄眼。",
+    "“当然，我的意思是一点也不重要。”国王慌忙说道，然后继续自己低声嘟囔：“重要——不重要——不重要——重要——”就像他是在推敲哪个词听起来更好似的。",
     "一些陪审员写下“重要”，另一些写下“不重要”。艾丽丝能看到这些，因为她离得很近，能够看到他们石板上的东西。“但是，这一点都不重要。”她自忖着。",
     "这时，一直忙着在他的笔记本上写着什么的国王高声喊道：“肃静！”然后，他看着本子念道：“根据第四十二条法规，所有身高超过一英里的人都得离开法庭。”",
     "所有人都看着艾丽丝。",
@@ -4544,22 +4815,33 @@
     "首先，她梦到了小艾丽丝，再次将一双小手放在她的膝盖上，正用一双明亮而又热切的眼睛仰视着她。她能够听到小艾丽丝说话时的语调，看到她奇怪地轻摇一下脑袋，把总是飘到眼睛里的蓬乱头发晃到后面去——当她听着，或者似乎听着艾丽丝的话时，周围的一切都变成了有生命的奇怪生物，就像她的小妹妹梦到的那样。当白兔慌里慌张跑过去时，深草在她的脚下沙沙作响；受到惊吓的老鼠在附近的池水中游来游去寻找出路，溅起了水花；她能听到三月兔和他的朋友们在一起享用永无休止的美餐时，茶杯撞击的声音，以及皇后下命令处决她不幸的客人时的尖叫声；小猪宝宝再次在公爵夫人膝上打起了喷嚏，盘子和碟子在它周围碰撞；她再次听到了狮身鹰首兽的尖叫，蜥蜴用铅笔在石板上写字弄出的吱吱声，天竺鼠被镇压时窒息的声音；这些声音与远处不幸的假甲鱼的哭泣声交织在一起，在空中蔓延着。于是，她坐直了，闭上双眼，半信半疑地认为自己到了奇幻世界，尽管她知道，她不得不再睁开眼睛，一切都会重新回归到无聊的现实——草只会在风的吹动下沙沙作响，芦苇的摆动使得池水漾起了波纹——茶杯的撞击声会变成绵羊颈上铃铛的声音，皇后尖锐的叫喊声会变成牧童的声音——小猪的喷嚏声，狮身鹰首兽的尖叫，以及其他奇怪的声音，将变成（她知道的）繁忙的农场中混杂的喧嚣声——而远处耕牛哞哞的叫声，会替代假甲鱼沉重的哭泣声。最后，她设想出了这样的情景：她的小妹妹不久后将成长为一位成年女子，在她日渐成熟的岁月里，却仍然保持着童年时的纯真与友爱之心；她还会把小孩子们召集在一起，给他们讲许多奇异的故事，或许就给他们讲很久之前的这个奇幻的梦境，使孩子们的眼光变得明亮而又热切；她也会感受到孩子们单纯的烦恼，并从他们单纯的喜悦中寻找到快乐，她还会记得自己的童年生活，记得这段快乐的夏日时光。"
    ],
    "en_paragraphs": [
-    "CHAPTER XII  Alice's Evidence\"Here!\" cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before. \"Oh, I BEG your pardon!\" she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die.",
-    "\"The trial cannot proceed,\" said the King in a very grave voice, \"until all the jurymen are back in their proper places—ALL,\" he repeated with great emphasis, looking hard at Alice as he said do.Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; \"not that it signifies much,\" she said to herself; \"I should think it would be QUITE as much use in the trial one way up as the other.\"",
+    "CHAPTER XII  Alice's Evidence",
+    "\"Here!\" cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before. \"Oh, I BEG your pardon!\" she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die.",
+    "\"The trial cannot proceed,\" said the King in a very grave voice, \"until all the jurymen are back in their proper places—ALL,\" he repeated with great emphasis, looking hard at Alice as he said do.",
+    "Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; \"not that it signifies much,\" she said to herself; \"I should think it would be QUITE as much use in the trial one way up as the other.\"",
     "As soon as the jury had a little recovered from the shock of being upset, and their slates and pencils had been found and handed back to them, they set to work very diligently to write out a history of the accident, all except the Lizard, who seemed too much overcome to do anything but sit with its mouth open, gazing up into the roof of the court.",
-    "\"What do you know about this business?\" the King said to Alice.\"Nothing,\" said Alice.",
-    "\"Nothing WHATEVER?\" persisted the King.\"Nothing whatever,\" said Alice.",
-    "\"That's very important,\" the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: \"UNimportant, your Majesty means, of course,\" he said in a very respectful tone, but frowning and making faces at him as he spoke.\"UNimportant, of course, I meant,\" the King hastily said, and went on to himself in an undertone, \"important—unimportant— unimportant—important—” as if he were trying which word sounded best.",
-    "Some of the jury wrote it down \"important,\" and some \"unimportant.\" Alice could see this, as she was near enough to look over their slates; \"but it doesn't matter a bit,\" she thought to herself.At this moment the King, who had been for some time busily writing in his note-book, cackled out \"Silence!\" and read out from his book, \"Rule Forty-two. ALL PERSONS MORE THAN A MILE HIGH TO LEAVE THE COURT.”",
-    "Everybody looked at Alice.\"I'M not a mile high,\" said Alice.",
+    "\"What do you know about this business?\" the King said to Alice.",
+    "\"Nothing,\" said Alice.",
+    "\"Nothing WHATEVER?\" persisted the King.",
+    "\"Nothing whatever,\" said Alice.",
+    "\"That's very important,\" the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: \"UNimportant, your Majesty means, of course,\" he said in a very respectful tone, but frowning and making faces at him as he spoke.",
+    "\"UNimportant, of course, I meant,\" the King hastily said, and went on to himself in an undertone, \"important—unimportant— unimportant—important—” as if he were trying which word sounded best.",
+    "Some of the jury wrote it down \"important,\" and some \"unimportant.\" Alice could see this, as she was near enough to look over their slates; \"but it doesn't matter a bit,\" she thought to herself.",
+    "At this moment the King, who had been for some time busily writing in his note-book, cackled out \"Silence!\" and read out from his book, \"Rule Forty-two. ALL PERSONS MORE THAN A MILE HIGH TO LEAVE THE COURT.”",
+    "Everybody looked at Alice.",
+    "\"I'M not a mile high,\" said Alice.",
     "\"You are,\" said the King.",
-    "\"Nearly two miles high,\" added the Queen.\"Well, I shan't go, at any rate,\" said Alice: \"besides, that's not a regular rule; you invented it just now.\"",
+    "\"Nearly two miles high,\" added the Queen.",
+    "\"Well, I shan't go, at any rate,\" said Alice: \"besides, that's not a regular rule; you invented it just now.\"",
     "\"It's the oldest rule in the book,\" said the King.",
     "\"Then it ought to be Number One,\" said Alice.",
-    "The King turned pale, and shut his note-book hastily. \"Consider your verdict,\" he said to the jury, in a low, trembling voice.\"There's more evidence to come yet, please your Majesty,\" said the White Rabbit, jumping up in a great hurry; \"this paper has just been picked up.\"",
-    "\"What's in it?\" said the Queen.\"I haven't opened it yet,\" said the White Rabbit, \"but it seems to be a letter, written by the prisoner to—to somebody.”",
+    "The King turned pale, and shut his note-book hastily. \"Consider your verdict,\" he said to the jury, in a low, trembling voice.",
+    "\"There's more evidence to come yet, please your Majesty,\" said the White Rabbit, jumping up in a great hurry; \"this paper has just been picked up.\"",
+    "\"What's in it?\" said the Queen.",
+    "\"I haven't opened it yet,\" said the White Rabbit, \"but it seems to be a letter, written by the prisoner to—to somebody.”",
     "\"It must have been that,\" said the King, \"unless it was written to nobody, which isn't usual, you know.\"",
-    "\"Who is it directed to?\" said one of the jurymen.\"It isn't directed at all,\" said the White Rabbit; \"in fact, there's nothing written on the OUTSIDE.\" He unfolded the paper as he spoke, and added \"It isn't a letter, after all; it's a set of verses.\"",
+    "\"Who is it directed to?\" said one of the jurymen.",
+    "\"It isn't directed at all,\" said the White Rabbit; \"in fact, there's nothing written on the OUTSIDE.\" He unfolded the paper as he spoke, and added \"It isn't a letter, after all; it's a set of verses.\"",
     "\"Are they in the prisoner's handwriting?\" asked another of the jurymen.",
     "\"No, they're not,\" said the White Rabbit, \"and that's the queerest thing about it.\" (The jury all looked puzzled.)",
     "\"He must have imitated somebody else's hand,\" said the King. (The jury all brightened up again.)",

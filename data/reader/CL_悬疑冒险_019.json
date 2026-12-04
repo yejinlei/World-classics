@@ -8,28 +8,24 @@
  "chapters": [
   {
    "chapter_idx": 1,
-   "title_zh": "__START__",
-   "title_en": "__START__",
+   "title_zh": "第 1 章",
+   "title_en": "Chapter 1",
    "pairs": [
-    {
-     "zh": "正文",
-     "en": "Cover"
-    },
     {
      "zh": "献给",
      "en": "Honoré de Balzac"
     },
     {
      "zh": "屈斯蒂纳侯爵先生",
-     "en": "THE RED INN北京 Beijing"
+     "en": "THE RED INN DEDICATION"
     },
     {
      "zh": "红房子旅馆",
-     "en": "DEDICATIONTo Monsieur le Marquis de Custine."
+     "en": "To Monsieur le Marquis de Custine."
     },
     {
      "zh": "我记不清是哪一年了，一个在德国有着广泛商务关系的巴黎银行家在设宴招待一个商人们经常通过书信在世界各处市场结交的朋友，一个他迄今从未谋面的人。这位朋友是纽伦堡一家相当重要的商号的老板，是个矮胖的德国名流，很有品位和学识的，最重要的是，他总叼着烟斗，有着一张宽阔、漂亮的纽伦堡人的脸，方方正正的开阔的前额上点缀着几缕稀疏的淡黄色头发。他是纯洁而高贵的日耳曼种族的子孙。这个种族天性如此高贵，它那平静的举止和品行从未丧失，即使是经受了七次入侵也未改变。",
-     "en": "THE RED INNIn I know not what year a Parisian banker, who had very extensive commercial relations with Germany, was entertaining at dinner one of those friends whom men of business often make in the markets of the world through correspondence; a man hitherto personally unknown to him. This friend, the head of a rather important house in Nuremberg, was a stout worthy German, a man of taste and erudition, above all a man of pipes, having a fine, broad, Nurembergian face, with a square open forehead adorned by a few sparse locks of yellowish hair. He was the type of the sons of that pure and noble Germany, so fertile in honorable natures, whose peaceful manners and morals have never been lost, even after seven invasions."
+     "en": "THE RED INN In I know not what year a Parisian banker, who had very extensive commercial relations with Germany, was entertaining at dinner one of those friends whom men of business often make in the markets of the world through correspondence; a man hitherto personally unknown to him. This friend, the head of a rather important house in Nuremberg, was a stout worthy German, a man of taste and erudition, above all a man of pipes, having a fine, broad, Nurembergian face, with a square open forehead adorned by a few sparse locks of yellowish hair. He was the type of the sons of that pure and noble Germany, so fertile in honorable natures, whose peaceful manners and morals have never been lost, even after seven invasions."
     },
     {
      "zh": "这个外国人质朴地笑着，专注地倾听，酒喝得相当多，看起来他可能和喜欢稻草色的约翰尼斯雷斯林（德国地名）白葡萄酒一样喜欢香槟。他的名字是赫尔曼，这是大多数被作家们搬上舞台的德国人的名字。就像一个做任何事都不轻率的人，他端端正正地坐在银行家的酒桌前，以闻名全欧洲的日尔曼人的胃口吃着，实际上，他在认认真真地向伟大的卡雷姆(法国一位著名厨师)的菜肴告别。",
@@ -465,7 +461,7 @@
     },
     {
      "zh": "我瞟了她一眼，这一眼是在告诉她：“安静！”",
-     "en": "I answered with a glance, which said to her: \"Silence!\"Hermann continued:)"
+     "en": "I answered with a glance, which said to her: \"Silence!\" Hermann continued:)"
     },
     {
      "zh": "赫尔曼继续讲道：）“弗雷德里克！”年轻的外科医生叫道，“弗雷德里克卑鄙地丢下了我。他肯定是害怕了。可能他还藏在旅馆里，因为我们的马今天早晨都还在院子里。真是一个难解之谜！”他沉默了片刻后继续说，“梦游症！梦游症？我一生中只梦游过一次，那是在我六岁的时候。难道我离开这个世界的时候，”他用脚跺着地喊道，“要带上这个世界上所有的友情吗？难道我要死两次吗？就因怀疑一段我们从五岁时就开始，在中学、大学一直持续的友谊吗？弗雷德里克在哪儿？”",
@@ -601,179 +597,298 @@
     },
     {
      "zh": "塔耶费厌倦了这种折磨，好像决心要中止它，于是在一张牌桌旁坐了下来。我立刻走过去在他的对手身上下注，希望输掉我的钱。这个愿望达到了；打牌的人离开牌桌，我顶替了他的位置，与这个凶手面对面。",
-     "en": "Weary of this torture, Taillefer seemed determined to put an end to it by sitting down at a card-table. I at once went to bet on his adversary; hoping to lose my money. The wish was granted; the player left the table and I took his place, face to face with the murderer.\"Monsieur,\" I said, while he dealt the cards, \"may I ask if you are Monsieur Frederic Taillefer, whose family I know very well at Beauvais?\""
+     "en": "Weary of this torture, Taillefer seemed determined to put an end to it by sitting down at a card-table. I at once went to bet on his adversary; hoping to lose my money. The wish was granted; the player left the table and I took his place, face to face with the murderer."
     },
     {
      "zh": "“先生。”他发牌的时候，我说，“请问您是否就是弗雷德里克·塔耶费先生？我很熟悉在博韦的这个家族。”",
-     "en": "\"Yes, monsieur,\" he answered.He dropped the cards, turned pale, put his hands to his head and rose, asking one of the bettors to take his hand."
+     "en": "\"Monsieur,\" I said, while he dealt the cards, \"may I ask if you are Monsieur Frederic Taillefer, whose family I know very well at Beauvais?\""
     },
     {
      "zh": "“是的，先生。”他回答。",
+     "en": "\"Yes, monsieur,\" he answered."
+    },
+    {
+     "zh": "他掉了牌，脸色变白，把手放在头上，站起身来，让一个打赌者接替了他。",
+     "en": "He dropped the cards, turned pale, put his hands to his head and rose, asking one of the bettors to take his hand."
+    },
+    {
+     "zh": "“这里太热了，”他喊道，“我怕……”",
      "en": "\"It is too hot here,\" he cried; \"I fear—”"
     },
     {
-     "zh": "他掉了牌，脸色变白，把手放在头上，站起身来，让一个打赌者接替了他。“这里太热了，”他喊道，“我怕……”",
+     "zh": "他没有说完这句话。他的脸上显出忍受不了的痛苦，匆匆地走了出去。房子的主人跟着他出去了，似乎对他的状态很是关切。我的邻座和我互相看了一眼，可是我看到在她的表情里有一丝痛苦的悲伤或自责。",
      "en": "He did not end the sentence. His face expressed intolerable suffering, and he went out hastily. The master of the house followed him and seemed to take an anxious interest in his condition. My neighbor and I looked at each other, but I saw a tinge of bitter sadness or reproach upon her countenance."
     },
     {
-     "zh": "他没有说完这句话。他的脸上显出忍受不了的痛苦，匆匆地走了出去。房子的主人跟着他出去了，似乎对他的状态很是关切。我的邻座和我互相看了一眼，可是我看到在她的表情里有一丝痛苦的悲伤或自责。",
-     "en": "\"Do you think your conduct is merciful?\" she asked, drawing me to the embrasure of a window just as I was leaving the card-table, having lost all my money. \"Would you accept the power of reading hearts? Why not leave things to human justice or divine justice? We may escape one but we cannot escape the other. Do you think the privilege of a judge of the court of assizes so much to be envied? You have almost done the work of an executioner.\"\"After sharing and stimulating my curiosity, why are you now lecturing me on morality?\""
-    },
-    {
      "zh": "“你认为你的行为是仁慈的吗？”当我输光了我所有的钱正要离开牌桌时，她把我拉到一个窗户的窗口问道。“你想拥有阅读心灵的力量吗？为什么不留给人间或上天的正义去评判呢？我们就算能逃过前者，也肯定不能逃过后者的。你认为一个巡回法庭法官的特权那么令人羡慕吗？你几乎已经在履行刽子手的职责了。”",
-     "en": "\"You have made me reflect,\" she answered.\"So, then, peace to villains, war to the sorrowful, and let's deify gold! However, we will drop the subject,\" I added, laughing. \"Do you see that young girl who is just entering the salon?\""
+     "en": "\"Do you think your conduct is merciful?\" she asked, drawing me to the embrasure of a window just as I was leaving the card-table, having lost all my money. \"Would you accept the power of reading hearts? Why not leave things to human justice or divine justice? We may escape one but we cannot escape the other. Do you think the privilege of a judge of the court of assizes so much to be envied? You have almost done the work of an executioner.\""
     },
     {
      "zh": "“你在分享并刺激了我的好奇心之后，现在为什么又来对我进行道德说教？”",
-     "en": "\"Yes, what of her?\"\"I met her, three days ago, at the ball of the Neapolitan ambassador, and I am passionately in love with her. For pity's sake tell me her name. No one was able—”"
+     "en": "\"After sharing and stimulating my curiosity, why are you now lecturing me on morality?\""
     },
     {
      "zh": "“你让我深思了。”她回答。",
-     "en": "\"That is Mademoiselle Victorine Taillefer.\"I grew dizzy."
+     "en": "\"You have made me reflect,\" she answered."
     },
     {
      "zh": "“那么，让我们和恶棍讲和，和伤心的人开战，再把金子奉若神明把！不过，我们不要谈这个话题了。”我笑着补充道，“你看见那个刚走进客厅的年轻姑娘了吗？”",
-     "en": "\"Her step-mother,\" continued my neighbor, \"has lately taken her from a convent, where she was finishing, rather late in the day, her education. For a long time her father refused to recognize her. She comes here for the first time. She is very beautiful and very rich.\""
+     "en": "\"So, then, peace to villains, war to the sorrowful, and let's deify gold! However, we will drop the subject,\" I added, laughing. \"Do you see that young girl who is just entering the salon?\""
     },
     {
      "zh": "“是的，她怎么了？”",
-     "en": "These words were accompanied by a sardonic smile."
+     "en": "\"Yes, what of her?\""
     },
     {
      "zh": "“三天前我在那不勒斯大使的舞会上遇到了她，并且深深地爱上了她。行行好，告诉我她的名字。没人能够……”",
-     "en": "At this moment we heard violent, but smothered outcries; they seemed to come from a neighboring apartment and to be echoed faintly back through the garden.\"Isn't that the voice of Monsieur Taillefer?\"I said."
+     "en": "\"I met her, three days ago, at the ball of the Neapolitan ambassador, and I am passionately in love with her. For pity's sake tell me her name. No one was able—”"
     },
     {
-     "zh": "“那是维多琳·塔耶费小姐。”我感到头晕目眩。",
-     "en": "We gave our full attention to the noise; a frightful moaning reached our ears. The wife of the banker came hurriedly towards us and closed the window."
+     "zh": "“那是维多琳·塔耶费小姐。”",
+     "en": "\"That is Mademoiselle Victorine Taillefer.\""
+    },
+    {
+     "zh": "我感到头晕目眩。",
+     "en": "I grew dizzy."
     },
     {
      "zh": "“她的继母，”我的邻座继续说，“最近把她从女修道院接来了，她在那里完成了学业，毕业很晚。因为很长一段时间她父亲都不认她。她是第一次来这里。她非常漂亮，并且非常富有。”",
-     "en": "\"Let us avoid a scene,\" she said. \"If Mademoiselle Taillefer hears her father, she might be thrown into hysterics.\"The banker now re-entered the salon, looked round for Victorine, and said a few words in her ear. Instantly the young girl uttered a cry, ran to the door, and disappeared. This event produced a great sensation. The card-players paused. Every one questioned his neighbor. The murmur of voices swelled, and groups gathered."
+     "en": "\"Her step-mother,\" continued my neighbor, \"has lately taken her from a convent, where she was finishing, rather late in the day, her education. For a long time her father refused to recognize her. She comes here for the first time. She is very beautiful and very rich.\""
     },
     {
      "zh": "这些话伴随着一丝嘲讽的微笑。",
-     "en": "\"Can Monsieur Taillefer be—” I began.“—dead?\" said my sarcastic neighbor. \"You would wear the gayest mourning, I fancy!\""
+     "en": "These words were accompanied by a sardonic smile."
     },
     {
      "zh": "此刻，我们听见猛烈的、但是被抑制住的尖叫声；尖叫声似乎来自邻近的房子，并有微弱的声音在花园回响。",
-     "en": "\"But what has happened to him?\"\"The poor dear man,\" said the mistress of the house, \"is subject to attacks of a disease the name of which I never can remember, though Monsieur Brousson has often told it to me; and he has just been seized with one.\""
+     "en": "At this moment we heard violent, but smothered outcries; they seemed to come from a neighboring apartment and to be echoed faintly back through the garden."
     },
     {
      "zh": "“那不是塔耶费先生的声音吗？”我说。",
-     "en": "\"What is the nature of the disease?\" asked an examining-judge."
+     "en": "\"Isn't that the voice of Monsieur Taillefer?\"I said."
     },
     {
      "zh": "我们全神贯注地听这个声音，可怕的呻吟声传到了我们的耳朵里。银行家的妻子匆匆向我们走来并且关上窗户。",
-     "en": "\"Oh, it is something terrible, monsieur,\" she replied. \"The doctors know no remedy. It causes the most dreadful suffering. One day, while the unfortunate man was staying at my country-house, he had an attack, and I was obliged to go away and stay with a neighbor to avoid hearing him; his cries were terrible; he tried to kill himself; his daughter was obliged to have him put into a strait-jacket and fastened to his bed. The poor man declares there are live animals in his head gnawing his brain; every nerve quivers with horrible shooting pains, and he writhes in torture. He suffers so much in his head that he did not even feel the moxas they used formerly to apply to relieve it; but Monsieur Brousson, who is now his physician, has forbidden that remedy, declaring that the trouble is a nervous affection, an inflammation of the nerves, for which leeches should be applied to the neck, and opium to the head. As a result, the attacks are not so frequent; they appear now only about once a year, and always late in the autumn. When he recovers, Taillefer says repeatedly that he would far rather die than endure such torture.”\"Then he must suffer terribly!\" said a broker, considered a wit, who was present."
+     "en": "We gave our full attention to the noise; a frightful moaning reached our ears. The wife of the banker came hurriedly towards us and closed the window."
     },
     {
      "zh": "“咱们避开这个场景吧。”她说，“如果塔耶费小姐听到她父亲的声音，她也许会歇斯底里的。”",
-     "en": "\"Oh,\" continued the mistress of the house, \"last year he nearly died in one of these attacks. He had gone alone to his country-house on pressing business. For want, perhaps, of immediate help, he lay twenty-two hours stiff and stark as though he were dead. A very hot bath was all that saved him.”"
+     "en": "\"Let us avoid a scene,\" she said. \"If Mademoiselle Taillefer hears her father, she might be thrown into hysterics.\""
     },
     {
      "zh": "银行家此时再次进入客厅，四处张望寻找维多琳，并在她耳边说了几句话。年轻姑娘立刻叫了一声，向门口跑去，不久就消失不见了。这件事产生了很大的反响。打牌的人们停了下来。每个人都向他的邻座询问。低语声逐渐变大，人群聚集起来。",
-     "en": "\"It must be a species of lockjaw,\" said one of the guests.\"I don't know,\" she answered. \"He got the disease in the army nearly thirty years ago. He says it was caused by a splinter of wood entering his head from a shot on board a boat. Brousson hopes to cure him. They say the English have discovered a mode of treating the disease with prussic acid—”"
+     "en": "The banker now re-entered the salon, looked round for Victorine, and said a few words in her ear. Instantly the young girl uttered a cry, ran to the door, and disappeared. This event produced a great sensation. The card-players paused. Every one questioned his neighbor. The murmur of voices swelled, and groups gathered."
     },
     {
      "zh": "“塔耶费先生莫非……？”我开始问。",
-     "en": "At that instant a still more piercing cry echoed through the house, and froze us with horror."
+     "en": "\"Can Monsieur Taillefer be—” I began."
     },
     {
      "zh": "“……死了吗？”我那尖刻的邻座说，“我想，你会高兴地给他戴孝吧！”",
-     "en": "\"There! that is what I listened to all day long last year,\" said the banker's wife. \"It made me jump in my chair and rasped my nerves dreadfully. But, strange to say, poor Taillefer, though he suffers untold agony, is in no danger of dying. He eats and drinks as well as ever during even short cessations of the pain—nature is so queer! A German doctor told him it was a form of gout in the head, and that agrees with Brousson's opinion.\"I left the group around the mistress of the house and went away. On the staircase I met Mademoiselle Taillefer, whom a footman had come to fetch."
+     "en": "“—dead?\" said my sarcastic neighbor. \"You would wear the gayest mourning, I fancy!\""
     },
     {
      "zh": "“可是，他发生了什么事？”",
-     "en": "\"Oh!\" she said to me, weeping, \"what has my poor father ever done to deserve such suffering?—so kind as he is!”"
+     "en": "\"But what has happened to him?\""
     },
     {
      "zh": "“这个可怜的人。”房子的女主人说，“经常会犯一种病，这种病的名字我永远记不住，尽管布鲁松先生经常告诉我这个名字。他刚才又发作了。”",
-     "en": "I accompanied her downstairs and assisted her in getting into the carriage, and there I saw her father bent almost double.Mademoiselle Taillefer tried to stifle his moans by putting her handkerchief to his mouth; unhappily he saw me; his face became even more distorted, a convulsive cry rent the air, and he gave me a dreadful look as the carriage rolled away."
+     "en": "\"The poor dear man,\" said the mistress of the house, \"is subject to attacks of a disease the name of which I never can remember, though Monsieur Brousson has often told it to me; and he has just been seized with one.\""
     },
     {
      "zh": "“这病是什么性质的？”一位预审法官问道。",
-     "en": "That dinner, that evening exercised a cruel influence on my life and on my feelings. I loved Mademoiselle Taillefer, precisely, perhaps, because honor and decency forbade me to marry the daughter of a murderer, however good a husband and father he might be. A curious fatality impelled me to visit those houses where I knew I could meet Victorine; often, after giving myself my word of honor to renounce the happiness of seeing her, I found myself that same evening beside her. My struggles were great. Legitimate love, full of chimerical remorse, assumed the color of a criminal passion. I despised myself for bowing to Taillefer when, by chance, he accompanied his daughter, but I bowed to him all the same.Alas! for my misfortune Victorine is not only a pretty girl, she is also educated, intelligent, full of talent and of charm, without the slightest pedantry or the faintest tinge of assumption. She converses with reserve, and her nature has a melancholy grace which no one can resist. She loves me, or at least she lets me think so; she has a certain smile which she keeps for me alone; for me, her voice grows softer still. Oh, yes! she loves me! But she adores her father; she tells me of his kindness, his gentleness, his excellent qualities. Those praises are so many dagger-thrusts with which she stabs me to the heart."
+     "en": "\"What is the nature of the disease?\" asked an examining-judge."
     },
     {
      "zh": "“哦，那是一种可怕的病，先生。”她回答，“医生们都不知道怎么治。它会带来最可怕的痛苦。有一天，当这个不幸的人在我的农庄逗留时，他发病了，我被迫走远，和邻居呆在一起，免得听到他的声音；他试图自杀，他女儿就不得不叫人给他穿上束身衣，绑在床上。这个可怜的人声称他的头里面有活着的动物正在咬他的大脑，随着恐怖的疼痛袭击，每根神经都在颤抖，他痛苦地扭动身体。他的头疼得如此厉害，甚至都感觉不到人们先前给他用来减轻疼痛的艾条，但是，他的现任医生布鲁松先生禁止这种疗法，宣称问题在于神经性感染，一种神经性炎症，治疗此病可以将蚂蟥敷在脖子上，将鸦片敷在头上。结果，发病没那么频繁了，现在每年仅发病一次，总是在深秋的时候。当他恢复的时候，塔耶费反复说，他宁愿死也不愿忍受这种折磨。”",
-     "en": "One day I came near making myself the accomplice, as it were, of the crime which led to the opulence of the Taillefer family. I was on the point of asking the father for Victorine's hand. But I fled; I travelled; I went to Germany, to Andernach; and then—I returned! I found Victorine pale, and thinner; if I had seen her well in health and gay, I should certainly have been saved. Instead of which my love burst out again with untold violence. Fearing that my scruples might degenerate into monomania, I resolved to convoke a sanhedrim of sound consciences, and obtain from them some light on this problem of high morality and philosophy,—a problem which had been, as we shall see, still further complicated since my return.Two days ago, therefore, I collected those of my friends to whom I attribute most delicacy, probity, and honor. I invited two Englishmen, the secretary of an embassy, and a puritan; a former minister, now a mature statesman; a priest, an old man; also my former guardian, a simple-hearted being who rendered so loyal a guardianship account that the memory of it is still green at the Palais; besides these, there were present a judge, a lawyer, and a notary,—in short, all social opinions, and all practical virtues."
+     "en": "\"Oh, it is something terrible, monsieur,\" she replied. \"The doctors know no remedy. It causes the most dreadful suffering. One day, while the unfortunate man was staying at my country-house, he had an attack, and I was obliged to go away and stay with a neighbor to avoid hearing him; his cries were terrible; he tried to kill himself; his daughter was obliged to have him put into a strait-jacket and fastened to his bed. The poor man declares there are live animals in his head gnawing his brain; every nerve quivers with horrible shooting pains, and he writhes in torture. He suffers so much in his head that he did not even feel the moxas they used formerly to apply to relieve it; but Monsieur Brousson, who is now his physician, has forbidden that remedy, declaring that the trouble is a nervous affection, an inflammation of the nerves, for which leeches should be applied to the neck, and opium to the head. As a result, the attacks are not so frequent; they appear now only about once a year, and always late in the autumn. When he recovers, Taillefer says repeatedly that he would far rather die than endure such torture.”"
     },
     {
      "zh": "“那么他肯定很痛苦啊！”一个在场证券经纪人说，他是公认的聪明人。",
-     "en": "We began by dining well, talking well, and making some noise; then, at dessert, I related my history candidly, and asked for advice, concealing, of course, the Taillefer name.A profound silence suddenly fell upon the company. Then the notary took leave. He had, he said, a deed to draw."
+     "en": "\"Then he must suffer terribly!\" said a broker, considered a wit, who was present."
     },
     {
      "zh": "“噢！”房子的女主人继续说，“去年在这样的一次发病中他差点死了。因为有急事，他独自一人去了他的农庄。可能因为缺少紧急救助，他僵直地躺了足足二十二个小时，就像死了一样。一个非常热的热水澡把他救了过来。”",
-     "en": "The wine and the good dinner had reduced my former guardian to silence; in fact I was obliged later in the evening to put him under guardianship, to make sure of no mishap to him on his way home.\"I understand!\" I cried. \"By not giving an opinion you tell me energetically enough what I ought to do.\""
+     "en": "\"Oh,\" continued the mistress of the house, \"last year he nearly died in one of these attacks. He had gone alone to his country-house on pressing business. For want, perhaps, of immediate help, he lay twenty-two hours stiff and stark as though he were dead. A very hot bath was all that saved him.”"
     },
     {
      "zh": "“那肯定是一种破伤风。”一位宾客说。",
-     "en": "On this there came a stir throughout the assembly.A capitalist who had subscribed for the children and tomb of General Foy exclaimed:—"
+     "en": "\"It must be a species of lockjaw,\" said one of the guests."
     },
     {
      "zh": "“我不知道。”她回答，“大概三十年前他在部队里患上了这种病。他说那是在一艘船上，炮弹炸飞的一块碎木片扎进了脑袋。布鲁松希望能治好他。据说英国人发现了一种用氢氰酸治疗这种病的办法……”",
-     "en": "\"Like Virtue's self, a crime has its degrees.\"\"Rash tongue!\" said the former minister, in a low voice, nudging me with his elbow."
+     "en": "\"I don't know,\" she answered. \"He got the disease in the army nearly thirty years ago. He says it was caused by a splinter of wood entering his head from a shot on board a boat. Brousson hopes to cure him. They say the English have discovered a mode of treating the disease with prussic acid—”"
     },
     {
      "zh": "就在此刻，一个更加尖锐的叫声响彻整个房子，吓得我们浑身冰冷。",
-     "en": "\"Where's your difficulty?\" asked a duke whose fortune is derived from the estates of stubborn Protestants, confiscated on the revocation of the Edict of Nantes.The lawyer rose, and said:—"
+     "en": "At that instant a still more piercing cry echoed through the house, and froze us with horror."
     },
     {
      "zh": "“听！这就是我去年整天都听到的声音。”银行家妻子说。“这声音让我从椅子上跳起来，刺痛着我的神经。可是说来奇怪，可怜的塔耶费尽管经历着罕见的痛苦，却并没有生命危险。在疼痛中止期间他也能正常吃喝——大自然就是如此奇妙！一个德国医生告诉他，这是头部痛风的一种，这与布鲁松的看法一致。”",
-     "en": "\"In law, the case submitted to us presents no difficulty. Monsieur le duc is right!\" cried the legal organ. \"There are time limitations. Where should we all be if we had to search into the origin of fortunes? This is simply an affair of conscience. If you must absolutely carry the case before some tribunal, go to that of the confessional.\"The Code incarnate ceased speaking, sat down, and drank a glass of champagne. The man charged with the duty of explaining the gospel, the good priest, rose."
+     "en": "\"There! that is what I listened to all day long last year,\" said the banker's wife. \"It made me jump in my chair and rasped my nerves dreadfully. But, strange to say, poor Taillefer, though he suffers untold agony, is in no danger of dying. He eats and drinks as well as ever during even short cessations of the pain—nature is so queer! A German doctor told him it was a form of gout in the head, and that agrees with Brousson's opinion.\""
     },
     {
      "zh": "我离开房子女主人周围的人群，走开去。在楼梯上我遇到了塔耶费小姐，有一个男仆来接她。",
-     "en": "\"God has made us all frail beings,\" he said firmly. \"If you love the heiress of that crime, marry her; but content yourself with the property she derives from her mother; give that of the father to the poor.\"\"But,\" cried one of those pitiless hair-splitters who are often to be met with in the world, \"perhaps the father could make a rich marriage only because he was rich himself; consequently, the marriage was the fruit of the crime.\""
+     "en": "I left the group around the mistress of the house and went away. On the staircase I met Mademoiselle Taillefer, whom a footman had come to fetch."
     },
     {
      "zh": "“噢！”她哭泣着对我说，“我可怜的父亲做过什么，要受这样的苦？他是这么好的人！”",
-     "en": "\"This discussion is, in itself, a verdict. There are some things on which a man does not deliberate,\" said my former guardian, who thought to enlighten the assembly with a flash of inebriety."
+     "en": "\"Oh!\" she said to me, weeping, \"what has my poor father ever done to deserve such suffering?—so kind as he is!”"
     },
     {
      "zh": "我陪她走下楼梯，扶她上了马车，在那里我看见她的父亲几乎弯成了两截。",
-     "en": "\"Yes!\" said the secretary of an embassy.\"Yes!\" said the priest."
+     "en": "I accompanied her downstairs and assisted her in getting into the carriage, and there I saw her father bent almost double."
     },
     {
      "zh": "塔耶费小姐把手帕捂在他的嘴上，试图止住他的呻吟；他不幸地看见了我，他的脸变得更加扭曲，一声惊厥的喊叫撕裂空气，当马车走远的时候，他向我投来可怕的目光。",
-     "en": "But the two men did not mean the same thing.A \"doctrinaire,\" who had missed his election to the Chamber by one hundred and fifty votes out of one hundred and fifty-five, here rose."
+     "en": "Mademoiselle Taillefer tried to stifle his moans by putting her handkerchief to his mouth; unhappily he saw me; his face became even more distorted, a convulsive cry rent the air, and he gave me a dreadful look as the carriage rolled away."
     },
     {
      "zh": "那次宴会、那个夜晚给我的生活和我的情感施加了痛苦的影响。我爱上了塔耶费小姐，可能恰恰是因为荣誉和体面禁止我娶一个凶手的女儿，无论他可能是个多么好的丈夫和父亲。一种古怪的宿命强迫我去拜访那些我知道会遇到维多琳的家庭。往往在我对自己以人格担保发誓要放弃见到她的快乐后，就发现当晚我又在她身旁了。我的斗争非常激烈。充满了空想和懊悔的正当的爱情呈现出了犯罪的感情色彩。碰巧遇到塔耶费陪着他的女儿时，我会因为向他鞠躬而看不起自己，可我还是会向他鞠躬。",
-     "en": "\"Messieurs,\" he said, \"this phenomenal incident of intellectual nature is one of those which stand out vividly from the normal condition to which sobriety is subjected. Consequently the decision to be made ought to be the spontaneous act of our consciences, a sudden conception, a prompt inward verdict, a fugitive shadow of our mental apprehension, much like the flashes of sentiment which constitute taste. Let us vote.\"\"Let us vote!\" cried all my guests."
+     "en": "That dinner, that evening exercised a cruel influence on my life and on my feelings. I loved Mademoiselle Taillefer, precisely, perhaps, because honor and decency forbade me to marry the daughter of a murderer, however good a husband and father he might be. A curious fatality impelled me to visit those houses where I knew I could meet Victorine; often, after giving myself my word of honor to renounce the happiness of seeing her, I found myself that same evening beside her. My struggles were great. Legitimate love, full of chimerical remorse, assumed the color of a criminal passion. I despised myself for bowing to Taillefer when, by chance, he accompanied his daughter, but I bowed to him all the same."
     },
     {
      "zh": "唉！不幸的是，维多琳不仅是个漂亮的姑娘，还很有教养、有智慧、充满才华和魅力、没有一丝迂腐、没有一点自命清高。她言谈很有分寸，她的天性里有一种无人能够抵御的忧郁的魅力。她爱我，或者说至少她让我这么认为；她有某种只为我一个人保留的微笑；为了我，她的声音变得更加温柔。啊！是的！她爱我！但是她崇拜她的父亲；她告诉我他的善良，他的亲切，他杰出的品质。那些赞扬像是无数把匕首，由她刺向我的心脏。",
-     "en": "I have each two balls, one white, one red. The white, symbol of virginity, was to forbid the marriage; the red ball sanctioned it. I myself abstained from voting, out of delicacy.My friends were seventeen in number; nine was therefore the majority. Each man put his ball into the wicker basket with a narrow throat, used to hold the numbered balls when card-players draw for their places at pool. We were all roused to a more or less keen curiosity; for this balloting to clarify morality was certainly original. Inspection of the ballot-box showed the presence of nine white balls! The result did not surprise me; but it came into my head to count the young men of my own age whom I had brought to sit in judgment. These casuists were precisely nine in number; they all had the same thought."
+     "en": "Alas! for my misfortune Victorine is not only a pretty girl, she is also educated, intelligent, full of talent and of charm, without the slightest pedantry or the faintest tinge of assumption. She converses with reserve, and her nature has a melancholy grace which no one can resist. She loves me, or at least she lets me think so; she has a certain smile which she keeps for me alone; for me, her voice grows softer still. Oh, yes! she loves me! But she adores her father; she tells me of his kindness, his gentleness, his excellent qualities. Those praises are so many dagger-thrusts with which she stabs me to the heart."
     },
     {
      "zh": "有一天，我差点成为这桩罪行的共犯，而塔费耶家族就是借助这个罪状发迹的。我当时正要请求这位父亲答应我向维多琳的求婚。可是我逃跑了，我去旅行了，我去了德国，去了安德纳赫，然后，我回来了！我发现维多琳脸色苍白，瘦削了许多；如果我看到她健康快乐，我肯定就得救了。与此相反，我的爱以无以言状的威力再次爆发。担心我的顾虑可能退化成偏执，我决定组织一个良心健全的法庭，从中获得一点有关这个高级道德和哲学问题的启示——正如我们所见，这个问题在我回来后已经变得更加复杂了。",
-     "en": "\"Oh, oh!\" I said to myself, \"here is secret unanimity to forbid the marriage, and secret unanimity to sanction it! How shall I solve that problem?\"\"Where does the father-in-law live?\" asked one my school-friends, heedlessly, being less sophisticated than the others."
+     "en": "One day I came near making myself the accomplice, as it were, of the crime which led to the opulence of the Taillefer family. I was on the point of asking the father for Victorine's hand. But I fled; I travelled; I went to Germany, to Andernach; and then—I returned! I found Victorine pale, and thinner; if I had seen her well in health and gay, I should certainly have been saved. Instead of which my love burst out again with untold violence. Fearing that my scruples might degenerate into monomania, I resolved to convoke a sanhedrim of sound consciences, and obtain from them some light on this problem of high morality and philosophy,—a problem which had been, as we shall see, still further complicated since my return."
     },
     {
      "zh": "因此，两天前我叫来了我的朋友中我认为最细心周密、最正直、最有信誉的人。我邀请了两个英国人，一个是大使馆的秘书，另一个是清教徒；还请了一个现在是成熟政治家的前任部长，一个上了年纪的神父，还有我的前监护人，他心地单纯，法院里他所做的监护记录仍然是最好的；除了这些人，还有一个法官、一个律师、一个公证人出席，简而言之，所有社会舆论者和所有道德实践者的代表都来了。",
-     "en": "\"There's no longer a father-in-law,\" I replied. \"Hitherto, my conscience has spoken plainly enough to make your verdict superfluous. If today its voice is weakened, here is the cause of my cowardice. I received, about two months ago, this all-seducing letter.”And I showed them the following invitation, which I took from my pocket-book:—"
+     "en": "Two days ago, therefore, I collected those of my friends to whom I attribute most delicacy, probity, and honor. I invited two Englishmen, the secretary of an embassy, and a puritan; a former minister, now a mature statesman; a priest, an old man; also my former guardian, a simple-hearted being who rendered so loyal a guardianship account that the memory of it is still green at the Palais; besides these, there were present a judge, a lawyer, and a notary,—in short, all social opinions, and all practical virtues."
     },
     {
-     "zh": "我们开始时先是大吃一顿，畅快地交谈，发出喧闹的声音；然后，吃餐后甜点时，我坦白地讲述了自己的经历并向他们征求建议，当然隐去了塔耶费的名字。这群人突然变得很沉默。然后，公证人告别了。他说，他有一个契约要草拟。",
-     "en": "\"You are invited to be present at the funeral procession, burial services, and interment of Monsieur Jean-Frederic Taillefer, of the house of Taillefer and Company, formerly Purveyor of Commissary-meats, in his lifetime chevalier of the Legion of honor, and of the Golden Spur, captain of the first company of the Grenadiers of the National Guard of Paris, deceased, May 1st, at his residence, rue Joubert; which will take place at, etc., etc."
+     "zh": "我们开始时先是大吃一顿，畅快地交谈，发出喧闹的声音；然后，吃餐后甜点时，我坦白地讲述了自己的经历并向他们征求建议，当然隐去了塔耶费的名字。",
+     "en": "We began by dining well, talking well, and making some noise; then, at dessert, I related my history candidly, and asked for advice, concealing, of course, the Taillefer name."
+    },
+    {
+     "zh": "这群人突然变得很沉默。然后，公证人告别了。他说，他有一个契约要草拟。",
+     "en": "A profound silence suddenly fell upon the company. Then the notary took leave. He had, he said, a deed to draw."
     },
     {
      "zh": "葡萄酒和美食使我的前监护人陷入了沉默；事实上，那晚后来的晚些时候，我被迫将他置于我的监护之下，以确保他在回家的路上不会发生灾祸。",
-     "en": "\"On the part of, etc.\"\"Now, what am I do to?\" I continued; \"I will put the question before you in a broad way. There is undoubtedly a sea of blood in Mademoiselle Taillefer's estates; her inheritance from her father is a vast Aceldama. I know that. BUT Prosper Magnan left no heirs; BUT, again, I have been unable to discover the family of the merchant who was murdered at Andernach. To whom therefore can I restore that fortune? And ought it to be wholly restored? Have I the right to betray a secret surprised by me,—to add a murdered head to the dowry of an innocent girl, to give her for the rest of her life bad dreams, to deprive her of all her illusions, and say, 'Your gold is stained with blood'? I have borrowed the 'Dictionary of Cases of Conscience' from an old ecclesiastic, but I can find nothing there to solve my doubts. Shall I found pious masses for the repose of the souls of Prosper Magnan, Wahlenfer, and Taillefer? Here we are in the middle of the nineteenth century! Shall I build a hospital, or institute a prize for virtue? A prize for virtue would be given to scoundrels; and as for hospitals, they seem to me to have become in these days the protectors of vice. Besides, such charitable actions, more or less profitable to vanity, do they constitute reparation?—and to whom do I owe reparation? But I love; I love passionately. My love is my life. If I, without apparent motive, suggest to a young girl accustomed to luxury, to elegance, to a life fruitful of all enjoyments of art, a young girl who loves to idly listen at the opera to Rossini's music,—if to her I should propose that she deprive herself of fifteen hundred thousand francs in favor of broken-down old men, or scrofulous paupers, she would turn her back on me and laugh, or her confidential friend would tell her that I'm a crazy jester. If in an ecstasy of love, I should paint to her the charms of a modest life, and a little home on the banks of the Loire; if I were to ask her to sacrifice her Parisian life on the altar of our love, it would be, in the first place, a virtuous lie; in the next, I might only be opening the way to some painful experience; I might lose the heart of a girl who loves society, and balls, and personal adornment, and ME for the time being. Some slim and jaunty officer, with a well-frizzed moustache, who can play the piano, quote Lord Byron, and ride a horse elegantly, may get her away from me. What shall I do? For Heaven's sake, give me some advice!\""
+     "en": "The wine and the good dinner had reduced my former guardian to silence; in fact I was obliged later in the evening to put him under guardianship, to make sure of no mishap to him on his way home."
     },
     {
      "zh": "“我懂了！”我大喊道，“你们不给出一个意见，是在足够有力地告诉我应该做什么。”",
-     "en": "The honest man, that species of puritan not unlike the father of Jeannie Deans, of whom I have already told you, and who, up to the present moment hadn't uttered a word, shrugged his shoulders, as he looked at me and said:—"
+     "en": "\"I understand!\" I cried. \"By not giving an opinion you tell me energetically enough what I ought to do.\""
     },
     {
      "zh": "听到这话，整个席间一阵骚动。",
+     "en": "On this there came a stir throughout the assembly."
+    },
+    {
+     "zh": "一位曾经为富瓦将军的孩子们和将军的坟墓定期捐赠的资本家惊呼：",
+     "en": "A capitalist who had subscribed for the children and tomb of General Foy exclaimed:—"
+    },
+    {
+     "zh": "“和道德本身一样，一桩罪行也是有程度之分的。”",
+     "en": "\"Like Virtue's self, a crime has its degrees.\""
+    },
+    {
+     "zh": "“冒失鬼！”前部长低声说，用他的胳膊肘推了推我。",
+     "en": "\"Rash tongue!\" said the former minister, in a low voice, nudging me with his elbow."
+    },
+    {
+     "zh": "“你有什么困难？”一位公爵问道，他的财富来自废除《南特赦令》时没收的顽固的新教徒的地产。",
+     "en": "\"Where's your difficulty?\" asked a duke whose fortune is derived from the estates of stubborn Protestants, confiscated on the revocation of the Edict of Nantes."
+    },
+    {
+     "zh": "律师站起来说：",
+     "en": "The lawyer rose, and said:—"
+    },
+    {
+     "zh": "“在法律上，提交我们的这个案例没有困难。公爵先生是对的！”这位法律的喉舌大喊。“有诉讼时效。如果我们必需去找财富的起源，那我们所有的人会处于什么地步？这仅仅是个良心事。如果你绝对要将这个案子提交到某个法庭面前，那就去忏悔所吧。”",
+     "en": "\"In law, the case submitted to us presents no difficulty. Monsieur le duc is right!\" cried the legal organ. \"There are time limitations. Where should we all be if we had to search into the origin of fortunes? This is simply an affair of conscience. If you must absolutely carry the case before some tribunal, go to that of the confessional.\""
+    },
+    {
+     "zh": "《法典》的化身停止讲话，坐下来，喝了一杯香槟。负责解释福音书的人，也就是那位善良的牧师站了起来。",
+     "en": "The Code incarnate ceased speaking, sat down, and drank a glass of champagne. The man charged with the duty of explaining the gospel, the good priest, rose."
+    },
+    {
+     "zh": "“上帝将我们所有的人创造成脆弱的人。”他坚定地说，“如果你爱这桩罪行的女继承人，那就娶了她；可是你要满足于她从母亲那里继承的财产，请把来自父亲的财产送给穷人。”",
+     "en": "\"God has made us all frail beings,\" he said firmly. \"If you love the heiress of that crime, marry her; but content yourself with the property she derives from her mother; give that of the father to the poor.\""
+    },
+    {
+     "zh": "“可是。”一个在这个世界上经常能遇到的无情的、爱钻牛角尖的人喊道，“有可能那位父亲仅仅是因为自己有钱才娶了个富家女子，结果是，这桩婚姻就是罪恶的果实。”",
+     "en": "\"But,\" cried one of those pitiless hair-splitters who are often to be met with in the world, \"perhaps the father could make a rich marriage only because he was rich himself; consequently, the marriage was the fruit of the crime.\""
+    },
+    {
+     "zh": "“这种讨论本身就是一种裁决。有一些事情是不能仔细考虑的。”我的前监护人说，他认为自己能用一句醉话启发众人。",
+     "en": "\"This discussion is, in itself, a verdict. There are some things on which a man does not deliberate,\" said my former guardian, who thought to enlighten the assembly with a flash of inebriety."
+    },
+    {
+     "zh": "“是啊！”那位使馆秘书说。",
+     "en": "\"Yes!\" said the secretary of an embassy."
+    },
+    {
+     "zh": "“是啊！”牧师说。",
+     "en": "\"Yes!\" said the priest."
+    },
+    {
+     "zh": "但两个人的意思并不相同。",
+     "en": "But the two men did not mean the same thing."
+    },
+    {
+     "zh": "这时，一位“空论家”站了起来，他曾参选国民议员，却因为没有获得155张选票里的150张而落选。",
+     "en": "A \"doctrinaire,\" who had missed his election to the Chamber by one hundred and fifty votes out of one hundred and fifty-five, here rose."
+    },
+    {
+     "zh": "“先生们。”他说，“这一精神本质的惊人事件是一个与可以冷静处理的正常状况相比非常突出的事件。所以，要做的决定应该是我们良心的自发行为，一个突然的想法，一个迅速的内心裁决，我们精神理解力的一个变化无常的影子，很像构成我们品味的一道情感的闪光。咱们投票吧。”",
+     "en": "\"Messieurs,\" he said, \"this phenomenal incident of intellectual nature is one of those which stand out vividly from the normal condition to which sobriety is subjected. Consequently the decision to be made ought to be the spontaneous act of our consciences, a sudden conception, a prompt inward verdict, a fugitive shadow of our mental apprehension, much like the flashes of sentiment which constitute taste. Let us vote.\""
+    },
+    {
+     "zh": "“咱们投票吧！”我所有的客人都大喊。",
+     "en": "\"Let us vote!\" cried all my guests."
+    },
+    {
+     "zh": "我给每个人两个球，一个白色，一个红色。象征贞节的白色表示阻止这场婚姻，红球表示支持它。为了避嫌，我自己放弃表决。",
+     "en": "I have each two balls, one white, one red. The white, symbol of virginity, was to forbid the marriage; the red ball sanctioned it. I myself abstained from voting, out of delicacy."
+    },
+    {
+     "zh": "我的朋友们有十七个，因而九票为多数。每个人都把他的球投进了一个窄口的柳条筐，柳条筐是用来装编了号的球的，赌场上打牌的人就通过抽取它们来确定座位。我们都多多少少都有些好奇，因为这种澄清道德感的投票确实很新颖。投票箱里出现了九个白球！这个结果没有使我吃惊，可是我想到要数数我的裁决人里面和我年龄相仿的人的数目。这些决疑者们的数目恰恰是九个，他们都有同样的想法。",
+     "en": "My friends were seventeen in number; nine was therefore the majority. Each man put his ball into the wicker basket with a narrow throat, used to hold the numbered balls when card-players draw for their places at pool. We were all roused to a more or less keen curiosity; for this balloting to clarify morality was certainly original. Inspection of the ballot-box showed the presence of nine white balls! The result did not surprise me; but it came into my head to count the young men of my own age whom I had brought to sit in judgment. These casuists were precisely nine in number; they all had the same thought."
+    },
+    {
+     "zh": "“哦！哦！”我自语道，“他们一面一致地反对这桩婚事，一面又一致地支持它！我该怎么解决这个问题呢？”",
+     "en": "\"Oh, oh!\" I said to myself, \"here is secret unanimity to forbid the marriage, and secret unanimity to sanction it! How shall I solve that problem?\""
+    },
+    {
+     "zh": "“那位岳父住在哪里？”我的一位疏于考虑的校友问道，他不像其他人那么久经世故。",
+     "en": "\"Where does the father-in-law live?\" asked one my school-friends, heedlessly, being less sophisticated than the others."
+    },
+    {
+     "zh": "“没有岳父了。”我回答，“以前，我的良心已经足够明白地告诉我，你们的裁决是多余的。如今它的声音变弱了，这就是让我变得怯懦的原因。大约两个月以前，我收到了这封极具诱惑的信。”",
+     "en": "\"There's no longer a father-in-law,\" I replied. \"Hitherto, my conscience has spoken plainly enough to make your verdict superfluous. If today its voice is weakened, here is the cause of my cowardice. I received, about two months ago, this all-seducing letter.”"
+    },
+    {
+     "zh": "我从皮包里取出下面这封邀请函给他们看：",
+     "en": "And I showed them the following invitation, which I took from my pocket-book:—"
+    },
+    {
+     "zh": "“敬请您参加塔耶费公司经理，前军队粮食肉类供应商，生前荣誉军团骑士勋章、金马刺勋章获得者，巴黎国民警卫队掷弹兵一连上尉，让·弗雷德里克·塔耶费先生的出殡、祭奠和安葬仪式。塔耶费先生于五月一日在茹贝尔街的住所逝世。仪式将于……",
+     "en": "\"You are invited to be present at the funeral procession, burial services, and interment of Monsieur Jean-Frederic Taillefer, of the house of Taillefer and Company, formerly Purveyor of Commissary-meats, in his lifetime chevalier of the Legion of honor, and of the Golden Spur, captain of the first company of the Grenadiers of the National Guard of Paris, deceased, May 1st, at his residence, rue Joubert; which will take place at, etc., etc."
+    },
+    {
+     "zh": "“在……，等等。”",
+     "en": "\"On the part of, etc.\""
+    },
+    {
+     "zh": "“现在我怎么办？”我继续说，“我把这个问题大体提到你们面前。塔耶费小姐的不动产毫无疑问是一片血的海洋，她从她父亲那儿继承下来的是一大片血地。这我知道。但是，普罗斯珀·马尼昂没有留下继承人，但是，我也没能发现在安德纳赫被谋杀的商人的家人。因此，我把财产交还给谁呢？财产应该全部交还吗？我有权透露一个我偶然发现的秘密吗？在一个无辜女孩的嫁妆里加上一颗被谋杀的脑袋，给她的后半生带来噩梦，剥夺她的幻想，并对她说：‘你的金子上沾满了血’？我曾向一位老牧师借过一本《良心案例辞典》，但是没找到任何能解决我的疑惑的东西。我要为普罗斯珀·马尼昂、瓦朗费、塔耶费长眠的灵魂作虔诚的追思弥撒吗？我们现在已经是在十九世纪中期了！我要建一所医院，或创立一项道德奖吗？一项道德奖可能会颁发给恶棍们，至于医院，在我看来它们如今已经成为恶习的保护所。另外，这类慈善行为或多或少使虚荣心获利，它们能构成赔偿吗？我要对谁进行赔偿呢？但是，我在恋爱，我在热烈地恋爱。我的爱情就是我的生命。如果我没来由地就建议一个习惯了奢华、优雅、充满艺术享受的生活的姑娘，一个喜欢慵懒地倾听罗西尼音乐的年轻姑娘，放弃自己的一百五十万法郎，施舍给衰弱的老人或堕落的乞丐，她会笑着转过身去，或者她的亲密朋友会告诉她说，我是个疯狂的小丑。如果在恋爱的心醉神迷中，我向她描绘简朴生活的魅力和卢瓦尔河畔的一所小房子，如果我请求她为了我们的爱情牺牲她巴黎的生活，那首先将会是一个道德高尚的谎言；其次，我或许是在打开通向某种痛苦经历的道路，我或许会暂时失去一个热爱社交、热爱舞会、热爱个人装饰品、热爱我的姑娘的心。某个长着好看的小卷胡子、修长、活泼、会弹钢琴、会背拜伦勋爵的诗、会优雅地骑马的军官可能把她从我这里抢走。我该怎么办？看在上帝的份上，给我提点建议吧！”",
+     "en": "\"Now, what am I do to?\" I continued; \"I will put the question before you in a broad way. There is undoubtedly a sea of blood in Mademoiselle Taillefer's estates; her inheritance from her father is a vast Aceldama. I know that. BUT Prosper Magnan left no heirs; BUT, again, I have been unable to discover the family of the merchant who was murdered at Andernach. To whom therefore can I restore that fortune? And ought it to be wholly restored? Have I the right to betray a secret surprised by me,—to add a murdered head to the dowry of an innocent girl, to give her for the rest of her life bad dreams, to deprive her of all her illusions, and say, 'Your gold is stained with blood'? I have borrowed the 'Dictionary of Cases of Conscience' from an old ecclesiastic, but I can find nothing there to solve my doubts. Shall I found pious masses for the repose of the souls of Prosper Magnan, Wahlenfer, and Taillefer? Here we are in the middle of the nineteenth century! Shall I build a hospital, or institute a prize for virtue? A prize for virtue would be given to scoundrels; and as for hospitals, they seem to me to have become in these days the protectors of vice. Besides, such charitable actions, more or less profitable to vanity, do they constitute reparation?—and to whom do I owe reparation? But I love; I love passionately. My love is my life. If I, without apparent motive, suggest to a young girl accustomed to luxury, to elegance, to a life fruitful of all enjoyments of art, a young girl who loves to idly listen at the opera to Rossini's music,—if to her I should propose that she deprive herself of fifteen hundred thousand francs in favor of broken-down old men, or scrofulous paupers, she would turn her back on me and laugh, or her confidential friend would tell her that I'm a crazy jester. If in an ecstasy of love, I should paint to her the charms of a modest life, and a little home on the banks of the Loire; if I were to ask her to sacrifice her Parisian life on the altar of our love, it would be, in the first place, a virtuous lie; in the next, I might only be opening the way to some painful experience; I might lose the heart of a girl who loves society, and balls, and personal adornment, and ME for the time being. Some slim and jaunty officer, with a well-frizzed moustache, who can play the piano, quote Lord Byron, and ride a horse elegantly, may get her away from me. What shall I do? For Heaven's sake, give me some advice!\""
+    },
+    {
+     "zh": "那个诚实的人，那个我已经告诉过你的很像珍妮·迪恩斯的父亲的清教徒到此刻一言未发，这时他耸耸肩，看着我说：",
+     "en": "The honest man, that species of puritan not unlike the father of Jeannie Deans, of whom I have already told you, and who, up to the present moment hadn't uttered a word, shrugged his shoulders, as he looked at me and said:—"
+    },
+    {
+     "zh": "“白痴！你为什么问他是否来自博韦呢？”",
      "en": "\"Idiot! why did you ask him if he came from Beauvais?\""
     }
    ],
    "zh_paragraphs": [
-    "正文",
     "献给",
     "屈斯蒂纳侯爵先生",
     "红房子旅馆",
@@ -923,7 +1038,8 @@
     "塔耶费厌倦了这种折磨，好像决心要中止它，于是在一张牌桌旁坐了下来。我立刻走过去在他的对手身上下注，希望输掉我的钱。这个愿望达到了；打牌的人离开牌桌，我顶替了他的位置，与这个凶手面对面。",
     "“先生。”他发牌的时候，我说，“请问您是否就是弗雷德里克·塔耶费先生？我很熟悉在博韦的这个家族。”",
     "“是的，先生。”他回答。",
-    "他掉了牌，脸色变白，把手放在头上，站起身来，让一个打赌者接替了他。“这里太热了，”他喊道，“我怕……”",
+    "他掉了牌，脸色变白，把手放在头上，站起身来，让一个打赌者接替了他。",
+    "“这里太热了，”他喊道，“我怕……”",
     "他没有说完这句话。他的脸上显出忍受不了的痛苦，匆匆地走了出去。房子的主人跟着他出去了，似乎对他的状态很是关切。我的邻座和我互相看了一眼，可是我看到在她的表情里有一丝痛苦的悲伤或自责。",
     "“你认为你的行为是仁慈的吗？”当我输光了我所有的钱正要离开牌桌时，她把我拉到一个窗户的窗口问道。“你想拥有阅读心灵的力量吗？为什么不留给人间或上天的正义去评判呢？我们就算能逃过前者，也肯定不能逃过后者的。你认为一个巡回法庭法官的特权那么令人羡慕吗？你几乎已经在履行刽子手的职责了。”",
     "“你在分享并刺激了我的好奇心之后，现在为什么又来对我进行道德说教？”",
@@ -931,7 +1047,8 @@
     "“那么，让我们和恶棍讲和，和伤心的人开战，再把金子奉若神明把！不过，我们不要谈这个话题了。”我笑着补充道，“你看见那个刚走进客厅的年轻姑娘了吗？”",
     "“是的，她怎么了？”",
     "“三天前我在那不勒斯大使的舞会上遇到了她，并且深深地爱上了她。行行好，告诉我她的名字。没人能够……”",
-    "“那是维多琳·塔耶费小姐。”我感到头晕目眩。",
+    "“那是维多琳·塔耶费小姐。”",
+    "我感到头晕目眩。",
     "“她的继母，”我的邻座继续说，“最近把她从女修道院接来了，她在那里完成了学业，毕业很晚。因为很长一段时间她父亲都不认她。她是第一次来这里。她非常漂亮，并且非常富有。”",
     "这些话伴随着一丝嘲讽的微笑。",
     "此刻，我们听见猛烈的、但是被抑制住的尖叫声；尖叫声似乎来自邻近的房子，并有微弱的声音在花园回响。",
@@ -959,17 +1076,44 @@
     "唉！不幸的是，维多琳不仅是个漂亮的姑娘，还很有教养、有智慧、充满才华和魅力、没有一丝迂腐、没有一点自命清高。她言谈很有分寸，她的天性里有一种无人能够抵御的忧郁的魅力。她爱我，或者说至少她让我这么认为；她有某种只为我一个人保留的微笑；为了我，她的声音变得更加温柔。啊！是的！她爱我！但是她崇拜她的父亲；她告诉我他的善良，他的亲切，他杰出的品质。那些赞扬像是无数把匕首，由她刺向我的心脏。",
     "有一天，我差点成为这桩罪行的共犯，而塔费耶家族就是借助这个罪状发迹的。我当时正要请求这位父亲答应我向维多琳的求婚。可是我逃跑了，我去旅行了，我去了德国，去了安德纳赫，然后，我回来了！我发现维多琳脸色苍白，瘦削了许多；如果我看到她健康快乐，我肯定就得救了。与此相反，我的爱以无以言状的威力再次爆发。担心我的顾虑可能退化成偏执，我决定组织一个良心健全的法庭，从中获得一点有关这个高级道德和哲学问题的启示——正如我们所见，这个问题在我回来后已经变得更加复杂了。",
     "因此，两天前我叫来了我的朋友中我认为最细心周密、最正直、最有信誉的人。我邀请了两个英国人，一个是大使馆的秘书，另一个是清教徒；还请了一个现在是成熟政治家的前任部长，一个上了年纪的神父，还有我的前监护人，他心地单纯，法院里他所做的监护记录仍然是最好的；除了这些人，还有一个法官、一个律师、一个公证人出席，简而言之，所有社会舆论者和所有道德实践者的代表都来了。",
-    "我们开始时先是大吃一顿，畅快地交谈，发出喧闹的声音；然后，吃餐后甜点时，我坦白地讲述了自己的经历并向他们征求建议，当然隐去了塔耶费的名字。这群人突然变得很沉默。然后，公证人告别了。他说，他有一个契约要草拟。",
+    "我们开始时先是大吃一顿，畅快地交谈，发出喧闹的声音；然后，吃餐后甜点时，我坦白地讲述了自己的经历并向他们征求建议，当然隐去了塔耶费的名字。",
+    "这群人突然变得很沉默。然后，公证人告别了。他说，他有一个契约要草拟。",
     "葡萄酒和美食使我的前监护人陷入了沉默；事实上，那晚后来的晚些时候，我被迫将他置于我的监护之下，以确保他在回家的路上不会发生灾祸。",
     "“我懂了！”我大喊道，“你们不给出一个意见，是在足够有力地告诉我应该做什么。”",
-    "听到这话，整个席间一阵骚动。"
+    "听到这话，整个席间一阵骚动。",
+    "一位曾经为富瓦将军的孩子们和将军的坟墓定期捐赠的资本家惊呼：",
+    "“和道德本身一样，一桩罪行也是有程度之分的。”",
+    "“冒失鬼！”前部长低声说，用他的胳膊肘推了推我。",
+    "“你有什么困难？”一位公爵问道，他的财富来自废除《南特赦令》时没收的顽固的新教徒的地产。",
+    "律师站起来说：",
+    "“在法律上，提交我们的这个案例没有困难。公爵先生是对的！”这位法律的喉舌大喊。“有诉讼时效。如果我们必需去找财富的起源，那我们所有的人会处于什么地步？这仅仅是个良心事。如果你绝对要将这个案子提交到某个法庭面前，那就去忏悔所吧。”",
+    "《法典》的化身停止讲话，坐下来，喝了一杯香槟。负责解释福音书的人，也就是那位善良的牧师站了起来。",
+    "“上帝将我们所有的人创造成脆弱的人。”他坚定地说，“如果你爱这桩罪行的女继承人，那就娶了她；可是你要满足于她从母亲那里继承的财产，请把来自父亲的财产送给穷人。”",
+    "“可是。”一个在这个世界上经常能遇到的无情的、爱钻牛角尖的人喊道，“有可能那位父亲仅仅是因为自己有钱才娶了个富家女子，结果是，这桩婚姻就是罪恶的果实。”",
+    "“这种讨论本身就是一种裁决。有一些事情是不能仔细考虑的。”我的前监护人说，他认为自己能用一句醉话启发众人。",
+    "“是啊！”那位使馆秘书说。",
+    "“是啊！”牧师说。",
+    "但两个人的意思并不相同。",
+    "这时，一位“空论家”站了起来，他曾参选国民议员，却因为没有获得155张选票里的150张而落选。",
+    "“先生们。”他说，“这一精神本质的惊人事件是一个与可以冷静处理的正常状况相比非常突出的事件。所以，要做的决定应该是我们良心的自发行为，一个突然的想法，一个迅速的内心裁决，我们精神理解力的一个变化无常的影子，很像构成我们品味的一道情感的闪光。咱们投票吧。”",
+    "“咱们投票吧！”我所有的客人都大喊。",
+    "我给每个人两个球，一个白色，一个红色。象征贞节的白色表示阻止这场婚姻，红球表示支持它。为了避嫌，我自己放弃表决。",
+    "我的朋友们有十七个，因而九票为多数。每个人都把他的球投进了一个窄口的柳条筐，柳条筐是用来装编了号的球的，赌场上打牌的人就通过抽取它们来确定座位。我们都多多少少都有些好奇，因为这种澄清道德感的投票确实很新颖。投票箱里出现了九个白球！这个结果没有使我吃惊，可是我想到要数数我的裁决人里面和我年龄相仿的人的数目。这些决疑者们的数目恰恰是九个，他们都有同样的想法。",
+    "“哦！哦！”我自语道，“他们一面一致地反对这桩婚事，一面又一致地支持它！我该怎么解决这个问题呢？”",
+    "“那位岳父住在哪里？”我的一位疏于考虑的校友问道，他不像其他人那么久经世故。",
+    "“没有岳父了。”我回答，“以前，我的良心已经足够明白地告诉我，你们的裁决是多余的。如今它的声音变弱了，这就是让我变得怯懦的原因。大约两个月以前，我收到了这封极具诱惑的信。”",
+    "我从皮包里取出下面这封邀请函给他们看：",
+    "“敬请您参加塔耶费公司经理，前军队粮食肉类供应商，生前荣誉军团骑士勋章、金马刺勋章获得者，巴黎国民警卫队掷弹兵一连上尉，让·弗雷德里克·塔耶费先生的出殡、祭奠和安葬仪式。塔耶费先生于五月一日在茹贝尔街的住所逝世。仪式将于……",
+    "“在……，等等。”",
+    "“现在我怎么办？”我继续说，“我把这个问题大体提到你们面前。塔耶费小姐的不动产毫无疑问是一片血的海洋，她从她父亲那儿继承下来的是一大片血地。这我知道。但是，普罗斯珀·马尼昂没有留下继承人，但是，我也没能发现在安德纳赫被谋杀的商人的家人。因此，我把财产交还给谁呢？财产应该全部交还吗？我有权透露一个我偶然发现的秘密吗？在一个无辜女孩的嫁妆里加上一颗被谋杀的脑袋，给她的后半生带来噩梦，剥夺她的幻想，并对她说：‘你的金子上沾满了血’？我曾向一位老牧师借过一本《良心案例辞典》，但是没找到任何能解决我的疑惑的东西。我要为普罗斯珀·马尼昂、瓦朗费、塔耶费长眠的灵魂作虔诚的追思弥撒吗？我们现在已经是在十九世纪中期了！我要建一所医院，或创立一项道德奖吗？一项道德奖可能会颁发给恶棍们，至于医院，在我看来它们如今已经成为恶习的保护所。另外，这类慈善行为或多或少使虚荣心获利，它们能构成赔偿吗？我要对谁进行赔偿呢？但是，我在恋爱，我在热烈地恋爱。我的爱情就是我的生命。如果我没来由地就建议一个习惯了奢华、优雅、充满艺术享受的生活的姑娘，一个喜欢慵懒地倾听罗西尼音乐的年轻姑娘，放弃自己的一百五十万法郎，施舍给衰弱的老人或堕落的乞丐，她会笑着转过身去，或者她的亲密朋友会告诉她说，我是个疯狂的小丑。如果在恋爱的心醉神迷中，我向她描绘简朴生活的魅力和卢瓦尔河畔的一所小房子，如果我请求她为了我们的爱情牺牲她巴黎的生活，那首先将会是一个道德高尚的谎言；其次，我或许是在打开通向某种痛苦经历的道路，我或许会暂时失去一个热爱社交、热爱舞会、热爱个人装饰品、热爱我的姑娘的心。某个长着好看的小卷胡子、修长、活泼、会弹钢琴、会背拜伦勋爵的诗、会优雅地骑马的军官可能把她从我这里抢走。我该怎么办？看在上帝的份上，给我提点建议吧！”",
+    "那个诚实的人，那个我已经告诉过你的很像珍妮·迪恩斯的父亲的清教徒到此刻一言未发，这时他耸耸肩，看着我说：",
+    "“白痴！你为什么问他是否来自博韦呢？”"
    ],
    "en_paragraphs": [
-    "Cover",
     "Honoré de Balzac",
-    "THE RED INN北京 Beijing",
-    "DEDICATIONTo Monsieur le Marquis de Custine.",
-    "THE RED INNIn I know not what year a Parisian banker, who had very extensive commercial relations with Germany, was entertaining at dinner one of those friends whom men of business often make in the markets of the world through correspondence; a man hitherto personally unknown to him. This friend, the head of a rather important house in Nuremberg, was a stout worthy German, a man of taste and erudition, above all a man of pipes, having a fine, broad, Nurembergian face, with a square open forehead adorned by a few sparse locks of yellowish hair. He was the type of the sons of that pure and noble Germany, so fertile in honorable natures, whose peaceful manners and morals have never been lost, even after seven invasions.",
+    "THE RED INN DEDICATION",
+    "To Monsieur le Marquis de Custine.",
+    "THE RED INN In I know not what year a Parisian banker, who had very extensive commercial relations with Germany, was entertaining at dinner one of those friends whom men of business often make in the markets of the world through correspondence; a man hitherto personally unknown to him. This friend, the head of a rather important house in Nuremberg, was a stout worthy German, a man of taste and erudition, above all a man of pipes, having a fine, broad, Nurembergian face, with a square open forehead adorned by a few sparse locks of yellowish hair. He was the type of the sons of that pure and noble Germany, so fertile in honorable natures, whose peaceful manners and morals have never been lost, even after seven invasions.",
     "This stranger laughed with simplicity, listened attentively, and drank remarkably well, seeming to like champagne as much perhaps as he liked his straw-colored Johannisberger. His name was Hermann, which is that of most Germans whom authors bring upon their scene. Like a man who does nothing frivolously, he was sitting squarely at the banker's table and eating with that Teutonic appetite so celebrated throughout Europe, saying, in fact, a conscientious farewell to the cookery of the great Careme.",
     "To do honor to his guest the master of the house had invited a few intimate friends, capitalists or merchants, and several agreeable and pretty women, whose pleasant chatter and frank manners were in harmony with German cordiality. Really, if you could have seen, as I saw, this joyous gathering of persons who had drawn in their commercial claws, and were speculating only on the pleasures of life, you would have found no cause to hate usurious discounts, or to curse bankruptcies. Mankind can't always be doing evil. Even in the society of pirates one might find a few sweet hours during which we could fancy their sinister craft a pleasure-boat rocking on the deep.",
     "\"Before we part, Monsieur Hermann will, I trust, tell one more German story to terrify us?\"",
@@ -1078,7 +1222,7 @@
     "(\"Ah! true,\" cried Monsieur Hermann, with an air of triumph. \"Yes, the other's name was Frederic, Frederic! I remember now!\"",
     "My neighbor touched my foot, and made me a sign to look at Monsieur Taillefer. The former purveyor had negligently dropped his hand over his eyes, but between the interstices of his fingers we thought we caught a darkling flame proceeding from them.",
     "\"Hein?\" she said in my ear, \"what if his name were Frederic?\"",
-    "I answered with a glance, which said to her: \"Silence!\"Hermann continued:)",
+    "I answered with a glance, which said to her: \"Silence!\" Hermann continued:)",
     "\"Frederic!\" cried the young surgeon, \"Frederic basely deserted me. He must have been afraid. Perhaps he is still hidden in the inn, for our horses were both in the courtyard this morning. What an incomprehensible mystery!\" he went on, after a moment's silence. \"Somnambulism! somnambulism? I never had but one attack in my life, and that was when I was six years old. Must I go from this earth,\" he cried, striking the ground with his foot, \"carrying with me all there is of friendship in the world? Shall I die a double death, doubting a fraternal love begun when we were only five years old, and continued through school and college? Where is Frederic?\"",
     "He wept. Can it be that we cling more to a sentiment than to life?",
     "\"Let us go in,\" he said; \"I prefer to be in my cell. I do not wish to be seen weeping. I shall go courageously to death, but I cannot play the heroic at all moments; I own I regret my beautiful young life. All last night I could not sleep; I remembered the scenes of my childhood; I fancied I was running in the fields. Ah! I had a future,\" he said, suddenly interrupting himself; \"and now, twelve men, a sub-lieutenant shouting 'Carry-arms, aim, fire!' a roll of drums, and infamy! that's my future now. Oh! there must be a God, or it would all be too senseless.\"",
@@ -1112,47 +1256,77 @@
     "\"Well,\" I cried, \"before the end of this evening, I will hunt that murderer out of the slough in which he is hiding.\"",
     "Every day, before our eyes, a moral phenomenon of amazing profundity takes place which is, nevertheless, so simple as never to be noticed. If two men meet in a salon, one of whom has the right to hate or despise the other, whether from a knowledge of some private and latent fact which degrades him, or of a secret condition, or even of a coming revenge, those two men divine each other's souls, and are able to measure the gulf which separates or ought to separate them. They observe each other unconsciously; their minds are preoccupied by themselves; through their looks, their gestures, an indefinable emanation of their thought transpires; there's a magnet between them. I don't know which has the strongest power of attraction, vengeance or crime, hatred or insult. Like a priest who cannot consecrate the host in presence of an evil spirit, each is ill at ease and distrustful; one is polite, the other surly, but I know not which; one colors or turns pale, the other trembles. Often the avenger is as cowardly as the victim. Few men have the courage to invoke an evil, even when just or necessary, and men are silent or forgive a wrong from hatred of uproar or fear of some tragic ending.",
     "This introsusception of our souls and our sentiments created a mysterious struggle between Taillefer and myself. Since the first inquiry I had put to him during Monsieur Hermann's narrative, he had steadily avoided my eye. Possibly he avoided those of all the other guests. He talked with the youthful, inexperienced daughter of the banker, feeling, no doubt, like many other criminals, a need of drawing near to innocence, hoping to find rest there. But, though I was a long distance from him, I heard him, and my piercing eye fascinated his. When he thought he could watch me unobserved our eyes met, and his eyelids dropped immediately.",
-    "Weary of this torture, Taillefer seemed determined to put an end to it by sitting down at a card-table. I at once went to bet on his adversary; hoping to lose my money. The wish was granted; the player left the table and I took his place, face to face with the murderer.\"Monsieur,\" I said, while he dealt the cards, \"may I ask if you are Monsieur Frederic Taillefer, whose family I know very well at Beauvais?\"",
-    "\"Yes, monsieur,\" he answered.He dropped the cards, turned pale, put his hands to his head and rose, asking one of the bettors to take his hand.",
+    "Weary of this torture, Taillefer seemed determined to put an end to it by sitting down at a card-table. I at once went to bet on his adversary; hoping to lose my money. The wish was granted; the player left the table and I took his place, face to face with the murderer.",
+    "\"Monsieur,\" I said, while he dealt the cards, \"may I ask if you are Monsieur Frederic Taillefer, whose family I know very well at Beauvais?\"",
+    "\"Yes, monsieur,\" he answered.",
+    "He dropped the cards, turned pale, put his hands to his head and rose, asking one of the bettors to take his hand.",
     "\"It is too hot here,\" he cried; \"I fear—”",
     "He did not end the sentence. His face expressed intolerable suffering, and he went out hastily. The master of the house followed him and seemed to take an anxious interest in his condition. My neighbor and I looked at each other, but I saw a tinge of bitter sadness or reproach upon her countenance.",
-    "\"Do you think your conduct is merciful?\" she asked, drawing me to the embrasure of a window just as I was leaving the card-table, having lost all my money. \"Would you accept the power of reading hearts? Why not leave things to human justice or divine justice? We may escape one but we cannot escape the other. Do you think the privilege of a judge of the court of assizes so much to be envied? You have almost done the work of an executioner.\"\"After sharing and stimulating my curiosity, why are you now lecturing me on morality?\"",
-    "\"You have made me reflect,\" she answered.\"So, then, peace to villains, war to the sorrowful, and let's deify gold! However, we will drop the subject,\" I added, laughing. \"Do you see that young girl who is just entering the salon?\"",
-    "\"Yes, what of her?\"\"I met her, three days ago, at the ball of the Neapolitan ambassador, and I am passionately in love with her. For pity's sake tell me her name. No one was able—”",
-    "\"That is Mademoiselle Victorine Taillefer.\"I grew dizzy.",
+    "\"Do you think your conduct is merciful?\" she asked, drawing me to the embrasure of a window just as I was leaving the card-table, having lost all my money. \"Would you accept the power of reading hearts? Why not leave things to human justice or divine justice? We may escape one but we cannot escape the other. Do you think the privilege of a judge of the court of assizes so much to be envied? You have almost done the work of an executioner.\"",
+    "\"After sharing and stimulating my curiosity, why are you now lecturing me on morality?\"",
+    "\"You have made me reflect,\" she answered.",
+    "\"So, then, peace to villains, war to the sorrowful, and let's deify gold! However, we will drop the subject,\" I added, laughing. \"Do you see that young girl who is just entering the salon?\"",
+    "\"Yes, what of her?\"",
+    "\"I met her, three days ago, at the ball of the Neapolitan ambassador, and I am passionately in love with her. For pity's sake tell me her name. No one was able—”",
+    "\"That is Mademoiselle Victorine Taillefer.\"",
+    "I grew dizzy.",
     "\"Her step-mother,\" continued my neighbor, \"has lately taken her from a convent, where she was finishing, rather late in the day, her education. For a long time her father refused to recognize her. She comes here for the first time. She is very beautiful and very rich.\"",
     "These words were accompanied by a sardonic smile.",
-    "At this moment we heard violent, but smothered outcries; they seemed to come from a neighboring apartment and to be echoed faintly back through the garden.\"Isn't that the voice of Monsieur Taillefer?\"I said.",
+    "At this moment we heard violent, but smothered outcries; they seemed to come from a neighboring apartment and to be echoed faintly back through the garden.",
+    "\"Isn't that the voice of Monsieur Taillefer?\"I said.",
     "We gave our full attention to the noise; a frightful moaning reached our ears. The wife of the banker came hurriedly towards us and closed the window.",
-    "\"Let us avoid a scene,\" she said. \"If Mademoiselle Taillefer hears her father, she might be thrown into hysterics.\"The banker now re-entered the salon, looked round for Victorine, and said a few words in her ear. Instantly the young girl uttered a cry, ran to the door, and disappeared. This event produced a great sensation. The card-players paused. Every one questioned his neighbor. The murmur of voices swelled, and groups gathered.",
-    "\"Can Monsieur Taillefer be—” I began.“—dead?\" said my sarcastic neighbor. \"You would wear the gayest mourning, I fancy!\"",
-    "\"But what has happened to him?\"\"The poor dear man,\" said the mistress of the house, \"is subject to attacks of a disease the name of which I never can remember, though Monsieur Brousson has often told it to me; and he has just been seized with one.\"",
+    "\"Let us avoid a scene,\" she said. \"If Mademoiselle Taillefer hears her father, she might be thrown into hysterics.\"",
+    "The banker now re-entered the salon, looked round for Victorine, and said a few words in her ear. Instantly the young girl uttered a cry, ran to the door, and disappeared. This event produced a great sensation. The card-players paused. Every one questioned his neighbor. The murmur of voices swelled, and groups gathered.",
+    "\"Can Monsieur Taillefer be—” I began.",
+    "“—dead?\" said my sarcastic neighbor. \"You would wear the gayest mourning, I fancy!\"",
+    "\"But what has happened to him?\"",
+    "\"The poor dear man,\" said the mistress of the house, \"is subject to attacks of a disease the name of which I never can remember, though Monsieur Brousson has often told it to me; and he has just been seized with one.\"",
     "\"What is the nature of the disease?\" asked an examining-judge.",
-    "\"Oh, it is something terrible, monsieur,\" she replied. \"The doctors know no remedy. It causes the most dreadful suffering. One day, while the unfortunate man was staying at my country-house, he had an attack, and I was obliged to go away and stay with a neighbor to avoid hearing him; his cries were terrible; he tried to kill himself; his daughter was obliged to have him put into a strait-jacket and fastened to his bed. The poor man declares there are live animals in his head gnawing his brain; every nerve quivers with horrible shooting pains, and he writhes in torture. He suffers so much in his head that he did not even feel the moxas they used formerly to apply to relieve it; but Monsieur Brousson, who is now his physician, has forbidden that remedy, declaring that the trouble is a nervous affection, an inflammation of the nerves, for which leeches should be applied to the neck, and opium to the head. As a result, the attacks are not so frequent; they appear now only about once a year, and always late in the autumn. When he recovers, Taillefer says repeatedly that he would far rather die than endure such torture.”\"Then he must suffer terribly!\" said a broker, considered a wit, who was present.",
+    "\"Oh, it is something terrible, monsieur,\" she replied. \"The doctors know no remedy. It causes the most dreadful suffering. One day, while the unfortunate man was staying at my country-house, he had an attack, and I was obliged to go away and stay with a neighbor to avoid hearing him; his cries were terrible; he tried to kill himself; his daughter was obliged to have him put into a strait-jacket and fastened to his bed. The poor man declares there are live animals in his head gnawing his brain; every nerve quivers with horrible shooting pains, and he writhes in torture. He suffers so much in his head that he did not even feel the moxas they used formerly to apply to relieve it; but Monsieur Brousson, who is now his physician, has forbidden that remedy, declaring that the trouble is a nervous affection, an inflammation of the nerves, for which leeches should be applied to the neck, and opium to the head. As a result, the attacks are not so frequent; they appear now only about once a year, and always late in the autumn. When he recovers, Taillefer says repeatedly that he would far rather die than endure such torture.”",
+    "\"Then he must suffer terribly!\" said a broker, considered a wit, who was present.",
     "\"Oh,\" continued the mistress of the house, \"last year he nearly died in one of these attacks. He had gone alone to his country-house on pressing business. For want, perhaps, of immediate help, he lay twenty-two hours stiff and stark as though he were dead. A very hot bath was all that saved him.”",
-    "\"It must be a species of lockjaw,\" said one of the guests.\"I don't know,\" she answered. \"He got the disease in the army nearly thirty years ago. He says it was caused by a splinter of wood entering his head from a shot on board a boat. Brousson hopes to cure him. They say the English have discovered a mode of treating the disease with prussic acid—”",
+    "\"It must be a species of lockjaw,\" said one of the guests.",
+    "\"I don't know,\" she answered. \"He got the disease in the army nearly thirty years ago. He says it was caused by a splinter of wood entering his head from a shot on board a boat. Brousson hopes to cure him. They say the English have discovered a mode of treating the disease with prussic acid—”",
     "At that instant a still more piercing cry echoed through the house, and froze us with horror.",
-    "\"There! that is what I listened to all day long last year,\" said the banker's wife. \"It made me jump in my chair and rasped my nerves dreadfully. But, strange to say, poor Taillefer, though he suffers untold agony, is in no danger of dying. He eats and drinks as well as ever during even short cessations of the pain—nature is so queer! A German doctor told him it was a form of gout in the head, and that agrees with Brousson's opinion.\"I left the group around the mistress of the house and went away. On the staircase I met Mademoiselle Taillefer, whom a footman had come to fetch.",
+    "\"There! that is what I listened to all day long last year,\" said the banker's wife. \"It made me jump in my chair and rasped my nerves dreadfully. But, strange to say, poor Taillefer, though he suffers untold agony, is in no danger of dying. He eats and drinks as well as ever during even short cessations of the pain—nature is so queer! A German doctor told him it was a form of gout in the head, and that agrees with Brousson's opinion.\"",
+    "I left the group around the mistress of the house and went away. On the staircase I met Mademoiselle Taillefer, whom a footman had come to fetch.",
     "\"Oh!\" she said to me, weeping, \"what has my poor father ever done to deserve such suffering?—so kind as he is!”",
-    "I accompanied her downstairs and assisted her in getting into the carriage, and there I saw her father bent almost double.Mademoiselle Taillefer tried to stifle his moans by putting her handkerchief to his mouth; unhappily he saw me; his face became even more distorted, a convulsive cry rent the air, and he gave me a dreadful look as the carriage rolled away.",
-    "That dinner, that evening exercised a cruel influence on my life and on my feelings. I loved Mademoiselle Taillefer, precisely, perhaps, because honor and decency forbade me to marry the daughter of a murderer, however good a husband and father he might be. A curious fatality impelled me to visit those houses where I knew I could meet Victorine; often, after giving myself my word of honor to renounce the happiness of seeing her, I found myself that same evening beside her. My struggles were great. Legitimate love, full of chimerical remorse, assumed the color of a criminal passion. I despised myself for bowing to Taillefer when, by chance, he accompanied his daughter, but I bowed to him all the same.Alas! for my misfortune Victorine is not only a pretty girl, she is also educated, intelligent, full of talent and of charm, without the slightest pedantry or the faintest tinge of assumption. She converses with reserve, and her nature has a melancholy grace which no one can resist. She loves me, or at least she lets me think so; she has a certain smile which she keeps for me alone; for me, her voice grows softer still. Oh, yes! she loves me! But she adores her father; she tells me of his kindness, his gentleness, his excellent qualities. Those praises are so many dagger-thrusts with which she stabs me to the heart.",
-    "One day I came near making myself the accomplice, as it were, of the crime which led to the opulence of the Taillefer family. I was on the point of asking the father for Victorine's hand. But I fled; I travelled; I went to Germany, to Andernach; and then—I returned! I found Victorine pale, and thinner; if I had seen her well in health and gay, I should certainly have been saved. Instead of which my love burst out again with untold violence. Fearing that my scruples might degenerate into monomania, I resolved to convoke a sanhedrim of sound consciences, and obtain from them some light on this problem of high morality and philosophy,—a problem which had been, as we shall see, still further complicated since my return.Two days ago, therefore, I collected those of my friends to whom I attribute most delicacy, probity, and honor. I invited two Englishmen, the secretary of an embassy, and a puritan; a former minister, now a mature statesman; a priest, an old man; also my former guardian, a simple-hearted being who rendered so loyal a guardianship account that the memory of it is still green at the Palais; besides these, there were present a judge, a lawyer, and a notary,—in short, all social opinions, and all practical virtues.",
-    "We began by dining well, talking well, and making some noise; then, at dessert, I related my history candidly, and asked for advice, concealing, of course, the Taillefer name.A profound silence suddenly fell upon the company. Then the notary took leave. He had, he said, a deed to draw.",
-    "The wine and the good dinner had reduced my former guardian to silence; in fact I was obliged later in the evening to put him under guardianship, to make sure of no mishap to him on his way home.\"I understand!\" I cried. \"By not giving an opinion you tell me energetically enough what I ought to do.\"",
-    "On this there came a stir throughout the assembly.A capitalist who had subscribed for the children and tomb of General Foy exclaimed:—",
-    "\"Like Virtue's self, a crime has its degrees.\"\"Rash tongue!\" said the former minister, in a low voice, nudging me with his elbow.",
-    "\"Where's your difficulty?\" asked a duke whose fortune is derived from the estates of stubborn Protestants, confiscated on the revocation of the Edict of Nantes.The lawyer rose, and said:—",
-    "\"In law, the case submitted to us presents no difficulty. Monsieur le duc is right!\" cried the legal organ. \"There are time limitations. Where should we all be if we had to search into the origin of fortunes? This is simply an affair of conscience. If you must absolutely carry the case before some tribunal, go to that of the confessional.\"The Code incarnate ceased speaking, sat down, and drank a glass of champagne. The man charged with the duty of explaining the gospel, the good priest, rose.",
-    "\"God has made us all frail beings,\" he said firmly. \"If you love the heiress of that crime, marry her; but content yourself with the property she derives from her mother; give that of the father to the poor.\"\"But,\" cried one of those pitiless hair-splitters who are often to be met with in the world, \"perhaps the father could make a rich marriage only because he was rich himself; consequently, the marriage was the fruit of the crime.\"",
+    "I accompanied her downstairs and assisted her in getting into the carriage, and there I saw her father bent almost double.",
+    "Mademoiselle Taillefer tried to stifle his moans by putting her handkerchief to his mouth; unhappily he saw me; his face became even more distorted, a convulsive cry rent the air, and he gave me a dreadful look as the carriage rolled away.",
+    "That dinner, that evening exercised a cruel influence on my life and on my feelings. I loved Mademoiselle Taillefer, precisely, perhaps, because honor and decency forbade me to marry the daughter of a murderer, however good a husband and father he might be. A curious fatality impelled me to visit those houses where I knew I could meet Victorine; often, after giving myself my word of honor to renounce the happiness of seeing her, I found myself that same evening beside her. My struggles were great. Legitimate love, full of chimerical remorse, assumed the color of a criminal passion. I despised myself for bowing to Taillefer when, by chance, he accompanied his daughter, but I bowed to him all the same.",
+    "Alas! for my misfortune Victorine is not only a pretty girl, she is also educated, intelligent, full of talent and of charm, without the slightest pedantry or the faintest tinge of assumption. She converses with reserve, and her nature has a melancholy grace which no one can resist. She loves me, or at least she lets me think so; she has a certain smile which she keeps for me alone; for me, her voice grows softer still. Oh, yes! she loves me! But she adores her father; she tells me of his kindness, his gentleness, his excellent qualities. Those praises are so many dagger-thrusts with which she stabs me to the heart.",
+    "One day I came near making myself the accomplice, as it were, of the crime which led to the opulence of the Taillefer family. I was on the point of asking the father for Victorine's hand. But I fled; I travelled; I went to Germany, to Andernach; and then—I returned! I found Victorine pale, and thinner; if I had seen her well in health and gay, I should certainly have been saved. Instead of which my love burst out again with untold violence. Fearing that my scruples might degenerate into monomania, I resolved to convoke a sanhedrim of sound consciences, and obtain from them some light on this problem of high morality and philosophy,—a problem which had been, as we shall see, still further complicated since my return.",
+    "Two days ago, therefore, I collected those of my friends to whom I attribute most delicacy, probity, and honor. I invited two Englishmen, the secretary of an embassy, and a puritan; a former minister, now a mature statesman; a priest, an old man; also my former guardian, a simple-hearted being who rendered so loyal a guardianship account that the memory of it is still green at the Palais; besides these, there were present a judge, a lawyer, and a notary,—in short, all social opinions, and all practical virtues.",
+    "We began by dining well, talking well, and making some noise; then, at dessert, I related my history candidly, and asked for advice, concealing, of course, the Taillefer name.",
+    "A profound silence suddenly fell upon the company. Then the notary took leave. He had, he said, a deed to draw.",
+    "The wine and the good dinner had reduced my former guardian to silence; in fact I was obliged later in the evening to put him under guardianship, to make sure of no mishap to him on his way home.",
+    "\"I understand!\" I cried. \"By not giving an opinion you tell me energetically enough what I ought to do.\"",
+    "On this there came a stir throughout the assembly.",
+    "A capitalist who had subscribed for the children and tomb of General Foy exclaimed:—",
+    "\"Like Virtue's self, a crime has its degrees.\"",
+    "\"Rash tongue!\" said the former minister, in a low voice, nudging me with his elbow.",
+    "\"Where's your difficulty?\" asked a duke whose fortune is derived from the estates of stubborn Protestants, confiscated on the revocation of the Edict of Nantes.",
+    "The lawyer rose, and said:—",
+    "\"In law, the case submitted to us presents no difficulty. Monsieur le duc is right!\" cried the legal organ. \"There are time limitations. Where should we all be if we had to search into the origin of fortunes? This is simply an affair of conscience. If you must absolutely carry the case before some tribunal, go to that of the confessional.\"",
+    "The Code incarnate ceased speaking, sat down, and drank a glass of champagne. The man charged with the duty of explaining the gospel, the good priest, rose.",
+    "\"God has made us all frail beings,\" he said firmly. \"If you love the heiress of that crime, marry her; but content yourself with the property she derives from her mother; give that of the father to the poor.\"",
+    "\"But,\" cried one of those pitiless hair-splitters who are often to be met with in the world, \"perhaps the father could make a rich marriage only because he was rich himself; consequently, the marriage was the fruit of the crime.\"",
     "\"This discussion is, in itself, a verdict. There are some things on which a man does not deliberate,\" said my former guardian, who thought to enlighten the assembly with a flash of inebriety.",
-    "\"Yes!\" said the secretary of an embassy.\"Yes!\" said the priest.",
-    "But the two men did not mean the same thing.A \"doctrinaire,\" who had missed his election to the Chamber by one hundred and fifty votes out of one hundred and fifty-five, here rose.",
-    "\"Messieurs,\" he said, \"this phenomenal incident of intellectual nature is one of those which stand out vividly from the normal condition to which sobriety is subjected. Consequently the decision to be made ought to be the spontaneous act of our consciences, a sudden conception, a prompt inward verdict, a fugitive shadow of our mental apprehension, much like the flashes of sentiment which constitute taste. Let us vote.\"\"Let us vote!\" cried all my guests.",
-    "I have each two balls, one white, one red. The white, symbol of virginity, was to forbid the marriage; the red ball sanctioned it. I myself abstained from voting, out of delicacy.My friends were seventeen in number; nine was therefore the majority. Each man put his ball into the wicker basket with a narrow throat, used to hold the numbered balls when card-players draw for their places at pool. We were all roused to a more or less keen curiosity; for this balloting to clarify morality was certainly original. Inspection of the ballot-box showed the presence of nine white balls! The result did not surprise me; but it came into my head to count the young men of my own age whom I had brought to sit in judgment. These casuists were precisely nine in number; they all had the same thought.",
-    "\"Oh, oh!\" I said to myself, \"here is secret unanimity to forbid the marriage, and secret unanimity to sanction it! How shall I solve that problem?\"\"Where does the father-in-law live?\" asked one my school-friends, heedlessly, being less sophisticated than the others.",
-    "\"There's no longer a father-in-law,\" I replied. \"Hitherto, my conscience has spoken plainly enough to make your verdict superfluous. If today its voice is weakened, here is the cause of my cowardice. I received, about two months ago, this all-seducing letter.”And I showed them the following invitation, which I took from my pocket-book:—",
+    "\"Yes!\" said the secretary of an embassy.",
+    "\"Yes!\" said the priest.",
+    "But the two men did not mean the same thing.",
+    "A \"doctrinaire,\" who had missed his election to the Chamber by one hundred and fifty votes out of one hundred and fifty-five, here rose.",
+    "\"Messieurs,\" he said, \"this phenomenal incident of intellectual nature is one of those which stand out vividly from the normal condition to which sobriety is subjected. Consequently the decision to be made ought to be the spontaneous act of our consciences, a sudden conception, a prompt inward verdict, a fugitive shadow of our mental apprehension, much like the flashes of sentiment which constitute taste. Let us vote.\"",
+    "\"Let us vote!\" cried all my guests.",
+    "I have each two balls, one white, one red. The white, symbol of virginity, was to forbid the marriage; the red ball sanctioned it. I myself abstained from voting, out of delicacy.",
+    "My friends were seventeen in number; nine was therefore the majority. Each man put his ball into the wicker basket with a narrow throat, used to hold the numbered balls when card-players draw for their places at pool. We were all roused to a more or less keen curiosity; for this balloting to clarify morality was certainly original. Inspection of the ballot-box showed the presence of nine white balls! The result did not surprise me; but it came into my head to count the young men of my own age whom I had brought to sit in judgment. These casuists were precisely nine in number; they all had the same thought.",
+    "\"Oh, oh!\" I said to myself, \"here is secret unanimity to forbid the marriage, and secret unanimity to sanction it! How shall I solve that problem?\"",
+    "\"Where does the father-in-law live?\" asked one my school-friends, heedlessly, being less sophisticated than the others.",
+    "\"There's no longer a father-in-law,\" I replied. \"Hitherto, my conscience has spoken plainly enough to make your verdict superfluous. If today its voice is weakened, here is the cause of my cowardice. I received, about two months ago, this all-seducing letter.”",
+    "And I showed them the following invitation, which I took from my pocket-book:—",
     "\"You are invited to be present at the funeral procession, burial services, and interment of Monsieur Jean-Frederic Taillefer, of the house of Taillefer and Company, formerly Purveyor of Commissary-meats, in his lifetime chevalier of the Legion of honor, and of the Golden Spur, captain of the first company of the Grenadiers of the National Guard of Paris, deceased, May 1st, at his residence, rue Joubert; which will take place at, etc., etc.",
-    "\"On the part of, etc.\"\"Now, what am I do to?\" I continued; \"I will put the question before you in a broad way. There is undoubtedly a sea of blood in Mademoiselle Taillefer's estates; her inheritance from her father is a vast Aceldama. I know that. BUT Prosper Magnan left no heirs; BUT, again, I have been unable to discover the family of the merchant who was murdered at Andernach. To whom therefore can I restore that fortune? And ought it to be wholly restored? Have I the right to betray a secret surprised by me,—to add a murdered head to the dowry of an innocent girl, to give her for the rest of her life bad dreams, to deprive her of all her illusions, and say, 'Your gold is stained with blood'? I have borrowed the 'Dictionary of Cases of Conscience' from an old ecclesiastic, but I can find nothing there to solve my doubts. Shall I found pious masses for the repose of the souls of Prosper Magnan, Wahlenfer, and Taillefer? Here we are in the middle of the nineteenth century! Shall I build a hospital, or institute a prize for virtue? A prize for virtue would be given to scoundrels; and as for hospitals, they seem to me to have become in these days the protectors of vice. Besides, such charitable actions, more or less profitable to vanity, do they constitute reparation?—and to whom do I owe reparation? But I love; I love passionately. My love is my life. If I, without apparent motive, suggest to a young girl accustomed to luxury, to elegance, to a life fruitful of all enjoyments of art, a young girl who loves to idly listen at the opera to Rossini's music,—if to her I should propose that she deprive herself of fifteen hundred thousand francs in favor of broken-down old men, or scrofulous paupers, she would turn her back on me and laugh, or her confidential friend would tell her that I'm a crazy jester. If in an ecstasy of love, I should paint to her the charms of a modest life, and a little home on the banks of the Loire; if I were to ask her to sacrifice her Parisian life on the altar of our love, it would be, in the first place, a virtuous lie; in the next, I might only be opening the way to some painful experience; I might lose the heart of a girl who loves society, and balls, and personal adornment, and ME for the time being. Some slim and jaunty officer, with a well-frizzed moustache, who can play the piano, quote Lord Byron, and ride a horse elegantly, may get her away from me. What shall I do? For Heaven's sake, give me some advice!\"",
+    "\"On the part of, etc.\"",
+    "\"Now, what am I do to?\" I continued; \"I will put the question before you in a broad way. There is undoubtedly a sea of blood in Mademoiselle Taillefer's estates; her inheritance from her father is a vast Aceldama. I know that. BUT Prosper Magnan left no heirs; BUT, again, I have been unable to discover the family of the merchant who was murdered at Andernach. To whom therefore can I restore that fortune? And ought it to be wholly restored? Have I the right to betray a secret surprised by me,—to add a murdered head to the dowry of an innocent girl, to give her for the rest of her life bad dreams, to deprive her of all her illusions, and say, 'Your gold is stained with blood'? I have borrowed the 'Dictionary of Cases of Conscience' from an old ecclesiastic, but I can find nothing there to solve my doubts. Shall I found pious masses for the repose of the souls of Prosper Magnan, Wahlenfer, and Taillefer? Here we are in the middle of the nineteenth century! Shall I build a hospital, or institute a prize for virtue? A prize for virtue would be given to scoundrels; and as for hospitals, they seem to me to have become in these days the protectors of vice. Besides, such charitable actions, more or less profitable to vanity, do they constitute reparation?—and to whom do I owe reparation? But I love; I love passionately. My love is my life. If I, without apparent motive, suggest to a young girl accustomed to luxury, to elegance, to a life fruitful of all enjoyments of art, a young girl who loves to idly listen at the opera to Rossini's music,—if to her I should propose that she deprive herself of fifteen hundred thousand francs in favor of broken-down old men, or scrofulous paupers, she would turn her back on me and laugh, or her confidential friend would tell her that I'm a crazy jester. If in an ecstasy of love, I should paint to her the charms of a modest life, and a little home on the banks of the Loire; if I were to ask her to sacrifice her Parisian life on the altar of our love, it would be, in the first place, a virtuous lie; in the next, I might only be opening the way to some painful experience; I might lose the heart of a girl who loves society, and balls, and personal adornment, and ME for the time being. Some slim and jaunty officer, with a well-frizzed moustache, who can play the piano, quote Lord Byron, and ride a horse elegantly, may get her away from me. What shall I do? For Heaven's sake, give me some advice!\"",
     "The honest man, that species of puritan not unlike the father of Jeannie Deans, of whom I have already told you, and who, up to the present moment hadn't uttered a word, shrugged his shoulders, as he looked at me and said:—",
     "\"Idiot! why did you ask him if he came from Beauvais?\""
    ]

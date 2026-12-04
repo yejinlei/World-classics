@@ -72,55 +72,86 @@ def is_trivial_file(paras, metric):
 # 公共 DP 对齐（文件级 / 章节级 共用）
 # ============================================================
 
-def _dp_align(items_a, items_b, metric_a, metric_b, ratio):
-    """通用内容长度 DP 对齐。metric_a/b 是预计算好的数组（长度 = len(items)）。
-    返回 list[('M'|'Z'|'E', ai, bi)]。
+def _dp_align(items_a, items_b, metric_a, metric_b, ratio, max_match_cost=1.35, allow_merge=True):
+    """通用内容长度 DP 对齐（可选 1:2/2:1 合并 + 最大失配拒配）。
+    metric_a/b 是预计算好的数组（长度 = len(items)）。
+    返回 list[('M'|'M12'|'M21'|'Z'|'E', ai_slice, bi_slice)]。
+    为向后兼容，('M', ai, bi) 仍返回整数索引；('M12', ai, (bi0, bi1))、('M21', (ai0, ai1), bi)。
     """
-    # metric_a / metric_b 可以是 callable 或预计算好的数组
     if callable(metric_a): metric_a = [metric_a(x) for x in items_a]
     if callable(metric_b): metric_b = [metric_b(x) for x in items_b]
     na, nb = len(items_a), len(items_b)
     INF = float('inf')
     dp = [[INF] * (nb + 1) for _ in range(na + 1)]
+    back = [[None] * (nb + 1) for _ in range(na + 1)]
     dp[0][0] = 0.0
 
     def match_cost(ma, mb):
-        if ma <= 0 or mb <= 0: return 3.0
-        return abs(math.log((ma / mb) / ratio))
-    def skip_cost(m): return 0.6 if m < 600 else 2.5
+        if ma <= 0 or mb <= 0: return INF
+        c = abs(math.log((ma / mb) / ratio))
+        return c if c <= max_match_cost else INF
+
+    def skip_cost(m):
+        return 0.6 if m < 600 else 1.8
 
     for i in range(na + 1):
         for j in range(nb + 1):
-            if dp[i][j] >= INF: continue
+            cur = dp[i][j]
+            if cur >= INF: continue
+            # 1:1
             if i + 1 <= na and j + 1 <= nb:
                 c = match_cost(metric_a[i], metric_b[j])
-                nd = dp[i][j] + c
-                if nd < dp[i + 1][j + 1]: dp[i + 1][j + 1] = nd
+                if c < INF and cur + c < dp[i + 1][j + 1]:
+                    dp[i + 1][j + 1] = cur + c
+                    back[i + 1][j + 1] = ('M', i, j)
+            if allow_merge:
+                # 1:2 (zh 1 章合并 en 2 章)
+                if i + 1 <= na and j + 2 <= nb:
+                    c = match_cost(metric_a[i], metric_b[j] + metric_b[j + 1])
+                    if c < INF:
+                        nd = cur + c + 0.35
+                        if nd < dp[i + 1][j + 2]:
+                            dp[i + 1][j + 2] = nd
+                            back[i + 1][j + 2] = ('M12', i, (j, j + 2))
+                # 2:1 (zh 2 章合并 en 1 章)
+                if i + 2 <= na and j + 1 <= nb:
+                    c = match_cost(metric_a[i] + metric_a[i + 1], metric_b[j])
+                    if c < INF:
+                        nd = cur + c + 0.35
+                        if nd < dp[i + 2][j + 1]:
+                            dp[i + 2][j + 1] = nd
+                            back[i + 2][j + 1] = ('M21', (i, i + 2), j)
+            # skip zh
             if i + 1 <= na:
-                c = skip_cost(metric_a[i])
-                nd = dp[i][j] + c
-                if nd < dp[i + 1][j]: dp[i + 1][j] = nd
+                nd = cur + skip_cost(metric_a[i])
+                if nd < dp[i + 1][j]:
+                    dp[i + 1][j] = nd
+                    back[i + 1][j] = ('Z', i, None)
+            # skip en
             if j + 1 <= nb:
-                c = skip_cost(metric_b[j])
-                nd = dp[i][j] + c
-                if nd < dp[i][j + 1]: dp[i][j + 1] = nd
+                nd = cur + skip_cost(metric_b[j])
+                if nd < dp[i][j + 1]:
+                    dp[i][j + 1] = nd
+                    back[i][j + 1] = ('E', None, j)
 
     path = []
     i, j = na, nb
     while i > 0 or j > 0:
-        if i >= 1 and j >= 1:
-            c = match_cost(metric_a[i - 1], metric_b[j - 1])
-            if abs(dp[i][j] - (dp[i - 1][j - 1] + c)) < 1e-9:
-                path.append(('M', i - 1, j - 1)); i -= 1; j -= 1; continue
-        if i >= 1:
-            c = skip_cost(metric_a[i - 1])
-            if abs(dp[i][j] - (dp[i - 1][j] + c)) < 1e-9:
-                path.append(('Z', i - 1, None)); i -= 1; continue
-        if j >= 1:
-            c = skip_cost(metric_b[j - 1])
-            if abs(dp[i][j] - (dp[i][j - 1] + c)) < 1e-9:
-                path.append(('E', None, j - 1)); j -= 1; continue
-        break
+        step = back[i][j]
+        if step is None:
+            break
+        typ, a, b = step
+        path.append(step)
+        if typ == 'M':
+            i -= 1; j -= 1
+        elif typ == 'M12':
+            i -= 1; j -= 2
+        elif typ == 'M21':
+            i -= 2; j -= 1
+        elif typ == 'Z':
+            i -= 1
+        elif typ == 'E':
+            j -= 1
     path.reverse()
     return path
 
@@ -163,20 +194,37 @@ def load_chapters(zh_dir, en_dir):
     z_metrics = [x['m'] for x in zinfo]
     e_metrics = [x['m'] for x in einfo]
     ratio = _ratio(z_metrics, e_metrics)
-    path = _dp_align(zinfo, einfo, z_metrics, e_metrics, ratio)
+    # 源1(extracted) 已按文件独立分章，禁用 1:2/2:1 合并以防目录/前言文件并入正文第一章
+    path = _dp_align(zinfo, einfo, z_metrics, e_metrics, ratio, allow_merge=False)
 
     chapters = []
     idx = 0
     for typ, zi0, ej0 in path:
-        if typ != 'M': continue
-        z = zinfo[zi0]; e = einfo[ej0]
-        if is_trivial_file(z['paras'], z['m']) and is_trivial_file(e['paras'], e['m']):
+        if typ not in ('M', 'M12', 'M21'): continue
+        if typ == 'M':
+            z_list = [zinfo[zi0]]; e_list = [einfo[ej0]]
+        elif typ == 'M12':
+            z_list = [zinfo[zi0]]; e_list = einfo[ej0[0]:ej0[1]]
+        else:  # M21
+            z_list = zinfo[zi0[0]:zi0[1]]; e_list = [einfo[ej0]]
+
+        z_paras = [p for x in z_list for p in x['paras']]
+        e_paras = [p for x in e_list for p in x['paras']]
+        z_m = sum(x['m'] for x in z_list)
+        e_m = sum(x['m'] for x in e_list)
+        if is_trivial_file(z_paras, z_m) and is_trivial_file(e_paras, e_m):
             continue
-        pairs = build_pairs(z['paras'], e['paras'])
+        pairs = build_pairs(z_paras, e_paras)
         if not pairs: continue
         idx += 1
-        z_title = re.sub(r'^[\d]+_', '', z['f']).replace('.txt', '').strip()
-        e_title = re.sub(r'^[\d]+_', '', e['f']).replace('.txt', '').strip()
+        z_title = ' / '.join(
+            re.sub(r'^[\d]+_', '', x['f']).replace('.txt', '').strip()
+            for x in z_list
+        ).strip(' /')
+        e_title = ' / '.join(
+            re.sub(r'^[\d]+_', '', x['f']).replace('.txt', '').strip()
+            for x in e_list
+        ).strip(' /')
         chapters.append({
             'chapter_idx': idx,
             'title_zh': z_title or f'第 {idx} 章',
@@ -220,34 +268,87 @@ def find_body(text, lang='zh'):
         return 0
 
 
+_EN_WORD_NUM = (
+    r'(?:ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|'
+    r'ELEVEN|TWELVE|THIRTEEN|FOURTEEN|FIFTEEN|SIXTEEN|SEVENTEEN|EIGHTEEN|NINETEEN|'
+    r'TWENTY|THIRTY|FORTY|FIFTY)(?:[\-\s](?:ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE))?'
+)
+
+def _is_boilerplate_para(p):
+    """过滤外研社版权/封面/目录引导残余行。"""
+    s = p.strip()
+    if not s: return True
+    low = s.lower()
+    if 'fltrp.com' in low or 'banquan@' in low or '举报电话' in s or '法律顾问' in s:
+        return True
+    if s in ('Cover', '北京 Beijing', '目 录', '目录', '返回总目录', '正文', '正 文', '书名页'):
+        return True
+    return False
+
+
+def _is_toc_chunk(chunk, lang):
+    """判断 __START__ 块是否主要是目录/封面页而非正文。"""
+    paras = [p for p in clean_paras(chunk) if not _is_boilerplate_para(p)]
+    if not paras:
+        return True
+    if lang == 'en':
+        # 若超过 40% 的段落都是短标题/含中文对照目录行，则视为 TOC
+        toc_like = sum(
+            1 for p in paras
+            if len(p) < 160 and (
+                re.match(r'^(?:CHAPTER|Chapter|PART|Part|BOOK|Book|ACT|Act|SECTION|Section|LETTER|Letter)\b', p)
+                or len(re.findall(r'[\u4e00-\u9fff]', p)) >= 3
+            )
+        )
+        if toc_like >= 3 and toc_like / len(paras) >= 0.35:
+            return True
+        if en_words(paras) < 80:
+            return True
+    else:
+        toc_like = sum(
+            1 for p in paras
+            if len(p) < 60 and re.match(r'^第[一二三四五六七八九十百千万零\d]+[章节回部卷篇节幕]', p)
+        )
+        if toc_like >= 3 and toc_like / len(paras) >= 0.35:
+            return True
+        if zh_chars(paras) < 100:
+            return True
+    return False
+
+
 def split_into_chapters(text, lang):
-    """从正文中按章节标题切分。返回 [{'title':..., 'text':...}]。"""
-    text = text.strip()
+    """从正文中按章节标题切分（严格行锚定，防止误切普通自然段）。返回 [{'title':..., 'text':...}]。"""
+    text = text.replace('\r\n', '\n').replace('\r', '\n').strip()
     if lang == 'zh':
         body_start = find_body(text, 'zh')
         body = text[body_start:].strip()
+        # (pattern, flags) —— 均要求独占一行（行尾为换行或结尾），严禁匹配正文段落首字
         pats = [
-            r'\n\s*\n\s*(第[一二三四五六七八九十百千万零\d]+[章节回部卷篇节幕])',
-            r'\n\s*\n\s*([一二三四五六七八九十百千万]+)',
+            (r'(?:^|\n\s*\n)[ \t]*(第[一二三四五六七八九十百千万零\d]+[章节回部卷篇节幕](?:[^\n]{0,120})?)(?=[ \t]*(?:\n|$))', 0),
+            (r'(?:^|\n\s*\n)[ \t]*([一二三四五六七八九十百千万]{1,5}[、.．]?)(?=[ \t]*(?:\n|$))', 0),
+            (r'(?:^|\n\s*\n)[ \t]*(卷[一二三四五六七八九十百千万\d]+(?:[^\n]{0,80})?)(?=[ \t]*(?:\n|$))', 0),
         ]
     else:
-        body = text  # en 可能无中文标记，直接搜
+        body = text
         pats = [
-            r'\n\s*\n\s*(CHAPTER\s*[\dIVXLCDM]+)',
-            r'\n\s*\n\s*(Chapter\s*\d+)',
-            r'\n\s*\n\s*(PART\s*\d+)',
-            r'\n\s*\n\s*(ACT\s*[\dIVXLCDM]+)',
-            r'\n\s*\n\s*(Act\s*[\dIVXLCDM]+)',
-            r'\n\s*\n\s*([IVXLCDM]{1,6})\s*\n',
+            (rf'(?:^|\n\s*\n)[ \t]*((?:CHAPTER|Chapter)\s+(?:[\dIVXLCDM]+|{_EN_WORD_NUM})(?:[^\n]{{0,240}})?)(?=[ \t]*(?:\n|$))', 0),
+            (rf'(?:^|\n\s*\n)[ \t]*((?:PART|Part|BOOK|Book|ACT|Act|SECTION|Section|LETTER|Letter)\s+(?:[\dIVXLCDM]+|{_EN_WORD_NUM})(?:[^\n]{{0,200}})?)(?=[ \t]*(?:\n|$))', 0),
+            # 严格区分大小写的独立罗马数字行，避免匹配小写 i / dim / did / mix
+            (r'(?:^|\n\s*\n)[ \t]*([IVXLCDM]{1,6}\.?)(?=[ \t]*(?:\n|$))', 0),
         ]
 
     breaks = []
-    for pat in pats:
-        for m in re.finditer(pat, body, re.IGNORECASE):
-            breaks.append((m.start(), m.group(1).strip()[:50]))
+    for pat, flags in pats:
+        for m in re.finditer(pat, body, flags):
+            pos = m.start(1)
+            title = m.group(1).strip()[:60]
+            # 英文行若包含大量汉字（双语目录行），跳过
+            if lang == 'en' and len(re.findall(r'[\u4e00-\u9fff]', title)) >= 2:
+                continue
+            breaks.append((pos, title))
     breaks.sort(key=lambda x: x[0])
 
-    # 去重（太近的 break 合并）
+    # 去重（太近的 break 合并，例如目录区连续短行）
     deduped = [(0, '__START__')]
     for pos, title in breaks:
         if pos - deduped[-1][0] > 300:
@@ -260,8 +361,14 @@ def split_into_chapters(text, lang):
         end = deduped[i + 1][0]
         title = deduped[i][1]
         chunk = body[start:end].strip()
-        if len(chunk) > 200:
+        if title == '__START__' and _is_toc_chunk(chunk, lang):
+            continue
+        if len(chunk) > 150:
             chapters.append({'title': title, 'text': chunk})
+
+    # 若未切出任何章节，整本作为单章回退（仅在非纯目录时）
+    if not chapters and len(body) > 300:
+        chapters.append({'title': '全文' if lang == 'zh' else 'Full Text', 'text': body})
     return chapters
 
 
@@ -300,6 +407,12 @@ def rebuild_fltrp(src_dir):
     if not zh_full or not en_full:
         return None, 'no_text'
 
+    # 单语源保护：避免将纯中文书强行配对到外研社版权 URL
+    tot_z = zh_chars(zh_full)
+    tot_e = en_words(en_full)
+    if tot_z < 300 or tot_e < 300 or (tot_z / max(tot_e, 1)) > 10.0 or (tot_e / max(tot_z, 1)) > 5.0:
+        return None, f'monolingual_source (zh={tot_z}, en={tot_e})'
+
     zh_chs = split_into_chapters(zh_full, 'zh')
     en_chs = split_into_chapters(en_full, 'en')
     if not zh_chs or not en_chs:
@@ -314,19 +427,27 @@ def rebuild_fltrp(src_dir):
     chapters = []
     idx = 0
     for typ, zi0, ej0 in path:
-        if typ != 'M': continue
-        zc = zh_chs[zi0]; ec = en_chs[ej0]
-        z_paras = clean_paras(zc['text'])
-        e_paras = clean_paras(ec['text'])
-        if len(z_paras) < 5 or len(e_paras) < 5:
+        if typ not in ('M', 'M12', 'M21'): continue
+        if typ == 'M':
+            zc_list = [zh_chs[zi0]]; ec_list = [en_chs[ej0]]
+        elif typ == 'M12':
+            zc_list = [zh_chs[zi0]]; ec_list = en_chs[ej0[0]:ej0[1]]
+        else:  # M21
+            zc_list = zh_chs[zi0[0]:zi0[1]]; ec_list = [en_chs[ej0]]
+
+        z_paras = [p for c in zc_list for p in clean_paras(c['text']) if not _is_boilerplate_para(p)]
+        e_paras = [p for c in ec_list for p in clean_paras(c['text']) if not _is_boilerplate_para(p)]
+        if zh_chars(z_paras) < 50 or en_words(e_paras) < 30:
             continue
         pairs = build_pairs(z_paras, e_paras)
         if not pairs: continue
         idx += 1
+        zt = ' / '.join(c['title'] for c in zc_list if c['title'] and c['title'] != '__START__')
+        et = ' / '.join(c['title'] for c in ec_list if c['title'] and c['title'] != '__START__')
         chapters.append({
             'chapter_idx': idx,
-            'title_zh': zc['title'] or f'第 {idx} 章',
-            'title_en': ec['title'] or f'Chapter {idx}',
+            'title_zh': zt or f'第 {idx} 章',
+            'title_en': et or f'Chapter {idx}',
             'pairs': pairs,
             'zh_paragraphs': [p['zh'] for p in pairs],
             'en_paragraphs': [p['en'] for p in pairs],
@@ -421,6 +542,8 @@ def main():
         nd = dict(d)
         nd['chapters'] = chs
         new_pairs = sum(len(c['pairs']) for c in chs)
+        if 'total_pairs' in nd:
+            nd['total_pairs'] = new_pairs
         new_empty = sum(1 for c in chs for z in c['zh_paragraphs'] if not z.strip())
         delta = new_pairs - old_pairs
         flag = '✓' if new_empty == 0 else '⚠'

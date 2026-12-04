@@ -8,257 +8,67 @@
  "chapters": [
   {
    "chapter_idx": 1,
-   "title_zh": "第一卷",
-   "title_en": "__START__",
-   "pairs": [
-    {
-     "zh": "第一卷第一章第二章第三章第四章第五章",
-     "en": "书名原文： On Generation and Corruption"
-    },
-    {
-     "zh": "第六章第七章第八章第九章第十章第二卷",
-     "en": "网 址： http://www.fltrp.com"
-    },
-    {
-     "zh": "第一章第二章第三章第四章第五章第六章",
-     "en": "Contents"
-    },
-    {
-     "zh": "第七章第八章第九章第十章第十一章论生成与消亡",
-     "en": "Book I"
-    },
-    {
-     "zh": "论生成与消亡[1] 恩培多克勒(Empedocles,前493—前433)，古希腊哲学家、诗人、医生。他认为万物皆由火、水、土、气四种元素形成。",
-     "en": "Chapter 1"
-    },
-    {
-     "zh": "[2] 阿那克萨哥拉（Anaxagoras,前500?—前428?），古希腊唯物主义哲学家。他致力于解决“一”和“多”的矛盾，以种子的无限多元的本原直接说明自然界的无限多样性。",
-     "en": "Chapter 2Chapter 3Chapter 4Chapter 5"
-    },
-    {
-     "zh": "[3] 留基伯（Leucippus, 前500?—前440?），古希腊唯物主义哲学家、原子论创始人之一。",
-     "en": "Chapter 6Chapter 7"
-    },
-    {
-     "zh": "[4] 德谟克利特(Democritus, 前460—前370)，古希腊唯物主义哲学家、原子论创始人之一。他认为万物的本原是原子和虚空，即存在和非存在。",
-     "en": "Chapter 8Chapter 9Chapter 10"
-    },
-    {
-     "zh": "论生成与消亡[1] 《蒂迈欧篇》（Timaeus），柏拉图晚期著作，是代表其思想的一部重要作品。论生成与消亡",
-     "en": "Book II"
-    },
-    {
-     "zh": "[1] 巴门尼德（Parmenides, 前515?—前445?），古希腊哲学家，埃利亚学派的奠基人。他认为存在不生不灭，作为单一连续不可分的整体而存在。",
-     "en": "Chapter 1Chapter 2"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 3"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 4"
-    },
-    {
-     "zh": "[1] 留求斯(Lynceus)，希腊神话中阿哥斯城邦的一个国王，以目光敏锐著称。",
-     "en": "Chapter 5Chapter 6"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 7"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 8"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 9"
-    },
-    {
-     "zh": "论生成与消亡论生成与消亡论生成与消亡",
-     "en": "Chapter 10"
-    }
-   ],
-   "zh_paragraphs": [
-    "第一卷第一章第二章第三章第四章第五章",
-    "第六章第七章第八章第九章第十章第二卷",
-    "第一章第二章第三章第四章第五章第六章",
-    "第七章第八章第九章第十章第十一章论生成与消亡",
-    "论生成与消亡[1] 恩培多克勒(Empedocles,前493—前433)，古希腊哲学家、诗人、医生。他认为万物皆由火、水、土、气四种元素形成。",
-    "[2] 阿那克萨哥拉（Anaxagoras,前500?—前428?），古希腊唯物主义哲学家。他致力于解决“一”和“多”的矛盾，以种子的无限多元的本原直接说明自然界的无限多样性。",
-    "[3] 留基伯（Leucippus, 前500?—前440?），古希腊唯物主义哲学家、原子论创始人之一。",
-    "[4] 德谟克利特(Democritus, 前460—前370)，古希腊唯物主义哲学家、原子论创始人之一。他认为万物的本原是原子和虚空，即存在和非存在。",
-    "论生成与消亡[1] 《蒂迈欧篇》（Timaeus），柏拉图晚期著作，是代表其思想的一部重要作品。论生成与消亡",
-    "[1] 巴门尼德（Parmenides, 前515?—前445?），古希腊哲学家，埃利亚学派的奠基人。他认为存在不生不灭，作为单一连续不可分的整体而存在。",
-    "论生成与消亡论生成与消亡论生成与消亡论生成与消亡",
-    "论生成与消亡论生成与消亡论生成与消亡",
-    "[1] 留求斯(Lynceus)，希腊神话中阿哥斯城邦的一个国王，以目光敏锐著称。",
-    "论生成与消亡论生成与消亡论生成与消亡论生成与消亡",
-    "论生成与消亡论生成与消亡论生成与消亡",
-    "论生成与消亡论生成与消亡论生成与消亡",
-    "论生成与消亡论生成与消亡论生成与消亡"
-   ],
-   "en_paragraphs": [
-    "书名原文： On Generation and Corruption",
-    "网 址： http://www.fltrp.com",
-    "Contents",
-    "Book I",
-    "Chapter 1",
-    "Chapter 2Chapter 3Chapter 4Chapter 5",
-    "Chapter 6Chapter 7",
-    "Chapter 8Chapter 9Chapter 10",
-    "Book II",
-    "Chapter 1Chapter 2",
-    "Chapter 3",
-    "Chapter 4",
-    "Chapter 5Chapter 6",
-    "Chapter 7",
-    "Chapter 8",
-    "Chapter 9",
-    "Chapter 10"
-   ]
-  },
-  {
-   "chapter_idx": 2,
-   "title_zh": "第一卷",
-   "title_en": "Chapter 11",
-   "pairs": [
-    {
-     "zh": "第一卷",
-     "en": "Chapter 11"
-    },
-    {
-     "zh": "论生成与消亡",
-     "en": "Book IChapter 1"
-    },
-    {
-     "zh": "第一章我们接下来的任务是研究生成与消亡。我们将分辨这两种过程产生的原因并阐明其定义，这两种过程通常被看作是本性会经历生成与消亡的一切事物的可预见到的变化。此外，我们还将研究生长与“更替”。我们必须探究二者分别是什么，探究“更替”是否等同于生成，或者这些不同的名称是否对应于两种性质完全不同的独立的过程。",
-     "en": "Our next task is to study coming-to-be and passing-away. We are to distinguish the causes, and to state the definitions, of these processes considered in general—as changes predicable uniformly of all the things that come-to-be and pass-away by nature. Further, we are to study growth and 'alteration'. We must inquire what each of them is; and whether 'alteration' is to be identified with coming-to-be, or whether to these different names there correspond two separate processes with distinct natures."
-    },
-    {
-     "zh": "其实，在这个问题上，早期哲学家们的意见是不同的。他们之中有些人断言所谓“非性质方面的生成”就是“更替”，而另一些人则主张“更替”与生成是截然不同的。那些认为宇宙是某种单一物（即那些认为所有的事物都源于某一事物）的人必定会断言生成就是“更替”，而且任何“生成”的事物，按照这个术语的本义，都在“被更替”；但是那些认为构成事物的物质不止一种的人就必定会把生成和“更替”区别开来。恩培多克勒、阿那克萨哥拉和留基伯就属于后一类人。然而，阿那克萨哥拉本人却未能理解他自己所说的话。他说，无论在什么样的情况下，生成与消亡就是“被更替”，不过，与其他思想家一样，他断言元素是有许多种的。因此，恩培多克勒认为，有形的元素有四种，而所有的元素——包括那些引发运动的元素——总共有六种；而阿那克萨哥拉则同意留基伯和德谟克利特的观点，认为元素是无限的。",
-     "en": "On this question, indeed, the early philosophers are divided. Some of them assert that the so-called 'unqualified coming-to-be' is 'alteration', while others maintain that 'alteration' and coming-to-be are distinct. For those who say that the universe is one something (i.e. those who generate all things out of one thing) are bound to assert that coming-to-be is 'alteration', and that whatever 'comes-to-be' in the proper sense of the term is 'being altered': but those who make the matter of things more than one must distinguish coming-to-be from 'alteration'. To this latter class belong Empedocles1 , Anaxagoras2 , and Leucippus3 . And yet Anaxagoras himself failed to understand his own utterance. He says, at all events, that coming-to-be and passing-away are the same as 'being altered': yet, in common with other thinkers, he affirms that the elements are many. Thus Empedocles holds that the corporeal elements are four, while all the elements—including those which initiate movement—are six in number; whereas Anaxagoras agrees with Leucippus and Democritus4 that the elements are infinite."
-    },
-    {
-     "zh": "（阿那克萨哥拉把“同质体”认定为元素，即骨、肉、骨髓以及其他一切整体和部分名实相副的事物，而德谟克利特和留基伯却认为不可分割的物体是存在的，其在数量和形状的种类方面都是无限的，其他一切事物均由其组成——这些组成物根据其组成成分的形状、“位置”和“组合方式”的不同而相区别。）",
-     "en": "(Anaxagoras posits as elements the 'homoeomeries', viz. bone, flesh, marrow, and everything else which is such that part and whole are the same in name and nature; while Democritus and Leucippus say that there are indivisible bodies, infinite both in number and in the varieties of their shapes, of which everything else is composed—the compounds differing one from another according to the shapes, 'positions', and 'groupings' of their constituents.)"
-    },
-    {
-     "zh": "阿那克萨哥拉派的观点与恩培多克勒追随者的观点似乎是截然相反的。恩培多克勒认为，火、水、气和土是四种元素，它们与肉、骨、肢体之类的“同质体”相比而言是“简单的”。但是阿那克萨哥拉的追随者却把“同质体”视为“简单”物和元素，他们断言土、火、水和气是复合物，因为这四者中的每一种（按照他们的观点）都是所有“同质体”的一种“集合体”。",
-     "en": "For the views of the school of Anaxagoras seem diametrically opposed to those of the followers of Empedocles. Empedocles says that Fire, Water, Air, and Earth are four elements, and are thus 'simple' rather than flesh, bone, and bodies which, like these, are 'homoeomeries'. But the followers of Anaxagoras regard the 'homoeomeries' as 'simple' and elements, whilst they affirm that Earth, Fire, Water, and Air are composite; for each of these is (according to them) a 'common seminary' of all the 'homoeomeries'."
-    },
-    {
-     "zh": "因此，那些认为万物皆生于单一元素的人必定会认为生成与消亡都是“更替”。因为他们必定会断言作为基础的某样东西总是保持同一；这一基质的变化就是我们所说的“更替”。而那些认为事物的根本种类不止一种的人则必定会坚持认为“更替”不同于生成，因为生成和消亡都源自于这诸多种类的一致与分散。这就是为什么恩培多克勒也说了大意相同的话，他说：“世间没有任何东西生成，有的只有事物的融合和融合物的分离”。由此可见，用这些措辞来描述生成与消亡是和他们的基本假设相一致的，而事实上他们也的确是这样来描述生成与消亡的。不过，他们也必定把“更替”视为一种不同于生成的事实，尽管他们的行为和他们的言论并不可能完全一致。",
-     "en": "Those, then, who construct all things out of a single element, must maintain that coming-to-be and passing-away are 'alteration'. For they must affirm that the underlying something always remains identical and one; and change of such a substratum is what we call 'altering'. Those, on the other hand, who make the ultimate kinds of things more than one, must maintain that 'alteration' is distinct from coming-to-be: for coming-to-be and passing-away result from the consilience and the dissolution of the many kinds. That is why Empedocles too uses language to this effect, when he says 'There is no coming-to-be of anything, but only a mingling and a divorce of what has been mingled’. Thus it is clear (i) that to describe coming-to-be and passing-away in these terms is in accordance with their fundamental assumption, and (ii) that they do in fact so describe them: nevertheless, they too must recognize 'alteration' as a fact distinct from coming-to-be, though it is impossible for them to do so consistently with what they say."
-    },
-    {
-     "zh": "在这个问题上，很显然我们是正确的。因为“更替”是可以观察到的事实。事物的本质保持不变，而我们却认为它在“更替”，恰恰是因为我们在其中看到了被称为“生长”和“减少”的量变。不过，那些主张“本真”不止一个的论述却使 “更替”变得不再可能。因为正如我们所断言，“更替”的发生与特定的性质有关，而这些性质（例如说，冷和热、白和黑、干和湿、软和硬等）全都是构成“元素”特点的差异之处。恩培多克勒的原话可以引来作为例证（太阳不管在哪里都耀眼而炽热，雨水不管在哪里都使周围昏暗而阴冷）,他也以类似的方式分别描述了其他几种元素。因此，既然火不可能变成水，水不可能变成土，那么同样，白也不可能变成黑，软也不可能变成硬；这种论证同样适用于所有其他的性质。而这正是“更替”的本质。",
-     "en": "That we are right in this criticism is easy to perceive. For 'alteration' is a fact of observation. While the substance of the thing remains unchanged, we see it 'altering' just as we see in it the changes of magnitude called 'growth' and 'diminution'. Nevertheless, the statements of those who posit more 'original reals' than one make 'alteration' impossible. For 'alteration', as we assert, takes place in respect to certain qualities: and these qualities (I mean, e.g. hot-cold, white-black, dry-moist, soft-hard, and so forth) are, all of them, differences characterizing the 'elements'. The actual words of Empedocles may be quoted in illustration (The sun everywhere bright to see, and hot/ The rain everywhere dark and cold; ) and he distinctively characterizes his remaining elements in a similar manner. Since, therefore, it is not possible for Fire to become Water, or Water to become Earth, neither will it be possible for anything white to become black, or anything soft to become hard; and the same argument applies to all the other qualities. Yet this is what 'alteration' essentially is."
-    },
-    {
-     "zh": "由此得出一个显而易见的推论，即某种单一的质料必定常被假定为构成了任何改变的相反“两极”的基础，不管这种改变是位置的变化，生长与减少，还是“更替”；此外，这种质料与“更替”是存亡与共的。因为如果改变就是“更替”，那么其基质就是某种单一元素；换言之，所有可相互转变的事物都具有某种单一的质料。反过来说，如果变化中的事物的基质是单一的，那么就会有“更替”发生。",
-     "en": "It follows, as an obvious corollary, that a single matter must always be assumed as underlying the contrary 'poles' of any change whether change of place, or growth and diminution, or 'alteration'; further, that the being of this matter and the being of 'alteration' stand and fall together. For if the change is 'alteration', then the substratum is a single element; i.e. all things which admit of change into one another have a single matter. And, conversely, if the substratum of the changing things is one, there is 'alteration'."
-    },
-    {
-     "zh": "事实上，恩培多克勒似乎否定了他自己的观点，也否认了观察到的事实。他否认他所说的元素可以互相生成，却坚持了相反的观点，认为世界上的一切事物都生成于这些元素；然而在坚持这种否定观点的同时（在把除了争斗之外的所有现存事物合而为一之后），他认为这些事物中的每一个都由“一”生成。因此，水和火显然都来自于某一种物质，这种物质各种各样的组成部分由于某些特有的差异或性质而被分离了出来——正如他形容太阳为“白而热”，形容土为“重而硬”一样。因此，如果去掉这些特有的差异（既然它们生成了，就可以被去掉），那么水中就会不可避免地生成土，土中就会不可避免地生成水，其他任何一种元素也会经历类似的转变——不仅是在那时，在现在也是如此——如果，也是因为，它们改变了自身的性质。根据他所说的来判断，这些性质既可以“依附”于事物，也可以从事物中“分离”，尤其是争斗和友爱仍旧在争夺统治地位的情况下。正是因为这同一个矛盾，元素才在前一个阶段产生于“一”。我说“产生”，是因为在火、土和水混为一体时，他们可能就不是独特的存在。",
-     "en": "Empedocles, indeed, seems to contradict his own statements as well as the observed facts. For he denies that any one of his elements comes-to-be out of any other, insisting on the contrary that they are the things out of which everything else comes-to-be; and yet (having brought the entirety of existing things, except Strife, together into one) he maintains, simultaneously with this denial, that each thing once more comes-to-be out of the One. Hence it was clearly out of a One that this came-to-be Water, and that Fire, various portions of it being separated off by certain characteristic differences or qualities—as indeed he calls the sun 'white and hot', and the earth 'heavy and hard'. If, therefore, these characteristic differences be taken away (for they can be taken away, since they came-to-be), it will clearly be inevitable for Earth to come to-be out of Water and Water out of Earth, and for each of the other elements to undergo a similar transformation—not only then, but also now—if, and because, they change their qualities. And, to judge by what he says, the qualities are such that they can be 'attached' to things and can again be 'separated' from them, especially since Strife and Love are still fighting with one another for the mastery. It was owing to this same conflict that the elements were generated from a One at the former period. I say 'generated', for presumably Fire, Earth, and Water had no distinctive existence at all while merged in one."
-    },
-    {
-     "zh": "在恩培多克勒的理论中，还有一点晦涩难懂之处。我们是要把“一”视为他所谓的“本真”呢？还是说这个本真是“多”，即火、土以及与其协调共存的那些物体？因为土和火通过因“移动”而发生的性质改变而生成，就其作为这一过程的基础物质而言，“一”就是指一种“元素”。而另一方面，就“一”是合成的结果（通过“多”的一致）、而“多”是分解的结果而言，“多”要比“一”更为“根本”，并且在本质上也先于“一”。论生成与消亡",
-     "en": "There is another obscurity in the theory Empedocles. Are we to regard the One as his 'original real'? Or is it the Many—i.e. Fire and Earth, and the bodies co-ordinate with these? For the One is an 'element' in so far as it underlies the process as matter as that out of which Earth and Fire come-to-be through a change of qualities due to 'the motion'. On the other hand, in so far as the One results from composition (by a consilience of the Many), whereas they result from disintegration the Many are more 'elementary' than the One, and prior to it in their nature."
-    }
-   ],
-   "zh_paragraphs": [
-    "第一卷",
-    "论生成与消亡",
-    "第一章我们接下来的任务是研究生成与消亡。我们将分辨这两种过程产生的原因并阐明其定义，这两种过程通常被看作是本性会经历生成与消亡的一切事物的可预见到的变化。此外，我们还将研究生长与“更替”。我们必须探究二者分别是什么，探究“更替”是否等同于生成，或者这些不同的名称是否对应于两种性质完全不同的独立的过程。",
-    "其实，在这个问题上，早期哲学家们的意见是不同的。他们之中有些人断言所谓“非性质方面的生成”就是“更替”，而另一些人则主张“更替”与生成是截然不同的。那些认为宇宙是某种单一物（即那些认为所有的事物都源于某一事物）的人必定会断言生成就是“更替”，而且任何“生成”的事物，按照这个术语的本义，都在“被更替”；但是那些认为构成事物的物质不止一种的人就必定会把生成和“更替”区别开来。恩培多克勒、阿那克萨哥拉和留基伯就属于后一类人。然而，阿那克萨哥拉本人却未能理解他自己所说的话。他说，无论在什么样的情况下，生成与消亡就是“被更替”，不过，与其他思想家一样，他断言元素是有许多种的。因此，恩培多克勒认为，有形的元素有四种，而所有的元素——包括那些引发运动的元素——总共有六种；而阿那克萨哥拉则同意留基伯和德谟克利特的观点，认为元素是无限的。",
-    "（阿那克萨哥拉把“同质体”认定为元素，即骨、肉、骨髓以及其他一切整体和部分名实相副的事物，而德谟克利特和留基伯却认为不可分割的物体是存在的，其在数量和形状的种类方面都是无限的，其他一切事物均由其组成——这些组成物根据其组成成分的形状、“位置”和“组合方式”的不同而相区别。）",
-    "阿那克萨哥拉派的观点与恩培多克勒追随者的观点似乎是截然相反的。恩培多克勒认为，火、水、气和土是四种元素，它们与肉、骨、肢体之类的“同质体”相比而言是“简单的”。但是阿那克萨哥拉的追随者却把“同质体”视为“简单”物和元素，他们断言土、火、水和气是复合物，因为这四者中的每一种（按照他们的观点）都是所有“同质体”的一种“集合体”。",
-    "因此，那些认为万物皆生于单一元素的人必定会认为生成与消亡都是“更替”。因为他们必定会断言作为基础的某样东西总是保持同一；这一基质的变化就是我们所说的“更替”。而那些认为事物的根本种类不止一种的人则必定会坚持认为“更替”不同于生成，因为生成和消亡都源自于这诸多种类的一致与分散。这就是为什么恩培多克勒也说了大意相同的话，他说：“世间没有任何东西生成，有的只有事物的融合和融合物的分离”。由此可见，用这些措辞来描述生成与消亡是和他们的基本假设相一致的，而事实上他们也的确是这样来描述生成与消亡的。不过，他们也必定把“更替”视为一种不同于生成的事实，尽管他们的行为和他们的言论并不可能完全一致。",
-    "在这个问题上，很显然我们是正确的。因为“更替”是可以观察到的事实。事物的本质保持不变，而我们却认为它在“更替”，恰恰是因为我们在其中看到了被称为“生长”和“减少”的量变。不过，那些主张“本真”不止一个的论述却使 “更替”变得不再可能。因为正如我们所断言，“更替”的发生与特定的性质有关，而这些性质（例如说，冷和热、白和黑、干和湿、软和硬等）全都是构成“元素”特点的差异之处。恩培多克勒的原话可以引来作为例证（太阳不管在哪里都耀眼而炽热，雨水不管在哪里都使周围昏暗而阴冷）,他也以类似的方式分别描述了其他几种元素。因此，既然火不可能变成水，水不可能变成土，那么同样，白也不可能变成黑，软也不可能变成硬；这种论证同样适用于所有其他的性质。而这正是“更替”的本质。",
-    "由此得出一个显而易见的推论，即某种单一的质料必定常被假定为构成了任何改变的相反“两极”的基础，不管这种改变是位置的变化，生长与减少，还是“更替”；此外，这种质料与“更替”是存亡与共的。因为如果改变就是“更替”，那么其基质就是某种单一元素；换言之，所有可相互转变的事物都具有某种单一的质料。反过来说，如果变化中的事物的基质是单一的，那么就会有“更替”发生。",
-    "事实上，恩培多克勒似乎否定了他自己的观点，也否认了观察到的事实。他否认他所说的元素可以互相生成，却坚持了相反的观点，认为世界上的一切事物都生成于这些元素；然而在坚持这种否定观点的同时（在把除了争斗之外的所有现存事物合而为一之后），他认为这些事物中的每一个都由“一”生成。因此，水和火显然都来自于某一种物质，这种物质各种各样的组成部分由于某些特有的差异或性质而被分离了出来——正如他形容太阳为“白而热”，形容土为“重而硬”一样。因此，如果去掉这些特有的差异（既然它们生成了，就可以被去掉），那么水中就会不可避免地生成土，土中就会不可避免地生成水，其他任何一种元素也会经历类似的转变——不仅是在那时，在现在也是如此——如果，也是因为，它们改变了自身的性质。根据他所说的来判断，这些性质既可以“依附”于事物，也可以从事物中“分离”，尤其是争斗和友爱仍旧在争夺统治地位的情况下。正是因为这同一个矛盾，元素才在前一个阶段产生于“一”。我说“产生”，是因为在火、土和水混为一体时，他们可能就不是独特的存在。",
-    "在恩培多克勒的理论中，还有一点晦涩难懂之处。我们是要把“一”视为他所谓的“本真”呢？还是说这个本真是“多”，即火、土以及与其协调共存的那些物体？因为土和火通过因“移动”而发生的性质改变而生成，就其作为这一过程的基础物质而言，“一”就是指一种“元素”。而另一方面，就“一”是合成的结果（通过“多”的一致）、而“多”是分解的结果而言，“多”要比“一”更为“根本”，并且在本质上也先于“一”。论生成与消亡"
-   ],
-   "en_paragraphs": [
-    "Chapter 11",
-    "Book IChapter 1",
-    "Our next task is to study coming-to-be and passing-away. We are to distinguish the causes, and to state the definitions, of these processes considered in general—as changes predicable uniformly of all the things that come-to-be and pass-away by nature. Further, we are to study growth and 'alteration'. We must inquire what each of them is; and whether 'alteration' is to be identified with coming-to-be, or whether to these different names there correspond two separate processes with distinct natures.",
-    "On this question, indeed, the early philosophers are divided. Some of them assert that the so-called 'unqualified coming-to-be' is 'alteration', while others maintain that 'alteration' and coming-to-be are distinct. For those who say that the universe is one something (i.e. those who generate all things out of one thing) are bound to assert that coming-to-be is 'alteration', and that whatever 'comes-to-be' in the proper sense of the term is 'being altered': but those who make the matter of things more than one must distinguish coming-to-be from 'alteration'. To this latter class belong Empedocles1 , Anaxagoras2 , and Leucippus3 . And yet Anaxagoras himself failed to understand his own utterance. He says, at all events, that coming-to-be and passing-away are the same as 'being altered': yet, in common with other thinkers, he affirms that the elements are many. Thus Empedocles holds that the corporeal elements are four, while all the elements—including those which initiate movement—are six in number; whereas Anaxagoras agrees with Leucippus and Democritus4 that the elements are infinite.",
-    "(Anaxagoras posits as elements the 'homoeomeries', viz. bone, flesh, marrow, and everything else which is such that part and whole are the same in name and nature; while Democritus and Leucippus say that there are indivisible bodies, infinite both in number and in the varieties of their shapes, of which everything else is composed—the compounds differing one from another according to the shapes, 'positions', and 'groupings' of their constituents.)",
-    "For the views of the school of Anaxagoras seem diametrically opposed to those of the followers of Empedocles. Empedocles says that Fire, Water, Air, and Earth are four elements, and are thus 'simple' rather than flesh, bone, and bodies which, like these, are 'homoeomeries'. But the followers of Anaxagoras regard the 'homoeomeries' as 'simple' and elements, whilst they affirm that Earth, Fire, Water, and Air are composite; for each of these is (according to them) a 'common seminary' of all the 'homoeomeries'.",
-    "Those, then, who construct all things out of a single element, must maintain that coming-to-be and passing-away are 'alteration'. For they must affirm that the underlying something always remains identical and one; and change of such a substratum is what we call 'altering'. Those, on the other hand, who make the ultimate kinds of things more than one, must maintain that 'alteration' is distinct from coming-to-be: for coming-to-be and passing-away result from the consilience and the dissolution of the many kinds. That is why Empedocles too uses language to this effect, when he says 'There is no coming-to-be of anything, but only a mingling and a divorce of what has been mingled’. Thus it is clear (i) that to describe coming-to-be and passing-away in these terms is in accordance with their fundamental assumption, and (ii) that they do in fact so describe them: nevertheless, they too must recognize 'alteration' as a fact distinct from coming-to-be, though it is impossible for them to do so consistently with what they say.",
-    "That we are right in this criticism is easy to perceive. For 'alteration' is a fact of observation. While the substance of the thing remains unchanged, we see it 'altering' just as we see in it the changes of magnitude called 'growth' and 'diminution'. Nevertheless, the statements of those who posit more 'original reals' than one make 'alteration' impossible. For 'alteration', as we assert, takes place in respect to certain qualities: and these qualities (I mean, e.g. hot-cold, white-black, dry-moist, soft-hard, and so forth) are, all of them, differences characterizing the 'elements'. The actual words of Empedocles may be quoted in illustration (The sun everywhere bright to see, and hot/ The rain everywhere dark and cold; ) and he distinctively characterizes his remaining elements in a similar manner. Since, therefore, it is not possible for Fire to become Water, or Water to become Earth, neither will it be possible for anything white to become black, or anything soft to become hard; and the same argument applies to all the other qualities. Yet this is what 'alteration' essentially is.",
-    "It follows, as an obvious corollary, that a single matter must always be assumed as underlying the contrary 'poles' of any change whether change of place, or growth and diminution, or 'alteration'; further, that the being of this matter and the being of 'alteration' stand and fall together. For if the change is 'alteration', then the substratum is a single element; i.e. all things which admit of change into one another have a single matter. And, conversely, if the substratum of the changing things is one, there is 'alteration'.",
-    "Empedocles, indeed, seems to contradict his own statements as well as the observed facts. For he denies that any one of his elements comes-to-be out of any other, insisting on the contrary that they are the things out of which everything else comes-to-be; and yet (having brought the entirety of existing things, except Strife, together into one) he maintains, simultaneously with this denial, that each thing once more comes-to-be out of the One. Hence it was clearly out of a One that this came-to-be Water, and that Fire, various portions of it being separated off by certain characteristic differences or qualities—as indeed he calls the sun 'white and hot', and the earth 'heavy and hard'. If, therefore, these characteristic differences be taken away (for they can be taken away, since they came-to-be), it will clearly be inevitable for Earth to come to-be out of Water and Water out of Earth, and for each of the other elements to undergo a similar transformation—not only then, but also now—if, and because, they change their qualities. And, to judge by what he says, the qualities are such that they can be 'attached' to things and can again be 'separated' from them, especially since Strife and Love are still fighting with one another for the mastery. It was owing to this same conflict that the elements were generated from a One at the former period. I say 'generated', for presumably Fire, Earth, and Water had no distinctive existence at all while merged in one.",
-    "There is another obscurity in the theory Empedocles. Are we to regard the One as his 'original real'? Or is it the Many—i.e. Fire and Earth, and the bodies co-ordinate with these? For the One is an 'element' in so far as it underlies the process as matter as that out of which Earth and Fire come-to-be through a change of qualities due to 'the motion'. On the other hand, in so far as the One results from composition (by a consilience of the Many), whereas they result from disintegration the Many are more 'elementary' than the One, and prior to it in their nature."
-   ]
-  },
-  {
-   "chapter_idx": 3,
-   "title_zh": "第二章",
+   "title_zh": "第一卷 / 第二章",
    "title_en": "Chapter 2",
    "pairs": [
     {
-     "zh": "第二章",
+     "zh": "第一卷论生成与消亡",
      "en": "Chapter 2"
     },
     {
-     "zh": "因此，我们不得不对“非性质方面的”生成与消亡进行一番全面的讨论；我们必须探究这些变化到底是否发生了，如果它们的确发生了，那就还要解释它们得以发生的确切条件。我们还必须讨论变化的其他形式，即生长和“更替”。因为，毫无疑问，尽管柏拉图的确考察过万物生成与消亡的条件，但其研究只限于这些变化；他并未论述所有的生成，而是只涉及了元素的生成。他没有考问肉或骨，或任何其他类似的合成物是如何生成的；他也没有考察“更替”或生长在何种条件下是因事物而发生的。",
+     "zh": "第一章我们接下来的任务是研究生成与消亡。我们将分辨这两种过程产生的原因并阐明其定义，这两种过程通常被看作是本性会经历生成与消亡的一切事物的可预见到的变化。此外，我们还将研究生长与“更替”。我们必须探究二者分别是什么，探究“更替”是否等同于生成，或者这些不同的名称是否对应于两种性质完全不同的独立的过程。",
      "en": "We have therefore to discuss the whole subject of 'unqualified' coming-to-be and passing-away; we have to inquire whether these changes do or do not occur and, if they occur, to explain the precise conditions of their occurrence. We must also discuss the remaining forms of change, viz. growth and 'alteration'. For though, no doubt, Plato investigated the conditions under which things come-to-be and pass-away, he confined his inquiry to these changes; and he discussed not all coming-to-be, but only that of the elements. He asked no questions as to how flesh or bones, or any of the other similar compound things, come-to-be; nor again did he examine the conditions under which 'alteration' or growth are attributable to things."
     },
     {
-     "zh": "除德谟克利特之外，所有先哲都遭受了类似的抨击。他们没有一位进行深入的探索或对某一个问题进行过透彻的研究。然而德谟克利特却似乎不仅仔细思考了所有的问题，而且从一开始就以自己的方式而显得与众不同。因为正如我们所说，其他哲学家没有一位对生长进行过明确的界定，有的只是些不太专业的论述。他们认为事物是“因同种数量的增加”而生长，但他们却没有进一步解释这种增加的方式。他们也没有解释“混合”，而且他们几乎忽视了所有其他的问题，他们没有解释诸如“行动”或“承受”，即在自然行动中，一物是如何发出作用力，另一物又是如何承受作用力的。然而，德谟克利特和留基伯却假定了“形状”，认为“更替”和生成都源自于形状。他们用形状的“分离”和“联合”来解释生成与消亡，而用形状的“组合”和“位置”来解释“更替”。因为他们认为真理存在于表象之中，而表象是相互冲突且无限多的，所以他们就认为“形状”在数量上也是无限的。因此——由于合成物的变化——同一事物在不同的人看来似乎是不同且互相冲突的，它可以被一个微小的附加成分所“置换”，并因一个成分的“置换”而显得全然不同。因为悲剧和喜剧这两个词中有相同的字。",
+     "zh": "其实，在这个问题上，早期哲学家们的意见是不同的。他们之中有些人断言所谓“非性质方面的生成”就是“更替”，而另一些人则主张“更替”与生成是截然不同的。那些认为宇宙是某种单一物（即那些认为所有的事物都源于某一事物）的人必定会断言生成就是“更替”，而且任何“生成”的事物，按照这个术语的本义，都在“被更替”；但是那些认为构成事物的物质不止一种的人就必定会把生成和“更替”区别开来。恩培多克勒、阿那克萨哥拉和留基伯就属于后一类人。然而，阿那克萨哥拉本人却未能理解他自己所说的话。他说，无论在什么样的情况下，生成与消亡就是“被更替”，不过，与其他思想家一样，他断言元素是有许多种的。因此，恩培多克勒认为，有形的元素有四种，而所有的元素——包括那些引发运动的元素——总共有六种；而阿那克萨哥拉则同意留基伯和德谟克利特的观点，认为元素是无限的。（阿那克萨哥拉把“同质体”认定为元素，即骨、肉、骨髓以及其他一切整体和部分名实相副的事物，而德谟克利特和留基伯却认为不可分割的物体是存在的，其在数量和形状的种类方面都是无限的，其他一切事物均由其组成——这些组成物根据其组成成分的形状、“位置”和“组合方式”的不同而相区别。）",
      "en": "A similar criticism applies to all our predecessors with the single exception of Democritus. Not one of them penetrated below the surface or made a thorough examination of a single one of the problems. Democritus, however, does seem not only to have thought carefully about all the problems, but also to be distinguished from the outset by his method. For, as we are saying, none of the other philosophers made any definite statement about growth, except such as any amateur might have made. They said that things grow 'by the accession of like to like', but they did not proceed to explain the manner of this accession. Nor did they give any account of 'combination': and they neglected almost every single one of the remaining problems, offering no explanation, e.g. of 'action' or 'passion' how in physical actions one thing acts and the other undergoes action. Democritus and Leucippus, however, postulate the 'figures', and make 'alteration' and coming-to-be result from them. They explain coming-to-be and passing-away by their 'dissociation' and 'association', but 'alteration' by their 'grouping' and 'Position'. And since they thought that the 'truth' lay in the appearance, and the appearances are conflicting and infinitely many, they made the 'figures' infinite in number. Hence—owing to the changes of the compound—the same thing seems different and conflicting to different people: it is 'transposed' by a small additional ingredient, and appears utterly other by the 'transposition' of a single constituent. For Tragedy and Comedy are both composed of the same letters."
     },
     {
-     "zh": "既然几乎所有的先哲都认为生成不同于“更替”，并且认为事物是因其性质的变化而“更替”的，那么事物正是通过“联合”与“分离”才得以生成与消亡，所以我们必须将注意力集中在这些论点上。因为它们引发了许多令人困惑却有充分证据的难题。一方面，如果生成即“联合”，那么便会产生许多无法成立的结论，而其他一些不易反驳的论点却会迫使我们接受这样的结论，即生成不可能是其他事物。另一方面，如果生成不是“联合”，那么，或者根本就不存在生成，或者生成就是“更替”，否则，我们必须尽力化解这个难题——我们将会发现它很难对付。要处理所有这些难题，最根本的问题就是：“事物生成、‘更替’、生长以及经历相反的变化都是由于第一‘存在’是不可再分的量吗？还是就不存在不可再分的量？”因为我们对这个问题的回答会造成极大的不同。再者，如果第一“存在”是不可再分的量，那它们是德谟克利特与留基伯所说的物体吗？还是有如《蒂迈欧篇》中所断言的那些平面呢？",
+     "zh": "阿那克萨哥拉派的观点与恩培多克勒追随者的观点似乎是截然相反的。恩培多克勒认为，火、水、气和土是四种元素，它们与肉、骨、肢体之类的“同质体”相比而言是“简单的”。但是阿那克萨哥拉的追随者却把“同质体”视为“简单”物和元素，他们断言土、火、水和气是复合物，因为这四者中的每一种（按照他们的观点）都是所有“同质体”的一种“集合体”。因此，那些认为万物皆生于单一元素的人必定会认为生成与消亡都是“更替”。因为他们必定会断言作为基础的某样东西总是保持同一；这一基质的变化就是我们所说的“更替”。而那些认为事物的根本种类不止一种的人则必定会坚持认为“更替”不同于生成，因为生成和消亡都源自于这诸多种类的一致与分散。这就是为什么恩培多克勒也说了大意相同的话，他说：“世间没有任何东西生成，有的只有事物的融合和融合物的分离”。由此可见，用这些措辞来描述生成与消亡是和他们的基本假设相一致的，而事实上他们也的确是这样来描述生成与消亡的。不过，他们也必定把“更替”视为一种不同于生成的事实，尽管他们的行为和他们的言论并不可能完全一致。",
      "en": "Since almost all our predecessors think (i) that coming-to-be is distinct from 'alteration', and (ii) that, whereas things 'alter' by change of their qualities, it is by 'association' and 'dissociation' that they come-to-be and pass-away, we must concentrate our attention on these theses. For they lead to many perplexing and well-grounded dilemmas. If, on the one hand, coming-to-be is 'association', many impossible consequences result: and yet there are other arguments, not easy to unravel, which force the conclusion upon us that coming-to-be cannot possibly be anything else. If, on the other hand, coming-to-be is not 'association', either there is no such thing as coming-to-be at all or it is 'alteration': or else we must endeavour to unravel this dilemma too—and a stubborn one we shall find it. The fundamental question, in dealing with all these difficulties, is this: 'Do things come-to-be and \"alter\" and grow, and undergo the contrary changes, because the primary \"reals\" are indivisible magnitudes? Or is no magnitude indivisible?' For the answer we give to this question makes the greatest difference. And again, if the primary 'reals' are indivisible magnitudes, are these bodies, as Democritus and Leucippus maintain? Or are they planes, as is asserted in the Timaeus1?"
     },
     {
-     "zh": "只把物体分解到平面——正如我们在别处已经提到的那样，这本身就是自相矛盾的。因此，关于存在不可再分的物体这一观点还需要进行更多的讨论。但即使是这些观点也多有悖理之处。就像上文提到的，如果如德谟克利特那样通过“翻转”、“互触”以及“形状的多样”来对同一事物进行“调整”的话，那就有可能用这些物体构造出“更替”与生成。（他否认了颜色的真实性，这是基于这种立场的必然结果，因为，他认为事物的颜色是由“形状”的“翻转”而得来的。）但是对于那些把物体分解到平面的人来说，这种构建的可能性就不复存在了。因为除了固体之外，没有什么东西是由多个平面集合而成的，它们也不试图从中生出任何性质。",
+     "zh": "在这个问题上，很显然我们是正确的。因为“更替”是可以观察到的事实。事物的本质保持不变，而我们却认为它在“更替”，恰恰是因为我们在其中看到了被称为“生长”和“减少”的量变。不过，那些主张“本真”不止一个的论述却使 “更替”变得不再可能。因为正如我们所断言，“更替”的发生与特定的性质有关，而这些性质（例如说，冷和热、白和黑、干和湿、软和硬等）全都是构成“元素”特点的差异之处。恩培多克勒的原话可以引来作为例证（太阳不管在哪里都耀眼而炽热，雨水不管在哪里都使周围昏暗而阴冷）,他也以类似的方式分别描述了其他几种元素。因此，既然火不可能变成水，水不可能变成土，那么同样，白也不可能变成黑，软也不可能变成硬；这种论证同样适用于所有其他的性质。而这正是“更替”的本质。",
      "en": "To resolve bodies into planes and no further—this, as we have also remarked elsewhere, in itself a paradox. Hence there is more to be said for the view that there are indivisible bodies. Yet even these involve much of paradox. Still, as we have said, it is possible to construct 'alteration' and coming-to-be with them, if one 'transposes' the same by 'turning' and 'intercontact', and by 'the varieties of the figures', as Democritus does. (His denial of the reality of colour is a corollary from this position: for, according to him, things get coloured by 'turning' of the 'figures'.) But the possibility of such a construction no longer exists for those who divide bodies into planes. For nothing except solids results from putting planes together: they do not even attempt to generate any quality from them."
     },
     {
-     "zh": "经验的缺乏削弱了我们采用综合的视角来看待这些公认事实的能力。因此，那些与自然及其现象密切接触的人就会越来越有能力来设定作为其理论基础的、广阔且连续发展的原理，而那些致力于抽象的理论研究而不观察事实的人则往往根据少量的观察结果来提出论断。现在摆在我们面前的这两种相反的处理方式将会有助于说明“科学的”调查方法与“辩证的”调查方法之间的差别有多大。柏拉图学派的论者认为，原子的大小必定存在，“否则，‘三角形’将不止一个”，而德谟克利特却似乎已经相信自然科学中与这个论题相关的结论。随着讨论的继续，我们的意思将会变得清楚显豁。因为要假定一个物体（即有特定大小的东西）是彻底可分的，且这种分割是可能的，那么就会遇到一个难题。没被分割到的部分里会有什么呢？",
+     "zh": "由此得出一个显而易见的推论，即某种单一的质料必定常被假定为构成了任何改变的相反“两极”的基础，不管这种改变是位置的变化，生长与减少，还是“更替”；此外，这种质料与“更替”是存亡与共的。因为如果改变就是“更替”，那么其基质就是某种单一元素；换言之，所有可相互转变的事物都具有某种单一的质料。反过来说，如果变化中的事物的基质是单一的，那么就会有“更替”发生。事实上，恩培多克勒似乎否定了他自己的观点，也否认了观察到的事实。他否认他所说的元素可以互相生成，却坚持了相反的观点，认为世界上的一切事物都生成于这些元素；然而在坚持这种否定观点的同时（在把除了争斗之外的所有现存事物合而为一之后），他认为这些事物中的每一个都由“一”生成。因此，水和火显然都来自于某一种物质，这种物质各种各样的组成部分由于某些特有的差异或性质而被分离了出来——正如他形容太阳为“白而热”，形容土为“重而硬”一样。因此，如果去掉这些特有的差异（既然它们生成了，就可以被去掉），那么水中就会不可避免地生成土，土中就会不可避免地生成水，其他任何一种元素也会经历类似的转变——不仅是在那时，在现在也是如此——如果，也是因为，它们改变了自身的性质。根据他所说的来判断，这些性质既可以“依附”于事物，也可以从事物中“分离”，尤其是争斗和友爱仍旧在争夺统治地位的情况下。正是因为这同一个矛盾，元素才在前一个阶段产生于“一”。我说“产生”，是因为在火、土和水混为一体时，他们可能就不是独特的存在。",
      "en": "Lack of experience diminishes our power of taking a comprehensive view of the admitted facts. Hence those who dwell in intimate association with nature and its phenomena grow more and more able to formulate, as the foundations of their theories, principles such as to admit of a wide and coherent development: while those whom devotion to abstract discussions has rendered unobservant of the facts are too ready to dogmatize on the basis of a few observations. The rival treatments of the subject now before us will serve to illustrate how great is the difference between a 'scientific' and a 'dialectical' method of inquiry. For, whereas the Platonists argue that there must be atomic magnitudes 'because otherwise \"The Triangle\" will be more than one’, Democritus would appear to have been convinced by arguments appropriate to the subject, i.e. drawn from the science of nature. Our meaning will become clear as we proceed. For to suppose that a body (i.e. a magnitude) is divisible through and through, and that this division is possible, involves a difficulty. What will there be in the body which escapes the division?"
     },
     {
-     "zh": "如果它是彻底可分的，且如果这种分割是可能的，那么它就可能同时被彻底分割，即使这些分割并非是同时发生的；而这样的结果也并非没有可能。因此，只要一个物体本性就是彻底可分的，那么无论是通过二分法，还是任何其他的方法，这个原则都将适用，即如果这个物体确实已被分割的话，就不会出现什么不可能的结果——即使它已经被分割成无数的部分，而这些部分本身也已被分割了无数次。尽管也许事实上没有什么东西可以这样分割它，也不会出现不可能的结果。",
+     "zh": "在恩培多克勒的理论中，还有一点晦涩难懂之处。我们是要把“一”视为他所谓的“本真”呢？还是说这个本真是“多”，即火、土以及与其协调共存的那些物体？因为土和火通过因“移动”而发生的性质改变而生成，就其作为这一过程的基础物质而言，“一”就是指一种“元素”。而另一方面，就“一”是合成的结果（通过“多”的一致）、而“多”是分解的结果而言，“多”要比“一”更为“根本”，并且在本质上也先于“一”。论生成与消亡",
      "en": "If it is divisible through and through, and if this division is possible, then it might be, at one and the same moment, divided through and through, even though the dividings had not been effected simultaneously: and the actual occurrence of this result would involve no impossibility. Hence the same principle will apply whenever a body is by nature divisible through and through, whether by bisection, or generally by any method whatever: nothing impossible will have resulted if it has actually been divided—not even if it has been divided into innumerable parts, themselves divided innumerable times. Nothing impossible will have resulted, though perhaps nobody in fact could so divide it."
     },
     {
-     "zh": "所以，既然物体是彻底可分的，那就假定它已经被分割。那么，剩余的会是什么呢？某种有特定大小的东西吗？不，这是不可能的，因为这样的话就会有某种东西未被分割，而先前的假设是这种物体是彻底可分的。但是如果承认既没有某种物体也没有某种具有特定大小的东西会剩余下来，而分割还将发生的话，那么这个物体的构成成分要么是点（即没有大小），要么是绝对的虚无。如果其构成成分是虚无的话，那么它就可能既生成于虚无，也作为一种虚无的复合物而存在，这样的话整个物体就很可能只是一种表象而已。但是如果它由点构成，就会出现一种同样荒谬的结果：它将没有任何大小。因为当点接触连接形成一个单一的大小时，它们并没有使整体变得更大（因为，当这个物体被分割成两个或更多的部分时，整体不会比分割之前变得更小或更大），因此，即使所有的点都被放在一起，它们也不会形成任何大小。",
+     "zh": "第二章因此，我们不得不对“非性质方面的”生成与消亡进行一番全面的讨论；我们必须探究这些变化到底是否发生了，如果它们的确发生了，那就还要解释它们得以发生的确切条件。我们还必须讨论变化的其他形式，即生长和“更替”。因为，毫无疑问，尽管柏拉图的确考察过万物生成与消亡的条件，但其研究只限于这些变化；他并未论述所有的生成，而是只涉及了元素的生成。他没有考问肉或骨，或任何其他类似的合成物是如何生成的；他也没有考察“更替”或生长在何种条件下是因事物而发生的。",
      "en": "Since, therefore, the body is divisible through and through, let it have been divided. What, then, will remain? A magnitude? No: that is impossible, since then there will be something not divided, whereas ex hypothesis is the body was divisible through and through. But if it be admitted that neither a body nor a magnitude will remain, and yet division is to take place, the constituents of the body will either be points (i.e. without magnitude) or absolutely nothing. If its constituents are nothings, then it might both come-to-be out of nothings and exist as a composite of nothings: and thus presumably the whole body will be nothing but an appearance. But if it consists of points, a similar absurdity will result: it will not possess any magnitude. For when the points were in contact and coincided to form a single magnitude, they did not make the whole any bigger (since, when the body was divided into two or more parts, the whole was not a bit smaller or bigger than it was before the division): hence, even if all the points be put together, they will not make any magnitude."
     },
     {
-     "zh": "但是假定，在这个物体被分割之时，一个微小的部分——一粒锯末状的东西——被提取了出来，同时假定在这个意义上——一个物体从大小中“产生了出来”，且不可再被分割。即使这样，同样的论点仍然适用。因为在何种意义上这个微小部分是可以分割的呢？但如果“分出”的不是一个物体，而是一种可分离的形式或性质，还有如果大小是“符合这种描述的点或接触”，那么一个大小要由没有大小的元素构成就是前后矛盾的了。此外，这些点将在什么地方呢？它们是静止不动的还是变动不居的呢？每一种接触总是两个东西的接触，换言之，除了接触、分割或点之外，总还有某种东西。",
+     "zh": "除德谟克利特之外，所有先哲都遭受了类似的抨击。他们没有一位进行深入的探索或对某一个问题进行过透彻的研究。然而德谟克利特却似乎不仅仔细思考了所有的问题，而且从一开始就以自己的方式而显得与众不同。因为正如我们所说，其他哲学家没有一位对生长进行过明确的界定，有的只是些不太专业的论述。他们认为事物是“因同种数量的增加”而生长，但他们却没有进一步解释这种增加的方式。他们也没有解释“混合”，而且他们几乎忽视了所有其他的问题，他们没有解释诸如“行动”或“承受”，即在自然行动中，一物是如何发出作用力，另一物又是如何承受作用力的。然而，德谟克利特和留基伯却假定了“形状”，认为“更替”和生成都源自于形状。他们用形状的“分离”和“联合”来解释生成与消亡，而用形状的“组合”和“位置”来解释“更替”。因为他们认为真理存在于表象之中，而表象是相互冲突且无限多的，所以他们就认为“形状”在数量上也是无限的。因此——由于合成物的变化——同一事物在不同的人看来似乎是不同且互相冲突的，它可以被一个微小的附加成分所“置换”，并因一个成分的“置换”而显得全然不同。因为悲剧和喜剧这两个词中有相同的字。",
      "en": "But suppose that, as the body is being divided, a minute section—a piece of sawdust, as it were—is extracted, and that in this sense—a body 'comes away' from the magnitude, evading the division. Even then the same argument applies. For in what sense is that section divisible? But if what 'came away' was not a body but a separable form or quality, and if the magnitude is 'points or contacts thus qualified': it is paradoxical that a magnitude should consist of elements, which are not magnitudes. Moreover, where will the points be? And are they motionless or moving? And every contact is always a contact of two somethings, i.e. there is always something besides the contact or the division or the point."
     },
     {
-     "zh": "之所以产生上述这些难题是因为这样一种假设，即任何物体，无论其大小，都是可以彻底分割的。另外还要考虑下面一种情况。如果在分割了一块木头或别的什么东西之后我又把它们组合在一起，那么它就又和原先一样，复归于一了。显然，无论我分割木头时是在哪一点，情况都会是这样。因此，木头已经潜在地被彻底分割了。那么，除了分割之外，木头里还有什么呢？因为即使我们假定其中有某种性质，但木头是如何分解成这些成分，又是如何从这些成分中生成的呢？或者这些成分是如何被分离从而得以彼此独立存在的呢？因此，既然大小不可能由接触或点构成，那就必定存在不可分割的物体和大小。然而，如果我们确实假定后一种情形为事实的话，我们同样会面临不可能的结论。这些结论我们在其他著作中已经考察过了。不过我们必须尽力解开这些困惑，因而必须要再次系统地阐述整个问题。",
+     "zh": "既然几乎所有的先哲都认为生成不同于“更替”，并且认为事物是因其性质的变化而“更替”的，那么事物正是通过“联合”与“分离”才得以生成与消亡，所以我们必须将注意力集中在这些论点上。因为它们引发了许多令人困惑却有充分证据的难题。一方面，如果生成即“联合”，那么便会产生许多无法成立的结论，而其他一些不易反驳的论点却会迫使我们接受这样的结论，即生成不可能是其他事物。另一方面，如果生成不是“联合”，那么，或者根本就不存在生成，或者生成就是“更替”，否则，我们必须尽力化解这个难题——我们将会发现它很难对付。要处理所有这些难题，最根本的问题就是：“事物生成、‘更替’、生长以及经历相反的变化都是由于第一‘存在’是不可再分的量吗？还是就不存在不可再分的量？”因为我们对这个问题的回答会造成极大的不同。再者，如果第一“存在”是不可再分的量，那它们是德谟克利特与留基伯所说的物体吗？还是有如《蒂迈欧篇》中所断言的那些平面呢？只把物体分解到平面——正如我们在别处已经提到的那样，这本身就是自相矛盾的。因此，关于存在不可再分的物体这一观点还需要进行更多的讨论。但即使是这些观点也多有悖理之处。就像上文提到的，如果如德谟克利特那样通过“翻转”、“互触”以及“形状的多样”来对同一事物进行“调整”的话，那就有可能用这些物体构造出“更替”与生成。（他否认了颜色的真实性，这是基于这种立场的必然结果，因为，他认为事物的颜色是由“形状”的“翻转”而得来的。）但是对于那些把物体分解到平面的人来说，这种构建的可能性就不复存在了。因为除了固体之外，没有什么东西是由多个平面集合而成的，它们也不试图从中生出任何性质。",
      "en": "These, then, are the difficulties resulting from the supposition that any and every body, whatever its size, is divisible through and through. There is, besides, this further consideration. If, having divided a piece of wood or anything else, I put it together, it is again equal to what it was, and is one. Clearly this is so, whatever the point at which I cut the wood. The wood, therefore, has been divided potentially through and through. What, then, is there in the wood besides the division? For even if we suppose there is some quality, yet how is the wood dissolved into such constituents and how does it come-to-be out of them? Or how are such constituents separated so as to exist apart from one another? Since, therefore, it is impossible for magnitudes to consist of contacts or points, there must be indivisible bodies and magnitudes. Yet, if we do postulate the latter, we are confronted with equally impossible consequences, which we have examined in other works. But we must try to disentangle these perplexities, and must therefore formulate the whole problem over again."
     },
     {
-     "zh": "那么，一方面，那种认为每个可感知物既是不可分割的又是可以分割的看法绝不是自相矛盾的。因为第二种论断是从潜能上来描述这个物体的，而第一种论断则是从现实的角度来说的。另一方面，即使是从潜能上来讲，一个物体可以同时在所有的点上分割似乎又是不可能的。因为如果可能的话，那么实际上就可能发生，结果并不是这个物体会实际上兼具两种情形（既不可分割又已被分割），而是这个物体会在任何一点上同时被分割。因此，没有什么会剩余下来，这个物体将消亡成无形，然后它还可能再次生成，或源于点或完全源于虚无。那么这又怎么可能呢？",
+     "zh": "经验的缺乏削弱了我们采用综合的视角来看待这些公认事实的能力。因此，那些与自然及其现象密切接触的人就会越来越有能力来设定作为其理论基础的、广阔且连续发展的原理，而那些致力于抽象的理论研究而不观察事实的人则往往根据少量的观察结果来提出论断。现在摆在我们面前的这两种相反的处理方式将会有助于说明“科学的”调查方法与“辩证的”调查方法之间的差别有多大。柏拉图学派的论者认为，原子的大小必定存在，“否则，‘三角形’将不止一个”，而德谟克利特却似乎已经相信自然科学中与这个论题相关的结论。随着讨论的继续，我们的意思将会变得清楚显豁。因为要假定一个物体（即有特定大小的东西）是彻底可分的，且这种分割是可能的，那么就会遇到一个难题。没被分割到的部分里会有什么呢？如果它是彻底可分的，且如果这种分割是可能的，那么它就可能同时被彻底分割，即使这些分割并非是同时发生的；而这样的结果也并非没有可能。因此，只要一个物体本性就是彻底可分的，那么无论是通过二分法，还是任何其他的方法，这个原则都将适用，即如果这个物体确实已被分割的话，就不会出现什么不可能的结果——即使它已经被分割成无数的部分，而这些部分本身也已被分割了无数次。尽管也许事实上没有什么东西可以这样分割它，也不会出现不可能的结果。",
      "en": "On the one hand, then, it is in no way paradoxical that every perceptible body should be indivisible as well as divisible at any and every point. For the second predicate will attach to it potentially, but the first actually. On the other hand, it would seem to be impossible for a body to be, even potentially, divisible at all points simultaneously. For if it were possible, then it might actually occur, with the result, not that the body would simultaneously be actually both (indivisible and divided), but that it would be simultaneously divided at any and every point. Consequently, nothing will remain and the body will have passed-away into what is incorporeal: and so it might come-to-be again either out of points or absolutely out of nothing. And how is that possible?"
     },
     {
-     "zh": "可是，显然一个物体实际上是被分割成了越来越小的大小，被分割成了彼此分离且实际上也会被分开的大小。因此，（我们强烈主张）一部分一部分地分割物体的过程不是一种可无限进行的“分离”过程；一个物体也不会同时在每一个点上被分割，因为这是不可能的；不过是存在一个限度的，超过这个限度，“分离”就无法继续进行。必然的结果是——尤其是在生成和消亡会分别通过“联合”与“分离”发生的情况下——一个物体必定包含不可见的原子大小。这就是那种认为原子大小必然存在的观点，我们现在必须要指出这种论点隐藏了一个错误的推论，并指出其确切所在。",
+     "zh": "所以，既然物体是彻底可分的，那就假定它已经被分割。那么，剩余的会是什么呢？某种有特定大小的东西吗？不，这是不可能的，因为这样的话就会有某种东西未被分割，而先前的假设是这种物体是彻底可分的。但是如果承认既没有某种物体也没有某种具有特定大小的东西会剩余下来，而分割还将发生的话，那么这个物体的构成成分要么是点（即没有大小），要么是绝对的虚无。如果其构成成分是虚无的话，那么它就可能既生成于虚无，也作为一种虚无的复合物而存在，这样的话整个物体就很可能只是一种表象而已。但是如果它由点构成，就会出现一种同样荒谬的结果：它将没有任何大小。因为当点接触连接形成一个单一的大小时，它们并没有使整体变得更大（因为，当这个物体被分割成两个或更多的部分时，整体不会比分割之前变得更小或更大），因此，即使所有的点都被放在一起，它们也不会形成任何大小。但是假定，在这个物体被分割之时，一个微小的部分——一粒锯末状的东西——被提取了出来，同时假定在这个意义上——一个物体从大小中“产生了出来”，且不可再被分割。即使这样，同样的论点仍然适用。因为在何种意义上这个微小部分是可以分割的呢？但如果“分出”的不是一个物体，而是一种可分离的形式或性质，还有如果大小是“符合这种描述的点或接触”，那么一个大小要由没有大小的元素构成就是前后矛盾的了。此外，这些点将在什么地方呢？它们是静止不动的还是变动不居的呢？每一种接触总是两个东西的接触，换言之，除了接触、分割或点之外，总还有某种东西。",
      "en": "But now it is obvious that a body is in fact divided into separable magnitudes which are smaller at each division—into magnitudes which fall apart from one another and are actually separated. Hence (it is urged) the process of dividing a body part by part is not a 'breaking up' which could continue ad infinitum; nor can a body be simultaneously divided at every point, for that is not possible; but there is a limit, beyond which the 'breaking up' cannot proceed. The necessary consequence—especially if coming-to-be and passing-away are to take place by 'association' and 'dissociation' respectively—is that a body must contain atomic magnitudes which are invisible. Such is the argument which is believed to establish the necessity of atomic magnitudes: we must now show that it conceals a faulty inference, and exactly where it conceals it."
     },
     {
-     "zh": "因为，既然点与点不是“直接相邻”的，那么大小就在一种意义上是“彻底可分的”，而在另一种意义上则是不可分的。然而，如果假定大小是“彻底可分”的，那就是说在大小中不仅是任意一处，而且是到处，都存在一个点。这样，由这一假定就应当可以推出，大小必定可以被分割到无。因为假定大小内部到处都存在着一个点，所以大小要么由接触组成，要么由点组成。但是，大小只在某种意义上是“彻底可分”的，也就是说，在大小内部的任何一处都存在一个点，而且如果一个个分别来看的话，其所有的点都无处不在。但是，大小内部任何一处存在的点都不会多于一，因为点不是“接续的”。因此，它不会同时被“彻底地分割”。因为假设它是可分的话，那么，如果它的中心部分可分，与中心“直接相邻”的一点也将是可分的。但它是不可以这样被分的，因为位置与位置、点与点都不是“直接相邻”的——换言之，分割与分割、结合与结合也都不是“直接相邻”的。",
+     "zh": "之所以产生上述这些难题是因为这样一种假设，即任何物体，无论其大小，都是可以彻底分割的。另外还要考虑下面一种情况。如果在分割了一块木头或别的什么东西之后我又把它们组合在一起，那么它就又和原先一样，复归于一了。显然，无论我分割木头时是在哪一点，情况都会是这样。因此，木头已经潜在地被彻底分割了。那么，除了分割之外，木头里还有什么呢？因为即使我们假定其中有某种性质，但木头是如何分解成这些成分，又是如何从这些成分中生成的呢？或者这些成分是如何被分离从而得以彼此独立存在的呢？因此，既然大小不可能由接触或点构成，那就必定存在不可分割的物体和大小。然而，如果我们确实假定后一种情形为事实的话，我们同样会面临不可能的结论。这些结论我们在其他著作中已经考察过了。不过我们必须尽力解开这些困惑，因而必须要再次系统地阐述整个问题。那么，一方面，那种认为每个可感知物既是不可分割的又是可以分割的看法绝不是自相矛盾的。因为第二种论断是从潜能上来描述这个物体的，而第一种论断则是从现实的角度来说的。另一方面，即使是从潜能上来讲，一个物体可以同时在所有的点上分割似乎又是不可能的。因为如果可能的话，那么实际上就可能发生，结果并不是这个物体会实际上兼具两种情形（既不可分割又已被分割），而是这个物体会在任何一点上同时被分割。因此，没有什么会剩余下来，这个物体将消亡成无形，然后它还可能再次生成，或源于点或完全源于虚无。那么这又怎么可能呢？",
      "en": "For, since point is not 'immediately-next' to point, magnitudes are 'divisible through and through' in one sense, and yet not in another. When, however, it is admitted that a magnitude is 'divisible through and through', it is thought there is a point not only anywhere, but also everywhere, in it: hence it is supposed to follow, from the admission, that the magnitude must be divided away into nothing. For it is supposed—there is a point everywhere within it, so that it consists either of contacts or of points. But it is only in one sense that the magnitude is 'divisible through and through', viz. in so far as there is one point anywhere within it and all its points are everywhere within it if you take them singly one by one. But there are not more points than one anywhere within it, for the points are not 'consecutive': hence it is not simultaneously 'divisible through and through'. For if it were, then, if it be divisible at its centre, it will be divisible also at a point 'immediately-next' to its centre. But it is not so divisible: for position is not 'immediately-next' to position, nor point to point—in other words, division is not 'immediately-next' to division, nor composition to composition."
     },
     {
-     "zh": "因此，既有“联合”也有“分离”，不过，它们既不会形成也不是源于原子的大小（因为这会牵涉到许多不可能性），而分割也不会彻底发生——因为这种结果只有在点与点“直接相邻”的情况下才会发生，而“分离”会形成小的（即相对小的）部分，“联合”则是由相对小的部分组成的。",
+     "zh": "可是，显然一个物体实际上是被分割成了越来越小的大小，被分割成了彼此分离且实际上也会被分开的大小。因此，（我们强烈主张）一部分一部分地分割物体的过程不是一种可无限进行的“分离”过程；一个物体也不会同时在每一个点上被分割，因为这是不可能的；不过是存在一个限度的，超过这个限度，“分离”就无法继续进行。必然的结果是——尤其是在生成和消亡会分别通过“联合”与“分离”发生的情况下——一个物体必定包含不可见的原子大小。这就是那种认为原子大小必然存在的观点，我们现在必须要指出这种论点隐藏了一个错误的推论，并指出其确切所在。因为，既然点与点不是“直接相邻”的，那么大小就在一种意义上是“彻底可分的”，而在另一种意义上则是不可分的。然而，如果假定大小是“彻底可分”的，那就是说在大小中不仅是任意一处，而且是到处，都存在一个点。这样，由这一假定就应当可以推出，大小必定可以被分割到无。因为假定大小内部到处都存在着一个点，所以大小要么由接触组成，要么由点组成。但是，大小只在某种意义上是“彻底可分”的，也就是说，在大小内部的任何一处都存在一个点，而且如果一个个分别来看的话，其所有的点都无处不在。但是，大小内部任何一处存在的点都不会多于一，因为点不是“接续的”。因此，它不会同时被“彻底地分割”。因为假设它是可分的话，那么，如果它的中心部分可分，与中心“直接相邻”的一点也将是可分的。但它是不可以这样被分的，因为位置与位置、点与点都不是“直接相邻”的——换言之，分割与分割、结合与结合也都不是“直接相邻”的。",
      "en": "Hence there are both 'association' and 'dissociation', though neither (a) into, and out of, atomic magnitudes (for that involves many impossibilities), nor (b) so that division takes place through and through—for this would have resulted only if point had been 'immediately-next' to point: but 'dissociation' takes place into small (i.e. relatively small) parts, and 'association' takes place out of relatively small parts."
     },
     {
-     "zh": "然而，有些人错误地认为生成与消亡在非性质和完全的意义上可以区别性地由“联合”和“分离”来定义，而在连续物中发生的变化就是“更替”。恰恰相反，这正是全部谬误所在。因为非性质意义上的生成和消亡并不受“联合”和“分离”的影响。它们是在一个事物作为一个整体由此变成彼的时候产生的。但是我们正在批评的这些哲学家则认为所有此类变化都是“更替”，而事实上它们是有区别的。因为在构成这种变化的基础中既有某种符合定义的因素，也有某种质料的因素。所以，当变化是发生在这些构成因素中时，就会产生生成或消亡；但是当变化是发生在事物的性质中时，也就是说该事物是发生偶性变化时，就会产生“更替”。",
+     "zh": "因此，既有“联合”也有“分离”，不过，它们既不会形成也不是源于原子的大小（因为这会牵涉到许多不可能性），而分割也不会彻底发生——因为这种结果只有在点与点“直接相邻”的情况下才会发生，而“分离”会形成小的（即相对小的）部分，“联合”则是由相对小的部分组成的。然而，有些人错误地认为生成与消亡在非性质和完全的意义上可以区别性地由“联合”和“分离”来定义，而在连续物中发生的变化就是“更替”。恰恰相反，这正是全部谬误所在。因为非性质意义上的生成和消亡并不受“联合”和“分离”的影响。它们是在一个事物作为一个整体由此变成彼的时候产生的。但是我们正在批评的这些哲学家则认为所有此类变化都是“更替”，而事实上它们是有区别的。因为在构成这种变化的基础中既有某种符合定义的因素，也有某种质料的因素。所以，当变化是发生在这些构成因素中时，就会产生生成或消亡；但是当变化是发生在事物的性质中时，也就是说该事物是发生偶性变化时，就会产生“更替”。",
      "en": "It is wrong, however, to suppose, as some assert, that coming-to-be and passing-away in the unqualified and complete sense are distinctively defined by 'association' and 'dissociation', while the change that takes place in what is continuous is 'alteration'. On the contrary, this is where the whole error lies. For unqualified coming-to-be and passing-away are not effected by 'association' and 'dissociation'. They take place when a thing changes, from this to that, as a whole. But the philosophers we are criticizing suppose that all such change is 'alteration': whereas in fact there is a difference. For in that which underlies the change there is a factor corresponding to the definition and there is a material factor. When, then, the change is in these constitutive factors, there will be coming-to-be or passing-away: but when it is in the thing's qualities, i.e. a change of the thing per accidents, there will be 'alteration'."
     },
     {
@@ -267,21 +77,21 @@
     }
    ],
    "zh_paragraphs": [
-    "第二章",
-    "因此，我们不得不对“非性质方面的”生成与消亡进行一番全面的讨论；我们必须探究这些变化到底是否发生了，如果它们的确发生了，那就还要解释它们得以发生的确切条件。我们还必须讨论变化的其他形式，即生长和“更替”。因为，毫无疑问，尽管柏拉图的确考察过万物生成与消亡的条件，但其研究只限于这些变化；他并未论述所有的生成，而是只涉及了元素的生成。他没有考问肉或骨，或任何其他类似的合成物是如何生成的；他也没有考察“更替”或生长在何种条件下是因事物而发生的。",
+    "第一卷论生成与消亡",
+    "第一章我们接下来的任务是研究生成与消亡。我们将分辨这两种过程产生的原因并阐明其定义，这两种过程通常被看作是本性会经历生成与消亡的一切事物的可预见到的变化。此外，我们还将研究生长与“更替”。我们必须探究二者分别是什么，探究“更替”是否等同于生成，或者这些不同的名称是否对应于两种性质完全不同的独立的过程。",
+    "其实，在这个问题上，早期哲学家们的意见是不同的。他们之中有些人断言所谓“非性质方面的生成”就是“更替”，而另一些人则主张“更替”与生成是截然不同的。那些认为宇宙是某种单一物（即那些认为所有的事物都源于某一事物）的人必定会断言生成就是“更替”，而且任何“生成”的事物，按照这个术语的本义，都在“被更替”；但是那些认为构成事物的物质不止一种的人就必定会把生成和“更替”区别开来。恩培多克勒、阿那克萨哥拉和留基伯就属于后一类人。然而，阿那克萨哥拉本人却未能理解他自己所说的话。他说，无论在什么样的情况下，生成与消亡就是“被更替”，不过，与其他思想家一样，他断言元素是有许多种的。因此，恩培多克勒认为，有形的元素有四种，而所有的元素——包括那些引发运动的元素——总共有六种；而阿那克萨哥拉则同意留基伯和德谟克利特的观点，认为元素是无限的。（阿那克萨哥拉把“同质体”认定为元素，即骨、肉、骨髓以及其他一切整体和部分名实相副的事物，而德谟克利特和留基伯却认为不可分割的物体是存在的，其在数量和形状的种类方面都是无限的，其他一切事物均由其组成——这些组成物根据其组成成分的形状、“位置”和“组合方式”的不同而相区别。）",
+    "阿那克萨哥拉派的观点与恩培多克勒追随者的观点似乎是截然相反的。恩培多克勒认为，火、水、气和土是四种元素，它们与肉、骨、肢体之类的“同质体”相比而言是“简单的”。但是阿那克萨哥拉的追随者却把“同质体”视为“简单”物和元素，他们断言土、火、水和气是复合物，因为这四者中的每一种（按照他们的观点）都是所有“同质体”的一种“集合体”。因此，那些认为万物皆生于单一元素的人必定会认为生成与消亡都是“更替”。因为他们必定会断言作为基础的某样东西总是保持同一；这一基质的变化就是我们所说的“更替”。而那些认为事物的根本种类不止一种的人则必定会坚持认为“更替”不同于生成，因为生成和消亡都源自于这诸多种类的一致与分散。这就是为什么恩培多克勒也说了大意相同的话，他说：“世间没有任何东西生成，有的只有事物的融合和融合物的分离”。由此可见，用这些措辞来描述生成与消亡是和他们的基本假设相一致的，而事实上他们也的确是这样来描述生成与消亡的。不过，他们也必定把“更替”视为一种不同于生成的事实，尽管他们的行为和他们的言论并不可能完全一致。",
+    "在这个问题上，很显然我们是正确的。因为“更替”是可以观察到的事实。事物的本质保持不变，而我们却认为它在“更替”，恰恰是因为我们在其中看到了被称为“生长”和“减少”的量变。不过，那些主张“本真”不止一个的论述却使 “更替”变得不再可能。因为正如我们所断言，“更替”的发生与特定的性质有关，而这些性质（例如说，冷和热、白和黑、干和湿、软和硬等）全都是构成“元素”特点的差异之处。恩培多克勒的原话可以引来作为例证（太阳不管在哪里都耀眼而炽热，雨水不管在哪里都使周围昏暗而阴冷）,他也以类似的方式分别描述了其他几种元素。因此，既然火不可能变成水，水不可能变成土，那么同样，白也不可能变成黑，软也不可能变成硬；这种论证同样适用于所有其他的性质。而这正是“更替”的本质。",
+    "由此得出一个显而易见的推论，即某种单一的质料必定常被假定为构成了任何改变的相反“两极”的基础，不管这种改变是位置的变化，生长与减少，还是“更替”；此外，这种质料与“更替”是存亡与共的。因为如果改变就是“更替”，那么其基质就是某种单一元素；换言之，所有可相互转变的事物都具有某种单一的质料。反过来说，如果变化中的事物的基质是单一的，那么就会有“更替”发生。事实上，恩培多克勒似乎否定了他自己的观点，也否认了观察到的事实。他否认他所说的元素可以互相生成，却坚持了相反的观点，认为世界上的一切事物都生成于这些元素；然而在坚持这种否定观点的同时（在把除了争斗之外的所有现存事物合而为一之后），他认为这些事物中的每一个都由“一”生成。因此，水和火显然都来自于某一种物质，这种物质各种各样的组成部分由于某些特有的差异或性质而被分离了出来——正如他形容太阳为“白而热”，形容土为“重而硬”一样。因此，如果去掉这些特有的差异（既然它们生成了，就可以被去掉），那么水中就会不可避免地生成土，土中就会不可避免地生成水，其他任何一种元素也会经历类似的转变——不仅是在那时，在现在也是如此——如果，也是因为，它们改变了自身的性质。根据他所说的来判断，这些性质既可以“依附”于事物，也可以从事物中“分离”，尤其是争斗和友爱仍旧在争夺统治地位的情况下。正是因为这同一个矛盾，元素才在前一个阶段产生于“一”。我说“产生”，是因为在火、土和水混为一体时，他们可能就不是独特的存在。",
+    "在恩培多克勒的理论中，还有一点晦涩难懂之处。我们是要把“一”视为他所谓的“本真”呢？还是说这个本真是“多”，即火、土以及与其协调共存的那些物体？因为土和火通过因“移动”而发生的性质改变而生成，就其作为这一过程的基础物质而言，“一”就是指一种“元素”。而另一方面，就“一”是合成的结果（通过“多”的一致）、而“多”是分解的结果而言，“多”要比“一”更为“根本”，并且在本质上也先于“一”。论生成与消亡",
+    "第二章因此，我们不得不对“非性质方面的”生成与消亡进行一番全面的讨论；我们必须探究这些变化到底是否发生了，如果它们的确发生了，那就还要解释它们得以发生的确切条件。我们还必须讨论变化的其他形式，即生长和“更替”。因为，毫无疑问，尽管柏拉图的确考察过万物生成与消亡的条件，但其研究只限于这些变化；他并未论述所有的生成，而是只涉及了元素的生成。他没有考问肉或骨，或任何其他类似的合成物是如何生成的；他也没有考察“更替”或生长在何种条件下是因事物而发生的。",
     "除德谟克利特之外，所有先哲都遭受了类似的抨击。他们没有一位进行深入的探索或对某一个问题进行过透彻的研究。然而德谟克利特却似乎不仅仔细思考了所有的问题，而且从一开始就以自己的方式而显得与众不同。因为正如我们所说，其他哲学家没有一位对生长进行过明确的界定，有的只是些不太专业的论述。他们认为事物是“因同种数量的增加”而生长，但他们却没有进一步解释这种增加的方式。他们也没有解释“混合”，而且他们几乎忽视了所有其他的问题，他们没有解释诸如“行动”或“承受”，即在自然行动中，一物是如何发出作用力，另一物又是如何承受作用力的。然而，德谟克利特和留基伯却假定了“形状”，认为“更替”和生成都源自于形状。他们用形状的“分离”和“联合”来解释生成与消亡，而用形状的“组合”和“位置”来解释“更替”。因为他们认为真理存在于表象之中，而表象是相互冲突且无限多的，所以他们就认为“形状”在数量上也是无限的。因此——由于合成物的变化——同一事物在不同的人看来似乎是不同且互相冲突的，它可以被一个微小的附加成分所“置换”，并因一个成分的“置换”而显得全然不同。因为悲剧和喜剧这两个词中有相同的字。",
-    "既然几乎所有的先哲都认为生成不同于“更替”，并且认为事物是因其性质的变化而“更替”的，那么事物正是通过“联合”与“分离”才得以生成与消亡，所以我们必须将注意力集中在这些论点上。因为它们引发了许多令人困惑却有充分证据的难题。一方面，如果生成即“联合”，那么便会产生许多无法成立的结论，而其他一些不易反驳的论点却会迫使我们接受这样的结论，即生成不可能是其他事物。另一方面，如果生成不是“联合”，那么，或者根本就不存在生成，或者生成就是“更替”，否则，我们必须尽力化解这个难题——我们将会发现它很难对付。要处理所有这些难题，最根本的问题就是：“事物生成、‘更替’、生长以及经历相反的变化都是由于第一‘存在’是不可再分的量吗？还是就不存在不可再分的量？”因为我们对这个问题的回答会造成极大的不同。再者，如果第一“存在”是不可再分的量，那它们是德谟克利特与留基伯所说的物体吗？还是有如《蒂迈欧篇》中所断言的那些平面呢？",
-    "只把物体分解到平面——正如我们在别处已经提到的那样，这本身就是自相矛盾的。因此，关于存在不可再分的物体这一观点还需要进行更多的讨论。但即使是这些观点也多有悖理之处。就像上文提到的，如果如德谟克利特那样通过“翻转”、“互触”以及“形状的多样”来对同一事物进行“调整”的话，那就有可能用这些物体构造出“更替”与生成。（他否认了颜色的真实性，这是基于这种立场的必然结果，因为，他认为事物的颜色是由“形状”的“翻转”而得来的。）但是对于那些把物体分解到平面的人来说，这种构建的可能性就不复存在了。因为除了固体之外，没有什么东西是由多个平面集合而成的，它们也不试图从中生出任何性质。",
-    "经验的缺乏削弱了我们采用综合的视角来看待这些公认事实的能力。因此，那些与自然及其现象密切接触的人就会越来越有能力来设定作为其理论基础的、广阔且连续发展的原理，而那些致力于抽象的理论研究而不观察事实的人则往往根据少量的观察结果来提出论断。现在摆在我们面前的这两种相反的处理方式将会有助于说明“科学的”调查方法与“辩证的”调查方法之间的差别有多大。柏拉图学派的论者认为，原子的大小必定存在，“否则，‘三角形’将不止一个”，而德谟克利特却似乎已经相信自然科学中与这个论题相关的结论。随着讨论的继续，我们的意思将会变得清楚显豁。因为要假定一个物体（即有特定大小的东西）是彻底可分的，且这种分割是可能的，那么就会遇到一个难题。没被分割到的部分里会有什么呢？",
-    "如果它是彻底可分的，且如果这种分割是可能的，那么它就可能同时被彻底分割，即使这些分割并非是同时发生的；而这样的结果也并非没有可能。因此，只要一个物体本性就是彻底可分的，那么无论是通过二分法，还是任何其他的方法，这个原则都将适用，即如果这个物体确实已被分割的话，就不会出现什么不可能的结果——即使它已经被分割成无数的部分，而这些部分本身也已被分割了无数次。尽管也许事实上没有什么东西可以这样分割它，也不会出现不可能的结果。",
-    "所以，既然物体是彻底可分的，那就假定它已经被分割。那么，剩余的会是什么呢？某种有特定大小的东西吗？不，这是不可能的，因为这样的话就会有某种东西未被分割，而先前的假设是这种物体是彻底可分的。但是如果承认既没有某种物体也没有某种具有特定大小的东西会剩余下来，而分割还将发生的话，那么这个物体的构成成分要么是点（即没有大小），要么是绝对的虚无。如果其构成成分是虚无的话，那么它就可能既生成于虚无，也作为一种虚无的复合物而存在，这样的话整个物体就很可能只是一种表象而已。但是如果它由点构成，就会出现一种同样荒谬的结果：它将没有任何大小。因为当点接触连接形成一个单一的大小时，它们并没有使整体变得更大（因为，当这个物体被分割成两个或更多的部分时，整体不会比分割之前变得更小或更大），因此，即使所有的点都被放在一起，它们也不会形成任何大小。",
-    "但是假定，在这个物体被分割之时，一个微小的部分——一粒锯末状的东西——被提取了出来，同时假定在这个意义上——一个物体从大小中“产生了出来”，且不可再被分割。即使这样，同样的论点仍然适用。因为在何种意义上这个微小部分是可以分割的呢？但如果“分出”的不是一个物体，而是一种可分离的形式或性质，还有如果大小是“符合这种描述的点或接触”，那么一个大小要由没有大小的元素构成就是前后矛盾的了。此外，这些点将在什么地方呢？它们是静止不动的还是变动不居的呢？每一种接触总是两个东西的接触，换言之，除了接触、分割或点之外，总还有某种东西。",
-    "之所以产生上述这些难题是因为这样一种假设，即任何物体，无论其大小，都是可以彻底分割的。另外还要考虑下面一种情况。如果在分割了一块木头或别的什么东西之后我又把它们组合在一起，那么它就又和原先一样，复归于一了。显然，无论我分割木头时是在哪一点，情况都会是这样。因此，木头已经潜在地被彻底分割了。那么，除了分割之外，木头里还有什么呢？因为即使我们假定其中有某种性质，但木头是如何分解成这些成分，又是如何从这些成分中生成的呢？或者这些成分是如何被分离从而得以彼此独立存在的呢？因此，既然大小不可能由接触或点构成，那就必定存在不可分割的物体和大小。然而，如果我们确实假定后一种情形为事实的话，我们同样会面临不可能的结论。这些结论我们在其他著作中已经考察过了。不过我们必须尽力解开这些困惑，因而必须要再次系统地阐述整个问题。",
-    "那么，一方面，那种认为每个可感知物既是不可分割的又是可以分割的看法绝不是自相矛盾的。因为第二种论断是从潜能上来描述这个物体的，而第一种论断则是从现实的角度来说的。另一方面，即使是从潜能上来讲，一个物体可以同时在所有的点上分割似乎又是不可能的。因为如果可能的话，那么实际上就可能发生，结果并不是这个物体会实际上兼具两种情形（既不可分割又已被分割），而是这个物体会在任何一点上同时被分割。因此，没有什么会剩余下来，这个物体将消亡成无形，然后它还可能再次生成，或源于点或完全源于虚无。那么这又怎么可能呢？",
-    "可是，显然一个物体实际上是被分割成了越来越小的大小，被分割成了彼此分离且实际上也会被分开的大小。因此，（我们强烈主张）一部分一部分地分割物体的过程不是一种可无限进行的“分离”过程；一个物体也不会同时在每一个点上被分割，因为这是不可能的；不过是存在一个限度的，超过这个限度，“分离”就无法继续进行。必然的结果是——尤其是在生成和消亡会分别通过“联合”与“分离”发生的情况下——一个物体必定包含不可见的原子大小。这就是那种认为原子大小必然存在的观点，我们现在必须要指出这种论点隐藏了一个错误的推论，并指出其确切所在。",
-    "因为，既然点与点不是“直接相邻”的，那么大小就在一种意义上是“彻底可分的”，而在另一种意义上则是不可分的。然而，如果假定大小是“彻底可分”的，那就是说在大小中不仅是任意一处，而且是到处，都存在一个点。这样，由这一假定就应当可以推出，大小必定可以被分割到无。因为假定大小内部到处都存在着一个点，所以大小要么由接触组成，要么由点组成。但是，大小只在某种意义上是“彻底可分”的，也就是说，在大小内部的任何一处都存在一个点，而且如果一个个分别来看的话，其所有的点都无处不在。但是，大小内部任何一处存在的点都不会多于一，因为点不是“接续的”。因此，它不会同时被“彻底地分割”。因为假设它是可分的话，那么，如果它的中心部分可分，与中心“直接相邻”的一点也将是可分的。但它是不可以这样被分的，因为位置与位置、点与点都不是“直接相邻”的——换言之，分割与分割、结合与结合也都不是“直接相邻”的。",
-    "因此，既有“联合”也有“分离”，不过，它们既不会形成也不是源于原子的大小（因为这会牵涉到许多不可能性），而分割也不会彻底发生——因为这种结果只有在点与点“直接相邻”的情况下才会发生，而“分离”会形成小的（即相对小的）部分，“联合”则是由相对小的部分组成的。",
-    "然而，有些人错误地认为生成与消亡在非性质和完全的意义上可以区别性地由“联合”和“分离”来定义，而在连续物中发生的变化就是“更替”。恰恰相反，这正是全部谬误所在。因为非性质意义上的生成和消亡并不受“联合”和“分离”的影响。它们是在一个事物作为一个整体由此变成彼的时候产生的。但是我们正在批评的这些哲学家则认为所有此类变化都是“更替”，而事实上它们是有区别的。因为在构成这种变化的基础中既有某种符合定义的因素，也有某种质料的因素。所以，当变化是发生在这些构成因素中时，就会产生生成或消亡；但是当变化是发生在事物的性质中时，也就是说该事物是发生偶性变化时，就会产生“更替”。",
+    "既然几乎所有的先哲都认为生成不同于“更替”，并且认为事物是因其性质的变化而“更替”的，那么事物正是通过“联合”与“分离”才得以生成与消亡，所以我们必须将注意力集中在这些论点上。因为它们引发了许多令人困惑却有充分证据的难题。一方面，如果生成即“联合”，那么便会产生许多无法成立的结论，而其他一些不易反驳的论点却会迫使我们接受这样的结论，即生成不可能是其他事物。另一方面，如果生成不是“联合”，那么，或者根本就不存在生成，或者生成就是“更替”，否则，我们必须尽力化解这个难题——我们将会发现它很难对付。要处理所有这些难题，最根本的问题就是：“事物生成、‘更替’、生长以及经历相反的变化都是由于第一‘存在’是不可再分的量吗？还是就不存在不可再分的量？”因为我们对这个问题的回答会造成极大的不同。再者，如果第一“存在”是不可再分的量，那它们是德谟克利特与留基伯所说的物体吗？还是有如《蒂迈欧篇》中所断言的那些平面呢？只把物体分解到平面——正如我们在别处已经提到的那样，这本身就是自相矛盾的。因此，关于存在不可再分的物体这一观点还需要进行更多的讨论。但即使是这些观点也多有悖理之处。就像上文提到的，如果如德谟克利特那样通过“翻转”、“互触”以及“形状的多样”来对同一事物进行“调整”的话，那就有可能用这些物体构造出“更替”与生成。（他否认了颜色的真实性，这是基于这种立场的必然结果，因为，他认为事物的颜色是由“形状”的“翻转”而得来的。）但是对于那些把物体分解到平面的人来说，这种构建的可能性就不复存在了。因为除了固体之外，没有什么东西是由多个平面集合而成的，它们也不试图从中生出任何性质。",
+    "经验的缺乏削弱了我们采用综合的视角来看待这些公认事实的能力。因此，那些与自然及其现象密切接触的人就会越来越有能力来设定作为其理论基础的、广阔且连续发展的原理，而那些致力于抽象的理论研究而不观察事实的人则往往根据少量的观察结果来提出论断。现在摆在我们面前的这两种相反的处理方式将会有助于说明“科学的”调查方法与“辩证的”调查方法之间的差别有多大。柏拉图学派的论者认为，原子的大小必定存在，“否则，‘三角形’将不止一个”，而德谟克利特却似乎已经相信自然科学中与这个论题相关的结论。随着讨论的继续，我们的意思将会变得清楚显豁。因为要假定一个物体（即有特定大小的东西）是彻底可分的，且这种分割是可能的，那么就会遇到一个难题。没被分割到的部分里会有什么呢？如果它是彻底可分的，且如果这种分割是可能的，那么它就可能同时被彻底分割，即使这些分割并非是同时发生的；而这样的结果也并非没有可能。因此，只要一个物体本性就是彻底可分的，那么无论是通过二分法，还是任何其他的方法，这个原则都将适用，即如果这个物体确实已被分割的话，就不会出现什么不可能的结果——即使它已经被分割成无数的部分，而这些部分本身也已被分割了无数次。尽管也许事实上没有什么东西可以这样分割它，也不会出现不可能的结果。",
+    "所以，既然物体是彻底可分的，那就假定它已经被分割。那么，剩余的会是什么呢？某种有特定大小的东西吗？不，这是不可能的，因为这样的话就会有某种东西未被分割，而先前的假设是这种物体是彻底可分的。但是如果承认既没有某种物体也没有某种具有特定大小的东西会剩余下来，而分割还将发生的话，那么这个物体的构成成分要么是点（即没有大小），要么是绝对的虚无。如果其构成成分是虚无的话，那么它就可能既生成于虚无，也作为一种虚无的复合物而存在，这样的话整个物体就很可能只是一种表象而已。但是如果它由点构成，就会出现一种同样荒谬的结果：它将没有任何大小。因为当点接触连接形成一个单一的大小时，它们并没有使整体变得更大（因为，当这个物体被分割成两个或更多的部分时，整体不会比分割之前变得更小或更大），因此，即使所有的点都被放在一起，它们也不会形成任何大小。但是假定，在这个物体被分割之时，一个微小的部分——一粒锯末状的东西——被提取了出来，同时假定在这个意义上——一个物体从大小中“产生了出来”，且不可再被分割。即使这样，同样的论点仍然适用。因为在何种意义上这个微小部分是可以分割的呢？但如果“分出”的不是一个物体，而是一种可分离的形式或性质，还有如果大小是“符合这种描述的点或接触”，那么一个大小要由没有大小的元素构成就是前后矛盾的了。此外，这些点将在什么地方呢？它们是静止不动的还是变动不居的呢？每一种接触总是两个东西的接触，换言之，除了接触、分割或点之外，总还有某种东西。",
+    "之所以产生上述这些难题是因为这样一种假设，即任何物体，无论其大小，都是可以彻底分割的。另外还要考虑下面一种情况。如果在分割了一块木头或别的什么东西之后我又把它们组合在一起，那么它就又和原先一样，复归于一了。显然，无论我分割木头时是在哪一点，情况都会是这样。因此，木头已经潜在地被彻底分割了。那么，除了分割之外，木头里还有什么呢？因为即使我们假定其中有某种性质，但木头是如何分解成这些成分，又是如何从这些成分中生成的呢？或者这些成分是如何被分离从而得以彼此独立存在的呢？因此，既然大小不可能由接触或点构成，那就必定存在不可分割的物体和大小。然而，如果我们确实假定后一种情形为事实的话，我们同样会面临不可能的结论。这些结论我们在其他著作中已经考察过了。不过我们必须尽力解开这些困惑，因而必须要再次系统地阐述整个问题。那么，一方面，那种认为每个可感知物既是不可分割的又是可以分割的看法绝不是自相矛盾的。因为第二种论断是从潜能上来描述这个物体的，而第一种论断则是从现实的角度来说的。另一方面，即使是从潜能上来讲，一个物体可以同时在所有的点上分割似乎又是不可能的。因为如果可能的话，那么实际上就可能发生，结果并不是这个物体会实际上兼具两种情形（既不可分割又已被分割），而是这个物体会在任何一点上同时被分割。因此，没有什么会剩余下来，这个物体将消亡成无形，然后它还可能再次生成，或源于点或完全源于虚无。那么这又怎么可能呢？",
+    "可是，显然一个物体实际上是被分割成了越来越小的大小，被分割成了彼此分离且实际上也会被分开的大小。因此，（我们强烈主张）一部分一部分地分割物体的过程不是一种可无限进行的“分离”过程；一个物体也不会同时在每一个点上被分割，因为这是不可能的；不过是存在一个限度的，超过这个限度，“分离”就无法继续进行。必然的结果是——尤其是在生成和消亡会分别通过“联合”与“分离”发生的情况下——一个物体必定包含不可见的原子大小。这就是那种认为原子大小必然存在的观点，我们现在必须要指出这种论点隐藏了一个错误的推论，并指出其确切所在。因为，既然点与点不是“直接相邻”的，那么大小就在一种意义上是“彻底可分的”，而在另一种意义上则是不可分的。然而，如果假定大小是“彻底可分”的，那就是说在大小中不仅是任意一处，而且是到处，都存在一个点。这样，由这一假定就应当可以推出，大小必定可以被分割到无。因为假定大小内部到处都存在着一个点，所以大小要么由接触组成，要么由点组成。但是，大小只在某种意义上是“彻底可分”的，也就是说，在大小内部的任何一处都存在一个点，而且如果一个个分别来看的话，其所有的点都无处不在。但是，大小内部任何一处存在的点都不会多于一，因为点不是“接续的”。因此，它不会同时被“彻底地分割”。因为假设它是可分的话，那么，如果它的中心部分可分，与中心“直接相邻”的一点也将是可分的。但它是不可以这样被分的，因为位置与位置、点与点都不是“直接相邻”的——换言之，分割与分割、结合与结合也都不是“直接相邻”的。",
+    "因此，既有“联合”也有“分离”，不过，它们既不会形成也不是源于原子的大小（因为这会牵涉到许多不可能性），而分割也不会彻底发生——因为这种结果只有在点与点“直接相邻”的情况下才会发生，而“分离”会形成小的（即相对小的）部分，“联合”则是由相对小的部分组成的。然而，有些人错误地认为生成与消亡在非性质和完全的意义上可以区别性地由“联合”和“分离”来定义，而在连续物中发生的变化就是“更替”。恰恰相反，这正是全部谬误所在。因为非性质意义上的生成和消亡并不受“联合”和“分离”的影响。它们是在一个事物作为一个整体由此变成彼的时候产生的。但是我们正在批评的这些哲学家则认为所有此类变化都是“更替”，而事实上它们是有区别的。因为在构成这种变化的基础中既有某种符合定义的因素，也有某种质料的因素。所以，当变化是发生在这些构成因素中时，就会产生生成或消亡；但是当变化是发生在事物的性质中时，也就是说该事物是发生偶性变化时，就会产生“更替”。",
     "“分离”和“联合”影响该事物的易消亡性。因为如果水先被“分离”成了小水珠，那么气就会较快地从中生成；而如果水珠先被“联合”在一起，那么气就会生成得较慢。我们的观点会在后续的讨论中变得更加清楚。与此同时，有很多内容已经是可以确定的了，即生成不可能是“联合”，至少不是像有些哲学家宣称的那种“联合”。论生成与消亡"
    ],
    "en_paragraphs": [
@@ -304,7 +114,7 @@
    ]
   },
   {
-   "chapter_idx": 4,
+   "chapter_idx": 2,
    "title_zh": "第三章",
    "title_en": "Chapter 3",
    "pairs": [
@@ -435,7 +245,42 @@
    ]
   },
   {
-   "chapter_idx": 5,
+   "chapter_idx": 3,
+   "title_zh": "第四章",
+   "title_en": "Chapter 4",
+   "pairs": [
+    {
+     "zh": "第四章",
+     "en": "Chapter 4"
+    },
+    {
+     "zh": "接下来我们必须阐明生成与“更替”之间的差异——因为我们坚持认为这些变化是截然不同的。",
+     "en": "Next we must state what the difference is between coming-to-be and 'alteration'—for we maintain that these changes are distinct from one another."
+    },
+    {
+     "zh": "那么，既然我们必须区分基质和由基质来说明其本性的属性，既然这两者都会发生变化，那么当基质是可感且保持不变的时候，就会有“更替”，但基质本身的属性（即讨论中的要么作为对立面要么作为中间物的彼此对立的属性）则会改变。例如，尽管一直是同一个身体，但这个身体却有时是健康的，有时是患病的；青铜有时是球形的，有时是有角的，但却同样是青铜。但是当其本身没有什么可感知的东西作为一种基质保持不变，而且这个东西整体发生了变化（例如当精液整体转化成了血液，或者水化成了气，或者气整体化成了水）的时候，这种情况就不再是“更替”了。它是一种物质的生成和另一种物质的消亡——尤其当这种变化是从某种不可感知的事物转变为可感知的事物的时候就更是如此（或者通过触觉，或者通过所有的感觉），正如当水由气生成或消亡为气的时候，因为气是很不可感知的。然而，在此类情况下，如果某个属性（对立面的一方）在已经生成的事物中保持不变，在已经消亡的事物中也同样保持不变。例如，如果在水由气生成的时候二者都是透明的或者冷的，那么由第一种事物变化而来的第二种事物就肯定不会是保持不变的同一事物的某种属性。否则这个变化就是“更替”了。假设一个喜欢音乐的人消亡了，一个不喜欢音乐的人生成了，而这个人还是保持同一继续存在。如果“喜欢音乐和不喜欢音乐”不是人所固有的属性，那么这些变化就会是不喜欢音乐的生成和喜欢音乐的消亡，但事实上“喜欢音乐和不喜欢音乐”是这一持续不变的实体（即人）的一种属性。（因此，就人而言，这些变化就是“变动”，尽管就喜欢音乐的人和不喜欢音乐的人而言，它们分别是一种消亡和一种生成。）因此，这些变化就是“更替”。当相反面的变化发生在数量方面时，那就是“生长和减少”；当发生在地点方面时，那就是“移动”；当发生在属性即性质方面时，那就是“更替”，但是，当没有什么保持不变且其结果是某种属性（或者就该词的所有意义而言是某种“偶性”）时，那就是“生成”，相反的变化则是“消亡”。",
+     "en": "Since, then, we must distinguish (a) the substratum, and (b) the property whose nature it is to be predicated of the substratum; and since change of each of these occurs; there is 'alteration' when the substratum is perceptible and persists, but changes in its own properties, the properties in question being opposed to one another either as contraries or as intermediates. The body, e.g. although persisting as the same body, is now healthy and now ill; and the bronze is now spherical and at another time angular, and yet remains the same bronze. But when nothing perceptible persists in its identity as a substratum, and the thing changes as a whole (when e.g. the seed as a whole is converted into blood, or water into air, or air as a whole into water), such an occurrence is no longer 'alteration'. It is a coming-to-be of one substance and a passing-away of the other—especially if the change proceeds from an imperceptible something to something perceptible (either to touch or to all the senses), as when water comes-to-be out of, or passes-away into, air: for air is pretty well imperceptible. If, however, in such cases, any property (being one of a pair of contraries) persists, in the thing that has come-to-be, the same as it was in the thing which has passed-away—if, e.g. when water comes-to-be out of air, both are transparent or cold—the second thing, into which the first changes, must not be a property of this persistent identical something. Otherwise the change will be 'alteration.' Suppose, e.g. that the musical man passed-away and an unmusical man came-to-be, and that the man persists as something identical. Now, if 'musicalness and unmusicalness' had not been a property essentially inhering in man, these changes would have been a coming-to-be of unmusicalness and a passing-away of musicalness: but in fact 'musicalness and unmusicalness' are a property of the persistent identity, viz. man. (Hence, as regards man, these changes are 'modifications'; though, as regards musical man and unmusical man, they are a passing-away and a coming-to-be.) Consequently such changes are 'alteration.' When the change from contrary to contrary is in quantity, it is 'growth and diminution'; when it is in place, it is 'motion'; when it is in property, i.e. in quality, it is 'alteration': but, when nothing persists, of which the resultant is a property (or an 'accident' in any sense of the term), it is 'coming-to-be’, and the converse change is 'passing-away’."
+    },
+    {
+     "zh": "“质料”就其真正意义而言，等同于易于接受生成与消亡的基质。不过，从某种意义上而言，其他种类变化的基质也是“质料”，因为所有这些基质都易于接受某类“相反物”。那么，就说到这里，我们回答了两个问题：（1）生成“存在”还是“不存在”，即生成产生的确切条件是什么；       （2）什么是“更替”。不过，我们还将继续探讨生长的问题。论生成与消亡",
+     "en": "'Matter', in the most proper sense of the term, is to be identified with the substratum which is receptive of coming-to-be and passing-away: but the substratum of the remaining kinds of change is also, in a certain sense, 'matter', because all these substrata are receptive of 'contrarieties' of some kind. So much, then, as an answer to the questions (i) whether coming-to-be 'is' or 'is not'—i.e. what are the precise conditions of its occurrence and (ii) what 'alteration' is: but we have still to treat       of growth."
+    }
+   ],
+   "zh_paragraphs": [
+    "第四章",
+    "接下来我们必须阐明生成与“更替”之间的差异——因为我们坚持认为这些变化是截然不同的。",
+    "那么，既然我们必须区分基质和由基质来说明其本性的属性，既然这两者都会发生变化，那么当基质是可感且保持不变的时候，就会有“更替”，但基质本身的属性（即讨论中的要么作为对立面要么作为中间物的彼此对立的属性）则会改变。例如，尽管一直是同一个身体，但这个身体却有时是健康的，有时是患病的；青铜有时是球形的，有时是有角的，但却同样是青铜。但是当其本身没有什么可感知的东西作为一种基质保持不变，而且这个东西整体发生了变化（例如当精液整体转化成了血液，或者水化成了气，或者气整体化成了水）的时候，这种情况就不再是“更替”了。它是一种物质的生成和另一种物质的消亡——尤其当这种变化是从某种不可感知的事物转变为可感知的事物的时候就更是如此（或者通过触觉，或者通过所有的感觉），正如当水由气生成或消亡为气的时候，因为气是很不可感知的。然而，在此类情况下，如果某个属性（对立面的一方）在已经生成的事物中保持不变，在已经消亡的事物中也同样保持不变。例如，如果在水由气生成的时候二者都是透明的或者冷的，那么由第一种事物变化而来的第二种事物就肯定不会是保持不变的同一事物的某种属性。否则这个变化就是“更替”了。假设一个喜欢音乐的人消亡了，一个不喜欢音乐的人生成了，而这个人还是保持同一继续存在。如果“喜欢音乐和不喜欢音乐”不是人所固有的属性，那么这些变化就会是不喜欢音乐的生成和喜欢音乐的消亡，但事实上“喜欢音乐和不喜欢音乐”是这一持续不变的实体（即人）的一种属性。（因此，就人而言，这些变化就是“变动”，尽管就喜欢音乐的人和不喜欢音乐的人而言，它们分别是一种消亡和一种生成。）因此，这些变化就是“更替”。当相反面的变化发生在数量方面时，那就是“生长和减少”；当发生在地点方面时，那就是“移动”；当发生在属性即性质方面时，那就是“更替”，但是，当没有什么保持不变且其结果是某种属性（或者就该词的所有意义而言是某种“偶性”）时，那就是“生成”，相反的变化则是“消亡”。",
+    "“质料”就其真正意义而言，等同于易于接受生成与消亡的基质。不过，从某种意义上而言，其他种类变化的基质也是“质料”，因为所有这些基质都易于接受某类“相反物”。那么，就说到这里，我们回答了两个问题：（1）生成“存在”还是“不存在”，即生成产生的确切条件是什么；       （2）什么是“更替”。不过，我们还将继续探讨生长的问题。论生成与消亡"
+   ],
+   "en_paragraphs": [
+    "Chapter 4",
+    "Next we must state what the difference is between coming-to-be and 'alteration'—for we maintain that these changes are distinct from one another.",
+    "Since, then, we must distinguish (a) the substratum, and (b) the property whose nature it is to be predicated of the substratum; and since change of each of these occurs; there is 'alteration' when the substratum is perceptible and persists, but changes in its own properties, the properties in question being opposed to one another either as contraries or as intermediates. The body, e.g. although persisting as the same body, is now healthy and now ill; and the bronze is now spherical and at another time angular, and yet remains the same bronze. But when nothing perceptible persists in its identity as a substratum, and the thing changes as a whole (when e.g. the seed as a whole is converted into blood, or water into air, or air as a whole into water), such an occurrence is no longer 'alteration'. It is a coming-to-be of one substance and a passing-away of the other—especially if the change proceeds from an imperceptible something to something perceptible (either to touch or to all the senses), as when water comes-to-be out of, or passes-away into, air: for air is pretty well imperceptible. If, however, in such cases, any property (being one of a pair of contraries) persists, in the thing that has come-to-be, the same as it was in the thing which has passed-away—if, e.g. when water comes-to-be out of air, both are transparent or cold—the second thing, into which the first changes, must not be a property of this persistent identical something. Otherwise the change will be 'alteration.' Suppose, e.g. that the musical man passed-away and an unmusical man came-to-be, and that the man persists as something identical. Now, if 'musicalness and unmusicalness' had not been a property essentially inhering in man, these changes would have been a coming-to-be of unmusicalness and a passing-away of musicalness: but in fact 'musicalness and unmusicalness' are a property of the persistent identity, viz. man. (Hence, as regards man, these changes are 'modifications'; though, as regards musical man and unmusical man, they are a passing-away and a coming-to-be.) Consequently such changes are 'alteration.' When the change from contrary to contrary is in quantity, it is 'growth and diminution'; when it is in place, it is 'motion'; when it is in property, i.e. in quality, it is 'alteration': but, when nothing persists, of which the resultant is a property (or an 'accident' in any sense of the term), it is 'coming-to-be’, and the converse change is 'passing-away’.",
+    "'Matter', in the most proper sense of the term, is to be identified with the substratum which is receptive of coming-to-be and passing-away: but the substratum of the remaining kinds of change is also, in a certain sense, 'matter', because all these substrata are receptive of 'contrarieties' of some kind. So much, then, as an answer to the questions (i) whether coming-to-be 'is' or 'is not'—i.e. what are the precise conditions of its occurrence and (ii) what 'alteration' is: but we have still to treat       of growth."
+   ]
+  },
+  {
+   "chapter_idx": 4,
    "title_zh": "第五章",
    "title_en": "Chapter 5",
    "pairs": [
@@ -566,7 +411,7 @@
    ]
   },
   {
-   "chapter_idx": 6,
+   "chapter_idx": 5,
    "title_zh": "第六章",
    "title_en": "Chapter 6",
    "pairs": [
@@ -625,7 +470,7 @@
    ]
   },
   {
-   "chapter_idx": 7,
+   "chapter_idx": 6,
    "title_zh": "第七章",
    "title_en": "Chapter 7",
    "pairs": [
@@ -678,7 +523,7 @@
    ]
   },
   {
-   "chapter_idx": 8,
+   "chapter_idx": 7,
    "title_zh": "第八章",
    "title_en": "Chapter 8",
    "pairs": [
@@ -785,6 +630,41 @@
    ]
   },
   {
+   "chapter_idx": 8,
+   "title_zh": "第九章",
+   "title_en": "Chapter 9",
+   "pairs": [
+    {
+     "zh": "第九章",
+     "en": "Chapter 9"
+    },
+    {
+     "zh": "现在，我们来解释事物事实上具有的生成力、动作力与承受力的方式，我们将从我们经常谈论的原则开始。假定潜在地是这样的事物与事实上是这样的事物之间存在区别，那么前者的本性，就其是其所是而言，就是完全承受动作，而不仅仅是一部分承受、另一部分不承受。但是其承受性依其性质大小而程度不同；人们从这一点来谈论“孔道”会更为合理，例如，在金属中存在“能承受物”的纹理，它们贯穿实体，连续伸展。",
+     "en": "Let us explain the way in which things in fact possess the power of generating, and of acting and suffering action: and let us start from the principle we have often enunciated. For, assuming the distinction between (a) that which is potentially and (b) that which is actually such-and-such, it is the nature of the first, precisely in so far as it is what it is, to suffer action through and through, not merely to be susceptible in some parts while insusceptible in others. But its susceptibility varies in degree, according as it is more or less; such-and-such, and one would be more justified in speaking of 'pores' in this connexion: for instance, in the metals there are veins of 'the susceptible' stretching continuously through the substance."
+    },
+    {
+     "zh": "事实上，只要物体自然地连贯一致，就不承受影响。因此，只要物体不相互接触或与其他在本性上施加动作与承受动作的物体相接触，它们也不承受影响。（举例来说明一下我的意思，火不仅在接触的时候发热，而且在有一定的距离的时候也如此。因为火加热了气，而气——在本性上就既施加动作又承受动作——又加热了物体。）但是，假定某个物体“有些部分承受，而另一些部分不承受”的观点仅仅是那些对大小的可分性持错误看法的人才可能持有的。对于我们来说，下面的说明源自于我们一开始就已经明确的区别。因为如果大小不是完全可分的——相反，如果存在不可分的固体或平面——那么事实上任何物体都不会完全承受，而且任何物体也都不连续。然而，既然这种看法（即所有物体都是可分的）是错误的，那么“已被分割但各部分之间仍然接触”与“可被分割”之间就没有什么差别了。因为如果某个物体“在接触点可以被分离”（正如有些思想家所说的那样），那么，即使它还未被分割，它也将处于某种已被分割的状态中——既然它可被分割，就没有什么不可思议的会出现。这一假设一般会遭受这样的批评——说“承受”仅以这种方式（即以物体被割裂的方式）产生是一种悖论，因为这种理论摒弃了“更替”，但是我们看到，同一种物体有时是液体，有时是固体，却都未失去其连续性。该物体经历这种变化并非通过“分割”与“结合”，也并非通过德谟克利特所说的“旋转”与“互动”，因为其从液态过渡到固态就其实体的构成成分而言没有经历任何“组合”或“位置”的变化。其内部也没有包含“在其体积中不可分的”“坚硬”（即凝结的）分子，相反，它一律是液体——有时又是固体和凝结的。必须补充的一点是，这种理论使生长与减少都变得不可能。因为如果存在对立（不是通过某物的混合或其自身的转变而导致的增长物的整体变化），任一部分都不会有大小的增加。",
+     "en": "So long, indeed, as any body is naturally coherent and one, it is insusceptible. So, too, bodies are insusceptible so long as they are not in contact either with one another or with other bodies which are by nature such as to act and suffer action. (To illustrate my meaning: Fire heats not only when in contact, but also from a distance. For the fire heats the air, and the air—being by nature such as both to act and suffer action—heats the body.) But the supposition that a body is 'susceptible in some parts, but insusceptible in others' is only possible for those who hold an erroneous view concerning the divisibility of magnitudes. For us the following account results from the distinctions we established at the beginning. For (i) if magnitudes are not divisible through and through—if, on the contrary, there are indivisible solids or planes—then indeed no body would be susceptible through and through: but neither would any be continuous. Since, however, (ii) this is false, i.e. since every body is divisible, there is no difference between 'having been divided into parts which remain in contact' and 'being divisible'. For if a body 'can be separated at the contacts' (as some thinkers express it), then, even though it has not yet been divided, it will be in a state of dividedness—since, as it can be divided, nothing inconceivable results. And (iii) the supposition is open to this general objection—it is a paradox that 'passion' should occur in this manner only, viz. by the bodies being split. For this theory abolishes 'alteration': but we see the same body liquid at one time and solid at another, without losing its continuity. It has suffered this change not by 'division' and 'composition', nor yet by 'turning' and 'intercontact' as Democritus asserts; for it has passed from the liquid to the solid state without any change of 'grouping' or 'position' in the constituents of its substance. Nor are there contained within it those 'hard' (i.e. congealed) particles 'indivisible in their bulk': on the contrary, it is liquid—and again, solid and congealed—uniformly all through. This theory, it must be added, makes growth and diminution impossible also. For if there is to be opposition (instead of the growing thing having changed as a whole, either by the admixture of something or by its own transformation), increase of size will not have resulted in any and every part."
+    },
+    {
+     "zh": "那么，关于事物相互之间生成与被生成、动作与承受动作的过程以及区分这些过程可以发生的方式与有些思想家认为它们发生的（那种不可能的）方式的问题，我们就谈这么多了。论生成与消亡",
+     "en": "So much, then, to establish that things generate and are generated, act and suffer action, reciprocally; and to distinguish the way in which these processes can occur from the (impossible) way in which some thinkers say they occur."
+    }
+   ],
+   "zh_paragraphs": [
+    "第九章",
+    "现在，我们来解释事物事实上具有的生成力、动作力与承受力的方式，我们将从我们经常谈论的原则开始。假定潜在地是这样的事物与事实上是这样的事物之间存在区别，那么前者的本性，就其是其所是而言，就是完全承受动作，而不仅仅是一部分承受、另一部分不承受。但是其承受性依其性质大小而程度不同；人们从这一点来谈论“孔道”会更为合理，例如，在金属中存在“能承受物”的纹理，它们贯穿实体，连续伸展。",
+    "事实上，只要物体自然地连贯一致，就不承受影响。因此，只要物体不相互接触或与其他在本性上施加动作与承受动作的物体相接触，它们也不承受影响。（举例来说明一下我的意思，火不仅在接触的时候发热，而且在有一定的距离的时候也如此。因为火加热了气，而气——在本性上就既施加动作又承受动作——又加热了物体。）但是，假定某个物体“有些部分承受，而另一些部分不承受”的观点仅仅是那些对大小的可分性持错误看法的人才可能持有的。对于我们来说，下面的说明源自于我们一开始就已经明确的区别。因为如果大小不是完全可分的——相反，如果存在不可分的固体或平面——那么事实上任何物体都不会完全承受，而且任何物体也都不连续。然而，既然这种看法（即所有物体都是可分的）是错误的，那么“已被分割但各部分之间仍然接触”与“可被分割”之间就没有什么差别了。因为如果某个物体“在接触点可以被分离”（正如有些思想家所说的那样），那么，即使它还未被分割，它也将处于某种已被分割的状态中——既然它可被分割，就没有什么不可思议的会出现。这一假设一般会遭受这样的批评——说“承受”仅以这种方式（即以物体被割裂的方式）产生是一种悖论，因为这种理论摒弃了“更替”，但是我们看到，同一种物体有时是液体，有时是固体，却都未失去其连续性。该物体经历这种变化并非通过“分割”与“结合”，也并非通过德谟克利特所说的“旋转”与“互动”，因为其从液态过渡到固态就其实体的构成成分而言没有经历任何“组合”或“位置”的变化。其内部也没有包含“在其体积中不可分的”“坚硬”（即凝结的）分子，相反，它一律是液体——有时又是固体和凝结的。必须补充的一点是，这种理论使生长与减少都变得不可能。因为如果存在对立（不是通过某物的混合或其自身的转变而导致的增长物的整体变化），任一部分都不会有大小的增加。",
+    "那么，关于事物相互之间生成与被生成、动作与承受动作的过程以及区分这些过程可以发生的方式与有些思想家认为它们发生的（那种不可能的）方式的问题，我们就谈这么多了。论生成与消亡"
+   ],
+   "en_paragraphs": [
+    "Chapter 9",
+    "Let us explain the way in which things in fact possess the power of generating, and of acting and suffering action: and let us start from the principle we have often enunciated. For, assuming the distinction between (a) that which is potentially and (b) that which is actually such-and-such, it is the nature of the first, precisely in so far as it is what it is, to suffer action through and through, not merely to be susceptible in some parts while insusceptible in others. But its susceptibility varies in degree, according as it is more or less; such-and-such, and one would be more justified in speaking of 'pores' in this connexion: for instance, in the metals there are veins of 'the susceptible' stretching continuously through the substance.",
+    "So long, indeed, as any body is naturally coherent and one, it is insusceptible. So, too, bodies are insusceptible so long as they are not in contact either with one another or with other bodies which are by nature such as to act and suffer action. (To illustrate my meaning: Fire heats not only when in contact, but also from a distance. For the fire heats the air, and the air—being by nature such as both to act and suffer action—heats the body.) But the supposition that a body is 'susceptible in some parts, but insusceptible in others' is only possible for those who hold an erroneous view concerning the divisibility of magnitudes. For us the following account results from the distinctions we established at the beginning. For (i) if magnitudes are not divisible through and through—if, on the contrary, there are indivisible solids or planes—then indeed no body would be susceptible through and through: but neither would any be continuous. Since, however, (ii) this is false, i.e. since every body is divisible, there is no difference between 'having been divided into parts which remain in contact' and 'being divisible'. For if a body 'can be separated at the contacts' (as some thinkers express it), then, even though it has not yet been divided, it will be in a state of dividedness—since, as it can be divided, nothing inconceivable results. And (iii) the supposition is open to this general objection—it is a paradox that 'passion' should occur in this manner only, viz. by the bodies being split. For this theory abolishes 'alteration': but we see the same body liquid at one time and solid at another, without losing its continuity. It has suffered this change not by 'division' and 'composition', nor yet by 'turning' and 'intercontact' as Democritus asserts; for it has passed from the liquid to the solid state without any change of 'grouping' or 'position' in the constituents of its substance. Nor are there contained within it those 'hard' (i.e. congealed) particles 'indivisible in their bulk': on the contrary, it is liquid—and again, solid and congealed—uniformly all through. This theory, it must be added, makes growth and diminution impossible also. For if there is to be opposition (instead of the growing thing having changed as a whole, either by the admixture of something or by its own transformation), increase of size will not have resulted in any and every part.",
+    "So much, then, to establish that things generate and are generated, act and suffer action, reciprocally; and to distinguish the way in which these processes can occur from the (impossible) way in which some thinkers say they occur."
+   ]
+  },
+  {
    "chapter_idx": 9,
    "title_zh": "第十章",
    "title_en": "Chapter 10",
@@ -834,12 +714,8 @@
      "en": "Hence, amongst the divisible susceptible materials, those whose shape is readily adaptable have a tendency to combine: for they are easily divided into small particles, since that is precisely what 'being readily adaptable in shape' implies. For instance, liquids are the most 'combinable' of all bodies—because, of all divisible materials, the liquid is most readily adaptable in shape, unless it be viscous. Viscous liquids, it is true, produce no effect except to increase the volume and bulk. But when one of the constituents is alone susceptible—or superlatively susceptible, the other being susceptible in a very slight degree—the compound resulting from their combination is either no greater in volume or only a little greater. This is what happens when tin is combined with bronze. For some things display a hesitating and ambiguous attitude towards one another—showing a slight tendency to combine and also an inclination to behave as 'receptive matter' and 'form' respectively. The behaviour of these metals is a case in point. For the tin almost vanishes, behaving as if it were an immaterial property of the bronze: having been combined, it disappears, leaving no trace except the colour it has imparted to the bronze. The same phenomenon occurs in other instances too."
     },
     {
-     "zh": "那么，经过上面的论述，“混合”确有发生以及它是什么、因何而起、何物是“可混合的”等问题就都清楚了。这种现象取决于这样的事实，即有些事物是能相互承受的，而且形状易于改变，即易于分开。因为此类事物可以被“混合”，但它们未必会已被毁灭，或者保持绝对不变，它们的“混合”未必是某种“结合”，也未必是仅仅“与知觉相关”。相反，任何因形状易于改变而承受动作与施加动作的事物都是“可混合的”；它可以与具有相同特色的另一物“相混合”（因为“可混合物”是与“可混合物”相关的）；“混合”是“可混合物”的统一，是由可混合物的“更替”产生的。",
+     "zh": "那么，经过上面的论述，“混合”确有发生以及它是什么、因何而起、何物是“可混合的”等问题就都清楚了。这种现象取决于这样的事实，即有些事物是能相互承受的，而且形状易于改变，即易于分开。因为此类事物可以被“混合”，但它们未必会已被毁灭，或者保持绝对不变，它们的“混合”未必是某种“结合”，也未必是仅仅“与知觉相关”。相反，任何因形状易于改变而承受动作与施加动作的事物都是“可混合的”；它可以与具有相同特色的另一物“相混合”（因为“可混合物”是与“可混合物”相关的）；“混合”是“可混合物”的统一，是由可混合物的“更替”产生的。论生成与消亡",
      "en": "It is clear, then, from the foregoing account, that 'combination' occurs, what it is, to what it is due, and what kind of thing is 'combinable'. The phenomenon depends upon the fact that some things are such as to be (a) reciprocally susceptible and (b) readily adaptable in shape, i.e. easily divisible. For such things can be 'combined' without its being necessary either that they should have been destroyed or that they should survive absolutely unaltered: and their 'combination' need not be a 'composition', nor merely 'relative to perception'. On the contrary: anything is 'combinable' which, being readily adaptable in shape, is such as to suffer action and to act; and it is 'combinable with' another thing similarly characterized (for the 'combinable' is relative to the 'combinable'); and 'combination' is unification of the 'combinables', resulting from their 'alteration'."
-    },
-    {
-     "zh": "论生成与消亡",
-     "en": "Book II"
     }
    ],
    "zh_paragraphs": [
@@ -854,8 +730,7 @@
     "现在，正如我们所断言的，有些事物会施加动作，而另一些则承受来自前者的动作。此外，有些事物——即那些具有相同质料的事物——是相互作用的，即相互施加动作且彼此承受动作；而另一些事物，即那些具有与其承受者不同的质料的动作者，则是动作而自身不承受动作。此类动作者无法“混合”——这也是为何治愈术与健康二者都无法通过与病人的身体相“混合”而产生健康的原因。然而，在那些既能动作又能承受动作的事物之中，有些是易于分开的。如果大量（或大块）的某种此类相互作用的易分物与少量（或小块）的另一种同类物被放在一起，产生的结果不是“混合”，而是主导因素的增加，因为另一物被转化成了主导因素。（这就是为何一滴酒不是与一万加仑的水“混合”，因为其形式被消解了，酒被改变了，融入了水的总量之中。）另一方面，当它们的“动作力”之间存在某种平衡时，它们各自都会出自本性地朝主导因素变化，但二者都不会变成另一方，而是变成具有二者共同属性的某种中间物。",
     "因此，显然只有那些具有某种相反物的动作者才是“可混合的”，因为这样的动作者才能相互承受动作。此外，如果二者的小部分被并置的话，它们可以更自由地混合。因为在这种情况下，它们会更容易且更快速地改变彼此；而当行动者与承受者体积较大时，产生这种结果就需要较长的时间。",
     "因此，在可分且易于承受的质料中，那些形状易于改变的易于混合，因为它们容易被分割成微粒，而这恰恰就是“形状易于改变”的含义。例如，液体是所有物体中最“可混合的”，因为，在所有可分物中，液体的形状是最易于改变的，除非液体是黏稠的。的确，黏稠的液体除了体积增大之外不会产生什么结果。但是当只有一种成分能承受，或者极度能承受，而另一种成分能承受的程度则非常低时，它们二者混合的产物要么在体积上没有增大，要么仅仅增大一点点。锡与铜混合时就会发生这种情形。因为有些事物彼此间呈现出某种模棱两可的态势——既有轻微混合的倾向，也有分别作为“能承受的质料”与“形式”的倾向。上述两种金属的情形正是如此。因为锡几乎不见了，仿佛是铜的某种无形的属性，混合之后，锡就消失了，了无痕迹，只有它所赋予铜的那种颜色。同样的现象也发生在其他例证中。",
-    "那么，经过上面的论述，“混合”确有发生以及它是什么、因何而起、何物是“可混合的”等问题就都清楚了。这种现象取决于这样的事实，即有些事物是能相互承受的，而且形状易于改变，即易于分开。因为此类事物可以被“混合”，但它们未必会已被毁灭，或者保持绝对不变，它们的“混合”未必是某种“结合”，也未必是仅仅“与知觉相关”。相反，任何因形状易于改变而承受动作与施加动作的事物都是“可混合的”；它可以与具有相同特色的另一物“相混合”（因为“可混合物”是与“可混合物”相关的）；“混合”是“可混合物”的统一，是由可混合物的“更替”产生的。",
-    "论生成与消亡"
+    "那么，经过上面的论述，“混合”确有发生以及它是什么、因何而起、何物是“可混合的”等问题就都清楚了。这种现象取决于这样的事实，即有些事物是能相互承受的，而且形状易于改变，即易于分开。因为此类事物可以被“混合”，但它们未必会已被毁灭，或者保持绝对不变，它们的“混合”未必是某种“结合”，也未必是仅仅“与知觉相关”。相反，任何因形状易于改变而承受动作与施加动作的事物都是“可混合的”；它可以与具有相同特色的另一物“相混合”（因为“可混合物”是与“可混合物”相关的）；“混合”是“可混合物”的统一，是由可混合物的“更替”产生的。论生成与消亡"
    ],
    "en_paragraphs": [
     "Chapter 10",
@@ -869,21 +744,24 @@
     "Now, as we maintain, some things are such as to act and others such as to suffer action from them. Moreover, some things—viz. those which have the same matter—'reciprocate', i.e. are such as to act upon one another and to suffer action from one another; while other things, viz. agents which have not the same matter as their patients, act without themselves suffering action. Such agents cannot 'combine'—that is why neither the art of healing nor health produces health by 'combining' with the bodies of the patients. Amongst those things, however, which are reciprocally active and passive, some are easily-divisible. Now (i) if a great quantity (or a large bulk) of one of these easily-divisible 'reciprocating' materials be brought together with a little (or with a small piece) of another, the effect produced is not 'combination', but increase of the dominant: for the other material is transformed into the dominant. (That is why a drop of wine does not 'combine' with ten thousand gallons of water: for its form is dissolved, and it is changed so as to merge in the total volume of water.) On the other hand (ii) when there is a certain equilibrium between their 'powers of action', then each of them changes out of its own nature towards the dominant: yet neither becomes the other, but both become an intermediate with properties common to both.",
     "Thus it is clear that only those agents are 'combinable' which involve a contrariety—for these are such as to suffer action reciprocally. And, further, they combine more freely if small pieces of each of them are juxtaposed. For in that condition they change one another more easily and more quickly; whereas this effect takes a long time when agent and patient are present in bulk.",
     "Hence, amongst the divisible susceptible materials, those whose shape is readily adaptable have a tendency to combine: for they are easily divided into small particles, since that is precisely what 'being readily adaptable in shape' implies. For instance, liquids are the most 'combinable' of all bodies—because, of all divisible materials, the liquid is most readily adaptable in shape, unless it be viscous. Viscous liquids, it is true, produce no effect except to increase the volume and bulk. But when one of the constituents is alone susceptible—or superlatively susceptible, the other being susceptible in a very slight degree—the compound resulting from their combination is either no greater in volume or only a little greater. This is what happens when tin is combined with bronze. For some things display a hesitating and ambiguous attitude towards one another—showing a slight tendency to combine and also an inclination to behave as 'receptive matter' and 'form' respectively. The behaviour of these metals is a case in point. For the tin almost vanishes, behaving as if it were an immaterial property of the bronze: having been combined, it disappears, leaving no trace except the colour it has imparted to the bronze. The same phenomenon occurs in other instances too.",
-    "It is clear, then, from the foregoing account, that 'combination' occurs, what it is, to what it is due, and what kind of thing is 'combinable'. The phenomenon depends upon the fact that some things are such as to be (a) reciprocally susceptible and (b) readily adaptable in shape, i.e. easily divisible. For such things can be 'combined' without its being necessary either that they should have been destroyed or that they should survive absolutely unaltered: and their 'combination' need not be a 'composition', nor merely 'relative to perception'. On the contrary: anything is 'combinable' which, being readily adaptable in shape, is such as to suffer action and to act; and it is 'combinable with' another thing similarly characterized (for the 'combinable' is relative to the 'combinable'); and 'combination' is unification of the 'combinables', resulting from their 'alteration'.",
-    "Book II"
+    "It is clear, then, from the foregoing account, that 'combination' occurs, what it is, to what it is due, and what kind of thing is 'combinable'. The phenomenon depends upon the fact that some things are such as to be (a) reciprocally susceptible and (b) readily adaptable in shape, i.e. easily divisible. For such things can be 'combined' without its being necessary either that they should have been destroyed or that they should survive absolutely unaltered: and their 'combination' need not be a 'composition', nor merely 'relative to perception'. On the contrary: anything is 'combinable' which, being readily adaptable in shape, is such as to suffer action and to act; and it is 'combinable with' another thing similarly characterized (for the 'combinable' is relative to the 'combinable'); and 'combination' is unification of the 'combinables', resulting from their 'alteration'."
    ]
   },
   {
    "chapter_idx": 10,
    "title_zh": "第二卷",
-   "title_en": "Chapter 1",
+   "title_en": "Book II",
    "pairs": [
     {
      "zh": "第二卷论生成与消亡",
+     "en": "Book II"
+    },
+    {
+     "zh": "第一章",
      "en": "Chapter 1"
     },
     {
-     "zh": "第一章此外，我们已经讨论了“非性质方面”的生成与消亡，解释了这些过程发生的条件、主体和原因。同样，我们也讨论了“更替”，阐释了“更替”是什么以及它是怎样与生成和消亡相区别的。但是我们仍然必须去考察所谓的物体的“元素”。",
+     "zh": "此外，我们已经讨论了“非性质方面”的生成与消亡，解释了这些过程发生的条件、主体和原因。同样，我们也讨论了“更替”，阐释了“更替”是什么以及它是怎样与生成和消亡相区别的。但是我们仍然必须去考察所谓的物体的“元素”。",
      "en": "Further, we have discussed 'unqualified' coming-to-be and passing-away, and explained under what conditions they are predicable, of what subject, and owing to what cause. Similarly, we have also discussed 'alteration', and explained what 'altering' is and how it differs from coming-to-be and passing-away. But we have still to investigate the so-called 'elements' of bodies."
     },
     {
@@ -905,13 +783,15 @@
    ],
    "zh_paragraphs": [
     "第二卷论生成与消亡",
-    "第一章此外，我们已经讨论了“非性质方面”的生成与消亡，解释了这些过程发生的条件、主体和原因。同样，我们也讨论了“更替”，阐释了“更替”是什么以及它是怎样与生成和消亡相区别的。但是我们仍然必须去考察所谓的物体的“元素”。",
+    "第一章",
+    "此外，我们已经讨论了“非性质方面”的生成与消亡，解释了这些过程发生的条件、主体和原因。同样，我们也讨论了“更替”，阐释了“更替”是什么以及它是怎样与生成和消亡相区别的。但是我们仍然必须去考察所谓的物体的“元素”。",
     "由于复杂实体的形成和保持都有赖于自然进程，人们都将可感知物预设为它们生成与消亡的条件，但是哲学家们不认为质料以其可感知物为基础。他们有的认为质料是纯粹的，就算它是，例如空气或火，或者认为质料是介于这二者之间的“中间物”（但是该物依然有其独立存在）。相反，其他人则认为有两个或更多质料，因为它们之间“联合”或“分离”，或者因为它们发生“更替”，才形成事物的生成与消亡。（例如，有人假定世界有火和土两种物质；有人又加上了气，认为有三种；还有人，像是恩培多克勒，把水也看作一种，因此假定有四种。）",
     "现在我们已经认同，由于原初质料的改变（诸如“联合与分离”或者是其他类型的过程）导致生成与消亡，这种质料恰恰可以描述为“本原，例如那些元素”。但是，除了我们已经提到的物体以外，如果那些思想家认为那个有形体的并且可分离的质料是简单质料，他们就错了。因为，如果没有“一个可感知的相反物”，他们所说的这个“物体”就不可能存在。这个被有些思想家定义为“本真”的“无定”必定既轻又重，既冷又热。而且，柏拉图在《蒂迈欧篇》中所写的也没有以任何准确的相关范畴为依据。因为他没有清晰地阐明其“无所不包者”是否独立于“元素”而存在，而且他也没有用过这一名词。确实，他说过，这是一个更先于所谓“元素”的基质，“元素”要以它们为载体，就像金这个“元素”要以金制品为载体一样。（但是，这种类比本身应受批判。那些生成和消亡的东西不能以生成它们的质料之名义而被命名，那只是更替的结果，并且保留了使其成为“更替物”的基质的名称。然而，他却说“真正发生的是可以推定它们每一个都是‘金’”。）此外，他贯彻了自己对于“元素”的分析，例如，他认为，尽管立体可以还原为平面，但是“养育者”（之类的第一质料）是不可能等同于“平面”的。",
     "我们自己的主张是，尽管存在可感知物的质料（一个质料是由所谓“元素”生成的），但是它也没有独立存在，而总是与一个相反物相联系。关于这些预设我在另一篇作品中已经作出了更准确的表述；然而，由于第一物体同样也是由质料中得出的，我们必须也对第一物体作出更详尽的解释。我们必须承认一种质料为“本原”和“原初”，尽管它不能从其中分离出来但却是相反性质的基础，例如“热”不是“冷东西”的质料，“冷”也不是“热东西”的质料，但是基质就是它们二者的质料。因此，我们必须认识到三种“本原”：首先是那些潜在的可感知物，第二是其相反物（我的意思是例如热和冷），第三种就是火、水之类的东西。然而，只有第三类的物体变成另外一个（它们不是像恩培多克勒和其他思想家所认为的那样恒定不变，否则“更替”就不可能发生了），而其相反物不变。",
     "此外，还要说明这样的问题：是什么类型和多少数量的相反物，这些相反物是如何被说成是物体的“本原”的？所有其他的思想家在考虑和使用它们时，都没有解释为什么它们恰好就是这些东西，为什么它们恰好有那么多。论生成与消亡"
    ],
    "en_paragraphs": [
+    "Book II",
     "Chapter 1",
     "Further, we have discussed 'unqualified' coming-to-be and passing-away, and explained under what conditions they are predicable, of what subject, and owing to what cause. Similarly, we have also discussed 'alteration', and explained what 'altering' is and how it differs from coming-to-be and passing-away. But we have still to investigate the so-called 'elements' of bodies.",
     "For the complex substances whose formation and maintenance are due to natural processes all presuppose the perceptible bodies as the condition of their coming-to-be and passing-away: but philosophers disagree in regard to the matter which underlies these perceptible bodies. Some maintain it is single, supposing it to be, e.g. Air or Fire, or an 'intermediate' between these two (but still a body with a separate existence). Others, on the contrary, postulate two or more materials—ascribing to their 'association' and 'dissociation', or to their 'alteration', the coming-to-be and passing-away of things. (Some, for instance, postulate Fire and Earth: some add Air, making three: and some, like Empedocles, reckon Water as well, thus postulating four.)",
@@ -969,6 +849,41 @@
   },
   {
    "chapter_idx": 12,
+   "title_zh": "第三章",
+   "title_en": "Chapter 3",
+   "pairs": [
+    {
+     "zh": "第三章",
+     "en": "Chapter 3"
+    },
+    {
+     "zh": "基本的性质有四种，任何四种概念都可以结合成六对。然而，相反物不能配对，因为同一种东西不可能既热又冷，既湿又干。因此，很显然，基本性质的“配对”有四种：热和干，湿和热，冷和干以及冷和湿。而且从理论上说，这四组都要依附于明显的“简单”物（火、气、水和土），因为火是热的和干的，而气是热的和湿的（气是一种蒸汽），还有水是冷的和湿的，而土是冷的和干的。因此，差异就被合理地分配给这些第一物体，而且后者的数目与理论上相一致。因为所有视简单物是“元素”的人都认为其数目是一，或二，或三，或四。因此，那些宣称本原只有一种、只是由于本原的浓或稀而生出万物的人，其实提出了两种“本原”，即稀与浓，或者说是热与冷，因为这二者正是造物的力量，而“一”作为一种“质料”依赖于它们；但是，那些认为本原有两种的人—如巴门尼德认为是火和土—使中间物（如气和水）变成了它们的混合物；同样的情形还出现在主张本原有三种的人那里。（我们要比较柏拉图在《划分》中所主张的，因为他让“中间物”成为一种混和物。）实际上，那些认为本原是二或者三的人，几乎并无差别，只不过前者将中间的“元素”一分为二了，而后者将它视为单独的一个；也有一些主张本原有四的人，如恩培多克勒，但是他还是把它们归结为二，因为他认为其他三种都与火对立。",
+     "en": "The elementary qualities are four, and any four terms can be combined in six couples. Contraries, however, refuse to be coupled: for it is impossible for the same thing to be hot and cold, or moist and dry. Hence it is evident that the 'couplings' of the elementary qualities will be four: hot with dry and moist with hot, and again cold with dry and cold with moist. And these four couples have attached themselves to the apparently 'simple' bodies (Fire, Air, Water, and Earth) in a manner consonant with theory. For Fire is hot and dry, whereas Air is hot and moist (Air being a sort of aqueous vapour); and Water is cold and moist, while Earth is cold and dry. Thus the differences are reasonably distributed among the primary bodies, and the number of the latter is consonant with theory. For all who make the simple bodies 'elements' postulate either one, or two, or three, or four. Now (i) those who assert there is one only, and then generate everything else by condensation and rarefaction, are in effect making their 'originative sources' two, viz. the rare and the dense, or rather the hot and the cold: for it is these which are the moulding forces, while the 'one' underlies them as a 'matter'. But (ii) those who postulate two from the start—as Parmenides postulated Fire and Earth—make the intermediates (e.g. Air and Water) blends of these. The same course is followed (iii) by those who advocate three. (We may compare what Plato does in 'Me Divisions': for he makes 'the middle' a blend.) Indeed, there is practically no difference between those who postulate two and those who postulate three, except that the former split the middle 'element' into two, while the latter treat it as only one. But (iv) some advocate four from the start, e.g. Empedocles: yet he too draws them together so as to reduce them to the two, for he opposes all the others to Fire."
+    },
+    {
+     "zh": "然而，事实上，我们所提到的每一种物体——火和气，都不是简单的，而是混和的。从本质上说，“简单”物确实与它们类似，但却不同一。因此与火相关的“简单”物，只是“像火”而不是火，与气相关的简单物只是“像气”而不是气，其他的也是这样。但是火是过度的热，正如冰是过度的冷。因为凝结与升腾分别是过度的冷和热。所以，假设冰是湿与冷的凝结，类似的，火会是干与热的升腾。因此，事实上，没有什么既是从冰又是从火中生成的。",
+     "en": "In fact, however, fire and air, and each of the bodies we have mentioned, are not simple, but blended. The 'simple' bodies are indeed similar in nature to them, but not identical with them. Thus the 'simple' body corresponding to fire is 'such-as-fire’, not fire: that which corresponds to air is 'such-as-air’: and so on with the rest of them. But fire is an excess of heat, just as ice is an excess of cold. For freezing and boiling are excesses of heat and cold respectively. Assuming, therefore, that ice is a freezing of moist and cold, fire analogously will be a boiling of dry and hot: a fact, by the way, which explains why nothing comes-to-be either out of ice or out of fire."
+    },
+    {
+     "zh": "由于“简单”物是四种，它们分成两组，属于两个范围，各自相对，因为火和气构成朝向“边界”移动的物体，而土和水构成朝向“中心”移动的物体。此外，火和土是极端的和最纯粹的，相反，水和气是中间物，更像是混和的。而且，每一组的成员都与其他组的相反，水与火相反，土与气相反，因为构成水与土的性质与构成火与气的性质相反。然而，由于有四种，每一种就更准确地对应于一种单一的性质：土对应干而不是冷，水对应冷而不是湿，气对应湿而不是热，火对应热而不是干。论生成与消亡",
+     "en": "The 'simple' bodies, since they are four, fall into two pairs which belong to the two regions, each to each: for Fire and Air are forms of the body moving towards the 'limit', while Earth and Water are forms of the body which moves towards the 'centre'. Fire and Earth, moreover, are extremes and purest: Water and Air, on the contrary are intermediates and more like blends. And, further, the members of either pair are contrary to those of the other, Water being contrary to Fire and Earth to Air; for the qualities constituting Water and Earth are contrary to those that constitute Fire and Air. Nevertheless, since they are four, each of them is characterized par excellence a single quality: Earth by dry rather than by cold, Water by cold rather than by moist, Air by moist rather than by hot, and Fire by hot rather than by dry."
+    }
+   ],
+   "zh_paragraphs": [
+    "第三章",
+    "基本的性质有四种，任何四种概念都可以结合成六对。然而，相反物不能配对，因为同一种东西不可能既热又冷，既湿又干。因此，很显然，基本性质的“配对”有四种：热和干，湿和热，冷和干以及冷和湿。而且从理论上说，这四组都要依附于明显的“简单”物（火、气、水和土），因为火是热的和干的，而气是热的和湿的（气是一种蒸汽），还有水是冷的和湿的，而土是冷的和干的。因此，差异就被合理地分配给这些第一物体，而且后者的数目与理论上相一致。因为所有视简单物是“元素”的人都认为其数目是一，或二，或三，或四。因此，那些宣称本原只有一种、只是由于本原的浓或稀而生出万物的人，其实提出了两种“本原”，即稀与浓，或者说是热与冷，因为这二者正是造物的力量，而“一”作为一种“质料”依赖于它们；但是，那些认为本原有两种的人—如巴门尼德认为是火和土—使中间物（如气和水）变成了它们的混合物；同样的情形还出现在主张本原有三种的人那里。（我们要比较柏拉图在《划分》中所主张的，因为他让“中间物”成为一种混和物。）实际上，那些认为本原是二或者三的人，几乎并无差别，只不过前者将中间的“元素”一分为二了，而后者将它视为单独的一个；也有一些主张本原有四的人，如恩培多克勒，但是他还是把它们归结为二，因为他认为其他三种都与火对立。",
+    "然而，事实上，我们所提到的每一种物体——火和气，都不是简单的，而是混和的。从本质上说，“简单”物确实与它们类似，但却不同一。因此与火相关的“简单”物，只是“像火”而不是火，与气相关的简单物只是“像气”而不是气，其他的也是这样。但是火是过度的热，正如冰是过度的冷。因为凝结与升腾分别是过度的冷和热。所以，假设冰是湿与冷的凝结，类似的，火会是干与热的升腾。因此，事实上，没有什么既是从冰又是从火中生成的。",
+    "由于“简单”物是四种，它们分成两组，属于两个范围，各自相对，因为火和气构成朝向“边界”移动的物体，而土和水构成朝向“中心”移动的物体。此外，火和土是极端的和最纯粹的，相反，水和气是中间物，更像是混和的。而且，每一组的成员都与其他组的相反，水与火相反，土与气相反，因为构成水与土的性质与构成火与气的性质相反。然而，由于有四种，每一种就更准确地对应于一种单一的性质：土对应干而不是冷，水对应冷而不是湿，气对应湿而不是热，火对应热而不是干。论生成与消亡"
+   ],
+   "en_paragraphs": [
+    "Chapter 3",
+    "The elementary qualities are four, and any four terms can be combined in six couples. Contraries, however, refuse to be coupled: for it is impossible for the same thing to be hot and cold, or moist and dry. Hence it is evident that the 'couplings' of the elementary qualities will be four: hot with dry and moist with hot, and again cold with dry and cold with moist. And these four couples have attached themselves to the apparently 'simple' bodies (Fire, Air, Water, and Earth) in a manner consonant with theory. For Fire is hot and dry, whereas Air is hot and moist (Air being a sort of aqueous vapour); and Water is cold and moist, while Earth is cold and dry. Thus the differences are reasonably distributed among the primary bodies, and the number of the latter is consonant with theory. For all who make the simple bodies 'elements' postulate either one, or two, or three, or four. Now (i) those who assert there is one only, and then generate everything else by condensation and rarefaction, are in effect making their 'originative sources' two, viz. the rare and the dense, or rather the hot and the cold: for it is these which are the moulding forces, while the 'one' underlies them as a 'matter'. But (ii) those who postulate two from the start—as Parmenides postulated Fire and Earth—make the intermediates (e.g. Air and Water) blends of these. The same course is followed (iii) by those who advocate three. (We may compare what Plato does in 'Me Divisions': for he makes 'the middle' a blend.) Indeed, there is practically no difference between those who postulate two and those who postulate three, except that the former split the middle 'element' into two, while the latter treat it as only one. But (iv) some advocate four from the start, e.g. Empedocles: yet he too draws them together so as to reduce them to the two, for he opposes all the others to Fire.",
+    "In fact, however, fire and air, and each of the bodies we have mentioned, are not simple, but blended. The 'simple' bodies are indeed similar in nature to them, but not identical with them. Thus the 'simple' body corresponding to fire is 'such-as-fire’, not fire: that which corresponds to air is 'such-as-air’: and so on with the rest of them. But fire is an excess of heat, just as ice is an excess of cold. For freezing and boiling are excesses of heat and cold respectively. Assuming, therefore, that ice is a freezing of moist and cold, fire analogously will be a boiling of dry and hot: a fact, by the way, which explains why nothing comes-to-be either out of ice or out of fire.",
+    "The 'simple' bodies, since they are four, fall into two pairs which belong to the two regions, each to each: for Fire and Air are forms of the body moving towards the 'limit', while Earth and Water are forms of the body which moves towards the 'centre'. Fire and Earth, moreover, are extremes and purest: Water and Air, on the contrary are intermediates and more like blends. And, further, the members of either pair are contrary to those of the other, Water being contrary to Fire and Earth to Air; for the qualities constituting Water and Earth are contrary to those that constitute Fire and Air. Nevertheless, since they are four, each of them is characterized par excellence a single quality: Earth by dry rather than by cold, Water by cold rather than by moist, Air by moist rather than by hot, and Fire by hot rather than by dry."
+   ]
+  },
+  {
+   "chapter_idx": 13,
    "title_zh": "第四章",
    "title_en": "Chapter 4",
    "pairs": [
@@ -1015,7 +930,7 @@
    ]
   },
   {
-   "chapter_idx": 13,
+   "chapter_idx": 14,
    "title_zh": "第五章",
    "title_en": "Chapter 5",
    "pairs": [
@@ -1062,7 +977,7 @@
    ]
   },
   {
-   "chapter_idx": 14,
+   "chapter_idx": 15,
    "title_zh": "第六章",
    "title_en": "Chapter 6",
    "pairs": [
@@ -1115,7 +1030,42 @@
    ]
   },
   {
-   "chapter_idx": 15,
+   "chapter_idx": 16,
+   "title_zh": "第七章",
+   "title_en": "Chapter 7",
+   "pairs": [
+    {
+     "zh": "第七章",
+     "en": "Chapter 7"
+    },
+    {
+     "zh": "但是，讨论这些难题是另一个学科的任务。我们还是研究组成物体的“元素”吧。“各种‘元素’中有某种共同的东西”和“这些‘元素’间相互转化”两个理论的相关度很高，接受其中一种的人必定也认可另外一种。另一方面，那些不认为“元素”间相互生成或者一个从另一个中分别生成的人（除了在这个意义上，例如砖来自于墙）又面临这样一个困境，按照他们的看法，肉和骨或其他任何复合物是怎样因“元素”集合而产生的呢？",
+     "en": "The discussion of these difficulties, however, is a task appropriate to a different investigation: let us return to the 'elements' of which bodies are composed. The theories that 'there is something common to all the \"elements\"’, and that they are reciprocally transformed, are so related that those who accept either are bound to accept the other as well. Those, on the other hand, who do not make their coming-to-be reciprocal—who refuse to suppose that any one of the 'elements' comes-to-be out of any other taken singly, except in the sense in which bricks come-to-be out of a wall—are faced with a paradox. How, on their theory, are flesh and bones or any of the other compounds to result from the 'elements' taken together?"
+    },
+    {
+     "zh": "确实，我们提到的这一点，甚至对于那些认为“元素”间相互生成的人都是一个问题。即“元素”之外的某物是以何种方式由“元素”生成的呢？下面我谈谈我的观点。水可以由火生成，火也可生成于水，因为它们有某种共同的基质。但是，假定肉和髓也是由它们生成的。那么，它们是怎样生成的？那些与恩培多克勒持类似观点的人会认为它们是怎样生成的？他们必定认为是像砖与石构成墙一样，是“混合物”。它们所说的“混合物”是由“元素”组成的，“元素”在其中保持不变，且以小的片段一一并列起来。或许，肉与其他每种混合物都是以这种方式产生于“元素”。这样就会推出，火和水不能“由肉的任何一个部分”生成。例如，尽管一个圆或许由这块蜡的这一部分生成，锥体由另一部分生成，然而这两种形状又都有可能由另外别的部分生成。这就是“火与水从肉的任一部分生成”的方式。但是，那些对此观点表示质疑的人，不会随便相信这种“都生成于肉”的生成方式，而只会认可砖石“都由墙中生成”的方式，即每一个都生成于不同部分或不同位置。同样，那些主张“元素”有单一质料的人也会遇到某种困难，任一东西是怎样由两种“元素”集合起来产生的？例如产生于“冷”和“热”，或产生于火和土。因为，如果肉由此二者组成，而且既不是它们中的任何一个，也不是它们在其中保持不变的复合物，那么，除了由两种“元素”的质料产生的东西可以识别外，剩下的是什么呢？因为，任一“元素”的消亡要么产生另一“元素”，要么产生质料。",
+     "en": "Indeed, the point we have raised constitutes a problem even for those who generate the 'elements' out of one another. In what manner does anything other than, and beside, the 'elements' come-to-be out of them? Let me illustrate my meaning. Water can come-to-be out of Fire and Fire out of Water; for their substratum is something common to them both. But flesh too, presumably, and marrow come-to-be out of them. How, then, do such things come to-be? For (a) how is the manner of their coming-to-be to be conceived by those who maintain a theory like that of Empedocles? They must conceive it as composition—just as a wall comes-to-be out of bricks and stones: and the 'Mixture', of which they speak, will be composed of the 'elements', these being preserved in it unaltered but with their small particles juxtaposed each to each. That will be the manner, presumably, in which flesh and every other compound results from the 'elements'. Consequently, it follows that Fire and Water do not come-to-be 'out of any and every part of flesh'. For instance, although a sphere might come-to-be out of this part of a lump of wax and a pyramid out of some other part, it was nevertheless possible for either figure to have come-to-be out of either part indifferently: that is the manner of coming-to-be when 'both Fire and Water come-to-be out of any and every part of flesh’. Those, however, who maintain the theory in question, are not at liberty to conceive that 'both come-to-be out of flesh' in that manner, but only as a stone and a brick 'both come-to-be out of a wall’—viz. each out of a different place or part. Similarly (b) even for those who postulate a single matter of their 'elements' there is a certain difficulty in explaining how anything is to result from two of them taken together—e.g. from 'cold' and 'hot', or from Fire and Earth. For if flesh consists of both and is neither of them, nor again is a 'composition' of them in which they are preserved unaltered, what alternative is left except to identify the resultant of the two 'elements' with their matter? For the passing—away of either 'element' produces either the other or the matter."
+    },
+    {
+     "zh": "或许我们会思考下面的解决方案。尽管热与冷在程度上有所差异。当其中一个完全真实地存在时，另一个会潜在地存在，然而，当两者都不是完全地存在，而是在破坏另一个的优势中混合起来，就会有冷的热和热的冷存在。那么从这两个相反物中产生的既非其质料，也非没有限制的现实存在中的任何一个，而是会产生一个“中间物”，而且这个“中间物”会根据其潜在的热多于冷或冷多于热拥有一种加热能力，它是冷却能力的两倍或三倍，或者其他的倍数。因此，其他各种物体都由相反物或者干脆从“元素”的“混合”中生成，而“元素”由相反物生成，这些相反物在特殊意义上“潜在”时，当然不是像质料“潜在上存在”一样，而是在上述意义上。当一物以此种方式生成，其过程就是“混合”，而以另外方式生成的是质料。但按本文先前所定义的，相反物也是“承受动作”。因为实际上的冷潜在有热，实际上的热潜在有冷，以至于除非二者达到平衡，否则热与冷会向对方转化（各种其他的相反物都是这样）。因此，首先，“元素”是变化的；其次，当热变冷，冷变热，热和冷被带到“中间”时，肉、骨之类的东西由“元素”生成。因为“中间”既不是热也不是冷。而这个“中间”具有广延性，并且不可分割。同样，也是在达到“中间”状况时，干与湿以及其他我们引用过的相反物会生成肉、骨和其他混合物。论生成与消亡",
+     "en": "Perhaps we may suggest the following solution. (i) There are differences of degree in hot and cold. Although, therefore, when either is fully real without qualification, the other will exist potentially; yet, when neither exists in the full completeness of its being, but both by combining destroy one another's excesses so that there exist instead a hot which (for a 'hot') is cold and a cold which (for a 'cold') is hot; then what results from these two contraries will be neither their matter, nor either of them existing in its full reality without qualification. There will result instead an 'intermediate': and this 'intermediate', according as it is potentially more hot than cold or vice versa, will possess a power-of-heating that is double or triple its power-of-cooling, or otherwise related thereto in some similar ratio. Thus all the other bodies will result from the contraries, or rather from the 'elements', in so far as these have been 'combined': while the 'elements' will result from the contraries, in so far as these 'exist potentially' in a special sense—not as matter 'exists potentially', but in the sense explained above. And when a thing comes-to-be in this manner, the process is combination; whereas what comes-to-be in the other manner is matter. Moreover (ii) contraries also 'suffer action', in accordance with the disjunctively-articulated definition established in the early part of this work. For the actually-hot is potentially-cold and the actually cold potentially-hot; so that hot and cold, unless they are equally balanced, are transformed into one another (and all the other contraries behave in a similar way). It is thus, then, that in the first place the 'elements' are transformed; and that (in the second place) out of the 'elements' there come-to-be flesh and bones and the like—the hot becoming cold and the cold becoming hot when they have been brought to the 'mean'. For at the 'mean' is neither hot nor cold. The 'mean', however, is of considerable extent and not indivisible. Similarly, it is qua reduced to a 'mean' condition that the dry and the moist, as well as the contraries we have used as examples, produce flesh and bone and the remaining compounds."
+    }
+   ],
+   "zh_paragraphs": [
+    "第七章",
+    "但是，讨论这些难题是另一个学科的任务。我们还是研究组成物体的“元素”吧。“各种‘元素’中有某种共同的东西”和“这些‘元素’间相互转化”两个理论的相关度很高，接受其中一种的人必定也认可另外一种。另一方面，那些不认为“元素”间相互生成或者一个从另一个中分别生成的人（除了在这个意义上，例如砖来自于墙）又面临这样一个困境，按照他们的看法，肉和骨或其他任何复合物是怎样因“元素”集合而产生的呢？",
+    "确实，我们提到的这一点，甚至对于那些认为“元素”间相互生成的人都是一个问题。即“元素”之外的某物是以何种方式由“元素”生成的呢？下面我谈谈我的观点。水可以由火生成，火也可生成于水，因为它们有某种共同的基质。但是，假定肉和髓也是由它们生成的。那么，它们是怎样生成的？那些与恩培多克勒持类似观点的人会认为它们是怎样生成的？他们必定认为是像砖与石构成墙一样，是“混合物”。它们所说的“混合物”是由“元素”组成的，“元素”在其中保持不变，且以小的片段一一并列起来。或许，肉与其他每种混合物都是以这种方式产生于“元素”。这样就会推出，火和水不能“由肉的任何一个部分”生成。例如，尽管一个圆或许由这块蜡的这一部分生成，锥体由另一部分生成，然而这两种形状又都有可能由另外别的部分生成。这就是“火与水从肉的任一部分生成”的方式。但是，那些对此观点表示质疑的人，不会随便相信这种“都生成于肉”的生成方式，而只会认可砖石“都由墙中生成”的方式，即每一个都生成于不同部分或不同位置。同样，那些主张“元素”有单一质料的人也会遇到某种困难，任一东西是怎样由两种“元素”集合起来产生的？例如产生于“冷”和“热”，或产生于火和土。因为，如果肉由此二者组成，而且既不是它们中的任何一个，也不是它们在其中保持不变的复合物，那么，除了由两种“元素”的质料产生的东西可以识别外，剩下的是什么呢？因为，任一“元素”的消亡要么产生另一“元素”，要么产生质料。",
+    "或许我们会思考下面的解决方案。尽管热与冷在程度上有所差异。当其中一个完全真实地存在时，另一个会潜在地存在，然而，当两者都不是完全地存在，而是在破坏另一个的优势中混合起来，就会有冷的热和热的冷存在。那么从这两个相反物中产生的既非其质料，也非没有限制的现实存在中的任何一个，而是会产生一个“中间物”，而且这个“中间物”会根据其潜在的热多于冷或冷多于热拥有一种加热能力，它是冷却能力的两倍或三倍，或者其他的倍数。因此，其他各种物体都由相反物或者干脆从“元素”的“混合”中生成，而“元素”由相反物生成，这些相反物在特殊意义上“潜在”时，当然不是像质料“潜在上存在”一样，而是在上述意义上。当一物以此种方式生成，其过程就是“混合”，而以另外方式生成的是质料。但按本文先前所定义的，相反物也是“承受动作”。因为实际上的冷潜在有热，实际上的热潜在有冷，以至于除非二者达到平衡，否则热与冷会向对方转化（各种其他的相反物都是这样）。因此，首先，“元素”是变化的；其次，当热变冷，冷变热，热和冷被带到“中间”时，肉、骨之类的东西由“元素”生成。因为“中间”既不是热也不是冷。而这个“中间”具有广延性，并且不可分割。同样，也是在达到“中间”状况时，干与湿以及其他我们引用过的相反物会生成肉、骨和其他混合物。论生成与消亡"
+   ],
+   "en_paragraphs": [
+    "Chapter 7",
+    "The discussion of these difficulties, however, is a task appropriate to a different investigation: let us return to the 'elements' of which bodies are composed. The theories that 'there is something common to all the \"elements\"’, and that they are reciprocally transformed, are so related that those who accept either are bound to accept the other as well. Those, on the other hand, who do not make their coming-to-be reciprocal—who refuse to suppose that any one of the 'elements' comes-to-be out of any other taken singly, except in the sense in which bricks come-to-be out of a wall—are faced with a paradox. How, on their theory, are flesh and bones or any of the other compounds to result from the 'elements' taken together?",
+    "Indeed, the point we have raised constitutes a problem even for those who generate the 'elements' out of one another. In what manner does anything other than, and beside, the 'elements' come-to-be out of them? Let me illustrate my meaning. Water can come-to-be out of Fire and Fire out of Water; for their substratum is something common to them both. But flesh too, presumably, and marrow come-to-be out of them. How, then, do such things come to-be? For (a) how is the manner of their coming-to-be to be conceived by those who maintain a theory like that of Empedocles? They must conceive it as composition—just as a wall comes-to-be out of bricks and stones: and the 'Mixture', of which they speak, will be composed of the 'elements', these being preserved in it unaltered but with their small particles juxtaposed each to each. That will be the manner, presumably, in which flesh and every other compound results from the 'elements'. Consequently, it follows that Fire and Water do not come-to-be 'out of any and every part of flesh'. For instance, although a sphere might come-to-be out of this part of a lump of wax and a pyramid out of some other part, it was nevertheless possible for either figure to have come-to-be out of either part indifferently: that is the manner of coming-to-be when 'both Fire and Water come-to-be out of any and every part of flesh’. Those, however, who maintain the theory in question, are not at liberty to conceive that 'both come-to-be out of flesh' in that manner, but only as a stone and a brick 'both come-to-be out of a wall’—viz. each out of a different place or part. Similarly (b) even for those who postulate a single matter of their 'elements' there is a certain difficulty in explaining how anything is to result from two of them taken together—e.g. from 'cold' and 'hot', or from Fire and Earth. For if flesh consists of both and is neither of them, nor again is a 'composition' of them in which they are preserved unaltered, what alternative is left except to identify the resultant of the two 'elements' with their matter? For the passing—away of either 'element' produces either the other or the matter.",
+    "Perhaps we may suggest the following solution. (i) There are differences of degree in hot and cold. Although, therefore, when either is fully real without qualification, the other will exist potentially; yet, when neither exists in the full completeness of its being, but both by combining destroy one another's excesses so that there exist instead a hot which (for a 'hot') is cold and a cold which (for a 'cold') is hot; then what results from these two contraries will be neither their matter, nor either of them existing in its full reality without qualification. There will result instead an 'intermediate': and this 'intermediate', according as it is potentially more hot than cold or vice versa, will possess a power-of-heating that is double or triple its power-of-cooling, or otherwise related thereto in some similar ratio. Thus all the other bodies will result from the contraries, or rather from the 'elements', in so far as these have been 'combined': while the 'elements' will result from the contraries, in so far as these 'exist potentially' in a special sense—not as matter 'exists potentially', but in the sense explained above. And when a thing comes-to-be in this manner, the process is combination; whereas what comes-to-be in the other manner is matter. Moreover (ii) contraries also 'suffer action', in accordance with the disjunctively-articulated definition established in the early part of this work. For the actually-hot is potentially-cold and the actually cold potentially-hot; so that hot and cold, unless they are equally balanced, are transformed into one another (and all the other contraries behave in a similar way). It is thus, then, that in the first place the 'elements' are transformed; and that (in the second place) out of the 'elements' there come-to-be flesh and bones and the like—the hot becoming cold and the cold becoming hot when they have been brought to the 'mean'. For at the 'mean' is neither hot nor cold. The 'mean', however, is of considerable extent and not indivisible. Similarly, it is qua reduced to a 'mean' condition that the dry and the moist, as well as the contraries we have used as examples, produce flesh and bone and the remaining compounds."
+   ]
+  },
+  {
+   "chapter_idx": 17,
    "title_zh": "第八章",
    "title_en": "Chapter 8",
    "pairs": [
@@ -1156,7 +1106,7 @@
    ]
   },
   {
-   "chapter_idx": 16,
+   "chapter_idx": 18,
    "title_zh": "第九章",
    "title_en": "Chapter 9",
    "pairs": [
@@ -1209,7 +1159,7 @@
    ]
   },
   {
-   "chapter_idx": 17,
+   "chapter_idx": 19,
    "title_zh": "第十章",
    "title_en": "Chapter 10",
    "pairs": [
@@ -1274,7 +1224,7 @@
    ]
   },
   {
-   "chapter_idx": 18,
+   "chapter_idx": 20,
    "title_zh": "第十一章",
    "title_en": "Chapter 11",
    "pairs": [

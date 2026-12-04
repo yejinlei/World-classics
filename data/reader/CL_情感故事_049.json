@@ -8,28 +8,28 @@
  "chapters": [
   {
    "chapter_idx": 1,
-   "title_zh": "__START__",
-   "title_en": "__START__",
+   "title_zh": "第 1 章",
+   "title_en": "Chapter 1",
    "pairs": [
     {
      "zh": "莎乐美",
-     "en": "SalomeOscar Wilde"
+     "en": "Salome Oscar Wilde"
     },
     {
      "zh": "剧中人物：",
-     "en": "Salome北京 Beijing"
+     "en": "Salome Salome  莎乐美"
     },
     {
      "zh": "朱迪亚的分封王，希律·安提帕",
-     "en": "Salome  莎乐美Salome"
+     "en": "Salome THE PERSONS IN THE PLAY:"
     },
     {
      "zh": "先知，约翰",
-     "en": "THE PERSONS IN THE PLAY:"
+     "en": "HEROD ANTIPAS, TETRARCH OF JUDAEA"
     },
     {
      "zh": "年轻的叙利亚军官",
-     "en": "HEROD ANTIPAS, TETRARCH OF JUDAEAIOKANAAN, THE PROPHET"
+     "en": "IOKANAAN, THE PROPHET"
     },
     {
      "zh": "罗马青年，提格利奴斯",
@@ -41,23 +41,23 @@
     },
     {
      "zh": "努比亚人",
-     "en": "A CAPPODOCIANA NUBIAN"
+     "en": "A CAPPODOCIAN"
     },
     {
      "zh": "士兵一",
-     "en": "FIRST SOLDIER"
+     "en": "A NUBIAN"
     },
     {
      "zh": "士兵二",
-     "en": "SECOND SOLDIER"
+     "en": "FIRST SOLDIER"
     },
     {
      "zh": "希罗底的侍从",
-     "en": "THE PAGE OF HERODIAS"
+     "en": "SECOND SOLDIER"
     },
     {
      "zh": "犹太人、拿撒勒人等",
-     "en": "JEWS, NAZARENES, ETC."
+     "en": "THE PAGE OF HERODIAS JEWS, NAZARENES, ETC."
     },
     {
      "zh": "奴隶",
@@ -73,10 +73,14 @@
     },
     {
      "zh": "希罗底的女儿，莎乐美",
-     "en": "SALOME, DAUGHTER OF HERODIASTHE SLAVES OF SALOME"
+     "en": "SALOME, DAUGHTER OF HERODIAS"
     },
     {
-     "zh": "莎乐美的奴仆们场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
+     "zh": "莎乐美的奴仆们",
+     "en": "THE SLAVES OF SALOME"
+    },
+    {
+     "zh": "场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
      "en": "SCENE A great terrace in the Palace of Herod, set above the banqueting-hall. Some soldiers are leaning over the balcony. To the right there is a gigantic staircase, to the left, at the back, an old cistern surrounded by a wall of green bronze. The moon is shining very brightly."
     },
     {
@@ -241,14 +245,18 @@
     },
     {
      "zh": "卡帕多西亚人：他叫什么名字？",
-     "en": "THE CAPPADOCIAN What is his name?FIRST SOLDIER Iokanaan."
+     "en": "THE CAPPADOCIAN What is his name?"
     },
     {
      "zh": "士兵一：约翰。",
+     "en": "FIRST SOLDIER Iokanaan."
+    },
+    {
+     "zh": "卡帕多西亚人：他从哪里来？",
      "en": "THE CAPPADOCIAN Whence comes he?"
     },
     {
-     "zh": "卡帕多西亚人：他从哪里来？士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
+     "zh": "士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
      "en": "FIRST SOLDIER From the desert, where he fed on locusts and wild honey. He was clothed in camel's hair, and round his loins he had a leathern belt. He was very terrible to look upon. A great multitude used to follow him. He even had disciples."
     },
     {
@@ -305,26 +313,30 @@
     },
     {
      "zh": "士兵二：哦，才不呢！陛下派人送来了戒指。",
-     "en": "SECOND SOLDIER Oh no! The Tetrarch sent him the ring.THE CAPPADOCIAN What ring?"
+     "en": "SECOND SOLDIER Oh no! The Tetrarch sent him the ring."
     },
     {
      "zh": "卡帕多西亚人：什么戒指？",
-     "en": "SECOND SOLDIER The death ring. So he was not afraid."
+     "en": "THE CAPPADOCIAN What ring?"
     },
     {
      "zh": "士兵二：死亡戒指。所以他就不怕了。",
-     "en": "THE CAPPADOCIAN Yet it is a terrible thing to strangle a king."
+     "en": "SECOND SOLDIER The death ring. So he was not afraid."
     },
     {
      "zh": "卡帕多西亚人：不过绞死一位国王还是很可怕的。",
-     "en": "FIRST SOLDIER Why? Kings have but one neck, like other folk."
+     "en": "THE CAPPADOCIAN Yet it is a terrible thing to strangle a king."
     },
     {
      "zh": "士兵一：为什么？国王也只有一个脖子，就像其他人一样。",
+     "en": "FIRST SOLDIER Why? Kings have but one neck, like other folk."
+    },
+    {
+     "zh": "卡帕多西亚人：我认为那太可怕了。",
      "en": "THE CAPPADOCIAN I think it terrible."
     },
     {
-     "zh": "卡帕多西亚人：我认为那太可怕了。年轻的叙利亚军官：公主站起来了！她要离开桌子！她看起来愁容满面。啊，她正朝这边走来。是的，她正朝我们走来。她脸色多么苍白啊！我从未见她脸色如此苍白。",
+     "zh": "年轻的叙利亚军官：公主站起来了！她要离开桌子！她看起来愁容满面。啊，她正朝这边走来。是的，她正朝我们走来。她脸色多么苍白啊！我从未见她脸色如此苍白。",
      "en": "THE YOUNG SYRIAN The Princess is getting up! She is leaving the table! She looks very troubled. Ah, she is coming this way. Yes, she is coming towards us. How pale she is! Never have I seen her so pale."
     },
     {
@@ -332,12 +344,12 @@
      "en": "THE PAGE OF HERODIAS Do not look at her. I pray you not to look at her."
     },
     {
-     "zh": "年轻的叙利亚军官：她就像迷失的鸽子……她就像风中摇曳的水仙花……她就像银白色的花朵。",
-     "en": "THE YOUNG SYRIAN She is like a dove that has strayed.... She is like a narcissus trembling in the wind.... She is like a silver flower.(Enter Salome.)"
+     "zh": "年轻的叙利亚军官：她就像迷失的鸽子……她就像风中摇曳的水仙花……她就像银白色的花朵。（莎乐美走了进来。）",
+     "en": "THE YOUNG SYRIAN She is like a dove that has strayed.... She is like a narcissus trembling in the wind.... She is like a silver flower."
     },
     {
-     "zh": "（莎乐美走了进来。）莎乐美：我再也不会呆在这里了。我不能再忍受下去了。为什么陛下眼皮颤动，一直用鼹鼠一样的眼睛白我？很奇怪，我母亲的丈夫用那样的眼光看我，就好像我不知道是什么意思似的。事实上，我太清楚那是什么意思了。",
-     "en": "SALOME I will not stay. I cannot stay. Why does the Tetrarch look at me all the while with his mole's eyes under his shaking eyelids? It is strange that the husband of my mother looks at me like that I know not what it means. Of a truth I know it too well."
+     "zh": "莎乐美：我再也不会呆在这里了。我不能再忍受下去了。为什么陛下眼皮颤动，一直用鼹鼠一样的眼睛白我？很奇怪，我母亲的丈夫用那样的眼光看我，就好像我不知道是什么意思似的。事实上，我太清楚那是什么意思了。",
+     "en": "(Enter Salome.) SALOME I will not stay. I cannot stay. Why does the Tetrarch look at me all the while with his mole's eyes under his shaking eyelids? It is strange that the husband of my mother looks at me like that I know not what it means. Of a truth I know it too well."
     },
     {
      "zh": "年轻的叙利亚军官：您离开宴席了吗，公主殿下？",
@@ -384,23 +396,23 @@
      "en": "SECOND SOLDIER We know nothing of that, Princess. It was the prophet Iokanaan who cried out."
     },
     {
-     "zh": "年轻的叙利亚军官：公主殿下，您是否愿意我让他们把您的轿子抬来？花园里，夜空美丽。莎乐美：他说了些关于我母亲的可怕事情，是不是？",
+     "zh": "年轻的叙利亚军官：公主殿下，您是否愿意我让他们把您的轿子抬来？花园里，夜空美丽。",
      "en": "THE YOUNG SYRIAN Is it your pleasure that I bid them bring your litter, Princess? The night is fair in the garden."
     },
     {
-     "zh": "士兵二：我们一向都听不懂他说的话，公主殿下。",
+     "zh": "莎乐美：他说了些关于我母亲的可怕事情，是不是？",
      "en": "SALOME He says terrible things about my mother, does he not?"
     },
     {
+     "zh": "士兵二：我们一向都听不懂他说的话，公主殿下。",
+     "en": "SECOND SOLDIER We never understand what he says, Princess."
+    },
+    {
      "zh": "莎乐美：是的，他讲了一些关于我母亲的可怕的事情。",
-     "en": "SECOND SOLDIER We never understand what he says, Princess.SALOME Yes; he says terrible things about her."
+     "en": "SALOME Yes; he says terrible things about her. (Enter a Slave.)"
     },
     {
-     "zh": "（进来了一个奴仆。）",
-     "en": "(Enter a Slave.)"
-    },
-    {
-     "zh": "奴仆：公主殿下，陛下请您回宴会。",
+     "zh": "（进来了一个奴仆。）奴仆：公主殿下，陛下请您回宴会。",
      "en": "THE SLAVE Princess, the Tetrarch prays you to return to the feast."
     },
     {
@@ -468,19 +480,19 @@
      "en": "SALOME I will speak with him."
     },
     {
-     "zh": "年轻的叙利亚军官：您是不是回到宴会比较好？",
+     "zh": "年轻的叙利亚军官：您是不是回到宴会比较好？莎乐美：把先知带过来。",
      "en": "THE YOUNG SYRIAN Would it not be better to return to the banquet?"
     },
     {
-     "zh": "莎乐美：把先知带过来。",
-     "en": "SALOME Bring forth this prophet.(Exit the Slave.)"
-    },
-    {
      "zh": "（奴仆出去了。）",
-     "en": "FIRST SOLDIER We dare not, Princess."
+     "en": "SALOME Bring forth this prophet."
     },
     {
-     "zh": "士兵一：我们可不敢，公主殿下。莎乐美：（靠近蓄水池，向下看。）那下面是多么昏暗啊！在如此黑暗的洞穴里肯定很糟糕！它就像坟墓一样……",
+     "zh": "士兵一：我们可不敢，公主殿下。",
+     "en": "(Exit the Slave.) FIRST SOLDIER We dare not, Princess."
+    },
+    {
+     "zh": "莎乐美：（靠近蓄水池，向下看。）那下面是多么昏暗啊！在如此黑暗的洞穴里肯定很糟糕！它就像坟墓一样……",
      "en": "SALOME (Approaching the cistern and looking down into it.) How black it is, down there! It must be terrible to be in so black a hole! It is like a tomb...."
     },
     {
@@ -497,14 +509,18 @@
     },
     {
      "zh": "士兵一：公主殿下，我们的生命在您手中，但我们不能照您吩咐的去做。事实上，这件事情您不应该来问我们。",
-     "en": "FIRST SOLDIER Princess, our lives belong to you, but we cannot do what you have asked of us. And indeed, it is not of us that you should ask this thing.SALOME (Looking at the young Syrian.) Ah!"
+     "en": "FIRST SOLDIER Princess, our lives belong to you, but we cannot do what you have asked of us. And indeed, it is not of us that you should ask this thing."
     },
     {
      "zh": "莎乐美：（看着那位年轻的叙利亚军官。）啊！",
+     "en": "SALOME (Looking at the young Syrian.) Ah!"
+    },
+    {
+     "zh": "希罗底的侍从：噢！将会发生什么？我确定将要发生一些可怕的事情。",
      "en": "THE PAGE OF HERODIAS Oh! what is going to happen? I am sure that something terrible will happen."
     },
     {
-     "zh": "希罗底的侍从：噢！将会发生什么？我确定将要发生一些可怕的事情。莎乐美：（朝年轻的叙利亚军官走去。）你会为我做这件事的，对吗？你不会这样做吗，奈拉伯斯？你会为我这么做的。我以前对你一直很好。你会为我这么做的。我就是看看他，看看这位奇怪的先知。人们谈论他谈论得太多了。我经常听到陛下谈论他。我认为陛下怕他。你怕他吗？难道连你也怕他吗，奈拉伯斯？",
+     "zh": "莎乐美：（朝年轻的叙利亚军官走去。）你会为我做这件事的，对吗？你不会这样做吗，奈拉伯斯？你会为我这么做的。我以前对你一直很好。你会为我这么做的。我就是看看他，看看这位奇怪的先知。人们谈论他谈论得太多了。我经常听到陛下谈论他。我认为陛下怕他。你怕他吗？难道连你也怕他吗，奈拉伯斯？",
      "en": "SALOME (Going up to the young Syrian.) Thou wilt do this thing for me, wilt. Thou not, Narraboth? Thou wilt do this thing for me. I have ever been kind towards thee. Thou wilt do it for me. I would but look at him, this strange prophet. Men have talked so much of him. Often I have heard the Tetrarch talk of him. I think he is afraid of him, the Tetrarch. Art thou, even thou, also afraid of him, Narraboth?"
     },
     {
@@ -513,22 +529,30 @@
     },
     {
      "zh": "莎乐美：你会为我做这件事情的，奈拉伯斯，明天当我乘坐轿子从大门下经过的时候，我会抛给你一朵小花，一朵绿色的小花。",
-     "en": "SALOME Thou wilt do this thing for me, Narraboth, and to-morrow when I pass in my litter beneath the gateway of the idol-sellers I will let fall for thee a little flower, a little green flower.THE YOUNG SYRIAN Princess, I cannot, I cannot."
+     "en": "SALOME Thou wilt do this thing for me, Narraboth, and to-morrow when I pass in my litter beneath the gateway of the idol-sellers I will let fall for thee a little flower, a little green flower."
     },
     {
      "zh": "年轻的叙利亚军官：公主殿下，我不能这么做，我不能。",
+     "en": "THE YOUNG SYRIAN Princess, I cannot, I cannot."
+    },
+    {
+     "zh": "莎乐美：（微笑着。）你会为我做这件事情的，奈拉伯斯。你知道你会为我做这件事情的。",
      "en": "SALOME (Smiling.) Thou wilt do this thing for me, Narraboth. Thou knowest that thou wilt do this thing for me."
     },
     {
-     "zh": "莎乐美：（微笑着。）你会为我做这件事情的，奈拉伯斯。你知道你会为我做这件事情的。明天当我乘坐轿子从桥上经过的时候，我会隔着薄纱看着你，我会看着你，奈拉伯斯，也许我还会对着你微笑。看着我，奈拉伯斯，看着我。啊！你知道你会照我说的去做。你知道你会……我知道你会做这件事。",
+     "zh": "明天当我乘坐轿子从桥上经过的时候，我会隔着薄纱看着你，我会看着你，奈拉伯斯，也许我还会对着你微笑。看着我，奈拉伯斯，看着我。啊！你知道你会照我说的去做。你知道你会……我知道你会做这件事。",
      "en": "And on the morrow when I shall pass in my litter by the bridge of the idol-buyers, I will look at thee through the muslin veils, I will look at thee, Narraboth, it may be I will smile at thee. Look at me, Narraboth, look at me. Ah! thou knowest that thou wilt do what I ask of thee. Thou knowest it.... I know that thou wilt do this thing."
     },
     {
      "zh": "年轻的叙利亚军官：（朝士兵三打了个手势。）把先知带过来……莎乐美公主想要见他。",
-     "en": "THE YOUNG SYRIAN (Signing to the third soldier.) Let the prophet come forth.... The Princess Salome desires to see him.SALOME Ah!"
+     "en": "THE YOUNG SYRIAN (Signing to the third soldier.) Let the prophet come forth.... The Princess Salome desires to see him."
     },
     {
-     "zh": "莎乐美：啊！希罗底的侍从：哦！月亮看上去真奇怪啊！就像是死了的女人的手正在寻找遮盖她尸体的裹尸布。",
+     "zh": "莎乐美：啊！",
+     "en": "SALOME Ah!"
+    },
+    {
+     "zh": "希罗底的侍从：哦！月亮看上去真奇怪啊！就像是死了的女人的手正在寻找遮盖她尸体的裹尸布。",
      "en": "THE PAGE OF HERODIAS Oh! How strange the moon looks! Like the hand of a dead woman who is seeking to cover herself with a shroud."
     },
     {
@@ -544,35 +568,27 @@
      "en": "IOKANAAN Where is he whose cup of abominations is now full? Where is he, who in a robe of silver shall one day die in the face of all the people?"
     },
     {
-     "zh": "让他过来，他也许会听到人们在荒野里以及在皇宫里呼喊的声音。",
+     "zh": "让他过来，他也许会听到人们在荒野里以及在皇宫里呼喊的声音。莎乐美：他在说谁？",
      "en": "Bid him come forth, that he may hear the voice of him who hath cried in the waste places and in the houses of kings."
     },
     {
-     "zh": "莎乐美：他在说谁？",
-     "en": "SALOME Of whom is he speaking?"
-    },
-    {
      "zh": "年轻的叙利亚军官：没有人能知道，公主殿下。",
-     "en": "THE YOUNG SYRIAN No one can tell, Princess."
+     "en": "SALOME Of whom is he speaking? THE YOUNG SYRIAN No one can tell, Princess."
     },
     {
      "zh": "约翰：那个看见墙上的男人画像的女人在哪儿？她看见了彩色的迦勒底人画像，并且屈服于眼睛所带来的欲望，向迦勒底派出了使者。",
-     "en": "IOKANAAN Where is she who saw the images of men painted on the walls, even the images of the Chaldaeans painted with colours, and gave herself up unto the lust of her eyes, and sent ambassadors into the land of Chaldaean?"
+     "en": "IOKANAAN Where is she who saw the images of men painted on the walls, even the images of the Chaldaeans painted with colours, and gave herself up unto the lust of her eyes, and sent ambassadors into the land of Chaldaean? SALOME It is of my mother that he is speaking."
     },
     {
      "zh": "莎乐美：他是在说我的母亲。",
-     "en": "SALOME It is of my mother that he is speaking."
-    },
-    {
-     "zh": "年轻的叙利亚军官：哦，不是的，公主殿下。",
      "en": "THE YOUNG SYRIAN Oh no, Princess."
     },
     {
-     "zh": "莎乐美：是的，他是在说我的母亲。",
+     "zh": "年轻的叙利亚军官：哦，不是的，公主殿下。",
      "en": "SALOME Yes: it is of my mother that he is speaking."
     },
     {
-     "zh": "约翰：那个委身于腰系饰带、头戴五彩王冠的亚述人首领的女人在哪里？",
+     "zh": "莎乐美：是的，他是在说我的母亲。约翰：那个委身于腰系饰带、头戴五彩王冠的亚述人首领的女人在哪里？",
      "en": "IOKANAAN Where is she who gave herself unto the Captains of Assyria, who have baldricks on their loins, and crowns of many colours on their heads?"
     },
     {
@@ -608,19 +624,19 @@
      "en": "THE YOUNG SYRIAN Do not stay here, Princess. I pray you do not stay here."
     },
     {
-     "zh": "莎乐美：他是多么颓废啊！他就像是一尊瘦削的乳白色雕塑。他就像是一幅银色的画像。我确信他像月亮一般贞洁。他就像是月光，像是银色的箭杆。他的血肉一定很冰冷，像象牙一样冰冷……我要再近一些看看他。年轻的叙利亚军官：不，不行，公主殿下。",
+     "zh": "莎乐美：他是多么颓废啊！他就像是一尊瘦削的乳白色雕塑。他就像是一幅银色的画像。我确信他像月亮一般贞洁。他就像是月光，像是银色的箭杆。他的血肉一定很冰冷，像象牙一样冰冷……我要再近一些看看他。",
      "en": "SALOME How wasted he is! He is like a thin ivory statue. He is like an image of silver. I am sure he is chaste, as the moon is. He is like a moonbeam, like a shaft of silver. His flesh must be very cold, cold as ivory.... I would look closer at him."
     },
     {
-     "zh": "莎乐美：我一定要更近距离地看看他。",
+     "zh": "年轻的叙利亚军官：不，不行，公主殿下。",
      "en": "THE YOUNG SYRIAN No, no, Princess!"
     },
     {
-     "zh": "年轻的叙利亚军官：公主殿下！公主殿下！",
-     "en": "SALOME I must look at him closer.THE YOUNG SYRIAN Princess! Princess!"
+     "zh": "莎乐美：我一定要更近距离地看看他。",
+     "en": "SALOME I must look at him closer. THE YOUNG SYRIAN Princess! Princess!"
     },
     {
-     "zh": "约翰：这个正看着我的女人是谁？我是不会让她看着我的。为什么在那金色的眼睑下，她用那双金色的眼睛看着我？我不知道她是谁。我也不想知道她是谁。让她走，我不会跟她说什么。",
+     "zh": "年轻的叙利亚军官：公主殿下！公主殿下！约翰：这个正看着我的女人是谁？我是不会让她看着我的。为什么在那金色的眼睑下，她用那双金色的眼睛看着我？我不知道她是谁。我也不想知道她是谁。让她走，我不会跟她说什么。",
      "en": "IOKANAAN Who is this woman who is looking at me? I will not have her look at me. Wherefore doth she look at me, with her golden eyes, under her gilded eyelids? I know not who she is. I do not desire to know who she is. Bid her begone, it is not to her that I would speak."
     },
     {
@@ -628,19 +644,19 @@
      "en": "SALOME I am Salome, daughter of Herodias, Princess of Judaea."
     },
     {
-     "zh": "约翰：别过来！巴比伦的女儿！不要靠近上帝挑选出来的人。你母亲已经将不义之酒填满了大地，她的罪过已经传到了上帝的耳朵里。莎乐美：你再说一遍，约翰。你的声音对我来说就像音乐一般。",
+     "zh": "约翰：别过来！巴比伦的女儿！不要靠近上帝挑选出来的人。你母亲已经将不义之酒填满了大地，她的罪过已经传到了上帝的耳朵里。",
      "en": "IOKANAAN Back! daughter of Babylon! Come not near the chosen of the Lord. Thy mother hath filled the earth with the wine of her iniquities, and the cry of her sinning hath come up even to the ears of God."
     },
     {
-     "zh": "年轻的叙利亚军官：公主殿下！公主殿下！公主殿下！",
-     "en": "SALOME Speak again, Iokanaan. Thy voice is as music to mine ear.THE YOUNG SYRIAN Princess! Princess! Princess!"
+     "zh": "莎乐美：你再说一遍，约翰。你的声音对我来说就像音乐一般。",
+     "en": "SALOME Speak again, Iokanaan. Thy voice is as music to mine ear. THE YOUNG SYRIAN Princess! Princess! Princess!"
     },
     {
-     "zh": "莎乐美：再说一遍！再说一遍，约翰，告诉我我该做些什么。",
+     "zh": "年轻的叙利亚军官：公主殿下！公主殿下！公主殿下！",
      "en": "SALOME Speak again! Speak again, Iokanaan, and tell me what I must do."
     },
     {
-     "zh": "约翰：所多玛的女儿，不要靠近我！把你的脸用面纱遮住，把灰烬撒到头上，你到达沙漠之后去寻找人之子。",
+     "zh": "莎乐美：再说一遍！再说一遍，约翰，告诉我我该做些什么。约翰：所多玛的女儿，不要靠近我！把你的脸用面纱遮住，把灰烬撒到头上，你到达沙漠之后去寻找人之子。",
      "en": "IOKANAAN Daughter of Sodom, come not near me! But cover thy face with a veil, and scatter ashes upon thine head, and get thee to the desert, and seek out the Son of Man."
     },
     {
@@ -661,15 +677,15 @@
     },
     {
      "zh": "约翰：谁在说话？",
-     "en": "SALOME Iokanaan!"
+     "en": "SALOME Iokanaan! IOKANAAN Who speaketh?"
     },
     {
      "zh": "莎乐美：",
-     "en": "IOKANAAN Who speaketh?"
+     "en": "SALOME"
     },
     {
      "zh": "我很爱慕你的身体，约翰！你身体雪白，就像是田野里从未被人铲割过的百合。你的身体白得就像是从朱迪亚山上坠落到山谷的白雪一样。即使是阿拉伯女王花园里的玫瑰也不及你的身体雪白。不论是阿拉伯女王花园里的玫瑰，阿拉伯女王的香料花园，还是黎明时照耀在树叶上的晨辉，或是海上升起的皎洁的明月……世界上没有什么东西能和你的身体一样白。请让我触摸一下你的身体。",
-     "en": "SALOMEI am amorous of thy body, Iokanaan! Thy body is white, like the lilies of a field that the mower hath never mowed. Thy body is white like the snows that lie on the mountains of Judaea, and come down into the valleys. The roses in the garden of the Queen of Arabia are not so white as thy body. Neither the roses of the garden of the Queen of Arabia, the garden of spices of the Queen of Arabia, nor the feet of the dawn when they light on the leaves, nor the breast of the moon when she lies on the breast of the sea.... There is nothing in the world so white as thy body. Suffer me to touch thy body."
+     "en": "I am amorous of thy body, Iokanaan! Thy body is white, like the lilies of a field that the mower hath never mowed. Thy body is white like the snows that lie on the mountains of Judaea, and come down into the valleys. The roses in the garden of the Queen of Arabia are not so white as thy body. Neither the roses of the garden of the Queen of Arabia, the garden of spices of the Queen of Arabia, nor the feet of the dawn when they light on the leaves, nor the breast of the moon when she lies on the breast of the sea.... There is nothing in the world so white as thy body. Suffer me to touch thy body."
     },
     {
      "zh": "约翰：别过来！巴比伦的女儿！女人会为这世界带来邪恶。不要和我说话。我不会听你讲。我只听上帝的话。",
@@ -705,10 +721,14 @@
     },
     {
      "zh": "约翰：想都别想！巴比伦的女儿！所多玛的女儿！想都别想！",
-     "en": "IOKANAAN Never! daughter of Babylon! Daughter of Sodom! Never!SALOME I will kiss thy mouth, Iokanaan. I will kiss thy mouth."
+     "en": "IOKANAAN Never! daughter of Babylon! Daughter of Sodom! Never!"
     },
     {
-     "zh": "莎乐美：我会亲吻你的嘴唇，约翰。我会亲吻你的嘴唇。年轻的叙利亚军官：公主殿下，公主殿下，您就像是花园之香，您就像是万鸽之王，别再看这个人，别再看他！不要这么说他。我不能容忍你那么说他……公主殿下，不要说这些。",
+     "zh": "莎乐美：我会亲吻你的嘴唇，约翰。我会亲吻你的嘴唇。",
+     "en": "SALOME I will kiss thy mouth, Iokanaan. I will kiss thy mouth."
+    },
+    {
+     "zh": "年轻的叙利亚军官：公主殿下，公主殿下，您就像是花园之香，您就像是万鸽之王，别再看这个人，别再看他！不要这么说他。我不能容忍你那么说他……公主殿下，不要说这些。",
      "en": "THE YOUNG SYRIAN Princess, Princess, thou who art like a garden of myrrh, thou who art the dove of all doves, look not at this man, look not at him! Do not speak such words to him. I cannot endure it... Princess, do not speak these things."
     },
     {
@@ -725,10 +745,14 @@
     },
     {
      "zh": "士兵一：公主殿下，年轻的叙利亚军官刚刚自杀了。",
-     "en": "FIRST SOLDIER Princess, the young captain has just slain himself.SALOME Suffer me to kiss thy mouth, Iokanaan."
+     "en": "FIRST SOLDIER Princess, the young captain has just slain himself."
     },
     {
-     "zh": "莎乐美：请让我亲吻你的嘴唇吧，约翰。约翰：你不害怕吗，希罗底的女儿？我不是告诉你了吗？我听到了死亡天使在宫殿里拍动翅膀的声音，难道死亡天使还没来吗？",
+     "zh": "莎乐美：请让我亲吻你的嘴唇吧，约翰。",
+     "en": "SALOME Suffer me to kiss thy mouth, Iokanaan."
+    },
+    {
+     "zh": "约翰：你不害怕吗，希罗底的女儿？我不是告诉你了吗？我听到了死亡天使在宫殿里拍动翅膀的声音，难道死亡天使还没来吗？",
      "en": "IOKANAAN Art thou not afraid, daughter of Herodias? Did I not tell thee that I had heard in the palace the beating of the wings of the angel of death, and hath he not come, the angel of death?"
     },
     {
@@ -869,10 +893,14 @@
     },
     {
      "zh": "希律王：我告诉你在刮风……而且我听见风中有什么东西就像是翅膀在扑动，就像是巨大的翅膀在扑动。你没听见吗？",
-     "en": "HEROD I tell you there is a wind that blows.... And I hear in the air something that is like the beating of wings, like the beating of vast wings. Do you not hear it?HERODIAS I hear nothing."
+     "en": "HEROD I tell you there is a wind that blows.... And I hear in the air something that is like the beating of wings, like the beating of vast wings. Do you not hear it?"
     },
     {
-     "zh": "希罗底：我什么也没听见。希律王：我也听不见了。但我刚才听到了。那是风在呼啸。已经过去了。不对，我又听见了。你没听见吗？就像是翅膀的震动一样。",
+     "zh": "希罗底：我什么也没听见。",
+     "en": "HERODIAS I hear nothing."
+    },
+    {
+     "zh": "希律王：我也听不见了。但我刚才听到了。那是风在呼啸。已经过去了。不对，我又听见了。你没听见吗？就像是翅膀的震动一样。",
      "en": "HEROD I hear it no longer. But I heard it. It was the blowing of the wind. It has passed away. But no, I hear it again. Do you not hear it? It is just like a beating of wings."
     },
     {
@@ -916,12 +944,16 @@
      "en": "HEROD (To Herodias) You see how you have brought up this daughter of yours."
     },
     {
-     "zh": "希罗底：我和我的女儿有着皇室血统。至于你，你的父亲只是个赶骆驼的人。他是个不折不扣的小偷和强盗！希律王：你说谎！",
+     "zh": "希罗底：我和我的女儿有着皇室血统。至于你，你的父亲只是个赶骆驼的人。他是个不折不扣的小偷和强盗！",
      "en": "HERODIAS My daughter and I come of a royal race. As for thee, thy father was a camel driver! He was a thief and a robber to boot!"
     },
     {
+     "zh": "希律王：你说谎！",
+     "en": "HEROD Thou liest!"
+    },
+    {
      "zh": "希罗底：那是真的，你再清楚不过了。",
-     "en": "HEROD Thou liest!HERODIAS Thou knowest well that it is true."
+     "en": "HERODIAS Thou knowest well that it is true."
     },
     {
      "zh": "希律王：莎乐美，过来坐到我旁边来。我把你母亲的皇冠赐给你。",
@@ -937,10 +969,14 @@
     },
     {
      "zh": "希律王：给我拿来——我想要什么？我忘记了。啊！啊！",
-     "en": "HEROD Bring me—What is it that I desire? I forget. Ah! ah!I remember."
+     "en": "HEROD Bring me—What is it that I desire? I forget. Ah! ah!"
     },
     {
-     "zh": "我记起来了。先知约翰的声音：看吧，时间到了！我所预言的事情就要发生了。我说的那一天就快要来临了。",
+     "zh": "我记起来了。",
+     "en": "I remember."
+    },
+    {
+     "zh": "先知约翰的声音：看吧，时间到了！我所预言的事情就要发生了。我说的那一天就快要来临了。",
      "en": "THE VOICE OF IOKANAAN Behold the time is come! That which I foretold has come to pass. The day that I spake of is at hand."
     },
     {
@@ -1033,7 +1069,7 @@
     },
     {
      "zh": "提格利奴斯：那是凯撒曾用过的一个称号。",
-     "en": "TIGELLINUS It is a title that Caesar adopts.HEROD"
+     "en": "TIGELLINUS It is a title that Caesar adopts. HEROD"
     },
     {
      "zh": "希律王：但是凯撒没来朱迪亚啊！我昨天收到好几封从罗马来的信。他们根本没提到这件事。还有你，提格利奴斯，你冬天在罗马呆过，你也没听说过这件事，对么？",
@@ -1049,459 +1085,699 @@
     },
     {
      "zh": "拿撒勒人一：先知说这些话并不是为了针对凯撒，陛下。",
-     "en": "FIRST NAZARENE It was not concerning Caesar that the prophet spake these words, sire.HEROD How? —it was not concerning Caesar?"
+     "en": "FIRST NAZARENE It was not concerning Caesar that the prophet spake these words, sire."
     },
     {
      "zh": "希律王：怎么回事？——和凯撒没有关系？",
-     "en": "FIRST NAZARENE No, my lord.HEROD Concerning whom then did he speak?"
+     "en": "HEROD How? —it was not concerning Caesar?"
     },
     {
      "zh": "拿撒勒人一：是的，陛下。",
-     "en": "FIRST NAZARENE Concerning Messias, who hath come."
+     "en": "FIRST NAZARENE No, my lord."
     },
     {
      "zh": "希律王：那么他说的话和谁有关系呢？",
-     "en": "A JEW Messias hath not come.FIRST NAZARENE He hath come, and everywhere He worketh miracles!"
+     "en": "HEROD Concerning whom then did he speak?"
     },
     {
      "zh": "拿撒勒人一：和来的弥赛亚有关系。",
-     "en": "HERODIAS Ho! ho! miracles! I do not believe in miracles. I have seen too many. (To the Page.) My fan.FIRST NAZARENE This Man worketh true miracles. Thus, at a marriage which took place in a little town of Galilee, a town of some importance, He changed water into wine. Certain persons who were present related it to me. Also He healed two lepers that were seated before the Gate of Capernaum simply by touching them."
+     "en": "FIRST NAZARENE Concerning Messias, who hath come."
     },
     {
      "zh": "犹太人：弥赛亚没来。",
-     "en": "SECOND NAZARENE Nay; it was two blind men that He healed at Capernaum."
+     "en": "A JEW Messias hath not come."
     },
     {
      "zh": "拿撒勒人一：他已经来了，而且他还到处创造奇迹呢！",
-     "en": "FIRST NAZARENE Nay; they were lepers. But He hath healed blind people also, and He was seen on a mountain talking with angels."
+     "en": "FIRST NAZARENE He hath come, and everywhere He worketh miracles!"
     },
     {
      "zh": "希罗底：哦！哦！奇迹！我才不相信奇迹呢。我已经见过太多的奇迹了。（告诉奴仆。）我的扇子。",
-     "en": "A SADDUCEE Angels do not exist.A PHARISEE Angels exist, but I do not believe that this Man has talked with them."
+     "en": "HERODIAS Ho! ho! miracles! I do not believe in miracles. I have seen too many. (To the Page.) My fan."
     },
     {
      "zh": "拿撒勒人一：这个人真的在创造奇迹。而且，他就要在一个重要的小城加利利结婚了。他把那里的水都变成了葡萄美酒。某些在场的人认为那和我有关系。还有，他仅仅是碰了他们一下，就治愈了坐在迦百农城门前的两个麻风病人。",
-     "en": "FIRST NAZARENE He was seen by a great multitude of people talking with angels.HERODIAS How these men weary me! They are ridiculous! They are altogether ridiculous! (To the Page.) Well! my fan? (The Page gives her the fan.) You have a dreamer's look. You must not dream. It is only sick people who dream. (She strikes the Page with her fan.)"
+     "en": "FIRST NAZARENE This Man worketh true miracles. Thus, at a marriage which took place in a little town of Galilee, a town of some importance, He changed water into wine. Certain persons who were present related it to me. Also He healed two lepers that were seated before the Gate of Capernaum simply by touching them."
     },
     {
      "zh": "拿撒勒人二：不，他治好的是迦百农的两个盲人。",
-     "en": "SECOND NAZARENE There is also the miracle of the daughter of Jairus."
+     "en": "SECOND NAZARENE Nay; it was two blind men that He healed at Capernaum."
     },
     {
      "zh": "拿撒勒人一：不，他们是麻风病人。但他也治好过盲人，而且曾有人看见他在一座山上和天使交谈。",
-     "en": "FIRST NAZARENE Yea, that is sure. No man can gainsay it.HERODIAS Those men are mad. They have looked too long on the moon. Command them to be silent."
+     "en": "FIRST NAZARENE Nay; they were lepers. But He hath healed blind people also, and He was seen on a mountain talking with angels."
     },
     {
      "zh": "撒都该教徒：天使并不存在。",
-     "en": "HEROD What is this miracle of the daughter of Jairus?"
+     "en": "A SADDUCEE Angels do not exist."
     },
     {
      "zh": "法利赛人：天使是存在的，但是我不相信这个人曾和天使交谈过。",
-     "en": "FIRST NAZARENE The daughter of Jairus was dead. This Man raised her from the dead."
+     "en": "A PHARISEE Angels exist, but I do not believe that this Man has talked with them."
     },
     {
      "zh": "拿撒勒人一：很多人看到过他和天使交谈。",
-     "en": "HEROD How! He raises people from the dead?FIRST NAZARENE Yea, sire; He raiseth the dead."
+     "en": "FIRST NAZARENE He was seen by a great multitude of people talking with angels."
     },
     {
      "zh": "希罗底：这些人真令我厌烦！他们真荒唐！他们真是荒唐至极！（朝着奴仆。）来人！我的扇子呢？（奴仆把扇子递给了她。）你有一副梦想家的面容。你不准做梦。只有病了的人才做梦。（她用她的扇子打了奴仆。）",
-     "en": "HEROD I do not wish Him to do that. I forbid Him to do that. I suffer no man to raise the dead. This Man must be found and told that I forbid Him to raise the dead. Where is this Man at present?SECOND NAZARENE He is in every place, my lord, but it is hard to find Him."
+     "en": "HERODIAS How these men weary me! They are ridiculous! They are altogether ridiculous! (To the Page.) Well! my fan? (The Page gives her the fan.) You have a dreamer's look. You must not dream. It is only sick people who dream. (She strikes the Page with her fan.)"
     },
     {
      "zh": "拿撒勒人二：但是也有睚鲁女儿的奇迹。",
-     "en": "FIRST NAZARENE It is said that He is now in Samaria."
+     "en": "SECOND NAZARENE There is also the miracle of the daughter of Jairus."
     },
     {
-     "zh": "拿撒勒人一：是的，那是当然。没有人可以否定它。希罗底：那些人疯了。他们看月亮看得太久了。命令他们安静点。",
-     "en": "A JEW It is easy to see that this is not Messias, if He is in Samaria. It is not to the Samaritans that Messias shall come. The Samaritans are accursed. They bring no offerings to the Temple."
+     "zh": "拿撒勒人一：是的，那是当然。没有人可以否定它。",
+     "en": "FIRST NAZARENE Yea, that is sure. No man can gainsay it."
+    },
+    {
+     "zh": "希罗底：那些人疯了。他们看月亮看得太久了。命令他们安静点。",
+     "en": "HERODIAS Those men are mad. They have looked too long on the moon. Command them to be silent."
     },
     {
      "zh": "希律王：睚鲁女儿的奇迹是什么？",
-     "en": "SECOND NAZARENE He left Samaria a few days since. I think that at the present moment He is in the neighbourhood of Jerusalem."
+     "en": "HEROD What is this miracle of the daughter of Jairus?"
     },
     {
      "zh": "拿撒勒人一：睚鲁的女儿死了。这个人把她从死亡中唤醒了。",
-     "en": "FIRST NAZARENE No; He is not there. I have just come from Jerusalem. For two months they have had no tidings of Him."
+     "en": "FIRST NAZARENE The daughter of Jairus was dead. This Man raised her from the dead."
     },
     {
-     "zh": "希律王：怎么办到的？他怎么把人从死亡中唤醒？拿撒勒人一：是的，陛下；他让死人复活了。",
-     "en": "HEROD No matter! But let them find Him, and tell Him, thus saith Herod the King, \"I will not suffer Thee to raise the dead.\" To change water into wine, to heal the lepers and the blind.... He may do these things if He will. I say nothing against these things. In truth I hold it a kindly deed to heal a leper. But no man shall raise the dead.... It would be terrible if the dead came back."
+     "zh": "希律王：怎么办到的？他怎么把人从死亡中唤醒？",
+     "en": "HEROD How! He raises people from the dead?"
+    },
+    {
+     "zh": "拿撒勒人一：是的，陛下；他让死人复活了。",
+     "en": "FIRST NAZARENE Yea, sire; He raiseth the dead."
     },
     {
      "zh": "希律王：我并不希望他那样做。我不允许他那样做。我不允许任何人让死人复活。一定要找到这个人并告诉他我不允许他让死人复活。这个人现在在哪儿？",
-     "en": "THE VOICE OF IOKANAAN Ah! The wanton one! The harlot! Ah! the daughter of Babylon with her golden eyes and her gilded eyelids! Thus saith the Lord God, Let there come up against her a multitude of men. Let the people take stones and stone her....HERODIAS Command him to be silent!"
+     "en": "HEROD I do not wish Him to do that. I forbid Him to do that. I suffer no man to raise the dead. This Man must be found and told that I forbid Him to raise the dead. Where is this Man at present?"
     },
     {
      "zh": "拿撒勒人二：他无处不在，陛下，要找到他很困难。",
-     "en": "THE VOICE OF IOKANAAN Let the captains of the hosts pierce her with their swords, let them crush her beneath their shields."
+     "en": "SECOND NAZARENE He is in every place, my lord, but it is hard to find Him."
     },
     {
      "zh": "拿撒勒人一：据说他现在在撒马利亚。",
-     "en": "HERODIAS Nay, but it is infamous."
+     "en": "FIRST NAZARENE It is said that He is now in Samaria."
     },
     {
      "zh": "犹太人一：如果他在撒马利亚的话，那么很明显他不是弥赛亚。弥赛亚是不会来撒马利亚的。撒马利亚人被诅咒了。他们没有为寺庙供奉祭品。",
-     "en": "THE VOICE OF IOKANAAN It is thus that I will wipe out all wickedness from the earth, and that all women shall learn not to imitate her abominations.HERODIAS You hear what he says against me? You suffer him to revile her who is your wife!"
+     "en": "A JEW It is easy to see that this is not Messias, if He is in Samaria. It is not to the Samaritans that Messias shall come. The Samaritans are accursed. They bring no offerings to the Temple."
     },
     {
      "zh": "拿撒勒人二：他几天前就离开撒马利亚了。我认为他现在在耶路撒冷附近。",
-     "en": "HEROD He did not speak your name.HERODIAS What does that matter? You know well that it is I whom he seeks to revile. And I am your wife, am I not?"
+     "en": "SECOND NAZARENE He left Samaria a few days since. I think that at the present moment He is in the neighbourhood of Jerusalem."
     },
     {
      "zh": "拿撒勒人一：不；他不在那儿。我刚从耶路撒冷回来。两个月来他们都没有他的消息。",
-     "en": "HEROD Of a truth, dear and noble Herodias, you are my wife, and before that you were the wife of my brother.HERODIAS It was thou didst snatch me from his arms."
+     "en": "FIRST NAZARENE No; He is not there. I have just come from Jerusalem. For two months they have had no tidings of Him."
     },
     {
      "zh": "希律王：不要紧！让他们去找他，告诉他希律王说了“你要是让死人复活的话，我饶不了你”。他可以把水变成美酒，他可以为麻风病人和盲人治病……如果他愿意的话，他可以做这些事情。我不会反对他做这些事情。说真的，我认为他治好了麻风病人是个善举。但是任何人都不应该让死人复活……如果死人复活的话，那就太恐怖了。",
-     "en": "HEROD Of a truth I was stronger than he was.... But let us not talk of that matter. I do not desire to talk of it. It is the cause of the terrible words that the prophet has spoken. Peradventure on account of it a misfortune will come. Let us not speak of this matter. Noble Herodias, we are not mindful of our guests. Fill thou my cup, my well-beloved. Ho! fill with wine the great goblets of silver, and the great goblets of glass. I will drink to Caesar. There are Romans here, we must drink to Caesar.ALL Caesar! Caesar!"
+     "en": "HEROD No matter! But let them find Him, and tell Him, thus saith Herod the King, \"I will not suffer Thee to raise the dead.\" To change water into wine, to heal the lepers and the blind.... He may do these things if He will. I say nothing against these things. In truth I hold it a kindly deed to heal a leper. But no man shall raise the dead.... It would be terrible if the dead came back."
     },
     {
      "zh": "先知约翰的声音：啊！那个放荡的女人！那个妓女！啊！那个有着一双金黄色眼睛和金色眼睑的巴比伦之女！上帝说了，让成千上万的男人和她作对。让人搬来石头砸她……",
-     "en": "HEROD Do you not see your daughter, how pale she is?HERODIAS What is it to you if she be pale or not?"
+     "en": "THE VOICE OF IOKANAAN Ah! The wanton one! The harlot! Ah! the daughter of Babylon with her golden eyes and her gilded eyelids! Thus saith the Lord God, Let there come up against her a multitude of men. Let the people take stones and stone her...."
     },
     {
      "zh": "希罗底：让他闭嘴！",
-     "en": "HEROD Never have I seen her so pale."
+     "en": "HERODIAS Command him to be silent!"
     },
     {
      "zh": "先知约翰的声音：让主人的军官用他们的剑刺透她的心脏，让他们用盾牌把她压碎。",
-     "en": "HERODIAS You must not look at her.THE VOICE OF IOKANAAN In that day the sun shall become black like sackcloth of hair, and the moon shall become like blood, and the stars of the heaven shall fall upon the earth like unripe figs that fall from the fig-tree, and the kings of the earth shall be afraid."
+     "en": "THE VOICE OF IOKANAAN Let the captains of the hosts pierce her with their swords, let them crush her beneath their shields."
     },
     {
-     "zh": "希罗底：不，那样会臭名昭著的。先知约翰的声音：所以我才会扫除世间所有的邪恶，让所有的女人都别模仿她的罪恶。",
-     "en": "HERODIAS Ah! ah! I should like to see that day of which he speaks, when the moon shall become like blood, and when the stars shall fall upon the earth like unripe figs. This prophet talks like a drunken man, ...but I cannot suffer the sound of his voice. I hate his voice. Command him to be silent."
+     "zh": "希罗底：不，那样会臭名昭著的。",
+     "en": "HERODIAS Nay, but it is infamous."
+    },
+    {
+     "zh": "先知约翰的声音：所以我才会扫除世间所有的邪恶，让所有的女人都别模仿她的罪恶。",
+     "en": "THE VOICE OF IOKANAAN It is thus that I will wipe out all wickedness from the earth, and that all women shall learn not to imitate her abominations."
     },
     {
      "zh": "希罗底：你听到他冲我说什么了吗？你应该惩罚他这么辱骂你的妻子！",
-     "en": "HEROD I will not. I cannot understand what it is that he saith, but it may be an omen.HERODIAS I do not believe in omens. He speaks like a drunken man."
+     "en": "HERODIAS You hear what he says against me? You suffer him to revile her who is your wife!"
     },
     {
      "zh": "希律王：他并没说出你的名字。",
-     "en": "HEROD It may be he is drunk with the wine of God.HERODIAS What wine is that, the wine of God? From what vineyards is it gathered? In what wine-press may one find it?"
+     "en": "HEROD He did not speak your name."
     },
     {
      "zh": "希罗底：你怎么了？你知道他辱骂的就是我。而我是你的妻子，难道不是吗？",
-     "en": "HEROD (From this point he looks all the while at Salome.) Tigellinus, when you were at Rome of late, did the Emperor speak with you on the subject of ...?TIGELLINUS On what subject, my lord?"
+     "en": "HERODIAS What does that matter? You know well that it is I whom he seeks to revile. And I am your wife, am I not?"
     },
     {
      "zh": "希律王：当然是，我亲爱的高贵的希罗底，你是我的妻子，但在此之前，你是我兄长的妻子。",
-     "en": "HEROD On what subject? Ah! I asked you a question, did I not? I have forgotten what I would have asked you.HERODIAS You are looking again at my daughter. You must not look at her. I have already said so."
+     "en": "HEROD Of a truth, dear and noble Herodias, you are my wife, and before that you were the wife of my brother."
     },
     {
      "zh": "希罗底：但是你从他的臂膀里把我抢了过来。",
-     "en": "HEROD You say nothing else.HERODIAS I say it again."
+     "en": "HERODIAS It was thou didst snatch me from his arms."
     },
     {
-     "zh": "希律王：当然，我当时比他更加强大……我们不要谈论那件事情了。我不想再谈论它了。正因为那件事，先知才说了那些可怕的话。或者，因为它的缘故，不幸的事情将会降临。我们不要谈论这件事情了。高贵的希罗底，我们没留意我们的客人啊。把我的酒杯倒满，我的爱人。呵！把银质高脚杯里倒满酒，玻璃高脚杯里也倒满酒。我要同凯撒干一杯。这里有罗马人，我们必须和凯撒干一杯。",
-     "en": "HEROD And that restoration of the Temple about which they have talked so much, will anything be done? They say that the veil of the Sanctuary has disappeared, do they not?HERODIAS It was thyself didst steal it. Thou speakest at random and without wit. I will not stay here. Let us go within."
-    },
-    {
-     "zh": "所有人：凯撒！凯撒！",
-     "en": "HEROD Dance for me, Salome."
+     "zh": "希律王：当然，我当时比他更加强大……我们不要谈论那件事情了。我不想再谈论它了。正因为那件事，先知才说了那些可怕的话。或者，因为它的缘故，不幸的事情将会降临。我们不要谈论这件事情了。高贵的希罗底，我们没留意我们的客人啊。把我的酒杯倒满，我的爱人。呵！把银质高脚杯里倒满酒，玻璃高脚杯里也倒满酒。我要同凯撒干一杯。这里有罗马人，我们必须和凯撒干一杯。所有人：凯撒！凯撒！",
+     "en": "HEROD Of a truth I was stronger than he was.... But let us not talk of that matter. I do not desire to talk of it. It is the cause of the terrible words that the prophet has spoken. Peradventure on account of it a misfortune will come. Let us not speak of this matter. Noble Herodias, we are not mindful of our guests. Fill thou my cup, my well-beloved. Ho! fill with wine the great goblets of silver, and the great goblets of glass. I will drink to Caesar. There are Romans here, we must drink to Caesar."
     },
     {
      "zh": "希律王：你难道没注意你的女儿脸色有多苍白吗？",
-     "en": "HERODIAS I will not have her dance.SALOME I have no desire to dance, Tetrarch."
+     "en": "ALL Caesar! Caesar! HEROD Do you not see your daughter, how pale she is?"
     },
     {
      "zh": "希罗底：她脸色有多苍白和你有什么关系？",
-     "en": "HEROD Salome, daughter of Herodias, dance for me.HERODIAS Peace. Let her alone."
+     "en": "HERODIAS What is it to you if she be pale or not?"
     },
     {
      "zh": "希律王：我从未见她脸色如此苍白过。",
-     "en": "HEROD I command thee to dance, Salome.SALOME I will not dance, Tetrarch."
+     "en": "HEROD Never have I seen her so pale."
     },
     {
      "zh": "希罗底：你不能注视她。",
-     "en": "HERODIAS (Laughing.) You see how she obeys you."
+     "en": "HERODIAS You must not look at her."
     },
     {
      "zh": "先知约翰的声音：在那天，太阳会变得昏暗，就像是黑丧布一样，月亮会变成血色，星空会坠落在地上，就好像未成熟的无花果从无花果树上掉落下来一样，而地球之王则会变得恐惧。",
-     "en": "HEROD What is it to me whether she dance or not? It is nought to me. To-night I am happy. I am exceeding happy. Never have I been so happy.FIRST SOLDIER The Tetrarch has a sombre look. Has he not a sombre look?"
+     "en": "THE VOICE OF IOKANAAN In that day the sun shall become black like sackcloth of hair, and the moon shall become like blood, and the stars of the heaven shall fall upon the earth like unripe figs that fall from the fig-tree, and the kings of the earth shall be afraid."
     },
     {
      "zh": "希罗底：啊！啊！我倒是想看看他说的那天，看看当月亮变成血色，星星像未成熟的无花果一样坠落在地上是个什么样子。这位先知说话时就像是喝醉了酒一样……但是我无法容忍他说话时的声音。我讨厌他说话时的声音。让他闭嘴。",
-     "en": "SECOND SOLDIER Yes, he has a sombre look.HEROD Wherefore should I not be happy? Caesar, who is lord of the world, Caesar, who is lord of all things, loves me well. He has just sent me most precious gifts. Also he has promised me to summon to Rome the King of Cappadocia, who is mine enemy. It may be that at Rome he will crucify him, for he is able to do all things that he has a mind to do. Verily, Caesar is lord. Therefore I do well to be happy. I am very happy, never have I been so happy. There is nothing in the world that can mar my happiness."
+     "en": "HERODIAS Ah! ah! I should like to see that day of which he speaks, when the moon shall become like blood, and when the stars shall fall upon the earth like unripe figs. This prophet talks like a drunken man, ...but I cannot suffer the sound of his voice. I hate his voice. Command him to be silent."
     },
     {
      "zh": "希律王：我不会那么做。我不理解他为什么那么说，但那说不定是一个预兆。",
-     "en": "THE VOICE OF IOKANAAN He shall be seated on his throne. He shall be clothed in scarlet and purple. In his hand he shall bear a golden cup full of his blasphemies. And the angel of the Lord shall smite him. He shall be eaten of worms."
+     "en": "HEROD I will not. I cannot understand what it is that he saith, but it may be an omen."
     },
     {
      "zh": "希罗底：我不相信预兆。他说话时就像喝醉了酒一样。",
-     "en": "HERODIAS You hear what he says about you. He says that you shall be eaten of worms."
+     "en": "HERODIAS I do not believe in omens. He speaks like a drunken man."
     },
     {
-     "zh": "希律王：也许他被上帝之酒灌醉了。希罗底：上帝之酒是什么酒？从哪个酒庄得到的？哪个葡萄酒榨汁器里可以找到它？",
-     "en": "HEROD It is not of me that he speaks. He speaks never against me. It is of the King of Cappadocia that he speaks; the King of Cappadocia who is mine enemy. It is he who shall be eaten of worms. It is not I. Never has he spoken word against me, this prophet, save that I sinned in taking to wife the wife of my brother. It may be he is right. For, of a truth, you are sterile."
+     "zh": "希律王：也许他被上帝之酒灌醉了。",
+     "en": "HEROD It may be he is drunk with the wine of God."
+    },
+    {
+     "zh": "希罗底：上帝之酒是什么酒？从哪个酒庄得到的？哪个葡萄酒榨汁器里可以找到它？",
+     "en": "HERODIAS What wine is that, the wine of God? From what vineyards is it gathered? In what wine-press may one find it?"
     },
     {
      "zh": "希律王：（从他所在的地方，他径直朝莎乐美看去。）提格利奴斯，你之前在罗马的时候，凯撒有没有就什么问题和你交谈过？",
-     "en": "HERODIAS I am sterile, I? You say that, you that are ever looking at my daughter, you that would have her dance for your pleasure? You speak as a fool. I have borne a child. You have gotten no child, no, not on one of your slaves. It is you who are sterile, not I."
+     "en": "HEROD (From this point he looks all the while at Salome.) Tigellinus, when you were at Rome of late, did the Emperor speak with you on the subject of ...?"
     },
     {
-     "zh": "提格利奴斯：关于什么的，陛下？希律王：关于什么的？啊！我是不是问了你一个问题？我忘记我问过你什么了。",
-     "en": "HEROD Peace, woman! I say that you are sterile. You have borne me no child, and the prophet says that. our marriage is not a true marriage. He says that it is a marriage of incest, a marriage that will bring evils.... I fear he is right; I am sure that he is right. But it is not the hour to speak of these things. I would be happy at this moment. Of a truth, I am happy. There is nothing I lack."
+     "zh": "提格利奴斯：关于什么的，陛下？",
+     "en": "TIGELLINUS On what subject, my lord?"
+    },
+    {
+     "zh": "希律王：关于什么的？啊！我是不是问了你一个问题？我忘记我问过你什么了。",
+     "en": "HEROD On what subject? Ah! I asked you a question, did I not? I have forgotten what I would have asked you."
     },
     {
      "zh": "希罗底：你又在注视我的女儿了。你不能注视她。我已经这么说过了。",
-     "en": "HERODIAS I am glad you are of so fair a humour tonight. It is not your custom. But it is late. Let us go within. Do not forget that we hunt at sunrise. All honours must be shown to Caesar's ambassadors, must they not?"
+     "en": "HERODIAS You are looking again at my daughter. You must not look at her. I have already said so."
     },
     {
      "zh": "希律王：其他的你什么也没说。",
-     "en": "SECOND SOLDIER The Tetrarch has a sombre look."
+     "en": "HEROD You say nothing else."
     },
     {
      "zh": "希罗底：我又说了一遍。",
-     "en": "FIRST SOLDIER Yes, he has a sombre look."
+     "en": "HERODIAS I say it again."
     },
     {
      "zh": "希律王：关于重建那座圣殿，他们已经谈论得够多了，但他们做过什么？有人说那座圣地的面纱已经消失了，是不是？",
-     "en": "HEROD Salome, Salome, dance for me. I pray thee dance for me. I am sad to-night. Yes, I am passing sad to-night. When I came hither I slipped in blood, which is an ill omen; also I heard in the air a beating of wings, a beating of giant wings. I cannot tell what that may mean.... I am sad to-night. Therefore dance for me. Dance for me, Salome, I beseech thee. If thou dancest for me thou mayest ask of me what thou wilt, and I will give it thee. Yes, dance for me, Salome, and whatsoever thou shalt ask of me I will give it thee, even unto the half of my kingdom.SALOME (Rising.) Will you indeed give me whatsoever I shall ask of you, Tetrarch?"
+     "en": "HEROD And that restoration of the Temple about which they have talked so much, will anything be done? They say that the veil of the Sanctuary has disappeared, do they not?"
     },
     {
      "zh": "希罗底：是你自己偷的。你信口雌黄，说话又不加思考。我不会再呆在这儿。我们进去吧。",
-     "en": "HERODIAS Do not dance, my daughter.HEROD Whatsoever thou shalt ask of me, even unto the half of my kingdom."
+     "en": "HERODIAS It was thyself didst steal it. Thou speakest at random and without wit. I will not stay here. Let us go within."
     },
     {
      "zh": "希律王：为我跳支舞，莎乐美。",
-     "en": "SALOME You swear it, Tetrarch?HEROD I swear it, Salome."
+     "en": "HEROD Dance for me, Salome."
     },
     {
      "zh": "希罗底：我不会让她跳的。",
-     "en": "HERODIAS Do not dance, my daughter."
+     "en": "HERODIAS I will not have her dance."
     },
     {
      "zh": "莎乐美：我不想跳，陛下。",
-     "en": "SALOME By what will you swear this thing, Tetrarch?"
+     "en": "SALOME I have no desire to dance, Tetrarch."
     },
     {
-     "zh": "希律王：莎乐美，希罗底的女儿，为我跳支舞。希罗底：别再说了。不要纠缠她了。",
-     "en": "HEROD By my life, by my crown, by my gods. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom, if thou wilt but dance for me. O Salome, Salome, dance for me!"
+     "zh": "希律王：莎乐美，希罗底的女儿，为我跳支舞。",
+     "en": "HEROD Salome, daughter of Herodias, dance for me. HERODIAS Peace. Let her alone."
+    },
+    {
+     "zh": "希罗底：别再说了。不要纠缠她了。",
+     "en": "HEROD I command thee to dance, Salome."
     },
     {
      "zh": "希律王：我命令你为我跳支舞，莎乐美。",
-     "en": "SALOME You have sworn an oath, Tetrarch.HEROD I have sworn an oath."
+     "en": "SALOME I will not dance, Tetrarch."
     },
     {
      "zh": "莎乐美：我不会跳的，陛下。",
-     "en": "HERODIAS My daughter, do not dance."
+     "en": "HERODIAS (Laughing.) You see how she obeys you."
     },
     {
-     "zh": "希罗底：（大笑。）你看到了，她是怎么听从你的。",
-     "en": "HEROD Even to the half of my kingdom. Thou wilt be passing fair as a queen, Salome, if it please thee to ask for the half of my kingdom. Will she not be fair as a queen? Ah! it is cold here! There is an icy wind, and I hear... wherefore do I hear in the air this beating of wings? Ah! one might fancy a huge black bird that hovers over the terrace. Why can I not see it, this bird? The beat of its wings is terrible.The breath of the wind of its wings is terrible. It is a chill wind. Nay, but it is not cold, it is hot. I am choking. Pour water on my hands. Give me snow to eat. Loosen my mantle. Quick! quick! loosen my mantle. Nay, but leave it. It is my garland that hurts me, my garland of roses. The flowers are like fire. They have burned my forehead. (He tears the wreath from his head, and throws it on the table.)"
-    },
-    {
-     "zh": "希律王：她跳不跳舞和我有什么关系？和我一点关系也没有。今晚我很高兴。我非常高兴。我从未如此高兴过。",
-     "en": "Ah! I can breathe now. How red those petals are! They are like stains of blood on the cloth. That does not matter. It is not wise to find symbols in everything that one sees. It makes life too full of terrors."
+     "zh": "希罗底：（大笑。）你看到了，她是怎么听从你的。希律王：她跳不跳舞和我有什么关系？和我一点关系也没有。今晚我很高兴。我非常高兴。我从未如此高兴过。",
+     "en": "HEROD What is it to me whether she dance or not? It is nought to me. To-night I am happy. I am exceeding happy. Never have I been so happy."
     },
     {
      "zh": "士兵一：陛下表情忧郁。他是不是表情忧郁？",
-     "en": "It were better to say that stains of blood are as lovely as rose-petals. It were better far to say that.... But we will not speak of this. Now I am happy. I am passing happy. Have I not the right to be happy? Your daughter is going to dance for me. Wilt thou not dance for me, Salome? Thou hast promised to dance for me."
+     "en": "FIRST SOLDIER The Tetrarch has a sombre look. Has he not a sombre look?"
     },
     {
      "zh": "士兵二：是的，陛下表情忧郁。",
-     "en": "HERODIAS I will not have her dance.SALOME I will dance for you, Tetrarch."
+     "en": "SECOND SOLDIER Yes, he has a sombre look."
     },
     {
      "zh": "希律王：我为什么不高兴？凯撒，世界的主人，万物的主人，非常喜欢我。他刚还送了我最最珍贵的礼物。他还答应我召集我的死敌卡帕多西亚的国王到罗马去。也许凯撒会在罗马把他钉死在十字架上，因为他能够做到任何他决定去做的事情。毫无疑问，凯撒是个神。因此我确实感到高兴。我非常高兴，我从未如此高兴过。世界上没有什么事情可以破坏我的兴致。",
-     "en": "HEROD You hear what your daughter says. She is going to dance for me. Thou doest well to dance for me, Salome. And when thou hast danced for me, forget not to ask of me whatsoever thou hast a mind to ask. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom. I have sworn it, have I not?SALOME Thou hast sworn it, Tetrarch."
+     "en": "HEROD Wherefore should I not be happy? Caesar, who is lord of the world, Caesar, who is lord of all things, loves me well. He has just sent me most precious gifts. Also he has promised me to summon to Rome the King of Cappadocia, who is mine enemy. It may be that at Rome he will crucify him, for he is able to do all things that he has a mind to do. Verily, Caesar is lord. Therefore I do well to be happy. I am very happy, never have I been so happy. There is nothing in the world that can mar my happiness."
     },
     {
-     "zh": "先知约翰的声音：他应该坐在他的王位上。他应该身穿红色和紫色的衣服。在他的手里他应该手持满是他亵渎神灵的言语的金杯。而主的天使则应该彻底击败他。必须喂一些虫子给他吃。希罗底：你听到他怎么说你了。他说必须喂一些虫子给你吃。",
-     "en": "HEROD And I have never failed of my word. I am not of those who break their oaths. I know not how to lie. I am the slave of my word, and my word is the word of a king. The King of Cappadocia had ever a lying tongue, but he is no true king. He is a coward. Also he owes me money that he will not repay. He has even insulted my ambassadors. He has spoken words that were wounding. But Caesar will crucify him when he comes to Rome. I know that Caesar will crucify him. And if he crucify him not, yet will he die, being eaten of worms. The prophet has prophesied it. Well! Wherefore dost thou tarry, Salome?"
+     "zh": "先知约翰的声音：他应该坐在他的王位上。他应该身穿红色和紫色的衣服。在他的手里他应该手持满是他亵渎神灵的言语的金杯。而主的天使则应该彻底击败他。必须喂一些虫子给他吃。",
+     "en": "THE VOICE OF IOKANAAN He shall be seated on his throne. He shall be clothed in scarlet and purple. In his hand he shall bear a golden cup full of his blasphemies. And the angel of the Lord shall smite him. He shall be eaten of worms."
+    },
+    {
+     "zh": "希罗底：你听到他怎么说你了。他说必须喂一些虫子给你吃。",
+     "en": "HERODIAS You hear what he says about you. He says that you shall be eaten of worms."
     },
     {
      "zh": "希律王：他说的不是我。他从不会说我。他说的是卡帕多西亚王；我的死敌卡帕多西亚王。他必须吃一些虫子。不是我。他从未那样说过我，这位先知，唯独因为我娶了我兄长的妻子，他才说过我。他也许是对的。因为你没有生育能力，这是个事实。",
-     "en": "SALOME I am waiting until my slaves bring perfumes to me and the seven veils, and take from off my feet my sandals. (Slaves bring perfumes and the seven veils, and take off the sandals of Salome.)HEROD Ah, thou art to dance with naked feet! 'Tis well! 'Tis well! Thy little feet will be like white doves. They will be like little white flowers that dance upon the trees.... No, no, she is going to dance on blood! There is blood spilt on the ground. She must not dance on blood. It were an evil omen."
+     "en": "HEROD It is not of me that he speaks. He speaks never against me. It is of the King of Cappadocia that he speaks; the King of Cappadocia who is mine enemy. It is he who shall be eaten of worms. It is not I. Never has he spoken word against me, this prophet, save that I sinned in taking to wife the wife of my brother. It may be he is right. For, of a truth, you are sterile."
     },
     {
      "zh": "希罗底：我不能生育？你说对了，你曾注视过我的女儿，你曾经为了你的兴致让她为你跳舞。你说话时就像是个傻瓜。我生过一个孩子。你没有孩子，即便你和你的奴仆们之间也没有。是你不能生育，不是我。",
-     "en": "HERODIAS What is it to thee if she dance on blood? Thou hast waded deep enough in it.....HEROD What is it to me? Ah! look at the moon! She has become red. She has become red as blood. Ah! the prophet prophesied truly. He prophesied that the moon would become as blood. Did he not prophesy it? All of ye heard him prophesying it. And now the moon has become as blood. Do ye not see it?"
+     "en": "HERODIAS I am sterile, I? You say that, you that are ever looking at my daughter, you that would have her dance for your pleasure? You speak as a fool. I have borne a child. You have gotten no child, no, not on one of your slaves. It is you who are sterile, not I."
     },
     {
      "zh": "希律王：安静点，贱人！我说你不能生育。你没给我生过孩子，是先知说的。我们的婚姻不是真正的婚姻。他说这是一次乱伦的婚姻，一次会带来噩运的婚姻。我怕他说的是对的；我确定他说的是对的。但现在还不是说这个的时候。此时此刻我感到高兴。真的，我很高兴。我什么也不缺。",
-     "en": "HERODIAS Oh, yes, I see it well, and the stars are falling like unripe figs, are they not? and the sun is becoming black like sackcloth of hair, and the kings of the earth are afraid. That at least one can see. The prophet is justified of his words in that at least, for truly the kings of the earth are afraid.... Let us go within. You are sick. They will say at Rome that you are mad. Let us go within, I tell you.THE VOICE OF IOKANAAN Who is this who cometh from Edom, who is this who cometh from Bozra, whose raiment is dyed with purple, who shineth in the beauty of his garments, who walketh mighty in his greatness? Wherefore is thy raiment stained with scarlet?"
+     "en": "HEROD Peace, woman! I say that you are sterile. You have borne me no child, and the prophet says that. our marriage is not a true marriage. He says that it is a marriage of incest, a marriage that will bring evils.... I fear he is right; I am sure that he is right. But it is not the hour to speak of these things. I would be happy at this moment. Of a truth, I am happy. There is nothing I lack."
     },
     {
      "zh": "希罗底：我很高兴你今晚心情愉快。这不是你的风格。但是现在很晚了。我们进去吧。别忘了我们要在日出的时候去打猎。我们要向凯撒的使者们展示我们所有的礼仪，不是吗？",
-     "en": "HERODIAS Let us go within.The voice of that man maddens me. I will not have my daughter dance while he is continually crying out. I will not have her dance while you look at her in this fashion. In a word, I will not have her dance."
+     "en": "HERODIAS I am glad you are of so fair a humour tonight. It is not your custom. But it is late. Let us go within. Do not forget that we hunt at sunrise. All honours must be shown to Caesar's ambassadors, must they not?"
     },
     {
      "zh": "士兵二：陛下表情忧郁。",
-     "en": "HEROD Do not rise, my wife, my queen, it will avail thee nothing. I will not go within till she hath danced. Dance, Salome, dance for me."
+     "en": "SECOND SOLDIER The Tetrarch has a sombre look."
     },
     {
      "zh": "士兵一：是的，陛下表情忧郁。",
-     "en": "HERODIAS Do not dance, my daughter.SALOME I am ready, Tetrarch."
+     "en": "FIRST SOLDIER Yes, he has a sombre look."
     },
     {
      "zh": "希律王：莎乐美，莎乐美，为我跳支舞。我恳请你为我跳舞。我今晚很难过。是的，我今晚很难过。当我走近的时候，我滑倒在血泊里，这是个很不好的预兆；我还听到空气里有翅膀颤动的声音，一双巨大的翅膀在颤动。我不能确定那意味着什么。我今晚很难过。因此，为我跳支舞吧。为我跳支舞，莎乐美，我请求你。如果你为我跳舞的话，你可以向我要你想要的东西，我会给你的。是的，为我跳支舞吧，莎乐美，无论你要求我给你什么，我都会给你，即使是我的半壁江山。",
-     "en": "HEROD (Salome dances the dance of the seven veils.) Ah! wonderful! wonderful! You see that she has danced for me, your daughter. Come near, Salome, come near, that I may give thee thy fee. Ah! I pay a royal price to those who dance for my pleasure. I will pay thee royally. I will give thee whatsoever thy soul desireth. What wouldst thou have? Speak.SALOME (Kneeling.) I would that they presently bring me in a silver charger.."
+     "en": "HEROD Salome, Salome, dance for me. I pray thee dance for me. I am sad to-night. Yes, I am passing sad to-night. When I came hither I slipped in blood, which is an ill omen; also I heard in the air a beating of wings, a beating of giant wings. I cannot tell what that may mean.... I am sad to-night. Therefore dance for me. Dance for me, Salome, I beseech thee. If thou dancest for me thou mayest ask of me what thou wilt, and I will give it thee. Yes, dance for me, Salome, and whatsoever thou shalt ask of me I will give it thee, even unto the half of my kingdom."
     },
     {
-     "zh": "莎乐美：（站了起来。）你真的会给我任何我向你要的东西吗，陛下？希罗底：不要跳，我的女儿。",
-     "en": "HEROD (Laughing.) In a silver charger? Surely yes, in a silver charger. She is charming, is she not? What is it that thou wouldst have in a silver charger, O sweet and fair Salome, thou that art fairer than all the daughters of Judaea? What wouldst thou have them bring thee in a silver charger? Tell me. Whatsoever it may be, thou shalt receive it. My treasures belong to thee. What is it that thou wouldst have, Salome?"
-    },
-    {
-     "zh": "希律王：不论你向我要什么，即使是我的半壁江山。",
-     "en": "SALOME (Rising.) The head of Iokanaan.HERODIAS Ah! that is well said, my daughter."
-    },
-    {
-     "zh": "莎乐美：你发誓，陛下！",
-     "en": "HEROD No, no!HERODIAS That is well said, my daughter."
-    },
-    {
-     "zh": "希律王：我发誓，莎乐美。希罗底：不要跳，我的女儿。",
-     "en": "HEROD No, no, Salome. It is not that thou desirest. Do not listen to thy mother's voice. She is ever giving thee evil counsel. Do not heed her."
-    },
-    {
-     "zh": "莎乐美：你用什么发誓，陛下？",
-     "en": "SALOME It is not my mother's voice that I heed. It is for mine own pleasure that I ask the head of Iokanaan in a silver charger. You have sworn an oath, Herod. Forget not that you have sworn an oath."
-    },
-    {
-     "zh": "希律王：用我的生命，用我的王位，用我的神明。不论你想要什么，我都会给你，即使是我的半壁江山。如果你愿意的话，请为我跳支舞。哦，莎乐美，莎乐美，为我跳支舞吧！",
-     "en": "HEROD I know it. I have sworn an oath by my gods. I know it well. But. I pray thee, Salome, ask of me something else. Ask of me the half of my kingdom, and I will give it thee. But ask not of me what thy lips have asked.SALOME I ask of you the head of Iokanaan."
-    },
-    {
-     "zh": "莎乐美：你发过誓了，陛下。",
-     "en": "HEROD No, no, I will not give it thee."
-    },
-    {
-     "zh": "希律王：我发过誓了。",
-     "en": "SALOME You have sworn an oath, Herod."
-    },
-    {
-     "zh": "希罗底：我的女儿，不要跳啊。",
-     "en": "HERODIAS Yes, you have sworn an oath. Everybody heard you. You swore it before everybody.HEROD Peace, woman! It is not to you I speak."
-    },
-    {
-     "zh": "希律王：任何东西，甚至是我的半壁江山。成为女王，你将非常迷人，莎乐美，如果你高兴的话，你可以要我的半壁江山。她成为女王难道不够迷人吗？啊！这里太冷了！一股刺骨的寒风吹来，我听到……我听到的空中的这种振翅的声音是从哪里来的？啊！有人可能想说有一只大黑鸟在阳台上方盘旋。我为什么看不到这只大鸟？它振翅的声音太恐怖了。",
-     "en": "HERODIAS My daughter has done well to ask the head of Iokanaan. He has covered me with insults. He has said unspeakable things against me. One can see that she loves her mother well. Do not yield, my daughter. He has sworn an oath, he has sworn an oath.HEROD Peace! Speak not to me!... Salome, I pray thee be not stubborn. I have ever been kind toward thee. I have ever loved thee... It may be that I have loved thee too much."
-    },
-    {
-     "zh": "风的振翅的气息是多么可怕。这是刺骨的寒风。不，不是寒风，是热风。我要窒息了。往我手上倒些水。让我吃些雪。为我宽衣。快点！快点！为我宽衣。不，就那样吧。是我的花环弄疼了我，我的玫瑰花环。那些花就像火苗一样。它们灼烧着我的前额。（他把花环从头上扯下，扔到了桌子上。）",
-     "en": "Therefore ask not this thing of me. This is a terrible thing, an awful thing to ask of me. Surely, I think thou art jesting.The head of a man that is cut from his body is ill to look upon, is it not? It is not meet that the eyes of a virgin should look upon such a thing. What pleasure couldst thou have in it? There is no pleasure that thou couldst have in it. No, no, it is not that thou desirest. Hearken to me. I have an emerald, a great emerald and round, that the minion of Caesar has sent unto me. When thou lookest through this emerald thou canst see that which passeth afar off. Caesar himself carries such an emerald when he goes to the circus. But my emerald is the larger. I know well that it is the larger. It is the largest emerald in the whole world. Thou wilt take that, wilt thou not? Ask it of me and I will give it thee."
-    },
-    {
-     "zh": "啊！我现在能呼吸了。那些花瓣是多么红艳啊！它们就像是衣服上的斑斑血迹。没关系。在人们看到的每样东西上都找到符号是不明智的。它会使生命充满恐惧。",
-     "en": "SALOME I demand the head of Iokanaan.HEROD Thou art not listening. Thou art not listening. Suffer me to speak, Salome."
-    },
-    {
-     "zh": "还是把血迹看得和玫瑰花花瓣一样可爱更好。最好不要说……但是我们不会说这个。现在我高兴了。我非常高兴了。我难道没有权利高兴吗？你的女儿要为我跳舞了。你会为我跳舞的，莎乐美，对吗？你曾许诺为我跳舞。",
-     "en": "SALOME The head of Iokanaan!HEROD No, no, thou wouldst not have that. Thou sayest that but to trouble me, because that I have looked at thee and ceased not this night. It is true, I have looked at thee and ceased not this night. Thy beauty has troubled me. Thy beauty has grievously troubled me, and I have looked at thee overmuch. Nay, but I will look at thee no more. One should not look at anything. Neither at things, nor at people should one look. Only in mirrors is it well to look, for mirrors do but show us masks. Oh! oh! bring wine! I thirst.... Salome, Salome, let us be as friends."
-    },
-    {
-     "zh": "希罗底：我不会让她为你跳舞的。莎乐美：我会为您跳舞的，陛下。",
-     "en": "Bethink thee... Ah! what would I say? What was't? Ah! I remember it!... Salome,—"
-    },
-    {
-     "zh": "希律王：你听见你女儿说的话了。她会为我跳舞。你为我跳舞，这很好，莎乐美。当你为我跳舞的时候，不要忘了向我要求你想要的东西。不论你想要什么，我都会给你，即使是我的半壁江山。我已经发过誓了，对吧？莎乐美：你已经发过誓了，陛下。",
-     "en": "nay but come nearer to me; I fear thou wilt not hear my words,—Salome, thou knowest my white peacocks, my beautiful white peacocks, that walk in the garden between the myrtles and the tall cypress-trees. Their beaks are gilded with gold and the grains that they eat are smeared with gold, and their feet are stained with purple. When they cry out the rain comes, and the moon shows herself in the heavens when they spread their tails."
-    },
-    {
-     "zh": "希律王：我从未食言过。我不是背弃誓言的人。我不知道怎么去说谎。我是个信守诺言的人，我的诺言就是国王的诺言。卡帕多西亚王谎话连篇，他不是一个真正的国王。他是一个懦夫。他还欠我钱，但他是不会还了。他甚至曾经侮辱过我的使者。他曾经说过中伤别人的话。但是当他去罗马的时候，凯撒会把他钉死在十字架上。我知道凯撒会把他钉死在十字架上。如果凯撒没有把他钉死在十字架上的话，他也会死的，因为有人喂他吃了虫子。先知预言过了。好吧！你还愣在这里干什么，莎乐美？",
-     "en": "Two by two they walk between the cypress-trees and the black myrtles, and each has a slave to tend it. Sometimes they fly across the trees, and anon they couch in the grass, and round the pools of the water. There are not in all the world birds so wonderful. I know that Caesar himself has no birds so fair as my birds. I will give thee fifty of my peacocks. They will follow thee whithersoever thou goest, and in the midst of them thou wilt be like unto the moon in the midst of a great white cloud.... I will give them to thee, all. I have but a hundred, and in the whole world there is no king who has peacocks like unto my peacocks. But I will give them all to thee. Only thou must loose me from my oath, and must not ask of me that which thy lips have asked of me. (He empties the cup of wine.)SALOME Give me the head of Iokanaan!"
-    },
-    {
-     "zh": "莎乐美：我在等我的奴仆们把我的香水和七层面纱拿给我，等她们把我的凉鞋脱掉。（奴仆们拿来了香水和七层面纱，脱掉了莎乐美的凉鞋。）",
-     "en": "HERODIAS Well said, my daughter! As for you, you are ridiculous with your peacocks.HEROD Peace! you are always crying out. You cry out like a beast of prey. You must not cry in such fashion. Your voice wearies me. Peace, I tell you!... Salome, think on what thou art doing. It may be that this man comes from God. He is a holy man. The finger of God has touched him. God has put terrible words into his mouth. In the palace, as in the desert, God is ever with him.... It may be that He is, at least. One cannot tell, but it is possible that God is with him and for him. If he die also, peradventure some evil may befall me."
-    },
-    {
-     "zh": "希律王：啊，你光着脚跳啊！很好！很好！你的小脚就像白鸽一样。它们就像是白色的小花在树旁跳舞一样……不，不，她将会在血泊里跳舞！那里有一滩血溅在地面上。她不能在血泊里跳舞。那是凶兆。",
-     "en": "Verily, he has said that evil will befall some one on the day whereon he dies. On whom should it fall if it fall not on me? Remember, I slipped in blood when I came hither.Also did I not hear a beating of wings in the air, a beating of vast wings? These are ill omens. And there were other things. I am sure that there were other things, though I saw them not. Thou wouldst not that some evil should befall me, Salome? Listen to me again."
-    },
-    {
-     "zh": "希罗底：她在血泊里跳舞和你有什么关系？你早已经在血泊里踩过……",
-     "en": "SALOME Give me the head of Iokanaan!HEROD Ah! thou art not listening to me. Be calm. As for me, am I not calm? I am altogether calm. Listen."
-    },
-    {
-     "zh": "希律王：和我有什么关系？啊！看看月亮！她变红了。她变得像血一样红。啊！先知的预言成真了。他预言月亮会变得像血一样红。他难道没这样预言吗？你们所有人都听到他那样预言了。而现在，月亮变成了血色。你没看到吗？",
-     "en": "I have jewels hidden in this place—jewels that thy mother even has never seen; jewels that are marvellous to look at. I have a collar of pearls, set in four rows. They are like unto moons chained with rays of silver. They are even as half a hundred moons caught in a golden net. On the ivory breast of a queen they have rested. Thou shalt be as fair as a queen when thou wearest them.I have amethysts of two kinds; one that is black like wine, and one that is red like wine that one has coloured with water. I have topazes yellow as are the eyes of tigers, and topazes that are pink as the eyes of a wood-pigeon, and green topazes that are as the eyes of cats. I have opals that burn always, with a flame that is cold as ice, opals that make sad men's minds, and are afraid of the shadows. I have onyxes like the eyeballs of a dead woman. I have moonstones that change when the moon changes, and are wan when they see the sun. I have sapphires big like eggs, and as blue as blue flowers. The sea wanders within them, and the moon comes never to trouble the blue of their waves. I have chrysolites and beryls, and chrysoprases and rubies; I have sardonyx and hyacinth stones, and stones of chalcedony, and I will give them all unto thee, all, and other things will I add to them."
-    },
-    {
-     "zh": "希罗底：哦，是的，我清楚地看到了，星星像未成熟的无花果一样坠落，不是吗？太阳变得越来越昏暗，就像是乌黑浓密的头发，地球之王也害怕了。那至少人们还可以看到。至少这次先知的预言是对的，因为世间的国王真的害怕了……咱们进去吧。你病了。在罗马他们会说你疯了。我再说一遍，我们进去吧。",
-     "en": "The King of the Indies has but even now sent me four fans fashioned from the feathers of parrots, and the King of Numidia a garment of ostrich feathers. I have a crystal, into which it is not lawful for a woman to look, nor may young men behold it until they have been beaten with rods. In a coffer of nacre I have three wondrous turquoises. He who wears them on his forehead can imagine things which are not, and he who carries them in his hand can turn the fruitful woman into a woman that is barren.These are great treasures. They are treasures above all price. But this is not all. In an ebony coffer I have two cups of amber that are like apples of pure gold. If an enemy pour poison into these cups they become like apples of silver. In a coffer incrusted with amber I have sandals incrusted with glass. I have mantles that have been brought from the land of the Serer, and bracelets decked about with carbuncles and with jade that come from the city of Euphrates...."
-    },
-    {
-     "zh": "先知约翰的声音：是谁从以东而来？是谁从波次拉而来？谁的衣服染成了紫色？谁穿的衣服闪闪发亮？又是谁昂首阔步？你那件沾有血迹的衣服在哪里？",
-     "en": "What desirest thou more than this, Salome? Tell me the thing that thou desirest, and I will give it thee. All that thou askest I will give thee, save one thing only. I will give thee all that is mine, save only the life of one man. I will give thee the mantle of the high priest. I will give thee the veil of the sanctuary.THE JEWS Oh! oh!"
-    },
-    {
-     "zh": "希罗底：我们进去吧。",
-     "en": "HERODIAS Give me the head of Iokanaan!"
-    },
-    {
-     "zh": "那个男人的声音让我发狂。那个人还在不断乱喊，我不会让我的女儿在这个时候跳舞的。你那样注视着我的女儿，我是不会让她在这个时候跳舞的。总而言之，我不会让她跳舞的。",
-     "en": "HEROD (Sinking back in his seat.)Let her be given what she asks! Of a truth she is her mother's child. (The first soldier approaches. Herodias draws from the hand of the Tetrarch the ring of death, and gives it to the Soldier, who straightway bears it to the Executioner. The Executioner looks scared.)"
-    },
-    {
-     "zh": "希律王：不要站起来，我的妻子，我的王后，这样对你一点好处也没有。她不跳舞我就不进去了。跳吧，莎乐美，为我跳支舞。",
-     "en": "Who has taken my ring? There was a ring on my right hand. Who has drunk my wine? There was wine in my cup. It was full of wine. Some one has drunk it! Oh! surely some evil will befall some one. (The Executioner goes down into the cistern.)Ah! wherefore did I give my oath? Hereafter let no king swear an oath. If he keep it not, it is terrible, and if he keep it, it is terrible also."
+     "zh": "莎乐美：（站了起来。）你真的会给我任何我向你要的东西吗，陛下？",
+     "en": "SALOME (Rising.) Will you indeed give me whatsoever I shall ask of you, Tetrarch?"
     },
     {
      "zh": "希罗底：不要跳，我的女儿。",
-     "en": "HERODIAS My daughter has done well."
+     "en": "HERODIAS Do not dance, my daughter."
+    },
+    {
+     "zh": "希律王：不论你向我要什么，即使是我的半壁江山。",
+     "en": "HEROD Whatsoever thou shalt ask of me, even unto the half of my kingdom."
+    },
+    {
+     "zh": "莎乐美：你发誓，陛下！",
+     "en": "SALOME You swear it, Tetrarch?"
+    },
+    {
+     "zh": "希律王：我发誓，莎乐美。",
+     "en": "HEROD I swear it, Salome."
+    },
+    {
+     "zh": "希罗底：不要跳，我的女儿。",
+     "en": "HERODIAS Do not dance, my daughter."
+    },
+    {
+     "zh": "莎乐美：你用什么发誓，陛下？",
+     "en": "SALOME By what will you swear this thing, Tetrarch?"
+    },
+    {
+     "zh": "希律王：用我的生命，用我的王位，用我的神明。不论你想要什么，我都会给你，即使是我的半壁江山。如果你愿意的话，请为我跳支舞。哦，莎乐美，莎乐美，为我跳支舞吧！",
+     "en": "HEROD By my life, by my crown, by my gods. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom, if thou wilt but dance for me. O Salome, Salome, dance for me!"
+    },
+    {
+     "zh": "莎乐美：你发过誓了，陛下。",
+     "en": "SALOME You have sworn an oath, Tetrarch."
+    },
+    {
+     "zh": "希律王：我发过誓了。",
+     "en": "HEROD I have sworn an oath."
+    },
+    {
+     "zh": "希罗底：我的女儿，不要跳啊。",
+     "en": "HERODIAS My daughter, do not dance."
+    },
+    {
+     "zh": "希律王：任何东西，甚至是我的半壁江山。成为女王，你将非常迷人，莎乐美，如果你高兴的话，你可以要我的半壁江山。她成为女王难道不够迷人吗？啊！这里太冷了！一股刺骨的寒风吹来，我听到……我听到的空中的这种振翅的声音是从哪里来的？啊！有人可能想说有一只大黑鸟在阳台上方盘旋。我为什么看不到这只大鸟？它振翅的声音太恐怖了。",
+     "en": "HEROD Even to the half of my kingdom. Thou wilt be passing fair as a queen, Salome, if it please thee to ask for the half of my kingdom. Will she not be fair as a queen? Ah! it is cold here! There is an icy wind, and I hear... wherefore do I hear in the air this beating of wings? Ah! one might fancy a huge black bird that hovers over the terrace. Why can I not see it, this bird? The beat of its wings is terrible."
+    },
+    {
+     "zh": "风的振翅的气息是多么可怕。这是刺骨的寒风。不，不是寒风，是热风。我要窒息了。往我手上倒些水。让我吃些雪。为我宽衣。快点！快点！为我宽衣。不，就那样吧。是我的花环弄疼了我，我的玫瑰花环。那些花就像火苗一样。它们灼烧着我的前额。（他把花环从头上扯下，扔到了桌子上。）",
+     "en": "The breath of the wind of its wings is terrible. It is a chill wind. Nay, but it is not cold, it is hot. I am choking. Pour water on my hands. Give me snow to eat. Loosen my mantle. Quick! quick! loosen my mantle. Nay, but leave it. It is my garland that hurts me, my garland of roses. The flowers are like fire. They have burned my forehead. (He tears the wreath from his head, and throws it on the table.)"
+    },
+    {
+     "zh": "啊！我现在能呼吸了。那些花瓣是多么红艳啊！它们就像是衣服上的斑斑血迹。没关系。在人们看到的每样东西上都找到符号是不明智的。它会使生命充满恐惧。",
+     "en": "Ah! I can breathe now. How red those petals are! They are like stains of blood on the cloth. That does not matter. It is not wise to find symbols in everything that one sees. It makes life too full of terrors."
+    },
+    {
+     "zh": "还是把血迹看得和玫瑰花花瓣一样可爱更好。最好不要说……但是我们不会说这个。现在我高兴了。我非常高兴了。我难道没有权利高兴吗？你的女儿要为我跳舞了。你会为我跳舞的，莎乐美，对吗？你曾许诺为我跳舞。",
+     "en": "It were better to say that stains of blood are as lovely as rose-petals. It were better far to say that.... But we will not speak of this. Now I am happy. I am passing happy. Have I not the right to be happy? Your daughter is going to dance for me. Wilt thou not dance for me, Salome? Thou hast promised to dance for me."
+    },
+    {
+     "zh": "希罗底：我不会让她为你跳舞的。",
+     "en": "HERODIAS I will not have her dance."
+    },
+    {
+     "zh": "莎乐美：我会为您跳舞的，陛下。",
+     "en": "SALOME I will dance for you, Tetrarch."
+    },
+    {
+     "zh": "希律王：你听见你女儿说的话了。她会为我跳舞。你为我跳舞，这很好，莎乐美。当你为我跳舞的时候，不要忘了向我要求你想要的东西。不论你想要什么，我都会给你，即使是我的半壁江山。我已经发过誓了，对吧？",
+     "en": "HEROD You hear what your daughter says. She is going to dance for me. Thou doest well to dance for me, Salome. And when thou hast danced for me, forget not to ask of me whatsoever thou hast a mind to ask. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom. I have sworn it, have I not?"
+    },
+    {
+     "zh": "莎乐美：你已经发过誓了，陛下。",
+     "en": "SALOME Thou hast sworn it, Tetrarch."
+    },
+    {
+     "zh": "希律王：我从未食言过。我不是背弃誓言的人。我不知道怎么去说谎。我是个信守诺言的人，我的诺言就是国王的诺言。卡帕多西亚王谎话连篇，他不是一个真正的国王。他是一个懦夫。他还欠我钱，但他是不会还了。他甚至曾经侮辱过我的使者。他曾经说过中伤别人的话。但是当他去罗马的时候，凯撒会把他钉死在十字架上。我知道凯撒会把他钉死在十字架上。如果凯撒没有把他钉死在十字架上的话，他也会死的，因为有人喂他吃了虫子。先知预言过了。好吧！你还愣在这里干什么，莎乐美？",
+     "en": "HEROD And I have never failed of my word. I am not of those who break their oaths. I know not how to lie. I am the slave of my word, and my word is the word of a king. The King of Cappadocia had ever a lying tongue, but he is no true king. He is a coward. Also he owes me money that he will not repay. He has even insulted my ambassadors. He has spoken words that were wounding. But Caesar will crucify him when he comes to Rome. I know that Caesar will crucify him. And if he crucify him not, yet will he die, being eaten of worms. The prophet has prophesied it. Well! Wherefore dost thou tarry, Salome?"
+    },
+    {
+     "zh": "莎乐美：我在等我的奴仆们把我的香水和七层面纱拿给我，等她们把我的凉鞋脱掉。（奴仆们拿来了香水和七层面纱，脱掉了莎乐美的凉鞋。）",
+     "en": "SALOME I am waiting until my slaves bring perfumes to me and the seven veils, and take from off my feet my sandals. (Slaves bring perfumes and the seven veils, and take off the sandals of Salome.)"
+    },
+    {
+     "zh": "希律王：啊，你光着脚跳啊！很好！很好！你的小脚就像白鸽一样。它们就像是白色的小花在树旁跳舞一样……不，不，她将会在血泊里跳舞！那里有一滩血溅在地面上。她不能在血泊里跳舞。那是凶兆。",
+     "en": "HEROD Ah, thou art to dance with naked feet! 'Tis well! 'Tis well! Thy little feet will be like white doves. They will be like little white flowers that dance upon the trees.... No, no, she is going to dance on blood! There is blood spilt on the ground. She must not dance on blood. It were an evil omen."
+    },
+    {
+     "zh": "希罗底：她在血泊里跳舞和你有什么关系？你早已经在血泊里踩过……",
+     "en": "HERODIAS What is it to thee if she dance on blood? Thou hast waded deep enough in it....."
+    },
+    {
+     "zh": "希律王：和我有什么关系？啊！看看月亮！她变红了。她变得像血一样红。啊！先知的预言成真了。他预言月亮会变得像血一样红。他难道没这样预言吗？你们所有人都听到他那样预言了。而现在，月亮变成了血色。你没看到吗？",
+     "en": "HEROD What is it to me? Ah! look at the moon! She has become red. She has become red as blood. Ah! the prophet prophesied truly. He prophesied that the moon would become as blood. Did he not prophesy it? All of ye heard him prophesying it. And now the moon has become as blood. Do ye not see it?"
+    },
+    {
+     "zh": "希罗底：哦，是的，我清楚地看到了，星星像未成熟的无花果一样坠落，不是吗？太阳变得越来越昏暗，就像是乌黑浓密的头发，地球之王也害怕了。那至少人们还可以看到。至少这次先知的预言是对的，因为世间的国王真的害怕了……咱们进去吧。你病了。在罗马他们会说你疯了。我再说一遍，我们进去吧。",
+     "en": "HERODIAS Oh, yes, I see it well, and the stars are falling like unripe figs, are they not? and the sun is becoming black like sackcloth of hair, and the kings of the earth are afraid. That at least one can see. The prophet is justified of his words in that at least, for truly the kings of the earth are afraid.... Let us go within. You are sick. They will say at Rome that you are mad. Let us go within, I tell you."
+    },
+    {
+     "zh": "先知约翰的声音：是谁从以东而来？是谁从波次拉而来？谁的衣服染成了紫色？谁穿的衣服闪闪发亮？又是谁昂首阔步？你那件沾有血迹的衣服在哪里？",
+     "en": "THE VOICE OF IOKANAAN Who is this who cometh from Edom, who is this who cometh from Bozra, whose raiment is dyed with purple, who shineth in the beauty of his garments, who walketh mighty in his greatness? Wherefore is thy raiment stained with scarlet?"
+    },
+    {
+     "zh": "希罗底：我们进去吧。",
+     "en": "HERODIAS Let us go within."
+    },
+    {
+     "zh": "那个男人的声音让我发狂。那个人还在不断乱喊，我不会让我的女儿在这个时候跳舞的。你那样注视着我的女儿，我是不会让她在这个时候跳舞的。总而言之，我不会让她跳舞的。",
+     "en": "The voice of that man maddens me. I will not have my daughter dance while he is continually crying out. I will not have her dance while you look at her in this fashion. In a word, I will not have her dance."
+    },
+    {
+     "zh": "希律王：不要站起来，我的妻子，我的王后，这样对你一点好处也没有。她不跳舞我就不进去了。跳吧，莎乐美，为我跳支舞。",
+     "en": "HEROD Do not rise, my wife, my queen, it will avail thee nothing. I will not go within till she hath danced. Dance, Salome, dance for me."
+    },
+    {
+     "zh": "希罗底：不要跳，我的女儿。",
+     "en": "HERODIAS Do not dance, my daughter."
     },
     {
      "zh": "莎乐美：我已经准备好了，陛下。",
-     "en": "HEROD I am sure that some misfortune will happen."
+     "en": "SALOME I am ready, Tetrarch."
     },
     {
      "zh": "希律王：（莎乐美跳起了七层面纱之舞。）啊！好！很好！你看到了，她为我跳舞了，你的女儿为我跳舞了。靠近些，莎乐美，过来点儿我才可能兑现承诺。啊!我对那些为满足我的快乐而为我跳舞的舞者回报丰厚。我会给你丰厚的回报。我会给你你想要的一切。你想要什么？说吧。",
-     "en": "SALOME (She leans over the cistern and listens.) There is no sound. I hear nothing. Why does he not cry out, this man? Ah! if any man sought to kill me, I would cry out, I would struggle, I would not suffer.... Strike, strike, Naaman, strike, I tell you.... No, I hear nothing. There is a silence, a terrible silence. Ah! something has fallen upon the ground. I heard something fall. It was the sword of the executioner. He is afraid, this slave. He has dropped his sword. He dares not kill him. He is a coward, this slave! Let soldiers be sent. (She sees the Page of Herodias and addresses him.)Come hither. Thou wert the friend of him who is dead, wert thou not? Well, I tell thee, there are not dead men enough. Go to the soldiers and bid them go down and bring me the thing I ask, the thing the Tetrarch has promised me, the thing that is mine. (The Page recoils. She turns to the soldiers.)"
+     "en": "HEROD (Salome dances the dance of the seven veils.) Ah! wonderful! wonderful! You see that she has danced for me, your daughter. Come near, Salome, come near, that I may give thee thy fee. Ah! I pay a royal price to those who dance for my pleasure. I will pay thee royally. I will give thee whatsoever thy soul desireth. What wouldst thou have? Speak."
     },
     {
      "zh": "莎乐美：（跪下。）我现在就想要一个银盘，里面有……",
-     "en": "Hither, ye soldiers. Get ye down into this cistern and bring me the head of this man. Tetrarch, Tetrarch, command your soldiers that they bring me the head of Iokanaan.(A huge black arm, the arm of the Executioner, comes forth from the cistern, bearing on a silver shield the head of Iokanaan. Salome seizes it. Herod hides his face with his cloak. Herodias smiles and fans herself. The Nazarenes fall on their knees and begin to pray.)"
+     "en": "SALOME (Kneeling.) I would that they presently bring me in a silver charger.."
     },
     {
      "zh": "希律王：（大笑。）银盘？当然可以，银盘。她很迷人，不是吗？你想让银盘里装些什么，甜美漂亮的莎乐美，朱迪亚王国里最漂亮的女儿？你想让他们在银盘里给你装些什么？告诉我。不管装什么，我都会实现它。我的财富属于你。你想要什么，莎乐美？",
-     "en": "Ah! thou wouldst not suffer me to kiss thy mouth, Iokanaan. Well! I will kiss it now. I will bite it with my teeth as one bites a ripe fruit. Yes, I will kiss thy mouth, Iokanaan. I said it; did I not say it? I said it. Ah! I will kiss it now.... But wherefore dost thou not look at me, Iokanaan? Thine eyes that were so terrible, so full of rage and scorn, are shut now. Wherefore are they shut? Open thine eyes! Lift up thine eyelids, Iokanaan! Wherefore dost thou not look at me? Art thou afraid of me, Iokanaan, that thou wilt not look at me?...And thy tongue, that was like a red snake darting poison, it moves no more, it speaks no words, Iokanaan, that scarlet viper that spat its venom upon me. It is strange, is it not? How is it that the red viper stirs no longer?... Thou wouldst have none of me, Iokanaan. Thou rejectedst me. Thou didst speak evil words against me. Thou didst bear thyself toward me as to a harlot, as to a woman that is a wanton, to me, Salome, daughter of Herodias, Princess of Judaea!"
+     "en": "HEROD (Laughing.) In a silver charger? Surely yes, in a silver charger. She is charming, is she not? What is it that thou wouldst have in a silver charger, O sweet and fair Salome, thou that art fairer than all the daughters of Judaea? What wouldst thou have them bring thee in a silver charger? Tell me. Whatsoever it may be, thou shalt receive it. My treasures belong to thee. What is it that thou wouldst have, Salome?"
     },
     {
-     "zh": "莎乐美：（站起来。）约翰的头。希罗底：啊！说得好，我的女儿。",
-     "en": "Well, I still live, but thou art dead, and thy head belongs to me. I can do with it what I will. I can throw it to the dogs and to the birds of the air."
+     "zh": "莎乐美：（站起来。）约翰的头。",
+     "en": "SALOME (Rising.) The head of Iokanaan."
     },
     {
-     "zh": "希律王：不，绝不！希罗底：说得好，我的女儿。",
-     "en": "That which the dogs leave, the birds of the air shall devour...."
+     "zh": "希罗底：啊！说得好，我的女儿。",
+     "en": "HERODIAS Ah! that is well said, my daughter."
+    },
+    {
+     "zh": "希律王：不，绝不！",
+     "en": "HEROD No, no!"
+    },
+    {
+     "zh": "希罗底：说得好，我的女儿。",
+     "en": "HERODIAS That is well said, my daughter."
     },
     {
      "zh": "希律王：不，不行，莎乐美。你想要的并不是那个。不要听你母亲的话。她给你的是个邪恶的建议。不要听她的。",
-     "en": "Ah, Iokanaan, Iokanaan, thou wert the man that I loved alone among men! All other men were hateful to me. But thou wert beautiful! Thy body was a column of ivory set upon feet of silver. It was a garden full of doves and lilies of silver. It was a tower of silver decked with shields of ivory. There was nothing in the world so white as thy body. There was nothing in the world so black as thy hair. In the whole world there was nothing so red as thy mouth. Thy voice was a censer that scattered strange perfumes, and when I looked on thee I heard a strange music. Ah! wherefore didst thou not look at me, Iokanaan?"
+     "en": "HEROD No, no, Salome. It is not that thou desirest. Do not listen to thy mother's voice. She is ever giving thee evil counsel. Do not heed her."
     },
     {
      "zh": "莎乐美：我听从的不是我母亲的话。为了我自己的快乐，我才想把约翰的头放在银盘里的。你发过誓了，陛下。不要忘了你已经发过誓了。",
-     "en": "With the cloak of thine hands, and with the cloak of thy blasphemies thou didst hide thy face. Thou didst put upon thine eyes the covering of him who would see his God. Well, thou hast seen thy God, Iokanaan, but me, me, thou didst never see. If thou hadst seen me thou hadst loved me. I saw thee, and I loved thee. Oh, how I loved thee! I love thee yet, Iokanaan. I love only thee...."
+     "en": "SALOME It is not my mother's voice that I heed. It is for mine own pleasure that I ask the head of Iokanaan in a silver charger. You have sworn an oath, Herod. Forget not that you have sworn an oath."
     },
     {
      "zh": "希律王：我知道。我以神的名义发过誓了。我清楚得很。但是，我请求你，莎乐美，向我要些别的东西。要我的半壁江山吧，我会给你的。但是不要向我要你刚才提出的。",
-     "en": "I am athirst for thy beauty; I am hungry for thy body; and neither wine nor apples can appease my desire. What shall I do now, Iokanaan? Neither the floods nor the great waters can quench my passion. I was a princess, and thou didst scorn me. I was a virgin, and thou didst take my virginity from me. I was chaste, and thou didst fill my veins with fire...."
+     "en": "HEROD I know it. I have sworn an oath by my gods. I know it well. But. I pray thee, Salome, ask of me something else. Ask of me the half of my kingdom, and I will give it thee. But ask not of me what thy lips have asked."
     },
     {
-     "zh": "莎乐美：我向你要约翰的头。希律王：不，不行，我不会把它给你的。",
-     "en": "Ah! ah! wherefore didst thou not look at me? If thou hadst looked at me thou hadst loved me. Well I know that thou wouldst have loved me, and the mystery of Love is greater than the mystery of Death."
+     "zh": "莎乐美：我向你要约翰的头。",
+     "en": "SALOME I ask of you the head of Iokanaan."
     },
     {
-     "zh": "莎乐美：你发过誓了，陛下。希罗底：是的，你已经发过誓了。大家都听见了。你在大家面前发的誓。",
-     "en": "HEROD She is monstrous, thy daughter; I tell thee she is monstrous. In truth, what she has done is a great crime. I am sure that it is a crime against some unknown God."
+     "zh": "希律王：不，不行，我不会把它给你的。",
+     "en": "HEROD No, no, I will not give it thee."
+    },
+    {
+     "zh": "莎乐美：你发过誓了，陛下。",
+     "en": "SALOME You have sworn an oath, Herod."
+    },
+    {
+     "zh": "希罗底：是的，你已经发过誓了。大家都听见了。你在大家面前发的誓。",
+     "en": "HERODIAS Yes, you have sworn an oath. Everybody heard you. You swore it before everybody."
     },
     {
      "zh": "希律王：安静点，女人！我没对你说。",
-     "en": "HERODIAS I am well pleased with my daughter. She has done well. And I would stay here now."
+     "en": "HEROD Peace, woman! It is not to you I speak."
     },
     {
      "zh": "希罗底：我的女儿要约翰的头，做得太好了。他曾经完完全全地侮辱过我。他曾经对我说过一些恶毒的话。大家可以看出来，她非常爱她的母亲。不要屈服，我的女儿。他发过誓了，发过了。",
-     "en": "HEROD (Rising.) Ah! There speaks my brother's wife! Come! I will not stay in this place. Come, I tell thee. Surely some terrible thing will befall. Manasseh, Issachar, Ozias, put out the torches. I will not look at things, I will not suffer things to look at me. Put out the torches! Hide the moon! Hide the stars! Let us hide ourselves in our palace, Herodias. I begin to be afraid. (The slaves put out the torches. The stars disappear. A great cloud crosses the moon and conceals it completely. The stage becomes quite dark. The Tetrarch begins to climb the staircase.)"
+     "en": "HERODIAS My daughter has done well to ask the head of Iokanaan. He has covered me with insults. He has said unspeakable things against me. One can see that she loves her mother well. Do not yield, my daughter. He has sworn an oath, he has sworn an oath."
     },
     {
      "zh": "希律王：闭嘴！不要跟我说话！莎乐美，我请求你不要这么固执。我对你一直很好。我一直很爱你……也许是我爱你爱得太过火了。",
-     "en": "THE VOICE OF SALOME Ah! I have kissed thy mouth, Iokanaan, I have kissed thy mouth. There was a bitter taste on thy lips. Was it the taste of blood?... Nay; but perchance it was the taste of love.. They say that love hath a bitter taste.But what matter? what matter? I have kissed thy mouth, Iokanaan, I have kissed thy mouth. (A ray of moonlight falls on Salome and illumines her.)"
+     "en": "HEROD Peace! Speak not to me!... Salome, I pray thee be not stubborn. I have ever been kind toward thee. I have ever loved thee... It may be that I have loved thee too much."
     },
     {
      "zh": "因此，不要向我提这种要求。你向我要求的这件事很糟糕、很可怕。毫无疑问，我觉得你在开玩笑。",
-     "en": "HEROD (Turning round and seeing Salome.) Kill that woman! (The soldiers rush forward and crush beneath their shields, Salome, daughter of Herodias, Princess of Judaea.)(CURTAIN.)"
+     "en": "Therefore ask not this thing of me. This is a terrible thing, an awful thing to ask of me. Surely, I think thou art jesting."
+    },
+    {
+     "zh": "一个从人的躯体上砍下来的头颅看上去很恶心，不是吗？一个处女的眼睛看这样的东西是不合适的。你从中能得到什么乐趣？你从中不会得到任何乐趣。不，不，那不是你想要的。我很心痛。我有一颗绿宝石，又大又圆的绿宝石，是凯撒的宠臣送我的。你要是从这块绿宝石看过去，你可以看到很远地方发生的事情。当凯撒去马戏团的时候，他也带一颗这样的绿宝石。但是我的绿宝石更大。我知道我的更大。它是世界上最大的绿宝石。你会接受它的，对吗？向我要这个绿宝石吧，我会把它给你的。",
+     "en": "The head of a man that is cut from his body is ill to look upon, is it not? It is not meet that the eyes of a virgin should look upon such a thing. What pleasure couldst thou have in it? There is no pleasure that thou couldst have in it. No, no, it is not that thou desirest. Hearken to me. I have an emerald, a great emerald and round, that the minion of Caesar has sent unto me. When thou lookest through this emerald thou canst see that which passeth afar off. Caesar himself carries such an emerald when he goes to the circus. But my emerald is the larger. I know well that it is the larger. It is the largest emerald in the whole world. Thou wilt take that, wilt thou not? Ask it of me and I will give it thee."
+    },
+    {
+     "zh": "莎乐美：我要约翰的头。",
+     "en": "SALOME I demand the head of Iokanaan."
+    },
+    {
+     "zh": "希律王：你没好好听。你没好好听。请你听我说，莎乐美。",
+     "en": "HEROD Thou art not listening. Thou art not listening. Suffer me to speak, Salome."
+    },
+    {
+     "zh": "莎乐美：我要约翰的头。",
+     "en": "SALOME The head of Iokanaan!"
+    },
+    {
+     "zh": "希律王：不，不行，你不能这样要求。你的要求让我很为难，因为我今晚一直在注视着你，没有停止过。是真的，我今晚一直注视着你，没有停止过。你的美丽使我烦恼。你的美丽使我痛苦又烦恼，我注视你注视得太过分了。不，但是我将不会再看你了。人不应该注视任何东西。不论是物品还是人，人们都不应该注视。只有在镜子里才可以注视，因为镜子展现的是我们自己。哦！哦！拿酒来！我渴了……莎乐美，莎乐美，让我们做朋友吧。",
+     "en": "HEROD No, no, thou wouldst not have that. Thou sayest that but to trouble me, because that I have looked at thee and ceased not this night. It is true, I have looked at thee and ceased not this night. Thy beauty has troubled me. Thy beauty has grievously troubled me, and I have looked at thee overmuch. Nay, but I will look at thee no more. One should not look at anything. Neither at things, nor at people should one look. Only in mirrors is it well to look, for mirrors do but show us masks. Oh! oh! bring wine! I thirst.... Salome, Salome, let us be as friends."
+    },
+    {
+     "zh": "你考虑一下吧！我该怎么说呢？该说什么呢？啊！我想起来了！莎乐美，——",
+     "en": "Bethink thee... Ah! what would I say? What was't? Ah! I remember it!... Salome,—"
+    },
+    {
+     "zh": "靠近我，我怕你会听不到我的话，——莎乐美，你知道我那些在花园里漫步于桃金娘树和柏树之间的白孔雀，我那些美丽的白孔雀。它们的喙被镶成金色，它们吃的谷粒被涂抹成金色，它们的脚被染成紫色。它们呼唤，风雨就到来，它们展开尾巴，月亮就在天空浮现。",
+     "en": "nay but come nearer to me; I fear thou wilt not hear my words,—Salome, thou knowest my white peacocks, my beautiful white peacocks, that walk in the garden between the myrtles and the tall cypress-trees. Their beaks are gilded with gold and the grains that they eat are smeared with gold, and their feet are stained with purple. When they cry out the rain comes, and the moon shows herself in the heavens when they spread their tails."
+    },
+    {
+     "zh": "它们两两一对，徜徉在柏树和黑色桃金娘树之间。每只孔雀都由一个奴隶照看。有的时候，它们飞过树林。很快它们又躺在草坪上，围在水塘旁边。世界上并不是所有鸟都是如此漂亮的。我知道连凯撒他自己也没有和我的鸟一样漂亮的鸟。我可以给你五十只我的孔雀。不论你走到哪里，它们都会跟随着你，而且你走在它们之中，会像在层层云雾包围之中的月亮一样。我会把它们全部给你。我有一百只，而世界上没有一个国王能和我一样有那么多只孔雀。但是，我将会把它们全部给你。但只有一个条件，那就是你必须把我从我的誓言当中解放出来，而且不能向我索要你刚才说过的东西。（他将美酒一饮而尽。）",
+     "en": "Two by two they walk between the cypress-trees and the black myrtles, and each has a slave to tend it. Sometimes they fly across the trees, and anon they couch in the grass, and round the pools of the water. There are not in all the world birds so wonderful. I know that Caesar himself has no birds so fair as my birds. I will give thee fifty of my peacocks. They will follow thee whithersoever thou goest, and in the midst of them thou wilt be like unto the moon in the midst of a great white cloud.... I will give them to thee, all. I have but a hundred, and in the whole world there is no king who has peacocks like unto my peacocks. But I will give them all to thee. Only thou must loose me from my oath, and must not ask of me that which thy lips have asked of me. (He empties the cup of wine.)"
+    },
+    {
+     "zh": "莎乐美：我要约翰的头！",
+     "en": "SALOME Give me the head of Iokanaan!"
+    },
+    {
+     "zh": "希罗底：说得好，我的女儿！至于你，用你的孔雀来说事，真是荒唐。",
+     "en": "HERODIAS Well said, my daughter! As for you, you are ridiculous with your peacocks."
+    },
+    {
+     "zh": "希律王：闭嘴！你总是说个没完。你说话时就像是只野兽。你不能那样说话。你的声音让我疲惫。安静点，我告诉你！莎乐美，想想你在做什么。也许这个人是上帝派来的。他是个圣人。上帝的五指触碰过他。上帝告诉了他一些可怕的事情。不论是在宫殿还是在沙漠，上帝一直和他在一起……至少有这样的可能。我们说不准，但是有可能上帝就在他身边或是在支持他。如果他也死了，也许就会有一些不祥的事情降临到我的头上。",
+     "en": "HEROD Peace! you are always crying out. You cry out like a beast of prey. You must not cry in such fashion. Your voice wearies me. Peace, I tell you!... Salome, think on what thou art doing. It may be that this man comes from God. He is a holy man. The finger of God has touched him. God has put terrible words into his mouth. In the palace, as in the desert, God is ever with him.... It may be that He is, at least. One cannot tell, but it is possible that God is with him and for him. If he die also, peradventure some evil may befall me."
+    },
+    {
+     "zh": "真的，他曾经说过不祥的事情将会在他死亡的那天降临到某个人的身上。如果那个人不是我的话，还会是谁呢？记住，当我来的时候我还滑倒在血泊里。",
+     "en": "Verily, he has said that evil will befall some one on the day whereon he dies. On whom should it fall if it fall not on me? Remember, I slipped in blood when I came hither."
+    },
+    {
+     "zh": "我难道没听见空中翅膀振动的声音吗，而且还是巨大的翅膀？这些都是凶兆。而且还有其他事情。我确信还有其他凶兆，尽管我还没有看见。你不会让那些不祥的事情降临到我的头上，对吧，莎乐美？再听我说一遍。",
+     "en": "Also did I not hear a beating of wings in the air, a beating of vast wings? These are ill omens. And there were other things. I am sure that there were other things, though I saw them not. Thou wouldst not that some evil should befall me, Salome? Listen to me again."
+    },
+    {
+     "zh": "莎乐美：把约翰的头给我！",
+     "en": "SALOME Give me the head of Iokanaan!"
+    },
+    {
+     "zh": "希律王：啊！你没有听我的话。冷静点。至于我，我难道不冷静吗？我十分地冷静。听着。",
+     "en": "HEROD Ah! thou art not listening to me. Be calm. As for me, am I not calm? I am altogether calm. Listen."
+    },
+    {
+     "zh": "我在这里藏了珠宝——一些甚至连你的母亲都没有见过的珠宝；一些珍奇的珠宝。我有一个排列成四行的珍珠项圈。它们就像是被银光连成一排的月亮。它们甚至如同镶嵌在金网中的五十轮月亮。只有女王的玉胸才配得上它们。当你戴上它们，你便会像女王一样漂亮。",
+     "en": "I have jewels hidden in this place—jewels that thy mother even has never seen; jewels that are marvellous to look at. I have a collar of pearls, set in four rows. They are like unto moons chained with rays of silver. They are even as half a hundred moons caught in a golden net. On the ivory breast of a queen they have rested. Thou shalt be as fair as a queen when thou wearest them."
+    },
+    {
+     "zh": "我有两种紫水晶；一种是黑色的，就像葡萄酒；另一种是红色的，如同兑过水的葡萄酒。我有如老虎的眼睛一般的黄宝石，有如斑尾林鸽的眼睛一般的粉色宝石，还有如猫眼一般的绿宝石。我有一直燃烧着的猫眼石，火焰就像寒冰一般，它使男人伤心，使他们害怕独处在黑暗之中。我有如死了的女人的眼球一般的缟玛瑙。我有随着月亮的变化而变化、遇见太阳会变得苍白的月长石。我有大如鸡蛋的蓝宝石，就像蓝色的花朵一样蓝。大海在它们之间漫步，月亮从来不打搅它们的蓝色波涛。我有贵橄榄石和绿柱石，还有绿玉髓和红宝石；我有缠丝玛瑙、红锆石，还有玉髓。我把它们全都给你，全部，而且我还会加上其他东西。",
+     "en": "I have amethysts of two kinds; one that is black like wine, and one that is red like wine that one has coloured with water. I have topazes yellow as are the eyes of tigers, and topazes that are pink as the eyes of a wood-pigeon, and green topazes that are as the eyes of cats. I have opals that burn always, with a flame that is cold as ice, opals that make sad men's minds, and are afraid of the shadows. I have onyxes like the eyeballs of a dead woman. I have moonstones that change when the moon changes, and are wan when they see the sun. I have sapphires big like eggs, and as blue as blue flowers. The sea wanders within them, and the moon comes never to trouble the blue of their waves. I have chrysolites and beryls, and chrysoprases and rubies; I have sardonyx and hyacinth stones, and stones of chalcedony, and I will give them all unto thee, all, and other things will I add to them."
+    },
+    {
+     "zh": "东印度群岛的国王甚至送来了四把用鹦鹉羽毛做成的扇子，努米底亚国王送来了一件鸵毛外衣。我还有一个水晶，女人不能看它，年轻男子也不行，除非他们被棒打过。在一个珍珠贝柜子里，我有三颗完美的绿松石。在自己的前额上戴上它们的人能想象不可能的事情；把它们拿在手里的人能使一个多次生育的女人变得不孕。",
+     "en": "The King of the Indies has but even now sent me four fans fashioned from the feathers of parrots, and the King of Numidia a garment of ostrich feathers. I have a crystal, into which it is not lawful for a woman to look, nor may young men behold it until they have been beaten with rods. In a coffer of nacre I have three wondrous turquoises. He who wears them on his forehead can imagine things which are not, and he who carries them in his hand can turn the fruitful woman into a woman that is barren."
+    },
+    {
+     "zh": "这些都是珍宝。它们是无价之宝。但这还不是全部。在一个乌木柜子里，我有两尊琥珀杯，它们就像是纯金的苹果。如果有敌人往这两尊琥珀杯里倒毒药，它们就会变成银苹果。在一个用琥珀包裹的柜子里，我有用水晶制的凉鞋。我有从塞雷尔王国带来的披风，从幼发拉底城带回来的饰有红宝石和玉石的手镯。",
+     "en": "These are great treasures. They are treasures above all price. But this is not all. In an ebony coffer I have two cups of amber that are like apples of pure gold. If an enemy pour poison into these cups they become like apples of silver. In a coffer incrusted with amber I have sandals incrusted with glass. I have mantles that have been brought from the land of the Serer, and bracelets decked about with carbuncles and with jade that come from the city of Euphrates...."
+    },
+    {
+     "zh": "你更喜欢什么，莎乐美？告诉我你想要什么，我就会把它给你。所有你想要的我都会给你，但有一样东西除外。我会将属于我的一切都给你，除了某个人的性命。我会将主教的披风给你。我会将圣殿的纱幔给你。",
+     "en": "What desirest thou more than this, Salome? Tell me the thing that thou desirest, and I will give it thee. All that thou askest I will give thee, save one thing only. I will give thee all that is mine, save only the life of one man. I will give thee the mantle of the high priest. I will give thee the veil of the sanctuary."
+    },
+    {
+     "zh": "犹太人：哦！哦！",
+     "en": "THE JEWS Oh! oh!"
+    },
+    {
+     "zh": "希罗底：把约翰的头给我！",
+     "en": "HERODIAS Give me the head of Iokanaan!"
+    },
+    {
+     "zh": "希律王：（瘫坐到他的座椅上。）",
+     "en": "HEROD (Sinking back in his seat.)"
+    },
+    {
+     "zh": "她要什么就给她什么吧！她真是她母亲的孩子！（士兵一走了过来。希罗底从陛下手里取来死亡之戒，把它交给了士兵，士兵立刻把它交给了行刑者。行刑者面露恐惧。）",
+     "en": "Let her be given what she asks! Of a truth she is her mother's child. (The first soldier approaches. Herodias draws from the hand of the Tetrarch the ring of death, and gives it to the Soldier, who straightway bears it to the Executioner. The Executioner looks scared.)"
+    },
+    {
+     "zh": "谁拿走了我的戒指？我右手上原来有一只戒指。谁喝光了我的美酒？我的酒杯里原来有美酒的。原来酒杯里是满的。有人把它喝光了！哦！肯定有一些邪恶的事情将会降临到某个人身上。（行刑者走下蓄水池。）",
+     "en": "Who has taken my ring? There was a ring on my right hand. Who has drunk my wine? There was wine in my cup. It was full of wine. Some one has drunk it! Oh! surely some evil will befall some one. (The Executioner goes down into the cistern.)"
+    },
+    {
+     "zh": "啊！为什么我要发誓呢？从此以后，别再让国王发誓了。如果他不遵守誓言，那很糟糕；如果他遵守了誓言，那同样很糟糕。",
+     "en": "Ah! wherefore did I give my oath? Hereafter let no king swear an oath. If he keep it not, it is terrible, and if he keep it, it is terrible also."
+    },
+    {
+     "zh": "希罗底：我的女儿做得很好。",
+     "en": "HERODIAS My daughter has done well."
+    },
+    {
+     "zh": "希律王：我确定一些不幸的事情将会发生。",
+     "en": "HEROD I am sure that some misfortune will happen."
+    },
+    {
+     "zh": "莎乐美：（她倾向蓄水池，听里边的动静。）没有声音。我什么也听不到。这个人为什么不喊出声来？啊！如果有任何人试图刺杀我，我会喊出声来，我会挣扎，我不会承受……执行，执行，那曼，执行啊，我命令你……不，我什么也听不到。一片沉寂，一片可怕的沉寂。啊！什么东西掉到地上了。我听到什么东西掉落了。是行刑者的剑。这个下人，他害怕了。他丢掉了他的剑。他不敢杀他。这个下人，他是个懦夫！派士兵来。（她看着希罗底的奴仆，对他说道。）",
+     "en": "SALOME (She leans over the cistern and listens.) There is no sound. I hear nothing. Why does he not cry out, this man? Ah! if any man sought to kill me, I would cry out, I would struggle, I would not suffer.... Strike, strike, Naaman, strike, I tell you.... No, I hear nothing. There is a silence, a terrible silence. Ah! something has fallen upon the ground. I heard something fall. It was the sword of the executioner. He is afraid, this slave. He has dropped his sword. He dares not kill him. He is a coward, this slave! Let soldiers be sent. (She sees the Page of Herodias and addresses him.)"
+    },
+    {
+     "zh": "到这儿来。你是那个死了的人的朋友，是不是？好，我告诉你，死的人还不够多。告诉那些士兵，命令他们下去，把我要的东西带上来，就是陛下许诺给我的那样东西，我的东西。（奴仆退缩了。她走向士兵。）",
+     "en": "Come hither. Thou wert the friend of him who is dead, wert thou not? Well, I tell thee, there are not dead men enough. Go to the soldiers and bid them go down and bring me the thing I ask, the thing the Tetrarch has promised me, the thing that is mine. (The Page recoils. She turns to the soldiers.)"
+    },
+    {
+     "zh": "到这儿来，士兵们。下到蓄水池里，去把那个人的头给我带来。陛下，陛下，命令你的士兵，让他们把约翰的头带来给我。",
+     "en": "Hither, ye soldiers. Get ye down into this cistern and bring me the head of this man. Tetrarch, Tetrarch, command your soldiers that they bring me the head of Iokanaan."
+    },
+    {
+     "zh": "（一条巨大的黑色臂膀，行刑者的臂膀，从蓄水池里伸上来，银色盾牌上放着约翰的头。莎乐美抓住了它。希律王把脸藏在了披风里。希罗底为自己扇着扇子，笑了。拿撒勒人双膝跪地，开始祈祷。）",
+     "en": "(A huge black arm, the arm of the Executioner, comes forth from the cistern, bearing on a silver shield the head of Iokanaan. Salome seizes it. Herod hides his face with his cloak. Herodias smiles and fans herself. The Nazarenes fall on their knees and begin to pray.)"
+    },
+    {
+     "zh": "啊！就是你不让我亲吻你的嘴，约翰。好吧！我现在可以亲吻它了。我将会像咬熟透的果子那样用牙齿咬你的嘴。是的，我会亲吻你的嘴，约翰。我说过的；不是吗？我说过的。啊！我现在就要亲吻它了……但是为什么你不看着我呢，约翰？你那恐怖的、充满了怒气和蔑视的眼睛现在闭上了。为什么要闭上呢？睁开眼！睁开眼，约翰！你为什么不看着我？你是因为害怕我才不看我的吗，约翰？",
+     "en": "Ah! thou wouldst not suffer me to kiss thy mouth, Iokanaan. Well! I will kiss it now. I will bite it with my teeth as one bites a ripe fruit. Yes, I will kiss thy mouth, Iokanaan. I said it; did I not say it? I said it. Ah! I will kiss it now.... But wherefore dost thou not look at me, Iokanaan? Thine eyes that were so terrible, so full of rage and scorn, are shut now. Wherefore are they shut? Open thine eyes! Lift up thine eyelids, Iokanaan! Wherefore dost thou not look at me? Art thou afraid of me, Iokanaan, that thou wilt not look at me?..."
+    },
+    {
+     "zh": "还有你那如红蛇一般投射毒药的舌头，它现在已经不动了，它也不再说话了，约翰，那条猩红色的毒蛇曾向我吐过毒液。很奇怪，不是吗？那条猩红色的毒蛇怎么就不动了呢？你眼里根本没有我，约翰。你拒绝了我。你对我说了那么恶毒的话。你把我，莎乐美，希罗底的女儿，朱迪亚的公主，看作妓女，看作淫荡的女人！",
+     "en": "And thy tongue, that was like a red snake darting poison, it moves no more, it speaks no words, Iokanaan, that scarlet viper that spat its venom upon me. It is strange, is it not? How is it that the red viper stirs no longer?... Thou wouldst have none of me, Iokanaan. Thou rejectedst me. Thou didst speak evil words against me. Thou didst bear thyself toward me as to a harlot, as to a woman that is a wanton, to me, Salome, daughter of Herodias, Princess of Judaea!"
+    },
+    {
+     "zh": "好吧，我仍然活着，但是你却死了，而且你的头颅在我手上。我可以随便处置它。我可以把它扔给狗或空中的鸟。",
+     "en": "Well, I still live, but thou art dead, and thy head belongs to me. I can do with it what I will. I can throw it to the dogs and to the birds of the air."
+    },
+    {
+     "zh": "狗吃剩下的，空中的鸟儿会把它们吃光。",
+     "en": "That which the dogs leave, the birds of the air shall devour...."
+    },
+    {
+     "zh": "啊，约翰，约翰，所有男人之中我独爱你！其他男人对我来说都是可憎的。但是你是英俊的！你的身体就像是银白色底座上的象牙柱。它就是一座满是鸽子和银白色百合的花园。它就是一座饰有象牙色盾牌的银塔。世界上没有比你身体更白的东西了。世界上没有比你头发更黑的东西了。在整个世界上，没有比你的嘴更红的东西了。你的声音就像是散播奇异香水的香炉，当我看着你的时候，我听到了一段奇异的音乐。啊！你为什么不看着我，约翰？",
+     "en": "Ah, Iokanaan, Iokanaan, thou wert the man that I loved alone among men! All other men were hateful to me. But thou wert beautiful! Thy body was a column of ivory set upon feet of silver. It was a garden full of doves and lilies of silver. It was a tower of silver decked with shields of ivory. There was nothing in the world so white as thy body. There was nothing in the world so black as thy hair. In the whole world there was nothing so red as thy mouth. Thy voice was a censer that scattered strange perfumes, and when I looked on thee I heard a strange music. Ah! wherefore didst thou not look at me, Iokanaan?"
+    },
+    {
+     "zh": "在你的双手和亵渎的言语的遮掩之下，你藏起了你的脸。你欺骗了你那可以看见上帝的眼睛。好吧，你看到了你的神，约翰，但是我，我，你从来没有看到过。如果你看到过我，你早就爱上我了。我看到你了，而且我爱上你了。哦，我是多么地爱你！我仍然爱你，约翰。我只爱你……",
+     "en": "With the cloak of thine hands, and with the cloak of thy blasphemies thou didst hide thy face. Thou didst put upon thine eyes the covering of him who would see his God. Well, thou hast seen thy God, Iokanaan, but me, me, thou didst never see. If thou hadst seen me thou hadst loved me. I saw thee, and I loved thee. Oh, how I loved thee! I love thee yet, Iokanaan. I love only thee...."
+    },
+    {
+     "zh": "我渴望你的英俊；我渴望你的身体；美酒和苹果都无法满足我的欲望。我现在该怎么办，约翰？洪水和海洋都不能浇灭我的热情。我是一个公主，而你却蔑视我。我是个处女，而你却拿走了我的贞洁。我是贞洁的，而你却让我的血管里充满了火焰……",
+     "en": "I am athirst for thy beauty; I am hungry for thy body; and neither wine nor apples can appease my desire. What shall I do now, Iokanaan? Neither the floods nor the great waters can quench my passion. I was a princess, and thou didst scorn me. I was a virgin, and thou didst take my virginity from me. I was chaste, and thou didst fill my veins with fire...."
+    },
+    {
+     "zh": "啊！啊！你为什么不看着我？如果以前你看到我，你一定会爱上我。我知道你会爱上我，爱的奥秘比死亡的奥秘更伟大。",
+     "en": "Ah! ah! wherefore didst thou not look at me? If thou hadst looked at me thou hadst loved me. Well I know that thou wouldst have loved me, and the mystery of Love is greater than the mystery of Death."
+    },
+    {
+     "zh": "希律王：你的女儿，她是个怪物；我告诉你，她是个怪物。她所做的事是不折不扣的滔天大罪。我确信那是与某个未知的神作对的罪过。",
+     "en": "HEROD She is monstrous, thy daughter; I tell thee she is monstrous. In truth, what she has done is a great crime. I am sure that it is a crime against some unknown God."
+    },
+    {
+     "zh": "希罗底：我对我的女儿很满意。她做得很好。现在我要留在这里。",
+     "en": "HERODIAS I am well pleased with my daughter. She has done well. And I would stay here now."
+    },
+    {
+     "zh": "希律王：（起身。）啊！我兄长的妻子说话了！来！我不会呆在这里。来，我告诉你。毫无疑问，一些可怕的事情将会降临。玛拿西，以萨迦，奥扎厄斯，把火把熄灭。我不要再看到任何东西，我也不想让其他东西再看到我。把火把熄灭！把月亮藏起来！把星星藏起来！我们躲到宫殿里去吧，希罗底。我开始害怕了。（奴仆们熄灭了火把。星星消失不见了。一大片云彩穿过月亮，把月亮完全遮住。舞台变得漆黑一片。陛下开始爬上楼梯。）",
+     "en": "HEROD (Rising.) Ah! There speaks my brother's wife! Come! I will not stay in this place. Come, I tell thee. Surely some terrible thing will befall. Manasseh, Issachar, Ozias, put out the torches. I will not look at things, I will not suffer things to look at me. Put out the torches! Hide the moon! Hide the stars! Let us hide ourselves in our palace, Herodias. I begin to be afraid. (The slaves put out the torches. The stars disappear. A great cloud crosses the moon and conceals it completely. The stage becomes quite dark. The Tetrarch begins to climb the staircase.)"
+    },
+    {
+     "zh": "莎乐美的声音：啊！我亲吻了你的嘴，约翰，我亲吻了你的嘴。你的嘴唇上有股苦味。那是血液的味道吗？不是，但那恐怕是爱的味道。人们说爱是苦涩的。",
+     "en": "THE VOICE OF SALOME Ah! I have kissed thy mouth, Iokanaan, I have kissed thy mouth. There was a bitter taste on thy lips. Was it the taste of blood?... Nay; but perchance it was the taste of love.. They say that love hath a bitter taste."
+    },
+    {
+     "zh": "但是那又有什么关系呢？有什么关系？我亲吻过了你的嘴。约翰，我亲吻过了你的嘴。（一束月光照在了莎乐美的身上，把她照亮了。）",
+     "en": "But what matter? what matter? I have kissed thy mouth, Iokanaan, I have kissed thy mouth. (A ray of moonlight falls on Salome and illumines her.)"
+    },
+    {
+     "zh": "希律王：（转身看到了莎乐美。）把那个女人杀了！（士兵在盾牌的掩护下冲向莎乐美，希罗底的女儿，朱迪亚的公主。）",
+     "en": "HEROD (Turning round and seeing Salome.) Kill that woman! (The soldiers rush forward and crush beneath their shields, Salome, daughter of Herodias, Princess of Judaea.)"
+    },
+    {
+     "zh": "（落幕。）",
+     "en": "(CURTAIN.)"
     }
    ],
    "zh_paragraphs": [
@@ -1521,7 +1797,8 @@
     "行刑者，那曼",
     "分封王的妻子，希罗底",
     "希罗底的女儿，莎乐美",
-    "莎乐美的奴仆们场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
+    "莎乐美的奴仆们",
+    "场景：在希律王宫殿的宴会厅上边，有一个巨大的阳台。几个士兵正斜靠在阳台上。阳台的右边是一排巨大的楼梯，阳台的左后方则是青铜色墙壁围成的古老蓄水池。月光皎洁。",
     "年轻的叙利亚军官：今晚莎乐美公主多么光彩照人啊！",
     "希罗底的侍从：看那月亮。月亮看上去多么奇怪啊！她就像一个从坟墓里缓缓而来的女人。她活像一具行尸走肉。人们可能觉得她在寻找死去的东西。",
     "年轻的叙利亚军官：她表情怪诞。她像一个头戴黄色面纱、双脚呈银白色的小公主。她像一个公主，有着如白鸽般的双脚。人们可能觉得她正在跳舞。",
@@ -1564,7 +1841,8 @@
     "士兵一：一位先知。",
     "卡帕多西亚人：他叫什么名字？",
     "士兵一：约翰。",
-    "卡帕多西亚人：他从哪里来？士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
+    "卡帕多西亚人：他从哪里来？",
+    "士兵一：他来自沙漠，在那里他以蝗虫和野生蜂蜜为生。他穿的衣服是用骆驼的毛发做成的，他的腰上系着皮带。他面相丑陋。曾经有大批民众追随他。他甚至还有几个信徒。",
     "卡帕多西亚人：他在谈论什么？",
     "士兵一：我们不知道。有时他说的事情很吓人，但是我们无法理解他说的话。",
     "卡帕多西亚人：别人可以见他吗？",
@@ -1583,10 +1861,11 @@
     "士兵二：死亡戒指。所以他就不怕了。",
     "卡帕多西亚人：不过绞死一位国王还是很可怕的。",
     "士兵一：为什么？国王也只有一个脖子，就像其他人一样。",
-    "卡帕多西亚人：我认为那太可怕了。年轻的叙利亚军官：公主站起来了！她要离开桌子！她看起来愁容满面。啊，她正朝这边走来。是的，她正朝我们走来。她脸色多么苍白啊！我从未见她脸色如此苍白。",
+    "卡帕多西亚人：我认为那太可怕了。",
+    "年轻的叙利亚军官：公主站起来了！她要离开桌子！她看起来愁容满面。啊，她正朝这边走来。是的，她正朝我们走来。她脸色多么苍白啊！我从未见她脸色如此苍白。",
     "希罗底的侍从：不要看她。我求求你不要再看她。",
-    "年轻的叙利亚军官：她就像迷失的鸽子……她就像风中摇曳的水仙花……她就像银白色的花朵。",
-    "（莎乐美走了进来。）莎乐美：我再也不会呆在这里了。我不能再忍受下去了。为什么陛下眼皮颤动，一直用鼹鼠一样的眼睛白我？很奇怪，我母亲的丈夫用那样的眼光看我，就好像我不知道是什么意思似的。事实上，我太清楚那是什么意思了。",
+    "年轻的叙利亚军官：她就像迷失的鸽子……她就像风中摇曳的水仙花……她就像银白色的花朵。（莎乐美走了进来。）",
+    "莎乐美：我再也不会呆在这里了。我不能再忍受下去了。为什么陛下眼皮颤动，一直用鼹鼠一样的眼睛白我？很奇怪，我母亲的丈夫用那样的眼光看我，就好像我不知道是什么意思似的。事实上，我太清楚那是什么意思了。",
     "年轻的叙利亚军官：您离开宴席了吗，公主殿下？",
     "莎乐美：这里的空气多么甜美啊！在这里我才能透过气来！在那边，从耶路撒冷来的犹太人因为他们愚蠢的宗教仪式而恨不得把对方撕成碎片；还有野蛮人不停地饮酒，还把酒溅到了路面上；从士麦那来的希腊人则把眼睛和脸蛋画得花花绿绿的，头发也弄得卷曲；还有那些手带长长的玉制长爪、身穿黄褐色长袍的埃及人，他们沉默但却狡诈；最后还有一群讲不文明黑话的罗马人，他们既残忍又粗犷。啊！我多么厌恶罗马人！他们既粗鲁又平凡，但却觉得自己是高雅的贵族。",
     "年轻的叙利亚军官：您请坐，公主殿下。",
@@ -1598,11 +1877,11 @@
     "士兵二：是先知，公主殿下。",
     "莎乐美：啊，是那个先知！就是陛下害怕的那个？",
     "士兵二：我们一点也不知情，公主殿下。叫喊的是先知约翰。",
-    "年轻的叙利亚军官：公主殿下，您是否愿意我让他们把您的轿子抬来？花园里，夜空美丽。莎乐美：他说了些关于我母亲的可怕事情，是不是？",
+    "年轻的叙利亚军官：公主殿下，您是否愿意我让他们把您的轿子抬来？花园里，夜空美丽。",
+    "莎乐美：他说了些关于我母亲的可怕事情，是不是？",
     "士兵二：我们一向都听不懂他说的话，公主殿下。",
     "莎乐美：是的，他讲了一些关于我母亲的可怕的事情。",
-    "（进来了一个奴仆。）",
-    "奴仆：公主殿下，陛下请您回宴会。",
+    "（进来了一个奴仆。）奴仆：公主殿下，陛下请您回宴会。",
     "莎乐美：我不会回去的。",
     "年轻的叙利亚军官：请您原谅，公主殿下，但是如果您不回去的话，可能就会发生不幸的事情了。",
     "莎乐美：这个先知是一位老人吗？",
@@ -1619,33 +1898,34 @@
     "莎乐美：我想和他说话。",
     "士兵一：这是不可能的，公主殿下。",
     "莎乐美：我就要和他说话。",
-    "年轻的叙利亚军官：您是不是回到宴会比较好？",
-    "莎乐美：把先知带过来。",
+    "年轻的叙利亚军官：您是不是回到宴会比较好？莎乐美：把先知带过来。",
     "（奴仆出去了。）",
-    "士兵一：我们可不敢，公主殿下。莎乐美：（靠近蓄水池，向下看。）那下面是多么昏暗啊！在如此黑暗的洞穴里肯定很糟糕！它就像坟墓一样……",
+    "士兵一：我们可不敢，公主殿下。",
+    "莎乐美：（靠近蓄水池，向下看。）那下面是多么昏暗啊！在如此黑暗的洞穴里肯定很糟糕！它就像坟墓一样……",
     "（冲着士兵说。）你没听见我说的话吗？把先知带来。我会看好他的。",
     "士兵二：公主殿下，求您了，不要命令我们这么做。",
     "莎乐美：你让我等着你就高兴了吗？",
     "士兵一：公主殿下，我们的生命在您手中，但我们不能照您吩咐的去做。事实上，这件事情您不应该来问我们。",
     "莎乐美：（看着那位年轻的叙利亚军官。）啊！",
-    "希罗底的侍从：噢！将会发生什么？我确定将要发生一些可怕的事情。莎乐美：（朝年轻的叙利亚军官走去。）你会为我做这件事的，对吗？你不会这样做吗，奈拉伯斯？你会为我这么做的。我以前对你一直很好。你会为我这么做的。我就是看看他，看看这位奇怪的先知。人们谈论他谈论得太多了。我经常听到陛下谈论他。我认为陛下怕他。你怕他吗？难道连你也怕他吗，奈拉伯斯？",
+    "希罗底的侍从：噢！将会发生什么？我确定将要发生一些可怕的事情。",
+    "莎乐美：（朝年轻的叙利亚军官走去。）你会为我做这件事的，对吗？你不会这样做吗，奈拉伯斯？你会为我这么做的。我以前对你一直很好。你会为我这么做的。我就是看看他，看看这位奇怪的先知。人们谈论他谈论得太多了。我经常听到陛下谈论他。我认为陛下怕他。你怕他吗？难道连你也怕他吗，奈拉伯斯？",
     "年轻的叙利亚军官：我并不怕他，公主殿下；我不怕任何人。但是陛下正式禁止过，说任何人不得打开这座蓄水池的封盖。",
     "莎乐美：你会为我做这件事情的，奈拉伯斯，明天当我乘坐轿子从大门下经过的时候，我会抛给你一朵小花，一朵绿色的小花。",
     "年轻的叙利亚军官：公主殿下，我不能这么做，我不能。",
-    "莎乐美：（微笑着。）你会为我做这件事情的，奈拉伯斯。你知道你会为我做这件事情的。明天当我乘坐轿子从桥上经过的时候，我会隔着薄纱看着你，我会看着你，奈拉伯斯，也许我还会对着你微笑。看着我，奈拉伯斯，看着我。啊！你知道你会照我说的去做。你知道你会……我知道你会做这件事。",
+    "莎乐美：（微笑着。）你会为我做这件事情的，奈拉伯斯。你知道你会为我做这件事情的。",
+    "明天当我乘坐轿子从桥上经过的时候，我会隔着薄纱看着你，我会看着你，奈拉伯斯，也许我还会对着你微笑。看着我，奈拉伯斯，看着我。啊！你知道你会照我说的去做。你知道你会……我知道你会做这件事。",
     "年轻的叙利亚军官：（朝士兵三打了个手势。）把先知带过来……莎乐美公主想要见他。",
-    "莎乐美：啊！希罗底的侍从：哦！月亮看上去真奇怪啊！就像是死了的女人的手正在寻找遮盖她尸体的裹尸布。",
+    "莎乐美：啊！",
+    "希罗底的侍从：哦！月亮看上去真奇怪啊！就像是死了的女人的手正在寻找遮盖她尸体的裹尸布。",
     "年轻的叙利亚军官：她面貌怪异。她就像是一位有着琥珀色眼睛的小公主。",
     "透过层层薄纱般的云彩，她笑得就像一位小公主。（先知从蓄水池里出来了。莎乐美看到了他，缓缓后退了几步。）",
     "约翰：那个杯中充满了憎恨酒水的人在哪里？那个身穿银袍、即将当众死亡的人在哪里？",
-    "让他过来，他也许会听到人们在荒野里以及在皇宫里呼喊的声音。",
-    "莎乐美：他在说谁？",
+    "让他过来，他也许会听到人们在荒野里以及在皇宫里呼喊的声音。莎乐美：他在说谁？",
     "年轻的叙利亚军官：没有人能知道，公主殿下。",
     "约翰：那个看见墙上的男人画像的女人在哪儿？她看见了彩色的迦勒底人画像，并且屈服于眼睛所带来的欲望，向迦勒底派出了使者。",
     "莎乐美：他是在说我的母亲。",
     "年轻的叙利亚军官：哦，不是的，公主殿下。",
-    "莎乐美：是的，他是在说我的母亲。",
-    "约翰：那个委身于腰系饰带、头戴五彩王冠的亚述人首领的女人在哪里？",
+    "莎乐美：是的，他是在说我的母亲。约翰：那个委身于腰系饰带、头戴五彩王冠的亚述人首领的女人在哪里？",
     "那个委身于身穿精致紫色麻衣、手持金色盾牌、头戴银色头盔、身体强壮的年轻埃及人的女人在哪里？让她从罪恶之床中起来，从乱伦之床中起来，这样她也许会听到为上帝铺路的人的声音，也许会从自己的罪恶中醒悟过来。",
     "尽管她不会醒悟，只会更加深陷在自己的罪恶里。让她过来，因为上帝的扇子掌握在他的手里。",
     "莎乐美：啊，但是他很恐怖，他很吓人！",
@@ -1654,15 +1934,15 @@
     "它们就像是蒂尔城幕布上被火把烧出来的黑窟窿。它们就像是龙居住的黑暗的洞穴，就像是埃及龙繁衍生息的深洞。",
     "它们就像是被奇幻的月亮搅动了的黑色湖水。你认为他会再说一次吗？",
     "年轻的叙利亚军官：不要呆在这里，公主殿下。我请求您不要呆在这里。",
-    "莎乐美：他是多么颓废啊！他就像是一尊瘦削的乳白色雕塑。他就像是一幅银色的画像。我确信他像月亮一般贞洁。他就像是月光，像是银色的箭杆。他的血肉一定很冰冷，像象牙一样冰冷……我要再近一些看看他。年轻的叙利亚军官：不，不行，公主殿下。",
+    "莎乐美：他是多么颓废啊！他就像是一尊瘦削的乳白色雕塑。他就像是一幅银色的画像。我确信他像月亮一般贞洁。他就像是月光，像是银色的箭杆。他的血肉一定很冰冷，像象牙一样冰冷……我要再近一些看看他。",
+    "年轻的叙利亚军官：不，不行，公主殿下。",
     "莎乐美：我一定要更近距离地看看他。",
-    "年轻的叙利亚军官：公主殿下！公主殿下！",
-    "约翰：这个正看着我的女人是谁？我是不会让她看着我的。为什么在那金色的眼睑下，她用那双金色的眼睛看着我？我不知道她是谁。我也不想知道她是谁。让她走，我不会跟她说什么。",
+    "年轻的叙利亚军官：公主殿下！公主殿下！约翰：这个正看着我的女人是谁？我是不会让她看着我的。为什么在那金色的眼睑下，她用那双金色的眼睛看着我？我不知道她是谁。我也不想知道她是谁。让她走，我不会跟她说什么。",
     "莎乐美：我是希罗底王后的女儿莎乐美，朱迪亚的公主。",
-    "约翰：别过来！巴比伦的女儿！不要靠近上帝挑选出来的人。你母亲已经将不义之酒填满了大地，她的罪过已经传到了上帝的耳朵里。莎乐美：你再说一遍，约翰。你的声音对我来说就像音乐一般。",
+    "约翰：别过来！巴比伦的女儿！不要靠近上帝挑选出来的人。你母亲已经将不义之酒填满了大地，她的罪过已经传到了上帝的耳朵里。",
+    "莎乐美：你再说一遍，约翰。你的声音对我来说就像音乐一般。",
     "年轻的叙利亚军官：公主殿下！公主殿下！公主殿下！",
-    "莎乐美：再说一遍！再说一遍，约翰，告诉我我该做些什么。",
-    "约翰：所多玛的女儿，不要靠近我！把你的脸用面纱遮住，把灰烬撒到头上，你到达沙漠之后去寻找人之子。",
+    "莎乐美：再说一遍！再说一遍，约翰，告诉我我该做些什么。约翰：所多玛的女儿，不要靠近我！把你的脸用面纱遮住，把灰烬撒到头上，你到达沙漠之后去寻找人之子。",
     "莎乐美：人之子是谁？他和你一样美丽吗，约翰？",
     "约翰：到我后边来！我听到宫殿里死亡天使拍打翅膀的声音了。",
     "年轻的叙利亚军官：公主殿下，我请求您回去。",
@@ -1679,12 +1959,14 @@
     "我渴望的是你的嘴，约翰。你的嘴巴就像是乳白色毛巾上的一片猩红。它就像是用象牙刀切成两半的石榴。即便是开在蒂尔花园里、比玫瑰还红的石榴花，也不及它红。为国王开道的红色号角声纵然令敌人胆寒，也不及它红。你的嘴唇比那些在酿酒桶里踩过葡萄酒的脚还要红。你的嘴唇比那些栖息在庙宇里被牧师喂养的鸽子的脚还要红。你的嘴唇比从森林里走出来的，看过金虎、杀过狮子的猎人的脚还要红。你的嘴唇就像是渔夫在黎明的海上找到的那串珊瑚，进贡给国王的珊瑚！……你的嘴唇就像是摩押人从他们的矿井里发现的朱砂，那些被国王掠夺的朱砂。它就像是波斯国王涂有朱砂、尖端镶有珊瑚的弓。世界上再没有比你的嘴唇更红的东西了。",
     "请让我亲吻你的嘴唇吧。",
     "约翰：想都别想！巴比伦的女儿！所多玛的女儿！想都别想！",
-    "莎乐美：我会亲吻你的嘴唇，约翰。我会亲吻你的嘴唇。年轻的叙利亚军官：公主殿下，公主殿下，您就像是花园之香，您就像是万鸽之王，别再看这个人，别再看他！不要这么说他。我不能容忍你那么说他……公主殿下，不要说这些。",
+    "莎乐美：我会亲吻你的嘴唇，约翰。我会亲吻你的嘴唇。",
+    "年轻的叙利亚军官：公主殿下，公主殿下，您就像是花园之香，您就像是万鸽之王，别再看这个人，别再看他！不要这么说他。我不能容忍你那么说他……公主殿下，不要说这些。",
     "莎乐美：我会亲吻你的嘴唇，约翰。",
     "年轻的叙利亚军官：啊！（他自杀了，倒在莎乐美和约翰中间。）",
     "希罗底的侍从：这个叙利亚青年自杀了！这个年轻的叙利亚军官自杀了！我的朋友亲手杀死了他自己！我给了他一小箱香水和加工的银耳环，现在他自杀了！啊，难道他没说将会发生不幸的事情吗？我也那么说过，现在不幸的事情就发生了。哦，我知道了，月亮正在寻找死亡的生命，但我不知道他就是她要寻找的对象。啊！我为什么不把他藏起来让他免受月光照射呢？如果我把他藏到洞穴里，她就看不到他了。",
     "士兵一：公主殿下，年轻的叙利亚军官刚刚自杀了。",
-    "莎乐美：请让我亲吻你的嘴唇吧，约翰。约翰：你不害怕吗，希罗底的女儿？我不是告诉你了吗？我听到了死亡天使在宫殿里拍动翅膀的声音，难道死亡天使还没来吗？",
+    "莎乐美：请让我亲吻你的嘴唇吧，约翰。",
+    "约翰：你不害怕吗，希罗底的女儿？我不是告诉你了吗？我听到了死亡天使在宫殿里拍动翅膀的声音，难道死亡天使还没来吗？",
     "莎乐美：请让我亲吻你的嘴唇吧。",
     "约翰：淫荡之女，只有一个人可以救你。就是我说的那个人。去找他。他在加利利海的一艘小船上，他和他的弟子谈论事情。在海岸边跪下，喊他的名字。当他朝你、朝所有呼唤他的人走过来的时候，你在他脚下向他叩头，请求他宽恕你的罪过。",
     "莎乐美：请让我亲吻你的嘴唇。",
@@ -1720,7 +2002,8 @@
     "（他们把尸体搬走了。）这里很冷。正在刮风。难道没在刮风吗？",
     "希罗底：没有，并没有风。",
     "希律王：我告诉你在刮风……而且我听见风中有什么东西就像是翅膀在扑动，就像是巨大的翅膀在扑动。你没听见吗？",
-    "希罗底：我什么也没听见。希律王：我也听不见了。但我刚才听到了。那是风在呼啸。已经过去了。不对，我又听见了。你没听见吗？就像是翅膀的震动一样。",
+    "希罗底：我什么也没听见。",
+    "希律王：我也听不见了。但我刚才听到了。那是风在呼啸。已经过去了。不对，我又听见了。你没听见吗？就像是翅膀的震动一样。",
     "希罗底：我告诉你什么也没有。你生病了。我们进去吧。",
     "希律王：我没生病。是你的女儿生病了，奄奄一息。我从未见她的脸色如此苍白过。",
     "希罗底：我告诉过你不要看着她。",
@@ -1731,13 +2014,15 @@
     "希律王：给我拿水果来。（水果拿来了。）莎乐美，过来和我一起吃些水果。我喜欢看水果上你的齿痕。你稍微咬一小口这种水果，我会把剩下的全吃了。",
     "莎乐美：我并不饿，陛下。",
     "希律王：（朝着希罗底说。）你看见了，你是怎么把你的这个女儿养大的。",
-    "希罗底：我和我的女儿有着皇室血统。至于你，你的父亲只是个赶骆驼的人。他是个不折不扣的小偷和强盗！希律王：你说谎！",
+    "希罗底：我和我的女儿有着皇室血统。至于你，你的父亲只是个赶骆驼的人。他是个不折不扣的小偷和强盗！",
+    "希律王：你说谎！",
     "希罗底：那是真的，你再清楚不过了。",
     "希律王：莎乐美，过来坐到我旁边来。我把你母亲的皇冠赐给你。",
     "莎乐美：我不累，陛下。",
     "希罗底：你明白她把你当成什么了吧。",
     "希律王：给我拿来——我想要什么？我忘记了。啊！啊！",
-    "我记起来了。先知约翰的声音：看吧，时间到了！我所预言的事情就要发生了。我说的那一天就快要来临了。",
+    "我记起来了。",
+    "先知约翰的声音：看吧，时间到了！我所预言的事情就要发生了。我说的那一天就快要来临了。",
     "希罗底：让他住嘴。我不想听到他的声音。这个人总是侮辱我。",
     "希律王：他并没说任何侮辱你的话。除此之外，他还是一名很伟大的先知。",
     "希罗底：我不相信先知。一个人能预知将发生什么吗？没有人知道。他还是为了诋毁我。但是我认为你害怕他……",
@@ -1780,10 +2065,12 @@
     "拿撒勒人一：很多人看到过他和天使交谈。",
     "希罗底：这些人真令我厌烦！他们真荒唐！他们真是荒唐至极！（朝着奴仆。）来人！我的扇子呢？（奴仆把扇子递给了她。）你有一副梦想家的面容。你不准做梦。只有病了的人才做梦。（她用她的扇子打了奴仆。）",
     "拿撒勒人二：但是也有睚鲁女儿的奇迹。",
-    "拿撒勒人一：是的，那是当然。没有人可以否定它。希罗底：那些人疯了。他们看月亮看得太久了。命令他们安静点。",
+    "拿撒勒人一：是的，那是当然。没有人可以否定它。",
+    "希罗底：那些人疯了。他们看月亮看得太久了。命令他们安静点。",
     "希律王：睚鲁女儿的奇迹是什么？",
     "拿撒勒人一：睚鲁的女儿死了。这个人把她从死亡中唤醒了。",
-    "希律王：怎么办到的？他怎么把人从死亡中唤醒？拿撒勒人一：是的，陛下；他让死人复活了。",
+    "希律王：怎么办到的？他怎么把人从死亡中唤醒？",
+    "拿撒勒人一：是的，陛下；他让死人复活了。",
     "希律王：我并不希望他那样做。我不允许他那样做。我不允许任何人让死人复活。一定要找到这个人并告诉他我不允许他让死人复活。这个人现在在哪儿？",
     "拿撒勒人二：他无处不在，陛下，要找到他很困难。",
     "拿撒勒人一：据说他现在在撒马利亚。",
@@ -1794,14 +2081,14 @@
     "先知约翰的声音：啊！那个放荡的女人！那个妓女！啊！那个有着一双金黄色眼睛和金色眼睑的巴比伦之女！上帝说了，让成千上万的男人和她作对。让人搬来石头砸她……",
     "希罗底：让他闭嘴！",
     "先知约翰的声音：让主人的军官用他们的剑刺透她的心脏，让他们用盾牌把她压碎。",
-    "希罗底：不，那样会臭名昭著的。先知约翰的声音：所以我才会扫除世间所有的邪恶，让所有的女人都别模仿她的罪恶。",
+    "希罗底：不，那样会臭名昭著的。",
+    "先知约翰的声音：所以我才会扫除世间所有的邪恶，让所有的女人都别模仿她的罪恶。",
     "希罗底：你听到他冲我说什么了吗？你应该惩罚他这么辱骂你的妻子！",
     "希律王：他并没说出你的名字。",
     "希罗底：你怎么了？你知道他辱骂的就是我。而我是你的妻子，难道不是吗？",
     "希律王：当然是，我亲爱的高贵的希罗底，你是我的妻子，但在此之前，你是我兄长的妻子。",
     "希罗底：但是你从他的臂膀里把我抢了过来。",
-    "希律王：当然，我当时比他更加强大……我们不要谈论那件事情了。我不想再谈论它了。正因为那件事，先知才说了那些可怕的话。或者，因为它的缘故，不幸的事情将会降临。我们不要谈论这件事情了。高贵的希罗底，我们没留意我们的客人啊。把我的酒杯倒满，我的爱人。呵！把银质高脚杯里倒满酒，玻璃高脚杯里也倒满酒。我要同凯撒干一杯。这里有罗马人，我们必须和凯撒干一杯。",
-    "所有人：凯撒！凯撒！",
+    "希律王：当然，我当时比他更加强大……我们不要谈论那件事情了。我不想再谈论它了。正因为那件事，先知才说了那些可怕的话。或者，因为它的缘故，不幸的事情将会降临。我们不要谈论这件事情了。高贵的希罗底，我们没留意我们的客人啊。把我的酒杯倒满，我的爱人。呵！把银质高脚杯里倒满酒，玻璃高脚杯里也倒满酒。我要同凯撒干一杯。这里有罗马人，我们必须和凯撒干一杯。所有人：凯撒！凯撒！",
     "希律王：你难道没注意你的女儿脸色有多苍白吗？",
     "希罗底：她脸色有多苍白和你有什么关系？",
     "希律王：我从未见她脸色如此苍白过。",
@@ -1810,9 +2097,11 @@
     "希罗底：啊！啊！我倒是想看看他说的那天，看看当月亮变成血色，星星像未成熟的无花果一样坠落在地上是个什么样子。这位先知说话时就像是喝醉了酒一样……但是我无法容忍他说话时的声音。我讨厌他说话时的声音。让他闭嘴。",
     "希律王：我不会那么做。我不理解他为什么那么说，但那说不定是一个预兆。",
     "希罗底：我不相信预兆。他说话时就像喝醉了酒一样。",
-    "希律王：也许他被上帝之酒灌醉了。希罗底：上帝之酒是什么酒？从哪个酒庄得到的？哪个葡萄酒榨汁器里可以找到它？",
+    "希律王：也许他被上帝之酒灌醉了。",
+    "希罗底：上帝之酒是什么酒？从哪个酒庄得到的？哪个葡萄酒榨汁器里可以找到它？",
     "希律王：（从他所在的地方，他径直朝莎乐美看去。）提格利奴斯，你之前在罗马的时候，凯撒有没有就什么问题和你交谈过？",
-    "提格利奴斯：关于什么的，陛下？希律王：关于什么的？啊！我是不是问了你一个问题？我忘记我问过你什么了。",
+    "提格利奴斯：关于什么的，陛下？",
+    "希律王：关于什么的？啊！我是不是问了你一个问题？我忘记我问过你什么了。",
     "希罗底：你又在注视我的女儿了。你不能注视她。我已经这么说过了。",
     "希律王：其他的你什么也没说。",
     "希罗底：我又说了一遍。",
@@ -1821,15 +2110,16 @@
     "希律王：为我跳支舞，莎乐美。",
     "希罗底：我不会让她跳的。",
     "莎乐美：我不想跳，陛下。",
-    "希律王：莎乐美，希罗底的女儿，为我跳支舞。希罗底：别再说了。不要纠缠她了。",
+    "希律王：莎乐美，希罗底的女儿，为我跳支舞。",
+    "希罗底：别再说了。不要纠缠她了。",
     "希律王：我命令你为我跳支舞，莎乐美。",
     "莎乐美：我不会跳的，陛下。",
-    "希罗底：（大笑。）你看到了，她是怎么听从你的。",
-    "希律王：她跳不跳舞和我有什么关系？和我一点关系也没有。今晚我很高兴。我非常高兴。我从未如此高兴过。",
+    "希罗底：（大笑。）你看到了，她是怎么听从你的。希律王：她跳不跳舞和我有什么关系？和我一点关系也没有。今晚我很高兴。我非常高兴。我从未如此高兴过。",
     "士兵一：陛下表情忧郁。他是不是表情忧郁？",
     "士兵二：是的，陛下表情忧郁。",
     "希律王：我为什么不高兴？凯撒，世界的主人，万物的主人，非常喜欢我。他刚还送了我最最珍贵的礼物。他还答应我召集我的死敌卡帕多西亚的国王到罗马去。也许凯撒会在罗马把他钉死在十字架上，因为他能够做到任何他决定去做的事情。毫无疑问，凯撒是个神。因此我确实感到高兴。我非常高兴，我从未如此高兴过。世界上没有什么事情可以破坏我的兴致。",
-    "先知约翰的声音：他应该坐在他的王位上。他应该身穿红色和紫色的衣服。在他的手里他应该手持满是他亵渎神灵的言语的金杯。而主的天使则应该彻底击败他。必须喂一些虫子给他吃。希罗底：你听到他怎么说你了。他说必须喂一些虫子给你吃。",
+    "先知约翰的声音：他应该坐在他的王位上。他应该身穿红色和紫色的衣服。在他的手里他应该手持满是他亵渎神灵的言语的金杯。而主的天使则应该彻底击败他。必须喂一些虫子给他吃。",
+    "希罗底：你听到他怎么说你了。他说必须喂一些虫子给你吃。",
     "希律王：他说的不是我。他从不会说我。他说的是卡帕多西亚王；我的死敌卡帕多西亚王。他必须吃一些虫子。不是我。他从未那样说过我，这位先知，唯独因为我娶了我兄长的妻子，他才说过我。他也许是对的。因为你没有生育能力，这是个事实。",
     "希罗底：我不能生育？你说对了，你曾注视过我的女儿，你曾经为了你的兴致让她为你跳舞。你说话时就像是个傻瓜。我生过一个孩子。你没有孩子，即便你和你的奴仆们之间也没有。是你不能生育，不是我。",
     "希律王：安静点，贱人！我说你不能生育。你没给我生过孩子，是先知说的。我们的婚姻不是真正的婚姻。他说这是一次乱伦的婚姻，一次会带来噩运的婚姻。我怕他说的是对的；我确定他说的是对的。但现在还不是说这个的时候。此时此刻我感到高兴。真的，我很高兴。我什么也不缺。",
@@ -1837,10 +2127,12 @@
     "士兵二：陛下表情忧郁。",
     "士兵一：是的，陛下表情忧郁。",
     "希律王：莎乐美，莎乐美，为我跳支舞。我恳请你为我跳舞。我今晚很难过。是的，我今晚很难过。当我走近的时候，我滑倒在血泊里，这是个很不好的预兆；我还听到空气里有翅膀颤动的声音，一双巨大的翅膀在颤动。我不能确定那意味着什么。我今晚很难过。因此，为我跳支舞吧。为我跳支舞，莎乐美，我请求你。如果你为我跳舞的话，你可以向我要你想要的东西，我会给你的。是的，为我跳支舞吧，莎乐美，无论你要求我给你什么，我都会给你，即使是我的半壁江山。",
-    "莎乐美：（站了起来。）你真的会给我任何我向你要的东西吗，陛下？希罗底：不要跳，我的女儿。",
+    "莎乐美：（站了起来。）你真的会给我任何我向你要的东西吗，陛下？",
+    "希罗底：不要跳，我的女儿。",
     "希律王：不论你向我要什么，即使是我的半壁江山。",
     "莎乐美：你发誓，陛下！",
-    "希律王：我发誓，莎乐美。希罗底：不要跳，我的女儿。",
+    "希律王：我发誓，莎乐美。",
+    "希罗底：不要跳，我的女儿。",
     "莎乐美：你用什么发誓，陛下？",
     "希律王：用我的生命，用我的王位，用我的神明。不论你想要什么，我都会给你，即使是我的半壁江山。如果你愿意的话，请为我跳支舞。哦，莎乐美，莎乐美，为我跳支舞吧！",
     "莎乐美：你发过誓了，陛下。",
@@ -1850,8 +2142,10 @@
     "风的振翅的气息是多么可怕。这是刺骨的寒风。不，不是寒风，是热风。我要窒息了。往我手上倒些水。让我吃些雪。为我宽衣。快点！快点！为我宽衣。不，就那样吧。是我的花环弄疼了我，我的玫瑰花环。那些花就像火苗一样。它们灼烧着我的前额。（他把花环从头上扯下，扔到了桌子上。）",
     "啊！我现在能呼吸了。那些花瓣是多么红艳啊！它们就像是衣服上的斑斑血迹。没关系。在人们看到的每样东西上都找到符号是不明智的。它会使生命充满恐惧。",
     "还是把血迹看得和玫瑰花花瓣一样可爱更好。最好不要说……但是我们不会说这个。现在我高兴了。我非常高兴了。我难道没有权利高兴吗？你的女儿要为我跳舞了。你会为我跳舞的，莎乐美，对吗？你曾许诺为我跳舞。",
-    "希罗底：我不会让她为你跳舞的。莎乐美：我会为您跳舞的，陛下。",
-    "希律王：你听见你女儿说的话了。她会为我跳舞。你为我跳舞，这很好，莎乐美。当你为我跳舞的时候，不要忘了向我要求你想要的东西。不论你想要什么，我都会给你，即使是我的半壁江山。我已经发过誓了，对吧？莎乐美：你已经发过誓了，陛下。",
+    "希罗底：我不会让她为你跳舞的。",
+    "莎乐美：我会为您跳舞的，陛下。",
+    "希律王：你听见你女儿说的话了。她会为我跳舞。你为我跳舞，这很好，莎乐美。当你为我跳舞的时候，不要忘了向我要求你想要的东西。不论你想要什么，我都会给你，即使是我的半壁江山。我已经发过誓了，对吧？",
+    "莎乐美：你已经发过誓了，陛下。",
     "希律王：我从未食言过。我不是背弃誓言的人。我不知道怎么去说谎。我是个信守诺言的人，我的诺言就是国王的诺言。卡帕多西亚王谎话连篇，他不是一个真正的国王。他是一个懦夫。他还欠我钱，但他是不会还了。他甚至曾经侮辱过我的使者。他曾经说过中伤别人的话。但是当他去罗马的时候，凯撒会把他钉死在十字架上。我知道凯撒会把他钉死在十字架上。如果凯撒没有把他钉死在十字架上的话，他也会死的，因为有人喂他吃了虫子。先知预言过了。好吧！你还愣在这里干什么，莎乐美？",
     "莎乐美：我在等我的奴仆们把我的香水和七层面纱拿给我，等她们把我的凉鞋脱掉。（奴仆们拿来了香水和七层面纱，脱掉了莎乐美的凉鞋。）",
     "希律王：啊，你光着脚跳啊！很好！很好！你的小脚就像白鸽一样。它们就像是白色的小花在树旁跳舞一样……不，不，她将会在血泊里跳舞！那里有一滩血溅在地面上。她不能在血泊里跳舞。那是凶兆。",
@@ -1867,35 +2161,87 @@
     "希律王：（莎乐美跳起了七层面纱之舞。）啊！好！很好！你看到了，她为我跳舞了，你的女儿为我跳舞了。靠近些，莎乐美，过来点儿我才可能兑现承诺。啊!我对那些为满足我的快乐而为我跳舞的舞者回报丰厚。我会给你丰厚的回报。我会给你你想要的一切。你想要什么？说吧。",
     "莎乐美：（跪下。）我现在就想要一个银盘，里面有……",
     "希律王：（大笑。）银盘？当然可以，银盘。她很迷人，不是吗？你想让银盘里装些什么，甜美漂亮的莎乐美，朱迪亚王国里最漂亮的女儿？你想让他们在银盘里给你装些什么？告诉我。不管装什么，我都会实现它。我的财富属于你。你想要什么，莎乐美？",
-    "莎乐美：（站起来。）约翰的头。希罗底：啊！说得好，我的女儿。",
-    "希律王：不，绝不！希罗底：说得好，我的女儿。",
+    "莎乐美：（站起来。）约翰的头。",
+    "希罗底：啊！说得好，我的女儿。",
+    "希律王：不，绝不！",
+    "希罗底：说得好，我的女儿。",
     "希律王：不，不行，莎乐美。你想要的并不是那个。不要听你母亲的话。她给你的是个邪恶的建议。不要听她的。",
     "莎乐美：我听从的不是我母亲的话。为了我自己的快乐，我才想把约翰的头放在银盘里的。你发过誓了，陛下。不要忘了你已经发过誓了。",
     "希律王：我知道。我以神的名义发过誓了。我清楚得很。但是，我请求你，莎乐美，向我要些别的东西。要我的半壁江山吧，我会给你的。但是不要向我要你刚才提出的。",
-    "莎乐美：我向你要约翰的头。希律王：不，不行，我不会把它给你的。",
-    "莎乐美：你发过誓了，陛下。希罗底：是的，你已经发过誓了。大家都听见了。你在大家面前发的誓。",
+    "莎乐美：我向你要约翰的头。",
+    "希律王：不，不行，我不会把它给你的。",
+    "莎乐美：你发过誓了，陛下。",
+    "希罗底：是的，你已经发过誓了。大家都听见了。你在大家面前发的誓。",
     "希律王：安静点，女人！我没对你说。",
     "希罗底：我的女儿要约翰的头，做得太好了。他曾经完完全全地侮辱过我。他曾经对我说过一些恶毒的话。大家可以看出来，她非常爱她的母亲。不要屈服，我的女儿。他发过誓了，发过了。",
     "希律王：闭嘴！不要跟我说话！莎乐美，我请求你不要这么固执。我对你一直很好。我一直很爱你……也许是我爱你爱得太过火了。",
-    "因此，不要向我提这种要求。你向我要求的这件事很糟糕、很可怕。毫无疑问，我觉得你在开玩笑。"
+    "因此，不要向我提这种要求。你向我要求的这件事很糟糕、很可怕。毫无疑问，我觉得你在开玩笑。",
+    "一个从人的躯体上砍下来的头颅看上去很恶心，不是吗？一个处女的眼睛看这样的东西是不合适的。你从中能得到什么乐趣？你从中不会得到任何乐趣。不，不，那不是你想要的。我很心痛。我有一颗绿宝石，又大又圆的绿宝石，是凯撒的宠臣送我的。你要是从这块绿宝石看过去，你可以看到很远地方发生的事情。当凯撒去马戏团的时候，他也带一颗这样的绿宝石。但是我的绿宝石更大。我知道我的更大。它是世界上最大的绿宝石。你会接受它的，对吗？向我要这个绿宝石吧，我会把它给你的。",
+    "莎乐美：我要约翰的头。",
+    "希律王：你没好好听。你没好好听。请你听我说，莎乐美。",
+    "莎乐美：我要约翰的头。",
+    "希律王：不，不行，你不能这样要求。你的要求让我很为难，因为我今晚一直在注视着你，没有停止过。是真的，我今晚一直注视着你，没有停止过。你的美丽使我烦恼。你的美丽使我痛苦又烦恼，我注视你注视得太过分了。不，但是我将不会再看你了。人不应该注视任何东西。不论是物品还是人，人们都不应该注视。只有在镜子里才可以注视，因为镜子展现的是我们自己。哦！哦！拿酒来！我渴了……莎乐美，莎乐美，让我们做朋友吧。",
+    "你考虑一下吧！我该怎么说呢？该说什么呢？啊！我想起来了！莎乐美，——",
+    "靠近我，我怕你会听不到我的话，——莎乐美，你知道我那些在花园里漫步于桃金娘树和柏树之间的白孔雀，我那些美丽的白孔雀。它们的喙被镶成金色，它们吃的谷粒被涂抹成金色，它们的脚被染成紫色。它们呼唤，风雨就到来，它们展开尾巴，月亮就在天空浮现。",
+    "它们两两一对，徜徉在柏树和黑色桃金娘树之间。每只孔雀都由一个奴隶照看。有的时候，它们飞过树林。很快它们又躺在草坪上，围在水塘旁边。世界上并不是所有鸟都是如此漂亮的。我知道连凯撒他自己也没有和我的鸟一样漂亮的鸟。我可以给你五十只我的孔雀。不论你走到哪里，它们都会跟随着你，而且你走在它们之中，会像在层层云雾包围之中的月亮一样。我会把它们全部给你。我有一百只，而世界上没有一个国王能和我一样有那么多只孔雀。但是，我将会把它们全部给你。但只有一个条件，那就是你必须把我从我的誓言当中解放出来，而且不能向我索要你刚才说过的东西。（他将美酒一饮而尽。）",
+    "莎乐美：我要约翰的头！",
+    "希罗底：说得好，我的女儿！至于你，用你的孔雀来说事，真是荒唐。",
+    "希律王：闭嘴！你总是说个没完。你说话时就像是只野兽。你不能那样说话。你的声音让我疲惫。安静点，我告诉你！莎乐美，想想你在做什么。也许这个人是上帝派来的。他是个圣人。上帝的五指触碰过他。上帝告诉了他一些可怕的事情。不论是在宫殿还是在沙漠，上帝一直和他在一起……至少有这样的可能。我们说不准，但是有可能上帝就在他身边或是在支持他。如果他也死了，也许就会有一些不祥的事情降临到我的头上。",
+    "真的，他曾经说过不祥的事情将会在他死亡的那天降临到某个人的身上。如果那个人不是我的话，还会是谁呢？记住，当我来的时候我还滑倒在血泊里。",
+    "我难道没听见空中翅膀振动的声音吗，而且还是巨大的翅膀？这些都是凶兆。而且还有其他事情。我确信还有其他凶兆，尽管我还没有看见。你不会让那些不祥的事情降临到我的头上，对吧，莎乐美？再听我说一遍。",
+    "莎乐美：把约翰的头给我！",
+    "希律王：啊！你没有听我的话。冷静点。至于我，我难道不冷静吗？我十分地冷静。听着。",
+    "我在这里藏了珠宝——一些甚至连你的母亲都没有见过的珠宝；一些珍奇的珠宝。我有一个排列成四行的珍珠项圈。它们就像是被银光连成一排的月亮。它们甚至如同镶嵌在金网中的五十轮月亮。只有女王的玉胸才配得上它们。当你戴上它们，你便会像女王一样漂亮。",
+    "我有两种紫水晶；一种是黑色的，就像葡萄酒；另一种是红色的，如同兑过水的葡萄酒。我有如老虎的眼睛一般的黄宝石，有如斑尾林鸽的眼睛一般的粉色宝石，还有如猫眼一般的绿宝石。我有一直燃烧着的猫眼石，火焰就像寒冰一般，它使男人伤心，使他们害怕独处在黑暗之中。我有如死了的女人的眼球一般的缟玛瑙。我有随着月亮的变化而变化、遇见太阳会变得苍白的月长石。我有大如鸡蛋的蓝宝石，就像蓝色的花朵一样蓝。大海在它们之间漫步，月亮从来不打搅它们的蓝色波涛。我有贵橄榄石和绿柱石，还有绿玉髓和红宝石；我有缠丝玛瑙、红锆石，还有玉髓。我把它们全都给你，全部，而且我还会加上其他东西。",
+    "东印度群岛的国王甚至送来了四把用鹦鹉羽毛做成的扇子，努米底亚国王送来了一件鸵毛外衣。我还有一个水晶，女人不能看它，年轻男子也不行，除非他们被棒打过。在一个珍珠贝柜子里，我有三颗完美的绿松石。在自己的前额上戴上它们的人能想象不可能的事情；把它们拿在手里的人能使一个多次生育的女人变得不孕。",
+    "这些都是珍宝。它们是无价之宝。但这还不是全部。在一个乌木柜子里，我有两尊琥珀杯，它们就像是纯金的苹果。如果有敌人往这两尊琥珀杯里倒毒药，它们就会变成银苹果。在一个用琥珀包裹的柜子里，我有用水晶制的凉鞋。我有从塞雷尔王国带来的披风，从幼发拉底城带回来的饰有红宝石和玉石的手镯。",
+    "你更喜欢什么，莎乐美？告诉我你想要什么，我就会把它给你。所有你想要的我都会给你，但有一样东西除外。我会将属于我的一切都给你，除了某个人的性命。我会将主教的披风给你。我会将圣殿的纱幔给你。",
+    "犹太人：哦！哦！",
+    "希罗底：把约翰的头给我！",
+    "希律王：（瘫坐到他的座椅上。）",
+    "她要什么就给她什么吧！她真是她母亲的孩子！（士兵一走了过来。希罗底从陛下手里取来死亡之戒，把它交给了士兵，士兵立刻把它交给了行刑者。行刑者面露恐惧。）",
+    "谁拿走了我的戒指？我右手上原来有一只戒指。谁喝光了我的美酒？我的酒杯里原来有美酒的。原来酒杯里是满的。有人把它喝光了！哦！肯定有一些邪恶的事情将会降临到某个人身上。（行刑者走下蓄水池。）",
+    "啊！为什么我要发誓呢？从此以后，别再让国王发誓了。如果他不遵守誓言，那很糟糕；如果他遵守了誓言，那同样很糟糕。",
+    "希罗底：我的女儿做得很好。",
+    "希律王：我确定一些不幸的事情将会发生。",
+    "莎乐美：（她倾向蓄水池，听里边的动静。）没有声音。我什么也听不到。这个人为什么不喊出声来？啊！如果有任何人试图刺杀我，我会喊出声来，我会挣扎，我不会承受……执行，执行，那曼，执行啊，我命令你……不，我什么也听不到。一片沉寂，一片可怕的沉寂。啊！什么东西掉到地上了。我听到什么东西掉落了。是行刑者的剑。这个下人，他害怕了。他丢掉了他的剑。他不敢杀他。这个下人，他是个懦夫！派士兵来。（她看着希罗底的奴仆，对他说道。）",
+    "到这儿来。你是那个死了的人的朋友，是不是？好，我告诉你，死的人还不够多。告诉那些士兵，命令他们下去，把我要的东西带上来，就是陛下许诺给我的那样东西，我的东西。（奴仆退缩了。她走向士兵。）",
+    "到这儿来，士兵们。下到蓄水池里，去把那个人的头给我带来。陛下，陛下，命令你的士兵，让他们把约翰的头带来给我。",
+    "（一条巨大的黑色臂膀，行刑者的臂膀，从蓄水池里伸上来，银色盾牌上放着约翰的头。莎乐美抓住了它。希律王把脸藏在了披风里。希罗底为自己扇着扇子，笑了。拿撒勒人双膝跪地，开始祈祷。）",
+    "啊！就是你不让我亲吻你的嘴，约翰。好吧！我现在可以亲吻它了。我将会像咬熟透的果子那样用牙齿咬你的嘴。是的，我会亲吻你的嘴，约翰。我说过的；不是吗？我说过的。啊！我现在就要亲吻它了……但是为什么你不看着我呢，约翰？你那恐怖的、充满了怒气和蔑视的眼睛现在闭上了。为什么要闭上呢？睁开眼！睁开眼，约翰！你为什么不看着我？你是因为害怕我才不看我的吗，约翰？",
+    "还有你那如红蛇一般投射毒药的舌头，它现在已经不动了，它也不再说话了，约翰，那条猩红色的毒蛇曾向我吐过毒液。很奇怪，不是吗？那条猩红色的毒蛇怎么就不动了呢？你眼里根本没有我，约翰。你拒绝了我。你对我说了那么恶毒的话。你把我，莎乐美，希罗底的女儿，朱迪亚的公主，看作妓女，看作淫荡的女人！",
+    "好吧，我仍然活着，但是你却死了，而且你的头颅在我手上。我可以随便处置它。我可以把它扔给狗或空中的鸟。",
+    "狗吃剩下的，空中的鸟儿会把它们吃光。",
+    "啊，约翰，约翰，所有男人之中我独爱你！其他男人对我来说都是可憎的。但是你是英俊的！你的身体就像是银白色底座上的象牙柱。它就是一座满是鸽子和银白色百合的花园。它就是一座饰有象牙色盾牌的银塔。世界上没有比你身体更白的东西了。世界上没有比你头发更黑的东西了。在整个世界上，没有比你的嘴更红的东西了。你的声音就像是散播奇异香水的香炉，当我看着你的时候，我听到了一段奇异的音乐。啊！你为什么不看着我，约翰？",
+    "在你的双手和亵渎的言语的遮掩之下，你藏起了你的脸。你欺骗了你那可以看见上帝的眼睛。好吧，你看到了你的神，约翰，但是我，我，你从来没有看到过。如果你看到过我，你早就爱上我了。我看到你了，而且我爱上你了。哦，我是多么地爱你！我仍然爱你，约翰。我只爱你……",
+    "我渴望你的英俊；我渴望你的身体；美酒和苹果都无法满足我的欲望。我现在该怎么办，约翰？洪水和海洋都不能浇灭我的热情。我是一个公主，而你却蔑视我。我是个处女，而你却拿走了我的贞洁。我是贞洁的，而你却让我的血管里充满了火焰……",
+    "啊！啊！你为什么不看着我？如果以前你看到我，你一定会爱上我。我知道你会爱上我，爱的奥秘比死亡的奥秘更伟大。",
+    "希律王：你的女儿，她是个怪物；我告诉你，她是个怪物。她所做的事是不折不扣的滔天大罪。我确信那是与某个未知的神作对的罪过。",
+    "希罗底：我对我的女儿很满意。她做得很好。现在我要留在这里。",
+    "希律王：（起身。）啊！我兄长的妻子说话了！来！我不会呆在这里。来，我告诉你。毫无疑问，一些可怕的事情将会降临。玛拿西，以萨迦，奥扎厄斯，把火把熄灭。我不要再看到任何东西，我也不想让其他东西再看到我。把火把熄灭！把月亮藏起来！把星星藏起来！我们躲到宫殿里去吧，希罗底。我开始害怕了。（奴仆们熄灭了火把。星星消失不见了。一大片云彩穿过月亮，把月亮完全遮住。舞台变得漆黑一片。陛下开始爬上楼梯。）",
+    "莎乐美的声音：啊！我亲吻了你的嘴，约翰，我亲吻了你的嘴。你的嘴唇上有股苦味。那是血液的味道吗？不是，但那恐怕是爱的味道。人们说爱是苦涩的。",
+    "但是那又有什么关系呢？有什么关系？我亲吻过了你的嘴。约翰，我亲吻过了你的嘴。（一束月光照在了莎乐美的身上，把她照亮了。）",
+    "希律王：（转身看到了莎乐美。）把那个女人杀了！（士兵在盾牌的掩护下冲向莎乐美，希罗底的女儿，朱迪亚的公主。）",
+    "（落幕。）"
    ],
    "en_paragraphs": [
-    "SalomeOscar Wilde",
-    "Salome北京 Beijing",
-    "Salome  莎乐美Salome",
-    "THE PERSONS IN THE PLAY:",
-    "HEROD ANTIPAS, TETRARCH OF JUDAEAIOKANAAN, THE PROPHET",
+    "Salome Oscar Wilde",
+    "Salome Salome  莎乐美",
+    "Salome THE PERSONS IN THE PLAY:",
+    "HEROD ANTIPAS, TETRARCH OF JUDAEA",
+    "IOKANAAN, THE PROPHET",
     "THE YOUNG SYRIAN, CAPTAIN OF THE GUARD",
     "TIGELLINUS, A YOUNG ROMAN",
-    "A CAPPODOCIANA NUBIAN",
+    "A CAPPODOCIAN",
+    "A NUBIAN",
     "FIRST SOLDIER",
     "SECOND SOLDIER",
-    "THE PAGE OF HERODIAS",
-    "JEWS, NAZARENES, ETC.",
+    "THE PAGE OF HERODIAS JEWS, NAZARENES, ETC.",
     "A SLAVE",
     "NAMAAN, THE EXECUTIONER",
     "HERODIAS, WIFE OF THE TETRARCH",
-    "SALOME, DAUGHTER OF HERODIASTHE SLAVES OF SALOME",
+    "SALOME, DAUGHTER OF HERODIAS",
+    "THE SLAVES OF SALOME",
     "SCENE A great terrace in the Palace of Herod, set above the banqueting-hall. Some soldiers are leaning over the balcony. To the right there is a gigantic staircase, to the left, at the back, an old cistern surrounded by a wall of green bronze. The moon is shining very brightly.",
     "THE YOUNG SYRIAN How beautiful is the Princess Salome to-night!",
     "THE PAGE OF HERODIAS Look at the moon. How strange the moon seems! She is like a woman rising from a tomb. She is like a dead woman. One might fancy she was looking for dead things.",
@@ -1937,7 +2283,8 @@
     "FIRST SOLDIER No, no. He is a holy man. He is very gentle, too. Every day when I give him to eat he thanks me.",
     "THE CAPPADOCIAN Who is he?",
     "FIRST SOLDIER A prophet.",
-    "THE CAPPADOCIAN What is his name?FIRST SOLDIER Iokanaan.",
+    "THE CAPPADOCIAN What is his name?",
+    "FIRST SOLDIER Iokanaan.",
     "THE CAPPADOCIAN Whence comes he?",
     "FIRST SOLDIER From the desert, where he fed on locusts and wild honey. He was clothed in camel's hair, and round his loins he had a leathern belt. He was very terrible to look upon. A great multitude used to follow him. He even had disciples.",
     "THE CAPPADOCIAN What is he talking of?",
@@ -1953,15 +2300,16 @@
     "THE CAPPADOCIAN Strangled? Who dared to do that?",
     "SECOND SOLDIER (Pointing to the Executioner, a huge negro.) That man yonder, Naaman.",
     "THE CAPPADOCIAN He was not afraid?",
-    "SECOND SOLDIER Oh no! The Tetrarch sent him the ring.THE CAPPADOCIAN What ring?",
+    "SECOND SOLDIER Oh no! The Tetrarch sent him the ring.",
+    "THE CAPPADOCIAN What ring?",
     "SECOND SOLDIER The death ring. So he was not afraid.",
     "THE CAPPADOCIAN Yet it is a terrible thing to strangle a king.",
     "FIRST SOLDIER Why? Kings have but one neck, like other folk.",
     "THE CAPPADOCIAN I think it terrible.",
     "THE YOUNG SYRIAN The Princess is getting up! She is leaving the table! She looks very troubled. Ah, she is coming this way. Yes, she is coming towards us. How pale she is! Never have I seen her so pale.",
     "THE PAGE OF HERODIAS Do not look at her. I pray you not to look at her.",
-    "THE YOUNG SYRIAN She is like a dove that has strayed.... She is like a narcissus trembling in the wind.... She is like a silver flower.(Enter Salome.)",
-    "SALOME I will not stay. I cannot stay. Why does the Tetrarch look at me all the while with his mole's eyes under his shaking eyelids? It is strange that the husband of my mother looks at me like that I know not what it means. Of a truth I know it too well.",
+    "THE YOUNG SYRIAN She is like a dove that has strayed.... She is like a narcissus trembling in the wind.... She is like a silver flower.",
+    "(Enter Salome.) SALOME I will not stay. I cannot stay. Why does the Tetrarch look at me all the while with his mole's eyes under his shaking eyelids? It is strange that the husband of my mother looks at me like that I know not what it means. Of a truth I know it too well.",
     "THE YOUNG SYRIAN You have left the feast, Princess?",
     "SALOME How sweet is the air here! I can breathe here! Within there are Jews from Jerusalem who are tearing each other in pieces over their foolish ceremonies, and barbarians who drink and drink and spill their wine on the pavement, and Greeks from Smyrna with painted eyes and painted cheeks, and frizzed hair curled in columns, and Egyptians silent and subtle, with long nails of jade and russet cloaks, and Romans brutal and coarse, with their uncouth jargon. Ah! how I loathe the Romans! They are rough and common, and they give themselves the airs of noble lords.",
     "THE YOUNG SYRIAN Will you be seated, Princess.",
@@ -1975,8 +2323,8 @@
     "SECOND SOLDIER We know nothing of that, Princess. It was the prophet Iokanaan who cried out.",
     "THE YOUNG SYRIAN Is it your pleasure that I bid them bring your litter, Princess? The night is fair in the garden.",
     "SALOME He says terrible things about my mother, does he not?",
-    "SECOND SOLDIER We never understand what he says, Princess.SALOME Yes; he says terrible things about her.",
-    "(Enter a Slave.)",
+    "SECOND SOLDIER We never understand what he says, Princess.",
+    "SALOME Yes; he says terrible things about her. (Enter a Slave.)",
     "THE SLAVE Princess, the Tetrarch prays you to return to the feast.",
     "SALOME I will not return.",
     "THE YOUNG SYRIAN Pardon me, Princess, but if you return not some misfortune may happen.",
@@ -1995,29 +2343,30 @@
     "FIRST SOLDIER It is impossible, Princess.",
     "SALOME I will speak with him.",
     "THE YOUNG SYRIAN Would it not be better to return to the banquet?",
-    "SALOME Bring forth this prophet.(Exit the Slave.)",
-    "FIRST SOLDIER We dare not, Princess.",
+    "SALOME Bring forth this prophet.",
+    "(Exit the Slave.) FIRST SOLDIER We dare not, Princess.",
     "SALOME (Approaching the cistern and looking down into it.) How black it is, down there! It must be terrible to be in so black a hole! It is like a tomb....",
     "(To the soldiers.) Did you not hear me? Bring out the prophet. I would look on him.",
     "SECOND SOLDIER Princess, I beg you, do not require this of us.",
     "SALOME You are making me wait upon your pleasure.",
-    "FIRST SOLDIER Princess, our lives belong to you, but we cannot do what you have asked of us. And indeed, it is not of us that you should ask this thing.SALOME (Looking at the young Syrian.) Ah!",
+    "FIRST SOLDIER Princess, our lives belong to you, but we cannot do what you have asked of us. And indeed, it is not of us that you should ask this thing.",
+    "SALOME (Looking at the young Syrian.) Ah!",
     "THE PAGE OF HERODIAS Oh! what is going to happen? I am sure that something terrible will happen.",
     "SALOME (Going up to the young Syrian.) Thou wilt do this thing for me, wilt. Thou not, Narraboth? Thou wilt do this thing for me. I have ever been kind towards thee. Thou wilt do it for me. I would but look at him, this strange prophet. Men have talked so much of him. Often I have heard the Tetrarch talk of him. I think he is afraid of him, the Tetrarch. Art thou, even thou, also afraid of him, Narraboth?",
     "THE YOUNG SYRIAN I fear him not, Princess; there is no man I fear. But the Tetrarch has formally forbidden that any man should raise the cover of this well.",
-    "SALOME Thou wilt do this thing for me, Narraboth, and to-morrow when I pass in my litter beneath the gateway of the idol-sellers I will let fall for thee a little flower, a little green flower.THE YOUNG SYRIAN Princess, I cannot, I cannot.",
+    "SALOME Thou wilt do this thing for me, Narraboth, and to-morrow when I pass in my litter beneath the gateway of the idol-sellers I will let fall for thee a little flower, a little green flower.",
+    "THE YOUNG SYRIAN Princess, I cannot, I cannot.",
     "SALOME (Smiling.) Thou wilt do this thing for me, Narraboth. Thou knowest that thou wilt do this thing for me.",
     "And on the morrow when I shall pass in my litter by the bridge of the idol-buyers, I will look at thee through the muslin veils, I will look at thee, Narraboth, it may be I will smile at thee. Look at me, Narraboth, look at me. Ah! thou knowest that thou wilt do what I ask of thee. Thou knowest it.... I know that thou wilt do this thing.",
-    "THE YOUNG SYRIAN (Signing to the third soldier.) Let the prophet come forth.... The Princess Salome desires to see him.SALOME Ah!",
+    "THE YOUNG SYRIAN (Signing to the third soldier.) Let the prophet come forth.... The Princess Salome desires to see him.",
+    "SALOME Ah!",
     "THE PAGE OF HERODIAS Oh! How strange the moon looks! Like the hand of a dead woman who is seeking to cover herself with a shroud.",
     "THE YOUNG SYRIAN She has a strange aspect! She is like a little princess, whose eyes are eyes of amber.",
     "Through the clouds of muslin she is smiling like a little princess. (The prophet comes out of the cistern. Salome looks at him and steps slowly back.)",
     "IOKANAAN Where is he whose cup of abominations is now full? Where is he, who in a robe of silver shall one day die in the face of all the people?",
     "Bid him come forth, that he may hear the voice of him who hath cried in the waste places and in the houses of kings.",
-    "SALOME Of whom is he speaking?",
-    "THE YOUNG SYRIAN No one can tell, Princess.",
-    "IOKANAAN Where is she who saw the images of men painted on the walls, even the images of the Chaldaeans painted with colours, and gave herself up unto the lust of her eyes, and sent ambassadors into the land of Chaldaean?",
-    "SALOME It is of my mother that he is speaking.",
+    "SALOME Of whom is he speaking? THE YOUNG SYRIAN No one can tell, Princess.",
+    "IOKANAAN Where is she who saw the images of men painted on the walls, even the images of the Chaldaeans painted with colours, and gave herself up unto the lust of her eyes, and sent ambassadors into the land of Chaldaean? SALOME It is of my mother that he is speaking.",
     "THE YOUNG SYRIAN Oh no, Princess.",
     "SALOME Yes: it is of my mother that he is speaking.",
     "IOKANAAN Where is she who gave herself unto the Captains of Assyria, who have baldricks on their loins, and crowns of many colours on their heads?",
@@ -2031,20 +2380,20 @@
     "THE YOUNG SYRIAN Do not stay here, Princess. I pray you do not stay here.",
     "SALOME How wasted he is! He is like a thin ivory statue. He is like an image of silver. I am sure he is chaste, as the moon is. He is like a moonbeam, like a shaft of silver. His flesh must be very cold, cold as ivory.... I would look closer at him.",
     "THE YOUNG SYRIAN No, no, Princess!",
-    "SALOME I must look at him closer.THE YOUNG SYRIAN Princess! Princess!",
+    "SALOME I must look at him closer. THE YOUNG SYRIAN Princess! Princess!",
     "IOKANAAN Who is this woman who is looking at me? I will not have her look at me. Wherefore doth she look at me, with her golden eyes, under her gilded eyelids? I know not who she is. I do not desire to know who she is. Bid her begone, it is not to her that I would speak.",
     "SALOME I am Salome, daughter of Herodias, Princess of Judaea.",
     "IOKANAAN Back! daughter of Babylon! Come not near the chosen of the Lord. Thy mother hath filled the earth with the wine of her iniquities, and the cry of her sinning hath come up even to the ears of God.",
-    "SALOME Speak again, Iokanaan. Thy voice is as music to mine ear.THE YOUNG SYRIAN Princess! Princess! Princess!",
+    "SALOME Speak again, Iokanaan. Thy voice is as music to mine ear. THE YOUNG SYRIAN Princess! Princess! Princess!",
     "SALOME Speak again! Speak again, Iokanaan, and tell me what I must do.",
     "IOKANAAN Daughter of Sodom, come not near me! But cover thy face with a veil, and scatter ashes upon thine head, and get thee to the desert, and seek out the Son of Man.",
     "SALOME Who is he, the Son of Man? Is he as beautiful as thou art, Iokanaan?",
     "IOKANAAN Get thee behind me! I hear in the palace the beating of the wings of the angel of death.",
     "THE YOUNG SYRIAN Princess, I beseech thee to go within.",
     "IOKANAAN Angel of the Lord God, what dost thou here with thy sword? Whom seekest thou in this palace? The day of him who shall die in a robe of silver has not yet come.",
-    "SALOME Iokanaan!",
-    "IOKANAAN Who speaketh?",
-    "SALOMEI am amorous of thy body, Iokanaan! Thy body is white, like the lilies of a field that the mower hath never mowed. Thy body is white like the snows that lie on the mountains of Judaea, and come down into the valleys. The roses in the garden of the Queen of Arabia are not so white as thy body. Neither the roses of the garden of the Queen of Arabia, the garden of spices of the Queen of Arabia, nor the feet of the dawn when they light on the leaves, nor the breast of the moon when she lies on the breast of the sea.... There is nothing in the world so white as thy body. Suffer me to touch thy body.",
+    "SALOME Iokanaan! IOKANAAN Who speaketh?",
+    "SALOME",
+    "I am amorous of thy body, Iokanaan! Thy body is white, like the lilies of a field that the mower hath never mowed. Thy body is white like the snows that lie on the mountains of Judaea, and come down into the valleys. The roses in the garden of the Queen of Arabia are not so white as thy body. Neither the roses of the garden of the Queen of Arabia, the garden of spices of the Queen of Arabia, nor the feet of the dawn when they light on the leaves, nor the breast of the moon when she lies on the breast of the sea.... There is nothing in the world so white as thy body. Suffer me to touch thy body.",
     "IOKANAAN Back! daughter of Babylon! By woman came evil into the world. Speak not to me. I will not listen to thee. I listen but to the voice of the Lord God.",
     "SALOME Thy body is hideous. It is like the body of a leper. It is like a plastered wall, where vipers have crawled; like a plastered wall where the scorpions have made their nest. It is like a whited sepulchre, full of loathsome things. It is horrible, thy body is horrible. It is of thy hair that I am enamoured, Iokanaan. Thy hair is like clusters of grapes, like the clusters of black grapes that hang from the vine-trees of Edom in the land of the Edomites.",
     "Thy hair is like the cedars of Lebanon, like the great cedars of Lebanon that give their shade to the lions and to the robbers who would hide them by day. The long black nights, when the moon hides her face, when the stars are afraid, are not so black as thy hair. The silence that dwells in the forest is not so black. There is nothing in the world that is so black as thy hair....",
@@ -2053,12 +2402,14 @@
     "SALOME Thy hair is horrible. It is covered with mire and dust. It is like a crown of thorns placed on thy head. It is like a knot of serpents coiled round thy neck. I love not thy hair....",
     "It is thy mouth that I desire, Iokanaan. Thy mouth is like a band of scarlet on a tower of ivory. It is like a pomegranate cut in twain with a knife of ivory. The pomegranate flowers that blossom in the gardens of Tyre, and are redder than roses, are not so red. The red blasts of trumpets that herald the approach of kings, and make afraid the enemy, are not so red. Thy mouth is redder than the feet of those who tread the wine in the wine-press. It is redder than the feet of the doves who inhabit the temples and are fed by the priests. It is redder than the feet of him who cometh from a forest where he hath slain a lion, and seen gilded tigers. Thy Mouth is like a branch of coral that fishers have found in the twilight of the sea, the coral that they keep for the kings!... It is like the vermilion that the Moahites find in the mines of Moab, the vermilion that the kings take from them. It is like the bow of the King of the Persians, that is painted with vermilion, and is tipped with coral. There is nothing in the world so red as thy mouth....",
     "Suffer me to kiss thy mouth.",
-    "IOKANAAN Never! daughter of Babylon! Daughter of Sodom! Never!SALOME I will kiss thy mouth, Iokanaan. I will kiss thy mouth.",
+    "IOKANAAN Never! daughter of Babylon! Daughter of Sodom! Never!",
+    "SALOME I will kiss thy mouth, Iokanaan. I will kiss thy mouth.",
     "THE YOUNG SYRIAN Princess, Princess, thou who art like a garden of myrrh, thou who art the dove of all doves, look not at this man, look not at him! Do not speak such words to him. I cannot endure it... Princess, do not speak these things.",
     "SAL0ME I will kiss thy mouth, Iokanaan.",
     "THE YOUNG SYRIAN Ah! (He kills himself, and falls between Salome and lokanaan.)",
     "THE PAGE OF HERODIAS The young Syrian has slain himself! The young captain has slain himself! He has slain himself who was my friend! I gave him a little box of perfumes and ear-rings wrought in silver, and now he has killed himself! Ah, did he not say that some misfortune would happen? I, too, said it, and it has come to pass. Well I knew that the moon was seeking a dead thing, but I knew not that it was he whom she sought. Ah! why did I not hide him from the moon? If I had hidden him in a cavern she would not have seen him.",
-    "FIRST SOLDIER Princess, the young captain has just slain himself.SALOME Suffer me to kiss thy mouth, Iokanaan.",
+    "FIRST SOLDIER Princess, the young captain has just slain himself.",
+    "SALOME Suffer me to kiss thy mouth, Iokanaan.",
     "IOKANAAN Art thou not afraid, daughter of Herodias? Did I not tell thee that I had heard in the palace the beating of the wings of the angel of death, and hath he not come, the angel of death?",
     "SALOME Suffer me to kiss thy mouth.",
     "IOKANAAN Daughter of adultery, there is but one who can save thee. It is He of whom I spake. Go seek Him. He is in a boat on the sea of Galilee, and He talketh with His disciples. Kneel down on the shore of the sea, and call unto Him by His name. When He cometh to thee, and to all who call on Him He cometh, bow thyself at His feet and ask of Him the remission of thy sins.",
@@ -2094,7 +2445,8 @@
     "Ho! why have you left the body here? It must be taken to some other place. I will not look at it,—away with it!",
     "(They take away the body.) It is cold here. There is a wind blowing. Is there not a wind blowing?",
     "HERODIAS No; there is no wind.",
-    "HEROD I tell you there is a wind that blows.... And I hear in the air something that is like the beating of wings, like the beating of vast wings. Do you not hear it?HERODIAS I hear nothing.",
+    "HEROD I tell you there is a wind that blows.... And I hear in the air something that is like the beating of wings, like the beating of vast wings. Do you not hear it?",
+    "HERODIAS I hear nothing.",
     "HEROD I hear it no longer. But I heard it. It was the blowing of the wind. It has passed away. But no, I hear it again. Do you not hear it? It is just like a beating of wings.",
     "HERODIAS I tell you there is nothing. You are ill. Let us go within.",
     "HEROD I am not ill. It is your daughter who is sick to death. Never have I seen her so pale.",
@@ -2107,11 +2459,13 @@
     "SALOME I am not hungry, Tetrarch.",
     "HEROD (To Herodias) You see how you have brought up this daughter of yours.",
     "HERODIAS My daughter and I come of a royal race. As for thee, thy father was a camel driver! He was a thief and a robber to boot!",
-    "HEROD Thou liest!HERODIAS Thou knowest well that it is true.",
+    "HEROD Thou liest!",
+    "HERODIAS Thou knowest well that it is true.",
     "HEROD Salome, come and sit next to me. I will give thee the throne of thy mother.",
     "SALOME I am not tired, Tetrarch.",
     "HERODIAS You see in what regard she holds you.",
-    "HEROD Bring me—What is it that I desire? I forget. Ah! ah!I remember.",
+    "HEROD Bring me—What is it that I desire? I forget. Ah! ah!",
+    "I remember.",
     "THE VOICE OF IOKANAAN Behold the time is come! That which I foretold has come to pass. The day that I spake of is at hand.",
     "HERODIAS Bid him be silent. I will not listen to his voice. This man is for ever hurling insults against me.",
     "HEROD He has said nothing against you. Besides, he is a very great prophet.",
@@ -2135,54 +2489,79 @@
     "THE JEW Nay, but he is not Elias the prophet.",
     "THE VOICE OF IOKANAAN Behold the day is at hand, the day of the Lord, and I hear upon the mountains the feet of Him who shall be the Saviour of the world.",
     "HEROD What does that mean? The Saviour of the world?",
-    "TIGELLINUS It is a title that Caesar adopts.HEROD",
+    "TIGELLINUS It is a title that Caesar adopts. HEROD",
     "But Caesar is not coming into Judaea. Only yesterday I received letters from Rome. They contained nothing concerning this matter. And you, Tigellinus, who were at Rome during the winter, you heard nothing concerning this matter, did you?",
     "TIGELLINUS Sire, I heard nothing concerning the matter. I was but explaining the title. It is one of Caesar's titles.",
     "HEROD But Caesar cannot come. He is too gouty. They say that his feet are like the feet of an elephant. Also there are reasons of state. He who leaves Rome loses Rome. He will not come. Howbeit, Caesar is lord, he will come if such be his pleasure. Nevertheless, I think he will not come.",
-    "FIRST NAZARENE It was not concerning Caesar that the prophet spake these words, sire.HEROD How? —it was not concerning Caesar?",
-    "FIRST NAZARENE No, my lord.HEROD Concerning whom then did he speak?",
+    "FIRST NAZARENE It was not concerning Caesar that the prophet spake these words, sire.",
+    "HEROD How? —it was not concerning Caesar?",
+    "FIRST NAZARENE No, my lord.",
+    "HEROD Concerning whom then did he speak?",
     "FIRST NAZARENE Concerning Messias, who hath come.",
-    "A JEW Messias hath not come.FIRST NAZARENE He hath come, and everywhere He worketh miracles!",
-    "HERODIAS Ho! ho! miracles! I do not believe in miracles. I have seen too many. (To the Page.) My fan.FIRST NAZARENE This Man worketh true miracles. Thus, at a marriage which took place in a little town of Galilee, a town of some importance, He changed water into wine. Certain persons who were present related it to me. Also He healed two lepers that were seated before the Gate of Capernaum simply by touching them.",
+    "A JEW Messias hath not come.",
+    "FIRST NAZARENE He hath come, and everywhere He worketh miracles!",
+    "HERODIAS Ho! ho! miracles! I do not believe in miracles. I have seen too many. (To the Page.) My fan.",
+    "FIRST NAZARENE This Man worketh true miracles. Thus, at a marriage which took place in a little town of Galilee, a town of some importance, He changed water into wine. Certain persons who were present related it to me. Also He healed two lepers that were seated before the Gate of Capernaum simply by touching them.",
     "SECOND NAZARENE Nay; it was two blind men that He healed at Capernaum.",
     "FIRST NAZARENE Nay; they were lepers. But He hath healed blind people also, and He was seen on a mountain talking with angels.",
-    "A SADDUCEE Angels do not exist.A PHARISEE Angels exist, but I do not believe that this Man has talked with them.",
-    "FIRST NAZARENE He was seen by a great multitude of people talking with angels.HERODIAS How these men weary me! They are ridiculous! They are altogether ridiculous! (To the Page.) Well! my fan? (The Page gives her the fan.) You have a dreamer's look. You must not dream. It is only sick people who dream. (She strikes the Page with her fan.)",
+    "A SADDUCEE Angels do not exist.",
+    "A PHARISEE Angels exist, but I do not believe that this Man has talked with them.",
+    "FIRST NAZARENE He was seen by a great multitude of people talking with angels.",
+    "HERODIAS How these men weary me! They are ridiculous! They are altogether ridiculous! (To the Page.) Well! my fan? (The Page gives her the fan.) You have a dreamer's look. You must not dream. It is only sick people who dream. (She strikes the Page with her fan.)",
     "SECOND NAZARENE There is also the miracle of the daughter of Jairus.",
-    "FIRST NAZARENE Yea, that is sure. No man can gainsay it.HERODIAS Those men are mad. They have looked too long on the moon. Command them to be silent.",
+    "FIRST NAZARENE Yea, that is sure. No man can gainsay it.",
+    "HERODIAS Those men are mad. They have looked too long on the moon. Command them to be silent.",
     "HEROD What is this miracle of the daughter of Jairus?",
     "FIRST NAZARENE The daughter of Jairus was dead. This Man raised her from the dead.",
-    "HEROD How! He raises people from the dead?FIRST NAZARENE Yea, sire; He raiseth the dead.",
-    "HEROD I do not wish Him to do that. I forbid Him to do that. I suffer no man to raise the dead. This Man must be found and told that I forbid Him to raise the dead. Where is this Man at present?SECOND NAZARENE He is in every place, my lord, but it is hard to find Him.",
+    "HEROD How! He raises people from the dead?",
+    "FIRST NAZARENE Yea, sire; He raiseth the dead.",
+    "HEROD I do not wish Him to do that. I forbid Him to do that. I suffer no man to raise the dead. This Man must be found and told that I forbid Him to raise the dead. Where is this Man at present?",
+    "SECOND NAZARENE He is in every place, my lord, but it is hard to find Him.",
     "FIRST NAZARENE It is said that He is now in Samaria.",
     "A JEW It is easy to see that this is not Messias, if He is in Samaria. It is not to the Samaritans that Messias shall come. The Samaritans are accursed. They bring no offerings to the Temple.",
     "SECOND NAZARENE He left Samaria a few days since. I think that at the present moment He is in the neighbourhood of Jerusalem.",
     "FIRST NAZARENE No; He is not there. I have just come from Jerusalem. For two months they have had no tidings of Him.",
     "HEROD No matter! But let them find Him, and tell Him, thus saith Herod the King, \"I will not suffer Thee to raise the dead.\" To change water into wine, to heal the lepers and the blind.... He may do these things if He will. I say nothing against these things. In truth I hold it a kindly deed to heal a leper. But no man shall raise the dead.... It would be terrible if the dead came back.",
-    "THE VOICE OF IOKANAAN Ah! The wanton one! The harlot! Ah! the daughter of Babylon with her golden eyes and her gilded eyelids! Thus saith the Lord God, Let there come up against her a multitude of men. Let the people take stones and stone her....HERODIAS Command him to be silent!",
+    "THE VOICE OF IOKANAAN Ah! The wanton one! The harlot! Ah! the daughter of Babylon with her golden eyes and her gilded eyelids! Thus saith the Lord God, Let there come up against her a multitude of men. Let the people take stones and stone her....",
+    "HERODIAS Command him to be silent!",
     "THE VOICE OF IOKANAAN Let the captains of the hosts pierce her with their swords, let them crush her beneath their shields.",
     "HERODIAS Nay, but it is infamous.",
-    "THE VOICE OF IOKANAAN It is thus that I will wipe out all wickedness from the earth, and that all women shall learn not to imitate her abominations.HERODIAS You hear what he says against me? You suffer him to revile her who is your wife!",
-    "HEROD He did not speak your name.HERODIAS What does that matter? You know well that it is I whom he seeks to revile. And I am your wife, am I not?",
-    "HEROD Of a truth, dear and noble Herodias, you are my wife, and before that you were the wife of my brother.HERODIAS It was thou didst snatch me from his arms.",
-    "HEROD Of a truth I was stronger than he was.... But let us not talk of that matter. I do not desire to talk of it. It is the cause of the terrible words that the prophet has spoken. Peradventure on account of it a misfortune will come. Let us not speak of this matter. Noble Herodias, we are not mindful of our guests. Fill thou my cup, my well-beloved. Ho! fill with wine the great goblets of silver, and the great goblets of glass. I will drink to Caesar. There are Romans here, we must drink to Caesar.ALL Caesar! Caesar!",
-    "HEROD Do you not see your daughter, how pale she is?HERODIAS What is it to you if she be pale or not?",
+    "THE VOICE OF IOKANAAN It is thus that I will wipe out all wickedness from the earth, and that all women shall learn not to imitate her abominations.",
+    "HERODIAS You hear what he says against me? You suffer him to revile her who is your wife!",
+    "HEROD He did not speak your name.",
+    "HERODIAS What does that matter? You know well that it is I whom he seeks to revile. And I am your wife, am I not?",
+    "HEROD Of a truth, dear and noble Herodias, you are my wife, and before that you were the wife of my brother.",
+    "HERODIAS It was thou didst snatch me from his arms.",
+    "HEROD Of a truth I was stronger than he was.... But let us not talk of that matter. I do not desire to talk of it. It is the cause of the terrible words that the prophet has spoken. Peradventure on account of it a misfortune will come. Let us not speak of this matter. Noble Herodias, we are not mindful of our guests. Fill thou my cup, my well-beloved. Ho! fill with wine the great goblets of silver, and the great goblets of glass. I will drink to Caesar. There are Romans here, we must drink to Caesar.",
+    "ALL Caesar! Caesar! HEROD Do you not see your daughter, how pale she is?",
+    "HERODIAS What is it to you if she be pale or not?",
     "HEROD Never have I seen her so pale.",
-    "HERODIAS You must not look at her.THE VOICE OF IOKANAAN In that day the sun shall become black like sackcloth of hair, and the moon shall become like blood, and the stars of the heaven shall fall upon the earth like unripe figs that fall from the fig-tree, and the kings of the earth shall be afraid.",
+    "HERODIAS You must not look at her.",
+    "THE VOICE OF IOKANAAN In that day the sun shall become black like sackcloth of hair, and the moon shall become like blood, and the stars of the heaven shall fall upon the earth like unripe figs that fall from the fig-tree, and the kings of the earth shall be afraid.",
     "HERODIAS Ah! ah! I should like to see that day of which he speaks, when the moon shall become like blood, and when the stars shall fall upon the earth like unripe figs. This prophet talks like a drunken man, ...but I cannot suffer the sound of his voice. I hate his voice. Command him to be silent.",
-    "HEROD I will not. I cannot understand what it is that he saith, but it may be an omen.HERODIAS I do not believe in omens. He speaks like a drunken man.",
-    "HEROD It may be he is drunk with the wine of God.HERODIAS What wine is that, the wine of God? From what vineyards is it gathered? In what wine-press may one find it?",
-    "HEROD (From this point he looks all the while at Salome.) Tigellinus, when you were at Rome of late, did the Emperor speak with you on the subject of ...?TIGELLINUS On what subject, my lord?",
-    "HEROD On what subject? Ah! I asked you a question, did I not? I have forgotten what I would have asked you.HERODIAS You are looking again at my daughter. You must not look at her. I have already said so.",
-    "HEROD You say nothing else.HERODIAS I say it again.",
-    "HEROD And that restoration of the Temple about which they have talked so much, will anything be done? They say that the veil of the Sanctuary has disappeared, do they not?HERODIAS It was thyself didst steal it. Thou speakest at random and without wit. I will not stay here. Let us go within.",
+    "HEROD I will not. I cannot understand what it is that he saith, but it may be an omen.",
+    "HERODIAS I do not believe in omens. He speaks like a drunken man.",
+    "HEROD It may be he is drunk with the wine of God.",
+    "HERODIAS What wine is that, the wine of God? From what vineyards is it gathered? In what wine-press may one find it?",
+    "HEROD (From this point he looks all the while at Salome.) Tigellinus, when you were at Rome of late, did the Emperor speak with you on the subject of ...?",
+    "TIGELLINUS On what subject, my lord?",
+    "HEROD On what subject? Ah! I asked you a question, did I not? I have forgotten what I would have asked you.",
+    "HERODIAS You are looking again at my daughter. You must not look at her. I have already said so.",
+    "HEROD You say nothing else.",
+    "HERODIAS I say it again.",
+    "HEROD And that restoration of the Temple about which they have talked so much, will anything be done? They say that the veil of the Sanctuary has disappeared, do they not?",
+    "HERODIAS It was thyself didst steal it. Thou speakest at random and without wit. I will not stay here. Let us go within.",
     "HEROD Dance for me, Salome.",
-    "HERODIAS I will not have her dance.SALOME I have no desire to dance, Tetrarch.",
-    "HEROD Salome, daughter of Herodias, dance for me.HERODIAS Peace. Let her alone.",
-    "HEROD I command thee to dance, Salome.SALOME I will not dance, Tetrarch.",
+    "HERODIAS I will not have her dance.",
+    "SALOME I have no desire to dance, Tetrarch.",
+    "HEROD Salome, daughter of Herodias, dance for me. HERODIAS Peace. Let her alone.",
+    "HEROD I command thee to dance, Salome.",
+    "SALOME I will not dance, Tetrarch.",
     "HERODIAS (Laughing.) You see how she obeys you.",
-    "HEROD What is it to me whether she dance or not? It is nought to me. To-night I am happy. I am exceeding happy. Never have I been so happy.FIRST SOLDIER The Tetrarch has a sombre look. Has he not a sombre look?",
-    "SECOND SOLDIER Yes, he has a sombre look.HEROD Wherefore should I not be happy? Caesar, who is lord of the world, Caesar, who is lord of all things, loves me well. He has just sent me most precious gifts. Also he has promised me to summon to Rome the King of Cappadocia, who is mine enemy. It may be that at Rome he will crucify him, for he is able to do all things that he has a mind to do. Verily, Caesar is lord. Therefore I do well to be happy. I am very happy, never have I been so happy. There is nothing in the world that can mar my happiness.",
+    "HEROD What is it to me whether she dance or not? It is nought to me. To-night I am happy. I am exceeding happy. Never have I been so happy.",
+    "FIRST SOLDIER The Tetrarch has a sombre look. Has he not a sombre look?",
+    "SECOND SOLDIER Yes, he has a sombre look.",
+    "HEROD Wherefore should I not be happy? Caesar, who is lord of the world, Caesar, who is lord of all things, loves me well. He has just sent me most precious gifts. Also he has promised me to summon to Rome the King of Cappadocia, who is mine enemy. It may be that at Rome he will crucify him, for he is able to do all things that he has a mind to do. Verily, Caesar is lord. Therefore I do well to be happy. I am very happy, never have I been so happy. There is nothing in the world that can mar my happiness.",
     "THE VOICE OF IOKANAAN He shall be seated on his throne. He shall be clothed in scarlet and purple. In his hand he shall bear a golden cup full of his blasphemies. And the angel of the Lord shall smite him. He shall be eaten of worms.",
     "HERODIAS You hear what he says about you. He says that you shall be eaten of worms.",
     "HEROD It is not of me that he speaks. He speaks never against me. It is of the King of Cappadocia that he speaks; the King of Cappadocia who is mine enemy. It is he who shall be eaten of worms. It is not I. Never has he spoken word against me, this prophet, save that I sinned in taking to wife the wife of my brother. It may be he is right. For, of a truth, you are sterile.",
@@ -2191,57 +2570,90 @@
     "HERODIAS I am glad you are of so fair a humour tonight. It is not your custom. But it is late. Let us go within. Do not forget that we hunt at sunrise. All honours must be shown to Caesar's ambassadors, must they not?",
     "SECOND SOLDIER The Tetrarch has a sombre look.",
     "FIRST SOLDIER Yes, he has a sombre look.",
-    "HEROD Salome, Salome, dance for me. I pray thee dance for me. I am sad to-night. Yes, I am passing sad to-night. When I came hither I slipped in blood, which is an ill omen; also I heard in the air a beating of wings, a beating of giant wings. I cannot tell what that may mean.... I am sad to-night. Therefore dance for me. Dance for me, Salome, I beseech thee. If thou dancest for me thou mayest ask of me what thou wilt, and I will give it thee. Yes, dance for me, Salome, and whatsoever thou shalt ask of me I will give it thee, even unto the half of my kingdom.SALOME (Rising.) Will you indeed give me whatsoever I shall ask of you, Tetrarch?",
-    "HERODIAS Do not dance, my daughter.HEROD Whatsoever thou shalt ask of me, even unto the half of my kingdom.",
-    "SALOME You swear it, Tetrarch?HEROD I swear it, Salome.",
+    "HEROD Salome, Salome, dance for me. I pray thee dance for me. I am sad to-night. Yes, I am passing sad to-night. When I came hither I slipped in blood, which is an ill omen; also I heard in the air a beating of wings, a beating of giant wings. I cannot tell what that may mean.... I am sad to-night. Therefore dance for me. Dance for me, Salome, I beseech thee. If thou dancest for me thou mayest ask of me what thou wilt, and I will give it thee. Yes, dance for me, Salome, and whatsoever thou shalt ask of me I will give it thee, even unto the half of my kingdom.",
+    "SALOME (Rising.) Will you indeed give me whatsoever I shall ask of you, Tetrarch?",
+    "HERODIAS Do not dance, my daughter.",
+    "HEROD Whatsoever thou shalt ask of me, even unto the half of my kingdom.",
+    "SALOME You swear it, Tetrarch?",
+    "HEROD I swear it, Salome.",
     "HERODIAS Do not dance, my daughter.",
     "SALOME By what will you swear this thing, Tetrarch?",
     "HEROD By my life, by my crown, by my gods. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom, if thou wilt but dance for me. O Salome, Salome, dance for me!",
-    "SALOME You have sworn an oath, Tetrarch.HEROD I have sworn an oath.",
+    "SALOME You have sworn an oath, Tetrarch.",
+    "HEROD I have sworn an oath.",
     "HERODIAS My daughter, do not dance.",
-    "HEROD Even to the half of my kingdom. Thou wilt be passing fair as a queen, Salome, if it please thee to ask for the half of my kingdom. Will she not be fair as a queen? Ah! it is cold here! There is an icy wind, and I hear... wherefore do I hear in the air this beating of wings? Ah! one might fancy a huge black bird that hovers over the terrace. Why can I not see it, this bird? The beat of its wings is terrible.The breath of the wind of its wings is terrible. It is a chill wind. Nay, but it is not cold, it is hot. I am choking. Pour water on my hands. Give me snow to eat. Loosen my mantle. Quick! quick! loosen my mantle. Nay, but leave it. It is my garland that hurts me, my garland of roses. The flowers are like fire. They have burned my forehead. (He tears the wreath from his head, and throws it on the table.)",
+    "HEROD Even to the half of my kingdom. Thou wilt be passing fair as a queen, Salome, if it please thee to ask for the half of my kingdom. Will she not be fair as a queen? Ah! it is cold here! There is an icy wind, and I hear... wherefore do I hear in the air this beating of wings? Ah! one might fancy a huge black bird that hovers over the terrace. Why can I not see it, this bird? The beat of its wings is terrible.",
+    "The breath of the wind of its wings is terrible. It is a chill wind. Nay, but it is not cold, it is hot. I am choking. Pour water on my hands. Give me snow to eat. Loosen my mantle. Quick! quick! loosen my mantle. Nay, but leave it. It is my garland that hurts me, my garland of roses. The flowers are like fire. They have burned my forehead. (He tears the wreath from his head, and throws it on the table.)",
     "Ah! I can breathe now. How red those petals are! They are like stains of blood on the cloth. That does not matter. It is not wise to find symbols in everything that one sees. It makes life too full of terrors.",
     "It were better to say that stains of blood are as lovely as rose-petals. It were better far to say that.... But we will not speak of this. Now I am happy. I am passing happy. Have I not the right to be happy? Your daughter is going to dance for me. Wilt thou not dance for me, Salome? Thou hast promised to dance for me.",
-    "HERODIAS I will not have her dance.SALOME I will dance for you, Tetrarch.",
-    "HEROD You hear what your daughter says. She is going to dance for me. Thou doest well to dance for me, Salome. And when thou hast danced for me, forget not to ask of me whatsoever thou hast a mind to ask. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom. I have sworn it, have I not?SALOME Thou hast sworn it, Tetrarch.",
+    "HERODIAS I will not have her dance.",
+    "SALOME I will dance for you, Tetrarch.",
+    "HEROD You hear what your daughter says. She is going to dance for me. Thou doest well to dance for me, Salome. And when thou hast danced for me, forget not to ask of me whatsoever thou hast a mind to ask. Whatsoever thou shalt desire I will give it thee, even to the half of my kingdom. I have sworn it, have I not?",
+    "SALOME Thou hast sworn it, Tetrarch.",
     "HEROD And I have never failed of my word. I am not of those who break their oaths. I know not how to lie. I am the slave of my word, and my word is the word of a king. The King of Cappadocia had ever a lying tongue, but he is no true king. He is a coward. Also he owes me money that he will not repay. He has even insulted my ambassadors. He has spoken words that were wounding. But Caesar will crucify him when he comes to Rome. I know that Caesar will crucify him. And if he crucify him not, yet will he die, being eaten of worms. The prophet has prophesied it. Well! Wherefore dost thou tarry, Salome?",
-    "SALOME I am waiting until my slaves bring perfumes to me and the seven veils, and take from off my feet my sandals. (Slaves bring perfumes and the seven veils, and take off the sandals of Salome.)HEROD Ah, thou art to dance with naked feet! 'Tis well! 'Tis well! Thy little feet will be like white doves. They will be like little white flowers that dance upon the trees.... No, no, she is going to dance on blood! There is blood spilt on the ground. She must not dance on blood. It were an evil omen.",
-    "HERODIAS What is it to thee if she dance on blood? Thou hast waded deep enough in it.....HEROD What is it to me? Ah! look at the moon! She has become red. She has become red as blood. Ah! the prophet prophesied truly. He prophesied that the moon would become as blood. Did he not prophesy it? All of ye heard him prophesying it. And now the moon has become as blood. Do ye not see it?",
-    "HERODIAS Oh, yes, I see it well, and the stars are falling like unripe figs, are they not? and the sun is becoming black like sackcloth of hair, and the kings of the earth are afraid. That at least one can see. The prophet is justified of his words in that at least, for truly the kings of the earth are afraid.... Let us go within. You are sick. They will say at Rome that you are mad. Let us go within, I tell you.THE VOICE OF IOKANAAN Who is this who cometh from Edom, who is this who cometh from Bozra, whose raiment is dyed with purple, who shineth in the beauty of his garments, who walketh mighty in his greatness? Wherefore is thy raiment stained with scarlet?",
-    "HERODIAS Let us go within.The voice of that man maddens me. I will not have my daughter dance while he is continually crying out. I will not have her dance while you look at her in this fashion. In a word, I will not have her dance.",
+    "SALOME I am waiting until my slaves bring perfumes to me and the seven veils, and take from off my feet my sandals. (Slaves bring perfumes and the seven veils, and take off the sandals of Salome.)",
+    "HEROD Ah, thou art to dance with naked feet! 'Tis well! 'Tis well! Thy little feet will be like white doves. They will be like little white flowers that dance upon the trees.... No, no, she is going to dance on blood! There is blood spilt on the ground. She must not dance on blood. It were an evil omen.",
+    "HERODIAS What is it to thee if she dance on blood? Thou hast waded deep enough in it.....",
+    "HEROD What is it to me? Ah! look at the moon! She has become red. She has become red as blood. Ah! the prophet prophesied truly. He prophesied that the moon would become as blood. Did he not prophesy it? All of ye heard him prophesying it. And now the moon has become as blood. Do ye not see it?",
+    "HERODIAS Oh, yes, I see it well, and the stars are falling like unripe figs, are they not? and the sun is becoming black like sackcloth of hair, and the kings of the earth are afraid. That at least one can see. The prophet is justified of his words in that at least, for truly the kings of the earth are afraid.... Let us go within. You are sick. They will say at Rome that you are mad. Let us go within, I tell you.",
+    "THE VOICE OF IOKANAAN Who is this who cometh from Edom, who is this who cometh from Bozra, whose raiment is dyed with purple, who shineth in the beauty of his garments, who walketh mighty in his greatness? Wherefore is thy raiment stained with scarlet?",
+    "HERODIAS Let us go within.",
+    "The voice of that man maddens me. I will not have my daughter dance while he is continually crying out. I will not have her dance while you look at her in this fashion. In a word, I will not have her dance.",
     "HEROD Do not rise, my wife, my queen, it will avail thee nothing. I will not go within till she hath danced. Dance, Salome, dance for me.",
-    "HERODIAS Do not dance, my daughter.SALOME I am ready, Tetrarch.",
-    "HEROD (Salome dances the dance of the seven veils.) Ah! wonderful! wonderful! You see that she has danced for me, your daughter. Come near, Salome, come near, that I may give thee thy fee. Ah! I pay a royal price to those who dance for my pleasure. I will pay thee royally. I will give thee whatsoever thy soul desireth. What wouldst thou have? Speak.SALOME (Kneeling.) I would that they presently bring me in a silver charger..",
+    "HERODIAS Do not dance, my daughter.",
+    "SALOME I am ready, Tetrarch.",
+    "HEROD (Salome dances the dance of the seven veils.) Ah! wonderful! wonderful! You see that she has danced for me, your daughter. Come near, Salome, come near, that I may give thee thy fee. Ah! I pay a royal price to those who dance for my pleasure. I will pay thee royally. I will give thee whatsoever thy soul desireth. What wouldst thou have? Speak.",
+    "SALOME (Kneeling.) I would that they presently bring me in a silver charger..",
     "HEROD (Laughing.) In a silver charger? Surely yes, in a silver charger. She is charming, is she not? What is it that thou wouldst have in a silver charger, O sweet and fair Salome, thou that art fairer than all the daughters of Judaea? What wouldst thou have them bring thee in a silver charger? Tell me. Whatsoever it may be, thou shalt receive it. My treasures belong to thee. What is it that thou wouldst have, Salome?",
-    "SALOME (Rising.) The head of Iokanaan.HERODIAS Ah! that is well said, my daughter.",
-    "HEROD No, no!HERODIAS That is well said, my daughter.",
+    "SALOME (Rising.) The head of Iokanaan.",
+    "HERODIAS Ah! that is well said, my daughter.",
+    "HEROD No, no!",
+    "HERODIAS That is well said, my daughter.",
     "HEROD No, no, Salome. It is not that thou desirest. Do not listen to thy mother's voice. She is ever giving thee evil counsel. Do not heed her.",
     "SALOME It is not my mother's voice that I heed. It is for mine own pleasure that I ask the head of Iokanaan in a silver charger. You have sworn an oath, Herod. Forget not that you have sworn an oath.",
-    "HEROD I know it. I have sworn an oath by my gods. I know it well. But. I pray thee, Salome, ask of me something else. Ask of me the half of my kingdom, and I will give it thee. But ask not of me what thy lips have asked.SALOME I ask of you the head of Iokanaan.",
+    "HEROD I know it. I have sworn an oath by my gods. I know it well. But. I pray thee, Salome, ask of me something else. Ask of me the half of my kingdom, and I will give it thee. But ask not of me what thy lips have asked.",
+    "SALOME I ask of you the head of Iokanaan.",
     "HEROD No, no, I will not give it thee.",
     "SALOME You have sworn an oath, Herod.",
-    "HERODIAS Yes, you have sworn an oath. Everybody heard you. You swore it before everybody.HEROD Peace, woman! It is not to you I speak.",
-    "HERODIAS My daughter has done well to ask the head of Iokanaan. He has covered me with insults. He has said unspeakable things against me. One can see that she loves her mother well. Do not yield, my daughter. He has sworn an oath, he has sworn an oath.HEROD Peace! Speak not to me!... Salome, I pray thee be not stubborn. I have ever been kind toward thee. I have ever loved thee... It may be that I have loved thee too much.",
-    "Therefore ask not this thing of me. This is a terrible thing, an awful thing to ask of me. Surely, I think thou art jesting.The head of a man that is cut from his body is ill to look upon, is it not? It is not meet that the eyes of a virgin should look upon such a thing. What pleasure couldst thou have in it? There is no pleasure that thou couldst have in it. No, no, it is not that thou desirest. Hearken to me. I have an emerald, a great emerald and round, that the minion of Caesar has sent unto me. When thou lookest through this emerald thou canst see that which passeth afar off. Caesar himself carries such an emerald when he goes to the circus. But my emerald is the larger. I know well that it is the larger. It is the largest emerald in the whole world. Thou wilt take that, wilt thou not? Ask it of me and I will give it thee.",
-    "SALOME I demand the head of Iokanaan.HEROD Thou art not listening. Thou art not listening. Suffer me to speak, Salome.",
-    "SALOME The head of Iokanaan!HEROD No, no, thou wouldst not have that. Thou sayest that but to trouble me, because that I have looked at thee and ceased not this night. It is true, I have looked at thee and ceased not this night. Thy beauty has troubled me. Thy beauty has grievously troubled me, and I have looked at thee overmuch. Nay, but I will look at thee no more. One should not look at anything. Neither at things, nor at people should one look. Only in mirrors is it well to look, for mirrors do but show us masks. Oh! oh! bring wine! I thirst.... Salome, Salome, let us be as friends.",
+    "HERODIAS Yes, you have sworn an oath. Everybody heard you. You swore it before everybody.",
+    "HEROD Peace, woman! It is not to you I speak.",
+    "HERODIAS My daughter has done well to ask the head of Iokanaan. He has covered me with insults. He has said unspeakable things against me. One can see that she loves her mother well. Do not yield, my daughter. He has sworn an oath, he has sworn an oath.",
+    "HEROD Peace! Speak not to me!... Salome, I pray thee be not stubborn. I have ever been kind toward thee. I have ever loved thee... It may be that I have loved thee too much.",
+    "Therefore ask not this thing of me. This is a terrible thing, an awful thing to ask of me. Surely, I think thou art jesting.",
+    "The head of a man that is cut from his body is ill to look upon, is it not? It is not meet that the eyes of a virgin should look upon such a thing. What pleasure couldst thou have in it? There is no pleasure that thou couldst have in it. No, no, it is not that thou desirest. Hearken to me. I have an emerald, a great emerald and round, that the minion of Caesar has sent unto me. When thou lookest through this emerald thou canst see that which passeth afar off. Caesar himself carries such an emerald when he goes to the circus. But my emerald is the larger. I know well that it is the larger. It is the largest emerald in the whole world. Thou wilt take that, wilt thou not? Ask it of me and I will give it thee.",
+    "SALOME I demand the head of Iokanaan.",
+    "HEROD Thou art not listening. Thou art not listening. Suffer me to speak, Salome.",
+    "SALOME The head of Iokanaan!",
+    "HEROD No, no, thou wouldst not have that. Thou sayest that but to trouble me, because that I have looked at thee and ceased not this night. It is true, I have looked at thee and ceased not this night. Thy beauty has troubled me. Thy beauty has grievously troubled me, and I have looked at thee overmuch. Nay, but I will look at thee no more. One should not look at anything. Neither at things, nor at people should one look. Only in mirrors is it well to look, for mirrors do but show us masks. Oh! oh! bring wine! I thirst.... Salome, Salome, let us be as friends.",
     "Bethink thee... Ah! what would I say? What was't? Ah! I remember it!... Salome,—",
     "nay but come nearer to me; I fear thou wilt not hear my words,—Salome, thou knowest my white peacocks, my beautiful white peacocks, that walk in the garden between the myrtles and the tall cypress-trees. Their beaks are gilded with gold and the grains that they eat are smeared with gold, and their feet are stained with purple. When they cry out the rain comes, and the moon shows herself in the heavens when they spread their tails.",
-    "Two by two they walk between the cypress-trees and the black myrtles, and each has a slave to tend it. Sometimes they fly across the trees, and anon they couch in the grass, and round the pools of the water. There are not in all the world birds so wonderful. I know that Caesar himself has no birds so fair as my birds. I will give thee fifty of my peacocks. They will follow thee whithersoever thou goest, and in the midst of them thou wilt be like unto the moon in the midst of a great white cloud.... I will give them to thee, all. I have but a hundred, and in the whole world there is no king who has peacocks like unto my peacocks. But I will give them all to thee. Only thou must loose me from my oath, and must not ask of me that which thy lips have asked of me. (He empties the cup of wine.)SALOME Give me the head of Iokanaan!",
-    "HERODIAS Well said, my daughter! As for you, you are ridiculous with your peacocks.HEROD Peace! you are always crying out. You cry out like a beast of prey. You must not cry in such fashion. Your voice wearies me. Peace, I tell you!... Salome, think on what thou art doing. It may be that this man comes from God. He is a holy man. The finger of God has touched him. God has put terrible words into his mouth. In the palace, as in the desert, God is ever with him.... It may be that He is, at least. One cannot tell, but it is possible that God is with him and for him. If he die also, peradventure some evil may befall me.",
-    "Verily, he has said that evil will befall some one on the day whereon he dies. On whom should it fall if it fall not on me? Remember, I slipped in blood when I came hither.Also did I not hear a beating of wings in the air, a beating of vast wings? These are ill omens. And there were other things. I am sure that there were other things, though I saw them not. Thou wouldst not that some evil should befall me, Salome? Listen to me again.",
-    "SALOME Give me the head of Iokanaan!HEROD Ah! thou art not listening to me. Be calm. As for me, am I not calm? I am altogether calm. Listen.",
-    "I have jewels hidden in this place—jewels that thy mother even has never seen; jewels that are marvellous to look at. I have a collar of pearls, set in four rows. They are like unto moons chained with rays of silver. They are even as half a hundred moons caught in a golden net. On the ivory breast of a queen they have rested. Thou shalt be as fair as a queen when thou wearest them.I have amethysts of two kinds; one that is black like wine, and one that is red like wine that one has coloured with water. I have topazes yellow as are the eyes of tigers, and topazes that are pink as the eyes of a wood-pigeon, and green topazes that are as the eyes of cats. I have opals that burn always, with a flame that is cold as ice, opals that make sad men's minds, and are afraid of the shadows. I have onyxes like the eyeballs of a dead woman. I have moonstones that change when the moon changes, and are wan when they see the sun. I have sapphires big like eggs, and as blue as blue flowers. The sea wanders within them, and the moon comes never to trouble the blue of their waves. I have chrysolites and beryls, and chrysoprases and rubies; I have sardonyx and hyacinth stones, and stones of chalcedony, and I will give them all unto thee, all, and other things will I add to them.",
-    "The King of the Indies has but even now sent me four fans fashioned from the feathers of parrots, and the King of Numidia a garment of ostrich feathers. I have a crystal, into which it is not lawful for a woman to look, nor may young men behold it until they have been beaten with rods. In a coffer of nacre I have three wondrous turquoises. He who wears them on his forehead can imagine things which are not, and he who carries them in his hand can turn the fruitful woman into a woman that is barren.These are great treasures. They are treasures above all price. But this is not all. In an ebony coffer I have two cups of amber that are like apples of pure gold. If an enemy pour poison into these cups they become like apples of silver. In a coffer incrusted with amber I have sandals incrusted with glass. I have mantles that have been brought from the land of the Serer, and bracelets decked about with carbuncles and with jade that come from the city of Euphrates....",
-    "What desirest thou more than this, Salome? Tell me the thing that thou desirest, and I will give it thee. All that thou askest I will give thee, save one thing only. I will give thee all that is mine, save only the life of one man. I will give thee the mantle of the high priest. I will give thee the veil of the sanctuary.THE JEWS Oh! oh!",
+    "Two by two they walk between the cypress-trees and the black myrtles, and each has a slave to tend it. Sometimes they fly across the trees, and anon they couch in the grass, and round the pools of the water. There are not in all the world birds so wonderful. I know that Caesar himself has no birds so fair as my birds. I will give thee fifty of my peacocks. They will follow thee whithersoever thou goest, and in the midst of them thou wilt be like unto the moon in the midst of a great white cloud.... I will give them to thee, all. I have but a hundred, and in the whole world there is no king who has peacocks like unto my peacocks. But I will give them all to thee. Only thou must loose me from my oath, and must not ask of me that which thy lips have asked of me. (He empties the cup of wine.)",
+    "SALOME Give me the head of Iokanaan!",
+    "HERODIAS Well said, my daughter! As for you, you are ridiculous with your peacocks.",
+    "HEROD Peace! you are always crying out. You cry out like a beast of prey. You must not cry in such fashion. Your voice wearies me. Peace, I tell you!... Salome, think on what thou art doing. It may be that this man comes from God. He is a holy man. The finger of God has touched him. God has put terrible words into his mouth. In the palace, as in the desert, God is ever with him.... It may be that He is, at least. One cannot tell, but it is possible that God is with him and for him. If he die also, peradventure some evil may befall me.",
+    "Verily, he has said that evil will befall some one on the day whereon he dies. On whom should it fall if it fall not on me? Remember, I slipped in blood when I came hither.",
+    "Also did I not hear a beating of wings in the air, a beating of vast wings? These are ill omens. And there were other things. I am sure that there were other things, though I saw them not. Thou wouldst not that some evil should befall me, Salome? Listen to me again.",
+    "SALOME Give me the head of Iokanaan!",
+    "HEROD Ah! thou art not listening to me. Be calm. As for me, am I not calm? I am altogether calm. Listen.",
+    "I have jewels hidden in this place—jewels that thy mother even has never seen; jewels that are marvellous to look at. I have a collar of pearls, set in four rows. They are like unto moons chained with rays of silver. They are even as half a hundred moons caught in a golden net. On the ivory breast of a queen they have rested. Thou shalt be as fair as a queen when thou wearest them.",
+    "I have amethysts of two kinds; one that is black like wine, and one that is red like wine that one has coloured with water. I have topazes yellow as are the eyes of tigers, and topazes that are pink as the eyes of a wood-pigeon, and green topazes that are as the eyes of cats. I have opals that burn always, with a flame that is cold as ice, opals that make sad men's minds, and are afraid of the shadows. I have onyxes like the eyeballs of a dead woman. I have moonstones that change when the moon changes, and are wan when they see the sun. I have sapphires big like eggs, and as blue as blue flowers. The sea wanders within them, and the moon comes never to trouble the blue of their waves. I have chrysolites and beryls, and chrysoprases and rubies; I have sardonyx and hyacinth stones, and stones of chalcedony, and I will give them all unto thee, all, and other things will I add to them.",
+    "The King of the Indies has but even now sent me four fans fashioned from the feathers of parrots, and the King of Numidia a garment of ostrich feathers. I have a crystal, into which it is not lawful for a woman to look, nor may young men behold it until they have been beaten with rods. In a coffer of nacre I have three wondrous turquoises. He who wears them on his forehead can imagine things which are not, and he who carries them in his hand can turn the fruitful woman into a woman that is barren.",
+    "These are great treasures. They are treasures above all price. But this is not all. In an ebony coffer I have two cups of amber that are like apples of pure gold. If an enemy pour poison into these cups they become like apples of silver. In a coffer incrusted with amber I have sandals incrusted with glass. I have mantles that have been brought from the land of the Serer, and bracelets decked about with carbuncles and with jade that come from the city of Euphrates....",
+    "What desirest thou more than this, Salome? Tell me the thing that thou desirest, and I will give it thee. All that thou askest I will give thee, save one thing only. I will give thee all that is mine, save only the life of one man. I will give thee the mantle of the high priest. I will give thee the veil of the sanctuary.",
+    "THE JEWS Oh! oh!",
     "HERODIAS Give me the head of Iokanaan!",
-    "HEROD (Sinking back in his seat.)Let her be given what she asks! Of a truth she is her mother's child. (The first soldier approaches. Herodias draws from the hand of the Tetrarch the ring of death, and gives it to the Soldier, who straightway bears it to the Executioner. The Executioner looks scared.)",
-    "Who has taken my ring? There was a ring on my right hand. Who has drunk my wine? There was wine in my cup. It was full of wine. Some one has drunk it! Oh! surely some evil will befall some one. (The Executioner goes down into the cistern.)Ah! wherefore did I give my oath? Hereafter let no king swear an oath. If he keep it not, it is terrible, and if he keep it, it is terrible also.",
+    "HEROD (Sinking back in his seat.)",
+    "Let her be given what she asks! Of a truth she is her mother's child. (The first soldier approaches. Herodias draws from the hand of the Tetrarch the ring of death, and gives it to the Soldier, who straightway bears it to the Executioner. The Executioner looks scared.)",
+    "Who has taken my ring? There was a ring on my right hand. Who has drunk my wine? There was wine in my cup. It was full of wine. Some one has drunk it! Oh! surely some evil will befall some one. (The Executioner goes down into the cistern.)",
+    "Ah! wherefore did I give my oath? Hereafter let no king swear an oath. If he keep it not, it is terrible, and if he keep it, it is terrible also.",
     "HERODIAS My daughter has done well.",
     "HEROD I am sure that some misfortune will happen.",
-    "SALOME (She leans over the cistern and listens.) There is no sound. I hear nothing. Why does he not cry out, this man? Ah! if any man sought to kill me, I would cry out, I would struggle, I would not suffer.... Strike, strike, Naaman, strike, I tell you.... No, I hear nothing. There is a silence, a terrible silence. Ah! something has fallen upon the ground. I heard something fall. It was the sword of the executioner. He is afraid, this slave. He has dropped his sword. He dares not kill him. He is a coward, this slave! Let soldiers be sent. (She sees the Page of Herodias and addresses him.)Come hither. Thou wert the friend of him who is dead, wert thou not? Well, I tell thee, there are not dead men enough. Go to the soldiers and bid them go down and bring me the thing I ask, the thing the Tetrarch has promised me, the thing that is mine. (The Page recoils. She turns to the soldiers.)",
-    "Hither, ye soldiers. Get ye down into this cistern and bring me the head of this man. Tetrarch, Tetrarch, command your soldiers that they bring me the head of Iokanaan.(A huge black arm, the arm of the Executioner, comes forth from the cistern, bearing on a silver shield the head of Iokanaan. Salome seizes it. Herod hides his face with his cloak. Herodias smiles and fans herself. The Nazarenes fall on their knees and begin to pray.)",
-    "Ah! thou wouldst not suffer me to kiss thy mouth, Iokanaan. Well! I will kiss it now. I will bite it with my teeth as one bites a ripe fruit. Yes, I will kiss thy mouth, Iokanaan. I said it; did I not say it? I said it. Ah! I will kiss it now.... But wherefore dost thou not look at me, Iokanaan? Thine eyes that were so terrible, so full of rage and scorn, are shut now. Wherefore are they shut? Open thine eyes! Lift up thine eyelids, Iokanaan! Wherefore dost thou not look at me? Art thou afraid of me, Iokanaan, that thou wilt not look at me?...And thy tongue, that was like a red snake darting poison, it moves no more, it speaks no words, Iokanaan, that scarlet viper that spat its venom upon me. It is strange, is it not? How is it that the red viper stirs no longer?... Thou wouldst have none of me, Iokanaan. Thou rejectedst me. Thou didst speak evil words against me. Thou didst bear thyself toward me as to a harlot, as to a woman that is a wanton, to me, Salome, daughter of Herodias, Princess of Judaea!",
+    "SALOME (She leans over the cistern and listens.) There is no sound. I hear nothing. Why does he not cry out, this man? Ah! if any man sought to kill me, I would cry out, I would struggle, I would not suffer.... Strike, strike, Naaman, strike, I tell you.... No, I hear nothing. There is a silence, a terrible silence. Ah! something has fallen upon the ground. I heard something fall. It was the sword of the executioner. He is afraid, this slave. He has dropped his sword. He dares not kill him. He is a coward, this slave! Let soldiers be sent. (She sees the Page of Herodias and addresses him.)",
+    "Come hither. Thou wert the friend of him who is dead, wert thou not? Well, I tell thee, there are not dead men enough. Go to the soldiers and bid them go down and bring me the thing I ask, the thing the Tetrarch has promised me, the thing that is mine. (The Page recoils. She turns to the soldiers.)",
+    "Hither, ye soldiers. Get ye down into this cistern and bring me the head of this man. Tetrarch, Tetrarch, command your soldiers that they bring me the head of Iokanaan.",
+    "(A huge black arm, the arm of the Executioner, comes forth from the cistern, bearing on a silver shield the head of Iokanaan. Salome seizes it. Herod hides his face with his cloak. Herodias smiles and fans herself. The Nazarenes fall on their knees and begin to pray.)",
+    "Ah! thou wouldst not suffer me to kiss thy mouth, Iokanaan. Well! I will kiss it now. I will bite it with my teeth as one bites a ripe fruit. Yes, I will kiss thy mouth, Iokanaan. I said it; did I not say it? I said it. Ah! I will kiss it now.... But wherefore dost thou not look at me, Iokanaan? Thine eyes that were so terrible, so full of rage and scorn, are shut now. Wherefore are they shut? Open thine eyes! Lift up thine eyelids, Iokanaan! Wherefore dost thou not look at me? Art thou afraid of me, Iokanaan, that thou wilt not look at me?...",
+    "And thy tongue, that was like a red snake darting poison, it moves no more, it speaks no words, Iokanaan, that scarlet viper that spat its venom upon me. It is strange, is it not? How is it that the red viper stirs no longer?... Thou wouldst have none of me, Iokanaan. Thou rejectedst me. Thou didst speak evil words against me. Thou didst bear thyself toward me as to a harlot, as to a woman that is a wanton, to me, Salome, daughter of Herodias, Princess of Judaea!",
     "Well, I still live, but thou art dead, and thy head belongs to me. I can do with it what I will. I can throw it to the dogs and to the birds of the air.",
     "That which the dogs leave, the birds of the air shall devour....",
     "Ah, Iokanaan, Iokanaan, thou wert the man that I loved alone among men! All other men were hateful to me. But thou wert beautiful! Thy body was a column of ivory set upon feet of silver. It was a garden full of doves and lilies of silver. It was a tower of silver decked with shields of ivory. There was nothing in the world so white as thy body. There was nothing in the world so black as thy hair. In the whole world there was nothing so red as thy mouth. Thy voice was a censer that scattered strange perfumes, and when I looked on thee I heard a strange music. Ah! wherefore didst thou not look at me, Iokanaan?",
@@ -2251,8 +2663,10 @@
     "HEROD She is monstrous, thy daughter; I tell thee she is monstrous. In truth, what she has done is a great crime. I am sure that it is a crime against some unknown God.",
     "HERODIAS I am well pleased with my daughter. She has done well. And I would stay here now.",
     "HEROD (Rising.) Ah! There speaks my brother's wife! Come! I will not stay in this place. Come, I tell thee. Surely some terrible thing will befall. Manasseh, Issachar, Ozias, put out the torches. I will not look at things, I will not suffer things to look at me. Put out the torches! Hide the moon! Hide the stars! Let us hide ourselves in our palace, Herodias. I begin to be afraid. (The slaves put out the torches. The stars disappear. A great cloud crosses the moon and conceals it completely. The stage becomes quite dark. The Tetrarch begins to climb the staircase.)",
-    "THE VOICE OF SALOME Ah! I have kissed thy mouth, Iokanaan, I have kissed thy mouth. There was a bitter taste on thy lips. Was it the taste of blood?... Nay; but perchance it was the taste of love.. They say that love hath a bitter taste.But what matter? what matter? I have kissed thy mouth, Iokanaan, I have kissed thy mouth. (A ray of moonlight falls on Salome and illumines her.)",
-    "HEROD (Turning round and seeing Salome.) Kill that woman! (The soldiers rush forward and crush beneath their shields, Salome, daughter of Herodias, Princess of Judaea.)(CURTAIN.)"
+    "THE VOICE OF SALOME Ah! I have kissed thy mouth, Iokanaan, I have kissed thy mouth. There was a bitter taste on thy lips. Was it the taste of blood?... Nay; but perchance it was the taste of love.. They say that love hath a bitter taste.",
+    "But what matter? what matter? I have kissed thy mouth, Iokanaan, I have kissed thy mouth. (A ray of moonlight falls on Salome and illumines her.)",
+    "HEROD (Turning round and seeing Salome.) Kill that woman! (The soldiers rush forward and crush beneath their shields, Salome, daughter of Herodias, Princess of Judaea.)",
+    "(CURTAIN.)"
    ]
   }
  ]

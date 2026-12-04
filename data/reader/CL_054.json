@@ -8,85 +8,187 @@
  "chapters": [
   {
    "chapter_idx": 1,
-   "title_zh": "引子",
+   "title_zh": "涡堤孩新婚歌",
    "title_en": "Chapter_02",
    "pairs": [
     {
-     "zh": "引子引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
-     "en": "Chapter_02"
+     "zh": "涡堤孩新婚歌",
+     "en": "Chapter_02 Contents"
     },
     {
-     "zh": "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
-     "en": "Contents目录CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMANCHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMANCHAPTER III HOW THEY FOUND UNDINE AGAIN"
+     "zh": "徐志摩",
+     "en": "目录"
     },
     {
-     "zh": "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
-     "en": "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOODCHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORYCHAPTER VI OF A NUPTIAL CEREMONYCHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING"
+     "zh": "小溪儿碧冷冷，笑盈盈讲新闻，",
+     "en": "CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN"
     },
     {
-     "zh": "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
+     "zh": "青草地里打滚，不负半点儿责任；",
+     "en": "CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMAN"
+    },
+    {
+     "zh": "砂块儿疏松，石砾儿轻灵，",
+     "en": "CHAPTER III HOW THEY FOUND UNDINE AGAIN"
+    },
+    {
+     "zh": "小溪儿一跳一跳地向前飞行，",
+     "en": "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOOD CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORY"
+    },
+    {
+     "zh": "流到了河，暖融融的流波，",
+     "en": "CHAPTER VI OF A NUPTIAL CEREMONY"
+    },
+    {
+     "zh": "闪亮的银波，阳光里微酡，",
+     "en": "CHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING"
+    },
+    {
+     "zh": "小溪儿笑呷呷地跳入了河，",
      "en": "CHAPTER VIII THE DAY AFTER THE WEDDING"
     },
     {
-     "zh": "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
-     "en": "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM"
+     "zh": "闹嚷嚷地合唱一曲新婚歌，",
+     "en": "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM CHAPTER X HOW THEY LIVED IN THE CITY"
     },
     {
-     "zh": "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
-     "en": "CHAPTER X HOW THEY LIVED IN THE CITY"
+     "zh": "“开门，水晶的龙宫，涡堤孩已经成功，她嫁了一个美丽的丈夫，取得了她的灵魂整个。”",
+     "en": "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY CHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITY"
     },
     {
-     "zh": "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
-     "en": "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAYCHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITYCHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTENCHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHTCHAPTER XV THE JOURNEY TO VIENNACHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND"
+     "zh": "小涟儿喜孜孜地窜近了河岸，",
+     "en": "CHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTEN"
     },
     {
-     "zh": "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
-     "en": "CHAPTER XVII THE KNIGHT’S DREAMCHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED"
+     "zh": "手挽着水草，紧靠着芦苇，",
+     "en": "CHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHT"
     },
     {
-     "zh": "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
-     "en": "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED引子涡堤孩新婚歌快来吧，涡堤孩！第一章 骑士来渔翁家的情形第二章 涡堤孩到渔人家里的情形"
+     "zh": "凑近他们的耳朵，",
+     "en": "CHAPTER XV THE JOURNEY TO VIENNA"
     },
     {
-     "zh": "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
-     "en": "第三章 他们找到涡堤孩的情形第四章 骑士在林中经过的情形第五章 骑士住在湖边的情形第六章 结婚第七章 结婚以后当晚的情形第八章 结婚次日"
+     "zh": "把新闻讲一回，这是个秘密，",
+     "en": "CHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND"
     },
     {
-     "zh": "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
-     "en": "第九章 骑士偕其妻同归第十章 他们在城中居住的情形第十一章 培儿托达的生日第十二章 他们从皇城动身旅行第十三章 他们居住在林斯推顿城堡时的情形第十四章 培儿托达偕骑士回家的情形"
+     "zh": "但是秘密也无害，",
+     "en": "CHAPTER XVII THE KNIGHT’S DREAM"
     },
     {
-     "zh": "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。",
-     "en": "第十五章 维也纳旅行第十六章 黑尔勃朗此后所遭逢的情形第十七章 骑士的梦第十八章 黑尔勃郎举行婚礼的情形第十九章 骑士黑尔勃郎埋葬的情形返回总目录"
+     "zh": "小涧儿流入河，",
+     "en": "CHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED"
+    },
+    {
+     "zh": "河水儿流到海，",
+     "en": "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED 引子"
+    },
+    {
+     "zh": "我们的消息，",
+     "en": "涡堤孩新婚歌 快来吧，涡堤孩！"
+    },
+    {
+     "zh": "几个转身就传遍。",
+     "en": "第一章 骑士来渔翁家的情形 第二章 涡堤孩到渔人家里的情形"
+    },
+    {
+     "zh": "青湛湛的河水，",
+     "en": "第三章 他们找到涡堤孩的情形 第四章 骑士在林中经过的情形"
+    },
+    {
+     "zh": "曲泠泠的流转，",
+     "en": "第五章 骑士住在湖边的情形 第六章 结婚"
+    },
+    {
+     "zh": "绕一个梅花岛，",
+     "en": "第七章 结婚以后当晚的情形 第八章 结婚次日"
+    },
+    {
+     "zh": "画几个美人涡，",
+     "en": "第九章 骑士偕其妻同归 第十章 他们在城中居住的情形"
+    },
+    {
+     "zh": "流出了山峡口，",
+     "en": "第十一章 培儿托达的生日 第十二章 他们从皇城动身旅行"
+    },
+    {
+     "zh": "流入了大海波，",
+     "en": "第十三章 他们居住在林斯推顿城堡时的情形 第十四章 培儿托达偕骑士回家的情形"
+    },
+    {
+     "zh": "笑呼呼地轻唱一回新婚歌，",
+     "en": "第十五章 维也纳旅行 第十六章 黑尔勃朗此后所遭逢的情形"
+    },
+    {
+     "zh": "“开门，水晶的龙宫，涡堤孩已经成功，她嫁了一个美丽的丈夫，取得了她的灵魂整个。”",
+     "en": "第十七章 骑士的梦 第十八章 黑尔勃郎举行婚礼的情形"
+    },
+    {
+     "zh": "本诗发表于1925年《晨刊副镌》第60号",
+     "en": "第十九章 骑士黑尔勃郎埋葬的情形 返回总目录"
     }
    ],
    "zh_paragraphs": [
-    "引子引子里面绝无要紧话，爱听故事不爱听空谈诸君，可以不必白费时光，从第一章看起就是。",
-    "我一年前看了“Undine”（涡堤孩）那段故事以后，非但很感动，并觉其结构文笔并极精妙，当时就想可惜我和母亲不在一起，否则若然我随看随讲，她一定很乐意听。此次偶尔兴动，一口气将它翻了出来，如此母亲虽在万里外不能当面听我讲，也可以看我的译文。译笔很是粗忽，老实说我自己付印前一遍都不曾复看，其中错讹的字句，一定不少，这是我要道歉的一点。其次因为我原意是给母亲看的，所以动笔的时候，就以她看得懂与否作标准，结果南腔北调杂格得很，但是她看我知道恰好，如其这故事能有幸传出我家庭以外，我不得不为译笔之芜杂道歉。",
-    "这篇故事，算是西欧文学里有名的浪漫事（Romance）之一。大陆上有乐剧（Undine opera），英国著名剧评家W.L.Courtney将这故事编成三幕的剧本。此外英译有两种，我现在翻的是高斯（Edmund Gosse）的译本[1]。高斯自身是近代英国文学界里一个重要分子，他还活着。他是一诗人，但是他文学评论家的身份更高。他读书之多、学识之博，与Edward Dowden和George Saintsbury齐名，他们三人的评论，都是渊源于19世纪评坛大师法人圣佩韦（Sainte-Beuve），而高斯文笔之条畅精美，尤在Dowden之上，（Saintsbury文学知识浩如烟海，英法文学，几于全欧文学，彼直一气吸尽，然其文字殊晦涩，读者皆病之。）其Undine译文，算是译界难得之佳构，惜其书已绝版耳。",
-    "高斯译文前有一长篇La Motte Funqué的研究，讲他在德文学界的位置及其事略，我懒得翻，简要一提就算。",
-    "这段故事作者的完全名字是Friedrich Heinrich Karl, Baron de la Fouqué，我现在简称他为福凯，他生在德国，祖先是法国的贵族。他活了65岁，从1777年到1843年。",
-    "他生平只有两样嗜好——当兵的荣耀和写浪漫的故事。他自己就是个浪漫人。",
-    "他的职业是军官，但他文学的作品，戏曲、诗、小说、报章文字等类，也着实可观，不过大部分都是不相干的，他在文学界的名气，全靠三四个浪漫事——Sintram, Der Zauberring, Thiodulfs, Undine，末了一个尤其重要。",
-    "福凯算是19世纪浪漫派最后也是最纯粹的一个作者。他谨守浪漫派的壁垒，丝毫不让步，人家都叫他Don Quixote。他总是全身军服，带着腰剑，顾盼自豪，时常骑了高头大马，在柏林大街上出风头。他最崇拜战争，爱国。他曾说：“打仗是大丈夫精神身体的唯一完美真正职业。”岂不可笑？",
-    "他的Undine是1811年出版。那故事的来源，是希腊神话和中世纪迷信。歌德（Goethe）曾经将水火木土四原行假定作人，叫火为Salamander，水为Undine，木为Sylphe，土为Kobold。福凯就借用Undine，以及Melusine和Lohengirn（Wagners Opera，瓦格纳著名的乐剧）的神话关联起来写成这段故事。那大音乐家瓦格纳很看重福凯，他临死那一晚，手里还拿着一本Undine。",
-    "福凯发表了这篇故事，声名大震，一霎时Undine传遍全欧，英、法、意、俄不久都有译文。歌德和席勒都认识福凯，他们不很注意他的诗文。但是歌德读了Undine，大为称赞，说可怜的福凯这回居然撞着了纯金。海涅（Heine，大诗家）平常对福凯也很冷淡，但是这一次也出劲地赞美。他说Undine是一篇非常可爱的诗：“此是真正接吻；诗的天才和眠之春接吻，春开眼一笑，所有的蔷薇玫瑰，一齐呼出最香的气息，所有的黄莺一齐唱起他们最甜的歌儿——这是我们优美的福凯怀抱在他文字里的情景，叫作涡堤孩。”",
-    "所以这篇故事虽然情节荒唐，身份却是很高，曾经瓦格纳崇拜，歌德称羡，海涅鼓掌，又有人制成乐，编成剧，各国都有译本，现在所翻的又是高斯的手笔——就是我的译手太不像样罢了。",
-    "现今国内思想进步，各事维新，在文学界内大众注意的是什么自然主义、象征主义、将来主义、新浪漫主义，也许还有立方主义、球形主义，怪不得连罗素都啧啧称赞说中国少年的思想真敏锐前进，比日本人强多了（他亲口告诉我的，但不知道他这话里有没有Irony，我希望没有）。在这样一日万里情形之下，忽然出现了一篇稀旧荒谬的浪漫事，人家不要笑话吗？但是我声明在前，我译这篇东西本来不敢妄想高明文学先生寓目；我想世界上不见得全是聪明人，像我这样旧式腐败的脾胃，也不见得独一无二，所以胆敢将这段译文付印——至少我母亲总会领情的。"
+    "涡堤孩新婚歌",
+    "徐志摩",
+    "小溪儿碧冷冷，笑盈盈讲新闻，",
+    "青草地里打滚，不负半点儿责任；",
+    "砂块儿疏松，石砾儿轻灵，",
+    "小溪儿一跳一跳地向前飞行，",
+    "流到了河，暖融融的流波，",
+    "闪亮的银波，阳光里微酡，",
+    "小溪儿笑呷呷地跳入了河，",
+    "闹嚷嚷地合唱一曲新婚歌，",
+    "“开门，水晶的龙宫，涡堤孩已经成功，她嫁了一个美丽的丈夫，取得了她的灵魂整个。”",
+    "小涟儿喜孜孜地窜近了河岸，",
+    "手挽着水草，紧靠着芦苇，",
+    "凑近他们的耳朵，",
+    "把新闻讲一回，这是个秘密，",
+    "但是秘密也无害，",
+    "小涧儿流入河，",
+    "河水儿流到海，",
+    "我们的消息，",
+    "几个转身就传遍。",
+    "青湛湛的河水，",
+    "曲泠泠的流转，",
+    "绕一个梅花岛，",
+    "画几个美人涡，",
+    "流出了山峡口，",
+    "流入了大海波，",
+    "笑呼呼地轻唱一回新婚歌，",
+    "“开门，水晶的龙宫，涡堤孩已经成功，她嫁了一个美丽的丈夫，取得了她的灵魂整个。”",
+    "本诗发表于1925年《晨刊副镌》第60号"
    ],
    "en_paragraphs": [
-    "Chapter_02",
-    "Contents目录CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMANCHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMANCHAPTER III HOW THEY FOUND UNDINE AGAIN",
-    "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOODCHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORYCHAPTER VI OF A NUPTIAL CEREMONYCHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING",
+    "Chapter_02 Contents",
+    "目录",
+    "CHAPTER I HOW THE KNIGHT CAME TO THE FISHERMAN",
+    "CHAPTER II IN WHAT WAY UNDINE HAD COME TO THE FISHERMAN",
+    "CHAPTER III HOW THEY FOUND UNDINE AGAIN",
+    "CHAPTER IV OF THAT WHICH THE KNIGHT ENCOUNTERED IN THE WOOD CHAPTER V HOW THE KNIGHT LIVED ON THE LITTLE PROMONTORY",
+    "CHAPTER VI OF A NUPTIAL CEREMONY",
+    "CHAPTER VII WHAT FURTHER HAPPENED ON THE EVENING OF THE WEDDING",
     "CHAPTER VIII THE DAY AFTER THE WEDDING",
-    "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM",
-    "CHAPTER X HOW THEY LIVED IN THE CITY",
-    "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAYCHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITYCHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTENCHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHTCHAPTER XV THE JOURNEY TO VIENNACHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND",
-    "CHAPTER XVII THE KNIGHT’S DREAMCHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED",
-    "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED引子涡堤孩新婚歌快来吧，涡堤孩！第一章 骑士来渔翁家的情形第二章 涡堤孩到渔人家里的情形",
-    "第三章 他们找到涡堤孩的情形第四章 骑士在林中经过的情形第五章 骑士住在湖边的情形第六章 结婚第七章 结婚以后当晚的情形第八章 结婚次日",
-    "第九章 骑士偕其妻同归第十章 他们在城中居住的情形第十一章 培儿托达的生日第十二章 他们从皇城动身旅行第十三章 他们居住在林斯推顿城堡时的情形第十四章 培儿托达偕骑士回家的情形",
-    "第十五章 维也纳旅行第十六章 黑尔勃朗此后所遭逢的情形第十七章 骑士的梦第十八章 黑尔勃郎举行婚礼的情形第十九章 骑士黑尔勃郎埋葬的情形返回总目录"
+    "CHAPTER IX HOW THE KNIGHT TOOK HIS YOUNG WIFE WITH HIM CHAPTER X HOW THEY LIVED IN THE CITY",
+    "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY CHAPTER XII HOW THEY DEPARTED FROM THE IMPERIAL CITY",
+    "CHAPTER XIII HOW THEY LIVED AT CASTLE RINGSTETTEN",
+    "CHAPTER XIV HOW BERTALDA RETURNED HOME WITH THE KNIGHT",
+    "CHAPTER XV THE JOURNEY TO VIENNA",
+    "CHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND",
+    "CHAPTER XVII THE KNIGHT’S DREAM",
+    "CHAPTER XVIII HOW THE KNIGHT HULDBRAND IS MARRIED",
+    "CHAPTER XIX HOW THE KNIGHT HULDBRAND WAS BURIED 引子",
+    "涡堤孩新婚歌 快来吧，涡堤孩！",
+    "第一章 骑士来渔翁家的情形 第二章 涡堤孩到渔人家里的情形",
+    "第三章 他们找到涡堤孩的情形 第四章 骑士在林中经过的情形",
+    "第五章 骑士住在湖边的情形 第六章 结婚",
+    "第七章 结婚以后当晚的情形 第八章 结婚次日",
+    "第九章 骑士偕其妻同归 第十章 他们在城中居住的情形",
+    "第十一章 培儿托达的生日 第十二章 他们从皇城动身旅行",
+    "第十三章 他们居住在林斯推顿城堡时的情形 第十四章 培儿托达偕骑士回家的情形",
+    "第十五章 维也纳旅行 第十六章 黑尔勃朗此后所遭逢的情形",
+    "第十七章 骑士的梦 第十八章 黑尔勃郎举行婚礼的情形",
+    "第十九章 骑士黑尔勃郎埋葬的情形 返回总目录"
    ]
   },
   {
@@ -1128,7 +1230,7 @@
     },
     {
      "zh": "“哈哈，”生客笑道，“你倒结得好婚姻，连亲戚都不认了！什么，连你伯父枯尔庞都不理睬，你记不记得他当初背着你到这儿来的？”",
-     "en": "But she turned from him with alarm, and exclaimed：“I have nothing more to do with you.”“Ho, ho，”laughed the stranger，“what is this immensely grand marriage you have made, that you don't know your own relations any longer?Have you forgotten your uncle Kuhleborn, who so faithfully bore you on his back through this region?”"
+     "en": "But she turned from him with alarm, and exclaimed：“I have nothing more to do with you.” “Ho, ho，”laughed the stranger，“what is this immensely grand marriage you have made, that you don't know your own relations any longer?Have you forgotten your uncle Kuhleborn, who so faithfully bore you on his back through this region?”"
     },
     {
      "zh": "涡堤孩答道：“我一定要请求你再也不来见我。我现在很怕你，要是我丈夫见我和这样怪伴在一起，有这样稀奇的亲戚，他不要吃吓吗？”",
@@ -1152,7 +1254,7 @@
     },
     {
      "zh": "壮健的骑士，",
-     "en": "Rash knight，Brave knight，"
+     "en": "Rash knight， Brave knight，"
     },
     {
      "zh": "我不生气，",
@@ -1212,13 +1314,13 @@
     "“And to pass from one thing to another, who may you be yourself?”asked the stranger.",
     "“I am called Father Heilmann，”said the holy man；“and I come from the monastery of‘our Lady'which lies on the other side of thelake.”",
     "“Indeed，”replied the stranger；“my name is Kuhleborn, and so far as courtesy is concerned I might claim the title of Lord of Kuhleborn, or free Lord of Kuhleborn；for I am as free as the birds in the forest and perhaps a little more so. For example, I have now something to say to the young lady there.”And before they were aware of his intention, he was at the other side of the priest, close beside Undine, stretching himself up to whisper something in her ear.",
-    "But she turned from him with alarm, and exclaimed：“I have nothing more to do with you.”“Ho, ho，”laughed the stranger，“what is this immensely grand marriage you have made, that you don't know your own relations any longer?Have you forgotten your uncle Kuhleborn, who so faithfully bore you on his back through this region?”",
+    "But she turned from him with alarm, and exclaimed：“I have nothing more to do with you.” “Ho, ho，”laughed the stranger，“what is this immensely grand marriage you have made, that you don't know your own relations any longer?Have you forgotten your uncle Kuhleborn, who so faithfully bore you on his back through this region?”",
     "“I beg you, nevertheless，”replied Undine，“not to appear in my presence again. I am now afraid of you；and suppose my husband should learn to avoid me when he sees me in such strange company and with such relations！”",
     "“My little niece，”said Kuhleborn，“you must not forget that I am with you here as a guide；the spirits of earth that haunt this place might otherwise play some of their stupid pranks with you. Let me therefore go quietly on with you；the old priest there remembered me better than you appear to have done, for he assured me just now that I seemed familiar to him, and that I must have been with him in the boat, out of which he fell into the water.I was so, truly enough；for I was the water-spout that carried him out of it and washed himsafely ashore for your wedding.”",
     "Undine and the knight turned toward Father Heilmann；but he seemed walking on, as in a sort of dream, and no longer to be conscious of all that was passing. Undine then said to Kuhleborn，“I see yonder the end of the forest.We no longer need your help, and nothing causes us alarm but yourself.I beg you, therefore, in all love and good-will, vanish, and let us proceed in peace.”",
     "Kuhleborn seemed to become angry at this；his countenance assumed a frightful expression, and he grinned fercely at Undine, who screamed aloud and called upon her husband for assistance. As quick as lightning, the knight sprang to the other side of the horse, and aimed his sharp sword at Kuhleborn's head.But the sword cut through a waterfall, which was rushing down near them from a lofty crag；and with a splash, which almost sounded like a burst of laughter, it poured over them and wet them through to the skin.",
     "The priest, as if suddenly awaking, exclaimed：“I have long been expecting that, for the stream ran down from the height so close to us. At first it really seemed to me like a man, and as if it could speak.”As the waterfall came rushing down, it distinctly uttered these words in Huldbrand's ear：—",
-    "Rash knight，Brave knight，",
+    "Rash knight， Brave knight，",
     "Rage, feel I not，",
     "Chide, will I not.",
     "But ever guard thy little wife as well，",
@@ -1302,7 +1404,7 @@
     },
     {
      "zh": "那天涡堤孩请客，主客都已入席。培儿托达遍戴珍珠花朵，朝外坐着，光艳四照，好比春季的女神，她的两旁是涡堤孩和黑尔勃郎。等得正菜吃过，点心送上来时，德国旧时习惯，照例直开大门，好使外边人望进来看见，是与众共乐的意思。仆役拿盘托着酒和糕饼分给他们。黑尔勃郎和培儿托达都急于要知这涡堤孩答应报告的消息，老是望着她。但是她不加理睬，独自眯眯笑着只当没有那回事。和她熟悉的人，见得出她欢容满面，两叶樱唇，喜矜矜好像时常要吐露她忍着的秘密，但是她盘马弯弓故意不发，好比小孩难得吃到一块甜食，舍不得一起咽下，含含舐舐，还要摸出来看看。黑尔勃郎和培儿托达明知她在那里卖关子，可也没有法想，只得耐着，心里怦怦地跳动，静等这乖乖献宝。同座有几个人请涡堤孩唱歌。她很愿意，叫人去取过她的琴来，弹着唱道——",
-     "en": "The company were sitting at dinner；Bertalda, looking like some goddess of spring with her flowers and jewels, the presents of her foster-parents and friends, was placed between Undine and Huldbrand. When the rich repast was ended, and the last course had appeared, the doors were left open, according to a good old German custom, that the common people might look on, and take part in the festivity of the nobles.Servants were carrying round cake and wine among the spectators.Huldbrand and Bertalda were waiting with secret impatience for the promised explanation, and sat with their eyes fxed steadily on Undine.But the beautiful wife still continued silent, and only kept smiling to herself with secret and hearty satisfaction.All who knew of the promise she had given could see that she was every moment on the point of betraying her happy secret, and that it was with a sort of longing renunciation that she withheld it, just as children sometimes delay the enjoyment of their choicest morsels.Bertalda and Huldbrand shared this delightful feeling, and expected with fearful hope the tidings which were to fall from the lips of Undine.Several of the company pressed Undine to sing.The request seemed opportune, and ordering her lute to bebrought, she sang the following words：—Bright opening day，"
+     "en": "The company were sitting at dinner；Bertalda, looking like some goddess of spring with her flowers and jewels, the presents of her foster-parents and friends, was placed between Undine and Huldbrand. When the rich repast was ended, and the last course had appeared, the doors were left open, according to a good old German custom, that the common people might look on, and take part in the festivity of the nobles.Servants were carrying round cake and wine among the spectators.Huldbrand and Bertalda were waiting with secret impatience for the promised explanation, and sat with their eyes fxed steadily on Undine.But the beautiful wife still continued silent, and only kept smiling to herself with secret and hearty satisfaction.All who knew of the promise she had given could see that she was every moment on the point of betraying her happy secret, and that it was with a sort of longing renunciation that she withheld it, just as children sometimes delay the enjoyment of their choicest morsels.Bertalda and Huldbrand shared this delightful feeling, and expected with fearful hope the tidings which were to fall from the lips of Undine.Several of the company pressed Undine to sing.The request seemed opportune, and ordering her lute to bebrought, she sang the following words：— Bright opening day，"
     },
     {
      "zh": "朝气一何清，",
@@ -1661,7 +1763,7 @@
    ],
    "en_paragraphs": [
     "CHAPTER XI THE ANNIVERSARY OF BERTALDA’S NAME-DAY",
-    "The company were sitting at dinner；Bertalda, looking like some goddess of spring with her flowers and jewels, the presents of her foster-parents and friends, was placed between Undine and Huldbrand. When the rich repast was ended, and the last course had appeared, the doors were left open, according to a good old German custom, that the common people might look on, and take part in the festivity of the nobles.Servants were carrying round cake and wine among the spectators.Huldbrand and Bertalda were waiting with secret impatience for the promised explanation, and sat with their eyes fxed steadily on Undine.But the beautiful wife still continued silent, and only kept smiling to herself with secret and hearty satisfaction.All who knew of the promise she had given could see that she was every moment on the point of betraying her happy secret, and that it was with a sort of longing renunciation that she withheld it, just as children sometimes delay the enjoyment of their choicest morsels.Bertalda and Huldbrand shared this delightful feeling, and expected with fearful hope the tidings which were to fall from the lips of Undine.Several of the company pressed Undine to sing.The request seemed opportune, and ordering her lute to bebrought, she sang the following words：—Bright opening day，",
+    "The company were sitting at dinner；Bertalda, looking like some goddess of spring with her flowers and jewels, the presents of her foster-parents and friends, was placed between Undine and Huldbrand. When the rich repast was ended, and the last course had appeared, the doors were left open, according to a good old German custom, that the common people might look on, and take part in the festivity of the nobles.Servants were carrying round cake and wine among the spectators.Huldbrand and Bertalda were waiting with secret impatience for the promised explanation, and sat with their eyes fxed steadily on Undine.But the beautiful wife still continued silent, and only kept smiling to herself with secret and hearty satisfaction.All who knew of the promise she had given could see that she was every moment on the point of betraying her happy secret, and that it was with a sort of longing renunciation that she withheld it, just as children sometimes delay the enjoyment of their choicest morsels.Bertalda and Huldbrand shared this delightful feeling, and expected with fearful hope the tidings which were to fall from the lips of Undine.Several of the company pressed Undine to sing.The request seemed opportune, and ordering her lute to bebrought, she sang the following words：— Bright opening day，",
     "Wild flowers so gay，",
     "Tall grasses their thirst that slake，",
     "On the banks of the billowy lake！",
@@ -1789,7 +1891,7 @@
     },
     {
      "zh": "赶了几天路程，他们一天傍晚到了林斯推顿的城堡。所有的侍从一齐上来拥住了他们幼主，交待一切，所以涡堤孩独自和培儿托达一起。她们爬上了堡塞的高墙，赏玩下面希华皮亚的景色。忽然一个高人走了上来，对她们恭恭敬敬行了个礼，培儿托达猛然记起了那晚皇城市场上所见的喷泉人。涡堤孩旋过去向他一看，露出不愿意带着威吓的神色，培儿托达想一定就是那怪，正在惊疑，那人一路点头，匆匆退下，隐入邻近一座灌木林中去了。但是涡堤孩说道：“不要怕，亲爱的小培儿托达，这一次他再也不会来缠你了。”",
-     "en": "After a journey of some days, they arrived one exquisite evening, at castle Ringstetten. The young knight had much to hear from his overseers and vassals, so that Undine and Bertalda were left alone.They both repaired to the ramparts of the fortress, and were delighted with the beautiful landscape which spread far and wide through fertile Swabia.Presently a tall man approached them, greeting them respectfully, and Bertalda fancied she saw a resemblance to the master of the fountain in the imperial city.Still more unmistakable grew the likeness, when Undine angrily and almost threateningly waved him off, and he retreated with hasty steps and shaking head, as he had done before, and disappeared into a neighboring copse.Undine, however, said：“Don't be afraid, dear Bertalda, this time the hateful master of the fountain shall do you no harm.”"
+     "en": "After a journey of some days, they arrived one exquisite evening, at castle Ringstetten. The young knight had much to hear from his overseers and vassals, so that Undine and Bertalda were left alone.They both repaired to the ramparts of the fortress, and were delighted with the beautiful landscape which spread far and wide through fertile Swabia.Presently a tall man approached them, greeting them respectfully, and Bertalda fancied she saw a resemblance to the master of the fountain in the imperial city.Still more unmistakable grew the likeness, when Undine angrily and almost threateningly waved him off, and he retreated with hasty steps and shaking head, as he had done before, and disappeared into a neighboring copse.Undine, however, said： “Don't be afraid, dear Bertalda, this time the hateful master of the fountain shall do you no harm.”"
     },
     {
      "zh": "她于是从头至尾将这段故事一齐讲了出来，她自己是谁，培儿托达如何离开她的父母，她自己如何到他们那里去。培儿托达开头听了很吓，她以为她朋友忽然疯了，但是她愈听愈信，恍然明白。她想想真奇怪，从小听见的荒唐故事，如今非但亲身经历，而且自身受了一二十年的播弄，方才打破这谜。她很尊敬地看着涡堤孩，但是禁不住发了一个寒噤，总觉得她是异类。一直等到他们坐下吃夜饭，她心里还在那里疑虑黑尔勃郎如何会得同鬼怪一类东西发生恋爱。",
@@ -1825,7 +1927,7 @@
     "“You can go with us to Ringstetten；everything shall remain as it was arranged before；only do not speak to me again as‘noble lady.'You see, we were exchanged for each other as children；our faces even then sprang as it were from the same stem, and we will now so strengthen this kindred destiny that no human power shall be able to separate it. Only, frst of all, come with us to Ringstetten.We will discuss there how we shall share all things as sisters.”",
     "Bertalda looked timidly toward Huldbrand. He pitied the beautiful girl in her distress, and offering her his hand he begged her tenderly to intrust herself with him and his wife.",
     "“We will send a message to your parents，”he continued，“to tell them why you are not come；”and he would have added more withregard to the worthy fsherman and his wife, but he saw that Bertalda shrunk with pain from the mention of their name, and he therefore refrained from saying more. He then assisted her first into the carriage, Undine followed her；and he mounted his horse and trotted merrily by the side of them, urging the driver at the same time to hasten his speed, so that very soon they were beyond the confnes of the imperial city and all its sad remembrances；and now the ladies began to enjoy the beautiful country through which their road lay.",
-    "After a journey of some days, they arrived one exquisite evening, at castle Ringstetten. The young knight had much to hear from his overseers and vassals, so that Undine and Bertalda were left alone.They both repaired to the ramparts of the fortress, and were delighted with the beautiful landscape which spread far and wide through fertile Swabia.Presently a tall man approached them, greeting them respectfully, and Bertalda fancied she saw a resemblance to the master of the fountain in the imperial city.Still more unmistakable grew the likeness, when Undine angrily and almost threateningly waved him off, and he retreated with hasty steps and shaking head, as he had done before, and disappeared into a neighboring copse.Undine, however, said：“Don't be afraid, dear Bertalda, this time the hateful master of the fountain shall do you no harm.”",
+    "After a journey of some days, they arrived one exquisite evening, at castle Ringstetten. The young knight had much to hear from his overseers and vassals, so that Undine and Bertalda were left alone.They both repaired to the ramparts of the fortress, and were delighted with the beautiful landscape which spread far and wide through fertile Swabia.Presently a tall man approached them, greeting them respectfully, and Bertalda fancied she saw a resemblance to the master of the fountain in the imperial city.Still more unmistakable grew the likeness, when Undine angrily and almost threateningly waved him off, and he retreated with hasty steps and shaking head, as he had done before, and disappeared into a neighboring copse.Undine, however, said： “Don't be afraid, dear Bertalda, this time the hateful master of the fountain shall do you no harm.”",
     "And then she told her the whole story in detail, and who she was herself, and how Bertalda had been taken away from the fsherman and his wife, and Undine had gone to them. The girl was at frst terrifed with this relation；she imagined her friend must be seized with sudden madness, but she became more convinced thatall was true, for Undine's story was so connected, and ftted so well with former occurrences, and still more she had that inward feeling with which truth never fails to make itself known to us.It seemed strange to her that she was now herself living, as it were, in the midst of one of those fairy tales to which she had formerly only listened.She gazed upon Undine with reverence, but she could not resist a sense of dread that seemed to come between her and her friend, and at their evening repast she could not but wonder how the knight could behave so lovingly and kindly toward a being who appeared to her, since the discovery she had just made, more of a phantom than a human being."
    ]
   },
@@ -2049,7 +2151,7 @@
     },
     {
      "zh": "如今好了，风雷也已静止，黑夜里寂无声息，人也觉得平安了，货包又软，也没有什么不舒服，黑尔勃郎和培儿托达就开始讲话彼此吐露心腹。他笑她脾气这样大，搅出一天星斗，培儿托达也羞怯怯地道歉。但是他句句话里都显出恋爱的光亮，她心坎里早已充满了那最神秘的质素，如今止不住流露出来。骑士也是心领神会，寻味无穷，一张细密的情网轻轻将他们裹了进去。",
-     "en": "In the stillness of the night, as its darkness deepened and the subsiding tempest sounded more and more remote, encouraged by the sense of security and their fortunate escape, a confidential conversation arose between Huldbrand and Bertalda. With fattering words he reproached her for her daring fight；she excused herself with humility and emotion, and from every word she said a gleam shone forth which disclosed distinctly to the lover that the beloved was his.The knight felt the sense of her words far more than he regarded their meaning, and it was the sense alone to which he replied.Presently the wagoner suddenly shouted with loud voice，—“Up, my grays, up with your feet, keep together！remember who you are！”"
+     "en": "In the stillness of the night, as its darkness deepened and the subsiding tempest sounded more and more remote, encouraged by the sense of security and their fortunate escape, a confidential conversation arose between Huldbrand and Bertalda. With fattering words he reproached her for her daring fight；she excused herself with humility and emotion, and from every word she said a gleam shone forth which disclosed distinctly to the lover that the beloved was his.The knight felt the sense of her words far more than he regarded their meaning, and it was the sense alone to which he replied.Presently the wagoner suddenly shouted with loud voice，— “Up, my grays, up with your feet, keep together！remember who you are！”"
     },
     {
      "zh": "两人正在得趣，那车夫忽然厉声喊道：“起来！牲口！你们举起脚来！牲口，起劲一点！别忘了你们是什么！”骑士探起头来一望，只见那马简直在一洼水里泅着，车轮像水车一般地转，车夫也避那水势，爬上了车。",
@@ -2112,7 +2214,7 @@
     "“I see well，”said he，“what ails the beast. When I frst travelled this way, my horses were no better.The fact is, there is an evil water-spirit haunting the place, and he takes delight in this sort of mischief.But I have learned a charm；if you will let me whisper it in your horse's ear, he will stand at once just as quiet as my gray beasts are doing there.”",
     "“Try your luck then, only help us quickly！”exclaimed the impatient knight. The wagoner then drew down the head of the rearing charger close to his own, and whispered something in his ear.In a moment the animal stood still and quiet, and his quick panting and reeking condition was all that remained of his previous unmanageableness.Huldbrand had no time to inquire how all thishad been effected.He agreed with the carter that he should take Bertalda on his wagon, where, as the man assured him, there were a quantity of soft cotton-bales, upon which she could be conveyed to castle Ringstetten, and the knight was to accompany them on horseback.But the horse appeared too much exhausted by its past fury to be able to carry its master so far, so the carter persuaded Huldbrand to get into the wagon with Bertalda.The horse could be fastened on behind.",
     "“We are going down hill，”said he，“and that will make it light for my gray beasts.”The knight accepted the offer and entered the wagon with Bertalda；the horse followed patiently behind, and the wagoner, steady and attentive, walked by the side.",
-    "In the stillness of the night, as its darkness deepened and the subsiding tempest sounded more and more remote, encouraged by the sense of security and their fortunate escape, a confidential conversation arose between Huldbrand and Bertalda. With fattering words he reproached her for her daring fight；she excused herself with humility and emotion, and from every word she said a gleam shone forth which disclosed distinctly to the lover that the beloved was his.The knight felt the sense of her words far more than he regarded their meaning, and it was the sense alone to which he replied.Presently the wagoner suddenly shouted with loud voice，—“Up, my grays, up with your feet, keep together！remember who you are！”",
+    "In the stillness of the night, as its darkness deepened and the subsiding tempest sounded more and more remote, encouraged by the sense of security and their fortunate escape, a confidential conversation arose between Huldbrand and Bertalda. With fattering words he reproached her for her daring fight；she excused herself with humility and emotion, and from every word she said a gleam shone forth which disclosed distinctly to the lover that the beloved was his.The knight felt the sense of her words far more than he regarded their meaning, and it was the sense alone to which he replied.Presently the wagoner suddenly shouted with loud voice，— “Up, my grays, up with your feet, keep together！remember who you are！”",
     "The knight leaned out of the wagon and saw that the horses were stepping into the midst of a foaming stream or were already almost swimming, while the wheels of the wagon were rushinground and gleaming like mill-wheels, and the wagoner had got up in front, in consequence of the increasing waters.",
     "“What sort of a road is this?It goes into the middle of the stream.”cried Huldbrand to his guide.",
     "“Not at all, sir.”returned the other, laughing，“it is just the reverse, the stream goes into the very middle of our road. Look round and see how everything is covered by the water.”The whole valley indeed was suddenly flled with the surging food, that visibly increased.",
@@ -2293,7 +2395,7 @@
     },
     {
      "zh": "俗语说事过情迁：随你怎样倾江倒海的悲伤，随你悲伤的性质如何，随你感情沸流到一千二百度或是低降到一百个零度之零度，随你如何灰心，随你张开眼来只见愁云惨雾，生命的种种幸福都变成荒芜惨绝。只要你不死，只要你苟延残喘，你总逃不过时间的法力，钟上嘀嗒过了一秒，你悲伤的烈度，无形中也嘀嗒宽了一些，你就愈觉得这残喘有苟延之必要，时间愈过去，你的悲度也消解得愈快，往往用不到几月甚至于不到几天，你完全可以脱离悲伤的束缚，重新提起兴致过你的快乐日子。怪不得我当初要疑心三年之孝太不近情理。不要说父母，现在社会上父母不是儿女的冤家对头已是难得难得，何况能有心坎深处真纯的爱情——不要说父母和子女关系，就是我们男女相爱热度最高的朋友，大家香喷喷会呼吸热烘烘会接吻的时候，不消说自然是卿卿我我，誓海盟山，我的性命就是你的，你的魂灵就是我的，若然你有不测不消说我自然陪你死，就是不死，我总终身独守，纪念我们不断的爱情。而且我敢保证他们发誓的辰光，的确正心诚意，纯粹从爱河里泛起来的波浪，情炉里飞起来的火焰，你要不相信真是阿弥陀佛，世上再也没有相信得过的事了。这类经验彼此不消客气，多少总有过些。但是——我很恨这转语，但是我实在不得不但是——但是金子要火来试验，你立的情誓要不幸的生死盛衰聚散来试验，试验的结果究竟百分里有几分是黄金呢？当然你我都不希望有这类试验之必要，不过试验要轮到你的时候你又有什么法想呢？从前听说中国社会上，虽然男女夫妇间从不知爱情为何物，而丈夫死了妻子往往有殉节的风俗，据说有的媳妇自己还想活不肯死，她的翁姑可放她不过，因为她死了可以请贞节牌坊，光宗耀祖哩。那班可怜的少妇，就是不全死，亦得半死，因为一万个寡妇里面，难得有一个再有嫁人的机会。这类情形我们听听都不忍心，可笑他们黄种人还自以为是古文明，说西方人野蛮，其实他们那样荒谬绝伦的家庭婚姻制度，还不是和亚菲利加吃人的野人相差无几吗？至于讲到我们情形可大不相同，不但妻死了，男子再娶，丈夫死了，女人自由再嫁，就是大家没有死，鲜鲜地活着，彼此依旧嫁娶自由，只要法庭上经过一番手续就是！或者彼此要是更文明些爽性连法律都不管，大家实行自由恋爱就是，个人自由权，爱情自由，个个字都是黄金打的，谁也不能侵犯。在这样情形之下从前同生同死的盟誓，自然减少了许多，大家都是“理性人”了！若然爱偶之一遭了不幸，我们当然不能说那活的连悲伤的情绪都没有，但是即使有，恐怕也是见风就化散吧！",
-     "en": "Shall we say it is well or ill, that our sorrow is of such short duration?I mean that deep sorrow which affects the very well-spring of our life, which becomes so one with the lost objects of our love that they are no longer lost, and which enshrines their image as a sacred treasure, until that fnal goal is reached which they have reached before us！It is true that many men really maintain these sacred memories, but their feeling is no longer that of the frst deep grief. Other and new images have thronged between；we learn at length the transitoriness of all earthly things, even to our grief, and, therefore.I must say：“Alas, that our sorrow should be of such short duration?”The lord of Ringstetten experienced this whether for his good, we shall hear in the sequel to this history. At frst he could do nothing but weep, and that as bitterly as the poor gentle Undine had wept when he had torn from her hand that brilliant ornament with which she had wished to set everything to rights.And then he would stretch out his hand, as she had done, and would weep again, like her.He cherished the secret hope that he might at length dissolve in tears；and has not a similar hope passed before the mind of manya one of us, with painful pleasure, in moments of great affliction?Bertalda wept also, and they lived a long while quietly together at Castle Ringstetten, cherishing Undine's memory, and almost wholly forgetful of their former attachment to each other.And, therefore, the good Undine often visited Huldbrand in his dreams；caressing him tenderly and kindly, and then going away, weeping silently, so that when he awoke he often scarcely knew why his cheeks were so wet；whether they had been bathed with her tears, or merely with his own?"
+     "en": "Shall we say it is well or ill, that our sorrow is of such short duration?I mean that deep sorrow which affects the very well-spring of our life, which becomes so one with the lost objects of our love that they are no longer lost, and which enshrines their image as a sacred treasure, until that fnal goal is reached which they have reached before us！It is true that many men really maintain these sacred memories, but their feeling is no longer that of the frst deep grief. Other and new images have thronged between；we learn at length the transitoriness of all earthly things, even to our grief, and, therefore.I must say：“Alas, that our sorrow should be of such short duration?” The lord of Ringstetten experienced this whether for his good, we shall hear in the sequel to this history. At frst he could do nothing but weep, and that as bitterly as the poor gentle Undine had wept when he had torn from her hand that brilliant ornament with which she had wished to set everything to rights.And then he would stretch out his hand, as she had done, and would weep again, like her.He cherished the secret hope that he might at length dissolve in tears；and has not a similar hope passed before the mind of manya one of us, with painful pleasure, in moments of great affliction?Bertalda wept also, and they lived a long while quietly together at Castle Ringstetten, cherishing Undine's memory, and almost wholly forgetful of their former attachment to each other.And, therefore, the good Undine often visited Huldbrand in his dreams；caressing him tenderly and kindly, and then going away, weeping silently, so that when he awoke he often scarcely knew why his cheeks were so wet；whether they had been bathed with her tears, or merely with his own?"
     },
     {
      "zh": "著书人无端跑了一趟野马，他实在自己都不知道讲了些什么，他当然要向读者深深道一个歉，至于关于本题的意思，简单说无非是激烈的情感是不能常住的。我们极怒的时候，只觉得全身的火一起上升到脑里，一丝丝神经都像放花筒似的迸火，脑壳子像要胀破，头发胡须——如其你有胡须——都像直竖起来；但是我敢赌一百万东道谁能将毛发竖他一点钟，就是半点钟一刻你都赢了。最剧烈的悲伤虽然比大怒的生命可以长些，但是也长不到哪里，我们过后追念死者，似乎仍旧觉得不快，但是这是忧思，不是积极的悲了。",
@@ -2332,7 +2434,7 @@
    ],
    "en_paragraphs": [
     "CHAPTER XVI HOW IT FARED FURTHER WITH HULDBRAND",
-    "Shall we say it is well or ill, that our sorrow is of such short duration?I mean that deep sorrow which affects the very well-spring of our life, which becomes so one with the lost objects of our love that they are no longer lost, and which enshrines their image as a sacred treasure, until that fnal goal is reached which they have reached before us！It is true that many men really maintain these sacred memories, but their feeling is no longer that of the frst deep grief. Other and new images have thronged between；we learn at length the transitoriness of all earthly things, even to our grief, and, therefore.I must say：“Alas, that our sorrow should be of such short duration?”The lord of Ringstetten experienced this whether for his good, we shall hear in the sequel to this history. At frst he could do nothing but weep, and that as bitterly as the poor gentle Undine had wept when he had torn from her hand that brilliant ornament with which she had wished to set everything to rights.And then he would stretch out his hand, as she had done, and would weep again, like her.He cherished the secret hope that he might at length dissolve in tears；and has not a similar hope passed before the mind of manya one of us, with painful pleasure, in moments of great affliction?Bertalda wept also, and they lived a long while quietly together at Castle Ringstetten, cherishing Undine's memory, and almost wholly forgetful of their former attachment to each other.And, therefore, the good Undine often visited Huldbrand in his dreams；caressing him tenderly and kindly, and then going away, weeping silently, so that when he awoke he often scarcely knew why his cheeks were so wet；whether they had been bathed with her tears, or merely with his own?",
+    "Shall we say it is well or ill, that our sorrow is of such short duration?I mean that deep sorrow which affects the very well-spring of our life, which becomes so one with the lost objects of our love that they are no longer lost, and which enshrines their image as a sacred treasure, until that fnal goal is reached which they have reached before us！It is true that many men really maintain these sacred memories, but their feeling is no longer that of the frst deep grief. Other and new images have thronged between；we learn at length the transitoriness of all earthly things, even to our grief, and, therefore.I must say：“Alas, that our sorrow should be of such short duration?” The lord of Ringstetten experienced this whether for his good, we shall hear in the sequel to this history. At frst he could do nothing but weep, and that as bitterly as the poor gentle Undine had wept when he had torn from her hand that brilliant ornament with which she had wished to set everything to rights.And then he would stretch out his hand, as she had done, and would weep again, like her.He cherished the secret hope that he might at length dissolve in tears；and has not a similar hope passed before the mind of manya one of us, with painful pleasure, in moments of great affliction?Bertalda wept also, and they lived a long while quietly together at Castle Ringstetten, cherishing Undine's memory, and almost wholly forgetful of their former attachment to each other.And, therefore, the good Undine often visited Huldbrand in his dreams；caressing him tenderly and kindly, and then going away, weeping silently, so that when he awoke he often scarcely knew why his cheeks were so wet；whether they had been bathed with her tears, or merely with his own?",
     "These dream-visions became, however, less frequent as time passed on, and the grief of the knight was less acute；still he would probably have cherished no other wish than thus to think calmly of Undine and to talk of her, had not the old fsherman appeared one day unexpectedly at the castle, and sternly insisted on Bertalda's returning with him as his child. The news of Undine's disappearance had reached him, and he had determined on no longer allowing Bertalda to reside at the castle with the widowed knight.“For，”said he，“whether my daughter love me or no, I do not care to know, but her honor is at stake, and where that is concerned, nothing else is to be thought of.”",
     "This idea of the old fisherman's, and the solitude which threatened to overwhelm the knight in all the halls and galleries of the desolate castle, after Bertalda's departure, brought out the feelings that had slumbered till now and which had been wholly forgotten in his sorrow for Undine；namely, Huldbrand's affection for the beautiful Bertalda. The fisherman had many objections to raise against the proposed marriage.Undine had been very dear to the old fisherman, and he felt that no one really knew for certainwhether the dear lost one were actually dead.And if her body were truly lying cold and stiff at the bottom of the Danube, or had foated away with the current into the ocean, even then Bertalda was in some measure to blame for her death, and it was unftting for her to step into the place of the poor supplanted one.Yet the fsherman had a strong regard for the knight also；and the entreaties of his daughter, who had become much more gentle and submissive, and her tears for Undine, turned the scale, and he must at length have given his consent, for he remained at the castle without objection, and a messenger was despatched to Father Heilmann, who had united Undine and Huldbrand in happy days gone by, to bring him to the castle for the second nuptials of the knight.",
     "The holy man, however, had scarcely read the letter from the knight of Ringstetten, than he set out on his journey to the castle, with far greater expedition than even the messenger had used in going to him. Whenever his breath failed in his rapid progress, or his aged limbs ached with weariness, he would say to himself：“Perhaps the evil may yet be prevented；fail not, my tottering frame, till you have reached the goal！”And with renewed power he would then press forward, and go on and on without rest or repose, until late one evening he entered the shady court-yard of castle Ringstetten.",
