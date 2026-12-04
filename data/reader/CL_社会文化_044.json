@@ -1,600 +1,321 @@
 {
-  "id": "CL_社会文化_044",
-  "title_zh": "外遇",
-  "title_en": "Infidelity",
-  "category": "社会文化经典",
-  "author": "居伊·德·莫泊桑",
-  "total_chapters": 3,
-  "chapters": [
+ "id": "CL_社会文化_044",
+ "title_zh": "外遇",
+ "title_en": "Infidelity",
+ "category": "社会文化经典",
+ "author": "居伊·德·莫泊桑",
+ "total_chapters": 3,
+ "chapters": [
+  {
+   "chapter_idx": 1,
+   "title_zh": "六",
+   "title_en": "__START__",
+   "pairs": [
     {
-      "chapter_idx": 1,
-      "title_zh": "第 1 讲: 缘起与序章",
-      "title_en": "Part 1: The Beginning",
-      "pairs": [
-        {
-          "zh": "邦代尔先生以前是一个商人，在挣足了够他平静生活的钱之后，他就从活跃的商务活动中隐退下来。他在圣日耳曼租了一个小房子，和他的妻子住在那里。他是一个沉着的人，想法非常坚决。他接受过一定程度的教育，阅读严肃的报纸，却欣赏粗俗的笑话。他具有逻辑的头脑和法国工业资产阶级特有的务实精神，想得少但清楚，只有对当前的事情经过深思熟虑之后才会做出决定。他中等身材，容貌不俗，正在渐渐步入老年。",
-          "en": "The Bondels were a happy family, and although they frequently quarrelled about trifles, they soon became friends again."
-        },
-        {
-          "zh": "他的妻子充满严肃的品质，但也有一些缺点。她脾气急躁，还有着近乎暴虐的坦率。她经常长时间地抱怨。她曾经也很漂亮，但现在变得太胖，脸色太红。不过，在圣日耳曼她住的街区里，她仍然被传作是一个漂亮的女人，健康却喜怒无常。",
-          "en": "Bondel was a merchant who had retired from active business after saving enough to allow him to live quietly; he had rented a little house at Saint-Germain and lived there with his wife. He was a quiet man with very decided opinions; he had a certain degree of education and read serious newspapers; nevertheless, he appreciated the gaulois wit. Endowed with a logical mind, and that practical common sense which is the master quality of the industrial French bourgeois, he thought little, but clearly, and reached a decision only after careful consideration of the matter in hand. He was of medium size, with a distinguished look, and was beginning to turn gray."
-        },
-        {
-          "zh": "他们的争吵总是从吃早餐的时候开始，为一些鸡毛蒜皮的小事。他们通常吵上一整天，甚至直到第二天还在吵。他们简单、平淡而有限的生活让最不重要的事都变得严肃，任何一个话题都能成为争吵的主题。以前他们不是这样的。那时候，生意占据了他们的头脑，让他们的心贴在一起，让他们拥有共同的利益和事业。",
-          "en": "His wife, who was full of serious qualities, had also several faults. She had a quick temper and a frankness that bordered upon violence. She bore a grudge a long time. She had once been pretty, but had now become too stout and too red; but in her neighborhood at Saint-Germain she still passed for a very beautiful woman, who exemplified health and an uncertain temper."
-        },
-        {
-          "zh": "但是，在圣日耳曼，他们见到的人少多了。有必要去结识新朋友，去为他们自己在陌生人中创造一个新的世界，创造一个缺少了事业的的新生活。一成不变的孤单使他们感到有点乏味。他们期望和等待的那种富裕之后平静的幸福没有出现。",
-          "en": "Their dissensions almost always began at breakfast, over some trivial matter, and they often continued all day and even until the following day. Their simple, common, limited life imparted seriousness to the most unimportant matters, and every topic of conversation became a subject of dispute. This had not been so in the days when business occupied their minds, drew their hearts together, and gave them common interests and occupation."
-        },
-        {
-          "zh": "六月的一个早上，他们正要坐下吃早餐，邦代尔先生问道：",
-          "en": "But at Saint-Germain they saw fewer people. It had been necessary to make new acquaintances, to create for themselves a new world among strangers, a new existence devoid of occupations. Then the monotony of loneliness had soured each of them a little; and the quiet happiness which they had hoped and waited for with the coming of riches did not appear."
-        },
-        {
-          "zh": "“你认识住在贝尔索街尾那栋小红房子里的人吗？”",
-          "en": "One June morning, just as they were sitting down to breakfast, Bondel asked:"
-        },
-        {
-          "zh": "邦代尔太太心情不佳。她回答说：",
-          "en": "\"Do you know the people who live in the little red cottage at the end of the Rue du Berceau?\""
-        },
-        {
-          "zh": "“认识，也不认识。我认识他们，但我不在乎认识他们。”",
-          "en": "Madame Bondel was out of sorts. She answered:"
-        },
-        {
-          "zh": "“为什么不呢？他们看上去很好。”",
-          "en": "\"Yes and no; I am acquainted with them, but I do not care to know them.\""
-        },
-        {
-          "zh": "“因为——”",
-          "en": "\"Why not? They seem to be very nice.\""
-        },
-        {
-          "zh": "“今天早上，我在台地上遇到了那位丈夫，我们一起散了会儿步。”",
-          "en": "\"Because—”"
-        },
-        {
-          "zh": "看见气氛有点紧张，邦代尔先生补充了一句：“是他先跟我说的话。”",
-          "en": "\"This morning I met the husband on the terrace and we took a little walk together.\""
-        },
-        {
-          "zh": "他的妻子很不高兴地看着他。她继续说：“你本来只需要避开他的。”",
-          "en": "Seeing that there was danger in the air, Bendel added: \"It was he who spoke to me first.\""
-        },
-        {
-          "zh": "“为什么要避开？”",
-          "en": "His wife looked at him in a displeased manner. She continued: \"You would have done just as well to avoid him.\""
-        },
-        {
-          "zh": "“因为有一些关于他们的传言。”",
-          "en": "\"Why?\""
-        },
-        {
-          "zh": "“什么样的传言？”",
-          "en": "\"Because there are rumors about them.\""
-        },
-        {
-          "zh": "“噢！就是人们经常听到的那种！”",
-          "en": "\"What kind?\""
-        },
-        {
-          "zh": "很不幸的是，邦代尔先生有点急躁。他喊道：",
-          "en": "\"Oh! Rumors such as one often hears!\""
-        },
-        {
-          "zh": "“亲爱的，你知道我憎恨流言蜚语。至于那些人，我觉得他们非常好。”",
-          "en": "M. Bondel was, unfortunately, a little hasty. He exclaimed:"
-        },
-        {
-          "zh": "她怒气冲冲地问：“那位妻子也很好吗？”",
-          "en": "\"My dear, you know that I abhor gossip. As for those people, I find them very pleasant.\""
-        },
-        {
-          "zh": "“哎呀，是啊，虽然我还没怎么见过她。”",
-          "en": "She asked testily: \"The wife also?\""
-        },
-        {
-          "zh": "争论逐渐变得更加激烈了，而且总是关于同一话题，因为没有其它的了。邦代尔太太固执地拒绝说出关于这些邻居的闲话是什么，让他大概明白，又不具体说出是什么。邦代尔先生会耸耸肩，冷笑着，以此激怒他的妻子。她终于叫了出来：“好吧！那位先生被他妻子戴绿帽子了，就是这样！”",
-          "en": "\"Why, yes; although I have barely seen her.\""
-        },
-        {
-          "zh": "丈夫平静地回答：“我看不出这对一个男人的声誉有多大影响。”",
-          "en": "The discussion gradually grew more heated, always on the same subject for lack of others. Madame Bondel obstinately refused to say what she had heard about these neighbors, allowing things to be understood without saying exactly what they were. Bondel would shrug his shoulders, grin, and exasperate his wife. She finally cried out: \"Well! that gentleman is deceived by his wife, there!\""
-        },
-        {
-          "zh": "她似乎目瞪口呆：“什么！你看不出？你看不出？啊，这太过分了！你看不出！哎呀，这可是一个公开的丑闻！他名誉扫地了！”",
-          "en": "The husband answered quietly: \"I can't see how that affects the honor of a man.”"
-        },
-        {
-          "zh": "他答道：“哈！绝对不会！一个男人就因为他被戴了绿帽子，因为他遭到背叛或抢劫而被认为名誉扫地了么？不会，当然不会！对他妻子来说，我会同意你的看法，但对于他……”",
-          "en": "She seemed dumfounded: \"What! You don't see?—you don't see?—well, that's too much! You don't see!—why, it's a public scandal! He is disgraced!”"
-        },
-        {
-          "zh": "她变得非常气愤，大叫道：“对他来说跟她是一样的。他们两人都很丢脸，这是一个公开的耻辱。”",
-          "en": "He answered: \"Ah! By no means! Should a man be considered disgraced because he is deceived, because he is betrayed, robbed? No, indeed! I'll grant you that that may be the case for the wife, but as for him—”"
-        },
-        {
-          "zh": "邦代尔先生非常平静地问道：“首先，这是真的吗？只要没有人被当场抓住，谁能断言有这样的事？”",
-          "en": "She became furious, exclaiming: \"For him as well as for her. They are both in disgrace; it's a public shame.”"
-        },
-        {
-          "zh": "邦代尔太太坐不住了，她厉声说：“什么？谁能断言？啊，每一个人！每一个人！这就像你脸上的鼻子那么清楚。每个人都知道这件事，都在谈论这件事。没有任何疑问。”",
-          "en": "Bondel, very calm, asked: \"First of all, is it true? Who can assert such a thing as long as no one has been caught in the act?\""
-        },
-        {
-          "zh": "他冷笑道：“有很长一段时间，人们也认为太阳围绕着地球转。这个男人爱他的妻子，谈到她的时候既温柔又恭敬。整件事就是在扯谎！”",
-          "en": "Madame Bondel was growing uneasy; she snapped: \"What? Who can assert it? Why, everybody! Everybody！ It's as clear as the nose on your face. Everybody knows it and is talking about it. There is not the slightest doubt.”"
-        },
-        {
-          "zh": "她跺了一下脚，结结巴巴地说：“你认为那个傻子、那个白痴知道这件事么？”",
-          "en": "He was grinning: \"For a long time people thought that the sun revolved around the earth. This man loves his wife and speaks of her tenderly and reverently. This whole business is nothing but lies!\""
-        },
-        {
-          "zh": "邦代尔先生没有生气，他还在清楚地评理：“不好意思。那位先生不是傻子。相反，在我看来，他非常聪明和机灵。你无法让我相信一个有头脑的男人没觉察到自己家里发生这样的事，而不在那里的邻居们却知道这段奸情的任何细节——我可以保证他们知道所有细节。”",
-          "en": "Stamping her foot, she stammered: \"Do you think that that fool, that idiot, knows anything about it?\""
-        },
-        {
-          "zh": "邦代尔太太生气地笑了起来，这激怒了他丈夫的神经。她笑道：“哈！哈！哈！他们都是一样的！世上没有一个男人可以发现那样的事情，除非有人把它摆在他面前！”",
-          "en": "Bondel did not grow angry; he was reasoning clearly: \"Excuse me. This gentleman is no fool. He seemed to me, on the contrary, to be very intelligent and shrewd; and you can't make me believe that a man with brains doesn't notice such a thing in his own house, when the neighbors, who are not there, are ignorant of no detail of this liaison—for I'll warrant that they know everything.”"
-        },
-        {
-          "zh": "现在，争论扯到别的话题上了。她叫嚣的是被欺骗的丈夫们的盲目，而这正是他所怀疑的，但是她的断言带有如此个人的蔑视，这终于让他生气了。于是，这次争论变成了一次激烈的争吵：她维护女人，而他捍卫男人。他自负地宣称：“好吧，我发誓，如果我被欺骗，我一定会察觉，而且是立即察觉。另外，我会使你失去对这种事的爱好，如果你要重新开始，你会需要不止一个医生。”",
-          "en": "Madame Bondel had a fit of angry mirth, which irritated her husband's nerves. She laughed: \"Ha! Ha! Ha! They're all the same! There's not a man alive who could discover a thing like that unless his nose was stuck into it!”"
-        },
-        {
-          "zh": "她怒火中烧，对他喊道：“你！你！哎，你给我听着，你跟他们一样是个大傻瓜！”",
-          "en": "The discussion was wandering to other topics now. She was exclaiming over the blindness of deceived husbands, a thing which he doubted and which she affirmed with such airs of personal contempt that he finally grew angry. Then the discussion became an angry quarrel, where she took the side of the women and he defended the men. He had the conceit to declare: \"Well, I swear that if I had ever been deceived, I should have noticed it, and immediately, too. And I should have taken away your desire for such things in such a manner that it would have taken more than one doctor to set you on foot again!\""
-        },
-        {
-          "zh": "他依然坚持：“我可以向你发誓，我不是！”",
-          "en": "Boiling with anger, she cried out to him: \"You! You! Why, you're as big a fool as the others, do you hear!”"
-        }
-      ],
-      "zh_paragraphs": [
-        "邦代尔先生以前是一个商人，在挣足了够他平静生活的钱之后，他就从活跃的商务活动中隐退下来。他在圣日耳曼租了一个小房子，和他的妻子住在那里。他是一个沉着的人，想法非常坚决。他接受过一定程度的教育，阅读严肃的报纸，却欣赏粗俗的笑话。他具有逻辑的头脑和法国工业资产阶级特有的务实精神，想得少但清楚，只有对当前的事情经过深思熟虑之后才会做出决定。他中等身材，容貌不俗，正在渐渐步入老年。",
-        "他的妻子充满严肃的品质，但也有一些缺点。她脾气急躁，还有着近乎暴虐的坦率。她经常长时间地抱怨。她曾经也很漂亮，但现在变得太胖，脸色太红。不过，在圣日耳曼她住的街区里，她仍然被传作是一个漂亮的女人，健康却喜怒无常。",
-        "他们的争吵总是从吃早餐的时候开始，为一些鸡毛蒜皮的小事。他们通常吵上一整天，甚至直到第二天还在吵。他们简单、平淡而有限的生活让最不重要的事都变得严肃，任何一个话题都能成为争吵的主题。以前他们不是这样的。那时候，生意占据了他们的头脑，让他们的心贴在一起，让他们拥有共同的利益和事业。",
-        "但是，在圣日耳曼，他们见到的人少多了。有必要去结识新朋友，去为他们自己在陌生人中创造一个新的世界，创造一个缺少了事业的的新生活。一成不变的孤单使他们感到有点乏味。他们期望和等待的那种富裕之后平静的幸福没有出现。",
-        "六月的一个早上，他们正要坐下吃早餐，邦代尔先生问道：",
-        "“你认识住在贝尔索街尾那栋小红房子里的人吗？”",
-        "邦代尔太太心情不佳。她回答说：",
-        "“认识，也不认识。我认识他们，但我不在乎认识他们。”",
-        "“为什么不呢？他们看上去很好。”",
-        "“因为——”",
-        "“今天早上，我在台地上遇到了那位丈夫，我们一起散了会儿步。”",
-        "看见气氛有点紧张，邦代尔先生补充了一句：“是他先跟我说的话。”",
-        "他的妻子很不高兴地看着他。她继续说：“你本来只需要避开他的。”",
-        "“为什么要避开？”",
-        "“因为有一些关于他们的传言。”",
-        "“什么样的传言？”",
-        "“噢！就是人们经常听到的那种！”",
-        "很不幸的是，邦代尔先生有点急躁。他喊道：",
-        "“亲爱的，你知道我憎恨流言蜚语。至于那些人，我觉得他们非常好。”",
-        "她怒气冲冲地问：“那位妻子也很好吗？”",
-        "“哎呀，是啊，虽然我还没怎么见过她。”",
-        "争论逐渐变得更加激烈了，而且总是关于同一话题，因为没有其它的了。邦代尔太太固执地拒绝说出关于这些邻居的闲话是什么，让他大概明白，又不具体说出是什么。邦代尔先生会耸耸肩，冷笑着，以此激怒他的妻子。她终于叫了出来：“好吧！那位先生被他妻子戴绿帽子了，就是这样！”",
-        "丈夫平静地回答：“我看不出这对一个男人的声誉有多大影响。”",
-        "她似乎目瞪口呆：“什么！你看不出？你看不出？啊，这太过分了！你看不出！哎呀，这可是一个公开的丑闻！他名誉扫地了！”",
-        "他答道：“哈！绝对不会！一个男人就因为他被戴了绿帽子，因为他遭到背叛或抢劫而被认为名誉扫地了么？不会，当然不会！对他妻子来说，我会同意你的看法，但对于他……”",
-        "她变得非常气愤，大叫道：“对他来说跟她是一样的。他们两人都很丢脸，这是一个公开的耻辱。”",
-        "邦代尔先生非常平静地问道：“首先，这是真的吗？只要没有人被当场抓住，谁能断言有这样的事？”",
-        "邦代尔太太坐不住了，她厉声说：“什么？谁能断言？啊，每一个人！每一个人！这就像你脸上的鼻子那么清楚。每个人都知道这件事，都在谈论这件事。没有任何疑问。”",
-        "他冷笑道：“有很长一段时间，人们也认为太阳围绕着地球转。这个男人爱他的妻子，谈到她的时候既温柔又恭敬。整件事就是在扯谎！”",
-        "她跺了一下脚，结结巴巴地说：“你认为那个傻子、那个白痴知道这件事么？”",
-        "邦代尔先生没有生气，他还在清楚地评理：“不好意思。那位先生不是傻子。相反，在我看来，他非常聪明和机灵。你无法让我相信一个有头脑的男人没觉察到自己家里发生这样的事，而不在那里的邻居们却知道这段奸情的任何细节——我可以保证他们知道所有细节。”",
-        "邦代尔太太生气地笑了起来，这激怒了他丈夫的神经。她笑道：“哈！哈！哈！他们都是一样的！世上没有一个男人可以发现那样的事情，除非有人把它摆在他面前！”",
-        "现在，争论扯到别的话题上了。她叫嚣的是被欺骗的丈夫们的盲目，而这正是他所怀疑的，但是她的断言带有如此个人的蔑视，这终于让他生气了。于是，这次争论变成了一次激烈的争吵：她维护女人，而他捍卫男人。他自负地宣称：“好吧，我发誓，如果我被欺骗，我一定会察觉，而且是立即察觉。另外，我会使你失去对这种事的爱好，如果你要重新开始，你会需要不止一个医生。”",
-        "她怒火中烧，对他喊道：“你！你！哎，你给我听着，你跟他们一样是个大傻瓜！”",
-        "他依然坚持：“我可以向你发誓，我不是！”"
-      ],
-      "en_paragraphs": [
-        "The Bondels were a happy family, and although they frequently quarrelled about trifles, they soon became friends again.",
-        "Bondel was a merchant who had retired from active business after saving enough to allow him to live quietly; he had rented a little house at Saint-Germain and lived there with his wife. He was a quiet man with very decided opinions; he had a certain degree of education and read serious newspapers; nevertheless, he appreciated the gaulois wit. Endowed with a logical mind, and that practical common sense which is the master quality of the industrial French bourgeois, he thought little, but clearly, and reached a decision only after careful consideration of the matter in hand. He was of medium size, with a distinguished look, and was beginning to turn gray.",
-        "His wife, who was full of serious qualities, had also several faults. She had a quick temper and a frankness that bordered upon violence. She bore a grudge a long time. She had once been pretty, but had now become too stout and too red; but in her neighborhood at Saint-Germain she still passed for a very beautiful woman, who exemplified health and an uncertain temper.",
-        "Their dissensions almost always began at breakfast, over some trivial matter, and they often continued all day and even until the following day. Their simple, common, limited life imparted seriousness to the most unimportant matters, and every topic of conversation became a subject of dispute. This had not been so in the days when business occupied their minds, drew their hearts together, and gave them common interests and occupation.",
-        "But at Saint-Germain they saw fewer people. It had been necessary to make new acquaintances, to create for themselves a new world among strangers, a new existence devoid of occupations. Then the monotony of loneliness had soured each of them a little; and the quiet happiness which they had hoped and waited for with the coming of riches did not appear.",
-        "One June morning, just as they were sitting down to breakfast, Bondel asked:",
-        "\"Do you know the people who live in the little red cottage at the end of the Rue du Berceau?\"",
-        "Madame Bondel was out of sorts. She answered:",
-        "\"Yes and no; I am acquainted with them, but I do not care to know them.\"",
-        "\"Why not? They seem to be very nice.\"",
-        "\"Because—”",
-        "\"This morning I met the husband on the terrace and we took a little walk together.\"",
-        "Seeing that there was danger in the air, Bendel added: \"It was he who spoke to me first.\"",
-        "His wife looked at him in a displeased manner. She continued: \"You would have done just as well to avoid him.\"",
-        "\"Why?\"",
-        "\"Because there are rumors about them.\"",
-        "\"What kind?\"",
-        "\"Oh! Rumors such as one often hears!\"",
-        "M. Bondel was, unfortunately, a little hasty. He exclaimed:",
-        "\"My dear, you know that I abhor gossip. As for those people, I find them very pleasant.\"",
-        "She asked testily: \"The wife also?\"",
-        "\"Why, yes; although I have barely seen her.\"",
-        "The discussion gradually grew more heated, always on the same subject for lack of others. Madame Bondel obstinately refused to say what she had heard about these neighbors, allowing things to be understood without saying exactly what they were. Bondel would shrug his shoulders, grin, and exasperate his wife. She finally cried out: \"Well! that gentleman is deceived by his wife, there!\"",
-        "The husband answered quietly: \"I can't see how that affects the honor of a man.”",
-        "She seemed dumfounded: \"What! You don't see?—you don't see?—well, that's too much! You don't see!—why, it's a public scandal! He is disgraced!”",
-        "He answered: \"Ah! By no means! Should a man be considered disgraced because he is deceived, because he is betrayed, robbed? No, indeed! I'll grant you that that may be the case for the wife, but as for him—”",
-        "She became furious, exclaiming: \"For him as well as for her. They are both in disgrace; it's a public shame.”",
-        "Bondel, very calm, asked: \"First of all, is it true? Who can assert such a thing as long as no one has been caught in the act?\"",
-        "Madame Bondel was growing uneasy; she snapped: \"What? Who can assert it? Why, everybody! Everybody！ It's as clear as the nose on your face. Everybody knows it and is talking about it. There is not the slightest doubt.”",
-        "He was grinning: \"For a long time people thought that the sun revolved around the earth. This man loves his wife and speaks of her tenderly and reverently. This whole business is nothing but lies!\"",
-        "Stamping her foot, she stammered: \"Do you think that that fool, that idiot, knows anything about it?\"",
-        "Bondel did not grow angry; he was reasoning clearly: \"Excuse me. This gentleman is no fool. He seemed to me, on the contrary, to be very intelligent and shrewd; and you can't make me believe that a man with brains doesn't notice such a thing in his own house, when the neighbors, who are not there, are ignorant of no detail of this liaison—for I'll warrant that they know everything.”",
-        "Madame Bondel had a fit of angry mirth, which irritated her husband's nerves. She laughed: \"Ha! Ha! Ha! They're all the same! There's not a man alive who could discover a thing like that unless his nose was stuck into it!”",
-        "The discussion was wandering to other topics now. She was exclaiming over the blindness of deceived husbands, a thing which he doubted and which she affirmed with such airs of personal contempt that he finally grew angry. Then the discussion became an angry quarrel, where she took the side of the women and he defended the men. He had the conceit to declare: \"Well, I swear that if I had ever been deceived, I should have noticed it, and immediately, too. And I should have taken away your desire for such things in such a manner that it would have taken more than one doctor to set you on foot again!\"",
-        "Boiling with anger, she cried out to him: \"You! You! Why, you're as big a fool as the others, do you hear!”"
-      ]
+     "zh": "六月的一个早上，他们正要坐下吃早餐，邦代尔先生问道：",
+     "en": "Private AffairesBridge Bilingual ClassicsGuy de Maupassant's Short Stories (Vol. Ⅷ)Private AffairesGuy de Maupassant北京 Beijing"
     },
     {
-      "chapter_idx": 2,
-      "title_zh": "第 2 讲: 命运初显",
-      "title_en": "Part 2: Destiny Unfolds",
-      "pairs": [
-        {
-          "zh": "她笑了，笑得如此肆无忌惮，让他感觉到了自己的心跳，感到一阵寒气贯穿整个后背。他第三次说：",
-          "en": "He still maintained: \"I can swear to you that I am not!\""
-        },
-        {
-          "zh": "“我会发现的！”",
-          "en": "She laughed so impertinently that he felt his heart beat and a chill run down his back. For the third time he said:"
-        },
-        {
-          "zh": "她站起来，依然那样笑着。她砰的一声关上门，离开了房间，说：“哎呀！得了吧！”",
-          "en": "\"I should have seen it!\""
-        },
-        {
-          "zh": "邦代尔先生一个人留在那里，感到很不安。那种傲慢、挑衅的笑声触到了他的痛处。他走了出去，边走边思考着。对新生活的孤独的认识让他感到悲伤、感到消极。早上碰到的那个邻居向他走来，伸出双手。他们继续一起走着。他们东拉西扯地谈了一会儿之后，谈到了他们的妻子。两个人似乎都有什么想要吐露，那是某种不能用言语来表达、模模糊糊的东西，它们是关于这些跟他们的生活相联系的人：他们的妻子。这位邻居说：",
-          "en": "She rose, still laughing in the same manner. She slammed the door and left the room, saying: \"Well! If that isn't too much!”"
-        },
-        {
-          "zh": "“真的，有时候，人们可能会觉得她们对她们的丈夫有些特别的敌意，只是因为他是丈夫。我爱我的妻子——我非常爱她；我欣赏她、尊重她；哎！有时候，她似乎对我们的朋友比对我更有信心、更信任。”",
-          "en": "Bondel remained alone, ill at ease. That insolent, provoking laugh had touched him to the quick. He went outside, walked, dreamed. The realization of the loneliness of his new life made him sad and morbid. The neighbor, whom he had met that morning, came to him with outstretched hands. They continued their walk together. After touching on various subjects they came to talk of their wives. Both seemed to have something to confide, something inexpressible, vague, about these beings associated with their lives: their wives. The neighbor was saying:"
-        },
-        {
-          "zh": "邦代尔先生马上想到：“毫无疑问，我妻子是对的！”",
-          "en": "\"Really, at times, one might think that they bear some particular ill-will toward their husband, just because he is a husband. I love my wife—I love her very much; I appreciate and respect her; well! There are times when she seems to have more confidence and faith in our friends than in me.”"
-        },
-        {
-          "zh": "和这个男人分开之后，他又把事情想了一遍。他觉得他的灵魂里有很多矛盾的想法奇怪地混杂在一起，在他体内燃烧着。那嘲讽的、肆无忌惮的笑声一直在他耳边回荡，似乎在说：“哎，你就跟其他人一样，你这个傻瓜！”那其实是虚张声势，是女人敢做任何事、敢冒任何险去伤害和羞辱那个激起了她的愤怒的男人时所用的一种厚颜无耻的办法。这个可怜的男人一定也是被欺骗的丈夫之一，就像其他许多丈夫那样。他曾悲伤地说：“有时候，她似乎对我们的朋友比对我更有信心、更信任。”那就是一个丈夫在看到他妻子对另外一个男人有特殊关注后的陈述。就这些。他再没看到别的什么。他就像其他丈夫——所有的其他丈夫一样。",
-          "en": "Bondel immediately thought: \"There is no doubt; my wife was right!\""
-        },
-        {
-          "zh": "邦代尔先生的妻子在说那句话时，笑得真是奇怪：“你也是——你也是。”这些人是多么狂热而轻率啊，纯粹为了报复而在心里激起这样的猜疑！",
-          "en": "When he left this man he began to think things over again. He felt in his soul a strange confusion of contradictory ideas, a sort of interior burning; that mocking, impertinent laugh kept ringing in his ears and seemed to say: \"Why; you are just the same as the others, you fool!\" That was indeed bravado, one of those pieces of impudence of which a woman makes use when she dares everything, risks everything, to wound and humiliate the man who has aroused her ire. This poor man must also be one of those deceived husbands, like so many others. He had said sadly: \"There are times when she seems to have more confidence and faith in our friends than in me.\" That is how a husband formulated his observations on the particular attentions of his wife for another man. That was all. He had seen nothing more. He was like the rest—all the rest!"
-        },
-        {
-          "zh": "他回顾了他们结婚以来的整个人生，在心里回想了他们熟人的名单，想看看她是否曾经对某个人比对他还要信任。他从没有怀疑过任何人，他是那么平静、那么相信她、那么自信。",
-          "en": "And how strangely Bondel's own wife had laughed as she said: \"You, too —you, too.” How wild and imprudent these creatures are who can arouse such suspicions in the heart for the sole purpose of revenge!"
-        },
-        {
-          "zh": "但是，现在他想起来了。她曾经有一个朋友，一个亲密的朋友，在将近一年的时间里，每周和他们一起吃三次饭。唐克雷，好心的老唐克雷。他，邦代尔，像亲兄弟那样爱他，甚至在他的妻子因他不知道的原因而对这个可爱的伙伴生气之后，还偷偷地继续去看他。",
-          "en": "He ran over their whole life since their marriage, reviewed his mental list of their acquaintances, to see whether she had ever appeared to show more confidence in any one else than in himself. He never had suspected any one, he was so calm, so sure of her, so confident."
-        },
-        {
-          "zh": "他停下来思考，用焦急的目光回顾着过去。接着，从他心里升起一股对自己的愤怒，愤怒我们每个人身上都有的那个挑衅的、嫉妒的、邪恶的自我的可耻的猜疑。当他想起那一次次拜访，想起被她妻子无端拒绝的这位朋友的举止风度时，他责备自己、非难自己。但是，突然间，另一些回忆映入他的脑海，那些由于邦代尔太太报复性的、毫不宽恕的个性造成的同样的关系破裂。于是，他毫不犹豫地讥笑自己，讥笑刚开始想到的那些怀疑。他想起了他晚上回家时，对他妻子说“我看到了好心的唐克雷，他希望我代他向你问好”的时候，她妻子愤怒的面孔。于是他放心了。",
-          "en": "But, now he thought of it, she had had a friend, an intimate friend, who for almost a year had dined with them three times a week. Tancret, good old Tancret, whom he, Bondel, loved as a brother and whom he continued to see on the sly, since his wife, he did not know why, had grown angry at the charming fellow."
-        },
-        {
-          "zh": "她会始终如一地回答：“你看到那位先生可以告诉他，请他完全不必关心我。”她说这些时，脸上是一副多么恼怒、多么生气的神情啊！人们可以多么清楚地感觉到，她不会也不想原谅——而他还去怀疑，即使是一刹那的怀疑？真是愚蠢！",
-          "en": "He stopped to think, looking over the past with anxious eyes. Then he grew angry at himself for harboring this shameful insinuation of the defiant, jealous, bad ego which lives in all of us. He blamed and accused himself when he remembered the visits and the demeanor of this friend whom his wife had dismissed for no apparent reason. But, suddenly, other memories returned to him, similar ruptures due to the vindictive character of Madame Bondel, who never pardoned a slight. Then he laughed frankly at himself for the doubts which he had nursed; and he remembered the angry looks of his wife as he would tell her, when he returned at night: \"I saw good old Tancret, and he wished to be remembered to you,\" and he reassured himself."
-        },
-        {
-          "zh": "可是，她为什么那么生气呢？她从没说出那次争吵的真正原因。她对他仍然带着怨恨！是不是？不——不。邦代尔先生宣称，自己去想这样的事就是在贬低自己。",
-          "en": "She would invariably answer: \"When you see that gentleman you can tell him that I can very well dispense with his remembrances.\" With what an irritated, angry look she would say these words! How well one could feel that she did not and would not forgive—and he had suspected her even for a second? Such foolishness!"
-        },
-        {
-          "zh": "是的，毫无疑问他是在贬低自己。但他没办法不去想这件事。他带着恐惧问自己，是否进入他脑子里的这个想法永远不会停止，是否他心里永远扫不去这颗可怕的痛苦的种子。他了解自己，他会不停地思考他的猜疑，就像以前他会不停地思考他的商业运作一样，日夜不停、不断地衡量利弊。",
-          "en": "But why did she grow so angry? She never had given the exact reason for this quarrel. She still bore him that grudge! Was it?—But no—no—and Bondel declared that he was lowering himself by even thinking of such things."
-        },
-        {
-          "zh": "他已经变得激动不安了。他飞快地走着，失去了冷静。一个念头赶也赶不走。它是无形的，抓不住、杀不死。",
-          "en": "Yes, he was undoubtedly lowering himself, but he could not help thinking of it, and he asked himself with terror if this thought which had entered into his mind had not come to stop, if he did not carry in his heart the seed of fearful torment. He knew himself; he was a man to think over his doubts, as formerly he would ruminate over his commercial operations, for days and nights, endlessly weighing the pros and the cons."
-        },
-        {
-          "zh": "突然，一个计划跳入他的脑海。这个计划如此大胆，他起初怀疑是否会去实行。",
-          "en": "He was already becoming excited; he was walking fast and losing his calmness. A thought cannot be downed. It is intangible, cannot be caught, cannot be killed."
-        },
-        {
-          "zh": "每次他遇到唐克雷，这位朋友总是要打听邦代尔太太的消息，然后邦代尔先生会回答：“她仍然有点生气。”然后就再没有别的话了。天呀！他是一个多么愚蠢的人！也许……",
-          "en": "Suddenly a plan occurred to him; it was bold, so bold that at first he doubted whether he would carry it out."
-        },
-        {
-          "zh": "那么，他要乘火车去巴黎，去见唐克雷，当天晚上就把他带回来，并向他保证，他妻子那神秘的愤怒已经消失了。但邦代尔太太会怎么做呢？那将是一幅怎样的场景啊！多么愤怒！多大的丑闻！会是什么呢？会是报复！当她不得不毫无准备地面对他时，他肯定应该可以从他们的表情中看出真相。",
-          "en": "Each time that he met Tancret, his friend would ask for news of Madame Bondel, and Bondel would answer: \"She is still a little angry.\" Nothing more. Good Lord! What a fool he had been! Perhaps!"
-        },
-        {
-          "zh": "他立即前往火车站，买了票，上了车。一感到自己正被火车带走，他对自己将要做的事感到一阵害怕、一种眩晕。为了不怯弱、不后退、不一个人回来，他试着不再去想这件事，试着把心思放在其他事情上面，带着不顾一切的决心去做他已经决定的事。他开始哼歌剧院和音乐厅的曲子，直到他抵达巴黎。",
-          "en": "Well, he would take the train to Paris, go to Tancret, and bring him back with him that very evening, assuring him that his wife's mysterious anger had disappeared. But how would Madame Bondel act? What a scene there would be! What anger! what scandal! What of it?—that would be revenge! When she should come face to face with him, unexpectedly, he certainly ought to be able to read the truth in their expressions."
-        },
-        {
-          "zh": "一发觉自己正走在通往唐克雷家的街道上，他就很想停下来。他在好几家店铺前停住，注意到某些商品的价格，对一些新东西很感兴趣。他还想要去喝一杯啤酒，这并不是他平常的习惯。在他接近朋友的住所时，他殷切地希望不见到他。但是，唐克雷在家，一个人在看书。他吃惊地跳起来，叫道：“啊！邦代尔！真想不到！”",
-          "en": "He immediately went to the station, bought his ticket, got into the car, and as soon as he felt himself being carried away by the train, he felt a fear, a kind of dizziness, at what he was going to do. In order not to weaken, back down, and return alone, he tried not to think of the matter any longer, to bring his mind to bear on other affairs, to do what he had decided to do with a blind resolution; and he began to hum tunes from operettas and music halls until he reached Paris."
-        },
-        {
-          "zh": "邦代尔有点尴尬，答道：“是的，亲爱的朋友，我碰巧来巴黎，就想着要来拜访您一下，跟您问个好。”",
-          "en": "As soon as he found himself walking along the streets that led to Tancret's, he felt like stopping. He paused in front of several shops, noticed the prices of certain objects, was interested in new things, felt like taking a glass of beer, which was not his usual custom; and as he approached his friend's dwelling he ardently hoped not meet him. But Tancret was at home, alone, reading. He jumped up in surprise, crying: \"Ah! Bondel! What luck!\""
-        },
-        {
-          "zh": "“这真是太好了，太好了！特别是，因为您有一段时间没有经常来我家了。”",
-          "en": "Bondel, embarrassed, answered: \"Yes, my dear fellow, I happened to be in Paris, and I thought I'd drop in and shake hands with you.”"
-        },
-        {
-          "zh": "“啊，您知道——即使违背自己的意愿，一个人也经常受到周围环境的影响，因为我妻子似乎对您有一些敌意。”",
-          "en": "\"That's very nice, very nice! The more so that for some time you have not favored me with your presence very often.”"
-        },
-        {
-          "zh": "“啊！‘似乎’——不止是似乎了，因为她已经把我赶出门了。”",
-          "en": "\"Well, you see—even against one's will, one is often influenced by surrounding conditions, and as my wife seemed to bear you some ill-will.”"
-        },
-        {
-          "zh": "“是什么原因呢？我从没听说过。”",
-          "en": "\"Jove! 'Seemed'—she did better than that, since she showed me the door.”"
-        },
-        {
-          "zh": "“噢！不为什么——一点可笑的事——一次争论中，我们都不同意彼此的意见。”",
-          "en": "\"What was the reason? I never heard it.\""
-        },
-        {
-          "zh": "“但是，这次争论的主题是什么呢？”",
-          "en": "\"Oh! Nothing at all—a bit of foolishness—a discussion in which we did not both agree.”"
-        },
-        {
-          "zh": "“我认识的一位太太，您也许知道她的名字，布坦太太。”",
-          "en": "\"But what was the subject of this discussion?\""
-        },
-        {
-          "zh": "“啊！是的。好啦，我认为我妻子已经忘记她的怨恨了，因为今天早上她跟我谈起了您，用词非常友好。”",
-          "en": "\"A lady of my acquaintance, whom you may perhaps know by name, Madame Boutin.\""
-        },
-        {
-          "zh": "唐克雷惊了一下，看起来目瞪口呆，好几分钟都说不出话来。接着，他问：“她说起了我？还非常友好？”",
-          "en": "\"Ah! Really. Well, I think that my wife has forgotten her grudge, for this very morning she spoke to me of you in very pleasant terms.\""
-        },
-        {
-          "zh": "“是的。”",
-          "en": "Tancret started and seemed so dumfounded that for a few minutes he could find nothing to say. Then he asked: \"She spoke of me—in pleasant terms?”"
-        },
-        {
-          "zh": "“您确定？”",
-          "en": "\"Yes.\""
-        },
-        {
-          "zh": "“我当然确定。我不是在做梦。”",
-          "en": "\"You are sure?\""
-        },
-        {
-          "zh": "“后来呢？”",
-          "en": "\"Of course I am. I am not dreaming.\""
-        },
-        {
-          "zh": "“后来——因为我要来巴黎，所以我想着要来告诉您这个好消息，让您高兴高兴。”",
-          "en": "\"And then?\""
-        }
-      ],
-      "zh_paragraphs": [
-        "她笑了，笑得如此肆无忌惮，让他感觉到了自己的心跳，感到一阵寒气贯穿整个后背。他第三次说：",
-        "“我会发现的！”",
-        "她站起来，依然那样笑着。她砰的一声关上门，离开了房间，说：“哎呀！得了吧！”",
-        "邦代尔先生一个人留在那里，感到很不安。那种傲慢、挑衅的笑声触到了他的痛处。他走了出去，边走边思考着。对新生活的孤独的认识让他感到悲伤、感到消极。早上碰到的那个邻居向他走来，伸出双手。他们继续一起走着。他们东拉西扯地谈了一会儿之后，谈到了他们的妻子。两个人似乎都有什么想要吐露，那是某种不能用言语来表达、模模糊糊的东西，它们是关于这些跟他们的生活相联系的人：他们的妻子。这位邻居说：",
-        "“真的，有时候，人们可能会觉得她们对她们的丈夫有些特别的敌意，只是因为他是丈夫。我爱我的妻子——我非常爱她；我欣赏她、尊重她；哎！有时候，她似乎对我们的朋友比对我更有信心、更信任。”",
-        "邦代尔先生马上想到：“毫无疑问，我妻子是对的！”",
-        "和这个男人分开之后，他又把事情想了一遍。他觉得他的灵魂里有很多矛盾的想法奇怪地混杂在一起，在他体内燃烧着。那嘲讽的、肆无忌惮的笑声一直在他耳边回荡，似乎在说：“哎，你就跟其他人一样，你这个傻瓜！”那其实是虚张声势，是女人敢做任何事、敢冒任何险去伤害和羞辱那个激起了她的愤怒的男人时所用的一种厚颜无耻的办法。这个可怜的男人一定也是被欺骗的丈夫之一，就像其他许多丈夫那样。他曾悲伤地说：“有时候，她似乎对我们的朋友比对我更有信心、更信任。”那就是一个丈夫在看到他妻子对另外一个男人有特殊关注后的陈述。就这些。他再没看到别的什么。他就像其他丈夫——所有的其他丈夫一样。",
-        "邦代尔先生的妻子在说那句话时，笑得真是奇怪：“你也是——你也是。”这些人是多么狂热而轻率啊，纯粹为了报复而在心里激起这样的猜疑！",
-        "他回顾了他们结婚以来的整个人生，在心里回想了他们熟人的名单，想看看她是否曾经对某个人比对他还要信任。他从没有怀疑过任何人，他是那么平静、那么相信她、那么自信。",
-        "但是，现在他想起来了。她曾经有一个朋友，一个亲密的朋友，在将近一年的时间里，每周和他们一起吃三次饭。唐克雷，好心的老唐克雷。他，邦代尔，像亲兄弟那样爱他，甚至在他的妻子因他不知道的原因而对这个可爱的伙伴生气之后，还偷偷地继续去看他。",
-        "他停下来思考，用焦急的目光回顾着过去。接着，从他心里升起一股对自己的愤怒，愤怒我们每个人身上都有的那个挑衅的、嫉妒的、邪恶的自我的可耻的猜疑。当他想起那一次次拜访，想起被她妻子无端拒绝的这位朋友的举止风度时，他责备自己、非难自己。但是，突然间，另一些回忆映入他的脑海，那些由于邦代尔太太报复性的、毫不宽恕的个性造成的同样的关系破裂。于是，他毫不犹豫地讥笑自己，讥笑刚开始想到的那些怀疑。他想起了他晚上回家时，对他妻子说“我看到了好心的唐克雷，他希望我代他向你问好”的时候，她妻子愤怒的面孔。于是他放心了。",
-        "她会始终如一地回答：“你看到那位先生可以告诉他，请他完全不必关心我。”她说这些时，脸上是一副多么恼怒、多么生气的神情啊！人们可以多么清楚地感觉到，她不会也不想原谅——而他还去怀疑，即使是一刹那的怀疑？真是愚蠢！",
-        "可是，她为什么那么生气呢？她从没说出那次争吵的真正原因。她对他仍然带着怨恨！是不是？不——不。邦代尔先生宣称，自己去想这样的事就是在贬低自己。",
-        "是的，毫无疑问他是在贬低自己。但他没办法不去想这件事。他带着恐惧问自己，是否进入他脑子里的这个想法永远不会停止，是否他心里永远扫不去这颗可怕的痛苦的种子。他了解自己，他会不停地思考他的猜疑，就像以前他会不停地思考他的商业运作一样，日夜不停、不断地衡量利弊。",
-        "他已经变得激动不安了。他飞快地走着，失去了冷静。一个念头赶也赶不走。它是无形的，抓不住、杀不死。",
-        "突然，一个计划跳入他的脑海。这个计划如此大胆，他起初怀疑是否会去实行。",
-        "每次他遇到唐克雷，这位朋友总是要打听邦代尔太太的消息，然后邦代尔先生会回答：“她仍然有点生气。”然后就再没有别的话了。天呀！他是一个多么愚蠢的人！也许……",
-        "那么，他要乘火车去巴黎，去见唐克雷，当天晚上就把他带回来，并向他保证，他妻子那神秘的愤怒已经消失了。但邦代尔太太会怎么做呢？那将是一幅怎样的场景啊！多么愤怒！多大的丑闻！会是什么呢？会是报复！当她不得不毫无准备地面对他时，他肯定应该可以从他们的表情中看出真相。",
-        "他立即前往火车站，买了票，上了车。一感到自己正被火车带走，他对自己将要做的事感到一阵害怕、一种眩晕。为了不怯弱、不后退、不一个人回来，他试着不再去想这件事，试着把心思放在其他事情上面，带着不顾一切的决心去做他已经决定的事。他开始哼歌剧院和音乐厅的曲子，直到他抵达巴黎。",
-        "一发觉自己正走在通往唐克雷家的街道上，他就很想停下来。他在好几家店铺前停住，注意到某些商品的价格，对一些新东西很感兴趣。他还想要去喝一杯啤酒，这并不是他平常的习惯。在他接近朋友的住所时，他殷切地希望不见到他。但是，唐克雷在家，一个人在看书。他吃惊地跳起来，叫道：“啊！邦代尔！真想不到！”",
-        "邦代尔有点尴尬，答道：“是的，亲爱的朋友，我碰巧来巴黎，就想着要来拜访您一下，跟您问个好。”",
-        "“这真是太好了，太好了！特别是，因为您有一段时间没有经常来我家了。”",
-        "“啊，您知道——即使违背自己的意愿，一个人也经常受到周围环境的影响，因为我妻子似乎对您有一些敌意。”",
-        "“啊！‘似乎’——不止是似乎了，因为她已经把我赶出门了。”",
-        "“是什么原因呢？我从没听说过。”",
-        "“噢！不为什么——一点可笑的事——一次争论中，我们都不同意彼此的意见。”",
-        "“但是，这次争论的主题是什么呢？”",
-        "“我认识的一位太太，您也许知道她的名字，布坦太太。”",
-        "“啊！是的。好啦，我认为我妻子已经忘记她的怨恨了，因为今天早上她跟我谈起了您，用词非常友好。”",
-        "唐克雷惊了一下，看起来目瞪口呆，好几分钟都说不出话来。接着，他问：“她说起了我？还非常友好？”",
-        "“是的。”",
-        "“您确定？”",
-        "“我当然确定。我不是在做梦。”",
-        "“后来呢？”",
-        "“后来——因为我要来巴黎，所以我想着要来告诉您这个好消息，让您高兴高兴。”"
-      ],
-      "en_paragraphs": [
-        "He still maintained: \"I can swear to you that I am not!\"",
-        "She laughed so impertinently that he felt his heart beat and a chill run down his back. For the third time he said:",
-        "\"I should have seen it!\"",
-        "She rose, still laughing in the same manner. She slammed the door and left the room, saying: \"Well! If that isn't too much!”",
-        "Bondel remained alone, ill at ease. That insolent, provoking laugh had touched him to the quick. He went outside, walked, dreamed. The realization of the loneliness of his new life made him sad and morbid. The neighbor, whom he had met that morning, came to him with outstretched hands. They continued their walk together. After touching on various subjects they came to talk of their wives. Both seemed to have something to confide, something inexpressible, vague, about these beings associated with their lives: their wives. The neighbor was saying:",
-        "\"Really, at times, one might think that they bear some particular ill-will toward their husband, just because he is a husband. I love my wife—I love her very much; I appreciate and respect her; well! There are times when she seems to have more confidence and faith in our friends than in me.”",
-        "Bondel immediately thought: \"There is no doubt; my wife was right!\"",
-        "When he left this man he began to think things over again. He felt in his soul a strange confusion of contradictory ideas, a sort of interior burning; that mocking, impertinent laugh kept ringing in his ears and seemed to say: \"Why; you are just the same as the others, you fool!\" That was indeed bravado, one of those pieces of impudence of which a woman makes use when she dares everything, risks everything, to wound and humiliate the man who has aroused her ire. This poor man must also be one of those deceived husbands, like so many others. He had said sadly: \"There are times when she seems to have more confidence and faith in our friends than in me.\" That is how a husband formulated his observations on the particular attentions of his wife for another man. That was all. He had seen nothing more. He was like the rest—all the rest!",
-        "And how strangely Bondel's own wife had laughed as she said: \"You, too —you, too.” How wild and imprudent these creatures are who can arouse such suspicions in the heart for the sole purpose of revenge!",
-        "He ran over their whole life since their marriage, reviewed his mental list of their acquaintances, to see whether she had ever appeared to show more confidence in any one else than in himself. He never had suspected any one, he was so calm, so sure of her, so confident.",
-        "But, now he thought of it, she had had a friend, an intimate friend, who for almost a year had dined with them three times a week. Tancret, good old Tancret, whom he, Bondel, loved as a brother and whom he continued to see on the sly, since his wife, he did not know why, had grown angry at the charming fellow.",
-        "He stopped to think, looking over the past with anxious eyes. Then he grew angry at himself for harboring this shameful insinuation of the defiant, jealous, bad ego which lives in all of us. He blamed and accused himself when he remembered the visits and the demeanor of this friend whom his wife had dismissed for no apparent reason. But, suddenly, other memories returned to him, similar ruptures due to the vindictive character of Madame Bondel, who never pardoned a slight. Then he laughed frankly at himself for the doubts which he had nursed; and he remembered the angry looks of his wife as he would tell her, when he returned at night: \"I saw good old Tancret, and he wished to be remembered to you,\" and he reassured himself.",
-        "She would invariably answer: \"When you see that gentleman you can tell him that I can very well dispense with his remembrances.\" With what an irritated, angry look she would say these words! How well one could feel that she did not and would not forgive—and he had suspected her even for a second? Such foolishness!",
-        "But why did she grow so angry? She never had given the exact reason for this quarrel. She still bore him that grudge! Was it?—But no—no—and Bondel declared that he was lowering himself by even thinking of such things.",
-        "Yes, he was undoubtedly lowering himself, but he could not help thinking of it, and he asked himself with terror if this thought which had entered into his mind had not come to stop, if he did not carry in his heart the seed of fearful torment. He knew himself; he was a man to think over his doubts, as formerly he would ruminate over his commercial operations, for days and nights, endlessly weighing the pros and the cons.",
-        "He was already becoming excited; he was walking fast and losing his calmness. A thought cannot be downed. It is intangible, cannot be caught, cannot be killed.",
-        "Suddenly a plan occurred to him; it was bold, so bold that at first he doubted whether he would carry it out.",
-        "Each time that he met Tancret, his friend would ask for news of Madame Bondel, and Bondel would answer: \"She is still a little angry.\" Nothing more. Good Lord! What a fool he had been! Perhaps!",
-        "Well, he would take the train to Paris, go to Tancret, and bring him back with him that very evening, assuring him that his wife's mysterious anger had disappeared. But how would Madame Bondel act? What a scene there would be! What anger! what scandal! What of it?—that would be revenge! When she should come face to face with him, unexpectedly, he certainly ought to be able to read the truth in their expressions.",
-        "He immediately went to the station, bought his ticket, got into the car, and as soon as he felt himself being carried away by the train, he felt a fear, a kind of dizziness, at what he was going to do. In order not to weaken, back down, and return alone, he tried not to think of the matter any longer, to bring his mind to bear on other affairs, to do what he had decided to do with a blind resolution; and he began to hum tunes from operettas and music halls until he reached Paris.",
-        "As soon as he found himself walking along the streets that led to Tancret's, he felt like stopping. He paused in front of several shops, noticed the prices of certain objects, was interested in new things, felt like taking a glass of beer, which was not his usual custom; and as he approached his friend's dwelling he ardently hoped not meet him. But Tancret was at home, alone, reading. He jumped up in surprise, crying: \"Ah! Bondel! What luck!\"",
-        "Bondel, embarrassed, answered: \"Yes, my dear fellow, I happened to be in Paris, and I thought I'd drop in and shake hands with you.”",
-        "\"That's very nice, very nice! The more so that for some time you have not favored me with your presence very often.”",
-        "\"Well, you see—even against one's will, one is often influenced by surrounding conditions, and as my wife seemed to bear you some ill-will.”",
-        "\"Jove! 'Seemed'—she did better than that, since she showed me the door.”",
-        "\"What was the reason? I never heard it.\"",
-        "\"Oh! Nothing at all—a bit of foolishness—a discussion in which we did not both agree.”",
-        "\"But what was the subject of this discussion?\"",
-        "\"A lady of my acquaintance, whom you may perhaps know by name, Madame Boutin.\"",
-        "\"Ah! Really. Well, I think that my wife has forgotten her grudge, for this very morning she spoke to me of you in very pleasant terms.\"",
-        "Tancret started and seemed so dumfounded that for a few minutes he could find nothing to say. Then he asked: \"She spoke of me—in pleasant terms?”",
-        "\"Yes.\"",
-        "\"You are sure?\"",
-        "\"Of course I am. I am not dreaming.\"",
-        "\"And then?\""
-      ]
+     "zh": "“你认识住在贝尔索街尾那栋小红房子里的人吗？”",
+     "en": "Forgiveness  宽恕Moonlight  月光The Assignation  约会The Test  考验ForgivenessShe had been brought up in one of those families who live entirely to themselves, apart from all the rest of the world. Such families know nothing of political events, although they are discussed at table; for changes in the Government take place at such a distance from them that they are spoken of as one speaks of a historical event, such as the death of Louis XVI. or the landing of Napoleon."
     },
     {
-      "chapter_idx": 3,
-      "title_zh": "第 3 讲: 剧情渐进",
-      "title_en": "Part 3: Rising Drama",
-      "pairs": [
-        {
-          "zh": "“哦，是的……哦，是的……”",
-          "en": "\"And then—as I was coming to Paris I thought that I would please you by coming to tell you the good news.”"
-        },
-        {
-          "zh": "邦代尔看起来有点犹豫。停了一会儿之后，他继续说：“我甚至有一个主意。”",
-          "en": "\"Why, yes—why, yes—”"
-        },
-        {
-          "zh": "“什么主意？”",
-          "en": "Bondel appeared to hesitate; then, after a short pause, he added: \"I even had an idea.\""
-        },
-        {
-          "zh": "“带您和我一起回去吃晚餐。”",
-          "en": "\"What is it?\""
-        },
-        {
-          "zh": "唐克雷天生很小心，似乎对这个提议有点担心，他问：“噢！说真的——这可能么？我们会不会……惹出什么……什么麻烦来？”",
-          "en": "\"To take you back home with me to dinner.\""
-        },
-        {
-          "zh": "“不会，不会，真的！”",
-          "en": "Tancret, who was naturally prudent, seemed a little worried by this proposition, and he asked: \"Oh! Really—is it possible? Are we not exposing ourselves to—to—a scene?”"
-        },
-        {
-          "zh": "“因为，您知道，邦代尔太太对我怀恨太久了。”",
-          "en": "\"No, no, indeed!\""
-        },
-        {
-          "zh": "“是的，但我可以向您保证，她不再对您怀有任何怨恨了。我甚至可以确信，当她毫无预料地看见您时，会十分高兴的。”",
-          "en": "\"Because, you know, Madame Bondel bears malice for a long time.\""
-        },
-        {
-          "zh": "“真的吗？”",
-          "en": "\"Yes, but I can assure you that she no longer bears you any il-will. I am even convinced that it will be a great pleasure for her to see you thus, unexpectedly.”"
-        },
-        {
-          "zh": "“是的，真的！”",
-          "en": "\"Really?\""
-        },
-        {
-          "zh": "“哦，那好！我们去吧。我太高兴了。您知道的，这个误会让我非常难过。”",
-          "en": "\"Yes, really!\""
-        },
-        {
-          "zh": "他们手挽手向圣拉扎尔车站出发了。整个旅程中，两个人都很沉默。两个人似乎都陷入了沉思。他们面对面坐在车厢里，看着对方，但不说话，彼此都注意到对方脸色苍白。",
-          "en": "\"Well, then! let us go along. I am delighted. You see, this misunderstanding was very unpleasant for me.\""
-        },
-        {
-          "zh": "之后，他们下了火车，又一次挽起了胳膊，像是要联合起来对付共同的危险似的。走了几分钟之后，他们在邦代尔家的房子前停了下来，两个人都有点上气不接下气。邦代尔先生领着他的朋友进了客厅，叫来女仆，问道：“太太在家吗？”",
-          "en": "They set out together toward the Saint-Lazare station, arm in arm. They made the trip in silence. Both seemed absorbed in deep meditation. Seated in the car, one opposite the other, they looked at each other without speaking, each observing that the other was pale."
-        },
-        {
-          "zh": "“在家，先生。”",
-          "en": "Then they left the train and once more linked arms as if to unite against some common danger. After a walk of a few minutes they stopped, a little out of breath, before Bondel's house. Bondel ushered his friend into the parlor, called the servant, and asked: \"Is madame at home?\""
-        },
-        {
-          "zh": "“请让她马上下来。”",
-          "en": "\"Yes, monsieur.\""
-        },
-        {
-          "zh": "他们分别坐进两把扶手椅里等着。两个人都有一种在这个可怕的人出现之前逃走的冲动。",
-          "en": "\"Please ask her to come down at once.\""
-        },
-        {
-          "zh": "可以听到一个熟悉的、有力的脚步声正在下楼。一只手转动了门柄，两个人都看着黄铜把手在转动。接着，门大开，邦代尔太太停了下来，在进来之前先看看是谁在那里。她看见了，脸刷的一下子红了，身体颤抖着，向后退了一步，然后一动不动地站在那里。她脸颊通红，双手按在门框边上。",
-          "en": "They dropped into two armchairs and waited. Both were filled with the same longing to escape before the appearance of the much-feared person."
-        },
-        {
-          "zh": "唐克雷脸色苍白得像要晕倒一样。他站起来，任凭自己的帽子掉下去，在地上滚动。他结结巴巴地说：“天啊……太太……是我……我以为……我冒昧……我真是太难过了……”",
-          "en": "A well-known, heavy tread could be heard descending the stairs. A hand moved the knob, and both men watched the brass handle turn. Then the door opened wide, and Madame Bondel stopped and looked to see who was there before she entered. She looked, blushed, trembled, retreated a step, then stood motionless, her cheeks aflame and her hands resting against the sides of the door frame."
-        },
-        {
-          "zh": "她没有回答，因此，他继续说道：“您会原谅我吗？”",
-          "en": "Tancret, as pale as if about to faint, had arisen, letting fall his hat, which rolled along the floor. He stammered out: \"Mon Dieu—madame—it is I—I thought—I ventured—I was so sorry—”"
-        },
-        {
-          "zh": "接着，被一阵冲动驱使着，她快速走向他，伸出双手。他抓住她的手，握紧了，并留在自己手里。之后，她用颤抖的、微弱的、她丈夫从没有听过的声音说道：",
-          "en": "As she did not answer, he continued: \"Will you forgive me?\""
-        },
-        {
-          "zh": "“啊！我亲爱的朋友——我真是太高兴了！”",
-          "en": "Then, quickly, carried away by some impulse, she walked toward him with her hands outstretched; and when he had taken, pressed, and held these two hands, she said, in a trembling, weak little voice, which was new to her husband:"
-        },
-        {
-          "zh": "邦代尔先生看着他们，感到一阵冰冷的凉意袭遍全身，就像被人浸到了一个冷水浴盆里似的。",
-          "en": "\"Ah! My dear friend—how happy I am!”"
-        },
-        {
-          "zh": "",
-          "en": "And Bondel, who was watching them, felt an icy chill run over him, as if he had been dipped in a cold bath."
-        }
-      ],
-      "zh_paragraphs": [
-        "“哦，是的……哦，是的……”",
-        "邦代尔看起来有点犹豫。停了一会儿之后，他继续说：“我甚至有一个主意。”",
-        "“什么主意？”",
-        "“带您和我一起回去吃晚餐。”",
-        "唐克雷天生很小心，似乎对这个提议有点担心，他问：“噢！说真的——这可能么？我们会不会……惹出什么……什么麻烦来？”",
-        "“不会，不会，真的！”",
-        "“因为，您知道，邦代尔太太对我怀恨太久了。”",
-        "“是的，但我可以向您保证，她不再对您怀有任何怨恨了。我甚至可以确信，当她毫无预料地看见您时，会十分高兴的。”",
-        "“真的吗？”",
-        "“是的，真的！”",
-        "“哦，那好！我们去吧。我太高兴了。您知道的，这个误会让我非常难过。”",
-        "他们手挽手向圣拉扎尔车站出发了。整个旅程中，两个人都很沉默。两个人似乎都陷入了沉思。他们面对面坐在车厢里，看着对方，但不说话，彼此都注意到对方脸色苍白。",
-        "之后，他们下了火车，又一次挽起了胳膊，像是要联合起来对付共同的危险似的。走了几分钟之后，他们在邦代尔家的房子前停了下来，两个人都有点上气不接下气。邦代尔先生领着他的朋友进了客厅，叫来女仆，问道：“太太在家吗？”",
-        "“在家，先生。”",
-        "“请让她马上下来。”",
-        "他们分别坐进两把扶手椅里等着。两个人都有一种在这个可怕的人出现之前逃走的冲动。",
-        "可以听到一个熟悉的、有力的脚步声正在下楼。一只手转动了门柄，两个人都看着黄铜把手在转动。接着，门大开，邦代尔太太停了下来，在进来之前先看看是谁在那里。她看见了，脸刷的一下子红了，身体颤抖着，向后退了一步，然后一动不动地站在那里。她脸颊通红，双手按在门框边上。",
-        "唐克雷脸色苍白得像要晕倒一样。他站起来，任凭自己的帽子掉下去，在地上滚动。他结结巴巴地说：“天啊……太太……是我……我以为……我冒昧……我真是太难过了……”",
-        "她没有回答，因此，他继续说道：“您会原谅我吗？”",
-        "接着，被一阵冲动驱使着，她快速走向他，伸出双手。他抓住她的手，握紧了，并留在自己手里。之后，她用颤抖的、微弱的、她丈夫从没有听过的声音说道：",
-        "“啊！我亲爱的朋友——我真是太高兴了！”",
-        "邦代尔先生看着他们，感到一阵冰冷的凉意袭遍全身，就像被人浸到了一个冷水浴盆里似的。"
-      ],
-      "en_paragraphs": [
-        "\"And then—as I was coming to Paris I thought that I would please you by coming to tell you the good news.”",
-        "\"Why, yes—why, yes—”",
-        "Bondel appeared to hesitate; then, after a short pause, he added: \"I even had an idea.\"",
-        "\"What is it?\"",
-        "\"To take you back home with me to dinner.\"",
-        "Tancret, who was naturally prudent, seemed a little worried by this proposition, and he asked: \"Oh! Really—is it possible? Are we not exposing ourselves to—to—a scene?”",
-        "\"No, no, indeed!\"",
-        "\"Because, you know, Madame Bondel bears malice for a long time.\"",
-        "\"Yes, but I can assure you that she no longer bears you any il-will. I am even convinced that it will be a great pleasure for her to see you thus, unexpectedly.”",
-        "\"Really?\"",
-        "\"Yes, really!\"",
-        "\"Well, then! let us go along. I am delighted. You see, this misunderstanding was very unpleasant for me.\"",
-        "They set out together toward the Saint-Lazare station, arm in arm. They made the trip in silence. Both seemed absorbed in deep meditation. Seated in the car, one opposite the other, they looked at each other without speaking, each observing that the other was pale.",
-        "Then they left the train and once more linked arms as if to unite against some common danger. After a walk of a few minutes they stopped, a little out of breath, before Bondel's house. Bondel ushered his friend into the parlor, called the servant, and asked: \"Is madame at home?\"",
-        "\"Yes, monsieur.\"",
-        "\"Please ask her to come down at once.\"",
-        "They dropped into two armchairs and waited. Both were filled with the same longing to escape before the appearance of the much-feared person.",
-        "A well-known, heavy tread could be heard descending the stairs. A hand moved the knob, and both men watched the brass handle turn. Then the door opened wide, and Madame Bondel stopped and looked to see who was there before she entered. She looked, blushed, trembled, retreated a step, then stood motionless, her cheeks aflame and her hands resting against the sides of the door frame.",
-        "Tancret, as pale as if about to faint, had arisen, letting fall his hat, which rolled along the floor. He stammered out: \"Mon Dieu—madame—it is I—I thought—I ventured—I was so sorry—”",
-        "As she did not answer, he continued: \"Will you forgive me?\"",
-        "Then, quickly, carried away by some impulse, she walked toward him with her hands outstretched; and when he had taken, pressed, and held these two hands, she said, in a trembling, weak little voice, which was new to her husband:",
-        "\"Ah! My dear friend—how happy I am!”",
-        "And Bondel, who was watching them, felt an icy chill run over him, as if he had been dipped in a cold bath."
-      ]
+     "zh": "邦代尔太太心情不佳。她回答说：",
+     "en": "Customs are modified in course of time, fashions succeed one another, but such variations are taken no account of in the placid family circle where traditional usages prevail year after year. And if some scandalous episode or other occurs in the neighborhood, the disreputable story dies a natural death when it reaches the threshold of the house. The father and mother may, perhaps, exchange a few words on the subject when alone together some evening, but they speak in hushed tones—for even walls have ears. The father says, with bated breath:\"You've heard of that terrible affair in the Rivoil family?”And the mother answers: \"Who would have dreamed of such a thing? It's dreadful.”The children suspected nothing, and arrive in their turn at years of discretion with eyes and mind blindfolded, ignorant of the real side of life, not knowing that people do not think as they speak, and do not speak as they act; or aware that they should live at war, or at all events, in a state of armed peace, with the rest of mankind; not suspecting the fact that the simple are always deceived, the sincere made sport of, the good maltreated.Some go on till the day of their death in this blind probity and loyalty and honor, so pure-minded that nothing can open their eyes.Others, undeceived, but without fully understanding, make mistakes, are dismayed, and become desperate, believing themselves the playthings of a cruel fate, the wretched victims of adverse circumstances, and exceptionally wicked men."
+    },
+    {
+     "zh": "“认识，也不认识。我认识他们，但我不在乎认识他们。”",
+     "en": "The Savignols married their daughter Bertha at the age of eighteen. She wedded a young Parisian, George Baron by name, who had dealings on the Stock Exchange. He was handsome, well-mannered, and apparently all that could be desired. But in the depths of his heart he somewhat despised his old-fashioned parents-in-law, whom he spoke of among his intimates as \"my dear old fossils.\"He belonged to a good family, and the girl was rich. They settled down in Paris.She became one of those provincial Parisians whose name is legion. She remained in complete ignorance of the great city, of its social side, its pleasures and its customs—just as she remained ignorant also of life, its perfidy and its mysteries.Devoted to her house, she knew scarcely anything beyond her own street; and when she ventured into another part of Paris it seemed to her that she had accomplished a long and arduous journey into some unknown, unexplored city. She would then say to her husband in the evening:\"I have been through the boulevards today.\""
+    },
+    {
+     "zh": "“为什么不呢？他们看上去很好。”",
+     "en": "Two or three times a year her husband took her to the theatre. These were events the remembrance of which never grew dim; they provided subjects of conversation for long afterward.Sometimes three months afterward she would suddenly burst into laughter, and exclaim:"
+    },
+    {
+     "zh": "“因为——”",
+     "en": "\"Do you remember that actor dressed up as a general, who crowed like a cock?\""
+    },
+    {
+     "zh": "“今天早上，我在台地上遇到了那位丈夫，我们一起散了会儿步。”",
+     "en": "Her friends were limited to two families related to her own. She spoke of them as \"the Martinets\" and \"the Michelins.\" Her husband lived as he pleased, coming home when it suited him —sometimes not until dawn—alleging business, but not putting himself out overmuch to account for his movements, well aware that no suspicion would ever enter his wife's guileless soul.But one morning she received an anonymous letter.She was thunderstruck—too simple-minded to understand the infamy of unsigned information and to despise the letter, the writer of which declared himself inspired by interest in her happiness, hatred of evil, and love of truth.This missive told her that her husband had had for two years past, a sweetheart, a young widow named Madame Rosset, with whom he spent all his evenings.Bertha knew neither how to dissemble her grief nor how to spy on her husband. When he came in for lunch she threw the letter down before him, burst into tears, and fled to her room.He had time to take in the situation and to prepare his reply. He knocked at his wife's door. She opened it at once, but dared not look at him. He smiled, sat down, drew her to his knee, and in a tone of light raillery began:"
+    },
+    {
+     "zh": "看见气氛有点紧张，邦代尔先生补充了一句：“是他先跟我说的话。”",
+     "en": "\"My dear child, as a matter of fact, I have a friend named Madame Rosset, whom I have known for the last ten years, and of whom I have a very high opinion. I may add that I know scores of other people whose names I have never mentioned to you, seeing that you do not care for society, or fresh acquaintances, or functions of any sort. But, to make short work of such vile accusations as this, I want you to put on your things after lunch, and we'll go together and call on this lady, who will very soon become a friend of yours, too, I am quite sure.”She embraced her husband warmly, and, moved by that feminine spirit of curiosity which will not be lulled once it is aroused, consented to go and see this unknown widow, of whom she was, in spite of everything, just the least bit jealous. She felt instinctively that to know a danger is to be already armed against it.She entered a small, tastefully furnished flat on the fourth floor of an attractive house. After waiting five minutes in a drawing-room rendered somewhat dark by its many curtains and hangings, a door opened, and a very dark, short, rather plump young woman appeared, surprised and smiling.George introduced them:\"My wife—Madame Julie Rosset.”The young widow uttered a half-suppressed cry of astonishment and joy, and ran forward with hands outstretched. She had not hoped, she said, to have this pleasure, knowing that Madame Baron never saw any one, but she was delighted to make her acquaintance. She was so fond of George (she said \"George\" in a familiar, sisterly sort of way) that, she had been most anxious to know his young wife and to make friends with her, too."
+    },
+    {
+     "zh": "他的妻子很不高兴地看着他。她继续说：“你本来只需要避开他的。”",
+     "en": "By the end of a month the two new friends were inseparable. They saw each other every day, sometimes twice a day, and dined together every evening, sometimes at one house, sometimes at the other. George no longer deserted his home, no longer talked of pressing business. He adored his own fireside, he said.When, after a time, a flat in the house where Madame Rosset lived became vacant Madame Baron hastened to take it, in order to be near her friend and spend even more time with her than hitherto.And for two whole years their friendship was without a cloud, a friendship of heart and mind—absolute, tender, devoted. Bertha could hardly speak without bringing in Julie's name. To her Madame Rosset represented perfection.She was utterly happy, calm and contented.But Madame Rosset fell ill. Bertha hardly left her side. She spent her nights with her, distracted with grief; even her husband seemed inconsolable."
+    },
+    {
+     "zh": "“为什么要避开？”",
+     "en": "One morning the doctor, after leaving the invalid's bedside, took George and his wife aside, and told them that he considered Julie's condition very grave."
+    },
+    {
+     "zh": "“因为有一些关于他们的传言。”",
+     "en": "As soon as he had gone the grief-stricken husband and wife sat down opposite each other and gave way to tears. That night they both sat up with the patient. Bertha tenderly kissed her friend from time to time, while George stood at the foot of the bed, his eyes gazing steadfastly on the invalid's face."
+    },
+    {
+     "zh": "“什么样的传言？”",
+     "en": "The next day she was worse.But toward evening she declared she felt better, and insisted that her friends should go back to their own apartment to dinner."
+    },
+    {
+     "zh": "“噢！就是人们经常听到的那种！”",
+     "en": "They were sitting sadly in the dining-room, scarcely even attempting to eat, when the maid gave George a note. He opened it, turned pale as death, and, rising from the table, said to his wife in a constrained voice:"
+    },
+    {
+     "zh": "很不幸的是，邦代尔先生有点急躁。他喊道：",
+     "en": "\"Wait for me. I must leave you a moment. I shall be back in ten minutes. Don't go away on any account.”And he hurried to his room to get his hat.Bertha waited for him, a prey to fresh anxiety. But, docile in everything, she would not go back to her friend till he returned."
+    },
+    {
+     "zh": "“亲爱的，你知道我憎恨流言蜚语。至于那些人，我觉得他们非常好。”",
+     "en": "At length, as he did not reappear, it occurred to her to visit his room and see if he had taken his gloves. This would show whether or not he had had a call to make.She saw them at the first glance. Beside them lay a crumpled paper, evidently thrown down in haste.She recognized it at once as the note George had received.And a burning temptation, the first that had ever assailed her urged her to read it and discover the cause of her husband's abrupt departure. Her rebellious conscience protester' but a devouring and fearful curiosity prevailed. She seized the paper, smoothed it out, recognized the tremulous, penciled writing as Julie's, and read:\"Come alone and kiss me, my poor dear. I am dying.\"At first she did not understand, the idea of Julie's death being her uppermost thought. But all at once the true meaning of what she read burst in a flash upon her; this penciled note threw a lurid light upon her whole existence, revealed the whole infamous truth, all the treachery and perfidy of which she had been the victim. She understood the long years of deceit, the way in which she had been made their puppet. She saw them again, sitting side by side in the evening, reading by lamplight out of the same book, glancing at each other at the end of each page."
+    },
+    {
+     "zh": "她怒气冲冲地问：“那位妻子也很好吗？”",
+     "en": "And her poor, indignant, suffering, bleeding heart was cast into the depths of a despair which knew no bounds.Footsteps drew near; she fled, and shut herself in her own room.Presently her husband called her:\"Come quickly! Madame Rosset is dying.\"Bertha appeared at her door, and with trembling lips replied:"
+    },
+    {
+     "zh": "“哎呀，是啊，虽然我还没怎么见过她。”",
+     "en": "\"Go back to her alone; she does not need me.\"He looked at her stupidly, dazed with grief, and repeated:\"Come at once! She's dying, I tell you!”Bertha answered: \"You would rather it were I.\"Then at last he understood, and returned alone to the dying woman's bedside."
+    },
+    {
+     "zh": "争论逐渐变得更加激烈了，而且总是关于同一话题，因为没有其它的了。邦代尔太太固执地拒绝说出关于这些邻居的闲话是什么，让他大概明白，又不具体说出是什么。邦代尔先生会耸耸肩，冷笑着，以此激怒他的妻子。她终于叫了出来：“好吧！那位先生被他妻子戴绿帽子了，就是这样！”",
+     "en": "He mourned her openly, shamelessly, indifferent to the sorrow of the wife who no longer spoke to him, no longer looked at him; who passed her life in solitude, hedged round with disgust, with indignant anger, and praying night and day to God.They still lived in the same house, however, and sat opposite each other at table, in silence and despair.Gradually his sorrow grew less acute; but she did not forgive him.And so their life went on, hard and bitter for them both.For a whole year they remained as complete strangers to each other as if they had never met. Bertha nearly lost her reason.At last one morning she went out very early, and returned about eight o'clock bearing in her hands an enormous bouquet of white roses. And she sent word to her husband that she wanted to speak to him. He came-anxious and uneasy."
+    },
+    {
+     "zh": "丈夫平静地回答：“我看不出这对一个男人的声誉有多大影响。”",
+     "en": "\"We are going out together,\" she said. \"Please carry these flowers; they are too heavy for me.\"A carriage took them to the gate of the cemetery, where they alighted. Then, her eyes filling with tears, she said to George:\"Take me to her grave.\"He trembled, and could not understand her motive; but he led the way, still carrying the flowers. At last he stopped before a white marble slab, to which he pointed without a word.She took the bouquet from him, and, kneeling down, placed it on the grave. Then she offered up a silent, heartfelt prayer.Behind her stood her husband, overcome by recollections of the past."
+    },
+    {
+     "zh": "她似乎目瞪口呆：“什么！你看不出？你看不出？啊，这太过分了！你看不出！哎呀，这可是一个公开的丑闻！他名誉扫地了！”",
+     "en": "She rose, and held out her hands to him.\"If you wish it, we will be friends,\" she said.MoonlightMadame Julie Roubere was expecting her elder sister, Madame Henriette Letore, who had just returned from a trip to Switzerland.The Letore household had left nearly five weeks before. Madame Henriette had allowed her husband to return alone to their estate in Calvados, where some business required his attention, and had come to spend a few days in Paris with her sister. Night came on. In the quiet parlor Madame Roubere was reading in the twilight in an absent-minded way, raising her eyes, whenever she heard a sound.At last, she heard a ring at the door, and her sister appeared, wrapped in a travelling cloak. And without any formal greeting, they clasped each other in an affectionate embrace, only desisting for a moment to give each other another hug. Then they talked about their health, about their respective families, and a thousand other things, gossiping, jerking out hurried, broken sentences as they followed each other about, while Madame Henriette was removing her hat and veil."
+    },
+    {
+     "zh": "他答道：“哈！绝对不会！一个男人就因为他被戴了绿帽子，因为他遭到背叛或抢劫而被认为名誉扫地了么？不会，当然不会！对他妻子来说，我会同意你的看法，但对于他……”",
+     "en": "It was now quite dark. Madame Roubere rang for a lamp, and as soon as it was brought in, she scanned her sister's face, and was on the point of embracing her once more. But she held back, scared and astonished at the other's appearance.On her temples Madame Letore had two large locks of white hair. All the rest of her hair was of a glossy, raven-black hue; but there alone, at each side of her head, ran, as it were, two silvery streams which were immediately lost in the black mass surrounding them. She was, nevertheless, only twenty-four years old, and this change had come on suddenly since her departure for Switzerland.Without moving, Madame Roubere gazed at her in amazement, tears rising to her eyes, as she thought that some mysterious and terrible calamity must have befallen her sister. She asked: \"What is the matter with you, Henriette?\"Smiling with a sad face, the smile of one who is heartsick, the other replied: \"Why, nothing, I assure you. Were you noticing my white hair?\"But Madame Roubere impetuously seized her by the shoulders, and with a searching glance at her, repeated: \"What is the matter with you? Tell me what is the matter with you. And if you tell me a falsehood, I'll soon find it out.”They remained face to face, and Madame Henriette, who looked as if she were about to faint, had two pearly tears in the corners of her drooping eyes."
+    },
+    {
+     "zh": "她变得非常气愤，大叫道：“对他来说跟她是一样的。他们两人都很丢脸，这是一个公开的耻辱。”",
+     "en": "Her sister continued: \"What has happened to you? What is the matter with you? Answer me!\"Then, in a subdued voice, the other murmured: \"I have—I have a lover.”And, hiding her forehead on the shoulder of her younger sister, she sobbed.Then, when she had grown a little calmer, when the heaving of her breast had subsided, she commenced to unbosom herself, as if to cast forth this secret from herself, to empty this sorrow of hers into a sympathetic heart.Thereupon, holding each other's hands tightly clasped, the two women went over to a sofa in a dark corner of the room, into which they sank, and the younger sister, passing her arm over the elder one's neck, and drawing her close to her heart, listened."
+    },
+    {
+     "zh": "邦代尔先生非常平静地问道：“首先，这是真的吗？只要没有人被当场抓住，谁能断言有这样的事？”",
+     "en": "\"Oh! I know that there was no excuse for me; I do not understand myself, and since that day I feel as if I were mad. Be careful, my child, about yourself—be careful! If you only knew how weak we are, how quickly we yield, and fall. It takes so little, so little, so little, a moment of tenderness, one of those sudden fits of melancholy which come over you, one of those longings to open, your arms, to love, to cherish something, which we all have at certain moments.\"You know my husband, and you know how fond I am of him; but he is mature and sensible, and cannot even comprehend the tender vibrations of a woman's heart. He is always the same, always good, always smiling, always kind, always perfect. Oh! how I sometimes have wished that he would clasp me roughly in his arms, that he would embrace me with those slow, sweet kisses which make two beings intermingle, which are like mute confidences! How I have wished that he were foolish, even weak, so that he should have need of me, of my caresses, of my tears!\"This all seems very silly; but we women are made like that. How can we help it?\"And yet the thought of deceiving him never entered my mind. Now it has happened, without love, without reason, without anything, simply because the moon shone one night on the Lake of Lucerne.\"During the month when we were travelling together, my husband, with his calm indifference, paralyzed my enthusiasm, extinguished my poetic ardor. When we were descending the mountain paths at sunrise, when as the four horses galloped along with the diligence, we saw, in the transparent morning haze, valleys, woods, streams, and villages, I clasped my hands with delight, and said to him: 'How beautiful it is, dear! Give me a kiss! Kiss me now!' He only answered, with a smile of chilling kindliness: 'There is no reason why we should kiss each other because you like the landscape.'\"And his words froze me to the heart. It seems to me that when people love each other, they ought to feel more moved by love than ever, in the presence of beautiful scenes."
+    },
+    {
+     "zh": "邦代尔太太坐不住了，她厉声说：“什么？谁能断言？啊，每一个人！每一个人！这就像你脸上的鼻子那么清楚。每个人都知道这件事，都在谈论这件事。没有任何疑问。”",
+     "en": "\"In fact, I was brimming over with poetry which he kept me from expressing. I was almost like a boiler filled with steam and hermetically sealed.\"One evening (we had for four days been staying in a hotel at Fluelen) Robert, having one of his sick headaches, went to bed immediately after dinner, and I went to take a walk all alone along the edge of the lake.\"It was a night such as one reads of in fairy tales. The full moon showed itself in the middle of the sky; the tall mountains, with their snowy crests, seemed to wear silver crowns; the waters of the lake glittered with tiny shining ripples. The air was mild, with that kind of penetrating warmth which enervates us till we are ready to faint, to be deeply affected without any apparent cause. But how sensitive, how vibrating the heart is at such moments! how quickly it beats, and how intense is its emotion!\"I sat down on the grass, and gazed at that vast, melancholy, and fascinating lake, and a strange feeling arose in me; I was seized with an insatiable need of love, a revolt against the gloomy dullness of my life. What! would it never be my fate to wander, arm in arm, with a man I loved, along a moon-kissed bank like this? Was I never to feel on my lips those kisses so deep, delicious, and intoxicating which lovers exchange on nights that seem to have been made by God for tenderness? Was I never to know ardent, feverish love in the moonlit shadows of a summer's night?\"And I burst out weeping like a crazy woman. I heard something stirring behind me. A man stood there, gazing at me. When I turned my head round, he recognized me, and, advancing, said: 'You are weeping, madame?' It was a young barrister who was travelling with his mother, and whom we had often met. His eyes had frequently followed me.\"I was so confused that I did not know what answer to give or what to think of the situation. I told him I felt ill."
+    },
+    {
+     "zh": "他冷笑道：“有很长一段时间，人们也认为太阳围绕着地球转。这个男人爱他的妻子，谈到她的时候既温柔又恭敬。整件事就是在扯谎！”",
+     "en": "\"He walked on by my side in a natural and respectful manner, and began talking to me about what we had seen during our trip. All that I had felt he translated into words; everything that made me thrill he understood perfectly, better than I did myself. And all of a sudden he repeated some verses of Alfred de Musset. I felt myself choking, seized with indescribable emotion. It seemed to me that the mountains themselves, the lake, the moonlight, were singing to me about things ineffably sweet.\"And it happened, I don't know how, I don't know why, in a sort of hallucination.\"As for him, I did not see him again till the morning of his departure.\"He gave me his card!\"And, sinking into her sister's arms, Madame Letore broke into groans —almost into shrieks.Then, Madame Roubere, with a self-contained and serious air, said very gently: \"You see, sister, very often it is not a man that we love, but love itself. And your real lover that night was the moonlight.\""
+    },
+    {
+     "zh": "她跺了一下脚，结结巴巴地说：“你认为那个傻子、那个白痴知道这件事么？”",
+     "en": "The AssignationAlthough she had her bonnet and jacket on, with a black veil over her face, and another in her pocket, which she would put on over the other as soon as she had got into the cab, she was beating the top of her little boot with the point of her parasol, and remained sitting in her room, without being able to make up her mind to keep this appointment.And yet, how many times within the last two years had she dressed herself thus, when she knew that her husband would be on the Stock Exchange, in order to go to the bachelor chambers of her lover, the handsome Viscount de Martelet."
+    },
+    {
+     "zh": "邦代尔先生没有生气，他还在清楚地评理：“不好意思。那位先生不是傻子。相反，在我看来，他非常聪明和机灵。你无法让我相信一个有头脑的男人没觉察到自己家里发生这样的事，而不在那里的邻居们却知道这段奸情的任何细节——我可以保证他们知道所有细节。”",
+     "en": "The clock behind her was ticking loudly, a book which she had half read through was lying open on a little rosewood writing-table between the windows, and a strong, sweet smell of violets from two bunches which were in a couple of Dresden china vases, mingled with a vague smell of verbena which came through the half-open door of her dressing-room.The clock struck three, she rose up from her chair, she turned round to look at herself in the glass and smiled. \"He is already waiting for me, and will be getting tired.\"Then she left the room, told her footman that she would be back in an hour, at the latest—which was a lie; went downstairs and ventured into the street on foot.It was towards the end of May, that delightful time of the year, when the spring seems to be besieging Paris, and to conquer it over its roofs, invading the houses through their walls, and making it look gay, shedding brightness over its stone facades, the asphalt of its pavements, the stones on the roads, bathing it and intoxicating it with sap, like a forest putting on its spring verdure.Madame Haggan went a few steps to the right, intending, as usual, to go along the Parade Provence, where she would hail a cab; but the soft air, that feeling of summer which penetrates our breast on some days, now took possession of her so suddenly that she changed her mind, and went down the Rue de la Chausée d'Antin, without knowing why, but vaguely attracted by a desire to see the trees in the Square de la Trinité.\"He may just wait ten minutes longer for me,\" she said to herself. And that idea pleased her also as she walked slowly through the crowd. She fancied that she saw him growing impatient, looking at the clock, opening the window, listening at the door, sitting down for a few moments, getting up again, and not daring to smoke, as she had forbidden him to do so when she was coming to him, and throwing despairing looks at his box of cigarettes."
+    },
+    {
+     "zh": "邦代尔太太生气地笑了起来，这激怒了他丈夫的神经。她笑道：“哈！哈！哈！他们都是一样的！世上没有一个男人可以发现那样的事情，除非有人把它摆在他面前！”",
+     "en": "She walked slowly, interested in what she saw, the shops and the people she met, walking slower and slower, and so little eager to get to her destination that she only sought for some pretext for stopping, and at the end of the street, in the little square, the verdure attracted her so much, that she went in, took a chair, and, sitting down, watched the hands of the clock as they moved.Just then, the half hour struck, and her heart beat with pleasure when she heard the chimes. She had gained half-an-hour; then it would take her a quarter of an hour to reach the Rue Miromesnil, and a few minutes more in strolling along—an hour! a whole hour saved from her rendez-vous! She would not stop three-quarters of an hour, and that business would be finished once more.Oh!she disliked going there! Just like a patient going to the dentist, so she had the intolerable recollection of all their past meetings, one a week on an average, for the last two years; and the thought that another was going to take place immediately made her shiver with misery from head to foot. Not that it was exactly painful, like a visit to the dentist, but it was wearisome, so wearisome, so complicated, so long, so unpleasant, that anything, even a visit to the dentist would have seemed preferable to her. She went on, however, but very slowly, stopping, sitting down, going hither and thither, but she went. Oh! how she would have liked to miss this meeting, but she had left the unhappy viscount in the lurch, twice following, during the last month, and she did not dare to do it again so soon. Why did she go to see him? Oh! why? Because she had acquired the habit of doing it, and had no reason to give poor Martelet when he wanted to know the why! Why had she begun it? Why? She did not know herself, any longer. Had she been in love with him? Very possibly! Not very much, but a little, a long time ago! He was very nice, sought after, perfectly dressed, most courteous, and after the first glance, he was a perfect lover for a fashionable woman. He had courted her for three months—the normal period, an honorable strife and sufficient resistances—and then she had consented, and with what emotion, what nervousness, what terrible, delightful fear, and that first meeting in his small, ground-floor bachelor rooms, in the Rue de Miromesnil. Her heart? What did her little heart of a woman who had been seduced, vanquished, conquered, feel when she for the first time entered the door of that house which was her nightmare? She really did not know! She had quite forgotten. One remembers a fact, a date, a thing, but one hardly remembers, after the lapse of two years, what an emotion, which soon vanished, because it was very slight, was like. But, oh! she had certainly not forgotten the others, that rosary of meetings, that road to the cross of love, and those stations, which were so monotonous, so fatiguing, so similar to each other, that she felt a nauseating taste in her mouth at what was going to happen so soon.And the very cabs were not like the other cabs which one makes use of for ordinary purposes! Certainly, the cabmen guessed. She felt sure of it, by the very way they looked at her, and the eyes of these Paris cabmen are terrible! When one remembers they are constantly remembering, in the Courts of Justices, after a lapse of several years, faces of criminals whom they have only driven once, in the middle of the night, from some street or other to a railway station, and that they have to do with almost as many passengers as there are hours in the day, and that their memory is good enough for them to declare: \"That is the man whom I took up in the Rues des Martyrs, and put down at the Lyons Railway Station, at 12 o'clock at night, on July 10, last year!” Is it not terrible when one risks what a young woman risks when she is going to meet her lover, and has to trust her reputation to the first cabman she meets? In two years she had employed at least a hundred to a hundred and twenty in that drive to the Rue Miromesnil, reckoning only one a week, and they were so many witnesses, who might appear against her at a critical moment.As soon as she was in the cab, she took another veil, which was as thick and dark as a domino mask, out of her pocket, and put it on. That hid her face, but what about the rest, her dress, her bonnet, and her parasol? They might be remarked; they might, in fact, have been seen already. Oh! What misery she endured in this Rue de Miromesnil! She thought that she recognized all the foot-passengers, the servants, everybody, and almost before the cab had stopped, she jumped out and ran past the porter who was standing outside his lodge. He must know everything, everything!—her address, her name, her husband's profession—everything, for those porters are the most cunning of policemen! For two years she had intended to bribe him, to give him (to throw at him one day as she passed him) a hundred-franc bank-note, but she had never once dared to do it. She was frightened! What of? She did not know! Of his calling her back, if he did not understand? Of a scandal? Of a crowd on the stairs? Of being arrested, perhaps? To reach the Viscount's door, she had only to ascend a half a flight of stairs, and it seemed to her as high as the tower of Saint Jacques' Church.As soon as she had reached the vestibule, she felt as if she were caught in a trap, and the slightest noise before or behind her, nearly made her faint. It was impossible for her to go back, because of that porter who barred her retreat; and if anyone came down at that moment she would not dare to ring at Martelet's door, but would pass it as if she had been going elsewhere! She would have gone up, and up, and up! She would have mounted forty flights of stairs! Then, when everything would seem quiet again down below, she would run down, feeling terribly frightened, lest she would not recognize the lobby."
+    },
+    {
+     "zh": "现在，争论扯到别的话题上了。她叫嚣的是被欺骗的丈夫们的盲目，而这正是他所怀疑的，但是她的断言带有如此个人的蔑视，这终于让他生气了。于是，这次争论变成了一次激烈的争吵：她维护女人，而他捍卫男人。他自负地宣称：“好吧，我发誓，如果我被欺骗，我一定会察觉，而且是立即察觉。另外，我会使你失去对这种事的爱好，如果你要重新开始，你会需要不止一个医生。”",
+     "en": "He was there in a velvet coat lined with silk, very stylish, but rather ridiculous, and for two years he had never altered his manner of receiving her, not in a single movement! As soon as he had shut the door, he used to say this: \"Let me kiss your hands, my dear, dear friend!\" Then he followed her into the room, when with closed shutters and lighted candles, out of refinement, no doubt, he knelt down before her and looked at her from head to foot with an air of adoration. On the first occasion that had been very nice and very successful; but now it seemed to her as if she saw Monsieur Delauney acting the last scene of a successful piece for the hundred and twentieth time. He might really change his manner of acting. But no, he never altered his manner of acting, poor fellow. What a good fellow he was, but very commonplace!And how difficult it was to undress and dress without a lady's maid! Perhaps that was the moment when she began to take a dislike to him. When he said: \"Do you want me to help you?\" she could have killed him. Certainly there were not many men as awkward as he was, or as uninteresting. Certainly, little Baron de Isombal would never have asked her in such a manner: \"Do you want me to help you?\" He would have helped her, he was so witty, so funny, so active. But there! He was a diplomatist, he had been about in the world, and had roamed everywhere, and, no doubt, dressed and undressed women who were arrayed in every possible fashion!...The church clock struck the three-quarters, and she looked at the dial, and said: \"Oh, how agitated he will be!\" and then she quickly left the square; but she had not taken a dozen steps outside, when she found herself face to face with a gentleman who bowed profoundly to her.\"Why! Is that you, Baron?\" she said, in surprise. She had just been thinking of him.\"Yes, Madame.\" And then, after asking how she was, and a few vague words, he continued: \"Do you know that you are the only one—you will allow me to say of my lady friends, I hope? who has not yet seen my Japanese collection.”\"But my dear Baron, a lady cannot go to a bachelor's room like this.”"
+    },
+    {
+     "zh": "她怒火中烧，对他喊道：“你！你！哎，你给我听着，你跟他们一样是个大傻瓜！”",
+     "en": "\"What do you mean? That is a great mistake, when it is a question of seeing a rare collection!\"\"At any rate, she cannot go alone.\"\"And why not? I have received a number of ladies alone, only for the sake of seeing my collection! They come every day. Shall I tell you their names? No—I will not do that; one must be discreet, even when one it not guilty; as a matter of fact, there is nothing improper in going to the house of a well-known serious man who holds a certain position, unless one goes for an unavoidable reason!”\"Well, what you have said is certainly correct, at bottom.\"\"So you will come and see my collection?\"\"When?\""
+    },
+    {
+     "zh": "他依然坚持：“我可以向你发誓，我不是！”",
+     "en": "\"Well, now, immediately.\"\"Impossible; I am in a hurry.\"\"Nonsense, you have been sitting in the square for this last half hour.\"\"You were watching me?\"\"I was looking at you.\"\"But I am sadly in a hurry.\""
+    },
+    {
+     "zh": "她笑了，笑得如此肆无忌惮，让他感觉到了自己的心跳，感到一阵寒气贯穿整个后背。他第三次说：",
+     "en": "\"I am sure you are not. Confess that you are in no particular hurry.\"Madame Haggan began to laugh, and said: \"Well,... no... not... very....\"A cab passed close to them, and the little Baron called out: \"Cabman!\" and the vehicle stopped, and opening the door, he said: \"Get in, Madame.\"\"But, Baron! no, it is impossible today; I really cannot.\"\"Madame, you are acting very imprudently; get in! people are beginning to look at us, and you will collect a crowd; they will think I am trying to carry you off, and we shall both be arrested; please get in!\"She got in, frightened and bewildered, and he sat down by her side, saying to the cabman: \"Rue de Provence.\""
+    },
+    {
+     "zh": "“我会发现的！”",
+     "en": "But suddenly she exclaimed: \"Good heavens! I have forgotten a very important telegram; please drive to the nearest telegraph office first of all.\""
+    },
+    {
+     "zh": "她站起来，依然那样笑着。她砰的一声关上门，离开了房间，说：“哎呀！得了吧！”",
+     "en": "The cab stopped a little farther on, in the Rue de Chateaudun, and she said to the Baron: \"Would you kindly get me a fifty centimes telegraph form? I promised my husband to invite Martelet to dinner tomorrow, and had quite forgotten it.\"When the Baron returned and gave her the blue telegraph form, she wrote in pencil:\"My Dear Friend: I am not at all well. I am suffering terribly? fromneuralgia, which keeps me in bed. Impossible to go out. Come? anddine tomorrow night, so that I may obtain my pardon.?\"JEANNE.\"?"
+    },
+    {
+     "zh": "邦代尔先生一个人留在那里，感到很不安。那种傲慢、挑衅的笑声触到了他的痛处。他走了出去，边走边思考着。对新生活的孤独的认识让他感到悲伤、感到消极。早上碰到的那个邻居向他走来，伸出双手。他们继续一起走着。他们东拉西扯地谈了一会儿之后，谈到了他们的妻子。两个人似乎都有什么想要吐露，那是某种不能用言语来表达、模模糊糊的东西，它们是关于这些跟他们的生活相联系的人：他们的妻子。这位邻居说：",
+     "en": "She wetted the gum, fastened it carefully, and addressed it to: \"Viscount de Martelet, 240 Rue Miromesnil,\" and then, giving it back to the Baron, she said: \"Now, will you be kind enough to throw this into the telegram box.\"The TestThe Bondels were a happy family, and although they frequently quarrelled about trifles, they soon became friends again.Bondel was a merchant who had retired from active business after saving enough to allow him to live quietly; he had rented a little house at Saint-Germain and lived there with his wife. He was a quiet man with very decided opinions; he had a certain degree of education and read serious newspapers; nevertheless, he appreciated the gaulois wit. Endowed with a logical mind, and that practical common sense which is the master quality of the industrial French bourgeois, he thought little, but clearly, and reached a decision only after careful consideration of the matter in hand. He was of medium size, with a distinguished look, and was beginning to turn gray.His wife, who was full of serious qualities, had also several faults. She had a quick temper and a frankness that bordered upon violence. She bore a grudge a long time. She had once been pretty, but had now become too stout and too red; but in her neighborhood at Saint-Germain she still passed for a very beautiful woman, who exemplified health and an uncertain temper."
+    },
+    {
+     "zh": "“真的，有时候，人们可能会觉得她们对她们的丈夫有些特别的敌意，只是因为他是丈夫。我爱我的妻子——我非常爱她；我欣赏她、尊重她；哎！有时候，她似乎对我们的朋友比对我更有信心、更信任。”",
+     "en": "Their dissensions almost always began at breakfast, over some trivial matter, and they often continued all day and even until the following day. Their simple, common, limited life imparted seriousness to the most unimportant matters, and every topic of conversation became a subject of dispute. This had not been so in the days when business occupied their minds, drew their hearts together, and gave them common interests and occupation.But at Saint-Germain they saw fewer people. It had been necessary to make new acquaintances, to create for themselves a new world among strangers, a new existence devoid of occupations. Then the monotony of loneliness had soured each of them a little; and the quiet happiness which they had hoped and waited for with the coming of riches did not appear.One June morning, just as they were sitting down to breakfast, Bondel asked:\"Do you know the people who live in the little red cottage at the end of the Rue du Berceau?\"Madame Bondel was out of sorts. She answered:\"Yes and no; I am acquainted with them, but I do not care to know them.\""
+    },
+    {
+     "zh": "邦代尔先生马上想到：“毫无疑问，我妻子是对的！”",
+     "en": "\"Why not? They seem to be very nice.\"\"Because—”\"This morning I met the husband on the terrace and we took a little walk together.\"Seeing that there was danger in the air, Bendel added: \"It was he who spoke to me first.\"His wife looked at him in a displeased manner. She continued: \"You would have done just as well to avoid him.\"\"Why?\""
+    },
+    {
+     "zh": "和这个男人分开之后，他又把事情想了一遍。他觉得他的灵魂里有很多矛盾的想法奇怪地混杂在一起，在他体内燃烧着。那嘲讽的、肆无忌惮的笑声一直在他耳边回荡，似乎在说：“哎，你就跟其他人一样，你这个傻瓜！”那其实是虚张声势，是女人敢做任何事、敢冒任何险去伤害和羞辱那个激起了她的愤怒的男人时所用的一种厚颜无耻的办法。这个可怜的男人一定也是被欺骗的丈夫之一，就像其他许多丈夫那样。他曾悲伤地说：“有时候，她似乎对我们的朋友比对我更有信心、更信任。”那就是一个丈夫在看到他妻子对另外一个男人有特殊关注后的陈述。就这些。他再没看到别的什么。他就像其他丈夫——所有的其他丈夫一样。",
+     "en": "\"Because there are rumors about them.\"\"What kind?\"\"Oh! Rumors such as one often hears!\"M. Bondel was, unfortunately, a little hasty. He exclaimed:\"My dear, you know that I abhor gossip. As for those people, I find them very pleasant.\"She asked testily: \"The wife also?\""
+    },
+    {
+     "zh": "邦代尔先生的妻子在说那句话时，笑得真是奇怪：“你也是——你也是。”这些人是多么狂热而轻率啊，纯粹为了报复而在心里激起这样的猜疑！",
+     "en": "\"Why, yes; although I have barely seen her.\"The discussion gradually grew more heated, always on the same subject for lack of others. Madame Bondel obstinately refused to say what she had heard about these neighbors, allowing things to be understood without saying exactly what they were. Bondel would shrug his shoulders, grin, and exasperate his wife. She finally cried out: \"Well! that gentleman is deceived by his wife, there!\"The husband answered quietly: \"I can't see how that affects the honor of a man.”She seemed dumfounded: \"What! You don't see?—you don't see?—well, that's too much! You don't see!—why, it's a public scandal! He is disgraced!”He answered: \"Ah! By no means! Should a man be considered disgraced because he is deceived, because he is betrayed, robbed? No, indeed! I'll grant you that that may be the case for the wife, but as for him—”She became furious, exclaiming: \"For him as well as for her. They are both in disgrace; it's a public shame.”"
+    },
+    {
+     "zh": "他回顾了他们结婚以来的整个人生，在心里回想了他们熟人的名单，想看看她是否曾经对某个人比对他还要信任。他从没有怀疑过任何人，他是那么平静、那么相信她、那么自信。",
+     "en": "Bondel, very calm, asked: \"First of all, is it true? Who can assert such a thing as long as no one has been caught in the act?\"Madame Bondel was growing uneasy; she snapped: \"What? Who can assert it? Why, everybody! Everybody！ It's as clear as the nose on your face. Everybody knows it and is talking about it. There is not the slightest doubt.”He was grinning: \"For a long time people thought that the sun revolved around the earth. This man loves his wife and speaks of her tenderly and reverently. This whole business is nothing but lies!\"Stamping her foot, she stammered: \"Do you think that that fool, that idiot, knows anything about it?\"Bondel did not grow angry; he was reasoning clearly: \"Excuse me. This gentleman is no fool. He seemed to me, on the contrary, to be very intelligent and shrewd; and you can't make me believe that a man with brains doesn't notice such a thing in his own house, when the neighbors, who are not there, are ignorant of no detail of this liaison—for I'll warrant that they know everything.”Madame Bondel had a fit of angry mirth, which irritated her husband's nerves. She laughed: \"Ha! Ha! Ha! They're all the same! There's not a man alive who could discover a thing like that unless his nose was stuck into it!”"
+    },
+    {
+     "zh": "但是，现在他想起来了。她曾经有一个朋友，一个亲密的朋友，在将近一年的时间里，每周和他们一起吃三次饭。唐克雷，好心的老唐克雷。他，邦代尔，像亲兄弟那样爱他，甚至在他的妻子因他不知道的原因而对这个可爱的伙伴生气之后，还偷偷地继续去看他。",
+     "en": "The discussion was wandering to other topics now. She was exclaiming over the blindness of deceived husbands, a thing which he doubted and which she affirmed with such airs of personal contempt that he finally grew angry. Then the discussion became an angry quarrel, where she took the side of the women and he defended the men. He had the conceit to declare: \"Well, I swear that if I had ever been deceived, I should have noticed it, and immediately, too. And I should have taken away your desire for such things in such a manner that it would have taken more than one doctor to set you on foot again!\"Boiling with anger, she cried out to him: \"You! You! Why, you're as big a fool as the others, do you hear!”He still maintained: \"I can swear to you that I am not!\"She laughed so impertinently that he felt his heart beat and a chill run down his back. For the third time he said:\"I should have seen it!\"She rose, still laughing in the same manner. She slammed the door and left the room, saying: \"Well! If that isn't too much!”"
+    },
+    {
+     "zh": "他停下来思考，用焦急的目光回顾着过去。接着，从他心里升起一股对自己的愤怒，愤怒我们每个人身上都有的那个挑衅的、嫉妒的、邪恶的自我的可耻的猜疑。当他想起那一次次拜访，想起被她妻子无端拒绝的这位朋友的举止风度时，他责备自己、非难自己。但是，突然间，另一些回忆映入他的脑海，那些由于邦代尔太太报复性的、毫不宽恕的个性造成的同样的关系破裂。于是，他毫不犹豫地讥笑自己，讥笑刚开始想到的那些怀疑。他想起了他晚上回家时，对他妻子说“我看到了好心的唐克雷，他希望我代他向你问好”的时候，她妻子愤怒的面孔。于是他放心了。",
+     "en": "Bondel remained alone, ill at ease. That insolent, provoking laugh had touched him to the quick. He went outside, walked, dreamed. The realization of the loneliness of his new life made him sad and morbid. The neighbor, whom he had met that morning, came to him with outstretched hands. They continued their walk together. After touching on various subjects they came to talk of their wives. Both seemed to have something to confide, something inexpressible, vague, about these beings associated with their lives: their wives. The neighbor was saying:\"Really, at times, one might think that they bear some particular ill-will toward their husband, just because he is a husband. I love my wife—I love her very much; I appreciate and respect her; well! There are times when she seems to have more confidence and faith in our friends than in me.”Bondel immediately thought: \"There is no doubt; my wife was right!\"When he left this man he began to think things over again. He felt in his soul a strange confusion of contradictory ideas, a sort of interior burning; that mocking, impertinent laugh kept ringing in his ears and seemed to say: \"Why; you are just the same as the others, you fool!\" That was indeed bravado, one of those pieces of impudence of which a woman makes use when she dares everything, risks everything, to wound and humiliate the man who has aroused her ire. This poor man must also be one of those deceived husbands, like so many others. He had said sadly: \"There are times when she seems to have more confidence and faith in our friends than in me.\" That is how a husband formulated his observations on the particular attentions of his wife for another man. That was all. He had seen nothing more. He was like the rest—all the rest!And how strangely Bondel's own wife had laughed as she said: \"You, too —you, too.” How wild and imprudent these creatures are who can arouse such suspicions in the heart for the sole purpose of revenge!He ran over their whole life since their marriage, reviewed his mental list of their acquaintances, to see whether she had ever appeared to show more confidence in any one else than in himself. He never had suspected any one, he was so calm, so sure of her, so confident."
+    },
+    {
+     "zh": "她会始终如一地回答：“你看到那位先生可以告诉他，请他完全不必关心我。”她说这些时，脸上是一副多么恼怒、多么生气的神情啊！人们可以多么清楚地感觉到，她不会也不想原谅——而他还去怀疑，即使是一刹那的怀疑？真是愚蠢！",
+     "en": "But, now he thought of it, she had had a friend, an intimate friend, who for almost a year had dined with them three times a week. Tancret, good old Tancret, whom he, Bondel, loved as a brother and whom he continued to see on the sly, since his wife, he did not know why, had grown angry at the charming fellow.He stopped to think, looking over the past with anxious eyes. Then he grew angry at himself for harboring this shameful insinuation of the defiant, jealous, bad ego which lives in all of us. He blamed and accused himself when he remembered the visits and the demeanor of this friend whom his wife had dismissed for no apparent reason. But, suddenly, other memories returned to him, similar ruptures due to the vindictive character of Madame Bondel, who never pardoned a slight. Then he laughed frankly at himself for the doubts which he had nursed; and he remembered the angry looks of his wife as he would tell her, when he returned at night: \"I saw good old Tancret, and he wished to be remembered to you,\" and he reassured himself.She would invariably answer: \"When you see that gentleman you can tell him that I can very well dispense with his remembrances.\" With what an irritated, angry look she would say these words! How well one could feel that she did not and would not forgive—and he had suspected her even for a second? Such foolishness!But why did she grow so angry? She never had given the exact reason for this quarrel. She still bore him that grudge! Was it?—But no—no—and Bondel declared that he was lowering himself by even thinking of such things.Yes, he was undoubtedly lowering himself, but he could not help thinking of it, and he asked himself with terror if this thought which had entered into his mind had not come to stop, if he did not carry in his heart the seed of fearful torment. He knew himself; he was a man to think over his doubts, as formerly he would ruminate over his commercial operations, for days and nights, endlessly weighing the pros and the cons.He was already becoming excited; he was walking fast and losing his calmness. A thought cannot be downed. It is intangible, cannot be caught, cannot be killed."
+    },
+    {
+     "zh": "可是，她为什么那么生气呢？她从没说出那次争吵的真正原因。她对他仍然带着怨恨！是不是？不——不。邦代尔先生宣称，自己去想这样的事就是在贬低自己。",
+     "en": "Suddenly a plan occurred to him; it was bold, so bold that at first he doubted whether he would carry it out.Each time that he met Tancret, his friend would ask for news of Madame Bondel, and Bondel would answer: \"She is still a little angry.\" Nothing more. Good Lord! What a fool he had been! Perhaps!Well, he would take the train to Paris, go to Tancret, and bring him back with him that very evening, assuring him that his wife's mysterious anger had disappeared. But how would Madame Bondel act? What a scene there would be! What anger! what scandal! What of it?—that would be revenge! When she should come face to face with him, unexpectedly, he certainly ought to be able to read the truth in their expressions.He immediately went to the station, bought his ticket, got into the car, and as soon as he felt himself being carried away by the train, he felt a fear, a kind of dizziness, at what he was going to do. In order not to weaken, back down, and return alone, he tried not to think of the matter any longer, to bring his mind to bear on other affairs, to do what he had decided to do with a blind resolution; and he began to hum tunes from operettas and music halls until he reached Paris.As soon as he found himself walking along the streets that led to Tancret's, he felt like stopping. He paused in front of several shops, noticed the prices of certain objects, was interested in new things, felt like taking a glass of beer, which was not his usual custom; and as he approached his friend's dwelling he ardently hoped not meet him. But Tancret was at home, alone, reading. He jumped up in surprise, crying: \"Ah! Bondel! What luck!\"Bondel, embarrassed, answered: \"Yes, my dear fellow, I happened to be in Paris, and I thought I'd drop in and shake hands with you.”"
+    },
+    {
+     "zh": "是的，毫无疑问他是在贬低自己。但他没办法不去想这件事。他带着恐惧问自己，是否进入他脑子里的这个想法永远不会停止，是否他心里永远扫不去这颗可怕的痛苦的种子。他了解自己，他会不停地思考他的猜疑，就像以前他会不停地思考他的商业运作一样，日夜不停、不断地衡量利弊。",
+     "en": "\"That's very nice, very nice! The more so that for some time you have not favored me with your presence very often.”\"Well, you see—even against one's will, one is often influenced by surrounding conditions, and as my wife seemed to bear you some ill-will.”\"Jove! 'Seemed'—she did better than that, since she showed me the door.”\"What was the reason? I never heard it.\"\"Oh! Nothing at all—a bit of foolishness—a discussion in which we did not both agree.”\"But what was the subject of this discussion?\""
+    },
+    {
+     "zh": "他已经变得激动不安了。他飞快地走着，失去了冷静。一个念头赶也赶不走。它是无形的，抓不住、杀不死。",
+     "en": "\"A lady of my acquaintance, whom you may perhaps know by name, Madame Boutin.\"\"Ah! Really. Well, I think that my wife has forgotten her grudge, for this very morning she spoke to me of you in very pleasant terms.\"Tancret started and seemed so dumfounded that for a few minutes he could find nothing to say. Then he asked: \"She spoke of me—in pleasant terms?”\"Yes.\"\"You are sure?\"\"Of course I am. I am not dreaming.\""
+    },
+    {
+     "zh": "突然，一个计划跳入他的脑海。这个计划如此大胆，他起初怀疑是否会去实行。",
+     "en": "\"And then?\"\"And then—as I was coming to Paris I thought that I would please you by coming to tell you the good news.”\"Why, yes—why, yes—”Bondel appeared to hesitate; then, after a short pause, he added: \"I even had an idea.\"\"What is it?\"\"To take you back home with me to dinner.\""
+    },
+    {
+     "zh": "每次他遇到唐克雷，这位朋友总是要打听邦代尔太太的消息，然后邦代尔先生会回答：“她仍然有点生气。”然后就再没有别的话了。天呀！他是一个多么愚蠢的人！也许……",
+     "en": "Tancret, who was naturally prudent, seemed a little worried by this proposition, and he asked: \"Oh! Really—is it possible? Are we not exposing ourselves to—to—a scene?”\"No, no, indeed!\"\"Because, you know, Madame Bondel bears malice for a long time.\"\"Yes, but I can assure you that she no longer bears you any il-will. I am even convinced that it will be a great pleasure for her to see you thus, unexpectedly.”\"Really?\"\"Yes, really!\""
+    },
+    {
+     "zh": "那么，他要乘火车去巴黎，去见唐克雷，当天晚上就把他带回来，并向他保证，他妻子那神秘的愤怒已经消失了。但邦代尔太太会怎么做呢？那将是一幅怎样的场景啊！多么愤怒！多大的丑闻！会是什么呢？会是报复！当她不得不毫无准备地面对他时，他肯定应该可以从他们的表情中看出真相。",
+     "en": "\"Well, then! let us go along. I am delighted. You see, this misunderstanding was very unpleasant for me.\"They set out together toward the Saint-Lazare station, arm in arm. They made the trip in silence. Both seemed absorbed in deep meditation. Seated in the car, one opposite the other, they looked at each other without speaking, each observing that the other was pale.Then they left the train and once more linked arms as if to unite against some common danger. After a walk of a few minutes they stopped, a little out of breath, before Bondel's house. Bondel ushered his friend into the parlor, called the servant, and asked: \"Is madame at home?\"\"Yes, monsieur.\"\"Please ask her to come down at once.\"They dropped into two armchairs and waited. Both were filled with the same longing to escape before the appearance of the much-feared person."
+    },
+    {
+     "zh": "他立即前往火车站，买了票，上了车。一感到自己正被火车带走，他对自己将要做的事感到一阵害怕、一种眩晕。为了不怯弱、不后退、不一个人回来，他试着不再去想这件事，试着把心思放在其他事情上面，带着不顾一切的决心去做他已经决定的事。他开始哼歌剧院和音乐厅的曲子，直到他抵达巴黎。",
+     "en": "A well-known, heavy tread could be heard descending the stairs. A hand moved the knob, and both men watched the brass handle turn. Then the door opened wide, and Madame Bondel stopped and looked to see who was there before she entered. She looked, blushed, trembled, retreated a step, then stood motionless, her cheeks aflame and her hands resting against the sides of the door frame.Tancret, as pale as if about to faint, had arisen, letting fall his hat, which rolled along the floor. He stammered out: \"Mon Dieu—madame—it is I—I thought—I ventured—I was so sorry—”As she did not answer, he continued: \"Will you forgive me?\"Then, quickly, carried away by some impulse, she walked toward him with her hands outstretched; and when he had taken, pressed, and held these two hands, she said, in a trembling, weak little voice, which was new to her husband:\"Ah! My dear friend—how happy I am!”And Bondel, who was watching them, felt an icy chill run over him, as if he had been dipped in a cold bath."
     }
-  ]
+   ],
+   "zh_paragraphs": [
+    "六月的一个早上，他们正要坐下吃早餐，邦代尔先生问道：",
+    "“你认识住在贝尔索街尾那栋小红房子里的人吗？”",
+    "邦代尔太太心情不佳。她回答说：",
+    "“认识，也不认识。我认识他们，但我不在乎认识他们。”",
+    "“为什么不呢？他们看上去很好。”",
+    "“因为——”",
+    "“今天早上，我在台地上遇到了那位丈夫，我们一起散了会儿步。”",
+    "看见气氛有点紧张，邦代尔先生补充了一句：“是他先跟我说的话。”",
+    "他的妻子很不高兴地看着他。她继续说：“你本来只需要避开他的。”",
+    "“为什么要避开？”",
+    "“因为有一些关于他们的传言。”",
+    "“什么样的传言？”",
+    "“噢！就是人们经常听到的那种！”",
+    "很不幸的是，邦代尔先生有点急躁。他喊道：",
+    "“亲爱的，你知道我憎恨流言蜚语。至于那些人，我觉得他们非常好。”",
+    "她怒气冲冲地问：“那位妻子也很好吗？”",
+    "“哎呀，是啊，虽然我还没怎么见过她。”",
+    "争论逐渐变得更加激烈了，而且总是关于同一话题，因为没有其它的了。邦代尔太太固执地拒绝说出关于这些邻居的闲话是什么，让他大概明白，又不具体说出是什么。邦代尔先生会耸耸肩，冷笑着，以此激怒他的妻子。她终于叫了出来：“好吧！那位先生被他妻子戴绿帽子了，就是这样！”",
+    "丈夫平静地回答：“我看不出这对一个男人的声誉有多大影响。”",
+    "她似乎目瞪口呆：“什么！你看不出？你看不出？啊，这太过分了！你看不出！哎呀，这可是一个公开的丑闻！他名誉扫地了！”",
+    "他答道：“哈！绝对不会！一个男人就因为他被戴了绿帽子，因为他遭到背叛或抢劫而被认为名誉扫地了么？不会，当然不会！对他妻子来说，我会同意你的看法，但对于他……”",
+    "她变得非常气愤，大叫道：“对他来说跟她是一样的。他们两人都很丢脸，这是一个公开的耻辱。”",
+    "邦代尔先生非常平静地问道：“首先，这是真的吗？只要没有人被当场抓住，谁能断言有这样的事？”",
+    "邦代尔太太坐不住了，她厉声说：“什么？谁能断言？啊，每一个人！每一个人！这就像你脸上的鼻子那么清楚。每个人都知道这件事，都在谈论这件事。没有任何疑问。”",
+    "他冷笑道：“有很长一段时间，人们也认为太阳围绕着地球转。这个男人爱他的妻子，谈到她的时候既温柔又恭敬。整件事就是在扯谎！”",
+    "她跺了一下脚，结结巴巴地说：“你认为那个傻子、那个白痴知道这件事么？”",
+    "邦代尔先生没有生气，他还在清楚地评理：“不好意思。那位先生不是傻子。相反，在我看来，他非常聪明和机灵。你无法让我相信一个有头脑的男人没觉察到自己家里发生这样的事，而不在那里的邻居们却知道这段奸情的任何细节——我可以保证他们知道所有细节。”",
+    "邦代尔太太生气地笑了起来，这激怒了他丈夫的神经。她笑道：“哈！哈！哈！他们都是一样的！世上没有一个男人可以发现那样的事情，除非有人把它摆在他面前！”",
+    "现在，争论扯到别的话题上了。她叫嚣的是被欺骗的丈夫们的盲目，而这正是他所怀疑的，但是她的断言带有如此个人的蔑视，这终于让他生气了。于是，这次争论变成了一次激烈的争吵：她维护女人，而他捍卫男人。他自负地宣称：“好吧，我发誓，如果我被欺骗，我一定会察觉，而且是立即察觉。另外，我会使你失去对这种事的爱好，如果你要重新开始，你会需要不止一个医生。”",
+    "她怒火中烧，对他喊道：“你！你！哎，你给我听着，你跟他们一样是个大傻瓜！”",
+    "他依然坚持：“我可以向你发誓，我不是！”",
+    "她笑了，笑得如此肆无忌惮，让他感觉到了自己的心跳，感到一阵寒气贯穿整个后背。他第三次说：",
+    "“我会发现的！”",
+    "她站起来，依然那样笑着。她砰的一声关上门，离开了房间，说：“哎呀！得了吧！”",
+    "邦代尔先生一个人留在那里，感到很不安。那种傲慢、挑衅的笑声触到了他的痛处。他走了出去，边走边思考着。对新生活的孤独的认识让他感到悲伤、感到消极。早上碰到的那个邻居向他走来，伸出双手。他们继续一起走着。他们东拉西扯地谈了一会儿之后，谈到了他们的妻子。两个人似乎都有什么想要吐露，那是某种不能用言语来表达、模模糊糊的东西，它们是关于这些跟他们的生活相联系的人：他们的妻子。这位邻居说：",
+    "“真的，有时候，人们可能会觉得她们对她们的丈夫有些特别的敌意，只是因为他是丈夫。我爱我的妻子——我非常爱她；我欣赏她、尊重她；哎！有时候，她似乎对我们的朋友比对我更有信心、更信任。”",
+    "邦代尔先生马上想到：“毫无疑问，我妻子是对的！”",
+    "和这个男人分开之后，他又把事情想了一遍。他觉得他的灵魂里有很多矛盾的想法奇怪地混杂在一起，在他体内燃烧着。那嘲讽的、肆无忌惮的笑声一直在他耳边回荡，似乎在说：“哎，你就跟其他人一样，你这个傻瓜！”那其实是虚张声势，是女人敢做任何事、敢冒任何险去伤害和羞辱那个激起了她的愤怒的男人时所用的一种厚颜无耻的办法。这个可怜的男人一定也是被欺骗的丈夫之一，就像其他许多丈夫那样。他曾悲伤地说：“有时候，她似乎对我们的朋友比对我更有信心、更信任。”那就是一个丈夫在看到他妻子对另外一个男人有特殊关注后的陈述。就这些。他再没看到别的什么。他就像其他丈夫——所有的其他丈夫一样。",
+    "邦代尔先生的妻子在说那句话时，笑得真是奇怪：“你也是——你也是。”这些人是多么狂热而轻率啊，纯粹为了报复而在心里激起这样的猜疑！",
+    "他回顾了他们结婚以来的整个人生，在心里回想了他们熟人的名单，想看看她是否曾经对某个人比对他还要信任。他从没有怀疑过任何人，他是那么平静、那么相信她、那么自信。",
+    "但是，现在他想起来了。她曾经有一个朋友，一个亲密的朋友，在将近一年的时间里，每周和他们一起吃三次饭。唐克雷，好心的老唐克雷。他，邦代尔，像亲兄弟那样爱他，甚至在他的妻子因他不知道的原因而对这个可爱的伙伴生气之后，还偷偷地继续去看他。",
+    "他停下来思考，用焦急的目光回顾着过去。接着，从他心里升起一股对自己的愤怒，愤怒我们每个人身上都有的那个挑衅的、嫉妒的、邪恶的自我的可耻的猜疑。当他想起那一次次拜访，想起被她妻子无端拒绝的这位朋友的举止风度时，他责备自己、非难自己。但是，突然间，另一些回忆映入他的脑海，那些由于邦代尔太太报复性的、毫不宽恕的个性造成的同样的关系破裂。于是，他毫不犹豫地讥笑自己，讥笑刚开始想到的那些怀疑。他想起了他晚上回家时，对他妻子说“我看到了好心的唐克雷，他希望我代他向你问好”的时候，她妻子愤怒的面孔。于是他放心了。",
+    "她会始终如一地回答：“你看到那位先生可以告诉他，请他完全不必关心我。”她说这些时，脸上是一副多么恼怒、多么生气的神情啊！人们可以多么清楚地感觉到，她不会也不想原谅——而他还去怀疑，即使是一刹那的怀疑？真是愚蠢！",
+    "可是，她为什么那么生气呢？她从没说出那次争吵的真正原因。她对他仍然带着怨恨！是不是？不——不。邦代尔先生宣称，自己去想这样的事就是在贬低自己。",
+    "是的，毫无疑问他是在贬低自己。但他没办法不去想这件事。他带着恐惧问自己，是否进入他脑子里的这个想法永远不会停止，是否他心里永远扫不去这颗可怕的痛苦的种子。他了解自己，他会不停地思考他的猜疑，就像以前他会不停地思考他的商业运作一样，日夜不停、不断地衡量利弊。",
+    "他已经变得激动不安了。他飞快地走着，失去了冷静。一个念头赶也赶不走。它是无形的，抓不住、杀不死。",
+    "突然，一个计划跳入他的脑海。这个计划如此大胆，他起初怀疑是否会去实行。",
+    "每次他遇到唐克雷，这位朋友总是要打听邦代尔太太的消息，然后邦代尔先生会回答：“她仍然有点生气。”然后就再没有别的话了。天呀！他是一个多么愚蠢的人！也许……",
+    "那么，他要乘火车去巴黎，去见唐克雷，当天晚上就把他带回来，并向他保证，他妻子那神秘的愤怒已经消失了。但邦代尔太太会怎么做呢？那将是一幅怎样的场景啊！多么愤怒！多大的丑闻！会是什么呢？会是报复！当她不得不毫无准备地面对他时，他肯定应该可以从他们的表情中看出真相。",
+    "他立即前往火车站，买了票，上了车。一感到自己正被火车带走，他对自己将要做的事感到一阵害怕、一种眩晕。为了不怯弱、不后退、不一个人回来，他试着不再去想这件事，试着把心思放在其他事情上面，带着不顾一切的决心去做他已经决定的事。他开始哼歌剧院和音乐厅的曲子，直到他抵达巴黎。"
+   ],
+   "en_paragraphs": [
+    "Private AffairesBridge Bilingual ClassicsGuy de Maupassant's Short Stories (Vol. Ⅷ)Private AffairesGuy de Maupassant北京 Beijing",
+    "Forgiveness  宽恕Moonlight  月光The Assignation  约会The Test  考验ForgivenessShe had been brought up in one of those families who live entirely to themselves, apart from all the rest of the world. Such families know nothing of political events, although they are discussed at table; for changes in the Government take place at such a distance from them that they are spoken of as one speaks of a historical event, such as the death of Louis XVI. or the landing of Napoleon.",
+    "Customs are modified in course of time, fashions succeed one another, but such variations are taken no account of in the placid family circle where traditional usages prevail year after year. And if some scandalous episode or other occurs in the neighborhood, the disreputable story dies a natural death when it reaches the threshold of the house. The father and mother may, perhaps, exchange a few words on the subject when alone together some evening, but they speak in hushed tones—for even walls have ears. The father says, with bated breath:\"You've heard of that terrible affair in the Rivoil family?”And the mother answers: \"Who would have dreamed of such a thing? It's dreadful.”The children suspected nothing, and arrive in their turn at years of discretion with eyes and mind blindfolded, ignorant of the real side of life, not knowing that people do not think as they speak, and do not speak as they act; or aware that they should live at war, or at all events, in a state of armed peace, with the rest of mankind; not suspecting the fact that the simple are always deceived, the sincere made sport of, the good maltreated.Some go on till the day of their death in this blind probity and loyalty and honor, so pure-minded that nothing can open their eyes.Others, undeceived, but without fully understanding, make mistakes, are dismayed, and become desperate, believing themselves the playthings of a cruel fate, the wretched victims of adverse circumstances, and exceptionally wicked men.",
+    "The Savignols married their daughter Bertha at the age of eighteen. She wedded a young Parisian, George Baron by name, who had dealings on the Stock Exchange. He was handsome, well-mannered, and apparently all that could be desired. But in the depths of his heart he somewhat despised his old-fashioned parents-in-law, whom he spoke of among his intimates as \"my dear old fossils.\"He belonged to a good family, and the girl was rich. They settled down in Paris.She became one of those provincial Parisians whose name is legion. She remained in complete ignorance of the great city, of its social side, its pleasures and its customs—just as she remained ignorant also of life, its perfidy and its mysteries.Devoted to her house, she knew scarcely anything beyond her own street; and when she ventured into another part of Paris it seemed to her that she had accomplished a long and arduous journey into some unknown, unexplored city. She would then say to her husband in the evening:\"I have been through the boulevards today.\"",
+    "Two or three times a year her husband took her to the theatre. These were events the remembrance of which never grew dim; they provided subjects of conversation for long afterward.Sometimes three months afterward she would suddenly burst into laughter, and exclaim:",
+    "\"Do you remember that actor dressed up as a general, who crowed like a cock?\"",
+    "Her friends were limited to two families related to her own. She spoke of them as \"the Martinets\" and \"the Michelins.\" Her husband lived as he pleased, coming home when it suited him —sometimes not until dawn—alleging business, but not putting himself out overmuch to account for his movements, well aware that no suspicion would ever enter his wife's guileless soul.But one morning she received an anonymous letter.She was thunderstruck—too simple-minded to understand the infamy of unsigned information and to despise the letter, the writer of which declared himself inspired by interest in her happiness, hatred of evil, and love of truth.This missive told her that her husband had had for two years past, a sweetheart, a young widow named Madame Rosset, with whom he spent all his evenings.Bertha knew neither how to dissemble her grief nor how to spy on her husband. When he came in for lunch she threw the letter down before him, burst into tears, and fled to her room.He had time to take in the situation and to prepare his reply. He knocked at his wife's door. She opened it at once, but dared not look at him. He smiled, sat down, drew her to his knee, and in a tone of light raillery began:",
+    "\"My dear child, as a matter of fact, I have a friend named Madame Rosset, whom I have known for the last ten years, and of whom I have a very high opinion. I may add that I know scores of other people whose names I have never mentioned to you, seeing that you do not care for society, or fresh acquaintances, or functions of any sort. But, to make short work of such vile accusations as this, I want you to put on your things after lunch, and we'll go together and call on this lady, who will very soon become a friend of yours, too, I am quite sure.”She embraced her husband warmly, and, moved by that feminine spirit of curiosity which will not be lulled once it is aroused, consented to go and see this unknown widow, of whom she was, in spite of everything, just the least bit jealous. She felt instinctively that to know a danger is to be already armed against it.She entered a small, tastefully furnished flat on the fourth floor of an attractive house. After waiting five minutes in a drawing-room rendered somewhat dark by its many curtains and hangings, a door opened, and a very dark, short, rather plump young woman appeared, surprised and smiling.George introduced them:\"My wife—Madame Julie Rosset.”The young widow uttered a half-suppressed cry of astonishment and joy, and ran forward with hands outstretched. She had not hoped, she said, to have this pleasure, knowing that Madame Baron never saw any one, but she was delighted to make her acquaintance. She was so fond of George (she said \"George\" in a familiar, sisterly sort of way) that, she had been most anxious to know his young wife and to make friends with her, too.",
+    "By the end of a month the two new friends were inseparable. They saw each other every day, sometimes twice a day, and dined together every evening, sometimes at one house, sometimes at the other. George no longer deserted his home, no longer talked of pressing business. He adored his own fireside, he said.When, after a time, a flat in the house where Madame Rosset lived became vacant Madame Baron hastened to take it, in order to be near her friend and spend even more time with her than hitherto.And for two whole years their friendship was without a cloud, a friendship of heart and mind—absolute, tender, devoted. Bertha could hardly speak without bringing in Julie's name. To her Madame Rosset represented perfection.She was utterly happy, calm and contented.But Madame Rosset fell ill. Bertha hardly left her side. She spent her nights with her, distracted with grief; even her husband seemed inconsolable.",
+    "One morning the doctor, after leaving the invalid's bedside, took George and his wife aside, and told them that he considered Julie's condition very grave.",
+    "As soon as he had gone the grief-stricken husband and wife sat down opposite each other and gave way to tears. That night they both sat up with the patient. Bertha tenderly kissed her friend from time to time, while George stood at the foot of the bed, his eyes gazing steadfastly on the invalid's face.",
+    "The next day she was worse.But toward evening she declared she felt better, and insisted that her friends should go back to their own apartment to dinner.",
+    "They were sitting sadly in the dining-room, scarcely even attempting to eat, when the maid gave George a note. He opened it, turned pale as death, and, rising from the table, said to his wife in a constrained voice:",
+    "\"Wait for me. I must leave you a moment. I shall be back in ten minutes. Don't go away on any account.”And he hurried to his room to get his hat.Bertha waited for him, a prey to fresh anxiety. But, docile in everything, she would not go back to her friend till he returned.",
+    "At length, as he did not reappear, it occurred to her to visit his room and see if he had taken his gloves. This would show whether or not he had had a call to make.She saw them at the first glance. Beside them lay a crumpled paper, evidently thrown down in haste.She recognized it at once as the note George had received.And a burning temptation, the first that had ever assailed her urged her to read it and discover the cause of her husband's abrupt departure. Her rebellious conscience protester' but a devouring and fearful curiosity prevailed. She seized the paper, smoothed it out, recognized the tremulous, penciled writing as Julie's, and read:\"Come alone and kiss me, my poor dear. I am dying.\"At first she did not understand, the idea of Julie's death being her uppermost thought. But all at once the true meaning of what she read burst in a flash upon her; this penciled note threw a lurid light upon her whole existence, revealed the whole infamous truth, all the treachery and perfidy of which she had been the victim. She understood the long years of deceit, the way in which she had been made their puppet. She saw them again, sitting side by side in the evening, reading by lamplight out of the same book, glancing at each other at the end of each page.",
+    "And her poor, indignant, suffering, bleeding heart was cast into the depths of a despair which knew no bounds.Footsteps drew near; she fled, and shut herself in her own room.Presently her husband called her:\"Come quickly! Madame Rosset is dying.\"Bertha appeared at her door, and with trembling lips replied:",
+    "\"Go back to her alone; she does not need me.\"He looked at her stupidly, dazed with grief, and repeated:\"Come at once! She's dying, I tell you!”Bertha answered: \"You would rather it were I.\"Then at last he understood, and returned alone to the dying woman's bedside.",
+    "He mourned her openly, shamelessly, indifferent to the sorrow of the wife who no longer spoke to him, no longer looked at him; who passed her life in solitude, hedged round with disgust, with indignant anger, and praying night and day to God.They still lived in the same house, however, and sat opposite each other at table, in silence and despair.Gradually his sorrow grew less acute; but she did not forgive him.And so their life went on, hard and bitter for them both.For a whole year they remained as complete strangers to each other as if they had never met. Bertha nearly lost her reason.At last one morning she went out very early, and returned about eight o'clock bearing in her hands an enormous bouquet of white roses. And she sent word to her husband that she wanted to speak to him. He came-anxious and uneasy.",
+    "\"We are going out together,\" she said. \"Please carry these flowers; they are too heavy for me.\"A carriage took them to the gate of the cemetery, where they alighted. Then, her eyes filling with tears, she said to George:\"Take me to her grave.\"He trembled, and could not understand her motive; but he led the way, still carrying the flowers. At last he stopped before a white marble slab, to which he pointed without a word.She took the bouquet from him, and, kneeling down, placed it on the grave. Then she offered up a silent, heartfelt prayer.Behind her stood her husband, overcome by recollections of the past.",
+    "She rose, and held out her hands to him.\"If you wish it, we will be friends,\" she said.MoonlightMadame Julie Roubere was expecting her elder sister, Madame Henriette Letore, who had just returned from a trip to Switzerland.The Letore household had left nearly five weeks before. Madame Henriette had allowed her husband to return alone to their estate in Calvados, where some business required his attention, and had come to spend a few days in Paris with her sister. Night came on. In the quiet parlor Madame Roubere was reading in the twilight in an absent-minded way, raising her eyes, whenever she heard a sound.At last, she heard a ring at the door, and her sister appeared, wrapped in a travelling cloak. And without any formal greeting, they clasped each other in an affectionate embrace, only desisting for a moment to give each other another hug. Then they talked about their health, about their respective families, and a thousand other things, gossiping, jerking out hurried, broken sentences as they followed each other about, while Madame Henriette was removing her hat and veil.",
+    "It was now quite dark. Madame Roubere rang for a lamp, and as soon as it was brought in, she scanned her sister's face, and was on the point of embracing her once more. But she held back, scared and astonished at the other's appearance.On her temples Madame Letore had two large locks of white hair. All the rest of her hair was of a glossy, raven-black hue; but there alone, at each side of her head, ran, as it were, two silvery streams which were immediately lost in the black mass surrounding them. She was, nevertheless, only twenty-four years old, and this change had come on suddenly since her departure for Switzerland.Without moving, Madame Roubere gazed at her in amazement, tears rising to her eyes, as she thought that some mysterious and terrible calamity must have befallen her sister. She asked: \"What is the matter with you, Henriette?\"Smiling with a sad face, the smile of one who is heartsick, the other replied: \"Why, nothing, I assure you. Were you noticing my white hair?\"But Madame Roubere impetuously seized her by the shoulders, and with a searching glance at her, repeated: \"What is the matter with you? Tell me what is the matter with you. And if you tell me a falsehood, I'll soon find it out.”They remained face to face, and Madame Henriette, who looked as if she were about to faint, had two pearly tears in the corners of her drooping eyes.",
+    "Her sister continued: \"What has happened to you? What is the matter with you? Answer me!\"Then, in a subdued voice, the other murmured: \"I have—I have a lover.”And, hiding her forehead on the shoulder of her younger sister, she sobbed.Then, when she had grown a little calmer, when the heaving of her breast had subsided, she commenced to unbosom herself, as if to cast forth this secret from herself, to empty this sorrow of hers into a sympathetic heart.Thereupon, holding each other's hands tightly clasped, the two women went over to a sofa in a dark corner of the room, into which they sank, and the younger sister, passing her arm over the elder one's neck, and drawing her close to her heart, listened.",
+    "\"Oh! I know that there was no excuse for me; I do not understand myself, and since that day I feel as if I were mad. Be careful, my child, about yourself—be careful! If you only knew how weak we are, how quickly we yield, and fall. It takes so little, so little, so little, a moment of tenderness, one of those sudden fits of melancholy which come over you, one of those longings to open, your arms, to love, to cherish something, which we all have at certain moments.\"You know my husband, and you know how fond I am of him; but he is mature and sensible, and cannot even comprehend the tender vibrations of a woman's heart. He is always the same, always good, always smiling, always kind, always perfect. Oh! how I sometimes have wished that he would clasp me roughly in his arms, that he would embrace me with those slow, sweet kisses which make two beings intermingle, which are like mute confidences! How I have wished that he were foolish, even weak, so that he should have need of me, of my caresses, of my tears!\"This all seems very silly; but we women are made like that. How can we help it?\"And yet the thought of deceiving him never entered my mind. Now it has happened, without love, without reason, without anything, simply because the moon shone one night on the Lake of Lucerne.\"During the month when we were travelling together, my husband, with his calm indifference, paralyzed my enthusiasm, extinguished my poetic ardor. When we were descending the mountain paths at sunrise, when as the four horses galloped along with the diligence, we saw, in the transparent morning haze, valleys, woods, streams, and villages, I clasped my hands with delight, and said to him: 'How beautiful it is, dear! Give me a kiss! Kiss me now!' He only answered, with a smile of chilling kindliness: 'There is no reason why we should kiss each other because you like the landscape.'\"And his words froze me to the heart. It seems to me that when people love each other, they ought to feel more moved by love than ever, in the presence of beautiful scenes.",
+    "\"In fact, I was brimming over with poetry which he kept me from expressing. I was almost like a boiler filled with steam and hermetically sealed.\"One evening (we had for four days been staying in a hotel at Fluelen) Robert, having one of his sick headaches, went to bed immediately after dinner, and I went to take a walk all alone along the edge of the lake.\"It was a night such as one reads of in fairy tales. The full moon showed itself in the middle of the sky; the tall mountains, with their snowy crests, seemed to wear silver crowns; the waters of the lake glittered with tiny shining ripples. The air was mild, with that kind of penetrating warmth which enervates us till we are ready to faint, to be deeply affected without any apparent cause. But how sensitive, how vibrating the heart is at such moments! how quickly it beats, and how intense is its emotion!\"I sat down on the grass, and gazed at that vast, melancholy, and fascinating lake, and a strange feeling arose in me; I was seized with an insatiable need of love, a revolt against the gloomy dullness of my life. What! would it never be my fate to wander, arm in arm, with a man I loved, along a moon-kissed bank like this? Was I never to feel on my lips those kisses so deep, delicious, and intoxicating which lovers exchange on nights that seem to have been made by God for tenderness? Was I never to know ardent, feverish love in the moonlit shadows of a summer's night?\"And I burst out weeping like a crazy woman. I heard something stirring behind me. A man stood there, gazing at me. When I turned my head round, he recognized me, and, advancing, said: 'You are weeping, madame?' It was a young barrister who was travelling with his mother, and whom we had often met. His eyes had frequently followed me.\"I was so confused that I did not know what answer to give or what to think of the situation. I told him I felt ill.",
+    "\"He walked on by my side in a natural and respectful manner, and began talking to me about what we had seen during our trip. All that I had felt he translated into words; everything that made me thrill he understood perfectly, better than I did myself. And all of a sudden he repeated some verses of Alfred de Musset. I felt myself choking, seized with indescribable emotion. It seemed to me that the mountains themselves, the lake, the moonlight, were singing to me about things ineffably sweet.\"And it happened, I don't know how, I don't know why, in a sort of hallucination.\"As for him, I did not see him again till the morning of his departure.\"He gave me his card!\"And, sinking into her sister's arms, Madame Letore broke into groans —almost into shrieks.Then, Madame Roubere, with a self-contained and serious air, said very gently: \"You see, sister, very often it is not a man that we love, but love itself. And your real lover that night was the moonlight.\"",
+    "The AssignationAlthough she had her bonnet and jacket on, with a black veil over her face, and another in her pocket, which she would put on over the other as soon as she had got into the cab, she was beating the top of her little boot with the point of her parasol, and remained sitting in her room, without being able to make up her mind to keep this appointment.And yet, how many times within the last two years had she dressed herself thus, when she knew that her husband would be on the Stock Exchange, in order to go to the bachelor chambers of her lover, the handsome Viscount de Martelet.",
+    "The clock behind her was ticking loudly, a book which she had half read through was lying open on a little rosewood writing-table between the windows, and a strong, sweet smell of violets from two bunches which were in a couple of Dresden china vases, mingled with a vague smell of verbena which came through the half-open door of her dressing-room.The clock struck three, she rose up from her chair, she turned round to look at herself in the glass and smiled. \"He is already waiting for me, and will be getting tired.\"Then she left the room, told her footman that she would be back in an hour, at the latest—which was a lie; went downstairs and ventured into the street on foot.It was towards the end of May, that delightful time of the year, when the spring seems to be besieging Paris, and to conquer it over its roofs, invading the houses through their walls, and making it look gay, shedding brightness over its stone facades, the asphalt of its pavements, the stones on the roads, bathing it and intoxicating it with sap, like a forest putting on its spring verdure.Madame Haggan went a few steps to the right, intending, as usual, to go along the Parade Provence, where she would hail a cab; but the soft air, that feeling of summer which penetrates our breast on some days, now took possession of her so suddenly that she changed her mind, and went down the Rue de la Chausée d'Antin, without knowing why, but vaguely attracted by a desire to see the trees in the Square de la Trinité.\"He may just wait ten minutes longer for me,\" she said to herself. And that idea pleased her also as she walked slowly through the crowd. She fancied that she saw him growing impatient, looking at the clock, opening the window, listening at the door, sitting down for a few moments, getting up again, and not daring to smoke, as she had forbidden him to do so when she was coming to him, and throwing despairing looks at his box of cigarettes.",
+    "She walked slowly, interested in what she saw, the shops and the people she met, walking slower and slower, and so little eager to get to her destination that she only sought for some pretext for stopping, and at the end of the street, in the little square, the verdure attracted her so much, that she went in, took a chair, and, sitting down, watched the hands of the clock as they moved.Just then, the half hour struck, and her heart beat with pleasure when she heard the chimes. She had gained half-an-hour; then it would take her a quarter of an hour to reach the Rue Miromesnil, and a few minutes more in strolling along—an hour! a whole hour saved from her rendez-vous! She would not stop three-quarters of an hour, and that business would be finished once more.Oh!she disliked going there! Just like a patient going to the dentist, so she had the intolerable recollection of all their past meetings, one a week on an average, for the last two years; and the thought that another was going to take place immediately made her shiver with misery from head to foot. Not that it was exactly painful, like a visit to the dentist, but it was wearisome, so wearisome, so complicated, so long, so unpleasant, that anything, even a visit to the dentist would have seemed preferable to her. She went on, however, but very slowly, stopping, sitting down, going hither and thither, but she went. Oh! how she would have liked to miss this meeting, but she had left the unhappy viscount in the lurch, twice following, during the last month, and she did not dare to do it again so soon. Why did she go to see him? Oh! why? Because she had acquired the habit of doing it, and had no reason to give poor Martelet when he wanted to know the why! Why had she begun it? Why? She did not know herself, any longer. Had she been in love with him? Very possibly! Not very much, but a little, a long time ago! He was very nice, sought after, perfectly dressed, most courteous, and after the first glance, he was a perfect lover for a fashionable woman. He had courted her for three months—the normal period, an honorable strife and sufficient resistances—and then she had consented, and with what emotion, what nervousness, what terrible, delightful fear, and that first meeting in his small, ground-floor bachelor rooms, in the Rue de Miromesnil. Her heart? What did her little heart of a woman who had been seduced, vanquished, conquered, feel when she for the first time entered the door of that house which was her nightmare? She really did not know! She had quite forgotten. One remembers a fact, a date, a thing, but one hardly remembers, after the lapse of two years, what an emotion, which soon vanished, because it was very slight, was like. But, oh! she had certainly not forgotten the others, that rosary of meetings, that road to the cross of love, and those stations, which were so monotonous, so fatiguing, so similar to each other, that she felt a nauseating taste in her mouth at what was going to happen so soon.And the very cabs were not like the other cabs which one makes use of for ordinary purposes! Certainly, the cabmen guessed. She felt sure of it, by the very way they looked at her, and the eyes of these Paris cabmen are terrible! When one remembers they are constantly remembering, in the Courts of Justices, after a lapse of several years, faces of criminals whom they have only driven once, in the middle of the night, from some street or other to a railway station, and that they have to do with almost as many passengers as there are hours in the day, and that their memory is good enough for them to declare: \"That is the man whom I took up in the Rues des Martyrs, and put down at the Lyons Railway Station, at 12 o'clock at night, on July 10, last year!” Is it not terrible when one risks what a young woman risks when she is going to meet her lover, and has to trust her reputation to the first cabman she meets? In two years she had employed at least a hundred to a hundred and twenty in that drive to the Rue Miromesnil, reckoning only one a week, and they were so many witnesses, who might appear against her at a critical moment.As soon as she was in the cab, she took another veil, which was as thick and dark as a domino mask, out of her pocket, and put it on. That hid her face, but what about the rest, her dress, her bonnet, and her parasol? They might be remarked; they might, in fact, have been seen already. Oh! What misery she endured in this Rue de Miromesnil! She thought that she recognized all the foot-passengers, the servants, everybody, and almost before the cab had stopped, she jumped out and ran past the porter who was standing outside his lodge. He must know everything, everything!—her address, her name, her husband's profession—everything, for those porters are the most cunning of policemen! For two years she had intended to bribe him, to give him (to throw at him one day as she passed him) a hundred-franc bank-note, but she had never once dared to do it. She was frightened! What of? She did not know! Of his calling her back, if he did not understand? Of a scandal? Of a crowd on the stairs? Of being arrested, perhaps? To reach the Viscount's door, she had only to ascend a half a flight of stairs, and it seemed to her as high as the tower of Saint Jacques' Church.As soon as she had reached the vestibule, she felt as if she were caught in a trap, and the slightest noise before or behind her, nearly made her faint. It was impossible for her to go back, because of that porter who barred her retreat; and if anyone came down at that moment she would not dare to ring at Martelet's door, but would pass it as if she had been going elsewhere! She would have gone up, and up, and up! She would have mounted forty flights of stairs! Then, when everything would seem quiet again down below, she would run down, feeling terribly frightened, lest she would not recognize the lobby.",
+    "He was there in a velvet coat lined with silk, very stylish, but rather ridiculous, and for two years he had never altered his manner of receiving her, not in a single movement! As soon as he had shut the door, he used to say this: \"Let me kiss your hands, my dear, dear friend!\" Then he followed her into the room, when with closed shutters and lighted candles, out of refinement, no doubt, he knelt down before her and looked at her from head to foot with an air of adoration. On the first occasion that had been very nice and very successful; but now it seemed to her as if she saw Monsieur Delauney acting the last scene of a successful piece for the hundred and twentieth time. He might really change his manner of acting. But no, he never altered his manner of acting, poor fellow. What a good fellow he was, but very commonplace!And how difficult it was to undress and dress without a lady's maid! Perhaps that was the moment when she began to take a dislike to him. When he said: \"Do you want me to help you?\" she could have killed him. Certainly there were not many men as awkward as he was, or as uninteresting. Certainly, little Baron de Isombal would never have asked her in such a manner: \"Do you want me to help you?\" He would have helped her, he was so witty, so funny, so active. But there! He was a diplomatist, he had been about in the world, and had roamed everywhere, and, no doubt, dressed and undressed women who were arrayed in every possible fashion!...The church clock struck the three-quarters, and she looked at the dial, and said: \"Oh, how agitated he will be!\" and then she quickly left the square; but she had not taken a dozen steps outside, when she found herself face to face with a gentleman who bowed profoundly to her.\"Why! Is that you, Baron?\" she said, in surprise. She had just been thinking of him.\"Yes, Madame.\" And then, after asking how she was, and a few vague words, he continued: \"Do you know that you are the only one—you will allow me to say of my lady friends, I hope? who has not yet seen my Japanese collection.”\"But my dear Baron, a lady cannot go to a bachelor's room like this.”",
+    "\"What do you mean? That is a great mistake, when it is a question of seeing a rare collection!\"\"At any rate, she cannot go alone.\"\"And why not? I have received a number of ladies alone, only for the sake of seeing my collection! They come every day. Shall I tell you their names? No—I will not do that; one must be discreet, even when one it not guilty; as a matter of fact, there is nothing improper in going to the house of a well-known serious man who holds a certain position, unless one goes for an unavoidable reason!”\"Well, what you have said is certainly correct, at bottom.\"\"So you will come and see my collection?\"\"When?\"",
+    "\"Well, now, immediately.\"\"Impossible; I am in a hurry.\"\"Nonsense, you have been sitting in the square for this last half hour.\"\"You were watching me?\"\"I was looking at you.\"\"But I am sadly in a hurry.\"",
+    "\"I am sure you are not. Confess that you are in no particular hurry.\"Madame Haggan began to laugh, and said: \"Well,... no... not... very....\"A cab passed close to them, and the little Baron called out: \"Cabman!\" and the vehicle stopped, and opening the door, he said: \"Get in, Madame.\"\"But, Baron! no, it is impossible today; I really cannot.\"\"Madame, you are acting very imprudently; get in! people are beginning to look at us, and you will collect a crowd; they will think I am trying to carry you off, and we shall both be arrested; please get in!\"She got in, frightened and bewildered, and he sat down by her side, saying to the cabman: \"Rue de Provence.\"",
+    "But suddenly she exclaimed: \"Good heavens! I have forgotten a very important telegram; please drive to the nearest telegraph office first of all.\"",
+    "The cab stopped a little farther on, in the Rue de Chateaudun, and she said to the Baron: \"Would you kindly get me a fifty centimes telegraph form? I promised my husband to invite Martelet to dinner tomorrow, and had quite forgotten it.\"When the Baron returned and gave her the blue telegraph form, she wrote in pencil:\"My Dear Friend: I am not at all well. I am suffering terribly? fromneuralgia, which keeps me in bed. Impossible to go out. Come? anddine tomorrow night, so that I may obtain my pardon.?\"JEANNE.\"?",
+    "She wetted the gum, fastened it carefully, and addressed it to: \"Viscount de Martelet, 240 Rue Miromesnil,\" and then, giving it back to the Baron, she said: \"Now, will you be kind enough to throw this into the telegram box.\"The TestThe Bondels were a happy family, and although they frequently quarrelled about trifles, they soon became friends again.Bondel was a merchant who had retired from active business after saving enough to allow him to live quietly; he had rented a little house at Saint-Germain and lived there with his wife. He was a quiet man with very decided opinions; he had a certain degree of education and read serious newspapers; nevertheless, he appreciated the gaulois wit. Endowed with a logical mind, and that practical common sense which is the master quality of the industrial French bourgeois, he thought little, but clearly, and reached a decision only after careful consideration of the matter in hand. He was of medium size, with a distinguished look, and was beginning to turn gray.His wife, who was full of serious qualities, had also several faults. She had a quick temper and a frankness that bordered upon violence. She bore a grudge a long time. She had once been pretty, but had now become too stout and too red; but in her neighborhood at Saint-Germain she still passed for a very beautiful woman, who exemplified health and an uncertain temper.",
+    "Their dissensions almost always began at breakfast, over some trivial matter, and they often continued all day and even until the following day. Their simple, common, limited life imparted seriousness to the most unimportant matters, and every topic of conversation became a subject of dispute. This had not been so in the days when business occupied their minds, drew their hearts together, and gave them common interests and occupation.But at Saint-Germain they saw fewer people. It had been necessary to make new acquaintances, to create for themselves a new world among strangers, a new existence devoid of occupations. Then the monotony of loneliness had soured each of them a little; and the quiet happiness which they had hoped and waited for with the coming of riches did not appear.One June morning, just as they were sitting down to breakfast, Bondel asked:\"Do you know the people who live in the little red cottage at the end of the Rue du Berceau?\"Madame Bondel was out of sorts. She answered:\"Yes and no; I am acquainted with them, but I do not care to know them.\"",
+    "\"Why not? They seem to be very nice.\"\"Because—”\"This morning I met the husband on the terrace and we took a little walk together.\"Seeing that there was danger in the air, Bendel added: \"It was he who spoke to me first.\"His wife looked at him in a displeased manner. She continued: \"You would have done just as well to avoid him.\"\"Why?\"",
+    "\"Because there are rumors about them.\"\"What kind?\"\"Oh! Rumors such as one often hears!\"M. Bondel was, unfortunately, a little hasty. He exclaimed:\"My dear, you know that I abhor gossip. As for those people, I find them very pleasant.\"She asked testily: \"The wife also?\"",
+    "\"Why, yes; although I have barely seen her.\"The discussion gradually grew more heated, always on the same subject for lack of others. Madame Bondel obstinately refused to say what she had heard about these neighbors, allowing things to be understood without saying exactly what they were. Bondel would shrug his shoulders, grin, and exasperate his wife. She finally cried out: \"Well! that gentleman is deceived by his wife, there!\"The husband answered quietly: \"I can't see how that affects the honor of a man.”She seemed dumfounded: \"What! You don't see?—you don't see?—well, that's too much! You don't see!—why, it's a public scandal! He is disgraced!”He answered: \"Ah! By no means! Should a man be considered disgraced because he is deceived, because he is betrayed, robbed? No, indeed! I'll grant you that that may be the case for the wife, but as for him—”She became furious, exclaiming: \"For him as well as for her. They are both in disgrace; it's a public shame.”",
+    "Bondel, very calm, asked: \"First of all, is it true? Who can assert such a thing as long as no one has been caught in the act?\"Madame Bondel was growing uneasy; she snapped: \"What? Who can assert it? Why, everybody! Everybody！ It's as clear as the nose on your face. Everybody knows it and is talking about it. There is not the slightest doubt.”He was grinning: \"For a long time people thought that the sun revolved around the earth. This man loves his wife and speaks of her tenderly and reverently. This whole business is nothing but lies!\"Stamping her foot, she stammered: \"Do you think that that fool, that idiot, knows anything about it?\"Bondel did not grow angry; he was reasoning clearly: \"Excuse me. This gentleman is no fool. He seemed to me, on the contrary, to be very intelligent and shrewd; and you can't make me believe that a man with brains doesn't notice such a thing in his own house, when the neighbors, who are not there, are ignorant of no detail of this liaison—for I'll warrant that they know everything.”Madame Bondel had a fit of angry mirth, which irritated her husband's nerves. She laughed: \"Ha! Ha! Ha! They're all the same! There's not a man alive who could discover a thing like that unless his nose was stuck into it!”",
+    "The discussion was wandering to other topics now. She was exclaiming over the blindness of deceived husbands, a thing which he doubted and which she affirmed with such airs of personal contempt that he finally grew angry. Then the discussion became an angry quarrel, where she took the side of the women and he defended the men. He had the conceit to declare: \"Well, I swear that if I had ever been deceived, I should have noticed it, and immediately, too. And I should have taken away your desire for such things in such a manner that it would have taken more than one doctor to set you on foot again!\"Boiling with anger, she cried out to him: \"You! You! Why, you're as big a fool as the others, do you hear!”He still maintained: \"I can swear to you that I am not!\"She laughed so impertinently that he felt his heart beat and a chill run down his back. For the third time he said:\"I should have seen it!\"She rose, still laughing in the same manner. She slammed the door and left the room, saying: \"Well! If that isn't too much!”",
+    "Bondel remained alone, ill at ease. That insolent, provoking laugh had touched him to the quick. He went outside, walked, dreamed. The realization of the loneliness of his new life made him sad and morbid. The neighbor, whom he had met that morning, came to him with outstretched hands. They continued their walk together. After touching on various subjects they came to talk of their wives. Both seemed to have something to confide, something inexpressible, vague, about these beings associated with their lives: their wives. The neighbor was saying:\"Really, at times, one might think that they bear some particular ill-will toward their husband, just because he is a husband. I love my wife—I love her very much; I appreciate and respect her; well! There are times when she seems to have more confidence and faith in our friends than in me.”Bondel immediately thought: \"There is no doubt; my wife was right!\"When he left this man he began to think things over again. He felt in his soul a strange confusion of contradictory ideas, a sort of interior burning; that mocking, impertinent laugh kept ringing in his ears and seemed to say: \"Why; you are just the same as the others, you fool!\" That was indeed bravado, one of those pieces of impudence of which a woman makes use when she dares everything, risks everything, to wound and humiliate the man who has aroused her ire. This poor man must also be one of those deceived husbands, like so many others. He had said sadly: \"There are times when she seems to have more confidence and faith in our friends than in me.\" That is how a husband formulated his observations on the particular attentions of his wife for another man. That was all. He had seen nothing more. He was like the rest—all the rest!And how strangely Bondel's own wife had laughed as she said: \"You, too —you, too.” How wild and imprudent these creatures are who can arouse such suspicions in the heart for the sole purpose of revenge!He ran over their whole life since their marriage, reviewed his mental list of their acquaintances, to see whether she had ever appeared to show more confidence in any one else than in himself. He never had suspected any one, he was so calm, so sure of her, so confident.",
+    "But, now he thought of it, she had had a friend, an intimate friend, who for almost a year had dined with them three times a week. Tancret, good old Tancret, whom he, Bondel, loved as a brother and whom he continued to see on the sly, since his wife, he did not know why, had grown angry at the charming fellow.He stopped to think, looking over the past with anxious eyes. Then he grew angry at himself for harboring this shameful insinuation of the defiant, jealous, bad ego which lives in all of us. He blamed and accused himself when he remembered the visits and the demeanor of this friend whom his wife had dismissed for no apparent reason. But, suddenly, other memories returned to him, similar ruptures due to the vindictive character of Madame Bondel, who never pardoned a slight. Then he laughed frankly at himself for the doubts which he had nursed; and he remembered the angry looks of his wife as he would tell her, when he returned at night: \"I saw good old Tancret, and he wished to be remembered to you,\" and he reassured himself.She would invariably answer: \"When you see that gentleman you can tell him that I can very well dispense with his remembrances.\" With what an irritated, angry look she would say these words! How well one could feel that she did not and would not forgive—and he had suspected her even for a second? Such foolishness!But why did she grow so angry? She never had given the exact reason for this quarrel. She still bore him that grudge! Was it?—But no—no—and Bondel declared that he was lowering himself by even thinking of such things.Yes, he was undoubtedly lowering himself, but he could not help thinking of it, and he asked himself with terror if this thought which had entered into his mind had not come to stop, if he did not carry in his heart the seed of fearful torment. He knew himself; he was a man to think over his doubts, as formerly he would ruminate over his commercial operations, for days and nights, endlessly weighing the pros and the cons.He was already becoming excited; he was walking fast and losing his calmness. A thought cannot be downed. It is intangible, cannot be caught, cannot be killed.",
+    "Suddenly a plan occurred to him; it was bold, so bold that at first he doubted whether he would carry it out.Each time that he met Tancret, his friend would ask for news of Madame Bondel, and Bondel would answer: \"She is still a little angry.\" Nothing more. Good Lord! What a fool he had been! Perhaps!Well, he would take the train to Paris, go to Tancret, and bring him back with him that very evening, assuring him that his wife's mysterious anger had disappeared. But how would Madame Bondel act? What a scene there would be! What anger! what scandal! What of it?—that would be revenge! When she should come face to face with him, unexpectedly, he certainly ought to be able to read the truth in their expressions.He immediately went to the station, bought his ticket, got into the car, and as soon as he felt himself being carried away by the train, he felt a fear, a kind of dizziness, at what he was going to do. In order not to weaken, back down, and return alone, he tried not to think of the matter any longer, to bring his mind to bear on other affairs, to do what he had decided to do with a blind resolution; and he began to hum tunes from operettas and music halls until he reached Paris.As soon as he found himself walking along the streets that led to Tancret's, he felt like stopping. He paused in front of several shops, noticed the prices of certain objects, was interested in new things, felt like taking a glass of beer, which was not his usual custom; and as he approached his friend's dwelling he ardently hoped not meet him. But Tancret was at home, alone, reading. He jumped up in surprise, crying: \"Ah! Bondel! What luck!\"Bondel, embarrassed, answered: \"Yes, my dear fellow, I happened to be in Paris, and I thought I'd drop in and shake hands with you.”",
+    "\"That's very nice, very nice! The more so that for some time you have not favored me with your presence very often.”\"Well, you see—even against one's will, one is often influenced by surrounding conditions, and as my wife seemed to bear you some ill-will.”\"Jove! 'Seemed'—she did better than that, since she showed me the door.”\"What was the reason? I never heard it.\"\"Oh! Nothing at all—a bit of foolishness—a discussion in which we did not both agree.”\"But what was the subject of this discussion?\"",
+    "\"A lady of my acquaintance, whom you may perhaps know by name, Madame Boutin.\"\"Ah! Really. Well, I think that my wife has forgotten her grudge, for this very morning she spoke to me of you in very pleasant terms.\"Tancret started and seemed so dumfounded that for a few minutes he could find nothing to say. Then he asked: \"She spoke of me—in pleasant terms?”\"Yes.\"\"You are sure?\"\"Of course I am. I am not dreaming.\"",
+    "\"And then?\"\"And then—as I was coming to Paris I thought that I would please you by coming to tell you the good news.”\"Why, yes—why, yes—”Bondel appeared to hesitate; then, after a short pause, he added: \"I even had an idea.\"\"What is it?\"\"To take you back home with me to dinner.\"",
+    "Tancret, who was naturally prudent, seemed a little worried by this proposition, and he asked: \"Oh! Really—is it possible? Are we not exposing ourselves to—to—a scene?”\"No, no, indeed!\"\"Because, you know, Madame Bondel bears malice for a long time.\"\"Yes, but I can assure you that she no longer bears you any il-will. I am even convinced that it will be a great pleasure for her to see you thus, unexpectedly.”\"Really?\"\"Yes, really!\"",
+    "\"Well, then! let us go along. I am delighted. You see, this misunderstanding was very unpleasant for me.\"They set out together toward the Saint-Lazare station, arm in arm. They made the trip in silence. Both seemed absorbed in deep meditation. Seated in the car, one opposite the other, they looked at each other without speaking, each observing that the other was pale.Then they left the train and once more linked arms as if to unite against some common danger. After a walk of a few minutes they stopped, a little out of breath, before Bondel's house. Bondel ushered his friend into the parlor, called the servant, and asked: \"Is madame at home?\"\"Yes, monsieur.\"\"Please ask her to come down at once.\"They dropped into two armchairs and waited. Both were filled with the same longing to escape before the appearance of the much-feared person.",
+    "A well-known, heavy tread could be heard descending the stairs. A hand moved the knob, and both men watched the brass handle turn. Then the door opened wide, and Madame Bondel stopped and looked to see who was there before she entered. She looked, blushed, trembled, retreated a step, then stood motionless, her cheeks aflame and her hands resting against the sides of the door frame.Tancret, as pale as if about to faint, had arisen, letting fall his hat, which rolled along the floor. He stammered out: \"Mon Dieu—madame—it is I—I thought—I ventured—I was so sorry—”As she did not answer, he continued: \"Will you forgive me?\"Then, quickly, carried away by some impulse, she walked toward him with her hands outstretched; and when he had taken, pressed, and held these two hands, she said, in a trembling, weak little voice, which was new to her husband:\"Ah! My dear friend—how happy I am!”And Bondel, who was watching them, felt an icy chill run over him, as if he had been dipped in a cold bath."
+   ]
+  }
+ ]
 }
