@@ -1938,6 +1938,10 @@ function renderCurrentReaderContent() {
   const pairs = currentChapter.pairs || [];
   const zhParas = currentChapter.zh_paragraphs || pairs.map(p => p.zh || "");
   const enParas = currentChapter.en_paragraphs || pairs.map(p => p.en || "");
+  const isMonoZh = !!data.monolingual_zh;
+  const monoBadge = isMonoZh
+    ? `<span class="ml-2 px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">中文单语版</span>`
+    : "";
   
   // Header info in reader
   const headerHtml = `
@@ -1948,18 +1952,40 @@ function renderCurrentReaderContent() {
       </div>
       <div class="text-xs text-slate-300 font-mono">
         <span class="mr-3">创作者: <strong class="text-amber-300 font-medium">${data.author || '经典名家'}</strong></span>
-        <span>大系: <span class="px-2 py-0.5 rounded bg-slate-800 text-amber-300 border border-slate-700">${data.category}</span></span>
+        <span>大系: <span class="px-2 py-0.5 rounded bg-slate-800 text-amber-300 border border-slate-700">${data.category}</span></span>${monoBadge}
       </div>
     </div>
   `;
   
   let bodyHtml = "";
+  const renderZhStream = (bannerText) => {
+    const validZh = zhParas.map(p => (p || "").trim()).filter(Boolean);
+    const banner = bannerText ? `
+      <div class="mb-6 px-4 py-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs flex items-center gap-2">
+        <i class="fa-solid fa-circle-info text-amber-400"></i>
+        <span>${bannerText}</span>
+      </div>` : "";
+    return `
+      <div class="max-w-3xl mx-auto space-y-6 reader-zh leading-relaxed text-justify">
+        ${banner}
+        ${validZh.map(p => {
+          if (p.startsWith('#') || p.startsWith('第') && p.length < 25) {
+            return `<h4 class="text-xl font-bold text-amber-400 pt-4 pb-2 text-center border-b border-slate-800 font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
+          }
+          return `<p class="indent-8">${p}</p>`;
+        }).join("")}
+      </div>
+    `;
+  };
   
   if (g_readerMode === 'bilingual') {
     // 过滤源数据中的「连续重复」对齐错误条目，仅展示正常配对
     const goodPairs = filterBadAlignments(pairs);
-    let rowsHtml = "";
-    goodPairs.forEach((p, pIdx) => {
+    if (isMonoZh || (goodPairs.length === 0 && zhParas.some(z => z && z.trim()))) {
+      bodyHtml = renderZhStream("本册原始语料仅收录中文正文，已自动切换为中文单语阅读模式。");
+    } else {
+      let rowsHtml = "";
+      goodPairs.forEach((p, pIdx) => {
       const zp = (p.zh || "").trim();
       const ep = (p.en || "").trim();
 
@@ -1993,32 +2019,34 @@ function renderCurrentReaderContent() {
           </div>
         `;
       }
-    });
-    bodyHtml = `<div class="space-y-2">${rowsHtml}</div>`;
+      });
+      bodyHtml = `<div class="space-y-2">${rowsHtml}</div>`;
+    }
   } else if (g_readerMode === 'zh') {
-    bodyHtml = `
-      <div class="max-w-3xl mx-auto space-y-6 reader-zh leading-relaxed text-justify">
-        ${zhParas.map(p => {
-          if (p.startsWith('#') || p.startsWith('第') && p.length < 25) {
-            return `<h4 class="text-xl font-bold text-amber-400 pt-4 pb-2 text-center border-b border-slate-800 font-cinzel">${p.replace(/#\s*/g, '')}</h4>`;
-          }
-          return `<p class="indent-8">${p}</p>`;
-        }).join("")}
-      </div>
-    `;
+    bodyHtml = renderZhStream("");
   } else if (g_readerMode === 'en') {
-    bodyHtml = `
-      <div class="max-w-3xl mx-auto space-y-6 reader-en leading-relaxed text-justify font-serif">
-        ${enParas.map(p => {
-          if (p.startsWith('#') || p.toUpperCase().startsWith('CHAPTER') && p.length < 35) {
-            return `<h4 class="text-xl font-bold text-indigo-400 pt-4 pb-2 text-center font-cinzel border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
-          }
-          // 英文纯读模式同样干净渲染，鼠标划词弹出本句全部信息气泡
-          const enAnnotated = g_annotationEnabled ? annotateEnglish(p) : p;
-          return `<p data-en-annotatable data-raw-text="${escapeHtml(p)}">${enAnnotated}</p>`;
-        }).join("")}
-      </div>
-    `;
+    const validEn = enParas.map(p => (p || "").trim()).filter(Boolean);
+    if (isMonoZh || validEn.length === 0) {
+      bodyHtml = `
+        <div class="max-w-3xl mx-auto py-16 text-center text-slate-400 space-y-2">
+          <i class="fa-solid fa-language text-3xl text-amber-400/70"></i>
+          <p class="text-sm">本册原始语料为中文单语版，暂无英文正文，请切换至「中文」模式阅读。</p>
+        </div>
+      `;
+    } else {
+      bodyHtml = `
+        <div class="max-w-3xl mx-auto space-y-6 reader-en leading-relaxed text-justify font-serif">
+          ${validEn.map(p => {
+            if (p.startsWith('#') || p.toUpperCase().startsWith('CHAPTER') && p.length < 35) {
+              return `<h4 class="text-xl font-bold text-indigo-400 pt-4 pb-2 text-center font-cinzel border-b border-slate-800">${p.replace(/#\s*/g, '')}</h4>`;
+            }
+            // 英文纯读模式同样干净渲染，鼠标划词弹出本句全部信息气泡
+            const enAnnotated = g_annotationEnabled ? annotateEnglish(p) : p;
+            return `<p data-en-annotatable data-raw-text="${escapeHtml(p)}">${enAnnotated}</p>`;
+          }).join("")}
+        </div>
+      `;
+    }
   }
   
   container.innerHTML = headerHtml + bodyHtml;
