@@ -452,6 +452,23 @@ def rebuild_fltrp(src_dir):
             'zh_paragraphs': [p['zh'] for p in pairs],
             'en_paragraphs': [p['en'] for p in pairs],
         })
+
+    # 若章节切分不对称导致 DP 产出为 0 章（如散文集/无章标题书），回退到整本段落级对齐
+    if not chapters:
+        zh_body = zh_full[find_body(zh_full, 'zh'):].strip()
+        z_paras = [p for p in clean_paras(zh_body) if not _is_boilerplate_para(p)]
+        e_paras = [p for p in clean_paras(en_full) if not _is_boilerplate_para(p)]
+        if zh_chars(z_paras) >= 200 and en_words(e_paras) >= 150:
+            pairs = build_pairs(z_paras, e_paras)
+            if pairs:
+                chapters.append({
+                    'chapter_idx': 1,
+                    'title_zh': '全文',
+                    'title_en': 'Full Text',
+                    'pairs': pairs,
+                    'zh_paragraphs': [p['zh'] for p in pairs],
+                    'en_paragraphs': [p['en'] for p in pairs],
+                })
     return (chapters, 'ok') if chapters else (None, 'no_chapters')
 
 
