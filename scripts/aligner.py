@@ -31,9 +31,10 @@ def _pair_cost(zr, er, zd_i, ed_j, zn_i, en_j):
     return cost
 
 def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=None):
-    """给定 K 的 DP 对齐（支持 Sakoe-Chiba 窄带加速大章）。返回 (dp, 可达)。"""
+    """给定 K 的 DP 对齐（支持 Sakoe-Chiba 窄带加速大章，记录 back 前驱指针避免浮点重算回溯）。返回 (dp, back, 可达)。"""
     nz, ne = len(zp), len(ep)
     dp = [[INF]*(ne+1) for _ in range(nz+1)]
+    back = [[None]*(ne+1) for _ in range(nz+1)]
     dp[0][0] = 0.0
     invZ = 1.0 / Z
     invE = 1.0 / E
@@ -56,6 +57,7 @@ def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=No
         has_i1 = (i + 1 <= nz)
         if has_i1:
             row1 = dp[i+1]
+            brow1 = back[i+1]
             zri = zr_arr[i]
             zdi = zd[i]
             zni = znums[i]
@@ -75,6 +77,7 @@ def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=No
                     nd = cur + cost
                     if nd < row1[j+1]:
                         row1[j+1] = nd
+                        brow1[j+1] = (i, j)
             for k in range(2, K+1):
                 pen = 0.35 + 0.15*(k-2)
                 if has_i1 and j + k <= ne:
@@ -90,6 +93,7 @@ def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=No
                         nd = cur + base + pen
                         if nd < row1[j+k]:
                             row1[j+k] = nd
+                            brow1[j+k] = (i, j)
                 if i + k <= nz and j + 1 <= ne:
                     zr = zc_arr[i+k] - zc_arr[i]
                     erj = er_arr[j]
@@ -105,7 +109,8 @@ def _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=No
                         nd = cur + base + pen
                         if nd < dp[i+k][j+1]:
                             dp[i+k][j+1] = nd
-    return dp, dp[nz][ne] < INF
+                            back[i+k][j+1] = (i, j)
+    return dp, back, dp[nz][ne] < INF
 
 
 def align(zp, ep):
@@ -128,57 +133,24 @@ def align(zp, ep):
     K = 6 if ratio_n > 1.9 else 2
     # 大章（nz*ne > 200k）启用 Sakoe-Chiba 窄带，不可达时自动放宽至全矩阵
     band = max(120, int(0.12 * max(nz, ne))) if (nz * ne > 200000) else None
-    dp, reach = _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=band)
+    dp, back, reach = _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=band)
     if not reach and band is not None:
-        dp, reach = _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=None)
+        dp, back, reach = _align_k(zp, ep, K, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=None)
     if not reach and K != 6:
-        dp, reach = _align_k(zp, ep, 6, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=band)
+        dp, back, reach = _align_k(zp, ep, 6, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=band)
         if not reach and band is not None:
-            dp, reach = _align_k(zp, ep, 6, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=None)
-        K = 6
+            dp, back, reach = _align_k(zp, ep, 6, zl, el, zc, ec, Z, E, zd, ed, znums, enums, INF, band=None)
     if not reach:
         return []
     path = []
     i, j = nz, ne
     while i > 0 or j > 0:
-        found = False
-        if i >= 1 and j >= 1:
-            zr = zl[i-1]/Z; er = el[j-1]/E
-            if zr > 0 and er > 0:
-                cost = _pair_cost(zr, er, zd[i-1], ed[j-1], znums[i-1], enums[j-1])
-                if abs(dp[i][j] - (dp[i-1][j-1] + cost)) < 1e-6:
-                    path.append((i-1, i, j-1, j)); i -= 1; j -= 1; found = True
-        for k in range(2, K+1):
-            if found: break
-            if i >= 1 and j >= k:
-                zr = zl[i-1]/Z; er = (ec[j]-ec[j-k])/E
-                if zr > 0 and er > 0:
-                    ratio = max(zr/er, er/zr)
-                    base = abs(math.log(ratio))
-                    if znums[i-1] and ratio < 3.5 and any(znums[i-1] & enums[m] for m in range(j-k, j)):
-                        base *= 0.5
-                    cost = base + 0.35 + 0.15*(k-2)
-                    if abs(dp[i][j] - (dp[i-1][j-k] + cost)) < 1e-6:
-                        path.append((i-1, i, j-k, j)); i -= 1; j -= k; found = True
-            if i >= k and j >= 1:
-                zr = (zc[i]-zc[i-k])/Z; er = el[j-1]/E
-                if zr > 0 and er > 0:
-                    ratio = max(zr/er, er/zr)
-                    base = abs(math.log(ratio))
-                    if enums[j-1] and ratio < 3.5 and any(znums[m] & enums[j-1] for m in range(i-k, i)):
-                        base *= 0.5
-                    cost = base + 0.35 + 0.15*(k-2)
-                    if abs(dp[i][j] - (dp[i-k][j-1] + cost)) < 1e-6:
-                        path.append((i-k, i, j-1, j)); i -= k; j -= 1; found = True
-        if not found:
-            if i > 0 and j > 0:
-                path.append((i-1, i, j-1, j)); i -= 1; j -= 1
-            elif i > 0:
-                path.append((i-1, i, j, j)); i -= 1
-            elif j > 0:
-                path.append((i, i, j-1, j)); j -= 1
-            else:
-                break
+        prev = back[i][j]
+        if prev is None:
+            break
+        pi, pj = prev
+        path.append((pi, i, pj, j))
+        i, j = pi, pj
     path.reverse()
     return path
 

@@ -2955,7 +2955,7 @@ function searchAndReadBook(keyword) {
   } else {
     // Switch to catalog
     switchTab("catalog");
-    const input = document.getElementById("search-input");
+    const input = document.getElementById("catalog-search");
     if (input) {
       input.value = keyword;
       input.dispatchEvent(new Event("input"));
@@ -3534,7 +3534,8 @@ async function initDedicatedGraphStudio() {
 
   renderDedicatedGraph(g_graphDataCache);
 
-  // Inspector on click
+  // Inspector on click (先解绑防反复切换 Tab 叠加监听)
+  g_dedicatedGraphChart.off("click");
   g_dedicatedGraphChart.on("click", (params) => {
     if (params.dataType === "node") {
       inspectGraphNode(params.data);
