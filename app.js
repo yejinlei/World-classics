@@ -5194,8 +5194,8 @@ function filterBadAlignments(pairs) {
     const zh = (p.zh || "").trim();
     const enDup = en && prevEn !== null && en === prevEn;
     const zhMismatch = zh && zhFirstEn.has(zh) && zhFirstEn.get(zh) !== en;
-    if (enDup || zhMismatch || !zh) {
-      // 英文连续重复、同 zh 异 en 错配、或空 zh（源无翻译）→ 隐藏本条
+    if (enDup || zhMismatch || !zh || !en) {
+      // 英文连续重复、同 zh 异 en 错配、空 zh 或空 en（单侧缺译）→ 隐藏本条
       if (zh && !zhFirstEn.has(zh)) zhFirstEn.set(zh, en);
       prevEn = en; prevZh = zh;
       continue;
